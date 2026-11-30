@@ -19,6 +19,7 @@
 .home-page { display: flex; flex-direction: column; }
 .home-nav { display: flex; align-items: center; gap: 16px; font-weight: 700; }
 .home-nav a { text-decoration: none; }
+.home-page .button { border-radius: 999px; }
 .home-main { width: min(1100px, 100%); margin: 0 auto; padding: 40px 32px 72px; }
 .home-hero { text-align: center; }
 .home-logo { width: 140px; height: 140px; object-fit: contain; }

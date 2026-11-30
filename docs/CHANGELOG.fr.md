@@ -109,5 +109,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.16.0  | 2026-11-23 | GMoulard  | Le site s'installe sur un téléphone comme une application « Wikipedia2Book » (PWA : manifeste, icônes, service worker sans cache), simple lien vers le site qui s'ouvre sur la page d'accueil ; petit lien « Wikipedia2Book sur mobile » sur la page d'accueil, qui ouvre l'installation sur Android et donne la marche à suivre sur iPhone et iPad. |
 | 1.16.1  | 2026-11-23 | GMoulard  | Page d'accueil : « Voir un exemple de livre » ouvre le PDF d'exemple déjà généré chaque jour sur le site de documentation, au lieu de lancer l'application avec ce livre. |
 | 1.16.2  | 2026-11-23 | GMoulard  | Le lien « Wikipedia2Book sur mobile » de la page d'accueil est toujours affiché sur téléphone et tablette : il ouvre l'installation quand le navigateur la propose, sinon il donne la marche à suivre (iPhone et iPad, ou menu ⋮ sur Android). |
+| 1.16.3  | 2026-11-30 | GMoulard  | Page d'accueil et FAQ : boutons en forme de pilule, coins arrondis sur les dessins des trois étapes ; le bouton principal devient « Créer gratuitement votre PDF » et le lien de la barre « Ouvrir le générateur » (12 langues). |
 
 Fin du document
