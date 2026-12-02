@@ -733,6 +733,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.16.1 | 2026-11-23 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.16.2 | 2026-11-23 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.16.3 | 2026-11-30 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.16.4 | 2026-12-02 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -767,6 +768,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Troisième passage du 2026-11-23 dans le workflow, version 1.16.1 (commit `fff7571` : « Voir un exemple de livre » ouvre le PDF d'exemple de GitHub Pages), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* 34 à 39 % sous la référence. Le temps *Wikipédia* de `200-pages` (20,6 s, temps total +185 %) vient du service PDF de Wikimédia ; la version ne touche pas la génération du PDF.
   * Quatrième passage du 2026-11-23 dans le workflow, version 1.16.2 (commit `7f1174e` : lien « Wikipedia2Book sur mobile » toujours affiché sur téléphone et tablette), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* 22 à 27 % sous la référence ; la version ne touche pas la génération du PDF.
   * Passage du 2026-11-30 dans le workflow, version 1.16.3 (commit `6255d69` : boutons en pilule et libellés de la page d'accueil), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* 22 à 25 % sous la référence ; le temps total du scénario 200 pages (+180 %) vient de Wikipédia (19,9 s de téléchargement), la version ne touche pas la génération du PDF.
+  * Passage du 2026-12-02 dans le workflow, version 1.16.4 (commit `4c4aaf6` : recadrage des images de fond à l'import, suivi des générations conservé entre pods et redémarrages), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* 21 à 24 % sous la référence ; les temps totaux de `200-pages` (+21 %) et `livre-reference-images` (+29 %) viennent de Wikipédia (7,7 s et 4,5 s de téléchargement).
 
 ### 1.12 Test aux limites
 

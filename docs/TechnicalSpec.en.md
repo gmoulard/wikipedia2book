@@ -733,6 +733,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.16.1 | 2026-11-23 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.16.2 | 2026-11-23 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.16.3 | 2026-11-30 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.16.4 | 2026-12-02 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -767,6 +768,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Third run of 2026-11-23 in the workflow, version 1.16.1 (commit `fff7571`: "See an example book" opens the GitHub Pages example PDF), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 34 to 39 % below the reference. The *Wikipedia* time of `200-pages` (20.6 s, total time +185 %) comes from Wikimedia's PDF service; the version does not touch PDF generation.
   * Fourth run of 2026-11-23 in the workflow, version 1.16.2 (commit `7f1174e`: "Wikipedia2Book on mobile" link always shown on phones and tablets), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 22 to 27 % below the reference; the version does not touch PDF generation.
   * Run of 2026-11-30 in the workflow, version 1.16.3 (commit `6255d69`: pill-shaped buttons and home page labels), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 22 to 25 % below the reference; the total time of the 200-page scenario (+180 %) comes from Wikipedia (19.9 s of download), the version does not touch PDF generation.
+  * Run of 2026-12-02 in the workflow, version 1.16.4 (commit `4c4aaf6`: background images cropped on import, generation tracking kept across pods and restarts), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 21 to 24 % below the reference; the total times of `200-pages` (+21 %) and `livre-reference-images` (+29 %) come from Wikipedia (7.7 s and 4.5 s of download).
 
 ### 1.12 Limit test
 
