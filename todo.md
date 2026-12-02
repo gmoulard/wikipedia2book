@@ -5,7 +5,7 @@
 Une action réalisée est cochée (`[x]`) avec la version ou la date qui l'a faite ; les actions à faire restent en `[ ]`.
 
 - [x] **Admin : trier les générations** par date de début, de la plus récente à la plus ancienne — déjà en place dans le code (2/12/2026) : `all_generations()` trie par `started`, `admin_summary_payload()` l'inverse, et `admin.js` affiche `data.recent` tel quel ; non vérifié sur la production ni par les tests (WeasyPrint absent de ce poste Windows).
-- [x] **Admin : quatre diagrammes d'utilisation** — hits (bleu) et générations de PDF (vert), par jour sur 60 jours et par mois sur 36 mois (2/12/2026, à publier). Totaux écrits dans `AAAA-MM.stats.jsonl` du dossier du journal, gardés 36 mois ; non vérifié dans le navigateur ni sur Toolforge.
+- [x] **Diagrammes d'utilisation sur la page de statistiques** (https://gmoulard.github.io/wikipedia2book/stats.html, pas sur l'admin) — hits en bleu, générations de PDF en vert ; par jour sur 60 jours, par mois sur 36 mois (`scripts/toolviews_chart.py`, 2/12/2026). Ajoutés d'abord à l'admin en 1.16.5, retirés ensuite à la demande.
 - [x] **Garder sur disque le JSON des requêtes** de génération, pour qu'il soit persistant comme le journal — déjà en place dans le code (2/12/2026) : fichiers `AAAA-MM-JJ.requests.jsonl` dans `WIKIPEDIA2BOOK_GENERATION_LOG_DIR`, 30 jours gardés comme le journal, demandes de plus de 1 Mo non gardées ; non vérifié sur la production.
 
 ## 1. Nouvelles fonctionnalités

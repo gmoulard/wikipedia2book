@@ -25,18 +25,22 @@ from pathlib import Path
 import toolforge_hourly
 from toolviews_stats import read_rows
 
-DAILY_DAYS = 31
+DAILY_DAYS = 60
+MONTHLY_MONTHS = 36
 HOURLY_HOURS = 36
 HOUR = "%Y-%m-%dT%H"
 SOURCE = "https://github.com/gmoulard/wikipedia2book/blob/main/docs/toolviews.csv"
+# Hits en bleu, générations de PDF en vert, sur tous les diagrammes de la page.
+HITS_COLOR = "#3366cc"
+PDF_COLOR = "#2e9e44"
 
 
-def xychart(title, labels, values, width, unit="Hits"):
+def xychart(title, labels, values, width, unit="Hits", color=HITS_COLOR):
     axis = ", ".join(f'"{label}"' for label in labels)
     return "\n".join([
         "```mermaid",
         f'%%{{init: {{"xyChart": {{"width": {width}, "showDataLabel": true, "showDataLabelOutsideBar": true}}, '
-        '"themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%',
+        f'"themeVariables": {{"xyChart": {{"plotColorPalette": "{color}"}}}}}}}}%%',
         "xychart-beta",
         f'    title "{title}"',
         f"    x-axis [{axis}]",
@@ -73,10 +77,15 @@ def hourly_section(hourly):
     ]
 
 
-def generations_section(generations):
+def _daily_generations(generations):
     daily = defaultdict(lambda: defaultdict(int))
     for (hour, _, status), count in generations.items():
         daily[hour[:10]][status] += count
+    return daily
+
+
+def generations_section(generations):
+    daily = _daily_generations(generations)
     if not daily:
         return []
     first, last = date.fromisoformat(min(daily)), date.fromisoformat(max(daily))
@@ -95,7 +104,27 @@ def generations_section(generations):
             [sum(daily[day].values()) if day in daily else 0 for day in days],
             1000,
             "Generations",
+            PDF_COLOR,
         ),
+    ]
+
+
+def _months(first, last):
+    # Tous les mois de « first » à « last » (AAAA-MM), mois sans activité compris, limités aux MONTHLY_MONTHS derniers.
+    index = lambda month: int(month[:4]) * 12 + int(month[5:7]) - 1
+    return [f"{i // 12:04d}-{i % 12 + 1:02d}" for i in range(index(first), index(last) + 1)][-MONTHLY_MONTHS:]
+
+
+def monthly_generations_section(generations):
+    monthly = defaultdict(int)
+    for day, statuses in _daily_generations(generations).items():
+        monthly[day[:7]] += sum(statuses.values())
+    if not monthly:
+        return []
+    months = _months(min(monthly), max(monthly))
+    return [
+        f"## Monthly PDF generations / Générations de PDF par mois ({len(months)} months / mois)",
+        xychart("Monthly PDF generations", months, [monthly.get(month, 0) for month in months], 700, "Generations", PDF_COLOR),
     ]
 
 
@@ -108,7 +137,7 @@ def build_page(rows, hourly=None, generations=None):
     monthly = defaultdict(int)
     for day in days:
         monthly[day[:7]] += hits[day]
-    months = sorted(monthly)
+    months = _months(min(monthly), max(monthly))
     return "\n\n".join([
         "# Usage statistics / Statistiques d'utilisation",
         f"Wikipedia2Book on Toolforge, {days[0]} → {days[-1]}: **{sum(hits.values())}** hits.",
@@ -124,8 +153,9 @@ def build_page(rows, hourly=None, generations=None):
             [hits[day] for day in recent],
             1000,
         ),
-        "## Monthly hits / Hits par mois",
-        xychart("Monthly hits", months, [monthly[month] for month in months], 700),
+        f"## Monthly hits / Hits par mois ({len(months)} months / mois)",
+        xychart("Monthly hits", months, [monthly.get(month, 0) for month in months], 700),
+        *monthly_generations_section(generations or {}),
     ]) + "\n"
 
 

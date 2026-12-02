@@ -30,7 +30,7 @@ Since 2026-11-19: **243** generations, 231 finished, 11 with an error, 1 abandon
 Depuis le 19/11/2026 : **243** générations, 231 terminées, 11 en erreur, 1 abandonnées. Un livre en volumes compte une génération par volume. Source : journaux du webservice Toolforge, relevés comme les hits par heure.
 
 ```mermaid
-%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
+%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
 xychart-beta
     title "Daily generations 19/11/2026 - 02/12/2026"
     x-axis ["19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1", "2"]
@@ -49,7 +49,7 @@ xychart-beta
     bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 287, 2153, 1433, 1144, 4769, 2125, 730, 2696, 413, 178, 1222, 1221, 532, 186, 412, 751, 503, 249, 239]
 ```
 
-## Monthly hits / Hits par mois
+## Monthly hits / Hits par mois (1 months / mois)
 
 ```mermaid
 %%{init: {"xyChart": {"width": 700, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
@@ -58,4 +58,15 @@ xychart-beta
     x-axis ["2026-11"]
     y-axis "Hits" 0 --> 24430
     bar [21243]
+```
+
+## Monthly PDF generations / Générations de PDF par mois (2 months / mois)
+
+```mermaid
+%%{init: {"xyChart": {"width": 700, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
+xychart-beta
+    title "Monthly PDF generations"
+    x-axis ["2026-11", "2026-12"]
+    y-axis "Generations" 0 --> 199
+    bar [173, 70]
 ```

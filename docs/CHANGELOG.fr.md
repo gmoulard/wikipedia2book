@@ -112,5 +112,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.16.3  | 2026-11-30 | GMoulard  | Page d'accueil et FAQ : boutons en forme de pilule, coins arrondis sur les dessins des trois étapes ; le bouton principal devient « Créer gratuitement votre PDF » et le lien de la barre « Ouvrir le générateur » (12 langues). |
 | 1.16.4  | 2026-12-02 | GMoulard  | Images de fond : une image aux proportions différentes de la page est recadrée au centre dès l'import et l'écart devient une information au lieu d'une alerte ; suivi des générations conservé entre les pods et les redémarrages (page d'administration).
 | 1.16.5  | 2026-12-02 | GMoulard  | Page d'administration : quatre diagrammes d'utilisation, les hits (bleu) et les générations de PDF (vert), par jour sur 60 jours et par mois sur 36 mois ; les totaux sont gardés 36 mois dans des fichiers `AAAA-MM.stats.jsonl` du dossier du journal, sans titre ni adresse. |
+| 1.16.6  | 2026-12-02 | GMoulard  | Les diagrammes d'utilisation quittent la page d'administration pour la page de statistiques du site de documentation : hits en bleu et générations de PDF en vert, par jour sur 60 jours et par mois sur 36 mois (nouveau diagramme des générations par mois) ; l'application n'écrit plus de fichiers de totaux. |
 
 Fin du document
