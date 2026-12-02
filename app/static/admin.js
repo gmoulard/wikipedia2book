@@ -69,6 +69,68 @@ function fillTiles(id, entries) {
   }));
 }
 
+const SVG_NS = 'http://www.w3.org/2000/svg';
+
+function svgNode(tag, attributes = {}, text = null) {
+  const node = document.createElementNS(SVG_NS, tag);
+  Object.entries(attributes).forEach(([name, value]) => node.setAttribute(name, String(value)));
+  if (text != null) node.textContent = String(text);
+  return node;
+}
+
+// Plus petit « beau » maximum (1, 2, 5 × 10^n) au-dessus de la valeur, pour graduer un axe.
+function niceMax(value) {
+  if (value <= 0) return 1;
+  const power = 10 ** Math.floor(Math.log10(value));
+  const ratio = value / power;
+  return (ratio <= 1 ? 1 : ratio <= 2 ? 2 : ratio <= 5 ? 5 : 10) * power;
+}
+
+// Diagramme en barres d'une seule série (bleu = requêtes, vert = PDF générés) ; « points » : [{ label, short, value }].
+function drawBarChart(id, points, seriesClass, seriesLabel) {
+  const box = adminById(id);
+  const width = 720;
+  const height = 220;
+  const left = 52;
+  const right = 12;
+  const top = 12;
+  const bottom = 34;
+  const plotWidth = width - left - right;
+  const plotHeight = height - top - bottom;
+  const max = niceMax(Math.max(0, ...points.map((point) => point.value)));
+  const band = plotWidth / Math.max(points.length, 1);
+  const step = Math.max(1, Math.ceil(points.length / 12));
+  const total = points.reduce((sum, point) => sum + point.value, 0);
+
+  const svg = svgNode('svg', { viewBox: `0 0 ${width} ${height}`, class: 'admin-chart-svg', role: 'img', 'aria-label': `${seriesLabel} — ${formatNumber(total)}` });
+  for (let line = 0; line <= 4; line += 1) {
+    const y = top + (plotHeight * line) / 4;
+    svg.append(svgNode('line', { x1: left, x2: width - right, y1: y, y2: y, class: 'chart-grid' }));
+    svg.append(svgNode('text', { x: left - 6, y: y + 4, class: 'chart-axis', 'text-anchor': 'end' }, formatNumber(max * (1 - line / 4))));
+  }
+  points.forEach((point, index) => {
+    const barHeight = plotHeight * (point.value / max);
+    const centre = left + band * (index + 0.5);
+    const bar = svgNode('rect', { x: centre - band * 0.35, y: top + plotHeight - barHeight, width: band * 0.7, height: barHeight, class: seriesClass });
+    bar.append(svgNode('title', {}, `${point.label} · ${seriesLabel} ${formatNumber(point.value)}`));
+    svg.append(bar);
+    if ((points.length - 1 - index) % step === 0) {
+      svg.append(svgNode('text', { x: centre, y: height - 12, class: 'chart-axis', 'text-anchor': 'middle' }, point.short));
+    }
+  });
+  box.replaceChildren(svg);
+}
+
+function drawUsageCharts(usage) {
+  const series = (entries, labelKey, shortStart, key) => entries.map((entry) => ({ label: entry[labelKey], short: entry[labelKey].slice(shortStart), value: entry[key] }));
+  const daily = usage.daily || [];
+  const monthly = usage.monthly || [];
+  drawBarChart('adminDailyHits', series(daily, 'day', 5, 'hits'), 'chart-hits', t('admin.chartHits'));
+  drawBarChart('adminDailyPdfs', series(daily, 'day', 5, 'pdfs'), 'chart-pdfs', t('admin.chartPdfs'));
+  drawBarChart('adminMonthlyHits', series(monthly, 'month', 2, 'hits'), 'chart-hits', t('admin.chartHits'));
+  drawBarChart('adminMonthlyPdfs', series(monthly, 'month', 2, 'pdfs'), 'chart-pdfs', t('admin.chartPdfs'));
+}
+
 function fillTable(id, headers, rows, numeric = []) {
   const head = element('thead');
   const headRow = element('tr');
@@ -193,6 +255,8 @@ function renderSummary(data) {
   fillTable('adminHours', [t('admin.colHour'), t('admin.colCount')],
     Object.entries(usage.hours).reverse().map(([hour, count]) => [hour.replace('T', ' ') + ':00', formatNumber(count)]),
     [1]);
+
+  drawUsageCharts(usage);
 
   adminById('adminUpdated').textContent = t('admin.updated', { time: new Date().toLocaleTimeString(state_i18n.lang) });
 }

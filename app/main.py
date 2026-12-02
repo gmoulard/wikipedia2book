@@ -303,6 +303,8 @@ GENERATION_LOG_PATH = "/api/health/generations"
 UNCOUNTED_PATHS = {HOURLY_STATS_PATH, HEALTH_DETAILS_PATH, GENERATION_LOG_PATH}
 HOURLY_KEEP = 48
 hourly_hits: dict[str, int] = {}
+# Requêtes comptées mais pas encore écrites sur le disque (heure en cours) ; perdues si le processus s'arrête avant la fin de l'heure.
+pending_hits: dict[str, int] = {}
 started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
 started_monotonic = time.monotonic()
 CGROUP_DIRECTORY = Path("/sys/fs/cgroup")
@@ -325,6 +327,11 @@ GENERATION_LINES_SUFFIX = ".jsonl"
 GENERATION_REQUESTS_SUFFIX = ".requests.jsonl"
 GENERATION_FILE_NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})\.jsonl$")
 GENERATION_REQUEST_FILE_NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})\.requests\.jsonl$")
+# Compteurs d'utilisation : un fichier par mois UTC (AAAA-MM.stats.jsonl), gardé bien plus longtemps que le journal, car il ne contient que des totaux (une ligne par heure de requêtes et par PDF généré, sans titre ni adresse).
+STATS_SUFFIX = ".stats.jsonl"
+STATS_FILE_NAME = re.compile(r"^(\d{4}-\d{2})\.stats\.jsonl$")
+STATS_DAYS = 60
+STATS_MONTHS = 36
 GENERATION_REQUEST_MAX_BYTES = 1_000_000
 # NE PAS relever ce plafond sans mesure : les demandes sont gardées en mémoire, à côté du journal, jusqu'à ce total.
 GENERATION_REQUESTS_BYTES = 30_000_000
@@ -345,6 +352,10 @@ async def count_hourly_hits(request: Request, call_next):
         hourly_hits[hour] = hourly_hits.get(hour, 0) + 1
         while len(hourly_hits) > HOURLY_KEEP:
             del hourly_hits[min(hourly_hits)]
+        # Une heure terminée part sur le disque persistant (fil d'écriture, jamais dans celui de la requête) : c'est de là que viennent les diagrammes par jour et par mois.
+        pending_hits[hour] = pending_hits.get(hour, 0) + 1
+        for finished in [key for key in pending_hits if key < hour]:
+            generation_files.write_stat(finished[:10], hits=pending_hits.pop(finished))
     return await call_next(request)
 
 
@@ -765,6 +776,22 @@ def _generation_row(generation: dict) -> dict:
     }
 
 
+def _usage_series() -> dict[str, list[dict]]:
+    # Requêtes et PDF générés (statut « done ») : un point par jour UTC sur STATS_DAYS jours, un par mois sur STATS_MONTHS mois, les périodes sans activité comptées 0.
+    now = datetime.now(timezone.utc)
+    totals = generation_files.read_stats()
+    daily = []
+    for offset in range(STATS_DAYS - 1, -1, -1):
+        day = (now.date() - timedelta(days=offset)).isoformat()
+        hits, pdfs = totals.get(day, (0, 0))
+        daily.append({"day": day, "hits": hits, "pdfs": pdfs})
+    monthly = []
+    for offset in range(STATS_MONTHS - 1, -1, -1):
+        month = _month_key(now.year * 12 + now.month - 1 - offset)
+        monthly.append({"month": month, "hits": sum(v[0] for d, v in totals.items() if d[:7] == month), "pdfs": sum(v[1] for d, v in totals.items() if d[:7] == month)})
+    return {"daily": daily, "monthly": monthly}
+
+
 def admin_summary_payload(user: str) -> dict:
     rows = [_generation_row(generation) for generation in reversed(all_generations())]
     done = [row for row in rows if row["status"] == "done" and row["duration_s"] is not None]
@@ -792,6 +819,7 @@ def admin_summary_payload(user: str) -> dict:
             "hours": hours,
             "hits_24h": sum(count for hour, count in hours.items() if hour > since),
             "hits_48h": sum(hours.values()),
+            **_usage_series(),
             "generations": statuses,
             "articles": sum(row["articles"] for row in rows),
             "documents": sum(row["documents"] for row in rows),
@@ -1281,6 +1309,49 @@ class GenerationFiles:
         now = datetime.now(timezone.utc)
         self._queue(now, json.dumps({"at": now.isoformat(timespec="seconds"), "pod": self.pod, "run": RUN_ID, **event}), GENERATION_LINES_SUFFIX)
 
+    def write_stat(self, day: str, hits: int = 0, pdfs: int = 0) -> None:
+        if not self.directory:
+            return
+        now = datetime.now(timezone.utc)
+        self._queue(now, json.dumps({"day": day, "hits": hits, "pdfs": pdfs, "pod": self.pod, "run": RUN_ID}), STATS_SUFFIX)
+
+    def read_stats(self) -> dict[str, list[int]]:
+        # Totaux par jour UTC : « jour » → [requêtes, PDF générés], sommés sur les fichiers du disque (tous les pods).
+        days: dict[str, list[int]] = {}
+        if not self.directory:
+            # Sans dossier, seules la mémoire du processus compte : 48 heures de requêtes et les générations réussies encore dans le journal.
+            for hour, count in hourly_hits.items():
+                days.setdefault(hour[:10], [0, 0])[0] += count
+            for generation in generation_log:
+                if generation.get("status") == "done":
+                    days.setdefault(str(generation["started"])[:10], [0, 0])[1] += 1
+            return days
+        try:
+            paths = [path for path in self.directory.iterdir() if STATS_FILE_NAME.match(path.name)]
+        except OSError:
+            paths = []
+        names = {path.name for path in paths}
+        for path in paths:
+            try:
+                info = path.stat()
+                stamp = (info.st_mtime_ns, info.st_size)
+                cached = stats_file_cache.get(path.name)
+                # NE PAS relire chaque mois à chaque appel : sur NFS la lecture est lente ; seul le fichier dont la taille ou la date a changé (celui du mois) est relu.
+                if cached is None or cached[0] != stamp:
+                    cached = (stamp, _read_stats_file(path))
+                    stats_file_cache[path.name] = cached
+            except OSError:
+                continue
+            for day, (hits, pdfs) in cached[1].items():
+                total = days.setdefault(day, [0, 0])
+                total[0] += hits
+                total[1] += pdfs
+        for name in set(stats_file_cache) - names:
+            stats_file_cache.pop(name, None)
+        for hour, count in list(pending_hits.items()):
+            days.setdefault(hour[:10], [0, 0])[0] += count
+        return days
+
     def write_request(self, uid: str, data: bytes) -> None:
         # NE PAS mettre la demande dans le fichier des étapes : jusqu'à 1 Mo par génération, l'admin relirait tout à chaque affichage de la liste ; elle va dans un fichier à part, lu seulement pour un téléchargement.
         if not self.directory:
@@ -1306,7 +1377,8 @@ class GenerationFiles:
             if day != self.day:
                 self.purge(now)
                 self.day = day
-            with (self.directory / f"{day}{suffix}").open("a", encoding="utf-8") as handle:
+            stem = day[:7] if suffix == STATS_SUFFIX else day
+            with (self.directory / f"{stem}{suffix}").open("a", encoding="utf-8") as handle:
                 handle.write(line + "\n")
             self.failed = False
         except OSError as error:
@@ -1316,9 +1388,15 @@ class GenerationFiles:
 
     def purge(self, now: datetime) -> None:
         oldest = (now - timedelta(days=self.days - 1)).date().isoformat()
+        oldest_month = _month_key(now.year * 12 + now.month - 1 - (STATS_MONTHS - 1))
         for path in self.directory.iterdir():
             match = GENERATION_FILE_NAME.match(path.name) or GENERATION_REQUEST_FILE_NAME.match(path.name)
             if match and match.group(1) < oldest:
+                path.unlink(missing_ok=True)
+                continue
+            # Les compteurs vivent plus longtemps que le journal : 36 mois (le mois en cours compris).
+            match = STATS_FILE_NAME.match(path.name)
+            if match and match.group(1) < oldest_month:
                 path.unlink(missing_ok=True)
 
     def read_request(self, uid: str) -> bytes | None:
@@ -1344,6 +1422,29 @@ class GenerationFiles:
 
 
 generation_files = GenerationFiles(os.environ.get("WIKIPEDIA2BOOK_GENERATION_LOG_DIR", "").strip())
+stats_file_cache: dict[str, tuple[tuple[int, int], dict[str, tuple[int, int]]]] = {}
+
+
+def _month_key(index: int) -> str:
+    # « index » = année × 12 + mois (0 à 11) : sert à reculer de n mois sans calendrier.
+    return f"{index // 12:04d}-{index % 12 + 1:02d}"
+
+
+def _read_stats_file(path: Path) -> dict[str, tuple[int, int]]:
+    days: dict[str, tuple[int, int]] = {}
+    with path.open(encoding="utf-8", errors="replace") as handle:
+        for line in handle:
+            try:
+                entry = json.loads(line)
+            except ValueError:
+                continue
+            if not isinstance(entry, dict) or not isinstance(entry.get("day"), str):
+                continue
+            hits, pdfs = entry.get("hits", 0), entry.get("pdfs", 0)
+            if isinstance(hits, int) and isinstance(pdfs, int):
+                before = days.get(entry["day"], (0, 0))
+                days[entry["day"]] = (before[0] + hits, before[1] + pdfs)
+    return days
 
 LINE_KEYS = ("generation", "at", "pod", "run")
 generation_file_cache: dict[str, tuple[tuple[int, int], dict[str, dict]]] = {}
@@ -1496,6 +1597,8 @@ class GenerationRecord:
     def finish(self, status: str, **details) -> None:
         _trim_generation_log()
         self.data.update(status=status, duration_s=self._elapsed(), **details)
+        if status == "done":
+            generation_files.write_stat(datetime.now(timezone.utc).date().isoformat(), pdfs=1)
         line = {"generation": self.data["id"], "status": status, "duration_s": self.data["duration_s"], **details}
         print(json.dumps(line), flush=True)
         generation_files.write(line)

@@ -44,3 +44,9 @@
 .admin-status-done { color: var(--success); }
 .admin-status-error { color: var(--danger); }
 .admin-status-aborted, .admin-status-running { color: var(--ink-soft); }
+.admin-chart { --chart-hits: #2563eb; --chart-pdfs: #16a34a; border: 1px solid var(--line-muted); border-radius: var(--radius); padding: 10px 12px; }
+.admin-chart-svg { display: block; width: 100%; height: auto; }
+.chart-grid { stroke: var(--line-muted); stroke-width: 1; }
+.chart-axis { fill: var(--ink-soft); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart-hits { fill: var(--chart-hits); }
+.chart-pdfs { fill: var(--chart-pdfs); }
