@@ -230,20 +230,73 @@ class GenerationFilesTest(unittest.TestCase):
         files.write({"generation": 1, "status": "done"})
         self.assertIsNone(files.writer)
 
-    def test_generation_lines_are_written_without_addresses(self):
+    def run_book_into_files(self):
         files = main.GenerationFiles(str(self.directory))
-        with patch.object(main, "generation_files", files), patch.object(main, "generate_pdf", lambda html: _make_pdf(1)), patch.object(main, "MediaWikiClient", FakeClient):
+        with patch.object(main, "generation_files", files), patch.object(main, "generate_pdf", lambda html: _make_pdf(1)), patch.object(main, "MediaWikiClient", FakeClient), contextlib.redirect_stdout(io.StringIO()) as stdout:
             asyncio.run(run_book())
+
         def finished():
-            paths = list(self.directory.glob("*.jsonl")) if self.directory.exists() else []
-            return paths and '"status": "done"' in paths[0].read_text(encoding="utf-8")
+            path = self.directory / f"{datetime.now(timezone.utc).date().isoformat()}.jsonl"
+            requests = path.with_name(path.name.replace(".jsonl", ".requests.jsonl"))
+            return path.exists() and requests.exists() and '"status": "done"' in path.read_text(encoding="utf-8")
+
         self.assertTrue(wait_for(finished))
-        lines = [json.loads(line) for path in self.directory.glob("*.jsonl") for line in path.read_text(encoding="utf-8").splitlines()]
+        return files, stdout.getvalue()
+
+    def test_generation_lines_on_disk_keep_addresses_but_not_standard_output(self):
+        files, stdout = self.run_book_into_files()
+        lines = [json.loads(line) for path in self.directory.glob("????-??-??.jsonl") for line in path.read_text(encoding="utf-8").splitlines()]
         self.assertIn("downloads_done", [line.get("stage") for line in lines])
-        self.assertTrue(all(line["pod"] == files.pod and line["at"].endswith("+00:00") for line in lines))
-        body = json.dumps(lines)
-        for word in ("Chat", "Chien", "url"):
-            self.assertNotIn(word, body)
+        self.assertTrue(all(line["pod"] == files.pod and line["run"] == main.RUN_ID and line["at"].endswith("+00:00") for line in lines))
+        self.assertTrue(any("Chat" in line.get("url", "") for line in lines if line.get("stage") == "download"))
+        meta = next(line["meta"] for line in lines if "meta" in line)
+        self.assertEqual((meta["articles"], meta["status"]), (2, "running"))
+        self.assertNotIn("Chat", json.dumps(meta))
+        # La sortie standard est recopiée dans les journaux de la plateforme : ni adresse ni titre.
+        for word in ("Chat", "Chien", '"url"'):
+            self.assertNotIn(word, stdout)
+
+    def test_admin_list_and_request_come_back_from_disk_after_restart(self):
+        files, _ = self.run_book_into_files()
+        uid = main.generation_log[-1]["uid"]
+        main.generation_log.clear()
+        main.generation_requests.clear()
+        main.generation_file_cache.clear()
+        with patch.object(main, "generation_files", files):
+            rows = [main._generation_row(generation) for generation in main.all_generations()]
+            entry = main._generation_entry(uid)["generation"]
+            request = main._generation_request(uid)
+        self.assertEqual([(row["uid"], row["status"], row["articles"]) for row in rows], [(uid, "done", 2)])
+        self.assertGreater(rows[0]["peak_rss_bytes"], 0)
+        # Le cache de la liste ne garde pas les étapes (mémoire) : seul le détail les relit.
+        self.assertTrue(all(not entry["stages"] for _, entries in main.generation_file_cache.values() for entry in entries.values()))
+        self.assertIn("downloads_done", [stage["stage"] for stage in entry["stages"]])
+        self.assertEqual(json.loads(request.body)["format"], "wikipedia2book-workspace")
+        self.assertIn("Chat", request.body.decode("utf-8"))
+
+    def test_disk_keys_separate_runs_and_unfinished_generations_are_aborted(self):
+        self.directory.mkdir()
+        lines = [
+            {"at": "2026-11-30T10:00:00+00:00", "pod": "p1", "run": "aaaa", "generation": 1, "meta": {"id": 1, "started": "2026-11-30T10:00:00+00:00", "status": "running", "articles": 5}},
+            {"at": "2026-11-30T10:00:09+00:00", "pod": "p1", "run": "aaaa", "generation": 1, "status": "done", "duration_s": 9.0},
+            {"at": "2026-11-30T11:00:00+00:00", "pod": "p2", "run": "bbbb", "generation": 1, "meta": {"id": 1, "started": "2026-11-30T11:00:00+00:00", "status": "running", "articles": 2}},
+            {"at": "2026-11-30T11:00:01+00:00", "pod": "p2", "generation": 7, "stage": "start", "process": "server"},
+        ]
+        (self.directory / "2026-11-30.jsonl").write_text("\n".join(map(json.dumps, lines)) + "\nligne abîmée\n", encoding="utf-8")
+        main.generation_log.clear()
+        main.generation_file_cache.clear()
+        with patch.object(main, "generation_files", main.GenerationFiles(str(self.directory))):
+            rows = {generation["uid"]: generation["status"] for generation in main.all_generations()}
+            with self.assertRaises(main.HTTPException):
+                main._generation_request("../../etc-1")
+        self.assertEqual(rows, {"aaaa-1": "done", "bbbb-1": "aborted", "p2-7": "aborted"})
+
+    def test_request_files_are_purged_with_the_journal(self):
+        self.directory.mkdir()
+        for name in ("2026-10-20.requests.jsonl", "2026-11-18.requests.jsonl"):
+            (self.directory / name).write_text("{}\n", encoding="utf-8")
+        main.GenerationFiles(str(self.directory)).append(datetime(2026, 11, 19, 8, tzinfo=timezone.utc), "{}")
+        self.assertEqual(sorted(path.name for path in self.directory.iterdir()), ["2026-11-18.requests.jsonl", "2026-11-19.jsonl"])
 
 
 if __name__ == "__main__":

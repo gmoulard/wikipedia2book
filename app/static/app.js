@@ -522,14 +522,22 @@ function recommendedBackgroundSize(project) {
   return { width: Math.round(width / 25.4 * BACKGROUND_DPI), height: Math.round(height / 25.4 * BACKGROUND_DPI) };
 }
 
-function backgroundWarning(image, preview, size) {
-  if (!image || image.mime_type === 'image/svg+xml' || /\.svg($|\?)/i.test(image.url || '') || !preview.naturalWidth || !preview.naturalHeight) return '';
+// Écart de proportions toléré avant de recadrer : en dessous, la différence se perd dans l'arrondi au pixel.
+const BACKGROUND_RATIO_TOLERANCE = 0.01;
+
+function hasPageRatio(width, height, size) {
+  return Math.abs(width / height - size.width / size.height) <= BACKGROUND_RATIO_TOLERANCE * (size.width / size.height);
+}
+
+function backgroundNotes(image, preview, size) {
+  const notes = { warning: '', info: '' };
+  if (!image || image.mime_type === 'image/svg+xml' || /\.svg($|\?)/i.test(image.url || '') || !preview.naturalWidth || !preview.naturalHeight) return notes;
   const width = preview.naturalWidth;
   const height = preview.naturalHeight;
-  const warnings = [];
-  if (Math.max(size.width / width, size.height / height) > 2) warnings.push(t('edition.backgroundTooSmall', { width, height }));
-  if (width !== height && size.width !== size.height && (width > height) !== (size.width > size.height)) warnings.push(t('edition.backgroundOrientation'));
-  return warnings.join(' ');
+  if (Math.max(size.width / width, size.height / height) > 2) notes.warning = t('edition.backgroundTooSmall', { width, height });
+  // NE PAS en refaire une alerte : le serveur recadre lui-même l'image au centre (book_builder.fit_background) ; c'est une information, pas une erreur à corriger.
+  if (!hasPageRatio(width, height, size)) notes.info = t('edition.backgroundOrientation', size);
+  return notes;
 }
 
 function renderBackgrounds() {
@@ -538,12 +546,16 @@ function renderBackgrounds() {
     const image = state.project?.[field.dataset.background];
     const preview = field.querySelector('.background-preview');
     const warning = field.querySelector('.background-warning');
+    const info = field.querySelector('.background-info');
     const sizeHint = field.querySelector('.background-size');
-    // NE PAS afficher la taille recommandée pour une image qui convient : elle ne s'affiche qu'avec l'alerte qui la justifie.
+    // NE PAS afficher la taille recommandée pour une image qui convient : elle ne s'affiche qu'avec l'alerte ou l'information qui la justifie.
     const showWarning = () => {
-      warning.textContent = size ? backgroundWarning(state.project?.[field.dataset.background], preview, size) : '';
-      warning.hidden = !warning.textContent;
-      sizeHint.textContent = warning.textContent ? t('edition.backgroundRecommended', size) : '';
+      const notes = size ? backgroundNotes(state.project?.[field.dataset.background], preview, size) : { warning: '', info: '' };
+      warning.textContent = notes.warning;
+      warning.hidden = !notes.warning;
+      info.textContent = notes.info;
+      info.hidden = !notes.info;
+      sizeHint.textContent = notes.warning || notes.info ? t('edition.backgroundRecommended', size) : '';
     };
     preview.hidden = !image;
     preview.onload = showWarning;
@@ -600,11 +612,49 @@ async function setBackground(field, blob, title) {
   const type = (blob.type || '').split(';')[0].trim();
   if (!BACKGROUND_TYPES.includes(type)) { showToast(t('edition.backgroundTypeError', { name: title }), true); return; }
   if (blob.size > 15 * 1024 * 1024) { showToast(t('org.docTooLargeError', { name: title }), true); return; }
-  const image = { title: title.slice(0, 300), mime_type: type, data_base64: await readAsBase64(blob) };
+  const cropped = await cropToPage(blob, type);
+  const image = { title: title.slice(0, 300), mime_type: cropped ? cropped.blob.type : type, data_base64: await readAsBase64(cropped ? cropped.blob : blob) };
   state.project[field] = image;
   queueSave({ [field]: image });
   renderBackgrounds();
-  showToast(t('edition.backgroundAddedToast'));
+  showToast(cropped ? t('edition.backgroundCroppedToast', cropped) : t('edition.backgroundAddedToast'));
+}
+
+// Types recadrés à l'import : SVG reste vectoriel et GIF garderait une seule image de son animation.
+const CROPPED_TYPES = ['image/png', 'image/jpeg', 'image/webp'];
+
+// NE PAS tourner l'image : une photo en paysage sur une page en portrait serait couchée ; on garde le centre, aux proportions de la page, comme le fait le serveur (book_builder.fit_background).
+async function cropToPage(blob, type) {
+  if (!state.project || !CROPPED_TYPES.includes(type) || typeof createImageBitmap !== 'function') return null;
+  const size = recommendedBackgroundSize(state.project);
+  let bitmap;
+  try {
+    // imageOrientation par défaut (« from-image ») : la rotation EXIF des photos est appliquée avant le recadrage.
+    bitmap = await createImageBitmap(blob);
+  } catch {
+    return null;
+  }
+  try {
+    if (hasPageRatio(bitmap.width, bitmap.height, size)) return null;
+    const pageRatio = size.width / size.height;
+    const visible = bitmap.width / bitmap.height > pageRatio
+      ? { width: bitmap.height * pageRatio, height: bitmap.height }
+      : { width: bitmap.width, height: bitmap.width / pageRatio };
+    // NE PAS agrandir : au-delà de la taille recommandée (300 dpi), l'image est réduite ; en dessous, elle garde ses pixels.
+    const scale = Math.min(1, size.width / visible.width);
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.max(1, Math.round(visible.width * scale));
+    canvas.height = Math.max(1, Math.round(visible.height * scale));
+    const context = canvas.getContext('2d');
+    context.imageSmoothingQuality = 'high';
+    context.drawImage(bitmap, (bitmap.width - visible.width) / 2, (bitmap.height - visible.height) / 2, visible.width, visible.height, 0, 0, canvas.width, canvas.height);
+    const result = await new Promise((resolve) => canvas.toBlob(resolve, type, 0.92));
+    // Un navigateur qui ne sait pas écrire ce type (WebP) renvoie du PNG : accepté aussi par le serveur.
+    if (!result || !BACKGROUND_TYPES.includes(result.type)) return null;
+    return { blob: result, width: canvas.width, height: canvas.height };
+  } finally {
+    bitmap.close();
+  }
 }
 
 const WIKIMEDIA_HOST = /(^|\.)(wikimedia|wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews)\.org$/;

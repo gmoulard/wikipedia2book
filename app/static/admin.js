@@ -173,7 +173,7 @@ function renderSummary(data) {
 
   fillTable('adminRecent', [t('admin.colJournal'), t('admin.colStarted'), t('admin.colStatus'), t('admin.colDuration'), t('admin.colArticles'), t('admin.colSize'), t('admin.colWaited'), t('admin.colPeak'), t('admin.version')],
     data.recent.map((row) => [
-      { text: `#${row.id}`, href: `/admin/generation?id=${row.id}` },
+      { text: `#${row.id}`, href: `/admin/generation?id=${encodeURIComponent(row.uid || row.id)}` },
       formatTime(row.started),
       { text: statusLabel(row.status), className: `admin-status-${row.status}` },
       formatSeconds(row.duration_s),
@@ -339,7 +339,7 @@ function renderGeneration(entry) {
   };
 
   adminById('generationRequest').onclick = async () => {
-    const response = await fetch(`/admin/api/generations/${generation.id}/request`, { cache: 'no-store', credentials: 'same-origin' });
+    const response = await fetch(`/admin/api/generations/${encodeURIComponent(generation.uid || generation.id)}/request`, { cache: 'no-store', credentials: 'same-origin' });
     if (!response.ok) {
       showMessage(t('admin.requestMissing'));
       return;
@@ -356,14 +356,14 @@ function renderGeneration(entry) {
 
 async function startGeneration() {
   applyTranslations();
-  const id = Number(new URLSearchParams(window.location.search).get('id'));
-  if (!Number.isInteger(id) || id < 1) {
+  const id = new URLSearchParams(window.location.search).get('id') || '';
+  if (!/^[A-Za-z0-9._-]+$/.test(id)) {
     showMessage(t('admin.notFound'));
     return;
   }
   let response;
   try {
-    response = await fetch(`/admin/api/generations/${id}`, { cache: 'no-store', credentials: 'same-origin' });
+    response = await fetch(`/admin/api/generations/${encodeURIComponent(id)}`, { cache: 'no-store', credentials: 'same-origin' });
   } catch (error) {
     showMessage(t('admin.loadFailed', { error: error.message }));
     return;

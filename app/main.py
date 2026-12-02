@@ -315,8 +315,16 @@ GENERATION_LOG_KEEP = 1000
 GENERATION_LOG_STAGES = 40_000
 generation_log: deque[dict] = deque()
 generation_ids = itertools.count(1)
+# NE PAS utiliser le seul numéro de génération comme clé : il repart de 1 à chaque démarrage et chaque pod a le sien ; la clé complète est « <RUN_ID>-<numéro> », où RUN_ID est tiré au hasard à chaque démarrage du processus et écrit dans chaque ligne des fichiers du disque.
+RUN_ID = secrets.token_hex(4)
+# NE PAS élargir : la clé reçue finit dans un nom de fichier téléchargé et dans une recherche sur disque.
+GENERATION_KEY = re.compile(r"^(?:[A-Za-z0-9._-]{1,80}-)?\d{1,12}$")
+GENERATION_LIST_MAX = 5000
 GENERATION_FILES_DAYS = 30
+GENERATION_LINES_SUFFIX = ".jsonl"
+GENERATION_REQUESTS_SUFFIX = ".requests.jsonl"
 GENERATION_FILE_NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})\.jsonl$")
+GENERATION_REQUEST_FILE_NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})\.requests\.jsonl$")
 GENERATION_REQUEST_MAX_BYTES = 1_000_000
 # NE PAS relever ce plafond sans mesure : les demandes sont gardées en mémoire, à côté du journal, jusqu'à ce total.
 GENERATION_REQUESTS_BYTES = 30_000_000
@@ -538,30 +546,39 @@ def generation_journal(request: Request, response: Response) -> dict:
 
 
 @app.get(GENERATION_LOG_PATH + "/{generation_id}", include_in_schema=False)
-def generation_journal_entry(generation_id: int, request: Request, response: Response) -> dict:
+def generation_journal_entry(generation_id: str, request: Request, response: Response) -> dict:
     require_monitor(request, MONITOR_TOKEN)
     response.headers["Cache-Control"] = "no-store"
     return _generation_entry(generation_id)
 
 
-def _generation_request(generation_id: int) -> Response:
-    data = generation_requests.get(generation_id)
+def _generation_request(key: str) -> Response:
+    # La mémoire du processus d'abord (numéro seul ou clé de ce processus), puis le fichier des demandes du disque persistant (autre pod, avant un redémarrage).
+    number = key if key.isdigit() else key.removeprefix(RUN_ID + "-") if key.startswith(RUN_ID + "-") else ""
+    data = generation_requests.get(int(number)) if number.isdigit() else None
+    if data is None and GENERATION_KEY.match(key):
+        data = generation_files.read_request(key if not key.isdigit() else f"{RUN_ID}-{key}")
     if data is None:
-        raise HTTPException(status_code=404, detail=f"La demande de la génération {generation_id} n’est plus en mémoire (trop grosse, trop ancienne ou effacée au redémarrage).")
-    return Response(content=data, media_type="application/json", headers={"Cache-Control": "no-store", "Content-Disposition": f'attachment; filename="wikipedia2book-request-{generation_id}.json"'})
+        raise HTTPException(status_code=404, detail=f"La demande de la génération {key} n’est ni en mémoire ni sur le disque (trop grosse, plus de {GENERATION_FILES_DAYS} jours, ou antérieure à son enregistrement sur disque).")
+    return Response(content=data, media_type="application/json", headers={"Cache-Control": "no-store", "Content-Disposition": f'attachment; filename="wikipedia2book-request-{key}.json"'})
 
 
 @app.get(GENERATION_LOG_PATH + "/{generation_id}/request", include_in_schema=False)
-def generation_journal_request(generation_id: int, request: Request) -> Response:
+def generation_journal_request(generation_id: str, request: Request) -> Response:
     require_monitor(request, MONITOR_TOKEN)
     return _generation_request(generation_id)
 
 
-def _generation_entry(generation_id: int) -> dict:
+def _generation_entry(generation_id: str) -> dict:
     for generation in generation_log:
-        if generation["id"] == generation_id:
+        if generation_id in (str(generation["id"]), _generation_uid(generation)):
             return {"version": app.version, "started": started_at, "generation": generation}
-    raise HTTPException(status_code=404, detail=f"La génération {generation_id} n’est plus dans le journal (50 dernières générations, effacé au redémarrage).")
+    disk = disk_generation(generation_id) if GENERATION_KEY.match(generation_id) else None
+    if disk is not None:
+        if disk.get("status") in (None, "running"):
+            disk["status"] = "aborted"
+        return {"version": app.version, "started": started_at, "generation": disk}
+    raise HTTPException(status_code=404, detail=f"La génération {generation_id} n’est ni dans le journal en mémoire ni dans les fichiers du disque (effacée au bout de {GENERATION_FILES_DAYS} jours).")
 
 
 ADMIN = admin_settings(os.environ)
@@ -732,6 +749,7 @@ def _generation_row(generation: dict) -> dict:
     stages = generation.get("stages", [])
     return {
         "id": generation["id"],
+        "uid": _generation_uid(generation),
         "started": generation["started"],
         "version": generation.get("version"),
         "status": generation["status"],
@@ -740,14 +758,15 @@ def _generation_row(generation: dict) -> dict:
         "documents": generation.get("documents", 0),
         "page_format": generation.get("page_format"),
         "size_bytes": generation.get("size_bytes"),
-        "waited_s": round(sum(stage.get("waited_s", 0) for stage in stages if stage.get("stage") == "memory_wait"), 1),
-        "peak_rss_bytes": max((stage.get("peak_rss_bytes") or 0 for stage in stages), default=0) or None,
+        # Les générations lues sur le disque n'ont que leur résumé, pas leurs étapes (disk_generations).
+        "waited_s": round(generation.get("summary_waited_s", sum(stage.get("waited_s", 0) for stage in stages if stage.get("stage") == "memory_wait")), 1),
+        "peak_rss_bytes": generation.get("summary_peak_rss_bytes", max((stage.get("peak_rss_bytes") or 0 for stage in stages), default=0)) or None,
         "error": generation.get("error"),
     }
 
 
 def admin_summary_payload(user: str) -> dict:
-    rows = [_generation_row(generation) for generation in reversed(generation_log)]
+    rows = [_generation_row(generation) for generation in reversed(all_generations())]
     done = [row for row in rows if row["status"] == "done" and row["duration_s"] is not None]
     durations = [row["duration_s"] for row in done]
     statuses: dict[str, int] = {}
@@ -800,14 +819,14 @@ def admin_summary(request: Request, response: Response) -> dict:
 
 
 @app.get(ADMIN_PATH + "/api/generations/{generation_id}", include_in_schema=False)
-def admin_generation(generation_id: int, request: Request, response: Response) -> dict:
+def admin_generation(generation_id: str, request: Request, response: Response) -> dict:
     require_admin(request, ADMIN)
     response.headers["Cache-Control"] = "no-store"
     return _generation_entry(generation_id)
 
 
 @app.get(ADMIN_PATH + "/api/generations/{generation_id}/request", include_in_schema=False)
-def admin_generation_request(generation_id: int, request: Request) -> Response:
+def admin_generation_request(generation_id: str, request: Request) -> Response:
     require_admin(request, ADMIN)
     return _generation_request(generation_id)
 
@@ -1222,11 +1241,13 @@ def _without_file_contents(value):
     return value
 
 
-def _store_request(generation_id: int, project: Project) -> int:
+def _store_request(generation_id: int, uid: str, project: Project) -> int:
     workspace = {"format": "wikipedia2book-workspace", "version": 1, "projects": [_without_file_contents(project.model_dump(mode="json"))]}
     data = json.dumps(workspace, ensure_ascii=False).encode("utf-8")
     if len(data) <= GENERATION_REQUEST_MAX_BYTES:
         generation_requests[generation_id] = data
+        # La demande va aussi sur le disque persistant : l'admin la retrouve après un redémarrage ou depuis un autre pod.
+        generation_files.write_request(uid, data)
     return len(data)
 
 
@@ -1258,7 +1279,17 @@ class GenerationFiles:
         if not self.directory:
             return
         now = datetime.now(timezone.utc)
-        self.lines.put((now, json.dumps({"at": now.isoformat(timespec="seconds"), "pod": self.pod, **event})))
+        self._queue(now, json.dumps({"at": now.isoformat(timespec="seconds"), "pod": self.pod, "run": RUN_ID, **event}), GENERATION_LINES_SUFFIX)
+
+    def write_request(self, uid: str, data: bytes) -> None:
+        # NE PAS mettre la demande dans le fichier des étapes : jusqu'à 1 Mo par génération, l'admin relirait tout à chaque affichage de la liste ; elle va dans un fichier à part, lu seulement pour un téléchargement.
+        if not self.directory:
+            return
+        now = datetime.now(timezone.utc)
+        self._queue(now, f'{{"uid": {json.dumps(uid)}, "request": {data.decode("utf-8")}}}', GENERATION_REQUESTS_SUFFIX)
+
+    def _queue(self, now: datetime, line: str, suffix: str) -> None:
+        self.lines.put((now, line, suffix))
         if self.writer is None:
             self.writer = threading.Thread(target=self._run, name="generation-files", daemon=True)
             self.writer.start()
@@ -1267,7 +1298,7 @@ class GenerationFiles:
         while True:
             self.append(*self.lines.get())
 
-    def append(self, now: datetime, line: str) -> None:
+    def append(self, now: datetime, line: str, suffix: str = GENERATION_LINES_SUFFIX) -> None:
         day = now.date().isoformat()
         try:
             # NE PAS créer les dossiers parents : sans le montage NFS, le fichier irait sur le disque éphémère du conteneur sans que personne le sache.
@@ -1275,7 +1306,7 @@ class GenerationFiles:
             if day != self.day:
                 self.purge(now)
                 self.day = day
-            with (self.directory / f"{day}.jsonl").open("a", encoding="utf-8") as handle:
+            with (self.directory / f"{day}{suffix}").open("a", encoding="utf-8") as handle:
                 handle.write(line + "\n")
             self.failed = False
         except OSError as error:
@@ -1286,16 +1317,145 @@ class GenerationFiles:
     def purge(self, now: datetime) -> None:
         oldest = (now - timedelta(days=self.days - 1)).date().isoformat()
         for path in self.directory.iterdir():
-            match = GENERATION_FILE_NAME.match(path.name)
+            match = GENERATION_FILE_NAME.match(path.name) or GENERATION_REQUEST_FILE_NAME.match(path.name)
             if match and match.group(1) < oldest:
                 path.unlink(missing_ok=True)
+
+    def read_request(self, uid: str) -> bytes | None:
+        if not self.directory:
+            return None
+        prefix = f'{{"uid": {json.dumps(uid)}, '
+        try:
+            paths = sorted((path for path in self.directory.iterdir() if GENERATION_REQUEST_FILE_NAME.match(path.name)), reverse=True)
+            for path in paths:
+                with path.open(encoding="utf-8", errors="replace") as handle:
+                    for line in handle:
+                        # NE PAS décoder chaque ligne : seule celle de la génération demandée est lue en JSON.
+                        if not line.startswith(prefix):
+                            continue
+                        try:
+                            request = json.loads(line).get("request")
+                        except ValueError:
+                            return None
+                        return json.dumps(request, ensure_ascii=False).encode("utf-8") if isinstance(request, dict) else None
+        except OSError:
+            return None
+        return None
 
 
 generation_files = GenerationFiles(os.environ.get("WIKIPEDIA2BOOK_GENERATION_LOG_DIR", "").strip())
 
+LINE_KEYS = ("generation", "at", "pod", "run")
+generation_file_cache: dict[str, tuple[tuple[int, int], dict[str, dict]]] = {}
+
+
+def _generation_uid(generation: dict) -> str:
+    return str(generation.get("uid") or generation["id"])
+
+
+def _read_generation_file(path: Path, only: str | None = None) -> dict[str, dict]:
+    # Sans « only » : résumé de chaque génération (attente et pic mémoire), sans les étapes, pour la liste de l'admin. Avec « only » : toutes les étapes de cette seule génération.
+    entries: dict[str, dict] = {}
+    with path.open(encoding="utf-8", errors="replace") as handle:
+        for line in handle:
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            if not isinstance(event, dict) or not isinstance(event.get("generation"), int) or not isinstance(event.get("at"), str):
+                continue
+            uid = f"{event.get('run') or event.get('pod') or '0'}-{event['generation']}"
+            if only is not None and uid != only:
+                continue
+            entry = entries.setdefault(uid, {"id": event["generation"], "uid": uid, "pod": event.get("pod"), "started": event["at"], "status": None, "stages": [], "summary_waited_s": 0.0, "summary_peak_rss_bytes": 0})
+            rest = {key: value for key, value in event.items() if key not in LINE_KEYS}
+            if isinstance(rest.get("meta"), dict):
+                entry.update({**rest["meta"], "uid": uid, "id": event["generation"], "stages": entry["stages"]})
+            elif "stage" in rest:
+                if only is not None:
+                    entry["stages"].append(rest)
+                if rest["stage"] == "memory_wait" and isinstance(rest.get("waited_s"), (int, float)):
+                    entry["summary_waited_s"] += rest["waited_s"]
+                if isinstance(rest.get("peak_rss_bytes"), int):
+                    entry["summary_peak_rss_bytes"] = max(entry["summary_peak_rss_bytes"], rest["peak_rss_bytes"])
+            elif "status" in rest:
+                entry.update(rest)
+    return entries
+
+
+def _merge_disk_parts(parts: list[dict[str, dict]]) -> dict[str, dict]:
+    # Une génération à cheval sur minuit a des lignes dans deux fichiers : on les réunit, le début vient du premier.
+    merged: dict[str, dict] = {}
+    for part_entries in parts:
+        for uid, part in part_entries.items():
+            if uid not in merged:
+                merged[uid] = {**part, "stages": list(part["stages"])}
+                continue
+            target = merged[uid]
+            target["stages"].extend(part["stages"])
+            target["summary_waited_s"] += part["summary_waited_s"]
+            target["summary_peak_rss_bytes"] = max(target["summary_peak_rss_bytes"], part["summary_peak_rss_bytes"])
+            target.update({key: value for key, value in part.items() if key not in ("stages", "started", "summary_waited_s", "summary_peak_rss_bytes") and value is not None})
+    return merged
+
+
+def _generation_paths() -> list[Path]:
+    directory = generation_files.directory
+    if not directory:
+        return []
+    try:
+        return sorted(path for path in directory.iterdir() if GENERATION_FILE_NAME.match(path.name))
+    except OSError:
+        return []
+
+
+def disk_generations() -> dict[str, dict]:
+    # NE PAS relire tous les fichiers à chaque appel : sur NFS la lecture est lente ; seuls les fichiers dont la taille ou la date a changé (celui du jour) sont relus.
+    # NE PAS garder les étapes dans ce cache : 30 jours de générations en garderaient des centaines de Mo en mémoire ; seul le résumé y reste, les étapes sont relues par disk_generation.
+    paths = _generation_paths()
+    parts = []
+    for path in paths:
+        try:
+            info = path.stat()
+            stamp = (info.st_mtime_ns, info.st_size)
+            cached = generation_file_cache.get(path.name)
+            if cached is None or cached[0] != stamp:
+                cached = (stamp, _read_generation_file(path))
+                generation_file_cache[path.name] = cached
+        except OSError:
+            continue
+        parts.append(cached[1])
+    for name in set(generation_file_cache) - {path.name for path in paths}:
+        generation_file_cache.pop(name, None)
+    return _merge_disk_parts(parts)
+
+
+def disk_generation(uid: str) -> dict | None:
+    parts = []
+    for path in _generation_paths():
+        try:
+            parts.append(_read_generation_file(path, only=uid))
+        except OSError:
+            continue
+    return _merge_disk_parts(parts).get(uid)
+
+
+def all_generations() -> list[dict]:
+    # La mémoire du processus l'emporte pour ses propres générations (état en direct, adresses des téléchargements) ; le reste vient des fichiers du disque persistant.
+    live = {_generation_uid(generation) for generation in generation_log}
+    older = []
+    for uid, generation in disk_generations().items():
+        if uid in live:
+            continue
+        if generation.get("status") in (None, "running"):
+            generation["status"] = "aborted"
+        older.append(generation)
+    entries = sorted(older + list(generation_log), key=lambda generation: generation["started"])
+    return entries[-GENERATION_LIST_MAX:]
+
 
 class GenerationRecord:
-    # NE PAS y mettre de titre, d'adresse IP ni rien qui identifie l'utilisateur, hors des adresses téléchargées (paramètre url de stage, jamais recopié sur la sortie standard) : le journal est lu par la supervision et la page d'admin (GET /api/health/generations) et recopié dans les journaux de la plateforme.
+    # NE PAS y mettre de titre, d'adresse IP ni rien qui identifie l'utilisateur, hors des adresses téléchargées (paramètre url de stage, jamais recopié sur la sortie standard, écrit sur le disque persistant) et de la demande (fichier à part, lu seulement par l'admin) : le journal est lu par la supervision et la page d'admin (GET /api/health/generations) et recopié dans les journaux de la plateforme.
     def __init__(self, project: Project, selected: list[Article | UploadedDocument], language: str) -> None:
         self.started = time.monotonic()
         self.data: dict = {
@@ -1313,7 +1473,10 @@ class GenerationRecord:
             "status": "running",
             "stages": [],
         }
-        self.data["request_bytes"] = _store_request(self.data["id"], project)
+        self.data["uid"] = f"{RUN_ID}-{self.data['id']}"
+        self.data["request_bytes"] = _store_request(self.data["id"], self.data["uid"], project)
+        # Les caractéristiques de la génération vont aussi sur le disque : c'est de là que l'admin reconstruit sa liste après un redémarrage ou depuis un autre pod.
+        generation_files.write({"generation": self.data["id"], "meta": {key: value for key, value in self.data.items() if key != "stages"}})
         generation_log.append(self.data)
         _trim_generation_log()
         self.stage("start", "server", _memory_snapshot())
@@ -1323,12 +1486,12 @@ class GenerationRecord:
 
     def stage(self, name: str, process: str, memory: dict, url: str | None = None, **details) -> None:
         event = {"at_s": self._elapsed(), "stage": name, "process": process, **memory, **details}
-        # NE PAS écrire l'adresse sur la sortie standard : elle contient le titre de l'article ou l'adresse d'un fichier de l'utilisateur ; elle ne reste que dans le journal en mémoire, lu par la page d'admin et le jeton de supervision (choix de l'utilisateur).
         self.data["stages"].append({**event, "url": url} if url else event)
-        # NE PAS enlever cette écriture sur la sortie standard : quand la plateforme arrête tout le conteneur faute de mémoire, le journal en mémoire disparaît avec le serveur et seuls les journaux de la plateforme gardent la dernière étape atteinte.
         line = {"generation": self.data["id"], **event}
+        # NE PAS enlever cette écriture sur la sortie standard : quand la plateforme arrête tout le conteneur faute de mémoire, le journal en mémoire disparaît avec le serveur et seuls les journaux de la plateforme gardent la dernière étape atteinte.
+        # NE PAS y écrire l'adresse : elle contient le titre de l'article ou l'adresse d'un fichier de l'utilisateur, et la sortie standard est recopiée dans les journaux de la plateforme. Elle va seulement dans le journal en mémoire et dans les fichiers du disque persistant, lus par la page d'admin (choix de l'utilisateur).
         print(json.dumps(line), flush=True)
-        generation_files.write(line)
+        generation_files.write({**line, "url": url} if url else line)
 
     def finish(self, status: str, **details) -> None:
         _trim_generation_log()
