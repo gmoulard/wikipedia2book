@@ -113,5 +113,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.16.4  | 2026-12-02 | GMoulard  | Images de fond : une image aux proportions différentes de la page est recadrée au centre dès l'import et l'écart devient une information au lieu d'une alerte ; suivi des générations conservé entre les pods et les redémarrages (page d'administration).
 | 1.16.5  | 2026-12-02 | GMoulard  | Page d'administration : quatre diagrammes d'utilisation, les hits (bleu) et les générations de PDF (vert), par jour sur 60 jours et par mois sur 36 mois ; les totaux sont gardés 36 mois dans des fichiers `AAAA-MM.stats.jsonl` du dossier du journal, sans titre ni adresse. |
 | 1.16.6  | 2026-12-02 | GMoulard  | Les diagrammes d'utilisation quittent la page d'administration pour la page de statistiques du site de documentation : hits en bleu et générations de PDF en vert, par jour sur 60 jours et par mois sur 36 mois (nouveau diagramme des générations par mois) ; l'application n'écrit plus de fichiers de totaux. |
+| 1.17.0  | 2026-12-03 | GMoulard  | Interface, pages générées du PDF et aide du champ Sources en huit nouvelles langues : russe, polonais, indonésien, tchèque, coréen, vietnamien, ukrainien et hongrois (20 langues en tout). |
 
 Fin du document

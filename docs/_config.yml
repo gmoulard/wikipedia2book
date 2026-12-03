@@ -64,6 +64,22 @@ defaults:
     values: { title: "فارسی", parent: "Search help", nav_order: 10, grand_parent: "Fonctionnel / Functional" }
   - scope: { path: "helpSearch.ar.md" }
     values: { title: "العربية", parent: "Search help", nav_order: 11, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.ru.md" }
+    values: { title: "Русский", parent: "Search help", nav_order: 12, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.pl.md" }
+    values: { title: "Polski", parent: "Search help", nav_order: 13, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.id.md" }
+    values: { title: "Bahasa Indonesia", parent: "Search help", nav_order: 14, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.cs.md" }
+    values: { title: "Čeština", parent: "Search help", nav_order: 15, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.ko.md" }
+    values: { title: "한국어", parent: "Search help", nav_order: 16, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.vi.md" }
+    values: { title: "Tiếng Việt", parent: "Search help", nav_order: 17, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.uk.md" }
+    values: { title: "Українська", parent: "Search help", nav_order: 18, grand_parent: "Fonctionnel / Functional" }
+  - scope: { path: "helpSearch.hu.md" }
+    values: { title: "Magyar", parent: "Search help", nav_order: 19, grand_parent: "Fonctionnel / Functional" }
   - scope: { path: "comparison-mediawiki2latex.md" }
     values: { title: Comparison with mediawiki2latex, parent: "Fonctionnel / Functional", nav_order: 6 }
   - scope: { path: "comparison-ws-export.md" }
@@ -78,3 +94,5 @@ defaults:
     values: { title: Test aux limites, parent: "Technique / Technical", nav_order: 4 }
   - scope: { path: "stats.md" }
     values: { title: Statistiques / Statistics, parent: "Technique / Technical", nav_order: 5 }
+  - scope: { path: "todo" }
+    values: { nav_exclude: true }

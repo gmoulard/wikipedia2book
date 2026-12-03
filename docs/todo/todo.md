@@ -12,8 +12,8 @@ Une action réalisée est cochée (`[x]`) avec la version ou la date qui l'a fai
 
 - [x] Accepter les langues de Wikilivres (DE, IT, JA, ID, HI, HU, ZH, PL, EN), exemple d'erreur https://de.wikibooks.org/wiki/Tauchen_in_Hilfeleistungsunternehmen:_-Teil_D-_Tauchermedizin — déjà accepté : vérifié le 17/11/2026 sur Toolforge (1.12.4), dans le navigateur et par l'API, PDF généré.
 - [x] Accepter les langues de Wikipédia, Wikiversité, Wikivoyage, Wikisource, Wikiquote, Wiktionnaire et Wikinews, exemple d'erreur https://fr.wikiversity.org/wiki/D%C3%A9veloppement_durable — déjà accepté : vérifié le 17/11/2026, même méthode.
-- [x] Dresser la liste des pages de la planète Wikipédia qui citent mediawiki2latex dans `communication/todo-mediawiki2latex-visibility.md` — fait le 17/11/2026 (recherche sur 19 wikis).
-- [x] Pour chaque ligne de `communication/todo-mediawiki2latex-visibility.md`, regarder comment ajouter une information sur Wikipedia2Book — fait le 17/11/2026 ; les modifications des wikis restent à faire à la main (section 1).
+- [x] Dresser la liste des pages de la planète Wikipédia qui citent mediawiki2latex dans `docs/todo/todo-mediawiki2latex-visibility.md` — fait le 17/11/2026 (recherche sur 19 wikis).
+- [x] Pour chaque ligne de `docs/todo/todo-mediawiki2latex-visibility.md`, regarder comment ajouter une information sur Wikipedia2Book — fait le 17/11/2026 ; les modifications des wikis restent à faire à la main (section 1).
 - [x] Garder, en plus du journal, le JSON de la demande de génération, téléchargeable à côté du journal — 1.12.5.
 - [x] Garder un tableau des adresses refusées par Wikipedia2Book — 1.12.5 (page d'admin).
 - [x] Proposer dans l'interface des couleurs pour la première et la dernière page, et le logo Wikipédia sur ces deux pages — 1.12.5.

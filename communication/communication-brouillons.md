@@ -1,6 +1,6 @@
 # Brouillons de communication sur Wikipedia2Book
 
-Préparé le 18/11/2026 à partir de `todo-mediawiki2latex-visibility.md` et de la section « Communication » de `../todo.md`. **Rien n'est publié** : chaque action attend ton accord, numéro par numéro.
+Préparé le 18/11/2026 à partir de `../docs/todo/todo-mediawiki2latex-visibility.md` et de la section « Communication » de `../docs/todo/todo.md`. **Rien n'est publié** : chaque action attend ton accord, numéro par numéro.
 
 Pour toutes les publications :
 - résumé de modification qui signale le conflit d'intérêts : « conflit d'intérêts : je suis l'auteur de Wikipedia2Book » ou « COI: I am the author of Wikipedia2Book » ;
@@ -11,7 +11,7 @@ Pour toutes les publications :
   - remarque: dans un page on peut mettre: {| class="wikitable"
 |[[File:Wikipedia2book Logo.png|left|thumb|70x70px]][https://wikipedia2book.toolforge.org/ Wikipedia2Book] is a web application that allows you to compile a book in a printable PDF format. Users can select a Wikipedia book or specific articles, explore related links, organize content into chapters and volumes, and configure the layout before exporting the final PDF file. Available for: Wikipedia, Wikisource, Wikibooks, Wikivoyage, Wikiversity, Wikiquote, Wiktionary, and Wikinews.
 |}
-- texte de présentation de référence : celui de `../todo.md`, adapté à chaque page.
+- texte de présentation de référence : celui de `../docs/todo/todo.md`, adapté à chaque page.
 
 ## Déjà fait (rien à publier)
 
@@ -241,7 +241,7 @@ Ich bin der Autor des Werkzeugs (Interessenkonflikt); die Änderung müsste ein 
 * [[toolforge:wikipedia2book/|Wikipedia2Book]], a community tool on Toolforge, can now build a printable PDF from a saved book, a Wikibooks compilation or printable version, or a list of pages from eight Wikimedia projects, with a cover, a table of contents and page numbers.
 ```
 
-## 14. Phabricator — caractères CJK rares dans le PDF officiel de Wikisource (`../todo.md`, section 3)
+## 14. Phabricator — caractères CJK rares dans le PDF officiel de Wikisource (`../docs/todo/todo.md`, section 3)
 
 Créer une tâche sur https://phabricator.wikimedia.org/maniphest/task/edit/form/1/, étiquettes `Proton` (service PDF) et `Wikisource`. Pas de conflit d'intérêts à signaler (signalement d'un bug du service de Wikimédia), mais préciser d'où vient le constat.
 
@@ -265,7 +265,7 @@ Install a font covering CJK Extensions B–H in the PDF rendering environment, e
 Reported in November 2026 by PacmanD on the technical village pump of the Chinese Wikipedia, while using Wikipedia2Book (https://wikipedia2book.toolforge.org/), which embeds the official Wikimedia PDF of each page unchanged, so the tool cannot fix it on its side. Wikipedia2Book itself installs fonts-hanazono for the pages it generates.
 ```
 
-Après création : noter le numéro de la tâche (`T…`) dans la section 18 des spécifications (`FunctionalSpec.fr.md`/`.en.md`) et cocher la ligne de `../todo.md`.
+Après création : noter le numéro de la tâche (`T…`) dans la section 18 des spécifications (`FunctionalSpec.fr.md`/`.en.md`) et cocher la ligne de `../docs/todo/todo.md`.
 
 ## 15. Phabricator — T224922 (revue de la maintenance de l'extension Collection) — commentaire
 

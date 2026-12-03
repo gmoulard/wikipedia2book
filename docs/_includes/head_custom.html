@@ -25,7 +25,7 @@
       "FunctionalSpec.en.html": { href: "FunctionalSpec.fr.html", label: "Spécification fonctionnelle (français)" },
       "TechnicalSpec.en.html": { href: "TechnicalSpec.fr.html", label: "Spécification technique (français)" },
     };
-    const helpCountries = { fr: "fr", en: "gb", de: "de", es: "es", it: "it", pt: "pt", nl: "nl", tr: "tr", zh: "cn", ja: "jp", fa: "ir", ar: "arab" };
+    const helpCountries = { fr: "fr", en: "gb", de: "de", es: "es", it: "it", pt: "pt", nl: "nl", tr: "tr", zh: "cn", ja: "jp", fa: "ir", ar: "arab", ru: "ru", pl: "pl", id: "id", cs: "cz", ko: "kr", vi: "vn", uk: "ua", hu: "hu" };
     const links = [...document.querySelectorAll("#site-nav a.nav-list-link")];
     // NE PAS lire seulement l'attribut href : Just the Docs le retire du lien de la page affichée.
     links.forEach((link) => {
@@ -77,7 +77,7 @@
 </script>
 <script>
   document.addEventListener("DOMContentLoaded", () => {
-    const names = { fr: "Français", en: "English", de: "Deutsch", es: "Español", it: "Italiano", pt: "Português", nl: "Nederlands", tr: "Türkçe", zh: "中文", ja: "日本語", fa: "فارسی", ar: "العربية" };
+    const names = { fr: "Français", en: "English", de: "Deutsch", es: "Español", it: "Italiano", pt: "Português", nl: "Nederlands", tr: "Türkçe", zh: "中文", ja: "日本語", fa: "فارسی", ar: "العربية", ru: "Русский", pl: "Polski", id: "Bahasa Indonesia", cs: "Čeština", ko: "한국어", vi: "Tiếng Việt", uk: "Українська", hu: "Magyar" };
     const translations = { helpSearch: Object.keys(names), FunctionalSpec: ["fr", "en"], TechnicalSpec: ["fr", "en"] };
     const match = location.pathname.match(/\/([A-Za-z]+)\.([a-z]{2})\.html$/);
     if (!match || !translations[match[1]]?.includes(match[2])) return;

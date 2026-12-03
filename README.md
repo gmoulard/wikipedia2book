@@ -19,7 +19,7 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 * Add your own images or PDF files alongside the articles.
 * Customize the title, author, table of contents, page format and cover image.
 * Generate the book with navigation bookmarks, continuous page numbering and a table of contents.
-* Interface in 12 languages: French, English, Spanish, Portuguese, Italian, German, Dutch, Turkish, Chinese, Japanese, Arabic and Persian (right-to-left for Arabic and Persian). The headings the app adds to the PDF (table of contents, chapters, conclusion, license, bookmarks…) follow the interface language.
+* Interface in 20 languages: French, English, Spanish, Portuguese, Italian, German, Dutch, Turkish, Chinese, Japanese, Arabic, Persian, Russian, Polish, Indonesian, Czech, Korean, Vietnamese, Ukrainian and Hungarian (right-to-left for Arabic and Persian). The headings the app adds to the PDF (table of contents, chapters, conclusion, license, bookmarks…) follow the interface language.
 
 ## Architecture
 
@@ -87,10 +87,10 @@ wikipedia2book/
 │   ├── request_limits.py        # Abuse protection: request size, generations per client, send timeout, alerts
 │   └── static/                  # Single-page web interface (no framework)
 │       ├── index.html           # Application, served at /app
-│       ├── home.html, faq.html, home.css, home.js   # Home page (/) and FAQ (/faq), 12 languages
+│       ├── home.html, faq.html, home.css, home.js   # Home page (/) and FAQ (/faq), 20 languages
 │       ├── manifest.webmanifest, sw.js, icon-*.png   # Installable app (PWA): a link to the site, served at /sw.js, no offline cache
 │       ├── app.js               # Front-end logic
-│       ├── i18n.js              # Interface translations (12 languages)
+│       ├── i18n.js              # Interface translations (20 languages)
 │       ├── admin.html, admin.js, admin.css   # Administration page (/admin)
 │       ├── styles.css
 │       ├── Wikipedia2bookLogo.png
@@ -125,7 +125,7 @@ wikipedia2book/
 │   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
-│   ├── helpSearch.<lang>.md  # User guide for the source field in the 12 interface languages (French is the reference)
+│   ├── helpSearch.<lang>.md  # User guide for the source field in the 20 interface languages (French is the reference)
 │   ├── tests-manuels.md  # Manual tests of the source field, browser and API (in French)
 │   ├── testLimitetoolforge.md   # Limit test results on Toolforge, by version (French)
 │   └── _includes/head_custom.html  # Mermaid rendering and statistics chart on the site
@@ -294,7 +294,7 @@ How to read them: section 2 of the [technical specification](docs/TechnicalSpec.
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-vanilla-f7df1e?logo=javascript&logoColor=black" alt="JavaScript"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-e34f26?logo=html5&logoColor=white" alt="HTML5"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572b6?logo=css3&logoColor=white" alt="CSS3"></a>
-  <img src="https://img.shields.io/badge/i18n-12_languages-green" alt="12 interface languages">
+  <img src="https://img.shields.io/badge/i18n-20_languages-green" alt="20 interface languages">
 </p>
 
 <p align="left">

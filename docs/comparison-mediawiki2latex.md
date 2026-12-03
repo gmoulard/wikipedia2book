@@ -101,7 +101,7 @@ Wikipedia2Book figures are measured on Toolforge (sections 1.11 and 1.12 of `doc
 - **Wikipedia2Book** is faster and more faithful to the Wikipedia rendering, and gives more control over how the book is put together: choice of articles, order, chapters, cover, personal documents, paper size and margins, translated interface. It only produces PDF, cannot read other wikis and does not carry over image credits.
 - **mediawiki2latex** produces a typographically uniform book, in several formats (PDF, LaTeX, EPUB, ODT), from any MediaWiki wiki, with the list of figures and their authors. On the other hand it is slow, depends on templates being converted correctly, and does not let you organise the book beyond the source page.
 
-The gaps that Wikipedia2Book could close without giving up the official PDF are tracked in section 5 of `todo.md`.
+The gaps that Wikipedia2Book could close without giving up the official PDF are tracked in section 5 of `docs/todo/todo.md`.
 
 ## Sources
 
