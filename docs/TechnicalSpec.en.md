@@ -734,6 +734,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.16.2 | 2026-11-23 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.16.3 | 2026-11-30 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.16.4 | 2026-12-02 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.17.0 | 2026-12-03 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -769,6 +770,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Fourth run of 2026-11-23 in the workflow, version 1.16.2 (commit `7f1174e`: "Wikipedia2Book on mobile" link always shown on phones and tablets), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 22 to 27 % below the reference; the version does not touch PDF generation.
   * Run of 2026-11-30 in the workflow, version 1.16.3 (commit `6255d69`: pill-shaped buttons and home page labels), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 22 to 25 % below the reference; the total time of the 200-page scenario (+180 %) comes from Wikipedia (19.9 s of download), the version does not touch PDF generation.
   * Run of 2026-12-02 in the workflow, version 1.16.4 (commit `4c4aaf6`: background images cropped on import, generation tracking kept across pods and restarts), minimum level before the Toolforge release: `ok` on all three scenarios, *application per page* time 21 to 24 % below the reference; the total times of `200-pages` (+21 %) and `livre-reference-images` (+29 %) come from Wikipedia (7.7 s and 4.5 s of download).
+  * Run of 2026-12-03 in the workflow, version 1.17.0 (commit `90d59c7`: interface, generated PDF pages and help in eight new languages), maximum level before the Toolforge release: `ok` on all eight scenarios, *application time per page* +1 to +14% against the reference; the total time gaps (+229% for 50 pages, +239% for the reference book) come from the Wikipedia downloads, the version does not touch PDF assembly.
 
 ### 1.12 Limit test
 
