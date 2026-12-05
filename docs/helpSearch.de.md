@@ -52,6 +52,7 @@ Ohne Sprachcode gilt die neben dem Feld gewählte Sprache. Die Reihenfolge der P
   - „Nur diese Seite“: nur das Inhaltsverzeichnis;
   - „Abbrechen“: nichts wird hinzugefügt.
 - **Druckversion von Wikibooks**: Geben Sie die Adresse der Seite „Druckversion“ des Buchs ein, zum Beispiel `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Ist diese Seite von Hand geschrieben, werden ihre Seiten mit einem Kapitel pro Überschrift hinzugefügt; wird sie aus dem Inhaltsverzeichnis erzeugt, öffnet sich das Auswahlfenster des Buchs.
+- **Navigationsleiste**: Geben Sie den Namen oder die Adresse der Vorlage ein, zum Beispiel `Modèle:Palette …` (oder `en:Template:…` auf Englisch); der kleine Link oben in der Navigationsleiste („v“, „Ansehen“) führt zu dieser Seite. Alle ihre Artikel werden in der Reihenfolge der Leiste hinzugefügt, ihre Gruppen werden zu Kapiteln. Der Name der Leiste wird nur dann zum Buchtitel, wenn das Buch noch leer ist.
 
 ## Mehrere Seiten auf einmal
 

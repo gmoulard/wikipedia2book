@@ -117,7 +117,9 @@ A single input field, in the Sources step, is used for every way of adding conte
 
 * a `https://<language>.wikipedia.org/wiki/…` URL is read with the language of the URL; so is a URL of another Wikimedia project of the form `https://<language>.<project>.org/wiki/…`, on that project (see below); otherwise, the text is taken as a page title, in the Wikipedia language chosen next to the field. This selector offers FR, EN, DE, ES, IT, PT and NL; when the application opens, it is set to the browser language (main part of the code, for example `pt` for `pt-BR`, `no` for `nb`), added to the list if missing (for example JA). If the browser language is missing or not a valid code, EN is selected. This choice is saved neither in the book nor in the browser;
 
-* the page is looked up on Wikipedia, following redirects: a page in the main namespace (an article) is added as an article; a page in another namespace (`User:…/Books/…`, `Book:…`, etc.) is imported as a book page;
+* the page is looked up on Wikipedia, following redirects: a page in the main namespace (an article) is added as an article; a page in another namespace (`User:…/Books/…`, `Book:…`, etc.) is imported as a book page, except a template (see "Navigation template" below);
+
+* **Navigation template (navbox)**: a page in the template namespace (`Template:…`, `Modèle:Palette …`, number 10 on every wiki), given by its address or by its name, is read as a navigation template (the box of links at the bottom of articles). The server has MediaWiki render the template alone (`{{Template:…}}`, without its documentation page) and reads the links in the navbox order (`MediaWikiClient.get_navbox`, `navbox_chapters`): red links, links outside the main namespace ("v · t · e" bar, portals, categories) and duplicates are ignored, as are the links of the bottom row once the groups have started; the links of the header (the subject of the navbox) are placed first, without a chapter. The navbox groups (`navbox-group`) become chapters, at the first level that gives at least two (the subgroups when the navbox has a single group), otherwise the articles are added without chapters; 500 articles at most. All the articles are added without a question (`kind` = `palette`), with the message "n pages added from the navigation template …", and the navbox title only becomes the book title when the book is still empty and untitled: a navbox is added to a book in progress without renaming it. A template that is not a navbox (no element with a `navbox…` class in its rendering) is refused with the message « Le modèle « … » n'est pas une palette de navigation : seules les palettes sont acceptées parmi les modèles. », a navbox without any article link with « La palette « … » ne contient aucun lien vers un article. » In a list of several pages, a navbox adds its articles without its chapters, like a book page.
 
 * if no page has exactly that title, the Wikipedia search results are offered below the field, to be added with one click; a URL pointing to a page that does not exist is reported as not found.
 
@@ -674,6 +676,8 @@ Most of the functional core described in this document is implemented: a single 
 Possible developments, not implemented to date:
 
 * Filtering the exploration by language or by article category.
+
+* Adding all the articles of a Wikipedia category (asked for together with navboxes; a category is in alphabetical order, without chapters, and some categories exceed the 300-article limit).
 
 * Error logging and rate limiting of API requests.
 

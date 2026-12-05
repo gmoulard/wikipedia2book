@@ -52,6 +52,7 @@ Sin código de idioma, se usa el idioma elegido junto al campo. El orden de los 
   - «Solo esta página»: solo el índice;
   - «Cancelar»: no se añade nada.
 - **Versión imprimible de Wikilibros**: escribe la dirección de la página «versión imprimible» del libro, por ejemplo `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Si esa página está escrita a mano, sus páginas se añaden con un capítulo por título; si se genera a partir del índice, se abre la ventana de elección del libro.
+- **Plantilla de navegación**: escriba el nombre o la dirección de la plantilla, por ejemplo `Modèle:Palette …` (o `en:Template:…` en inglés); el pequeño enlace en la cabecera de la plantilla («v», «ver») lleva a esa página. Se añaden todos sus artículos en el orden de la plantilla y sus grupos se convierten en capítulos. El nombre de la plantilla solo pasa a ser el título del libro si el libro aún está vacío.
 
 ## Varias páginas a la vez
 

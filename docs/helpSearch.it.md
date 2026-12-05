@@ -52,6 +52,7 @@ Senza codice di lingua vale la lingua scelta accanto al campo. L'ordine dei pref
   - «Solo questa pagina»: solo l'indice;
   - «Annulla»: non viene aggiunto nulla.
 - **Versione stampabile di Wikibooks**: inserisci l'indirizzo della pagina «versione stampabile» del libro, per esempio `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Se quella pagina è scritta a mano, le sue pagine vengono aggiunte con un capitolo per titolo; se è generata dall'indice, si apre la finestra di scelta del libro.
+- **Template di navigazione**: inserisci il nome o l'indirizzo del template, per esempio `Modèle:Palette …` (o `en:Template:…` in inglese); il piccolo link in cima al template («v», «vedi») porta a quella pagina. Tutte le sue voci vengono aggiunte nell'ordine del template e i suoi gruppi diventano capitoli. Il nome del template diventa il titolo del libro solo se il libro è ancora vuoto.
 
 ## Più pagine insieme
 

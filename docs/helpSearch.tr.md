@@ -52,6 +52,7 @@ Dil kodu yoksa alanın yanında seçilen dil kullanılır. Öneklerin sırası �
   - «Yalnızca bu sayfa»: yalnızca içindekiler sayfası;
   - «İptal»: hiçbir şey eklenmez.
 - **Vikikitap yazdırılabilir sürümü**: kitabın «yazdırılabilir sürüm» sayfasının adresini girin, örneğin `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Bu sayfa elle yazılmışsa sayfaları her başlık için bir bölümle eklenir; içindekiler sayfasından üretiliyorsa kitabın seçim penceresi açılır.
+- **Gezinti şablonu**: şablonun adını veya adresini girin, örneğin `Modèle:Palette …` (ya da İngilizcede `en:Template:…`); şablonun üstündeki küçük bağlantı («g», «gör») bu sayfaya götürür. Tüm maddeleri şablondaki sırayla eklenir, grupları bölüm olur. Şablonun adı yalnızca kitap henüz boşsa kitabın başlığı olur.
 
 ## Aynı anda birkaç sayfa
 

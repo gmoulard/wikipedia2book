@@ -176,7 +176,7 @@ Pour lire seulement la structure, sans PDF : même corps sur `POST /api/books/fr
 
 | N° | Cas | Appel | Résultat attendu |
 |---|---|---|---|
-| 9.1 | Reconnaître une saisie | `curl -X POST 'T/api/sources/resolve' -H 'Content-Type: application/json' --data '{"input":"volcan martinique","language":"fr"}'` | `kind` : `article`, `book`, `subpages` ou `search` |
+| 9.1 | Reconnaître une saisie | `curl -X POST 'T/api/sources/resolve' -H 'Content-Type: application/json' --data '{"input":"volcan martinique","language":"fr"}'` | `kind` : `article`, `book`, `subpages`, `palette` ou `search` |
 | 9.2 | Structure d'une page de livre | `curl -X POST 'T/api/books/structure' -H 'Content-Type: application/json' --data '{"url":"https://fr.wikipedia.org/wiki/Utilisateur:Alexbzh972/Livres/Martinique"}'` | Articles, sous-titre, chapitres |
 | 9.3 | PDF d'un livre décrit en JSON | `curl -OJ -X POST 'T/api/pdf?language=fr' -H 'Content-Type: application/json' --data '{"name":"Test","main_articles":[{"title":"Cosmologie","language":"fr","site":"wikibooks","url":"https://fr.wikibooks.org/wiki/Cosmologie","selected":true}]}'` | PDF d'une seule page de sommaire |
 | 9.4 | Suivre la génération | Même corps sur `POST /api/pdf/stream` | Lignes NDJSON `progress`, `wait`, puis `done` et le PDF |

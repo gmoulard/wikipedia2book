@@ -52,6 +52,7 @@ Tanpa kode bahasa, bahasa yang dipilih di samping kolom yang dipakai. Urutan awa
   - “Hanya halaman ini”: halaman isi saja;
   - “Batal”: tidak ada yang ditambahkan.
 - **Versi cetak Wikibuku**: masukkan alamat halaman “versi cetak” buku, misalnya `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Jika halaman itu ditulis secara manual, halaman-halamannya ditambahkan dengan satu bab per judul; jika dibuat dari halaman isi, jendela pilihan buku terbuka.
+- **Templat navigasi**: masukkan nama atau alamat templat, misalnya `Modèle:Palette …` (atau `en:Template:…` dalam bahasa Inggris); tautan kecil di bagian atas templat («l», «lihat») mengarah ke halaman itu. Semua artikelnya ditambahkan sesuai urutan templat, dan kelompoknya menjadi bab. Nama templat hanya menjadi judul buku jika buku masih kosong.
 
 ## Beberapa halaman sekaligus
 

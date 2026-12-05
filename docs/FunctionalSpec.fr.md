@@ -117,7 +117,9 @@ Un seul champ de saisie, dans l'étape Sources, sert à tous les moyens d'ajout 
 
 * une URL `https://<langue>.wikipedia.org/wiki/…` est lue avec la langue de l'URL; une URL d'un autre projet Wikimédia de la forme `https://<langue>.<projet>.org/wiki/…` aussi, sur ce projet (voir plus bas); sinon, le texte saisi est pris comme un titre de page, dans la langue de Wikipédia choisie à côté du champ. Ce sélecteur propose FR, EN, DE, ES, IT, PT et NL; à l'ouverture de l'application, il est positionné sur la langue du navigateur (partie principale du code, par exemple `pt` pour `pt-BR`, `no` pour `nb`), ajoutée à la liste si elle n'y figure pas (par exemple JA). Si la langue du navigateur est absente ou n'est pas un code valide, EN est sélectionné. Ce choix n'est enregistré ni dans le livre ni dans le navigateur;
 
-* la page est recherchée sur Wikipédia, redirections suivies : une page de l'espace principal (un article) est ajoutée comme article; une page d'un autre espace de noms (`Utilisateur:…/Livres/…`, `Livre:…`, etc.) est importée comme page de livre;
+* la page est recherchée sur Wikipédia, redirections suivies : une page de l'espace principal (un article) est ajoutée comme article; une page d'un autre espace de noms (`Utilisateur:…/Livres/…`, `Livre:…`, etc.) est importée comme page de livre, sauf un modèle (voir « Palette de navigation » plus bas);
+
+* **Palette de navigation** : une page de l'espace des modèles (`Modèle:Palette …`, `Template:…`, numéro 10 sur tous les wikis), donnée par son adresse ou par son nom, est lue comme une palette de navigation (bandeau de liens en bas des articles). Le serveur fait rendre par MediaWiki le seul modèle (`{{Modèle:…}}`, sans sa page de documentation) et lit les liens dans l'ordre de la palette (`MediaWikiClient.get_navbox`, `navbox_chapters`) : liens rouges, liens hors espace principal (barre « v · d · m », portails, catégories) et doublons ignorés, ainsi que les liens de la ligne du bas une fois les groupes commencés ; les liens de l'en-tête (le sujet de la palette) sont placés en tête, sans chapitre. Les groupes de la palette (`navbox-group`) deviennent des chapitres, au premier niveau qui en donne au moins deux (les sous-groupes quand la palette n'a qu'un groupe), sinon les articles sont ajoutés sans chapitre ; 500 articles au plus. Tous les articles sont ajoutés sans question (`kind` = `palette`), avec le message « n pages ajoutées depuis la palette … », et le titre de la palette ne devient le titre du livre que si le livre est encore vide et sans titre : une palette s'ajoute à un livre commencé sans le renommer. Un modèle qui n'est pas une palette (aucun élément de classe `navbox…` dans son rendu) est refusé avec le message « Le modèle « … » n'est pas une palette de navigation : seules les palettes sont acceptées parmi les modèles. », une palette sans lien vers un article avec « La palette « … » ne contient aucun lien vers un article. » Dans une liste de plusieurs pages, une palette ajoute ses articles sans ses chapitres, comme une page de livre.
 
 * si aucune page ne porte exactement ce titre, les résultats de la recherche Wikipédia sont proposés sous le champ, à ajouter d'un clic; une URL vers une page inexistante est signalée comme introuvable.
 
@@ -674,6 +676,8 @@ L'essentiel du socle fonctionnel décrit dans ce document est implémenté : liv
 Évolutions envisageables, non implémentées à ce jour :
 
 * Filtrage de l'exploration par langue ou par catégorie d'article.
+
+* Ajout de tous les articles d'une catégorie Wikipédia (demandé avec l'ajout des palettes ; l'ordre d'une catégorie est alphabétique, sans chapitres, et certaines catégories dépassent la limite de 300 articles).
 
 * Journalisation des erreurs et limitation du débit des requêtes API.
 

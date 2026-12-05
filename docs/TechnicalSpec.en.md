@@ -152,7 +152,7 @@ The GET endpoint for generating from a Wikipedia book page can be called directl
 
 #### With curl
 
-Recognize an input (URL, book page or title) and get the matching article, book or search results (`kind` = `article`, `book`, `subpages` — a Wikibooks or Wikisource contents page, with `article` for the page alone and `book` for its subpages — or `search`):
+Recognize an input (URL, book page or title) and get the matching article, book or search results (`kind` = `article`, `book`, `subpages` — a Wikibooks or Wikisource contents page, with `article` for the page alone and `book` for its subpages —, `palette` — a navigation template (a page in the template namespace), with `article` for the template page, `book` for its articles and its groups as chapters and `book_title` for its title — or `search`):
 
 ```bash
 curl --fail --show-error --request POST 'http://localhost:8000/api/sources/resolve' \

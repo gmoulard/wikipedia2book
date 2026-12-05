@@ -52,6 +52,7 @@ Sem código de língua, conta a língua escolhida ao lado do campo. A ordem dos 
   - «Apenas esta página»: só o sumário;
   - «Cancelar»: nada é adicionado.
 - **Versão para impressão dos Wikilivros**: escreva o endereço da página «versão para impressão» do livro, por exemplo `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Se essa página for escrita à mão, as suas páginas são adicionadas com um capítulo por título; se for gerada a partir do sumário, abre-se a janela de escolha do livro.
+- **Predefinição de navegação**: digite o nome ou o endereço da predefinição, por exemplo `Modèle:Palette …` (ou `en:Template:…` em inglês); o pequeno link no topo da predefinição («v», «ver») leva a essa página. Todos os seus artigos são adicionados na ordem da predefinição e os seus grupos tornam-se capítulos. O nome da predefinição só se torna o título do livro se o livro ainda estiver vazio.
 
 ## Várias páginas de uma vez
 

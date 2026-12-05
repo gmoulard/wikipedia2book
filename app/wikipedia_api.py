@@ -366,6 +366,21 @@ class MediaWikiClient:
         chapters = subpage_chapters(parsed.get("text", ""), parsed.get("title", title), min(max(limit, 1), 500), skip_parents=site == "wikisource")
         return WikipediaBook(subtitle="", chapters=chapters)
 
+    async def get_navbox(self, title: str, language: str, site: str = "wikipedia", limit: int = 500) -> tuple[str, WikipediaBook]:
+        # NE PAS lire la page du modèle elle-même : sa documentation (exemples, autres palettes) ajouterait des liens qui ne sont pas dans la palette.
+        result = await self._get(
+            language,
+            {"action": "parse", "text": "{{" + title + "}}", "title": title, "contentmodel": "wikitext", "prop": "text", "disablelimitreport": 1, "disableeditsection": 1},
+            site,
+        )
+        html = result.get("parse", {}).get("text", "")
+        if not is_navbox(html):
+            raise ValueError(f"Le modèle « {title} » n’est pas une palette de navigation : seules les palettes sont acceptées parmi les modèles.")
+        chapters = navbox_chapters(html, min(max(limit, 1), 500))
+        if not chapters:
+            raise ValueError(f"La palette « {title} » ne contient aucun lien vers un article.")
+        return navbox_title(html), WikipediaBook(subtitle="", chapters=chapters)
+
     # NE PAS modifier sans aligner wikimediaFileUrl dans app.js : un PDF garde son original, une image sa vignette de 2 000 px.
     async def get_file_url(self, host: str, name: str) -> str:
         if self._client is None:
@@ -531,7 +546,11 @@ def subpage_chapters(html: str, title: str, limit: int = 500, skip_parents: bool
         pages = {text for heading_level, text in sequence if heading_level == 0}
         sequence = [(heading_level, text) for heading_level, text in sequence
                     if heading_level != 0 or not any(page.startswith(text + "/") for page in pages)]
-    for level in (2, 3, 4):
+    return _chapters_by_level(sequence, (2, 3, 4))
+
+
+def _chapters_by_level(sequence: list[tuple[int, str]], levels: tuple[int, ...]) -> list[tuple[str, list[str]]]:
+    for level in levels:
         chapters: list[tuple[str, list[str]]] = [("", [])]
         for heading_level, text in sequence:
             if heading_level == 0:
@@ -543,6 +562,58 @@ def subpage_chapters(html: str, title: str, limit: int = 500, skip_parents: bool
             return chapters
     pages = [text for heading_level, text in sequence if heading_level == 0]
     return [("", pages)] if pages else []
+
+
+NAVBOX_CLASS = re.compile(r"^navbox")
+
+
+def _has_class(element, name: str) -> bool:
+    return name in (element.get("class") or [])
+
+
+def is_navbox(html: str) -> bool:
+    return BeautifulSoup(html, "html.parser").find(class_=NAVBOX_CLASS) is not None
+
+
+def navbox_title(html: str) -> str:
+    soup = BeautifulSoup(html, "html.parser")
+    title = soup.find(class_="navbox-title")
+    if title is None:
+        return ""
+    for navbar in title.find_all(class_=re.compile(r"navbar")):
+        navbar.decompose()
+    return title.get_text(" ", strip=True).strip(" ·•|")
+
+
+def navbox_chapters(html: str, limit: int = 500) -> list[tuple[str, list[str]]]:
+    soup = BeautifulSoup(html, "html.parser")
+    for navbar in soup.find_all(class_=re.compile(r"navbar")):
+        navbar.decompose()
+    has_lists = soup.find(class_="navbox-list") is not None
+    seen: set[str] = set()
+    sequence: list[tuple[int, str]] = []
+    grouped = False
+    for element in soup.find_all(True):
+        if _has_class(element, "navbox-group"):
+            sequence.append((1 + len(element.find_parents(class_="navbox-list")), element.get_text(" ", strip=True)))
+            grouped = True
+            continue
+        if element.name != "a" or element.find_parent(class_="navbox-group") is not None:
+            continue
+        # NE PAS garder les liens hors des listes une fois les groupes commencés : la ligne du bas d'une palette renvoie vers des portails ou des catégories, pas vers des articles du thème.
+        if has_lists and grouped and element.find_parent(class_="navbox-list") is None:
+            continue
+        href = element.get("href", "")
+        if not href.startswith("/wiki/") or "new" in (element.get("class") or []):
+            continue
+        link_title = unquote(href[len("/wiki/"):].split("#", 1)[0]).replace("_", " ").strip()
+        if not link_title or ":" in link_title or link_title.casefold() in seen:
+            continue
+        seen.add(link_title.casefold())
+        sequence.append((0, link_title))
+        if len(seen) >= limit:
+            break
+    return _chapters_by_level(sequence, (1, 2, 3))
 
 
 def _plain_wikitext(text: str) -> str:

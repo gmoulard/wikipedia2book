@@ -151,6 +151,7 @@ from app.wikipedia_api import (
 
 
 PROJECT_NAMESPACES_START = 100
+TEMPLATE_NAMESPACE = 10
 TOOLFORGE_DOWNLOADS = 4
 DEFAULT_ARTICLE_LIMIT = 300
 
@@ -1010,6 +1011,10 @@ async def _resolve_source(client: MediaWikiClient, text: str, default_language: 
                     kind="subpages", article=article, book=_book_import(subpage_book, language, site), book_title=_book_name(title)
                 )
         return SourceResolution(kind="article", article=article)
+    if namespace == TEMPLATE_NAMESPACE:
+        palette_title, palette = await client.get_navbox(title, language, site)
+        template = Article(title=title, language=language, site=site, url=article_url(language, title, site), selected=True)
+        return SourceResolution(kind="palette", article=template, book=_book_import(palette, language, site), book_title=palette_title or _book_name(title))
     if site != "wikipedia":
         content = await client.get_wikitext(title, language, site) or ""
         book = parse_book_wikitext(content, limit=200) if is_book_listing(content) else None

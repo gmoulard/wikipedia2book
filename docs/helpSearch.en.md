@@ -52,6 +52,7 @@ Without a language code, the language chosen next to the field is used. The orde
   - "Only this page": the contents page alone;
   - "Cancel": nothing is added.
 - **Wikibooks printable version**: enter the address of the book's "printable version" page, for example `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. If that page is written by hand, its pages are added with one chapter per heading; if it is generated from the contents page, the book's choice window opens.
+- **Navigation template (navbox)**: enter the name or address of the navbox template, for example `Modèle:Palette …` (or `en:Template:…` in English); the small link at the top of the navbox ("v", "view") leads to that page. All its articles are added in the navbox order, and its groups become chapters. The navbox name only becomes the book title when the book is still empty.
 
 ## Several pages at once
 

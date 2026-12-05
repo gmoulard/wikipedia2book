@@ -152,7 +152,7 @@ L'endpoint GET de génération depuis une page de livre Wikipédia peut être ap
 
 #### Avec curl
 
-Reconnaître une saisie (URL, page de livre ou titre) et obtenir l'article, le livre ou les résultats de recherche correspondants (`kind` = `article`, `book`, `subpages` — sommaire de Wikilivres ou de Wikisource, avec `article` pour la page seule et `book` pour ses sous-pages — ou `search`) :
+Reconnaître une saisie (URL, page de livre ou titre) et obtenir l'article, le livre ou les résultats de recherche correspondants (`kind` = `article`, `book`, `subpages` — sommaire de Wikilivres ou de Wikisource, avec `article` pour la page seule et `book` pour ses sous-pages —, `palette` — palette de navigation (page de l'espace des modèles), avec `article` pour la page du modèle, `book` pour ses articles et ses groupes en chapitres et `book_title` pour son titre — ou `search`) :
 
 ```bash
 curl --fail --show-error --request POST 'http://localhost:8000/api/sources/resolve' \

@@ -52,6 +52,7 @@ Bez kódu jazyka se použije jazyk zvolený vedle pole. Na pořadí předpon nez
   - „Jen tuto stránku“: samotná stránka obsahu;
   - „Zrušit“: nic se nepřidá.
 - **Verze k tisku z Wikiknih**: zadejte adresu stránky „verze k tisku“ knihy, například `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Pokud je tato stránka psaná ručně, její stránky se přidají s jednou kapitolou na nadpis; pokud vzniká z obsahu, otevře se okno s volbou knihy.
+- **Navigační šablona**: zadejte název nebo adresu šablony, například `Modèle:Palette …` (nebo `en:Template:…` v angličtině); malý odkaz v záhlaví šablony („z“, „zobrazit“) vede na tuto stránku. Všechny její články se přidají v pořadí šablony a její skupiny se stanou kapitolami. Název šablony se stane názvem knihy, jen pokud je kniha ještě prázdná.
 
 ## Několik stránek najednou
 

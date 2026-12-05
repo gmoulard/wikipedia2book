@@ -52,6 +52,7 @@ Nyelvkód nélkül a mező mellett kiválasztott nyelv érvényes. Az előtagok 
   - „Csak ezt a lapot”: csak a tartalomjegyzéket;
   - „Mégse”: semmi sem kerül be.
 - **Wikikönyvek nyomtatható változata**: írja be a könyv „nyomtatható változat” lapjának címét, például `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Ha ez a lap kézzel készült, a lapjai címsoronként egy fejezettel kerülnek be; ha a tartalomjegyzékből készül, megnyílik a könyv választóablaka.
+- **Navigációs sablon**: írja be a sablon nevét vagy címét, például `Modèle:Palette …` (angolul `en:Template:…`); a sablon tetején lévő kis hivatkozás („m”, „megtekintés”) erre a lapra vezet. Minden szócikke a sablon sorrendjében kerül be, a csoportjai fejezetek lesznek. A sablon neve csak akkor lesz a könyv címe, ha a könyv még üres.
 
 ## Egyszerre több lap
 

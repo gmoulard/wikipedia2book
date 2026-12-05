@@ -52,6 +52,7 @@ Bez kodu języka używany jest język wybrany obok pola. Kolejność prefiksów 
   - „Tylko tę stronę”: sam spis treści;
   - „Anuluj”: nic nie zostaje dodane.
 - **Wersja do druku Wikibooks**: wpisz adres strony „wersji do druku” książki, na przykład `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Jeśli ta strona jest napisana ręcznie, jej strony są dodawane z jednym rozdziałem na nagłówek; jeśli powstaje ze spisu treści, otwiera się okno wyboru książki.
+- **Szablon nawigacyjny**: wpisz nazwę lub adres szablonu, na przykład `Modèle:Palette …` (lub `en:Template:…` po angielsku); mały link w nagłówku szablonu („p”, „podgląd”) prowadzi do tej strony. Wszystkie jego artykuły są dodawane w kolejności szablonu, a jego grupy stają się rozdziałami. Nazwa szablonu staje się tytułem książki tylko wtedy, gdy książka jest jeszcze pusta.
 
 ## Kilka stron naraz
 

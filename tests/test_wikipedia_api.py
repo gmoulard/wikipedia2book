@@ -21,7 +21,7 @@ import httpx
 from unittest.mock import AsyncMock
 
 from app.models import Article
-from app.wikipedia_api import USER_AGENT, MediaWikiClient, MediaWikiPageNotFound, article_url, book_wikitext_title, parse_article_url, parse_book_wikitext, subpage_chapters
+from app.wikipedia_api import USER_AGENT, MediaWikiClient, MediaWikiPageNotFound, article_url, book_wikitext_title, parse_article_url, parse_book_wikitext, subpage_chapters, navbox_chapters, navbox_title
 
 
 def _book_client(wikitext):
@@ -329,3 +329,70 @@ class ParseArticleUrlTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+NAVBOX = (
+    '<div class="navbox-container"><table class="navbox collapsible">'
+    '<tr><th class="navbox-title" colspan="2"><div class="navbar"><a href="/wiki/Mod%C3%A8le:Palette_Th%C3%A9obald">v</a> · '
+    '<a href="/w/index.php?title=Mod%C3%A8le:Palette_Th%C3%A9obald&amp;action=edit">m</a></div>'
+    '<a href="/wiki/Nicolas_Th%C3%A9obald">Nicolas Théobald</a></th></tr>'
+    '<tr><th class="navbox-group"><a href="/wiki/%C5%92uvre">Œuvres</a></th><td class="navbox-list">'
+    '<a href="/wiki/Premier_livre">Premier livre</a> • <a class="mw-redirect" href="/wiki/Second_livre#Résumé">Second livre</a> • '
+    '<a class="new" href="/w/index.php?title=Inexistant&amp;redlink=1">Inexistant</a></td></tr>'
+    '<tr><th class="navbox-group">Lieux</th><td class="navbox-list">'
+    '<table class="navbox-subgroup"><tr><th class="navbox-group">Villes</th><td class="navbox-list">'
+    '<a href="/wiki/Metz">Metz</a> • <a href="/wiki/Premier_livre">Premier livre</a></td></tr>'
+    '<tr><th class="navbox-group">Abbayes</th><td class="navbox-list"><a href="/wiki/Abbaye_de_Gorze">Gorze</a></td></tr></table></td></tr>'
+    '<tr><td class="navbox-abovebelow" colspan="2"><a href="/wiki/Portail:Lorraine">Portail</a> <a href="/wiki/Lorraine">Lorraine</a></td></tr>'
+    '</table></div>'
+)
+
+
+class NavboxTest(unittest.TestCase):
+    def test_groups_become_chapters_in_palette_order(self):
+        self.assertEqual(navbox_chapters(NAVBOX), [
+            ("", ["Nicolas Théobald"]),
+            ("Œuvres", ["Premier livre", "Second livre"]),
+            ("Lieux", ["Metz", "Abbaye de Gorze"]),
+        ])
+
+    def test_subgroups_become_chapters_when_there_is_only_one_group(self):
+        html = NAVBOX.replace('<th class="navbox-group"><a href="/wiki/%C5%92uvre">Œuvres</a></th><td class="navbox-list">', '<td class="navbox-list">')
+        self.assertEqual(navbox_chapters(html), [
+            ("", ["Nicolas Théobald", "Premier livre", "Second livre"]),
+            ("Villes", ["Metz"]),
+            ("Abbayes", ["Abbaye de Gorze"]),
+        ])
+
+    def test_palette_without_groups_is_a_plain_list(self):
+        html = '<table class="navbox"><tr><td class="navbox-list"><a href="/wiki/A">A</a> <a href="/wiki/B">B</a></td></tr></table>'
+        self.assertEqual(navbox_chapters(html), [("", ["A", "B"])])
+
+    def test_limit_and_a_single_group_gives_no_chapter(self):
+        self.assertEqual(navbox_chapters(NAVBOX, limit=2), [("", ["Nicolas Théobald", "Premier livre"])])
+
+    def test_title_without_navbar(self):
+        self.assertEqual(navbox_title(NAVBOX), "Nicolas Théobald")
+        self.assertEqual(navbox_title('<table class="navbox"></table>'), "")
+
+    def test_get_navbox_renders_only_the_template(self):
+        client = MediaWikiClient()
+        client._get = AsyncMock(return_value={"parse": {"title": "Modèle:Palette Théobald", "text": NAVBOX}})
+        title, book = asyncio.run(client.get_navbox("Modèle:Palette Théobald", "fr"))
+        self.assertEqual(title, "Nicolas Théobald")
+        self.assertEqual([name for name, _ in book.chapters], ["", "Œuvres", "Lieux"])
+        params = client._get.call_args.args[1]
+        self.assertEqual((params["action"], params["text"], params["prop"]), ("parse", "{{Modèle:Palette Théobald}}", "text"))
+
+    def test_template_that_is_not_a_palette_is_refused(self):
+        client = MediaWikiClient()
+        client._get = AsyncMock(return_value={"parse": {"text": '<table class="infobox"><a href="/wiki/A">A</a></table>'}})
+        with self.assertRaisesRegex(ValueError, "pas une palette"):
+            asyncio.run(client.get_navbox("Modèle:Infobox", "fr"))
+
+    def test_palette_without_article_link_is_refused(self):
+        client = MediaWikiClient()
+        client._get = AsyncMock(return_value={"parse": {"text": '<table class="navbox"><tr><td class="navbox-list"><a href="/wiki/Cat%C3%A9gorie:X">X</a></td></tr></table>'}})
+        with self.assertRaisesRegex(ValueError, "aucun lien"):
+            asyncio.run(client.get_navbox("Modèle:Vide", "fr"))
+

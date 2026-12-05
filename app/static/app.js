@@ -889,6 +889,7 @@ function addSource(value) {
     if (resolved.kind === 'article') await addArticleToBook(resolved.article);
     else if (resolved.kind === 'book') await importBook(resolved.book, resolved.book_title, resolved.article);
     else if (resolved.kind === 'subpages') await addSubpageBook(resolved);
+    else if (resolved.kind === 'palette') await importBook(resolved.book, paletteBookName(resolved), resolved.article, 'sources.paletteAddedHint');
     else showSearchResults(resolved.results, source, t('sources.noExactPage', { query: value }));
   });
 }
@@ -910,6 +911,11 @@ function chooseSubpageBook(resolved) {
   dialog.returnValue = '';
   dialog.showModal();
   return new Promise((resolve) => dialog.addEventListener('close', () => resolve(dialog.returnValue || 'cancel'), { once: true }));
+}
+
+// NE PAS renommer un livre déjà commencé : une palette ajoute des articles à un livre, elle n'en est pas le titre.
+function paletteBookName(resolved) {
+  return state.project.main_articles.length || state.project.book_title ? '' : resolved.book_title;
 }
 
 function withSummary(book, summary) {
@@ -943,7 +949,7 @@ async function addArticleToBook(article) {
   showToast(t('sources.articleAdded'));
 }
 
-async function importBook(book, bookName, contents = null) {
+async function importBook(book, bookName, contents = null, hintKey = 'sources.subpagesAddedHint') {
   try {
     const newArticles = book.articles.filter((a) => !activeArticles().some((e) => sameArticle(e, a)));
     if (!newArticles.length) throw new Error(t('sources.allBookPagesAlready'));
@@ -968,7 +974,7 @@ async function importBook(book, bookName, contents = null) {
       ? `<a href="${escapeHtml(safeUrl(contents.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(contents.title)}</a>`
       : `<a href="https://fr.wikipedia.org/wiki/Aide:Livres" target="_blank" rel="noopener noreferrer">${escapeHtml(t('sources.bookLinkText'))}</a>`;
     $('#entryHint').innerHTML = contents
-      ? t('sources.subpagesAddedHint', { n: newArticles.length, link: bookLink, site: escapeHtml(t(`site.${contents.site}`)) })
+      ? t(hintKey, { n: newArticles.length, link: bookLink, site: escapeHtml(t(`site.${contents.site}`)) })
       : t('sources.pagesAddedHint', { n: newArticles.length, link: bookLink });
     showToast(t('sources.pagesAddedToast', { n: newArticles.length }));
   } catch (error) { throw new Error(t('sources.bookImportFailed', { error: error.message })); }
@@ -1050,7 +1056,7 @@ async function addSourceList(lines) {
         const resolved = await getJson('/api/sources/resolve', { method: 'POST', body: resolveBody(source) });
         if (resolved.kind === 'article') {
           if (await pushArticle(resolved.article)) added += 1; else already += 1;
-        } else if (resolved.kind === 'book' || resolved.kind === 'subpages') {
+        } else if (resolved.kind === 'book' || resolved.kind === 'subpages' || resolved.kind === 'palette') {
           const choice = resolved.kind === 'subpages' ? await chooseSubpageBook(resolved) : 'book';
           const articles = { book: resolved.book.articles, 'book-summary': [resolved.article, ...resolved.book.articles], page: [resolved.article] }[choice] || [];
           for (const article of articles) {

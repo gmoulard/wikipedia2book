@@ -59,6 +59,10 @@ class FakeClient:
         FakeClient.calls.append(("subpages", title, language, site))
         return FakeClient.subpage_book
 
+    async def get_navbox(self, title, language, site="wikipedia", limit=500):
+        FakeClient.calls.append(("navbox", title, language, site))
+        return "Nicolas Théobald", WikipediaBook(subtitle="", chapters=[("", ["Nicolas Théobald"]), ("Œuvres", ["Premier livre", "Second livre"])])
+
     async def get_wikitext(self, title, language, site="wikipedia"):
         FakeClient.calls.append(("wikitext", title, language, site))
         return FakeClient.wikitext
@@ -342,6 +346,24 @@ class ResolveSourceTest(unittest.TestCase):
         self.assertEqual([c["title"] for c in body["book"]["chapters"]], ["Bases", "Modules"])
         self.assertEqual(body["book"]["chapters"][0]["article_keys"], ["wikibooks:fr:title:programmation python/variables", "wikibooks:fr:title:programmation python/boucles"])
 
+    def test_palette_url_adds_its_articles_with_its_groups_as_chapters(self):
+        FakeClient.pages = {"Modèle:Palette Théobald": ("Modèle:Palette Théobald", 10)}
+        body = self.resolve("https://fr.wikipedia.org/wiki/Mod%C3%A8le:Palette_Th%C3%A9obald").json()
+        self.assertEqual(body["kind"], "palette")
+        self.assertEqual(body["article"]["url"], "https://fr.wikipedia.org/wiki/Mod%C3%A8le:Palette_Th%C3%A9obald")
+        self.assertEqual(body["book_title"], "Nicolas Théobald")
+        self.assertEqual([a["title"] for a in body["book"]["articles"]], ["Nicolas Théobald", "Premier livre", "Second livre"])
+        self.assertEqual([c["title"] for c in body["book"]["chapters"]], ["Œuvres"])
+        self.assertTrue(body["book"]["unassigned_first"])
+        self.assertIn(("navbox", "Modèle:Palette Théobald", "fr", "wikipedia"), FakeClient.calls)
+
+    def test_template_that_is_not_a_palette_is_422(self):
+        FakeClient.pages = {"Modèle:Infobox": ("Modèle:Infobox", 10)}
+        with patch.object(FakeClient, "get_navbox", AsyncMock(side_effect=ValueError("Le modèle « Modèle:Infobox » n’est pas une palette de navigation."))):
+            response = self.resolve("Modèle:Infobox")
+        self.assertEqual(response.status_code, 422)
+        self.assertIn("pas une palette", response.json()["detail"])
+
     def test_wikibooks_page_without_subpages_is_an_article(self):
         FakeClient.pages = {"Programmation Python/Variables": ("Programmation Python/Variables", 0)}
         FakeClient.subpage_book = WikipediaBook(subtitle="", chapters=[("", ["Programmation Python/Variables/Exemple"])])
@@ -440,6 +462,14 @@ class PdfFromSourceTest(unittest.TestCase):
         self.assertEqual(len(project.main_articles), 4)
         self.assertTrue(project.unassigned_first)
         self.assertEqual(project.book_title, "Cosmologie")
+
+    def test_palette_source(self):
+        FakeClient.pages = {"Modèle:Palette Théobald": ("Modèle:Palette Théobald", 10)}
+        project, _ = self.project(source="[[Modèle:Palette Théobald]]")
+        self.assertEqual([a.title for a in project.main_articles], ["Nicolas Théobald", "Premier livre", "Second livre"])
+        self.assertEqual([c.title for c in project.chapters], ["Œuvres"])
+        self.assertEqual(project.book_title, "Nicolas Théobald")
+        self.assertTrue(project.unassigned_first)
 
     def test_wiki_language_for_titles(self):
         FakeClient.pages = {"Kat": ("Kat", 0)}

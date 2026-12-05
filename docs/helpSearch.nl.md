@@ -52,6 +52,7 @@ Zonder taalcode geldt de taal die naast het veld is gekozen. De volgorde van de 
   - „Alleen deze pagina”: alleen de inhoudsopgave;
   - „Annuleren”: er wordt niets toegevoegd.
 - **Afdrukversie van Wikibooks**: voer het adres in van de pagina „afdrukversie” van het boek, bijvoorbeeld `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Is die pagina met de hand geschreven, dan worden haar pagina's toegevoegd met één hoofdstuk per kop; wordt ze uit de inhoudsopgave gemaakt, dan opent het keuzevenster van het boek.
+- **Navigatiesjabloon**: voer de naam of het adres van het sjabloon in, bijvoorbeeld `Modèle:Palette …` (of `en:Template:…` in het Engels); de kleine link boven in het sjabloon („v”, „bekijken”) leidt naar die pagina. Alle artikelen worden toegevoegd in de volgorde van het sjabloon en de groepen worden hoofdstukken. De naam van het sjabloon wordt alleen de titel van het boek als het boek nog leeg is.
 
 ## Meerdere pagina's tegelijk
 

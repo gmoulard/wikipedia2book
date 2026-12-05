@@ -206,7 +206,7 @@ class SourceRequest(BaseModel):
 
 
 class SourceResolution(BaseModel):
-    kind: Literal["article", "book", "subpages", "search"]
+    kind: Literal["article", "book", "subpages", "palette", "search"]
     article: Article | None = None
     book: WikipediaBookImport | None = None
     book_title: str = ""

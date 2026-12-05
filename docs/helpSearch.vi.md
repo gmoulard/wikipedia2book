@@ -52,6 +52,7 @@ Không có mã ngôn ngữ thì dùng ngôn ngữ chọn bên cạnh ô. Thứ t
   - “Chỉ trang này”: riêng trang mục lục;
   - “Hủy”: không thêm gì.
 - **Bản in của Wikibooks**: nhập địa chỉ trang “bản in” của sách, ví dụ `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Nếu trang đó được viết tay, các trang của nó được thêm với mỗi tiêu đề một chương; nếu nó được tạo từ trang mục lục, cửa sổ chọn sách sẽ mở ra.
+- **Bản mẫu điều hướng**: nhập tên hoặc địa chỉ của bản mẫu, ví dụ `Modèle:Palette …` (hoặc `en:Template:…` bằng tiếng Anh); liên kết nhỏ ở đầu bản mẫu («x», «xem») dẫn đến trang đó. Tất cả bài viết được thêm theo thứ tự của bản mẫu, các nhóm trở thành chương. Tên bản mẫu chỉ trở thành tiêu đề sách khi sách còn trống.
 
 ## Nhiều trang cùng lúc
 

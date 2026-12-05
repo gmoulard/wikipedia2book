@@ -52,6 +52,7 @@ Sans code de langue, c'est la langue choisie à côté du champ qui compte. L'or
   - « Seulement cette page » : le sommaire seul ;
   - « Annuler » : rien n'est ajouté.
 - **Version imprimable de Wikilivres** : saisissez l'adresse de la page « Version imprimable » du livre, par exemple `https://fr.wikibooks.org/wiki/Programmation_C/Version_imprimable`. Si cette page est écrite à la main, ses pages sont ajoutées avec un chapitre par titre ; si elle est générée à partir du sommaire, c'est la fenêtre de choix du livre qui s'ouvre.
+- **Palette de navigation** : saisissez le nom ou l'adresse du modèle de la palette, par exemple `Modèle:Palette …` (ou `en:Template:…` en anglais) ; le petit lien en tête de la palette (« v », « voir ») mène à cette page. Tous ses articles sont ajoutés dans l'ordre de la palette, ses groupes deviennent des chapitres. Le nom de la palette ne devient le titre du livre que si le livre est encore vide.
 
 ## Plusieurs pages à la fois
 
