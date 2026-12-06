@@ -16,7 +16,6 @@
 
 from dataclasses import dataclass
 
-from app.book_builder import pdf_label
 from app.models import Article, Project, UploadedDocument
 
 BookItem = Article | UploadedDocument
@@ -125,14 +124,14 @@ def default_title(project: Project) -> str:
     return first.title if first else ""
 
 
-def volume_project(project: Project, items: list[BookItem], index: int, total: int, language: str) -> Project:
+def volume_project(project: Project, items: list[BookItem], index: int, total: int) -> Project:
     keys = {item.key for item in items}
     copy = project.model_copy(deep=True)
     copy.uploaded_documents = [document for document in copy.uploaded_documents if document.key in keys]
     for article in copy.main_articles + copy.discovered_articles:
         article.selected = article.key in keys
-    title = (project.book_title or default_title(project) or project.name)[:170]
-    copy.book_title = pdf_label(language, "volume_title", title=title, index=str(index + 1), count=str(total))[:200]
+    copy.book_title = (project.book_title or default_title(project) or project.name)[:200]
+    copy.volume_index, copy.volume_count = index + 1, total
     if index > 0:
         copy.introduction = ""
     if index < total - 1:

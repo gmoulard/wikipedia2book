@@ -59,7 +59,7 @@ class MixedBookItemsTest(unittest.TestCase):
         project.chapters[0].article_keys = [article.key, document.key]
 
         groups = ordered_article_groups(project, [article, document])
-        self.assertEqual(groups, [("Chapitre A", [article, document])])
+        self.assertEqual([(group.title, group.items, group.number) for group in groups], [("Chapitre A", [article, document], "1")])
 
         html = build_toc_html(project, [article, document], article_pages={document.key: 7})
         self.assertIn("Photo.png", html)
@@ -70,9 +70,9 @@ class MixedBookItemsTest(unittest.TestCase):
         loup = Article(title="Loup", language="fr", url="https://fr.wikipedia.org/wiki/Loup", selected=True)
         chapters = [BookChapter(title="Félidés", article_keys=[chat.key])]
         last = ordered_article_groups(Project(name="Test", chapters=chapters), [loup, chat])
-        self.assertEqual(last, [("Félidés", [chat]), ("Sans chapitre", [loup])])
+        self.assertEqual([group[:2] for group in last], [("Félidés", [chat]), ("Sans chapitre", [loup])])
         first = ordered_article_groups(Project(name="Test", chapters=chapters, unassigned_first=True), [loup, chat])
-        self.assertEqual(first, [("", [loup]), ("Félidés", [chat])])
+        self.assertEqual([group[:2] for group in first], [("", [loup]), ("Félidés", [chat])])
 
 
 if __name__ == "__main__":

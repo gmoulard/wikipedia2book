@@ -109,6 +109,8 @@ class BookImage(BaseModel):
 class BookChapter(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid4()))
     title: str = Field(min_length=1, max_length=120)
+    description: str = Field(default="", max_length=2000)
+    level: int = Field(default=1, ge=1, le=3)
     article_keys: list[str] = Field(default_factory=list)
 
 
@@ -148,6 +150,8 @@ class Project(BaseModel):
     toc_position: str = Field(default="start", max_length=320, pattern=r"^(start|end|before:.+)$")
     unassigned_first: bool = False
     volume_breaks: list[str] = Field(default_factory=list, max_length=500)
+    volume_index: int | None = Field(default=None, ge=1)
+    volume_count: int | None = Field(default=None, ge=2)
     table_of_contents: bool = True
     page_numbers: bool = True
     created_at: datetime = Field(default_factory=utc_now)

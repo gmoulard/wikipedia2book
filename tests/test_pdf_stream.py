@@ -377,7 +377,7 @@ class PdfStreamTest(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         root = PdfReader(BytesIO(response.content)).outline[1]
         titles = [item.title for item in root if not isinstance(item, list)]
-        self.assertEqual(titles[:2], ["Loup", "Félidés"])
+        self.assertEqual(titles[:2], ["Loup", "1 Félidés"])
         self.assertFalse(any("Sans chapitre" in html for html in pages))
 
     def test_structure_without_leading_articles_keeps_unassigned_last(self):
@@ -461,7 +461,7 @@ class PdfStreamTest(unittest.TestCase):
         events = _parse_stream(response.content)
         pdf = PdfReader(BytesIO(events[-1]["pdf"]))
         titles = [item.title for item in pdf.outline[1] if not isinstance(item, list)]
-        self.assertEqual(titles, ["Inhaltsverzeichnis", "Tiere", "Ohne Kapitel", "Schlusswort", "Lizenz"])
+        self.assertEqual(titles, ["Inhaltsverzeichnis", "1 Tiere", "Ohne Kapitel", "Schlusswort", "Lizenz"])
 
     def test_unknown_language_is_refused(self):
         response = self.client.post("/api/pdf/stream?language=xx", json=_project())
@@ -488,7 +488,16 @@ class PdfStreamTest(unittest.TestCase):
             {"id": "c2", "title": "Canidés", "article_keys": ["fr:title:chien"]},
         ]
         outline, _ = self._outline(_project(page_numbers=False, chapters=chapters, toc_position="before:chapter:c2"))
-        self.assertEqual(outline, ["Félins", ["Chat"], "Table des matières", "Canidés", ["Chien"], "Licence"])
+        self.assertEqual(outline, ["1 Félins", ["Chat"], "Table des matières", "2 Canidés", ["Chien"], "Licence"])
+
+    def test_sub_chapters_are_numbered_and_nested_in_the_outline(self):
+        chapters = [
+            {"id": "c1", "title": "Animaux", "level": 1, "article_keys": []},
+            {"id": "c2", "title": "Félins", "level": 2, "article_keys": ["fr:title:chat"]},
+            {"id": "c3", "title": "Canidés", "level": 2, "article_keys": ["fr:title:chien"]},
+        ]
+        outline, _ = self._outline(_project(page_numbers=False, table_of_contents=False, chapters=chapters))
+        self.assertEqual(outline, ["1 Animaux", ["1.1 Félins", ["Chat"], "1.2 Canidés", ["Chien"]], "Licence"])
 
     def test_table_of_contents_can_be_removed(self):
         outline, pages = self._outline(_project(page_numbers=False, table_of_contents=False))
@@ -766,12 +775,12 @@ class PdfStreamTest(unittest.TestCase):
         self.assertFalse([a for a in annotations if str((a.get("/A") or {}).get("/URI", "")).startswith(TOC_LINK_PREFIX)])
         destinations = [a["/Dest"] if "/Dest" in a else a["/A"]["/D"] for a in annotations if "/Dest" in a or "/D" in (a.get("/A") or {})]
         targets = [pdf.get_page_number(destination[0].get_object()) for destination in destinations]
-        self.assertEqual(targets, [pages_by_title["Félins"], pages_by_title["Chat"], pages_by_title["Sans chapitre"], pages_by_title["Chien"]])
+        self.assertEqual(targets, [pages_by_title["1 Félins"], pages_by_title["Chat"], pages_by_title["Sans chapitre"], pages_by_title["Chien"]])
 
     def test_table_of_contents_can_be_placed_before_the_articles_without_chapter(self):
         chapters = [{"id": "c1", "title": "Félins", "article_keys": ["fr:title:chat"]}]
         outline, _ = self._outline(_project(page_numbers=False, chapters=chapters, toc_position="before:chapter:"))
-        self.assertEqual(outline, ["Félins", ["Chat"], "Table des matières", "Sans chapitre", ["Chien"], "Licence"])
+        self.assertEqual(outline, ["1 Félins", ["Chat"], "Table des matières", "Sans chapitre", ["Chien"], "Licence"])
 
     def test_empty_book_title_defaults_to_the_first_article_in_book_order(self):
         chapters = [{"id": "c1", "title": "Canidés", "article_keys": ["fr:title:chien"]}]

@@ -170,7 +170,9 @@ Pour lire seulement la structure, sans PDF : même corps sur `POST /api/books/fr
 | 8.5 | Numérotation | « Numéroter les pages » | `page_numbers` | Numéros en bas de page, sauf la couverture | ≤ 1.9.7 |
 | 8.6 | Langue des titres du PDF | Sélecteur de langue en haut | Paramètre `language` (12 langues) | Couverture, table, licence dans la langue choisie | ≤ 1.9.7 |
 | 8.7 | Coupure de volume manuelle | Étape Organisation, « Nouveau volume » | `volume_breaks` : `["before:<clé>"]`, puis `?volume=N` | Un PDF par volume, numérotation repartant de 1 | 1.9.2 (navigateur), 1.12.0 (API) |
-| 8.8 | Plus de 300 articles | Livre 3.1 + d'autres pages jusqu'à plus de 300 | `POST /api/books/volumes` pour le plan, puis `POST /api/pdf?volume=1`, `?volume=2`… | Découpage automatique entre chapitres, « Tome 1/2 »… ; sans `volume`, refus 413 avec le nombre de volumes | 1.9.0 (navigateur), 1.12.0 (API) |
+| 8.8 | Plus de 300 articles | Livre 3.1 + d'autres pages jusqu'à plus de 300 | `POST /api/books/volumes` pour le plan, puis `POST /api/pdf?volume=1`, `?volume=2`… | Découpage automatique entre chapitres, couverture « Volume 1 sur 2 »… ; sans `volume`, refus 413 avec le nombre de volumes | 1.9.0 (navigateur), 1.12.0 (API) |
+| 8.9 | Niveau et description des chapitres | Étape Organisation, menu « Chapitre 1.1 » et champ de description sous le titre du chapitre | `chapters[].level`, `chapters[].description` | Numéros 1, 1.1… dans la liste, sur les pages de chapitre, dans la table des matières (en retrait) et les signets (imbriqués) ; description sous le titre de la page du chapitre | 1.19.0 |
+| 8.10 | Glisser-déposer sur mobile | Étape Organisation sur un téléphone, faire glisser une ligne par sa poignée « ☰ » | — | La ligne change de place, la page défile près des bords | 1.19.0 |
 
 ## 9. Appels d'API sans PDF
 

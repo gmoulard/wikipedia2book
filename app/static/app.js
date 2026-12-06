@@ -291,6 +291,20 @@ function buildOrgSlots() {
   return slots;
 }
 
+// NE PAS modifier sans aligner chapter_numbers dans book_builder.py : un chapitre est d'au plus un niveau de plus que le précédent, et la numérotation compte tous les chapitres, même vides.
+function chapterNumbers(chapters) {
+  let counters = [];
+  const numbers = new Map();
+  (chapters || []).forEach((chapter) => {
+    const level = Math.min(chapter.level || 1, counters.length + 1);
+    counters = counters.slice(0, level);
+    if (counters.length < level) counters.push(0);
+    counters[counters.length - 1] += 1;
+    numbers.set(chapter.id, counters.join('.'));
+  });
+  return numbers;
+}
+
 function contentOrgSlots() {
   return buildOrgSlots().filter((slot) => slot.type !== 'volume');
 }
@@ -352,6 +366,7 @@ function renderOrganization() {
   }
 
   const slots = buildOrgSlots();
+  const numbers = chapterNumbers(project.chapters);
   const html = slots.map((slot, idx) => {
     if (slot.type === 'volume') {
       return `<div class="org-row org-volume" draggable="true" data-slot-type="volume" data-slot-index="${idx}" data-volume-anchor="${escapeHtml(slot.anchor)}">
@@ -366,13 +381,16 @@ function renderOrganization() {
     }
     if (slot.type === 'chapter') {
       const ch = slot.chapter;
-      const letterIdx = (project.chapters || []).findIndex((c) => c.id === ch.id);
-      const letter = String.fromCharCode(65 + letterIdx % 26);
-      return `<div class="org-row org-chapter-row" draggable="true" data-slot-type="chapter" data-slot-index="${idx}" data-chapter-id="${escapeHtml(ch.id)}">
+      const number = numbers.get(ch.id);
+      const level = number.split('.').length;
+      const levels = ['1', '1.1', '1.1.1'].map((example, index) => `<option value="${index + 1}"${index + 1 === level ? ' selected' : ''}>${escapeHtml(t('org.chapterLevel', { number: example }))}</option>`).join('');
+      return `<div class="org-row org-chapter-row chapter-level-${level}" draggable="true" data-slot-type="chapter" data-slot-index="${idx}" data-chapter-id="${escapeHtml(ch.id)}">
         <span class="drag-handle" aria-hidden="true">\u2630</span>
-        <span class="chapter-letter">${letter}</span>
+        <span class="chapter-letter">${escapeHtml(number)}</span>
         <input class="chapter-name" aria-label="${escapeHtml(t('org.chapterNameAria'))}" value="${escapeHtml(ch.title)}" maxlength="120">
+        <select class="chapter-level" aria-label="${escapeHtml(t('org.chapterLevelAria'))}" title="${escapeHtml(t('org.chapterLevelAria'))}">${levels}</select>
         <button class="remove-article chapter-delete" type="button" title="${escapeHtml(t('org.removeChapterTitle'))}" aria-label="${escapeHtml(t('org.removeChapterTitle'))} : ${escapeHtml(ch.title)}">×</button>
+        <textarea class="chapter-description" rows="1" maxlength="2000" aria-label="${escapeHtml(t('org.chapterDescriptionAria'))}" placeholder="${escapeHtml(t('org.chapterDescriptionPlaceholder'))}">${escapeHtml(ch.description || '')}</textarea>
       </div>`;
     }
     // article (or document import\u00e9, int\u00e9gr\u00e9 comme un article)
@@ -421,6 +439,39 @@ function initDragDrop() {
       dragIndex = null;
     });
   });
+  list.querySelectorAll('.org-row .drag-handle').forEach((handle) => handle.addEventListener('pointerdown', startTouchDrag));
+}
+
+// NE PAS se fier au seul glisser-déposer HTML5 au doigt : les navigateurs mobiles ne le lancent pas, la poignée suit donc le doigt par les événements pointer.
+function startTouchDrag(event) {
+  if (event.pointerType === 'mouse') return;
+  const handle = event.currentTarget;
+  const row = handle.closest('.org-row');
+  const list = $('#organizationList');
+  event.preventDefault();
+  handle.setPointerCapture(event.pointerId);
+  row.draggable = false;
+  row.classList.add('dragging');
+  let over = null;
+  const move = (e) => {
+    const target = document.elementFromPoint(e.clientX, e.clientY)?.closest('.org-row');
+    const next = target && target !== row && list.contains(target) ? target : null;
+    if (over !== next) { over?.classList.remove('drag-over'); next?.classList.add('drag-over'); over = next; }
+    if (e.clientY < 60) window.scrollBy(0, -12);
+    else if (e.clientY > window.innerHeight - 60) window.scrollBy(0, 12);
+  };
+  const end = (e) => {
+    handle.removeEventListener('pointermove', move);
+    handle.removeEventListener('pointerup', end);
+    handle.removeEventListener('pointercancel', end);
+    row.draggable = true;
+    row.classList.remove('dragging');
+    over?.classList.remove('drag-over');
+    if (e.type === 'pointerup' && over) applyDragDrop(Number(row.dataset.slotIndex), Number(over.dataset.slotIndex));
+  };
+  handle.addEventListener('pointermove', move);
+  handle.addEventListener('pointerup', end);
+  handle.addEventListener('pointercancel', end);
 }
 
 function applyDragDrop(fromIndex, toIndex) {
@@ -1198,7 +1249,7 @@ function addChapter() {
   const chapters = [...(state.project.chapters || [])];
   // NE PAS faire apparaître « Sans chapitre » à la création du premier chapitre : les articles déjà là restent en tête, sans intitulé, et le chapitre s'ajoute après eux.
   const first = !chapters.length;
-  chapters.push({ id: crypto.randomUUID(), title: t('org.newChapterTitle', { n: chapters.length + 1 }), article_keys: [] });
+  chapters.push({ id: crypto.randomUUID(), title: t('org.newChapterTitle', { n: chapters.length + 1 }), description: '', level: 1, article_keys: [] });
   state.project.chapters = chapters;
   queueSave(first ? { chapters, unassigned_first: true } : { chapters });
   renderOrganization();
@@ -1422,8 +1473,9 @@ function volumeProject(project, items, index, total) {
   const copy = JSON.parse(JSON.stringify({ ...project, uploaded_documents: [] }));
   copy.uploaded_documents = (project.uploaded_documents || []).filter((item) => keys.has(articleKey(item)));
   [...copy.main_articles, ...copy.discovered_articles].forEach((item) => { item.selected = keys.has(articleKey(item)); });
-  const title = (project.book_title || defaultBookTitle() || project.name).slice(0, 170);
-  copy.book_title = t('export.volumeTitle', { title, index: index + 1, count: total });
+  copy.book_title = (project.book_title || defaultBookTitle() || project.name).slice(0, 200);
+  copy.volume_index = index + 1;
+  copy.volume_count = total;
   if (index > 0) copy.introduction = '';
   if (index < total - 1) copy.conclusion = '';
   return copy;
@@ -1623,6 +1675,11 @@ document.addEventListener('change', async (event) => {
   if (event.target.matches('input[name="suggestionSort"]')) { state.suggestionSort = event.target.value; renderArticles(); return; }
   if (event.target.matches('#articleLanguage')) { if ($('#articleQuery').value.trim().length >= 2) searchArticles($('#articleQuery').value); return; }
   if (event.target.matches('input[name="orientation"]')) { const layout = collectLayoutSettings(); Object.assign(state.project, layout); queueSave(layout); renderBackgrounds(); return; }
+  if (event.target.matches('.chapter-level')) {
+    const chapter = state.project.chapters.find((c) => c.id === event.target.closest('.org-chapter-row')?.dataset.chapterId);
+    if (chapter) { chapter.level = Number(event.target.value); queueSave({ chapters: state.project.chapters }); renderOrganization(); }
+    return;
+  }
   if (event.target.matches('#pageNumbers')) { queueSave({ page_numbers: event.target.checked }); return; }
   if (event.target.matches('.background-color-on, .background-color, .background-logo')) { saveBackgroundExtras(event.target.closest('.background-field')); return; }
   if (event.target.matches('#coverTextColorOn, #coverTextColor, #coverFont')) { saveCoverText(); return; }
@@ -1654,6 +1711,11 @@ document.addEventListener('input', (event) => {
     const row = chapterNameEl.closest('.org-chapter-row');
     const chapter = state.project.chapters.find((c) => c.id === row?.dataset.chapterId);
     if (chapter && chapterNameEl.value.trim()) { chapter.title = chapterNameEl.value; queueSave({ chapters: state.project.chapters }); }
+  }
+  const chapterDescriptionEl = event.target.closest('.chapter-description');
+  if (chapterDescriptionEl && state.project) {
+    const chapter = state.project.chapters.find((c) => c.id === chapterDescriptionEl.closest('.org-chapter-row')?.dataset.chapterId);
+    if (chapter) { chapter.description = chapterDescriptionEl.value.slice(0, 2000); queueSave({ chapters: state.project.chapters }); }
   }
   const textSettings = { bookTitle: 'book_title', bookDescription: 'description', bookSubtitle: 'book_subtitle', bookAuthor: 'book_author', bookIntroduction: 'introduction', bookConclusion: 'conclusion' };
   if (textSettings[event.target.id]) { state.project[textSettings[event.target.id]] = event.target.value; queueSave({ [textSettings[event.target.id]]: event.target.value }); }

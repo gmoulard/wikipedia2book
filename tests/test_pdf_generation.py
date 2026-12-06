@@ -221,7 +221,7 @@ class TableOfContentsPageNumbersTest(unittest.TestCase):
         chien = Article(title="Chien", language="fr", url="https://fr.wikipedia.org/wiki/Chien", selected=True)
         project = Project(name="Test", chapters=[BookChapter(title="Félins", article_keys=[chat.key])])
         html = build_toc_html(project, [chat, chien], {chat.key: 4, chien.key: 9}, [3, 8])
-        self.assertIn(f'<li class="toc-chapter"><a class="toc-line" href="{TOC_LINK_PREFIX}chapter%3A0"><span class="page-no">3</span><span class="toc-title">Félins</span></a><ol>', html)
+        self.assertIn(f'<li class="toc-chapter toc-level-1"><a class="toc-line" href="{TOC_LINK_PREFIX}chapter%3A0"><span class="page-no">3</span><span class="toc-title">1 Félins</span></a><ol>', html)
         self.assertIn(f'href="{TOC_LINK_PREFIX}fr%3Atitle%3Achat"><span class="page-no">4</span><span class="toc-title">Chat</span>', html)
         self.assertNotIn("display: flex", html)
 
@@ -281,6 +281,43 @@ class WikisourceLicenseTest(unittest.TestCase):
         self.assertIn("official publication of Wikinews", html)
 
 
+class ChapterLevelsTest(unittest.TestCase):
+    def test_numbers_follow_the_levels_and_never_skip_one(self):
+        from app.book_builder import chapter_numbers
+        from app.models import BookChapter
+        chapters = [BookChapter(id=str(i), title=f"C{i}", level=level) for i, level in enumerate([2, 1, 2, 3, 3, 2, 1, 3])]
+        self.assertEqual(list(chapter_numbers(chapters).values()), ["1", "2", "2.1", "2.1.1", "2.1.2", "2.2", "3", "3.1"])
+
+    def test_a_part_without_articles_is_kept_when_a_sub_chapter_has_some(self):
+        from app.book_builder import ordered_article_groups
+        from app.models import BookChapter
+        chat = Article(title="Chat", language="fr", url="https://fr.wikipedia.org/wiki/Chat", selected=True)
+        chapters = [
+            BookChapter(title="Animaux"), BookChapter(title="Félins", level=2, article_keys=[chat.key]),
+            BookChapter(title="Vide"), BookChapter(title="Vide aussi", level=2),
+        ]
+        groups = ordered_article_groups(Project(name="T", chapters=chapters), [chat])
+        self.assertEqual([(group.title, group.number, group.level) for group in groups], [("Animaux", "1", 1), ("Félins", "1.1", 2)])
+        html = build_toc_html(Project(name="T", chapters=chapters), [chat])
+        self.assertIn('<li class="toc-chapter toc-level-2">', html)
+        self.assertIn("1.1 Félins", html)
+
+    def test_chapter_page_shows_its_number_and_description(self):
+        from app.book_builder import build_chapter_page_html
+        html = build_chapter_page_html(Project(name="T"), "Félins", "fr", "1.2", "Les chats\n<b>sauvages</b>")
+        self.assertIn('<p class="chapter-label">Chapitre 1.2</p>', html)
+        self.assertIn('<p class="chapter-note">Les chats<br>&lt;b&gt;sauvages&lt;/b&gt;</p>', html)
+        self.assertIn("font-size: 24pt", html)
+        self.assertNotIn('class="chapter-note"', build_chapter_page_html(Project(name="T"), "Félins"))
+
+    def test_cover_of_a_volume_keeps_the_title_and_tells_the_volume(self):
+        from app.book_builder import build_cover_html
+        html = build_cover_html(Project(name="T", book_title="Ports", volume_index=2, volume_count=3), "fr")
+        self.assertIn("<h1>Ports</h1>", html)
+        self.assertIn('<p class="volume">Volume 2 sur 3</p>', html)
+        self.assertNotIn('class="volume"', build_cover_html(Project(name="T", book_title="Ports"), "fr"))
+
+
 class TranslatedTitlesTest(unittest.TestCase):
     def test_generated_pages_use_the_requested_language(self):
         from app.book_builder import build_chapter_page_html, build_cover_html
@@ -319,7 +356,7 @@ class GeneratedPageBlocksTest(unittest.TestCase):
         self.assertNotIn("Table des matières", second)
         self.assertIn("Article 098", first)
         self.assertNotIn("Article 099", first)
-        self.assertIn('<li class="toc-chapter"><ol><li class="toc-item"><a class="toc-line" href="https://wikipedia2book.invalid/toc/fr%3Atitle%3Aarticle%20099">', second)
+        self.assertIn('<li class="toc-chapter toc-level-1"><ol><li class="toc-item"><a class="toc-line" href="https://wikipedia2book.invalid/toc/fr%3Atitle%3Aarticle%20099">', second)
         self.assertEqual(second.count("<ol>"), second.count("</ol>"))
         self.assertEqual(toc_block_count(project, items[:3]), 1)
 

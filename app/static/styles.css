@@ -216,7 +216,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 .org-volumes-hint { margin: -8px 0 16px; padding: 10px 16px; border-left: 3px solid var(--accent); color: var(--ink-soft); font-size: 14px; }
 .organization-list { display: grid; gap: 8px; }
 .organization-list > .org-row { border: 1px solid var(--line); border-radius: var(--radius); }
-.chapter-letter { display: grid; width: 28px; height: 28px; flex: 0 0 auto; place-items: center; border-radius: var(--radius); background: var(--accent-pale); color: var(--accent); font-family: var(--serif); font-size: 15px; }
+.chapter-letter { display: grid; min-width: 28px; height: 28px; padding: 0 4px; flex: 0 0 auto; place-items: center; border-radius: var(--radius); background: var(--accent-pale); color: var(--accent); font-family: var(--serif); font-size: 15px; }
 .chapter-name { min-width: 4ch; max-width: 100%; justify-self: start; field-sizing: content; height: 32px; padding: 0 8px; border: 1px solid transparent; border-radius: var(--radius); background: transparent; color: var(--ink); font-family: var(--serif); font-size: 18px; }
 /* NE PAS rendre le titre de chapitre aussi large que la ligne : Chrome ne lance pas le glisser-déposer depuis un champ de saisie, la ligne ne se déplacerait plus. */
 .doc-title { flex: 0 1 auto; field-sizing: content; min-width: 8ch; max-width: 100%; height: 28px; padding: 0 6px; border: 1px solid transparent; border-radius: var(--radius); background: transparent; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; text-overflow: ellipsis; }
@@ -230,11 +230,16 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 .org-row.dragging { opacity: .45; }
 .org-row.drag-over { background: var(--accent-pale); box-shadow: inset 0 2px 0 var(--accent); }
 .org-article { grid-template-columns: 22px 1fr 28px 28px; }
-.org-chapter-row { grid-template-columns: 22px 28px 1fr auto; background: var(--subtle); }
+.org-chapter-row { grid-template-columns: 22px auto 1fr auto auto; background: var(--subtle); }
+.org-unassigned { grid-template-columns: 22px 28px 1fr; }
+.organization-list > .chapter-level-2 { margin-inline-start: 24px; }
+.organization-list > .chapter-level-3 { margin-inline-start: 48px; }
+.chapter-level { height: 30px; padding: 0 4px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--paper); color: var(--ink); font-size: 13px; }
+.chapter-description { grid-column: 2 / -1; min-height: 30px; padding: 4px 8px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); color: var(--ink); font-size: 13px; line-height: 1.4; resize: vertical; field-sizing: content; }
 .org-volume { grid-template-columns: 22px 28px 1fr auto; border-top: 2px solid var(--accent); background: var(--paper); }
 .volume-icon { display: grid; width: 28px; height: 28px; place-items: center; border-radius: var(--radius); background: var(--accent); color: var(--paper); font-weight: 700; }
 .organization-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
-.drag-handle { color: var(--muted); font-size: 14px; user-select: none; }
+.drag-handle { color: var(--muted); font-size: 14px; user-select: none; touch-action: none; }
 .org-article-text { display: flex; min-width: 0; align-items: baseline; gap: 8px; }
 .org-article-title { min-width: 0; flex: 0 1 auto; overflow: hidden; font-size: 14px; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
 .org-article-origin { min-width: 0; flex: 0 10 auto; overflow: hidden; color: var(--ink-soft); font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
@@ -331,11 +336,17 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
   .selection-summary { gap: 8px; font-size: 13px; }
   .organization-toolbar .button { font-size: 13px; }
   .org-article { grid-template-columns: 22px 1fr 30px 30px; gap: 8px; padding-inline: 8px; }
+  .org-chapter-row { gap: 6px; padding-inline: 8px; }
+  .organization-list > .chapter-level-2 { margin-inline-start: 12px; }
+  .organization-list > .chapter-level-3 { margin-inline-start: 24px; }
   .edition-layout { gap: 12px; }
   .settings-section { padding: 14px; }
   .edition-footer { align-items: stretch; flex-direction: column; }
   .edition-footer .button { width: 100%; }
   .app-footer { padding: 10px 16px; }
+}
+@media (pointer: coarse) {
+  .drag-handle { display: grid; min-height: 40px; place-items: center; font-size: 20px; }
 }
 @media (max-width: 400px) {
   .workflow-tab { gap: 4px; font-size: 12px; }

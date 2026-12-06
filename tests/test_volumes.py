@@ -74,12 +74,12 @@ class BookVolumesTest(unittest.TestCase):
         project = book(4, chapters=[(0, 1), (2, 3)], volume_breaks=["before:chapter:c1"])
         self.assertEqual(titles(book_volumes(project, 300)), [["Article 0", "Article 1"], ["Article 2", "Article 3"]])
 
-    def test_volume_project_keeps_only_its_items_and_numbers_the_title(self):
+    def test_volume_project_keeps_only_its_items_and_numbers_the_volume(self):
         project = book(4, volume_breaks=["before:fr:title:article 2"])
         volumes = book_volumes(project, 300)
-        first, last = (volume_project(project, items, index, 2, "fr") for index, items in enumerate(volumes))
-        self.assertEqual(first.book_title, "Livre — Tome 1/2")
-        self.assertEqual(last.book_title, "Livre — Tome 2/2")
+        first, last = (volume_project(project, items, index, 2) for index, items in enumerate(volumes))
+        self.assertEqual((first.book_title, first.volume_index, first.volume_count), ("Livre", 1, 2))
+        self.assertEqual((last.book_title, last.volume_index, last.volume_count), ("Livre", 2, 2))
         self.assertEqual([a.title for a in first.main_articles if a.selected], ["Article 0", "Article 1"])
         self.assertEqual((first.introduction, first.conclusion, last.introduction, last.conclusion), ("Intro", "", "", "Fin"))
         self.assertTrue(all(a.selected for a in project.main_articles))
@@ -100,7 +100,7 @@ class VolumeEndpointsTest(unittest.TestCase):
         body = response.json()
         self.assertEqual(body["limit"], 2)
         self.assertEqual([v["articles"] for v in body["volumes"]], [2, 2, 1])
-        self.assertEqual(body["volumes"][2]["title"], "Livre — Volume 3/3")
+        self.assertEqual(body["volumes"][2]["title"], "Livre — Volume 3 of 3")
 
     def test_too_many_articles_tells_how_many_volumes(self):
         response = self.client.post("/api/pdf", json=book(5).model_dump(mode="json"))
@@ -114,7 +114,7 @@ class VolumeEndpointsTest(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         project, language = created.await_args.args
         self.assertEqual([a.title for a in project.main_articles if a.selected], ["Article 4"])
-        self.assertEqual(project.book_title, "Livre — Tome 3/3")
+        self.assertEqual((project.book_title, project.volume_index, project.volume_count), ("Livre", 3, 3))
         self.assertEqual(self.client.post("/api/pdf", params={"volume": 4}, json=book(5).model_dump(mode="json")).status_code, 422)
 
 

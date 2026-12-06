@@ -518,6 +518,7 @@ Le bouton de téléchargement produit un fichier `<titre-du-livre>.json` (caract
 | `article_order` | liste de clés | ordre des articles et documents dans le livre |
 | `chapters` | liste de `BookChapter` | chapitres, dans l'ordre |
 | `unassigned_first` | booléen, faux | place le groupe « Sans chapitre » en tête, sans titre ni page de chapitre |
+| `volume_index`, `volume_count` | entiers ou `null` | volume n sur total, affiché « Volume n sur total » sous le titre de la couverture ; posés par l'interface (`volumeProject`) ou par le paramètre `volume` de l'API (`volumes.volume_project`) |
 | `toc_position` | texte, `start` | `start`, `end` ou `before:<clé>` (clé d'article ou de document, `chapter:<id>`, ou `chapter:` pour le groupe sans chapitre) |
 | `table_of_contents` | booléen, vrai | faux = pas de table des matières |
 | `page_numbers` | booléen, vrai | numérotation des pages |
@@ -555,6 +556,8 @@ Clé d'un article : `<langue>:<page_id>`, ou `<langue>:title:<titre en minuscule
 | --- | --- | --- |
 | `id` | texte, UUID généré | identifiant; clé `chapter:<id>` |
 | `title` | texte | 1 à 120 caractères |
+| `description` | texte, `""` | 2 000 caractères au plus, imprimée sur la page du chapitre |
+| `level` | entier, 1 | 1 à 3 : « Chapitre 1 », « Chapitre 1.1 », « Chapitre 1.1.1 » ; numéro calculé par `book_builder.chapter_numbers` |
 | `article_keys` | liste de clés | articles et documents du chapitre, dans l'ordre |
 
 ### 1.10 Schémas de l'architecture

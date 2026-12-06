@@ -517,6 +517,7 @@ On import, the following are accepted: this format in version 1 (any other versi
 | `margin_binding_mm` | number, 0 | 0 to 40 mm, added to the inside margin |
 | `article_order` | list of keys | order of articles and documents in the book |
 | `chapters` | list of `BookChapter` | chapters, in order |
+| `volume_index`, `volume_count` | integers or `null` | volume n of total, shown as "Volume n of total" under the cover title; set by the interface (`volumeProject`) or by the API `volume` parameter (`volumes.volume_project`) |
 | `unassigned_first` | boolean, false | puts the "No chapter" group first, without a title or chapter page |
 | `toc_position` | text, `start` | `start`, `end` or `before:<key>` (article or document key, `chapter:<id>`, or `chapter:` for the group without a chapter) |
 | `table_of_contents` | boolean, true | false = no table of contents |
@@ -555,6 +556,8 @@ Article key: `<language>:<page_id>`, or `<language>:title:<lowercase title>` wit
 | --- | --- | --- |
 | `id` | text, generated UUID | identifier; key `chapter:<id>` |
 | `title` | text | 1 to 120 characters |
+| `description` | text, `""` | 2,000 characters at most, printed on the chapter page |
+| `level` | integer, 1 | 1 to 3: "Chapter 1", "Chapter 1.1", "Chapter 1.1.1"; number computed by `book_builder.chapter_numbers` |
 | `article_keys` | list of keys | articles and documents of the chapter, in order |
 
 ### 1.10 Architecture diagrams

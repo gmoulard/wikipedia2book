@@ -111,7 +111,7 @@ class CoverTextStyleTest(unittest.TestCase):
 
     def test_cover_html_applies_the_style(self):
         dark = book_builder.build_cover_html(Project(name="Livre", cover_image=png("black")))
-        self.assertIn(".cover, .cover .author, .cover .cover-note { color: #fff; }", dark)
+        self.assertIn(".cover, .cover .author, .cover .volume, .cover .cover-note { color: #fff; }", dark)
         mixed = book_builder.build_cover_html(Project(name="Livre", cover_image=png("white", split=(0, 0, 0))))
         self.assertNotIn(".cover-text {", mixed)
         self.assertNotIn("rgba(255, 255, 255", mixed)
@@ -182,7 +182,7 @@ class ColorAndLogoTest(unittest.TestCase):
 
     def test_cover_text_color_and_font(self):
         html = book_builder.build_cover_html(Project(name="Livre", cover_text_color="#d4af37"))
-        self.assertIn(".cover, .cover .author, .cover .cover-note { color: #d4af37; }", html)
+        self.assertIn(".cover, .cover .author, .cover .volume, .cover .cover-note { color: #d4af37; }", html)
         self.assertIn(f".cover h1 {{ font-family: {book_builder.SERIF_FONTS}; }}", html)
         chosen = book_builder.build_cover_html(Project(name="Livre", cover_text_color="#123456", cover_font="monospace"))
         self.assertIn("color: #123456; }", chosen)
@@ -190,7 +190,7 @@ class ColorAndLogoTest(unittest.TestCase):
         self.assertIn(f".cover h1 {{ font-family: {book_builder.SANS_FONTS}; }}", book_builder.build_cover_html(Project(name="Livre", cover_font="sans-serif")))
         automatic = book_builder.build_cover_html(Project(name="Livre", cover_color="#273c75"))
         self.assertNotIn("#d4af37", automatic)
-        self.assertIn(".cover, .cover .author, .cover .cover-note { color: #fff; }", automatic)
+        self.assertIn(".cover, .cover .author, .cover .volume, .cover .cover-note { color: #fff; }", automatic)
         for field, value in (("cover_text_color", "gold"), ("cover_text_color", "#d4af37; } body {"), ("cover_font", "Comic Sans"), ("cover_font", "serif; } x {")):
             with self.subTest(field=field, value=value), self.assertRaises(ValidationError):
                 Project(name="Livre", **{field: value})

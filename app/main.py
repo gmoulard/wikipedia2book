@@ -1190,7 +1190,7 @@ def _selected_items(project: Project) -> list[Article | UploadedDocument]:
 def _apply_default_book_title(project: Project, selected: list[Article | UploadedDocument]) -> None:
     if project.book_title.strip():
         return
-    ordered = [item for _, items in ordered_article_groups(project, selected) for item in items]
+    ordered = [item for group in ordered_article_groups(project, selected) for item in group.items]
     first = next((item for item in ordered if isinstance(item, Article)), ordered[0])
     project.book_title = first.title[:200]
 
@@ -1577,7 +1577,7 @@ async def _build_book_pdf(
 ):
     groups = ordered_article_groups(project, selected, language)
     page_width_mm, page_height_mm = page_size_mm(project)
-    unique_items = list({item.key: item for _, items in groups for item in items}.values())
+    unique_items = list({item.key: item for group in groups for item in group.items}.values())
     remote_images = [field for field in ("cover_image", "back_image") if getattr(project, field) and getattr(project, field).url]
     # NE PAS retirer le + 1 : la dernière étape, le téléchargement du PDF, est affichée par le navigateur (showPdfDownload).
     total = len(unique_items) + len(remote_images) + 4 + (2 if project.page_numbers else 0)
@@ -1912,16 +1912,21 @@ def _finish_book(
 
     root = OutlineEntry(project.book_title or project.name, place_pdf(cover))
     chapter_entry = root
+    open_chapters: list[tuple[int, OutlineEntry]] = []
     targets: dict[str, int] = {}
     chapters = 0
     for index, (kind, value) in enumerate(slots):
         if index == toc_at:
             root.children.append(OutlineEntry(pdf_label(language, "toc"), place_toc()))
         if kind == "chapter":
-            chapter_title = groups[value][0]
-            targets[f"chapter:{value}"] = place_pdf(render(build_chapter_page_html(project, chapter_title, language)))
-            chapter_entry = OutlineEntry(chapter_title, targets[f"chapter:{value}"])
-            root.children.append(chapter_entry)
+            group = groups[value]
+            description = group.chapter.description if group.chapter else ""
+            targets[f"chapter:{value}"] = place_pdf(render(build_chapter_page_html(project, group.title, language, group.number, description)))
+            chapter_entry = OutlineEntry(f"{group.number} {group.title}" if group.number else group.title, targets[f"chapter:{value}"])
+            while open_chapters and open_chapters[-1][0] >= group.level:
+                open_chapters.pop()
+            (open_chapters[-1][1] if open_chapters else root).children.append(chapter_entry)
+            open_chapters.append((group.level, chapter_entry))
             chapters += 1
         else:
             item_page = place(*fitted[value.key])
@@ -1981,7 +1986,7 @@ async def _pdf_chunks(path: Path):
 VOLUME_QUERY = Query(default=None, ge=1, le=1000)
 
 
-def _volume_of(project: Project, volume: int | None, language: str) -> Project:
+def _volume_of(project: Project, volume: int | None) -> Project:
     if volume is None:
         return project
     volumes = book_volumes(project, ARTICLE_LIMIT)
@@ -1991,7 +1996,7 @@ def _volume_of(project: Project, volume: int | None, language: str) -> Project:
         raise HTTPException(status_code=422, detail=f"Ce livre compte {len(volumes)} volume(s) : le volume {volume} n’existe pas.")
     if len(volumes) == 1:
         return project
-    return volume_project(project, volumes[volume - 1], volume - 1, len(volumes), language)
+    return volume_project(project, volumes[volume - 1], volume - 1, len(volumes))
 
 
 @app.post("/api/books/volumes", response_model=VolumePlan)
@@ -2002,7 +2007,10 @@ async def plan_book_volumes(project: Project, language: str = Query(default="fr"
         volumes=[
             VolumeSummary(
                 volume=index + 1,
-                title=volume_project(project, items, index, len(volumes), language).book_title if len(volumes) > 1 else project.book_title,
+                title=(
+                    f"{volume_project(project, items, index, len(volumes)).book_title} — {pdf_label(language, 'volume', index=str(index + 1), count=str(len(volumes)))}"
+                    if len(volumes) > 1 else project.book_title
+                ),
                 articles=sum(isinstance(item, Article) for item in items),
                 documents=sum(isinstance(item, UploadedDocument) for item in items),
                 keys=[item.key for item in items],
@@ -2016,7 +2024,7 @@ async def plan_book_volumes(project: Project, language: str = Query(default="fr"
 async def create_pdf(
     project: Project, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
 ) -> Response:
-    return await _create_pdf_response(_volume_of(project, volume, language), language)
+    return await _create_pdf_response(_volume_of(project, volume), language)
 
 
 @app.get("/api/pdf/from-source")
@@ -2034,7 +2042,7 @@ async def create_pdf_from_source(
         for item in source:
             note_refused_url(item, refusal)
         raise refusal from error
-    return await _create_pdf_response(_volume_of(project, volume, language), language)
+    return await _create_pdf_response(_volume_of(project, volume), language)
 
 
 @app.get("/api/pdf/from-json")
@@ -2049,7 +2057,7 @@ async def create_pdf_from_json(
         refusal = HTTPException(status_code=error.status_code, detail=str(error))
         note_refused_url(url, refusal)
         raise refusal from error
-    return await _create_pdf_response(_volume_of(project, volume, language), language)
+    return await _create_pdf_response(_volume_of(project, volume), language)
 
 
 @app.post("/api/pdf/from-json")
@@ -2062,7 +2070,7 @@ async def create_pdf_from_json_body(
         project = project_from_payload(payload)
     except JsonSourceError as error:
         raise HTTPException(status_code=error.status_code, detail=str(error)) from error
-    return await _create_pdf_response(_volume_of(project, volume, language), language)
+    return await _create_pdf_response(_volume_of(project, volume), language)
 
 
 @app.post("/api/pdf/from-wikitext")
@@ -2083,7 +2091,7 @@ async def create_pdf_from_wikitext(
         chapters=book.chapters,
         unassigned_first=bool(book.chapters) and book.articles[0].key not in in_chapters,
     )
-    return await _create_pdf_response(_volume_of(project, volume, language), language)
+    return await _create_pdf_response(_volume_of(project, volume), language)
 
 
 async def _create_pdf_response(project: Project, language: str) -> Response:
@@ -2235,7 +2243,7 @@ def _book_name(page_title: str) -> str:
 async def create_pdf_stream(
     project: Project, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
 ) -> StreamingResponse:
-    project = _volume_of(project, volume, language)
+    project = _volume_of(project, volume)
     selected = _selected_items(project)
     _apply_default_book_title(project, selected)
 
