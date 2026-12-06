@@ -675,6 +675,8 @@ L'essentiel du socle fonctionnel décrit dans ce document est implémenté : liv
 
 Évolutions envisageables, non implémentées à ce jour :
 
+* Application Android sur le Play Store : l'application installable emballée pour le Play Store (nom de paquet `org.toolforge.wikipedia2book`), préparée mais pas encore publiée (section 1.7 de la spécification technique, « Application Android (Play Store) »).
+
 * Filtrage de l'exploration par langue ou par catégorie d'article.
 
 * Ajout de tous les articles d'une catégorie Wikipédia (demandé avec l'ajout des palettes ; l'ordre d'une catégorie est alphabétique, sans chapitres, et certaines catégories dépassent la limite de 300 articles).

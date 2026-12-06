@@ -675,6 +675,8 @@ Most of the functional core described in this document is implemented: a single 
 
 Possible developments, not implemented to date:
 
+* Android application on the Play Store: the installable application wrapped for the Play Store (package name `org.toolforge.wikipedia2book`), prepared but not yet published (section 1.7 of the technical specification, "Android application (Play Store)").
+
 * Filtering the exploration by language or by article category.
 
 * Adding all the articles of a Wikipedia category (asked for together with navboxes; a category is in alphabetical order, without chapters, and some categories exceed the 300-article limit).

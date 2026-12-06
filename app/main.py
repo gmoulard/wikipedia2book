@@ -44,7 +44,7 @@ from urllib.parse import quote, urlsplit
 from typing import Any
 
 from fastapi import Body, FastAPI, HTTPException, Query, Request, Response
-from fastapi.responses import FileResponse, RedirectResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.datastructures import Headers
 from starlette.staticfiles import NotModifiedResponse
@@ -176,6 +176,20 @@ def deployment_settings(environ: Mapping[str, str], on_toolforge: bool) -> tuple
 
 
 ARTICLE_LIMIT, DOWNLOAD_CONCURRENCY = deployment_settings(os.environ, ON_TOOLFORGE)
+ANDROID_PACKAGE = "org.toolforge.wikipedia2book"
+ANDROID_FINGERPRINT = re.compile(r"^(?:[0-9A-F]{2}:){31}[0-9A-F]{2}$")
+
+
+def android_fingerprints(environ: Mapping[str, str]) -> list[str]:
+    text = environ.get("WIKIPEDIA2BOOK_ANDROID_SHA256", "")
+    fingerprints = [value.strip().upper() for value in text.split(",") if value.strip()]
+    for fingerprint in fingerprints:
+        if not ANDROID_FINGERPRINT.match(fingerprint):
+            raise ValueError(f"WIKIPEDIA2BOOK_ANDROID_SHA256 attend des empreintes SHA-256 de la forme AB:CD:…, 32 octets, séparées par des virgules (reçu : {fingerprint!r}).")
+    return fingerprints
+
+
+ANDROID_FINGERPRINTS = android_fingerprints(os.environ)
 MEGABYTE = 1_000_000
 
 
@@ -362,7 +376,8 @@ async def revalidate_web_app_files(request: Request, call_next):
 APP_PATH = "/app"
 FAQ_PATH = "/faq"
 SERVICE_WORKER_PATH = "/sw.js"
-WEB_PAGES = {"/", APP_PATH, FAQ_PATH, SERVICE_WORKER_PATH, ADMIN_PATH, ADMIN_PATH + "/generation"}
+ASSET_LINKS_PATH = "/.well-known/assetlinks.json"
+WEB_PAGES = {"/", APP_PATH, FAQ_PATH, SERVICE_WORKER_PATH, ASSET_LINKS_PATH, ADMIN_PATH, ADMIN_PATH + "/generation"}
 APP_LINK_PARAMETERS = {"json", "source", "wiki"}
 
 
@@ -383,6 +398,16 @@ def web_app() -> FileResponse:
 @app.get(SERVICE_WORKER_PATH, include_in_schema=False)
 def service_worker() -> FileResponse:
     return FileResponse(static_directory / "sw.js", media_type="text/javascript")
+
+
+# NE PAS déplacer ni rediriger cette adresse : Android ne lit le lien entre le site et l'application du Play Store qu'ici, sans suivre de redirection ; sans lui, l'application affiche une barre d'adresse.
+@app.get(ASSET_LINKS_PATH, include_in_schema=False)
+def asset_links() -> JSONResponse:
+    statements = [{
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {"namespace": "android_app", "package_name": ANDROID_PACKAGE, "sha256_cert_fingerprints": ANDROID_FINGERPRINTS},
+    }] if ANDROID_FINGERPRINTS else []
+    return JSONResponse(statements)
 
 
 @app.get(FAQ_PATH, include_in_schema=False)

@@ -107,7 +107,8 @@ wikipedia2book/
 │   ├── benchmark_table.py       # Builds the benchmark results table of the specifications from docs/benchmark-results.csv
 │   └── limit_check.py           # Limit test: largest book a deployment can generate (section 1.12 of the technical specification)
 ├── tests/                       # unittest suite (no network, WeasyPrint stubbed when missing)
-├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security
+├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, Android app
+├── android/twa-manifest.json    # Bubblewrap configuration of the Play Store Android app (Trusted Web Activity)
 ├── .github/ISSUE_TEMPLATE/bug.yml  # Bug report form (platform, severity, version, book JSON, screenshot)
 ├── Dockerfile                   # Image used by Northflank
 ├── Procfile, Aptfile, .python-version, toolforge-fonts.conf  # Toolforge buildpacks

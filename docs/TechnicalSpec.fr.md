@@ -317,7 +317,7 @@ Le choix de branche de Northflank ne fait pas partie du dépôt : il se modifie 
 
 ### 1.6 Intégration continue (GitHub Actions)
 
-Cinq workflows. Le principal, `.github/workflows/deploy-toolforge.yml` (« Tests and Toolforge deploy »), a deux jobs :
+Sept workflows. Le principal, `.github/workflows/deploy-toolforge.yml` (« Tests and Toolforge deploy »), a deux jobs :
 
 * `test` : à chaque push sur `main` ou `production-toolforge`, à chaque pull request et sur lancement manuel (`workflow_dispatch`). Installe Python 3.12 et `requirements.txt`, puis lance `python -m unittest discover -s tests -v`.
 
@@ -351,6 +351,8 @@ Le sixième, `.github/workflows/security.yml` (« Security »), se lance à chaq
 * wikitexte collé : lecture en temps linéaire, même pour un texte piégé de 200 000 caractères (une expression régulière quadratique bloquait le serveur plusieurs minutes) ;
 * paramètre `language` refusé s'il n'est pas un code de langue ;
 * page : toute adresse venue d'un livre JSON passe par `safeUrl` (HTTPS seul) avant d'être mise dans un lien.
+
+Le septième, `.github/workflows/android.yml` (« Android app »), construit à la demande l'application Android du Play Store (section 1.7, « Application Android (Play Store) »).
 
 ### 1.7 Toolforge
 
@@ -426,6 +428,14 @@ ssh <login>@login.toolforge.org "become wikipedia2book bash -s" < scripts/toolfo
 * État et journaux, dans le compte de l'outil : `toolforge webservice status`, `toolforge webservice logs -f`, `toolforge build list`, `toolforge build logs <identifiant>`, `toolforge envvars list`.
 
 * Le port SSH 22 de `login.toolforge.org` peut être bloqué par certains réseaux d'entreprise; les exécuteurs GitHub Actions n'ont pas cette limite.
+
+#### Application Android (Play Store)
+
+L'application installable (section 12 de la spécification fonctionnelle) est emballée pour le Play Store dans une Trusted Web Activity : une petite application Android, nom de paquet `org.toolforge.wikipedia2book`, qui ouvre `https://wikipedia2book.toolforge.org/` en plein écran dans Chrome, sans rien garder hors ligne. Le projet Android n'est pas dans le dépôt : seul `android/twa-manifest.json` l'est (configuration de Bubblewrap, l'outil de Google qui génère et construit ce projet ; tout le reste du dossier `android/` est ignoré par git).
+
+* **Lien entre le site et l'application.** Android n'affiche l'application sans barre d'adresse que si le site déclare son certificat dans `/.well-known/assetlinks.json` (`main.asset_links`). Les empreintes SHA-256 viennent de `WIKIPEDIA2BOOK_ANDROID_SHA256`, séparées par des virgules (`AB:CD:…`, 32 octets ; toute autre valeur empêche le démarrage) : celle de la clé de signature de l'application de la Play Console (« Intégrité de l'application ») et, pour essayer un APK construit à la main, celle de la clé d'importation. Sans la variable, la réponse est une liste vide. Les empreintes sont publiques ; la variable se pose dans le `Procfile` de Toolforge, puis se déploie comme le reste.
+* **Construction.** Workflow « Android app » (`.github/workflows/android.yml`, lancement manuel seulement) : Java 17, Bubblewrap épinglé, version de l'application tirée d'`app/version.py` (`appVersionName` = la version, `appVersionCode` = majeure × 10 000 + mineure × 100 + correctif, donc un nouveau numéro de version de l'application pour chaque envoi au Play Store), `bubblewrap update` puis `bubblewrap build`. Il signe avec la clé d'importation (secrets GitHub `ANDROID_KEYSTORE_BASE64`, le fichier `.keystore` en base64, alias `upload`, `ANDROID_KEYSTORE_PASSWORD` et `ANDROID_KEY_PASSWORD`) et publie l'artefact `wikipedia2book-android` : `app-release-bundle.aab`, à envoyer dans la Play Console, et `app-release-signed.apk`, à installer pour essayer. La clé d'importation n'est jamais dans le dépôt ; la Play Console resigne l'application avec sa propre clé (signature d'application par Google Play).
+* **Mise en place initiale.** Créer la clé d'importation (`keytool -genkeypair -v -keystore android.keystore -alias upload -keyalg RSA -keysize 2048 -validity 10000`) et la garder hors du dépôt, avec une sauvegarde : sans elle, il faut demander à Google une réinitialisation. Enregistrer les trois secrets, lancer le workflow, créer l'application dans la Play Console et y envoyer le `.aab`, puis recopier l'empreinte SHA-256 de la clé de signature de l'application dans `WIKIPEDIA2BOOK_ANDROID_SHA256` et déployer. Un compte de développeur personnel récent doit d'abord passer par un test fermé (12 testeurs pendant 14 jours) avant la production.
 
 ### 1.8 Statistiques d'utilisation (Toolviews)
 
@@ -1105,6 +1115,7 @@ Wikipedia2Book/
 │   ├── test_benchmark_table.py
 │   ├── test_limit_check.py
 │   ├── test_security.py
+│   ├── test_android.py
 │   └── test_i18n.py
 │
 ├── Dockerfile
@@ -1121,6 +1132,8 @@ Wikipedia2Book/
 ├── .github/workflows/tag-check.yml
 ├── .github/workflows/benchmark.yml
 ├── .github/workflows/security.yml
+├── .github/workflows/android.yml   (application Android du Play Store, lancement manuel)
+├── android/twa-manifest.json   (configuration Bubblewrap de l'application Android ; le reste du dossier est ignoré par git)
 ├── .github/ISSUE_TEMPLATE/bug.yml  (formulaire d'issue « Bug » : plateforme, gravité, version, fichier JSON du livre, description avec capture d'écran)
 ├── requirements.txt
 ├── .gitignore

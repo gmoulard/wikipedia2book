@@ -1,0 +1,42 @@
+{
+  "packageId": "org.toolforge.wikipedia2book",
+  "host": "wikipedia2book.toolforge.org",
+  "name": "Wikipedia2Book",
+  "launcherName": "Wikipedia2Book",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#FFFFFF",
+  "themeColorDark": "#000000",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#FFFFFF",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://wikipedia2book.toolforge.org/static/icon-512.png",
+  "maskableIconUrl": "https://wikipedia2book.toolforge.org/static/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "upload"
+  },
+  "appVersionName": "1.19.0",
+  "appVersionCode": 11900,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://wikipedia2book.toolforge.org/static/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://wikipedia2book.toolforge.org/",
+  "minSdkVersion": 21,
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": []
+}
