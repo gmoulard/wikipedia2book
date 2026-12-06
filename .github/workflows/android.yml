@@ -41,6 +41,8 @@ jobs:
       - run: npm install --global @bubblewrap/cli@1.28.1
       - name: Bubblewrap configuration
         run: |
+          test -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" || { echo "sdkmanager introuvable dans $ANDROID_HOME" >&2; exit 1; }
+          test -e "$ANDROID_HOME/tools" || ln -s "$ANDROID_HOME/cmdline-tools/latest" "$ANDROID_HOME/tools" || sudo ln -s "$ANDROID_HOME/cmdline-tools/latest" "$ANDROID_HOME/tools"
           mkdir -p ~/.bubblewrap
           printf '{"jdkPath":"%s","androidSdkPath":"%s"}\n' "$JAVA_HOME" "$ANDROID_HOME" > ~/.bubblewrap/config.json
       - name: Version from app/version.py
