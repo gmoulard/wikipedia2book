@@ -126,6 +126,8 @@ wikipedia2book/
 │   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
+│   ├── privacy.md               # Privacy policy (website and Android app)
+│   ├── play-store.md            # Google Play listing texts and questionnaire answers
 │   ├── helpSearch.<lang>.md  # User guide for the source field in the 20 interface languages (French is the reference)
 │   ├── tests-manuels.md  # Manual tests of the source field, browser and API (in French)
 │   ├── testLimitetoolforge.md   # Limit test results on Toolforge, by version (French)

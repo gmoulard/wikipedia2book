@@ -1,0 +1,91 @@
+# Règles de confidentialité / Privacy policy
+
+<!-- {% raw %} -->
+
+[Français](#français) · [English](#english)
+
+## Français
+
+Dernière mise à jour : 7 décembre 2026.
+
+Ces règles s'appliquent au site https://wikipedia2book.toolforge.org/ et à l'application Android « Wikipedia2Book » (`org.toolforge.wikipedia2book`), qui ouvre ce même site. Wikipedia2Book est un logiciel libre (licence AGPL-3.0), sans compte, sans publicité et sans outil de mesure d'audience ni traceur. Ce n'est pas un service de la Wikimedia Foundation.
+
+### Ce que l'application garde sur votre appareil
+
+- Le livre en cours n'existe que dans la page ouverte : il disparaît quand vous la fermez, sauf si vous l'enregistrez vous-même avec « Enregistrer » (fichier JSON sur votre appareil).
+- Le stockage local du navigateur garde la langue de l'interface choisie et un identifiant tiré au hasard, qui ne sert qu'à limiter le nombre de générations par appareil (protection contre les abus).
+- Le PDF généré est téléchargé sur votre appareil ; le serveur n'en garde aucune copie.
+
+### Ce que le serveur reçoit et combien de temps il le garde
+
+Le serveur n'a pas de base de données. Pour construire un livre, il reçoit sa description (titres des pages, textes que vous avez saisis, images ou documents importés) et télécharge les pages auprès de Wikimédia ou aux adresses que vous avez données.
+
+- **Fichiers de la génération** : les PDF téléchargés et le livre final sont écrits dans un dossier temporaire, supprimé dès la fin de la génération, en cas d'erreur ou si vous abandonnez.
+- **Journal de diagnostic, en mémoire** : pour comprendre un échec, le serveur garde en mémoire les dernières générations (au plus 1 000) : étapes, durées, mémoire utilisée, adresses téléchargées et description du livre demandé, sans le contenu des fichiers importés. Seuls les administrateurs du service peuvent le lire. Il disparaît au redémarrage du serveur, qui a lieu au moins à chaque nouvelle version.
+- **Statistiques** : un compteur de requêtes par heure (48 heures, sans adresse IP ni page demandée) et un relevé de chaque génération (étapes, durée, taille, résultat ; jamais de titre, d'adresse ni de donnée identifiante), gardé 30 jours.
+- **Adresse IP** : jamais enregistrée en clair. Pour limiter les abus, le serveur garde au plus une minute après votre dernière génération une empreinte irréversible de votre adresse et de l'identifiant de l'appareil, calculée avec une clé aléatoire changée à chaque démarrage.
+
+Aucune de ces données n'est vendue, partagée ni utilisée pour de la publicité ou du profilage.
+
+### Services tiers
+
+- **Wikimédia** : le serveur demande les pages et leurs PDF aux sites Wikimédia (Wikipédia, Wikisource, etc.) ; pour une page de fichier, votre navigateur interroge directement l'API du wiki. Ces sites appliquent la [politique de confidentialité de la Wikimedia Foundation](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
+- **Hébergement** : le service est hébergé par Wikimedia Cloud Services (Toolforge), dont l'infrastructure peut journaliser les connexions selon ses [conditions d'utilisation](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Cloud_Services_terms_of_use).
+- **Adresses que vous donnez** : une image, un PDF ou une page web donnés par leur adresse sont téléchargés par le serveur auprès du site concerné.
+- **Application Android** : elle affiche le site dans Chrome (ou le navigateur par défaut), qui applique ses propres règles. Elle ne demande aucune autorisation particulière et ne collecte rien elle-même.
+
+### Vos droits
+
+Le service ne connaît pas votre identité et ne garde rien qui permette de vous retrouver : il n'y a pas de compte à supprimer. Les données temporaires décrites plus haut s'effacent d'elles-mêmes. Pour toute question : [ouvrir un ticket sur GitHub](https://github.com/gmoulard/wikipedia2book/issues).
+
+### Enfants
+
+Le service ne demande aucune donnée personnelle et ne s'adresse pas spécifiquement aux enfants.
+
+### Modifications
+
+Toute modification de ces règles est publiée sur cette page, avec sa date ; l'historique est visible dans le [dépôt du projet](https://github.com/gmoulard/wikipedia2book/commits/main/docs/privacy.md).
+
+## English
+
+Last updated: 7 December 2026.
+
+This policy covers the website https://wikipedia2book.toolforge.org/ and the Android application "Wikipedia2Book" (`org.toolforge.wikipedia2book`), which opens the same website. Wikipedia2Book is free software (AGPL-3.0 license), with no account, no ads, and no audience measurement or tracker. It is not a service of the Wikimedia Foundation.
+
+### What the application keeps on your device
+
+- The book you are working on only exists in the open page: it is gone when you close it, unless you save it yourself with "Save" (JSON file on your device).
+- The browser's local storage keeps the interface language you chose and a random identifier, used only to limit the number of generations per device (abuse protection).
+- The generated PDF is downloaded to your device; the server keeps no copy of it.
+
+### What the server receives and how long it keeps it
+
+The server has no database. To build a book, it receives its description (page titles, texts you typed, imported images or documents) and downloads the pages from Wikimedia or from the addresses you gave.
+
+- **Generation files**: the downloaded PDFs and the final book are written to a temporary folder, deleted as soon as the generation ends, fails or is abandoned.
+- **Diagnostic log, in memory**: to understand a failure, the server keeps in memory the latest generations (at most 1,000): stages, durations, memory used, downloaded addresses and the description of the requested book, without the content of imported files. Only the service administrators can read it. It disappears when the server restarts, which happens at least with every new version.
+- **Statistics**: a count of requests per hour (48 hours, no IP address or requested page) and a record of each generation (stages, duration, size, result; never a title, an address or identifying data), kept for 30 days.
+- **IP address**: never recorded in clear. To limit abuse, the server keeps, at most one minute after your last generation, an irreversible fingerprint of your address and of the device identifier, computed with a random key changed at every start.
+
+None of this data is sold, shared, or used for advertising or profiling.
+
+### Third-party services
+
+- **Wikimedia**: the server requests pages and their PDFs from Wikimedia sites (Wikipedia, Wikisource, etc.); for a file page, your browser queries the wiki's API directly. These sites apply the [Wikimedia Foundation privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
+- **Hosting**: the service is hosted by Wikimedia Cloud Services (Toolforge), whose infrastructure may log connections under its [terms of use](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Cloud_Services_terms_of_use).
+- **Addresses you give**: an image, a PDF or a web page given by its address is downloaded by the server from the site concerned.
+- **Android application**: it shows the website in Chrome (or the default browser), which applies its own policy. It asks for no special permission and collects nothing itself.
+
+### Your rights
+
+The service does not know who you are and keeps nothing that could identify you: there is no account to delete. The temporary data described above is erased on its own. For any question: [open an issue on GitHub](https://github.com/gmoulard/wikipedia2book/issues).
+
+### Children
+
+The service asks for no personal data and is not specifically aimed at children.
+
+### Changes
+
+Any change to this policy is published on this page, with its date; the history is visible in the [project repository](https://github.com/gmoulard/wikipedia2book/commits/main/docs/privacy.md).
+
+<!-- {% endraw %} -->

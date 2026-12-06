@@ -84,6 +84,10 @@ defaults:
     values: { title: Comparison with mediawiki2latex, parent: "Fonctionnel / Functional", nav_order: 6 }
   - scope: { path: "comparison-ws-export.md" }
     values: { title: Comparison with WS Export, parent: "Fonctionnel / Functional", nav_order: 7 }
+  - scope: { path: "privacy.md" }
+    values: { title: Confidentialité / Privacy, parent: "Fonctionnel / Functional", nav_order: 8 }
+  - scope: { path: "play-store.md" }
+    values: { title: Fiche Google Play, parent: "Technique / Technical", nav_order: 6 }
   - scope: { path: "TechnicalSpec.fr.md" }
     values: { title: Spécification technique, parent: "Technique / Technical", nav_order: 1, nav_exclude: true }
   - scope: { path: "TechnicalSpec.en.md" }
