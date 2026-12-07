@@ -35,7 +35,7 @@ class ToolviewsChartTest(unittest.TestCase):
         page = toolviews_chart.build_page(rows([("2026-11-30", 5), ("2026-12-01", 7), ("2026-12-02", 1)]))
         charts = re.findall(r"```mermaid\n(.*?)```", page, re.S)
         self.assertEqual(len(charts), 2)
-        self.assertIn('x-axis ["30", "1", "2"]', charts[0])
+        self.assertIn('x-axis ["30/11", "1/12", "2"]', charts[0])
         self.assertIn("Daily hits 30/11/2026 - 02/12/2026", charts[0])
         self.assertIn("bar [5, 7, 1]", charts[0])
         self.assertIn("0 --> 9", charts[0])
@@ -51,8 +51,8 @@ class ToolviewsChartTest(unittest.TestCase):
         daily = re.findall(r"```mermaid\n(.*?)```", page, re.S)[0]
         labels = re.search(r"x-axis \[(.*)\]", daily).group(1).split(", ")
         self.assertEqual(len(labels), toolviews_chart.DAILY_DAYS)
-        self.assertEqual(labels[-1], '"28"')
-        self.assertEqual(labels[0], '"25"')
+        self.assertEqual(labels[-1], '"28\u200b\u200b"')
+        self.assertEqual(labels[0], '"25/2"')
 
     def test_monthly_chart_keeps_36_months_and_fills_gaps(self):
         days = [(f"{year}-{month:02d}-01", 1) for year in (2023, 2024, 2025, 2026) for month in range(1, 13) if (year, month) != (2026, 6)]

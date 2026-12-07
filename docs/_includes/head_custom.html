@@ -146,10 +146,13 @@
       const key = (date) => date.toISOString().slice(0, 13);
       const pad = (value) => String(value).padStart(2, "0");
       const label = (date) => `${pad(date.getUTCDate())}/${pad(date.getUTCMonth() + 1)} ${pad(date.getUTCHours())}h`;
+      const seen = {};
+      const axis = hours.map((date, i) => (i === 0 || date.getUTCHours() === 0 ? `${date.getUTCDate()}/${date.getUTCMonth() + 1}` : pad(date.getUTCHours())))
+        .map((text) => { seen[text] = (seen[text] || 0) + 1; return text + "\u200b".repeat(seen[text] - 1); });
       const values = hours.map((date) => hits[key(date)] || 0);
       const text = hourlyText
         .replace(/^ {4}title .*$/m, `    title "Hourly hits (UTC) ${label(hours[0])} - ${label(hours[hours.length - 1])}"`)
-        .replace(/^ {4}x-axis .*$/m, `    x-axis [${hours.map((date) => `"${pad(date.getUTCHours())}"`).join(", ")}]`)
+        .replace(/^ {4}x-axis .*$/m, `    x-axis [${axis.map((text) => `"${text}"`).join(", ")}]`)
         .replace(/^ {4}y-axis .*$/m, `    y-axis "Hits" 0 --> ${Math.ceil(Math.max(...values, 1) * 1.15)}`)
         .replace(/^ {4}bar .*$/m, `    bar [${values.join(", ")}]`);
       hourlyDiagram.innerHTML = (await mermaid.render("hourly-live", text)).svg;

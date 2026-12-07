@@ -50,6 +50,24 @@ def xychart(title, labels, values, width, unit="Hits", color=HITS_COLOR):
     ])
 
 
+def unique_labels(labels):
+    # NE PAS laisser deux étiquettes identiques : Mermaid place les barres par étiquette et superpose celles qui se répètent.
+    seen = defaultdict(int)
+    unique = []
+    for label in labels:
+        unique.append(label + "\u200b" * seen[label])
+        seen[label] += 1
+    return unique
+
+
+def day_labels(days):
+    return unique_labels([f"{day.day}/{day.month}" if i == 0 or day.day == 1 else str(day.day) for i, day in enumerate(days)])
+
+
+def hour_labels(hours):
+    return unique_labels([f"{hour.day}/{hour.month}" if i == 0 or hour.hour == 0 else f"{hour:%H}" for i, hour in enumerate(hours)])
+
+
 def hourly_section(hourly):
     totals = defaultdict(int)
     for (hour, _), hits in hourly.items():
@@ -70,7 +88,7 @@ def hourly_section(hourly):
         f"<div id=\"hourly-data\" hidden data-hours='{json.dumps(dict(sorted(totals.items())), separators=(',', ':'))}'></div>",
         xychart(
             f"Hourly hits (UTC) {hours[0]:%d/%m %Hh} - {hours[-1]:%d/%m %Hh}",
-            [f"{hour:%H}" for hour in hours],
+            hour_labels(hours),
             [totals.get(hour.strftime(HOUR), 0) for hour in hours],
             1000,
         ),
@@ -100,7 +118,7 @@ def generations_section(generations):
         "Source : journaux du webservice Toolforge, relevés comme les hits par heure.",
         xychart(
             f"Daily generations {date.fromisoformat(days[0]):%d/%m/%Y} - {date.fromisoformat(days[-1]):%d/%m/%Y}",
-            [str(date.fromisoformat(day).day) for day in days],
+            day_labels([date.fromisoformat(day) for day in days]),
             [sum(daily[day].values()) if day in daily else 0 for day in days],
             1000,
             "Generations",
@@ -149,7 +167,7 @@ def build_page(rows, hourly=None, generations=None):
         f"## Daily hits / Hits par jour ({len(recent)} days)",
         xychart(
             f"Daily hits {date.fromisoformat(recent[0]):%d/%m/%Y} - {date.fromisoformat(recent[-1]):%d/%m/%Y}",
-            [str(date.fromisoformat(day).day) for day in recent],
+            day_labels([date.fromisoformat(day) for day in recent]),
             [hits[day] for day in recent],
             1000,
         ),

@@ -162,7 +162,7 @@ class GenerationsTest(unittest.TestCase):
         self.assertIn("**6** generations, 3 finished, 1 with an error, 2 abandoned", page)
         self.assertIn("Depuis le 15/11/2026 : **6** générations", page)
         chart = re.search(r"```mermaid\n([^`]*Daily generations[^`]*)```", page).group(1)
-        self.assertIn('x-axis ["15", "16", "17"]', chart)
+        self.assertIn('x-axis ["15/11", "16", "17"]', chart)
         self.assertIn('y-axis "Generations"', chart)
         self.assertIn("bar [4, 0, 2]", chart)
 
@@ -178,6 +178,11 @@ class HourlyChartTest(unittest.TestCase):
         self.assertIn("Hourly hits (UTC) 13/11 01h - 14/11 12h", chart)
         labels = re.search(r"x-axis \[(.*)\]", chart).group(1).split(", ")
         self.assertEqual(len(labels), 36)
+        self.assertEqual(len(set(labels)), 36)
+        self.assertEqual(labels[0], '"13/11"')
+        self.assertEqual(labels[23], '"14/11"')
+        self.assertEqual(labels[1], '"02"')
+        self.assertEqual(labels[25], '"02\u200b"')
         self.assertTrue(re.search(r"bar \[[0, ]*3, 0, 4\]", chart))
 
     def test_no_hourly_section_without_data(self):
@@ -187,7 +192,7 @@ class HourlyChartTest(unittest.TestCase):
 
     def test_short_history_starts_at_oldest_hour(self):
         page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {("2026-11-15T06", POD): 1, ("2026-11-15T07", POD): 2})
-        self.assertIn('x-axis ["06", "07"]', page)
+        self.assertIn('x-axis ["15/11", "07"]', page)
 
 
 if __name__ == "__main__":
