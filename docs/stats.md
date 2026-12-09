@@ -1,12 +1,61 @@
 # Usage statistics / Statistiques d'utilisation
 
+## 1. PDF generations / Générations de PDF
+
+### Hourly PDF generations / Générations de PDF par heure (UTC, last 48 hours / 48 dernières heures)
+
+Finished, failed and abandoned generations together, from the same Toolforge logs as the daily chart.
+
+Générations terminées, en erreur et abandonnées ensemble, d'après les mêmes journaux que le graphique par jour.
+
+```mermaid
+%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
+xychart-beta
+    title "Hourly generations (UTC) 07/12 19h - 09/12 18h"
+    x-axis ["7/12", "20", "21", "22", "23", "8/12", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20​", "21​", "22​", "23​", "9/12", "01​", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​"]
+    y-axis "Generations" 0 --> 23
+    bar [17, 16, 18, 16, 16, 8, 20, 11, 10, 18, 18, 12, 14, 20, 18, 12, 9, 10, 20, 16, 3, 0, 7, 0, 10, 3, 4, 3, 0, 0, 4, 0, 0, 1, 0, 9, 2, 1, 4, 5, 15, 4, 0, 1, 2, 0, 2, 2]
+```
+
+### Daily PDF generations / Générations de PDF par jour (21 days)
+
+Since 2026-11-19: **1177** generations, 854 finished, 23 with an error, 300 abandoned. A book in volumes counts one generation per volume.
+
+Depuis le 19/11/2026 : **1177** générations, 854 terminées, 23 en erreur, 300 abandonnées. Un livre en volumes compte une génération par volume. Source : journaux du webservice Toolforge, relevés comme les hits par heure.
+
+```mermaid
+%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
+xychart-beta
+    title "Daily generations 19/11/2026 - 09/12/2026"
+    x-axis ["19/11", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2", "3", "4", "5", "6", "7", "8", "9"]
+    y-axis "Generations" 0 --> 368
+    bar [11, 22, 14, 19, 10, 11, 11, 9, 13, 5, 33, 15, 40, 55, 68, 34, 47, 142, 320, 246, 52]
+```
+
+### Monthly PDF generations / Générations de PDF par mois (2 months / mois)
+
+```mermaid
+%%{init: {"xyChart": {"width": 700, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
+xychart-beta
+    title "Monthly PDF generations"
+    x-axis ["2026-11", "2026-12"]
+    y-axis "Generations" 0 --> 1155
+    bar [173, 1004]
+```
+
+## 2. Languages / Langues
+
+No data yet: the languages are collected from version 1.20.0 on, as generations finish. / Pas encore de données : les langues sont relevées depuis la version 1.20.0, à mesure que les générations se terminent.
+
+## 3. Hits
+
 Wikipedia2Book on Toolforge, 2026-11-01 → 2026-12-08: **232861** hits.
 
 Source: [Toolviews](https://toolviews.toolforge.org/), updated daily ([toolviews.csv](https://github.com/gmoulard/wikipedia2book/blob/main/docs/toolviews.csv)). Hits are HTTP requests, not people (page, static files, API calls).
 
 Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.
 
-## Hourly hits / Hits par heure (UTC, last 48 hours / 48 dernières heures)
+### Hourly hits / Hits par heure (UTC, last 48 hours / 48 dernières heures)
 
 Source: Toolforge webservice logs, read every day and just before each deployment, since they are erased at each restart. Every request seen by the application counts, static files included; an hour whose logs were lost before being read shows 0.
 
@@ -23,22 +72,7 @@ xychart-beta
     bar [178, 242, 167, 219, 219, 269, 286, 245, 200, 227, 219, 148, 157, 138, 444, 193, 241, 144, 194, 191, 56, 90, 54, 76, 150, 23, 101, 21, 45, 39, 44, 17, 12, 9, 92, 219, 25, 168, 51, 129, 0, 0, 0, 0, 0, 11, 251, 42]
 ```
 
-## Hourly PDF generations / Générations de PDF par heure (UTC, last 48 hours / 48 dernières heures)
-
-Finished, failed and abandoned generations together, from the same Toolforge logs as the daily chart.
-
-Générations terminées, en erreur et abandonnées ensemble, d'après les mêmes journaux que le graphique par jour.
-
-```mermaid
-%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
-xychart-beta
-    title "Hourly generations (UTC) 07/12 19h - 09/12 18h"
-    x-axis ["7/12", "20", "21", "22", "23", "8/12", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20​", "21​", "22​", "23​", "9/12", "01​", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​"]
-    y-axis "Generations" 0 --> 23
-    bar [17, 16, 18, 16, 16, 8, 20, 11, 10, 18, 18, 12, 14, 20, 18, 12, 9, 10, 20, 16, 3, 0, 7, 0, 10, 3, 4, 3, 0, 0, 4, 0, 0, 1, 0, 9, 2, 1, 4, 5, 15, 4, 0, 1, 2, 0, 2, 2]
-```
-
-## Daily hits / Hits par jour (38 days)
+### Daily hits / Hits par jour (38 days)
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
@@ -49,22 +83,7 @@ xychart-beta
     bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 287, 2153, 1433, 1144, 4769, 2125, 730, 2696, 413, 178, 1222, 1221, 532, 186, 412, 751, 503, 249, 239, 413, 380, 1395, 25796, 92677, 80297, 7374, 3286]
 ```
 
-## Daily PDF generations / Générations de PDF par jour (21 days)
-
-Since 2026-11-19: **1177** generations, 854 finished, 23 with an error, 300 abandoned. A book in volumes counts one generation per volume.
-
-Depuis le 19/11/2026 : **1177** générations, 854 terminées, 23 en erreur, 300 abandonnées. Un livre en volumes compte une génération par volume. Source : journaux du webservice Toolforge, relevés comme les hits par heure.
-
-```mermaid
-%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
-xychart-beta
-    title "Daily generations 19/11/2026 - 09/12/2026"
-    x-axis ["19/11", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2", "3", "4", "5", "6", "7", "8", "9"]
-    y-axis "Generations" 0 --> 368
-    bar [11, 22, 14, 19, 10, 11, 11, 9, 13, 5, 33, 15, 40, 55, 68, 34, 47, 142, 320, 246, 52]
-```
-
-## Monthly hits / Hits par mois (2 months / mois)
+### Monthly hits / Hits par mois (2 months / mois)
 
 ```mermaid
 %%{init: {"xyChart": {"width": 700, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
@@ -73,15 +92,4 @@ xychart-beta
     x-axis ["2026-11", "2026-12"]
     y-axis "Hits" 0 --> 243361
     bar [21243, 211618]
-```
-
-## Monthly PDF generations / Générations de PDF par mois (2 months / mois)
-
-```mermaid
-%%{init: {"xyChart": {"width": 700, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
-xychart-beta
-    title "Monthly PDF generations"
-    x-axis ["2026-11", "2026-12"]
-    y-axis "Generations" 0 --> 1155
-    bar [173, 1004]
 ```

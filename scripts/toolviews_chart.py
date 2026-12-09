@@ -81,7 +81,7 @@ def hourly_section(hourly):
     first = max(end - timedelta(hours=HOURLY_HOURS - 1), datetime.strptime(min(totals), HOUR))
     hours = [first + timedelta(hours=i) for i in range((end - first) // timedelta(hours=1) + 1)]
     return [
-        f"## Hourly hits / Hits par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
+        f"### Hourly hits / Hits par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
         "Source: Toolforge webservice logs, read every day and just before each deployment, since they are "
         "erased at each restart. Every request seen by the application counts, static files included; "
         "an hour whose logs were lost before being read shows 0.",
@@ -108,7 +108,7 @@ def hourly_generations_section(generations):
     first = max(end - timedelta(hours=HOURLY_HOURS - 1), datetime.strptime(min(totals), HOUR))
     hours = [first + timedelta(hours=i) for i in range((end - first) // timedelta(hours=1) + 1)]
     return [
-        f"## Hourly PDF generations / Générations de PDF par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
+        f"### Hourly PDF generations / Générations de PDF par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
         "Finished, failed and abandoned generations together, from the same Toolforge logs as the daily chart.",
         "Générations terminées, en erreur et abandonnées ensemble, d'après les mêmes journaux que le graphique par jour.",
         xychart(
@@ -137,7 +137,7 @@ def generations_section(generations):
     days = [(first + timedelta(days=i)).isoformat() for i in range((last - first).days + 1)][-DAILY_DAYS:]
     totals = {status: sum(day[status] for day in daily.values()) for status in ("done", "error", "aborted")}
     return [
-        f"## Daily PDF generations / Générations de PDF par jour ({len(days)} days)",
+        f"### Daily PDF generations / Générations de PDF par jour ({len(days)} days)",
         f"Since {first}: **{sum(totals.values())}** generations, {totals['done']} finished, "
         f"{totals['error']} with an error, {totals['aborted']} abandoned. A book in volumes counts one generation per volume.",
         f"Depuis le {first:%d/%m/%Y} : **{sum(totals.values())}** générations, {totals['done']} terminées, "
@@ -176,14 +176,14 @@ def languages_sections(languages):
         shown.append(("other", other))
     total = sum(recent.values())
     return [
-        f"## Pages by language / Pages par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
+        f"### Pages by language / Pages par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
         f"{total} Wikimedia articles in finished generations since {days[0]}, by language of the article. "
         "Books in volumes and files imported by the user are not counted twice or at all.",
         f"{total} articles Wikimédia dans les générations terminées depuis le {days[0]:%d/%m/%Y}, par langue de l'article. "
         "Les documents importés par l'utilisateur ne sont pas comptés. Source : journaux du webservice Toolforge, "
         "relevés comme les générations (l'historique commence à la première génération faite avec cette version).",
         xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
-        f"## Pages history / Historique des pages ({LANGUAGE_DAYS} days / jours)",
+        f"### Pages history / Historique des pages ({LANGUAGE_DAYS} days / jours)",
         xychart(f"Pages in generated books per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, "Pages", PAGES_COLOR),
     ]
 
@@ -202,9 +202,13 @@ def monthly_generations_section(generations):
         return []
     months = _months(min(monthly), max(monthly))
     return [
-        f"## Monthly PDF generations / Générations de PDF par mois ({len(months)} months / mois)",
+        f"### Monthly PDF generations / Générations de PDF par mois ({len(months)} months / mois)",
         xychart("Monthly PDF generations", months, [monthly.get(month, 0) for month in months], 700, "Generations", PDF_COLOR),
     ]
+
+
+def section(title, parts):
+    return [f"## {title}", *parts] if parts else []
 
 
 def build_page(rows, hourly=None, generations=None, languages=None):
@@ -219,24 +223,24 @@ def build_page(rows, hourly=None, generations=None, languages=None):
     months = _months(min(monthly), max(monthly))
     return "\n\n".join([
         "# Usage statistics / Statistiques d'utilisation",
+        *section("1. PDF generations / Générations de PDF", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
+        "## 2. Languages / Langues",
+        *(languages_sections(languages or {}) or ["No data yet: the languages are collected from version 1.20.0 on, as generations finish. / Pas encore de données : les langues sont relevées depuis la version 1.20.0, à mesure que les générations se terminent."]),
+        "## 3. Hits",
         f"Wikipedia2Book on Toolforge, {days[0]} → {days[-1]}: **{sum(hits.values())}** hits.",
         "Source: [Toolviews](https://toolviews.toolforge.org/), updated daily "
         f"([toolviews.csv]({SOURCE})). Hits are HTTP requests, not people (page, static files, API calls).",
         "Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.",
         *hourly_section(hourly or {}),
-        *hourly_generations_section(generations or {}),
-        f"## Daily hits / Hits par jour ({len(recent)} days)",
+        f"### Daily hits / Hits par jour ({len(recent)} days)",
         xychart(
             f"Daily hits {date.fromisoformat(recent[0]):%d/%m/%Y} - {date.fromisoformat(recent[-1]):%d/%m/%Y}",
             day_labels([date.fromisoformat(day) for day in recent]),
             [hits[day] for day in recent],
             1000,
         ),
-        *generations_section(generations or {}),
-        f"## Monthly hits / Hits par mois ({len(months)} months / mois)",
+        f"### Monthly hits / Hits par mois ({len(months)} months / mois)",
         xychart("Monthly hits", months, [monthly.get(month, 0) for month in months], 700),
-        *monthly_generations_section(generations or {}),
-        *languages_sections(languages or {}),
     ]) + "\n"
 
 
