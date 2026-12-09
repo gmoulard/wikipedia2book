@@ -6,7 +6,7 @@
 
 ## Français
 
-Dernière mise à jour : 7 décembre 2026.
+Dernière mise à jour : 9 décembre 2026.
 
 Ces règles s'appliquent au site https://wikipedia2book.toolforge.org/ et à l'application Android « Wikipedia2Book » (`org.toolforge.wikipedia2book`), qui ouvre ce même site. Wikipedia2Book est un logiciel libre (licence AGPL-3.0), sans compte, sans publicité et sans outil de mesure d'audience ni traceur. Ce n'est pas un service de la Wikimedia Foundation.
 
@@ -21,8 +21,8 @@ Ces règles s'appliquent au site https://wikipedia2book.toolforge.org/ et à l'a
 Le serveur n'a pas de base de données. Pour construire un livre, il reçoit sa description (titres des pages, textes que vous avez saisis, images ou documents importés) et télécharge les pages auprès de Wikimédia ou aux adresses que vous avez données.
 
 - **Fichiers de la génération** : les PDF téléchargés et le livre final sont écrits dans un dossier temporaire, supprimé dès la fin de la génération, en cas d'erreur ou si vous abandonnez.
-- **Journal de diagnostic, en mémoire** : pour comprendre un échec, le serveur garde en mémoire les dernières générations (au plus 1 000) : étapes, durées, mémoire utilisée, adresses téléchargées et description du livre demandé, sans le contenu des fichiers importés. Seuls les administrateurs du service peuvent le lire. Il disparaît au redémarrage du serveur, qui a lieu au moins à chaque nouvelle version.
-- **Statistiques** : un compteur de requêtes par heure (48 heures, sans adresse IP ni page demandée) et un relevé de chaque génération (étapes, durée, taille, résultat ; jamais de titre, d'adresse ni de donnée identifiante), gardé 30 jours.
+- **Journal de diagnostic** : pour comprendre un échec, le serveur garde en mémoire les dernières générations (au plus 1 000) : étapes, durées, mémoire utilisée, adresses téléchargées et description du livre demandé, sans le contenu des fichiers importés. Sur Toolforge, une copie est écrite sur le disque du service et effacée au bout de 30 jours ; les adresses téléchargées et la description du livre n'en sortent jamais vers les journaux de la plateforme. Seuls les administrateurs du service peuvent la lire. La copie en mémoire disparaît au redémarrage du serveur, qui a lieu au moins à chaque nouvelle version.
+- **Statistiques** : un compteur de requêtes par heure (48 heures, sans adresse IP ni page demandée) et, pour chaque génération, des données techniques sans titre, adresse ni donnée identifiante (étapes, durée, taille, résultat, nombre d'articles par langue). Ces données sont aussi additionnées en totaux (requêtes par heure et par jour, générations par heure et par jour et par résultat, articles par langue) publiés dans le [dépôt du projet](https://github.com/gmoulard/wikipedia2book/tree/main/docs) et sur la page de statistiques ; ces totaux ne permettent de retrouver personne.
 - **Adresse IP** : jamais enregistrée en clair. Pour limiter les abus, le serveur garde au plus une minute après votre dernière génération une empreinte irréversible de votre adresse et de l'identifiant de l'appareil, calculée avec une clé aléatoire changée à chaque démarrage.
 
 Aucune de ces données n'est vendue, partagée ni utilisée pour de la publicité ou du profilage.
@@ -48,7 +48,7 @@ Toute modification de ces règles est publiée sur cette page, avec sa date ; l'
 
 ## English
 
-Last updated: 7 December 2026.
+Last updated: 9 December 2026.
 
 This policy covers the website https://wikipedia2book.toolforge.org/ and the Android application "Wikipedia2Book" (`org.toolforge.wikipedia2book`), which opens the same website. Wikipedia2Book is free software (AGPL-3.0 license), with no account, no ads, and no audience measurement or tracker. It is not a service of the Wikimedia Foundation.
 
@@ -63,8 +63,8 @@ This policy covers the website https://wikipedia2book.toolforge.org/ and the And
 The server has no database. To build a book, it receives its description (page titles, texts you typed, imported images or documents) and downloads the pages from Wikimedia or from the addresses you gave.
 
 - **Generation files**: the downloaded PDFs and the final book are written to a temporary folder, deleted as soon as the generation ends, fails or is abandoned.
-- **Diagnostic log, in memory**: to understand a failure, the server keeps in memory the latest generations (at most 1,000): stages, durations, memory used, downloaded addresses and the description of the requested book, without the content of imported files. Only the service administrators can read it. It disappears when the server restarts, which happens at least with every new version.
-- **Statistics**: a count of requests per hour (48 hours, no IP address or requested page) and a record of each generation (stages, duration, size, result; never a title, an address or identifying data), kept for 30 days.
+- **Diagnostic log**: to understand a failure, the server keeps in memory the latest generations (at most 1,000): stages, durations, memory used, downloaded addresses and the description of the requested book, without the content of imported files. On Toolforge, a copy is written to the service's disk and erased after 30 days; the downloaded addresses and the book description never go out to the platform's logs. Only the service administrators can read it. The in-memory copy disappears when the server restarts, which happens at least with every new version.
+- **Statistics**: a count of requests per hour (48 hours, no IP address or requested page) and, for each generation, technical data with no title, address or identifying data (stages, duration, size, result, number of articles per language). This data is also added up into totals (requests per hour and per day, generations per hour and per day and per result, articles per language) published in the [project repository](https://github.com/gmoulard/wikipedia2book/tree/main/docs) and on the statistics page; these totals cannot be traced back to anyone.
 - **IP address**: never recorded in clear. To limit abuse, the server keeps, at most one minute after your last generation, an irreversible fingerprint of your address and of the device identifier, computed with a random key changed at every start.
 
 None of this data is sold, shared, or used for advertising or profiling.
