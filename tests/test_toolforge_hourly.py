@@ -140,7 +140,7 @@ class LanguagesTest(unittest.TestCase):
         text = "BEGIN-LANGUAGES\n" + f"{POD};2026-11-15T07;fr;3\n{POD};2026-11-15T07;zh-hans;1\n" + "END-LANGUAGES\n"
         captured = toolforge_hourly.parse_languages(text)
         self.assertEqual(captured, {("2026-11-15T07", POD, "fr"): 3, ("2026-11-15T07", POD, "zh-hans"): 1})
-        rows = {("2026-10-01T00", POD, "fr"): 9, ("2026-11-15T07", POD, "fr"): 5}
+        rows = {("2026-08-01T00", POD, "fr"): 9, ("2026-11-15T07", POD, "fr"): 5}
         merged = toolforge_hourly.merge_languages(rows, captured, datetime(2026, 11, 16, tzinfo=timezone.utc))
         self.assertEqual(merged, {("2026-11-15T07", POD, "fr"): 5, ("2026-11-15T07", POD, "zh-hans"): 1})
         with tempfile.TemporaryDirectory() as tmp:
