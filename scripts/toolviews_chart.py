@@ -177,11 +177,11 @@ def languages_sections(languages):
     total = sum(recent.values())
     return [
         f"### Pages by language / Pages par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
-        f"{total} Wikimedia articles in finished generations since {days[0]}, by language of the article. "
-        "Books in volumes and files imported by the user are not counted twice or at all.",
-        f"{total} articles Wikimédia dans les générations terminées depuis le {days[0]:%d/%m/%Y}, par langue de l'article. "
-        "Les documents importés par l'utilisateur ne sont pas comptés. Source : journaux du webservice Toolforge, "
-        "relevés comme les générations (l'historique commence à la première génération faite avec cette version).",
+        f"{total} pages of Wikimedia articles in finished books since {days[0]}, by language of the article (PDF pages as downloaded, before any change of format). "
+        "Imported files are not counted.",
+        f"{total} pages d'articles Wikimédia dans les livres terminés depuis le {days[0]:%d/%m/%Y}, par langue de l'article (pages des PDF téléchargés, avant la mise au format). "
+        "Les fichiers importés ne sont pas comptés. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge, "
+        "relevés comme les hits par heure.",
         xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
         f"### Pages history / Historique des pages ({LANGUAGE_DAYS} days / jours)",
         xychart(f"Pages in generated books per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, "Pages", PAGES_COLOR),
@@ -225,7 +225,7 @@ def build_page(rows, hourly=None, generations=None, languages=None):
         "# Usage statistics / Statistiques d'utilisation",
         *section("1. PDF generations / Générations de PDF", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
         "## 2. Languages / Langues",
-        *(languages_sections(languages or {}) or ["No data yet: the languages are collected from version 1.20.0 on, as generations finish. / Pas encore de données : les langues sont relevées depuis la version 1.20.0, à mesure que les générations se terminent."]),
+        *(languages_sections(languages or {}) or ["No data yet. / Pas encore de données."]),
         "## 3. Hits",
         f"Wikipedia2Book on Toolforge, {days[0]} → {days[-1]}: **{sum(hits.values())}** hits.",
         "Source: [Toolviews](https://toolviews.toolforge.org/), updated daily "

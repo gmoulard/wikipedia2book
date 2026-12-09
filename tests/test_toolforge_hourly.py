@@ -41,9 +41,9 @@ cat <<'LOG'
 2026-11-15T07:02:00.1Z INFO:     10.0.0.2:0 - "POST /api/pdf/stream?language=fr HTTP/1.1" 200 OK
 2026-11-15T07:03:00.1Z INFO:     Started server process [1]
 2026-11-15T07:04:00.1Z {"generation": 1, "at_s": 0.1, "stage": "download", "process": "server", "rss": 1}
-2026-11-15T07:05:00.1Z {"generation": 1, "status": "done", "duration_s": 12.5, "languages": {"fr": 3, "en": 1}}
-2026-11-15T07:06:00.1Z {"generation": 2, "status": "error", "duration_s": 3.0, "languages": {"de": 9}, "error": "x"}
-2026-11-15T08:00:00.1Z {"generation": 3, "status": "done", "duration_s": 9.0, "languages": {"fr": 2}}
+2026-11-15T07:05:00.1Z {"generation": 1, "status": "done", "duration_s": 12.5}
+2026-11-15T07:06:00.1Z {"generation": 2, "status": "error", "duration_s": 3.0, "error": "x"}
+2026-11-15T08:00:00.1Z {"generation": 3, "status": "done", "duration_s": 9.0}
 2026-11-15T08:01:00.1Z INFO:     10.0.0.3:0 - "GET /?q={\"generation\": 4, \"status\": \"done\"} HTTP/1.1" 200 OK
 LOG
 """
@@ -103,10 +103,7 @@ class RemoteScriptTest(unittest.TestCase):
                 toolforge_hourly.parse_generations(result.stdout),
                 {("2026-11-15T07", POD, "done"): 1, ("2026-11-15T07", POD, "error"): 1, ("2026-11-15T08", POD, "done"): 1},
             )
-            self.assertEqual(
-                toolforge_hourly.parse_languages(result.stdout),
-                {("2026-11-15T07", POD, "fr"): 3, ("2026-11-15T07", POD, "en"): 1, ("2026-11-15T08", POD, "fr"): 2},
-            )
+            self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {})
 
     def test_generation_files_are_merged_with_the_logs_at_their_maximum(self):
         def line(at, pod, **event):
@@ -118,9 +115,15 @@ class RemoteScriptTest(unittest.TestCase):
             files = Path(tmp) / "generations"
             files.mkdir()
             (files / "2026-11-15.jsonl").write_text("\n".join([
-                line("2026-11-15T07:05:00+00:00", POD, generation=1, status="done", duration_s=12.5),
+                line("2026-11-15T07:01:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=3, url="https://fr.wikipedia.org/api/rest_v1/page/pdf/A/a4"),
+                line("2026-11-15T07:02:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=2, url="https://en.wikibooks.org/api/rest_v1/page/pdf/B/a4"),
+                line("2026-11-15T07:03:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=1, url="https://fr.wikisource.org/api/rest_v1/page/pdf/C/a4"),
+                line("2026-11-15T07:03:30+00:00", POD, run="r1", generation=1, stage="download", kind="image", url="https://upload.example.org/x.png"),
+                line("2026-11-15T07:04:00+00:00", POD, run="r2", generation=1, stage="download", kind="article", pages=9, url="https://de.wikipedia.org/api/rest_v1/page/pdf/D/a4"),
+                line("2026-11-15T07:05:00+00:00", POD, run="r1", generation=1, status="done", duration_s=12.5),
                 line("2026-11-15T07:20:00+00:00", POD, generation=4, status="done", duration_s=3.0),
                 line("2026-11-15T07:21:00+00:00", POD, generation=5, at_s=0.1, stage="start", process="server"),
+                line("2026-11-15T07:22:00+00:00", POD, run="r1", generation=5, stage="download", kind="article", pages=7, url="https://es.wikipedia.org/api/rest_v1/page/pdf/E/a4"),
                 line("2026-11-14T23:59:00+00:00", "wikipedia2book-old-pod", generation=9, status="aborted", duration_s=1.0),
             ]) + "\n", encoding="utf-8")
             (files / "notes.txt").write_text(line("2026-11-15T07:00:00+00:00", POD, generation=7, status="done") + "\n", encoding="utf-8")
@@ -133,6 +136,7 @@ class RemoteScriptTest(unittest.TestCase):
                     ("2026-11-14T23", "wikipedia2book-old-pod", "aborted"): 1,
                 },
             )
+            self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2})
 
 
 class LanguagesTest(unittest.TestCase):
@@ -155,7 +159,7 @@ class LanguagesTest(unittest.TestCase):
     def test_charts_rank_languages_and_fill_the_62_days(self):
         languages = {("2026-11-30T07", POD, "fr"): 10, ("2026-11-30T09", "wikipedia2book-old", "en"): 4, ("2026-09-01T00", POD, "de"): 99, ("2026-11-20T00", POD, "en"): 2}
         page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, languages)
-        self.assertIn("16 articles Wikimédia", page)
+        self.assertIn("16 pages", page)
         bars = re.search(r"```mermaid\n([^`]*Pages by language[^`]*)```", page).group(1)
         self.assertIn('x-axis ["fr", "en"]', bars)
         self.assertIn("bar [10, 6]", bars)

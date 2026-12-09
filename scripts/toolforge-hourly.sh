@@ -55,25 +55,29 @@ echo "BEGIN-GENERATIONS"
 echo "END-GENERATIONS"
 
 echo "BEGIN-LANGUAGES"
-{
-  for pod in $pods; do
-    kubectl logs --timestamps "$pod" \
-      | awk -v pod="$pod" '$2 == "{\"generation\":" && /"status": "done"/ && match($0, /"languages": \{[^}]*\}/) {
-          list = substr($0, RSTART + 14, RLENGTH - 15); n = split(list, items, ", ")
-          for (i = 1; i <= n; i++) if (match(items[i], /^"[a-z0-9-]+": [0-9]+$/)) { split(items[i], pair, "\": "); gsub(/"/, "", pair[1]); pages[pod ";" substr($1, 1, 13) ";" pair[1]] += pair[2] }
-        } END { for (key in pages) print key ";" pages[key] }'
-  done
-  if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
-    find "${GENERATIONS_DIR:-$HOME/generations}" -maxdepth 1 -name '????-??-??.jsonl' -exec cat {} + \
-      | awk '{
-          if (!match($0, /^\{"at": "[0-9T:-]+/)) next
-          at = substr($0, 9, 13)
-          if (!match($0, /"pod": "wikipedia2book-[A-Za-z0-9-]+"/)) next
-          pod = substr($0, RSTART + 8, RLENGTH - 9)
-          if ($0 !~ /"status": "done"/ || !match($0, /"languages": \{[^}]*\}/)) next
-          list = substr($0, RSTART + 14, RLENGTH - 15); n = split(list, items, ", ")
-          for (i = 1; i <= n; i++) if (match(items[i], /^"[a-z0-9-]+": [0-9]+$/)) { split(items[i], pair, "\": "); gsub(/"/, "", pair[1]); pages[pod ";" at ";" pair[1]] += pair[2] }
-        } END { for (key in pages) print key ";" pages[key] }'
-  fi
-} | awk -F';' '{ key = $1 ";" $2 ";" $3; if ($4 > best[key]) best[key] = $4 } END { for (key in best) print key ";" best[key] }' | sort
+if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
+  find "${GENERATIONS_DIR:-$HOME/generations}" -maxdepth 1 -name '????-??-??.jsonl' -exec cat {} + \
+    | awk '{
+        if (!match($0, /^\{"at": "[0-9T:-]+/)) next
+        at = substr($0, 9, 13)
+        if (!match($0, /"pod": "wikipedia2book-[A-Za-z0-9-]+"/)) next
+        pod = substr($0, RSTART + 8, RLENGTH - 9)
+        if (!match($0, /"run": "[A-Za-z0-9]+", "generation": [0-9]+/)) next
+        key = substr($0, RSTART + 8, RLENGTH - 8)
+        gsub(/", "generation": /, "-", key)
+        if ($0 ~ /"status": "done"/) { done[key] = 1; podof[key] = pod; hourof[key] = at; next }
+        if (!match($0, /"url": "https:\/\/[a-z0-9-]+\.(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews)\.org\//)) next
+        host = substr($0, RSTART + 16, RLENGTH - 16)
+        sub(/\..*/, "", host)
+        if (!match($0, /"pages": [0-9]+/)) next
+        pages[key SUBSEP host] += substr($0, RSTART + 9, RLENGTH - 9)
+      } END {
+        for (item in pages) {
+          split(item, part, SUBSEP)
+          if (part[1] in done) total[podof[part[1]] ";" hourof[part[1]] ";" part[2]] += pages[item]
+        }
+        for (entry in total) print entry ";" total[entry]
+      }' \
+    | sort
+fi
 echo "END-LANGUAGES"
