@@ -52,15 +52,15 @@ class ToolviewsChartTest(unittest.TestCase):
         labels = re.search(r"x-axis \[(.*)\]", daily).group(1).split(", ")
         self.assertEqual(len(labels), toolviews_chart.DAILY_DAYS)
         self.assertEqual(labels[-1], '"28\u200b\u200b"')
-        self.assertEqual(labels[0], '"25/2"')
+        self.assertEqual(labels[0], '"23/2"')
 
-    def test_monthly_chart_keeps_36_months_and_fills_gaps(self):
+    def test_monthly_chart_keeps_24_months_and_fills_gaps(self):
         days = [(f"{year}-{month:02d}-01", 1) for year in (2023, 2024, 2025, 2026) for month in range(1, 13) if (year, month) != (2026, 6)]
         page = toolviews_chart.build_page(rows(days))
         monthly = re.findall(r"```mermaid\n(.*?)```", page, re.S)[1]
         labels = re.search(r"x-axis \[(.*)\]", monthly).group(1).split(", ")
         self.assertEqual(len(labels), toolviews_chart.MONTHLY_MONTHS)
-        self.assertEqual((labels[0], labels[-1]), ('"2024-01"', '"2026-12"'))
+        self.assertEqual((labels[0], labels[-1]), ('"2025-01"', '"2026-12"'))
         self.assertIn("1, 1, 0, 1", re.search(r"bar \[(.*)\]", monthly).group(1))
 
     def test_hits_are_blue_and_pdf_generations_green(self):
@@ -68,7 +68,7 @@ class ToolviewsChartTest(unittest.TestCase):
         page = toolviews_chart.build_page(rows([("2026-11-30", 5)]), {}, generations)
         charts = re.findall(r"```mermaid\n(.*?)```", page, re.S)
         colors = {re.search(r'title "([^"]+?)(?: \d|")', chart).group(1): re.search(r'"plotColorPalette": "([^"]+)"', chart).group(1) for chart in charts}
-        self.assertEqual(colors, {"Daily generations": toolviews_chart.PDF_COLOR, "Daily hits": toolviews_chart.HITS_COLOR, "Monthly hits": toolviews_chart.HITS_COLOR, "Monthly PDF generations": toolviews_chart.PDF_COLOR})
+        self.assertEqual(colors, {"Hourly generations (UTC)": toolviews_chart.PDF_COLOR, "Daily generations": toolviews_chart.PDF_COLOR, "Daily hits": toolviews_chart.HITS_COLOR, "Monthly hits": toolviews_chart.HITS_COLOR, "Monthly PDF generations": toolviews_chart.PDF_COLOR})
         monthly_pdfs = re.search(r"```mermaid\n([^`]*Monthly PDF generations[^`]*)```", page).group(1)
         self.assertIn('x-axis ["2026-11", "2026-12"]', monthly_pdfs)
         self.assertIn("bar [3, 2]", monthly_pdfs)

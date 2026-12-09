@@ -25,9 +25,9 @@ from pathlib import Path
 import toolforge_hourly
 from toolviews_stats import read_rows
 
-DAILY_DAYS = 60
-MONTHLY_MONTHS = 36
-HOURLY_HOURS = 36
+DAILY_DAYS = 62
+MONTHLY_MONTHS = 24
+HOURLY_HOURS = 48
 HOUR = "%Y-%m-%dT%H"
 SOURCE = "https://github.com/gmoulard/wikipedia2book/blob/main/docs/toolviews.csv"
 # Hits en bleu, générations de PDF en vert, sur tous les diagrammes de la page.
@@ -94,6 +94,30 @@ def hourly_section(hourly):
             hour_labels(hours),
             [totals.get(hour.strftime(HOUR), 0) for hour in hours],
             1000,
+        ),
+    ]
+
+
+def hourly_generations_section(generations):
+    totals = defaultdict(int)
+    for (hour, _, _), count in generations.items():
+        totals[hour] += count
+    if not totals:
+        return []
+    end = datetime.strptime(max(totals), HOUR)
+    first = max(end - timedelta(hours=HOURLY_HOURS - 1), datetime.strptime(min(totals), HOUR))
+    hours = [first + timedelta(hours=i) for i in range((end - first) // timedelta(hours=1) + 1)]
+    return [
+        f"## Hourly PDF generations / Générations de PDF par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
+        "Finished, failed and abandoned generations together, from the same Toolforge logs as the daily chart.",
+        "Générations terminées, en erreur et abandonnées ensemble, d'après les mêmes journaux que le graphique par jour.",
+        xychart(
+            f"Hourly generations (UTC) {hours[0]:%d/%m %Hh} - {hours[-1]:%d/%m %Hh}",
+            hour_labels(hours),
+            [totals.get(hour.strftime(HOUR), 0) for hour in hours],
+            1000,
+            "Generations",
+            PDF_COLOR,
         ),
     ]
 
@@ -200,6 +224,7 @@ def build_page(rows, hourly=None, generations=None, languages=None):
         f"([toolviews.csv]({SOURCE})). Hits are HTTP requests, not people (page, static files, API calls).",
         "Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.",
         *hourly_section(hourly or {}),
+        *hourly_generations_section(generations or {}),
         *generations_section(generations or {}),
         *languages_sections(languages or {}),
         f"## Daily hits / Hits par jour ({len(recent)} days)",

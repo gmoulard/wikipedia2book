@@ -140,7 +140,7 @@
       const toDate = (hour) => new Date(`${hour}:00:00Z`);
       const keys = Object.keys(hits).sort();
       const end = toDate(keys[keys.length - 1]);
-      const first = new Date(Math.max(end - 35 * 3600e3, toDate(keys[0])));
+      const first = new Date(Math.max(end - 47 * 3600e3, toDate(keys[0])));
       const hours = [];
       for (let time = first.getTime(); time <= end.getTime(); time += 3600e3) hours.push(new Date(time));
       const key = (date) => date.toISOString().slice(0, 13);

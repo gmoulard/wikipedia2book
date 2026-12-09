@@ -201,23 +201,31 @@ class GenerationsTest(unittest.TestCase):
         self.assertIn('y-axis "Generations"', chart)
         self.assertIn("bar [4, 0, 2]", chart)
 
+    def test_hourly_generations_chart_sums_pods_and_statuses_and_fills_gaps(self):
+        generations = {("2026-11-15T07", POD, "done"): 3, ("2026-11-15T07", "wikipedia2book-old", "error"): 1, ("2026-11-15T09", POD, "aborted"): 2}
+        page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, generations)
+        chart = re.search(r"```mermaid\n([^`]*Hourly generations[^`]*)```", page).group(1)
+        self.assertIn('x-axis ["15/11", "08", "09"]', chart)
+        self.assertIn("bar [4, 0, 2]", chart)
+
     def test_no_generations_section_without_data(self):
         self.assertNotIn("generations", toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}))
 
 
 class HourlyChartTest(unittest.TestCase):
-    def test_hourly_chart_sums_pods_fills_gaps_and_keeps_36_hours(self):
-        hourly = {("2026-11-13T00", POD): 7, ("2026-11-14T10", POD): 1, ("2026-11-14T10", "wikipedia2book-old"): 2, ("2026-11-14T12", POD): 4}
+    def test_hourly_chart_sums_pods_fills_gaps_and_keeps_48_hours(self):
+        hourly = {("2026-11-10T00", POD): 7, ("2026-11-14T10", POD): 1, ("2026-11-14T10", "wikipedia2book-old"): 2, ("2026-11-14T12", POD): 4}
         page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, hourly)
         chart = re.findall(r"```mermaid\n(.*?)```", page, re.S)[0]
-        self.assertIn("Hourly hits (UTC) 13/11 01h - 14/11 12h", chart)
+        self.assertIn("Hourly hits (UTC) 12/11 13h - 14/11 12h", chart)
         labels = re.search(r"x-axis \[(.*)\]", chart).group(1).split(", ")
-        self.assertEqual(len(labels), 36)
-        self.assertEqual(len(set(labels)), 36)
-        self.assertEqual(labels[0], '"13/11"')
-        self.assertEqual(labels[23], '"14/11"')
-        self.assertEqual(labels[1], '"02"')
-        self.assertEqual(labels[25], '"02\u200b"')
+        self.assertEqual(len(labels), 48)
+        self.assertEqual(len(set(labels)), 48)
+        self.assertEqual(labels[0], '"12/11"')
+        self.assertEqual(labels[11], '"13/11"')
+        self.assertEqual(labels[35], '"14/11"')
+        self.assertEqual(labels[1], '"14"')
+        self.assertEqual(labels[25], '"14\u200b"')
         self.assertTrue(re.search(r"bar \[[0, ]*3, 0, 4\]", chart))
 
     def test_no_hourly_section_without_data(self):

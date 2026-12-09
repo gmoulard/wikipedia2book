@@ -6,7 +6,7 @@ Source: [Toolviews](https://toolviews.toolforge.org/), updated daily ([toolviews
 
 Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.
 
-## Hourly hits / Hits par heure (UTC, last 36 hours / 36 dernières heures)
+## Hourly hits / Hits par heure (UTC, last 48 hours / 48 dernières heures)
 
 Source: Toolforge webservice logs, read every day and just before each deployment, since they are erased at each restart. Every request seen by the application counts, static files included; an hour whose logs were lost before being read shows 0.
 
@@ -17,10 +17,25 @@ Source : journaux du webservice Toolforge, relevés chaque jour et juste avant c
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
 xychart-beta
-    title "Hourly hits (UTC) 08/12 07h - 09/12 18h"
-    x-axis ["8/12", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "9/12", "01", "02", "03", "04", "05", "06", "07", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​"]
+    title "Hourly hits (UTC) 07/12 19h - 09/12 18h"
+    x-axis ["7/12", "20", "21", "22", "23", "8/12", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20​", "21​", "22​", "23​", "9/12", "01​", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​"]
     y-axis "Hits" 0 --> 511
-    bar [148, 157, 138, 444, 193, 241, 144, 194, 191, 56, 90, 54, 76, 150, 23, 101, 21, 45, 39, 44, 17, 12, 9, 92, 219, 25, 168, 51, 129, 0, 0, 0, 0, 0, 11, 149]
+    bar [131, 178, 242, 167, 219, 219, 269, 286, 245, 200, 227, 219, 148, 157, 138, 444, 193, 241, 144, 194, 191, 56, 90, 54, 76, 150, 23, 101, 21, 45, 39, 44, 17, 12, 9, 92, 219, 25, 168, 51, 129, 0, 0, 0, 0, 0, 11, 149]
+```
+
+## Hourly PDF generations / Générations de PDF par heure (UTC, last 48 hours / 48 dernières heures)
+
+Finished, failed and abandoned generations together, from the same Toolforge logs as the daily chart.
+
+Générations terminées, en erreur et abandonnées ensemble, d'après les mêmes journaux que le graphique par jour.
+
+```mermaid
+%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
+xychart-beta
+    title "Hourly generations (UTC) 07/12 18h - 09/12 17h"
+    x-axis ["7/12", "19", "20", "21", "22", "23", "8/12", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19​", "20​", "21​", "22​", "23​", "9/12", "01​", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​"]
+    y-axis "Generations" 0 --> 23
+    bar [8, 17, 16, 18, 16, 16, 8, 20, 11, 10, 18, 18, 12, 14, 20, 18, 12, 9, 10, 20, 16, 3, 0, 7, 0, 10, 3, 4, 3, 0, 0, 4, 0, 0, 1, 0, 9, 2, 1, 4, 5, 15, 4, 0, 1, 2, 0, 2]
 ```
 
 ## Daily PDF generations / Générations de PDF par jour (21 days)
