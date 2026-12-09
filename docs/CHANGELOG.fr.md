@@ -117,5 +117,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.18.0  | 2026-12-05 | GMoulard  | Palettes de navigation dans le champ Sources : l'adresse ou le nom d'un modèle de palette (`Modèle:Palette …`) ajoute tous ses articles dans l'ordre de la palette, ses groupes devenant des chapitres ; un modèle qui n'est pas une palette est refusé. |
 | 1.19.0  | 2026-12-06 | GMoulard  | Chapitres : description facultative, imprimée sur la page du chapitre, et niveau (« Chapitre 1 », « 1.1 », « 1.1.1 ») numérotant les chapitres et sous-chapitres dans l'étape Organisation, sur les pages de chapitre, dans la table des matières et les signets ; étape Organisation : déplacement au doigt sur téléphone et tablette par la poignée « ☰ » ; livre en volumes : chaque volume reprend la couverture du livre avec « Volume n sur total » sous le titre (au lieu de « Titre — Tome n/total »). |
 | 1.20.0  | 2026-12-09 | GMoulard  | Statistiques : graphes des pages par langue et de l'historique des pages sur 30 jours (la ligne de fin de génération porte le nombre d'articles par langue, sans titre ni adresse). |
+| 1.20.1  | 2026-12-09 | GMoulard  | Le journal de génération n'ajoute plus le nombre d'articles par langue (les statistiques de pages par langue lisent les adresses déjà gardées dans les fichiers de génération). |
 
 Fin du document

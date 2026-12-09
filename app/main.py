@@ -34,7 +34,7 @@ import subprocess
 import tempfile
 import threading
 import time
-from collections import Counter, deque
+from collections import deque
 from collections.abc import Mapping
 from datetime import datetime, timedelta, timezone
 from io import BytesIO
@@ -1488,7 +1488,6 @@ class GenerationRecord:
     # NE PAS y mettre de titre, d'adresse IP ni rien qui identifie l'utilisateur, hors des adresses téléchargées (paramètre url de stage, jamais recopié sur la sortie standard, écrit sur le disque persistant) et de la demande (fichier à part, lu seulement par l'admin) : le journal est lu par la supervision et la page d'admin (GET /api/health/generations) et recopié dans les journaux de la plateforme.
     def __init__(self, project: Project, selected: list[Article | UploadedDocument], language: str) -> None:
         self.started = time.monotonic()
-        self.languages = dict(Counter(item.language for item in selected if isinstance(item, Article)))
         self.data: dict = {
             "id": next(generation_ids),
             "started": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -1527,7 +1526,7 @@ class GenerationRecord:
     def finish(self, status: str, **details) -> None:
         _trim_generation_log()
         self.data.update(status=status, duration_s=self._elapsed(), **details)
-        line = {"generation": self.data["id"], "status": status, "duration_s": self.data["duration_s"], "languages": self.languages, **details}
+        line = {"generation": self.data["id"], "status": status, "duration_s": self.data["duration_s"], **details}
         print(json.dumps(line), flush=True)
         generation_files.write(line)
 
