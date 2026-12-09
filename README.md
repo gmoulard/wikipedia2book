@@ -183,6 +183,14 @@ The application is then reachable at `http://localhost:8000`.
 3. Optionally list the administrators in `WIKIPEDIA2BOOK_ADMINS`: Wikimedia usernames written in UTF-8 hexadecimal, separated by commas (`python -c "print('Example'.encode().hex())"`).
 4. To read the monitoring endpoints `GET /api/health/details` and `GET /api/health/generations` from a script, set `WIKIPEDIA2BOOK_MONITOR_TOKEN` (at least 32 characters, `python -c "import secrets; print(secrets.token_urlsafe(32))"`) and send it as `Authorization: Bearer <token>`; without the variable, these endpoints always answer HTTP 401.
 
+## Privacy and sovereignty
+
+Wikipedia2Book does not store your books. They live in your browser, and the server keeps nothing on disk beyond the temporary files of a PDF being generated, deleted as soon as it is finished. Saving a book is up to you, through the JSON export.
+
+For transparency, we should also say what the service does keep so that it can be operated and repaired. To understand load, to diagnose crashes and to protect the service against abuse, it records short-lived, anonymous technical information: hits per hour, the steps, duration, memory use and outcome of recent generations, and the number of articles per language. It does not record IP addresses. To investigate failures, the request of a recent generation (the book description, without the content of imported files) and the addresses of files you ask the server to download are also kept, in memory only, for a limited time and number of generations, and are read by administrators only. The [privacy policy](docs/privacy.md) and the technical specification give the details.
+
+We understand that this may not be enough for everyone, and that some organizations, institutions or individuals need to keep full control of their data. That is why the tool is free software (AGPL-3.0) and designed to be easy to run elsewhere: anyone can deploy their own instance in their own sovereign environment, under their own rules, with their own logging policy, and no data ever leaves it. The next section explains how.
+
 ## Deploying your own container
 
 Two settings control how heavy a generation can be. They are environment variables, set in the `Dockerfile` (`ENV` line) and read when the server starts:
