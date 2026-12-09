@@ -225,8 +225,6 @@ def build_page(rows, hourly=None, generations=None, languages=None):
         "Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.",
         *hourly_section(hourly or {}),
         *hourly_generations_section(generations or {}),
-        *generations_section(generations or {}),
-        *languages_sections(languages or {}),
         f"## Daily hits / Hits par jour ({len(recent)} days)",
         xychart(
             f"Daily hits {date.fromisoformat(recent[0]):%d/%m/%Y} - {date.fromisoformat(recent[-1]):%d/%m/%Y}",
@@ -234,9 +232,11 @@ def build_page(rows, hourly=None, generations=None, languages=None):
             [hits[day] for day in recent],
             1000,
         ),
+        *generations_section(generations or {}),
         f"## Monthly hits / Hits par mois ({len(months)} months / mois)",
         xychart("Monthly hits", months, [monthly.get(month, 0) for month in months], 700),
         *monthly_generations_section(generations or {}),
+        *languages_sections(languages or {}),
     ]) + "\n"
 
 

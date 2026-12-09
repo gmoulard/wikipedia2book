@@ -38,6 +38,17 @@ xychart-beta
     bar [8, 17, 16, 18, 16, 16, 8, 20, 11, 10, 18, 18, 12, 14, 20, 18, 12, 9, 10, 20, 16, 3, 0, 7, 0, 10, 3, 4, 3, 0, 0, 4, 0, 0, 1, 0, 9, 2, 1, 4, 5, 15, 4, 0, 1, 2, 0, 2]
 ```
 
+## Daily hits / Hits par jour (38 days)
+
+```mermaid
+%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
+xychart-beta
+    title "Daily hits 01/11/2026 - 08/12/2026"
+    x-axis ["1/11", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2​", "3​", "4​", "5​", "6​", "7​", "8​"]
+    y-axis "Hits" 0 --> 106579
+    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 287, 2153, 1433, 1144, 4769, 2125, 730, 2696, 413, 178, 1222, 1221, 532, 186, 412, 751, 503, 249, 239, 413, 380, 1395, 25796, 92677, 80297, 7374, 3286]
+```
+
 ## Daily PDF generations / Générations de PDF par jour (21 days)
 
 Since 2026-11-19: **1175** generations, 854 finished, 23 with an error, 298 abandoned. A book in volumes counts one generation per volume.
@@ -51,17 +62,6 @@ xychart-beta
     x-axis ["19/11", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2", "3", "4", "5", "6", "7", "8", "9"]
     y-axis "Generations" 0 --> 368
     bar [11, 22, 14, 19, 10, 11, 11, 9, 13, 5, 33, 15, 40, 55, 68, 34, 47, 142, 320, 246, 50]
-```
-
-## Daily hits / Hits par jour (38 days)
-
-```mermaid
-%%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
-xychart-beta
-    title "Daily hits 01/11/2026 - 08/12/2026"
-    x-axis ["1/11", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2​", "3​", "4​", "5​", "6​", "7​", "8​"]
-    y-axis "Hits" 0 --> 106579
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 287, 2153, 1433, 1144, 4769, 2125, 730, 2696, 413, 178, 1222, 1221, 532, 186, 412, 751, 503, 249, 239, 413, 380, 1395, 25796, 92677, 80297, 7374, 3286]
 ```
 
 ## Monthly hits / Hits par mois (2 months / mois)
