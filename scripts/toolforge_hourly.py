@@ -27,6 +27,9 @@ KEEP = timedelta(days=7)
 LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(\d+)$")
 GENERATION_FIELDS = ["hour", "pod", "status", "generations"]
 GENERATION_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(done|error|aborted);(\d+)$")
+LANGUAGE_FIELDS = ["hour", "pod", "language", "pages"]
+LANGUAGE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z0-9-]{2,12});(\d+)$")
+LANGUAGE_KEEP = timedelta(days=31)
 
 
 def _section(text, name, pattern):
@@ -50,6 +53,33 @@ def parse(text):
 
 def parse_generations(text):
     return {(hour, pod, status): int(count) for pod, hour, status, count in _section(text, "GENERATIONS", GENERATION_LINE)}
+
+
+def parse_languages(text):
+    return {(hour, pod, language): int(pages) for pod, hour, language, pages in _section(text, "LANGUAGES", LANGUAGE_LINE)}
+
+
+def read_languages(path):
+    if not path.exists():
+        return {}
+    with path.open(newline="", encoding="utf-8") as handle:
+        return {(row["hour"], row["pod"], row["language"]): int(row["pages"]) for row in csv.DictReader(handle, delimiter=DELIMITER)}
+
+
+def merge_languages(rows, captured, now):
+    merged = dict(rows)
+    for key, pages in captured.items():
+        merged[key] = max(merged.get(key, 0), pages)
+    oldest = (now - LANGUAGE_KEEP).strftime("%Y-%m-%dT%H")
+    return {key: pages for key, pages in merged.items() if key[0] >= oldest}
+
+
+def write_languages(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle, delimiter=DELIMITER)
+        writer.writerow(LANGUAGE_FIELDS)
+        for (hour, pod, language), pages in sorted(rows.items()):
+            writer.writerow([hour, pod, language, pages])
 
 
 def read_rows(path):
@@ -102,6 +132,7 @@ def main():
     parser.add_argument("csv", type=Path)
     parser.add_argument("capture", type=Path)
     parser.add_argument("--generations", type=Path)
+    parser.add_argument("--languages", type=Path)
     args = parser.parse_args()
     try:
         text = args.capture.read_text(encoding="utf-8")
@@ -111,6 +142,8 @@ def main():
         write_rows(args.csv, rows)
         if args.generations:
             write_generations(args.generations, merge_generations(read_generations(args.generations), generations))
+        if args.languages:
+            write_languages(args.languages, merge_languages(read_languages(args.languages), parse_languages(text), datetime.now(timezone.utc)))
     except (OSError, ValueError, KeyError) as error:
         print(f"Erreur relevé horaire : {error}", file=sys.stderr)
         return 1

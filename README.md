@@ -123,7 +123,7 @@ wikipedia2book/
 │   ├── CHANGELOG.fr.md          # Version history (French)
 │   ├── _config.yml              # Just the Docs theme for the site
 │   ├── benchmark-results.csv    # Every benchmark measurement, for analysis
-│   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, stats.md  # Usage statistics and their charts (generated)
+│   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
 │   ├── privacy.md               # Privacy policy (website and Android app)

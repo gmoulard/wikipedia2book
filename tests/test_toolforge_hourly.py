@@ -41,9 +41,9 @@ cat <<'LOG'
 2026-11-15T07:02:00.1Z INFO:     10.0.0.2:0 - "POST /api/pdf/stream?language=fr HTTP/1.1" 200 OK
 2026-11-15T07:03:00.1Z INFO:     Started server process [1]
 2026-11-15T07:04:00.1Z {"generation": 1, "at_s": 0.1, "stage": "download", "process": "server", "rss": 1}
-2026-11-15T07:05:00.1Z {"generation": 1, "status": "done", "duration_s": 12.5}
-2026-11-15T07:06:00.1Z {"generation": 2, "status": "error", "duration_s": 3.0, "error": "x"}
-2026-11-15T08:00:00.1Z {"generation": 3, "status": "done", "duration_s": 9.0}
+2026-11-15T07:05:00.1Z {"generation": 1, "status": "done", "duration_s": 12.5, "languages": {"fr": 3, "en": 1}}
+2026-11-15T07:06:00.1Z {"generation": 2, "status": "error", "duration_s": 3.0, "languages": {"de": 9}, "error": "x"}
+2026-11-15T08:00:00.1Z {"generation": 3, "status": "done", "duration_s": 9.0, "languages": {"fr": 2}}
 2026-11-15T08:01:00.1Z INFO:     10.0.0.3:0 - "GET /?q={\"generation\": 4, \"status\": \"done\"} HTTP/1.1" 200 OK
 LOG
 """
@@ -103,6 +103,10 @@ class RemoteScriptTest(unittest.TestCase):
                 toolforge_hourly.parse_generations(result.stdout),
                 {("2026-11-15T07", POD, "done"): 1, ("2026-11-15T07", POD, "error"): 1, ("2026-11-15T08", POD, "done"): 1},
             )
+            self.assertEqual(
+                toolforge_hourly.parse_languages(result.stdout),
+                {("2026-11-15T07", POD, "fr"): 3, ("2026-11-15T07", POD, "en"): 1, ("2026-11-15T08", POD, "fr"): 2},
+            )
 
     def test_generation_files_are_merged_with_the_logs_at_their_maximum(self):
         def line(at, pod, **event):
@@ -129,6 +133,37 @@ class RemoteScriptTest(unittest.TestCase):
                     ("2026-11-14T23", "wikipedia2book-old-pod", "aborted"): 1,
                 },
             )
+
+
+class LanguagesTest(unittest.TestCase):
+    def test_parse_merge_prune_and_round_trip(self):
+        text = "BEGIN-LANGUAGES\n" + f"{POD};2026-11-15T07;fr;3\n{POD};2026-11-15T07;zh-hans;1\n" + "END-LANGUAGES\n"
+        captured = toolforge_hourly.parse_languages(text)
+        self.assertEqual(captured, {("2026-11-15T07", POD, "fr"): 3, ("2026-11-15T07", POD, "zh-hans"): 1})
+        rows = {("2026-10-01T00", POD, "fr"): 9, ("2026-11-15T07", POD, "fr"): 5}
+        merged = toolforge_hourly.merge_languages(rows, captured, datetime(2026, 11, 16, tzinfo=timezone.utc))
+        self.assertEqual(merged, {("2026-11-15T07", POD, "fr"): 5, ("2026-11-15T07", POD, "zh-hans"): 1})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "languages.csv"
+            toolforge_hourly.write_languages(path, merged)
+            self.assertEqual(toolforge_hourly.read_languages(path), merged)
+
+    def test_unexpected_line_raises(self):
+        with self.assertRaises(ValueError):
+            toolforge_hourly.parse_languages("BEGIN-LANGUAGES\n" + f"{POD};2026-11-15T07;FR;3\n" + "END-LANGUAGES\n")
+
+    def test_charts_rank_languages_and_fill_the_30_days(self):
+        languages = {("2026-11-30T07", POD, "fr"): 10, ("2026-11-30T09", "wikipedia2book-old", "en"): 4, ("2026-10-01T00", POD, "de"): 99, ("2026-11-20T00", POD, "en"): 2}
+        page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, languages)
+        self.assertIn("16 articles Wikimédia", page)
+        bars = re.search(r"```mermaid\n([^`]*Pages by language[^`]*)```", page).group(1)
+        self.assertIn('x-axis ["fr", "en"]', bars)
+        self.assertIn("bar [10, 6]", bars)
+        history = re.search(r"```mermaid\n([^`]*Pages in generated books per day[^`]*)```", page).group(1)
+        self.assertIn(" 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14]", history)
+
+    def test_no_language_section_without_data(self):
+        self.assertNotIn("Pages by language", toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}))
 
 
 class GenerationsTest(unittest.TestCase):

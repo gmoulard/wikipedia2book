@@ -33,6 +33,9 @@ SOURCE = "https://github.com/gmoulard/wikipedia2book/blob/main/docs/toolviews.cs
 # Hits en bleu, générations de PDF en vert, sur tous les diagrammes de la page.
 HITS_COLOR = "#3366cc"
 PDF_COLOR = "#2e9e44"
+PAGES_COLOR = "#e08a1e"
+LANGUAGE_DAYS = 30
+LANGUAGE_BARS = 15
 
 
 def xychart(title, labels, values, width, unit="Hits", color=HITS_COLOR):
@@ -127,6 +130,40 @@ def generations_section(generations):
     ]
 
 
+def languages_sections(languages):
+    daily = defaultdict(int)
+    by_language = defaultdict(int)
+    for (hour, _, language), pages in languages.items():
+        daily[hour[:10]] += pages
+        by_language[language] += pages
+    if not daily:
+        return []
+    last = date.fromisoformat(max(daily))
+    days = [last - timedelta(days=i) for i in range(LANGUAGE_DAYS - 1, -1, -1)]
+    start = days[0].isoformat()
+    recent = defaultdict(int)
+    for (hour, _, language), pages in languages.items():
+        if hour[:10] >= start:
+            recent[language] += pages
+    ranking = sorted(recent.items(), key=lambda item: (-item[1], item[0]))
+    shown = ranking[:LANGUAGE_BARS]
+    other = sum(pages for _, pages in ranking[LANGUAGE_BARS:])
+    if other:
+        shown.append(("other", other))
+    total = sum(recent.values())
+    return [
+        f"## Pages by language / Pages par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
+        f"{total} Wikimedia articles in finished generations since {days[0]}, by language of the article. "
+        "Books in volumes and files imported by the user are not counted twice or at all.",
+        f"{total} articles Wikimédia dans les générations terminées depuis le {days[0]:%d/%m/%Y}, par langue de l'article. "
+        "Les documents importés par l'utilisateur ne sont pas comptés. Source : journaux du webservice Toolforge, "
+        "relevés comme les générations (l'historique commence à la première génération faite avec cette version).",
+        xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
+        f"## Pages history / Historique des pages ({LANGUAGE_DAYS} days / jours)",
+        xychart(f"Pages in generated books per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, "Pages", PAGES_COLOR),
+    ]
+
+
 def _months(first, last):
     # Tous les mois de « first » à « last » (AAAA-MM), mois sans activité compris, limités aux MONTHLY_MONTHS derniers.
     index = lambda month: int(month[:4]) * 12 + int(month[5:7]) - 1
@@ -146,7 +183,7 @@ def monthly_generations_section(generations):
     ]
 
 
-def build_page(rows, hourly=None, generations=None):
+def build_page(rows, hourly=None, generations=None, languages=None):
     if not rows:
         raise ValueError("toolviews.csv ne contient aucun jour")
     days = sorted(rows)
@@ -164,6 +201,7 @@ def build_page(rows, hourly=None, generations=None):
         "Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.",
         *hourly_section(hourly or {}),
         *generations_section(generations or {}),
+        *languages_sections(languages or {}),
         f"## Daily hits / Hits par jour ({len(recent)} days)",
         xychart(
             f"Daily hits {date.fromisoformat(recent[0]):%d/%m/%Y} - {date.fromisoformat(recent[-1]):%d/%m/%Y}",
@@ -183,6 +221,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--hourly", type=Path)
     parser.add_argument("--generations", type=Path)
+    parser.add_argument("--languages", type=Path)
     args = parser.parse_args()
     try:
         if not args.csv.exists():
@@ -190,7 +229,8 @@ def main():
         rows, _ = read_rows(args.csv)
         hourly = toolforge_hourly.read_rows(args.hourly) if args.hourly else {}
         generations = toolforge_hourly.read_generations(args.generations) if args.generations else {}
-        args.output.write_text(build_page(rows, hourly, generations), encoding="utf-8")
+        languages = toolforge_hourly.read_languages(args.languages) if args.languages else {}
+        args.output.write_text(build_page(rows, hourly, generations, languages), encoding="utf-8")
     except (ValueError, KeyError) as error:
         print(f"Erreur statistiques : {error}", file=sys.stderr)
         return 1
