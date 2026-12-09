@@ -152,8 +152,8 @@ class LanguagesTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             toolforge_hourly.parse_languages("BEGIN-LANGUAGES\n" + f"{POD};2026-11-15T07;FR;3\n" + "END-LANGUAGES\n")
 
-    def test_charts_rank_languages_and_fill_the_30_days(self):
-        languages = {("2026-11-30T07", POD, "fr"): 10, ("2026-11-30T09", "wikipedia2book-old", "en"): 4, ("2026-10-01T00", POD, "de"): 99, ("2026-11-20T00", POD, "en"): 2}
+    def test_charts_rank_languages_and_fill_the_62_days(self):
+        languages = {("2026-11-30T07", POD, "fr"): 10, ("2026-11-30T09", "wikipedia2book-old", "en"): 4, ("2026-09-01T00", POD, "de"): 99, ("2026-11-20T00", POD, "en"): 2}
         page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, languages)
         self.assertIn("16 articles Wikimédia", page)
         bars = re.search(r"```mermaid\n([^`]*Pages by language[^`]*)```", page).group(1)

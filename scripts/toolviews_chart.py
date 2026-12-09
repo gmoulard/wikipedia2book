@@ -34,7 +34,7 @@ SOURCE = "https://github.com/gmoulard/wikipedia2book/blob/main/docs/toolviews.cs
 HITS_COLOR = "#3366cc"
 PDF_COLOR = "#2e9e44"
 PAGES_COLOR = "#e08a1e"
-LANGUAGE_DAYS = 30
+LANGUAGE_DAYS = 62
 LANGUAGE_BARS = 15
 
 

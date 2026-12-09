@@ -29,7 +29,7 @@ GENERATION_FIELDS = ["hour", "pod", "status", "generations"]
 GENERATION_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(done|error|aborted);(\d+)$")
 LANGUAGE_FIELDS = ["hour", "pod", "language", "pages"]
 LANGUAGE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z0-9-]{2,12});(\d+)$")
-LANGUAGE_KEEP = timedelta(days=31)
+LANGUAGE_KEEP = timedelta(days=63)
 
 
 def _section(text, name, pattern):
