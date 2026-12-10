@@ -104,6 +104,7 @@ class RemoteScriptTest(unittest.TestCase):
                 {("2026-11-15T07", POD, "done"): 1, ("2026-11-15T07", POD, "error"): 1, ("2026-11-15T08", POD, "done"): 1},
             )
             self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {})
+            self.assertEqual(toolforge_hourly.parse_interfaces(result.stdout), {})
 
     def test_generation_files_are_merged_with_the_logs_at_their_maximum(self):
         def line(at, pod, **event):
@@ -115,6 +116,9 @@ class RemoteScriptTest(unittest.TestCase):
             files = Path(tmp) / "generations"
             files.mkdir()
             (files / "2026-11-15.jsonl").write_text("\n".join([
+                line("2026-11-15T07:00:00+00:00", POD, run="r1", generation=1, meta={"id": 1, "version": "1.20.1", "language": "es", "articles": 3, "page_format": "A4"}),
+                line("2026-11-15T07:00:30+00:00", POD, run="r2", generation=1, meta={"id": 1, "language": "de"}),
+                line("2026-11-15T07:21:00+00:00", POD, run="r1", generation=5, meta={"id": 5, "language": "fr"}),
                 line("2026-11-15T07:01:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=3, url="https://fr.wikipedia.org/api/rest_v1/page/pdf/A/a4"),
                 line("2026-11-15T07:02:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=2, url="https://en.wikibooks.org/api/rest_v1/page/pdf/B/a4"),
                 line("2026-11-15T07:03:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=1, url="https://fr.wikisource.org/api/rest_v1/page/pdf/C/a4"),
@@ -137,6 +141,7 @@ class RemoteScriptTest(unittest.TestCase):
                 },
             )
             self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2})
+            self.assertEqual(toolforge_hourly.parse_interfaces(result.stdout), {("2026-11-15T07", POD, "es"): (1, 6)})
 
 
 class LanguagesTest(unittest.TestCase):
@@ -174,6 +179,29 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn("| fr | 9999 | 99.9 % | 9999 | 2 | 5000 | 29/11/2026 | 30/11/2026 |", page)
         self.assertIn("| en | 6 | 0.1 % | 4 | 2 | 3 | 20/11/2026 | 30/11/2026 |", page)
         self.assertIn("| ja | 1 | < 0.1 % | 1 | 1 | 1 | 29/11/2026 | 29/11/2026 |", page)
+        self.assertNotIn("| de |", page)
+
+    def test_interfaces_parse_merge_and_round_trip(self):
+        text = "BEGIN-INTERFACES\n" + f"{POD};2026-11-15T07;fr;3;40\n{POD};2026-11-15T07;zh;1;5\n" + "END-INTERFACES\n"
+        captured = toolforge_hourly.parse_interfaces(text)
+        self.assertEqual(captured, {("2026-11-15T07", POD, "fr"): (3, 40), ("2026-11-15T07", POD, "zh"): (1, 5)})
+        rows = {("2026-11-15T07", POD, "fr"): (4, 10), ("2026-09-01T00", POD, "en"): (1, 1)}
+        merged = toolforge_hourly.merge_interfaces(rows, captured, datetime(2026, 11, 16, tzinfo=timezone.utc))
+        self.assertEqual(merged, {("2026-11-15T07", POD, "fr"): (4, 40), ("2026-11-15T07", POD, "zh"): (1, 5)})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "interfaces.csv"
+            toolforge_hourly.write_interfaces(path, merged)
+            self.assertEqual(toolforge_hourly.read_interfaces(path), merged)
+        with self.assertRaises(ValueError):
+            toolforge_hourly.parse_interfaces("BEGIN-INTERFACES\n" + f"{POD};2026-11-15T07;FR;3;1\n" + "END-INTERFACES\n")
+
+    def test_interface_table(self):
+        interfaces = {("2026-11-30T07", POD, "fr"): (3, 30), ("2026-11-29T07", "wikipedia2book-old", "fr"): (1, 10), ("2026-11-30T08", POD, "en"): (1, 7), ("2026-09-01T00", POD, "de"): (9, 9)}
+        page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}, interfaces)
+        self.assertIn("5 finished books since 2026-11-29", page)
+        self.assertIn('x-axis ["fr", "en"]', page)
+        self.assertIn("| fr | 4 | 80.0 % | 40 | 10 | 2 |", page)
+        self.assertIn("| en | 1 | 20.0 % | 7 | 7 | 1 |", page)
         self.assertNotIn("| de |", page)
 
     def test_no_language_section_without_data(self):

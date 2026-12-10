@@ -230,6 +230,42 @@ def languages_sections(languages):
     ]
 
 
+def interfaces_section(interfaces):
+    generations = defaultdict(int)
+    pages = defaultdict(int)
+    days = defaultdict(set)
+    if not interfaces:
+        return []
+    last = date.fromisoformat(max(hour[:10] for hour, _, _ in interfaces))
+    start = (last - timedelta(days=LANGUAGE_DAYS - 1)).isoformat()
+    for (hour, _, language), (count, page_count) in interfaces.items():
+        if hour[:10] < start or not count:
+            continue
+        generations[language] += count
+        pages[language] += page_count
+        days[language].add(hour[:10])
+    total = sum(generations.values())
+    if not total:
+        return []
+    first = min(min(active) for active in days.values())
+    ranking = sorted(generations.items(), key=lambda item: (-item[1], item[0]))
+    rows = [
+        "| Interface / Interface | Generations / Générations | Share / Part | Article pages / Pages d'articles | Pages per generation / Pages par génération | Active days / Jours actifs |",
+        "|---|--:|--:|--:|--:|--:|",
+    ]
+    for language, count in ranking:
+        rows.append(f"| {language} | {count} | {share(count, total)} | {pages[language]} | {round(pages[language] / count)} | {len(days[language])} |")
+    span = (last - date.fromisoformat(first)).days + 1
+    return [
+        f"### Interface language / Langue de l'interface ({span} days / jours)",
+        f"{total} finished books since {first}, by language of the interface used to generate them. Pages: Wikimedia articles of those books.",
+        f"{total} livres terminés depuis le {date.fromisoformat(first):%d/%m/%Y}, par langue de l'interface utilisée pour les générer. Pages : articles Wikimédia de ces livres. "
+        "Source : langue de chaque génération dans les journaux de génération du disque de Toolforge.",
+        xychart(f"Generations by interface language {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [language for language, _ in ranking[:LANGUAGE_BARS]], [count for _, count in ranking[:LANGUAGE_BARS]], 1000, "Generations", PDF_COLOR),
+        "\n".join(rows),
+    ]
+
+
 def _months(first, last):
     # Tous les mois de « first » à « last » (AAAA-MM), mois sans activité compris, limités aux MONTHLY_MONTHS derniers.
     index = lambda month: int(month[:4]) * 12 + int(month[5:7]) - 1
@@ -253,7 +289,7 @@ def section(title, parts):
     return [f"## {title}", *parts] if parts else []
 
 
-def build_page(rows, hourly=None, generations=None, languages=None):
+def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None):
     if not rows:
         raise ValueError("toolviews.csv ne contient aucun jour")
     days = sorted(rows)
@@ -267,7 +303,7 @@ def build_page(rows, hourly=None, generations=None, languages=None):
         "# Usage statistics / Statistiques d'utilisation",
         *section("1. PDF generations / Générations de PDF", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
         "## 2. Languages / Langues",
-        *(languages_sections(languages or {}) or ["No data yet. / Pas encore de données."]),
+        *([*languages_sections(languages or {}), *interfaces_section(interfaces or {})] or ["No data yet. / Pas encore de données."]),
         "## 3. Hits",
         f"Wikipedia2Book on Toolforge, {days[0]} → {days[-1]}: **{sum(hits.values())}** hits.",
         "Source: [Toolviews](https://toolviews.toolforge.org/), updated daily "
@@ -293,6 +329,7 @@ def main():
     parser.add_argument("--hourly", type=Path)
     parser.add_argument("--generations", type=Path)
     parser.add_argument("--languages", type=Path)
+    parser.add_argument("--interfaces", type=Path)
     args = parser.parse_args()
     try:
         if not args.csv.exists():
@@ -301,7 +338,8 @@ def main():
         hourly = toolforge_hourly.read_rows(args.hourly) if args.hourly else {}
         generations = toolforge_hourly.read_generations(args.generations) if args.generations else {}
         languages = toolforge_hourly.read_languages(args.languages) if args.languages else {}
-        args.output.write_text(build_page(rows, hourly, generations, languages), encoding="utf-8")
+        interfaces = toolforge_hourly.read_interfaces(args.interfaces) if args.interfaces else {}
+        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces), encoding="utf-8")
     except (ValueError, KeyError) as error:
         print(f"Erreur statistiques : {error}", file=sys.stderr)
         return 1

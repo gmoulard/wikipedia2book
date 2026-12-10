@@ -81,3 +81,27 @@ if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
     | sort
 fi
 echo "END-LANGUAGES"
+
+echo "BEGIN-INTERFACES"
+if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
+  find "${GENERATIONS_DIR:-$HOME/generations}" -maxdepth 1 -name '????-??-??.jsonl' -exec cat {} + \
+    | awk '{
+        if (!match($0, /^\{"at": "[0-9T:-]+/)) next
+        at = substr($0, 9, 13)
+        if (!match($0, /"pod": "wikipedia2book-[A-Za-z0-9-]+"/)) next
+        pod = substr($0, RSTART + 8, RLENGTH - 9)
+        if (!match($0, /"run": "[A-Za-z0-9]+", "generation": [0-9]+/)) next
+        key = substr($0, RSTART + 8, RLENGTH - 8)
+        gsub(/", "generation": /, "-", key)
+        if ($0 ~ /"meta": \{/) { if (match($0, /"language": "[a-z-]+"/)) language[key] = substr($0, RSTART + 13, RLENGTH - 14); next }
+        if ($0 ~ /"status": "done"/) { done[key] = pod ";" at; next }
+        if (!match($0, /"url": "https:\/\/[a-z0-9-]+\.(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews)\.org\//)) next
+        if (!match($0, /"pages": [0-9]+/)) next
+        pages[key] += substr($0, RSTART + 9, RLENGTH - 9)
+      } END {
+        for (key in done) if (key in language) { entry = done[key] ";" language[key]; count[entry]++; total[entry] += pages[key] }
+        for (entry in count) print entry ";" count[entry] ";" total[entry] + 0
+      }' \
+    | sort
+fi
+echo "END-INTERFACES"
