@@ -194,7 +194,106 @@ def language_table(languages, start, last):
     ]
 
 
+PERIOD_COLUMNS = 6
+
+
+def period_spans(hours):
+    end = datetime.strptime(max(hours), HOUR)
+    first = max(end - timedelta(hours=HOURLY_HOURS - 1), datetime.strptime(min(hours), HOUR))
+    last_day, first_day = end.date(), date.fromisoformat(min(hours)[:10])
+    days = [last_day - timedelta(days=i) for i in range(min(DAILY_DAYS, (last_day - first_day).days + 1) - 1, -1, -1)]
+    return (
+        [first + timedelta(hours=i) for i in range((end - first) // timedelta(hours=1) + 1)],
+        days,
+        _months(min(hours)[:7], max(hours)[:7]),
+    )
+
+
+def period_charts(title, title_fr, totals, unit, color):
+    totals = {hour: value for hour, value in totals.items() if value}
+    if not totals:
+        return []
+    hours, days, months = period_spans(totals)
+    daily, monthly = defaultdict(int), defaultdict(int)
+    for hour, value in totals.items():
+        daily[hour[:10]] += value
+        monthly[hour[:7]] += value
+    return [
+        f"### {title} per hour / {title_fr} par heure (UTC, last {len(hours)} hours / {len(hours)} dernières heures)",
+        xychart(f"{title} per hour (UTC) {hours[0]:%d/%m %Hh} - {hours[-1]:%d/%m %Hh}", hour_labels(hours), [totals.get(hour.strftime(HOUR), 0) for hour in hours], 1000, unit, color),
+        f"### {title} per day / {title_fr} par jour ({len(days)} days / jours)",
+        xychart(f"{title} per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, unit, color),
+        f"### {title} per month / {title_fr} par mois ({len(months)} months / mois)",
+        xychart(f"{title} per month", months, [monthly.get(month, 0) for month in months], 700, unit, color),
+    ]
+
+
+def _table(header, rows):
+    return "\n".join(["| " + " | ".join(header) + " |", "|---|" + "--:|" * (len(header) - 1), *("| " + " | ".join(str(cell) for cell in row) + " |" for row in rows)])
+
+
+def _collapsed(summary, table):
+    return f'<details markdown="1">\n<summary>{summary}</summary>\n\n{table}\n\n</details>'
+
+
+def period_tables(title, title_fr, values, label=str):
+    values = {key: value for key, value in values.items() if value}
+    if not values:
+        return []
+    totals = defaultdict(int)
+    for (_, category), value in values.items():
+        totals[category] += value
+    ranking = [category for category, _ in sorted(totals.items(), key=lambda item: (-item[1], item[0]))]
+    shown, others = ranking[:PERIOD_COLUMNS], set(ranking[PERIOD_COLUMNS:])
+    header = ["Period / Période", "Total", *(label(category) for category in shown), *(["other / autres"] if others else [])]
+    hours, days, months = period_spans({hour for hour, _ in values})
+    grouped = {"hour": defaultdict(lambda: defaultdict(int)), "day": defaultdict(lambda: defaultdict(int)), "month": defaultdict(lambda: defaultdict(int))}
+    for (hour, category), value in values.items():
+        column = "other" if category in others else category
+        for name, period in (("hour", hour), ("day", hour[:10]), ("month", hour[:7])):
+            grouped[name][period][column] += value
+
+    def rows(name, periods):
+        return [
+            [period, sum(grouped[name][period].values()), *(grouped[name][period].get(category, 0) for category in shown), *([grouped[name][period].get("other", 0)] if others else [])]
+            for period in reversed(periods)
+        ]
+
+    return [
+        f"### {title} per hour, day and month / {title_fr} par heure, par jour et par mois",
+        _collapsed(f"Per hour (UTC, last {len(hours)} hours) / Par heure (UTC, {len(hours)} dernières heures)", _table(header, rows("hour", [hour.strftime(HOUR) for hour in hours]))),
+        _collapsed(f"Per day ({len(days)} days) / Par jour ({len(days)} jours)", _table(header, rows("day", [day.isoformat() for day in days]))),
+        _table(header, rows("month", months)),
+    ]
+
+
+def _summed_pairs(values):
+    summed = defaultdict(lambda: (0, 0))
+    for (hour, _, *rest), (first, second) in values.items():
+        old_first, old_second = summed[(hour, None, *rest)]
+        summed[(hour, None, *rest)] = (old_first + first, old_second + second)
+    return summed
+
+
+def _hour_totals(sources, start):
+    totals = defaultdict(int)
+    for (hour, _, _, _), (urls, _) in sources.items():
+        if hour[:10] >= start:
+            totals[hour] += urls
+    return totals
+
+
+def _summed(values):
+    summed = defaultdict(int)
+    for (hour, _, *rest), value in values.items():
+        summed[(hour, None, *rest)] += value
+    return summed
+
+
 def languages_sections(languages):
+    hourly_pages = defaultdict(int)
+    for (hour, _, _), pages in languages.items():
+        hourly_pages[hour] += pages
     daily = defaultdict(int)
     by_language = defaultdict(int)
     for (hour, _, language), pages in languages.items():
@@ -225,8 +324,8 @@ def languages_sections(languages):
         "relevés comme les hits par heure.",
         xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
         *language_table(languages, start, last),
-        f"### Pages history / Historique des pages ({len(days)} days / jours)",
-        xychart(f"Pages in generated books per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, "Pages", PAGES_COLOR),
+        *period_charts("Pages in generated books", "Pages des livres générés", {hour: pages for hour, pages in hourly_pages.items() if hour >= start}, "Pages", PAGES_COLOR),
+        *period_tables("Pages by language", "Pages par langue", {(hour, language): pages for (hour, _, language), pages in _summed(languages).items() if hour >= start}),
     ]
 
 
@@ -263,6 +362,10 @@ def interfaces_section(interfaces):
         "Source : langue de chaque génération dans les journaux de génération du disque de Toolforge.",
         xychart(f"Generations by interface language {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [language for language, _ in ranking[:LANGUAGE_BARS]], [count for _, count in ranking[:LANGUAGE_BARS]], 1000, "Generations", PDF_COLOR),
         "\n".join(rows),
+        *period_tables(
+            "Generations by interface language", "Générations par langue de l'interface",
+            {(hour, language): count for (hour, _, language), (count, _) in _summed_pairs(interfaces).items() if hour[:10] >= start},
+        ),
     ]
 
 
@@ -322,6 +425,12 @@ def sources_section(sources):
         "\n".join(site_rows),
         f"### Sources by site and language / Provenance par site et par langue ({span} days / jours)",
         "\n".join(detail_rows),
+        *period_charts("URLs", "Adresses", _hour_totals(sources, start), "URLs", PAGES_COLOR),
+        *period_tables(
+            "URLs by site", "Adresses par site",
+            {(hour, project): urls for (hour, _, project), (urls, _) in _summed_pairs({(hour, pod, project): value for (hour, pod, project, _), value in _summed_pairs(sources).items()}).items() if hour[:10] >= start},
+            lambda project: SOURCE_NAMES[project].split(" /")[0],
+        ),
     ]
 
 
@@ -412,7 +521,46 @@ def books_section(books):
             f"Part des livres terminés dont la demande est gardée sur le disque de Toolforge ({len(known)} sur {len(rows)}) qui utilisent chaque fonction. Seul oui/non est lu dans la demande, jamais un titre ni un texte.",
             "\n".join(table),
         ]
+        months = sorted({row["hour"][:7] for row in known})
+        monthly = {month: [row for row in known if row["hour"].startswith(month)] for month in months}
+        table = [
+            [name, *(f"{sum(feature in row['features'].split('+') for row in monthly[month])} ({share(sum(feature in row['features'].split('+') for row in monthly[month]), len(monthly[month]))})" for month in months)]
+            for feature, name in sorted(FEATURE_NAMES.items(), key=lambda item: (-used[item[0]], item[1]))
+        ]
+        parts += [
+            "### Features used per month / Fonctions utilisées par mois",
+            _table(["Feature / Fonction", *(f"{month} ({len(monthly[month])})" for month in months)], table),
+        ]
+    parts += book_period_tables(rows)
     return parts
+
+
+def book_period_tables(rows):
+    hours, days, months = period_spans({row["hour"] for row in rows})
+    grouped = {"hour": defaultdict(list), "day": defaultdict(list), "month": defaultdict(list)}
+    for row in rows:
+        for name, period in (("hour", row["hour"]), ("day", row["hour"][:10]), ("month", row["hour"][:7])):
+            grouped[name][period].append(row)
+    header = ["Period / Période", "Books / Livres", "Pages", "Median pages / Pages médiane", "Mean pages / Pages moyenne", "Max pages", "Articles"]
+
+    def table(name, periods):
+        lines = []
+        for period in reversed(periods):
+            books = grouped[name][period]
+            pages = [int(row["pages"]) for row in books]
+            lines.append([period, len(books), sum(pages), median(pages) if pages else 0, round(sum(pages) / len(pages)) if pages else 0, max(pages, default=0), sum(int(row["articles"]) for row in books)])
+        return _table(header, lines)
+
+    totals = defaultdict(int)
+    for row in rows:
+        totals[row["hour"]] += int(row["pages"])
+    return [
+        *period_charts("Pages of finished books", "Pages des livres terminés", totals, "Pages", PDF_COLOR),
+        "### Books per hour, day and month / Livres par heure, par jour et par mois",
+        _collapsed(f"Per hour (UTC, last {len(hours)} hours) / Par heure (UTC, {len(hours)} dernières heures)", table("hour", [hour.strftime(HOUR) for hour in hours])),
+        _collapsed(f"Per day ({len(days)} days) / Par jour ({len(days)} jours)", table("day", [day.isoformat() for day in days])),
+        table("month", months),
+    ]
 
 
 def _months(first, last):

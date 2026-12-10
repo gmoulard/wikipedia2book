@@ -250,6 +250,10 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn("| Wikipedia | fr | 6 | 60.0 % | 60 |", page)
         self.assertIn("| Wikisource | fr | 2 | 20.0 % | 20 |", page)
         self.assertNotIn("| Web |", page)
+        self.assertIn("### URLs per hour / Adresses par heure", page)
+        self.assertIn("| Period / Période | Total | Wikipedia | Wikisource | File |", page)
+        self.assertIn("| 2026-11 | 10 | 7 | 2 | 1 |", page)
+        self.assertIn("| 2026-11-30T07 | 9 | 6 | 2 | 1 |", page)
 
     def test_books_merge_keep_known_features(self):
         text = "BEGIN-BOOKS\n" + f"{POD};2026-11-15T07;r1-1;20;3;1;2;A4;portrait;?\n{POD};2026-11-15T08;r1-2;9;1;0;0;A5;landscape;none\n" + "END-BOOKS\n"
@@ -284,6 +288,10 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn("| Cover image / Image de couverture | 1 | 33.3 % |", page)
         self.assertIn("| Volumes | 0 | 0.0 % |", page)
         self.assertLess(page.index("## 3. Books / Livres"), page.index("## 4. Hits"))
+        self.assertIn("| 2026-11 | 4 | 2710 | 90 | 678 | 2500 | 318 |", page)
+        self.assertIn("| 2026-11-30 | 3 | 2680 | 120 | 893 | 2500 | 315 |", page)
+        self.assertIn("### Pages of finished books per month", page)
+        self.assertIn("| Chapters / Chapitres | 2 (66.7 %) |", page)
 
     def test_interface_table(self):
         interfaces = {("2026-11-30T07", POD, "fr"): (3, 30), ("2026-11-29T07", "wikipedia2book-old", "fr"): (1, 10), ("2026-11-30T08", POD, "en"): (1, 7), ("2026-09-01T00", POD, "de"): (9, 9)}
@@ -292,6 +300,7 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn('x-axis ["fr", "en"]', page)
         self.assertIn("| fr | 4 | 80.0 % | 40 | 10 | 2 |", page)
         self.assertIn("| en | 1 | 20.0 % | 7 | 7 | 1 |", page)
+        self.assertIn("| 2026-11 | 5 | 4 | 1 |", page)
         self.assertNotIn("| de |", page)
 
     def test_no_language_section_without_data(self):
