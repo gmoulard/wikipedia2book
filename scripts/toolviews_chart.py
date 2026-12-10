@@ -266,6 +266,65 @@ def interfaces_section(interfaces):
     ]
 
 
+SOURCE_NAMES = {
+    "wikipedia": "Wikipedia", "wikisource": "Wikisource", "wikibooks": "Wikibooks", "wikivoyage": "Wikivoyage", "wikiversity": "Wikiversity",
+    "wikiquote": "Wikiquote", "wiktionary": "Wiktionary", "wikinews": "Wikinews", "commons": "Commons", "web": "Web", "file": "File / Fichier",
+}
+SOURCE_ROWS = 40
+
+
+def sources_section(sources):
+    if not sources:
+        return []
+    last = date.fromisoformat(max(hour[:10] for hour, *_ in sources))
+    start = (last - timedelta(days=LANGUAGE_DAYS - 1)).isoformat()
+    by_site = defaultdict(lambda: [0, 0])
+    languages = defaultdict(set)
+    detail = defaultdict(lambda: [0, 0])
+    first = None
+    for (hour, _, project, language), (urls, pages) in sources.items():
+        if hour[:10] < start or not urls:
+            continue
+        first = min(first or hour[:10], hour[:10])
+        by_site[project][0] += urls
+        by_site[project][1] += pages
+        detail[project, language][0] += urls
+        detail[project, language][1] += pages
+        if language != "-":
+            languages[project].add(language)
+    total = sum(urls for urls, _ in by_site.values())
+    if not total:
+        return []
+    sites = sorted(by_site.items(), key=lambda item: (-item[1][0], item[0]))
+    site_rows = [
+        "| Site | URLs / Adresses | Share / Part | Pages | Languages / Langues |",
+        "|---|--:|--:|--:|--:|",
+        *(f"| {SOURCE_NAMES[project]} | {urls} | {share(urls, total)} | {pages} | {len(languages[project]) or '-'} |" for project, (urls, pages) in sites),
+    ]
+    ranking = sorted(detail.items(), key=lambda item: (-item[1][0], item[0]))
+    detail_rows = [
+        "| Site | Language / Langue | URLs / Adresses | Share / Part | Pages |",
+        "|---|---|--:|--:|--:|",
+        *(f"| {SOURCE_NAMES[project]} | {language} | {urls} | {share(urls, total)} | {pages} |" for (project, language), (urls, pages) in ranking[:SOURCE_ROWS]),
+    ]
+    rest = ranking[SOURCE_ROWS:]
+    if rest:
+        rest_urls = sum(urls for _, (urls, _) in rest)
+        detail_rows.append(f"| other / autres | {len(rest)} | {rest_urls} | {share(rest_urls, total)} | {sum(pages for _, (_, pages) in rest)} |")
+    span = (last - date.fromisoformat(first)).days + 1
+    return [
+        f"### Sources by site / Provenance par site ({span} days / jours)",
+        f"{total} URLs used in finished books since {first}: each Wikimedia article, each document given by its address (Commons or another web site) and each imported file counts once per book. "
+        "Pages: PDF pages of these sources, before any change of format.",
+        f"{total} adresses utilisées dans les livres terminés depuis le {date.fromisoformat(first):%d/%m/%Y} : chaque article Wikimédia, chaque document donné par son adresse (Commons ou autre site web) et chaque fichier importé compte une fois par livre. "
+        "Pages : pages des PDF de ces sources, avant la mise au format. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge ; seul le type de site est gardé, jamais l'adresse.",
+        xychart(f"URLs by site {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [SOURCE_NAMES[project].split(" /")[0] for project, _ in sites], [urls for _, (urls, _) in sites], 1000, "URLs", PAGES_COLOR),
+        "\n".join(site_rows),
+        f"### Sources by site and language / Provenance par site et par langue ({span} days / jours)",
+        "\n".join(detail_rows),
+    ]
+
+
 def _months(first, last):
     # Tous les mois de « first » à « last » (AAAA-MM), mois sans activité compris, limités aux MONTHLY_MONTHS derniers.
     index = lambda month: int(month[:4]) * 12 + int(month[5:7]) - 1
@@ -289,7 +348,7 @@ def section(title, parts):
     return [f"## {title}", *parts] if parts else []
 
 
-def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None):
+def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None, sources=None):
     if not rows:
         raise ValueError("toolviews.csv ne contient aucun jour")
     days = sorted(rows)
@@ -303,7 +362,7 @@ def build_page(rows, hourly=None, generations=None, languages=None, interfaces=N
         "# Usage statistics / Statistiques d'utilisation",
         *section("1. PDF generations / Générations de PDF", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
         "## 2. Languages / Langues",
-        *([*languages_sections(languages or {}), *interfaces_section(interfaces or {})] or ["No data yet. / Pas encore de données."]),
+        *([*languages_sections(languages or {}), *interfaces_section(interfaces or {}), *sources_section(sources or {})] or ["No data yet. / Pas encore de données."]),
         "## 3. Hits",
         f"Wikipedia2Book on Toolforge, {days[0]} → {days[-1]}: **{sum(hits.values())}** hits.",
         "Source: [Toolviews](https://toolviews.toolforge.org/), updated daily "
@@ -330,6 +389,7 @@ def main():
     parser.add_argument("--generations", type=Path)
     parser.add_argument("--languages", type=Path)
     parser.add_argument("--interfaces", type=Path)
+    parser.add_argument("--sources", type=Path)
     args = parser.parse_args()
     try:
         if not args.csv.exists():
@@ -339,7 +399,8 @@ def main():
         generations = toolforge_hourly.read_generations(args.generations) if args.generations else {}
         languages = toolforge_hourly.read_languages(args.languages) if args.languages else {}
         interfaces = toolforge_hourly.read_interfaces(args.interfaces) if args.interfaces else {}
-        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces), encoding="utf-8")
+        sources = toolforge_hourly.read_sources(args.sources) if args.sources else {}
+        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces, sources), encoding="utf-8")
     except (ValueError, KeyError) as error:
         print(f"Erreur statistiques : {error}", file=sys.stderr)
         return 1

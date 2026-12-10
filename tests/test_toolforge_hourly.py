@@ -123,6 +123,11 @@ class RemoteScriptTest(unittest.TestCase):
                 line("2026-11-15T07:02:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=2, url="https://en.wikibooks.org/api/rest_v1/page/pdf/B/a4"),
                 line("2026-11-15T07:03:00+00:00", POD, run="r1", generation=1, stage="download", kind="article", pages=1, url="https://fr.wikisource.org/api/rest_v1/page/pdf/C/a4"),
                 line("2026-11-15T07:03:30+00:00", POD, run="r1", generation=1, stage="download", kind="image", url="https://upload.example.org/x.png"),
+                line("2026-11-15T07:03:40+00:00", POD, run="r1", generation=1, stage="download", kind="document", pages=2, url="https://upload.wikimedia.org/wikipedia/commons/a/ab/X.pdf"),
+                line("2026-11-15T07:03:41+00:00", POD, run="r1", generation=1, stage="download", kind="document", pages=4, url="https://example.org/page.html"),
+                line("2026-11-15T07:03:42+00:00", POD, run="r1", generation=1, stage="download", kind="document", pages=1),
+                line("2026-11-15T07:03:43+00:00", POD, run="r1", generation=1, stage="download", kind="document", pages=2),
+                line("2026-11-15T07:03:44+00:00", POD, run="r1", generation=1, stage="fetch_image", url="https://example.org/fond.png"),
                 line("2026-11-15T07:04:00+00:00", POD, run="r2", generation=1, stage="download", kind="article", pages=9, url="https://de.wikipedia.org/api/rest_v1/page/pdf/D/a4"),
                 line("2026-11-15T07:05:00+00:00", POD, run="r1", generation=1, status="done", duration_s=12.5),
                 line("2026-11-15T07:20:00+00:00", POD, generation=4, status="done", duration_s=3.0),
@@ -142,6 +147,14 @@ class RemoteScriptTest(unittest.TestCase):
             )
             self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2})
             self.assertEqual(toolforge_hourly.parse_interfaces(result.stdout), {("2026-11-15T07", POD, "es"): (1, 6)})
+            self.assertEqual(
+                toolforge_hourly.parse_sources(result.stdout),
+                {
+                    ("2026-11-15T07", POD, "wikipedia", "fr"): (1, 3), ("2026-11-15T07", POD, "wikibooks", "en"): (1, 2),
+                    ("2026-11-15T07", POD, "wikisource", "fr"): (1, 1), ("2026-11-15T07", POD, "commons", "-"): (1, 2),
+                    ("2026-11-15T07", POD, "web", "-"): (1, 4), ("2026-11-15T07", POD, "file", "-"): (2, 3),
+                },
+            )
 
 
 class LanguagesTest(unittest.TestCase):
@@ -186,7 +199,7 @@ class LanguagesTest(unittest.TestCase):
         captured = toolforge_hourly.parse_interfaces(text)
         self.assertEqual(captured, {("2026-11-15T07", POD, "fr"): (3, 40), ("2026-11-15T07", POD, "zh"): (1, 5)})
         rows = {("2026-11-15T07", POD, "fr"): (4, 10), ("2026-09-01T00", POD, "en"): (1, 1)}
-        merged = toolforge_hourly.merge_interfaces(rows, captured, datetime(2026, 11, 16, tzinfo=timezone.utc))
+        merged = toolforge_hourly.merge_counts(rows, captured, datetime(2026, 11, 16, tzinfo=timezone.utc))
         self.assertEqual(merged, {("2026-11-15T07", POD, "fr"): (4, 40), ("2026-11-15T07", POD, "zh"): (1, 5)})
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "interfaces.csv"
@@ -194,6 +207,33 @@ class LanguagesTest(unittest.TestCase):
             self.assertEqual(toolforge_hourly.read_interfaces(path), merged)
         with self.assertRaises(ValueError):
             toolforge_hourly.parse_interfaces("BEGIN-INTERFACES\n" + f"{POD};2026-11-15T07;FR;3;1\n" + "END-INTERFACES\n")
+
+    def test_sources_parse_and_round_trip(self):
+        text = "BEGIN-SOURCES\n" + f"{POD};2026-11-15T07;wikipedia;fr;3;40\n{POD};2026-11-15T07;web;-;1;5\n" + "END-SOURCES\n"
+        captured = toolforge_hourly.parse_sources(text)
+        self.assertEqual(captured, {("2026-11-15T07", POD, "wikipedia", "fr"): (3, 40), ("2026-11-15T07", POD, "web", "-"): (1, 5)})
+        merged = toolforge_hourly.merge_counts({("2026-11-15T07", POD, "wikipedia", "fr"): (5, 10)}, captured, datetime(2026, 11, 16, tzinfo=timezone.utc))
+        self.assertEqual(merged[("2026-11-15T07", POD, "wikipedia", "fr")], (5, 40))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sources.csv"
+            toolforge_hourly.write_sources(path, merged)
+            self.assertEqual(toolforge_hourly.read_sources(path), merged)
+        with self.assertRaises(ValueError):
+            toolforge_hourly.parse_sources("BEGIN-SOURCES\n" + f"{POD};2026-11-15T07;example;-;1;1\n" + "END-SOURCES\n")
+
+    def test_sources_tables(self):
+        sources = {
+            ("2026-11-30T07", POD, "wikipedia", "fr"): (6, 60), ("2026-11-29T07", POD, "wikipedia", "en"): (1, 9),
+            ("2026-11-30T07", POD, "wikisource", "fr"): (2, 20), ("2026-11-30T07", POD, "file", "-"): (1, 1), ("2026-09-01T00", POD, "web", "-"): (9, 9),
+        }
+        page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}, {}, sources)
+        self.assertIn("10 URLs used in finished books since 2026-11-29", page)
+        self.assertIn('x-axis ["Wikipedia", "Wikisource", "File"]', page)
+        self.assertIn("| Wikipedia | 7 | 70.0 % | 69 | 2 |", page)
+        self.assertIn("| File / Fichier | 1 | 10.0 % | 1 | - |", page)
+        self.assertIn("| Wikipedia | fr | 6 | 60.0 % | 60 |", page)
+        self.assertIn("| Wikisource | fr | 2 | 20.0 % | 20 |", page)
+        self.assertNotIn("| Web |", page)
 
     def test_interface_table(self):
         interfaces = {("2026-11-30T07", POD, "fr"): (3, 30), ("2026-11-29T07", "wikipedia2book-old", "fr"): (1, 10), ("2026-11-30T08", POD, "en"): (1, 7), ("2026-09-01T00", POD, "de"): (9, 9)}

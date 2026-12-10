@@ -105,3 +105,39 @@ if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
     | sort
 fi
 echo "END-INTERFACES"
+
+echo "BEGIN-SOURCES"
+if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
+  find "${GENERATIONS_DIR:-$HOME/generations}" -maxdepth 1 -name '????-??-??.jsonl' -exec cat {} + \
+    | awk '{
+        if (!match($0, /^\{"at": "[0-9T:-]+/)) next
+        at = substr($0, 9, 13)
+        if (!match($0, /"pod": "wikipedia2book-[A-Za-z0-9-]+"/)) next
+        pod = substr($0, RSTART + 8, RLENGTH - 9)
+        if (!match($0, /"run": "[A-Za-z0-9]+", "generation": [0-9]+/)) next
+        key = substr($0, RSTART + 8, RLENGTH - 8)
+        gsub(/", "generation": /, "-", key)
+        if ($0 ~ /"status": "done"/) { done[key] = pod ";" at; next }
+        if ($0 !~ /"stage": "download"/ || $0 !~ /"kind": "(article|document)"/) next
+        pages = 0
+        if (match($0, /"pages": [0-9]+/)) pages = substr($0, RSTART + 9, RLENGTH - 9)
+        if (match($0, /"url": "https:\/\/[a-z0-9-]+\.(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews)\.org\//)) {
+          host = substr($0, RSTART + 16, RLENGTH - 17)
+          split(host, part, ".")
+          source = part[2] ";" part[1]
+        } else if ($0 ~ /"url": "https:\/\/(upload|commons)\.wikimedia\.org\//) source = "commons;-"
+        else if ($0 ~ /"url": "/) source = "web;-"
+        else if ($0 ~ /"kind": "document"/) source = "file;-"
+        else next
+        urls[key SUBSEP source]++
+        sum[key SUBSEP source] += pages
+      } END {
+        for (item in urls) {
+          split(item, part, SUBSEP)
+          if (part[1] in done) { entry = done[part[1]] ";" part[2]; count[entry] += urls[item]; total[entry] += sum[item] }
+        }
+        for (entry in count) print entry ";" count[entry] ";" total[entry]
+      }' \
+    | sort
+fi
+echo "END-SOURCES"

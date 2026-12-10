@@ -31,6 +31,8 @@ LANGUAGE_FIELDS = ["hour", "pod", "language", "pages"]
 LANGUAGE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z0-9-]{2,12});(\d+)$")
 LANGUAGE_KEEP = timedelta(days=63)
 INTERFACE_FIELDS = ["hour", "pod", "language", "generations", "pages"]
+SOURCE_FIELDS = ["hour", "pod", "project", "language", "urls", "pages"]
+SOURCE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews|commons|web|file);([a-z0-9-]{2,12}|-);(\d+);(\d+)$")
 INTERFACE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z]{2,3}(?:-[a-z]+)?);(\d+);(\d+)$")
 
 
@@ -95,7 +97,7 @@ def read_interfaces(path):
         return {(row["hour"], row["pod"], row["language"]): (int(row["generations"]), int(row["pages"])) for row in csv.DictReader(handle, delimiter=DELIMITER)}
 
 
-def merge_interfaces(rows, captured, now):
+def merge_counts(rows, captured, now):
     merged = dict(rows)
     for key, (generations, pages) in captured.items():
         old_generations, old_pages = merged.get(key, (0, 0))
@@ -110,6 +112,25 @@ def write_interfaces(path, rows):
         writer.writerow(INTERFACE_FIELDS)
         for (hour, pod, language), (generations, pages) in sorted(rows.items()):
             writer.writerow([hour, pod, language, generations, pages])
+
+
+def parse_sources(text):
+    return {(hour, pod, project, language): (int(urls), int(pages)) for pod, hour, project, language, urls, pages in _section(text, "SOURCES", SOURCE_LINE)}
+
+
+def read_sources(path):
+    if not path.exists():
+        return {}
+    with path.open(newline="", encoding="utf-8") as handle:
+        return {(row["hour"], row["pod"], row["project"], row["language"]): (int(row["urls"]), int(row["pages"])) for row in csv.DictReader(handle, delimiter=DELIMITER)}
+
+
+def write_sources(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle, delimiter=DELIMITER)
+        writer.writerow(SOURCE_FIELDS)
+        for (hour, pod, project, language), (urls, pages) in sorted(rows.items()):
+            writer.writerow([hour, pod, project, language, urls, pages])
 
 
 def read_rows(path):
@@ -164,6 +185,7 @@ def main():
     parser.add_argument("--generations", type=Path)
     parser.add_argument("--languages", type=Path)
     parser.add_argument("--interfaces", type=Path)
+    parser.add_argument("--sources", type=Path)
     args = parser.parse_args()
     try:
         text = args.capture.read_text(encoding="utf-8")
@@ -175,8 +197,10 @@ def main():
             write_generations(args.generations, merge_generations(read_generations(args.generations), generations))
         if args.languages:
             write_languages(args.languages, merge_languages(read_languages(args.languages), parse_languages(text), datetime.now(timezone.utc)))
+        if args.sources:
+            write_sources(args.sources, merge_counts(read_sources(args.sources), parse_sources(text), datetime.now(timezone.utc)))
         if args.interfaces:
-            write_interfaces(args.interfaces, merge_interfaces(read_interfaces(args.interfaces), parse_interfaces(text), datetime.now(timezone.utc)))
+            write_interfaces(args.interfaces, merge_counts(read_interfaces(args.interfaces), parse_interfaces(text), datetime.now(timezone.utc)))
     except (OSError, ValueError, KeyError) as error:
         print(f"Erreur relevé horaire : {error}", file=sys.stderr)
         return 1
