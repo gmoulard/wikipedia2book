@@ -597,7 +597,8 @@ def build_page(rows, hourly=None, generations=None, languages=None, interfaces=N
         monthly[day[:7]] += hits[day]
     months = _months(min(monthly), max(monthly))
     return "\n\n".join([
-        "# Usage statistics / Statistiques d'utilisation",
+        "# Usage statistics / Statistiques d'utilisation\n{: .no_toc }",
+        '<details open markdown="block">\n<summary>Contents / Sommaire</summary>\n{: .text-delta }\n- TOC\n{:toc}\n</details>',
         *section("1. PDF generations / Générations de PDF", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
         "## 2. Languages / Langues",
         *([*languages_sections(languages or {}), *interfaces_section(interfaces or {}), *sources_section(sources or {})] or ["No data yet. / Pas encore de données."]),

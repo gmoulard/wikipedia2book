@@ -27,6 +27,9 @@ compress_html:
 exclude:
   - serve-docs.ps1
 
+kramdown:
+  toc_levels: 2..3
+
 relative_links:
   enabled: true
   collections: false

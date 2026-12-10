@@ -288,6 +288,7 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn("| Cover image / Image de couverture | 1 | 33.3 % |", page)
         self.assertIn("| Volumes | 0 | 0.0 % |", page)
         self.assertLess(page.index("## 3. Books / Livres"), page.index("## 4. Hits"))
+        self.assertLess(page.index("{:toc}"), page.index("## 2. Languages"))
         self.assertIn("| 2026-11 | 4 | 2710 | 90 | 678 | 2500 | 318 |", page)
         self.assertIn("| 2026-11-30 | 3 | 2680 | 120 | 893 | 2500 | 315 |", page)
         self.assertIn("### Pages of finished books per month", page)

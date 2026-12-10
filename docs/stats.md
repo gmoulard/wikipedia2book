@@ -1,4 +1,12 @@
 # Usage statistics / Statistiques d'utilisation
+{: .no_toc }
+
+<details open markdown="block">
+<summary>Contents / Sommaire</summary>
+{: .text-delta }
+- TOC
+{:toc}
+</details>
 
 ## 1. PDF generations / Générations de PDF
 
