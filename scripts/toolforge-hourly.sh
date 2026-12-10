@@ -95,7 +95,7 @@ if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
         gsub(/", "generation": /, "-", key)
         if ($0 ~ /"meta": \{/) { if (match($0, /"language": "[a-z-]+"/)) language[key] = substr($0, RSTART + 13, RLENGTH - 14); next }
         if ($0 ~ /"status": "done"/) { done[key] = pod ";" at; next }
-        if (!match($0, /"url": "https:\/\/[a-z0-9-]+\.(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews)\.org\//)) next
+        if ($0 !~ /"stage": "download"/ || $0 !~ /"kind": "(article|document)"/) next
         if (!match($0, /"pages": [0-9]+/)) next
         pages[key] += substr($0, RSTART + 9, RLENGTH - 9)
       } END {

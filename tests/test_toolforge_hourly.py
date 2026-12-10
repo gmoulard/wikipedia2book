@@ -154,7 +154,7 @@ class RemoteScriptTest(unittest.TestCase):
                 },
             )
             self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2})
-            self.assertEqual(toolforge_hourly.parse_interfaces(result.stdout), {("2026-11-15T07", POD, "es"): (1, 6)})
+            self.assertEqual(toolforge_hourly.parse_interfaces(result.stdout), {("2026-11-15T07", POD, "es"): (1, 15)})
             books = toolforge_hourly.parse_books(result.stdout)
             self.assertEqual(
                 {book: [row[field] for field in toolforge_hourly.BOOK_FIELDS] for book, row in books.items()},

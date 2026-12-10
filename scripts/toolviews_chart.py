@@ -349,7 +349,7 @@ def interfaces_section(interfaces):
     first = min(min(active) for active in days.values())
     ranking = sorted(generations.items(), key=lambda item: (-item[1], item[0]))
     rows = [
-        "| Interface / Interface | Generations / Générations | Share / Part | Article pages / Pages d'articles | Pages per generation / Pages par génération | Active days / Jours actifs |",
+        "| Interface / Interface | Generations / Générations | Share / Part | Pages of articles and documents / Pages d'articles et de documents | Pages per generation / Pages par génération | Active days / Jours actifs |",
         "|---|--:|--:|--:|--:|--:|",
     ]
     for language, count in ranking:
@@ -357,8 +357,8 @@ def interfaces_section(interfaces):
     span = (last - date.fromisoformat(first)).days + 1
     return [
         f"### Interface language / Langue de l'interface ({span} days / jours)",
-        f"{total} finished books since {first}, by language of the interface used to generate them. Pages: Wikimedia articles of those books.",
-        f"{total} livres terminés depuis le {date.fromisoformat(first):%d/%m/%Y}, par langue de l'interface utilisée pour les générer. Pages : articles Wikimédia de ces livres. "
+        f"{total} finished books since {first}, by language of the interface used to generate them. Pages: articles and documents of those books (Wikimedia, Commons, other sites, imported files), before the cover, table of contents and licence.",
+        f"{total} livres terminés depuis le {date.fromisoformat(first):%d/%m/%Y}, par langue de l'interface utilisée pour les générer. Pages : articles et documents de ces livres (Wikimédia, Commons, autres sites, fichiers importés), sans la couverture, la table des matières ni la licence. "
         "Source : langue de chaque génération dans les journaux de génération du disque de Toolforge.",
         xychart(f"Generations by interface language {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [language for language, _ in ranking[:LANGUAGE_BARS]], [count for _, count in ranking[:LANGUAGE_BARS]], 1000, "Generations", PDF_COLOR),
         "\n".join(rows),
