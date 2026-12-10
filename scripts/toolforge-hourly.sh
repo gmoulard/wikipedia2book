@@ -141,3 +141,94 @@ if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ]; then
     | sort
 fi
 echo "END-SOURCES"
+
+echo "BEGIN-BOOKS"
+if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ] && command -v python3 > /dev/null; then
+  GENERATIONS_DIR="${GENERATIONS_DIR:-$HOME/generations}" python3 -c '
+import glob, json, os, re
+
+directory = os.environ["GENERATIONS_DIR"]
+MARGINS = {"margin_top_mm": 18, "margin_bottom_mm": 18, "margin_inside_mm": 18, "margin_outside_mm": 16}
+
+
+def features(request):
+    project = request["projects"][0]
+    chapters = project.get("chapters") or []
+    documents = project.get("uploaded_documents") or []
+    checks = [
+        ("cover_image", project.get("cover_image")),
+        ("back_image", project.get("back_image")),
+        ("cover_color", project.get("cover_color")),
+        ("back_color", project.get("back_color")),
+        ("cover_font", project.get("cover_font", "serif") != "serif"),
+        ("no_cover_logo", project.get("cover_logo") is False),
+        ("back_logo", project.get("back_logo")),
+        ("subtitle", project.get("book_subtitle")),
+        ("author", project.get("book_author")),
+        ("introduction", project.get("introduction")),
+        ("conclusion", project.get("conclusion")),
+        ("chapters", chapters),
+        ("chapter_description", any(chapter.get("description") for chapter in chapters)),
+        ("subchapters", any((chapter.get("level") or 1) > 1 for chapter in chapters)),
+        ("no_toc", project.get("table_of_contents") is False),
+        ("toc_end", project.get("table_of_contents") is not False and project.get("toc_position", "start") != "start"),
+        ("no_page_numbers", project.get("page_numbers") is False),
+        ("landscape", project.get("orientation") == "landscape"),
+        ("custom_format", project.get("page_format") == "custom"),
+        ("margins", any(project.get(name, value) != value for name, value in MARGINS.items())),
+        ("binding", (project.get("margin_binding_mm") or 0) > 0),
+        ("volumes", project.get("volume_count")),
+        ("documents", documents),
+        ("document_url", any(document.get("url") for document in documents)),
+        ("exploration", project.get("discovered_articles")),
+    ]
+    return "+".join(name for name, used in checks if used) or "none"
+
+
+known = {}
+for path in sorted(glob.glob(os.path.join(directory, "????-??-??.requests.jsonl"))):
+    with open(path, encoding="utf-8", errors="replace") as handle:
+        for line in handle:
+            try:
+                entry = json.loads(line)
+                known[entry["uid"]] = features(entry["request"])
+            except (ValueError, KeyError, IndexError, TypeError, AttributeError):
+                pass
+
+books, current = {}, {}
+for path in sorted(glob.glob(os.path.join(directory, "????-??-??.jsonl"))):
+    with open(path, encoding="utf-8", errors="replace") as handle:
+        for line in handle:
+            try:
+                event = json.loads(line)
+                pod, generation = event["pod"], int(event["generation"])
+            except (ValueError, KeyError, TypeError):
+                continue
+            if not re.fullmatch(r"wikipedia2book-[A-Za-z0-9-]+", str(pod)) or not re.fullmatch(r"[0-9T:+-]+", str(event.get("at", ""))):
+                continue
+            run = str(event.get("run") or "")
+            key = (pod, run, generation)
+            book = current.setdefault(key, {"articles": 0, "documents": 0})
+            meta = event.get("meta")
+            if isinstance(meta, dict):
+                book["format"] = meta.get("page_format")
+                book["orientation"] = meta.get("orientation")
+                book["chapters"] = meta.get("chapters")
+            elif event.get("stage") == "download" and event.get("kind") in ("article", "document"):
+                book["articles" if event["kind"] == "article" else "documents"] += 1
+            elif event.get("stage") == "merge_parts":
+                book["pages"] = event.get("pages")
+            elif "status" in event:
+                current.pop(key, None)
+                if event["status"] == "done" and isinstance(book.get("pages"), int):
+                    at = str(event["at"])
+                    uid = f"{run}-{generation}" if re.fullmatch(r"[A-Za-z0-9]+", run) else at[:19].replace(":", "") + f"-{generation}"
+                    page_format = book.get("format") if isinstance(book.get("format"), str) and re.fullmatch(r"[A-Za-z0-9]{1,10}", book["format"]) else "-"
+                    orientation = book.get("orientation") if book.get("orientation") in ("portrait", "landscape") else "-"
+                    chapters = book.get("chapters") if isinstance(book.get("chapters"), int) else "-"
+                    books[uid] = ";".join(str(value) for value in (pod, at[:13], uid, book["pages"], book["articles"], book["documents"], chapters, page_format, orientation, known.get(uid, "?")))
+for line in sorted(books.values()):
+    print(line)
+'
+fi
+echo "END-BOOKS"

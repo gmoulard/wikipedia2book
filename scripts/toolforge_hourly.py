@@ -33,6 +33,10 @@ LANGUAGE_KEEP = timedelta(days=63)
 INTERFACE_FIELDS = ["hour", "pod", "language", "generations", "pages"]
 SOURCE_FIELDS = ["hour", "pod", "project", "language", "urls", "pages"]
 SOURCE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews|commons|web|file);([a-z0-9-]{2,12}|-);(\d+);(\d+)$")
+BOOK_FIELDS = ["hour", "pod", "book", "pages", "articles", "documents", "chapters", "format", "orientation", "features"]
+BOOK_LINE = re.compile(
+    r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([0-9A-Za-z-]{3,40});(\d+);(\d+);(\d+);(\d+|-);([A-Za-z0-9]{1,10}|-);(portrait|landscape|-);([a-z_]+(?:\+[a-z_]+)*|\?)$"
+)
 INTERFACE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z]{2,3}(?:-[a-z]+)?);(\d+);(\d+)$")
 
 
@@ -133,6 +137,34 @@ def write_sources(path, rows):
             writer.writerow([hour, pod, project, language, urls, pages])
 
 
+def parse_books(text):
+    return {book: dict(zip(BOOK_FIELDS, (hour, pod, book, *rest))) for pod, hour, book, *rest in _section(text, "BOOKS", BOOK_LINE)}
+
+
+def read_books(path):
+    if not path.exists():
+        return {}
+    with path.open(newline="", encoding="utf-8") as handle:
+        return {row["book"]: row for row in csv.DictReader(handle, delimiter=DELIMITER)}
+
+
+def merge_books(rows, captured):
+    merged = dict(rows)
+    for book, row in captured.items():
+        if row["features"] == "?" and book in merged:
+            row = {**row, "features": merged[book]["features"]}
+        merged[book] = row
+    return merged
+
+
+def write_books(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle, delimiter=DELIMITER)
+        writer.writerow(BOOK_FIELDS)
+        for row in sorted(rows.values(), key=lambda row: (row["hour"], row["book"])):
+            writer.writerow([row[field] for field in BOOK_FIELDS])
+
+
 def read_rows(path):
     if not path.exists():
         return {}
@@ -186,6 +218,7 @@ def main():
     parser.add_argument("--languages", type=Path)
     parser.add_argument("--interfaces", type=Path)
     parser.add_argument("--sources", type=Path)
+    parser.add_argument("--books", type=Path)
     args = parser.parse_args()
     try:
         text = args.capture.read_text(encoding="utf-8")
@@ -197,6 +230,8 @@ def main():
             write_generations(args.generations, merge_generations(read_generations(args.generations), generations))
         if args.languages:
             write_languages(args.languages, merge_languages(read_languages(args.languages), parse_languages(text), datetime.now(timezone.utc)))
+        if args.books:
+            write_books(args.books, merge_books(read_books(args.books), parse_books(text)))
         if args.sources:
             write_sources(args.sources, merge_counts(read_sources(args.sources), parse_sources(text), datetime.now(timezone.utc)))
         if args.interfaces:

@@ -31,13 +31,13 @@ capture=$(mktemp)
 if ssh -i ~/.ssh/toolforge -o IdentitiesOnly=yes -o BatchMode=yes -o ServerAliveInterval=30 \
     gm474d6f756c617264@login.toolforge.org "become wikipedia2book bash -s" \
     < scripts/toolforge-hourly.sh > "$capture"; then
-  python3 scripts/toolforge_hourly.py docs/toolforge_hourly.csv "$capture" --generations docs/toolforge_generations.csv --languages docs/toolforge_languages.csv --interfaces docs/toolforge_interfaces.csv --sources docs/toolforge_sources.csv || status=1
+  python3 scripts/toolforge_hourly.py docs/toolforge_hourly.csv "$capture" --generations docs/toolforge_generations.csv --languages docs/toolforge_languages.csv --interfaces docs/toolforge_interfaces.csv --sources docs/toolforge_sources.csv --books docs/toolforge_books.csv || status=1
 else
   echo "::error::Relevé horaire impossible : journaux du webservice Toolforge inaccessibles"
   status=1
 fi
 
-python3 scripts/toolviews_chart.py docs/toolviews.csv docs/stats.md --hourly docs/toolforge_hourly.csv --generations docs/toolforge_generations.csv --languages docs/toolforge_languages.csv --interfaces docs/toolforge_interfaces.csv --sources docs/toolforge_sources.csv || status=1
+python3 scripts/toolviews_chart.py docs/toolviews.csv docs/stats.md --hourly docs/toolforge_hourly.csv --generations docs/toolforge_generations.csv --languages docs/toolforge_languages.csv --interfaces docs/toolforge_interfaces.csv --sources docs/toolforge_sources.csv --books docs/toolforge_books.csv || status=1
 
 files="docs/toolviews.csv docs/stats.md"
 [ -f docs/toolforge_hourly.csv ] && files="$files docs/toolforge_hourly.csv"
@@ -45,6 +45,7 @@ files="docs/toolviews.csv docs/stats.md"
 [ -f docs/toolforge_languages.csv ] && files="$files docs/toolforge_languages.csv"
 [ -f docs/toolforge_interfaces.csv ] && files="$files docs/toolforge_interfaces.csv"
 [ -f docs/toolforge_sources.csv ] && files="$files docs/toolforge_sources.csv"
+[ -f docs/toolforge_books.csv ] && files="$files docs/toolforge_books.csv"
 git add -- $files
 if git diff --cached --quiet; then
   echo "Aucun changement"

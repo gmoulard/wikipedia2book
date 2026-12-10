@@ -86,7 +86,11 @@ xychart-beta
     bar [34764, 33440, 19318, 20191, 37133, 61869, 17479, 45375, 24314]
 ```
 
-## 3. Hits
+## 3. Books / Livres
+
+No data yet. / Pas encore de données.
+
+## 4. Hits
 
 Wikipedia2Book on Toolforge, 2026-11-01 → 2026-12-09: **234305** hits.
 

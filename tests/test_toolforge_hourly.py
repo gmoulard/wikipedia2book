@@ -129,12 +129,20 @@ class RemoteScriptTest(unittest.TestCase):
                 line("2026-11-15T07:03:43+00:00", POD, run="r1", generation=1, stage="download", kind="document", pages=2),
                 line("2026-11-15T07:03:44+00:00", POD, run="r1", generation=1, stage="fetch_image", url="https://example.org/fond.png"),
                 line("2026-11-15T07:04:00+00:00", POD, run="r2", generation=1, stage="download", kind="article", pages=9, url="https://de.wikipedia.org/api/rest_v1/page/pdf/D/a4"),
+                line("2026-11-15T07:04:30+00:00", POD, run="r1", generation=1, at_s=11.0, stage="merge_parts", process="assembly", parts=9, pages=20),
                 line("2026-11-15T07:05:00+00:00", POD, run="r1", generation=1, status="done", duration_s=12.5),
+                line("2026-11-15T07:59:00+00:00", POD, generation=3, at_s=1.0, stage="download", process="server", kind="article", pages=4),
+                line("2026-11-15T07:59:30+00:00", POD, generation=3, at_s=2.0, stage="merge_parts", process="assembly", parts=3, pages=7),
+                line("2026-11-15T08:00:00+00:00", POD, generation=3, status="done", duration_s=2.0),
                 line("2026-11-15T07:20:00+00:00", POD, generation=4, status="done", duration_s=3.0),
                 line("2026-11-15T07:21:00+00:00", POD, generation=5, at_s=0.1, stage="start", process="server"),
                 line("2026-11-15T07:22:00+00:00", POD, run="r1", generation=5, stage="download", kind="article", pages=7, url="https://es.wikipedia.org/api/rest_v1/page/pdf/E/a4"),
                 line("2026-11-14T23:59:00+00:00", "wikipedia2book-old-pod", generation=9, status="aborted", duration_s=1.0),
             ]) + "\n", encoding="utf-8")
+            request = {"format": "wikipedia2book-workspace", "version": 1, "projects": [{
+                "name": "Livre", "cover_image": {"name": "a.png"}, "chapters": [{"title": "C", "level": 2}], "toc_position": "end", "margin_top_mm": 20,
+            }]}
+            (files / "2026-11-15.requests.jsonl").write_text(json.dumps({"uid": "r1-1", "request": request}) + "\n" + "pas du json\n", encoding="utf-8")
             (files / "notes.txt").write_text(line("2026-11-15T07:00:00+00:00", POD, generation=7, status="done") + "\n", encoding="utf-8")
             env = {**os.environ, "PATH": f"{tmp}{os.pathsep}{os.environ['PATH']}", "GENERATIONS_DIR": str(files)}
             result = subprocess.run(["bash", str(ROOT / "scripts" / "toolforge-hourly.sh")], capture_output=True, text=True, env=env, check=True)
@@ -147,6 +155,14 @@ class RemoteScriptTest(unittest.TestCase):
             )
             self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2})
             self.assertEqual(toolforge_hourly.parse_interfaces(result.stdout), {("2026-11-15T07", POD, "es"): (1, 6)})
+            books = toolforge_hourly.parse_books(result.stdout)
+            self.assertEqual(
+                {book: [row[field] for field in toolforge_hourly.BOOK_FIELDS] for book, row in books.items()},
+                {
+                    "r1-1": ["2026-11-15T07", POD, "r1-1", "20", "3", "4", "-", "A4", "-", "cover_image+chapters+subchapters+toc_end+margins"],
+                    "2026-11-15T080000-3": ["2026-11-15T08", POD, "2026-11-15T080000-3", "7", "1", "0", "-", "-", "-", "?"],
+                },
+            )
             self.assertEqual(
                 toolforge_hourly.parse_sources(result.stdout),
                 {
@@ -234,6 +250,40 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn("| Wikipedia | fr | 6 | 60.0 % | 60 |", page)
         self.assertIn("| Wikisource | fr | 2 | 20.0 % | 20 |", page)
         self.assertNotIn("| Web |", page)
+
+    def test_books_merge_keep_known_features(self):
+        text = "BEGIN-BOOKS\n" + f"{POD};2026-11-15T07;r1-1;20;3;1;2;A4;portrait;?\n{POD};2026-11-15T08;r1-2;9;1;0;0;A5;landscape;none\n" + "END-BOOKS\n"
+        captured = toolforge_hourly.parse_books(text)
+        old = {"r1-1": {**captured["r1-1"], "features": "chapters"}, "r0-9": {**captured["r1-2"], "book": "r0-9", "hour": "2026-01-01T00"}}
+        merged = toolforge_hourly.merge_books(old, captured)
+        self.assertEqual(merged["r1-1"]["features"], "chapters")
+        self.assertEqual(merged["r1-2"]["features"], "none")
+        self.assertIn("r0-9", merged)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "books.csv"
+            toolforge_hourly.write_books(path, merged)
+            self.assertEqual(toolforge_hourly.read_books(path), merged)
+        with self.assertRaises(ValueError):
+            toolforge_hourly.parse_books("BEGIN-BOOKS\n" + f"{POD};2026-11-15T07;r1-1;20;3;1;2;A4;portrait;Titre secret\n" + "END-BOOKS\n")
+
+    def test_books_tables(self):
+        def book(name, hour, pages, articles, page_format, orientation, features):
+            return {"hour": hour, "pod": POD, "book": name, "pages": str(pages), "articles": str(articles), "documents": "0", "chapters": "0", "format": page_format, "orientation": orientation, "features": features}
+        books = {
+            "a": book("a", "2026-11-29T07", 30, 3, "A4", "portrait", "chapters+cover_image"),
+            "b": book("b", "2026-11-30T07", 120, 10, "A4", "portrait", "chapters"),
+            "c": book("c", "2026-11-30T08", 2500, 300, "A5", "landscape", "none"),
+            "d": book("d", "2026-11-30T09", 60, 5, "-", "-", "?"),
+        }
+        page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}, {}, {}, books)
+        self.assertIn("| Pages | 4 | 90 | 678 | 30 | 2500 | 2710 |", page)
+        self.assertIn("| Articles | 4 | 8 | 80 | 3 | 300 | 318 |", page)
+        self.assertIn("bar [1, 1, 1, 0, 0, 0, 1]", page)
+        self.assertIn("| A4 portrait | 2 | 66.7 % |", page)
+        self.assertIn("| Chapters / Chapitres | 2 | 66.7 % |", page)
+        self.assertIn("| Cover image / Image de couverture | 1 | 33.3 % |", page)
+        self.assertIn("| Volumes | 0 | 0.0 % |", page)
+        self.assertLess(page.index("## 3. Books / Livres"), page.index("## 4. Hits"))
 
     def test_interface_table(self):
         interfaces = {("2026-11-30T07", POD, "fr"): (3, 30), ("2026-11-29T07", "wikipedia2book-old", "fr"): (1, 10), ("2026-11-30T08", POD, "en"): (1, 7), ("2026-09-01T00", POD, "de"): (9, 9)}
