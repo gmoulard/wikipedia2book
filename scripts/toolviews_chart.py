@@ -187,7 +187,7 @@ def language_table(languages, start, last):
             f"{date.fromisoformat(active[0]):%d/%m/%Y} | {date.fromisoformat(active[-1]):%d/%m/%Y} |"
         )
     return [
-        f"### Statistics by language / Statistiques par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
+        f"### Statistics by language / Statistiques par langue ({(last - date.fromisoformat(start)).days + 1} days / jours)",
         f"{len(pages)} languages / langues. Share of the pages, pages of the last {LANGUAGE_RECENT_DAYS} days, days with at least one page, average pages on those days, first and last day seen.",
         f"Part des pages, pages des {LANGUAGE_RECENT_DAYS} derniers jours, jours avec au moins une page, moyenne de pages ces jours-là, premier et dernier jour vus.",
         "\n".join(rows),
@@ -204,6 +204,7 @@ def languages_sections(languages):
         return []
     last = date.fromisoformat(max(daily))
     days = [last - timedelta(days=i) for i in range(LANGUAGE_DAYS - 1, -1, -1)]
+    days = days[next(i for i, day in enumerate(days) if daily.get(day.isoformat())):]
     start = days[0].isoformat()
     recent = defaultdict(int)
     for (hour, _, language), pages in languages.items():
@@ -216,7 +217,7 @@ def languages_sections(languages):
         shown.append(("other", other))
     total = sum(recent.values())
     return [
-        f"### Pages by language / Pages par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
+        f"### Pages by language / Pages par langue ({len(days)} days / jours)",
         f"{total} pages of Wikimedia articles in finished books since {days[0]}, by language of the article (PDF pages as downloaded, before any change of format). "
         "Imported files are not counted.",
         f"{total} pages d'articles Wikimédia dans les livres terminés depuis le {days[0]:%d/%m/%Y}, par langue de l'article (pages des PDF téléchargés, avant la mise au format). "
@@ -224,7 +225,7 @@ def languages_sections(languages):
         "relevés comme les hits par heure.",
         xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
         *language_table(languages, start, last),
-        f"### Pages history / Historique des pages ({LANGUAGE_DAYS} days / jours)",
+        f"### Pages history / Historique des pages ({len(days)} days / jours)",
         xychart(f"Pages in generated books per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, "Pages", PAGES_COLOR),
     ]
 

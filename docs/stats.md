@@ -45,22 +45,22 @@ xychart-beta
 
 ## 2. Languages / Langues
 
-### Pages by language / Pages par langue (last 62 days / 62 derniers jours)
+### Pages by language / Pages par langue (9 days / jours)
 
-293883 pages of Wikimedia articles in finished books since 2026-10-10, by language of the article (PDF pages as downloaded, before any change of format). Imported files are not counted.
+293883 pages of Wikimedia articles in finished books since 2026-12-02, by language of the article (PDF pages as downloaded, before any change of format). Imported files are not counted.
 
-293883 pages d'articles Wikimédia dans les livres terminés depuis le 10/10/2026, par langue de l'article (pages des PDF téléchargés, avant la mise au format). Les fichiers importés ne sont pas comptés. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge, relevés comme les hits par heure.
+293883 pages d'articles Wikimédia dans les livres terminés depuis le 02/12/2026, par langue de l'article (pages des PDF téléchargés, avant la mise au format). Les fichiers importés ne sont pas comptés. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge, relevés comme les hits par heure.
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#e08a1e"}}}}%%
 xychart-beta
-    title "Pages by language 10/10/2026 - 10/12/2026"
+    title "Pages by language 02/12/2026 - 10/12/2026"
     x-axis ["fr", "en", "de", "pl", "zh", "pt"]
     y-axis "Pages" 0 --> 315827
     bar [274632, 18417, 451, 249, 77, 57]
 ```
 
-### Statistics by language / Statistiques par langue (last 62 days / 62 derniers jours)
+### Statistics by language / Statistiques par langue (9 days / jours)
 
 6 languages / langues. Share of the pages, pages of the last 7 days, days with at least one page, average pages on those days, first and last day seen.
 
@@ -75,15 +75,15 @@ Part des pages, pages des 7 derniers jours, jours avec au moins une page, moyenn
 | zh | 77 | < 0.1 % | 77 | 1 | 77 | 07/12/2026 | 07/12/2026 |
 | pt | 57 | < 0.1 % | 57 | 1 | 57 | 08/12/2026 | 08/12/2026 |
 
-### Pages history / Historique des pages (62 days / jours)
+### Pages history / Historique des pages (9 days / jours)
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#e08a1e"}}}}%%
 xychart-beta
-    title "Pages in generated books per day 10/10/2026 - 10/12/2026"
-    x-axis ["10/10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "1/11", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "24​", "25​", "26​", "27​", "28​", "29​", "30​", "1/12", "2​", "3​", "4​", "5​", "6​", "7​", "8​", "9​", "10​"]
+    title "Pages in generated books per day 02/12/2026 - 10/12/2026"
+    x-axis ["2/12", "3", "4", "5", "6", "7", "8", "9", "10"]
     y-axis "Pages" 0 --> 71150
-    bar [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 34764, 33440, 19318, 20191, 37133, 61869, 17479, 45375, 24314]
+    bar [34764, 33440, 19318, 20191, 37133, 61869, 17479, 45375, 24314]
 ```
 
 ## 3. Hits
