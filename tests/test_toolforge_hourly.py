@@ -166,6 +166,15 @@ class LanguagesTest(unittest.TestCase):
         history = re.search(r"```mermaid\n([^`]*Pages in generated books per day[^`]*)```", page).group(1)
         self.assertIn(" 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14]", history)
 
+    def test_language_table(self):
+        languages = {("2026-11-30T07", POD, "fr"): 10, ("2026-11-30T09", "wikipedia2book-old", "en"): 4, ("2026-11-20T00", POD, "en"): 2, ("2026-11-21T00", POD, "en"): 0, ("2026-09-01T00", POD, "de"): 99, ("2026-11-29T00", POD, "ja"): 1, ("2026-11-29T01", POD, "fr"): 9989}
+        page = toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, languages)
+        self.assertIn("3 languages / langues", page)
+        self.assertIn("| fr | 9999 | 99.9 % | 9999 | 2 | 5000 | 29/11/2026 | 30/11/2026 |", page)
+        self.assertIn("| en | 6 | 0.1 % | 4 | 2 | 3 | 20/11/2026 | 30/11/2026 |", page)
+        self.assertIn("| ja | 1 | < 0.1 % | 1 | 1 | 1 | 29/11/2026 | 29/11/2026 |", page)
+        self.assertNotIn("| de |", page)
+
     def test_no_language_section_without_data(self):
         self.assertNotIn("Pages by language", toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}))
 

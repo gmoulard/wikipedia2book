@@ -36,6 +36,7 @@ PDF_COLOR = "#2e9e44"
 PAGES_COLOR = "#e08a1e"
 LANGUAGE_DAYS = 62
 LANGUAGE_BARS = 15
+LANGUAGE_RECENT_DAYS = 7
 
 
 def xychart(title, labels, values, width, unit="Hits", color=HITS_COLOR):
@@ -154,6 +155,45 @@ def generations_section(generations):
     ]
 
 
+def share(count, total):
+    percent = count * 100 / total
+    return "< 0.1 %" if 0 < percent < 0.05 else f"{percent:.1f} %"
+
+
+def language_table(languages, start, last):
+    pages = defaultdict(int)
+    days = defaultdict(set)
+    recent = defaultdict(int)
+    recent_start = (last - timedelta(days=LANGUAGE_RECENT_DAYS - 1)).isoformat()
+    for (hour, _, language), count in languages.items():
+        day = hour[:10]
+        if day < start or not count:
+            continue
+        pages[language] += count
+        days[language].add(day)
+        if day >= recent_start:
+            recent[language] += count
+    total = sum(pages.values())
+    if not total:
+        return []
+    rows = [
+        "| Language / Langue | Pages | Share / Part | Last 7 days / 7 derniers jours | Active days / Jours actifs | Pages per active day / Pages par jour actif | First day / Premier jour | Last day / Dernier jour |",
+        "|---|--:|--:|--:|--:|--:|---|---|",
+    ]
+    for language, count in sorted(pages.items(), key=lambda item: (-item[1], item[0])):
+        active = sorted(days[language])
+        rows.append(
+            f"| {language} | {count} | {share(count, total)} | {recent[language]} | {len(active)} | {round(count / len(active))} | "
+            f"{date.fromisoformat(active[0]):%d/%m/%Y} | {date.fromisoformat(active[-1]):%d/%m/%Y} |"
+        )
+    return [
+        f"### Statistics by language / Statistiques par langue (last {LANGUAGE_DAYS} days / {LANGUAGE_DAYS} derniers jours)",
+        f"{len(pages)} languages / langues. Share of the pages, pages of the last {LANGUAGE_RECENT_DAYS} days, days with at least one page, average pages on those days, first and last day seen.",
+        f"Part des pages, pages des {LANGUAGE_RECENT_DAYS} derniers jours, jours avec au moins une page, moyenne de pages ces jours-là, premier et dernier jour vus.",
+        "\n".join(rows),
+    ]
+
+
 def languages_sections(languages):
     daily = defaultdict(int)
     by_language = defaultdict(int)
@@ -183,6 +223,7 @@ def languages_sections(languages):
         "Les fichiers importés ne sont pas comptés. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge, "
         "relevés comme les hits par heure.",
         xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
+        *language_table(languages, start, last),
         f"### Pages history / Historique des pages ({LANGUAGE_DAYS} days / jours)",
         xychart(f"Pages in generated books per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, "Pages", PAGES_COLOR),
     ]

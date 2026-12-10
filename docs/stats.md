@@ -60,6 +60,21 @@ xychart-beta
     bar [274632, 18417, 451, 249, 77, 57]
 ```
 
+### Statistics by language / Statistiques par langue (last 62 days / 62 derniers jours)
+
+6 languages / langues. Share of the pages, pages of the last 7 days, days with at least one page, average pages on those days, first and last day seen.
+
+Part des pages, pages des 7 derniers jours, jours avec au moins une page, moyenne de pages ces jours-là, premier et dernier jour vus.
+
+| Language / Langue | Pages | Share / Part | Last 7 days / 7 derniers jours | Active days / Jours actifs | Pages per active day / Pages par jour actif | First day / Premier jour | Last day / Dernier jour |
+|---|--:|--:|--:|--:|--:|---|---|
+| fr | 274632 | 93.4 % | 210394 | 9 | 30515 | 02/12/2026 | 10/12/2026 |
+| en | 18417 | 6.3 % | 14766 | 6 | 3070 | 03/12/2026 | 09/12/2026 |
+| de | 451 | 0.2 % | 385 | 7 | 64 | 03/12/2026 | 09/12/2026 |
+| pl | 249 | 0.1 % | 0 | 1 | 249 | 03/12/2026 | 03/12/2026 |
+| zh | 77 | < 0.1 % | 77 | 1 | 77 | 07/12/2026 | 07/12/2026 |
+| pt | 57 | < 0.1 % | 57 | 1 | 57 | 08/12/2026 | 08/12/2026 |
+
 ### Pages history / Historique des pages (62 days / jours)
 
 ```mermaid
