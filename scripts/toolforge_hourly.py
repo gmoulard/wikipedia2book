@@ -33,9 +33,9 @@ LANGUAGE_KEEP = timedelta(days=63)
 INTERFACE_FIELDS = ["hour", "pod", "language", "generations", "pages"]
 SOURCE_FIELDS = ["hour", "pod", "project", "language", "urls", "pages"]
 SOURCE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(wikipedia|wikisource|wikibooks|wikivoyage|wikiversity|wikiquote|wiktionary|wikinews|commons|web|file);([a-z0-9-]{2,12}|-);(\d+);(\d+)$")
-BOOK_FIELDS = ["hour", "pod", "book", "pages", "articles", "documents", "chapters", "format", "orientation", "features"]
+BOOK_FIELDS = ["hour", "pod", "book", "pages", "articles", "documents", "chapters", "format", "orientation", "features", "twin_s"]
 BOOK_LINE = re.compile(
-    r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([0-9A-Za-z-]{3,40});(\d+);(\d+);(\d+);(\d+|-);([A-Za-z0-9]{1,10}|-);(portrait|landscape|-);([a-z_]+(?:\+[a-z_]+)*|\?)$"
+    r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([0-9A-Za-z-]{3,40});(\d+);(\d+);(\d+);(\d+|-);([A-Za-z0-9]{1,10}|-);(portrait|landscape|-);([a-z_]+(?:\+[a-z_]+)*|\?);(\d+|-)$"
 )
 INTERFACE_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z]{2,3}(?:-[a-z]+)?);(\d+);(\d+)$")
 
@@ -145,7 +145,7 @@ def read_books(path):
     if not path.exists():
         return {}
     with path.open(newline="", encoding="utf-8") as handle:
-        return {row["book"]: row for row in csv.DictReader(handle, delimiter=DELIMITER)}
+        return {row["book"]: {field: row.get(field) or "-" for field in BOOK_FIELDS} for row in csv.DictReader(handle, delimiter=DELIMITER)}
 
 
 def merge_books(rows, captured):
@@ -153,6 +153,8 @@ def merge_books(rows, captured):
     for book, row in captured.items():
         if row["features"] == "?" and book in merged:
             row = {**row, "features": merged[book]["features"]}
+        if row["twin_s"] == "-" and book in merged:
+            row = {**row, "twin_s": merged[book]["twin_s"]}
         merged[book] = row
     return merged
 

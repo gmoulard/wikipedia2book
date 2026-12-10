@@ -531,8 +531,25 @@ def books_section(books):
             "### Features used per month / Fonctions utilisées par mois",
             _table(["Feature / Fonction", *(f"{month} ({len(monthly[month])})" for month in months)], table),
         ]
+    parts += repeated_section(known)
     parts += book_period_tables(rows)
     return parts
+
+
+REPEAT_BUCKETS = [(0, 2, "0-2 s"), (3, 10, "3-10 s"), (11, 60, "11-60 s"), (61, 600, "1-10 min"), (601, None, "> 10 min")]
+
+
+def repeated_section(known):
+    delays = [int(row["twin_s"]) for row in known if row.get("twin_s", "-") not in ("-", None)]
+    if not delays:
+        return []
+    table = [[label, sum(1 for delay in delays if delay >= low and (high is None or delay <= high))] for low, high, label in REPEAT_BUCKETS]
+    return [
+        f"### Repeated generations / Générations répétées ({len(delays)} of {len(known)} books / livres)",
+        "Finished books whose request is identical to the one of the previous generation of the same server process, by time between the two starts.",
+        "Livres terminés dont la demande est identique à celle de la génération précédente du même processus serveur, par écart entre les deux débuts.",
+        _table(["Time between starts / Écart entre les débuts", "Books / Livres"], table),
+    ]
 
 
 def book_period_tables(rows):

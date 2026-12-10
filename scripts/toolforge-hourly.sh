@@ -145,7 +145,8 @@ echo "END-SOURCES"
 echo "BEGIN-BOOKS"
 if [ -d "${GENERATIONS_DIR:-$HOME/generations}" ] && command -v python3 > /dev/null; then
   GENERATIONS_DIR="${GENERATIONS_DIR:-$HOME/generations}" python3 -c '
-import glob, json, os, re
+import glob, hashlib, json, os, re
+from datetime import datetime
 
 directory = os.environ["GENERATIONS_DIR"]
 MARGINS = {"margin_top_mm": 18, "margin_bottom_mm": 18, "margin_inside_mm": 18, "margin_outside_mm": 16}
@@ -185,17 +186,18 @@ def features(request):
     return "+".join(name for name, used in checks if used) or "none"
 
 
-known = {}
+known, digests = {}, {}
 for path in sorted(glob.glob(os.path.join(directory, "????-??-??.requests.jsonl"))):
     with open(path, encoding="utf-8", errors="replace") as handle:
         for line in handle:
             try:
                 entry = json.loads(line)
                 known[entry["uid"]] = features(entry["request"])
+                digests[entry["uid"]] = hashlib.sha256(json.dumps(entry["request"], sort_keys=True).encode("utf-8")).digest()
             except (ValueError, KeyError, IndexError, TypeError, AttributeError):
                 pass
 
-books, current = {}, {}
+books, current, starts = {}, {}, {}
 for path in sorted(glob.glob(os.path.join(directory, "????-??-??.jsonl"))):
     with open(path, encoding="utf-8", errors="replace") as handle:
         for line in handle:
@@ -210,6 +212,11 @@ for path in sorted(glob.glob(os.path.join(directory, "????-??-??.jsonl"))):
             key = (pod, run, generation)
             book = current.setdefault(key, {"articles": 0, "documents": 0})
             meta = event.get("meta")
+            if isinstance(meta, dict) and run:
+                try:
+                    starts[(pod, run, generation)] = datetime.fromisoformat(str(event["at"]))
+                except ValueError:
+                    pass
             if isinstance(meta, dict):
                 book["format"] = meta.get("page_format")
                 book["orientation"] = meta.get("orientation")
@@ -226,7 +233,11 @@ for path in sorted(glob.glob(os.path.join(directory, "????-??-??.jsonl"))):
                     page_format = book.get("format") if isinstance(book.get("format"), str) and re.fullmatch(r"[A-Za-z0-9]{1,10}", book["format"]) else "-"
                     orientation = book.get("orientation") if book.get("orientation") in ("portrait", "landscape") else "-"
                     chapters = book.get("chapters") if isinstance(book.get("chapters"), int) else "-"
-                    books[uid] = ";".join(str(value) for value in (pod, at[:13], uid, book["pages"], book["articles"], book["documents"], chapters, page_format, orientation, known.get(uid, "?")))
+                    twin = "-"
+                    previous = f"{run}-{generation - 1}"
+                    if run and uid in digests and digests.get(previous) == digests[uid] and (pod, run, generation - 1) in starts and (pod, run, generation) in starts:
+                        twin = max(0, round((starts[(pod, run, generation)] - starts[(pod, run, generation - 1)]).total_seconds()))
+                    books[uid] = ";".join(str(value) for value in (pod, at[:13], uid, book["pages"], book["articles"], book["documents"], chapters, page_format, orientation, known.get(uid, "?"), twin))
 for line in sorted(books.values()):
     print(line)
 '
