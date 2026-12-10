@@ -304,6 +304,12 @@ class LanguagesTest(unittest.TestCase):
         self.assertIn("| 2026-11 | 5 | 4 | 1 |", page)
         self.assertNotIn("| de |", page)
 
+    def test_published_page_uses_every_statistics_file(self):
+        update = (ROOT / "scripts" / "update-stats.sh").read_text(encoding="utf-8")
+        chart = re.search(r"python3 scripts/toolviews_chart.py .*", update).group(0).removesuffix(" || status=1")
+        workflow = (ROOT / ".github" / "workflows" / "jekyll-gh-pages.yml").read_text(encoding="utf-8")
+        self.assertIn(chart, workflow)
+
     def test_no_language_section_without_data(self):
         self.assertNotIn("Pages by language", toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}))
 

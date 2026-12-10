@@ -57,7 +57,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Usage statistics page
         run: |
-          python3 scripts/toolviews_chart.py docs/toolviews.csv docs/stats.md --hourly docs/toolforge_hourly.csv --generations docs/toolforge_generations.csv
+          python3 scripts/toolviews_chart.py docs/toolviews.csv docs/stats.md --hourly docs/toolforge_hourly.csv --generations docs/toolforge_generations.csv --languages docs/toolforge_languages.csv --interfaces docs/toolforge_interfaces.csv --sources docs/toolforge_sources.csv --books docs/toolforge_books.csv
       - name: Day of the example PDF
         id: day
         run: echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
