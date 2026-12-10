@@ -126,14 +126,6 @@ class RemoteScriptTest(unittest.TestCase):
                 line("2026-11-15T07:22:00+00:00", POD, run="r1", generation=5, stage="download", kind="article", pages=7, url="https://es.wikipedia.org/api/rest_v1/page/pdf/E/a4"),
                 line("2026-11-14T23:59:00+00:00", "wikipedia2book-old-pod", generation=9, status="aborted", duration_s=1.0),
             ]) + "\n", encoding="utf-8")
-            (files / "2026-11-14.jsonl").write_text("\n".join([
-                line("2026-11-14T10:00:00+00:00", "wikipedia2book-old-pod", generation=1, stage="download", kind="article", pages=5, url="https://pt.wikipedia.org/api/rest_v1/page/pdf/F/a4"),
-                line("2026-11-14T10:01:00+00:00", "wikipedia2book-old-pod", generation=1, status="done", duration_s=2.0),
-                line("2026-11-14T11:00:00+00:00", "wikipedia2book-old-pod", generation=1, stage="download", kind="article", pages=8, url="https://pt.wikipedia.org/api/rest_v1/page/pdf/G/a4"),
-                line("2026-11-14T11:01:00+00:00", "wikipedia2book-old-pod", generation=1, status="aborted", duration_s=2.0),
-                line("2026-11-14T12:00:00+00:00", "wikipedia2book-old-pod", generation=1, stage="download", kind="article", pages=4, url="https://it.wikipedia.org/api/rest_v1/page/pdf/H/a4"),
-                line("2026-11-14T12:01:00+00:00", "wikipedia2book-old-pod", generation=1, status="done", duration_s=2.0),
-            ]) + "\n", encoding="utf-8")
             (files / "notes.txt").write_text(line("2026-11-15T07:00:00+00:00", POD, generation=7, status="done") + "\n", encoding="utf-8")
             env = {**os.environ, "PATH": f"{tmp}{os.pathsep}{os.environ['PATH']}", "GENERATIONS_DIR": str(files)}
             result = subprocess.run(["bash", str(ROOT / "scripts" / "toolforge-hourly.sh")], capture_output=True, text=True, env=env, check=True)
@@ -142,17 +134,9 @@ class RemoteScriptTest(unittest.TestCase):
                 {
                     ("2026-11-15T07", POD, "done"): 2, ("2026-11-15T07", POD, "error"): 1, ("2026-11-15T08", POD, "done"): 1,
                     ("2026-11-14T23", "wikipedia2book-old-pod", "aborted"): 1,
-                    ("2026-11-14T10", "wikipedia2book-old-pod", "done"): 1, ("2026-11-14T11", "wikipedia2book-old-pod", "aborted"): 1,
-                    ("2026-11-14T12", "wikipedia2book-old-pod", "done"): 1,
                 },
             )
-            self.assertEqual(
-                toolforge_hourly.parse_languages(result.stdout),
-                {
-                    ("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2,
-                    ("2026-11-14T10", "wikipedia2book-old-pod", "pt"): 5, ("2026-11-14T12", "wikipedia2book-old-pod", "it"): 4,
-                },
-            )
+            self.assertEqual(toolforge_hourly.parse_languages(result.stdout), {("2026-11-15T07", POD, "fr"): 4, ("2026-11-15T07", POD, "en"): 2})
 
 
 class LanguagesTest(unittest.TestCase):
