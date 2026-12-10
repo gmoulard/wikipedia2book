@@ -193,7 +193,8 @@ for path in sorted(glob.glob(os.path.join(directory, "????-??-??.requests.jsonl"
             try:
                 entry = json.loads(line)
                 known[entry["uid"]] = features(entry["request"])
-                digests[entry["uid"]] = hashlib.sha256(json.dumps(entry["request"], sort_keys=True).encode("utf-8")).digest()
+                book = {key: value for key, value in entry["request"]["projects"][0].items() if key not in ("id", "created_at", "updated_at")}
+                digests[entry["uid"]] = hashlib.sha256(json.dumps(book, sort_keys=True).encode("utf-8")).digest()
             except (ValueError, KeyError, IndexError, TypeError, AttributeError):
                 pass
 

@@ -143,7 +143,7 @@ class RemoteScriptTest(unittest.TestCase):
                 "name": "Livre", "cover_image": {"name": "a.png"}, "chapters": [{"title": "C", "level": 2}], "toc_position": "end", "margin_top_mm": 20,
             }]}
             (files / "2026-11-15.requests.jsonl").write_text(
-                json.dumps({"uid": "r1-1", "request": request}) + "\n" + "pas du json\n" + json.dumps({"uid": "r1-2", "request": request}) + "\n", encoding="utf-8"
+                json.dumps({"uid": "r1-1", "request": request}) + "\n" + "pas du json\n" + json.dumps({"uid": "r1-2", "request": {**request, "projects": [{**request["projects"][0], "id": "autre", "created_at": "2026-11-15T07:00:02Z"}]}}) + "\n", encoding="utf-8"
             )
             with (files / "2026-11-15.jsonl").open("a", encoding="utf-8") as handle:
                 handle.write("\n".join([
