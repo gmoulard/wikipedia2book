@@ -494,16 +494,19 @@ class PdfFromSourceTest(unittest.TestCase):
         self.assertTrue(project.unassigned_first)
         self.assertEqual(project.book_title, "Cosmologie")
 
-    def test_single_wikibooks_source_keeps_its_pdf_version(self):
+    def test_wikibooks_book_with_a_pdf_version_is_that_file(self):
         FakeClient.pdf_version = "https://fr.wikibooks.org/wiki/Fichier:Cosmologie-fr.pdf"
         project, _ = self.project(source="b:Cosmologie", summary="1")
-        self.assertEqual(project.source_pdf.url, FakeClient.pdf_version)
-        self.assertEqual(set(project.source_pdf.keys), {article.key for article in project.main_articles})
+        self.assertEqual(project.main_articles, [])
+        self.assertEqual([(d.title, d.kind, d.url, d.pdf_version) for d in project.uploaded_documents], [("Cosmologie", "pdf", FakeClient.pdf_version, True)])
+        self.assertEqual(project.book_title, "Cosmologie")
 
-    def test_pdf_version_is_dropped_with_other_sources(self):
+    def test_pdf_version_keeps_its_place_among_other_sources(self):
         FakeClient.pdf_version = "https://fr.wikibooks.org/wiki/Fichier:Cosmologie-fr.pdf"
-        project, _ = self.project(source=["b:Cosmologie", "Chat"])
-        self.assertIsNone(project.source_pdf)
+        project, _ = self.project(source=["b:Cosmologie", "Chat", "b:Cosmologie"])
+        self.assertEqual([a.title for a in project.main_articles], ["Chat"])
+        self.assertEqual(len(project.uploaded_documents), 1)
+        self.assertEqual(project.article_order, [project.uploaded_documents[0].key, project.main_articles[0].key])
 
     def test_palette_source(self):
         FakeClient.pages = {"Modèle:Palette Théobald": ("Modèle:Palette Théobald", 10)}

@@ -69,12 +69,15 @@ class UploadedDocument(BaseModel):
     mime_type: str = Field(default="", max_length=100)
     data_base64: str | None = Field(default=None, min_length=1, max_length=30_000_000)
     url: str | None = Field(default=None, max_length=2048, pattern=REMOTE_URL)
+    pdf_version: bool = False
     selected: bool = True
 
     @model_validator(mode="after")
     def single_source(self) -> "UploadedDocument":
         if self.kind == "html" and self.url is None:
             raise ValueError("Une page web est donnée par son adresse (url), jamais par son contenu.")
+        if self.pdf_version and (self.kind != "pdf" or self.url is None):
+            raise ValueError("La version PDF d’un livre est un fichier PDF donné par son adresse (url).")
         _one_source(self.data_base64, self.url, self.mime_type)
         return self
 
@@ -112,11 +115,6 @@ class BookChapter(BaseModel):
     description: str = Field(default="", max_length=2000)
     level: int = Field(default=1, ge=1, le=3)
     article_keys: list[str] = Field(default_factory=list)
-
-
-class SourcePdf(BaseModel):
-    url: str = Field(min_length=1, max_length=2048, pattern=r"^https://")
-    keys: list[str] = Field(min_length=1, max_length=2000)
 
 
 class Project(BaseModel):
@@ -162,7 +160,6 @@ class Project(BaseModel):
     cover_page: bool = True
     license_page: bool = True
     back_cover_page: bool = True
-    source_pdf: SourcePdf | None = None
     created_at: datetime = Field(default_factory=utc_now)
     updated_at: datetime = Field(default_factory=utc_now)
 

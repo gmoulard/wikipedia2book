@@ -143,7 +143,7 @@ function normalizeProject(input) {
     book_title: '', book_subtitle: '', book_author: '', introduction: '', conclusion: '', cover_image: null, back_image: null, cover_color: null, cover_text_color: null, cover_font: 'serif', back_color: null, cover_logo: true, back_logo: false,
     page_format: 'A4', custom_width_mm: 148, custom_height_mm: 210, orientation: 'portrait',
     margin_top_mm: 18, margin_bottom_mm: 18, margin_inside_mm: 18, margin_outside_mm: 16,
-    margin_binding_mm: 0, article_order: [], chapters: [], toc_position: 'start', volume_breaks: [], unassigned_first: false, table_of_contents: true, page_numbers: true, cover_page: true, license_page: true, back_cover_page: true, source_pdf: null, ...input,
+    margin_binding_mm: 0, article_order: [], chapters: [], toc_position: 'start', volume_breaks: [], unassigned_first: false, table_of_contents: true, page_numbers: true, cover_page: true, license_page: true, back_cover_page: true, ...input,
   };
   project.main_articles = [...project.main_articles, ...project.discovered_articles.filter((a) => a.selected)];
   project.discovered_articles = project.discovered_articles.filter((a) => !a.selected);
@@ -984,21 +984,33 @@ async function addSubpageBook(resolved) {
   else if (choice === 'book-summary') await importResolvedBook(resolved, withSummary(resolved.book, resolved.article));
 }
 
-// NE PAS retenir la version PDF d'un livre ajouté à un livre déjà commencé : elle ne sert que quand ce livre est la seule source (choix de l'utilisateur), le serveur vérifie ensuite que la sélection n'a pas changé (source_pdf.keys).
+// NE PAS importer les pages d'un livre qui a une version PDF : c'est ce fichier qui entre dans le livre (choix de l'utilisateur), donné tel quel par le serveur quand le livre n'est fait que de versions PDF.
 async function importResolvedBook(resolved, book) {
-  const empty = !activeArticles().length && !(state.project.uploaded_documents || []).length;
-  await importBook(book, resolved.book_title, resolved.article);
-  if (!resolved.pdf_version || !empty) return;
-  queueSave({ source_pdf: { url: resolved.pdf_version, keys: selectedArticles().map(articleKey) } });
+  if (!resolved.pdf_version) {
+    await importBook(book, resolved.book_title, resolved.article);
+    return;
+  }
+  if (!pushPdfVersion(resolved)) throw new Error(t('sources.alreadyInBook'));
+  setQuery('');
+  $('#searchResults').hidden = true;
   const link = `<a href="${escapeHtml(safeUrl(resolved.pdf_version))}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('sources.pdfVersionLink'))}</a>`;
-  $('#entryHint').innerHTML += ` ${t('sources.pdfVersionHint', { link })}`;
+  $('#entryHint').innerHTML = t('sources.pdfVersionHint', { link });
+  showToast(t('org.docAddedToast', { n: 1 }));
 }
 
-function sourcePdfApplies() {
-  const source = state.project.source_pdf;
-  if (!source) return false;
-  const keys = new Set(selectedArticles().map(articleKey));
-  return keys.size === source.keys.length && source.keys.every((key) => keys.has(key));
+function pushPdfVersion(resolved) {
+  const empty = !selectedArticles().length;
+  const order = orderedSelectedArticles().map(articleKey);
+  const document = { id: crypto.randomUUID(), title: (resolved.book_title || resolved.article.title).slice(0, 300), kind: 'pdf', mime_type: '', url: resolved.pdf_version, pdf_version: true, selected: true };
+  if (!pushDocument(document)) return false;
+  state.project.article_order = [...order, articleKey(document)];
+  if (empty && resolved.book_title && !state.project.book_title) {
+    state.project.name = resolved.book_title.slice(0, 120);
+    state.project.book_title = resolved.book_title.slice(0, 200);
+  }
+  queueSave({ article_order: state.project.article_order, name: state.project.name, book_title: state.project.book_title });
+  renderWorkspace();
+  return true;
 }
 
 async function pushArticle(article) {
@@ -1130,6 +1142,10 @@ async function addSourceList(lines) {
           if (await pushArticle(resolved.article)) added += 1; else already += 1;
         } else if (resolved.kind === 'book' || resolved.kind === 'subpages' || resolved.kind === 'palette') {
           const choice = resolved.kind === 'subpages' ? await chooseSubpageBook(resolved) : 'book';
+          if (resolved.pdf_version && choice !== 'page' && choice !== 'cancel') {
+            if (pushPdfVersion(resolved)) added += 1; else already += 1;
+            continue;
+          }
           const articles = { book: resolved.book.articles, 'book-summary': [resolved.article, ...resolved.book.articles], page: [resolved.article] }[choice] || [];
           for (const article of articles) {
             if (await pushArticle(article)) added += 1; else already += 1;
@@ -1547,7 +1563,7 @@ async function exportPdf() {
   showPdfProgress(null);
   state.missingPages = new Map();
   try {
-    let volumes = sourcePdfApplies() ? null : bookVolumes();
+    let volumes = bookVolumes();
     if (!volumes) {
       try {
         downloadPdf(await generatePdf(state.project), bookFileName(state.project));

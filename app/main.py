@@ -94,7 +94,7 @@ from app.request_limits import Alerts, ClosingStreamingResponse, GenerationLimit
 from app import wikipedia_api
 from app.json_source import JsonSourceError, download, fetch_project, project_from_payload
 from app.html_document import HTML_TYPES, html_for_print, without_styles
-from app.volumes import book_volumes, volume_project
+from app.volumes import book_volumes, content_slots, volume_project
 from app.models import (
     Article,
     ArticleRequest,
@@ -107,7 +107,6 @@ from app.models import (
     ProjectExplorationRequest,
     SourceRequest,
     Site,
-    SourcePdf,
     SourceResolution,
     UploadedDocument,
     VolumePlan,
@@ -1103,41 +1102,52 @@ def parse_source_line(line: str, default_language: str) -> tuple[str, str, Site]
     return text, language or default_language, site or "wikipedia"
 
 
+def pdf_version_document(resolved: SourceResolution) -> UploadedDocument:
+    return UploadedDocument(title=(resolved.book_title or resolved.article.title)[:300], kind="pdf", url=resolved.pdf_version, pdf_version=True)
+
+
 async def project_from_sources(sources: list[str], wiki_language: str, with_summary: bool) -> Project:
     articles: list[Article] = []
+    documents: dict[str, UploadedDocument] = {}
+    order: list[str] = []
     chapters: list[BookChapter] = []
     names: list[str] = []
     subtitle = ""
-    pdf_versions: list[str] = []
     lines = [(line, parsed) for line in sources if (parsed := parse_source_line(line, wiki_language)) is not None]
     async with MediaWikiClient() as client:
         for line, parsed in lines:
             resolved = await _resolve_source(client, *parsed)
-            pdf_versions.append(resolved.pdf_version)
             if resolved.kind == "search":
                 raise MediaWikiPageNotFound(f"Aucune page ne correspond exactement à « {line.strip()} ».")
+            if resolved.pdf_version:
+                document = documents.setdefault(resolved.pdf_version, pdf_version_document(resolved))
+                order.append(document.key)
+                names.append(resolved.book_title)
+                continue
             if resolved.kind == "article":
                 articles.append(resolved.article)
+                order.append(resolved.article.key)
                 continue
-            if resolved.kind == "subpages" and with_summary:
-                articles.append(resolved.article)
-            articles.extend(resolved.book.articles)
+            pages = ([resolved.article] if resolved.kind == "subpages" and with_summary else []) + resolved.book.articles
+            articles.extend(pages)
+            order.extend(article.key for article in pages)
             chapters.extend(resolved.book.chapters)
             names.append(resolved.book_title)
             subtitle = subtitle or resolved.book.subtitle
     unique = list({article.key: article for article in articles}.values())
-    if not unique:
+    if not unique and not documents:
         raise ValueError("Aucune page à mettre dans le livre.")
     in_chapters = {key for chapter in chapters for key in chapter.article_keys}
     name = names[0] if len(names) == 1 else ""
     return Project(
-        name=(name or unique[0].title)[:120],
+        name=(name or (unique or list(documents.values()))[0].title)[:120],
         book_title=name[:200],
         book_subtitle=subtitle[:300],
         main_articles=unique,
+        uploaded_documents=list(documents.values()),
+        article_order=list(dict.fromkeys(order)),
         chapters=chapters,
-        unassigned_first=bool(chapters) and unique[0].key not in in_chapters,
-        source_pdf=SourcePdf(url=pdf_versions[0], keys=[article.key for article in unique]) if len(pdf_versions) == 1 and pdf_versions[0] else None,
+        unassigned_first=bool(chapters) and order[0] not in in_chapters,
     )
 
 
@@ -1198,26 +1208,17 @@ async def explore_project(payload: ProjectExplorationRequest) -> Project:
     return project
 
 
-def _chosen_items(project: Project) -> list[Article | UploadedDocument]:
-    return [item for item in project.main_articles + project.discovered_articles + project.uploaded_documents if item.selected]
-
-
-# NE PAS restituer la version PDF dès que le livre en a une : seulement quand le livre contient exactement les pages importées avec elle (rien d'ajouté, rien de retiré), sinon le PDF ne serait plus celui que l'utilisateur a composé.
-def source_pdf_url(project: Project, selected: list[Article | UploadedDocument]) -> str | None:
-    source = project.source_pdf
-    if source is None or {item.key for item in selected} != set(source.keys):
+# NE PAS donner tels quels des livres mêlés à d'autres pages : seul un livre fait uniquement de versions PDF de Wikilivres est assemblé sans couverture, table des matières ni numéros (choix de l'utilisateur) ; sinon chaque version PDF est un document du livre, numéroté et dans la table des matières.
+def pdf_versions_only(project: Project, selected: list[Article | UploadedDocument]) -> list[UploadedDocument] | None:
+    if not all(isinstance(item, UploadedDocument) and item.pdf_version for item in selected):
         return None
-    if wikimedia_file_page(source.url) is None:
-        raise HTTPException(status_code=422, detail=f"La version PDF du livre doit être une page de fichier Wikimédia : {source.url}")
-    return source.url
+    return [slot.item for slot in content_slots(project, selected) if slot.kind == "article"]
 
 
 def _selected_items(project: Project) -> list[Article | UploadedDocument]:
-    selected = _chosen_items(project)
+    selected = [item for item in project.main_articles + project.discovered_articles + project.uploaded_documents if item.selected]
     if not selected:
         raise HTTPException(status_code=400, detail="Sélectionnez au moins un article avant l’export.")
-    if source_pdf_url(project, selected):
-        return selected
     articles = sum(isinstance(item, Article) for item in selected)
     if ARTICLE_LIMIT is not None and articles > ARTICLE_LIMIT:
         raise HTTPException(status_code=413, detail={
@@ -1568,9 +1569,9 @@ async def build_book_pdf(project: Project, selected: list[Article | UploadedDocu
                 yield admission
         if admitted.waited_s >= 1:
             record.stage("memory_wait", "server", _memory_snapshot(), reason="generation", waited_s=round(admitted.waited_s, 1), reserved_bytes=admitted.amount)
-        source_pdf = source_pdf_url(project, selected)
+        pdf_versions = pdf_versions_only(project, selected)
         with tempfile.TemporaryDirectory(prefix=TEMPORARY_PREFIX) as workdir:
-            events = _source_pdf_book(source_pdf, Path(workdir), record) if source_pdf else _build_book_pdf(project, selected, language, Path(workdir), record)
+            events = _pdf_versions_book(pdf_versions, Path(workdir), record) if pdf_versions else _build_book_pdf(project, selected, language, Path(workdir), record)
             try:
                 async for event in events:
                     if event["type"] == "done":
@@ -1608,32 +1609,59 @@ async def _admitted(gate: ResourceGate, amount: int):
     yield task.result()
 
 
-# NE PAS recomposer ni compléter ce fichier (couverture, table des matières, licence, numéros, format) : l'utilisateur veut la version PDF du livre telle que Wikilivres la publie.
-async def _source_pdf_book(url: str, workdir: Path, record: "GenerationRecord"):
-    yield {"type": "progress", "step": 1, "total": 2, "code": "fetch_pdf_version", "title": wikimedia_file_page(url)[1]}
-    reservations: list[Reservation] = []
-    try:
-        for gate, amount, reason in ((DISK_GATE, DOWNLOAD_DISK_BYTES, "disk"), (MEMORY_GATE, DOWNLOAD_RESERVE_BYTES, "download")):
-            async for admission in _admitted(gate, amount):
+# NE PAS recomposer ni compléter ces fichiers (couverture, table des matières, licence, numéros, format) : l'utilisateur veut les versions PDF des livres telles que Wikilivres les publie, une seule rendue octet pour octet, plusieurs mises bout à bout.
+async def _pdf_versions_book(documents: list[UploadedDocument], workdir: Path, record: "GenerationRecord"):
+    total = len(documents) + (2 if len(documents) > 1 else 1)
+    paths: list[Path] = []
+    for index, document in enumerate(documents):
+        yield {"type": "progress", "step": index + 1, "total": total, "code": "fetch_pdf_version", "title": document.title}
+        reservations: list[Reservation] = []
+        try:
+            for gate, amount, reason in ((DISK_GATE, DOWNLOAD_DISK_BYTES, "disk"), (MEMORY_GATE, DOWNLOAD_RESERVE_BYTES, "download")):
+                async for admission in _admitted(gate, amount):
+                    if isinstance(admission, Reservation):
+                        reservations.append(admission)
+                        if admission.waited_s >= 1:
+                            record.stage("memory_wait", "server", _memory_snapshot(), reason=reason, waited_s=round(admission.waited_s, 1), reserved_bytes=admission.amount)
+                    else:
+                        yield admission
+            started_at = time.monotonic()
+            data, _ = await fetch_remote_file(document.url, {"application/pdf"}, DOCUMENT_FILE_BYTES, "la version PDF du livre")
+            if data[:5] != b"%PDF-":
+                raise RemoteFileError(f"La version PDF du livre n’est pas un fichier PDF valide : {document.url}")
+            path = workdir / f"book-{index}.pdf"
+            await asyncio.to_thread(path.write_bytes, data)
+            paths.append(path)
+            record.stage("download", "server", _memory_snapshot(), url=document.url, kind="document", download_s=round(time.monotonic() - started_at, 2), size_bytes=len(data))
+            del data
+        finally:
+            for reservation in reservations:
+                reservation.release()
+    path = paths[0]
+    if len(paths) > 1:
+        yield {"type": "progress", "step": len(documents) + 1, "total": total, "code": "merge_pdf_versions"}
+        sizes = sum(part.stat().st_size for part in paths)
+        disk = memory = None
+        try:
+            async for admission in _admitted(DISK_GATE, assembly_disk_reserve(sizes)):
                 if isinstance(admission, Reservation):
-                    reservations.append(admission)
-                    if admission.waited_s >= 1:
-                        record.stage("memory_wait", "server", _memory_snapshot(), reason=reason, waited_s=round(admission.waited_s, 1), reserved_bytes=admission.amount)
+                    disk = admission
                 else:
                     yield admission
-        started_at = time.monotonic()
-        data, _ = await fetch_remote_file(url, {"application/pdf"}, DOCUMENT_FILE_BYTES, "la version PDF du livre")
-        if data[:5] != b"%PDF-":
-            raise RemoteFileError(f"La version PDF du livre n’est pas un fichier PDF valide : {url}")
-        path = workdir / "book.pdf"
-        await asyncio.to_thread(path.write_bytes, data)
-        size = len(data)
-        del data
-        record.stage("download", "server", _memory_snapshot(), url=url, kind="document", download_s=round(time.monotonic() - started_at, 2), size_bytes=size)
-    finally:
-        for reservation in reservations:
-            reservation.release()
-    yield {"type": "done", "path": path, "size": size}
+            async for admission in _admitted(MEMORY_GATE, assembly_reserve(sizes, 0)):
+                if isinstance(admission, Reservation):
+                    memory = admission
+                else:
+                    yield admission
+            path = workdir / "book.pdf"
+            started_at = time.monotonic()
+            await asyncio.to_thread(merge_files, paths, path)
+            record.stage("merge_parts", "server", _memory_snapshot(), parts=len(paths), merge_s=round(time.monotonic() - started_at, 2), size_bytes=path.stat().st_size)
+        finally:
+            for reservation in (disk, memory):
+                if reservation is not None:
+                    reservation.release()
+    yield {"type": "done", "path": path, "size": path.stat().st_size}
 
 
 def _page_count(pdf_data: bytes) -> int:
@@ -2074,10 +2102,6 @@ VOLUME_QUERY = Query(default=None, ge=1, le=1000)
 
 def _volume_of(project: Project, volume: int | None) -> Project:
     if volume is None:
-        return project
-    if source_pdf_url(project, _chosen_items(project)):
-        if volume > 1:
-            raise HTTPException(status_code=422, detail=f"Ce livre compte 1 volume(s) : le volume {volume} n’existe pas.")
         return project
     volumes = book_volumes(project, ARTICLE_LIMIT)
     if not volumes:
