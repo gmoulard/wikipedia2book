@@ -751,6 +751,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.16.4 | 2026-12-02 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.17.0 | 2026-12-03 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.19.0 | 2026-12-06 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.21.0 | 2026-12-11 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -788,6 +789,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Passage du 2026-12-02 dans le workflow, version 1.16.4 (commit `4c4aaf6` : recadrage des images de fond à l'import, suivi des générations conservé entre pods et redémarrages), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* 21 à 24 % sous la référence ; les temps totaux de `200-pages` (+21 %) et `livre-reference-images` (+29 %) viennent de Wikipédia (7,7 s et 4,5 s de téléchargement).
   * Passage du 2026-12-03 dans le workflow, version 1.17.0 (commit `90d59c7` : interface, pages générées du PDF et aide en huit nouvelles langues), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de +1 à +14 % par rapport à la référence ; les écarts du temps total (+229 % pour 50 pages, +239 % pour le livre de référence) viennent du téléchargement chez Wikipédia, la version ne touche pas l'assemblage du PDF.
   * Passage du 2026-12-06 dans le workflow, version 1.19.0 (commit `f717e97` : description et niveau des chapitres, glisser-déposer tactile, couverture « Volume n sur total »), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* 33 à 42 % sous la référence ; les écarts du temps total (+175 % pour 50 pages, +160 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
+  * Passage du 2026-12-11 dans le workflow, version 1.21.0 (commit `12a68ea` : version PDF d'un livre de Wikilivres restituée telle quelle), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 0 à 11 % sous la référence ; les écarts du temps total (+280 % pour 50 pages, +208 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
 
 ### 1.12 Test aux limites
 
