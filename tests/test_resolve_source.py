@@ -38,6 +38,7 @@ class FakeClient:
     calls = []
     fail = False
     subpage_book = WikipediaBook(subtitle="", chapters=[])
+    pdf_version = ""
 
     async def __aenter__(self):
         return self
@@ -66,6 +67,10 @@ class FakeClient:
     async def get_wikitext(self, title, language, site="wikipedia"):
         FakeClient.calls.append(("wikitext", title, language, site))
         return FakeClient.wikitext
+
+    async def get_pdf_version(self, title, language, site):
+        FakeClient.calls.append(("pdf_version", title, language, site))
+        return FakeClient.pdf_version
 
     async def search(self, query, language, limit, site="wikipedia"):
         FakeClient.calls.append(("search", query, language, site))
@@ -134,6 +139,7 @@ class ResolveSourceTest(unittest.TestCase):
         FakeClient.fail = False
         FakeClient.subpage_book = WikipediaBook(subtitle="", chapters=[])
         FakeClient.wikitext = ""
+        FakeClient.pdf_version = ""
         self.patch = patch.object(main, "MediaWikiClient", FakeClient)
         self.patch.start()
         self.client = TestClient(main.app)
@@ -346,6 +352,30 @@ class ResolveSourceTest(unittest.TestCase):
         self.assertEqual([c["title"] for c in body["book"]["chapters"]], ["Bases", "Modules"])
         self.assertEqual(body["book"]["chapters"][0]["article_keys"], ["wikibooks:fr:title:programmation python/variables", "wikibooks:fr:title:programmation python/boucles"])
 
+    def test_wikibooks_table_of_contents_gives_its_pdf_version(self):
+        FakeClient.pages = {"Cosmologie": ("Cosmologie", 0)}
+        FakeClient.subpage_book = WikipediaBook(subtitle="", chapters=[("", ["Cosmologie/Univers", "Cosmologie/Étoiles"])])
+        FakeClient.pdf_version = "https://fr.wikibooks.org/wiki/Fichier:Cosmologie-fr.pdf"
+        body = self.resolve("https://fr.wikibooks.org/wiki/Cosmologie").json()
+        self.assertEqual((body["kind"], body["pdf_version"]), ("subpages", FakeClient.pdf_version))
+        self.assertIn(("pdf_version", "Cosmologie", "fr", "wikibooks"), FakeClient.calls)
+
+    def test_printable_version_gives_the_pdf_version_of_its_book(self):
+        title = "Hélices/Version imprimable"
+        FakeClient.pages = {title: (title, 0)}
+        FakeClient.wikitext = "{{:Hélices/Rappels}}\n{{:Hélices/Calculs}}"
+        FakeClient.pdf_version = "https://fr.wikibooks.org/wiki/Fichier:H%C3%A9lices-fr.pdf"
+        body = self.resolve("https://fr.wikibooks.org/wiki/H%C3%A9lices/Version_imprimable").json()
+        self.assertEqual((body["kind"], body["pdf_version"]), ("book", FakeClient.pdf_version))
+        self.assertIn(("pdf_version", "Hélices", "fr", "wikibooks"), FakeClient.calls)
+
+    def test_wikisource_work_has_no_pdf_version(self):
+        FakeClient.pages = {"Les Misérables": ("Les Misérables", 0)}
+        FakeClient.subpage_book = WikipediaBook(subtitle="", chapters=[("", ["Les Misérables/Tome 1", "Les Misérables/Tome 2"])])
+        body = self.resolve("https://fr.wikisource.org/wiki/Les_Mis%C3%A9rables").json()
+        self.assertEqual((body["kind"], body["pdf_version"]), ("subpages", ""))
+        self.assertFalse([call for call in FakeClient.calls if call[0] == "pdf_version"])
+
     def test_palette_url_adds_its_articles_with_its_groups_as_chapters(self):
         FakeClient.pages = {"Modèle:Palette Théobald": ("Modèle:Palette Théobald", 10)}
         body = self.resolve("https://fr.wikipedia.org/wiki/Mod%C3%A8le:Palette_Th%C3%A9obald").json()
@@ -424,6 +454,7 @@ class PdfFromSourceTest(unittest.TestCase):
         FakeClient.calls = []
         FakeClient.fail = False
         FakeClient.subpage_book = WikipediaBook(subtitle="", chapters=[("Bases", ["Cosmologie/Univers", "Cosmologie/Étoiles"]), ("Suite", ["Cosmologie/Galaxies"])])
+        FakeClient.pdf_version = ""
         self.patches = [
             patch.object(main, "MediaWikiClient", FakeClient),
             patch.object(main, "_create_pdf_response", AsyncMock(return_value=Response(b"%PDF-1.7", media_type="application/pdf"))),
@@ -462,6 +493,17 @@ class PdfFromSourceTest(unittest.TestCase):
         self.assertEqual(len(project.main_articles), 4)
         self.assertTrue(project.unassigned_first)
         self.assertEqual(project.book_title, "Cosmologie")
+
+    def test_single_wikibooks_source_keeps_its_pdf_version(self):
+        FakeClient.pdf_version = "https://fr.wikibooks.org/wiki/Fichier:Cosmologie-fr.pdf"
+        project, _ = self.project(source="b:Cosmologie", summary="1")
+        self.assertEqual(project.source_pdf.url, FakeClient.pdf_version)
+        self.assertEqual(set(project.source_pdf.keys), {article.key for article in project.main_articles})
+
+    def test_pdf_version_is_dropped_with_other_sources(self):
+        FakeClient.pdf_version = "https://fr.wikibooks.org/wiki/Fichier:Cosmologie-fr.pdf"
+        project, _ = self.project(source=["b:Cosmologie", "Chat"])
+        self.assertIsNone(project.source_pdf)
 
     def test_palette_source(self):
         FakeClient.pages = {"Modèle:Palette Théobald": ("Modèle:Palette Théobald", 10)}

@@ -106,6 +106,7 @@ from app.models import (
     ProjectExplorationRequest,
     SourceRequest,
     Site,
+    SourcePdf,
     SourceResolution,
     UploadedDocument,
     VolumePlan,
@@ -1033,7 +1034,8 @@ async def _resolve_source(client: MediaWikiClient, text: str, default_language: 
             subpage_book = await client.get_subpage_book(title, language, site)
             if sum(len(pages) for _, pages in subpage_book.chapters) >= SUBPAGE_BOOK_MIN:
                 return SourceResolution(
-                    kind="subpages", article=article, book=_book_import(subpage_book, language, site), book_title=_book_name(title)
+                    kind="subpages", article=article, book=_book_import(subpage_book, language, site), book_title=_book_name(title),
+                    pdf_version=await client.get_pdf_version(title, language, site) if site == "wikibooks" else "",
                 )
         return SourceResolution(kind="article", article=article)
     if namespace == TEMPLATE_NAMESPACE:
@@ -1057,12 +1059,16 @@ async def _printable_version(client: MediaWikiClient, title: str, language: str)
         if book.chapters:
             printable = Article(title=title, language=language, site="wikibooks", url=article_url(language, title, "wikibooks"), selected=True)
             return SourceResolution(
-                kind="book", article=printable, book=_book_import(book, language, "wikibooks"), book_title=printable_wikitext_title(content) or _book_name(summary_title)
+                kind="book", article=printable, book=_book_import(book, language, "wikibooks"), book_title=printable_wikitext_title(content) or _book_name(summary_title),
+                pdf_version=await client.get_pdf_version(summary_title, language, "wikibooks"),
             )
     summary = Article(title=summary_title, language=language, site="wikibooks", url=article_url(language, summary_title, "wikibooks"), selected=True)
     subpage_book = await client.get_subpage_book(summary_title, language, "wikibooks")
     if sum(len(pages) for _, pages in subpage_book.chapters) >= SUBPAGE_BOOK_MIN:
-        return SourceResolution(kind="subpages", article=summary, book=_book_import(subpage_book, language, "wikibooks"), book_title=_book_name(summary_title))
+        return SourceResolution(
+            kind="subpages", article=summary, book=_book_import(subpage_book, language, "wikibooks"), book_title=_book_name(summary_title),
+            pdf_version=await client.get_pdf_version(summary_title, language, "wikibooks"),
+        )
     return None
 
 
@@ -1100,12 +1106,12 @@ async def project_from_sources(sources: list[str], wiki_language: str, with_summ
     chapters: list[BookChapter] = []
     names: list[str] = []
     subtitle = ""
+    pdf_versions: list[str] = []
+    lines = [(line, parsed) for line in sources if (parsed := parse_source_line(line, wiki_language)) is not None]
     async with MediaWikiClient() as client:
-        for line in sources:
-            parsed = parse_source_line(line, wiki_language)
-            if parsed is None:
-                continue
+        for line, parsed in lines:
             resolved = await _resolve_source(client, *parsed)
+            pdf_versions.append(resolved.pdf_version)
             if resolved.kind == "search":
                 raise MediaWikiPageNotFound(f"Aucune page ne correspond exactement à « {line.strip()} ».")
             if resolved.kind == "article":
@@ -1129,6 +1135,7 @@ async def project_from_sources(sources: list[str], wiki_language: str, with_summ
         main_articles=unique,
         chapters=chapters,
         unassigned_first=bool(chapters) and unique[0].key not in in_chapters,
+        source_pdf=SourcePdf(url=pdf_versions[0], keys=[article.key for article in unique]) if len(pdf_versions) == 1 and pdf_versions[0] else None,
     )
 
 
@@ -1189,14 +1196,26 @@ async def explore_project(payload: ProjectExplorationRequest) -> Project:
     return project
 
 
+def _chosen_items(project: Project) -> list[Article | UploadedDocument]:
+    return [item for item in project.main_articles + project.discovered_articles + project.uploaded_documents if item.selected]
+
+
+# NE PAS restituer la version PDF dès que le livre en a une : seulement quand le livre contient exactement les pages importées avec elle (rien d'ajouté, rien de retiré), sinon le PDF ne serait plus celui que l'utilisateur a composé.
+def source_pdf_url(project: Project, selected: list[Article | UploadedDocument]) -> str | None:
+    source = project.source_pdf
+    if source is None or {item.key for item in selected} != set(source.keys):
+        return None
+    if wikimedia_file_page(source.url) is None:
+        raise HTTPException(status_code=422, detail=f"La version PDF du livre doit être une page de fichier Wikimédia : {source.url}")
+    return source.url
+
+
 def _selected_items(project: Project) -> list[Article | UploadedDocument]:
-    selected = [
-        item
-        for item in project.main_articles + project.discovered_articles + project.uploaded_documents
-        if item.selected
-    ]
+    selected = _chosen_items(project)
     if not selected:
         raise HTTPException(status_code=400, detail="Sélectionnez au moins un article avant l’export.")
+    if source_pdf_url(project, selected):
+        return selected
     articles = sum(isinstance(item, Article) for item in selected)
     if ARTICLE_LIMIT is not None and articles > ARTICLE_LIMIT:
         raise HTTPException(status_code=413, detail={
@@ -1547,8 +1566,9 @@ async def build_book_pdf(project: Project, selected: list[Article | UploadedDocu
                 yield admission
         if admitted.waited_s >= 1:
             record.stage("memory_wait", "server", _memory_snapshot(), reason="generation", waited_s=round(admitted.waited_s, 1), reserved_bytes=admitted.amount)
+        source_pdf = source_pdf_url(project, selected)
         with tempfile.TemporaryDirectory(prefix=TEMPORARY_PREFIX) as workdir:
-            events = _build_book_pdf(project, selected, language, Path(workdir), record)
+            events = _source_pdf_book(source_pdf, Path(workdir), record) if source_pdf else _build_book_pdf(project, selected, language, Path(workdir), record)
             try:
                 async for event in events:
                     if event["type"] == "done":
@@ -1584,6 +1604,34 @@ async def _admitted(gate: ResourceGate, amount: int):
             task.result().release()
         raise
     yield task.result()
+
+
+# NE PAS recomposer ni compléter ce fichier (couverture, table des matières, licence, numéros, format) : l'utilisateur veut la version PDF du livre telle que Wikilivres la publie.
+async def _source_pdf_book(url: str, workdir: Path, record: "GenerationRecord"):
+    yield {"type": "progress", "step": 1, "total": 2, "code": "fetch_pdf_version", "title": wikimedia_file_page(url)[1]}
+    reservations: list[Reservation] = []
+    try:
+        for gate, amount, reason in ((DISK_GATE, DOWNLOAD_DISK_BYTES, "disk"), (MEMORY_GATE, DOWNLOAD_RESERVE_BYTES, "download")):
+            async for admission in _admitted(gate, amount):
+                if isinstance(admission, Reservation):
+                    reservations.append(admission)
+                    if admission.waited_s >= 1:
+                        record.stage("memory_wait", "server", _memory_snapshot(), reason=reason, waited_s=round(admission.waited_s, 1), reserved_bytes=admission.amount)
+                else:
+                    yield admission
+        started_at = time.monotonic()
+        data, _ = await fetch_remote_file(url, {"application/pdf"}, DOCUMENT_FILE_BYTES, "la version PDF du livre")
+        if data[:5] != b"%PDF-":
+            raise RemoteFileError(f"La version PDF du livre n’est pas un fichier PDF valide : {url}")
+        path = workdir / "book.pdf"
+        await asyncio.to_thread(path.write_bytes, data)
+        size = len(data)
+        del data
+        record.stage("download", "server", _memory_snapshot(), url=url, kind="document", download_s=round(time.monotonic() - started_at, 2), size_bytes=size)
+    finally:
+        for reservation in reservations:
+            reservation.release()
+    yield {"type": "done", "path": path, "size": size}
 
 
 def _page_count(pdf_data: bytes) -> int:
@@ -2013,6 +2061,10 @@ VOLUME_QUERY = Query(default=None, ge=1, le=1000)
 
 def _volume_of(project: Project, volume: int | None) -> Project:
     if volume is None:
+        return project
+    if source_pdf_url(project, _chosen_items(project)):
+        if volume > 1:
+            raise HTTPException(status_code=422, detail=f"Ce livre compte 1 volume(s) : le volume {volume} n’existe pas.")
         return project
     volumes = book_volumes(project, ARTICLE_LIMIT)
     if not volumes:

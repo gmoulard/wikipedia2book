@@ -74,6 +74,33 @@ class GetBookTest(unittest.TestCase):
             asyncio.run(client.get_book("Titre", "fr"))
 
 
+class PdfVersionTest(unittest.TestCase):
+    def pdf_version(self, pages, title="Régime et gastronomie", language="fr"):
+        client = MediaWikiClient()
+        client._get = AsyncMock(return_value={"query": {"pages": pages}})
+        url = asyncio.run(client.get_pdf_version(title, language, "wikibooks"))
+        params = client._get.await_args.args[1]
+        self.assertEqual((params["generator"], params["titles"]), ("images", title))
+        return url
+
+    def test_file_named_after_the_book_with_its_language(self):
+        url = self.pdf_version([
+            {"title": "Fichier:Nuvola-inspired File Icons for MediaWiki-fileicon-pdf.png", "imageinfo": [{"mime": "image/png"}]},
+            {"title": "Fichier:Régime et gastronomie-fr.pdf", "imageinfo": [{"mime": "application/pdf"}]},
+        ])
+        self.assertEqual(url, "https://fr.wikibooks.org/wiki/Fichier:R%C3%A9gime_et_gastronomie-fr.pdf")
+
+    def test_file_named_after_the_book_on_english_wikibooks(self):
+        url = self.pdf_version([{"title": "File:Cell Biology.pdf", "imageinfo": [{"mime": "application/pdf"}]}], "Cell Biology", "en")
+        self.assertEqual(url, "https://en.wikibooks.org/wiki/File:Cell_Biology.pdf")
+
+    def test_other_pdf_or_missing_file_is_not_the_pdf_version(self):
+        self.assertEqual(self.pdf_version([
+            {"title": "Fichier:Annexe statistique.pdf", "imageinfo": [{"mime": "application/pdf"}]},
+            {"title": "Fichier:Régime et gastronomie-fr.pdf", "missing": True},
+        ]), "")
+
+
 class BookWikitextTest(unittest.TestCase):
     WIKITEXT = "== Ports de ''Bretagne'' ==\n=== Guide des [[Port|ports]] ===\n:[[Brest]]\n;Finistère\n:[[Concarneau|Concarneau (port)]]\n:[[Catégorie:Port]]\n;Vide\n;[[Morbihan]]\n:[[Lorient#Port]]\n:[[Brest]]\n"
 

@@ -400,6 +400,17 @@ class MediaWikiClient:
         query = "&".join(pair for pair in parts.query.split("&") if pair and not pair.startswith("utm_"))
         return parts._replace(query=query).geturl()
 
+    # NE PAS accepter n'importe quel PDF de la page : un sommaire montre aussi des scans ou des annexes, seul le fichier nommé comme le livre ({{Version PDF}} : « Livre-fr.pdf », {{PDF version}} : « Book.pdf ») est sa version PDF.
+    async def get_pdf_version(self, title: str, language: str, site: str) -> str:
+        result = await self._get(language, {"generator": "images", "titles": title, "gimlimit": "max", "prop": "imageinfo", "iiprop": "mime"}, site)
+        names = {title.casefold(), f"{title}-{language}".casefold()}
+        for page in result.get("query", {}).get("pages", []):
+            name = page.get("title", "").split(":", 1)[-1]
+            info = (page.get("imageinfo") or [{}])[0]
+            if info.get("mime") == "application/pdf" and name.rsplit(".", 1)[0].casefold() in names:
+                return article_url(language, page["title"], site)
+        return ""
+
     async def get_wikitext(self, title: str, language: str, site: str = "wikipedia") -> str | None:
         result = await self._get(
             validate_language(language),

@@ -114,6 +114,11 @@ class BookChapter(BaseModel):
     article_keys: list[str] = Field(default_factory=list)
 
 
+class SourcePdf(BaseModel):
+    url: str = Field(min_length=1, max_length=2048, pattern=r"^https://")
+    keys: list[str] = Field(min_length=1, max_length=2000)
+
+
 class Project(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid4()))
     name: str = Field(min_length=1, max_length=120)
@@ -154,6 +159,7 @@ class Project(BaseModel):
     volume_count: int | None = Field(default=None, ge=2)
     table_of_contents: bool = True
     page_numbers: bool = True
+    source_pdf: SourcePdf | None = None
     created_at: datetime = Field(default_factory=utc_now)
     updated_at: datetime = Field(default_factory=utc_now)
 
@@ -215,6 +221,7 @@ class SourceResolution(BaseModel):
     book: WikipediaBookImport | None = None
     book_title: str = ""
     results: list[dict] = []
+    pdf_version: str = ""
 
 
 class WikipediaBookGenerationRequest(BookImportRequest):

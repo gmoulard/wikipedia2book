@@ -143,7 +143,7 @@ function normalizeProject(input) {
     book_title: '', book_subtitle: '', book_author: '', introduction: '', conclusion: '', cover_image: null, back_image: null, cover_color: null, cover_text_color: null, cover_font: 'serif', back_color: null, cover_logo: true, back_logo: false,
     page_format: 'A4', custom_width_mm: 148, custom_height_mm: 210, orientation: 'portrait',
     margin_top_mm: 18, margin_bottom_mm: 18, margin_inside_mm: 18, margin_outside_mm: 16,
-    margin_binding_mm: 0, article_order: [], chapters: [], toc_position: 'start', volume_breaks: [], unassigned_first: false, table_of_contents: true, page_numbers: true, ...input,
+    margin_binding_mm: 0, article_order: [], chapters: [], toc_position: 'start', volume_breaks: [], unassigned_first: false, table_of_contents: true, page_numbers: true, source_pdf: null, ...input,
   };
   project.main_articles = [...project.main_articles, ...project.discovered_articles.filter((a) => a.selected)];
   project.discovered_articles = project.discovered_articles.filter((a) => !a.selected);
@@ -938,7 +938,7 @@ function addSource(value) {
     if (document) { addDocumentToBook(document); return; }
     const resolved = await getJson('/api/sources/resolve', { method: 'POST', body: resolveBody(source) });
     if (resolved.kind === 'article') await addArticleToBook(resolved.article);
-    else if (resolved.kind === 'book') await importBook(resolved.book, resolved.book_title, resolved.article);
+    else if (resolved.kind === 'book') await importResolvedBook(resolved, resolved.book);
     else if (resolved.kind === 'subpages') await addSubpageBook(resolved);
     else if (resolved.kind === 'palette') await importBook(resolved.book, paletteBookName(resolved), resolved.article, 'sources.paletteAddedHint');
     else showSearchResults(resolved.results, source, t('sources.noExactPage', { query: value }));
@@ -976,8 +976,25 @@ function withSummary(book, summary) {
 async function addSubpageBook(resolved) {
   const choice = await chooseSubpageBook(resolved);
   if (choice === 'page') await addArticleToBook(resolved.article);
-  else if (choice === 'book') await importBook(resolved.book, resolved.book_title, resolved.article);
-  else if (choice === 'book-summary') await importBook(withSummary(resolved.book, resolved.article), resolved.book_title, resolved.article);
+  else if (choice === 'book') await importResolvedBook(resolved, resolved.book);
+  else if (choice === 'book-summary') await importResolvedBook(resolved, withSummary(resolved.book, resolved.article));
+}
+
+// NE PAS retenir la version PDF d'un livre ajouté à un livre déjà commencé : elle ne sert que quand ce livre est la seule source (choix de l'utilisateur), le serveur vérifie ensuite que la sélection n'a pas changé (source_pdf.keys).
+async function importResolvedBook(resolved, book) {
+  const empty = !activeArticles().length && !(state.project.uploaded_documents || []).length;
+  await importBook(book, resolved.book_title, resolved.article);
+  if (!resolved.pdf_version || !empty) return;
+  queueSave({ source_pdf: { url: resolved.pdf_version, keys: selectedArticles().map(articleKey) } });
+  const link = `<a href="${escapeHtml(safeUrl(resolved.pdf_version))}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('sources.pdfVersionLink'))}</a>`;
+  $('#entryHint').innerHTML += ` ${t('sources.pdfVersionHint', { link })}`;
+}
+
+function sourcePdfApplies() {
+  const source = state.project.source_pdf;
+  if (!source) return false;
+  const keys = new Set(selectedArticles().map(articleKey));
+  return keys.size === source.keys.length && source.keys.every((key) => keys.has(key));
 }
 
 async function pushArticle(article) {
@@ -1526,7 +1543,7 @@ async function exportPdf() {
   showPdfProgress(null);
   state.missingPages = new Map();
   try {
-    let volumes = bookVolumes();
+    let volumes = sourcePdfApplies() ? null : bookVolumes();
     if (!volumes) {
       try {
         downloadPdf(await generatePdf(state.project), bookFileName(state.project));

@@ -118,5 +118,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.19.0  | 2026-12-06 | GMoulard  | Chapitres : description facultative, imprimée sur la page du chapitre, et niveau (« Chapitre 1 », « 1.1 », « 1.1.1 ») numérotant les chapitres et sous-chapitres dans l'étape Organisation, sur les pages de chapitre, dans la table des matières et les signets ; étape Organisation : déplacement au doigt sur téléphone et tablette par la poignée « ☰ » ; livre en volumes : chaque volume reprend la couverture du livre avec « Volume n sur total » sous le titre (au lieu de « Titre — Tome n/total »). |
 | 1.20.0  | 2026-12-09 | GMoulard  | Statistiques : graphes des pages par langue et de l'historique des pages sur 30 jours (la ligne de fin de génération porte le nombre d'articles par langue, sans titre ni adresse). |
 | 1.20.1  | 2026-12-09 | GMoulard  | Le journal de génération n'ajoute plus le nombre d'articles par langue (les statistiques de pages par langue lisent les adresses déjà gardées dans les fichiers de génération). |
+| 1.21.0  | 2026-12-11 | GMoulard  | Livre de Wikilivres avec une version PDF : quand il est la seule source, « Générer le PDF » donne ce fichier tel quel (sans couverture, table des matières, licence, numéros ni mise au format), tant que la sélection reste celle du livre. |
 
 Fin du document

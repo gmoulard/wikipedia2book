@@ -1168,5 +1168,83 @@ class WebPageRenderingTest(unittest.TestCase):
     def test_unexpected_server_error_is_not_the_same_sentence_twice(self):
         self.assertEqual(main._pdf_error_detail(KeyError("x")), "erreur inattendue du serveur (KeyError).")
 
+
+class SourcePdfTest(unittest.TestCase):
+    FILE_PAGE = "https://fr.wikibooks.org/wiki/Fichier:Animaux-fr.pdf"
+    FILE = "https://upload.wikimedia.org/wikibooks/fr/a/ab/Animaux-fr.pdf"
+
+    def setUp(self):
+        self.book = _make_pdf(5)
+        self.files = {self.FILE: (self.book, "application/pdf")}
+        self.requested = []
+
+        async def fake_download(url, max_bytes, label):
+            self.requested.append(url)
+            if url not in self.files:
+                raise main.JsonSourceError(502, f"Introuvable : {url}")
+            return self.files[url]
+
+        class FileClient(FakeClient):
+            async def get_file_url(client, host, name):
+                self.requested.append((host, name))
+                return self.FILE
+
+        self.patches = [
+            patch.object(main, "MediaWikiClient", FileClient),
+            patch.object(main, "generate_pdf", lambda html: _make_pdf(1)),
+            patch.object(main, "download", fake_download),
+        ]
+        for p in self.patches:
+            p.start()
+        FakeClient.fail = False
+        FakeClient.wait = None
+        FakeClient.missing = ()
+        self.client = TestClient(main.app)
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+
+    def project(self, keys=("fr:title:chat", "fr:title:chien"), url=FILE_PAGE, **extra):
+        return _project(source_pdf={"url": url, "keys": list(keys)}, **extra)
+
+    def test_pdf_version_is_given_as_is(self):
+        response = self.client.post("/api/pdf/stream", json=self.project(page_format="A5", conclusion="Fin"))
+        events = _parse_stream(response.content)
+        self.assertEqual(
+            [(e["type"], e.get("step"), e.get("total"), e.get("code"), e.get("title")) for e in events[:-1]],
+            [("progress", 1, 2, "fetch_pdf_version", "Animaux-fr.pdf")],
+        )
+        self.assertEqual(events[-1]["pdf"], self.book)
+        self.assertEqual(self.requested, [("fr.wikibooks.org", "Animaux-fr.pdf"), self.FILE])
+
+    def test_plain_endpoint_gives_the_same_file(self):
+        response = self.client.post("/api/pdf", json=self.project())
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, self.book)
+
+    def test_changed_selection_builds_the_book(self):
+        events = _parse_stream(self.client.post("/api/pdf/stream", json=self.project(keys=["fr:title:chat"])).content)
+        self.assertIn("fetch_article", [e.get("code") for e in events])
+        self.assertNotEqual(events[-1]["pdf"], self.book)
+        self.assertEqual(self.requested, [])
+
+    def test_article_limit_and_volumes_do_not_apply(self):
+        with patch.object(main, "ARTICLE_LIMIT", 1):
+            self.assertEqual(self.client.post("/api/pdf", json=self.project()).content, self.book)
+            self.assertEqual(self.client.post("/api/pdf?volume=1", json=self.project()).content, self.book)
+            self.assertEqual(self.client.post("/api/pdf?volume=2", json=self.project()).status_code, 422)
+
+    def test_only_a_wikimedia_file_page_is_accepted(self):
+        response = self.client.post("/api/pdf", json=self.project(url="https://example.org/livre.pdf"))
+        self.assertEqual(response.status_code, 422)
+        self.assertEqual(self.requested, [])
+
+    def test_file_that_is_not_a_pdf_is_an_error(self):
+        self.files[self.FILE] = (b"<html>", "application/pdf")
+        events = _parse_stream(self.client.post("/api/pdf/stream", json=self.project()).content)
+        self.assertEqual(events[-1]["type"], "error")
+        self.assertIn("pas un fichier PDF valide", events[-1]["detail"])
+
 if __name__ == "__main__":
     unittest.main()
