@@ -281,6 +281,7 @@ Fonctionnalités :
 * Chaque ligne d'article ou de document importé tient sur une ligne (titre, puis origine en plus petit) et porte un bouton « × » qui le retire du livre (un article retiré disparaît aussi de « Vos articles », un document importé est supprimé) et un bouton « ↗ » qui ouvre l'article sur Wikipédia ou le document importé dans un nouvel onglet. Les chapitres, la table des matières et les coupures de volume ont la même croix « × ».
 
 * La table des matières ne figure pas dans la liste de l'étape Organisation : elle se choisit dans l'étape Édition, à côté de « Numéroter les pages », parmi trois choix — « Aucune » (`table_of_contents` faux), « Au début », juste après la couverture (`toc_position` `start`), ou « À la fin », après le dernier article, avant la licence et la conclusion (`toc_position` `end`). Le serveur accepte toujours `before:<clé>` (clé d'article/document, `chapter:<id>`, ou `chapter:` pour le groupe « Sans chapitre ») pour un appel direct de l'API ; un fichier JSON qui place la table des matières au milieu du livre la remet au début à l'ouverture.
+* Les autres pages générées se désactivent aussi dans l'étape Édition, toutes cochées par défaut : « Générer la page de couverture » (section A, `cover_page`), « Ajouter la page de licence » (section B, `license_page`) et « Générer la dernière page » (section C, `back_cover_page`). Sans couverture, l'introduction reste, en tête du livre, sans image ni couleur de couverture, et la première page est numérotée ; l'image de fond d'une page désactivée n'est pas téléchargée. Sans licence, un avertissement rappelle de citer soi-même les auteurs et la licence CC BY-SA en diffusant le livre (`edition.licensePageHint`). Avec une dernière page (image, couleur ou logo), le livre a toujours un nombre pair de pages : une page blanche est ajoutée juste avant elle si besoin (`pdf_generator.blank_page_pdf`, étape `blank_page` du journal).
 
 
 * Un livre d'un seul article ou document n'a pas de table des matières, quel que soit le choix de l'étape Édition : le PDF n'en contient pas (`book_builder.toc_slot_index`). Elle revient dès que le livre compte deux éléments ; un volume d'un seul article n'en a pas non plus.
@@ -447,7 +448,7 @@ L'option « Numéroter les pages » (section 6) est activée par défaut et peut
 
 Quand elle est activée :
 
-* Toutes les pages du livre affichent un numéro en bas de page, de façon continue — y compris les pages d'articles et de documents importés, à l'exception de la couverture et de la dernière page de fond (image, couleur ou logo).
+* Toutes les pages du livre affichent un numéro en bas de page, de façon continue — y compris les pages d'articles et de documents importés, à l'exception de la couverture et de la dernière page de fond (image, couleur ou logo) ; sans couverture, la première page porte le numéro 1.
 
 * La table des matières affiche, pour chaque chapitre et chaque article, le numéro de la page où il commence.
 

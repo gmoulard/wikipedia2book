@@ -54,6 +54,7 @@ from app.book_builder import (
     build_chapter_page_html,
     build_back_cover_html,
     has_back_cover,
+    has_cover,
     build_conclusion_page_html,
     build_cover_html,
     fit_background,
@@ -118,6 +119,7 @@ from app.models import (
 from app.pdf_generator import (
     BookAssembly,
     OutlineEntry,
+    blank_page_pdf,
     fit_pdf_to_format,
     generate_pdf,
     image_to_pdf,
@@ -1648,6 +1650,10 @@ def _fit_to_file(pdf_data: bytes, path: Path, page_width_mm: float, page_height_
 async def _build_book_pdf(
     project: Project, selected: list[Article | UploadedDocument], language: str, workdir: Path, record: "GenerationRecord"
 ):
+    project = project.model_copy(update={
+        "cover_image": project.cover_image if project.cover_page else None,
+        "back_image": project.back_image if project.back_cover_page else None,
+    })
     groups = ordered_article_groups(project, selected, language)
     page_width_mm, page_height_mm = page_size_mm(project)
     unique_items = list({item.key: item for group in groups for item in group.items}.values())
@@ -1934,9 +1940,11 @@ def _finish_book(
     cover: bytes | None = None
     if project.page_numbers:
         step("compute_page_numbers")
-        cover = render_cover()
-        stage("render_cover")
-        cursor = _page_count(cover) + 1
+        cursor = 1
+        if has_cover(project):
+            cover = render_cover()
+            stage("render_cover")
+            cursor += _page_count(cover)
         toc_pages = 0
         if toc_at is not None and toc_at < len(slots):
             for block in range(toc_blocks):
@@ -1960,7 +1968,7 @@ def _finish_book(
             for block in range(toc_blocks)
         ]
         stage("render_toc", blocks=toc_blocks)
-    if cover is None:
+    if cover is None and has_cover(project):
         cover = render_cover()
         stage("render_cover")
 
@@ -1983,7 +1991,7 @@ def _finish_book(
         toc_placed.extend((place_pdf(block), block) for block in toc)
         return toc_placed[0][0]
 
-    root = OutlineEntry(project.book_title or project.name, place_pdf(cover))
+    root = OutlineEntry(project.book_title or project.name, place_pdf(cover) if cover is not None else 0)
     chapter_entry = root
     open_chapters: list[tuple[int, OutlineEntry]] = []
     targets: dict[str, int] = {}
@@ -2015,10 +2023,15 @@ def _finish_book(
         ))
         stage("render_conclusion")
     # NE PAS remettre la conclusion après la licence : le logo et les liens suivent la licence et terminent le texte du livre, seule l'image de fond de dernière page vient après.
-    license_start = place_pdf(render(build_license_page_html(project, selected, language)))
-    root.children.append(OutlineEntry(pdf_label(language, "license"), license_start))
-    stage("render_license")
+    if project.license_page:
+        license_start = place_pdf(render(build_license_page_html(project, selected, language)))
+        root.children.append(OutlineEntry(pdf_label(language, "license"), license_start))
+        stage("render_license")
     if has_back_cover(project):
+        # NE PAS retirer la page blanche : avec une quatrième de couverture, le livre doit toujours avoir un nombre pair de pages, demandé par l'utilisateur le 11/12/2026.
+        if pages_so_far % 2 == 0:
+            place_pdf(blank_page_pdf(page_width_mm, page_height_mm))
+            stage("blank_page")
         place_pdf(render(build_back_cover_html(project)))
         stage("render_back_cover")
 
@@ -2039,7 +2052,7 @@ def _finish_book(
         stage("outline_and_links")
         if project.page_numbers:
             step("stamp_page_numbers")
-            assembly.stamp_page_numbers(skip_last=has_back_cover(project))
+            assembly.stamp_page_numbers(skip_first=project.cover_page, skip_last=has_back_cover(project))
             stage("stamp_page_numbers")
         step("finalize")
         output = workdir / "book.pdf"

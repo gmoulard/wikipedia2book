@@ -117,6 +117,7 @@
             <section class="settings-section">
               <div class="settings-heading"><span class="settings-index">A</span><div><h3 data-i18n="edition.identityTitle">Identité du livre</h3><p data-i18n="edition.identitySubtitle">Image, couleurs, titre et auteur de la couverture</p></div></div>
               <div class="form-grid">
+                <label class="field field-wide checkbox-field"><input id="coverPage" type="checkbox" checked> <span data-i18n="edition.coverPage">Générer la page de couverture</span></label>
                 <div class="field field-wide background-field" data-background="cover_image">
                   <span data-i18n="edition.coverImageLabel">Image de fond de la couverture</span>
                   <div class="background-picker">
@@ -154,6 +155,8 @@
               <div class="form-grid">
                 <label class="field field-wide"><span data-i18n="edition.introLabel">Introduction</span><textarea id="bookIntroduction" rows="4" placeholder="Quelques mots pour ouvrir le livre…" data-i18n-placeholder="edition.introPlaceholder"></textarea></label>
                 <label class="field field-wide checkbox-field"><input id="pageNumbers" type="checkbox" checked> <span data-i18n="edition.pageNumbers">Numéroter les pages</span></label>
+                <label class="field field-wide checkbox-field"><input id="licensePage" type="checkbox" checked> <span data-i18n="edition.licensePage">Ajouter la page de licence</span></label>
+                <p class="field-hint field-wide" id="licensePageHint" data-i18n="edition.licensePageHint" hidden>Sans la page de licence, citez vous-même les auteurs et la licence CC BY-SA des articles quand vous diffusez le livre.</p>
                 <fieldset class="field field-wide orientation-field toc-field"><legend data-i18n="org.toc">Table des matières</legend><div class="segmented-control segmented-three"><label><input type="radio" name="tocChoice" value="none"><span data-i18n="edition.tocNone">Aucune</span></label><label><input type="radio" name="tocChoice" value="start"><span data-i18n="edition.tocStart">Au début</span></label><label><input type="radio" name="tocChoice" value="end"><span data-i18n="edition.tocEnd">À la fin</span></label></div></fieldset>
                 <label class="field field-wide"><span data-i18n="edition.conclusionLabel">Conclusion</span><textarea id="bookConclusion" rows="4" placeholder="Quelques mots pour refermer le livre…" data-i18n-placeholder="edition.conclusionPlaceholder"></textarea></label>
               </div>
@@ -161,6 +164,7 @@
             <section class="settings-section">
               <div class="settings-heading"><span class="settings-index">C</span><div><h3 data-i18n="edition.lastPageTitle">Dernière page</h3><p data-i18n="edition.lastPageSubtitle">Image, couleur ou logo de la page de fin, après la licence</p></div></div>
               <div class="form-grid">
+                <label class="field field-wide checkbox-field"><input id="backCoverPage" type="checkbox" checked> <span data-i18n="edition.backCoverPage">Générer la dernière page</span></label>
                 <div class="field field-wide background-field" data-background="back_image">
                   <span data-i18n="edition.backImageLabel">Image de fond de la dernière page</span>
                   <div class="background-picker">

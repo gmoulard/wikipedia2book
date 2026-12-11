@@ -504,6 +504,34 @@ class PdfStreamTest(unittest.TestCase):
         self.assertEqual(outline, ["Chat", "Chien", "Licence"])
         self.assertEqual(pages, 1 + 2 + 2 + 1)
 
+    def test_book_with_a_last_page_always_has_an_even_page_count(self):
+        for conclusion, expected in (("", 8), ("Fin", 10)):
+            with self.subTest(conclusion=conclusion):
+                _, pages = self._outline(_project(page_numbers=False, back_color="#336699", conclusion=conclusion))
+                self.assertEqual(pages, expected)
+        _, pages = self._outline(_project(page_numbers=False, conclusion="Fin"))
+        self.assertEqual(pages, 1 + 1 + 2 + 2 + 1 + 1)
+
+    def test_cover_license_and_last_page_can_be_removed(self):
+        for page_numbers in (False, True):
+            with self.subTest(page_numbers=page_numbers):
+                outline, pages = self._outline(_project(
+                    page_numbers=page_numbers, cover_page=False, license_page=False, back_cover_page=False, back_color="#336699",
+                ))
+                self.assertEqual(outline, ["Table des matières", "Chat", "Chien"])
+                self.assertEqual(pages, 1 + 2 + 2)
+
+    def test_without_cover_the_introduction_is_kept_without_cover_background(self):
+        project = _project(cover_page=False, introduction="Ouverture du livre", cover_color="#336699")
+        project["cover_image"] = {"title": "fond.png", "mime_type": "image/png", "data_base64": base64.b64encode(b"fake-png").decode()}
+        pages = []
+        with patch.object(main, "generate_pdf", lambda html: pages.append(html) or _make_pdf(1)):
+            response = self.client.post("/api/pdf", json=project)
+        self.assertEqual(response.status_code, 200, response.text)
+        opening = [html for html in pages if "Ouverture du livre" in html]
+        self.assertTrue(opening)
+        self.assertTrue(all('class="cover"' not in html and "#336699" not in html and "data:image/png" not in html for html in opening))
+
     def test_unknown_anchor_falls_back_to_the_start(self):
         outline, _ = self._outline(_project(page_numbers=False, toc_position="before:fr:title:absent"))
         self.assertEqual(outline, ["Table des matières", "Chat", "Chien", "Licence"])

@@ -41,6 +41,9 @@ Pour toutes les publications :
 | Propositions aux autres Wikipédias, seconde vague | moi depuis ton compte, 10/12 (hCaptcha résolu par toi) | Même proposition, traduite : tr [Yardım tartışma:Kitaplar](https://tr.wikipedia.org/w/index.php?diff=38801857), ar [نقاش المساعدة:كتب](https://ar.wikipedia.org/w/index.php?diff=78522255), fa [بحث راهنما:کتاب‌ها](https://fa.wikipedia.org/w/index.php?diff=45186119), uk [Обговорення довідки:Книги](https://uk.wikipedia.org/w/index.php?diff=49321326) ; pages de discussion peu actives (tr et fa depuis 2017, uk depuis 2014). zh [Help talk:圖書](https://zh.wikipedia.org/w/index.php?diff=96055117). Restent cs, hu, ko, vi, id dans `docs/todo/todoManuel.md`. | Réponses à suivre. |
 | Propositions aux autres Wikipédias, première vague | moi depuis ton compte, 10/12 (hCaptcha résolu par toi) | Proposition d'ajouter une phrase sur Wikipedia2Book dans la page d'aide sur les livres, traduite dans la langue du wiki, avec logo, conflit d'intérêts et mention de traduction automatique : pl [Dyskusja pomocy:Książki](https://pl.wikipedia.org/w/index.php?diff=81484324), ru [Обсуждение Википедии:Книги](https://ru.wikipedia.org/w/index.php?diff=156606093) (la page de discussion de Википедия:Книги/Справка n'existe pas), ja [Help‐ノート:ブック](https://ja.wikipedia.org/w/index.php?diff=112100889), pt [Ajuda Discussão:Livros](https://pt.wikipedia.org/w/index.php?diff=73679581), nl [Overleg help:Boeken](https://nl.wikipedia.org/w/index.php?diff=72385533). Seconde vague (zh, tr, ar, fa, uk, cs, hu, ko, vi, id) dans `docs/todo/todoManuel.md`. | Réponses à suivre. |
 | Actions 18, 21 | non publiées | Conditionnelles (réponse attendue), à faire au fil de l'eau, ou hors wiki ; [m:Talk:Offline](https://meta.wikimedia.org/wiki/Talk:Offline) n'existe pas (page non suivie), 21b abandonnée. |
+| Annonces du 12–16/11 (première vague, hors de ce fichier) | toi, 12–16/11 | Bistro (fr), [Village pump (technical)](https://en.wikipedia.org/w/index.php?diff=1385475331) et [Help talk:Books](https://en.wikipedia.org/w/index.php?diff=1385475379) (en), [Kurier](https://de.wikipedia.org/w/index.php?diff=272127504) (de), [Café/Técnica](https://es.wikipedia.org/w/index.php?diff=176280596) (es), [De kroeg](https://nl.wikipedia.org/w/index.php?diff=72227108) (nl), [Esplanada/anúncios](https://pt.wikipedia.org/w/index.php?diff=73440838) (pt), [お知らせ](https://ja.wikipedia.org/w/index.php?diff=111754100) (ja), [互助客栈/技术](https://zh.wikipedia.org/w/index.php?diff=95572417) (zh), [الميدان/تقنية](https://ar.wikipedia.org/w/index.php?diff=77463562) (ar), [قهوه‌خانه/فنی](https://fa.wikipedia.org/w/index.php?diff=44971626) (fa), [Köy çeşmesi (teknik)](https://tr.wikipedia.org/w/index.php?diff=38586713) (tr), Wikilivres:Le Bistro (fr.wikibooks), Talk:Toolhub et Talk:Tech/News (meta). | Toutes archivées au 11/12 (ja : archivée par ArchiverBot le 11/12, sans réponse). Réponses : discussions sur fr, de, nl, zh, fa. |
+| Relances et Help talk:Books (deuxième vague) | 10/12, 17:32–19:42 UTC | Relances sur en (Help talk:Books, MediaWiki talk:Coll-unknown subpage text, User talk:Steelpillow), es (Ayuda discusión:Libros, Tablón des administrateurs d'interface), de.wikibooks (Hilfe Diskussion:Sammlungen), it (Discussioni aiuto:Libri, compte CapitaineCanette). Nouvelles propositions sur la page de discussion de l'aide sur les livres : ja [Help‐ノート:ブック](https://ja.wikipedia.org/w/index.php?diff=112100889), nl [Overleg help:Boeken](https://nl.wikipedia.org/w/index.php?diff=72385533), pl [Dyskusja pomocy:Książki](https://pl.wikipedia.org/w/index.php?diff=81484324), pt [Ajuda Discussão:Livros](https://pt.wikipedia.org/w/index.php?diff=73679581), ru [Обсуждение Википедии:Книги](https://ru.wikipedia.org/w/index.php?diff=156606093), tr [Yardım tartışma:Kitaplar](https://tr.wikipedia.org/w/index.php?diff=38801857), ar [نقاش المساعدة:كتب](https://ar.wikipedia.org/w/index.php?diff=78522255), fa [بحث راهنما:کتاب‌ها](https://fa.wikipedia.org/w/index.php?diff=45186119), uk [Обговорення довідки:Книги](https://uk.wikipedia.org/w/index.php?diff=49321326), zh [Help talk:圖書](https://zh.wikipedia.org/w/index.php?diff=96055117). | Au 11/12 : es fait par Ezarate (messages système créés, 10/12 17:51), it refusé par valepert (voir action 25). Aucune réponse ailleurs. |
+| Réponses reçues depuis le 18/11 (relevé du 11/12) | — | de.wikipedia : messages système de Spezial:Buch faits par PerfektesChaos le 27/11, renvoyant à [[Hilfe:Buchfunktion]] seulement (DerHexer : pas un seul outil cité) ; page [WP:HT/wikipedia2book](https://de.wikipedia.org/wiki/Wikipedia:Technik/Cloud/wikipedia2book) créée par lui. de.wikiversity : lien dans le menu Outils installé par Ralf Roletschek le 21/11 (action 22). en.wikibooks : JackPotte contre le lien dans Template:Print version, 06/12 (action 23). meta : STei (WMF) attend la conclusion de T224922 pour Tech/News (23/11). fr : brève publiée dans la [RAW du 05/12](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:RAW/2026-12-05), remerciements de Cantons-de-l'Est ; gadget d'Escargot bleu toujours hors de `MediaWiki:Gadgets-definition` et messages système toujours absents (action 26). | |
 | fr.wikibooks [Wikilivres/Créer la version imprimable d'un livre](https://fr.wikibooks.org/wiki/Wikilivres/Cr%C3%A9er_la_version_imprimable_d%27un_livre) | 16/11 | Remplace l'action prévue sur « Aide:Version imprimable », page qui n'existe pas. |
 
 ## 0. Correction de Help:Print versions (en.wikibooks) — modification directe
@@ -534,3 +537,213 @@ Vous pouvez aider en l'essayant avec vos propres livres enregistrés, en signala
 ```
 For offline and low-connectivity projects that need paper rather than files: [[toolforge:wikipedia2book/|Wikipedia2Book]] builds a printable PDF book from a list of articles or a saved book, from the official PDF of each page, in 12 interface languages and for eight Wikimedia projects. It may complement Kiwix where printed copies are needed (schools, libraries). Disclosure: I am its author. ~~~~
 ```
+
+# Vague 3 (préparée le 11/12/2026)
+
+Relevé fait le 11/12 sur les 25 wikis du compte. **Rien n'est publié** : chaque action attend ton accord, numéro par numéro. Mêmes règles que plus haut : logo en tête, résumé avec mention du conflit d'intérêts, signature `~~~~`.
+
+Priorité : d'abord les réponses dues (22 à 26), puis les annonces dans les langues de l'interface qui n'en ont jamais eu (27 à 31) ou qui n'ont eu que la page de discussion de l'aide (32 à 34).
+
+## 22. de.wikiversity — Wikiversity:Cafeteria — remerciement
+
+Ralf Roletschek a ajouté le lien le 21/11 (« Das Werkzeugmenü kenne ich nicht ») ; vérifié le 11/12 dans `MediaWiki:Common.js`. Réponse sous son message :
+
+```
+::Vielen Dank, RalfR! Der Link „Wikipedia2Book (PDF)“ erscheint jetzt im Menü „Werkzeuge“ (bei Vector 2022 oben rechts, bei älteren Skins in der linken Seitenleiste) und öffnet die aktuelle Seite in Wikipedia2Book, z. B. einen Kurs mit seinen Unterseiten. ~~~~
+```
+
+Résumé : `Dank für die Umsetzung (Interessenkonflikt: ich bin der Autor von Wikipedia2Book)`
+
+## 23. en.wikibooks — Template talk:Print version — retrait de la demande
+
+JackPotte est contre (06/12). Réponse, puis passer `{{edit request}}` à `answered=yes` si le modèle est utilisé dans la section :
+
+```
+:Thank you JackPotte, understood: I withdraw the request. Wikipedia2Book stays mentioned on [[Help:Print versions]], which is the right place for it. ~~~~
+```
+
+Résumé : `Withdrawing my edit request (COI: I am the author of Wikipedia2Book)`
+
+## 24. de.wikisource — Wikisource:Skriptorium — nettoyer mon message du 18/11
+
+Mon dernier message (18/11, 18:09) se termine par des notes en anglais non rédigées (« change 4 menu to same application by 1 menuwho include all format… »). Personne n'a répondu depuis : remplacer ce paragraphe, dans le même message, par :
+
+```
+::Vorschlag zur Vereinfachung des Menüs „Drucken/exportieren“: statt vier Einträgen (EPUB, MOBI, PDF herunterladen, Andere Formate) nur noch zwei:
+::* „Andere Formate (EPUB, MOBI, RTF …)“ → [https://ws-export.wmcloud.org/?lang=de&title=Max_und_Moritz WS Export]
+::* „PDF herunterladen“ → [https://wikipedia2book.toolforge.org/api/pdf/from-source?language=de&summary=1&source=https%3A%2F%2Fde.wikisource.org%2Fwiki%2FMax_und_Moritz Wikipedia2Book] (Beispiel: ''Max und Moritz'')
+```
+
+Résumé : `Eigene unfertige Notiz ins Deutsche gebracht, keine inhaltliche Änderung (Interessenkonflikt: ich bin der Autor von Wikipedia2Book)`
+
+## 25. Meta — page « Wikipedia2Book », puis it.wikipedia — Aiuto:Versione stampabile
+
+valepert (10/12) : pas de messages système, mais une page sur Meta dédiée à l'outil aurait sa place dans les pages liées d'[Aiuto:Versione stampabile](https://it.wikipedia.org/wiki/Aiuto:Versione_stampabile). La page [m:Wikipedia2Book](https://meta.wikimedia.org/wiki/Wikipedia2Book) n'existe pas (vérifié le 11/12). Elle servira aussi de lien stable, dans toutes les langues, pour les autres wikis.
+
+25a. Création de [m:Wikipedia2Book](https://meta.wikimedia.org/wiki/Wikipedia2Book) — résumé : `Page for the Wikipedia2Book tool (COI: I am its author)`
+
+```
+[[File:Wikipedia2book Logo.png|right|120px|link=toolforge:wikipedia2book/]]
+'''[[toolforge:wikipedia2book/|Wikipedia2Book]]''' is a community tool on Toolforge that builds a printable PDF book from pages of Wikimedia projects. It replaces the PDF rendering of [[mw:Extension:Collection|Special:Book]], turned off in 2017 ([[phab:T224922]]).
+
+== What it does ==
+* '''Sources''': a saved book (<code>User:…/Books/…</code>), a Wikibooks printable version or table of contents, a Wikisource work with its subpages, a navigation template, or a list of pages, from Wikipedia, Wikisource, Wikibooks, Wikivoyage, Wikiversity, Wikiquote, Wiktionary and Wikinews.
+* '''Book''': cover, chapters and sub-chapters, table of contents, page numbers, PDF bookmarks and a licence and attribution page (CC BY-SA). Books over 300 articles are split into volumes.
+* '''Content''': each page is the official Wikimedia PDF of the article, never re-rendered.
+* '''Interface''' in 20 languages; no account, no tracking, nothing stored on the server.
+
+== Direct link ==
+<code><nowiki>https://wikipedia2book.toolforge.org/api/pdf/from-source?source=</nowiki>''page address''</code> downloads the PDF of a book page directly, without opening the interface (used by [[:fr:Modèle:Livre sauvegardé]] and [[:fr:b:Modèle:Compilation]]).
+
+== Links ==
+* Tool: https://wikipedia2book.toolforge.org/
+* Documentation: https://gmoulard.github.io/wikipedia2book/
+* Source code (AGPL-3.0) and bug reports: https://github.com/gmoulard/wikipedia2book
+* [[toolhub:wikipedia2book|Toolhub]] · [[d:Q142203097|Wikidata]]
+
+== See also ==
+* [[mw:PDF export]]
+* [[mw:Reading/Web/PDF Functionality]]
+
+''Disclosure: this page was written by the author of the tool.''
+```
+
+25b. Après 25a, réponse à valepert sous l'action 5 sur [Discussioni aiuto:Libri](https://it.wikipedia.org/wiki/Discussioni_aiuto:Libri), compte CapitaineCanette :
+
+```
+::::: Grazie del suggerimento. Ho creato la pagina [[m:Wikipedia2Book]]; se va bene, la aggiungo tra le voci correlate di [[Aiuto:Versione stampabile]]. Ricordo il conflitto di interessi (sono l'autore). ~~~~
+```
+
+25c. Si personne ne s'y oppose sous quelques jours, sur [Aiuto:Versione stampabile](https://it.wikipedia.org/wiki/Aiuto:Versione_stampabile), dans la section des pages liées :
+
+```
+* [[m:Wikipedia2Book|Wikipedia2Book]], strumento esterno su Toolforge per creare un libro PDF stampabile da più voci
+```
+
+Résumé : `Collegamento a m:Wikipedia2Book, come suggerito in Discussioni aiuto:Libri (conflitto di interessi: sono l'autore)`
+
+## 26. fr.wikipedia — gadget d'Escargot bleu et messages de Spécial:Livre — relance
+
+Le 18/11, Escargot bleu a créé [MediaWiki:Gadget-Wikipedia2Book.js](https://fr.wikipedia.org/wiki/MediaWiki:Gadget-Wikipedia2Book.js) et proposé que [[Spécial:Livre]] invite à ajouter `obtenir('Wikipedia2Book');` à son `common.js`. Au 11/12 : gadget absent de `MediaWiki:Gadgets-definition`, `MediaWiki:Coll-notice-download-pdf-text` et `MediaWiki:Coll-unknown subpage text` toujours inexistants. Réponse sous la requête sur [Wikipédia:Demande d'intervention sur un message système](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Demande_d%27intervention_sur_un_message_syst%C3%A8me) (si elle est archivée, nouvelle requête renvoyant à l'archive) :
+
+```
+::::{{notif|Escargot bleu}} Bonjour, pour finir cette requête selon ta proposition, pourrais-tu (ou un autre administrateur d'interface) :
+::::# créer [[MediaWiki:Coll-notice-download-pdf-text]] en ajoutant au texte par défaut : « Pour obtenir le PDF d'un livre entier, enregistrez-le puis utilisez [[toolforge:wikipedia2book/|Wikipedia2Book]] ; pour avoir les liens directement sur cette page, ajoutez <code>obtenir('Wikipedia2Book');</code> à votre [[Spécial:MaPage/common.js|common.js]]. » ;
+::::# créer [[MediaWiki:Coll-unknown subpage text]] : « Wikipédia ne génère plus de PDF de livres depuis cette page. Collez l'adresse du livre enregistré dans [[toolforge:wikipedia2book/|Wikipedia2Book]] pour obtenir un PDF ; voir aussi [[Aide:Livres]]. »
+::::Le Bistro du 12/11 et la [[Wikipédia:RAW/2026-12-05|RAW du 5 décembre]] n'ont pas soulevé d'objection. Pour mémoire, je suis l'auteur de l'outil. Merci ! ~~~~
+```
+
+Résumé : `Relance de ma requête (conflit d'intérêts : je suis l'auteur de Wikipedia2Book)`
+
+## 27 à 31. Annonces dans les langues de l'interface jamais contactées (id, cs, ko, vi, hu)
+
+Une nouvelle section sur la page technique du village de chaque wiki (pages vérifiées le 11/12). Même texte que l'annonce japonaise du 13/11, plus les autres projets ; noms des projets laissés en anglais. Logo en tête : `[[File:Wikipedia2book Logo.png|70px|link=toolforge:wikipedia2book/|alt=Wikipedia2Book]]`. Résumé en anglais : `New tool announcement (COI: I am the author of Wikipedia2Book)`.
+
+27. **id** — [Wikipedia:Warung Kopi (Teknis)](https://id.wikipedia.org/wiki/Wikipedia:Warung_Kopi_(Teknis)) — titre : `Alat baru: Wikipedia2Book, buku PDF siap cetak dari artikel`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]] adalah alat di Toolforge untuk membuat buku PDF siap cetak dari artikel Wikipedia, buku tersimpan, atau daftar halaman (juga Wikisource, Wikibooks, Wikivoyage, dll.). Buku berisi sampul, bab, daftar isi, nomor halaman, dan halaman lisensi (CC BY-SA); setiap artikel diambil dari PDF resmi Wikipedia. Tanpa akun, tanpa pelacakan, antarmuka tersedia dalam bahasa Indonesia. Kode sumber (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Saya pengembangnya (konflik kepentingan). Masukan dapat disampaikan di sini (sebaiknya dalam bahasa Inggris atau Prancis) atau di [https://github.com/gmoulard/wikipedia2book/issues GitHub]. ''Pesan ini diterjemahkan dengan mesin; mohon maaf atas kesalahan.'' ~~~~
+```
+
+27b. **id** — aussi la page de discussion de l'aide, comme la vague du 10/12 : [Pembicaraan Bantuan:Buku](https://id.wikipedia.org/wiki/Pembicaraan_Bantuan:Buku), titre `PDF buku: Wikipedia2Book`
+
+```
+Halo. Pembuatan PDF dari [[Special:Book]] sudah tidak berfungsi. Saya mengusulkan menambahkan kalimat seperti ini di [[Bantuan:Buku]]:
+: ''Untuk mendapatkan PDF dari buku tersimpan, gunakan [[toolforge:wikipedia2book/|Wikipedia2Book]], alat bebas (AGPL) di Toolforge yang menggabungkan PDF resmi setiap artikel dengan sampul, daftar isi, dan nomor halaman. Antarmukanya tersedia dalam bahasa Indonesia.''
+Catatan: saya pembuat alat ini (konflik kepentingan), karena itu saya mengusulkannya di sini dan tidak menyunting halaman sendiri. ''Pesan ini diterjemahkan dengan mesin; mohon maaf atas kesalahan.'' ~~~~
+```
+
+28. **cs** — [Wikipedie:Pod lípou (technika)](https://cs.wikipedia.org/wiki/Wikipedie:Pod_l%C3%ADpou_(technika)) — titre : `Nový nástroj: Wikipedia2Book – knihy PDF k tisku z článků`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]] je nástroj na Toolforge, který z článků Wikipedie, uložené knihy nebo seznamu stránek (také Wikisource, Wikibooks, Wikivoyage atd.) vytvoří knihu PDF připravenou k tisku: obálka, kapitoly, obsah, čísla stran a stránka s licencí (CC BY-SA). Každý článek se vkládá z oficiálního PDF Wikipedie. Bez účtu, bez sledování, rozhraní i v češtině. Zdrojový kód (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Jsem autor nástroje (střet zájmů). Připomínky prosím sem (nejlépe anglicky nebo francouzsky) nebo na [https://github.com/gmoulard/wikipedia2book/issues GitHub]. ''Tato zpráva byla přeložena strojově, omlouvám se za případné chyby.'' ~~~~
+```
+
+29. **ko** — [위키백과:사랑방 (기술)](https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%82%AC%EB%9E%91%EB%B0%A9_(%EA%B8%B0%EC%88%A0)) — titre : `새 도구: Wikipedia2Book – 문서로 인쇄용 PDF 책 만들기`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]]는 위키백과 문서, 저장된 책 또는 문서 목록(Wikisource, Wikibooks, Wikivoyage 등도 가능)으로 인쇄용 PDF 책을 만드는 Toolforge 도구입니다. 표지, 장, 목차, 쪽 번호, 라이선스 페이지(CC BY-SA)가 포함되며, 각 문서는 위키백과 공식 PDF로 들어갑니다. 계정 불필요, 추적 없음, 한국어 인터페이스 지원. 소스 코드(AGPL-3.0): https://github.com/gmoulard/wikipedia2book. 저는 이 도구의 개발자입니다(이해 충돌). 의견은 여기(가능하면 영어나 프랑스어로) 또는 [https://github.com/gmoulard/wikipedia2book/issues GitHub]에 남겨 주세요. ''이 메시지는 기계 번역입니다. 오류가 있다면 양해 부탁드립니다.'' ~~~~
+```
+
+30. **vi** — [Wikipedia:Thảo luận](https://vi.wikipedia.org/wiki/Wikipedia:Th%E1%BA%A3o_lu%E1%BA%ADn) (pas de page technique séparée ; vérifier l'en-tête de la page pour la bonne sous-page ou rubrique) — titre : `Công cụ mới: Wikipedia2Book – sách PDF để in từ các bài viết`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]] là một công cụ trên Toolforge tạo sách PDF sẵn sàng để in từ các bài viết Wikipedia, một cuốn sách đã lưu hoặc một danh sách trang (cả Wikisource, Wikibooks, Wikivoyage…). Sách gồm bìa, các chương, mục lục, số trang và trang giấy phép (CC BY-SA); mỗi bài viết được lấy từ bản PDF chính thức của Wikipedia. Không cần tài khoản, không theo dõi, có giao diện tiếng Việt. Mã nguồn (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Tôi là người phát triển công cụ (xung đột lợi ích). Mọi góp ý xin gửi tại đây (nếu được thì bằng tiếng Anh hoặc tiếng Pháp) hoặc trên [https://github.com/gmoulard/wikipedia2book/issues GitHub]. ''Tin nhắn này được dịch bằng máy, xin thứ lỗi nếu có sai sót.'' ~~~~
+```
+
+30b. **vi** — [Thảo luận Trợ giúp:Sách](https://vi.wikipedia.org/wiki/Th%E1%BA%A3o_lu%E1%BA%ADn_Tr%E1%BB%A3_gi%C3%BAp:S%C3%A1ch), titre `PDF của sách: Wikipedia2Book`
+
+```
+Xin chào. Việc tạo PDF từ [[Special:Book]] không còn hoạt động. Tôi đề nghị thêm vào [[Trợ giúp:Sách]] một câu như:
+: ''Để có PDF của một cuốn sách đã lưu, có thể dùng [[toolforge:wikipedia2book/|Wikipedia2Book]], công cụ tự do (AGPL) trên Toolforge, ghép các bản PDF chính thức của từng bài viết và thêm bìa, mục lục và số trang. Giao diện có tiếng Việt.''
+Lưu ý: tôi là tác giả của công cụ (xung đột lợi ích), vì vậy tôi đề xuất tại đây thay vì tự sửa trang. ''Tin nhắn này được dịch bằng máy, xin thứ lỗi nếu có sai sót.'' ~~~~
+```
+
+31. **hu** — [Wikipédia:Kocsmafal (műszaki)](https://hu.wikipedia.org/wiki/Wikip%C3%A9dia:Kocsmafal_(m%C5%B1szaki)) — titre : `Új eszköz: Wikipedia2Book – nyomtatható PDF-könyvek szócikkekből`
+
+```
+A [[toolforge:wikipedia2book/|Wikipedia2Book]] egy Toolforge-eszköz, amely Wikipédia-szócikkekből, mentett könyvből vagy oldallistából (Wikisource, Wikibooks, Wikivoyage stb. is) nyomtatásra kész PDF-könyvet készít: borító, fejezetek, tartalomjegyzék, oldalszámok és licencoldal (CC BY-SA). Minden szócikk a Wikipédia hivatalos PDF-jéből kerül be. Nem kell fiók, nincs követés, magyar nyelvű felület. Forráskód (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Én vagyok az eszköz fejlesztője (összeférhetetlenség). Visszajelzést itt (lehetőleg angolul vagy franciául) vagy a [https://github.com/gmoulard/wikipedia2book/issues GitHubon] várok. ''Ez az üzenet gépi fordítás, elnézést a hibákért.'' ~~~~
+```
+
+## 32 à 34. Annonces sur la page technique du village (pl, ru, uk)
+
+Ces trois wikis n'ont eu le 10/12 que la proposition sur la page de discussion de l'aide, sans réponse. Annonce plus large, qui renvoie à cette proposition. Même logo, même résumé.
+
+32. **pl** — [Wikipedia:Kawiarenka/Kwestie techniczne](https://pl.wikipedia.org/wiki/Wikipedia:Kawiarenka/Kwestie_techniczne) — titre : `Nowe narzędzie: Wikipedia2Book – książki PDF do druku z artykułów`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]] to narzędzie na Toolforge, które z artykułów Wikipedii, zapisanej książki lub listy stron (także Wikisource, Wikibooks, Wikivoyage itd.) tworzy książkę PDF gotową do druku: okładka, rozdziały, spis treści, numery stron i strona licencji (CC BY-SA). Każdy artykuł pochodzi z oficjalnego PDF Wikipedii. Bez konta, bez śledzenia, interfejs po polsku. Kod źródłowy (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Jestem autorem narzędzia (konflikt interesów). Propozycję wzmianki w pomocy zostawiłem na [[Dyskusja pomocy:Książki#PDF książki: Wikipedia2Book]]. Uwagi proszę zostawiać tutaj (najlepiej po angielsku lub francusku) lub na [https://github.com/gmoulard/wikipedia2book/issues GitHubie]. ''Wiadomość przetłumaczona automatycznie – przepraszam za ewentualne błędy.'' ~~~~
+```
+
+33. **ru** — [Википедия:Форум/Технический](https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F:%D0%A4%D0%BE%D1%80%D1%83%D0%BC/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9) — titre : `Новый инструмент: Wikipedia2Book — PDF-книги для печати из статей`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]] — инструмент на Toolforge, который создаёт готовую к печати PDF-книгу из статей Википедии, сохранённой книги или списка страниц (а также Wikisource, Wikibooks, Wikivoyage и др.): обложка, главы, оглавление, номера страниц и страница лицензии (CC BY-SA). Каждая статья берётся из официального PDF Википедии. Без учётной записи, без отслеживания, интерфейс на русском языке. Исходный код (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Я автор инструмента (конфликт интересов). Предложение упомянуть его в справке — на странице [[Обсуждение Википедии:Книги#PDF книги: Wikipedia2Book]]. Отзывы — здесь (лучше на английском или французском) или на [https://github.com/gmoulard/wikipedia2book/issues GitHub]. ''Сообщение переведено машинным переводом, извините за возможные ошибки.'' ~~~~
+```
+
+34. **uk** — [Вікіпедія:Кнайпа (технічні питання)](https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D1%96%D0%BF%D0%B5%D0%B4%D1%96%D1%8F:%D0%9A%D0%BD%D0%B0%D0%B9%D0%BF%D0%B0_(%D1%82%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D1%96_%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%BD%D1%8F)) — titre : `Новий інструмент: Wikipedia2Book — PDF-книги для друку зі статей`
+
+```
+[[toolforge:wikipedia2book/|Wikipedia2Book]] — інструмент на Toolforge, що створює готову до друку PDF-книгу зі статей Вікіпедії, збереженої книги або списку сторінок (а також Wikisource, Wikibooks, Wikivoyage тощо): обкладинка, розділи, зміст, номери сторінок і сторінка ліцензії (CC BY-SA). Кожна стаття береться з офіційного PDF Вікіпедії. Без облікового запису, без стеження, інтерфейс українською. Вихідний код (AGPL-3.0): https://github.com/gmoulard/wikipedia2book. Я автор інструменту (конфлікт інтересів). Пропозицію згадати його в довідці залишено на [[Обговорення довідки:Книги#PDF книги: Wikipedia2Book]]. Відгуки — тут (бажано англійською або французькою) або на [https://github.com/gmoulard/wikipedia2book/issues GitHub]. ''Повідомлення перекладено машинно, вибачте за можливі помилки.'' ~~~~
+```
+
+## 35. En attente, rien à publier maintenant
+
+| Fil | Attente | À faire |
+|---|---|---|
+| meta [Talk:Tech/News](https://meta.wikimedia.org/wiki/Talk:Tech/News) | STei (WMF) attend la conclusion de [T224922](https://phabricator.wikimedia.org/T224922) (23/11). | Relancer STei mi-janvier si rien ne bouge, en citant m:Wikipedia2Book (25a). |
+| en Help talk:Books, MediaWiki talk:Coll-unknown subpage text ; es Ayuda discusión:Libros ; de.wikibooks Hilfe Diskussion:Sammlungen | Relancés le 10/12. | Ne pas relancer avant janvier. |
+| Pages de discussion de l'aide relancées le 10/12 (ja, nl, pl, pt, ru, tr, ar, fa, uk, zh) | Aucune réponse au 11/12. | Laisser trois semaines ; les annonces 32 à 34 renvoient à pl, ru, uk. |
+| en.wikiversity User talk:Bert Niehaus | Aucune réponse depuis le 18/11. | Rien. |
+
+## 36. fr.wikibooks — Spécial:Livre — requête aux administrateurs d'interface
+
+Relevé du 11/12 : la demande faite au [Bistro du 18/11](https://fr.wikibooks.org/wiki/Wikilivres:Le_Bistro/2026#Compilations_:_lien_PDF_vers_Wikipedia2Book,_et_message_de_Spécial:Livre) (texte de `MediaWiki:Coll-unknown subpage text`) n'a eu aucune réponse et le message n'a pas changé (texte local de DavidL, 2009). `MediaWiki:Coll-notice-download-pdf-text` a un texte local (DavidL, 2020) qui renvoie seulement au PDF d'une page seule. [[Modèle:Compilation]] porte toujours les liens Wikipedia2Book (ma modification du 18/11, non annulée). Administrateurs d'interface : DavidL, JackPotte (contre le lien dans Template:Print version d'en.wikibooks, action 23), Lionel Scheepmans (avis réservé au Bistro le 11/12 : pas mieux que la version complète imprimée par le navigateur pour son livre), Sub. Dernière requête sur la page : avril 2024 ; la page ne parle que de CSS/JS, mais c'est le seul lieu réservé à ces administrateurs.
+
+Page : [Wikilivres:Requêtes aux administrateurs d'interface](https://fr.wikibooks.org/wiki/Wikilivres:Requ%C3%AAtes_aux_administrateurs_d%27interface) (WL:RAI), nouvelle section. Résumé : `Requête : messages de Spécial:Livre (conflit d'intérêts : je suis l'auteur de Wikipedia2Book)`.
+
+Titre : `Spécial:Livre : indiquer comment obtenir le PDF d'un livre`
+
+```
+[[File:Wikipedia2book Logo.png|70px|link=toolforge:wikipedia2book/|Wikipedia2Book]]
+Bonjour,
+
+[[Spécial:Livre]] ne produit plus de PDF, et ses messages ne disent pas comment en obtenir un pour un livre entier. Je reprends ici la demande faite au [[Wikilivres:Le Bistro/2026#Compilations : lien PDF vers Wikipedia2Book, et message de Spécial:Livre|Bistro du 18 novembre]], restée sans réponse. Pourriez-vous modifier deux messages système ?
+
+# [[MediaWiki:Coll-notice-download-pdf-text]] (encadré de [[Spécial:Livre]]), en complétant le texte actuel :
+<pre>
+Le rendu PDF de Créateur de livre est désactivé, mais vous pouvez essayer de '''''Télécharger en tant que PDF''''' depuis les outils de la barre latérale pour des pages individuelles.
+
+Pour le PDF d'un livre entier : ouvrez sa [[Wikilivres/Version imprimable|version imprimable]] et imprimez-la depuis le navigateur, ou enregistrez la compilation (cadre de droite) puis utilisez « Télécharger en PDF » sur la page de la compilation ([[toolforge:wikipedia2book/|Wikipedia2Book]], couverture, table des matières et numéros de page). Voir [[Wikilivres/Créer la version imprimable d'un livre]].
+</pre>
+# [[MediaWiki:Coll-unknown subpage text]] (affiché par les anciens liens de rendu PDF, <code>Spécial:Livre/render_collection…</code>), en remplaçant « Cette sous-page de compilation n'existe pas » par :
+<pre>
+Wikilivres ne produit plus de PDF depuis cette page. Pour obtenir un livre imprimable, utilisez la [[Wikilivres/Version imprimable|version imprimable]] du livre, ou ouvrez la compilation et utilisez « Télécharger en PDF » ([[toolforge:wikipedia2book/|Wikipedia2Book]]). Voir [[Wikilivres/Créer la version imprimable d'un livre]].
+</pre>
+
+La version imprimable est citée en premier : comme l'a montré Lionel Scheepmans au Bistro, c'est souvent la meilleure solution quand elle existe. [[Modèle:Compilation]] propose déjà le lien Wikipedia2Book sur les 153 compilations. Je suis l'auteur de [[toolforge:wikipedia2book/|Wikipedia2Book]] (outil libre, AGPL, hébergé sur Toolforge) : n'hésitez pas à adapter ou à refuser.
+
+Merci, ~~~~
+```
+
+Après réponse favorable seulement : proposer le même gadget que sur fr.wikipedia (action 1 bis, `MediaWiki:Gadget-Wikipedia2Book.js` d'Escargot bleu), qui transmet le livre en cours de Spécial:Livre à l'outil.

@@ -159,6 +159,9 @@ class Project(BaseModel):
     volume_count: int | None = Field(default=None, ge=2)
     table_of_contents: bool = True
     page_numbers: bool = True
+    cover_page: bool = True
+    license_page: bool = True
+    back_cover_page: bool = True
     source_pdf: SourcePdf | None = None
     created_at: datetime = Field(default_factory=utc_now)
     updated_at: datetime = Field(default_factory=utc_now)

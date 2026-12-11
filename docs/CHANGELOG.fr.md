@@ -119,5 +119,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.20.0  | 2026-12-09 | GMoulard  | Statistiques : graphes des pages par langue et de l'historique des pages sur 30 jours (la ligne de fin de génération porte le nombre d'articles par langue, sans titre ni adresse). |
 | 1.20.1  | 2026-12-09 | GMoulard  | Le journal de génération n'ajoute plus le nombre d'articles par langue (les statistiques de pages par langue lisent les adresses déjà gardées dans les fichiers de génération). |
 | 1.21.0  | 2026-12-11 | GMoulard  | Livre de Wikilivres avec une version PDF : quand il est la seule source, « Générer le PDF » donne ce fichier tel quel (sans couverture, table des matières, licence, numéros ni mise au format), tant que la sélection reste celle du livre. |
+| 1.22.0  | 2026-12-11 | GMoulard  | Étape Édition : la page de couverture, la page de licence et la dernière page peuvent être désactivées (l'introduction reste sans couverture) ; avec une dernière page, une page blanche est ajoutée avant elle si besoin pour un nombre pair de pages. |
 
 Fin du document

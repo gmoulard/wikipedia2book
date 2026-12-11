@@ -200,6 +200,10 @@ def build_cover_html(project: Project, language: str = "fr") -> str:
     else:
         text_css = COVER_TEXT_CSS[color_text_style(project.cover_color)] if project.cover_color else ""
     cover_logo = _logos_html("cover-logo", project.cover_logo)
+    cover = (
+        f'<header class="cover"><div class="cover-text"><h1>{book_title}</h1>{subtitle}{volume}{author}<p class="cover-note">{description}</p>{cover_logo}</div></header>'
+        if project.cover_page else ""
+    )
     return f"""<!doctype html>
     <html {_html_attrs(language)}>
     <head>
@@ -209,8 +213,8 @@ def build_cover_html(project: Project, language: str = "fr") -> str:
 @page {{ size: {page_width:g}mm {page_height:g}mm; margin: {margin_top:g}mm {outer:g}mm {margin_bottom:g}mm {inner:g}mm; }}
 @page :left {{ margin-left: {inner:g}mm; margin-right: {outer:g}mm; }}
 @page :right {{ margin-left: {outer:g}mm; margin-right: {inner:g}mm; }}
-{_color_css(project.cover_color, ':first')}
-{_background_css(project.cover_image, ':first')}
+{_color_css(project.cover_color, ':first') if project.cover_page else ""}
+{_background_css(project.cover_image, ':first') if project.cover_page else ""}
     body {{ color: #202020; font: 10pt {SERIF_FONTS}; line-height: 1.5; }}
     h1, h2 {{ line-height: 1.2; }}
 h1 {{ font-size: 26pt; }}
@@ -231,7 +235,7 @@ h2 {{ font-size: 18pt; }}
     </style>
     </head>
     <body>
-<header class="cover"><div class="cover-text"><h1>{book_title}</h1>{subtitle}{volume}{author}<p class="cover-note">{description}</p>{cover_logo}</div></header>
+{cover}
 {introduction}
     </body>
     </html>"""
@@ -498,7 +502,11 @@ def _colophon_html(language: str) -> str:
 
 
 def has_back_cover(project: Project) -> bool:
-    return bool(project.back_image or project.back_color or project.back_logo)
+    return project.back_cover_page and bool(project.back_image or project.back_color or project.back_logo)
+
+
+def has_cover(project: Project) -> bool:
+    return project.cover_page or bool(project.introduction)
 
 
 def build_back_cover_html(project: Project) -> str:

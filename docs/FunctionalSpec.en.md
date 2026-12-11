@@ -281,6 +281,7 @@ Features:
 * Each article or imported document row fits on one line (title, then origin in smaller type) and has a "×" button that removes it from the book (a removed article also disappears from "Your articles", an imported document is deleted) and a "↗" button that opens the article on Wikipedia or the imported document in a new tab. Chapters, the table of contents and volume breaks have the same "×".
 
 * The table of contents is not in the Organization list: it is chosen in the Editing step, next to "Number the pages", among three choices — "None" (`table_of_contents` false), "At the start", right after the cover (`toc_position` `start`), or "At the end", after the last article, before the license and the conclusion (`toc_position` `end`). The server still accepts `before:<key>` (article/document key, `chapter:<id>`, or `chapter:` for the "No chapter" group) for a direct API call; a JSON file that places the table of contents in the middle of the book puts it back at the start when opened.
+* The other generated pages can also be turned off in the Editing step, all checked by default: "Generate the cover page" (section A, `cover_page`), "Add the license page" (section B, `license_page`) and "Generate the last page" (section C, `back_cover_page`). Without a cover, the introduction stays at the start of the book, without the cover image or color, and the first page is numbered; the background image of a disabled page is not downloaded. Without the license, a note reminds to credit the authors and the CC BY-SA license yourself when sharing the book (`edition.licensePageHint`). With a last page (image, color or logo), the book always has an even number of pages: a blank page is added just before it if needed (`pdf_generator.blank_page_pdf`, journal stage `blank_page`).
 
 
 * A book of a single article or document has no table of contents, whatever the choice in the Editing step: the PDF has none (`book_builder.toc_slot_index`). It comes back as soon as the book has two elements; a volume of a single article has none either.
@@ -447,7 +448,7 @@ The "Number the pages" option (section 6) is on by default and can be turned off
 
 When it is on:
 
-* Every page of the book shows a number at the bottom, continuously — including article pages and imported documents, except the cover and the background last page (image, color or logo).
+* Every page of the book shows a number at the bottom, continuously — including article pages and imported documents, except the cover and the background last page (image, color or logo); without a cover, the first page is numbered 1.
 
 * The table of contents shows, for each chapter and each article, the number of the page where it starts.
 

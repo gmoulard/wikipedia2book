@@ -143,7 +143,7 @@ function normalizeProject(input) {
     book_title: '', book_subtitle: '', book_author: '', introduction: '', conclusion: '', cover_image: null, back_image: null, cover_color: null, cover_text_color: null, cover_font: 'serif', back_color: null, cover_logo: true, back_logo: false,
     page_format: 'A4', custom_width_mm: 148, custom_height_mm: 210, orientation: 'portrait',
     margin_top_mm: 18, margin_bottom_mm: 18, margin_inside_mm: 18, margin_outside_mm: 16,
-    margin_binding_mm: 0, article_order: [], chapters: [], toc_position: 'start', volume_breaks: [], unassigned_first: false, table_of_contents: true, page_numbers: true, source_pdf: null, ...input,
+    margin_binding_mm: 0, article_order: [], chapters: [], toc_position: 'start', volume_breaks: [], unassigned_first: false, table_of_contents: true, page_numbers: true, cover_page: true, license_page: true, back_cover_page: true, source_pdf: null, ...input,
   };
   project.main_articles = [...project.main_articles, ...project.discovered_articles.filter((a) => a.selected)];
   project.discovered_articles = project.discovered_articles.filter((a) => !a.selected);
@@ -551,12 +551,16 @@ function renderBookSettings() {
   if (orientation) orientation.checked = true;
   $('#customDimensions').hidden = project.page_format !== 'custom';
   $('#pageNumbers').checked = project.page_numbers || false;
+  ['coverPage', 'licensePage', 'backCoverPage'].forEach((id) => { $(`#${id}`).checked = project[PAGE_SWITCHES[id]] !== false; });
+  $('#licensePageHint').hidden = project.license_page !== false;
   const toc = project.table_of_contents === false ? 'none' : project.toc_position === 'end' ? 'end' : 'start';
   $(`input[name="tocChoice"][value="${toc}"]`).checked = true;
   $('#marginPreset').value = marginPresetOf(project);
   $('#bookTitle').placeholder = defaultBookTitle() || t('heading.namePlaceholder');
   renderBackgrounds();
 }
+
+const PAGE_SWITCHES = { coverPage: 'cover_page', licensePage: 'license_page', backCoverPage: 'back_cover_page' };
 
 const BACKGROUND_TYPES = ['image/png', 'image/jpeg', 'image/gif', 'image/webp', 'image/svg+xml'];
 
@@ -1698,6 +1702,7 @@ document.addEventListener('change', async (event) => {
     return;
   }
   if (event.target.matches('#pageNumbers')) { queueSave({ page_numbers: event.target.checked }); return; }
+  if (PAGE_SWITCHES[event.target.id]) { queueSave({ [PAGE_SWITCHES[event.target.id]]: event.target.checked }); $('#licensePageHint').hidden = state.project.license_page !== false; return; }
   if (event.target.matches('.background-color-on, .background-color, .background-logo')) { saveBackgroundExtras(event.target.closest('.background-field')); return; }
   if (event.target.matches('#coverTextColorOn, #coverTextColor, #coverFont')) { saveCoverText(); return; }
   if (event.target.matches('input[name="tocChoice"]')) { queueSave({ table_of_contents: event.target.value !== 'none', toc_position: event.target.value === 'end' ? 'end' : 'start' }); return; }
