@@ -542,6 +542,8 @@ For offline and low-connectivity projects that need paper rather than files: [[t
 
 Relevé fait le 11/12 sur les 25 wikis du compte. **Rien n'est publié** : chaque action attend ton accord, numéro par numéro. Mêmes règles que plus haut : logo en tête, résumé avec mention du conflit d'intérêts, signature `~~~~`.
 
+**Publié le 11/12, depuis ton compte (474D6F756C617264) :** 22 [Wikiversity:Cafeteria](https://de.wikiversity.org/w/index.php?diff=1121850) ; 23 [Template talk:Print version](https://en.wikibooks.org/w/index.php?diff=4686354) (demande passée à `answered=yes`) ; 24 [Wikisource:Skriptorium](https://de.wikisource.org/w/index.php?diff=5132722) ; 26 [Demande d'intervention sur un message système](https://fr.wikipedia.org/w/index.php?diff=242179672). 25a : [m:Wikipedia2Book](https://meta.wikimedia.org/w/index.php?oldid=31388166) créée le 11/12 à 15:26 UTC ; 25b : réponse à valepert depuis CapitaineCanette [diff 153776213](https://it.wikipedia.org/w/index.php?diff=153776213) ; 25c dans quelques jours, sans opposition.
+
 Priorité : d'abord les réponses dues (22 à 26), puis les annonces dans les langues de l'interface qui n'en ont jamais eu (27 à 31) ou qui n'ont eu que la page de discussion de l'aide (32 à 34).
 
 ## 22. de.wikiversity — Wikiversity:Cafeteria — remerciement
@@ -717,6 +719,8 @@ Ces trois wikis n'ont eu le 10/12 que la proposition sur la page de discussion d
 | en.wikiversity User talk:Bert Niehaus | Aucune réponse depuis le 18/11. | Rien. |
 
 ## 36. fr.wikibooks — Spécial:Livre — requête aux administrateurs d'interface
+
+**Publiée le 11/12/2026 à 13:40 UTC** depuis ton compte ([diff](https://fr.wikibooks.org/w/index.php?diff=776465)). Résumé automatique de nouvelle section (`/* … */ nouvelle section`) : le conflit d'intérêts n'est signalé que dans le texte. Réponse à suivre ; ne pas relancer avant janvier.
 
 Relevé du 11/12 : la demande faite au [Bistro du 18/11](https://fr.wikibooks.org/wiki/Wikilivres:Le_Bistro/2026#Compilations_:_lien_PDF_vers_Wikipedia2Book,_et_message_de_Spécial:Livre) (texte de `MediaWiki:Coll-unknown subpage text`) n'a eu aucune réponse et le message n'a pas changé (texte local de DavidL, 2009). `MediaWiki:Coll-notice-download-pdf-text` a un texte local (DavidL, 2020) qui renvoie seulement au PDF d'une page seule. [[Modèle:Compilation]] porte toujours les liens Wikipedia2Book (ma modification du 18/11, non annulée). Administrateurs d'interface : DavidL, JackPotte (contre le lien dans Template:Print version d'en.wikibooks, action 23), Lionel Scheepmans (avis réservé au Bistro le 11/12 : pas mieux que la version complète imprimée par le navigateur pour son livre), Sub. Dernière requête sur la page : avril 2024 ; la page ne parle que de CSS/JS, mais c'est le seul lieu réservé à ces administrateurs.
 
