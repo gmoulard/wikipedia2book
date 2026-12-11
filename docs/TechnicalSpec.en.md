@@ -753,6 +753,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.19.0 | 2026-12-06 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.21.0 | 2026-12-11 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.22.0 | 2026-12-11 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.23.0 | 2026-12-11 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -792,6 +793,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Run of 2026-12-06 in the workflow, version 1.19.0 (commit `f717e97`: chapter description and level, touch drag and drop, "Volume n of total" cover), maximum level before going to production on Toolforge: `ok` on the eight scenarios, *application per page* time 33 to 42% below the reference; the total time gaps (+175% for 50 pages, +160% for the reference book) come from the download from Wikipedia.
   * Run of 2026-12-11 in the workflow, version 1.21.0 (commit `12a68ea`: PDF version of a Wikibooks book given as is), maximum level before going to production on Toolforge: `ok` on the eight scenarios, *application per page* time 0 to 11% below the reference; the total time gaps (+280% for 50 pages, +208% for the reference book) come from the download from Wikipedia.
   * Run of 2026-12-11 in the workflow, version 1.22.0 (commit `b5e1d3f`: cover, license and last page can be turned off, blank page for an even page count with a last page), maximum level before going to production on Toolforge: `ok` on the eight scenarios, *application per page* time 12 to 23% below the reference; `livre-reference-images` has 108 pages instead of 107 (blank page added before its last page); the total time gaps (+175% for 50 pages, +186% for the reference book) come from the download from Wikipedia.
+  * Run of 2026-12-11 in the workflow, version 1.23.0 (commit `cd3a391`: PDF versions of Wikibooks books included in the book), maximum level before going to production on Toolforge: `ok` on the eight scenarios, *application per page* time 0 to 14% above the reference; the total time gaps (+186% for 50 pages, +206% for the reference book) come from the download from Wikipedia.
 
 ### 1.12 Limit test
 
