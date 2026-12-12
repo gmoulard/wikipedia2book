@@ -639,6 +639,8 @@ Résumé : `Relance de ma requête (conflit d'intérêts : je suis l'auteur de W
 
 ## 27 à 31. Annonces dans les langues de l'interface jamais contactées (id, cs, ko, vi, hu)
 
+**Publié le 12/12, depuis ton compte (474D6F756C617264), après un CAPTCHA hCaptcha sur chaque wiki (premières modifications locales) :** 27 [id Warung Kopi (Teknis)](https://id.wikipedia.org/w/index.php?diff=30315117) ; 27b [id Pembicaraan Bantuan:Buku](https://id.wikipedia.org/w/index.php?diff=30315113) ; 28 [cs Pod lípou (technika)](https://cs.wikipedia.org/w/index.php?diff=26477819) ; 29 [ko 사랑방 (기술)/2026년 12월](https://ko.wikipedia.org/w/index.php?diff=42980028) (sous-page du mois, la page principale ne fait que l'inclure) ; 30 [vi Wikipedia:Thảo luận](https://vi.wikipedia.org/w/index.php?diff=75886782) ; 30b [vi Thảo luận Trợ giúp:Sách](https://vi.wikipedia.org/w/index.php?diff=75886778) ; 31 [hu Kocsmafal (műszaki)](https://hu.wikipedia.org/w/index.php?diff=29585711) **sans logo** (un filtre anti-abus de hu interdit les images aux nouveaux comptes). Résumés : titre de la nouvelle section, le conflit d'intérêts n'est signalé que dans le texte.
+
 Une nouvelle section sur la page technique du village de chaque wiki (pages vérifiées le 11/12). Même texte que l'annonce japonaise du 13/11, plus les autres projets ; noms des projets laissés en anglais. Logo en tête : `[[File:Wikipedia2book Logo.png|70px|link=toolforge:wikipedia2book/|alt=Wikipedia2Book]]`. Résumé en anglais : `New tool announcement (COI: I am the author of Wikipedia2Book)`.
 
 27. **id** — [Wikipedia:Warung Kopi (Teknis)](https://id.wikipedia.org/wiki/Wikipedia:Warung_Kopi_(Teknis)) — titre : `Alat baru: Wikipedia2Book, buku PDF siap cetak dari artikel`
