@@ -27,7 +27,7 @@ function onMobile() {
 }
 
 function installed() {
-  return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true || /Wikipedia2BookiOS/.test(navigator.userAgent);
 }
 
 // NE PAS attendre DOMContentLoaded pour écouter beforeinstallprompt : Chrome peut l'envoyer avant, et l'installation directe serait alors perdue.

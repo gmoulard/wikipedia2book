@@ -8,7 +8,7 @@
 
 Dernière mise à jour : 9 décembre 2026.
 
-Ces règles s'appliquent au site https://wikipedia2book.toolforge.org/ et à l'application Android « Wikipedia2Book » (`org.toolforge.wikipedia2book`), qui ouvre ce même site. Wikipedia2Book est un logiciel libre (licence AGPL-3.0), sans compte, sans publicité et sans outil de mesure d'audience ni traceur. Ce n'est pas un service de la Wikimedia Foundation.
+Ces règles s'appliquent au site https://wikipedia2book.toolforge.org/ et aux applications Android et iOS « Wikipedia2Book » (`org.toolforge.wikipedia2book`), qui ouvrent ce même site. Wikipedia2Book est un logiciel libre (licence AGPL-3.0), sans compte, sans publicité et sans outil de mesure d'audience ni traceur. Ce n'est pas un service de la Wikimedia Foundation.
 
 ### Ce que l'application garde sur votre appareil
 
@@ -33,6 +33,7 @@ Aucune de ces données n'est vendue, partagée ni utilisée pour de la publicit�
 - **Hébergement** : le service est hébergé par Wikimedia Cloud Services (Toolforge), dont l'infrastructure peut journaliser les connexions selon ses [conditions d'utilisation](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Cloud_Services_terms_of_use).
 - **Adresses que vous donnez** : une image, un PDF ou une page web donnés par leur adresse sont téléchargés par le serveur auprès du site concerné.
 - **Application Android** : elle affiche le site dans Chrome (ou le navigateur par défaut), qui applique ses propres règles. Elle ne demande aucune autorisation particulière et ne collecte rien elle-même.
+- **Application iOS** : elle affiche le site dans une vue web d'iOS (WebKit). Elle n'utilise l'appareil photo, vos photos ou vos fichiers que lorsque vous choisissez d'importer une image ou un document, et ne collecte rien elle-même ; le PDF et le livre enregistrés restent sur votre appareil.
 
 ### Vos droits
 
@@ -50,7 +51,7 @@ Toute modification de ces règles est publiée sur cette page, avec sa date ; l'
 
 Last updated: 9 December 2026.
 
-This policy covers the website https://wikipedia2book.toolforge.org/ and the Android application "Wikipedia2Book" (`org.toolforge.wikipedia2book`), which opens the same website. Wikipedia2Book is free software (AGPL-3.0 license), with no account, no ads, and no audience measurement or tracker. It is not a service of the Wikimedia Foundation.
+This policy covers the website https://wikipedia2book.toolforge.org/ and the Android and iOS applications "Wikipedia2Book" (`org.toolforge.wikipedia2book`), which open the same website. Wikipedia2Book is free software (AGPL-3.0 license), with no account, no ads, and no audience measurement or tracker. It is not a service of the Wikimedia Foundation.
 
 ### What the application keeps on your device
 
@@ -75,6 +76,7 @@ None of this data is sold, shared, or used for advertising or profiling.
 - **Hosting**: the service is hosted by Wikimedia Cloud Services (Toolforge), whose infrastructure may log connections under its [terms of use](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Cloud_Services_terms_of_use).
 - **Addresses you give**: an image, a PDF or a web page given by its address is downloaded by the server from the site concerned.
 - **Android application**: it shows the website in Chrome (or the default browser), which applies its own policy. It asks for no special permission and collects nothing itself.
+- **iOS application**: it shows the website in an iOS web view (WebKit). It only uses the camera, your photos or your files when you choose to import an image or a document, and collects nothing itself; the PDF and the saved book stay on your device.
 
 ### Your rights
 

@@ -354,6 +354,8 @@ The sixth, `.github/workflows/security.yml` ("Security"), runs on every push to 
 
 The seventh, `.github/workflows/android.yml` ("Android app"), builds on demand the Play Store Android application (section 1.7, "Android application (Play Store)").
 
+The eighth, `.github/workflows/ios.yml` ("iOS app"), builds on demand the iOS application and uploads it to App Store Connect (section 1.7, "iOS application (App Store)").
+
 ### 1.7 Toolforge
 
 #### Toolforge-specific files
@@ -437,6 +439,22 @@ The installable application (section 12 of the functional specification) is wrap
 * **Build.** "Android app" workflow (`.github/workflows/android.yml`, manual start only): Java 17, pinned Bubblewrap, application version taken from `app/version.py` (`appVersionName` = the version, `appVersionCode` = major × 10,000 + minor × 100 + patch, hence a new application version number for each upload to the Play Store), `bubblewrap update` then `bubblewrap build`. It signs with the upload key (GitHub secrets `ANDROID_KEYSTORE_BASE64`, the base64 `.keystore` file, alias `upload`, `ANDROID_KEYSTORE_PASSWORD` and `ANDROID_KEY_PASSWORD`) and publishes the `wikipedia2book-android` artifact: `app-release-bundle.aab`, to upload to the Play Console, and `app-release-signed.apk`, to install for a try. The upload key is never in the repository; the Play Console re-signs the application with its own key (Play App Signing).
 * **Initial setup.** Create the upload key (`keytool -genkeypair -v -keystore android.keystore -alias upload -keyalg RSA -keysize 2048 -validity 10000`) and keep it out of the repository, with a backup: without it, a reset must be requested from Google. Save the three secrets, run the workflow, create the application in the Play Console and upload the `.aab`, then copy the SHA-256 fingerprint of the app signing key into `WIKIPEDIA2BOOK_ANDROID_SHA256` and deploy. A recent personal developer account must first go through a closed test (12 testers for 14 days) before production.
 * **Store listing and privacy.** The texts to copy into the Play Console (name, French and English descriptions, category, content rating and data safety questionnaires) are in `docs/play-store.md`; the privacy policy, required by Google, is published by the documentation site (`docs/privacy.md`, https://gmoulard.github.io/wikipedia2book/privacy.html, French and English on the same page). It describes what the server actually keeps (section 2 and `CLAUDE.md`): to be updated as soon as that changes.
+
+#### iOS application (App Store)
+
+The installable application is also published on the App Store, with the same identifier `org.toolforge.wikipedia2book`: a small native application (Swift, `ios/Wikipedia2Book/WebApp.swift`, iOS 16 or later, iPhone and iPad) that opens `https://wikipedia2book.toolforge.org/` in a web view (WKWebView), keeping nothing offline. It adds what the web view does not do on its own, and what Apple requires from an application that is not a mere wrapped website (guideline 4.2):
+
+* **Downloads.** The PDF and the book's JSON file (`download` links of `app.js`, `blob:` addresses) are received by `WKDownload` in a temporary folder, then handed to the iOS share sheet (Files, Books, printing, other applications); the folder is deleted when the sheet closes.
+* **Links.** Pages of the site stay in the application; any other address (Wikipedia, documentation on GitHub Pages, `mailto:`) opens in Safari. An imported document opened in a new tab (`window.open`) is shown in a window of the application with a close button.
+* **Dialogs.** `alert`, `confirm` and `prompt` become native alerts: without them, `confirm` would always return false (restarting a generation after a crash, `export.retryConfirm`).
+* **Errors.** A page that does not load shows an alert with "Retry"; a crash of the web process reloads the page. Native texts in English and French (`en.lproj`, `fr.lproj`), photos and files imported through the iOS picker (`NSCameraUsageDescription` for the camera).
+* **Home page.** The application adds `Wikipedia2BookiOS` to the user agent; `home.js` (`installed`) hides the "Wikipedia2Book on mobile" link there.
+
+The Xcode project is not in the repository: XcodeGen generates it from `ios/project.yml` (the `.xcodeproj` and `Info.plist` are ignored by git). The icon (`AppIcon.png`, 1024 × 1024 without transparency) is the logo on a white background.
+
+* **Build and upload.** "iOS app" workflow (`.github/workflows/ios.yml`, manual start only) on a macOS runner: XcodeGen, application version taken from `app/version.py` (`MARKETING_VERSION`), build number = the workflow run number (`CURRENT_PROJECT_VERSION`, always increasing), `xcodebuild archive` then `xcodebuild -exportArchive` with `ios/ExportOptions.plist` (`app-store-connect`, `destination` = `upload`): the build is sent directly to App Store Connect and shows up in TestFlight. Automatic signing managed by Apple (cloud distribution certificate, profile created on the fly by `-allowProvisioningUpdates`) with an App Store Connect API key: GitHub secrets `APPLE_API_KEY_BASE64` (the `.p8` file in base64), `APPLE_API_KEY_ID`, `APPLE_API_ISSUER_ID` and `APPLE_TEAM_ID`. No certificate or key is in the repository; the key is deleted at the end of the job.
+* **Initial setup.** In App Store Connect, "Users and Access", "Integrations", create a team API key with the Admin role (needed for cloud-managed certificates) and download the `.p8` (possible only once); note its ID, the issuer ID and the team ID ("Membership" of the developer account). Save the four secrets, create the application in "My Apps" (bundle ID `org.toolforge.wikipedia2book`, to be registered first in "Certificates, Identifiers & Profiles" if it is not offered), run the workflow, then pick the build in the version to submit.
+* **Store listing and privacy.** The texts to copy into App Store Connect (name, subtitle, French and English descriptions, keywords, categories, app privacy, review notes, points of attention: guideline 4.2 and the "Wikipedia" trademark) are in `docs/app-store.md`; the privacy policy is the website's (`docs/privacy.md`).
 
 ### 1.8 Usage statistics (Toolviews)
 
@@ -1124,6 +1142,7 @@ Wikipedia2Book/
 │   ├── test_limit_check.py
 │   ├── test_security.py
 │   ├── test_android.py
+│   ├── test_ios.py
 │   └── test_i18n.py
 │
 ├── Dockerfile
@@ -1142,6 +1161,8 @@ Wikipedia2Book/
 ├── .github/workflows/security.yml
 ├── .github/workflows/android.yml   (Play Store Android application, manual start)
 ├── android/twa-manifest.json   (Bubblewrap configuration of the Android application; the rest of the folder is ignored by git)
+├── .github/workflows/ios.yml   (App Store iOS application, manual start)
+├── ios/   (iOS application: XcodeGen project.yml, ExportOptions.plist, Swift code, icon, English and French texts; generated Xcode project, ignored by git)
 ├── .github/ISSUE_TEMPLATE/bug.yml  ("Bug" issue form: platform, severity, version, book JSON file, description with a screenshot)
 ├── requirements.txt
 ├── .gitignore
@@ -1167,8 +1188,9 @@ Wikipedia2Book/
     ├── stats.md                  (generated daily and before each deployment)
     ├── comparison-mediawiki2latex.md  (comparison with mediawiki2latex)
     ├── comparison-ws-export.md  (comparison with WS Export)
-    ├── privacy.md  (privacy policy, French and English, required by the Play Store)
+    ├── privacy.md  (privacy policy, French and English, required by the Play Store and the App Store)
     ├── play-store.md  (texts and answers to copy into the Play Console)
+    ├── app-store.md  (texts and answers to copy into App Store Connect)
     ├── helpSearch.<lang>.md  (user guide for the "Build the book" field in the 20 interface languages, opened by the "Help" link in the chosen language; French is the reference)
     ├── tests-manuels.md  (manual tests of the field, browser and API, with the version of each case, in French)
     ├── testLimitetoolforge.md  (limit test results on Toolforge, by version, in French)

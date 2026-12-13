@@ -107,8 +107,9 @@ wikipedia2book/
 │   ├── benchmark_table.py       # Builds the benchmark results table of the specifications from docs/benchmark-results.csv
 │   └── limit_check.py           # Limit test: largest book a deployment can generate (section 1.12 of the technical specification)
 ├── tests/                       # unittest suite (no network, WeasyPrint stubbed when missing)
-├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, Android app
+├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, Android app, iOS app
 ├── android/twa-manifest.json    # Bubblewrap configuration of the Play Store Android app (Trusted Web Activity)
+├── ios/                         # App Store iOS app (Swift web view, XcodeGen project.yml, built and uploaded by the "iOS app" workflow)
 ├── .github/ISSUE_TEMPLATE/bug.yml  # Bug report form (platform, severity, version, book JSON, screenshot)
 ├── Dockerfile                   # Image used by Northflank
 ├── Procfile, Aptfile, .python-version, toolforge-fonts.conf  # Toolforge buildpacks
@@ -126,8 +127,9 @@ wikipedia2book/
 │   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, toolforge_interfaces.csv, toolforge_sources.csv, toolforge_books.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
-│   ├── privacy.md               # Privacy policy (website and Android app)
+│   ├── privacy.md               # Privacy policy (website, Android and iOS apps)
 │   ├── play-store.md            # Google Play listing texts and questionnaire answers
+│   ├── app-store.md             # App Store listing texts and questionnaire answers
 │   ├── helpSearch.<lang>.md  # User guide for the source field in the 20 interface languages (French is the reference)
 │   ├── tests-manuels.md  # Manual tests of the source field, browser and API (in French)
 │   ├── testLimitetoolforge.md   # Limit test results on Toolforge, by version (French)
