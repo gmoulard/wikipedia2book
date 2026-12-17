@@ -678,6 +678,24 @@ L'essentiel du socle fonctionnel décrit dans ce document est implémenté : liv
 
 Évolutions envisageables, non implémentées à ce jour :
 
+* **Étape Édition en deux modes, « Simple » et « Étendu »** (maquette du 17/12/2026, à coder). L'étape montre aujourd'hui tous ses réglages à la fois (section 12) ; un sélecteur « Simple / Étendu », en haut de l'étape, n'en montrera que l'essentiel par défaut.
+
+  * **Simple**, affiché par défaut : « Titre du livre », « Sous-titre », « Auteur ou éditeur », « Note de couverture » et « Table des matières » (« Aucune », « Au début », « À la fin »). Dessous, un encadré « Le reste est déjà réglé » résume les autres réglages (par exemple « Couverture blanche, format A4 portrait, marges standard, pages numérotées, page de licence. ») et donne le lien « Ouvrir les réglages étendus ». Si des réglages étendus ont été changés, son titre devient « 2 réglages étendus modifiés » et un lien « Revenir aux valeurs par défaut » s'ajoute ; ce lien ne touche ni aux champs du mode Simple, ni à l'introduction, ni à la conclusion, qui ne sont pas comptées comme des réglages modifiés.
+
+  * **Étendu** : les mêmes champs en haut, puis « Réglages étendus » en quatre blocs repliables, le premier ouvert, avec un lien « Tout ouvrir » / « Tout fermer ». Le titre de chaque bloc est suivi d'un résumé de ses valeurs. Aucun réglage actuel n'est supprimé :
+
+    * « Couverture » : « Générer la page de couverture » (décochée, elle masque le reste du bloc), fond « Blanche » ou « Image », image de fond (« Choisir un fichier », adresse et « Utiliser l'adresse », « Retirer », taille conseillée), police, couleur de fond, couleur du texte, logo Wikipédia. Avec une couleur de fond, le choix « Blanche » prend cette couleur et s'appelle « Couleur » ; choisir une couleur coche sa case ;
+
+    * « Textes et pages ajoutées » : introduction, conclusion, « Numéroter les pages », « Ajouter la page de licence » et son avertissement quand elle est décochée ;
+
+    * « Dernière page » : « Générer la dernière page », image de fond (mêmes commandes que pour la couverture), couleur de fond, logo Wikipédia ;
+
+    * « Papier et marges » : format papier (les neuf formats standards et « Personnalisé », avec largeur et hauteur), orientation, marges (« Standard », « Étroites », « Larges », « Pour reliure », « Personnalisées ») et « Régler les marges au millimètre ».
+
+  * Un aperçu de la couverture, aux proportions du format choisi, suit la saisie (titre, sous-titre, auteur, note, fond, couleurs, police, logo), avec le bouton « Générer le PDF » dessous ; il est à droite des réglages, et sous eux sur un petit écran.
+
+  * Passer d'un mode à l'autre ne change rien au livre : mêmes champs, même fichier JSON, même PDF et même API.
+
 * Application iOS sur l'App Store : l'application installable dans une application iOS native (identifiant `org.toolforge.wikipedia2book`), qui remet le PDF et le fichier JSON à iOS (Fichiers, Livres, impression), préparée mais pas encore publiée (section 1.7 de la spécification technique, « Application iOS (App Store) »).
 
 * Application Android sur le Play Store : l'application installable emballée pour le Play Store (nom de paquet `org.toolforge.wikipedia2book`), préparée mais pas encore publiée (section 1.7 de la spécification technique, « Application Android (Play Store) »).

@@ -21,6 +21,12 @@ Une action réalisée est cochée (`[x]`) avec la version ou la date qui l'a fai
 - [x] Pouvoir renommer une photo ou un document importé, pour ne pas voir le nom du fichier à l'impression — titre modifiable à l'étape Organisation (1.13.0).
 - [x] Accepter les compilations de Wikilivres (`Wikilivres:Compilations/…`) et lire comme un livre toute page faite de lignes `: [[…]]` (1.13.0).
 - [x] Logo de la licence à fond transparent (fichiers d'origine gardés), dernière page sans numéro, logo Wikipédia en bas à droite (1.13.0) ; le logo Wikipedia2Book sur la couverture et la dernière page, ajouté en 1.13.0, est retiré à la demande.
+- [ ] **Étape Édition en deux modes, « Simple » et « Étendu »** — décrite en section 18 de la spécification fonctionnelle (maquette du 17/12/2026, « Wikipedia2Book – étape Édition simplifiée »), à coder :
+  - [ ] `index.html` et `styles.css` : sélecteur de mode, champs communs, encadré « Le reste est déjà réglé », quatre blocs repliables, aperçu de la couverture, petits écrans, thème sombre, droite à gauche ;
+  - [ ] `app.js` : changement de mode, résumés des blocs, nombre de réglages modifiés, « Revenir aux valeurs par défaut » (sans toucher à l'introduction ni à la conclusion), aperçu ; modèle `Project`, JSON et API inchangés ;
+  - [ ] `i18n.js` : nouveaux libellés dans les 20 langues ;
+  - [ ] tests, `docs/tests-manuels.md`, puis passer la description de la section 18 aux sections 11.1 et 12 des spécifications (français et anglais) ;
+  - [ ] à décider : se souvenir ou non du dernier mode choisi dans le navigateur ; niveau de version.
 
 ## 2. Améliorations possibles
 

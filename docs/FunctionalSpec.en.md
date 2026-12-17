@@ -678,6 +678,24 @@ Most of the functional core described in this document is implemented: a single 
 
 Possible developments, not implemented to date:
 
+* **Edition step in two modes, "Simple" and "Extended"** (mockup of 2026-12-17, to be coded). The step currently shows all its settings at once (section 12); a "Simple / Extended" switch at the top of the step will show only the essentials by default.
+
+  * **Simple**, shown by default: "Book title", "Subtitle", "Author or publisher", "Cover note" and "Table of contents" ("None", "At the start", "At the end"). Below, a box "Everything else is already set" sums up the other settings (for example "White cover, A4 portrait, standard margins, numbered pages, license page.") and gives the link "Open the extended settings". If extended settings have been changed, its title becomes "2 extended settings changed" and a link "Restore the default values" is added; this link changes neither the fields of the Simple mode, nor the introduction, nor the conclusion, which are not counted as changed settings.
+
+  * **Extended**: the same fields at the top, then "Extended settings" in four collapsible blocks, the first one open, with an "Open all" / "Close all" link. The title of each block is followed by a summary of its values. No current setting is removed:
+
+    * "Cover": "Generate the cover page" (when unchecked, it hides the rest of the block), "White" or "Image" background, background image ("Choose a file", address and "Use the address", "Remove", recommended size), font, background color, text color, Wikipedia logo. With a background color, the "White" choice takes that color and is called "Color"; picking a color checks its box;
+
+    * "Texts and added pages": introduction, conclusion, "Number the pages", "Add the license page" and its warning when it is unchecked;
+
+    * "Last page": "Generate the last page", background image (same controls as for the cover), background color, Wikipedia logo;
+
+    * "Paper and margins": paper format (the nine standard formats and "Custom", with width and height), orientation, margins ("Standard", "Narrow", "Wide", "For binding", "Custom") and "Fine-tune margins (mm)".
+
+  * A preview of the cover, in the proportions of the chosen format, follows what is typed (title, subtitle, author, note, background, colors, font, logo), with the "Generate PDF" button below it; it is to the right of the settings, and below them on a small screen.
+
+  * Switching modes changes nothing in the book: same fields, same JSON file, same PDF and same API.
+
 * iOS application on the App Store: the installable application in a native iOS application (identifier `org.toolforge.wikipedia2book`), which hands the PDF and the JSON file to iOS (Files, Books, printing), prepared but not yet published (section 1.7 of the technical specification, "iOS application (App Store)").
 
 * Android application on the Play Store: the installable application wrapped for the Play Store (package name `org.toolforge.wikipedia2book`), prepared but not yet published (section 1.7 of the technical specification, "Android application (Play Store)").
