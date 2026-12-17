@@ -678,7 +678,7 @@ Most of the functional core described in this document is implemented: a single 
 
 Possible developments, not implemented to date:
 
-* **Edition step in two modes, "Simple" and "Extended"** (mockup of 2026-12-17, to be coded). The step currently shows all its settings at once (section 12); a "Simple / Extended" switch at the top of the step will show only the essentials by default.
+* **Editing step in two modes, "Simple" and "Extended"** (mockup of 2026-12-17, to be coded). The step currently shows all its settings at once (section 12); a "Simple / Extended" switch at the top of the step will show only the essentials by default.
 
   * **Simple**, shown by default: "Book title", "Subtitle", "Author or publisher", "Cover note" and "Table of contents" ("None", "At the start", "At the end"). Below, a box "Everything else is already set" sums up the other settings (for example "White cover, A4 portrait, standard margins, numbered pages, license page.") and gives the link "Open the extended settings". If extended settings have been changed, its title becomes "2 extended settings changed" and a link "Restore the default values" is added; this link changes neither the fields of the Simple mode, nor the introduction, nor the conclusion, which are not counted as changed settings.
 
