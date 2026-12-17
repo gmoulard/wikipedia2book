@@ -21,6 +21,11 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 * Generate the book with navigation bookmarks, continuous page numbering and a table of contents.
 * Interface in 20 languages: French, English, Spanish, Portuguese, Italian, German, Dutch, Turkish, Chinese, Japanese, Arabic, Persian, Russian, Polish, Indonesian, Czech, Korean, Vietnamese, Ukrainian and Hungarian (right-to-left for Arabic and Persian). The headings the app adds to the PDF (table of contents, chapters, conclusion, license, bookmarks…) follow the interface language.
 
+## paper
+
+- [Diff](https://diff.wikimedia.org/2026/12/16/wikipedia2book-compile-a-book-into-a-printable-pdf/)
+
+
 ## Architecture
 
 - Python and FastAPI for the backend.
