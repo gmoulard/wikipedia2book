@@ -26,6 +26,8 @@ const state = {
   missingPages: new Map(),
   isDirty: false,
   articleLimit: null,
+  editionMode: 'simple',
+  coverImageChosen: false,
 };
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -622,15 +624,14 @@ function renderBackgrounds() {
     const { color, logo } = BACKGROUND_EXTRAS[field.dataset.background];
     const picker = field.querySelector('.background-color');
     field.querySelector('.background-color-on').checked = Boolean(state.project?.[color]);
-    picker.disabled = !state.project?.[color];
     if (state.project?.[color]) picker.value = state.project[color];
     field.querySelector('.background-logo').checked = Boolean(state.project?.[logo]);
   });
   const textPicker = $('#coverTextColor');
   $('#coverTextColorOn').checked = Boolean(state.project?.cover_text_color);
-  textPicker.disabled = !state.project?.cover_text_color;
   if (state.project?.cover_text_color) textPicker.value = state.project.cover_text_color;
   $('#coverFont').value = state.project?.cover_font || 'serif';
+  renderEdition();
 }
 
 function saveCoverText() {
@@ -837,8 +838,122 @@ function applyMarginPreset(name) {
   renderBookSettings();
 }
 
+// NE PAS y mettre l'introduction ni la conclusion : « Revenir aux valeurs par défaut » ne doit jamais effacer un texte saisi.
+const EXTENDED_DEFAULTS = {
+  cover_page: true, cover_image: null, cover_color: null, cover_text_color: null, cover_font: 'serif', cover_logo: true,
+  page_numbers: true, license_page: true, back_cover_page: true, back_image: null, back_color: null, back_logo: false,
+  page_format: 'A4', custom_width_mm: 148, custom_height_mm: 210, orientation: 'portrait', ...MARGIN_PRESETS.standard,
+};
+const COUNTED_SETTINGS = ['cover_page', 'cover_image', 'cover_color', 'cover_text_color', 'cover_font', 'cover_logo', 'page_numbers', 'license_page', 'back_cover_page', 'back_image', 'back_color', 'back_logo', 'page_format', 'orientation'];
+const FONT_LABELS = { serif: 'edition.fontSerif', 'sans-serif': 'edition.fontSans', monospace: 'edition.fontMono' };
+const MARGIN_LABELS = { standard: 'edition.marginsStandard', narrow: 'edition.marginsNarrow', wide: 'edition.marginsWide', binding: 'edition.marginsBinding', custom: 'edition.marginsCustom' };
+const PREVIEW_BOX_PX = [200, 270];
+
+function changedExtendedSettings(project) {
+  const changed = COUNTED_SETTINGS.filter((field) => (field.endsWith('_image') || field.endsWith('_color')
+    ? Boolean(project[field]) !== Boolean(EXTENDED_DEFAULTS[field])
+    : project[field] !== EXTENDED_DEFAULTS[field])).length;
+  return changed + (marginPresetOf(project) === 'standard' ? 0 : 1);
+}
+
+function resetExtendedSettings() {
+  const patch = { ...EXTENDED_DEFAULTS };
+  state.coverImageChosen = false;
+  queueSave(patch);
+  renderBookSettings();
+}
+
+function pageSizeMm(project) {
+  let [width, height] = PAGE_SIZES_MM[project.page_format] || [Number(project.custom_width_mm) || 148, Number(project.custom_height_mm) || 210];
+  if (project.orientation === 'landscape') [width, height] = [height, width];
+  return [width, height];
+}
+
+function blockSummaries(project) {
+  const coverFill = project.cover_image ? t('edition.backgroundImage') : project.cover_color ? t('edition.backgroundColor') : t('edition.backgroundWhite');
+  const back = [project.back_image && t('edition.backgroundImage'), project.back_color && t('edition.backgroundColor'), project.back_logo && t('edition.wikipediaLogo')].filter(Boolean);
+  return {
+    cover: project.cover_page === false ? t('edition.summaryNone') : [coverFill, t(FONT_LABELS[project.cover_font] || FONT_LABELS.serif), project.cover_logo ? t('edition.wikipediaLogo') : t('edition.summaryNoLogo')].join(' · '),
+    texts: [project.introduction?.trim() && t('edition.introLabel'), project.conclusion?.trim() && t('edition.conclusionLabel'), t(project.page_numbers ? 'edition.summaryNumbered' : 'edition.summaryUnnumbered'), t(project.license_page !== false ? 'edition.summaryLicense' : 'edition.summaryNoLicense')].filter(Boolean).join(' · '),
+    back: project.back_cover_page === false ? t('edition.summaryNone') : back.length ? back.join(' · ') : t('edition.summaryBackEmpty'),
+    paper: [project.page_format === 'custom' ? t('edition.customOption') : project.page_format, t(project.orientation === 'landscape' ? 'edition.landscape' : 'edition.portrait'), t(MARGIN_LABELS[marginPresetOf(project)])].join(' · '),
+  };
+}
+
+function isDarkColor(color) {
+  const value = parseInt(String(color).slice(1), 16);
+  if (Number.isNaN(value)) return false;
+  return 0.299 * (value >> 16) + 0.587 * ((value >> 8) & 255) + 0.114 * (value & 255) < 140;
+}
+
+function renderCoverPreview(project) {
+  const preview = $('#coverPreview');
+  const hasCover = project.cover_page !== false;
+  preview.hidden = !hasCover;
+  $('#previewNoCover').hidden = hasCover;
+  const [width, height] = pageSizeMm(project);
+  const scale = Math.min(PREVIEW_BOX_PX[0] / width, PREVIEW_BOX_PX[1] / height);
+  preview.style.width = `${Math.round(width * scale)}px`;
+  preview.style.height = `${Math.round(height * scale)}px`;
+  const image = project.cover_image;
+  const source = image ? image.url || `data:${image.mime_type};base64,${image.data_base64}` : '';
+  if (preview.dataset.source !== source) {
+    preview.dataset.source = source;
+    preview.style.backgroundImage = source ? `url(${JSON.stringify(source)})` : '';
+  }
+  preview.style.backgroundColor = project.cover_color || '#fff';
+  preview.style.color = project.cover_text_color || (isDarkColor(project.cover_color) && !image ? '#fff' : '#202122');
+  preview.style.fontFamily = project.cover_font === 'sans-serif' ? 'var(--sans)' : project.cover_font === 'monospace' ? 'monospace' : 'var(--serif)';
+  $('#previewTitle').textContent = project.book_title?.trim() || defaultBookTitle() || t('heading.namePlaceholder');
+  $('#previewSubtitle').textContent = project.book_subtitle || '';
+  $('#previewAuthor').textContent = project.book_author || '';
+  $('#previewNote').textContent = project.description || '';
+  $('#previewLogo').hidden = !project.cover_logo;
+  $('#previewCaption').textContent = `${project.page_format === 'custom' ? t('edition.customOption') : project.page_format} · ${t(project.orientation === 'landscape' ? 'edition.landscape' : 'edition.portrait')} · ${width} × ${height} mm`;
+}
+
+function renderEdition() {
+  const project = state.project;
+  if (!project) return;
+  const extended = state.editionMode === 'extended';
+  $(`input[name="editionMode"][value="${extended ? 'extended' : 'simple'}"]`).checked = true;
+  $('#editionAuto').hidden = extended;
+  $('#editionExtended').hidden = !extended;
+  const changed = changedExtendedSettings(project);
+  $$('.edition-reset').forEach((button) => { button.hidden = !changed; });
+  $('#editionAutoTitle').textContent = !changed ? t('edition.autoTitle') : t(changed === 1 ? 'edition.autoChangedOne' : 'edition.autoChangedMany', { n: changed });
+  const summaries = blockSummaries(project);
+  $('#editionAutoText').textContent = t('edition.autoSummary', summaries);
+  $$('.edition-block').forEach((block) => { block.querySelector('.edition-block-summary').textContent = summaries[block.dataset.block]; });
+  $('#coverOptions').hidden = project.cover_page === false;
+  $('#backOptions').hidden = project.back_cover_page === false;
+  const imageChosen = Boolean(project.cover_image) || state.coverImageChosen;
+  $(`input[name="coverBackground"][value="${imageChosen ? 'image' : 'plain'}"]`).checked = true;
+  $('.background-field[data-background="cover_image"]').classList.toggle('plain', !imageChosen);
+  $('#coverPlainLabel').textContent = t(project.cover_color ? 'edition.backgroundColorChoice' : 'edition.backgroundWhite');
+  renderBlockToggle();
+  renderCoverPreview(project);
+}
+
+function renderBlockToggle() {
+  const allOpen = $$('.edition-block').every((block) => block.open);
+  $('#toggleBlocks').textContent = t(allOpen ? 'edition.closeAll' : 'edition.openAll');
+}
+
+function setEditionMode(mode) {
+  state.editionMode = mode;
+  renderEdition();
+}
+
+function setCoverBackground(choice) {
+  if (choice === 'image') { state.coverImageChosen = true; renderEdition(); return; }
+  state.coverImageChosen = false;
+  if (state.project.cover_image) removeBackground('cover_image'); else renderEdition();
+}
+
 function setProject(project) {
   state.project = normalizeProject(project);
+  state.coverImageChosen = false;
   renderWorkspace();
   setView(state.activeView);
 }
@@ -1683,6 +1798,14 @@ document.addEventListener('click', async (event) => {
   if (event.target.closest('#importWorkspaceButton')) { $('#workspaceFileInput').click(); return; }
   if (event.target.closest('#saveWorkspaceButton')) { exportWorkspace(); return; }
   if (event.target.closest('#topExportButton, #exportButton')) { await exportPdf(); return; }
+  if (event.target.closest('#openExtended')) { setEditionMode('extended'); return; }
+  if (event.target.closest('.edition-reset')) { resetExtendedSettings(); return; }
+  if (event.target.closest('#toggleBlocks')) {
+    const open = !$$('.edition-block').every((block) => block.open);
+    $$('.edition-block').forEach((block) => { block.open = open; });
+    renderBlockToggle();
+    return;
+  }
   const articleCardEl = event.target.closest('.article-card');
   if (articleCardEl && event.target.closest('.remove-article')) {
     const key = articleCardEl.dataset.articleKey;
@@ -1717,10 +1840,13 @@ document.addEventListener('change', async (event) => {
     if (chapter) { chapter.level = Number(event.target.value); queueSave({ chapters: state.project.chapters }); renderOrganization(); }
     return;
   }
-  if (event.target.matches('#pageNumbers')) { queueSave({ page_numbers: event.target.checked }); return; }
-  if (PAGE_SWITCHES[event.target.id]) { queueSave({ [PAGE_SWITCHES[event.target.id]]: event.target.checked }); $('#licensePageHint').hidden = state.project.license_page !== false; return; }
-  if (event.target.matches('.background-color-on, .background-color, .background-logo')) { saveBackgroundExtras(event.target.closest('.background-field')); return; }
+  if (event.target.matches('#pageNumbers')) { queueSave({ page_numbers: event.target.checked }); renderEdition(); return; }
+  if (PAGE_SWITCHES[event.target.id]) { queueSave({ [PAGE_SWITCHES[event.target.id]]: event.target.checked }); $('#licensePageHint').hidden = state.project.license_page !== false; renderEdition(); return; }
+  if (event.target.matches('input[name="editionMode"]')) { setEditionMode(event.target.value); return; }
+  if (event.target.matches('input[name="coverBackground"]')) { setCoverBackground(event.target.value); return; }
+  if (event.target.matches('.background-color')) (event.target.id === 'coverTextColor' ? $('#coverTextColorOn') : event.target.closest('.background-field').querySelector('.background-color-on')).checked = true;
   if (event.target.matches('#coverTextColorOn, #coverTextColor, #coverFont')) { saveCoverText(); return; }
+  if (event.target.matches('.background-color-on, .background-color, .background-logo')) { saveBackgroundExtras(event.target.closest('.background-field')); return; }
   if (event.target.matches('input[name="tocChoice"]')) { queueSave({ table_of_contents: event.target.value !== 'none', toc_position: event.target.value === 'end' ? 'end' : 'start' }); return; }
   const textSettings = { bookTitle: 'book_title', bookDescription: 'description', bookSubtitle: 'book_subtitle', bookAuthor: 'book_author', bookIntroduction: 'introduction', bookConclusion: 'conclusion' };
   if (textSettings[event.target.id]) patchSetting(event.target.id, textSettings[event.target.id]);
@@ -1730,6 +1856,7 @@ document.addEventListener('change', async (event) => {
   if (event.target.matches('#pageFormat, #customWidth, #customHeight')) renderBackgrounds();
   if (event.target.matches('#marginPreset')) applyMarginPreset(event.target.value);
   if (numericSettings[event.target.id]?.startsWith('margin_')) $('#marginPreset').value = marginPresetOf(state.project);
+  if (state.project) renderEdition();
 });
 
 document.addEventListener('input', (event) => {
@@ -1756,7 +1883,7 @@ document.addEventListener('input', (event) => {
     if (chapter) { chapter.description = chapterDescriptionEl.value.slice(0, 2000); queueSave({ chapters: state.project.chapters }); }
   }
   const textSettings = { bookTitle: 'book_title', bookDescription: 'description', bookSubtitle: 'book_subtitle', bookAuthor: 'book_author', bookIntroduction: 'introduction', bookConclusion: 'conclusion' };
-  if (textSettings[event.target.id]) { state.project[textSettings[event.target.id]] = event.target.value; queueSave({ [textSettings[event.target.id]]: event.target.value }); }
+  if (textSettings[event.target.id]) { state.project[textSettings[event.target.id]] = event.target.value; queueSave({ [textSettings[event.target.id]]: event.target.value }); renderEdition(); }
 });
 
 $('#articleForm').addEventListener('submit', async (event) => {
@@ -1803,6 +1930,7 @@ $('#workspaceFileInput').addEventListener('change', async (event) => {
 window.addEventListener('beforeunload', (event) => {
   if (state.isDirty) { event.preventDefault(); event.returnValue = ''; }
 });
+document.addEventListener('toggle', (event) => { if (event.target.matches?.('.edition-block')) renderBlockToggle(); }, true);
 $('#languageSelect').addEventListener('change', (event) => {
   setLanguage(event.target.value);
   if (state.project) renderWorkspace();

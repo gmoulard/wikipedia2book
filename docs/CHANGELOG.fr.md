@@ -123,5 +123,6 @@ Numéro de version applicatif (`app/version.py`, repris par `app/main.py` et par
 | 1.23.0  | 2026-12-11 | GMoulard  | « Lionel ». Livre de Wikilivres avec une version PDF : ce fichier entre dans le livre à la place de ses pages ; un livre fait seulement de versions PDF les donne telles quelles, mises bout à bout s'il y en a plusieurs ; avec d'autres pages, chaque version PDF prend place dans la table des matières et la numérotation. |
 | 1.23.1  | 2026-12-13 | GMoulard  | Application Android : le site déclare l'empreinte de la clé de signature de la Play Console (`/.well-known/assetlinks.json`), pour que l'application s'ouvre en plein écran, sans barre d'adresse. |
 | 1.23.2  | 2026-12-13 | GMoulard  | Application iOS pour l'App Store, préparée : le PDF et le livre enregistré s'ouvrent dans Fichiers, Livres ou l'impression d'iOS ; la page d'accueil n'y propose plus d'installer l'application. |
+| 1.24.0  | 2026-12-17 | GMoulard  | Étape Édition en deux modes : « Simple », par défaut, ne montre que le titre, le sous-titre, l'auteur, la note de couverture et la table des matières, avec un résumé des autres réglages et « Revenir aux valeurs par défaut » ; « Étendu » range les autres réglages en quatre blocs repliables (couverture, textes et pages ajoutées, dernière page, papier et marges). Aperçu de la couverture à côté des réglages. |
 
 Fin du document

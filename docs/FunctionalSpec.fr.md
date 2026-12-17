@@ -460,7 +460,7 @@ Aucune fonctionnalité de prévisualisation n'est proposée actuellement.
 
 ### 11.1 Déroulement
 
-Le bouton « Générer le PDF » est toujours visible et actif, quel que soit l'onglet affiché; si aucun article ni document n'est sélectionné, un message l'indique au moment du clic plutôt que de désactiver le bouton.
+Le bouton « Générer le PDF » est toujours visible et actif, quel que soit l'onglet affiché (barre supérieure, et sous l'aperçu de la couverture à l'étape Édition, section 12); si aucun article ni document n'est sélectionné, un message l'indique au moment du clic plutôt que de désactiver le bouton.
 
 Une fois le PDF lancé, le logiciel :
 
@@ -549,7 +549,7 @@ En cas d'échec, le logiciel affiche un message explicite. Les erreurs possibles
 
 L'application elle-même est à l'adresse `/app` ; le logo de sa barre supérieure ramène à la page d'accueil. Les liens publiés avant la version 1.15.0 vers `/` avec un paramètre `json=`, `source=` ou `wiki=` (section 2) sont redirigés vers `/app` avec les mêmes paramètres (HTTP 307) et ouvrent donc toujours le livre ; `/` sans ces paramètres affiche l'accueil.
 
-L'application est une page unique, organisée en trois étapes accessibles par des onglets. Les onglets des étapes sont affichés directement sous la barre supérieure : le titre du livre et la note de couverture ne sont pas affichés au-dessus des étapes, ils se saisissent uniquement dans l'étape Édition (partie A, « Identité du livre »).
+L'application est une page unique, organisée en trois étapes accessibles par des onglets. Les onglets des étapes sont affichés directement sous la barre supérieure : le titre du livre et la note de couverture ne sont pas affichés au-dessus des étapes, ils se saisissent uniquement dans l'étape Édition (champs « Titre du livre » et « Note de couverture », en haut de l'étape).
 
 **Titre par défaut :** si le champ « Titre du livre » est laissé vide, le titre utilisé (couverture, signet racine, nom des fichiers PDF et JSON) est celui du premier article Wikipédia du livre, dans l'ordre défini à l'étape Organisation (à défaut d'article Wikipédia, le premier document importé). Ce titre par défaut est affiché en grisé dans le champ vide, pour que l'utilisateur sache ce qui sera imprimé; il est calculé au moment de la génération et n'est pas enregistré dans le livre. Un titre importé d'une page de livre Wikipédia (section 3.1) ou saisi par l'utilisateur est toujours prioritaire.
 
@@ -557,7 +557,23 @@ L'application est une page unique, organisée en trois étapes accessibles par d
 
 * 02 — Organisation : réorganisation des articles, documents importés, chapitres et volumes.
 
-* 03 — Édition, en quatre blocs : A « Identité du livre » (image et couleurs de la couverture, couleur et police du texte, logo Wikipédia, titre, sous-titre, auteur, note de couverture), B « Contenu » (introduction, numérotation des pages, table des matières : aucune, au début, à la fin, conclusion), C « Dernière page » (image, couleur ou logo de la page de fin) et D « Format d'impression » (format papier, orientation, préréglage et réglage des marges). Les blocs vont deux par ligne (A et B, puis C et D), un par ligne sur un petit écran.
+* 03 — Édition, en deux modes (depuis la 1.24.0, maquette du 17/12/2026) : un sélecteur « Simple / Étendu », en haut de l'étape, n'en montre que l'essentiel par défaut. L'étape s'ouvre toujours en mode « Simple » ; le mode choisi n'est gardé ni dans le navigateur, ni dans le livre.
+
+  * **Simple**, affiché par défaut : « Titre du livre », « Sous-titre », « Auteur ou éditeur », « Note de couverture » et « Table des matières » (« Aucune », « Au début », « À la fin »). Dessous, un encadré « Le reste est déjà réglé » résume les autres réglages (par exemple « Couverture : Blanche · Avec empattements · Logo Wikipédia. Papier : A4 · Portrait · Standard. Pages numérotées · Page de licence. ») et donne le lien « Ouvrir les réglages étendus ». Si des réglages étendus ont été changés, son titre devient par exemple « 2 réglages étendus modifiés » et un lien « Revenir aux valeurs par défaut » s'ajoute ; ce lien, présent aussi en tête des réglages étendus, ne touche ni aux champs du mode Simple, ni à l'introduction, ni à la conclusion, qui ne sont pas comptées comme des réglages modifiés.
+
+  * **Étendu** : les mêmes champs en haut, puis « Réglages étendus » en quatre blocs repliables, le premier ouvert, avec un lien « Tout ouvrir » / « Tout fermer ». Le titre de chaque bloc est suivi d'un résumé de ses valeurs. Aucun réglage actuel n'est supprimé :
+
+    * « Couverture » : « Générer la page de couverture » (décochée, elle masque le reste du bloc), fond « Blanche » ou « Image », image de fond (« Choisir un fichier », adresse et « Utiliser l'adresse », « Retirer », taille conseillée), police, couleur de fond, couleur du texte, logo Wikipédia. Avec une couleur de fond, le choix « Blanche » prend cette couleur et s'appelle « Couleur » ; choisir une couleur coche sa case ; revenir à « Blanche » retire l'image ;
+
+    * « Textes et pages ajoutées » : introduction, conclusion, « Numéroter les pages », « Ajouter la page de licence » et son avertissement quand elle est décochée ;
+
+    * « Dernière page » : « Générer la dernière page » (décochée, elle masque le reste du bloc), image de fond (mêmes commandes que pour la couverture), couleur de fond, logo Wikipédia ;
+
+    * « Papier et marges » : format papier (les neuf formats standards et « Personnalisé », avec largeur et hauteur), orientation, marges (« Standard », « Étroites », « Larges », « Pour reliure », « Personnalisées ») et « Régler les marges au millimètre ».
+
+  * Un aperçu de la couverture, aux proportions du format choisi, suit la saisie (titre, sous-titre, auteur, note, fond, couleurs, police, logo), avec le bouton « Générer le PDF » et le rappel que toutes les pages sont adaptées au format du livre dessous ; il est à droite des réglages, et sous eux sur un petit écran.
+
+  * Passer d'un mode à l'autre ne change rien au livre : mêmes champs, même fichier JSON, même PDF et même API.
 
 En bas des étapes Sources et Organisation, un bouton « Étape suivante : … » ouvre l'étape suivante et remonte en haut de la page.
 
@@ -677,24 +693,6 @@ La version actuelle est considérée comme fonctionnelle si les points suivants 
 L'essentiel du socle fonctionnel décrit dans ce document est implémenté : livre unique en mémoire, ajout et exploration des articles, sélection manuelle, organisation en chapitres, formats et marges configurables, génération du PDF avec signets de navigation.
 
 Évolutions envisageables, non implémentées à ce jour :
-
-* **Étape Édition en deux modes, « Simple » et « Étendu »** (maquette du 17/12/2026, à coder). L'étape montre aujourd'hui tous ses réglages à la fois (section 12) ; un sélecteur « Simple / Étendu », en haut de l'étape, n'en montrera que l'essentiel par défaut.
-
-  * **Simple**, affiché par défaut : « Titre du livre », « Sous-titre », « Auteur ou éditeur », « Note de couverture » et « Table des matières » (« Aucune », « Au début », « À la fin »). Dessous, un encadré « Le reste est déjà réglé » résume les autres réglages (par exemple « Couverture blanche, format A4 portrait, marges standard, pages numérotées, page de licence. ») et donne le lien « Ouvrir les réglages étendus ». Si des réglages étendus ont été changés, son titre devient « 2 réglages étendus modifiés » et un lien « Revenir aux valeurs par défaut » s'ajoute ; ce lien ne touche ni aux champs du mode Simple, ni à l'introduction, ni à la conclusion, qui ne sont pas comptées comme des réglages modifiés.
-
-  * **Étendu** : les mêmes champs en haut, puis « Réglages étendus » en quatre blocs repliables, le premier ouvert, avec un lien « Tout ouvrir » / « Tout fermer ». Le titre de chaque bloc est suivi d'un résumé de ses valeurs. Aucun réglage actuel n'est supprimé :
-
-    * « Couverture » : « Générer la page de couverture » (décochée, elle masque le reste du bloc), fond « Blanche » ou « Image », image de fond (« Choisir un fichier », adresse et « Utiliser l'adresse », « Retirer », taille conseillée), police, couleur de fond, couleur du texte, logo Wikipédia. Avec une couleur de fond, le choix « Blanche » prend cette couleur et s'appelle « Couleur » ; choisir une couleur coche sa case ;
-
-    * « Textes et pages ajoutées » : introduction, conclusion, « Numéroter les pages », « Ajouter la page de licence » et son avertissement quand elle est décochée ;
-
-    * « Dernière page » : « Générer la dernière page », image de fond (mêmes commandes que pour la couverture), couleur de fond, logo Wikipédia ;
-
-    * « Papier et marges » : format papier (les neuf formats standards et « Personnalisé », avec largeur et hauteur), orientation, marges (« Standard », « Étroites », « Larges », « Pour reliure », « Personnalisées ») et « Régler les marges au millimètre ».
-
-  * Un aperçu de la couverture, aux proportions du format choisi, suit la saisie (titre, sous-titre, auteur, note, fond, couleurs, police, logo), avec le bouton « Générer le PDF » dessous ; il est à droite des réglages, et sous eux sur un petit écran.
-
-  * Passer d'un mode à l'autre ne change rien au livre : mêmes champs, même fichier JSON, même PDF et même API.
 
 * Application iOS sur l'App Store : l'application installable dans une application iOS native (identifiant `org.toolforge.wikipedia2book`), qui remet le PDF et le fichier JSON à iOS (Fichiers, Livres, impression), préparée mais pas encore publiée (section 1.7 de la spécification technique, « Application iOS (App Store) »).
 

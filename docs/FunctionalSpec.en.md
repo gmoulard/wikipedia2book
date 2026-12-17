@@ -460,7 +460,7 @@ No preview feature is currently offered.
 
 ### 11.1 Process
 
-The "Generate PDF" button is always visible and active, whichever tab is shown; if no article or document is selected, a message says so when the button is clicked, rather than disabling the button.
+The "Generate PDF" button is always visible and active, whichever tab is shown (top bar, and below the cover preview in the Editing step, section 12); if no article or document is selected, a message says so when the button is clicked, rather than disabling the button.
 
 Once the PDF is started, the software:
 
@@ -549,7 +549,7 @@ On failure, the software shows an explicit message. Possible errors are:
 
 The application itself is at `/app`; the logo of its top bar leads back to the home page. Links published before version 1.15.0 to `/` with a `json=`, `source=` or `wiki=` parameter (section 2) are redirected to `/app` with the same parameters (HTTP 307) and therefore still open the book; `/` without these parameters shows the home page.
 
-The application is a single page, organized in three steps reachable through tabs. The step tabs are shown directly below the top bar: the book title and the cover note are not shown above the steps, they are entered only in the Editing step (part A, "Book identity").
+The application is a single page, organized in three steps reachable through tabs. The step tabs are shown directly below the top bar: the book title and the cover note are not shown above the steps, they are entered only in the Editing step ("Book title" and "Cover note" fields, at the top of the step).
 
 **Default title:** if the book title field is left empty, the title used (cover, root bookmark, name of the PDF and JSON files) is that of the book's first Wikipedia article, in the order defined in the Organization step (failing a Wikipedia article, the first imported document). This default title is shown greyed out in the empty field, so that the user knows what will be printed; it is computed at generation time and is not saved in the book. A title imported from a Wikipedia book page (section 3.1) or entered by the user always takes precedence.
 
@@ -557,7 +557,23 @@ The application is a single page, organized in three steps reachable through tab
 
 * 02 — Organization: reordering articles, imported documents, chapters and volumes.
 
-* 03 — Editing, in four blocks: A "Book identity" (cover image and colors, text color and font, Wikipedia logo, title, subtitle, author, cover note), B "Content" (introduction, page numbering, table of contents: none, at the start, at the end, conclusion), C "Last page" (image, color or logo of the end page) and D "Print format" (paper size, orientation, margin preset and fine margin settings). The blocks go two per row (A and B, then C and D), one per row on a small screen.
+* 03 — Editing, in two modes (since 1.24.0, mockup of 2026-12-17): a "Simple / Extended" switch at the top of the step shows only the essentials by default. The step always opens in "Simple" mode; the chosen mode is kept neither in the browser nor in the book.
+
+  * **Simple**, shown by default: "Book title", "Subtitle", "Author or publisher", "Cover note" and "Table of contents" ("None", "At the start", "At the end"). Below, a box "Everything else is already set" sums up the other settings (for example "Cover: White · Serif · Wikipedia logo. Paper: A4 · Portrait · Standard. Numbered pages · License page.") and gives the link "Open the extended settings". If extended settings have been changed, its title becomes for example "2 extended settings changed" and a link "Restore the defaults" is added; this link, also shown at the top of the extended settings, changes neither the fields of the Simple mode, nor the introduction, nor the conclusion, which are not counted as changed settings.
+
+  * **Extended**: the same fields at the top, then "Extended settings" in four collapsible blocks, the first one open, with an "Open all" / "Close all" link. The title of each block is followed by a summary of its values. No current setting is removed:
+
+    * "Cover": "Generate the cover page" (when unchecked, it hides the rest of the block), "White" or "Image" background, background image ("Choose a file", address and "Use the address", "Remove", recommended size), font, background color, text color, Wikipedia logo. With a background color, the "White" choice takes that color and is called "Color"; picking a color checks its box; going back to "White" removes the image;
+
+    * "Texts and added pages": introduction, conclusion, "Number the pages", "Add the license page" and its warning when it is unchecked;
+
+    * "Last page": "Generate the last page" (when unchecked, it hides the rest of the block), background image (same controls as for the cover), background color, Wikipedia logo;
+
+    * "Paper and margins": paper format (the nine standard formats and "Custom", with width and height), orientation, margins ("Standard", "Narrow", "Wide", "For binding", "Custom") and "Fine-tune margins (mm)".
+
+  * A preview of the cover, in the proportions of the chosen format, follows what is typed (title, subtitle, author, note, background, colors, font, logo), with the "Generate PDF" button and the reminder that all pages are fitted to the book format below it; it is to the right of the settings, and below them on a small screen.
+
+  * Switching modes changes nothing in the book: same fields, same JSON file, same PDF and same API.
 
 At the bottom of the Sources and Organization steps, a "Next step: …" button opens the next step and scrolls back to the top of the page.
 
@@ -677,24 +693,6 @@ The current version is considered functional if the following points are validat
 Most of the functional core described in this document is implemented: a single in-memory book, adding and exploring articles, manual selection, organization into chapters, configurable formats and margins, PDF generation with navigation bookmarks.
 
 Possible developments, not implemented to date:
-
-* **Editing step in two modes, "Simple" and "Extended"** (mockup of 2026-12-17, to be coded). The step currently shows all its settings at once (section 12); a "Simple / Extended" switch at the top of the step will show only the essentials by default.
-
-  * **Simple**, shown by default: "Book title", "Subtitle", "Author or publisher", "Cover note" and "Table of contents" ("None", "At the start", "At the end"). Below, a box "Everything else is already set" sums up the other settings (for example "White cover, A4 portrait, standard margins, numbered pages, license page.") and gives the link "Open the extended settings". If extended settings have been changed, its title becomes "2 extended settings changed" and a link "Restore the default values" is added; this link changes neither the fields of the Simple mode, nor the introduction, nor the conclusion, which are not counted as changed settings.
-
-  * **Extended**: the same fields at the top, then "Extended settings" in four collapsible blocks, the first one open, with an "Open all" / "Close all" link. The title of each block is followed by a summary of its values. No current setting is removed:
-
-    * "Cover": "Generate the cover page" (when unchecked, it hides the rest of the block), "White" or "Image" background, background image ("Choose a file", address and "Use the address", "Remove", recommended size), font, background color, text color, Wikipedia logo. With a background color, the "White" choice takes that color and is called "Color"; picking a color checks its box;
-
-    * "Texts and added pages": introduction, conclusion, "Number the pages", "Add the license page" and its warning when it is unchecked;
-
-    * "Last page": "Generate the last page", background image (same controls as for the cover), background color, Wikipedia logo;
-
-    * "Paper and margins": paper format (the nine standard formats and "Custom", with width and height), orientation, margins ("Standard", "Narrow", "Wide", "For binding", "Custom") and "Fine-tune margins (mm)".
-
-  * A preview of the cover, in the proportions of the chosen format, follows what is typed (title, subtitle, author, note, background, colors, font, logo), with the "Generate PDF" button below it; it is to the right of the settings, and below them on a small screen.
-
-  * Switching modes changes nothing in the book: same fields, same JSON file, same PDF and same API.
 
 * iOS application on the App Store: the installable application in a native iOS application (identifier `org.toolforge.wikipedia2book`), which hands the PDF and the JSON file to iOS (Files, Books, printing), prepared but not yet published (section 1.7 of the technical specification, "iOS application (App Store)").
 

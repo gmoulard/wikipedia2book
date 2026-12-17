@@ -109,101 +109,132 @@
         </section>
 
         <section class="view-panel" id="bookPanel" data-panel="book" hidden>
-          <div class="section-intro">
+          <div class="section-intro edition-intro">
             <div><div class="eyebrow" data-i18n="edition.eyebrow">FABRICATION</div><h2 data-i18n="edition.title">Préparer le livre</h2></div>
-            <p data-i18n="edition.intro">Les articles complets sont téléchargés via la fonction PDF de Wikipédia au moment de l'export.</p>
+            <div class="segmented-control edition-mode" role="radiogroup" aria-label="Niveau de réglages" data-i18n-aria-label="edition.modeLabel"><label><input type="radio" name="editionMode" value="simple" checked><span data-i18n="edition.modeSimple">Simple</span></label><label><input type="radio" name="editionMode" value="extended"><span data-i18n="edition.modeExtended">Étendu</span></label></div>
           </div>
           <div class="edition-layout">
-            <section class="settings-section">
-              <div class="settings-heading"><span class="settings-index">A</span><div><h3 data-i18n="edition.identityTitle">Identité du livre</h3><p data-i18n="edition.identitySubtitle">Image, couleurs, titre et auteur de la couverture</p></div></div>
-              <div class="form-grid">
-                <label class="field field-wide checkbox-field"><input id="coverPage" type="checkbox" checked> <span data-i18n="edition.coverPage">Générer la page de couverture</span></label>
-                <div class="field field-wide background-field" data-background="cover_image">
-                  <span data-i18n="edition.coverImageLabel">Image de fond de la couverture</span>
-                  <div class="background-picker">
-                    <img class="background-preview" alt="" hidden>
-                    <button class="button button-outline background-choose" type="button" data-i18n="edition.backgroundChoose">Choisir un fichier</button>
-                    <input class="background-url" type="url" placeholder="https://commons.wikimedia.org/wiki/File:…" autocomplete="off">
-                    <button class="button button-outline background-use-url" type="button" data-i18n="edition.backgroundUseUrl">Utiliser l'adresse</button>
-                    <button class="chapter-remove background-remove" type="button" data-i18n="edition.backgroundRemove" hidden>Retirer</button>
-                    <input class="background-file" type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/svg+xml" hidden>
-                  </div>
-                  <div class="background-extras">
-                    <label class="checkbox-field"><input class="background-color-on" type="checkbox"> <span data-i18n="edition.backgroundColor">Couleur de fond</span></label>
-                    <input class="background-color" type="color" value="#273c75" disabled data-i18n-aria-label="edition.backgroundColor" aria-label="Couleur de fond">
-                    <label class="checkbox-field"><input class="background-logo" type="checkbox"> <span data-i18n="edition.wikipediaLogo">Logo Wikipédia</span></label>
-                  </div>
-                  <div class="background-extras cover-text-extras">
-                    <label class="checkbox-field"><input id="coverTextColorOn" type="checkbox"> <span data-i18n="edition.coverTextColor">Couleur du texte</span></label>
-                    <input class="background-color" id="coverTextColor" type="color" value="#d4af37" data-i18n-aria-label="edition.coverTextColor" aria-label="Couleur du texte">
-                    <label class="checkbox-field"><span data-i18n="edition.coverFont">Police</span> <select id="coverFont"><option value="serif" data-i18n="edition.fontSerif">Avec empattements</option><option value="sans-serif" data-i18n="edition.fontSans">Sans empattements</option><option value="monospace" data-i18n="edition.fontMono">À chasse fixe</option></select></label>
-                  </div>
-                  <p class="field-hint background-size"></p>
-                  <p class="background-warning" hidden></p>
-                  <p class="field-hint background-info" role="status" hidden></p>
-                </div>
-                <p class="field-hint field-wide" data-i18n="edition.backgroundHint">Importez une image ou collez son adresse (une page de fichier Wikimedia Commons convient). Elle couvre toute la page.</p>
-                <p class="field-hint field-wide" data-i18n="edition.colorLogoHint">Une couleur de fond s'affiche sous l'image ou seule ; le texte de la couverture passe en blanc sur une couleur sombre. Une couleur ou le logo en dernière page ajoutent une page à la fin du livre. Le logo Wikipédia est une marque de la Wikimedia Foundation.</p>
+            <div class="edition-settings">
+              <div class="form-grid edition-common">
                 <label class="field field-wide"><span data-i18n="heading.nameLabel">Titre du livre</span><input id="bookTitle" type="text" maxlength="200" autocomplete="off"></label>
-                <label class="field field-wide"><span data-i18n="edition.subtitleLabel">Sous-titre</span><input id="bookSubtitle" type="text" placeholder="Facultatif" data-i18n-placeholder="common.optional"></label>
-                <label class="field field-wide"><span data-i18n="edition.authorLabel">Auteur ou éditeur</span><input id="bookAuthor" type="text" placeholder="Facultatif" data-i18n-placeholder="common.optional"></label>
+                <label class="field"><span data-i18n="edition.subtitleLabel">Sous-titre</span><input id="bookSubtitle" type="text" placeholder="Facultatif" data-i18n-placeholder="common.optional"></label>
+                <label class="field"><span data-i18n="edition.authorLabel">Auteur ou éditeur</span><input id="bookAuthor" type="text" placeholder="Facultatif" data-i18n-placeholder="common.optional"></label>
                 <label class="field field-wide"><span data-i18n="heading.descLabel">Note de couverture</span><input id="bookDescription" type="text" maxlength="2000" placeholder="Note affichée sur la couverture (facultatif)" data-i18n-placeholder="heading.descPlaceholder" autocomplete="off"></label>
-              </div>
-            </section>
-            <section class="settings-section">
-              <div class="settings-heading"><span class="settings-index">B</span><div><h3 data-i18n="edition.contentTitle">Contenu</h3><p data-i18n="edition.contentSubtitle">Introduction, numérotation, table des matières et conclusion</p></div></div>
-              <div class="form-grid">
-                <label class="field field-wide"><span data-i18n="edition.introLabel">Introduction</span><textarea id="bookIntroduction" rows="4" placeholder="Quelques mots pour ouvrir le livre…" data-i18n-placeholder="edition.introPlaceholder"></textarea></label>
-                <label class="field field-wide checkbox-field"><input id="pageNumbers" type="checkbox" checked> <span data-i18n="edition.pageNumbers">Numéroter les pages</span></label>
-                <label class="field field-wide checkbox-field"><input id="licensePage" type="checkbox" checked> <span data-i18n="edition.licensePage">Ajouter la page de licence</span></label>
-                <p class="field-hint field-wide" id="licensePageHint" data-i18n="edition.licensePageHint" hidden>Sans la page de licence, citez vous-même les auteurs et la licence CC BY-SA des articles quand vous diffusez le livre.</p>
                 <fieldset class="field field-wide orientation-field toc-field"><legend data-i18n="org.toc">Table des matières</legend><div class="segmented-control segmented-three"><label><input type="radio" name="tocChoice" value="none"><span data-i18n="edition.tocNone">Aucune</span></label><label><input type="radio" name="tocChoice" value="start"><span data-i18n="edition.tocStart">Au début</span></label><label><input type="radio" name="tocChoice" value="end"><span data-i18n="edition.tocEnd">À la fin</span></label></div></fieldset>
-                <label class="field field-wide"><span data-i18n="edition.conclusionLabel">Conclusion</span><textarea id="bookConclusion" rows="4" placeholder="Quelques mots pour refermer le livre…" data-i18n-placeholder="edition.conclusionPlaceholder"></textarea></label>
               </div>
-            </section>
-            <section class="settings-section">
-              <div class="settings-heading"><span class="settings-index">C</span><div><h3 data-i18n="edition.lastPageTitle">Dernière page</h3><p data-i18n="edition.lastPageSubtitle">Image, couleur ou logo de la page de fin, après la licence</p></div></div>
-              <div class="form-grid">
-                <label class="field field-wide checkbox-field"><input id="backCoverPage" type="checkbox" checked> <span data-i18n="edition.backCoverPage">Générer la dernière page</span></label>
-                <div class="field field-wide background-field" data-background="back_image">
-                  <span data-i18n="edition.backImageLabel">Image de fond de la dernière page</span>
-                  <div class="background-picker">
-                    <img class="background-preview" alt="" hidden>
-                    <button class="button button-outline background-choose" type="button" data-i18n="edition.backgroundChoose">Choisir un fichier</button>
-                    <input class="background-url" type="url" placeholder="https://commons.wikimedia.org/wiki/File:…" autocomplete="off">
-                    <button class="button button-outline background-use-url" type="button" data-i18n="edition.backgroundUseUrl">Utiliser l'adresse</button>
-                    <button class="chapter-remove background-remove" type="button" data-i18n="edition.backgroundRemove" hidden>Retirer</button>
-                    <input class="background-file" type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/svg+xml" hidden>
+              <div class="edition-auto" id="editionAuto">
+                <p class="edition-auto-title" id="editionAutoTitle"></p>
+                <p class="edition-auto-text" id="editionAutoText"></p>
+                <div class="edition-links"><button class="text-button" id="openExtended" type="button" data-i18n="edition.openExtended">Ouvrir les réglages étendus</button><button class="text-button edition-reset" type="button" data-i18n="edition.resetDefaults" hidden>Revenir aux valeurs par défaut</button></div>
+              </div>
+              <div class="edition-extended" id="editionExtended" hidden>
+                <div class="edition-extended-heading"><h3 data-i18n="edition.extendedTitle">Réglages étendus</h3><div class="edition-links"><button class="text-button edition-reset" type="button" data-i18n="edition.resetDefaults" hidden>Revenir aux valeurs par défaut</button><button class="text-button" id="toggleBlocks" type="button"></button></div></div>
+                <details class="edition-block" data-block="cover" open>
+                  <summary><span class="edition-block-title" data-i18n="edition.blockCover">Couverture</span><span class="edition-block-summary"></span></summary>
+                  <div class="form-grid">
+                    <label class="field field-wide checkbox-field"><input id="coverPage" type="checkbox" checked> <span data-i18n="edition.coverPage">Générer la page de couverture</span></label>
+                    <div class="field-wide form-grid edition-subgrid" id="coverOptions">
+                      <fieldset class="field field-wide orientation-field"><legend data-i18n="edition.backgroundLabel">Fond</legend><div class="segmented-control"><label><input type="radio" name="coverBackground" value="plain"><span id="coverPlainLabel" data-i18n="edition.backgroundWhite">Blanche</span></label><label><input type="radio" name="coverBackground" value="image"><span data-i18n="edition.backgroundImage">Image</span></label></div></fieldset>
+                      <div class="field field-wide background-field" data-background="cover_image">
+                        <div class="background-image-part">
+                          <span data-i18n="edition.coverImageLabel">Image de fond de la couverture</span>
+                          <div class="background-picker">
+                            <img class="background-preview" alt="" hidden>
+                            <button class="button button-outline background-choose" type="button" data-i18n="edition.backgroundChoose">Choisir un fichier</button>
+                            <input class="background-url" type="url" placeholder="https://commons.wikimedia.org/wiki/File:…" autocomplete="off">
+                            <button class="button button-outline background-use-url" type="button" data-i18n="edition.backgroundUseUrl">Utiliser l'adresse</button>
+                            <button class="chapter-remove background-remove" type="button" data-i18n="edition.backgroundRemove" hidden>Retirer</button>
+                            <input class="background-file" type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/svg+xml" hidden>
+                          </div>
+                          <p class="field-hint" data-i18n="edition.backgroundHint">Importez une image ou collez son adresse (une page de fichier Wikimedia Commons convient). Elle couvre toute la page.</p>
+                          <p class="field-hint background-size"></p>
+                          <p class="background-warning" hidden></p>
+                          <p class="field-hint background-info" role="status" hidden></p>
+                        </div>
+                        <div class="background-extras cover-text-extras">
+                          <label class="checkbox-field"><span data-i18n="edition.coverFont">Police</span> <select id="coverFont"><option value="serif" data-i18n="edition.fontSerif">Avec empattements</option><option value="sans-serif" data-i18n="edition.fontSans">Sans empattements</option><option value="monospace" data-i18n="edition.fontMono">À chasse fixe</option></select></label>
+                        </div>
+                        <div class="background-extras">
+                          <label class="checkbox-field"><input class="background-color-on" type="checkbox"> <span data-i18n="edition.backgroundColor">Couleur de fond</span></label>
+                          <input class="background-color" type="color" value="#273c75" data-i18n-aria-label="edition.backgroundColor" aria-label="Couleur de fond">
+                          <label class="checkbox-field"><input id="coverTextColorOn" type="checkbox"> <span data-i18n="edition.coverTextColor">Couleur du texte</span></label>
+                          <input class="background-color" id="coverTextColor" type="color" value="#d4af37" data-i18n-aria-label="edition.coverTextColor" aria-label="Couleur du texte">
+                          <label class="checkbox-field"><input class="background-logo" type="checkbox"> <span data-i18n="edition.wikipediaLogo">Logo Wikipédia</span></label>
+                        </div>
+                        <p class="field-hint" data-i18n="edition.colorLogoHint">Une couleur de fond s'affiche sous l'image ou seule ; le texte de la couverture passe en blanc sur une couleur sombre. Une couleur ou le logo en dernière page ajoutent une page à la fin du livre. Le logo Wikipédia est une marque de la Wikimedia Foundation.</p>
+                      </div>
+                    </div>
                   </div>
-                  <div class="background-extras">
-                    <label class="checkbox-field"><input class="background-color-on" type="checkbox"> <span data-i18n="edition.backgroundColor">Couleur de fond</span></label>
-                    <input class="background-color" type="color" value="#1d2927" disabled data-i18n-aria-label="edition.backgroundColor" aria-label="Couleur de fond">
-                    <label class="checkbox-field"><input class="background-logo" type="checkbox"> <span data-i18n="edition.wikipediaLogo">Logo Wikipédia</span></label>
+                </details>
+                <details class="edition-block" data-block="texts">
+                  <summary><span class="edition-block-title" data-i18n="edition.blockTexts">Textes et pages ajoutées</span><span class="edition-block-summary"></span></summary>
+                  <div class="form-grid">
+                    <label class="field"><span data-i18n="edition.introLabel">Introduction</span><textarea id="bookIntroduction" rows="4" placeholder="Quelques mots pour ouvrir le livre…" data-i18n-placeholder="edition.introPlaceholder"></textarea></label>
+                    <label class="field"><span data-i18n="edition.conclusionLabel">Conclusion</span><textarea id="bookConclusion" rows="4" placeholder="Quelques mots pour refermer le livre…" data-i18n-placeholder="edition.conclusionPlaceholder"></textarea></label>
+                    <label class="field checkbox-field"><input id="pageNumbers" type="checkbox" checked> <span data-i18n="edition.pageNumbers">Numéroter les pages</span></label>
+                    <label class="field checkbox-field"><input id="licensePage" type="checkbox" checked> <span data-i18n="edition.licensePage">Ajouter la page de licence</span></label>
+                    <p class="field-hint field-wide" id="licensePageHint" data-i18n="edition.licensePageHint" hidden>Sans la page de licence, citez vous-même les auteurs et la licence CC BY-SA des articles quand vous diffusez le livre.</p>
                   </div>
-                  <p class="field-hint background-size"></p>
-                  <p class="background-warning" hidden></p>
-                  <p class="field-hint background-info" role="status" hidden></p>
+                </details>
+                <details class="edition-block" data-block="back">
+                  <summary><span class="edition-block-title" data-i18n="edition.lastPageTitle">Dernière page</span><span class="edition-block-summary"></span></summary>
+                  <div class="form-grid">
+                    <label class="field field-wide checkbox-field"><input id="backCoverPage" type="checkbox" checked> <span data-i18n="edition.backCoverPage">Générer la dernière page</span></label>
+                    <div class="field field-wide background-field" data-background="back_image" id="backOptions">
+                      <div class="background-image-part">
+                        <span data-i18n="edition.backImageLabel">Image de fond de la dernière page</span>
+                        <div class="background-picker">
+                          <img class="background-preview" alt="" hidden>
+                          <button class="button button-outline background-choose" type="button" data-i18n="edition.backgroundChoose">Choisir un fichier</button>
+                          <input class="background-url" type="url" placeholder="https://commons.wikimedia.org/wiki/File:…" autocomplete="off">
+                          <button class="button button-outline background-use-url" type="button" data-i18n="edition.backgroundUseUrl">Utiliser l'adresse</button>
+                          <button class="chapter-remove background-remove" type="button" data-i18n="edition.backgroundRemove" hidden>Retirer</button>
+                          <input class="background-file" type="file" accept="image/png,image/jpeg,image/gif,image/webp,image/svg+xml" hidden>
+                        </div>
+                        <p class="field-hint background-size"></p>
+                        <p class="background-warning" hidden></p>
+                        <p class="field-hint background-info" role="status" hidden></p>
+                      </div>
+                      <div class="background-extras">
+                        <label class="checkbox-field"><input class="background-color-on" type="checkbox"> <span data-i18n="edition.backgroundColor">Couleur de fond</span></label>
+                        <input class="background-color" type="color" value="#1d2927" data-i18n-aria-label="edition.backgroundColor" aria-label="Couleur de fond">
+                        <label class="checkbox-field"><input class="background-logo" type="checkbox"> <span data-i18n="edition.wikipediaLogo">Logo Wikipédia</span></label>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+                <details class="edition-block" data-block="paper">
+                  <summary><span class="edition-block-title" data-i18n="edition.blockPaper">Papier et marges</span><span class="edition-block-summary"></span></summary>
+                  <div class="form-grid settings-grid">
+                    <label class="field"><span data-i18n="edition.paperFormatLabel">Format papier</span><select id="pageFormat"><option>A5</option><option selected>A4</option><option>A6</option><option>A3</option><option>A2</option><option>A1</option><option>A0</option><option>Letter</option><option>Legal</option><option value="custom" data-i18n="edition.customOption">Personnalisé</option></select></label>
+                    <fieldset class="field orientation-field"><legend data-i18n="edition.orientationLegend">Orientation</legend><div class="segmented-control"><label><input type="radio" name="orientation" value="portrait"><span data-i18n="edition.portrait">Portrait</span></label><label><input type="radio" name="orientation" value="landscape"><span data-i18n="edition.landscape">Paysage</span></label></div></fieldset>
+                    <div id="customDimensions" class="custom-dimensions field-wide" hidden><label class="field"><span data-i18n="edition.widthLabel">Largeur (mm)</span><input id="customWidth" type="number" min="50" max="1000" value="148"></label><label class="field"><span data-i18n="edition.heightLabel">Hauteur (mm)</span><input id="customHeight" type="number" min="50" max="1000" value="210"></label></div>
+                    <label class="field field-wide"><span data-i18n="edition.marginsLabel">Marges</span><select id="marginPreset"><option value="standard" data-i18n="edition.marginsStandard">Standard</option><option value="narrow" data-i18n="edition.marginsNarrow">Étroites</option><option value="wide" data-i18n="edition.marginsWide">Larges</option><option value="binding" data-i18n="edition.marginsBinding">Pour reliure</option><option value="custom" data-i18n="edition.marginsCustom">Personnalisées</option></select></label>
+                    <details class="margin-details field-wide"><summary data-i18n="edition.marginsDetails">Régler les marges au millimètre</summary><div class="form-grid settings-grid">
+                      <label class="field"><span data-i18n="edition.marginTop">Marge supérieure (mm)</span><input id="marginTop" type="number" min="0" max="100" value="18"></label>
+                      <label class="field"><span data-i18n="edition.marginBottom">Marge inférieure (mm)</span><input id="marginBottom" type="number" min="0" max="100" value="18"></label>
+                      <label class="field"><span data-i18n="edition.marginInside">Marge intérieure (mm)</span><input id="marginInside" type="number" min="0" max="100" value="18"></label>
+                      <label class="field"><span data-i18n="edition.marginOutside">Marge extérieure (mm)</span><input id="marginOutside" type="number" min="0" max="100" value="16"></label>
+                      <label class="field field-wide"><span data-i18n="edition.marginBinding">Marge de reliure (mm)</span><input id="marginBinding" type="number" min="0" max="40" value="0"></label>
+                    </div></details>
+                  </div>
+                </details>
+              </div>
+            </div>
+            <aside class="edition-preview">
+              <div class="cover-stage" role="img" aria-label="Aperçu de la couverture" data-i18n-aria-label="edition.previewLabel">
+                <div class="cover-preview" id="coverPreview">
+                  <div><p class="cover-preview-title" id="previewTitle"></p><p class="cover-preview-small" id="previewSubtitle"></p></div>
+                  <div><p class="cover-preview-small" id="previewAuthor"></p><p class="cover-preview-small" id="previewNote"></p></div>
+                  <p class="cover-preview-logo" id="previewLogo" data-i18n="edition.wikipediaLogo">Logo Wikipédia</p>
                 </div>
+                <p class="cover-preview-empty" id="previewNoCover" data-i18n="edition.previewNoCover" hidden>Sans couverture, le livre s'ouvre sur sa première page.</p>
+                <p class="cover-preview-caption" id="previewCaption"></p>
               </div>
-            </section>
-            <section class="settings-section">
-              <div class="settings-heading"><span class="settings-index">D</span><div><h3 data-i18n="edition.formatTitle">Format d'impression</h3><p data-i18n="edition.formatSubtitle">Format, orientation et marges en millimètres</p></div></div>
-              <div class="form-grid settings-grid">
-                <label class="field"><span data-i18n="edition.paperFormatLabel">Format papier</span><select id="pageFormat"><option>A5</option><option selected>A4</option><option>A6</option><option>A3</option><option>A2</option><option>A1</option><option>A0</option><option>Letter</option><option>Legal</option><option value="custom" data-i18n="edition.customOption">Personnalisé</option></select></label>
-                <fieldset class="field orientation-field"><legend data-i18n="edition.orientationLegend">Orientation</legend><div class="segmented-control"><label><input type="radio" name="orientation" value="portrait"><span data-i18n="edition.portrait">Portrait</span></label><label><input type="radio" name="orientation" value="landscape"><span data-i18n="edition.landscape">Paysage</span></label></div></fieldset>
-                <div id="customDimensions" class="custom-dimensions field-wide" hidden><label class="field"><span data-i18n="edition.widthLabel">Largeur (mm)</span><input id="customWidth" type="number" min="50" max="1000" value="148"></label><label class="field"><span data-i18n="edition.heightLabel">Hauteur (mm)</span><input id="customHeight" type="number" min="50" max="1000" value="210"></label></div>
-                <label class="field field-wide"><span data-i18n="edition.marginsLabel">Marges</span><select id="marginPreset"><option value="standard" data-i18n="edition.marginsStandard">Standard</option><option value="narrow" data-i18n="edition.marginsNarrow">Étroites</option><option value="wide" data-i18n="edition.marginsWide">Larges</option><option value="binding" data-i18n="edition.marginsBinding">Pour reliure</option><option value="custom" data-i18n="edition.marginsCustom">Personnalisées</option></select></label>
-                <details class="margin-details field-wide"><summary data-i18n="edition.marginsDetails">Régler les marges au millimètre</summary><div class="form-grid settings-grid">
-                  <label class="field"><span data-i18n="edition.marginTop">Marge supérieure (mm)</span><input id="marginTop" type="number" min="0" max="100" value="18"></label>
-                  <label class="field"><span data-i18n="edition.marginBottom">Marge inférieure (mm)</span><input id="marginBottom" type="number" min="0" max="100" value="18"></label>
-                  <label class="field"><span data-i18n="edition.marginInside">Marge intérieure (mm)</span><input id="marginInside" type="number" min="0" max="100" value="18"></label>
-                  <label class="field"><span data-i18n="edition.marginOutside">Marge extérieure (mm)</span><input id="marginOutside" type="number" min="0" max="100" value="16"></label>
-                  <label class="field field-wide"><span data-i18n="edition.marginBinding">Marge de reliure (mm)</span><input id="marginBinding" type="number" min="0" max="40" value="0"></label>
-                </div></details>
-              </div>
-            </section>
+              <button class="button button-dark button-large" id="exportButton" type="button"><span aria-hidden="true">↓</span> <span data-i18n="topbar.generatePdf">Générer le PDF</span></button>
+              <p class="edition-note"><span class="info-mark">i</span> <span data-i18n="edition.footerNote">Toutes les pages (articles et documents compris) sont adaptées au format du livre.</span></p>
+            </aside>
           </div>
-          <div class="edition-footer"><p><span class="info-mark">i</span> <span data-i18n="edition.footerNote">Toutes les pages (articles et documents compris) sont adaptées au format du livre.</span></p><button class="button button-dark button-large" id="exportButton" type="button"><span aria-hidden="true">↓</span> <span data-i18n="edition.generateButton">Générer et télécharger le PDF</span></button></div>
         </section>
       </div>
     </main>
