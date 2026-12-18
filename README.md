@@ -47,9 +47,6 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 - [API](https://wikipedia2book.toolforge.org/docs)
 - [Toolforge usage](https://gmoulard.github.io/wikipedia2book/stats.html)
 
-### developement 
-- [Northflank](https://prod--wikipedia2book--wkvpbnfj6h4v.code.run)
-
 ### How to contribute?
 
 There are several ways to help, depending on the size of your contribution.
@@ -116,7 +113,7 @@ wikipedia2book/
 ├── android/twa-manifest.json    # Bubblewrap configuration of the Play Store Android app (Trusted Web Activity)
 ├── ios/                         # App Store iOS app (Swift web view, XcodeGen project.yml, built and uploaded by the "iOS app" workflow)
 ├── .github/ISSUE_TEMPLATE/bug.yml  # Bug report form (platform, severity, version, book JSON, screenshot)
-├── Dockerfile                   # Image used by Northflank
+├── Dockerfile                   # Docker image (your own container)
 ├── Procfile, Aptfile, .python-version, toolforge-fonts.conf  # Toolforge buildpacks
 ├── toolinfo.json                # Toolhub metadata
 ├── CITATION.cff                 # Citation metadata
@@ -234,7 +231,7 @@ The server refuses to start with an invalid value and says why.
 
 | Container memory | Largest book generated | Notes |
 |---|---|---|
-| 256 MB | under 20 articles | Northflank: restart at 20 articles, already very slow at 10 |
+| 256 MB | under 20 articles | Restart at 20 articles, already very slow at 10 |
 | 2 GiB | about 800 articles (14,000 pages, 780 MB of PDF) | Toolforge: failure at 1,000 articles; the official instance limits books to 300 articles (larger ones are generated in volumes) |
 
 Count about 250 MB for the server and the assembly process themselves, plus roughly 2 to 2.5 MB per article at the peak, and keep the limit well below what your container can hold, for example a third to a half: with 2 GiB, that gives a few hundred articles; with 256 MB, nothing is left for a book of any size. To find the real maximum of your deployment, run the limit test against it (it can make the server restart, so not during busy hours):
@@ -250,7 +247,6 @@ It doubles the number of articles until the first failure, then narrows down by 
 | Environment | Counters | Log lines |
 |---|---|---|
 | Toolforge | `curl -s -H "Authorization: Bearer $WIKIPEDIA2BOOK_MONITOR_TOKEN" https://wikipedia2book.toolforge.org/api/health/details \| jq '.started, .alerts'` | `ssh <login>@login.toolforge.org`, `become wikipedia2book`, then `toolforge webservice logs \| grep '"alert"'` (`-f` to follow) |
-| Northflank | `curl -s -H "Authorization: Bearer $WIKIPEDIA2BOOK_MONITOR_TOKEN" https://prod--wikipedia2book--wkvpbnfj6h4v.code.run/api/health/details` | Northflank console, service *Logs* tab, search `"alert"` |
 | Docker | `curl -s -H "Authorization: Bearer $WIKIPEDIA2BOOK_MONITOR_TOKEN" http://localhost:8000/api/health/details \| jq .alerts` | `docker logs <container> 2>&1 \| grep '"alert"'` (`-f` to follow) |
 | Local `uvicorn` | `curl -s -H "Authorization: Bearer $WIKIPEDIA2BOOK_MONITOR_TOKEN" http://localhost:8000/api/health/details` | The terminal running the server |
 
@@ -276,20 +272,6 @@ for pod in $(kubectl get pods -o name | grep '/wikipedia2book-'); do kubectl log
 
 ```bash
 ssh <login>@login.toolforge.org 'become wikipedia2book toolforge webservice logs' | grep '"alert"'
-```
-
-Northflank, counters and log lines (Northflank CLI, Node.js 22.13 or later; project `wikipedia2book` and service `prod`, as in the public address):
-
-```bash
-curl -s -H "Authorization: Bearer $WIKIPEDIA2BOOK_MONITOR_TOKEN" https://prod--wikipedia2book--wkvpbnfj6h4v.code.run/api/health/details | jq '.started, .alerts'
-```
-
-```bash
-npm i -g @northflank/cli
-northflank login
-northflank get service logs --projectId wikipedia2book --serviceId prod --textIncludes '"alert"' --lineLimit 500
-northflank get service logs --projectId wikipedia2book --serviceId prod --textIncludes '"alert"' -f
-northflank get service logs --projectId wikipedia2book --serviceId prod --textIncludes '"alert"' --lineLimit 1000 | grep -o '"alert": "[a-z_]*"' | sort | uniq -c
 ```
 
 How to read them: section 2 of the [technical specification](docs/TechnicalSpec.en.md).

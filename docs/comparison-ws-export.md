@@ -62,7 +62,7 @@ Wikipedia2Book figures are measured on Toolforge (sections 1.11 and 1.12 of `doc
 
 | | Wikipedia2Book | WS Export |
 |---|---|---|
-| Online service | `wikipedia2book.toolforge.org` (Toolforge), also Northflank | `ws-export.wmcloud.org`, and the download links of each Wikisource |
+| Online service | `wikipedia2book.toolforge.org` (Toolforge) | `ws-export.wmcloud.org`, and the download links of each Wikisource |
 | Interface | 3-step application (Sources, Organisation, Editing), 12 languages including Arabic and Persian | Single form: Wikisource, title, format, font, options; translated on translatewiki.net |
 | Command line or API | HTTP API (`/api/pdf`, `/api/pdf/from-json`…) | Export URL with parameters; console commands for a local installation (batch downloads) |
 | Local installation | Docker | PHP and Composer, Calibre for formats other than EPUB, Docker for development |
