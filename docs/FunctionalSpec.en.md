@@ -561,7 +561,7 @@ The application is a single page, organized in three steps reachable through tab
 
   * **Simple**, shown by default: "Book title", "Subtitle", "Author or publisher", "Cover note" and "Table of contents" ("None", "At the start", "At the end"). Below, a box "Everything else is already set" sums up the other settings (for example "Cover: White · Serif · Wikipedia logo. Paper: A4 · Portrait · Standard. Numbered pages · License page.") and gives the link "Open the extended settings". If extended settings have been changed, its title becomes for example "2 extended settings changed" and a link "Restore the defaults" is added; this link, also shown at the top of the extended settings, changes neither the fields of the Simple mode, nor the introduction, nor the conclusion, which are not counted as changed settings.
 
-  * **Extended**: the same fields at the top, then "Extended settings" in four collapsible blocks, the first one open, with an "Open all" / "Close all" link. The title of each block is followed by a summary of its values. No current setting is removed:
+  * **Extended**: the same fields at the top, then "Extended settings" in four blocks, all always open (no folded block, no "Open all" link, no hidden margins). The title of each block is followed by a summary of its values. No current setting is removed:
 
     * "Cover": "Generate the cover page" (when unchecked, it hides the rest of the block), "White" or "Image" background, background image ("Choose a file", address and "Use the address", "Remove", recommended size), font, background color, text color, Wikipedia logo. With a background color, the "White" choice takes that color and is called "Color"; picking a color checks its box; going back to "White" removes the image;
 

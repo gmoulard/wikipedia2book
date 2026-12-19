@@ -176,7 +176,7 @@ Pour lire seulement la structure, sans PDF : même corps sur `POST /api/books/fr
 | 8.11 | Étape Édition, mode Simple | Ouvrir l'étape Édition | — | Mode « Simple » sélectionné, encadré « Le reste est déjà réglé » avec le résumé des réglages, aperçu de la couverture qui suit le titre saisi | 1.24.0 |
 | 8.12 | Réglages étendus modifiés | « Ouvrir les réglages étendus », passer en A5 paysage et choisir une couleur de fond, revenir en « Simple » | Le livre JSON enregistré garde `page_format`, `orientation`, `cover_color` | Couleur cochée d'elle-même, « Blanche » devient « Couleur », titre « 3 réglages étendus modifiés », aperçu en paysage sur la couleur | 1.24.0 |
 | 8.13 | Revenir aux valeurs par défaut | Après 8.12, avec une introduction et une conclusion saisies, « Revenir aux valeurs par défaut » | `page_format` `A4`, `orientation` `portrait`, `cover_color` `null` | Titre, sous-titre, auteur, note, table des matières, introduction et conclusion inchangés ; « Le reste est déjà réglé » | 1.24.0 |
-| 8.14 | Blocs repliables | Mode « Étendu », « Tout ouvrir » puis « Tout fermer », un bloc à la main | — | Le lien suit l'état des blocs ; chaque titre de bloc garde son résumé ; arabe et persan de droite à gauche, thème sombre lisible | 1.24.0 |
+| 8.14 | Blocs toujours ouverts | Mode « Étendu » | — | Les quatre blocs et les marges au millimètre sont ouverts, un clic sur un titre ne replie rien, pas de lien « Tout ouvrir » ; chaque titre de bloc garde son résumé ; arabe et persan de droite à gauche, thème sombre lisible | 1.24.0 |
 
 ## 9. Appels d'API sans PDF
 

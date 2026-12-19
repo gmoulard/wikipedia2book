@@ -267,6 +267,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 .edition-block[open] > summary::after { content: '\2212'; }
 [dir=rtl] .edition-block > summary { padding: 8px 4px 8px 32px; }
 [dir=rtl] .edition-block > summary::after { right: auto; left: 4px; }
+.edition-block > summary, .margin-details > summary { cursor: default; }
+.edition-block[open] > summary::after, .edition-block > summary::after { content: none; }
 .edition-block > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .edition-block-title { font-weight: 700; }
 .edition-block-summary { color: var(--ink-soft); font-size: 14px; }

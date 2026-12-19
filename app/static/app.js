@@ -919,6 +919,7 @@ function renderEdition() {
   $(`input[name="editionMode"][value="${extended ? 'extended' : 'simple'}"]`).checked = true;
   $('#editionAuto').hidden = extended;
   $('#editionExtended').hidden = !extended;
+  if (extended) { $$('.edition-block, .margin-details').forEach((block) => { block.open = true; }); }
   const changed = changedExtendedSettings(project);
   $$('.edition-reset').forEach((button) => { button.hidden = !changed; });
   $('#editionAutoTitle').textContent = !changed ? t('edition.autoTitle') : t(changed === 1 ? 'edition.autoChangedOne' : 'edition.autoChangedMany', { n: changed });
@@ -936,6 +937,7 @@ function renderEdition() {
 }
 
 function renderBlockToggle() {
+  if (!$('#toggleBlocks')) return;
   const allOpen = $$('.edition-block').every((block) => block.open);
   $('#toggleBlocks').textContent = t(allOpen ? 'edition.closeAll' : 'edition.openAll');
 }
@@ -1930,6 +1932,7 @@ $('#workspaceFileInput').addEventListener('change', async (event) => {
 window.addEventListener('beforeunload', (event) => {
   if (state.isDirty) { event.preventDefault(); event.returnValue = ''; }
 });
+document.addEventListener('click', (event) => { if (event.target.closest('#editionExtended summary')) event.preventDefault(); });
 document.addEventListener('toggle', (event) => { if (event.target.matches?.('.edition-block')) renderBlockToggle(); }, true);
 $('#languageSelect').addEventListener('change', (event) => {
   setLanguage(event.target.value);
