@@ -71,6 +71,7 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
   - branche de push : celle de la session, puis `main` sur demande ; une action = un commit ;
   - vérification après chaque action : `python3 -m unittest discover -s tests` ; le niveau de version se demande à l'utilisateur avant tout commit qui touche l'application (skill `release`) : l'agent ne le décide pas ;
   - lancement depuis la session principale : « Réalise LOT-n avec l'agent todo » (un lot) ou « Réalise le TODO avec l'agent todo » (tous les lots réalisables, à la suite).
+  - branches à ne jamais supprimer : `main`, `production-toolforge` ;
   - génération des applications (fin du TODO, si le composant a changé) : Android `android.yml` (`android/`), iPhone `ios.yml` (`ios/`) ; l'application web (Toolforge) ne se génère pas : jamais `deploy-toolforge.yml` sans demande expresse ;
 - **`code-style`** :
   - en-tête de licence AGPL-3.0 (« This file is part of Wikipedia2Book … ») sur `.py`, `.js`, `.css`, `.html` de `app/static/`, `.swift`, `.sh`, `Dockerfile` et workflows ;
