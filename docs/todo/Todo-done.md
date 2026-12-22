@@ -1,6 +1,6 @@
 # Actions réalisées
 
-Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`), ou faites avec seul un constat humain restant (`[?]`, voir « Validation humaine attendue » dans leur fiche ; elles passent en `[x]` ici une fois le constat fait, ou retournent dans le TODO en `[~]` si un défaut est trouvé), retirées du TODO pour le garder lisible. Une action réalisée dont un point reste ouvert reste dans le TODO. Reprises le 2026-12-22 de l'ancien fichier `todo.md`, avec la version ou la date qui les a faites.
+Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les actions faites dont seul un constat humain reste (`[?]`) sont dans [Actions à valider](Todo-a-valider.md) et arrivent ici une fois le constat fait, retirées du TODO pour le garder lisible. Une action réalisée dont un point reste ouvert reste dans le TODO. Reprises le 2026-12-22 de l'ancien fichier `todo.md`, avec la version ou la date qui les a faites.
 
 ## 0. Suivi et statistiques
 

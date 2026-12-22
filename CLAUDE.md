@@ -21,7 +21,7 @@ Toute la documentation publiée est dans `docs/`, source du site GitHub Pages (p
 
 ## Feuille de route
 
-Skill `todo` ([note technique de gestion](https://github.com/gmoulard/claude_skills/blob/main/docs/note-technique-gestion.md)) : `docs/todo/TODO.md` (une ligne par action ouverte, tableau « Lots » en tête), une fiche par action `docs/todo/item/<identifiant>.md` (`h` à la place de `:` dans le nom ; objectif, critères d'acceptation, compte rendu), `docs/todo/Todo-done.md` (actions réalisées et validées) et `docs/todo/Todo-ithem-for-todo.md` (demandes en vrac de l'utilisateur, à lire avant de travailler : chaque demande devient une action, puis est retirée du fichier). Nouvelle action : horodatage `TODO-<jour><mois><année>-<hh:mm>-<aléa>` (commande du skill), une ligne, une fiche. Mettre le TODO et la fiche à jour dans le même commit que le travail : `[~]` en cours, `[?]` quand toutes les vérifications automatisables sont passées et qu'il ne reste qu'un constat humain (section « Validation humaine attendue » de la fiche : la ligne passe dans `Todo-done.md`, en `[x]` une fois le constat fait), `[x]` et déplacement dans `Todo-done.md` quand les critères sont constatés. `docs/todo/todoManuel.md` liste les tâches que seul l'utilisateur peut faire ; `docs/todo/todo-mediawiki2latex-visibility.md` est le relevé de visibilité sur les wikis.
+Skill `todo` ([note technique de gestion](https://github.com/gmoulard/claude_skills/blob/main/docs/note-technique-gestion.md)) : `docs/todo/TODO.md` (une ligne par action ouverte, tableau « Lots » en tête), une fiche par action `docs/todo/item/<identifiant>.md` (`h` à la place de `:` dans le nom ; objectif, critères d'acceptation, compte rendu), `docs/todo/Todo-done.md` (actions réalisées et validées) et `docs/todo/Todo-ithem-for-todo.md` (demandes en vrac de l'utilisateur, à lire avant de travailler : chaque demande devient une action, puis est retirée du fichier). Nouvelle action : horodatage `TODO-<jour><mois><année>-<hh:mm>-<aléa>` (commande du skill), une ligne, une fiche. Mettre le TODO et la fiche à jour dans le même commit que le travail : `[~]` en cours, `[?]` quand toutes les vérifications automatisables sont passées et qu'il ne reste qu'un constat humain (section « Validation humaine attendue » de la fiche : la ligne passe dans `docs/todo/Todo-a-valider.md`, puis dans `Todo-done.md` en `[x]` une fois le constat fait), `[x]` et déplacement dans `Todo-done.md` quand les critères sont constatés. `docs/todo/todoManuel.md` liste les tâches que seul l'utilisateur peut faire ; `docs/todo/todo-mediawiki2latex-visibility.md` est le relevé de visibilité sur les wikis.
 
 ## Repères d'architecture
 
@@ -64,7 +64,7 @@ Le numéro de version de l'application est dans `app/version.py` (`VERSION = "x.
 Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skills/` :
 
 - **`todo`** :
-  - TODO : `docs/todo/TODO.md` ; fiches d'action : `docs/todo/item/` ; actions réalisées : `docs/todo/Todo-done.md` ; boîte de réception : `docs/todo/Todo-ithem-for-todo.md` ;
+  - TODO : `docs/todo/TODO.md` ; fiches d'action : `docs/todo/item/` ; actions à valider : `docs/todo/Todo-a-valider.md` ; actions réalisées : `docs/todo/Todo-done.md` ; boîte de réception : `docs/todo/Todo-ithem-for-todo.md` ;
   - spécification : `docs/FunctionalSpec.fr.md` et `docs/TechnicalSpec.fr.md` ;
   - filtres : non ; lots : tableau « Lots » en tête de `docs/todo/TODO.md`.
 - **Agent `todo`** (`.claude/agents/todo.md`, lien vers le sous-module) :
