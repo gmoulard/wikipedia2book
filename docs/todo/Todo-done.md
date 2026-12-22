@@ -1,8 +1,8 @@
-# À faire
+# Actions réalisées
 
-État au 23/11/2026. Production Toolforge : **1.16.2**.
+Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`), retirées du TODO pour le garder lisible. Une action réalisée dont un point reste ouvert reste dans le TODO. Reprises le 2026-12-22 de l'ancien fichier `todo.md`, avec la version ou la date qui les a faites.
 
-Une action réalisée est cochée (`[x]`) avec la version ou la date qui l'a faite ; les actions à faire restent en `[ ]`.
+## 0. Suivi et statistiques
 
 - [x] **Admin : trier les générations** par date de début, de la plus récente à la plus ancienne — déjà en place dans le code (2/12/2026) : `all_generations()` trie par `started`, `admin_summary_payload()` l'inverse, et `admin.js` affiche `data.recent` tel quel ; non vérifié sur la production ni par les tests (WeasyPrint absent de ce poste Windows).
 - [x] **Diagrammes d'utilisation sur la page de statistiques** (https://gmoulard.github.io/wikipedia2book/stats.html, pas sur l'admin) — hits en bleu, générations de PDF en vert ; par jour sur 60 jours, par mois sur 36 mois (`scripts/toolviews_chart.py`, 2/12/2026). Ajoutés d'abord à l'admin en 1.16.5, retirés ensuite à la demande.
@@ -22,13 +22,12 @@ Une action réalisée est cochée (`[x]`) avec la version ou la date qui l'a fai
 - [x] Accepter les compilations de Wikilivres (`Wikilivres:Compilations/…`) et lire comme un livre toute page faite de lignes `: [[…]]` (1.13.0).
 - [x] Logo de la licence à fond transparent (fichiers d'origine gardés), dernière page sans numéro, logo Wikipédia en bas à droite (1.13.0) ; le logo Wikipedia2Book sur la couverture et la dernière page, ajouté en 1.13.0, est retiré à la demande.
 - [x] **Étape Édition en deux modes, « Simple » et « Étendu »** — 1.24.0 (17/12/2026), d'après la maquette du 17/12/2026 « Wikipedia2Book – étape Édition simplifiée » : sélecteur de mode, encadré « Le reste est déjà réglé » avec le nombre de réglages étendus modifiés et « Revenir aux valeurs par défaut », quatre blocs repliables avec leur résumé, aperçu de la couverture ; libellés dans les 20 langues ; modèle `Project`, JSON et API inchangés ; décrit aux sections 11.1 et 12 des spécifications et en 8.11 à 8.14 des tests manuels. Choix de l'utilisateur : l'étape s'ouvre toujours en mode « Simple » (rien n'est gardé dans le navigateur). Vérifié dans Chromium (clair, sombre, arabe, téléphone) ; pas encore en production.
-- [ ] **Sélecteur « Simple » / « Étendu » à côté du titre « Préparer le livre »** (demande du 17/12/2026) : le placer sur la même ligne que le titre de l'étape Édition ; en « Étendu », afficher tous les réglages étendus possibles, sans bloc replié ni réglage caché. À vérifier : écart avec la 1.24.0 (sélecteur actuel, blocs repliables), libellés dans les 20 langues, spécifications (sections 11.1 et 12) et tests manuels (8.11 à 8.14) mis à jour ; demander le niveau de version avant le commit.
 
 ## 2. Améliorations possibles
 
 - [x] **Caractères chinois rares dans le PDF officiel de Wikisource** : signalé à Wikimédia le 18/11/2026, https://phabricator.wikimedia.org/T445303 (étiquettes Proton et All-and-every-Wikisource) ; suivre la réponse (section 18 des spécifications).
 
-## 3. Probleme and bug 
+## 3. Problèmes et bugs
 
 - [x] creéer un type d'issues BUG dans github avec comme champs : platform, gravity, JSON file, text with a screenshot. (formulaire `.github/ISSUE_TEMPLATE/bug.yml`, 20/11/2026)
 - [x] regarder les issues dans github et chercher la les corriger. Le 20/11/2026 : #2 (PDF d'une page renommée : redirection suivie), #3 (spécification technique numérotée à partir de 1), #4 (page web convertie : second rendu sans styles, erreur qui nomme le document) ; publiés en 1.14.1 (déployée), issues fermées.
