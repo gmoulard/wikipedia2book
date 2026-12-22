@@ -67,10 +67,10 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
   - TODO : `docs/todo/TODO.md` ; fiches d'action : `docs/todo/item/` ; actions réalisées : `docs/todo/Todo-done.md` ; boîte de réception : `docs/todo/Todo-ithem-for-todo.md` ;
   - spécification : `docs/FunctionalSpec.fr.md` et `docs/TechnicalSpec.fr.md` ;
   - filtres : non ; lots : tableau « Lots » en tête de `docs/todo/TODO.md`.
-- **Agent `todo-lot`** (`.claude/agents/todo-lot.md`, lien vers le sous-module) :
+- **Agent `todo`** (`.claude/agents/todo.md`, lien vers le sous-module) :
   - branche de push : celle de la session, puis `main` sur demande ; une action = un commit ;
   - vérification après chaque action : `python3 -m unittest discover -s tests` ; le niveau de version se demande à l'utilisateur avant tout commit qui touche l'application (skill `release`) : l'agent ne le décide pas ;
-  - lancement depuis la session principale : « Réalise LOT-n avec l'agent todo-lot ».
+  - lancement depuis la session principale : « Réalise LOT-n avec l'agent todo ».
 - **`code-style`** :
   - en-tête de licence AGPL-3.0 (« This file is part of Wikipedia2Book … ») sur `.py`, `.js`, `.css`, `.html` de `app/static/`, `.swift`, `.sh`, `Dockerfile` et workflows ;
   - code : `app/` (dont `app/static/`), `scripts/`, `tests/` ; pièges : `grep -rn "NE PAS" app/ scripts/ docs/_includes/` ;

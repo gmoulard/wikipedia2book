@@ -6,7 +6,7 @@ Feuille de route de Wikipedia2Book (spécifications : [fonctionnelle](../Functio
 
 ## Lots
 
-Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo-lot` (une action = un commit).
+Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une action = un commit).
 
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
