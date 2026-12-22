@@ -55,7 +55,7 @@ Système de déploiement complet décrit dans `docs/TechnicalSpec.fr.md` section
 
 ## Versionnement
 
-Le numéro de version de l'application est dans `app/version.py` (`VERSION = "x.y.z"`), repris par `app/main.py` (`FastAPI(version=VERSION)`) et par le User-Agent envoyé à Wikimédia. Avant tout commit qui touche l'application déployée, **demander à l'utilisateur** le niveau de version (patch, minor, major ou aucun) et n'appliquer le bump qu'après sa réponse ; le niveau se juge du point de vue de l'utilisateur du service PDF. Procédure complète : skill `release` (`.claude/skills/release/SKILL.md`), avec les valeurs de la section « Paramètres des skills ». Ne jamais squasher ni réécrire ce qui est déjà poussé (`main`, tags, `production-toolforge`), ni déplacer ou supprimer un tag poussé.
+Le numéro de version de l'application est dans `app/version.py` (`VERSION = "x.y.z"`), repris par `app/main.py` (`FastAPI(version=VERSION)`) et par le User-Agent envoyé à Wikimédia. **Version continue** (choix de l'utilisateur du 2026-12-22) : tout commit qui touche l'application déployée change la version dans ce même commit, sans question : correctif par défaut, mineur pour une fonction visible (dit dans le message du commit), majeur seulement après l'accord de l'utilisateur ; le niveau se juge du point de vue de l'utilisateur du service PDF. Procédure complète : skill `release` (`.claude/skills/release/SKILL.md`), avec les valeurs de la section « Paramètres des skills ». Ne jamais squasher ni réécrire ce qui est déjà poussé (`main`, tags, `production-toolforge`), ni déplacer ou supprimer un tag poussé.
 
 ## Paramètres des skills
 
