@@ -26,7 +26,6 @@ compress_html:
 
 exclude:
   - serve-docs.ps1
-  - FunctionalSpec.fr.md
 
 kramdown:
   toc_levels: 2..3
@@ -40,12 +39,14 @@ defaults:
     values: { layout: translation, nav_exclude: true, search_exclude: true }
   - scope: { path: "mcp.*.md" }
     values: { layout: translation, nav_exclude: true, search_exclude: true }
+  - scope: { path: "FunctionalSpec.fr.md" }
+    values: { layout: translation, nav_exclude: true, search_exclude: true }
   - scope: { path: "TechnicalSpec.fr.md" }
     values: { layout: translation, nav_exclude: true, search_exclude: true }
   - scope: { path: "index.md" }
     values: { title: Home, nav_order: 1 }
   - scope: { path: "FunctionalSpec.en.md" }
-    values: { title: Functional specification, parent: Functional, nav_order: 1 }
+    values: { permalink: /FunctionalSpec.html, title: Functional specification, parent: Functional, nav_order: 1 }
   - scope: { path: "CHANGELOG.md" }
     values: { title: Version history, parent: Functional, nav_order: 2 }
   - scope: { path: "helpSearch.en.md" }

@@ -97,7 +97,7 @@ class HelpPagesTest(unittest.TestCase):
             with self.subTest(name=name):
                 block = re.search(rf"const {name} = \{{(.*?)\}};", head).group(1)
                 self.assertEqual(sorted(re.findall(r"(\w+): \"", block)), sorted(LANGUAGES))
-        self.assertIn('const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), TechnicalSpec: ["en", "fr"] };', head)
+        self.assertIn('const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), FunctionalSpec: ["en", "fr"], TechnicalSpec: ["en", "fr"] };', head)
 
     def test_link_follows_the_interface_language(self):
         html = (I18N_PATH.parent / "index.html").read_text(encoding="utf-8")

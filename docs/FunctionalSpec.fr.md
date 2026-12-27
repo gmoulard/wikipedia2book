@@ -5,7 +5,7 @@
 <table border="0" ><tr><td>
 <img src="https://gmoulard.github.io/wikipedia2book/static/Wikipedia2bookLogo.png" alt="Wikipedia2Book logo" width="100"  >
 </td><td markdown="1">
-Traduction anglaise : [FunctionalSpec.en.md](https://gmoulard.github.io/wikipedia2book/FunctionalSpec.en.html). Ce document en français fait référence. La documentation est en trois parties : spécification fonctionnelle ([FunctionalSpec.fr.md](https://github.com/gmoulard/wikipedia2book/blob/main/docs/FunctionalSpec.fr.md)), spécification technique ([TechnicalSpec.fr.md](https://gmoulard.github.io/wikipedia2book/TechnicalSpec.html?lang=fr)) et historique des versions ([CHANGELOG.md](https://gmoulard.github.io/wikipedia2book/CHANGELOG.html), en anglais) ; la spécification technique est numérotée à partir de 1 ; un renvoi vers un autre document le nomme (« section 1.3 de la spécification technique », « section 3.1 de la spécification fonctionnelle »).
+Traduction anglaise : [FunctionalSpec.en.md](https://gmoulard.github.io/wikipedia2book/FunctionalSpec.html?lang=en). Ce document en français fait référence. La documentation est en trois parties : spécification fonctionnelle ([FunctionalSpec.fr.md](https://gmoulard.github.io/wikipedia2book/FunctionalSpec.html?lang=fr)), spécification technique ([TechnicalSpec.fr.md](https://gmoulard.github.io/wikipedia2book/TechnicalSpec.html?lang=fr)) et historique des versions ([CHANGELOG.md](https://gmoulard.github.io/wikipedia2book/CHANGELOG.html), en anglais) ; la spécification technique est numérotée à partir de 1 ; un renvoi vers un autre document le nomme (« section 1.3 de la spécification technique », « section 3.1 de la spécification fonctionnelle »).
 </td></tr></table>
 
 ---

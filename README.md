@@ -125,7 +125,7 @@ wikipedia2book/
 ├── requirements.txt             # Python dependencies
 ├── .claude/skills/              # Git submodule (gmoulard/claude_skills): generic Claude Code procedures code-style, spec-sync, debug-frontend, release, deploy-production
 ├── docs/                        # Documentation site (GitHub Pages source)
-│   ├── FunctionalSpec.fr.md, FunctionalSpec.en.md  # Functional specification (French original, English translation; only English is on the site)
+│   ├── FunctionalSpec.fr.md, FunctionalSpec.en.md  # Functional specification (French original, English translation)
 │   ├── TechnicalSpec.fr.md, TechnicalSpec.en.md    # Technical specification
 │   ├── CHANGELOG.md             # Version history
 │   ├── _config.yml              # Just the Docs theme for the site
