@@ -145,6 +145,8 @@ Les endpoints GET peuvent être ouverts directement dans la barre d'adresse :
 
 * Générer directement le PDF d'un livre construit depuis une ou plusieurs sources : `http://localhost:8000/api/pdf/from-source?source=https%3A%2F%2Ffr.wikibooks.org%2Fwiki%2FCosmologie`, par exemple `https://wikipedia2book.toolforge.org/api/pdf/from-source?source=b:Cosmologie`. Paramètres : `source` (répétable, 50 au plus, même lecture que le champ Sources, `main.parse_source_line`, à garder alignée sur `parseSourceLine` de `app.js`), `language` (langue des titres ajoutés au PDF, `fr` par défaut), `wiki` (langue des titres sans préfixe, par défaut `language`) et `summary=1` pour ajouter aussi la page de sommaire d'un livre de Wikilivres ou d'une œuvre de Wikisource, qui sinon donne ses sous-pages sans le sommaire, sans question. Une page de livre Wikipédia donne ses articles et ses chapitres ; plusieurs sources se suivent dans l'ordre, sans doublon, les articles sans chapitre en tête quand le livre en a ; le titre du livre est celui de l'unique page de livre ou sommaire, sinon le premier article. Erreurs : 404 (aucune page exacte pour une source, nommée dans le message), 422 (paramètre manquant ou source invalide), 502 (Wikipédia injoignable). Un livre de Wikilivres avec une version PDF (section 3.1 de la spécification fonctionnelle) y devient ce fichier (`UploadedDocument` avec `pdf_version`), et un livre fait seulement de versions PDF les donne telles quelles. Tests : `tests/test_resolve_source.py`.
 
+* Donner un livre par un lien : `POST http://localhost:8000/api/pdf/link` (corps : un livre, comme `POST /api/pdf` ; `language` et `volume` facultatifs) rend `{"url": …}`. Ouvrir cette adresse (`GET /api/pdf/from-link`) génère le PDF. Le lien contient tout le livre, rien n'est gardé sur le serveur ; détail et limites en section 1.14.
+
 * Vérifier que le service répond : `http://localhost:8000/health`.
 
 * Afficher la documentation interactive et appeler également les endpoints POST : `http://localhost:8000/docs`.
@@ -316,7 +318,7 @@ Les tags servent à retrouver le code d'une version (`git checkout v1.4.0`), à 
 
 Sept workflows. Le principal, `.github/workflows/deploy-toolforge.yml` (« Tests and Toolforge deploy »), a deux jobs :
 
-* `test` : à chaque push sur `main` ou `production-toolforge`, à chaque pull request et sur lancement manuel (`workflow_dispatch`). Installe Python 3.12, `requirements.txt` et `mcp_server/requirements.txt`, puis lance `python -m unittest discover -s tests -v`.
+* `test` : à chaque push sur `main` ou `production-toolforge`, à chaque pull request et sur lancement manuel (`workflow_dispatch`). Installe Python 3.12 et `requirements.txt`, puis lance `python -m unittest discover -s tests -v`.
 
 * `deploy` : uniquement après la réussite de `test`, et uniquement pour un push (ou un lancement manuel) sur `production-toolforge`; il est ignoré (« skipped ») partout ailleurs. Il écrit la clé SSH du secret GitHub `TOOLFORGE_SSH_KEY`, fige l'empreinte ED25519 de `login.toolforge.org` dans `known_hosts` (pas de confiance aveugle au premier contact), puis exécute `scripts/toolforge-deploy.sh` dans le compte de l'outil :
 
@@ -338,7 +340,7 @@ Le quatrième, `.github/workflows/tag-check.yml` (« Tag check »), se lance à 
 
 Le cinquième, `.github/workflows/benchmark.yml` (« Benchmark »), joue le benchmark à la demande (section 1.11).
 
-Le sixième, `.github/workflows/security.yml` (« Security »), se lance à chaque push sur `main`, sur chaque pull request, chaque lundi et à la demande : vulnérabilités connues des dépendances de `requirements.txt` et `mcp_server/requirements.txt` (pip-audit), analyse statique du Python de `app/`, `mcp_server/` et `scripts/` (bandit, gravité moyenne et plus), tests de sécurité (`tests/test_security.py`) et paquets de l'image Docker (Trivy, failles critiques et élevées corrigeables, action épinglée sur un commit). CodeQL (Python et JavaScript) n'y figure pas : il tourne dans la configuration par défaut de GitHub (workflow « CodeQL », résultats dans l'onglet Security), qui refuse une seconde analyse CodeQL dans un workflow. Il ne déploie rien et ne bloque pas « Tests and Toolforge deploy ». Les tests de sécurité vérifient :
+Le sixième, `.github/workflows/security.yml` (« Security »), se lance à chaque push sur `main`, sur chaque pull request, chaque lundi et à la demande : vulnérabilités connues des dépendances de `requirements.txt` (pip-audit), analyse statique du Python de `app/` et `scripts/` (bandit, gravité moyenne et plus), tests de sécurité (`tests/test_security.py`) et paquets de l'image Docker (Trivy, failles critiques et élevées corrigeables, action épinglée sur un commit). CodeQL (Python et JavaScript) n'y figure pas : il tourne dans la configuration par défaut de GitHub (workflow « CodeQL », résultats dans l'onglet Security), qui refuse une seconde analyse CodeQL dans un workflow. Il ne déploie rien et ne bloque pas « Tests and Toolforge deploy ». Les tests de sécurité vérifient :
 
 * téléchargements par adresse (`json_source.download`) : HTTPS seul ; adresses internes refusées, y compris une IPv4 interne cachée dans une adresse IPv6 (`::ffff:`, NAT64, 6to4, Teredo) et les adresses multicast (`is_public_address`) ; hôtes déguisés ; redirections revérifiées et bornées ; connexion à l'adresse vérifiée ; taille bornée sans `Content-Length` ;
 * pages générées : aucun texte du livre (titres, introduction, conclusion, chapitres, articles, documents) ne devient du HTML, seules des adresses `data:`, de l'application ou du dépôt y figurent, les liens de la table des matières restent dans leur attribut ;
@@ -616,6 +618,7 @@ flowchart TB
         PDFG["pdf_generator.py<br/>WeasyPrint · pypdf · PyMuPDF · reportlab"]
         WAPI["wikipedia_api.py<br/>MediaWikiClient"]
         JSRC["json_source.py<br/>livre JSON depuis une URL"]
+        MCP["mcp_server.py<br/>serveur MCP"]
         GUARD["request_limits.py<br/>requêtes limitées · alertes"]
         GUARD --> MAIN
         MODELS["models.py<br/>Project · Article · UploadedDocument · BookChapter"]
@@ -631,9 +634,7 @@ flowchart TB
         EXPL --> WAPI
     end
 
-    subgraph Assistant["Ordinateur de l'utilisateur"]
-        MCP["mcp_server/<br/>serveur MCP pour assistant IA"]
-    end
+    ASSIST["Assistant IA<br/>(client MCP)"]
 
     subgraph Wikipedia["Wikipédia"]
         direction LR
@@ -642,7 +643,8 @@ flowchart TB
     end
 
     APP -- "JSON / NDJSON" --> MAIN
-    MCP -- "JSON / NDJSON" --> MAIN
+    ASSIST -- "/mcp" --> MCP
+    MCP --> MAIN
     WAPI --> MW
     WAPI --> REST
     MAIN -.-> MODELS
@@ -651,7 +653,7 @@ flowchart TB
     classDef app fill:#eaf3ff,stroke:#3366cc,color:#202122
     classDef wiki fill:#fef6e7,stroke:#ac6600,color:#202122
     classDef shared fill:#f8f9fa,stroke:#a2a9b1,color:#202122
-    class I18N,APP,MCP,FILE,MAIN,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
+    class I18N,APP,FILE,MAIN,MCP,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
     class MW,REST wiki
     class MODELS shared
 ```
@@ -974,11 +976,11 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 
 ### 1.14 Serveur MCP
 
-`mcp_server/server.py` permet à un assistant IA (Claude ou tout client MCP) d'appeler l'API publique ; guide d'installation : [mcp.md](mcp.md). Il tourne sur l'ordinateur de l'utilisateur (transport stdio, SDK Python officiel `mcp`), en un seul fichier que `uv run <adresse>` lance sans copie du dépôt. Il n'est pas déployé et n'ajoute rien au serveur, qui reste sans état.
+`/mcp` donne l'API publique à un assistant IA (Claude ou tout client MCP) par sa seule adresse, sans compte ni installation ; guide : [mcp.md](mcp.md). Protocole MCP « Streamable HTTP » en réponses JSON, SDK Python officiel `mcp`, sans session : le serveur ne garde rien entre deux appels (`app/mcp_server.py`, lancé par `_lifespan` de `main.py`).
 
-* **Outils.** Ils sont tirés de `/openapi.json` du service au premier appel : un outil par endpoint, nommé comme sa fonction dans `main.py`, avec ses paramètres et, pour un corps JSON, `body` (ou `body_file`, chemin absolu d'un fichier `.json`). Un nouvel endpoint, paramètre ou champ de modèle y apparaît donc dès son déploiement. `NOT_TOOLS` écarte `/health`, `/api/stats/hourly` et `/api/pdf/stream` (même PDF que `/api/pdf`).
-* **PDF.** Une réponse `application/pdf` est écrite dans `WIKIPEDIA2BOOK_FOLDER` (`~/Downloads` par défaut), sous le nom donné par le service, sans jamais remplacer un fichier. L'outil renvoie le chemin.
-* **Service.** `WIKIPEDIA2BOOK_URL` (`https://wikipedia2book.toolforge.org` par défaut). Un `X-Wikipedia2Book-Client` est tiré au hasard à chaque lancement : les limites de génération s'appliquent comme à un navigateur. Une erreur HTTP est rendue telle quelle à l'assistant, avec le délai de `Retry-After`.
+* **Outils.** Ils sont tirés du schéma OpenAPI de l'application : un outil par endpoint public, nommé comme sa fonction dans `main.py`, décrit par la `description` de la route. Un nouvel endpoint, paramètre ou champ de modèle y apparaît donc de lui-même. Les endpoints qui rendent un PDF (`GENERATION_PATHS`) ne sont pas des outils ; `NOT_TOOLS` écarte `/health`, `/api/stats/hourly` et les deux lectures de page de livre que `/api/sources/resolve` fait déjà. Un outil appelle l'endpoint dans le même processus : mêmes contrôles et mêmes erreurs. `/mcp` n'est pas compté dans les requêtes par heure, l'appel de l'outil l'est.
+* **Lien vers le PDF.** `POST /api/pdf/link` (un livre `Project`, `language`, `volume`) rend `{"url": …}`, l'adresse `GET /api/pdf/from-link?language=…&book=…`, qui génère le PDF quand on l'ouvre. `book` est le livre entier (`app/book_link.py`) : JSON sans les valeurs par défaut ni les articles non sélectionnés, compressé par zlib, en base64 pour adresses. 8 000 caractères au plus (le proxy de Toolforge refuse une adresse de 16 000 caractères), soit environ 250 articles avec chapitres ; décompression bornée à 1 Mo ; images et documents par adresse seulement ; HTTP 422 sinon. Le journal d'accès du serveur n'écrit pas le contenu du lien. Le livre d'un lien passe par les mêmes validations et limites que `POST /api/pdf`.
+* **Mémoire.** Le SDK (environ 25 Mo) n'est chargé que par le processus du serveur, pas par ceux de génération.
 
 ## 2\. Sécurité et robustesse
 
@@ -1083,6 +1085,8 @@ Wikipedia2Book/
 │   ├── admin.py
 │   ├── explorer.py
 │   ├── json_source.py
+│   ├── book_link.py
+│   ├── mcp_server.py
 │   ├── book_builder.py
 │   ├── pdf_generator.py
 │   ├── isolation.py
@@ -1101,10 +1105,6 @@ Wikipedia2Book/
 │       ├── WikipediaLogo.png   (logo Wikipédia de Commons, CC BY-SA 3.0, couverture et dernière page)
 │       ├── Wikipedia2bookLogoPrintTransparent.png   (logo de la licence à fond transparent)
 │       └── testPerformanceReference.json   (livre de référence du benchmark)
-│
-├── mcp_server/                (serveur MCP pour assistant IA, section 1.14 ; non déployé)
-│   ├── server.py
-│   └── requirements.txt
 │
 ├── scripts/
 │   ├── docker-build.sh

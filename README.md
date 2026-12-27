@@ -84,6 +84,8 @@ wikipedia2book/
 │   ├── admin.py                 # Administration page: Wikimedia sign-in of administrators
 │   ├── explorer.py              # Breadth-first exploration of internal links
 │   ├── json_source.py           # Downloads a JSON book from a URL for /api/pdf/from-json
+│   ├── book_link.py             # A whole book in a link, for /api/pdf/link and /api/pdf/from-link
+│   ├── mcp_server.py            # MCP server for AI assistants, at /mcp
 │   ├── book_builder.py          # HTML for cover, table of contents, chapters, license and conclusion
 │   ├── pdf_generator.py         # WeasyPrint rendering, page fitting, page numbers, image import
 │   ├── isolation.py             # Runs the book assembly in a separate process (memory given back after each book)
@@ -100,9 +102,6 @@ wikipedia2book/
 │       ├── Wikipedia2bookLogo.png
 │       ├── WikipediaLogo.png  # Wikipedia logo from Commons (CC BY-SA 3.0, Wikimedia trademark), optional on the cover and last page
 │       └── testPerformanceReference.json   (reference book of the benchmark)
-├── mcp_server/                  # MCP server: lets an AI assistant build books through the HTTP API (runs on the user's computer, not deployed)
-│   ├── server.py                # The whole server: one tool per endpoint of the public API
-│   └── requirements.txt         # Its dependencies, for the tests
 ├── scripts/
 │   ├── docker-build.sh          # Docker build with git commit/date/author injected
 │   ├── toolforge-deploy.sh      # Deployment script run in the Toolforge tool account

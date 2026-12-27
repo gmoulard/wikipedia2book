@@ -42,6 +42,7 @@ GENERATION_PATHS = {
     ("POST", "/api/pdf"),
     ("POST", "/api/pdf/stream"),
     ("GET", "/api/pdf/from-source"),
+    ("GET", "/api/pdf/from-link"),
     ("GET", "/api/pdf/from-json"),
     ("POST", "/api/pdf/from-json"),
     ("POST", "/api/pdf/from-wikitext"),

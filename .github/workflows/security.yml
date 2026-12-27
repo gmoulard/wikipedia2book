@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pip-audit
-      - run: pip-audit --requirement requirements.txt --requirement mcp_server/requirements.txt --strict --desc
+      - run: pip-audit --requirement requirements.txt --strict --desc
 
   python-static:
     name: Python static analysis (bandit)
@@ -48,7 +48,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install bandit
-      - run: bandit --recursive app mcp_server --severity-level medium --confidence-level medium
+      - run: bandit --recursive app --severity-level medium --confidence-level medium
       - name: bandit scripts (operator URLs, B310 skipped)
         run: bandit --recursive scripts --severity-level medium --confidence-level medium --skip B310
 
