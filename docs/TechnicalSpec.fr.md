@@ -643,7 +643,6 @@ flowchart TB
 
     APP -- "JSON / NDJSON" --> MAIN
     MCP -- "JSON / NDJSON" --> MAIN
-    MCP <--> FILE
     WAPI --> MW
     WAPI --> REST
     MAIN -.-> MODELS
@@ -975,13 +974,11 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 
 ### 1.14 Serveur MCP
 
-`mcp_server/` permet à un assistant IA (Claude ou tout client MCP) de construire un livre et d'en générer le PDF. Le guide d'installation et la liste des outils sont dans [mcp.md](mcp.md). Le serveur MCP tourne sur l'ordinateur de l'utilisateur (transport stdio, SDK Python officiel `mcp`), n'est pas déployé et n'ajoute rien au serveur, qui reste sans état.
+`mcp_server/server.py` permet à un assistant IA (Claude ou tout client MCP) d'appeler l'API publique ; guide d'installation : [mcp.md](mcp.md). Il tourne sur l'ordinateur de l'utilisateur (transport stdio, SDK Python officiel `mcp`), en un seul fichier que `uv run <adresse>` lance sans copie du dépôt. Il n'est pas déployé et n'ajoute rien au serveur, qui reste sans état.
 
-* **Appels.** Il n'utilise que l'API HTTP publique : `/api/search`, `/api/articles/intro`, `/api/sources/resolve`, `/api/books/from-wikitext`, `/api/explore`, `/api/books/volumes`, `/api/pdf/stream` et `/api/version`. L'adresse du service est `WIKIPEDIA2BOOK_URL` (`https://wikipedia2book.toolforge.org` par défaut). Il envoie un `X-Wikipedia2Book-Client` tiré au hasard à chaque lancement : les limites de génération s'appliquent comme à un navigateur. Sur HTTP 429, il attend `Retry-After`, 20 essais au plus.
-* **Livre.** Le livre est un fichier JSON local au format de sauvegarde (section 1.9), lu par `json_source.project_from_payload`. Chaque outil qui le modifie le relit et l'enregistre sous un verrou, par remplacement du fichier entier : des appels en parallèle ne s'effacent pas.
-* **Fichiers.** Les chemins sont absolus, un livre finit par `.json` et un PDF par `.pdf`. `create_book` et `generate_pdf` refusent un fichier existant sans `overwrite`. Un document local est un PDF ou une image de 22 Mo au plus.
-* **Réglages.** `update_book` accepte tous les champs de `Project`, tirés du modèle lui-même, sauf ceux de `MANAGED_FIELDS`, qui ont leur propre outil : un nouveau réglage y apparaît sans rien écrire.
-* **Garde-fou.** `tests/test_mcp_server.py` échoue si l'API gagne un endpoint, un paramètre ou un champ de modèle que le serveur MCP ne traite pas, ou si un outil manque dans le guide.
+* **Outils.** Ils sont tirés de `/openapi.json` du service au premier appel : un outil par endpoint, nommé comme sa fonction dans `main.py`, avec ses paramètres et, pour un corps JSON, `body` (ou `body_file`, chemin absolu d'un fichier `.json`). Un nouvel endpoint, paramètre ou champ de modèle y apparaît donc dès son déploiement. `NOT_TOOLS` écarte `/health`, `/api/stats/hourly` et `/api/pdf/stream` (même PDF que `/api/pdf`).
+* **PDF.** Une réponse `application/pdf` est écrite dans `WIKIPEDIA2BOOK_FOLDER` (`~/Downloads` par défaut), sous le nom donné par le service, sans jamais remplacer un fichier. L'outil renvoie le chemin.
+* **Service.** `WIKIPEDIA2BOOK_URL` (`https://wikipedia2book.toolforge.org` par défaut). Un `X-Wikipedia2Book-Client` est tiré au hasard à chaque lancement : les limites de génération s'appliquent comme à un navigateur. Une erreur HTTP est rendue telle quelle à l'assistant, avec le délai de `Retry-After`.
 
 ## 2\. Sécurité et robustesse
 
@@ -1106,8 +1103,6 @@ Wikipedia2Book/
 │       └── testPerformanceReference.json   (livre de référence du benchmark)
 │
 ├── mcp_server/                (serveur MCP pour assistant IA, section 1.14 ; non déployé)
-│   ├── __init__.py
-│   ├── __main__.py
 │   ├── server.py
 │   └── requirements.txt
 │

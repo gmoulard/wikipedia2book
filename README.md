@@ -101,8 +101,8 @@ wikipedia2book/
 │       ├── WikipediaLogo.png  # Wikipedia logo from Commons (CC BY-SA 3.0, Wikimedia trademark), optional on the cover and last page
 │       └── testPerformanceReference.json   (reference book of the benchmark)
 ├── mcp_server/                  # MCP server: lets an AI assistant build books through the HTTP API (runs on the user's computer, not deployed)
-│   ├── server.py                # Tools of the MCP server
-│   └── requirements.txt         # Its own dependencies
+│   ├── server.py                # The whole server: one tool per endpoint of the public API
+│   └── requirements.txt         # Its dependencies, for the tests
 ├── scripts/
 │   ├── docker-build.sh          # Docker build with git commit/date/author injected
 │   ├── toolforge-deploy.sh      # Deployment script run in the Toolforge tool account

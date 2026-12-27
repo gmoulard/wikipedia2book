@@ -49,17 +49,16 @@ Les boutons « Générer le PDF » (`#topExportButton`, `#exportButton`) ne sont
 
 ## Serveur MCP
 
-`mcp_server/server.py` donne les fonctions du service à un assistant IA (MCP, transport stdio, sur l'ordinateur de l'utilisateur ; non déployé, donc sans version propre). Section 1.14 de la spécification technique ; guide public `docs/mcp.md` (anglais et français dans la même page), ouvert par le bouton `home.mcp` de la page d'accueil.
+`mcp_server/server.py` donne l'API publique à un assistant IA (MCP, transport stdio, sur l'ordinateur de l'utilisateur ; non déployé, donc sans version propre). Il ne fait qu'appeler l'API : ses outils sont tirés de `/openapi.json`. Section 1.14 de la spécification technique ; guide public `docs/mcp.md` (anglais et français), ouvert par le bouton `home.mcp` de la page d'accueil.
 
-**Toute fonction ajoutée, changée ou retirée dans le service l'est aussi dans le serveur MCP, dans le même commit**, qu'elle passe par l'API ou qu'elle soit écrite dans `app.js` seulement :
+**Toute nouvelle fonction du service doit être utilisable par le serveur MCP**, dans le même commit :
 
-- endpoint ou paramètre d'API : un outil l'appelle, et `COVERED` de `tests/test_mcp_server.py` le note ; `NOT_EXPOSED` seulement si un autre outil rend déjà le même service, avec la raison ;
-- champ de `Project` : il devient de lui-même un réglage de `update_book` ; un champ qui demande son propre outil va dans `MANAGED_FIELDS` ;
-- champ ou type d'`Article`, `UploadedDocument`, `BookImage` ou `SourceResolution` : le traiter dans `server.py`, puis dans `HANDLED_FIELDS`/`HANDLED_KINDS` du test ;
-- règle écrite dans `app.js` seulement (ajout de sources, normalisation d'un livre, volumes) : aucun test ne la voit, la reporter à la main dans `_merge`, `_add_articles` ou `_load` ;
-- outil ajouté, renommé ou retiré : les deux langues de `docs/mcp.md`.
+- la faire passer par un endpoint `/api/…` du schéma OpenAPI (JSON, paramètres de requête, réponse JSON ou PDF) ou par un champ de modèle : l'outil suit tout seul. Une fonction écrite dans `app.js` seulement n'existe pas pour lui, et aucun test ne le voit ;
+- donner à la fonction de l'endpoint un nom clair et stable : c'est le nom de l'outil ;
+- si elle change la façon de faire un livre, compléter `INSTRUCTIONS` dans `server.py` et les deux langues de `docs/mcp.md` ;
+- `NOT_TOOLS` seulement pour un endpoint inutile à un assistant ou qui double un autre outil.
 
-Ne jamais faire passer `tests/test_mcp_server.py` en complétant seulement ses tables : l'échec dit qu'une fonction manque aux utilisateurs du serveur MCP.
+Garder `server.py` en un seul fichier, sans import d'`app/` ni logique de livre : `uv run <adresse>` le lance seul chez l'utilisateur, avec les dépendances de son en-tête `# /// script` (les mêmes que `mcp_server/requirements.txt`).
 
 ## Déploiement
 
@@ -98,7 +97,7 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
   - référence : `docs/FunctionalSpec.fr.md` (sections 1 à 12, 15, 16, 18), `docs/TechnicalSpec.fr.md` (sections 1 à 3) et `docs/CHANGELOG.fr.md` (section 19), en français, qui fait foi ; un renvoi vers un autre document le nomme (« section 1.3 de la spécification technique », « section 3.1 de la spécification fonctionnelle ») ; les lignes d'historique antérieures au 20/11/2026 gardent l'ancienne numérotation technique (13, 14, 17 pour 1, 2, 3) ; traductions : les mêmes fichiers en `.en.md`, libellés cités tels que dans le bloc `en` de `app/static/i18n.js` ;
   - évolutions non implémentées : section 18 ; schémas Mermaid : section 1.10 de la spécification technique (modules et génération du PDF), dessinés sur GitHub Pages par `docs/_includes/head_custom.html` (thème Just the Docs, `docs/_config.yml`) (Mermaid épinglé, jsDelivr) ; arborescence : section 3 de la spécification technique et README ; historique : section 19, `docs/CHANGELOG.fr.md` (en français seulement, plus de traduction anglaise depuis le 19/11/2026, à la demande de l'utilisateur) ; exemples d'API : section 1.3 de la spécification technique ;
   - README et page d'accueil du site `docs/index.md` cohérents avec la spec française ;
-  - serveur MCP : `mcp_server/server.py` et son guide `docs/mcp.md` suivent toute fonction ajoutée, changée ou retirée (section « Serveur MCP »).
+  - serveur MCP : toute fonction ajoutée passe par l'API, `INSTRUCTIONS` de `mcp_server/server.py` et son guide `docs/mcp.md` suivent (section « Serveur MCP »).
 - **`debug-frontend`** :
   - production : `https://wikipedia2book.toolforge.org/` (suit `production-toolforge`) ;
   - statique : `app/static/` publié sous `/static` (`main.ContentStaticFiles` : `ETag` sur le contenu, pas de `Last-Modified`, les fichiers de Toolforge étant tous datés de 1980), `home.html` (page d'accueil) servi à `/`, `index.html` (application) à `/app`, `faq.html` à `/faq` ; dossier temporaire = `index.html` à la racine + copie de `app/static/*` dans `static/` ;
@@ -162,7 +161,7 @@ Des tests automatisés existent sous `tests/` (stdlib `unittest`, lancés avec l
 
 - `test_ios.py` : application iOS lue comme du texte (pas de Xcode ici) — même identifiant, nom et hôte que l'application Android, marqueur d'agent utilisateur lu par `home.js`, icône 1024 × 1024 sans transparence, textes `localized(…)` présents en anglais et en français, workflow `ios.yml` (version, secrets) et `ExportOptions.plist`. La compilation Swift n'est vérifiée que par le workflow « iOS app ».
 
-- `test_mcp_server.py` : serveur MCP appelé par un vrai client MCP en mémoire, relié à l'application par `httpx.ASGITransport` avec un faux `MediaWikiClient` (sources, chapitres, réglages, documents, volumes, PDF, erreurs, appels en parallèle) ; `McpCoverageTest` échoue si un endpoint, un paramètre, un champ de modèle ou un outil du guide manque (section « Serveur MCP »). Demande `mcp_server/requirements.txt`.
+- `test_mcp_server.py` : serveur MCP appelé par un vrai client MCP en mémoire, relié à l'application par `httpx.ASGITransport` avec un faux `MediaWikiClient` (un outil par endpoint public, PDF enregistré sans remplacer un fichier, livre enregistré depuis le site, erreurs, délai de `Retry-After`, en-tête de dépendances). Demande `mcp_server/requirements.txt`.
 
 - `test_security.py` : tests de sécurité, aussi lancés par le workflow « Security » (`.github/workflows/security.yml`, avec pip-audit, bandit et Trivy épinglé sur un commit ; CodeQL tourne dans la configuration par défaut de GitHub, qui refuse un second CodeQL dans un workflow) — téléchargements par adresse (`json_source.is_public_address` : adresses internes, IPv4 cachées dans une IPv6, multicast, hôtes déguisés, redirections), aucun texte du livre ne devient du HTML dans les pages générées, images de fond, rendu WeasyPrint limité aux adresses `data:` (`pdf_generator.RENDER_PROTOCOLS`, une image SVG pourrait sinon lire `file:///` ou une adresse interne), wikitexte piégé lu en temps linéaire (`TRANSCLUSION`), Pillow limité à `models.SAFE_IMAGE_FORMATS` (une image EPS déguisée en PNG irait à Ghostscript ; `Ghostscript` de Pillow remplacé dans le test), WeasyPrint 70 au moins, paramètre `language`, `safeUrl` dans `app.js` pour toute adresse venue d'un livre JSON mise dans un lien. Le test du vrai `URLFetcher` est sauté sans WeasyPrint (cette machine).
 
