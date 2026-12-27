@@ -21,6 +21,8 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 * Generate the book with navigation bookmarks, continuous page numbering and a table of contents.
 * Interface in 20 languages: French, English, Spanish, Portuguese, Italian, German, Dutch, Turkish, Chinese, Japanese, Arabic, Persian, Russian, Polish, Indonesian, Czech, Korean, Vietnamese, Ukrainian and Hungarian (right-to-left for Arabic and Persian). The headings the app adds to the PDF (table of contents, chapters, conclusion, license, bookmarks…) follow the interface language.
 
+* Use it from an AI assistant such as Claude, through the MCP server ([guide](docs/mcp.md)).
+
 ## Paper
 
 - [Diff de 2026](https://diff.wikimedia.org/2026/12/16/wikipedia2book-compile-a-book-into-a-printable-pdf/)
@@ -82,6 +84,8 @@ wikipedia2book/
 │   ├── admin.py                 # Administration page: Wikimedia sign-in of administrators
 │   ├── explorer.py              # Breadth-first exploration of internal links
 │   ├── json_source.py           # Downloads a JSON book from a URL for /api/pdf/from-json
+│   ├── book_link.py             # A whole book in a link, for /api/pdf/link and /api/pdf/from-link
+│   ├── mcp_server.py            # MCP server for AI assistants, at /mcp
 │   ├── book_builder.py          # HTML for cover, table of contents, chapters, license and conclusion
 │   ├── pdf_generator.py         # WeasyPrint rendering, page fitting, page numbers, image import
 │   ├── isolation.py             # Runs the book assembly in a separate process (memory given back after each book)
@@ -129,6 +133,7 @@ wikipedia2book/
 │   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, toolforge_interfaces.csv, toolforge_sources.csv, toolforge_books.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
+│   ├── mcp.md                   # Guide of the MCP server (English and French), opened by the home page button
 │   ├── privacy.md               # Privacy policy (website, Android and iOS apps)
 │   ├── play-store.md            # Google Play listing texts and questionnaire answers
 │   ├── app-store.md             # App Store listing texts and questionnaire answers

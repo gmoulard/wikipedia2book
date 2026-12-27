@@ -203,6 +203,10 @@ class VolumePlan(BaseModel):
     volumes: list[VolumeSummary]
 
 
+class PdfLink(BaseModel):
+    url: str
+
+
 class BookWikitextRequest(BaseModel):
     wikitext: str = Field(min_length=1, max_length=200_000)
     language: str = Field(default="fr", pattern=r"^[a-z0-9-]{2,12}$")

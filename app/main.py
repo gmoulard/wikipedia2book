@@ -21,6 +21,7 @@ import hashlib
 import importlib.metadata
 import itertools
 import json
+import logging
 import math
 import mimetypes
 import os
@@ -36,6 +37,7 @@ import threading
 import time
 from collections import deque
 from collections.abc import Mapping
+from contextlib import asynccontextmanager
 from datetime import datetime, timedelta, timezone
 from io import BytesIO
 from pathlib import Path
@@ -47,6 +49,7 @@ from fastapi import Body, FastAPI, HTTPException, Query, Request, Response
 from fastapi.responses import FileResponse, JSONResponse, RedirectResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.datastructures import Headers
+from starlette.routing import Route
 from starlette.staticfiles import NotModifiedResponse
 from pypdf import PdfReader
 
@@ -87,6 +90,7 @@ from app.admin import (
     state_matches,
     wikimedia_username,
 )
+from app.book_link import MAX_LINK_BOOK, BookLinkError, decode_book, encode_book
 from app.explorer import discover_related_articles
 from app.isolation import WORKER_PROCESSES, IsolatedProcessDied, preload, run_in_thread, run_in_worker, run_isolated
 from app.resource_gate import Reservation, ResourceGate, release_memory
@@ -103,6 +107,7 @@ from app.models import (
     BookImportRequest,
     BookGenerationRequest,
     BookWikitextRequest,
+    PdfLink,
     Project,
     ProjectExplorationRequest,
     SourceRequest,
@@ -292,7 +297,36 @@ SECURITY_HEADERS = {
     "Referrer-Policy": "no-referrer",
 }
 
-app = FastAPI(title="Wikipedia2Book", version=VERSION)
+MCP_PATH = "/mcp"
+PDF_LINK_PATH = "/api/pdf/from-link"
+
+
+# NE PAS retirer : l'adresse d'un lien contient tout le livre, dont les textes de l'utilisateur, et uvicorn l'écrirait dans les journaux de la plateforme.
+def _hide_book_link(record: logging.LogRecord) -> bool:
+    if isinstance(record.args, tuple):
+        record.args = tuple(PDF_LINK_PATH if isinstance(value, str) and value.startswith(PDF_LINK_PATH) else value for value in record.args)
+    return True
+
+
+logging.getLogger("uvicorn.access").addFilter(_hide_book_link)
+
+
+@asynccontextmanager
+async def _lifespan(app: FastAPI):
+    # NE PAS importer app.mcp_server en tête de fichier : le SDK MCP prend environ 25 Mo, que chaque processus de génération chargerait aussi.
+    from app.mcp_server import McpEndpoint
+
+    endpoint = McpEndpoint(app)
+    route = Route(MCP_PATH, endpoint=endpoint)
+    app.router.routes.append(route)
+    try:
+        async with endpoint.running():
+            yield
+    finally:
+        app.router.routes.remove(route)
+
+
+app = FastAPI(title="Wikipedia2Book", version=VERSION, lifespan=_lifespan)
 static_directory = Path(__file__).parent / "static"
 PDF_LANGUAGE_PATTERN = "^(" + "|".join(PDF_LABELS) + ")$"
 
@@ -317,7 +351,8 @@ app.mount("/static", ContentStaticFiles(directory=static_directory), name="stati
 HOURLY_STATS_PATH = "/api/stats/hourly"
 HEALTH_DETAILS_PATH = "/api/health/details"
 GENERATION_LOG_PATH = "/api/health/generations"
-UNCOUNTED_PATHS = {HOURLY_STATS_PATH, HEALTH_DETAILS_PATH, GENERATION_LOG_PATH}
+# NE PAS compter MCP_PATH : un outil appelle l'API dans le même processus, qui compte déjà cette requête.
+UNCOUNTED_PATHS = {HOURLY_STATS_PATH, HEALTH_DETAILS_PATH, GENERATION_LOG_PATH, MCP_PATH}
 HOURLY_KEEP = 48
 hourly_hits: dict[str, int] = {}
 started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -859,7 +894,7 @@ def admin_generation_request(generation_id: str, request: Request) -> Response:
     return _generation_request(generation_id)
 
 
-@app.get("/api/version")
+@app.get("/api/version", description="Version of the service, and article_limit: the largest number of articles in one PDF.")
 def version() -> dict[str, str | int | None]:
     return {**_version_details(), "article_limit": ARTICLE_LIMIT}
 
@@ -909,7 +944,7 @@ async def search_all_languages(client: MediaWikiClient, query: str, languages: l
     return [item for answer in answers if not isinstance(answer, Exception) for item in answer]
 
 
-@app.get("/api/search")
+@app.get("/api/search", description="Search pages by words. languages searches several languages at once (comma-separated codes) when language is all.")
 async def search_articles(
     query: str = Query(min_length=2, max_length=200),
     language: str = Query(default="fr", pattern=r"^[a-z0-9-]{2,12}$"),
@@ -926,7 +961,7 @@ async def search_articles(
         raise _mediawiki_error(error) from error
 
 
-@app.get("/api/articles/intro")
+@app.get("/api/articles/intro", description="Introduction of an article and name of its creator, useful for the introduction and the author of a book.")
 async def article_intro(
     title: str = Query(min_length=1, max_length=300),
     language: str = Query(default="fr", pattern=r"^[a-z0-9-]{2,12}$"),
@@ -940,7 +975,7 @@ async def article_intro(
     return {"introduction": introduction, "author": creator}
 
 
-@app.post("/api/articles", response_model=Article, status_code=201)
+@app.post("/api/articles", response_model=Article, status_code=201, description="Make an article of a book from an exact title or an address, without checking that the page exists. resolve_source checks it.")
 def add_article_reference(payload: ArticleRequest) -> Article:
     try:
         language, title, site = (
@@ -982,7 +1017,7 @@ async def read_wikipedia_book(payload: BookImportRequest) -> WikipediaBookImport
         raise refusal from error
 
 
-@app.post("/api/books/from-wikitext", response_model=SourceResolution)
+@app.post("/api/books/from-wikitext", response_model=SourceResolution, description="Read the articles and chapters of the wikitext of a Wikipedia book page, or of a printable version of a Wikibooks book.")
 async def read_book_wikitext(payload: BookWikitextRequest) -> SourceResolution:
     try:
         language = validate_language(payload.language)
@@ -999,7 +1034,7 @@ async def read_book_wikitext(payload: BookWikitextRequest) -> SourceResolution:
     return SourceResolution(kind="book", book=_book_import(book, language, "wikipedia"), book_title=book_wikitext_title(payload.wikitext))
 
 
-@app.post("/api/sources/resolve", response_model=SourceResolution)
+@app.post("/api/sources/resolve", response_model=SourceResolution, description="Find what a title or an address is: an article, a Wikipedia book page or a table of contents with its articles and chapters, a navigation template, or else search results to choose from.")
 async def resolve_source(payload: SourceRequest) -> SourceResolution:
     try:
         async with MediaWikiClient() as client:
@@ -1189,7 +1224,7 @@ def _book_import(book: WikipediaBook, language: str, site: Site) -> WikipediaBoo
     )
 
 
-@app.post("/api/explore", response_model=Project)
+@app.post("/api/explore", response_model=Project, description="Add to discovered_articles the pages linked from the articles of a book. They are suggestions: selected is false until you set it.")
 async def explore_project(payload: ProjectExplorationRequest) -> Project:
     project = payload.project
     if not project.main_articles or payload.max_depth == 0:
@@ -2113,7 +2148,7 @@ def _volume_of(project: Project, volume: int | None) -> Project:
     return volume_project(project, volumes[volume - 1], volume - 1, len(volumes))
 
 
-@app.post("/api/books/volumes", response_model=VolumePlan)
+@app.post("/api/books/volumes", response_model=VolumePlan, description="Show how a book above the article limit is cut into volumes.")
 async def plan_book_volumes(project: Project, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN)) -> VolumePlan:
     volumes = book_volumes(project, ARTICLE_LIMIT)
     return VolumePlan(
@@ -2157,6 +2192,31 @@ async def create_pdf_from_source(
             note_refused_url(item, refusal)
         raise refusal from error
     return await _create_pdf_response(_volume_of(project, volume), language)
+
+
+@app.post("/api/pdf/link", response_model=PdfLink, description="Make the link that generates the PDF of a book when the user opens it. The link holds the whole book: documents and images are given by address (url), never by content. volume asks for one volume of a book above the article limit.")
+def create_pdf_link(
+    project: Project, request: Request, language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN), volume: int | None = VOLUME_QUERY
+) -> PdfLink:
+    project = _volume_of(project, volume)
+    _selected_items(project)
+    try:
+        book = encode_book(project)
+    except BookLinkError as error:
+        raise HTTPException(status_code=422, detail=str(error)) from error
+    scheme = "https" if request.headers.get("x-forwarded-proto") == "https" else request.url.scheme
+    return PdfLink(url=str(request.url_for("create_pdf_from_link").replace(scheme=scheme).include_query_params(language=language, book=book)))
+
+
+@app.get(PDF_LINK_PATH)
+async def create_pdf_from_link(
+    book: str = Query(min_length=1, max_length=MAX_LINK_BOOK), language: str = Query(default="fr", pattern=PDF_LANGUAGE_PATTERN)
+) -> Response:
+    try:
+        project = decode_book(book)
+    except BookLinkError as error:
+        raise HTTPException(status_code=422, detail=str(error)) from error
+    return await _create_pdf_response(project, language)
 
 
 @app.get("/api/pdf/from-json")

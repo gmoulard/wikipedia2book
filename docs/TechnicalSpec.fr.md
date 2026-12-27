@@ -24,6 +24,7 @@ Traduction anglaise : [TechnicalSpec.en.md](https://gmoulard.github.io/wikipedia
 	- [1.11 Benchmark](#111-benchmark)
 	- [1.12 Test aux limites](#112-test-aux-limites)
 	- [1.13 Stratégie d'optimisation du conteneur](#113-strat%C3%A9gie-doptimisation-du-conteneur)
+	- [1.14 Serveur MCP](#114-serveur-mcp)
 - [2. Sécurité et robustesse](#2-s%C3%A9curit%C3%A9-et-robustesse)
 - [3. Structure du dépôt](#3-structure-du-dépôt)
 
@@ -143,6 +144,8 @@ Les endpoints GET peuvent être ouverts directement dans la barre d'adresse :
 * Générer le PDF d'un livre enregistré en JSON et publié en ligne : `http://localhost:8000/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fstatic%2FWrecks-of-Saint-Pierre-harbor.json`, avec `language` facultatif (`fr` par défaut, mêmes valeurs que `/api/pdf`). Le serveur télécharge le fichier (`app/json_source.py`, `fetch_project`) : HTTPS seulement, hôte qui doit se résoudre en adresses publiques (refus de `127.0.0.1`, `10.x`, `192.168.x`, adresses de lien local…, vérifié de nouveau à chaque redirection, 3 redirections au plus), 60 Mo au plus, 30 s au plus ; le fichier peut être un export de l'interface (`wikipedia2book-workspace`, premier livre), une liste de livres (le premier) ou un livre seul. Il n'est gardé qu'en mémoire le temps de la génération, comme un livre envoyé à `POST /api/pdf`, et la génération suit les mêmes règles (sélection, limite d'articles, PDF en téléchargement). Erreurs : 422 (adresse refusée, JSON ou livre invalide, `url` absent), 413 (fichier trop gros), 502 (téléchargement impossible, HTTP autre que 200, trop de redirections). Tests : `tests/test_json_source.py`.
 
 * Générer directement le PDF d'un livre construit depuis une ou plusieurs sources : `http://localhost:8000/api/pdf/from-source?source=https%3A%2F%2Ffr.wikibooks.org%2Fwiki%2FCosmologie`, par exemple `https://wikipedia2book.toolforge.org/api/pdf/from-source?source=b:Cosmologie`. Paramètres : `source` (répétable, 50 au plus, même lecture que le champ Sources, `main.parse_source_line`, à garder alignée sur `parseSourceLine` de `app.js`), `language` (langue des titres ajoutés au PDF, `fr` par défaut), `wiki` (langue des titres sans préfixe, par défaut `language`) et `summary=1` pour ajouter aussi la page de sommaire d'un livre de Wikilivres ou d'une œuvre de Wikisource, qui sinon donne ses sous-pages sans le sommaire, sans question. Une page de livre Wikipédia donne ses articles et ses chapitres ; plusieurs sources se suivent dans l'ordre, sans doublon, les articles sans chapitre en tête quand le livre en a ; le titre du livre est celui de l'unique page de livre ou sommaire, sinon le premier article. Erreurs : 404 (aucune page exacte pour une source, nommée dans le message), 422 (paramètre manquant ou source invalide), 502 (Wikipédia injoignable). Un livre de Wikilivres avec une version PDF (section 3.1 de la spécification fonctionnelle) y devient ce fichier (`UploadedDocument` avec `pdf_version`), et un livre fait seulement de versions PDF les donne telles quelles. Tests : `tests/test_resolve_source.py`.
+
+* Donner un livre par un lien : `POST http://localhost:8000/api/pdf/link` (corps : un livre, comme `POST /api/pdf` ; `language` et `volume` facultatifs) rend `{"url": …}`. Ouvrir cette adresse (`GET /api/pdf/from-link`) génère le PDF. Le lien contient tout le livre, rien n'est gardé sur le serveur ; détail et limites en section 1.14.
 
 * Vérifier que le service répond : `http://localhost:8000/health`.
 
@@ -615,6 +618,7 @@ flowchart TB
         PDFG["pdf_generator.py<br/>WeasyPrint · pypdf · PyMuPDF · reportlab"]
         WAPI["wikipedia_api.py<br/>MediaWikiClient"]
         JSRC["json_source.py<br/>livre JSON depuis une URL"]
+        MCP["mcp_server.py<br/>serveur MCP"]
         GUARD["request_limits.py<br/>requêtes limitées · alertes"]
         GUARD --> MAIN
         MODELS["models.py<br/>Project · Article · UploadedDocument · BookChapter"]
@@ -630,6 +634,8 @@ flowchart TB
         EXPL --> WAPI
     end
 
+    ASSIST["Assistant IA<br/>(client MCP)"]
+
     subgraph Wikipedia["Wikipédia"]
         direction LR
         MW["API MediaWiki<br/>recherche · pages · liens · wikitexte"]
@@ -637,6 +643,8 @@ flowchart TB
     end
 
     APP -- "JSON / NDJSON" --> MAIN
+    ASSIST -- "/mcp" --> MCP
+    MCP --> MAIN
     WAPI --> MW
     WAPI --> REST
     MAIN -.-> MODELS
@@ -645,7 +653,7 @@ flowchart TB
     classDef app fill:#eaf3ff,stroke:#3366cc,color:#202122
     classDef wiki fill:#fef6e7,stroke:#ac6600,color:#202122
     classDef shared fill:#f8f9fa,stroke:#a2a9b1,color:#202122
-    class I18N,APP,FILE,MAIN,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
+    class I18N,APP,FILE,MAIN,MCP,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
     class MW,REST wiki
     class MODELS shared
 ```
@@ -966,6 +974,14 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 * Faire attendre plutôt qu'échouer : admettre à l'entrée, puis contrôler chaque étape d'après la taille réelle des fichiers, sans jamais bloquer une étape seule.
 * Rejouer le benchmark (section 1.11) et les tests de montée en charge (section 1.12) après chaque changement de ces mécanismes.
 
+### 1.14 Serveur MCP
+
+`/mcp` donne l'API publique à un assistant IA (Claude ou tout client MCP) par sa seule adresse, sans compte ni installation ; guide : [mcp.md](mcp.md). Protocole MCP « Streamable HTTP » en réponses JSON, SDK Python officiel `mcp`, sans session : le serveur ne garde rien entre deux appels (`app/mcp_server.py`, lancé par `_lifespan` de `main.py`).
+
+* **Outils.** Ils sont tirés du schéma OpenAPI de l'application : un outil par endpoint public, nommé comme sa fonction dans `main.py`, décrit par la `description` de la route. Un nouvel endpoint, paramètre ou champ de modèle y apparaît donc de lui-même. Les endpoints qui rendent un PDF (`GENERATION_PATHS`) ne sont pas des outils ; `NOT_TOOLS` écarte `/health`, `/api/stats/hourly` et les deux lectures de page de livre que `/api/sources/resolve` fait déjà. Un outil appelle l'endpoint dans le même processus : mêmes contrôles et mêmes erreurs. `/mcp` n'est pas compté dans les requêtes par heure, l'appel de l'outil l'est.
+* **Lien vers le PDF.** `POST /api/pdf/link` (un livre `Project`, `language`, `volume`) rend `{"url": …}`, l'adresse `GET /api/pdf/from-link?language=…&book=…`, qui génère le PDF quand on l'ouvre. `book` est le livre entier (`app/book_link.py`) : JSON sans les valeurs par défaut ni les articles non sélectionnés, compressé par zlib, en base64 pour adresses. 8 000 caractères au plus (le proxy de Toolforge refuse une adresse de 16 000 caractères), soit environ 250 articles avec chapitres ; décompression bornée à 1 Mo ; images et documents par adresse seulement ; HTTP 422 sinon. Le journal d'accès du serveur n'écrit pas le contenu du lien. Le livre d'un lien passe par les mêmes validations et limites que `POST /api/pdf`.
+* **Mémoire.** Le SDK (environ 25 Mo) n'est chargé que par le processus du serveur, pas par ceux de génération.
+
 ## 2\. Sécurité et robustesse
 
 Le logiciel met en œuvre aujourd'hui :
@@ -1069,6 +1085,8 @@ Wikipedia2Book/
 │   ├── admin.py
 │   ├── explorer.py
 │   ├── json_source.py
+│   ├── book_link.py
+│   ├── mcp_server.py
 │   ├── book_builder.py
 │   ├── pdf_generator.py
 │   ├── isolation.py
@@ -1128,6 +1146,7 @@ Wikipedia2Book/
 │   ├── test_security.py
 │   ├── test_android.py
 │   ├── test_ios.py
+│   ├── test_mcp_server.py
 │   └── test_i18n.py
 │
 ├── Dockerfile
@@ -1173,6 +1192,7 @@ Wikipedia2Book/
     ├── stats.md                  (généré chaque jour et avant chaque déploiement)
     ├── comparison-mediawiki2latex.md  (comparaison avec mediawiki2latex, en anglais)
     ├── comparison-ws-export.md  (comparaison avec WS Export, en anglais)
+    ├── mcp.md  (guide du serveur MCP, anglais et français, ouvert par le bouton de la page d'accueil)
     ├── privacy.md  (règles de confidentialité, français et anglais, exigées par le Play Store et l'App Store)
     ├── play-store.md  (textes et réponses à recopier dans la Play Console)
     ├── app-store.md  (textes et réponses à recopier dans App Store Connect)
