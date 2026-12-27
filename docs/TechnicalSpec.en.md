@@ -24,6 +24,7 @@ This is the English translation of [TechnicalSpec.fr.md](https://gmoulard.github
 	- [1.11 Benchmark](#111-benchmark)
 	- [1.12 Limit test](#112-limit-test)
 	- [1.13 Container optimisation strategy](#113-container-optimisation-strategy)
+	- [1.14 MCP server](#114-mcp-server)
 - [2. Security and robustness](#2-security-and-robustness)
 - [3. Repository structure](#3-repository-structure)
 
@@ -315,7 +316,7 @@ Tags make it possible to get the code of a version (`git checkout v1.4.0`), comp
 
 Seven workflows. The main one, `.github/workflows/deploy-toolforge.yml` ("Tests and Toolforge deploy"), has two jobs:
 
-* `test`: on every push to `main` or `production-toolforge`, on every pull request and on manual start (`workflow_dispatch`). Installs Python 3.12 and `requirements.txt`, then runs `python -m unittest discover -s tests -v`.
+* `test`: on every push to `main` or `production-toolforge`, on every pull request and on manual start (`workflow_dispatch`). Installs Python 3.12, `requirements.txt` and `mcp_server/requirements.txt`, then runs `python -m unittest discover -s tests -v`.
 
 * `deploy`: only after `test` succeeds, and only for a push (or a manual start) on `production-toolforge`; it is skipped everywhere else. It writes the SSH key from the GitHub secret `TOOLFORGE_SSH_KEY`, pins the ED25519 fingerprint of `login.toolforge.org` in `known_hosts` (no blind trust on first contact), then runs `scripts/toolforge-deploy.sh` in the tool account:
 
@@ -337,7 +338,7 @@ The fourth, `.github/workflows/tag-check.yml` ("Tag check"), runs on every push 
 
 The fifth, `.github/workflows/benchmark.yml` ("Benchmark"), runs the benchmark on demand (section 1.11).
 
-The sixth, `.github/workflows/security.yml` ("Security"), runs on every push to `main`, on every pull request, every Monday and on demand: known vulnerabilities in the `requirements.txt` dependencies (pip-audit), static analysis of the Python in `app/` and `scripts/` (bandit, medium severity and above), security tests (`tests/test_security.py`) and packages of the Docker image (Trivy, fixable critical and high vulnerabilities, action pinned to a commit). CodeQL (Python and JavaScript) is not part of it: it runs in GitHub's default setup ("CodeQL" workflow, results in the Security tab), which refuses a second CodeQL analysis in a workflow. It deploys nothing and does not block "Tests and Toolforge deploy". The security tests check:
+The sixth, `.github/workflows/security.yml` ("Security"), runs on every push to `main`, on every pull request, every Monday and on demand: known vulnerabilities in the `requirements.txt` and `mcp_server/requirements.txt` dependencies (pip-audit), static analysis of the Python in `app/`, `mcp_server/` and `scripts/` (bandit, medium severity and above), security tests (`tests/test_security.py`) and packages of the Docker image (Trivy, fixable critical and high vulnerabilities, action pinned to a commit). CodeQL (Python and JavaScript) is not part of it: it runs in GitHub's default setup ("CodeQL" workflow, results in the Security tab), which refuses a second CodeQL analysis in a workflow. It deploys nothing and does not block "Tests and Toolforge deploy". The security tests check:
 
 * downloads by address (`json_source.download`): HTTPS only; internal addresses refused, including an internal IPv4 hidden in an IPv6 address (`::ffff:`, NAT64, 6to4, Teredo) and multicast addresses (`is_public_address`); disguised hosts; redirects checked again and bounded; connection to the checked address; size bounded without `Content-Length`;
 * generated pages: no text of the book (titles, introduction, conclusion, chapters, articles, documents) becomes HTML, only `data:`, application or repository addresses appear, table of contents links stay inside their attribute;
@@ -630,6 +631,10 @@ flowchart TB
         EXPL --> WAPI
     end
 
+    subgraph Assistant["User's computer"]
+        MCP["mcp_server/<br/>MCP server for AI assistants"]
+    end
+
     subgraph Wikipedia["Wikipedia"]
         direction LR
         MW["MediaWiki API<br/>search · pages · links · wikitext"]
@@ -637,6 +642,8 @@ flowchart TB
     end
 
     APP -- "JSON / NDJSON" --> MAIN
+    MCP -- "JSON / NDJSON" --> MAIN
+    MCP <--> FILE
     WAPI --> MW
     WAPI --> REST
     MAIN -.-> MODELS
@@ -645,7 +652,7 @@ flowchart TB
     classDef app fill:#eaf3ff,stroke:#3366cc,color:#202122
     classDef wiki fill:#fef6e7,stroke:#ac6600,color:#202122
     classDef shared fill:#f8f9fa,stroke:#a2a9b1,color:#202122
-    class I18N,APP,FILE,MAIN,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
+    class I18N,APP,MCP,FILE,MAIN,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
     class MW,REST wiki
     class MODELS shared
 ```
@@ -966,6 +973,16 @@ The 250 refusals at 500 are HTTP 503 responses from the Toolforge platform, sent
 * Make work wait rather than fail: admit at the entry, then check each stage from the real size of the files, never blocking a stage on its own.
 * Rerun the benchmark (section 1.11) and the load tests (section 1.12) after every change to these mechanisms.
 
+### 1.14 MCP server
+
+`mcp_server/` lets an AI assistant (Claude or any MCP client) build a book and generate its PDF. The installation guide and the list of tools are in [mcp.md](mcp.md). The MCP server runs on the user's computer (stdio transport, official `mcp` Python SDK), is not deployed and adds nothing to the server, which stays stateless.
+
+* **Calls.** It only uses the public HTTP API: `/api/search`, `/api/articles/intro`, `/api/sources/resolve`, `/api/books/from-wikitext`, `/api/explore`, `/api/books/volumes`, `/api/pdf/stream` and `/api/version`. The service address is `WIKIPEDIA2BOOK_URL` (`https://wikipedia2book.toolforge.org` by default). It sends an `X-Wikipedia2Book-Client` drawn at random at each start: the generation limits apply as they do to a browser. On HTTP 429, it waits for `Retry-After`, 20 attempts at most.
+* **Book.** The book is a local JSON file in the save format (section 1.9), read by `json_source.project_from_payload`. Each tool that changes it reads it again and saves it under a lock, by replacing the whole file: parallel calls do not erase each other.
+* **Files.** Paths are absolute, a book ends with `.json` and a PDF with `.pdf`. `create_book` and `generate_pdf` refuse an existing file without `overwrite`. A local document is a PDF or an image of 22 MB at most.
+* **Settings.** `update_book` accepts every field of `Project`, taken from the model itself, except those of `MANAGED_FIELDS`, which have their own tool: a new setting appears there with nothing to write.
+* **Safeguard.** `tests/test_mcp_server.py` fails when the API gains an endpoint, a parameter or a model field that the MCP server does not handle, or when a tool is missing from the guide.
+
 ## 2\. Security and robustness
 
 The software currently implements:
@@ -1088,6 +1105,12 @@ Wikipedia2Book/
 │       ├── Wikipedia2bookLogoPrintTransparent.png   (license logo with a transparent background)
 │       └── testPerformanceReference.json   (reference book of the benchmark)
 │
+├── mcp_server/                (MCP server for AI assistants, section 1.14; not deployed)
+│   ├── __init__.py
+│   ├── __main__.py
+│   ├── server.py
+│   └── requirements.txt
+│
 ├── scripts/
 │   ├── docker-build.sh
 │   ├── toolforge-deploy.sh
@@ -1128,6 +1151,7 @@ Wikipedia2Book/
 │   ├── test_security.py
 │   ├── test_android.py
 │   ├── test_ios.py
+│   ├── test_mcp_server.py
 │   └── test_i18n.py
 │
 ├── Dockerfile
@@ -1173,6 +1197,7 @@ Wikipedia2Book/
     ├── stats.md                  (generated daily and before each deployment)
     ├── comparison-mediawiki2latex.md  (comparison with mediawiki2latex)
     ├── comparison-ws-export.md  (comparison with WS Export)
+    ├── mcp.md  (guide of the MCP server, English and French, opened by the home page button)
     ├── privacy.md  (privacy policy, French and English, required by the Play Store and the App Store)
     ├── play-store.md  (texts and answers to copy into the Play Console)
     ├── app-store.md  (texts and answers to copy into App Store Connect)

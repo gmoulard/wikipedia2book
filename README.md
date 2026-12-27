@@ -21,6 +21,8 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 * Generate the book with navigation bookmarks, continuous page numbering and a table of contents.
 * Interface in 20 languages: French, English, Spanish, Portuguese, Italian, German, Dutch, Turkish, Chinese, Japanese, Arabic, Persian, Russian, Polish, Indonesian, Czech, Korean, Vietnamese, Ukrainian and Hungarian (right-to-left for Arabic and Persian). The headings the app adds to the PDF (table of contents, chapters, conclusion, license, bookmarks…) follow the interface language.
 
+* Use it from an AI assistant such as Claude, through the MCP server ([guide](docs/mcp.md)).
+
 ## Paper
 
 - [Diff de 2026](https://diff.wikimedia.org/2026/12/16/wikipedia2book-compile-a-book-into-a-printable-pdf/)
@@ -98,6 +100,9 @@ wikipedia2book/
 │       ├── Wikipedia2bookLogo.png
 │       ├── WikipediaLogo.png  # Wikipedia logo from Commons (CC BY-SA 3.0, Wikimedia trademark), optional on the cover and last page
 │       └── testPerformanceReference.json   (reference book of the benchmark)
+├── mcp_server/                  # MCP server: lets an AI assistant build books through the HTTP API (runs on the user's computer, not deployed)
+│   ├── server.py                # Tools of the MCP server
+│   └── requirements.txt         # Its own dependencies
 ├── scripts/
 │   ├── docker-build.sh          # Docker build with git commit/date/author injected
 │   ├── toolforge-deploy.sh      # Deployment script run in the Toolforge tool account
@@ -129,6 +134,7 @@ wikipedia2book/
 │   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, toolforge_interfaces.csv, toolforge_sources.csv, toolforge_books.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
+│   ├── mcp.md                   # Guide of the MCP server (English and French), opened by the home page button
 │   ├── privacy.md               # Privacy policy (website, Android and iOS apps)
 │   ├── play-store.md            # Google Play listing texts and questionnaire answers
 │   ├── app-store.md             # App Store listing texts and questionnaire answers

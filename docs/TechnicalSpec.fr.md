@@ -24,6 +24,7 @@ Traduction anglaise : [TechnicalSpec.en.md](https://gmoulard.github.io/wikipedia
 	- [1.11 Benchmark](#111-benchmark)
 	- [1.12 Test aux limites](#112-test-aux-limites)
 	- [1.13 Stratégie d'optimisation du conteneur](#113-strat%C3%A9gie-doptimisation-du-conteneur)
+	- [1.14 Serveur MCP](#114-serveur-mcp)
 - [2. Sécurité et robustesse](#2-s%C3%A9curit%C3%A9-et-robustesse)
 - [3. Structure du dépôt](#3-structure-du-dépôt)
 
@@ -315,7 +316,7 @@ Les tags servent à retrouver le code d'une version (`git checkout v1.4.0`), à 
 
 Sept workflows. Le principal, `.github/workflows/deploy-toolforge.yml` (« Tests and Toolforge deploy »), a deux jobs :
 
-* `test` : à chaque push sur `main` ou `production-toolforge`, à chaque pull request et sur lancement manuel (`workflow_dispatch`). Installe Python 3.12 et `requirements.txt`, puis lance `python -m unittest discover -s tests -v`.
+* `test` : à chaque push sur `main` ou `production-toolforge`, à chaque pull request et sur lancement manuel (`workflow_dispatch`). Installe Python 3.12, `requirements.txt` et `mcp_server/requirements.txt`, puis lance `python -m unittest discover -s tests -v`.
 
 * `deploy` : uniquement après la réussite de `test`, et uniquement pour un push (ou un lancement manuel) sur `production-toolforge`; il est ignoré (« skipped ») partout ailleurs. Il écrit la clé SSH du secret GitHub `TOOLFORGE_SSH_KEY`, fige l'empreinte ED25519 de `login.toolforge.org` dans `known_hosts` (pas de confiance aveugle au premier contact), puis exécute `scripts/toolforge-deploy.sh` dans le compte de l'outil :
 
@@ -337,7 +338,7 @@ Le quatrième, `.github/workflows/tag-check.yml` (« Tag check »), se lance à 
 
 Le cinquième, `.github/workflows/benchmark.yml` (« Benchmark »), joue le benchmark à la demande (section 1.11).
 
-Le sixième, `.github/workflows/security.yml` (« Security »), se lance à chaque push sur `main`, sur chaque pull request, chaque lundi et à la demande : vulnérabilités connues des dépendances de `requirements.txt` (pip-audit), analyse statique du Python de `app/` et `scripts/` (bandit, gravité moyenne et plus), tests de sécurité (`tests/test_security.py`) et paquets de l'image Docker (Trivy, failles critiques et élevées corrigeables, action épinglée sur un commit). CodeQL (Python et JavaScript) n'y figure pas : il tourne dans la configuration par défaut de GitHub (workflow « CodeQL », résultats dans l'onglet Security), qui refuse une seconde analyse CodeQL dans un workflow. Il ne déploie rien et ne bloque pas « Tests and Toolforge deploy ». Les tests de sécurité vérifient :
+Le sixième, `.github/workflows/security.yml` (« Security »), se lance à chaque push sur `main`, sur chaque pull request, chaque lundi et à la demande : vulnérabilités connues des dépendances de `requirements.txt` et `mcp_server/requirements.txt` (pip-audit), analyse statique du Python de `app/`, `mcp_server/` et `scripts/` (bandit, gravité moyenne et plus), tests de sécurité (`tests/test_security.py`) et paquets de l'image Docker (Trivy, failles critiques et élevées corrigeables, action épinglée sur un commit). CodeQL (Python et JavaScript) n'y figure pas : il tourne dans la configuration par défaut de GitHub (workflow « CodeQL », résultats dans l'onglet Security), qui refuse une seconde analyse CodeQL dans un workflow. Il ne déploie rien et ne bloque pas « Tests and Toolforge deploy ». Les tests de sécurité vérifient :
 
 * téléchargements par adresse (`json_source.download`) : HTTPS seul ; adresses internes refusées, y compris une IPv4 interne cachée dans une adresse IPv6 (`::ffff:`, NAT64, 6to4, Teredo) et les adresses multicast (`is_public_address`) ; hôtes déguisés ; redirections revérifiées et bornées ; connexion à l'adresse vérifiée ; taille bornée sans `Content-Length` ;
 * pages générées : aucun texte du livre (titres, introduction, conclusion, chapitres, articles, documents) ne devient du HTML, seules des adresses `data:`, de l'application ou du dépôt y figurent, les liens de la table des matières restent dans leur attribut ;
@@ -630,6 +631,10 @@ flowchart TB
         EXPL --> WAPI
     end
 
+    subgraph Assistant["Ordinateur de l'utilisateur"]
+        MCP["mcp_server/<br/>serveur MCP pour assistant IA"]
+    end
+
     subgraph Wikipedia["Wikipédia"]
         direction LR
         MW["API MediaWiki<br/>recherche · pages · liens · wikitexte"]
@@ -637,6 +642,8 @@ flowchart TB
     end
 
     APP -- "JSON / NDJSON" --> MAIN
+    MCP -- "JSON / NDJSON" --> MAIN
+    MCP <--> FILE
     WAPI --> MW
     WAPI --> REST
     MAIN -.-> MODELS
@@ -645,7 +652,7 @@ flowchart TB
     classDef app fill:#eaf3ff,stroke:#3366cc,color:#202122
     classDef wiki fill:#fef6e7,stroke:#ac6600,color:#202122
     classDef shared fill:#f8f9fa,stroke:#a2a9b1,color:#202122
-    class I18N,APP,FILE,MAIN,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
+    class I18N,APP,MCP,FILE,MAIN,EXPL,BB,PDFG,WAPI,ISO,JSRC,ADM,GUARD app
     class MW,REST wiki
     class MODELS shared
 ```
@@ -966,6 +973,16 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 * Faire attendre plutôt qu'échouer : admettre à l'entrée, puis contrôler chaque étape d'après la taille réelle des fichiers, sans jamais bloquer une étape seule.
 * Rejouer le benchmark (section 1.11) et les tests de montée en charge (section 1.12) après chaque changement de ces mécanismes.
 
+### 1.14 Serveur MCP
+
+`mcp_server/` permet à un assistant IA (Claude ou tout client MCP) de construire un livre et d'en générer le PDF. Le guide d'installation et la liste des outils sont dans [mcp.md](mcp.md). Le serveur MCP tourne sur l'ordinateur de l'utilisateur (transport stdio, SDK Python officiel `mcp`), n'est pas déployé et n'ajoute rien au serveur, qui reste sans état.
+
+* **Appels.** Il n'utilise que l'API HTTP publique : `/api/search`, `/api/articles/intro`, `/api/sources/resolve`, `/api/books/from-wikitext`, `/api/explore`, `/api/books/volumes`, `/api/pdf/stream` et `/api/version`. L'adresse du service est `WIKIPEDIA2BOOK_URL` (`https://wikipedia2book.toolforge.org` par défaut). Il envoie un `X-Wikipedia2Book-Client` tiré au hasard à chaque lancement : les limites de génération s'appliquent comme à un navigateur. Sur HTTP 429, il attend `Retry-After`, 20 essais au plus.
+* **Livre.** Le livre est un fichier JSON local au format de sauvegarde (section 1.9), lu par `json_source.project_from_payload`. Chaque outil qui le modifie le relit et l'enregistre sous un verrou, par remplacement du fichier entier : des appels en parallèle ne s'effacent pas.
+* **Fichiers.** Les chemins sont absolus, un livre finit par `.json` et un PDF par `.pdf`. `create_book` et `generate_pdf` refusent un fichier existant sans `overwrite`. Un document local est un PDF ou une image de 22 Mo au plus.
+* **Réglages.** `update_book` accepte tous les champs de `Project`, tirés du modèle lui-même, sauf ceux de `MANAGED_FIELDS`, qui ont leur propre outil : un nouveau réglage y apparaît sans rien écrire.
+* **Garde-fou.** `tests/test_mcp_server.py` échoue si l'API gagne un endpoint, un paramètre ou un champ de modèle que le serveur MCP ne traite pas, ou si un outil manque dans le guide.
+
 ## 2\. Sécurité et robustesse
 
 Le logiciel met en œuvre aujourd'hui :
@@ -1088,6 +1105,12 @@ Wikipedia2Book/
 │       ├── Wikipedia2bookLogoPrintTransparent.png   (logo de la licence à fond transparent)
 │       └── testPerformanceReference.json   (livre de référence du benchmark)
 │
+├── mcp_server/                (serveur MCP pour assistant IA, section 1.14 ; non déployé)
+│   ├── __init__.py
+│   ├── __main__.py
+│   ├── server.py
+│   └── requirements.txt
+│
 ├── scripts/
 │   ├── docker-build.sh
 │   ├── toolforge-deploy.sh
@@ -1128,6 +1151,7 @@ Wikipedia2Book/
 │   ├── test_security.py
 │   ├── test_android.py
 │   ├── test_ios.py
+│   ├── test_mcp_server.py
 │   └── test_i18n.py
 │
 ├── Dockerfile
@@ -1173,6 +1197,7 @@ Wikipedia2Book/
     ├── stats.md                  (généré chaque jour et avant chaque déploiement)
     ├── comparison-mediawiki2latex.md  (comparaison avec mediawiki2latex, en anglais)
     ├── comparison-ws-export.md  (comparaison avec WS Export, en anglais)
+    ├── mcp.md  (guide du serveur MCP, anglais et français, ouvert par le bouton de la page d'accueil)
     ├── privacy.md  (règles de confidentialité, français et anglais, exigées par le Play Store et l'App Store)
     ├── play-store.md  (textes et réponses à recopier dans la Play Console)
     ├── app-store.md  (textes et réponses à recopier dans App Store Connect)

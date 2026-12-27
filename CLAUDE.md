@@ -47,6 +47,20 @@ Les boutons « Générer le PDF » (`#topExportButton`, `#exportButton`) ne sont
 
 `fit_page_to_format` déclenche un `pypdf.DeprecationWarning` sur `transfer_rotation_to_content()` (appelé sur une page pas encore attachée à un writer) : attendu avec `pypdf` 5/6.x, inoffensif, et hors de portée tant que `requirements.txt` épingle `pypdf` en 6.x (versions des dépendances directes figées, `==`) — ne pas « corriger » sans qu'une migration pypdf 7 soit explicitement demandée.
 
+## Serveur MCP
+
+`mcp_server/server.py` donne les fonctions du service à un assistant IA (MCP, transport stdio, sur l'ordinateur de l'utilisateur ; non déployé, donc sans version propre). Section 1.14 de la spécification technique ; guide public `docs/mcp.md` (anglais et français dans la même page), ouvert par le bouton `home.mcp` de la page d'accueil.
+
+**Toute fonction ajoutée, changée ou retirée dans le service l'est aussi dans le serveur MCP, dans le même commit**, qu'elle passe par l'API ou qu'elle soit écrite dans `app.js` seulement :
+
+- endpoint ou paramètre d'API : un outil l'appelle, et `COVERED` de `tests/test_mcp_server.py` le note ; `NOT_EXPOSED` seulement si un autre outil rend déjà le même service, avec la raison ;
+- champ de `Project` : il devient de lui-même un réglage de `update_book` ; un champ qui demande son propre outil va dans `MANAGED_FIELDS` ;
+- champ ou type d'`Article`, `UploadedDocument`, `BookImage` ou `SourceResolution` : le traiter dans `server.py`, puis dans `HANDLED_FIELDS`/`HANDLED_KINDS` du test ;
+- règle écrite dans `app.js` seulement (ajout de sources, normalisation d'un livre, volumes) : aucun test ne la voit, la reporter à la main dans `_merge`, `_add_articles` ou `_load` ;
+- outil ajouté, renommé ou retiré : les deux langues de `docs/mcp.md`.
+
+Ne jamais faire passer `tests/test_mcp_server.py` en complétant seulement ses tables : l'échec dit qu'une fonction manque aux utilisateurs du serveur MCP.
+
 ## Déploiement
 
 Pas de `docker-compose.yml` dans ce dépôt : build/run via `Dockerfile` + `scripts/docker-build.sh` (injecte commit/date/auteur git pour le pied de page). Ne pas réintroduire Compose sans raison explicite de l'utilisateur.
@@ -75,7 +89,7 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
   - génération des applications (fin du TODO, si le composant a changé) : Android `android.yml` (`android/`), iPhone `ios.yml` (`ios/`) ; l'application web (Toolforge) ne se génère pas : jamais `deploy-toolforge.yml` sans demande expresse ;
 - **`code-style`** :
   - en-tête de licence AGPL-3.0 (« This file is part of Wikipedia2Book … ») sur `.py`, `.js`, `.css`, `.html` de `app/static/`, `.swift`, `.sh`, `Dockerfile` et workflows ;
-  - code : `app/` (dont `app/static/`), `scripts/`, `tests/` ; pièges : `grep -rn "NE PAS" app/ scripts/ docs/_includes/` ;
+  - code : `app/` (dont `app/static/`), `mcp_server/`, `scripts/`, `tests/` ; pièges : `grep -rn "NE PAS" app/ mcp_server/ scripts/ docs/_includes/` ;
   - fichiers à vérifier pour les marqueurs de conflit : `app/static/styles.css` (un conflit y est déjà resté commité), `app/static/app.js`, `app/static/index.html` ;
   - thèmes : `--ink` est la couleur de texte qui s'inverse ; `.button-dark` et `.toast` ont volontairement un fond fixe `#1d2927` ;
   - encodage mixte : `app/static/app.js` mélange accents en `\uXXXX` et en UTF-8 brut ;
@@ -83,7 +97,8 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
 - **`spec-sync`** :
   - référence : `docs/FunctionalSpec.fr.md` (sections 1 à 12, 15, 16, 18), `docs/TechnicalSpec.fr.md` (sections 1 à 3) et `docs/CHANGELOG.fr.md` (section 19), en français, qui fait foi ; un renvoi vers un autre document le nomme (« section 1.3 de la spécification technique », « section 3.1 de la spécification fonctionnelle ») ; les lignes d'historique antérieures au 20/11/2026 gardent l'ancienne numérotation technique (13, 14, 17 pour 1, 2, 3) ; traductions : les mêmes fichiers en `.en.md`, libellés cités tels que dans le bloc `en` de `app/static/i18n.js` ;
   - évolutions non implémentées : section 18 ; schémas Mermaid : section 1.10 de la spécification technique (modules et génération du PDF), dessinés sur GitHub Pages par `docs/_includes/head_custom.html` (thème Just the Docs, `docs/_config.yml`) (Mermaid épinglé, jsDelivr) ; arborescence : section 3 de la spécification technique et README ; historique : section 19, `docs/CHANGELOG.fr.md` (en français seulement, plus de traduction anglaise depuis le 19/11/2026, à la demande de l'utilisateur) ; exemples d'API : section 1.3 de la spécification technique ;
-  - README et page d'accueil du site `docs/index.md` cohérents avec la spec française.
+  - README et page d'accueil du site `docs/index.md` cohérents avec la spec française ;
+  - serveur MCP : `mcp_server/server.py` et son guide `docs/mcp.md` suivent toute fonction ajoutée, changée ou retirée (section « Serveur MCP »).
 - **`debug-frontend`** :
   - production : `https://wikipedia2book.toolforge.org/` (suit `production-toolforge`) ;
   - statique : `app/static/` publié sous `/static` (`main.ContentStaticFiles` : `ETag` sur le contenu, pas de `Last-Modified`, les fichiers de Toolforge étant tous datés de 1980), `home.html` (page d'accueil) servi à `/`, `index.html` (application) à `/app`, `faq.html` à `/faq` ; dossier temporaire = `index.html` à la racine + copie de `app/static/*` dans `static/` ;
@@ -92,11 +107,11 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
   - page de statistiques : `docs/stats.md` + `docs/_includes/head_custom.html`, l'endpoint `https://wikipedia2book.toolforge.org/api/stats/hourly` à simuler avec `page.route`.
 - **`release`** :
   - fichier de version : `app/version.py` (`VERSION = "x.y.z"`) ;
-  - application déployée (version à demander) : `app/`, `requirements.txt`, `Dockerfile`, `Procfile`, `Aptfile`, `.python-version`, `toolforge-fonts.conf` ; pas de version pour `docs/`, `README.md`, `CLAUDE.md`, `scripts/`, `.github/workflows/`, `tests/`, `.claude/` ;
+  - application déployée (version à demander) : `app/`, `requirements.txt`, `Dockerfile`, `Procfile`, `Aptfile`, `.python-version`, `toolforge-fonts.conf` ; pas de version pour `mcp_server/`, `docs/`, `README.md`, `CLAUDE.md`, `scripts/`, `.github/workflows/`, `tests/`, `.claude/` ;
   - historique : tableau de `docs/CHANGELOG.fr.md` (section 19 « Historique des versions », résumé en français ; pas de version anglaise), ligne `| X.Y.Z   | AAAA-MM-JJ | GMoulard  | Résumé. |` ;
   - auteur du commit de version : `gmoulard <gmoulard@gmail.com>` ; en session cloud, ne pas écrire l'adresse : l'auteur vient des variables `GIT_AUTHOR_NAME`/`GIT_AUTHOR_EMAIL` de l'environnement « W2B » (commit sans `--author`) ; si elles manquent, le signaler avant de committer plutôt que d'accepter l'identité de la session ; message de tag : `Wikipedia2Book X.Y.Z` ;
   - branche principale : `main` ;
-  - tests : `python3 -m unittest discover -s tests` (Linux, sessions cloud ; `pip install -r requirements.txt` si `fastapi`/`httpx` manquent) ou `.venv/Scripts/python.exe -m unittest discover -s tests -v` (poste Windows) ;
+  - tests : `python3 -m unittest discover -s tests` (Linux, sessions cloud ; `pip install -r requirements.txt -r mcp_server/requirements.txt` si `fastapi`/`httpx`/`mcp` manquent) ou `.venv/Scripts/python.exe -m unittest discover -s tests -v` (poste Windows) ;
   - intégration continue : workflow « Tests and Toolforge deploy » ;
   - extraction de la version (à comparer au tag) : `sed -n 's/^VERSION = "\([0-9][0-9.]*\)"$/\1/p' app/version.py` ;
   - contrôle des tags : workflow « Tag check » (`.github/workflows/tag-check.yml`), lancé par chaque tag `v*`, échoue si le tag ne correspond pas à `app/version.py` ;
@@ -147,6 +162,8 @@ Des tests automatisés existent sous `tests/` (stdlib `unittest`, lancés avec l
 
 - `test_ios.py` : application iOS lue comme du texte (pas de Xcode ici) — même identifiant, nom et hôte que l'application Android, marqueur d'agent utilisateur lu par `home.js`, icône 1024 × 1024 sans transparence, textes `localized(…)` présents en anglais et en français, workflow `ios.yml` (version, secrets) et `ExportOptions.plist`. La compilation Swift n'est vérifiée que par le workflow « iOS app ».
 
+- `test_mcp_server.py` : serveur MCP appelé par un vrai client MCP en mémoire, relié à l'application par `httpx.ASGITransport` avec un faux `MediaWikiClient` (sources, chapitres, réglages, documents, volumes, PDF, erreurs, appels en parallèle) ; `McpCoverageTest` échoue si un endpoint, un paramètre, un champ de modèle ou un outil du guide manque (section « Serveur MCP »). Demande `mcp_server/requirements.txt`.
+
 - `test_security.py` : tests de sécurité, aussi lancés par le workflow « Security » (`.github/workflows/security.yml`, avec pip-audit, bandit et Trivy épinglé sur un commit ; CodeQL tourne dans la configuration par défaut de GitHub, qui refuse un second CodeQL dans un workflow) — téléchargements par adresse (`json_source.is_public_address` : adresses internes, IPv4 cachées dans une IPv6, multicast, hôtes déguisés, redirections), aucun texte du livre ne devient du HTML dans les pages générées, images de fond, rendu WeasyPrint limité aux adresses `data:` (`pdf_generator.RENDER_PROTOCOLS`, une image SVG pourrait sinon lire `file:///` ou une adresse interne), wikitexte piégé lu en temps linéaire (`TRANSCLUSION`), Pillow limité à `models.SAFE_IMAGE_FORMATS` (une image EPS déguisée en PNG irait à Ghostscript ; `Ghostscript` de Pillow remplacé dans le test), WeasyPrint 70 au moins, paramètre `language`, `safeUrl` dans `app.js` pour toute adresse venue d'un livre JSON mise dans un lien. Le test du vrai `URLFetcher` est sauté sans WeasyPrint (cette machine).
 
 - `test_resource_gate.py` : `app/resource_gate.py` (`ResourceGate`, utilisé pour la mémoire et la place disque) — une étape attend tant que mémoire utilisée + réserves + estimation dépassent la marge, étape seule toujours admise, pas de limite connue ou `ratio` 0 = jamais d'attente, ordre d'arrivée, annonce de l'attente toutes les 10 s, attente abandonnée retirée de la file. `ResourceGateGenerationTest` dans `test_pdf_stream.py` : génération bloquée puis reprise, événements `busy`, étape `memory_wait` du journal, `ratio_setting` (mémoire et disque), estimations, téléchargements qui attendent la place disque, réserve de disque de l'assemblage.
@@ -164,7 +181,7 @@ Des tests automatisés existent sous `tests/` (stdlib `unittest`, lancés avec l
 Reste un angle mort : le rendu réel par WeasyPrint et l'assemblage avec de vraies pages générées ne sont vérifiables que dans le conteneur Docker.
 
 - `python`/`py` dans le PATH par défaut pointent vers l'alias cassé du Microsoft Store. Le vrai interpréteur est `C:\Users\<utilisateur>\AppData\Local\Programs\Python\Python312\python.exe`.
-- Un virtualenv `.venv/` existe à la racine (ignoré par git) avec `requirements.txt` déjà installé : `.venv/Scripts/python.exe`.
+- Un virtualenv `.venv/` existe à la racine (ignoré par git) avec `requirements.txt` déjà installé (y ajouter `mcp_server/requirements.txt`) : `.venv/Scripts/python.exe`.
 - `import app.main` échoue nativement sur cette machine Windows : WeasyPrint a besoin des libs GTK/Pango/Cairo (`libgobject-2.0-0`, etc.) que seul le conteneur Docker installe (via `apt-get`, voir `Dockerfile`). Ce n'est pas un bug du code — ne pas essayer de « corriger » ça côté app. Pour vérifier le code qui ne dépend pas de `pdf_generator`/WeasyPrint (`models`, `book_builder`, `wikipedia_api`, `explorer`), importer ces modules directement, ils fonctionnent dans ce `.venv`.
 - Pour tester la génération PDF de bout en bout (WeasyPrint inclus), il faut lancer l'app dans le conteneur Docker (`sh scripts/docker-build.sh && docker run --rm -p 8000:8000 wikipedia2book`) et dérouler le flux Sources → Organisation → Édition → export PDF.
 

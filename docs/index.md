@@ -25,7 +25,7 @@ Wikipedia2Book turns a selection of Wikimedia pages into one printable book. It 
 
 ![Editing step: book identity and content](static/screen-editing.png)
 
-**The generated PDF, the API and administration.** The "Generate PDF" button downloads the official PDF of every article, recomposes every page to the chosen format and assembles the book while a window shows each step. The result has bookmarks for navigation, page numbers that run across the whole book, a table of contents whose entries link to their pages, and a license page that credits each article under CC BY-SA 4.0. If the server crashes, generation restarts by itself. Every feature of the interface is also available through an HTTP API, documented at `/docs`: you can, for example, get the PDF of a book saved as JSON with a single address (`/api/pdf/from-json?url=…`) or build a book from a list of sources (`/api/pdf/from-source`). Administrators sign in with their Wikimedia account on an `/admin` page that shows the state of the server, the latest generations with their stages and memory use, and the addresses the service refused, without ever recording who made a request.
+**The generated PDF, the API and administration.** The "Generate PDF" button downloads the official PDF of every article, recomposes every page to the chosen format and assembles the book while a window shows each step. The result has bookmarks for navigation, page numbers that run across the whole book, a table of contents whose entries link to their pages, and a license page that credits each article under CC BY-SA 4.0. If the server crashes, generation restarts by itself. Every feature of the interface is also available through an HTTP API, documented at `/docs`: you can, for example, get the PDF of a book saved as JSON with a single address (`/api/pdf/from-json?url=…`) or build a book from a list of sources (`/api/pdf/from-source`). An [MCP server](mcp.md) also lets an AI assistant such as Claude build a book and generate its PDF. Administrators sign in with their Wikimedia account on an `/admin` page that shows the state of the server, the latest generations with their stages and memory use, and the addresses the service refused, without ever recording who made a request.
 
 ## Important addresses
 
@@ -40,6 +40,7 @@ Wikipedia2Book turns a selection of Wikimedia pages into one printable book. It 
 | Example book (JSON file) | <https://gmoulard.github.io/wikipedia2book/static/Wrecks-of-Saint-Pierre-harbor.json> |
 | Interactive API documentation | <https://wikipedia2book.toolforge.org/docs> |
 | Administration page | <https://wikipedia2book.toolforge.org/admin> |
+| Guide for AI assistants (MCP server) | <https://gmoulard.github.io/wikipedia2book/mcp.html> |
 | Search help | <https://gmoulard.github.io/wikipedia2book/helpSearch.en.html> |
 | Usage statistics | <https://gmoulard.github.io/wikipedia2book/stats.html> |
 | Documentation site | <https://gmoulard.github.io/wikipedia2book/> |
