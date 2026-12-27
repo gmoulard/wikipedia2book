@@ -89,6 +89,11 @@ class HelpPagesTest(unittest.TestCase):
         self.assertIn('data-i18n-href="https://gmoulard.github.io/wikipedia2book/helpSearch.{lang}.html"', html)
         self.assertIn('el.dataset.i18nHref.replace("{lang}", state_i18n.lang)', I18N_PATH.read_text(encoding="utf-8"))
 
+    def test_home_page_button_opens_the_mcp_guide(self):
+        html = (I18N_PATH.parent / "home.html").read_text(encoding="utf-8")
+        self.assertRegex(html, r'<a class="button home-mcp" href="https://gmoulard\.github\.io/wikipedia2book/mcp\.html"[^>]* data-i18n="home\.mcp">')
+        self.assertTrue((I18N_PATH.parents[2] / "docs" / "mcp.md").is_file())
+
     def test_home_and_faq_pages_only_use_defined_keys(self):
         french = set(_extract_blocks(I18N_PATH.read_text(encoding="utf-8"))["fr"])
         for page in ("home.html", "faq.html"):
