@@ -12,59 +12,19 @@
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
 <style>
-  .nav-list-item.has-flag { display: flex; align-items: center; }
-  .nav-list-item.has-flag > .nav-list-link { flex: 0 1 auto; padding-right: 0; }
-  .nav-flag { display: inline-flex; flex: 0 0 auto; margin-left: 0.25rem; line-height: 0; }
-  #site-nav .fi { width: 1.1rem; line-height: 0.8rem; margin-right: 0.4rem; box-shadow: 0 0 0 1px #d7d7d7; vertical-align: -0.1em; }
-  .nav-flag .fi { margin-right: 0; }
-</style>
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const flagIcon = (country) => `<span class="fi fi-${country}" aria-hidden="true"></span>`;
-    const pathOf = (link) => link.getAttribute("href") ?? location.pathname;
-    const translations = {
-      "FunctionalSpec.en.html": { href: "FunctionalSpec.fr.html", label: "Spécification fonctionnelle (français)" },
-      "TechnicalSpec.en.html": { href: "TechnicalSpec.fr.html", label: "Spécification technique (français)" },
-    };
-    const helpCountries = { fr: "fr", en: "gb", de: "de", es: "es", it: "it", pt: "pt", nl: "nl", tr: "tr", zh: "cn", ja: "jp", fa: "ir", ar: "arab", ru: "ru", pl: "pl", id: "id", cs: "cz", ko: "kr", vi: "vn", uk: "ua", hu: "hu" };
-    const links = [...document.querySelectorAll("#site-nav a.nav-list-link")];
-    // NE PAS lire seulement l'attribut href : Just the Docs le retire du lien de la page affichée.
-    links.forEach((link) => {
-      const path = pathOf(link);
-      const name = path.split("/").pop();
-      const translation = translations[name];
-      if (translation) {
-        const anchor = document.createElement("a");
-        anchor.className = "nav-flag";
-        anchor.href = path.replace(/[^/]*$/, translation.href);
-        anchor.title = translation.label;
-        anchor.setAttribute("aria-label", translation.label);
-        anchor.innerHTML = flagIcon("fr");
-        link.parentElement.classList.add("has-flag");
-        link.after(anchor);
-      }
-      const help = name.match(/^helpSearch\.([a-z]{2})\.html$/);
-      if (!help) return;
-      if (help[1] === "fr") {
-        const children = link.parentElement.querySelector(":scope > .nav-list");
-        if (!children) return;
-        const item = document.createElement("li");
-        item.className = "nav-list-item";
-        const french = document.createElement("a");
-        french.className = "nav-list-link";
-        french.href = path;
-        french.innerHTML = `${flagIcon("fr")}Français`;
-        if (!link.getAttribute("href")) french.classList.add("active");
-        item.append(french);
-        children.prepend(item);
-      } else {
-        link.insertAdjacentHTML("afterbegin", flagIcon(helpCountries[help[1]]));
-      }
-    });
-  });
-</script>
-<style>
-  .doc-language { margin: 0 1rem; align-self: center; font: inherit; font-size: 0.875rem; padding: 0.2rem 0.4rem; border: 1px solid #d7d7d7; border-radius: 4px; background: transparent; color: inherit; }
+  .doc-language { position: relative; margin: 0 1rem; align-self: center; font-size: 0.875rem; white-space: nowrap; }
+  .doc-language summary, .doc-language button { display: flex; align-items: center; gap: 0.5rem; font: inherit; color: inherit; cursor: pointer; }
+  .doc-language summary { padding: 0.25rem 0.6rem; border: 1px solid #d7d7d7; border-radius: 4px; list-style: none; }
+  .doc-language summary::-webkit-details-marker { display: none; }
+  .doc-language summary::after { content: "\25BE"; }
+  .doc-language ul { position: absolute; right: 0; z-index: 200; margin: 0.25rem 0 0; padding: 0.25rem 0; max-height: 70vh; overflow-y: auto; list-style: none; background: Canvas; color: CanvasText; border: 1px solid #d7d7d7; border-radius: 4px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+  .doc-language li { margin: 0; }
+  .doc-language li::before { content: none; }
+  .doc-language button { width: 100%; padding: 0.35rem 1rem 0.35rem 0.75rem; border: 0; background: none; text-align: start; }
+  .doc-language button:hover, .doc-language button:focus-visible { background: rgba(51, 102, 204, 0.15); }
+  .doc-language button[aria-current="true"] { font-weight: 700; }
+  .doc-language .fi { flex: 0 0 auto; box-shadow: 0 0 0 1px #d7d7d7; }
+  .doc-loading #main-content { visibility: hidden; }
 </style>
 <script>
   document.addEventListener("DOMContentLoaded", () => {
@@ -77,38 +37,125 @@
   });
 </script>
 <script>
-  document.addEventListener("DOMContentLoaded", () => {
+  (() => {
     const names = { fr: "Français", en: "English", de: "Deutsch", es: "Español", it: "Italiano", pt: "Português", nl: "Nederlands", tr: "Türkçe", zh: "中文", ja: "日本語", fa: "فارسی", ar: "العربية", ru: "Русский", pl: "Polski", id: "Bahasa Indonesia", cs: "Čeština", ko: "한국어", vi: "Tiếng Việt", uk: "Українська", hu: "Magyar" };
-    const translations = { helpSearch: Object.keys(names), FunctionalSpec: ["fr", "en"], TechnicalSpec: ["fr", "en"] };
-    const match = location.pathname.match(/\/([A-Za-z]+)\.([a-z]{2})\.html$/);
-    if (!match || !translations[match[1]]?.includes(match[2])) return;
-    const [, page, current] = match;
-    const main = document.querySelector("#main-content");
-    if (main && ["fa", "ar"].includes(current)) {
-      main.dir = "rtl";
+    const flags = { fr: "fr", en: "gb", de: "de", es: "es", it: "it", pt: "pt", nl: "nl", tr: "tr", zh: "cn", ja: "jp", fa: "ir", ar: "arab", ru: "ru", pl: "pl", id: "id", cs: "cz", ko: "kr", vi: "vn", uk: "ua", hu: "hu" };
+    const label = (code) => `<span class="fi fi-${flags[code]}" aria-hidden="true"></span><span lang="${code}">${names[code]}</span>`;
+    const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), TechnicalSpec: ["en", "fr"] };
+    const page = location.pathname.match(/\/([A-Za-z]+)(?:\.html)?$/)?.[1];
+    const languages = translations[page];
+    if (!languages) return;
+    const storageKey = "wikipedia2book-doc-language";
+    const stored = () => { try { return localStorage.getItem(storageKey); } catch { return null; } };
+    const remember = (code) => { try { localStorage.setItem(storageKey, code); } catch { return; } };
+    const wanted = [new URLSearchParams(location.search).get("lang"), stored(), ...(navigator.languages ?? [navigator.language])]
+      .map((code) => code?.toLowerCase().split("-")[0]);
+    const initial = wanted.find((code) => languages.includes(code)) ?? "en";
+    const root = document.documentElement;
+    const ready = new Promise((resolve) => document.addEventListener("DOMContentLoaded", resolve, { once: true }));
+    let request = 0;
+    let english;
+
+    const addCopyButtons = (main) => main.querySelectorAll("div.highlighter-rouge").forEach((block) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.setAttribute("aria-label", "Copy code to clipboard");
+      const icon = (id) => { button.innerHTML = `<svg viewBox="0 0 24 24" class="copy-icon"><use xlink:href="#${id}"></use></svg>`; };
+      icon("svg-copy");
+      button.addEventListener("click", async () => {
+        await navigator.clipboard.writeText(block.querySelector("pre").innerText.trim());
+        icon("svg-copied");
+        setTimeout(() => icon("svg-copy"), 4000);
+      });
+      block.append(button);
+    });
+
+    const show = async (code, menu) => {
+      const current = ++request;
+      const main = document.querySelector("#main-content main");
+      english ??= { nodes: [...main.childNodes], title: document.title };
+      let shown = code;
+      let nodes = english.nodes;
+      let title = english.title;
+      let notice;
+      if (code !== "en") {
+        try {
+          const response = await fetch(`${page}.${code}.html`, { signal: AbortSignal.timeout(10000) });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          const translated = new DOMParser().parseFromString(await response.text(), "text/html");
+          nodes = [...document.importNode(translated.querySelector("main"), true).childNodes];
+          title = translated.title;
+        } catch (error) {
+          shown = "en";
+          notice = document.createElement("p");
+          notice.setAttribute("role", "alert");
+          notice.textContent = `The ${names[code]} version could not be loaded (${error.message}). This is the English version.`;
+        }
+      }
+      if (current !== request) return;
+      main.replaceChildren(...(notice ? [notice] : []), ...nodes);
+      if (shown !== "en") addCopyButtons(main);
+      main.lang = shown;
+      main.dir = ["fa", "ar"].includes(shown) ? "rtl" : "ltr";
       main.querySelectorAll("pre, code").forEach((el) => { el.dir = "ltr"; });
-    }
-    const select = document.createElement("select");
-    select.className = "doc-language";
-    select.setAttribute("aria-label", "Langue / Language");
-    translations[page].forEach((code) => select.add(new Option(names[code], code, false, code === current)));
-    select.addEventListener("change", () => { location.href = `${page}.${select.value}.html`; });
-    const header = document.querySelector("#main-header");
-    if (header) header.insertBefore(select, header.querySelector(".aux-nav"));
-    else main?.prepend(select);
-  });
+      document.title = title;
+      menu.querySelector("summary").innerHTML = label(shown);
+      menu.querySelectorAll("button").forEach((button) => button.setAttribute("aria-current", String(button.value === shown)));
+    };
+
+    if (initial !== "en") root.classList.add("doc-loading");
+    window.docLanguage = ready.then(async () => {
+      const menu = document.createElement("details");
+      menu.className = "doc-language";
+      menu.innerHTML = `<summary aria-label="Language">${label(initial)}</summary><ul>${languages.map((code) => `<li><button type="button" value="${code}">${label(code)}</button></li>`).join("")}</ul>`;
+      const close = () => { menu.open = false; };
+      menu.addEventListener("click", async (event) => {
+        const code = event.target.closest("button")?.value;
+        if (!code) return;
+        close();
+        remember(code);
+        history.replaceState(null, "", location.pathname);
+        await show(code, menu);
+        await window.drawDiagrams?.();
+      });
+      document.addEventListener("click", (event) => { if (!menu.contains(event.target)) close(); });
+      menu.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape") return;
+        close();
+        menu.querySelector("summary").focus();
+      });
+      const header = document.querySelector("#main-header");
+      const phone = window.matchMedia("(max-width: 49.99rem)");
+      const place = () => (phone.matches
+        ? document.querySelector(".site-header").insertBefore(menu, document.querySelector("#menu-button"))
+        : header.insertBefore(menu, header.querySelector(".aux-nav")));
+      phone.addEventListener("change", place);
+      place();
+      try {
+        await show(initial, menu);
+      } finally {
+        root.classList.remove("doc-loading");
+      }
+      if (initial !== "en" && location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+    });
+  })();
 </script>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs";
 
-  const blocks = document.querySelectorAll("div.language-mermaid, pre > code.language-mermaid");
-  blocks.forEach((block) => {
-    const target = block.matches("code") ? block.parentElement : block;
-    const diagram = document.createElement("div");
-    diagram.className = "mermaid";
-    diagram.textContent = block.textContent;
-    target.replaceWith(diagram);
-  });
+  if (window.docLanguage) await window.docLanguage;
+  const prepareDiagrams = () => {
+    const blocks = document.querySelectorAll("div.language-mermaid, pre > code.language-mermaid");
+    blocks.forEach((block) => {
+      const target = block.matches("code") ? block.parentElement : block;
+      const diagram = document.createElement("div");
+      diagram.className = "mermaid";
+      diagram.textContent = block.querySelector("code")?.textContent ?? block.textContent;
+      target.replaceWith(diagram);
+    });
+    return blocks.length;
+  };
+  const diagrams = prepareDiagrams();
   const fitLabels = (root) => {
     // NE PAS retirer : Mermaid calcule la taille des étiquettes d'après la largeur des barres (-1px s'il y a une barre à 0, énorme pour une seule barre)
     root.querySelectorAll('svg[aria-roledescription="xychart"]').forEach((svg) => {
@@ -123,8 +170,13 @@
   const hourlyData = document.getElementById("hourly-data");
   const hourlyDiagram = [...document.querySelectorAll("div.mermaid")].find((diagram) => diagram.textContent.includes('title "Hourly hits'));
   const hourlyText = hourlyDiagram?.textContent;
-  if (blocks.length) {
-    mermaid.initialize({ startOnLoad: false, theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default" });
+  mermaid.initialize({ startOnLoad: false, theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default" });
+  window.drawDiagrams = async () => {
+    if (!prepareDiagrams()) return;
+    await mermaid.run({ querySelector: ".mermaid:not([data-processed])" });
+    fitLabels(document);
+  };
+  if (diagrams) {
     // NE PAS attendre la réponse de l'application avant ce rendu : après un await, Mermaid 11.17.2 laisse le graphique horaire en texte, sans erreur
     await mermaid.run({ querySelector: ".mermaid" });
     fitLabels(document);
@@ -158,9 +210,9 @@
         .replace(/^ {4}bar .*$/m, `    bar [${values.join(", ")}]`);
       hourlyDiagram.innerHTML = (await mermaid.render("hourly-live", text)).svg;
       fitLabels(hourlyDiagram);
-      note.textContent = `Live / en direct : ${label(end)} UTC (current hour in progress / heure en cours incomplète).`;
+      note.textContent = `Live: ${label(end)} UTC (current hour in progress).`;
     } catch (error) {
-      note.textContent = `Live hours unavailable / heures en direct indisponibles (${error.message}) : chart as of the last collection / graphique au dernier relevé.`;
+      note.textContent = `Live hours unavailable (${error.message}): chart as of the last collection.`;
     }
   }
 </script>

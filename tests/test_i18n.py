@@ -73,8 +73,8 @@ class PdfLabelsTest(unittest.TestCase):
 
 
 class HelpPagesTest(unittest.TestCase):
-    def outline(self, lang):
-        text = (I18N_PATH.parents[2] / "docs" / f"helpSearch.{lang}.md").read_text(encoding="utf-8")
+    def outline(self, lang, page="helpSearch"):
+        text = (I18N_PATH.parents[2] / "docs" / f"{page}.{lang}.md").read_text(encoding="utf-8")
         return sorted(re.findall(r"`([^`\n]+)`", text)), len(re.findall(r"^## ", text, re.MULTILINE)), text.count("```")
 
     def test_every_language_has_the_same_examples_and_sections(self):
@@ -84,6 +84,21 @@ class HelpPagesTest(unittest.TestCase):
             with self.subTest(lang=lang):
                 self.assertEqual(self.outline(lang), reference)
 
+    def test_mcp_guide_has_the_same_examples_and_sections_in_every_language(self):
+        reference = self.outline("en", "mcp")
+        self.assertGreater(len(reference[0]), 1)
+        for lang in LANGUAGES:
+            with self.subTest(lang=lang):
+                self.assertEqual(self.outline(lang, "mcp"), reference)
+
+    def test_site_language_selector_offers_every_interface_language_with_a_flag(self):
+        head = (I18N_PATH.parents[2] / "docs" / "_includes" / "head_custom.html").read_text(encoding="utf-8")
+        for name in ("names", "flags"):
+            with self.subTest(name=name):
+                block = re.search(rf"const {name} = \{{(.*?)\}};", head).group(1)
+                self.assertEqual(sorted(re.findall(r"(\w+): \"", block)), sorted(LANGUAGES))
+        self.assertIn('const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), TechnicalSpec: ["en", "fr"] };', head)
+
     def test_link_follows_the_interface_language(self):
         html = (I18N_PATH.parent / "index.html").read_text(encoding="utf-8")
         self.assertIn('data-i18n-href="https://gmoulard.github.io/wikipedia2book/helpSearch.{lang}.html"', html)
@@ -92,7 +107,7 @@ class HelpPagesTest(unittest.TestCase):
     def test_home_page_button_opens_the_mcp_guide(self):
         html = (I18N_PATH.parent / "home.html").read_text(encoding="utf-8")
         self.assertRegex(html, r'<a class="button home-mcp" href="https://gmoulard\.github\.io/wikipedia2book/mcp\.html"[^>]* data-i18n="home\.mcp">')
-        self.assertTrue((I18N_PATH.parents[2] / "docs" / "mcp.md").is_file())
+        self.assertTrue((I18N_PATH.parents[2] / "docs" / "mcp.en.md").is_file())
 
     def test_home_and_faq_pages_only_use_defined_keys(self):
         french = set(_extract_blocks(I18N_PATH.read_text(encoding="utf-8"))["fr"])

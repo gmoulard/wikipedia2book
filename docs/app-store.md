@@ -1,24 +1,24 @@
-# Fiche App Store / App Store listing
+# App Store listing
 
 <!-- {% raw %} -->
 
-Textes à recopier dans App Store Connect pour l'application iOS `org.toolforge.wikipedia2book` (section 1.7 de la spécification technique, « Application iOS (App Store) »). Limites d'Apple : nom 30 caractères, sous-titre 30, texte promotionnel 170, description 4 000, mots-clés 100 (séparés par des virgules, sans espace).
+Texts to copy into App Store Connect for the iOS application `org.toolforge.wikipedia2book` (section 1.7 of the technical specification, "iOS application (App Store)"). Apple's limits: name 30 characters, subtitle 30, promotional text 170, description 4,000, keywords 100 (separated by commas, without spaces).
 
-## 1. Fiche principale — français (France)
+## 1. Main listing: French (France)
 
-**Nom**
+**Name**
 
 ```text
 Wikipedia2Book
 ```
 
-**Sous-titre**
+**Subtitle**
 
 ```text
 Livres PDF depuis Wikipédia
 ```
 
-**Texte promotionnel**
+**Promotional text**
 
 ```text
 Transformez des articles Wikipédia en un livre PDF prêt à imprimer : couverture, table des matières, chapitres. Gratuit, sans compte, sans publicité.
@@ -46,13 +46,13 @@ Les textes de Wikipédia sont sous licence Creative Commons CC BY-SA 4.0 : vous 
 Wikipedia2Book est un logiciel libre (AGPL-3.0), hébergé par Wikimedia Cloud (Toolforge). Ce n'est pas une application officielle de Wikipédia ni de la Wikimedia Foundation. Code source : https://github.com/gmoulard/wikipedia2book
 ```
 
-**Mots-clés**
+**Keywords**
 
 ```text
 wikipédia,livre,pdf,imprimer,ebook,wikisource,wikilivres,article,encyclopédie,chapitre
 ```
 
-## 2. Traduction — anglais (États-Unis)
+## 2. Translation: English (United States)
 
 **Name**
 
@@ -100,59 +100,59 @@ Wikipedia2Book is free software (AGPL-3.0), hosted by Wikimedia Cloud (Toolforge
 wikipedia,book,pdf,print,ebook,wikisource,wikibooks,article,encyclopedia,chapter
 ```
 
-## 3. Informations de l'app
+## 3. App information
 
-| Champ d'App Store Connect | Valeur |
+| App Store Connect field | Value |
 |---|---|
-| Identifiant de lot (bundle ID) | `org.toolforge.wikipedia2book` |
+| Bundle ID | `org.toolforge.wikipedia2book` |
 | SKU | `wikipedia2book` |
-| Langue principale | Français |
-| Catégorie principale | Livres |
-| Catégorie secondaire | Productivité |
-| Prix | Gratuit |
-| URL d'assistance | https://github.com/gmoulard/wikipedia2book/issues |
-| URL marketing | https://wikipedia2book.toolforge.org/ |
-| URL des règles de confidentialité | https://gmoulard.github.io/wikipedia2book/privacy.html |
+| Primary language | French |
+| Primary category | Books |
+| Secondary category | Productivity |
+| Price | Free |
+| Support URL | https://github.com/gmoulard/wikipedia2book/issues |
+| Marketing URL | https://wikipedia2book.toolforge.org/ |
+| Privacy Policy URL | https://gmoulard.github.io/wikipedia2book/privacy.html |
 | Copyright | 2026 Guillaume Moulard |
-| Chiffrement (export) | Déjà déclaré dans l'application (`ITSAppUsesNonExemptEncryption` = non) : HTTPS seulement |
+| Encryption (export compliance) | Already declared in the application (`ITSAppUsesNonExemptEncryption` = no): HTTPS only |
 
-## 4. Éléments graphiques
+## 4. Graphics
 
-| Élément | Exigence d'Apple | Source |
+| Item | Apple's requirement | Source |
 |---|---|---|
-| Icône | PNG 1024 × 1024 sans transparence, fournie par l'application | `ios/Wikipedia2Book/Assets.xcassets/AppIcon.appiconset/AppIcon.png` |
-| Captures d'écran iPhone 6,9 pouces | 1 à 10, 1320 × 2868 (ou 1290 × 2796) en portrait | à prendre dans l'application (simulateur iPhone 16 Pro Max ou TestFlight) : accueil, champ Sources, Organisation, Édition, PDF obtenu |
-| Captures d'écran iPad 13 pouces | 1 à 10, 2064 × 2752 en portrait | mêmes écrans sur iPad (exigées car l'application tourne aussi sur iPad) |
+| Icon | PNG 1024 × 1024 without transparency, supplied by the application | `ios/Wikipedia2Book/Assets.xcassets/AppIcon.appiconset/AppIcon.png` |
+| 6.9-inch iPhone screenshots | 1 to 10, 1320 × 2868 (or 1290 × 2796) in portrait | to take in the application (iPhone 16 Pro Max simulator or TestFlight): home page, Sources field, Organization, Editing, resulting PDF |
+| 13-inch iPad screenshots | 1 to 10, 2064 × 2752 in portrait | same screens on iPad (required because the application also runs on iPad) |
 
-## 5. Confidentialité de l'app (« App Privacy »)
+## 5. App Privacy
 
-D'après les [règles de confidentialité](privacy.md) : le serveur garde la description du livre en mémoire pour le diagnostic, sans la lier à une personne.
+Based on the [privacy policy](privacy.md): the server keeps the description of the book in memory for diagnostics, without linking it to a person.
 
-| Question | Réponse |
+| Question | Answer |
 |---|---|
-| Collectez-vous des données depuis cette app ? | Oui |
-| Types de données | Contenu utilisateur → « Autre contenu utilisateur » (description du livre : titres, textes saisis, adresses données) ; Contenu utilisateur → « Photos ou vidéos » (images importées) |
-| Utilisation | Fonctionnalités de l'app |
-| Liées à l'identité de l'utilisateur ? | Non |
-| Utilisées pour le suivi (tracking) ? | Non |
+| Do you collect data from this app? | Yes |
+| Data types | User Content → "Other User Content" (description of the book: titles, texts entered, addresses given); User Content → "Photos or Videos" (imported images) |
+| Use | App Functionality |
+| Linked to the user's identity? | No |
+| Used for tracking? | No |
 
-## 6. Vérification de l'app (« App Review »)
+## 6. App Review
 
-**Connexion requise** : non.
+**Sign-in required**: no.
 
-**Notes pour l'examinateur** (en anglais) :
+**Notes for the reviewer** (in English):
 
 ```text
 No account is needed. To try the app: tap "Open generator", type "Moon" in the Sources field and tap "Add", then tap "Generate PDF". When the PDF is ready, the share sheet opens: save it to Files, open it in Books or print it.
 The app is a native client of the Wikipedia2Book service (free software, AGPL-3.0, hosted by Wikimedia Cloud Services): PDF files are downloaded and handed to iOS (Files, Books, AirPrint), photos and files can be imported from the device, external links open in Safari.
 ```
 
-**Classification par âge** : aucune des catégories de contenu ; accès web sans restriction : oui (Wikipédia et toute page web donnée par l'utilisateur), d'où « 17+ » si Apple l'impose pour cette réponse.
+**Age rating**: none of the content categories; unrestricted web access: yes (Wikipedia and any web page given by the user), hence "17+" if Apple requires it for this answer.
 
-## 7. Points d'attention
+## 7. Points to watch
 
-- **Règle 4.2 (fonctionnalités minimales)** : Apple refuse les applications qui ne sont qu'un site emballé. L'application ajoute un comportement natif (PDF et JSON remis à iOS : Fichiers, Livres, impression ; import de photos et de fichiers ; liens externes dans Safari) : le dire dans les notes pour l'examinateur. En cas de refus, répondre dans le Resolution Center en décrivant ces fonctions.
-- **Marque « Wikipedia »** (règle 5.2) : « Wikipedia » est une marque de la Wikimedia Foundation, et l'icône reprend le globe de Wikipédia. Apple peut demander une autorisation : la demander à la Wikimedia Foundation (trademarks@wikimedia.org) ou changer le nom et l'icône sur le Store.
-- **Première mise en ligne** : créer l'application dans App Store Connect (« Mes apps », « + », bundle ID `org.toolforge.wikipedia2book`) avant le premier envoi du workflow « iOS app » ; chaque envoi apparaît dans TestFlight, puis se choisit dans la version à soumettre.
+- **Guideline 4.2 (minimum functionality)**: Apple refuses applications that are only a packaged website. The application adds native behavior (PDF and JSON handed to iOS: Files, Books, printing; import of photos and files; external links in Safari): say so in the notes for the reviewer. If it is refused, reply in the Resolution Center and describe these features.
+- **"Wikipedia" trademark** (guideline 5.2): "Wikipedia" is a trademark of the Wikimedia Foundation, and the icon uses the Wikipedia globe. Apple can ask for a permission: request it from the Wikimedia Foundation (trademarks@wikimedia.org) or change the name and the icon on the Store.
+- **First release**: create the application in App Store Connect ("My Apps", "+", bundle ID `org.toolforge.wikipedia2book`) before the first upload by the "iOS app" workflow; each upload appears in TestFlight, then is selected in the version to submit.
 
 <!-- {% endraw %} -->

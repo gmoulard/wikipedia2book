@@ -1,574 +1,574 @@
-# Test aux limites sur Toolforge
-
-Taille maximale d'un livre que l'instance Toolforge (`https://wikipedia2book.toolforge.org`) sait générer, version par version. Procédure, script et précautions : section 1.12 de la [spécification technique](TechnicalSpec.fr.md).
-
-Réglages communs à toutes les mesures : `scripts/limit_check.py`, pages liées depuis l'article *France* en français (pages existantes, par ordre alphabétique), format A4, numérotation et table des matières, génération depuis un poste client par `POST /api/pdf/stream`. Un échec signifie que le flux s'est interrompu pendant la génération : le serveur a redémarré.
-
-## Table des matières
-
-- [Synthèse](#synth%C3%A8se)
-- [Version 1.9.5, 1 500 articles en 6 volumes (16/11/2026, 14:27 UTC)](#version-195-1-500-articles-en-6-volumes-16112026-1427-utc)
-	- [Résultat](#r%C3%A9sultat)
-	- [Journal des générations](#journal-des-g%C3%A9n%C3%A9rations)
-	- [Mémoire du conteneur](#m%C3%A9moire-du-conteneur)
-	- [Générations simultanées](#g%C3%A9n%C3%A9rations-simultan%C3%A9es)
-- [Version 1.8.9, 1 500 articles (16/11/2026, 11:08 UTC)](#version-189-1-500-articles-16112026-1108-utc)
-	- [Résultat](#r%C3%A9sultat-1)
-	- [Journal de la génération](#journal-de-la-g%C3%A9n%C3%A9ration)
-	- [Mémoire du conteneur](#m%C3%A9moire-du-conteneur-1)
-	- [Générations simultanées](#g%C3%A9n%C3%A9rations-simultan%C3%A9es-1)
-	- [Comparaison](#comparaison)
-- [Version 1.8.9, 1 000 articles (16/11/2026, 09:42 UTC)](#version-189-1-000-articles-16112026-0942-utc)
-	- [Résultat](#r%C3%A9sultat-2)
-	- [Journal de la génération](#journal-de-la-g%C3%A9n%C3%A9ration-1)
-	- [Mémoire du conteneur](#m%C3%A9moire-du-conteneur-2)
-	- [Générations simultanées](#g%C3%A9n%C3%A9rations-simultan%C3%A9es-2)
-	- [PDF obtenu](#pdf-obtenu)
-	- [Comparaison](#comparaison-1)
-- [Version 1.8.9 (16/11/2026, 08:41 UTC)](#version-189-16112026-0841-utc)
-	- [Résultat](#r%C3%A9sultat-3)
-	- [Journal de la génération](#journal-de-la-g%C3%A9n%C3%A9ration-2)
-	- [Mémoire du conteneur](#m%C3%A9moire-du-conteneur-3)
-	- [Générations simultanées](#g%C3%A9n%C3%A9rations-simultan%C3%A9es-3)
-	- [Comparaison avec la 1.8.6](#comparaison-avec-la-186)
-- [Version 1.8.6 (16/11/2026, 04:35 UTC)](#version-186-16112026-0435-utc)
-- [Mesures locales de l'assemblage (16/11/2026)](#mesures-locales-de-lassemblage-16112026)
-	- [PyMuPDF à la place de qpdf (16/11/2026)](#pymupdf-%C3%A0-la-place-de-qpdf-16112026)
-- [Version 1.8.5 (15/11/2026, 22:58 UTC)](#version-185-15112026-2258-utc)
-- [Version 1.8.3 (15/11/2026, 22:17 UTC)](#version-183-15112026-2217-utc)
-- [Version 1.8.2 (15/11/2026, 21:52 UTC)](#version-182-15112026-2152-utc)
-- [Version 1.8.0 (15/11/2026, 21:12 UTC)](#version-180-15112026-2112-utc)
-- [Version 1.7.10 (15/11/2026)](#version-1710-15112026)
-- [Version 1.7.9 (15/11/2026)](#version-179-15112026)
-- [Version 1.7.7 (15/11/2026)](#version-177-15112026)
-- [Version 1.7.5 (15/11/2026)](#version-175-15112026)
-
-## Synthèse
-
-| Version | Limite constatée | Premier palier en échec |
-|---------|------------------|-------------------------|
-| 1.7.5   | 100 articles     | 150                     |
-| 1.7.7   | 200 articles     | 300                     |
-| 1.7.9   | non mesurée en dessous de 300 | 300        |
-| 1.7.10  | 100 articles     | 150                     |
-| 1.8.0   | 100 articles     | 150                     |
-| 1.8.2   | 100 articles     | 150                     |
-| 1.8.3   | 150 articles     | 200                     |
-| 1.8.5   | au moins 150 articles | test arrêté avant 200 |
-| 1.8.6   | 800 articles     | 1 000 (erreur sans redémarrage) |
-| 1.8.9   | 1 000 articles   | 1 500 (redémarrage pendant la numérotation) |
-| 1.9.5   | limite volontaire de 300 articles par livre | aucun : 1 500 articles réussis en 6 volumes de 250 |
-
-## Version 1.9.5, 1 500 articles en 6 volumes (16/11/2026, 14:27 UTC)
-
-Les 1 500 mêmes articles que le palier en échec de la 1.8.9, cette fois en volumes. Depuis la 1.9.5, Toolforge refuse tout livre de plus de 300 articles (`WIKIPEDIA2BOOK_ARTICLE_LIMIT=300`, HTTP 413 `too_many_articles`) : 3 volumes manuels de 500 articles seraient chacun recoupés en deux par l'interface (`planVolumes`), soit 6 générations de 250 articles. Le test les enchaîne l'une après l'autre (articles 1 à 250, 251 à 500, etc.), sans titre « Volume N » ni répartition de l'introduction et de la conclusion de `volumeProject` : seul le découpage est le même. PDF gardés dans `./tmp/volumes-1500-v<N>.pdf` (ignoré par git). Serveur démarré à 12:24:33 UTC, aucun redémarrage pendant le test.
-
-### Résultat
-
-| Volume | Articles (premier – dernier) | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total | Résultat |
-|--------|------------------------------|-------|---------------|-----------|-------------|-----------|-------|----------|
-| 1 | *.eu* – *Aéroport de Paris-Charles-de-Gaulle* | 4 344 | 247,2 Mo | 285,9 s | 80,4 s | 69,3 s | 435,6 s | réussi |
-| 2 | *Aéroport de Paris-Orly* – *Clermont-Ferrand* | 4 974 | 292,9 Mo | 298,3 s | 102,7 s | 72,1 s | 473,1 s | réussi |
-| 3 | *Climat de la France* – *Délinquance en France* | 3 769 | 190,8 Mo | 258,5 s | 65,4 s | 46,1 s | 369,9 s | réussi |
-| 4 | *Délocalisation* – *Georges Clemenceau* | 4 360 | 219,8 Mo | 276,5 s | 81,7 s | 44,9 s | 403,1 s | réussi |
-| 5 | *Georges Didi-Huberman* – *Illettrisme* | 5 553 | 278,0 Mo | 315,4 s | 98,3 s | 53,7 s | 467,3 s | réussi |
-| 6 | *Immigration* – *Liechtenstein* | 5 072 | 238,3 Mo | 293,6 s | 98,4 s | 51,2 s | 443,3 s | réussi |
-| **total** | **1 500** | **28 072** | **1 467,0 Mo** | **1 728,2 s** | **526,9 s** | **337,3 s** | **2 592,3 s** | **6 réussis** |
-
-De 14:27:59 à 15:11:41 UTC : 43 min 42 s pour les 1 500 articles, contre un échec après 58 minutes pour le livre d'un seul tenant en 1.8.9.
-
-### Journal des générations
-
-Générations n° 12, 15 et 18 à 21 (`GET /api/health/generations`), en Mo :
-
-| Volume | Génération | Pages d'articles | Téléchargements | Assemblage (pic) | Serveur (pic) | Conteneur (pic du journal) | Numérotation |
-|--------|------------|------------------|-----------------|------------------|---------------|----------------------------|--------------|
-| 1 | 12 | 4 334 | 285,0 s | 482 | 297 | 1 275 | 42,4 s |
-| 2 | 15 | 4 964 | 297,4 s | 546 | 318 | 1 450 | 57,1 s |
-| 3 | 18 | 3 759 | 257,6 s | 476 | 329 | 1 190 | 34,5 s |
-| 4 | 19 | 4 347 | 275,6 s | 485 | 363 | 1 291 | 43,0 s |
-| 5 | 20 | 5 511 | 314,4 s | 517 | 364 | 1 438 | 51,1 s |
-| 6 | 21 | 5 062 | 292,8 s | 584 | 385 | 1 449 | 54,7 s |
-
-Le processus d'assemblage reste sous 600 Mo (1,5 Go à 1 000 articles d'un seul tenant), et la numérotation prend moins d'une minute par volume (628 s pour 17 518 pages d'un seul tenant).
-
-### Mémoire du conteneur
-
-254 relevés de `GET /api/health/details`, de 14:27:55 à 15:11:52 UTC :
-
-| Heure (UTC) | Générations | Conteneur | Serveur | Fichiers | Phase |
-|-------------|-------------|-----------|---------|----------|-------|
-| 14:27:55    | 0           | 250       | 177     | 0        | avant le test |
-| 14:32:15    | 1           | 584       | 285     | 220      | volume 1, téléchargements |
-| 14:41:00    | 1           | 818       | 318     | 278      | volume 2, fin |
-| 14:49:40    | 1           | 404       | 329     | 3        | début du volume 4 |
-| 15:02:41    | 1           | 1 034     | 364     | 263      | volume 5, assemblage |
-| 15:11:21    | 1           | 927       | 385     | 453      | volume 6, fin |
-| 15:12:02    | 0           | 458       | 385     | 0        | après le test |
+# Limit test on Toolforge
+
+Maximum size of a book that the Toolforge instance (`https://wikipedia2book.toolforge.org`) can generate, version by version. Procedure, script and precautions: section 1.12 of the [technical specification](TechnicalSpec.en.md).
+
+Settings common to all the measurements: `scripts/limit_check.py`, pages linked from the article *France* in French (existing pages, in alphabetical order), A4 format, page numbering and table of contents, generation from a client computer through `POST /api/pdf/stream`. A failure means that the stream was interrupted during the generation: the server restarted.
+
+## Table of contents
+
+- [Summary](#summary)
+- [Version 1.9.5, 1,500 articles in 6 volumes (2026-11-16, 14:27 UTC)](#version-195-1500-articles-in-6-volumes-2026-11-16-1427-utc)
+	- [Result](#result)
+	- [Generation logs](#generation-logs)
+	- [Container memory](#container-memory)
+	- [Simultaneous generations](#simultaneous-generations)
+- [Version 1.8.9, 1,500 articles (2026-11-16, 11:08 UTC)](#version-189-1500-articles-2026-11-16-1108-utc)
+	- [Result](#result-1)
+	- [Generation log](#generation-log)
+	- [Container memory](#container-memory-1)
+	- [Simultaneous generations](#simultaneous-generations-1)
+	- [Comparison](#comparison)
+- [Version 1.8.9, 1,000 articles (2026-11-16, 09:42 UTC)](#version-189-1000-articles-2026-11-16-0942-utc)
+	- [Result](#result-2)
+	- [Generation log](#generation-log-1)
+	- [Container memory](#container-memory-2)
+	- [Simultaneous generations](#simultaneous-generations-2)
+	- [Resulting PDF](#resulting-pdf)
+	- [Comparison](#comparison-1)
+- [Version 1.8.9 (2026-11-16, 08:41 UTC)](#version-189-2026-11-16-0841-utc)
+	- [Result](#result-3)
+	- [Generation log](#generation-log-2)
+	- [Container memory](#container-memory-3)
+	- [Simultaneous generations](#simultaneous-generations-3)
+	- [Comparison with 1.8.6](#comparison-with-186)
+- [Version 1.8.6 (2026-11-16, 04:35 UTC)](#version-186-2026-11-16-0435-utc)
+- [Local measurements of the assembly (2026-11-16)](#local-measurements-of-the-assembly-2026-11-16)
+	- [PyMuPDF instead of qpdf (2026-11-16)](#pymupdf-instead-of-qpdf-2026-11-16)
+- [Version 1.8.5 (2026-11-15, 22:58 UTC)](#version-185-2026-11-15-2258-utc)
+- [Version 1.8.3 (2026-11-15, 22:17 UTC)](#version-183-2026-11-15-2217-utc)
+- [Version 1.8.2 (2026-11-15, 21:52 UTC)](#version-182-2026-11-15-2152-utc)
+- [Version 1.8.0 (2026-11-15, 21:12 UTC)](#version-180-2026-11-15-2112-utc)
+- [Version 1.7.10 (2026-11-15)](#version-1710-2026-11-15)
+- [Version 1.7.9 (2026-11-15)](#version-179-2026-11-15)
+- [Version 1.7.7 (2026-11-15)](#version-177-2026-11-15)
+- [Version 1.7.5 (2026-11-15)](#version-175-2026-11-15)
+
+## Summary
+
+| Version | Limit found                               | First failed step                               |
+|---------|-------------------------------------------|-------------------------------------------------|
+| 1.7.5   | 100 articles                              | 150                                             |
+| 1.7.7   | 200 articles                              | 300                                             |
+| 1.7.9   | not measured below 300                    | 300                                             |
+| 1.7.10  | 100 articles                              | 150                                             |
+| 1.8.0   | 100 articles                              | 150                                             |
+| 1.8.2   | 100 articles                              | 150                                             |
+| 1.8.3   | 150 articles                              | 200                                             |
+| 1.8.5   | at least 150 articles                     | test stopped before 200                         |
+| 1.8.6   | 800 articles                              | 1,000 (error without a restart)                 |
+| 1.8.9   | 1,000 articles                            | 1,500 (restart during the page numbering)       |
+| 1.9.5   | deliberate limit of 300 articles per book | none: 1,500 articles passed in 6 volumes of 250 |
+
+## Version 1.9.5, 1,500 articles in 6 volumes (2026-11-16, 14:27 UTC)
+
+The same 1,500 articles as the failed step of 1.8.9, this time in volumes. Since 1.9.5, Toolforge refuses any book of more than 300 articles (`WIKIPEDIA2BOOK_ARTICLE_LIMIT=300`, HTTP 413 `too_many_articles`): 3 manual volumes of 500 articles would each be cut in two again by the interface (`planVolumes`), that is 6 generations of 250 articles. The test runs them one after the other (articles 1 to 250, 251 to 500, etc.), without the "Volume N" title or the distribution of the introduction and the conclusion done by `volumeProject`: only the split is the same. PDFs kept in `./tmp/volumes-1500-v<N>.pdf` (ignored by git). Server started at 12:24:33 UTC, no restart during the test.
+
+### Result
+
+| Volume    | Articles (first to last)                         | Pages      | PDF size       | Wikipedia     | Application | Transfer    | Total         | Result       |
+|-----------|--------------------------------------------------|------------|----------------|---------------|-------------|-------------|---------------|--------------|
+| 1         | *.eu* to *Aéroport de Paris-Charles-de-Gaulle*   | 4,344      | 247.2 MB       | 285.9 s       | 80.4 s      | 69.3 s      | 435.6 s       | passed       |
+| 2         | *Aéroport de Paris-Orly* to *Clermont-Ferrand*   | 4,974      | 292.9 MB       | 298.3 s       | 102.7 s     | 72.1 s      | 473.1 s       | passed       |
+| 3         | *Climat de la France* to *Délinquance en France* | 3,769      | 190.8 MB       | 258.5 s       | 65.4 s      | 46.1 s      | 369.9 s       | passed       |
+| 4         | *Délocalisation* to *Georges Clemenceau*         | 4,360      | 219.8 MB       | 276.5 s       | 81.7 s      | 44.9 s      | 403.1 s       | passed       |
+| 5         | *Georges Didi-Huberman* to *Illettrisme*         | 5,553      | 278.0 MB       | 315.4 s       | 98.3 s      | 53.7 s      | 467.3 s       | passed       |
+| 6         | *Immigration* to *Liechtenstein*                 | 5,072      | 238.3 MB       | 293.6 s       | 98.4 s      | 51.2 s      | 443.3 s       | passed       |
+| **total** | **1,500**                                        | **28,072** | **1,467.0 MB** | **1,728.2 s** | **526.9 s** | **337.3 s** | **2,592.3 s** | **6 passed** |
+
+From 14:27:59 to 15:11:41 UTC: 43 min 42 s for the 1,500 articles, against a failure after 58 minutes for the book in one piece in 1.8.9.
+
+### Generation logs
+
+Generations no. 12, 15 and 18 to 21 (`GET /api/health/generations`), in MB:
+
+| Volume | Generation | Article pages | Downloads | Assembly (peak) | Server (peak) | Container (log peak) | Page numbering |
+|--------|------------|---------------|-----------|-----------------|---------------|----------------------|----------------|
+| 1      | 12         | 4,334         | 285.0 s   | 482             | 297           | 1,275                | 42.4 s         |
+| 2      | 15         | 4,964         | 297.4 s   | 546             | 318           | 1,450                | 57.1 s         |
+| 3      | 18         | 3,759         | 257.6 s   | 476             | 329           | 1,190                | 34.5 s         |
+| 4      | 19         | 4,347         | 275.6 s   | 485             | 363           | 1,291                | 43.0 s         |
+| 5      | 20         | 5,511         | 314.4 s   | 517             | 364           | 1,438                | 51.1 s         |
+| 6      | 21         | 5,062         | 292.8 s   | 584             | 385           | 1,449                | 54.7 s         |
+
+The assembly process stays under 600 MB (1.5 GB at 1,000 articles in one piece), and the page numbering takes less than one minute per volume (628 s for 17,518 pages in one piece).
+
+### Container memory
+
+254 readings of `GET /api/health/details`, from 14:27:55 to 15:11:52 UTC:
+
+| Time (UTC) | Generations | Container | Server | Files | Phase               |
+|------------|-------------|-----------|--------|-------|---------------------|
+| 14:27:55   | 0           | 250       | 177    | 0     | before the test     |
+| 14:32:15   | 1           | 584       | 285    | 220   | volume 1, downloads |
+| 14:41:00   | 1           | 818       | 318    | 278   | volume 2, end       |
+| 14:49:40   | 1           | 404       | 329    | 3     | start of volume 4   |
+| 15:02:41   | 1           | 1,034     | 364    | 263   | volume 5, assembly  |
+| 15:11:21   | 1           | 927       | 385    | 453   | volume 6, end       |
+| 15:12:02   | 0           | 458       | 385    | 0     | after the test      |
 
-- Mémoire du conteneur au plus haut : 1 185 Mo (58 %), jamais à 100 % ; fichiers temporaires au plus haut : 557 Mo ; mémoire du serveur au plus haut : 385 Mo, qui monte d'environ 35 Mo par volume sans redescendre (177 Mo avant, 385 Mo après).
+- Peak container memory: 1,185 MB (58%), never at 100%; peak temporary files: 557 MB; peak server memory: 385 MB, which rises by about 35 MB per volume without going back down (177 MB before, 385 MB after).
 
-### Générations simultanées
+### Simultaneous generations
 
-Une génération en cours dans 243 relevés, deux dans 2 (14:35:02 et 14:40:40 UTC), aucune dans 10. Quatre petits livres d'utilisateurs ont été générés pendant le test (générations n° 13, 14, 16 et 17 : 3, 5, 5 et 1 articles, de 4 à 14 s), sans gêne visible.
+One generation in progress in 243 readings, two in 2 (14:35:02 and 14:40:40 UTC), none in 10. Four small user books were generated during the test (generations no. 13, 14, 16 and 17: 3, 5, 5 and 1 articles, from 4 to 14 s), with no visible disturbance.
 
-**Conclusion** : 1 500 articles passent sans difficulté en 6 volumes de 250 : 28 072 pages, 1,47 Go de PDF, 44 minutes, conteneur à 58 % au plus. Le découpage en volumes qu'impose la limite de 300 articles supprime le problème de mémoire de la numérotation, et le tout est plus rapide que le livre d'un seul tenant. Seul point à surveiller : la mémoire du serveur, qui augmente d'un volume à l'autre.
+**Conclusion**: 1,500 articles pass without difficulty in 6 volumes of 250: 28,072 pages, 1.47 GB of PDF, 44 minutes, container at 58% at most. The split into volumes that the limit of 300 articles imposes removes the memory problem of the page numbering, and the whole is faster than the book in one piece. Only point to watch: the server memory, which increases from one volume to the next.
 
-## Version 1.8.9, 1 500 articles (16/11/2026, 11:08 UTC)
+## Version 1.8.9, 1,500 articles (2026-11-16, 11:08 UTC)
 
-Troisième palier sur la 1.8.9, lancé après celui de 1 000 articles pour approcher la limite, avec `--save-pdf ./tmp`. Même serveur, toujours démarré à 08:40:01 UTC ; trois petits livres d'utilisateurs (22, 18 et 80 articles) ont été générés entre 10:53 et 10:59 UTC, avant ce palier.
+Third step on 1.8.9, started after the 1,000 article step to get close to the limit, with `--save-pdf ./tmp`. Same server, still the one started at 08:40:01 UTC; three small user books (22, 18 and 80 articles) were generated between 10:53 and 10:59 UTC, before this step.
 
-### Résultat
+### Result
 
-| Articles | Pages  | Taille du PDF | Wikipédia | Application | Transfert | Total     | Résultat |
-|----------|--------|---------------|-----------|-------------|-----------|-----------|----------|
-| 1 500    | —      | —             | —         | —           | —         | 3 481,0 s | échec : `GenerationError: flux interrompu avant la fin de la génération` |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total     | Result                                                                   |
+|----------|-------|----------|-----------|-------------|----------|-----------|--------------------------------------------------------------------------|
+| 1,500    | -     | -        | -         | -           | -        | 3,481.0 s | failed: `GenerationError: flux interrompu avant la fin de la génération` |
 
-Le serveur a redémarré à 12:06:15 UTC (nouvelle heure de démarrage dans `GET /api/health/details`), 3 481 s après le début, pendant la numérotation des pages. Le journal des générations, en mémoire, est perdu au redémarrage : les étapes ci-dessous viennent du dernier relevé avant celui-ci (12:06:00 UTC), où la génération n° 10 était encore `running`. Aucun PDF n'a été reçu.
+The server restarted at 12:06:15 UTC (new start time in `GET /api/health/details`), 3,481 s after the beginning, during the page numbering. The generation log, kept in memory, is lost at the restart: the stages below come from the last reading before it (12:06:00 UTC), where generation no. 10 was still `running`. No PDF was received.
 
-### Journal de la génération
+### Generation log
 
-Génération n° 10, démarrée à 11:08:14 UTC, en Mo, mêmes colonnes que pour 1 000 articles :
+Generation no. 10, started at 11:08:14 UTC, in MB, same columns as for 1,000 articles:
 
-| Temps     | Étape                 | Processus  | Assemblage (pic) | Serveur | Conteneur | Détail |
-|-----------|-----------------------|------------|------------------|---------|-----------|--------|
-| 0,0 s     | `start`               | serveur    | —                | 346     | 412       | 1 500 articles, A4 portrait, numérotation et table des matières, français |
-| 1 713,4 s | `downloads_done`      | serveur    | —                | 403     | 2 048     | 27 976 pages d'articles |
-| 1 713,5 s | `assembly_start`      | assemblage | 90               | 403     | 2 048     | |
-| 1 713,6 s | `render_cover`        | assemblage | 101              | 403     | 2 048     | |
-| 1 718,7 s | `render_toc_count`    | assemblage | 119              | 403     | 2 048     | 15 blocs, 45 pages de table des matières |
-| 1 726,4 s | `render_toc`          | assemblage | 125              | 403     | 2 048     | 15 blocs |
-| 1 728,2 s | `render_chapters`     | assemblage | 127              | 403     | 2 048     | aucun chapitre |
-| 1 792,9 s | `render_license`      | assemblage | 178              | 403     | 2 048     | 15 blocs |
-| 2 436,9 s | `merge_parts`         | assemblage | 382 (433)        | 403     | 1 993     | 1 531 parties, 28 178 pages |
-| 2 437,0 s | `merge_reopen`        | assemblage | 382 (433)        | 403     | 2 001     | |
-| 2 646,1 s | `outline_and_links`   | assemblage | 520              | 403     | 2 048     | |
-| 3 481 s   | redémarrage           |            |                  |         |           | `stamp_page_numbers` jamais atteint |
+| Elapsed time | Stage               | Process  | Assembly (peak) | Server | Container | Detail                                                                    |
+|--------------|---------------------|----------|-----------------|--------|-----------|---------------------------------------------------------------------------|
+| 0.0 s        | `start`             | server   | -               | 346    | 412       | 1,500 articles, A4 portrait, page numbering and table of contents, French |
+| 1,713.4 s    | `downloads_done`    | server   | -               | 403    | 2,048     | 27,976 article pages                                                      |
+| 1,713.5 s    | `assembly_start`    | assembly | 90              | 403    | 2,048     |                                                                           |
+| 1,713.6 s    | `render_cover`      | assembly | 101             | 403    | 2,048     |                                                                           |
+| 1,718.7 s    | `render_toc_count`  | assembly | 119             | 403    | 2,048     | 15 blocks, 45 table of contents pages                                     |
+| 1,726.4 s    | `render_toc`        | assembly | 125             | 403    | 2,048     | 15 blocks                                                                 |
+| 1,728.2 s    | `render_chapters`   | assembly | 127             | 403    | 2,048     | no chapter                                                                |
+| 1,792.9 s    | `render_license`    | assembly | 178             | 403    | 2,048     | 15 blocks                                                                 |
+| 2,436.9 s    | `merge_parts`       | assembly | 382 (433)       | 403    | 1,993     | 1,531 parts, 28,178 pages                                                 |
+| 2,437.0 s    | `merge_reopen`      | assembly | 382 (433)       | 403    | 2,001     |                                                                           |
+| 2,646.1 s    | `outline_and_links` | assembly | 520             | 403    | 2,048     |                                                                           |
+| 3,481 s      | restart             |          |                 |        |           | `stamp_page_numbers` never reached                                        |
 
-Durée de chaque étape de l'assemblage : pages générées 79 s ; fusion des 1 531 parties 644 s ; signets et liens 209 s ; numérotation des 28 178 pages interrompue après 835 s (628 s pour les 17 518 pages du palier de 1 000).
+Duration of each stage of the assembly: generated pages 79 s; merge of the 1,531 parts 644 s; bookmarks and links 209 s; page numbering of the 28,178 pages interrupted after 835 s (628 s for the 17,518 pages of the 1,000 step).
 
-### Mémoire du conteneur
+### Container memory
 
-347 relevés de `GET /api/health/details`, de 11:08:06 à 12:08:10 UTC :
+347 readings of `GET /api/health/details`, from 11:08:06 to 12:08:10 UTC:
 
-| Heure (UTC) | Générations | Conteneur | Serveur | Fichiers | Phase |
-|-------------|-------------|-----------|---------|----------|-------|
-| 11:08:06    | 0           | 412       | 346     | 0        | avant le palier |
-| 11:16:48    | 1           | 905       | 335     | 483      | téléchargements |
-| 11:25:36    | 1           | 1 387     | 356     | 926      | téléchargements |
-| 11:34:24    | 1           | 1 935     | 403     | 1 410    | téléchargements |
-| 11:38:43    | 1           | 2 048     | 403     | 1 728    | fin des téléchargements |
-| 11:47:20    | 1           | 2 048     | 403     | 2 858    | fusion |
-| 11:51:38    | 1           | 2 048     | 403     | 1 397    | fusion terminée, parties supprimées |
-| 12:06:06    | 1           | 2 048     | 403     | 1 397    | numérotation, dernier relevé avant le redémarrage |
-| 12:06:17    | 0           | 105       | 126     | 0        | serveur redémarré à 12:06:15 |
+| Time (UTC) | Generations | Container | Server | Files | Phase                                           |
+|------------|-------------|-----------|--------|-------|-------------------------------------------------|
+| 11:08:06   | 0           | 412       | 346    | 0     | before the step                                 |
+| 11:16:48   | 1           | 905       | 335    | 483   | downloads                                       |
+| 11:25:36   | 1           | 1,387     | 356    | 926   | downloads                                       |
+| 11:34:24   | 1           | 1,935     | 403    | 1,410 | downloads                                       |
+| 11:38:43   | 1           | 2,048     | 403    | 1,728 | end of the downloads                            |
+| 11:47:20   | 1           | 2,048     | 403    | 2,858 | merge                                           |
+| 11:51:38   | 1           | 2,048     | 403    | 1,397 | merge finished, parts deleted                   |
+| 12:06:06   | 1           | 2,048     | 403    | 1,397 | page numbering, last reading before the restart |
+| 12:06:17   | 0           | 105       | 126    | 0     | server restarted at 12:06:15                    |
 
-- Conteneur à 100 % dans 165 relevés, de 11:36:41 à 12:06:06 UTC (30 minutes), contre 14 minutes à 1 000 articles : dès la fin des téléchargements, puis pendant toute la fusion et la numérotation.
-- Fichiers temporaires au plus haut : 2 922 Mo ; mémoire du serveur au plus haut : 403 Mo. Le dossier temporaire a été supprimé avec le processus.
+- Container at 100% in 165 readings, from 11:36:41 to 12:06:06 UTC (30 minutes), against 14 minutes at 1,000 articles: from the end of the downloads, then during the whole merge and page numbering.
+- Peak temporary files: 2,922 MB; peak server memory: 403 MB. The temporary folder was deleted with the process.
 
-### Générations simultanées
+### Simultaneous generations
 
-Une seule génération en cours dans 334 relevés, aucune dans 13 (avant le début et après le redémarrage) : le palier était seul sur le serveur, l'échec ne vient pas d'une autre génération.
+Only one generation in progress in 334 readings, none in 13 (before the beginning and after the restart): the step was alone on the server, the failure does not come from another generation.
 
-### Comparaison
+### Comparison
 
-| Étape (assemblage, Mo) | 900 (1.8.9) | 1 000 (1.8.9) | 1 500 (1.8.9) |
-|------------------------|-------------|---------------|---------------|
-| pages d'articles       | 15 540      | 17 403        | 27 976        |
-| fusion des parties     | 325         | 321 (pic 389) | 382 (pic 433), 644 s |
-| signets et liens       | 358         | 384           | 520, 209 s    |
-| numérotation           | 1 390 (565 s) | 1 504 (628 s) | redémarrage après 835 s |
-| pic du conteneur       | 2 048       | 2 048         | 2 048         |
-| total côté client      | 3 608,6 s   | 4 153,3 s     | échec à 3 481,0 s |
+| Stage (assembly, MB) | 900 (1.8.9)   | 1,000 (1.8.9)  | 1,500 (1.8.9)         |
+|----------------------|---------------|----------------|-----------------------|
+| article pages        | 15,540        | 17,403         | 27,976                |
+| merge of the parts   | 325           | 321 (peak 389) | 382 (peak 433), 644 s |
+| bookmarks and links  | 358           | 384            | 520, 209 s            |
+| page numbering       | 1,390 (565 s) | 1,504 (628 s)  | restart after 835 s   |
+| container peak       | 2,048         | 2,048          | 2,048                 |
+| client-side total    | 3,608.6 s     | 4,153.3 s      | failed at 3,481.0 s   |
 
-**Conclusion** : 1 500 articles ne passent pas sur Toolforge en 1.8.9. Au rythme mesuré à 1 000 articles (environ 0,086 Mo par page pour la numérotation), les 28 178 pages demanderaient près de 2,4 Go au seul processus d'assemblage, au-delà des 2 Go du conteneur : le serveur est arrêté pendant `stamp_page_numbers`. La limite réelle est entre 1 000 (réussi) et 1 500 articles ; c'est la numérotation des pages qui la fixe, pas les téléchargements ni la fusion.
+**Conclusion**: 1,500 articles do not pass on Toolforge in 1.8.9. At the rate measured at 1,000 articles (about 0.086 MB per page for the page numbering), the 28,178 pages would require nearly 2.4 GB for the assembly process alone, beyond the 2 GB of the container: the server is stopped during `stamp_page_numbers`. The real limit is between 1,000 (passed) and 1,500 articles; it is the page numbering that sets it, not the downloads or the merge.
 
-## Version 1.8.9, 1 000 articles (16/11/2026, 09:42 UTC)
+## Version 1.8.9, 1,000 articles (2026-11-16, 09:42 UTC)
 
-Deuxième palier sur la 1.8.9, lancé dès la fin de celui de 900 articles, avec `--save-pdf ./tmp` (le PDF reçu est gardé dans `./tmp/limite-1000-articles.pdf`, ignoré par git). Même serveur, toujours démarré à 08:40:01 UTC. Les 1 000 premiers liens de l'article *France* contiennent les deux titres de même clé, « France Info » (n° 900) et « France info » (n° 907) : ce palier met à l'épreuve le correctif de la 1.8.9.
+Second step on 1.8.9, started as soon as the 900 article step ended, with `--save-pdf ./tmp` (the received PDF is kept in `./tmp/limite-1000-articles.pdf`, ignored by git). Same server, still the one started at 08:40:01 UTC. The first 1,000 links of the article *France* contain the two titles with the same key, "France Info" (no. 900) and "France info" (no. 907): this step puts the 1.8.9 fix to the test.
 
-### Résultat
+### Result
 
-| Articles | Pages  | Taille du PDF | Wikipédia | Application | Transfert | Total     | Résultat |
-|----------|--------|---------------|-----------|-------------|-----------|-----------|----------|
-| 1 000    | 17 518 | 949,2 Mo      | 1 104,6 s | 986,9 s     | 2 061,8 s | 4 153,3 s | réussi   |
+| Articles | Pages  | PDF size | Wikipedia | Application | Transfer  | Total     | Result |
+|----------|--------|----------|-----------|-------------|-----------|-----------|--------|
+| 1,000    | 17,518 | 949.2 MB | 1,104.6 s | 986.9 s     | 2,061.8 s | 4,153.3 s | passed |
 
-Aucun redémarrage du serveur : 403 relevés de `GET /api/health/details`, de 09:42:24 à 10:52:06 UTC, sans interruption de plus de 30 s, tous avec l'heure de démarrage 08:40:01 UTC. **Le correctif des parties en double fonctionne** : la fusion des 1 021 parties passe sans `FileNotFoundError`, contrairement à la 1.8.6.
+No server restart: 403 readings of `GET /api/health/details`, from 09:42:24 to 10:52:06 UTC, without an interruption of more than 30 s, all with the start time 08:40:01 UTC. **The fix for the duplicate parts works**: the merge of the 1,021 parts passes without `FileNotFoundError`, unlike in 1.8.6.
 
-### Journal de la génération
+### Generation log
 
-Génération n° 6 (`GET /api/health/generations`), en Mo, mêmes colonnes que pour 900 articles :
+Generation no. 6 (`GET /api/health/generations`), in MB, same columns as for 900 articles:
 
-| Temps     | Étape                 | Processus  | Assemblage (pic) | Serveur | Conteneur | Détail |
-|-----------|-----------------------|------------|------------------|---------|-----------|--------|
-| 0,0 s     | `start`               | serveur    | —                | 304     | 373       | 1 000 articles, A4 portrait, numérotation et table des matières, français |
-| 1 103,5 s | `downloads_done`      | serveur    | —                | 346     | 1 436     | 17 403 pages d'articles |
-| 1 103,6 s | `assembly_start`      | assemblage | 89               | 346     | 1 447     | |
-| 1 103,7 s | `render_cover`        | assemblage | 102              | 346     | 1 459     | |
-| 1 107,2 s | `render_toc_count`    | assemblage | 119 (120)        | 346     | 1 504     | 10 blocs, 30 pages de table des matières |
-| 1 112,3 s | `render_toc`          | assemblage | 123 (124)        | 346     | 1 508     | 10 blocs |
-| 1 113,4 s | `render_chapters`     | assemblage | 125              | 346     | 1 510     | aucun chapitre |
-| 1 155,9 s | `render_license`      | assemblage | 174              | 346     | 1 559     | 10 blocs |
-| 1 388,9 s | `merge_parts`         | assemblage | 321 (389)        | 346     | 1 610     | 1 021 parties, 17 518 pages |
-| 1 389,0 s | `merge_reopen`        | assemblage | 321 (389)        | 346     | 1 609     | |
-| 1 444,1 s | `outline_and_links`   | assemblage | 384 (389)        | 346     | 1 673     | |
-| 2 071,7 s | `stamp_page_numbers`  | assemblage | 1 504            | 346     | 2 048     | |
-| 2 089,2 s | `save`                | assemblage | 1 530            | 346     | 2 048     | 949 212 479 octets |
-| 4 149,7 s | fin (`done`)          |            |                  |         |           | durée côté serveur |
+| Elapsed time | Stage                | Process  | Assembly (peak) | Server | Container | Detail                                                                    |
+|--------------|----------------------|----------|-----------------|--------|-----------|---------------------------------------------------------------------------|
+| 0.0 s        | `start`              | server   | -               | 304    | 373       | 1,000 articles, A4 portrait, page numbering and table of contents, French |
+| 1,103.5 s    | `downloads_done`     | server   | -               | 346    | 1,436     | 17,403 article pages                                                      |
+| 1,103.6 s    | `assembly_start`     | assembly | 89              | 346    | 1,447     |                                                                           |
+| 1,103.7 s    | `render_cover`       | assembly | 102             | 346    | 1,459     |                                                                           |
+| 1,107.2 s    | `render_toc_count`   | assembly | 119 (120)       | 346    | 1,504     | 10 blocks, 30 table of contents pages                                     |
+| 1,112.3 s    | `render_toc`         | assembly | 123 (124)       | 346    | 1,508     | 10 blocks                                                                 |
+| 1,113.4 s    | `render_chapters`    | assembly | 125             | 346    | 1,510     | no chapter                                                                |
+| 1,155.9 s    | `render_license`     | assembly | 174             | 346    | 1,559     | 10 blocks                                                                 |
+| 1,388.9 s    | `merge_parts`        | assembly | 321 (389)       | 346    | 1,610     | 1,021 parts, 17,518 pages                                                 |
+| 1,389.0 s    | `merge_reopen`       | assembly | 321 (389)       | 346    | 1,609     |                                                                           |
+| 1,444.1 s    | `outline_and_links`  | assembly | 384 (389)       | 346    | 1,673     |                                                                           |
+| 2,071.7 s    | `stamp_page_numbers` | assembly | 1,504           | 346    | 2,048     |                                                                           |
+| 2,089.2 s    | `save`               | assembly | 1,530           | 346    | 2,048     | 949,212,479 bytes                                                         |
+| 4,149.7 s    | end (`done`)         |          |                 |        |           | server-side duration                                                      |
 
-Durée de chaque étape de l'assemblage : pages générées 52 s ; fusion des 1 021 parties 233 s ; signets et liens 55 s ; **numérotation des 17 518 pages 628 s** ; écriture 18 s.
+Duration of each stage of the assembly: generated pages 52 s; merge of the 1,021 parts 233 s; bookmarks and links 55 s; **page numbering of the 17,518 pages 628 s**; writing 18 s.
 
-### Mémoire du conteneur
+### Container memory
 
-| Heure (UTC) | Générations | Conteneur | Serveur | Fichiers | Phase |
-|-------------|-------------|-----------|---------|----------|-------|
-| 09:42:24    | 0           | 373       | 304     | 0        | avant le palier (cache du livre de 900 articles) |
-| 09:50:04    | 1           | 851       | 328     | 437      | téléchargements |
-| 10:00:02    | 1           | 1 387     | 340     | 943      | téléchargements |
-| 10:03:09    | 1           | 2 048     | 346     | 1 453    | fin des téléchargements, fusion |
-| 10:05:02    | 1           | 2 048     | 346     | 1 808    | fusion |
-| 10:07:07    | 1           | 1 836     | 346     | 904      | fusion terminée, parties supprimées |
-| 10:15:06    | 1           | 2 048     | 346     | 904      | numérotation |
-| 10:20:06    | 1           | 652       | 346     | 1 809    | PDF écrit, processus d'assemblage terminé, envoi |
-| 10:35:07    | 1           | 1 052     | 346     | 1 809    | envoi |
-| 10:50:02    | 1           | 1 419     | 347     | 1 809    | fin de l'envoi |
+| Time (UTC) | Generations | Container | Server | Files | Phase                                           |
+|------------|-------------|-----------|--------|-------|-------------------------------------------------|
+| 09:42:24   | 0           | 373       | 304    | 0     | before the step (cache of the 900 article book) |
+| 09:50:04   | 1           | 851       | 328    | 437   | downloads                                       |
+| 10:00:02   | 1           | 1,387     | 340    | 943   | downloads                                       |
+| 10:03:09   | 1           | 2,048     | 346    | 1,453 | end of the downloads, merge                     |
+| 10:05:02   | 1           | 2,048     | 346    | 1,808 | merge                                           |
+| 10:07:07   | 1           | 1,836     | 346    | 904   | merge finished, parts deleted                   |
+| 10:15:06   | 1           | 2,048     | 346    | 904   | page numbering                                  |
+| 10:20:06   | 1           | 652       | 346    | 1,809 | PDF written, assembly process ended, sending    |
+| 10:35:07   | 1           | 1,052     | 346    | 1,809 | sending                                         |
+| 10:50:02   | 1           | 1,419     | 347    | 1,809 | end of the sending                              |
 
-- Conteneur à 100 % dans 65 relevés, de 10:02:59 à 10:17:20 UTC (fusion puis numérotation, 14 minutes), sans être arrêté.
-- Fichiers temporaires au plus haut : 1 873 Mo ; mémoire du serveur au plus haut : 357 Mo.
+- Container at 100% in 65 readings, from 10:02:59 to 10:17:20 UTC (merge then page numbering, 14 minutes), without being stopped.
+- Peak temporary files: 1,873 MB; peak server memory: 357 MB.
 
-### Générations simultanées
+### Simultaneous generations
 
-Une seule génération en cours dans 399 relevés, aucune dans 4 : aucun autre livre n'a été généré pendant ce palier, au plus 1 génération à la fois.
+Only one generation in progress in 399 readings, none in 4: no other book was generated during this step, at most 1 generation at a time.
 
-### PDF obtenu
+### Resulting PDF
 
-Vérifié avec PyMuPDF sur `./tmp/limite-1000-articles.pdf` : 17 518 pages, dernier numéro de page « 17518 » ; 1 003 signets (livre, table des matières, 1 000 articles, licence) ; « France Info » en page 15 572 et « France info » en page 15 729 ; 4 014 liens internes dans les 30 pages de table des matières, aucun lien provisoire restant. Les deux entrées « France Info » de la table des matières pointent vers la même page, la première : elles partagent la clé d'article, d'où 999 pages visées pour 1 000 entrées.
+Checked with PyMuPDF on `./tmp/limite-1000-articles.pdf`: 17,518 pages, last page number "17518"; 1,003 bookmarks (book, table of contents, 1,000 articles, license); "France Info" on page 15,572 and "France info" on page 15,729; 4,014 internal links in the 30 table of contents pages, no provisional link left. The two "France Info" entries of the table of contents point to the same page, the first one: they share the article key, hence 999 target pages for 1,000 entries.
 
-### Comparaison
+### Comparison
 
-| Étape (assemblage, Mo) | 800 (1.8.6) | 900 (1.8.9) | 1 000 (1.8.9) |
-|------------------------|-------------|-------------|---------------|
-| fusion des parties     | 283         | 325         | 321 (pic 389) |
-| numérotation           | 1 295 (428 s) | 1 390 (565 s) | 1 504 (628 s) |
-| écriture               | 1 316       | 1 415       | 1 530         |
-| pic du conteneur       | 2 048       | 2 048       | 2 048         |
-| total côté client      | 3 468,8 s   | 3 608,6 s   | 4 153,3 s     |
+| Stage (assembly, MB) | 800 (1.8.6)   | 900 (1.8.9)   | 1,000 (1.8.9)  |
+|----------------------|---------------|---------------|----------------|
+| merge of the parts   | 283           | 325           | 321 (peak 389) |
+| page numbering       | 1,295 (428 s) | 1,390 (565 s) | 1,504 (628 s)  |
+| writing              | 1,316         | 1,415         | 1,530          |
+| container peak       | 2,048         | 2,048         | 2,048          |
+| client-side total    | 3,468.8 s     | 3,608.6 s     | 4,153.3 s      |
 
-**Conclusion** : 1 000 articles passent (17 518 pages, 949 Mo de PDF, 69 minutes), sans redémarrage, seul sur le serveur. Le processus d'assemblage culmine à 1,5 Go pendant la numérotation, et le conteneur reste à sa limite pendant 14 minutes : la marge est mince, et un autre gros livre généré en même temps la ferait dépasser. Pour la numérotation, environ 0,086 Mo par page.
+**Conclusion**: 1,000 articles pass (17,518 pages, 949 MB of PDF, 69 minutes), without a restart, alone on the server. The assembly process peaks at 1.5 GB during the page numbering, and the container stays at its limit for 14 minutes: the margin is thin, and another large book generated at the same time would push it over. For the page numbering, about 0.086 MB per page.
 
-## Version 1.8.9 (16/11/2026, 08:41 UTC)
+## Version 1.8.9 (2026-11-16, 08:41 UTC)
 
-Correctif des parties en double (deux titres de même clé d'article supprimaient deux fois la même partie, cause de l'échec à 1 000 articles en 1.8.6) et limite de Toolforge relevée de 300 à 2 000 articles par livre. Un seul palier, 900 articles, lancé 64 s après le démarrage du serveur (08:40:01 UTC, redémarrage du déploiement de la 1.8.9). Suivi par `GET /api/health/generations` (journal enregistré toutes les 15 s) et `GET /api/health/details` (348 relevés, toutes les 10 s, de 08:41:01 à 09:41:24 UTC).
+Fix for the duplicate parts (two titles with the same article key deleted the same part twice, the cause of the failure at 1,000 articles in 1.8.6) and Toolforge limit raised from 300 to 2,000 articles per book. A single step, 900 articles, started 64 s after the server start (08:40:01 UTC, restart from the deployment of 1.8.9). Followed through `GET /api/health/generations` (log saved every 15 s) and `GET /api/health/details` (348 readings, every 10 s, from 08:41:01 to 09:41:24 UTC).
 
-Les 900 premiers liens de l'article *France* (n° 0 à 899) ne contiennent pas les deux titres de même clé, « France Info » et « France info », qui sont les liens n° 900 et 907 : ce palier ne met pas encore le correctif à l'épreuve, celui de 1 000 articles si.
+The first 900 links of the article *France* (no. 0 to 899) do not contain the two titles with the same key, "France Info" and "France info", which are links no. 900 and 907: this step does not yet put the fix to the test, the 1,000 article step does.
 
-### Résultat
+### Result
 
-| Articles | Pages  | Taille du PDF | Wikipédia | Application | Transfert | Total     | Résultat |
-|----------|--------|---------------|-----------|-------------|-----------|-----------|----------|
-| 900      | 15 641 | 855,8 Mo      | 1 021,2 s | 897,5 s     | 1 689,9 s | 3 608,6 s | réussi   |
+| Articles | Pages  | PDF size | Wikipedia | Application | Transfer  | Total     | Result |
+|----------|--------|----------|-----------|-------------|-----------|-----------|--------|
+| 900      | 15,641 | 855.8 MB | 1,021.2 s | 897.5 s     | 1,689.9 s | 3,608.6 s | passed |
 
-Aucun redémarrage du serveur pendant tout le test : l'heure de démarrage reste 08:40:01 UTC dans les 348 relevés. Une seule requête de surveillance a échoué (09:48:49, heure du poste, délai de connexion TLS dépassé), suivie d'une réponse normale 13 s plus tard : incident réseau passager, sans redémarrage.
+No server restart during the whole test: the start time stays 08:40:01 UTC in the 348 readings. Only one monitoring request failed (09:48:49, local time of the computer, TLS connection timeout exceeded), followed by a normal response 13 s later: a passing network incident, without a restart.
 
-### Journal de la génération
+### Generation log
 
-Étapes de la génération n° 1 (`GET /api/health/generations`). *Assemblage* : mémoire (RSS) du processus d'assemblage ; *serveur* : mémoire du serveur ; *conteneur* : mémoire totale du conteneur, cache des fichiers compris (limite 2 048 Mo). En Mo.
+Stages of generation no. 1 (`GET /api/health/generations`). *Assembly*: memory (RSS) of the assembly process; *server*: memory of the server; *container*: total memory of the container, file cache included (limit 2,048 MB). In MB.
 
-| Temps    | Étape                 | Processus  | Assemblage (pic) | Serveur | Conteneur | Détail |
-|----------|-----------------------|------------|------------------|---------|-----------|--------|
-| 0,0 s    | `start`               | serveur    | —                | 124     | 96        | 900 articles, A4 portrait, numérotation et table des matières, français |
-| 1 018,8 s | `downloads_done`     | serveur    | —                | 310     | 1 188     | 15 540 pages d'articles |
-| 1 020,2 s | `assembly_start`     | assemblage | 89               | 311     | 1 286     | |
-| 1 020,4 s | `render_cover`       | assemblage | 100              | 311     | 1 296     | |
-| 1 023,4 s | `render_toc_count`   | assemblage | 119              | 310     | 1 332     | 9 blocs, 27 pages de table des matières |
-| 1 027,9 s | `render_toc`         | assemblage | 123              | 310     | 1 333     | 9 blocs |
-| 1 029,0 s | `render_chapters`    | assemblage | 124              | 310     | 1 332     | aucun chapitre |
-| 1 067,0 s | `render_license`     | assemblage | 173              | 310     | 1 369     | 9 blocs |
-| 1 291,6 s | `merge_parts`        | assemblage | 325 (345)        | 308     | 1 482     | 919 parties, 15 641 pages |
-| 1 291,6 s | `merge_reopen`       | assemblage | 325 (345)        | 308     | 1 481     | |
-| 1 336,6 s | `outline_and_links`  | assemblage | 358              | 308     | 1 514     | |
-| 1 901,4 s | `stamp_page_numbers` | assemblage | 1 390            | 308     | 2 048     | |
-| 1 916,3 s | `save`               | assemblage | 1 415            | 308     | 2 048     | 855 777 235 octets |
-| 3 605,4 s | fin (`done`)         |            |                  |         |           | durée côté serveur |
+| Elapsed time | Stage                | Process  | Assembly (peak) | Server | Container | Detail                                                                  |
+|--------------|----------------------|----------|-----------------|--------|-----------|-------------------------------------------------------------------------|
+| 0.0 s        | `start`              | server   | -               | 124    | 96        | 900 articles, A4 portrait, page numbering and table of contents, French |
+| 1,018.8 s    | `downloads_done`     | server   | -               | 310    | 1,188     | 15,540 article pages                                                    |
+| 1,020.2 s    | `assembly_start`     | assembly | 89              | 311    | 1,286     |                                                                         |
+| 1,020.4 s    | `render_cover`       | assembly | 100             | 311    | 1,296     |                                                                         |
+| 1,023.4 s    | `render_toc_count`   | assembly | 119             | 310    | 1,332     | 9 blocks, 27 table of contents pages                                    |
+| 1,027.9 s    | `render_toc`         | assembly | 123             | 310    | 1,333     | 9 blocks                                                                |
+| 1,029.0 s    | `render_chapters`    | assembly | 124             | 310    | 1,332     | no chapter                                                              |
+| 1,067.0 s    | `render_license`     | assembly | 173             | 310    | 1,369     | 9 blocks                                                                |
+| 1,291.6 s    | `merge_parts`        | assembly | 325 (345)       | 308    | 1,482     | 919 parts, 15,641 pages                                                 |
+| 1,291.6 s    | `merge_reopen`       | assembly | 325 (345)       | 308    | 1,481     |                                                                         |
+| 1,336.6 s    | `outline_and_links`  | assembly | 358             | 308    | 1,514     |                                                                         |
+| 1,901.4 s    | `stamp_page_numbers` | assembly | 1,390           | 308    | 2,048     |                                                                         |
+| 1,916.3 s    | `save`               | assembly | 1,415           | 308    | 2,048     | 855,777,235 bytes                                                       |
+| 3,605.4 s    | end (`done`)         |          |                 |        |           | server-side duration                                                    |
 
-Durée de chaque étape de l'assemblage : pages générées (couverture, table des matières en 2 rendus de 9 blocs, licence en 9 blocs) 47 s ; fusion des 919 parties 225 s ; signets et liens de la table des matières 45 s ; **numérotation des 15 641 pages 565 s** ; écriture 15 s.
+Duration of each stage of the assembly: generated pages (cover, table of contents in 2 renders of 9 blocks, license in 9 blocks) 47 s; merge of the 919 parts 225 s; bookmarks and table of contents links 45 s; **page numbering of the 15,641 pages 565 s**; writing 15 s.
 
-### Mémoire du conteneur
+### Container memory
 
-Relevés de `GET /api/health/details` aux moments clés (Mo ; *fichiers* = dossier temporaire de la génération) :
+Readings of `GET /api/health/details` at the key moments (MB; *files* = temporary folder of the generation):
 
-| Heure (UTC) | Générations | Conteneur | Serveur | Fichiers | Phase |
-|-------------|-------------|-----------|---------|----------|-------|
-| 08:41:01    | 0           | 95        | 123     | 0        | avant le test |
-| 08:45:00    | 1           | 453       | 267     | 205      | téléchargements |
-| 08:50:06    | 1           | 784       | 289     | 502      | téléchargements |
-| 08:55:07    | 1           | 1 046     | 296     | 755      | téléchargements |
-| 09:00:00    | 1           | 1 802     | 308     | 1 270    | fin des téléchargements |
-| 09:02:03    | 1           | 2 048     | 308     | 1 612    | fusion |
-| 09:03:08    | 1           | 1 512     | 308     | 814      | fusion terminée, parties supprimées |
-| 09:10:01    | 1           | 2 048     | 308     | 814      | numérotation |
-| 09:15:03    | 1           | 729       | 308     | 1 630    | PDF écrit, processus d'assemblage terminé, envoi |
-| 09:30:00    | 2           | 1 229     | 308     | 1 677    | envoi, plus une autre génération |
-| 09:40:09    | 1           | 1 421     | 308     | 1 630    | fin de l'envoi |
+| Time (UTC) | Generations | Container | Server | Files | Phase                                        |
+|------------|-------------|-----------|--------|-------|----------------------------------------------|
+| 08:41:01   | 0           | 95        | 123    | 0     | before the test                              |
+| 08:45:00   | 1           | 453       | 267    | 205   | downloads                                    |
+| 08:50:06   | 1           | 784       | 289    | 502   | downloads                                    |
+| 08:55:07   | 1           | 1,046     | 296    | 755   | downloads                                    |
+| 09:00:00   | 1           | 1,802     | 308    | 1,270 | end of the downloads                         |
+| 09:02:03   | 1           | 2,048     | 308    | 1,612 | merge                                        |
+| 09:03:08   | 1           | 1,512     | 308    | 814   | merge finished, parts deleted                |
+| 09:10:01   | 1           | 2,048     | 308    | 814   | page numbering                               |
+| 09:15:03   | 1           | 729       | 308    | 1,630 | PDF written, assembly process ended, sending |
+| 09:30:00   | 2           | 1,229     | 308    | 1,677 | sending, plus another generation             |
+| 09:40:09   | 1           | 1,421     | 308    | 1,630 | end of the sending                           |
 
-- Le conteneur a été à 100 % de sa mémoire dans 47 relevés, de 09:01:12 à 09:13:00 UTC (fusion puis numérotation), sans être arrêté : une partie de cette mémoire est du cache de fichiers, que le système reprend.
-- Fichiers temporaires au plus haut : 1 692 Mo (parties de 900 articles, puis fichier fusionné et PDF final).
-- Mémoire du serveur au plus haut : 311 Mo ; elle reste stable pendant tout l'assemblage, qui tourne dans son propre processus.
-- Pendant l'envoi, la mémoire du conteneur remonte de 729 à 1 421 Mo : c'est le cache du PDF final (816 Mio) lu pour l'envoi.
+- The container was at 100% of its memory in 47 readings, from 09:01:12 to 09:13:00 UTC (merge then page numbering), without being stopped: part of this memory is file cache, which the system takes back.
+- Peak temporary files: 1,692 MB (parts of 900 articles, then merged file and final PDF).
+- Peak server memory: 311 MB; it stays stable during the whole assembly, which runs in its own process.
+- During the sending, the container memory goes back up from 729 to 1,421 MB: this is the cache of the final PDF (816 MiB) read for the sending.
 
-### Générations simultanées
+### Simultaneous generations
 
-Nombre de générations en cours dans les 348 relevés : 0 dans 3 relevés, 1 dans 310, 2 dans 35 (au plus 2 à la fois, de 09:28:17 à 09:37:44 UTC). Quatre autres livres ont été générés pendant l'envoi du nôtre, tous en allemand, A4, avec numérotation et table des matières :
+Number of generations in progress in the 348 readings: 0 in 3 readings, 1 in 310, 2 in 35 (at most 2 at a time, from 09:28:17 to 09:37:44 UTC). Four other books were generated during the sending of ours, all in German, A4, with page numbering and table of contents:
 
-| Génération | Début (UTC) | Articles | Durée côté serveur | Taille | Résultat |
-|------------|-------------|----------|--------------------|--------|----------|
-| n° 2       | 09:28:14    | 133      | 188,5 s            | 23,5 Mio | réussi |
-| n° 3       | 09:31:54    | 5        | 7,8 s              | 1,4 Mio  | réussi |
-| n° 4       | 09:33:38    | 70       | 61,0 s             | 13,5 Mio | réussi |
-| n° 5       | 09:36:08    | 107      | 95,9 s             | 19,2 Mio | réussi |
+| Generation | Start (UTC) | Articles | Server-side duration | Size     | Result |
+|------------|-------------|----------|----------------------|----------|--------|
+| no. 2      | 09:28:14    | 133      | 188.5 s              | 23.5 MiB | passed |
+| no. 3      | 09:31:54    | 5        | 7.8 s                | 1.4 MiB  | passed |
+| no. 4      | 09:33:38    | 70       | 61.0 s               | 13.5 MiB | passed |
+| no. 5      | 09:36:08    | 107      | 95.9 s               | 19.2 MiB | passed |
 
-Aucune n'a chevauché l'assemblage du livre de 900 articles, terminé avant 09:15 UTC.
+None overlapped the assembly of the 900 article book, which ended before 09:15 UTC.
 
-### Comparaison avec la 1.8.6
+### Comparison with 1.8.6
 
-| Étape (assemblage, Mo)  | 800 articles (1.8.6) | 900 articles (1.8.9) |
-|-------------------------|----------------------|----------------------|
-| fusion des parties      | 283                  | 325                  |
-| numérotation            | 1 295 (428 s)        | 1 390 (565 s)        |
-| écriture                | 1 316                | 1 415                |
-| pic du conteneur        | 2 048                | 2 048                |
-| total côté client       | 3 468,8 s            | 3 608,6 s            |
+| Stage (assembly, MB) | 800 articles (1.8.6) | 900 articles (1.8.9) |
+|----------------------|----------------------|----------------------|
+| merge of the parts   | 283                  | 325                  |
+| page numbering       | 1,295 (428 s)        | 1,390 (565 s)        |
+| writing              | 1,316                | 1,415                |
+| container peak       | 2,048                | 2,048                |
+| client-side total    | 3,468.8 s            | 3,608.6 s            |
 
-**Conclusion** : 900 articles passent (15 641 pages, 856 Mo de PDF, une heure de bout en bout), sans redémarrage, avec au plus 2 générations simultanées. La numérotation reste l'étape la plus lourde : environ 0,09 Mo par page et 9 minutes et demie à 900 articles. Le conteneur travaille à sa limite de mémoire pendant 12 minutes : 1 000 articles sont au bord de la limite, et un autre gros livre en même temps la dépasserait.
+**Conclusion**: 900 articles pass (15,641 pages, 856 MB of PDF, one hour from end to end), without a restart, with at most 2 simultaneous generations. The page numbering remains the heaviest stage: about 0.09 MB per page and 9 and a half minutes at 900 articles. The container works at its memory limit for 12 minutes: 1,000 articles are on the edge of the limit, and another large book at the same time would exceed it.
 
-## Version 1.8.6 (16/11/2026, 04:35 UTC)
+## Version 1.8.6 (2026-11-16, 04:35 UTC)
 
-Assemblage par PyMuPDF : fusion par lots de 20 en mise à jour incrémentale, signets, liens, numéros par `insert_text`, écriture. Test en deux temps (paliers 100 à 600, puis 800 à 1 500), suivi par `GET /api/health/generations` et `GET /api/health/details`. Le serveur n'a redémarré à aucun moment (démarré à 04:34:06 UTC). Pendant le test, d'autres utilisateurs ont généré des livres (7 générations de 12 à 200 articles) : la mémoire du conteneur additionne leurs livres et les nôtres.
+Assembly by PyMuPDF: merge in batches of 20 with incremental updates, bookmarks, links, numbers through `insert_text`, writing. Test in two parts (steps 100 to 600, then 800 to 1,500), followed through `GET /api/health/generations` and `GET /api/health/details`. The server did not restart at any time (started at 04:34:06 UTC). During the test, other users generated books (7 generations of 12 to 200 articles): the container memory adds up their books and ours.
 
-| Articles | Pages  | Taille du PDF | Wikipédia | Application | Transfert  | Total      | Résultat |
-|----------|--------|---------------|-----------|-------------|------------|------------|----------|
-| 100      | 1 637  | 93,2 Mo       | 127,5 s   | 25,4 s      | 58,8 s     | 211,8 s    | réussi   |
-| 200      | 3 435  | 195,7 Mo      | 215,6 s   | 62,1 s      | 365,4 s    | 643,0 s    | réussi   |
-| 300      | 5 119  | 290,0 Mo      | 264,0 s   | 117,3 s     | 570,4 s    | 951,8 s    | réussi   |
-| 400      | 7 305  | 420,6 Mo      | 246,5 s   | 216,0 s     | 960,2 s    | 1 422,7 s  | réussi   |
-| 600      | 10 629 | 603,6 Mo      | 663,4 s   | 425,0 s     | 1 323,2 s  | 2 411,6 s  | réussi   |
-| 800      | 14 092 | 778,6 Mo      | 886,0 s   | 670,7 s     | 1 912,1 s  | 3 468,8 s  | réussi   |
-| 1 000    | —      | —             | —         | —           | —          | 1 403,8 s  | échec    |
+| Articles | Pages  | PDF size | Wikipedia | Application | Transfer  | Total     | Result |
+|----------|--------|----------|-----------|-------------|-----------|-----------|--------|
+| 100      | 1,637  | 93.2 MB  | 127.5 s   | 25.4 s      | 58.8 s    | 211.8 s   | passed |
+| 200      | 3,435  | 195.7 MB | 215.6 s   | 62.1 s      | 365.4 s   | 643.0 s   | passed |
+| 300      | 5,119  | 290.0 MB | 264.0 s   | 117.3 s     | 570.4 s   | 951.8 s   | passed |
+| 400      | 7,305  | 420.6 MB | 246.5 s   | 216.0 s     | 960.2 s   | 1,422.7 s | passed |
+| 600      | 10,629 | 603.6 MB | 663.4 s   | 425.0 s     | 1,323.2 s | 2,411.6 s | passed |
+| 800      | 14,092 | 778.6 MB | 886.0 s   | 670.7 s     | 1,912.1 s | 3,468.8 s | passed |
+| 1,000    | -      | -        | -         | -           | -         | 1,403.8 s | failed |
 
-Journal de l'assemblage, mémoire du processus d'assemblage (RSS), en Mo :
+Assembly log, memory of the assembly process (RSS), in MB:
 
-| Étape                 | 100 | 300 | 400 | 600   | 800   |
-|-----------------------|-----|-----|-----|-------|-------|
-| page de licence       | 160 | 162 | 169 | 173   | 173   |
-| fusion des parties    | 222 | 231 | 253 | 264   | 283   |
-| numérotation          | 292 | 551 | 719 | 1 010 | 1 295 |
-| écriture              | 292 | 559 | 730 | 1 022 | 1 316 |
-| pic du conteneur      | 740 | 1 448 | 1 936 | 2 048 | 2 048 |
+| Stage              | 100 | 300   | 400   | 600   | 800   |
+|--------------------|-----|-------|-------|-------|-------|
+| license page       | 160 | 162   | 169   | 173   | 173   |
+| merge of the parts | 222 | 231   | 253   | 264   | 283   |
+| page numbering     | 292 | 551   | 719   | 1,010 | 1,295 |
+| writing            | 292 | 559   | 730   | 1,022 | 1,316 |
+| container peak     | 740 | 1,448 | 1,936 | 2,048 | 2,048 |
 
-**Limite : environ 800 articles (14 000 pages, 780 Mo de PDF), contre 150 en 1.8.5.** La fusion par PyMuPDF ne coûte presque plus rien (283 Mo à 800 articles, contre plus de 1 Go à 100 articles avec qpdf). Le nouveau poste est la numérotation : `insert_text` garde chaque page modifiée en mémoire (environ 0,09 Mo par page) et prend 7 minutes à 800 articles. Le conteneur touche sa limite de 2 Gio dès 600 articles sans être arrêté, une partie étant du cache de fichiers récupérable.
+**Limit: about 800 articles (14,000 pages, 780 MB of PDF), against 150 in 1.8.5.** The merge by PyMuPDF now costs almost nothing (283 MB at 800 articles, against more than 1 GB at 100 articles with qpdf). The new main cost is the page numbering: `insert_text` keeps each modified page in memory (about 0.09 MB per page) and takes 7 minutes at 800 articles. The container reaches its limit of 2 GiB from 600 articles without being stopped, since part of it is recoverable file cache.
 
-À 1 000 articles, la génération échoue avec un message d'erreur, sans redémarrage du serveur : `FileNotFoundError` juste après la fusion, avant l'étape `merge_parts` du journal. Cause probable : une même partie figure deux fois dans la liste à fusionner (deux titres de même clé d'article), et la suppression des fichiers des parties après la fusion échoue sur la seconde. À corriger ; la numérotation aurait de toute façon dépassé la mémoire (1 806 Mo pour le conteneur dès la page de licence).
+At 1,000 articles, the generation fails with an error message, without a server restart: `FileNotFoundError` just after the merge, before the `merge_parts` stage of the log. Probable cause: the same part appears twice in the list to merge (two titles with the same article key), and the deletion of the part files after the merge fails on the second one. To be fixed; the page numbering would have exceeded the memory anyway (1,806 MB for the container as early as the license page).
 
-Pistes suivantes : numéroter les pages pendant la fusion, lot par lot, pour libérer la mémoire tous les 20 articles ; corriger la double suppression des parties.
+Next leads: number the pages during the merge, batch by batch, to free the memory every 20 articles; fix the double deletion of the parts.
 
-## Mesures locales de l'assemblage (16/11/2026)
+## Local measurements of the assembly (2026-11-16)
 
-Pour comprendre le pic de la fusion vu sur Toolforge en 1.8.5, mesure sur ce poste (Windows, pikepdf 10.18.1, qpdf 12.4.2) avec de vrais PDF d'articles : les 100 premières pages liées depuis l'article *France*, téléchargées par `MediaWikiClient` et recomposées par `fit_pdf_to_format` comme dans l'application (97,7 Mo de parties, 1 625 pages). Chaque variante tourne dans un processus neuf ; mémoire = mémoire privée du processus. Sous Windows, la mémoire libérée est rendue au système aussitôt, contrairement à l'allocateur de Linux.
+To understand the merge peak seen on Toolforge in 1.8.5, measurement on this computer (Windows, pikepdf 10.18.1, qpdf 12.4.2) with real article PDFs: the first 100 pages linked from the article *France*, downloaded by `MediaWikiClient` and resized by `fit_pdf_to_format` as in the application (97.7 MB of parts, 1,625 pages). Each variant runs in a new process; memory = private memory of the process. On Windows, freed memory is given back to the system immediately, unlike with the Linux allocator.
 
-Fusion par qpdf, pic de mémoire :
+Merge by qpdf, memory peak:
 
-| Variante (100 articles)                                   | Pic     | Durée  |
-|-----------------------------------------------------------|---------|--------|
-| actuelle (`--stream-data=preserve`)                       | 938 Mo  | 9,6 s  |
-| `--remove-unreferenced-resources=no`                      | 941 Mo  | 9,9 s  |
-| `--keep-files-open=y`                                     | 939 Mo  | 10,0 s |
-| `--object-streams=disable`                                | 938 Mo  | 9,6 s  |
-| options par défaut                                        | 938 Mo  | 9,9 s  |
-| par lots de 20 fichiers, puis fusion des lots             | 938 Mo  | 15,7 s |
-| copie des pages par pikepdf (`pages.extend`)              | 756 Mo  | 6,2 s  |
-| parties compressées (`compress_content_streams`)          | sans objet : les parties pèsent 97,7 Mo compressées ou non | |
+| Variant (100 articles)                            | Peak                                                      | Duration |
+|---------------------------------------------------|-----------------------------------------------------------|----------|
+| current (`--stream-data=preserve`)                | 938 MB                                                    | 9.6 s    |
+| `--remove-unreferenced-resources=no`              | 941 MB                                                    | 9.9 s    |
+| `--keep-files-open=y`                             | 939 MB                                                    | 10.0 s   |
+| `--object-streams=disable`                        | 938 MB                                                    | 9.6 s    |
+| default options                                   | 938 MB                                                    | 9.9 s    |
+| in batches of 20 files, then merge of the batches | 938 MB                                                    | 15.7 s   |
+| copy of the pages by pikepdf (`pages.extend`)     | 756 MB                                                    | 6.2 s    |
+| compressed parts (`compress_content_streams`)     | not applicable: the parts weigh 97.7 MB compressed or not |          |
 
-Le pic croît avec le livre, environ 10 fois sa taille : 141 Mo pour 25 articles (10,6 Mo), 411 Mo pour 50 (36 Mo), 938 Mo pour 100 (95,6 Mo). qpdf garde en mémoire tous les objets de toutes les pages (93 000 objets pour 100 articles, environ 3,4 ko chacun une fois lus) ; aucune option de qpdf, ni la fusion par lots, n'y change rien. Les PDF de Wikipédia sont déjà au format A4 et compressés : la recomposition les laisse tels quels, il n'y a rien à compresser.
+The peak grows with the book, about 10 times its size: 141 MB for 25 articles (10.6 MB), 411 MB for 50 (36 MB), 938 MB for 100 (95.6 MB). qpdf keeps all the objects of all the pages in memory (93,000 objects for 100 articles, about 3.4 kB each once read); no qpdf option, nor the merge in batches, changes this. The Wikipedia PDFs are already in A4 format and compressed: the page resizing leaves them as they are, there is nothing to compress.
 
-Numérotation des pages (après la fusion, 100 articles) :
+Page numbering (after the merge, 100 articles):
 
-| Méthode                                                         | Taille du PDF | Mémoire après | Durée |
-|-----------------------------------------------------------------|---------------|---------------|-------|
-| superposition d'une page de numéros (`add_overlay`, jusqu'à 1.8.5) | 173,2 Mo   | 418 Mo        | 1,6 s |
-| deux petits flux autour du contenu existant (depuis cette mesure) | 96,0 Mo    | 378 Mo        | 1,0 s |
+| Method                                                                 | PDF size | Memory after | Duration |
+|------------------------------------------------------------------------|----------|--------------|----------|
+| overlay of a page of numbers (`add_overlay`, up to 1.8.5)              | 173.2 MB | 418 MB       | 1.6 s    |
+| two small streams around the existing content (since this measurement) | 96.0 MB  | 378 MB       | 1.0 s    |
 
-La superposition réécrivait le contenu de chaque page sans le compresser : **les livres numérotés pesaient presque deux fois leur taille réelle** (d'où les 182 Mo de Toolforge pour 100 articles). La nouvelle méthode ne relit ni ne réécrit le contenu des pages. Le gain de mémoire est faible (le coût vient de la lecture de toutes les pages, pas de leur contenu), et le pic de la fusion reste le facteur limitant.
+The overlay rewrote the content of each page without compressing it: **numbered books weighed almost twice their real size** (hence the 182 MB on Toolforge for 100 articles). The new method neither reads nor rewrites the content of the pages. The memory gain is small (the cost comes from reading all the pages, not from their content), and the merge peak remains the limiting factor.
 
-Pistes restantes pour la fusion : écrire soi-même le livre en flux, partie par partie (objets renumérotés, une seule partie en mémoire à la fois), ou donner plus de mémoire au conteneur Toolforge (`--mem`).
+Remaining leads for the merge: write the book ourselves as a stream, part by part (renumbered objects, only one part in memory at a time), or give more memory to the Toolforge container (`--mem`).
 
-### PyMuPDF à la place de qpdf (16/11/2026)
+### PyMuPDF instead of qpdf (2026-11-16)
 
-Même banc, PyMuPDF 2.1 (MuPDF 1.28.6), installé seulement dans l'environnement local pour l'essai.
+Same test bench, PyMuPDF 2.1 (MuPDF 1.28.6), installed only in the local environment for the trial.
 
-Fusion seule :
+Merge only:
 
-| Variante (100 articles)                                     | Pic     | Durée  | Taille fusionnée |
-|-------------------------------------------------------------|---------|--------|------------------|
-| qpdf (actuel)                                               | 938 Mo  | 9,6 s  | 95,6 Mo          |
-| PyMuPDF, `insert_pdf` de toutes les parties puis écriture   | 211 Mo  | 10,1 s | 88,7 Mo          |
-| PyMuPDF, par lots de 20, écriture incrémentale après chaque lot | 119 Mo | 10,5 s | 88,7 Mo       |
-| PyMuPDF, par lots de 20, réécriture complète après chaque lot | 162 Mo | 11,8 s | 88,7 Mo        |
+| Variant (100 articles)                                          | Peak   | Duration | Merged size |
+|-----------------------------------------------------------------|--------|----------|-------------|
+| qpdf (current)                                                  | 938 MB | 9.6 s    | 95.6 MB     |
+| PyMuPDF, `insert_pdf` of all the parts then writing             | 211 MB | 10.1 s   | 88.7 MB     |
+| PyMuPDF, in batches of 20, incremental writing after each batch | 119 MB | 10.5 s   | 88.7 MB     |
+| PyMuPDF, in batches of 20, complete rewrite after each batch    | 162 MB | 11.8 s   | 88.7 MB     |
 
-Avec PyMuPDF tout d'un coup, le pic suit le livre environ 4,5 fois moins vite qu'avec qpdf : 67 Mo pour 25 articles, 113 Mo pour 50, 211 Mo pour 100.
+With PyMuPDF all at once, the peak follows the book about 4.5 times more slowly than with qpdf: 67 MB for 25 articles, 113 MB for 50, 211 MB for 100.
 
-Assemblage complet avec PyMuPDF (fusion par lots incrémentale, signets par `set_toc`, 40 liens internes par `insert_link`, numéros par `insert_text`, écriture) :
+Complete assembly with PyMuPDF (merge in incremental batches, bookmarks through `set_toc`, 40 internal links through `insert_link`, numbers through `insert_text`, writing):
 
-| Étape                    | qpdf + pikepdf (actuel) | PyMuPDF                     |
-|--------------------------|-------------------------|-----------------------------|
-| fusion                   | pic 957 Mo              | pic 131 Mo                  |
-| signets et liens         | 80 Mo                   | 72 Mo                       |
-| numérotation             | 378 Mo                  | 193 Mo                      |
-| écriture                 | 382 Mo                  | 62 Mo                       |
-| **pic de l'assemblage**  | **957 Mo**              | **196 Mo**                  |
-| durée                    | 11,6 s                  | 15,0 s                      |
-| taille du livre          | 96,0 Mo                 | 89,3 Mo                     |
+| Stage               | qpdf + pikepdf (current) | PyMuPDF     |
+|---------------------|--------------------------|-------------|
+| merge               | peak 957 MB              | peak 131 MB |
+| bookmarks and links | 80 MB                    | 72 MB       |
+| page numbering      | 378 MB                   | 193 MB      |
+| writing             | 382 MB                   | 62 MB       |
+| **assembly peak**   | **957 MB**               | **196 MB**  |
+| duration            | 11.6 s                   | 15.0 s      |
+| size of the book    | 96.0 MB                  | 89.3 MB     |
 
-Livre produit vérifié : ouvert sans erreur par pikepdf, 1 625 pages, 100 signets, numéros « 2 », « 501 » et « 1625 » retrouvés dans le texte des pages correspondantes. Non vérifié : rendu visuel, conservation des liens et annotations internes des articles par `insert_pdf`, comportement sous Linux. PyMuPDF est sous licence AGPL-3.0, compatible avec Wikipedia2Book ; roues binaires disponibles pour Linux (Docker, Toolforge).
+Produced book checked: opened without error by pikepdf, 1,625 pages, 100 bookmarks, numbers "2", "501" and "1625" found in the text of the corresponding pages. Not checked: visual rendering, preservation of the internal links and annotations of the articles by `insert_pdf`, behavior on Linux. PyMuPDF is under the AGPL-3.0 license, compatible with Wikipedia2Book; binary wheels available for Linux (Docker, Toolforge).
 
-## Version 1.8.5 (15/11/2026, 22:58 UTC)
+## Version 1.8.5 (2026-11-15, 22:58 UTC)
 
-Table des matières et licence rendues par blocs, sans boîte flexible ni `overflow-wrap: anywhere`, polices DejaVu imposées ; premier test avec le journal `GET /api/health/generations`. Test arrêté à la demande après le palier de 150 articles (le palier de 200 n'a pas commencé).
+Table of contents and license rendered in blocks, without a flexbox or `overflow-wrap: anywhere`, DejaVu fonts enforced; first test with the `GET /api/health/generations` log. Test stopped on request after the 150 article step (the 200 step did not start).
 
-| Articles | Pages | Taille du PDF | Durée côté serveur | Résultat |
-|----------|-------|---------------|--------------------|----------|
-| 100      | —     | 182,2 Mo      | 176,1 s            | réussi   |
-| 150      | —     | 280,4 Mo      | 168,7 s            | réussi   |
+| Articles | Pages | PDF size | Server-side duration | Result |
+|----------|-------|----------|----------------------|--------|
+| 100      | -     | 182.2 MB | 176.1 s              | passed |
+| 150      | -     | 280.4 MB | 168.7 s              | passed |
 
-Journal de l'assemblage (mémoire du processus d'assemblage, RSS ; mémoire du conteneur entre parenthèses), en Mo :
+Assembly log (memory of the assembly process, RSS; container memory in parentheses), in MB:
 
-| Étape                          | 100 articles  | 150 articles  |
-|--------------------------------|---------------|---------------|
-| fin des téléchargements (serveur) | 267 (340)  | 341 (546)     |
-| début de l'assemblage          | 76 (422)      | 76 (554)      |
-| couverture et table des matières | 101 (471)   | 101 (602)     |
-| page de licence                | 149 (519)     | 150 (653)     |
-| **fusion (qpdf `--pages`)**    | **1 042 (1 407)** | **1 538 (1 933)** |
-| signets et liens               | 1 042 (1 407) | 1 538 (2 022) |
-| numérotation                   | 1 043 (1 408) | 1 539 (2 022) |
-| écriture du PDF final          | 1 043 (1 585) | 1 537 (2 048) |
+| Stage                         | 100 articles      | 150 articles      |
+|-------------------------------|-------------------|-------------------|
+| end of the downloads (server) | 267 (340)         | 341 (546)         |
+| start of the assembly         | 76 (422)          | 76 (554)          |
+| cover and table of contents   | 101 (471)         | 101 (602)         |
+| license page                  | 149 (519)         | 150 (653)         |
+| **merge (qpdf `--pages`)**    | **1,042 (1,407)** | **1,538 (1,933)** |
+| bookmarks and links           | 1,042 (1,407)     | 1,538 (2,022)     |
+| page numbering                | 1,043 (1,408)     | 1,539 (2,022)     |
+| writing of the final PDF      | 1,043 (1,585)     | 1,537 (2,048)     |
 
-**Le pic vient de la fusion, pas de WeasyPrint** : tous les rendus WeasyPrint tiennent en 150 Mo, et la fusion ajoute environ 900 Mo pour 100 articles et 1 390 Mo pour 150, soit environ 5 fois la taille du livre. Le diagnostic de la 1.8.2 (« bond au début de la phase *Application*, WeasyPrint suspecté ») confondait les rendus et la fusion, qui se suivent en quelques secondes : seul le journal par étape les sépare. À 150 articles, le conteneur atteint sa limite de 2 Gio pendant l'écriture (cache du PDF final de 280 Mo) sans être arrêté. Piste suivante : réduire la mémoire de la fusion (option `--remove-unreferenced-resources=no` de qpdf, parties compressées, un seul passage qpdf), à mesurer d'abord en local.
+**The peak comes from the merge, not from WeasyPrint**: all the WeasyPrint renders fit in 150 MB, and the merge adds about 900 MB for 100 articles and 1,390 MB for 150, that is about 5 times the size of the book. The 1.8.2 diagnosis ("jump at the beginning of the *Application* phase, WeasyPrint suspected") confused the renders and the merge, which follow each other within a few seconds: only the log by stage separates them. At 150 articles, the container reaches its limit of 2 GiB during the writing (cache of the final PDF of 280 MB) without being stopped. Next lead: reduce the memory of the merge (qpdf option `--remove-unreferenced-resources=no`, compressed parts, a single qpdf pass), to be measured locally first.
 
-## Version 1.8.3 (15/11/2026, 22:17 UTC)
+## Version 1.8.3 (2026-11-15, 22:17 UTC)
 
-Une fois les articles téléchargés, l'assemblage (rendus WeasyPrint, fusion, signets, numérotation, écriture) se fait dans un processus séparé qui rend sa mémoire en se terminant. Test lancé 6 s après le démarrage du serveur (22:17:11 UTC), suivi par `GET /api/health/details` toutes les 10 s.
+Once the articles are downloaded, the assembly (WeasyPrint renders, merge, bookmarks, page numbering, writing) is done in a separate process that gives back its memory when it ends. Test started 6 s after the server start (22:17:11 UTC), followed through `GET /api/health/details` every 10 s.
 
-| Articles | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total   | Résultat |
-|----------|-------|---------------|-----------|-------------|-----------|---------|----------|
-| 100      | 1 637 | 181,8 Mo      | 115,5 s   | 11,8 s      | 26,6 s    | 154,0 s | réussi   |
-| 150      | 2 586 | 280,0 Mo      | 93,5 s    | 21,9 s      | 48,1 s    | 163,5 s | réussi   |
-| 200      | —     | —             | —         | —           | —         | 217,2 s | échec    |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total   | Result |
+|----------|-------|----------|-----------|-------------|----------|---------|--------|
+| 100      | 1,637 | 181.8 MB | 115.5 s   | 11.8 s      | 26.6 s   | 154.0 s | passed |
+| 150      | 2,586 | 280.0 MB | 93.5 s    | 21.9 s      | 48.1 s   | 163.5 s | passed |
+| 200      | -     | -        | -         | -           | -        | 217.2 s | failed |
 
-Mémoire relevée (Mo ; le conteneur compte le serveur, le processus d'assemblage et le cache des fichiers temporaires) :
+Memory readings (MB; the container counts the server, the assembly process and the cache of the temporary files):
 
-| Heure (UTC) | Moment                                     | Conteneur | Serveur (RSS) | Fichiers temporaires |
-|-------------|--------------------------------------------|-----------|---------------|----------------------|
-| 22:19:19    | 100 articles, fin des téléchargements      | 311       | 248           | 88                   |
-| 22:19:30    | 100 articles, assemblage                   | 1 472     | 258           | 183                  |
-| 22:20:01    | génération terminée                        | 304       | 257           | 0                    |
-| 22:21:37    | 150 articles, fin des téléchargements      | 605       | 348           | 149                  |
-| 22:21:47    | 150 articles, assemblage                   | 2 048     | 348           | 186                  |
-| 22:22:50    | génération terminée                        | 399       | 348           | 5                    |
-| 22:26:07    | 200 articles, fin des téléchargements      | 627       | 374           | 200                  |
-| 22:26:18    | 200 articles, assemblage (dernier relevé)  | 1 137     | 374           | 204                  |
-| 22:26:28    | après redémarrage (22:26:26 UTC)           | 75        | 103           | 0                    |
+| Time (UTC) | Moment                                | Container | Server (RSS) | Temporary files |
+|------------|---------------------------------------|-----------|--------------|-----------------|
+| 22:19:19   | 100 articles, end of the downloads    | 311       | 248          | 88              |
+| 22:19:30   | 100 articles, assembly                | 1,472     | 258          | 183             |
+| 22:20:01   | generation finished                   | 304       | 257          | 0               |
+| 22:21:37   | 150 articles, end of the downloads    | 605       | 348          | 149             |
+| 22:21:47   | 150 articles, assembly                | 2,048     | 348          | 186             |
+| 22:22:50   | generation finished                   | 399       | 348          | 5               |
+| 22:26:07   | 200 articles, end of the downloads    | 627       | 374          | 200             |
+| 22:26:18   | 200 articles, assembly (last reading) | 1,137     | 374          | 204             |
+| 22:26:28   | after the restart (22:26:26 UTC)      | 75        | 103          | 0               |
 
-Constats :
+Findings:
 
-1. **La mémoire gardée entre deux générations a disparu** : le serveur reste entre 250 et 375 Mo pendant tout le test, contre 1,4 Go après chaque génération en 1.8.2, et le conteneur redescend à 300–400 Mo une fois le livre envoyé.
-2. **La limite remonte de 100 à 150 articles**, sans encore retrouver les 200 articles de la 1.7.7.
-3. **L'assemblage lui-même reste trop gourmand** : environ 1,2 Go dans le processus séparé pour 100 articles, et le conteneur touche sa limite de 2 Gio à 150 articles (il tient, une partie étant du cache de fichiers récupérable). À 200 articles, c'est **tout le conteneur** qui est arrêté, pas seulement le processus d'assemblage : le serveur redémarre (22:26:26 UTC) et le client ne reçoit pas le message « L'assemblage du livre s'est arrêté… ». Sur Toolforge, la séparation libère donc la mémoire entre deux générations, mais ne protège pas le serveur d'un assemblage qui dépasse la limite.
+1. **The memory kept between two generations has disappeared**: the server stays between 250 and 375 MB during the whole test, against 1.4 GB after each generation in 1.8.2, and the container goes back down to 300 to 400 MB once the book is sent.
+2. **The limit goes back up from 100 to 150 articles**, without yet returning to the 200 articles of 1.7.7.
+3. **The assembly itself still uses too much memory**: about 1.2 GB in the separate process for 100 articles, and the container reaches its limit of 2 GiB at 150 articles (it holds, since part of it is recoverable file cache). At 200 articles, it is **the whole container** that is stopped, not only the assembly process: the server restarts (22:26:26 UTC) and the client does not receive the message "The assembly of the book stopped…". On Toolforge, the separation therefore frees the memory between two generations, but does not protect the server from an assembly that exceeds the limit.
 
-Prochaine piste : mesurer quelle étape de l'assemblage consomme ce pic (rendus WeasyPrint de la table des matières et de la licence, fusion par qpdf, ou numérotation).
+Next lead: measure which stage of the assembly causes this peak (WeasyPrint renders of the table of contents and of the license, merge by qpdf, or page numbering).
 
-## Version 1.8.2 (15/11/2026, 21:52 UTC)
+## Version 1.8.2 (2026-11-15, 21:52 UTC)
 
-Premier test suivi en direct par `GET /api/health/details` (relevé toutes les 10 s pendant le test ; mémoire du conteneur limitée à 2 Gio).
+First test followed live through `GET /api/health/details` (reading every 10 s during the test; container memory limited to 2 GiB).
 
-| Articles | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total   | Résultat |
-|----------|-------|---------------|-----------|-------------|-----------|---------|----------|
-| 100      | 1 637 | 182,2 Mo      | 119,4 s   | 11,4 s      | 27,1 s    | 158,0 s | réussi   |
-| 150      | —     | —             | —         | —           | —         | 105,3 s | échec    |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total   | Result |
+|----------|-------|----------|-----------|-------------|----------|---------|--------|
+| 100      | 1,637 | 182.2 MB | 119.4 s   | 11.4 s      | 27.1 s   | 158.0 s | passed |
+| 150      | -     | -        | -         | -           | -        | 105.3 s | failed |
 
-Mémoire relevée (Mo) :
+Memory readings (MB):
 
-| Heure (UTC) | Moment                                   | Conteneur | Processus (RSS) | Fichiers temporaires |
-|-------------|------------------------------------------|-----------|-----------------|----------------------|
-| 21:52:43    | avant le test                            | 572       | 589             | 0                    |
-| 21:54:39    | 100 articles, fin des téléchargements    | 668       | 596             | 85                   |
-| 21:54:55    | 100 articles, assemblage                 | 1 585     | 1 399           | 191                  |
-| 21:55:05    | 100 articles, pic                        | 1 664     | 1 399           | 270                  |
-| 21:55:26    | génération terminée                      | 1 382     | 1 396           | 0                    |
-| 21:57:01    | 150 articles, dernier relevé avant l'arrêt | 1 540   | 1 402           | 147                  |
+| Time (UTC) | Moment                                     | Container | Process (RSS) | Temporary files |
+|------------|--------------------------------------------|-----------|---------------|-----------------|
+| 21:52:43   | before the test                            | 572       | 589           | 0               |
+| 21:54:39   | 100 articles, end of the downloads         | 668       | 596           | 85              |
+| 21:54:55   | 100 articles, assembly                     | 1,585     | 1,399         | 191             |
+| 21:55:05   | 100 articles, peak                         | 1,664     | 1,399         | 270             |
+| 21:55:26   | generation finished                        | 1,382     | 1,396         | 0               |
+| 21:57:01   | 150 articles, last reading before the stop | 1,540     | 1,402         | 147             |
 
-Deux constats :
+Two findings:
 
-1. **Pendant les téléchargements, la mémoire du processus reste stable** (environ 590 Mo, la recomposition des articles ne la fait pas monter). Elle **bondit d'environ 800 Mo en moins de 16 s au début de la phase *Application*** (pages générées par WeasyPrint, fusion, numérotation).
-2. **Cette mémoire n'est pas rendue au système après la génération** : le processus reste à 1,4 Go une fois le livre envoyé, sans cache de l'application qui l'explique ; c'est vraisemblablement l'allocateur (glibc `malloc` : fragmentation, une réserve par fil d'exécution de `asyncio.to_thread`) et les caches des bibliothèques en C (WeasyPrint, Pango, fontconfig, qpdf). Pendant le palier de 150 articles, le processus reste à 1,4 Go pendant les téléchargements : cette mémoire est réutilisée, elle ne s'ajoute pas. Le conteneur est arrêté pendant ce palier (HTTP 503 à 21:57:10 UTC, redémarrage à 21:57:12 UTC). Rien ne permet encore de dire si 150 articles échouent aussi juste après un redémarrage : la part de la mémoire gardée entre deux générations dans la limite reste à mesurer.
+1. **During the downloads, the process memory stays stable** (about 590 MB, the page resizing of the articles does not make it rise). It **jumps by about 800 MB in less than 16 s at the beginning of the *Application* phase** (pages generated by WeasyPrint, merge, page numbering).
+2. **This memory is not given back to the system after the generation**: the process stays at 1.4 GB once the book is sent, with no application cache to explain it; it is probably the allocator (glibc `malloc`: fragmentation, one arena per `asyncio.to_thread` thread) and the caches of the C libraries (WeasyPrint, Pango, fontconfig, qpdf). During the 150 article step, the process stays at 1.4 GB during the downloads: this memory is reused, it does not add up. The container is stopped during this step (HTTP 503 at 21:57:10 UTC, restart at 21:57:12 UTC). Nothing yet makes it possible to say whether 150 articles also fail just after a restart: the share of the memory kept between two generations in the limit remains to be measured.
 
-## Version 1.8.0 (15/11/2026, 21:12 UTC)
+## Version 1.8.0 (2026-11-15, 21:12 UTC)
 
-Mesure prévue pour confirmer celle de la 1.7.10 ; entre-temps, Toolforge était passé en 1.8.0 (commit `94cb666`, serveur démarré à 21:03:32 UTC). La 1.8.0 ajoute d'autres projets Wikimédia et ne change pas l'assemblage du livre. Le réseau de Toolforge était lent, d'où un transfert long, sans lien avec l'application.
+Measurement planned to confirm the one of 1.7.10; in the meantime, Toolforge had moved to 1.8.0 (commit `94cb666`, server started at 21:03:32 UTC). 1.8.0 adds other Wikimedia projects and does not change the assembly of the book. The Toolforge network was slow, hence a long transfer, unrelated to the application.
 
-| Articles | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total   | Résultat |
-|----------|-------|---------------|-----------|-------------|-----------|---------|----------|
-| 100      | 1 637 | 182,0 Mo      | 116,1 s   | 8,8 s       | 322,9 s   | 447,8 s | réussi   |
-| 150      | —     | —             | —         | —           | —         | 94,2 s  | échec    |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total   | Result |
+|----------|-------|----------|-----------|-------------|----------|---------|--------|
+| 100      | 1,637 | 182.0 MB | 116.1 s   | 8.8 s       | 322.9 s  | 447.8 s | passed |
+| 150      | -     | -        | -         | -           | -        | 94.2 s  | failed |
 
-**Limite : environ 100 articles**, comme en 1.7.10. À 150 articles, le serveur redémarre (heure de démarrage de `GET /api/stats/hourly` remise à 21:21:17 UTC), plus tôt qu'à 19 h (94 s au lieu de 159 s). Cause identifiée depuis dans les données Grafana : arrêt `OOMKilled` du conteneur, limité à 2 Gio (voir `docs/todo/Todo-done.md`).
+**Limit: about 100 articles**, as in 1.7.10. At 150 articles, the server restarts (start time of `GET /api/stats/hourly` reset to 21:21:17 UTC), earlier than at 19:00 (94 s instead of 159 s). Cause identified since then in the Grafana data: `OOMKilled` stop of the container, limited to 2 GiB (see `docs/todo/Todo-done.md`).
 
-## Version 1.7.10 (15/11/2026)
+## Version 1.7.10 (2026-11-15)
 
-Les fichiers temporaires des parties sont supprimés dès la fusion : l'espace temporaire d'une génération passe de trois à deux fois la taille du livre.
+The temporary files of the parts are deleted as soon as the merge is done: the temporary space of a generation goes from three times to twice the size of the book.
 
-| Articles | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total   | Résultat |
-|----------|-------|---------------|-----------|-------------|-----------|---------|----------|
-| 100      | 1 637 | 182,0 Mo      | 36,2 s    | 13,3 s      | 24,3 s    | 73,8 s  | réussi   |
-| 150      | —     | —             | —         | —           | —         | 159,0 s | échec    |
-| 200      | —     | —             | —         | —           | —         | 249,8 s | échec    |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total   | Result |
+|----------|-------|----------|-----------|-------------|----------|---------|--------|
+| 100      | 1,637 | 182.0 MB | 36.2 s    | 13.3 s      | 24.3 s   | 73.8 s  | passed |
+| 150      | -     | -        | -         | -           | -        | 159.0 s | failed |
+| 200      | -     | -        | -         | -           | -        | 249.8 s | failed |
 
-**Limite : environ 100 articles, soit 1 600 pages et 180 Mo de PDF — régression par rapport à la 1.7.7**, qui passait 200 articles. À 150 et 200 articles, le serveur redémarre (heure de démarrage de `GET /api/stats/hourly` remise à 19:04:37 puis 19:09:07 UTC, réponse « no healthy upstream » juste après l'échec). La phase *Application* à 100 articles prend 13,3 s, contre 7,1 s en 1.7.7.
+**Limit: about 100 articles, that is 1,600 pages and 180 MB of PDF: a regression compared with 1.7.7**, which passed 200 articles. At 150 and 200 articles, the server restarts (start time of `GET /api/stats/hourly` reset to 19:04:37 then 19:09:07 UTC, "no healthy upstream" response just after the failure). The *Application* phase at 100 articles takes 13.3 s, against 7.1 s in 1.7.7.
 
-Les deux échecs surviennent vers la fin des téléchargements ou pendant l'assemblage (la phase *Wikipédia* durait 137 à 144 s pour 150 à 200 articles en 1.7.7). Les changements depuis la 1.7.7 sont la fusion par qpdf et le créneau de téléchargement gardé jusqu'à la recomposition (1.7.9), puis la suppression des parties après fusion (1.7.10). L'hypothèse de l'espace temporaire, retenue après l'échec de la 1.7.9, ne suffit pas : la 1.7.10 n'occupe pas plus d'espace temporaire que la 1.7.7. Cause à rechercher dans les journaux de Toolforge (`toolforge webservice logs`, événements Kubernetes du pod).
+Both failures occur near the end of the downloads or during the assembly (the *Wikipedia* phase lasted 137 to 144 s for 150 to 200 articles in 1.7.7). The changes since 1.7.7 are the merge by qpdf and the download slot kept until the page resizing (1.7.9), then the deletion of the parts after the merge (1.7.10). The temporary space hypothesis, adopted after the failure of 1.7.9, is not enough: 1.7.10 does not use more temporary space than 1.7.7. Cause to be looked for in the Toolforge logs (`toolforge webservice logs`, Kubernetes events of the pod).
 
-## Version 1.7.9 (15/11/2026)
+## Version 1.7.9 (2026-11-15)
 
-Fusion par qpdf (`--pages`) au lieu de `pages.extend` ; mémoire au pic mesurée en local : 262 Mo pour 300 articles.
+Merge by qpdf (`--pages`) instead of `pages.extend`; peak memory measured locally: 262 MB for 300 articles.
 
-| Articles | Total | Résultat |
-|----------|-------|----------|
-| 300      | 347 s | échec    |
+| Articles | Total | Result |
+|----------|-------|--------|
+| 300      | 347 s | failed |
 
-Le serveur redémarre encore à 300 articles. La mémoire mesurée en local restant basse, la piste retenue est l'espace temporaire : les fichiers des parties, le fichier fusionné et le PDF final coexistaient, soit environ trois fois la taille du livre. La cause exacte (mémoire ou quota d'espace temporaire du pod) n'a pas pu être lue dans les événements Kubernetes de Toolforge.
+The server still restarts at 300 articles. Since the memory measured locally stays low, the lead adopted is the temporary space: the part files, the merged file and the final PDF existed at the same time, that is about three times the size of the book. The exact cause (memory or temporary space quota of the pod) could not be read in the Kubernetes events of Toolforge.
 
-## Version 1.7.7 (15/11/2026)
+## Version 1.7.7 (2026-11-15)
 
-Livre assemblé sur disque temporaire. Le réseau de Toolforge était lent ce jour-là, d'où des transferts longs, sans lien avec l'application.
+Book assembled on temporary disk. The Toolforge network was slow that day, hence long transfers, unrelated to the application.
 
-| Articles | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total     | Résultat |
-|----------|-------|---------------|-----------|-------------|-----------|-----------|----------|
-| 100      | 1 637 | 181,8 Mo      | 116,2 s   | 7,1 s       | 390,1 s   | 513,5 s   | réussi   |
-| 150      | 2 586 | 280,0 Mo      | 144,3 s   | 9,0 s       | 814,2 s   | 967,5 s   | réussi   |
-| 200      | 3 435 | 375,5 Mo      | 137,0 s   | 11,5 s      | 911,6 s   | 1 060,1 s | réussi   |
-| 300      | —     | —             | —         | —           | —         | 174 s     | échec    |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total     | Result |
+|----------|-------|----------|-----------|-------------|----------|-----------|--------|
+| 100      | 1,637 | 181.8 MB | 116.2 s   | 7.1 s       | 390.1 s  | 513.5 s   | passed |
+| 150      | 2,586 | 280.0 MB | 144.3 s   | 9.0 s       | 814.2 s  | 967.5 s   | passed |
+| 200      | 3,435 | 375.5 MB | 137.0 s   | 11.5 s      | 911.6 s  | 1,060.1 s | passed |
+| 300      | -     | -        | -         | -           | -        | 174 s     | failed |
 
-**Limite : environ 200 articles, soit 3 400 pages et 375 Mo de PDF.**
+**Limit: about 200 articles, that is 3,400 pages and 375 MB of PDF.**
 
-## Version 1.7.5 (15/11/2026)
+## Version 1.7.5 (2026-11-15)
 
-Livre assemblé entièrement en mémoire.
+Book assembled entirely in memory.
 
-| Articles | Pages | Taille du PDF | Wikipédia | Application | Transfert | Total   | Résultat |
-|----------|-------|---------------|-----------|-------------|-----------|---------|----------|
-| 25       | 202   | 20,4 Mo       | 24,7 s    | 5,6 s       | 4,1 s     | 34,3 s  | réussi   |
-| 50       | 684   | 73,6 Mo       | 33,2 s    | 17,1 s      | 15,1 s    | 65,3 s  | réussi   |
-| 100      | 1 636 | 182,4 Mo      | 107,6 s   | 42,7 s      | 37,5 s    | 187,8 s | réussi   |
-| 150      | —     | —             | —         | —           | —         | 181 s   | échec    |
-| 200      | —     | —             | —         | —           | —         | 266 s   | échec    |
+| Articles | Pages | PDF size | Wikipedia | Application | Transfer | Total   | Result |
+|----------|-------|----------|-----------|-------------|----------|---------|--------|
+| 25       | 202   | 20.4 MB  | 24.7 s    | 5.6 s       | 4.1 s    | 34.3 s  | passed |
+| 50       | 684   | 73.6 MB  | 33.2 s    | 17.1 s      | 15.1 s   | 65.3 s  | passed |
+| 100      | 1,636 | 182.4 MB | 107.6 s   | 42.7 s      | 37.5 s   | 187.8 s | passed |
+| 150      | -     | -        | -         | -           | -        | 181 s   | failed |
+| 200      | -     | -        | -         | -           | -        | 266 s   | failed |
 
-**Limite : environ 100 articles, soit 1 600 pages et 180 Mo de PDF.**
+**Limit: about 100 articles, that is 1,600 pages and 180 MB of PDF.**

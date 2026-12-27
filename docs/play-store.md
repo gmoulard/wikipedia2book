@@ -1,24 +1,24 @@
-# Fiche Google Play / Google Play listing
+# Google Play listing
 
 <!-- {% raw %} -->
 
-Textes à recopier dans la Play Console pour l'application `org.toolforge.wikipedia2book` (section 1.7 de la spécification technique, « Application Android (Play Store) »). Limites de Google : nom 30 caractères, description courte 80, description complète 4 000.
+Texts to copy into the Play Console for the application `org.toolforge.wikipedia2book` (section 1.7 of the technical specification, "Android application (Play Store)"). Google's limits: name 30 characters, short description 80, full description 4,000.
 
-## 1. Fiche principale — français (fr-FR, langue par défaut)
+## 1. Main listing: French (fr-FR, default language)
 
-**Nom de l'application**
+**App name**
 
 ```text
 Wikipedia2Book
 ```
 
-**Description courte**
+**Short description**
 
 ```text
 Créez un livre PDF prêt à imprimer à partir de pages Wikipédia, gratuitement.
 ```
 
-**Description complète**
+**Full description**
 
 ```text
 Wikipedia2Book transforme des pages Wikipédia en un vrai livre PDF, prêt à imprimer ou à lire hors ligne.
@@ -38,7 +38,7 @@ Les textes de Wikipédia sont sous licence Creative Commons CC BY-SA 4.0 : vous 
 Wikipedia2Book est un logiciel libre (AGPL-3.0), hébergé par Wikimedia Cloud (Toolforge). Ce n'est pas une application officielle de Wikipédia ni de la Wikimedia Foundation. Code source : https://github.com/gmoulard/wikipedia2book
 ```
 
-## 2. Traduction — anglais (en-US)
+## 2. Translation: English (en-US)
 
 **App name**
 
@@ -72,58 +72,58 @@ Wikipedia texts are under the Creative Commons CC BY-SA 4.0 license: you can pri
 Wikipedia2Book is free software (AGPL-3.0), hosted by Wikimedia Cloud (Toolforge). It is not an official app of Wikipedia or of the Wikimedia Foundation. Source code: https://github.com/gmoulard/wikipedia2book
 ```
 
-## 3. Coordonnées et catégorie
+## 3. Contact details and category
 
-| Champ de la Play Console | Valeur |
+| Play Console field | Value |
 |---|---|
-| Type | Application |
-| Gratuite ou payante | Gratuite (définitif : une application gratuite ne peut plus devenir payante) |
-| Catégorie | Livres et références |
-| Tags | Livres, Éducation, Productivité |
-| Site web | https://wikipedia2book.toolforge.org/ |
-| Adresse e-mail | à renseigner : obligatoire et affichée publiquement sur la fiche |
-| Règles de confidentialité | https://gmoulard.github.io/wikipedia2book/privacy.html |
+| App or game | App |
+| Free or paid | Free (final: a free app can no longer become a paid app) |
+| Category | Books & Reference |
+| Tags | Books, Education, Productivity |
+| Website | https://wikipedia2book.toolforge.org/ |
+| Email address | to fill in: required and shown publicly on the listing |
+| Privacy policy | https://gmoulard.github.io/wikipedia2book/privacy.html |
 
-## 4. Éléments graphiques
+## 4. Graphics
 
-| Élément | Exigence de Google | Source |
+| Item | Google's requirement | Source |
 |---|---|---|
-| Icône | PNG 512 × 512, 1 Mo au plus | `app/static/icon-512.png` |
-| Image de présentation | PNG ou JPEG 1024 × 500 | à créer |
-| Captures d'écran de téléphone | 2 à 8, côté de 320 à 3 840 px, rapport 16:9 ou 9:16 | à prendre dans l'application installée : accueil, champ Sources, Organisation, Édition, PDF obtenu |
+| App icon | PNG 512 × 512, 1 MB at most | `app/static/icon-512.png` |
+| Feature graphic | PNG or JPEG 1024 × 500 | to create |
+| Phone screenshots | 2 to 8, each side from 320 to 3,840 px, 16:9 or 9:16 aspect ratio | to take in the installed application: home page, Sources field, Organization, Editing, resulting PDF |
 
-## 5. Contenu de l'application (questionnaires)
+## 5. App content (questionnaires)
 
-**Accès à l'application** : toutes les fonctionnalités sont disponibles sans restriction (pas de connexion).
+**App access**: all functionality is available without restrictions (no sign-in).
 
-**Annonces** : l'application ne contient pas d'annonces.
+**Ads**: the app does not contain ads.
 
-**Classification du contenu (IARC)** : catégorie « Référence, actualités ou éducation ». Ni violence, ni contenu sexuel, ni langage grossier, ni substances, ni jeux d'argent créés par l'application. Interaction entre utilisateurs : non (rien n'est partagé avec d'autres utilisateurs). L'application permet d'accéder à du contenu web non filtré (Wikipédia et toute page web donnée par l'utilisateur) : répondre oui à la question correspondante si elle est posée.
+**Content rating (IARC)**: category "Reference, News, or Educational". No violence, sexual content, crude language, substances or gambling created by the application. Interaction between users: no (nothing is shared with other users). The application gives access to unfiltered web content (Wikipedia and any web page given by the user): answer yes to the matching question if it is asked.
 
-**Public cible** : 13 ans et plus (l'application ne s'adresse pas spécifiquement aux enfants ; choisir moins de 13 ans soumet à la politique Familles).
+**Target audience**: 13 and over (the application is not aimed specifically at children; if you choose under 13, the Families policy applies).
 
-**Application d'actualités** : non.
+**News apps**: no.
 
-**Applications gouvernementales, financières, de santé** : non.
+**Government apps, financial features, health apps**: no.
 
-**Sécurité des données** (d'après les [règles de confidentialité](privacy.md)) :
+**Data safety** (based on the [privacy policy](privacy.md)):
 
-| Question | Réponse |
+| Question | Answer |
 |---|---|
-| L'application collecte-t-elle ou partage-t-elle des données utilisateur ? | Oui |
-| Données chiffrées en transit ? | Oui (HTTPS seulement) |
-| L'utilisateur peut-il demander la suppression ? | Non applicable : aucune donnée liée à l'utilisateur n'est conservée, tout s'efface de soi-même (mémoire, une minute, 30 jours de statistiques sans donnée identifiante) |
-| Données collectées | Activité dans l'application → « Autre contenu généré par l'utilisateur » (description du livre : titres, textes saisis, adresses données) ; Fichiers et documents → « Fichiers et documents » (images et PDF importés) |
-| Collecte obligatoire ou facultative | Obligatoire (nécessaire pour construire le livre) |
-| Finalités | Fonctionnalités de l'application ; Prévention des fraudes, sécurité et conformité (limitation des abus) |
-| Traitement éphémère | Fichiers et documents : oui. Description du livre : non (gardée en mémoire pour le diagnostic jusqu'au redémarrage) |
-| Données partagées avec des tiers | Non (les téléchargements auprès de Wikimédia ou des adresses données se font à la demande de l'utilisateur, ce que Google ne compte pas comme un partage) |
-| Identifiants de l'appareil | Non déclaré : l'identifiant du navigateur est aléatoire, n'est gardé par le serveur que sous forme d'empreinte pendant une minute et ne sert qu'à limiter les abus |
+| Does the app collect or share user data? | Yes |
+| Is the data encrypted in transit? | Yes (HTTPS only) |
+| Can users request that their data is deleted? | Not applicable: no data linked to the user is kept, everything is erased by itself (memory, one minute, 30 days of statistics without identifying data) |
+| Data collected | App activity → "Other user-generated content" (description of the book: titles, texts entered, addresses given); Files and docs → "Files and docs" (imported images and PDFs) |
+| Is collection required or optional? | Required (needed to build the book) |
+| Purposes | App functionality; Fraud prevention, security, and compliance (limiting abuse) |
+| Ephemeral processing | Files and docs: yes. Description of the book: no (kept in memory for diagnostics until the restart) |
+| Data shared with third parties | No (downloads from Wikimedia or from the addresses given are made at the user's request, which Google does not count as sharing) |
+| Device or other IDs | Not declared: the browser identifier is random, the server keeps it only as a hash for one minute, and it is used only to limit abuse |
 
-## 6. Points d'attention
+## 6. Points to watch
 
-- **Marque « Wikipedia »** : « Wikipedia » est une marque de la Wikimedia Foundation. Google peut refuser une application dont le nom contient une marque tierce (règles sur l'usurpation d'identité et la propriété intellectuelle). La description précise que l'application n'est pas officielle ; en cas de refus, demander une autorisation à la Wikimedia Foundation (trademarks@wikimedia.org) ou renommer l'application sur le Store.
-- **Compte personnel récent** : test fermé avec au moins 12 testeurs pendant 14 jours avant de pouvoir demander l'accès à la production.
-- **Lien site ↔ application** : après la création de l'application, recopier l'empreinte SHA-256 de la clé de signature de l'application (« Intégrité de l'application ») dans `WIKIPEDIA2BOOK_ANDROID_SHA256` du `Procfile` et déployer, sinon une barre d'adresse s'affiche.
+- **"Wikipedia" trademark**: "Wikipedia" is a trademark of the Wikimedia Foundation. Google can refuse an application whose name contains a third-party trademark (rules on impersonation and intellectual property). The description states that the application is not official; if it is refused, ask the Wikimedia Foundation for permission (trademarks@wikimedia.org) or rename the application on the Store.
+- **Recent personal account**: closed test with at least 12 testers for 14 days before you can apply for production access.
+- **Site ↔ application link**: after the application is created, copy the SHA-256 fingerprint of the app signing key ("App integrity") into `WIKIPEDIA2BOOK_ANDROID_SHA256` in the `Procfile` and deploy, otherwise an address bar is shown.
 
 <!-- {% endraw %} -->

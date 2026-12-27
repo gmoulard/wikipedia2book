@@ -1,0 +1,14 @@
+{% assign parts = page.path | split: "." %}<!DOCTYPE html>
+<html lang="{{ parts[1] }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | strip_html }} | {{ site.title }}</title>
+<script>location.replace("{{ parts[0] }}.html?lang={{ parts[1] }}" + location.hash);</script>
+</head>
+<body>
+<main{% if parts[1] == "ar" or parts[1] == "fa" %} dir="rtl"{% endif %}>
+{% include vendor/anchor_headings.html html=content beforeHeading="true" anchorBody="<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><use xlink:href=\"#svg-link\"></use></svg>" anchorClass="anchor-heading" anchorAttrs="aria-labelledby=\"%html_id%\"" %}
+</main>
+</body>
+</html>

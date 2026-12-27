@@ -21,7 +21,7 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 * Generate the book with navigation bookmarks, continuous page numbering and a table of contents.
 * Interface in 20 languages: French, English, Spanish, Portuguese, Italian, German, Dutch, Turkish, Chinese, Japanese, Arabic, Persian, Russian, Polish, Indonesian, Czech, Korean, Vietnamese, Ukrainian and Hungarian (right-to-left for Arabic and Persian). The headings the app adds to the PDF (table of contents, chapters, conclusion, license, bookmarks…) follow the interface language.
 
-* Use it from an AI assistant such as Claude, through the MCP server ([guide](docs/mcp.md)).
+* Use it from an AI assistant such as Claude, through the MCP server ([guide](docs/mcp.en.md)).
 
 ## Paper
 
@@ -125,22 +125,22 @@ wikipedia2book/
 ├── requirements.txt             # Python dependencies
 ├── .claude/skills/              # Git submodule (gmoulard/claude_skills): generic Claude Code procedures code-style, spec-sync, debug-frontend, release, deploy-production
 ├── docs/                        # Documentation site (GitHub Pages source)
-│   ├── FunctionalSpec.fr.md, FunctionalSpec.en.md  # Functional specification (French original, English translation)
+│   ├── FunctionalSpec.fr.md, FunctionalSpec.en.md  # Functional specification (French original, English translation; only English is on the site)
 │   ├── TechnicalSpec.fr.md, TechnicalSpec.en.md    # Technical specification
-│   ├── CHANGELOG.fr.md          # Version history (French)
+│   ├── CHANGELOG.md             # Version history
 │   ├── _config.yml              # Just the Docs theme for the site
 │   ├── benchmark-results.csv    # Every benchmark measurement, for analysis
 │   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, toolforge_interfaces.csv, toolforge_sources.csv, toolforge_books.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
-│   ├── mcp.md                   # Guide of the MCP server (English and French), opened by the home page button
+│   ├── mcp.<lang>.md            # Guide of the MCP server in the 20 interface languages, opened by the home page button (English is the reference)
 │   ├── privacy.md               # Privacy policy (website, Android and iOS apps)
 │   ├── play-store.md            # Google Play listing texts and questionnaire answers
 │   ├── app-store.md             # App Store listing texts and questionnaire answers
 │   ├── helpSearch.<lang>.md  # User guide for the source field in the 20 interface languages (French is the reference)
-│   ├── tests-manuels.md  # Manual tests of the source field, browser and API (in French)
-│   ├── testLimitetoolforge.md   # Limit test results on Toolforge, by version (French)
-│   └── _includes/head_custom.html  # Mermaid rendering and statistics chart on the site
+│   ├── tests-manuels.md  # Manual tests of the source field, browser and API
+│   ├── testLimitetoolforge.md   # Limit test results on Toolforge, by version
+│   └── _includes/head_custom.html  # Mermaid rendering, statistics chart and language selector on the site
 ├── CODE_OF_CONDUCT.md
 └── LICENSE                      # GNU AGPL v3.0
 ```
