@@ -125,5 +125,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.23.2  | 2026-12-13 | GMoulard  | iOS application for the App Store, prepared: the PDF and the saved book open in Files, Books or iOS printing; the home page no longer offers to install the application there. |
 | 1.24.0  | 2026-12-17 | GMoulard  | Editing step in two modes: "Simple", the default, shows only the title, the subtitle, the author, the cover note and the table of contents, with a summary of the other settings and "Restore the defaults"; "Extended" arranges the other settings in four collapsible blocks (cover, texts and added pages, last page, paper and margins). Cover preview next to the settings. |
 | 1.25.0  | 2026-12-27 | TMoulard  | Home page: "Use with an AI assistant (MCP)" button, in the 20 languages, to the [guide](mcp.en.md) of the new MCP server (`/mcp`): Claude or another assistant searches for pages, organizes the book and gives a link to the PDF, through a single address and without installation. API: `POST /api/pdf/link` returns a link that contains the whole book, `GET /api/pdf/from-link` generates its PDF. |
+| 1.25.1  | 2026-12-27 | TMoulard  | Home page: the sentence under the "Use with an AI assistant (MCP)" button is removed; the button stays. |
 
 End of the document
