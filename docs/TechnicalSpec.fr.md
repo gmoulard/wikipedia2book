@@ -777,6 +777,8 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.22.0 | 2026-12-11 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.23.0 | 2026-12-11 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.23.1 | 2026-12-13 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.25.0 | 2026-12-27 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.25.1 | 2026-12-27 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -818,6 +820,8 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Passage du 2026-12-11 dans le workflow, version 1.22.0 (commit `b5e1d3f` : couverture, licence et dernière page désactivables, page blanche pour un nombre pair de pages avec une dernière page), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 12 à 23 % sous la référence ; `livre-reference-images` compte 108 pages au lieu de 107 (page blanche ajoutée avant sa dernière page) ; les écarts du temps total (+175 % pour 50 pages, +186 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
   * Passage du 2026-12-11 dans le workflow, version 1.23.0 (commit `cd3a391` : versions PDF des livres de Wikilivres intégrées au livre), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 0 à 14 % au-dessus de la référence ; les écarts du temps total (+186 % pour 50 pages, +206 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
   * Passage du 2026-12-13 dans le workflow, version 1.23.1 (commit `e2d11d5` : empreinte de la clé de signature Android dans `assetlinks.json`), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 22 à 26 % sous la référence ; les écarts du temps total (+20 % pour 200 pages, +22 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
+  * Passage du 2026-12-27 dans le workflow, version 1.25.0 (commit `75a49c6` : serveur MCP), niveau maximal : `ok` sur les huit scénarios, temps *application par page* de 14 à 25 % sous la référence ; les écarts du temps total (jusqu'à +217 % pour 200 pages) viennent du téléchargement chez Wikipédia.
+  * Passage du 2026-12-27 dans le workflow, version 1.25.1 (commit `fd0fd95` : phrase retirée de la page d'accueil), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 19 à 23 % sous la référence ; les écarts du temps total (+21 % pour 200 pages, +29 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
 
 ### 1.12 Test aux limites
 
