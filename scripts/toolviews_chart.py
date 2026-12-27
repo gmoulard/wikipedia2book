@@ -82,13 +82,11 @@ def hourly_section(hourly):
     first = max(end - timedelta(hours=HOURLY_HOURS - 1), datetime.strptime(min(totals), HOUR))
     hours = [first + timedelta(hours=i) for i in range((end - first) // timedelta(hours=1) + 1)]
     return [
-        f"### Hourly hits / Hits par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
+        f"### Hourly hits (UTC, last {HOURLY_HOURS} hours)",
         "Source: Toolforge webservice logs, read every day and just before each deployment, since they are "
         "erased at each restart. Every request seen by the application counts, static files included; "
-        "an hour whose logs were lost before being read shows 0.",
-        "Source : journaux du webservice Toolforge, relevés chaque jour et juste avant chaque déploiement. "
-        "Une heure dont les journaux ont été perdus avant d'être relevés vaut 0. "
-        "À l'ouverture de la page, les heures plus récentes sont ajoutées en direct depuis l'application.",
+        "an hour whose logs were lost before being read shows 0. "
+        "When the page opens, more recent hours are added live from the application.",
         f"<div id=\"hourly-data\" hidden data-hours='{json.dumps(dict(sorted(totals.items())), separators=(',', ':'))}'></div>",
         xychart(
             f"Hourly hits (UTC) {hours[0]:%d/%m %Hh} - {hours[-1]:%d/%m %Hh}",
@@ -109,9 +107,8 @@ def hourly_generations_section(generations):
     first = max(end - timedelta(hours=HOURLY_HOURS - 1), datetime.strptime(min(totals), HOUR))
     hours = [first + timedelta(hours=i) for i in range((end - first) // timedelta(hours=1) + 1)]
     return [
-        f"### Hourly PDF generations / Générations de PDF par heure (UTC, last {HOURLY_HOURS} hours / {HOURLY_HOURS} dernières heures)",
+        f"### Hourly PDF generations (UTC, last {HOURLY_HOURS} hours)",
         "Finished, failed and abandoned generations together, from the same Toolforge logs as the daily chart.",
-        "Générations terminées, en erreur et abandonnées ensemble, d'après les mêmes journaux que le graphique par jour.",
         xychart(
             f"Hourly generations (UTC) {hours[0]:%d/%m %Hh} - {hours[-1]:%d/%m %Hh}",
             hour_labels(hours),
@@ -138,12 +135,10 @@ def generations_section(generations):
     days = [(first + timedelta(days=i)).isoformat() for i in range((last - first).days + 1)][-DAILY_DAYS:]
     totals = {status: sum(day[status] for day in daily.values()) for status in ("done", "error", "aborted")}
     return [
-        f"### Daily PDF generations / Générations de PDF par jour ({len(days)} days)",
+        f"### Daily PDF generations ({len(days)} days)",
         f"Since {first}: **{sum(totals.values())}** generations, {totals['done']} finished, "
-        f"{totals['error']} with an error, {totals['aborted']} abandoned. A book in volumes counts one generation per volume.",
-        f"Depuis le {first:%d/%m/%Y} : **{sum(totals.values())}** générations, {totals['done']} terminées, "
-        f"{totals['error']} en erreur, {totals['aborted']} abandonnées. Un livre en volumes compte une génération par volume. "
-        "Source : journaux du webservice Toolforge, relevés comme les hits par heure.",
+        f"{totals['error']} with an error, {totals['aborted']} abandoned. A book in volumes counts one generation per volume. "
+        "Source: Toolforge webservice logs, read like the hourly hits.",
         xychart(
             f"Daily generations {date.fromisoformat(days[0]):%d/%m/%Y} - {date.fromisoformat(days[-1]):%d/%m/%Y}",
             day_labels([date.fromisoformat(day) for day in days]),
@@ -177,7 +172,7 @@ def language_table(languages, start, last):
     if not total:
         return []
     rows = [
-        "| Language / Langue | Pages | Share / Part | Last 7 days / 7 derniers jours | Active days / Jours actifs | Pages per active day / Pages par jour actif | First day / Premier jour | Last day / Dernier jour |",
+        "| Language | Pages | Share | Last 7 days | Active days | Pages per active day | First day | Last day |",
         "|---|--:|--:|--:|--:|--:|---|---|",
     ]
     for language, count in sorted(pages.items(), key=lambda item: (-item[1], item[0])):
@@ -187,9 +182,8 @@ def language_table(languages, start, last):
             f"{date.fromisoformat(active[0]):%d/%m/%Y} | {date.fromisoformat(active[-1]):%d/%m/%Y} |"
         )
     return [
-        f"### Statistics by language / Statistiques par langue ({(last - date.fromisoformat(start)).days + 1} days / jours)",
-        f"{len(pages)} languages / langues. Share of the pages, pages of the last {LANGUAGE_RECENT_DAYS} days, days with at least one page, average pages on those days, first and last day seen.",
-        f"Part des pages, pages des {LANGUAGE_RECENT_DAYS} derniers jours, jours avec au moins une page, moyenne de pages ces jours-là, premier et dernier jour vus.",
+        f"### Statistics by language ({(last - date.fromisoformat(start)).days + 1} days)",
+        f"{len(pages)} languages. Share of the pages, pages of the last {LANGUAGE_RECENT_DAYS} days, days with at least one page, average pages on those days, first and last day seen.",
         "\n".join(rows),
     ]
 
@@ -209,7 +203,7 @@ def period_spans(hours):
     )
 
 
-def period_charts(title, title_fr, totals, unit, color):
+def period_charts(title, totals, unit, color):
     totals = {hour: value for hour, value in totals.items() if value}
     if not totals:
         return []
@@ -219,11 +213,11 @@ def period_charts(title, title_fr, totals, unit, color):
         daily[hour[:10]] += value
         monthly[hour[:7]] += value
     return [
-        f"### {title} per hour / {title_fr} par heure (UTC, last {len(hours)} hours / {len(hours)} dernières heures)",
+        f"### {title} per hour (UTC, last {len(hours)} hours)",
         xychart(f"{title} per hour (UTC) {hours[0]:%d/%m %Hh} - {hours[-1]:%d/%m %Hh}", hour_labels(hours), [totals.get(hour.strftime(HOUR), 0) for hour in hours], 1000, unit, color),
-        f"### {title} per day / {title_fr} par jour ({len(days)} days / jours)",
+        f"### {title} per day ({len(days)} days)",
         xychart(f"{title} per day {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", day_labels(days), [daily.get(day.isoformat(), 0) for day in days], 1000, unit, color),
-        f"### {title} per month / {title_fr} par mois ({len(months)} months / mois)",
+        f"### {title} per month ({len(months)} months)",
         xychart(f"{title} per month", months, [monthly.get(month, 0) for month in months], 700, unit, color),
     ]
 
@@ -236,7 +230,7 @@ def _collapsed(summary, table):
     return f'<details markdown="1">\n<summary>{summary}</summary>\n\n{table}\n\n</details>'
 
 
-def period_tables(title, title_fr, values, label=str):
+def period_tables(title, values, label=str):
     values = {key: value for key, value in values.items() if value}
     if not values:
         return []
@@ -245,7 +239,7 @@ def period_tables(title, title_fr, values, label=str):
         totals[category] += value
     ranking = [category for category, _ in sorted(totals.items(), key=lambda item: (-item[1], item[0]))]
     shown, others = ranking[:PERIOD_COLUMNS], set(ranking[PERIOD_COLUMNS:])
-    header = ["Period / Période", "Total", *(label(category) for category in shown), *(["other / autres"] if others else [])]
+    header = ["Period", "Total", *(label(category) for category in shown), *(["other"] if others else [])]
     hours, days, months = period_spans({hour for hour, _ in values})
     grouped = {"hour": defaultdict(lambda: defaultdict(int)), "day": defaultdict(lambda: defaultdict(int)), "month": defaultdict(lambda: defaultdict(int))}
     for (hour, category), value in values.items():
@@ -260,9 +254,9 @@ def period_tables(title, title_fr, values, label=str):
         ]
 
     return [
-        f"### {title} per hour, day and month / {title_fr} par heure, par jour et par mois",
-        _collapsed(f"Per hour (UTC, last {len(hours)} hours) / Par heure (UTC, {len(hours)} dernières heures)", _table(header, rows("hour", [hour.strftime(HOUR) for hour in hours]))),
-        _collapsed(f"Per day ({len(days)} days) / Par jour ({len(days)} jours)", _table(header, rows("day", [day.isoformat() for day in days]))),
+        f"### {title} per hour, day and month",
+        _collapsed(f"Per hour (UTC, last {len(hours)} hours)", _table(header, rows("hour", [hour.strftime(HOUR) for hour in hours]))),
+        _collapsed(f"Per day ({len(days)} days)", _table(header, rows("day", [day.isoformat() for day in days]))),
         _table(header, rows("month", months)),
     ]
 
@@ -316,16 +310,13 @@ def languages_sections(languages):
         shown.append(("other", other))
     total = sum(recent.values())
     return [
-        f"### Pages by language / Pages par langue ({len(days)} days / jours)",
+        f"### Pages by language ({len(days)} days)",
         f"{total} pages of Wikimedia articles in finished books since {days[0]}, by language of the article (PDF pages as downloaded, before any change of format). "
-        "Imported files are not counted.",
-        f"{total} pages d'articles Wikimédia dans les livres terminés depuis le {days[0]:%d/%m/%Y}, par langue de l'article (pages des PDF téléchargés, avant la mise au format). "
-        "Les fichiers importés ne sont pas comptés. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge, "
-        "relevés comme les hits par heure.",
+        "Imported files are not counted. Source: addresses of the downloaded pages in the generation logs of the Toolforge disk, read like the hourly hits.",
         xychart(f"Pages by language {days[0]:%d/%m/%Y} - {days[-1]:%d/%m/%Y}", [language for language, _ in shown], [pages for _, pages in shown], 1000, "Pages", PAGES_COLOR),
         *language_table(languages, start, last),
-        *period_charts("Pages in generated books", "Pages des livres générés", {hour: pages for hour, pages in hourly_pages.items() if hour >= start}, "Pages", PAGES_COLOR),
-        *period_tables("Pages by language", "Pages par langue", {(hour, language): pages for (hour, _, language), pages in _summed(languages).items() if hour >= start}),
+        *period_charts("Pages in generated books", {hour: pages for hour, pages in hourly_pages.items() if hour >= start}, "Pages", PAGES_COLOR),
+        *period_tables("Pages by language", {(hour, language): pages for (hour, _, language), pages in _summed(languages).items() if hour >= start}),
     ]
 
 
@@ -349,21 +340,20 @@ def interfaces_section(interfaces):
     first = min(min(active) for active in days.values())
     ranking = sorted(generations.items(), key=lambda item: (-item[1], item[0]))
     rows = [
-        "| Interface / Interface | Generations / Générations | Share / Part | Pages of articles and documents / Pages d'articles et de documents | Pages per generation / Pages par génération | Active days / Jours actifs |",
+        "| Interface | Generations | Share | Pages of articles and documents | Pages per generation | Active days |",
         "|---|--:|--:|--:|--:|--:|",
     ]
     for language, count in ranking:
         rows.append(f"| {language} | {count} | {share(count, total)} | {pages[language]} | {round(pages[language] / count)} | {len(days[language])} |")
     span = (last - date.fromisoformat(first)).days + 1
     return [
-        f"### Interface language / Langue de l'interface ({span} days / jours)",
-        f"{total} finished books since {first}, by language of the interface used to generate them. Pages: articles and documents of those books (Wikimedia, Commons, other sites, imported files), before the cover, table of contents and licence.",
-        f"{total} livres terminés depuis le {date.fromisoformat(first):%d/%m/%Y}, par langue de l'interface utilisée pour les générer. Pages : articles et documents de ces livres (Wikimédia, Commons, autres sites, fichiers importés), sans la couverture, la table des matières ni la licence. "
-        "Source : langue de chaque génération dans les journaux de génération du disque de Toolforge.",
+        f"### Interface language ({span} days)",
+        f"{total} finished books since {first}, by language of the interface used to generate them. Pages: articles and documents of those books (Wikimedia, Commons, other sites, imported files), before the cover, table of contents and license. "
+        "Source: language of each generation in the generation logs of the Toolforge disk.",
         xychart(f"Generations by interface language {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [language for language, _ in ranking[:LANGUAGE_BARS]], [count for _, count in ranking[:LANGUAGE_BARS]], 1000, "Generations", PDF_COLOR),
         "\n".join(rows),
         *period_tables(
-            "Generations by interface language", "Générations par langue de l'interface",
+            "Generations by interface language",
             {(hour, language): count for (hour, _, language), (count, _) in _summed_pairs(interfaces).items() if hour[:10] >= start},
         ),
     ]
@@ -371,7 +361,7 @@ def interfaces_section(interfaces):
 
 SOURCE_NAMES = {
     "wikipedia": "Wikipedia", "wikisource": "Wikisource", "wikibooks": "Wikibooks", "wikivoyage": "Wikivoyage", "wikiversity": "Wikiversity",
-    "wikiquote": "Wikiquote", "wiktionary": "Wiktionary", "wikinews": "Wikinews", "commons": "Commons", "web": "Web", "file": "File / Fichier",
+    "wikiquote": "Wikiquote", "wiktionary": "Wiktionary", "wikinews": "Wikinews", "commons": "Commons", "web": "Web", "file": "File",
 }
 SOURCE_ROWS = 40
 
@@ -400,67 +390,66 @@ def sources_section(sources):
         return []
     sites = sorted(by_site.items(), key=lambda item: (-item[1][0], item[0]))
     site_rows = [
-        "| Site | URLs / Adresses | Share / Part | Pages | Languages / Langues |",
+        "| Site | URLs | Share | Pages | Languages |",
         "|---|--:|--:|--:|--:|",
         *(f"| {SOURCE_NAMES[project]} | {urls} | {share(urls, total)} | {pages} | {len(languages[project]) or '-'} |" for project, (urls, pages) in sites),
     ]
     ranking = sorted(detail.items(), key=lambda item: (-item[1][0], item[0]))
     detail_rows = [
-        "| Site | Language / Langue | URLs / Adresses | Share / Part | Pages |",
+        "| Site | Language | URLs | Share | Pages |",
         "|---|---|--:|--:|--:|",
         *(f"| {SOURCE_NAMES[project]} | {language} | {urls} | {share(urls, total)} | {pages} |" for (project, language), (urls, pages) in ranking[:SOURCE_ROWS]),
     ]
     rest = ranking[SOURCE_ROWS:]
     if rest:
         rest_urls = sum(urls for _, (urls, _) in rest)
-        detail_rows.append(f"| other / autres | {len(rest)} | {rest_urls} | {share(rest_urls, total)} | {sum(pages for _, (_, pages) in rest)} |")
+        detail_rows.append(f"| other | {len(rest)} | {rest_urls} | {share(rest_urls, total)} | {sum(pages for _, (_, pages) in rest)} |")
     span = (last - date.fromisoformat(first)).days + 1
     return [
-        f"### Sources by site / Provenance par site ({span} days / jours)",
+        f"### Sources by site ({span} days)",
         f"{total} URLs used in finished books since {first}: each Wikimedia article, each document given by its address (Commons or another web site) and each imported file counts once per book. "
-        "Pages: PDF pages of these sources, before any change of format.",
-        f"{total} adresses utilisées dans les livres terminés depuis le {date.fromisoformat(first):%d/%m/%Y} : chaque article Wikimédia, chaque document donné par son adresse (Commons ou autre site web) et chaque fichier importé compte une fois par livre. "
-        "Pages : pages des PDF de ces sources, avant la mise au format. Source : adresses des pages téléchargées dans les journaux de génération du disque de Toolforge ; seul le type de site est gardé, jamais l'adresse.",
-        xychart(f"URLs by site {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [SOURCE_NAMES[project].split(" /")[0] for project, _ in sites], [urls for _, (urls, _) in sites], 1000, "URLs", PAGES_COLOR),
+        "Pages: PDF pages of these sources, before any change of format. "
+        "Source: addresses of the downloaded pages in the generation logs of the Toolforge disk; only the type of site is kept, never the address.",
+        xychart(f"URLs by site {date.fromisoformat(first):%d/%m/%Y} - {last:%d/%m/%Y}", [SOURCE_NAMES[project] for project, _ in sites], [urls for _, (urls, _) in sites], 1000, "URLs", PAGES_COLOR),
         "\n".join(site_rows),
-        f"### Sources by site and language / Provenance par site et par langue ({span} days / jours)",
+        f"### Sources by site and language ({span} days)",
         "\n".join(detail_rows),
-        *period_charts("URLs", "Adresses", _hour_totals(sources, start), "URLs", PAGES_COLOR),
+        *period_charts("URLs", _hour_totals(sources, start), "URLs", PAGES_COLOR),
         *period_tables(
-            "URLs by site", "Adresses par site",
+            "URLs by site",
             {(hour, project): urls for (hour, _, project), (urls, _) in _summed_pairs({(hour, pod, project): value for (hour, pod, project, _), value in _summed_pairs(sources).items()}).items() if hour[:10] >= start},
-            lambda project: SOURCE_NAMES[project].split(" /")[0],
+            SOURCE_NAMES.get,
         ),
     ]
 
 
 PAGE_BUCKETS = [(1, 50), (51, 100), (101, 200), (201, 500), (501, 1000), (1001, 2000), (2001, None)]
 FEATURE_NAMES = {
-    "cover_image": "Cover image / Image de couverture",
-    "back_image": "Back image / Image de dernière page",
-    "cover_color": "Cover colour / Couleur de couverture",
-    "back_color": "Back colour / Couleur de dernière page",
-    "cover_font": "Cover font / Police de couverture",
-    "no_cover_logo": "No cover logo / Sans logo de couverture",
-    "back_logo": "Back logo / Logo de dernière page",
-    "subtitle": "Subtitle / Sous-titre",
-    "author": "Author / Auteur",
+    "cover_image": "Cover image",
+    "back_image": "Back image",
+    "cover_color": "Cover color",
+    "back_color": "Back color",
+    "cover_font": "Cover font",
+    "no_cover_logo": "No cover logo",
+    "back_logo": "Back logo",
+    "subtitle": "Subtitle",
+    "author": "Author",
     "introduction": "Introduction",
     "conclusion": "Conclusion",
-    "chapters": "Chapters / Chapitres",
-    "chapter_description": "Chapter description / Description de chapitre",
-    "subchapters": "Sub-chapters / Sous-chapitres",
-    "no_toc": "No table of contents / Sans table des matières",
-    "toc_end": "Table of contents at the end / Table des matières à la fin",
-    "no_page_numbers": "No page numbers / Sans numéros de page",
-    "landscape": "Landscape / Paysage",
-    "custom_format": "Custom format / Format personnalisé",
-    "margins": "Custom margins / Marges modifiées",
-    "binding": "Binding margin / Marge de reliure",
+    "chapters": "Chapters",
+    "chapter_description": "Chapter description",
+    "subchapters": "Sub-chapters",
+    "no_toc": "No table of contents",
+    "toc_end": "Table of contents at the end",
+    "no_page_numbers": "No page numbers",
+    "landscape": "Landscape",
+    "custom_format": "Custom format",
+    "margins": "Custom margins",
+    "binding": "Binding margin",
     "volumes": "Volumes",
-    "documents": "Imported documents / Documents importés",
-    "document_url": "Documents by address / Documents par adresse",
-    "exploration": "Exploration of linked articles / Exploration des articles liés",
+    "documents": "Imported documents",
+    "document_url": "Documents by address",
+    "exploration": "Exploration of linked articles",
 }
 
 
@@ -483,7 +472,7 @@ def books_section(books):
     articles = [int(row["articles"]) for row in rows]
     buckets = [sum(1 for count in pages if count >= low and (high is None or count <= high)) for low, high in PAGE_BUCKETS]
     summary = [
-        "| | Books / Livres | Median / Médiane | Mean / Moyenne | Min | Max | Total |",
+        "| | Books | Median | Mean | Min | Max | Total |",
         "|---|--:|--:|--:|--:|--:|--:|",
         f"| Pages | {len(rows)} | {median(pages)} | {round(sum(pages) / len(pages))} | {min(pages)} | {max(pages)} | {sum(pages)} |",
         f"| Articles | {len(rows)} | {median(articles)} | {round(sum(articles) / len(articles))} | {min(articles)} | {max(articles)} | {sum(articles)} |",
@@ -494,31 +483,29 @@ def books_section(books):
             formats[f"{row['format']} {row['orientation']}" if row["orientation"] != "-" else row["format"]] += 1
     known = [row for row in rows if row["features"] != "?"]
     parts = [
-        f"### Pages per book / Pages par livre ({len(rows)} books / livres)",
-        f"Finished books since {first}; a book in volumes counts once per volume. Pages: the whole book (cover, table of contents, chapters, articles, licence).",
-        f"Livres terminés depuis le {first:%d/%m/%Y} ; un livre en volumes compte une fois par volume. Pages : le livre entier (couverture, table des matières, chapitres, articles, licence). "
-        "Source : journaux de génération du disque de Toolforge.",
+        f"### Pages per book ({len(rows)} books)",
+        f"Finished books since {first}; a book in volumes counts once per volume. Pages: the whole book (cover, table of contents, chapters, articles, license). "
+        "Source: generation logs of the Toolforge disk.",
         "\n".join(summary),
         xychart(f"Books by number of pages {first:%d/%m/%Y} - {last:%d/%m/%Y}", [bucket_label(low, high) for low, high in PAGE_BUCKETS], buckets, 1000, "Books", PDF_COLOR),
     ]
     if formats:
         total = sum(formats.values())
         parts += [
-            "### Page format / Format de page",
-            "\n".join(["| Format | Books / Livres | Share / Part |", "|---|--:|--:|", *(f"| {name} | {count} | {share(count, total)} |" for name, count in sorted(formats.items(), key=lambda item: (-item[1], item[0])))]),
+            "### Page format",
+            "\n".join(["| Format | Books | Share |", "|---|--:|--:|", *(f"| {name} | {count} | {share(count, total)} |" for name, count in sorted(formats.items(), key=lambda item: (-item[1], item[0])))]),
         ]
     if known:
         used = defaultdict(int)
         for row in known:
             for feature in row["features"].split("+"):
                 used[feature] += 1
-        table = ["| Feature / Fonction | Books / Livres | Share / Part |", "|---|--:|--:|"]
+        table = ["| Feature | Books | Share |", "|---|--:|--:|"]
         for feature, name in sorted(FEATURE_NAMES.items(), key=lambda item: (-used[item[0]], item[1])):
             table.append(f"| {name} | {used[feature]} | {share(used[feature], len(known))} |")
         parts += [
-            f"### Features used / Fonctions utilisées ({len(known)} books / livres)",
+            f"### Features used ({len(known)} books)",
             f"Share of the finished books whose request is kept on the Toolforge disk ({len(known)} of {len(rows)}) that use each feature. Only yes/no is read from the request, never a title or a text.",
-            f"Part des livres terminés dont la demande est gardée sur le disque de Toolforge ({len(known)} sur {len(rows)}) qui utilisent chaque fonction. Seul oui/non est lu dans la demande, jamais un titre ni un texte.",
             "\n".join(table),
         ]
         months = sorted({row["hour"][:7] for row in known})
@@ -528,8 +515,8 @@ def books_section(books):
             for feature, name in sorted(FEATURE_NAMES.items(), key=lambda item: (-used[item[0]], item[1]))
         ]
         parts += [
-            "### Features used per month / Fonctions utilisées par mois",
-            _table(["Feature / Fonction", *(f"{month} ({len(monthly[month])})" for month in months)], table),
+            "### Features used per month",
+            _table(["Feature", *(f"{month} ({len(monthly[month])})" for month in months)], table),
         ]
     parts += repeated_section(known)
     parts += book_period_tables(rows)
@@ -545,10 +532,9 @@ def repeated_section(known):
         return []
     table = [[label, sum(1 for delay in delays if delay >= low and (high is None or delay <= high))] for low, high, label in REPEAT_BUCKETS]
     return [
-        f"### Repeated generations / Générations répétées ({len(delays)} of {len(known)} books / livres)",
+        f"### Repeated generations ({len(delays)} of {len(known)} books)",
         "Finished books whose request is identical to the one of the previous generation of the same server process, by time between the two starts.",
-        "Livres terminés dont la demande est identique à celle de la génération précédente du même processus serveur, par écart entre les deux débuts.",
-        _table(["Time between starts / Écart entre les débuts", "Books / Livres"], table),
+        _table(["Time between starts", "Books"], table),
     ]
 
 
@@ -558,7 +544,7 @@ def book_period_tables(rows):
     for row in rows:
         for name, period in (("hour", row["hour"]), ("day", row["hour"][:10]), ("month", row["hour"][:7])):
             grouped[name][period].append(row)
-    header = ["Period / Période", "Books / Livres", "Pages", "Median pages / Pages médiane", "Mean pages / Pages moyenne", "Max pages", "Articles"]
+    header = ["Period", "Books", "Pages", "Median pages", "Mean pages", "Max pages", "Articles"]
 
     def table(name, periods):
         lines = []
@@ -572,10 +558,10 @@ def book_period_tables(rows):
     for row in rows:
         totals[row["hour"]] += int(row["pages"])
     return [
-        *period_charts("Pages of finished books", "Pages des livres terminés", totals, "Pages", PDF_COLOR),
-        "### Books per hour, day and month / Livres par heure, par jour et par mois",
-        _collapsed(f"Per hour (UTC, last {len(hours)} hours) / Par heure (UTC, {len(hours)} dernières heures)", table("hour", [hour.strftime(HOUR) for hour in hours])),
-        _collapsed(f"Per day ({len(days)} days) / Par jour ({len(days)} jours)", table("day", [day.isoformat() for day in days])),
+        *period_charts("Pages of finished books", totals, "Pages", PDF_COLOR),
+        "### Books per hour, day and month",
+        _collapsed(f"Per hour (UTC, last {len(hours)} hours)", table("hour", [hour.strftime(HOUR) for hour in hours])),
+        _collapsed(f"Per day ({len(days)} days)", table("day", [day.isoformat() for day in days])),
         table("month", months),
     ]
 
@@ -594,7 +580,7 @@ def monthly_generations_section(generations):
         return []
     months = _months(min(monthly), max(monthly))
     return [
-        f"### Monthly PDF generations / Générations de PDF par mois ({len(months)} months / mois)",
+        f"### Monthly PDF generations ({len(months)} months)",
         xychart("Monthly PDF generations", months, [monthly.get(month, 0) for month in months], 700, "Generations", PDF_COLOR),
     ]
 
@@ -614,27 +600,26 @@ def build_page(rows, hourly=None, generations=None, languages=None, interfaces=N
         monthly[day[:7]] += hits[day]
     months = _months(min(monthly), max(monthly))
     return "\n\n".join([
-        "# Usage statistics / Statistiques d'utilisation\n{: .no_toc }",
-        '<details open markdown="block">\n<summary>Contents / Sommaire</summary>\n{: .text-delta }\n- TOC\n{:toc}\n</details>',
-        *section("1. PDF generations / Générations de PDF", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
-        "## 2. Languages / Langues",
-        *([*languages_sections(languages or {}), *interfaces_section(interfaces or {}), *sources_section(sources or {})] or ["No data yet. / Pas encore de données."]),
-        "## 3. Books / Livres",
-        *(books_section(books or {}) or ["No data yet. / Pas encore de données."]),
+        "# Usage statistics\n{: .no_toc }",
+        '<details open markdown="block">\n<summary>Contents</summary>\n{: .text-delta }\n- TOC\n{:toc}\n</details>',
+        *section("1. PDF generations", [*hourly_generations_section(generations or {}), *generations_section(generations or {}), *monthly_generations_section(generations or {})]),
+        "## 2. Languages",
+        *([*languages_sections(languages or {}), *interfaces_section(interfaces or {}), *sources_section(sources or {})] or ["No data yet."]),
+        "## 3. Books",
+        *(books_section(books or {}) or ["No data yet."]),
         "## 4. Hits",
         f"Wikipedia2Book on Toolforge, {days[0]} → {days[-1]}: **{sum(hits.values())}** hits.",
         "Source: [Toolviews](https://toolviews.toolforge.org/), updated daily "
         f"([toolviews.csv]({SOURCE})). Hits are HTTP requests, not people (page, static files, API calls).",
-        "Les hits sont des requêtes HTTP, pas des personnes. Mise à jour quotidienne.",
         *hourly_section(hourly or {}),
-        f"### Daily hits / Hits par jour ({len(recent)} days)",
+        f"### Daily hits ({len(recent)} days)",
         xychart(
             f"Daily hits {date.fromisoformat(recent[0]):%d/%m/%Y} - {date.fromisoformat(recent[-1]):%d/%m/%Y}",
             day_labels([date.fromisoformat(day) for day in recent]),
             [hits[day] for day in recent],
             1000,
         ),
-        f"### Monthly hits / Hits par mois ({len(months)} months / mois)",
+        f"### Monthly hits ({len(months)} months)",
         xychart("Monthly hits", months, [monthly.get(month, 0) for month in months], 700),
     ]) + "\n"
 
