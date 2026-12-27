@@ -133,7 +133,7 @@ class McpServerTest(unittest.IsolatedAsyncioTestCase):
     async def test_book_saved_from_the_website(self):
         book = self.folder / "livre.json"
         article = {"title": "Chat", "language": "fr", "url": "https://fr.wikipedia.org/wiki/Chat", "selected": True}
-        book.write_text(json.dumps({"format": "wikipedia2book-workspace", "version": 1, "projects": [{"name": "Animaux", "main_articles": [article]}]}), encoding="utf-8")
+        book.write_text(json.dumps({"format": "wikipedia2book-workspace", "version": 1, "projects": [{"name": "Animaux", "book_title": "Animaux", "main_articles": [article]}]}), encoding="utf-8")
         self.assertIn("Animaux.pdf", await self.call("create_pdf_from_json_body", language="fr", body_file=str(book)))
 
     async def test_refused_calls(self):
