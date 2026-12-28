@@ -12,7 +12,7 @@ Wikipedia pages in French and English, pages of edelvoilier.org, Edel 4 on the c
 
 ## Les bateaux Edel, with the old website
 
-Same book, plus the 2016 archive of the old Edel website (that page has not been tested).
+Same book, plus the 2016 archive of the old Edel website. "Generate the PDF" currently fails for this book: the server could not connect to web.archive.org (tested on 28 December 2026).
 
 - [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-bateaux-Edel-avec-archive.json)
 - [Open in Wikipedia2Book](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-bateaux-Edel-avec-archive.json)
