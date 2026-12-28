@@ -780,6 +780,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.23.1 | 2026-12-13 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.25.0 | 2026-12-27 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.25.1 | 2026-12-27 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+  | 1.25.2 | 2026-12-28 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -823,6 +824,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Run of 2026-12-13 in the workflow, version 1.23.1 (commit `e2d11d5`: Android signing key fingerprint in `assetlinks.json`), minimum level before going to production on Toolforge: `ok` on the three scenarios, *application per page* time 22 to 26% below the reference; the total time gaps (+20% for 200 pages, +22% for the reference book) come from the download from Wikipedia.
   * Run of 2026-12-27 in the workflow, version 1.25.0 (commit `75a49c6`: MCP server), maximum level: `ok` on the eight scenarios, *application per page* time 14 to 25% below the reference; the total time gaps (up to +217% for 200 pages) come from the download from Wikipedia.
   * Run of 2026-12-27 in the workflow, version 1.25.1 (commit `fd0fd95`: sentence removed from the home page), minimum level before going to production on Toolforge: `ok` on the three scenarios, *application per page* time 19 to 23% below the reference; the total time gaps (+21% for 200 pages, +29% for the reference book) come from the download from Wikipedia.
+  * Run of 2026-12-28 in the workflow, version 1.25.2 (commit `8b1a797`: MCP server use statistic), minimum level before going to production on Toolforge: `ok` on the three scenarios, *application per page* time 5 to 7% above the reference; the total time gaps (−41 to +61%) come from the download from Wikipedia.
 
 ### 1.12 Limit test
 
