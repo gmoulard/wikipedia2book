@@ -1,360 +1,476 @@
 {
- "format": "wikipedia2book-workspace",
- "version": 1,
- "projects": [
-  {
-   "id": "59513080-dc39-5aa9-ab07-8ffb18dd4d4e",
-   "name": "Les bateaux Edel",
-   "book_title": "Les bateaux Edel",
-   "book_subtitle": "Le chantier et les voiliers Edel",
-   "main_articles": [
+  "format": "wikipedia2book-workspace",
+  "version": 1,
+  "saved_at": "2026-12-28T12:23:37.262Z",
+  "projects": [
     {
-     "page_id": null,
-     "title": "Edel (constructeur)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Edel_(constructeur)",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Grand Large (voilier)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Grand_Large_(voilier)",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 2",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Edel_2",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 3",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Edel_3",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 4",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Edel_4",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 5",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Edel_5",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 6",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Edel_6",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 540",
-     "language": "en",
-     "site": "wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Edel_540",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 665",
-     "language": "en",
-     "site": "wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Edel_665",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
-    },
-    {
-     "page_id": null,
-     "title": "Edel 820",
-     "language": "en",
-     "site": "wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Edel_820",
-     "summary": "",
-     "origin_title": null,
-     "depth": 0,
-     "selected": true
+      "main_articles": [
+        {
+          "page_id": null,
+          "title": "Edel (constructeur)",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Edel_(constructeur)",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Grand Large (voilier)",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Grand_Large_(voilier)",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 2",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Edel_2",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 3",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Edel_3",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 4",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Edel_4",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 5",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Edel_5",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 6",
+          "language": "fr",
+          "site": "wikipedia",
+          "url": "https://fr.wikipedia.org/wiki/Edel_6",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 540",
+          "language": "en",
+          "site": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edel_540",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 665",
+          "language": "en",
+          "site": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edel_665",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        },
+        {
+          "page_id": null,
+          "title": "Edel 820",
+          "language": "en",
+          "site": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edel_820",
+          "summary": "",
+          "origin_title": null,
+          "depth": 0,
+          "selected": true
+        }
+      ],
+      "discovered_articles": [],
+      "web_suggestions": [],
+      "uploaded_documents": [
+        {
+          "id": "d1",
+          "title": "Histoire des Constructions Nautiques Edel",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/histoire-des-constructions-nautiques-edel-sa/",
+          "selected": true
+        },
+        {
+          "id": "d2",
+          "title": "Les voiliers Edel",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/",
+          "selected": true
+        },
+        {
+          "id": "d3",
+          "title": "Histoire des voiliers Edel (le livre de Maurice Edel)",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/2023/05/10/histoire-des-voiliers-edel/",
+          "selected": true
+        },
+        {
+          "id": "d4",
+          "title": "Le secret du nom des Edels",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/2013/10/31/le-secret-du-nom-des-edels/",
+          "selected": true
+        },
+        {
+          "id": "d5",
+          "title": "Fiche Grand Large",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-grand-large/",
+          "selected": true
+        },
+        {
+          "id": "d6",
+          "title": "Fiche Edel 2",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers/edel-2/",
+          "selected": true
+        },
+        {
+          "id": "d7",
+          "title": "Fiche Edel 3",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-3/",
+          "selected": true
+        },
+        {
+          "id": "d8",
+          "title": "Fiche Edel 4",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers/edel-4/",
+          "selected": true
+        },
+        {
+          "id": "d9",
+          "title": "Fiche Edel 5 / 545 / Day-boat",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers/edel-5-545-day-boat/",
+          "selected": true
+        },
+        {
+          "id": "d10",
+          "title": "Fiche Edel 6 / 660 / 665",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers/edel-6-660-665/",
+          "selected": true
+        },
+        {
+          "id": "d11",
+          "title": "Fiche Edel 600",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-600/",
+          "selected": true
+        },
+        {
+          "id": "d12",
+          "title": "Fiche Edel 730",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-730/",
+          "selected": true
+        },
+        {
+          "id": "d13",
+          "title": "Fiche Edel 820",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-820/",
+          "selected": true
+        },
+        {
+          "id": "d14",
+          "title": "Fiche Edel Fish 20",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-fish-20/",
+          "selected": true
+        },
+        {
+          "id": "d15",
+          "title": "Fiche Edel Cat 15",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-15/",
+          "selected": true
+        },
+        {
+          "id": "d16",
+          "title": "Fiche Edel Cat 18",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-18/",
+          "selected": true
+        },
+        {
+          "id": "d17",
+          "title": "Fiche Edel Cat 26",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-26/",
+          "selected": true
+        },
+        {
+          "id": "d18",
+          "title": "Fiche Edel Cat 33",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-33/",
+          "selected": true
+        },
+        {
+          "id": "d19",
+          "title": "Fiche Edel Cat 35",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-35/",
+          "selected": true
+        },
+        {
+          "id": "d20",
+          "title": "Fiche Edel Cat 42/43",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-42-43/",
+          "selected": true
+        },
+        {
+          "id": "d21",
+          "title": "Fiche Edel Tri 22",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-tri-22/",
+          "selected": true
+        },
+        {
+          "id": "d22",
+          "title": "Fiche Edel Helios 38",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-helios-38/",
+          "selected": true
+        },
+        {
+          "id": "d23",
+          "title": "Fiche Edel Helios 42",
+          "kind": "html",
+          "url": "https://www.edelvoilier.org/voiliers-edel/edel-helios-42/",
+          "selected": true
+        },
+        {
+          "id": "a1",
+          "title": "Edel voiliers, l'ancien site (archive de 2016)",
+          "kind": "html",
+          "url": "https://web.archive.org/web/20160305072347/http://users.skynet.be/edelvoiliers/index.htm",
+          "selected": true
+        },
+        {
+          "id": "10a48cd0-5f85-4087-bcd1-6fb77b22104b",
+          "title": "edel.htm",
+          "kind": "html",
+          "mime_type": "",
+          "url": "https://web.archive.org/web/20160305072347/http:/users.skynet.be/edelvoiliers/edel.htm",
+          "selected": true
+        },
+        {
+          "id": "57d14040-63d9-4c77-abac-1ba65c10bff5",
+          "title": "modeles.htm",
+          "kind": "html",
+          "mime_type": "",
+          "url": "https://web.archive.org/web/20160305072347/http:/users.skynet.be/edelvoiliers/modeles.htm",
+          "selected": true
+        },
+        {
+          "id": "22585436-88eb-47f8-80a6-b40125b73f5d",
+          "title": "nosedel.htm",
+          "kind": "html",
+          "mime_type": "",
+          "url": "https://web.archive.org/web/20160305072347/http:/users.skynet.be/edelvoiliers/nosedel.htm",
+          "selected": true
+        },
+        {
+          "id": "6d0624ce-b2a6-4412-9df1-170a9cd6f4e6",
+          "title": "Le livre",
+          "kind": "html",
+          "mime_type": "",
+          "url": "https://web.archive.org/web/20160305072347/http:/users.skynet.be/edelvoiliers/livre.htm",
+          "selected": true
+        },
+        {
+          "id": "f92e3f11-f4b8-4e1f-b7b5-5faf41bb0c1a",
+          "title": "Philippe Lefever 2007",
+          "kind": "html",
+          "mime_type": "",
+          "url": "https://web.archive.org/web/20160305072347/mailto:philippe.lefever@skynet.be",
+          "selected": true
+        },
+        {
+          "id": "1e4a25b8-1eed-4469-9b3f-4e5cbf23bcbe",
+          "title": "fichegrandlarge.htm",
+          "kind": "html",
+          "mime_type": "",
+          "url": "https://web.archive.org/web/20160207044331/http://users.skynet.be/edelvoiliers/fichegrandlarge.htm",
+          "selected": true
+        }
+      ],
+      "book_title": "Les bateaux Edel",
+      "book_subtitle": "Le chantier et les voiliers Edel",
+      "book_author": "",
+      "introduction": "",
+      "conclusion": "",
+      "cover_image": {
+        "title": "Edel 4 en navigation",
+        "url": "https://fr.wikipedia.org/wiki/Fichier:Edel4_en_nav.png"
+      },
+      "back_image": {
+        "title": "Maurice Edel en 1960",
+        "url": "https://www.edelvoilier.org/wp-content/uploads/2020/11/Portrait-Maurice-Edel-1960.jpg"
+      },
+      "cover_color": null,
+      "cover_text_color": null,
+      "cover_font": "serif",
+      "back_color": null,
+      "cover_logo": true,
+      "back_logo": false,
+      "page_format": "A4",
+      "custom_width_mm": 148,
+      "custom_height_mm": 210,
+      "orientation": "portrait",
+      "margin_top_mm": 18,
+      "margin_bottom_mm": 18,
+      "margin_inside_mm": 18,
+      "margin_outside_mm": 16,
+      "margin_binding_mm": 0,
+      "article_order": [
+        "fr:title:edel (constructeur)",
+        "fr:title:grand large (voilier)",
+        "fr:title:edel 2",
+        "fr:title:edel 3",
+        "fr:title:edel 4",
+        "fr:title:edel 5",
+        "fr:title:edel 6",
+        "en:title:edel 540",
+        "en:title:edel 665",
+        "en:title:edel 820",
+        "doc:d1",
+        "doc:d2",
+        "doc:d3",
+        "doc:d4",
+        "doc:d5",
+        "doc:d6",
+        "doc:d7",
+        "doc:d8",
+        "doc:d9",
+        "doc:d10",
+        "doc:d11",
+        "doc:d12",
+        "doc:d13",
+        "doc:d14",
+        "doc:d15",
+        "doc:d16",
+        "doc:d17",
+        "doc:d18",
+        "doc:d19",
+        "doc:d20",
+        "doc:d21",
+        "doc:d22",
+        "doc:d23",
+        "doc:a1"
+      ],
+      "chapters": [
+        {
+          "id": "chapter-fr",
+          "title": "Pages en français",
+          "article_keys": [
+            "fr:title:edel (constructeur)",
+            "fr:title:grand large (voilier)",
+            "fr:title:edel 2",
+            "fr:title:edel 3",
+            "fr:title:edel 4",
+            "fr:title:edel 5",
+            "fr:title:edel 6"
+          ]
+        },
+        {
+          "id": "chapter-en",
+          "title": "Pages en anglais (English)",
+          "article_keys": [
+            "en:title:edel 540",
+            "en:title:edel 665",
+            "en:title:edel 820"
+          ]
+        },
+        {
+          "id": "chapter-ev",
+          "title": "Edelvoilier.org",
+          "article_keys": [
+            "doc:d1",
+            "doc:d2",
+            "doc:d3",
+            "doc:d4",
+            "doc:d5",
+            "doc:d6",
+            "doc:d7",
+            "doc:d8",
+            "doc:d9",
+            "doc:d10",
+            "doc:d11",
+            "doc:d12",
+            "doc:d13",
+            "doc:d14",
+            "doc:d15",
+            "doc:d16",
+            "doc:d17",
+            "doc:d18",
+            "doc:d19",
+            "doc:d20",
+            "doc:d21",
+            "doc:d22",
+            "doc:d23"
+          ]
+        },
+        {
+          "id": "chapter-archive",
+          "title": "L'ancien site Edel voiliers",
+          "article_keys": [
+            "doc:a1"
+          ]
+        }
+      ],
+      "toc_position": "start",
+      "volume_breaks": [],
+      "unassigned_first": false,
+      "table_of_contents": true,
+      "page_numbers": true,
+      "cover_page": true,
+      "license_page": true,
+      "back_cover_page": true,
+      "id": "0dcb2ec3-18a9-5fea-80b4-bfbb3968a1e6",
+      "name": "Les bateaux Edel",
+      "updated_at": "2026-12-28T12:21:32.655Z"
     }
-   ],
-   "uploaded_documents": [
-    {
-     "id": "d1",
-     "title": "Histoire des Constructions Nautiques Edel",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/histoire-des-constructions-nautiques-edel-sa/"
-    },
-    {
-     "id": "d2",
-     "title": "Les voiliers Edel",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/"
-    },
-    {
-     "id": "d3",
-     "title": "Histoire des voiliers Edel (le livre de Maurice Edel)",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/2023/05/10/histoire-des-voiliers-edel/"
-    },
-    {
-     "id": "d4",
-     "title": "Le secret du nom des Edels",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/2013/10/31/le-secret-du-nom-des-edels/"
-    },
-    {
-     "id": "d5",
-     "title": "Fiche Grand Large",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-grand-large/"
-    },
-    {
-     "id": "d6",
-     "title": "Fiche Edel 2",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers/edel-2/"
-    },
-    {
-     "id": "d7",
-     "title": "Fiche Edel 3",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-3/"
-    },
-    {
-     "id": "d8",
-     "title": "Fiche Edel 4",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers/edel-4/"
-    },
-    {
-     "id": "d9",
-     "title": "Fiche Edel 5 / 545 / Day-boat",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers/edel-5-545-day-boat/"
-    },
-    {
-     "id": "d10",
-     "title": "Fiche Edel 6 / 660 / 665",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers/edel-6-660-665/"
-    },
-    {
-     "id": "d11",
-     "title": "Fiche Edel 600",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-600/"
-    },
-    {
-     "id": "d12",
-     "title": "Fiche Edel 730",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-730/"
-    },
-    {
-     "id": "d13",
-     "title": "Fiche Edel 820",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-820/"
-    },
-    {
-     "id": "d14",
-     "title": "Fiche Edel Fish 20",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-fish-20/"
-    },
-    {
-     "id": "d15",
-     "title": "Fiche Edel Cat 15",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-15/"
-    },
-    {
-     "id": "d16",
-     "title": "Fiche Edel Cat 18",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-18/"
-    },
-    {
-     "id": "d17",
-     "title": "Fiche Edel Cat 26",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-26/"
-    },
-    {
-     "id": "d18",
-     "title": "Fiche Edel Cat 33",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-33/"
-    },
-    {
-     "id": "d19",
-     "title": "Fiche Edel Cat 35",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-35/"
-    },
-    {
-     "id": "d20",
-     "title": "Fiche Edel Cat 42/43",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-cat-42-43/"
-    },
-    {
-     "id": "d21",
-     "title": "Fiche Edel Tri 22",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-tri-22/"
-    },
-    {
-     "id": "d22",
-     "title": "Fiche Edel Helios 38",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-helios-38/"
-    },
-    {
-     "id": "d23",
-     "title": "Fiche Edel Helios 42",
-     "kind": "html",
-     "url": "https://www.edelvoilier.org/voiliers-edel/edel-helios-42/"
-    }
-   ],
-   "chapters": [
-    {
-     "id": "chapter-fr",
-     "title": "Pages en français",
-     "article_keys": [
-      "fr:title:edel (constructeur)",
-      "fr:title:grand large (voilier)",
-      "fr:title:edel 2",
-      "fr:title:edel 3",
-      "fr:title:edel 4",
-      "fr:title:edel 5",
-      "fr:title:edel 6"
-     ]
-    },
-    {
-     "id": "chapter-en",
-     "title": "Pages en anglais (English)",
-     "article_keys": [
-      "en:title:edel 540",
-      "en:title:edel 665",
-      "en:title:edel 820"
-     ]
-    },
-    {
-     "id": "chapter-ev",
-     "title": "Edelvoilier.org",
-     "article_keys": [
-      "doc:d1",
-      "doc:d2",
-      "doc:d3",
-      "doc:d4",
-      "doc:d5",
-      "doc:d6",
-      "doc:d7",
-      "doc:d8",
-      "doc:d9",
-      "doc:d10",
-      "doc:d11",
-      "doc:d12",
-      "doc:d13",
-      "doc:d14",
-      "doc:d15",
-      "doc:d16",
-      "doc:d17",
-      "doc:d18",
-      "doc:d19",
-      "doc:d20",
-      "doc:d21",
-      "doc:d22",
-      "doc:d23"
-     ]
-    }
-   ],
-   "article_order": [
-    "fr:title:edel (constructeur)",
-    "fr:title:grand large (voilier)",
-    "fr:title:edel 2",
-    "fr:title:edel 3",
-    "fr:title:edel 4",
-    "fr:title:edel 5",
-    "fr:title:edel 6",
-    "en:title:edel 540",
-    "en:title:edel 665",
-    "en:title:edel 820",
-    "doc:d1",
-    "doc:d2",
-    "doc:d3",
-    "doc:d4",
-    "doc:d5",
-    "doc:d6",
-    "doc:d7",
-    "doc:d8",
-    "doc:d9",
-    "doc:d10",
-    "doc:d11",
-    "doc:d12",
-    "doc:d13",
-    "doc:d14",
-    "doc:d15",
-    "doc:d16",
-    "doc:d17",
-    "doc:d18",
-    "doc:d19",
-    "doc:d20",
-    "doc:d21",
-    "doc:d22",
-    "doc:d23"
-   ],
-   "cover_image": {
-    "title": "Edel 4 en navigation",
-    "url": "https://fr.wikipedia.org/wiki/Fichier:Edel4_en_nav.png"
-   },
-   "back_image": {
-    "title": "Maurice Edel en 1960",
-    "url": "https://www.edelvoilier.org/wp-content/uploads/2020/11/Portrait-Maurice-Edel-1960.jpg"
-   }
-  }
- ]
+  ]
 }
