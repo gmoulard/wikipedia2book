@@ -32,6 +32,7 @@ IMAGE_TYPES = {"image/png", "image/jpeg", "image/gif", "image/webp", "image/svg+
 REMOVED_TAGS = "script, iframe, object, embed, frame, frameset, video, audio, form, noscript, base, meta[http-equiv], template"
 CSS_URL = re.compile(r"url\([^)]*\)", re.IGNORECASE)
 CSS_IMPORT = re.compile(r"@import[^;]*;?", re.IGNORECASE)
+CSS_GRID = re.compile(r"display\s*:\s*(?:inline-)?grid", re.IGNORECASE)
 
 Download = Callable[[str, int, str], Awaitable[tuple[bytes, str]]]
 
@@ -70,8 +71,17 @@ async def html_for_print(page: bytes, url: str, download: Download, width_mm: fl
     page_style = soup.new_tag("style")
     page_style.string = "\n".join(styles)
     soup.head.append(page_style)
+    _linear_layout(soup)
     _add_print_style(soup, width_mm, height_mm)
     return str(soup)
+
+
+# NE PAS laisser de grille CSS dans une page web : WeasyPrint perd des lignes de texte quand une grille est coupée entre deux pages (blocs « image et texte » de WordPress).
+def _linear_layout(soup: BeautifulSoup) -> None:
+    for tag in soup.select("style"):
+        tag.string = CSS_GRID.sub("display:block", tag.string or "")
+    for tag in soup.find_all(style=True):
+        tag["style"] = CSS_GRID.sub("display:block", tag["style"])
 
 
 # NE PAS abandonner la page web quand WeasyPrint échoue avec ses feuilles de style (issue #4, page d'un dépôt GitHub) : elle est rendue une seconde fois sans elles, le texte et les images comptent plus que la mise en forme.

@@ -128,4 +128,5 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.25.1  | 2026-12-27 | TMoulard  | Home page: the sentence under the "Use with an AI assistant (MCP)" button is removed; the button stays. |
 
 End of the document
+| 1.25.3  | 2026-12-28 | GMoulard  | Web pages added as documents no longer lose lines of text: CSS grid layouts are turned into plain blocks before rendering. |
 | 1.25.2  | 2026-12-28 | GMoulard  | Statistics page: new "AI assistants (MCP)" section, with the tool calls of the MCP server per day and per month, per tool, and the PDF links opened. The server only writes the name of the called tool in its log, with nothing about the caller or the book (TODO-28dec26-07:59-757). |

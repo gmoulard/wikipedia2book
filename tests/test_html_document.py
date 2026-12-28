@@ -89,6 +89,12 @@ class HtmlForPrintTest(unittest.TestCase):
         self.assertNotIn("https://example.org/autre.css", self.requested)
         self.assertNotIn("https://example.org/fond.png", self.requested)
 
+    def test_grid_layouts_become_blocks_so_that_no_text_is_lost(self):
+        page = b'<html><head><style>.a { display: grid } .b{display:inline-grid} .c { display: flex }</style></head><body><div style="display:grid">display: grid</div></body></html>'
+        html = asyncio.run(html_for_print(page, "https://example.org/", self.download, 210, 297))
+        self.assertIn(".a { display:block } .b{display:block} .c { display: flex }", html)
+        self.assertIn('<div style="display:block">display: grid</div>', html)
+
     def test_resources_are_bounded(self):
         with patch("app.html_document.MAX_IMAGES", 0), patch("app.html_document.MAX_STYLESHEETS", 0):
             html = self.render()
