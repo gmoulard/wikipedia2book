@@ -1171,7 +1171,6 @@ Wikipedia2Book/
 ├── .github/workflows/benchmark.yml
 ├── .github/workflows/security.yml
 ├── .github/workflows/android.yml   (application Android du Play Store, lancement manuel)
-├── books/   (livres enregistrés au format JSON, à rouvrir dans l'application)
 ├── android/twa-manifest.json   (configuration Bubblewrap de l'application Android ; le reste du dossier est ignoré par git)
 ├── .github/workflows/ios.yml   (application iOS de l'App Store, lancement manuel)
 ├── ios/   (application iOS : project.yml de XcodeGen, ExportOptions.plist, code Swift, icône, textes en anglais et en français ; projet Xcode généré, ignoré par git)
@@ -1184,6 +1183,7 @@ Wikipedia2Book/
 ├── LICENSE
 ├── README.md
 └── docs/                         (source du site GitHub Pages)
+    ├── books/   (livres enregistrés au format JSON et page de leurs liens de génération, publiés sur le site)
     ├── fonctionnel.md, technique.md  (pages parentes du menu : parties « Fonctionnel » et « Technique »)
     ├── FunctionalSpec.fr.md, FunctionalSpec.en.md  (spécification fonctionnelle : sections 1 à 12, 15, 16, 18)
     ├── TechnicalSpec.fr.md, TechnicalSpec.en.md    (spécification technique : sections 1 à 3)

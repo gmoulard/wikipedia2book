@@ -71,5 +71,7 @@ defaults:
     values: { title: Google Play listing, parent: Technical, nav_order: 5 }
   - scope: { path: "app-store.md" }
     values: { title: App Store listing, parent: Technical, nav_order: 6 }
+  - scope: { path: "books/index.md" }
+    values: { title: Books, parent: Functional, nav_order: 8 }
   - scope: { path: "todo" }
     values: { nav_exclude: true }

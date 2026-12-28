@@ -158,7 +158,7 @@ class FromJsonEndpointTest(unittest.TestCase):
 class PublishedBooksTest(unittest.TestCase):
     def test_every_book_of_the_repository_is_valid(self):
         root = Path(__file__).resolve().parent.parent
-        books = [*root.glob("books/*.json"), *root.glob("docs/static/*.json"), root / "app" / "static" / "testPerformanceReference.json"]
+        books = [*root.glob("docs/books/*.json"), *root.glob("docs/static/*.json"), root / "app" / "static" / "testPerformanceReference.json"]
         for path in books:
             with self.subTest(book=path.name):
                 for project in json.loads(path.read_text(encoding="utf-8"))["projects"]:

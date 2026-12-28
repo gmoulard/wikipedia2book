@@ -114,7 +114,6 @@ wikipedia2book/
 │   └── limit_check.py           # Limit test: largest book a deployment can generate (section 1.12 of the technical specification)
 ├── tests/                       # unittest suite (no network, WeasyPrint stubbed when missing)
 ├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, Android app, iOS app
-├── books/                       # Example books saved as JSON (open them with "Load" in the application)
 ├── android/twa-manifest.json    # Bubblewrap configuration of the Play Store Android app (Trusted Web Activity)
 ├── ios/                         # App Store iOS app (Swift web view, XcodeGen project.yml, built and uploaded by the "iOS app" workflow)
 ├── .github/ISSUE_TEMPLATE/bug.yml  # Bug report form (platform, severity, version, book JSON, screenshot)
@@ -126,6 +125,7 @@ wikipedia2book/
 ├── requirements.txt             # Python dependencies
 ├── .claude/skills/              # Git submodule (gmoulard/claude_skills): generic Claude Code procedures code-style, spec-sync, debug-frontend, release, deploy-production
 ├── docs/                        # Documentation site (GitHub Pages source)
+│   ├── books/                   # Example books saved as JSON (open them with "Load" in the application)
 │   ├── FunctionalSpec.fr.md, FunctionalSpec.en.md  # Functional specification (French original, English translation)
 │   ├── TechnicalSpec.fr.md, TechnicalSpec.en.md    # Technical specification
 │   ├── CHANGELOG.md             # Version history
