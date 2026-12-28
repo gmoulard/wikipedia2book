@@ -6,9 +6,10 @@ Each link builds the PDF again on [Wikipedia2Book](https://wikipedia2book.toolfo
 
 Wikipedia pages in French and English, pages of edelvoilier.org, Edel 4 on the cover, Maurice Edel on the last page (286 pages).
 
-- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-link?language=fr&book=eNrdl8FymzAQhl9FwymZiQySgNi-pklzSDs59NbJeGSQbdUYXCHiZjJ5nj5IX6wr2RAU4ziTcOj0YI8Qy__taoXYffRyvhLe2LsRJZpyLXj1C12mIvPOvBWX-YQrLZNMlN74-6Onpc6MsTFAJ0mRl1pViRaVOgX7jOfzis-NwUx5T2fP9p8Vz1N0w9VcoJP7QmZSHHnCEuhxE3bcJDxuEh03id-gEgaukcg7dOLouNGQdijdnXnVOit4KtJJWiTVSuR6mxaZgklK4JFa5VqWupBKoBTSelHnScIAfeWVlj8rmN-leSlz8_xCr8xVpTJ7odfl2Pc3m81AgNkuZ4NCzf3duMTmhr_YkTCQcNIm4bwmWUtcct9GuvWWtrw1e69W7cerFogdWhaHiE4ygTJ5b--hL7xSMhH2zuk7nKEBZX4Q-SRw1-egk6GzGqgUiRIapRXKi5V11nhSvssTwowbjPiZwFtdnFYYdK1Hxr5sexK1PLmSyUKg1sv74bzYjTA3gjgzgm1yvEduDoH3Qrc82qacd1NYP6GxNmrYjQo_HFDYpoy6KRHy4UAy_5_4A54WXH8YG2EQxOlOru0DCbqdiAEfx4H9jz7MjzFowS9y0OQAOgj6SSkIOTzazTtnPfFAyOGxbt72E9EDD4QcXtjNu5LlAvXFnIEYfsGNurkXXCMS9YNNuMbE3T3xK9Rhj9ShQz0_TKVxf1QaO9ThYSpj_VGZcwiS0SvUHvPKnLzS4DA1pH7YY7ghxaETMT1wIn1TElHaD1grianzXaMHzqVrkcmiRKynzbywcpg5-5myV9kh7ZUdmrihGJ4WxXLSLiFftC_2fllNW3VVsuC5BlUExVXWUXQmxb1QE7myRffLNgKJHOX8Xs65KW_3gpipwUYu5VqkktsIzJVvVgMIYyMRTkQ-AYXBOp_D6nlTniz3Ye3a0yDJKA7etGKbtam_NXQF_rZPKE0dGviE-LeF0opLjXfi2Ihjozz4sba-7Nq8SaFSoaCpgAZnbD0ai85er7ltizmU7bV27vN0b4btzYR7M9HejDkcRe7Y2KbLndsWG-7c9nsJfdPYNkp2QOsBqwdhPYjqQVwPzuvBsB6MGsFn6UabNOKkUSeNPGn0SQMgDYE0CNIwnt2nz_43DHgD4Y2A7b3WsJ2dXv0W9ldpNtIM)
 
-- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-link?language=fr&book=
+- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-link?language=fr&book=https://github.com/gmoulard/wikipedia2book/blob/main/books/Les-bateaux-Edel.json)
+
+- 
 - [Saved book (JSON)](Les-bateaux-Edel.json)
 
 ## Les bateaux Edel, with the old website
