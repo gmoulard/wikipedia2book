@@ -785,6 +785,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   | 1.26.0 | 2026-12-28 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
   | 1.26.1 | 2026-12-28 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.27.1 | 2026-12-28 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.27.2 | 2026-12-28 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   One row per run, one column per scenario. ✅ ok; <span class="bench-new">new</span>: first run of the scenario, no reference yet; ⚠️ to watch and ❌ regression, with in brackets the gap of the *application per page* time to the reference; ❌ failed: the generation did not complete; empty cell: scenario not run. Every measurement (pages, *Wikipedia*, *Application*, *Transfer*, *Total* phases, gap) is in [benchmark-results.csv](benchmark-results.csv), one row per scenario and per run.
   <!-- benchmark-table:end -->
@@ -832,6 +833,7 @@ Two series of measurements, in tables whose common columns are aligned (date, ve
   * Run of 2026-12-28 in the workflow, version 1.26.0 (commit `5be5efc`: text kept in web pages laid out with CSS grid, links of a web page), maximum level before going to production on Toolforge: `ok` on the eight scenarios, *application per page* time 2 to 19% above the reference; the total time differences come from downloading from Wikipedia.
   * Run of 2026-12-28 in the workflow, version 1.26.1 (commit `8c899c6`: new attempt after a temporary error of a site), minimum level before going to production on Toolforge: `ok` on the three scenarios, *application per page* time 33 to 38% below the reference.
   * Run of 2026-12-28 in the workflow, version 1.27.1 (commit `dab797e`: error page in place of a failed document), maximum level before going to production on Toolforge: `ok` on the eight scenarios, *application per page* time 28 to 40% below the reference; the total time differences come from downloading from Wikipedia.
+  * Run of 2026-12-28 in the workflow, version 1.27.2 (commit `2d94866`: new attempts after a connection failure), minimum level before going to production on Toolforge: `ok` on the three scenarios, *application per page* time 33 to 37% below the reference.
 
 ### 1.12 Limit test
 
