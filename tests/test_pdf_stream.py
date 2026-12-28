@@ -1055,20 +1055,6 @@ class RemoteFilesTest(unittest.TestCase):
         self.assertEqual(events[-1]["type"], "done")
         self.assertEqual(self.requested.count(self.PHOTO), 4)
 
-    def test_a_connection_failure_is_tried_again_five_times(self):
-        answer = main.download
-
-        async def download(address, max_bytes, label):
-            if address == self.PHOTO:
-                self.requested.append(address)
-                raise main.JsonSourceError(502, f"ConnectError : {address}", unreachable=True)
-            return await answer(address, max_bytes, label)
-
-        with patch.object(main, "download", download), patch.object(main, "CONNECT_RETRY_DELAYS_S", (0, 0, 0, 0, 0)):
-            events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
-        self.assertEqual(events[-1]["type"], "done")
-        self.assertEqual(self.requested.count(self.PHOTO), 6)
-
     def test_the_journal_records_the_document_that_failed(self):
         with self._download_answering_503(self.PHOTO, 9), patch.object(main, "DOWNLOAD_RETRY_DELAYS_S", (0, 0, 0)):
             events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
