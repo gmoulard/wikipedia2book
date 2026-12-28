@@ -60,6 +60,7 @@ from app.book_builder import (
     has_cover,
     build_conclusion_page_html,
     build_cover_html,
+    build_error_page_html,
     fit_background,
     PDF_LABELS,
     TOC_LINK_PREFIX,
@@ -1866,12 +1867,16 @@ async def _build_book_pdf(
     async def load(client: MediaWikiClient, item: Article | UploadedDocument) -> None:
         try:
             await load_item(client, item)
-        except (MediaWikiError, RemoteFileError, IsolatedProcessDied):
+        except (MediaWikiError, IsolatedProcessDied):
             raise
         except Exception as error:
             if isinstance(item, Article):
                 raise
-            raise RemoteFileError(conversion_error(item, error)) from error
+            reason = str(error) if isinstance(error, RemoteFileError) else conversion_error(item, error)
+            record.stage("document_error_page", "server", _memory_snapshot(), url=item.url, error=type(error).__name__)
+            page = await render_html(build_error_page_html(project, item.title, item.url, reason, language))
+            fitted_items[item.key] = asyncio.ensure_future(fit_part(page))
+            await asyncio.shield(fitted_items[item.key])
 
     async def load_item(client: MediaWikiClient, item: Article | UploadedDocument) -> None:
         # NE PAS rendre la réserve de disque avant l'écriture du fichier recomposé : tant qu'il n'est pas écrit, la place qu'il prendra n'apparaît pas dans l'espace utilisé du disque.

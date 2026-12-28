@@ -172,14 +172,19 @@ class HtmlDocumentGenerationTest(unittest.TestCase):
         self.assertIn("data:image/png;base64,", page[0])
         self.assertNotIn("<script", page[0])
 
+    def _error_page(self):
+        [page] = [html for html in self.htmls if "Page non récupérée" in html]
+        return page
+
     def test_wikimedia_page_is_sent_to_the_sources_field(self):
         url = "https://fr.wikipedia.org/wiki/Paris"
         project = _project(uploaded_documents=[{"title": "Paris", "kind": "html", "url": url, "selected": True}])
         response = self.client.post("/api/pdf/stream", json=project)
         events = _parse_stream(response.content)
-        self.assertEqual(events[-1]["type"], "error")
-        self.assertIn("champ Sources", events[-1]["detail"])
-        self.assertIn(url, events[-1]["detail"])
+        self.assertEqual(events[-1]["type"], "done")
+        page = self._error_page()
+        self.assertIn("champ Sources", page)
+        self.assertIn(url, page)
 
     def test_a_site_that_refuses_the_server_gets_an_explained_message(self):
         async def refusing_download(url, max_bytes, label):
@@ -188,7 +193,8 @@ class HtmlDocumentGenerationTest(unittest.TestCase):
         project = _project(uploaded_documents=[{"title": "Épaves", "kind": "html", "url": self.PAGE_URL, "selected": True}])
         with patch.object(main, "download", refusing_download):
             events = _parse_stream(self.client.post("/api/pdf/stream", json=project).content)
-        detail = events[-1]["detail"]
+        self.assertEqual(events[-1]["type"], "done")
+        detail = self._error_page()
         self.assertIn("HTTP 418", detail)
         self.assertIn("Enregistrer au format PDF", detail)
         self.assertIn(self.PAGE_URL, detail)
@@ -216,8 +222,8 @@ class HtmlDocumentGenerationTest(unittest.TestCase):
         project = _project(uploaded_documents=[{"title": "Archive", "kind": "html", "url": self.PAGE_URL, "selected": True}])
         with patch.object(main, "download", zip_download):
             events = _parse_stream(self.client.post("/api/pdf/stream", json=project).content)
-        self.assertEqual(events[-1]["type"], "error")
-        self.assertIn("n’est pas une page HTML (application/zip)", events[-1]["detail"])
+        self.assertEqual(events[-1]["type"], "done")
+        self.assertIn("n’est pas une page HTML (application/zip)", self._error_page())
 
     def test_a_web_page_over_the_page_limit_is_refused(self):
         async def big_download(url, max_bytes, label):
@@ -226,9 +232,9 @@ class HtmlDocumentGenerationTest(unittest.TestCase):
         project = _project(uploaded_documents=[{"title": "Lourde", "kind": "html", "url": self.PAGE_URL, "selected": True}])
         with patch.object(main, "download", big_download):
             events = _parse_stream(self.client.post("/api/pdf/stream", json=project).content)
-        self.assertEqual(events[-1]["type"], "error")
-        self.assertIn("trop volumineuse", events[-1]["detail"])
-        self.assertIn(self.PAGE_URL, events[-1]["detail"])
+        self.assertEqual(events[-1]["type"], "done")
+        self.assertIn("trop volumineuse", self._error_page())
+        self.assertIn(self.PAGE_URL, self._error_page())
 
 if __name__ == "__main__":
     unittest.main()

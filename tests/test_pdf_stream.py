@@ -1058,7 +1058,7 @@ class RemoteFilesTest(unittest.TestCase):
     def test_the_journal_records_the_document_that_failed(self):
         with self._download_answering_503(self.PHOTO, 9), patch.object(main, "DOWNLOAD_RETRY_DELAYS_S", (0, 0, 0)):
             events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
-        self.assertEqual(events[-1]["type"], "error")
+        self.assertEqual(events[-1]["type"], "done")
         self.assertEqual(self.requested.count(self.PHOTO), 4)
         failed = [stage["url"] for stage in main.generation_log[-1]["stages"] if stage["stage"] == "document_failed"]
         self.assertEqual(failed, [self.PHOTO])
@@ -1128,11 +1128,15 @@ class RemoteFilesTest(unittest.TestCase):
         self.assertEqual(events[-1]["type"], "error")
         self.assertIn("text/html", events[-1]["detail"])
 
-    def test_unreachable_document_gives_a_502_on_api_pdf(self):
+    def test_unreachable_document_is_replaced_by_an_error_page(self):
         del self.files[self.PHOTO]
         response = self.client.post("/api/pdf", json=self._project())
-        self.assertEqual(response.status_code, 502)
-        self.assertIn(self.PHOTO, response.json()["detail"])
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(len(PdfReader(BytesIO(response.content)).pages), 1 + 1 + 2 + 2 + 1 + 3 + 1 + 1)
+        page = [html for html in self.htmls if "Page non récupérée" in html]
+        self.assertEqual(len(page), 1)
+        self.assertIn(self.PHOTO, page[0])
+        self.assertIn("Introuvable", page[0])
 
 
 
@@ -1199,26 +1203,25 @@ class WebPageRenderingTest(unittest.TestCase):
         pdf = PdfReader(BytesIO(events[-1]["pdf"]))
         self.assertEqual(len(pdf.pages), 1 + 1 + 1 + 3 + 1)
 
-    def test_page_that_cannot_be_rendered_at_all_is_named_in_the_error(self):
+    def _error_pages(self):
+        return [html for html in self.rendered if "Page non récupérée" in html]
+
+    def test_page_that_cannot_be_rendered_at_all_is_replaced_by_an_error_page(self):
         self.fail_without_styles = True
         events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
-        self.assertEqual(events[-1]["type"], "error")
-        detail = events[-1]["detail"]
-        self.assertIn("« wikipedia2book »", detail)
-        self.assertIn(self.PAGE, detail)
-        self.assertIn("KeyError", detail)
-        self.assertNotIn("La génération du PDF a échoué", detail)
-        response = self.client.post("/api/pdf", json=self._project())
-        self.assertEqual(response.status_code, 502)
-        self.assertIn("« wikipedia2book »", response.json()["detail"])
+        self.assertEqual(events[-1]["type"], "done")
+        [page] = self._error_pages()
+        for text in ("wikipedia2book", self.PAGE, "KeyError"):
+            self.assertIn(text, page)
 
-    def test_damaged_imported_pdf_is_named_in_the_error(self):
+    def test_damaged_imported_pdf_is_replaced_by_an_error_page(self):
         project = self._project()
         project["uploaded_documents"][1]["data_base64"] = base64.b64encode(b"%PDF-1.7 pas un vrai PDF").decode("ascii")
         self.fail_with_styles = False
         events = _parse_stream(self.client.post("/api/pdf/stream", json=project).content)
-        self.assertEqual(events[-1]["type"], "error")
-        self.assertIn("Le document « Alos » n’a pas pu être intégré au livre", events[-1]["detail"])
+        self.assertEqual(events[-1]["type"], "done")
+        [page] = self._error_pages()
+        self.assertIn("Le document « Alos » n’a pas pu être intégré au livre", page)
 
     def test_unexpected_server_error_is_not_the_same_sentence_twice(self):
         self.assertEqual(main._pdf_error_detail(KeyError("x")), "erreur inattendue du serveur (KeyError).")
