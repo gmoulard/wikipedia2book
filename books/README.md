@@ -7,7 +7,7 @@ Each link builds the PDF again on [Wikipedia2Book](https://wikipedia2book.toolfo
 Wikipedia pages in French and English, pages of edelvoilier.org, Edel 4 on the cover, Maurice Edel on the last page (286 pages).
 
 
-- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-link?language=fr&book=https://github.com/gmoulard/wikipedia2book/blob/main/books/Les-bateaux-Edel.json)
+- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-link?language=fr&book=https://raw.githubusercontent.com/gmoulard/wikipedia2book/refs/heads/main/books/Les-bateaux-Edel.json)
 
 - 
 - [Saved book (JSON)](Les-bateaux-Edel.json)
