@@ -1856,6 +1856,7 @@ async def _build_book_pdf(
 
     fitted_items: dict[str, asyncio.Future[tuple[Path, int]]] = {}
     missing: set[str] = set()
+    failed: set[str] = set()
     paper = WIKIPEDIA_PDF_PAPERS.get(project.page_format, "a4")
     started: asyncio.Queue[dict] = asyncio.Queue()
     # NE PAS dépasser DOWNLOAD_CONCURRENCY : hors Toolforge, la politique robots de Wikimédia est respectée avec 2 téléchargements simultanés (MediaWikiClient l'impose aussi pour tout le serveur) ; sur Toolforge, exempté, 4 par livre.
@@ -1876,6 +1877,7 @@ async def _build_book_pdf(
             record.stage("document_error_page", "server", _memory_snapshot(), url=item.url, error=type(error).__name__)
             page = await render_html(build_error_page_html(project, item.title, item.url, reason, language))
             fitted_items[item.key] = asyncio.ensure_future(fit_part(page))
+            failed.add(item.key)
             await asyncio.shield(fitted_items[item.key])
 
     async def load_item(client: MediaWikiClient, item: Article | UploadedDocument) -> None:
@@ -1970,7 +1972,7 @@ async def _build_book_pdf(
     note_wait(reservation, "assembly")
     try:
         # NE PAS enlever aclosing : sans lui, un client qui abandonne laisse tourner le processus d'assemblage jusqu'au ramasse-miettes, pendant que son dossier temporaire est supprimé.
-        async with contextlib.aclosing(runner(_finish_book, project, selected, language, workdir, fitted, background_files)) as messages:
+        async with contextlib.aclosing(runner(_finish_book, project, selected, language, workdir, fitted, background_files, failed)) as messages:
             async for kind, value in messages:
                 if kind == "result":
                     output, size = value
@@ -1991,6 +1993,7 @@ def _finish_book(
     workdir: Path,
     fitted: dict[str, tuple[Path, int]],
     background_files: dict[str, tuple[Path, str, str]],
+    failed: set[str],
     report,
 ) -> tuple[Path, int]:
     groups = ordered_article_groups(project, selected, language)
@@ -2048,7 +2051,7 @@ def _finish_book(
         toc_pages = 0
         if toc_at is not None and toc_at < len(slots):
             for block in range(toc_blocks):
-                toc_pages += _page_count(render(build_toc_html(project, selected, language=language, block=block)))
+                toc_pages += _page_count(render(build_toc_html(project, selected, language=language, block=block, failed=failed)))
             stage("render_toc_count", blocks=toc_blocks, pages=toc_pages)
         for index, (kind, value) in enumerate(slots):
             if index == toc_at:
@@ -2064,7 +2067,7 @@ def _finish_book(
     toc: list[bytes] = []
     if toc_at is not None:
         toc = [
-            render(build_toc_html(project, selected, article_pages, chapter_pages, language, block))
+            render(build_toc_html(project, selected, article_pages, chapter_pages, language, block, failed))
             for block in range(toc_blocks)
         ]
         stage("render_toc", blocks=toc_blocks)

@@ -128,6 +128,7 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.25.1  | 2026-12-27 | TMoulard  | Home page: the sentence under the "Use with an AI assistant (MCP)" button is removed; the button stays. |
 
 End of the document
+| 1.27.1  | 2026-12-28 | GMoulard  | In the table of contents, a document replaced by an error page is followed by "(generation error)". |
 | 1.27.0  | 2026-12-28 | GMoulard  | A web page or document that cannot be obtained or converted no longer stops the generation: an error page with its title, address and the reason takes its place in the PDF. |
 | 1.26.1  | 2026-12-28 | GMoulard  | A document or image whose site answers HTTP 500, 502, 503 or 504 is downloaded again after 5, 15 and 30 seconds; the generation journal records which document failed. |
 | 1.26.0  | 2026-12-28 | GMoulard  | Web pages added as documents have a "Related articles" button that suggests the pages of the same site they link to (new endpoint /api/documents/links, also an MCP tool). |

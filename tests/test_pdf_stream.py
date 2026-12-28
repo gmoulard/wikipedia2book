@@ -1101,10 +1101,10 @@ class RemoteFilesTest(unittest.TestCase):
         seen = {}
         original = main._finish_book
 
-        def spy(project, selected, language, workdir, fitted, background_files, report):
+        def spy(project, selected, language, workdir, fitted, background_files, failed, report):
             seen["project"] = project
             seen["files"] = {field: (path.name, mime, title, path.read_bytes()) for field, (path, mime, title) in background_files.items()}
-            return original(project, selected, language, workdir, fitted, background_files, report)
+            return original(project, selected, language, workdir, fitted, background_files, failed, report)
 
         with patch.object(main, "_finish_book", spy):
             events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
@@ -1137,6 +1137,9 @@ class RemoteFilesTest(unittest.TestCase):
         self.assertEqual(len(page), 1)
         self.assertIn(self.PHOTO, page[0])
         self.assertIn("Introuvable", page[0])
+        marked = [line for html in self.htmls if "toc-line" in html for line in html.split("</li>") if "(erreur de génération)" in line]
+        self.assertTrue(marked)
+        self.assertTrue(all("Photo" in line for line in marked))
 
 
 
