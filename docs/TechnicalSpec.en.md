@@ -1171,6 +1171,7 @@ Wikipedia2Book/
 ├── .github/workflows/benchmark.yml
 ├── .github/workflows/security.yml
 ├── .github/workflows/android.yml   (Play Store Android application, manual start)
+├── books/   (books saved as JSON, to reopen in the application)
 ├── android/twa-manifest.json   (Bubblewrap configuration of the Android application; the rest of the folder is ignored by git)
 ├── .github/workflows/ios.yml   (App Store iOS application, manual start)
 ├── ios/   (iOS application: XcodeGen project.yml, ExportOptions.plist, Swift code, icon, English and French texts; generated Xcode project, ignored by git)
