@@ -163,6 +163,7 @@ class PublishedBooksTest(unittest.TestCase):
             with self.subTest(book=path.name):
                 for project in json.loads(path.read_text(encoding="utf-8"))["projects"]:
                     Project.model_validate(project)
+                    self.assertTrue(project.get("id") and project.get("name"), "the application refuses a book without id or name")
 
 
 if __name__ == "__main__":
