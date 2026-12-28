@@ -32,9 +32,10 @@ TIMEOUT_S = 30.0
 
 
 class JsonSourceError(Exception):
-    def __init__(self, status_code: int, message: str, refused: bool = False, temporary: bool = False) -> None:
+    def __init__(self, status_code: int, message: str, refused: bool = False, temporary: bool = False, unreachable: bool = False) -> None:
         super().__init__(message)
         self.temporary = temporary
+        self.unreachable = unreachable
         self.status_code = status_code
         self.refused = refused
 
@@ -111,7 +112,7 @@ async def download(
                             raise JsonSourceError(413, too_large)
                     content_type = response.headers.get("content-type", "").split(";")[0].strip().lower()
             except httpx.HTTPError as error:
-                raise JsonSourceError(502, f"{label[0].upper()}{label[1:]} n’a pas pu être téléchargé ({type(error).__name__}) : {url}") from error
+                raise JsonSourceError(502, f"{label[0].upper()}{label[1:]} n’a pas pu être téléchargé ({type(error).__name__}) : {url}", unreachable=isinstance(error, (httpx.ConnectError, httpx.ConnectTimeout))) from error
             return bytes(body), content_type
     raise JsonSourceError(502, f"Trop de redirections pour télécharger {label} : {url}")
 

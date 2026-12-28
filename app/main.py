@@ -277,14 +277,15 @@ class RemoteFileError(ValueError):
 
 
 async def download_again(url: str, max_bytes: int, label: str) -> tuple[bytes, str]:
-    for delay in DOWNLOAD_RETRY_DELAYS_S:
+    temporary_delays, connect_delays = list(DOWNLOAD_RETRY_DELAYS_S), list(CONNECT_RETRY_DELAYS_S)
+    while True:
         try:
             return await download(url, max_bytes, label)
         except JsonSourceError as error:
-            if not error.temporary:
+            delays = connect_delays if error.unreachable else temporary_delays if error.temporary else []
+            if not delays:
                 raise
-            await asyncio.sleep(delay)
-    return await download(url, max_bytes, label)
+            await asyncio.sleep(delays.pop(0))
 
 
 async def fetch_remote_file(url: str, accepted: set[str], max_bytes: int, label: str) -> tuple[bytes, str]:
@@ -305,6 +306,7 @@ async def fetch_remote_file(url: str, accepted: set[str], max_bytes: int, label:
     return data, content_type
 PDF_STREAM_CHUNK = 256 * 1024
 DOWNLOAD_RETRY_DELAYS_S = (5, 15, 30)
+CONNECT_RETRY_DELAYS_S = (5, 5, 5, 5, 5)
 SECURITY_HEADERS = {
     "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
     "X-Frame-Options": "DENY",
