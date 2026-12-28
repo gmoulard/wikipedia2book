@@ -783,6 +783,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   | 1.25.1 | 2026-12-27 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.25.2 | 2026-12-28 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
   | 1.26.0 | 2026-12-28 | workflow | max | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ |
+  | 1.26.1 | 2026-12-28 | workflow | min | ✅ | ✅ |  |  |  |  |  |  | ✅ |
 
   Une ligne par passage, une colonne par scénario. ✅ ok ; <span class="bench-new">nouveau</span> : premier passage du scénario, pas encore de référence ; ⚠️ à surveiller et ❌ régression, avec entre parenthèses l'écart du temps *application par page* à la référence ; ❌ échec : la génération n'a pas abouti ; case vide : scénario non joué. Toutes les mesures (pages, phases *Wikipédia*, *Application*, *Transfert*, *Total*, écart) sont dans [benchmark-results.csv](benchmark-results.csv), une ligne par scénario et par passage.
   <!-- benchmark-table:end -->
@@ -828,6 +829,7 @@ Deux séries de mesures, dans des tableaux aux colonnes communes alignées (date
   * Passage du 2026-12-27 dans le workflow, version 1.25.1 (commit `fd0fd95` : phrase retirée de la page d'accueil), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 19 à 23 % sous la référence ; les écarts du temps total (+21 % pour 200 pages, +29 % pour le livre de référence) viennent du téléchargement chez Wikipédia.
   * Passage du 2026-12-28 dans le workflow, version 1.25.2 (commit `8b1a797` : statistique d'usage du serveur MCP), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 5 à 7 % au-dessus de la référence ; les écarts du temps total (de −41 à +61 %) viennent du téléchargement chez Wikipédia.
   * Passage du 2026-12-28 dans le workflow, version 1.26.0 (commit `5be5efc` : texte conservé dans les pages web en grille CSS, liens d'une page web), niveau maximal avant la mise en production sur Toolforge : `ok` sur les huit scénarios, temps *application par page* de 2 à 19 % au-dessus de la référence ; les écarts du temps total viennent du téléchargement chez Wikipédia.
+  * Passage du 2026-12-28 dans le workflow, version 1.26.1 (commit `8c899c6` : nouvel essai après une erreur passagère d'un site), niveau minimal avant la mise en production sur Toolforge : `ok` sur les trois scénarios, temps *application par page* de 33 à 38 % sous la référence.
 
 ### 1.12 Test aux limites
 
