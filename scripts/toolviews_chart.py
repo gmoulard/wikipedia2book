@@ -585,11 +585,58 @@ def monthly_generations_section(generations):
     ]
 
 
+def mcp_section(mcp):
+    daily = defaultdict(lambda: defaultdict(int))
+    for (hour, _, tool), calls in mcp.items():
+        daily[hour[:10]][tool] += calls
+    if not daily:
+        return []
+    first, last = date.fromisoformat(min(daily)), date.fromisoformat(max(daily))
+    days = [(first + timedelta(days=i)).isoformat() for i in range((last - first).days + 1)]
+    monthly = defaultdict(lambda: defaultdict(int))
+    for day, tools in daily.items():
+        for tool, calls in tools.items():
+            monthly[day[:7]][tool] += calls
+    months = _months(min(monthly), max(monthly))
+    names = sorted({tool for tools in daily.values() for tool in tools} - {toolforge_hourly.MCP_LINK})
+
+    def calls(tools):
+        return sum(tools.get(name, 0) for name in names)
+
+    header = ["Period", "Tool calls", *names, "PDF links opened"]
+
+    def table(grouped, periods):
+        return _table(header, [
+            [period, calls(grouped.get(period, {})), *(grouped.get(period, {}).get(name, 0) for name in names), grouped.get(period, {}).get(toolforge_hourly.MCP_LINK, 0)]
+            for period in reversed(periods)
+        ])
+
+    recent = days[-DAILY_DAYS:]
+    return [
+        f"Since {first}: **{sum(calls(tools) for tools in daily.values())}** tool calls on the MCP server (`/mcp`), "
+        f"**{sum(tools.get(toolforge_hourly.MCP_LINK, 0) for tools in daily.values())}** PDF links opened. "
+        "A PDF link can also come from a direct use of the API. Source: Toolforge webservice logs, read like the hourly hits.",
+        f"### Daily MCP tool calls ({len(recent)} days)",
+        xychart(
+            f"Daily MCP tool calls {date.fromisoformat(recent[0]):%d/%m/%Y} - {date.fromisoformat(recent[-1]):%d/%m/%Y}",
+            day_labels([date.fromisoformat(day) for day in recent]),
+            [calls(daily.get(day, {})) for day in recent],
+            1000,
+            "Calls",
+        ),
+        f"### Monthly MCP tool calls ({len(months)} months)",
+        xychart("Monthly MCP tool calls", months, [calls(monthly.get(month, {})) for month in months], 700, "Calls"),
+        "### MCP use per day and month",
+        _collapsed(f"Per day ({len(recent)} days)", table(daily, recent)),
+        table(monthly, months),
+    ]
+
+
 def section(title, parts):
     return [f"## {title}", *parts] if parts else []
 
 
-def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None, sources=None, books=None):
+def build_page(rows, hourly=None, generations=None, languages=None, interfaces=None, sources=None, books=None, mcp=None):
     if not rows:
         raise ValueError("toolviews.csv ne contient aucun jour")
     days = sorted(rows)
@@ -621,6 +668,8 @@ def build_page(rows, hourly=None, generations=None, languages=None, interfaces=N
         ),
         f"### Monthly hits ({len(months)} months)",
         xychart("Monthly hits", months, [monthly.get(month, 0) for month in months], 700),
+        "## 5. AI assistants (MCP)",
+        *(mcp_section(mcp or {}) or ["No data yet."]),
     ]) + "\n"
 
 
@@ -634,6 +683,7 @@ def main():
     parser.add_argument("--interfaces", type=Path)
     parser.add_argument("--sources", type=Path)
     parser.add_argument("--books", type=Path)
+    parser.add_argument("--mcp", type=Path)
     args = parser.parse_args()
     try:
         if not args.csv.exists():
@@ -645,7 +695,8 @@ def main():
         interfaces = toolforge_hourly.read_interfaces(args.interfaces) if args.interfaces else {}
         sources = toolforge_hourly.read_sources(args.sources) if args.sources else {}
         books = toolforge_hourly.read_books(args.books) if args.books else {}
-        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces, sources, books), encoding="utf-8")
+        mcp = toolforge_hourly.read_mcp(args.mcp) if args.mcp else {}
+        args.output.write_text(build_page(rows, hourly, generations, languages, interfaces, sources, books, mcp), encoding="utf-8")
     except (ValueError, KeyError) as error:
         print(f"Erreur statistiques : {error}", file=sys.stderr)
         return 1

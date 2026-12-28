@@ -97,6 +97,7 @@ class McpEndpoint:
     async def _call(self, name, arguments, request):
         if name not in self.tools:
             return f"Unknown tool: {name}", True
+        print(json.dumps({"mcp": name}), flush=True)
         method, path, tool = self.tools[name]
         unknown = set(arguments) - set(tool.input_schema["properties"])
         if unknown:

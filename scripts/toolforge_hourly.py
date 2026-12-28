@@ -25,6 +25,9 @@ FIELDS = ["hour", "pod", "hits"]
 DELIMITER = ";"
 KEEP = timedelta(days=7)
 LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(\d+)$")
+MCP_FIELDS = ["hour", "pod", "tool", "calls"]
+MCP_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});([a-z_]{1,64});(\d+)$")
+MCP_LINK = "pdf_link_opened"
 GENERATION_FIELDS = ["hour", "pod", "status", "generations"]
 GENERATION_LINE = re.compile(r"^(wikipedia2book-[A-Za-z0-9-]+);(\d{4}-\d{2}-\d{2}T\d{2});(done|error|aborted);(\d+)$")
 LANGUAGE_FIELDS = ["hour", "pod", "language", "pages"]
@@ -61,6 +64,25 @@ def parse(text):
 
 def parse_generations(text):
     return {(hour, pod, status): int(count) for pod, hour, status, count in _section(text, "GENERATIONS", GENERATION_LINE)}
+
+
+def parse_mcp(text):
+    return {(hour, pod, tool): int(calls) for pod, hour, tool, calls in _section(text, "MCP", MCP_LINE)}
+
+
+def read_mcp(path):
+    if not path.exists():
+        return {}
+    with path.open(newline="", encoding="utf-8") as handle:
+        return {(row["hour"], row["pod"], row["tool"]): int(row["calls"]) for row in csv.DictReader(handle, delimiter=DELIMITER)}
+
+
+def write_mcp(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle, delimiter=DELIMITER)
+        writer.writerow(MCP_FIELDS)
+        for (hour, pod, tool), calls in sorted(rows.items()):
+            writer.writerow([hour, pod, tool, calls])
 
 
 def parse_languages(text):
@@ -189,7 +211,7 @@ def read_generations(path):
         return {(row["hour"], row["pod"], row["status"]): int(row["generations"]) for row in csv.DictReader(handle, delimiter=DELIMITER)}
 
 
-def merge_generations(rows, captured):
+def merge_max(rows, captured):
     merged = dict(rows)
     for key, count in captured.items():
         merged[key] = max(merged.get(key, 0), count)
@@ -221,6 +243,7 @@ def main():
     parser.add_argument("--interfaces", type=Path)
     parser.add_argument("--sources", type=Path)
     parser.add_argument("--books", type=Path)
+    parser.add_argument("--mcp", type=Path)
     args = parser.parse_args()
     try:
         text = args.capture.read_text(encoding="utf-8")
@@ -229,9 +252,11 @@ def main():
         rows = merge(read_rows(args.csv), captured, datetime.now(timezone.utc))
         write_rows(args.csv, rows)
         if args.generations:
-            write_generations(args.generations, merge_generations(read_generations(args.generations), generations))
+            write_generations(args.generations, merge_max(read_generations(args.generations), generations))
         if args.languages:
             write_languages(args.languages, merge_languages(read_languages(args.languages), parse_languages(text), datetime.now(timezone.utc)))
+        if args.mcp:
+            write_mcp(args.mcp, merge_max(read_mcp(args.mcp), parse_mcp(text)))
         if args.books:
             write_books(args.books, merge_books(read_books(args.books), parse_books(text)))
         if args.sources:

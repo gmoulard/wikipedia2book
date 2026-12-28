@@ -31,6 +31,16 @@ for pod in $pods; do
 done
 echo "END-HOURLY"
 
+echo "BEGIN-MCP"
+for pod in $pods; do
+  kubectl logs --timestamps "$pod" \
+    | awk -v pod="$pod" '
+      $2 == "{\"mcp\":" && $3 ~ /^"[a-z_]+"}$/ && NF == 3 { print pod ";" substr($1, 1, 13) ";" substr($3, 2, length($3) - 3) }
+      /"GET \/api\/pdf\/from-link[? ][^"]*HTTP\/[0-9.]+" 200/ { print pod ";" substr($1, 1, 13) ";pdf_link_opened" }' \
+    | sort | uniq -c | awk '{ print $2 ";" $1 }'
+done
+echo "END-MCP"
+
 echo "BEGIN-GENERATIONS"
 {
   for pod in $pods; do

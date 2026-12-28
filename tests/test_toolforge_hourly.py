@@ -44,6 +44,11 @@ cat <<'LOG'
 2026-11-15T07:05:00.1Z {"generation": 1, "status": "done", "duration_s": 12.5}
 2026-11-15T07:06:00.1Z {"generation": 2, "status": "error", "duration_s": 3.0, "error": "x"}
 2026-11-15T08:00:00.1Z {"generation": 3, "status": "done", "duration_s": 9.0}
+2026-11-15T08:00:10.1Z {"mcp": "resolve_source"}
+2026-11-15T08:00:20.1Z {"mcp": "resolve_source"}
+2026-11-15T08:00:30.1Z {"mcp": "create_pdf_link"}
+2026-11-15T08:00:40.1Z INFO:     10.0.0.4:0 - "GET /api/pdf/from-link HTTP/1.1" 200 OK
+2026-11-15T08:00:50.1Z INFO:     10.0.0.4:0 - "GET /api/pdf/from-link HTTP/1.1" 429 Too Many Requests
 2026-11-15T08:01:00.1Z INFO:     10.0.0.3:0 - "GET /?q={\"generation\": 4, \"status\": \"done\"} HTTP/1.1" 200 OK
 LOG
 """
@@ -98,7 +103,11 @@ class RemoteScriptTest(unittest.TestCase):
             kubectl.chmod(kubectl.stat().st_mode | stat.S_IEXEC)
             env = {**os.environ, "PATH": f"{tmp}{os.pathsep}{os.environ['PATH']}", "GENERATIONS_DIR": str(Path(tmp) / "absent")}
             result = subprocess.run(["bash", str(ROOT / "scripts" / "toolforge-hourly.sh")], capture_output=True, text=True, env=env, check=True)
-            self.assertEqual(toolforge_hourly.parse(result.stdout), {("2026-11-15T06", POD): 1, ("2026-11-15T07", POD): 2})
+            self.assertEqual(toolforge_hourly.parse(result.stdout), {("2026-11-15T06", POD): 1, ("2026-11-15T07", POD): 2, ("2026-11-15T08", POD): 2})
+            self.assertEqual(
+                toolforge_hourly.parse_mcp(result.stdout),
+                {("2026-11-15T08", POD, "resolve_source"): 2, ("2026-11-15T08", POD, "create_pdf_link"): 1, ("2026-11-15T08", POD, "pdf_link_opened"): 1},
+            )
             self.assertEqual(
                 toolforge_hourly.parse_generations(result.stdout),
                 {("2026-11-15T07", POD, "done"): 1, ("2026-11-15T07", POD, "error"): 1, ("2026-11-15T08", POD, "done"): 1},
@@ -327,12 +336,37 @@ class LanguagesTest(unittest.TestCase):
         self.assertNotIn("Pages by language", toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}))
 
 
+class McpTest(unittest.TestCase):
+    def test_round_trip_and_merge(self):
+        key = ("2026-11-15T07", POD, "version")
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "mcp.csv"
+            toolforge_hourly.write_mcp(path, toolforge_hourly.merge_max({key: 5}, {key: 2}))
+            self.assertEqual(path.read_text(encoding="utf-8").splitlines()[0], "hour;pod;tool;calls")
+            self.assertEqual(toolforge_hourly.read_mcp(path), {key: 5})
+
+    def test_daily_and_monthly_use(self):
+        page = "\n".join(toolviews_chart.mcp_section({
+            ("2026-11-30T07", POD, "version"): 2,
+            ("2026-12-02T08", POD, "version"): 3,
+            ("2026-12-02T08", POD, "pdf_link_opened"): 1,
+        }))
+        self.assertIn("**5** tool calls", page)
+        self.assertIn("bar [2, 0, 3]", page)
+        self.assertIn('x-axis [2026-11', page.replace('"', ""))
+        self.assertIn("| 2026-12 | 3 | 3 | 1 |", page)
+        self.assertIn("| 2026-12-01 | 0 | 0 | 0 |", page)
+
+    def test_no_chart_without_data(self):
+        self.assertEqual(toolviews_chart.mcp_section({}), [])
+
+
 class GenerationsTest(unittest.TestCase):
     def test_parse_merge_and_round_trip(self):
         text = capture(generations=(f"{POD};2026-11-15T07;done;3", f"{POD};2026-11-15T07;aborted;1"))
         captured = toolforge_hourly.parse_generations(text)
         self.assertEqual(captured, {("2026-11-15T07", POD, "done"): 3, ("2026-11-15T07", POD, "aborted"): 1})
-        merged = toolforge_hourly.merge_generations({("2026-11-15T07", POD, "done"): 5, ("2026-11-01T00", POD, "error"): 2}, captured)
+        merged = toolforge_hourly.merge_max({("2026-11-15T07", POD, "done"): 5, ("2026-11-01T00", POD, "error"): 2}, captured)
         self.assertEqual(merged, {("2026-11-15T07", POD, "done"): 5, ("2026-11-15T07", POD, "aborted"): 1, ("2026-11-01T00", POD, "error"): 2})
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "generations.csv"

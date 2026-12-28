@@ -165,6 +165,12 @@ class McpEndpointTest(unittest.TestCase):
         self.call("version")
         self.assertEqual(sum(main.hourly_hits.values()) - before, 1)
 
+    def test_each_tool_call_is_written_on_the_output_by_its_name_only(self):
+        with patch("builtins.print") as printed:
+            self.call("version")
+            self.call("admin_summary", failed=True)
+        self.assertEqual([call.args[0] for call in printed.call_args_list], ['{"mcp": "version"}'])
+
     def test_a_link_is_not_written_in_the_access_log(self):
         with self.assertLogs("uvicorn.access", "INFO") as logs:
             for path in ("/api/pdf/from-link?language=fr&book=secret", "/api/search?query=chat"):

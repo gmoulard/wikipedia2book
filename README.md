@@ -130,7 +130,7 @@ wikipedia2book/
 │   ├── CHANGELOG.md             # Version history
 │   ├── _config.yml              # Just the Docs theme for the site
 │   ├── benchmark-results.csv    # Every benchmark measurement, for analysis
-│   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, toolforge_interfaces.csv, toolforge_sources.csv, toolforge_books.csv, stats.md  # Usage statistics and their charts (generated)
+│   ├── toolviews.csv, toolforge_hourly.csv, toolforge_generations.csv, toolforge_languages.csv, toolforge_interfaces.csv, toolforge_sources.csv, toolforge_books.csv, toolforge_mcp.csv, stats.md  # Usage statistics and their charts (generated)
 │   ├── comparison-mediawiki2latex.md  # Comparison with mediawiki2latex
 │   ├── comparison-ws-export.md  # Comparison with WS Export
 │   ├── mcp.<lang>.md            # Guide of the MCP server in the 20 interface languages, opened by the home page button (English is the reference)
