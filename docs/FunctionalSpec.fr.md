@@ -240,6 +240,10 @@ Au-dessus de la liste, une ligne rappelle de quel article viennent les suggestio
 
 * À la fin, un message indique le nombre de suggestions trouvées, puis la page défile jusqu'à la liste; si l'article ne cite aucun nouvel article, un message le précise.
 
+### 4.5 Explorer les liens d'une page web
+
+Le bouton « Articles liés » est aussi présent sur chaque page web ajoutée comme document (section 6.1). Il remplit la même liste « Suggestions » avec les autres pages **du même site** citées par cette page, dans l'ordre de la page, 200 au plus : le serveur lit la page (`GET /api/documents/links?url=…`, mêmes contrôles et mêmes plafonds que pour la convertir), dans sa partie principale quand elle en déclare une, sans les menus, l'en-tête ni le pied de page. Sont ignorés : les liens vers un autre site, vers la page elle-même, vers une ancre, vers une image ou un autre fichier qui n'est ni une page ni un PDF, et les doublons. « Ajouter au livre » ajoute la page comme un document importé ; les pages déjà dans le livre ne sont pas reproposées. La liste montre les liens d'un seul article ou d'une seule page à la fois, et les suggestions ne sont pas enregistrées dans le JSON. Une page d'un projet Wikimédia n'est pas lue par ce chemin.
+
 ## 5\. Sélection des articles
 
 Cette fonctionnalité est essentielle.

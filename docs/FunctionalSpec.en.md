@@ -240,6 +240,10 @@ Above the list, a line recalls which article the suggestions come from ("Links f
 
 * At the end, a message gives the number of suggestions found, then the page scrolls to the list; if the article cites no new article, a message says so.
 
+### 4.5 Exploring the links of a web page
+
+The "Related articles" button is also on each web page added as a document (section 6.1). It fills the same "Suggestions" list with the other pages **of the same site** linked from that page, in page order, 200 at most: the server reads the page (`GET /api/documents/links?url=…`, with the same checks and limits as to convert it), in its main part when it declares one, without the menus, header or footer. Links to another site, to the page itself, to an anchor, to an image or another file that is neither a page nor a PDF, and duplicates are ignored. "Add to the book" adds the page as an imported document; pages already in the book are not suggested again. The list shows the links of one article or one page at a time, and suggestions are not saved in the JSON. A page of a Wikimedia project is not read this way.
+
 ## 5\. Selecting articles
 
 This feature is essential.

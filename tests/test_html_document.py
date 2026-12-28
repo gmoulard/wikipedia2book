@@ -34,7 +34,7 @@ from pydantic import ValidationError
 from pypdf import PdfReader
 
 import app.main as main
-from app.html_document import html_for_print
+from app.html_document import html_for_print, page_links
 from app.json_source import JsonSourceError
 from app.models import UploadedDocument
 from tests.test_pdf_stream import FakeClient, _make_pdf, _png, _parse_stream, _project
@@ -100,6 +100,29 @@ class HtmlForPrintTest(unittest.TestCase):
             html = self.render()
         self.assertNotIn("<img", html)
         self.assertEqual(self.requested, [])
+
+
+class WebPageLinksTest(unittest.TestCase):
+    PAGE = b"""<html><body><nav><a href="/menu">Menu</a></nav><main>
+<a href="b/">Page <b>B</b></a><a href="b#ancre">encore B</a><a href="/c.pdf">Fiche</a><a href="photo.jpg">Photo</a>
+<a href="https://ailleurs.example/d">Ailleurs</a><a href="mailto:a@b.c">Courriel</a><a href="#haut">Haut</a><a href="https://[x">casse</a>
+<a href="/dossier/e"><img src="x.png"></a></main></body></html>"""
+
+    def test_only_the_other_pages_of_the_site_in_page_order(self):
+        links = page_links(self.PAGE, "https://example.org/dossier/page")
+        self.assertEqual(links, [("Page B", "https://example.org/dossier/b/"), ("Fiche", "https://example.org/c.pdf"), ("e", "https://example.org/dossier/e")])
+
+    def test_endpoint(self):
+        async def download(url, max_bytes, label):
+            return self.PAGE, "text/html"
+
+        client = TestClient(main.app)
+        with patch("app.main.download", download):
+            response = client.get("/api/documents/links", params={"url": "https://example.org/dossier/page"})
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.json()[0], {"title": "Page B", "url": "https://example.org/dossier/b/"})
+            self.assertEqual(client.get("/api/documents/links", params={"url": "https://fr.wikipedia.org/wiki/Bateau"}).status_code, 422)
+            self.assertEqual(client.get("/api/documents/links", params={"url": "http://example.org/"}).status_code, 422)
 
 
 class HtmlDocumentModelTest(unittest.TestCase):

@@ -97,9 +97,10 @@ from app.resource_gate import Reservation, ResourceGate, release_memory
 from app.request_limits import Alerts, ClosingStreamingResponse, GenerationLimits, LimitRefused, RequestGuard, client_keys, count_setting
 from app import wikipedia_api
 from app.json_source import JsonSourceError, download, fetch_project, project_from_payload
-from app.html_document import HTML_TYPES, html_for_print, without_styles
+from app.html_document import HTML_TYPES, html_for_print, page_links, without_styles
 from app.volumes import book_volumes, content_slots, volume_project
 from app.models import (
+    REMOTE_URL,
     Article,
     ArticleRequest,
     BookChapter,
@@ -116,6 +117,7 @@ from app.models import (
     UploadedDocument,
     VolumePlan,
     VolumeSummary,
+    WebLink,
     WikipediaBookGenerationRequest,
     WikipediaBookImport,
     utc_now,
@@ -1222,6 +1224,20 @@ def _book_import(book: WikipediaBook, language: str, site: Site) -> WikipediaBoo
         chapters=chapters,
         unassigned_first=bool(chapters) and not book.chapters[0][0],
     )
+
+
+@app.get("/api/documents/links", response_model=list[WebLink], description="List the pages of the same site linked from a web page (not a Wikimedia page), in page order. To put one in a book, add it to uploaded_documents with kind html (pdf for a PDF) and its url.")
+async def web_page_links(url: str = Query(max_length=2048, pattern=REMOTE_URL)) -> list[WebLink]:
+    if WIKIMEDIA_HOST.match(urlsplit(url).hostname or ""):
+        raise HTTPException(status_code=422, detail="Les liens d’une page Wikimédia s’explorent depuis l’article ajouté par le champ Sources.")
+    try:
+        page, content_type = await download(url, HTML_PAGE_BYTES, "la page web")
+    except JsonSourceError as error:
+        raise HTTPException(status_code=error.status_code, detail=str(error)) from error
+    if content_type not in HTML_TYPES:
+        raise HTTPException(status_code=422, detail=f"Cette adresse n’est pas une page HTML ({content_type or 'type inconnu'}) : {url}")
+    links = await asyncio.to_thread(page_links, page, url)
+    return [WebLink(title=title, url=address) for title, address in links]
 
 
 @app.post("/api/explore", response_model=Project, description="Add to discovered_articles the pages linked from the articles of a book. They are suggestions: selected is false until you set it.")

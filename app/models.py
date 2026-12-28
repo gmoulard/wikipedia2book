@@ -245,6 +245,11 @@ class ProjectExplorationRequest(BaseModel):
     max_articles: int = Field(default=30, ge=1, le=200)
 
 
+class WebLink(BaseModel):
+    title: str
+    url: str
+
+
 class BookGenerationRequest(BaseModel):
     articles: list[ArticleRequest] = Field(min_length=1, max_length=200)
     book_title: str = Field(default="", max_length=200)

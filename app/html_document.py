@@ -17,7 +17,7 @@
 import base64
 import re
 from typing import Awaitable, Callable
-from urllib.parse import urljoin
+from urllib.parse import unquote, urldefrag, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
@@ -28,6 +28,8 @@ RESOURCE_BYTES = 5 * 1024 * 1024
 RESOURCES_TOTAL_BYTES = 20 * 1024 * 1024
 MAX_IMAGES = 40
 MAX_STYLESHEETS = 10
+MAX_LINKS = 200
+NOT_PAGES = re.compile(r"\.(png|jpe?g|gif|webp|svg|zip|mp3|mp4|avi|mov|css|js|xml|json)/?$", re.IGNORECASE)
 IMAGE_TYPES = {"image/png", "image/jpeg", "image/gif", "image/webp", "image/svg+xml"}
 REMOVED_TAGS = "script, iframe, object, embed, frame, frameset, video, audio, form, noscript, base, meta[http-equiv], template"
 CSS_URL = re.compile(r"url\([^)]*\)", re.IGNORECASE)
@@ -102,6 +104,31 @@ def _add_print_style(soup: BeautifulSoup, width_mm: float, height_mm: float) -> 
     style = soup.new_tag("style")
     style.string = f"@page {{ size: {width_mm:g}mm {height_mm:g}mm; margin: 15mm; }}\nimg, svg, table {{ max-width: 100%; }}\nimg {{ height: auto; }}"
     soup.head.append(style)
+
+
+def page_links(page: bytes, url: str) -> list[tuple[str, str]]:
+    soup = BeautifulSoup(page, "html.parser")
+    content = soup.select_one("main, article, .entry-content, [role=main]") or soup.body or soup
+    for tag in content.select("nav, header, footer, aside, script, style, form"):
+        tag.decompose()
+    site = urlsplit(url).hostname
+    seen = {urldefrag(url).url.rstrip("/")}
+    links: list[tuple[str, str]] = []
+    for anchor in content.select("a[href]"):
+        try:
+            address = urldefrag(urljoin(url, anchor["href"].strip())).url
+            parts = urlsplit(address)
+            host = parts.hostname
+        except ValueError:
+            continue
+        if parts.scheme != "https" or host != site or NOT_PAGES.search(parts.path) or address.rstrip("/") in seen or len(address) > 2048:
+            continue
+        seen.add(address.rstrip("/"))
+        title = " ".join(anchor.get_text(" ").split()) or unquote(parts.path.rstrip("/").rsplit("/", 1)[-1]) or site
+        links.append((title[:300], address))
+        if len(links) == MAX_LINKS:
+            break
+    return links
 
 
 async def _resource(download: Download, address: str, accepted: set[str], budget: int, with_type: bool = False):

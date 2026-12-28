@@ -141,7 +141,7 @@ function sameArticle(a, b) {
 
 function normalizeProject(input) {
   const project = {
-    main_articles: [], discovered_articles: [], uploaded_documents: [],
+    main_articles: [], discovered_articles: [], web_suggestions: [], uploaded_documents: [],
     book_title: '', book_subtitle: '', book_author: '', introduction: '', conclusion: '', cover_image: null, back_image: null, cover_color: null, cover_text_color: null, cover_font: 'serif', back_color: null, cover_logo: true, back_logo: false,
     page_format: 'A4', custom_width_mm: 148, custom_height_mm: 210, orientation: 'portrait',
     margin_top_mm: 18, margin_bottom_mm: 18, margin_inside_mm: 18, margin_outside_mm: 16,
@@ -182,7 +182,8 @@ function renderArticles() {
   const project = state.project;
   const addressDocuments = project.uploaded_documents || [];
   $('#mainArticleCount').textContent = project.main_articles.length + addressDocuments.length;
-  $('#discoveredArticleCount').textContent = project.discovered_articles.length;
+  const suggestions = [...project.discovered_articles, ...project.web_suggestions];
+  $('#discoveredArticleCount').textContent = suggestions.length;
   $('#mainArticles').innerHTML = project.main_articles.length || addressDocuments.length
     ? [...project.main_articles.map((a) => articleCard(a, true, a.title === suggestionSource())), ...addressDocuments.map(documentCard)].join('')
     : emptyList(t('main.emptyTitle'), t('main.emptyDesc'));
@@ -190,23 +191,23 @@ function renderArticles() {
   const source = suggestionSource();
   $('#suggestionSource').hidden = !source;
   $('#suggestionSource').textContent = source ? t(state.suggestionSort === 'alpha' ? 'discovered.sourceAlpha' : 'discovered.source', { title: source }) : '';
-  $('#suggestionFilters').hidden = !project.discovered_articles.length;
+  $('#suggestionFilters').hidden = !suggestions.length;
   const visible = visibleSuggestions();
   $('#discoveredArticles').innerHTML = visible.length
-    ? visible.map((a) => articleCard(a, false)).join('')
-    : emptyList(project.discovered_articles.length ? t('sources.noResultsTitle') : t('discovered.noSuggestionsTitle'),
-        project.discovered_articles.length ? t('discovered.noResultsDesc') : t('discovered.noSuggestionsDesc'));
+    ? visible.map((a) => (a.language ? articleCard(a, false) : webSuggestionCard(a))).join('')
+    : emptyList(suggestions.length ? t('sources.noResultsTitle') : t('discovered.noSuggestionsTitle'),
+        suggestions.length ? t('discovered.noResultsDesc') : t('discovered.noSuggestionsDesc'));
   $('#selectDiscoveredButton').hidden = visible.length === 0;
 }
 
 function suggestionSource() {
-  const origins = new Set(state.project.discovered_articles.map((a) => a.origin_title));
+  const origins = new Set([...state.project.discovered_articles, ...state.project.web_suggestions].map((a) => a.origin_title));
   return origins.size === 1 ? [...origins][0] : null;
 }
 
 function visibleSuggestions() {
   const titleFilter = $('#articleFilter').value.trim().toLocaleLowerCase(lang());
-  const visible = state.project.discovered_articles.filter((a) => !titleFilter || a.title.toLocaleLowerCase(lang()).includes(titleFilter));
+  const visible = [...state.project.discovered_articles, ...state.project.web_suggestions].filter((a) => !titleFilter || a.title.toLocaleLowerCase(lang()).includes(titleFilter));
   return state.suggestionSort === 'alpha'
     ? visible.sort((a, b) => a.title.localeCompare(b.title, lang(), { sensitivity: 'base', numeric: true }))
     : visible;
@@ -214,6 +215,7 @@ function visibleSuggestions() {
 
 function addSuggestions(suggestions) {
   if (!suggestions.length) return;
+  if (!suggestions[0].language) { addWebSuggestions(suggestions); return; }
   const keys = new Set(suggestions.map(articleKey));
   const added = state.project.discovered_articles.filter((a) => keys.has(articleKey(a))).map((a) => ({ ...a, selected: true }));
   queueSave({
@@ -227,6 +229,49 @@ function addSuggestions(suggestions) {
 function dismissSuggestion(key) {
   queueSave({ discovered_articles: state.project.discovered_articles.filter((a) => articleKey(a) !== key) });
   renderWorkspace();
+}
+
+function addWebSuggestions(suggestions) {
+  const added = suggestions.filter((link) => pushDocument({ id: crypto.randomUUID(), title: link.title, kind: /\.pdf\/?$/i.test(new URL(link.url).pathname) ? 'pdf' : 'html', mime_type: '', url: link.url, selected: true }));
+  dropWebSuggestions(suggestions);
+  if (added.length) showToast(t('org.docAddedToast', { n: added.length }));
+}
+
+function dropWebSuggestions(suggestions) {
+  const urls = new Set(suggestions.map((link) => link.url));
+  queueSave({ web_suggestions: state.project.web_suggestions.filter((link) => !urls.has(link.url)) });
+  renderWorkspace();
+}
+
+async function showWebLinks(source, button) {
+  button.disabled = true;
+  button.textContent = t('explore.loading');
+  try {
+    const links = await getJson(`/api/documents/links?url=${encodeURIComponent(source.url)}`);
+    const known = new Set((state.project.uploaded_documents || []).map((item) => item.url));
+    const related = links.filter((link) => !known.has(link.url)).map((link) => ({ ...link, origin_title: source.title }));
+    $('#articleFilter').value = '';
+    queueSave({ discovered_articles: [], web_suggestions: related });
+    renderWorkspace();
+    announceSuggestions(related.length);
+  } catch (error) {
+    showToast(error.message, true);
+    renderWorkspace();
+  }
+}
+
+function announceSuggestions(n) {
+  if (!n) { showToast(t('explore.none')); return; }
+  showToast(n === 1 ? t('explore.result', { n }) : t('explore.resultPlural', { n }));
+  $('.discovered-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function webSuggestionCard(link) {
+  return `<article class="article-card" data-web-url="${escapeHtml(link.url)}">
+    <div class="article-card-top">
+      <div class="article-title-wrap"><a class="article-title" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.title)}</a><div class="article-meta"><span>${escapeHtml(t('meta.internetUrl'))}</span></div></div>
+      <button class="button button-outline add-suggestion" type="button"><span aria-hidden="true">+</span> ${escapeHtml(t('suggestion.add'))}</button><button class="remove-article dismiss-suggestion" type="button" title="${escapeHtml(t('suggestion.dismiss'))}" aria-label="${escapeHtml(t('suggestion.dismiss'))} : ${escapeHtml(link.title)}">\u00d7</button>
+    </div></article>`;
 }
 
 function articleCard(article, isMain, isSource = false) {
@@ -249,6 +294,7 @@ function documentCard(document) {
   return `<article class="article-card selected" data-article-key="${escapeHtml(articleKey(document))}">
     <div class="article-card-top">
       <div class="article-title-wrap">${title}<div class="article-meta"><span>${escapeHtml(label)}</span></div></div>
+      ${document.kind === 'html' ? `<button class="text-button explore-web" type="button" title="${escapeHtml(t('explore.fromArticleTitle', { title: document.title }))}"><span aria-hidden="true">↗</span> ${escapeHtml(t('explore.fromArticle'))}</button>` : ''}
       <button class="remove-article" type="button" title="${escapeHtml(t('org.docRemoveTitle'))}" aria-label="${escapeHtml(t('org.docRemoveTitle'))}">\u00d7</button>
     </div></article>`;
 }
@@ -1316,14 +1362,9 @@ async function showRelatedArticles(article, button) {
     const known = new Set(state.project.main_articles.map(articleKey));
     const related = updated.discovered_articles.filter((a) => !known.has(articleKey(a)));
     $('#articleFilter').value = '';
-    queueSave({ discovered_articles: related });
+    queueSave({ discovered_articles: related, web_suggestions: [] });
     renderWorkspace();
-    const n = related.length;
-    if (!n) showToast(t('explore.none'));
-    else {
-      showToast(n === 1 ? t('explore.result', { n }) : t('explore.resultPlural', { n }));
-      $('.discovered-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    announceSuggestions(related.length);
   } catch (error) {
     showToast(error.message, true);
     renderWorkspace();
@@ -1729,7 +1770,7 @@ function bookFileName(project) {
 function exportWorkspace() {
   if (!state.project) return;
   // NE PAS enregistrer les suggestions (articles découverts non retenus) : elles se retrouvent en relançant « Articles liés », et alourdissaient le fichier.
-  const workspace = { format: 'wikipedia2book-workspace', version: 1, saved_at: new Date().toISOString(), projects: [{ ...state.project, discovered_articles: [] }] };
+  const workspace = { format: 'wikipedia2book-workspace', version: 1, saved_at: new Date().toISOString(), projects: [{ ...state.project, discovered_articles: [], web_suggestions: [] }] };
   const blob = new Blob([JSON.stringify(workspace, null, 2)], { type: 'application/json' });
   const objectUrl = URL.createObjectURL(blob);
   const anchor = document.createElement('a');
@@ -1782,9 +1823,22 @@ document.addEventListener('click', async (event) => {
   const result = event.target.closest('[data-add-title]');
   if (result) { await addArticle({ title: result.dataset.addTitle, language: result.dataset.language, site: result.dataset.site, page_id: Number(result.dataset.pageId) }); return; }
   if (event.target.closest('#selectDiscoveredButton')) { addSuggestions(visibleSuggestions()); return; }
+  const webCard = event.target.closest('#discoveredArticles [data-web-url]');
+  if (webCard && event.target.closest('.add-suggestion, .dismiss-suggestion')) {
+    const links = state.project.web_suggestions.filter((link) => link.url === webCard.dataset.webUrl);
+    if (event.target.closest('.add-suggestion')) addWebSuggestions(links);
+    else dropWebSuggestions(links);
+    return;
+  }
   const suggestionCard = event.target.closest('#discoveredArticles .article-card');
   if (suggestionCard && event.target.closest('.add-suggestion')) { addSuggestions(state.project.discovered_articles.filter((a) => articleKey(a) === suggestionCard.dataset.articleKey)); return; }
   if (suggestionCard && event.target.closest('.dismiss-suggestion')) { dismissSuggestion(suggestionCard.dataset.articleKey); return; }
+  const exploreWeb = event.target.closest('.explore-web');
+  if (exploreWeb) {
+    const key = exploreWeb.closest('.article-card').dataset.articleKey;
+    await showWebLinks(state.project.uploaded_documents.find((item) => articleKey(item) === key), exploreWeb);
+    return;
+  }
   const exploreFrom = event.target.closest('.explore-from');
   if (exploreFrom) {
     const key = exploreFrom.closest('.article-card').dataset.articleKey;
