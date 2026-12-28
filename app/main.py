@@ -275,6 +275,17 @@ class RemoteFileError(ValueError):
     pass
 
 
+async def download_again(url: str, max_bytes: int, label: str) -> tuple[bytes, str]:
+    for delay in DOWNLOAD_RETRY_DELAYS_S:
+        try:
+            return await download(url, max_bytes, label)
+        except JsonSourceError as error:
+            if not error.temporary:
+                raise
+            await asyncio.sleep(delay)
+    return await download(url, max_bytes, label)
+
+
 async def fetch_remote_file(url: str, accepted: set[str], max_bytes: int, label: str) -> tuple[bytes, str]:
     file_page = wikimedia_file_page(url)
     if file_page is not None:
@@ -284,7 +295,7 @@ async def fetch_remote_file(url: str, accepted: set[str], max_bytes: int, label:
         except MediaWikiError as error:
             raise RemoteFileError(f"{label[0].upper()}{label[1:]} n’a pas pu être trouvé ({error}) : {url}") from error
     try:
-        data, content_type = await download(url, max_bytes, label)
+        data, content_type = await download_again(url, max_bytes, label)
     except JsonSourceError as error:
         advice = " Téléchargez le fichier depuis votre navigateur, puis importez-le." if error.refused else ""
         raise RemoteFileError(f"{error}{advice}") from error
@@ -292,6 +303,7 @@ async def fetch_remote_file(url: str, accepted: set[str], max_bytes: int, label:
         raise RemoteFileError(f"{label[0].upper()}{label[1:]} n’est pas d’un type accepté ({content_type or 'type inconnu'}) : {url}")
     return data, content_type
 PDF_STREAM_CHUNK = 256 * 1024
+DOWNLOAD_RETRY_DELAYS_S = (5, 15, 30)
 SECURITY_HEADERS = {
     "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
     "X-Frame-Options": "DENY",
@@ -1763,11 +1775,15 @@ async def _build_book_pdf(
         if document.url is None:
             return base64.b64decode(document.data_base64), document.kind
         started_at = time.monotonic()
-        if document.kind == "html":
-            data, kind = await html_page(document)
-        else:
-            data, content_type = await fetch_remote_file(document.url, DOCUMENT_TYPES, DOCUMENT_FILE_BYTES, f"le document « {document.title} »")
-            kind = "pdf" if content_type == "application/pdf" else "image"
+        try:
+            if document.kind == "html":
+                data, kind = await html_page(document)
+            else:
+                data, content_type = await fetch_remote_file(document.url, DOCUMENT_TYPES, DOCUMENT_FILE_BYTES, f"le document « {document.title} »")
+                kind = "pdf" if content_type == "application/pdf" else "image"
+        except RemoteFileError:
+            record.stage("document_failed", "server", _memory_snapshot(), url=document.url, duration_s=round(time.monotonic() - started_at, 2))
+            raise
         record.stage("fetch_document", "server", _memory_snapshot(), url=document.url, duration_s=round(time.monotonic() - started_at, 2), size_bytes=len(data), pdf=kind == "pdf", html=kind == "html")
         return data, kind
 
@@ -1777,7 +1793,7 @@ async def _build_book_pdf(
         if WIKIMEDIA_HOST.match(urlsplit(document.url).hostname or ""):
             raise RemoteFileError(f"{label[0].upper()}{label[1:]} est une page Wikimédia : ajoutez-la par le champ Sources, qui reprend son PDF officiel : {document.url}")
         try:
-            page, content_type = await download(document.url, max(DOCUMENT_FILE_BYTES, HTML_PAGE_BYTES), label)
+            page, content_type = await download_again(document.url, max(DOCUMENT_FILE_BYTES, HTML_PAGE_BYTES), label)
         except JsonSourceError as error:
             raise RemoteFileError(f"{error}{SAVE_AS_PDF_ADVICE if error.refused else ''}") from error
         # NE PAS se fier au type choisi par le navigateur : il le devine d'après la fin de l'adresse (« ….pdf/ », sans extension), seul le Content-Type de la réponse dit ce que le site envoie.

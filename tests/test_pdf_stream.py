@@ -1036,6 +1036,33 @@ class RemoteFilesTest(unittest.TestCase):
         self.assertTrue(any(f"data:image/png;base64,{cover}" in html for html in self.htmls))
         self.assertFalse(any("https://upload.wikimedia.org" in html for html in self.htmls))
 
+    def _download_answering_503(self, url, times):
+        answer = main.download
+        remaining = [times]
+
+        async def download(address, max_bytes, label):
+            if address == url and remaining[0]:
+                remaining[0] -= 1
+                self.requested.append(address)
+                raise main.JsonSourceError(502, f"HTTP 503 : {address}", temporary=True)
+            return await answer(address, max_bytes, label)
+
+        return patch.object(main, "download", download)
+
+    def test_a_temporary_refusal_of_a_site_is_tried_again(self):
+        with self._download_answering_503(self.PHOTO, 3), patch.object(main, "DOWNLOAD_RETRY_DELAYS_S", (0, 0, 0)):
+            events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
+        self.assertEqual(events[-1]["type"], "done")
+        self.assertEqual(self.requested.count(self.PHOTO), 4)
+
+    def test_the_journal_records_the_document_that_failed(self):
+        with self._download_answering_503(self.PHOTO, 9), patch.object(main, "DOWNLOAD_RETRY_DELAYS_S", (0, 0, 0)):
+            events = _parse_stream(self.client.post("/api/pdf/stream", json=self._project()).content)
+        self.assertEqual(events[-1]["type"], "error")
+        self.assertEqual(self.requested.count(self.PHOTO), 4)
+        failed = [stage["url"] for stage in main.generation_log[-1]["stages"] if stage["stage"] == "document_failed"]
+        self.assertEqual(failed, [self.PHOTO])
+
     def test_image_processing_is_timed_in_the_generation_journal(self):
         output = io.StringIO()
         with contextlib.redirect_stdout(output):

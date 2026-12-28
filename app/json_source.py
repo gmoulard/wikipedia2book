@@ -32,13 +32,15 @@ TIMEOUT_S = 30.0
 
 
 class JsonSourceError(Exception):
-    def __init__(self, status_code: int, message: str, refused: bool = False) -> None:
+    def __init__(self, status_code: int, message: str, refused: bool = False, temporary: bool = False) -> None:
         super().__init__(message)
+        self.temporary = temporary
         self.status_code = status_code
         self.refused = refused
 
 
 REFUSED_STATUSES = {401, 403, 418, 429, 451}
+TEMPORARY_STATUSES = {500, 502, 503, 504}
 
 
 NAT64_PREFIX = ipaddress.ip_network("64:ff9b::/96")
@@ -99,7 +101,7 @@ async def download(
                     if response.status_code in REFUSED_STATUSES:
                         raise JsonSourceError(502, f"{label[0].upper()}{label[1:]} a été refusé par le site (HTTP {response.status_code}), qui bloque sans doute les téléchargements faits depuis un serveur : {url}", refused=True)
                     if response.status_code != 200:
-                        raise JsonSourceError(502, f"{label[0].upper()}{label[1:]} n’a pas pu être téléchargé (HTTP {response.status_code}) : {url}")
+                        raise JsonSourceError(502, f"{label[0].upper()}{label[1:]} n’a pas pu être téléchargé (HTTP {response.status_code}) : {url}", temporary=response.status_code in TEMPORARY_STATUSES)
                     if int(response.headers.get("content-length") or 0) > max_bytes:
                         raise JsonSourceError(413, too_large)
                     body = bytearray()
