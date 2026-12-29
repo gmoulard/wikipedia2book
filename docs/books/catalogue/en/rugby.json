@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-rugby",
+   "name": "Rugby",
+   "book_title": "Rugby",
+   "main_articles": [
+    {
+     "title": "Rugby union",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rugby_union",
+     "selected": true
+    },
+    {
+     "title": "Rugby World Cup",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rugby_World_Cup",
+     "selected": true
+    },
+    {
+     "title": "Six Nations Championship",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Six_Nations_Championship",
+     "selected": true
+    },
+    {
+     "title": "Haka",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Haka",
+     "selected": true
+    },
+    {
+     "title": "Jonah Lomu",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jonah_Lomu",
+     "selected": true
+    },
+    {
+     "title": "Scrum (rugby)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Scrum_%28rugby%29",
+     "selected": true
+    },
+    {
+     "title": "Try (rugby)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Try_%28rugby%29",
+     "selected": true
+    },
+    {
+     "title": "Rugby sevens",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rugby_sevens",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:rugby union",
+    "en:title:rugby world cup",
+    "en:title:six nations championship",
+    "en:title:haka",
+    "en:title:jonah lomu",
+    "en:title:scrum (rugby)",
+    "en:title:try (rugby)",
+    "en:title:rugby sevens"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

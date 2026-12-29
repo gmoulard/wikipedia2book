@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-iles-du-pacifique",
+   "name": "Les îles du Pacifique",
+   "book_title": "Les îles du Pacifique",
+   "main_articles": [
+    {
+     "title": "Polynésie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Polyn%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Tahiti",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tahiti",
+     "selected": true
+    },
+    {
+     "title": "Île de Pâques",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_P%C3%A2ques",
+     "selected": true
+    },
+    {
+     "title": "Moaï",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Moa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Hawaï",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Hawa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle-Calédonie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle-Cal%C3%A9donie",
+     "selected": true
+    },
+    {
+     "title": "Atoll",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Atoll",
+     "selected": true
+    },
+    {
+     "title": "Pirogue",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Pirogue",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:polynésie",
+    "fr:title:tahiti",
+    "fr:title:île de pâques",
+    "fr:title:moaï",
+    "fr:title:hawaï",
+    "fr:title:nouvelle-calédonie",
+    "fr:title:atoll",
+    "fr:title:pirogue"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

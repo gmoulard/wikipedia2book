@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-artificial-intelligence",
+   "name": "Artificial intelligence",
+   "book_title": "Artificial intelligence",
+   "main_articles": [
+    {
+     "title": "Artificial intelligence",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+     "selected": true
+    },
+    {
+     "title": "Machine learning",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Machine_learning",
+     "selected": true
+    },
+    {
+     "title": "Neural network (machine learning)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29",
+     "selected": true
+    },
+    {
+     "title": "Alan Turing",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+     "selected": true
+    },
+    {
+     "title": "Turing test",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Turing_test",
+     "selected": true
+    },
+    {
+     "title": "Deep learning",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Deep_learning",
+     "selected": true
+    },
+    {
+     "title": "Large language model",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Large_language_model",
+     "selected": true
+    },
+    {
+     "title": "Ethics of artificial intelligence",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:artificial intelligence",
+    "en:title:machine learning",
+    "en:title:neural network (machine learning)",
+    "en:title:alan turing",
+    "en:title:turing test",
+    "en:title:deep learning",
+    "en:title:large language model",
+    "en:title:ethics of artificial intelligence"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

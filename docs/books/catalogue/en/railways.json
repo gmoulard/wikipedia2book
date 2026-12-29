@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-railways",
+   "name": "Railways",
+   "book_title": "Railways",
+   "main_articles": [
+    {
+     "title": "Rail transport",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rail_transport",
+     "selected": true
+    },
+    {
+     "title": "Steam locomotive",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Steam_locomotive",
+     "selected": true
+    },
+    {
+     "title": "TGV",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/TGV",
+     "selected": true
+    },
+    {
+     "title": "Orient Express",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Orient_Express",
+     "selected": true
+    },
+    {
+     "title": "Trans-Siberian Railway",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+     "selected": true
+    },
+    {
+     "title": "Shinkansen",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Shinkansen",
+     "selected": true
+    },
+    {
+     "title": "Channel Tunnel",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+     "selected": true
+    },
+    {
+     "title": "Train station",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Train_station",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:rail transport",
+    "en:title:steam locomotive",
+    "en:title:tgv",
+    "en:title:orient express",
+    "en:title:trans-siberian railway",
+    "en:title:shinkansen",
+    "en:title:channel tunnel",
+    "en:title:train station"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-cartographie",
+   "name": "La cartographie",
+   "book_title": "La cartographie",
+   "main_articles": [
+    {
+     "title": "Cartographie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cartographie",
+     "selected": true
+    },
+    {
+     "title": "Carte géographique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Carte_g%C3%A9ographique",
+     "selected": true
+    },
+    {
+     "title": "Projection de Mercator",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Projection_de_Mercator",
+     "selected": true
+    },
+    {
+     "title": "Claude Ptolémée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Ptol%C3%A9m%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Latitude",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Latitude",
+     "selected": true
+    },
+    {
+     "title": "Longitude",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Longitude",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Atlas (livre)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Atlas_%28livre%29",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:cartographie",
+    "fr:title:carte géographique",
+    "fr:title:projection de mercator",
+    "fr:title:claude ptolémée",
+    "fr:title:latitude",
+    "fr:title:longitude",
+    "fr:title:global positioning system",
+    "fr:title:atlas (livre)"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-informatique",
+   "name": "L'informatique",
+   "book_title": "L'informatique",
+   "main_articles": [
+    {
+     "title": "Informatique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Informatique",
+     "selected": true
+    },
+    {
+     "title": "Ordinateur",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ordinateur",
+     "selected": true
+    },
+    {
+     "title": "Internet",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Internet",
+     "selected": true
+    },
+    {
+     "title": "World Wide Web",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/World_Wide_Web",
+     "selected": true
+    },
+    {
+     "title": "Ada Lovelace",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
+     "selected": true
+    },
+    {
+     "title": "Logiciel libre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_libre",
+     "selected": true
+    },
+    {
+     "title": "Linux",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Linux",
+     "selected": true
+    },
+    {
+     "title": "Cryptographie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cryptographie",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:informatique",
+    "fr:title:ordinateur",
+    "fr:title:internet",
+    "fr:title:world wide web",
+    "fr:title:ada lovelace",
+    "fr:title:logiciel libre",
+    "fr:title:linux",
+    "fr:title:cryptographie"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

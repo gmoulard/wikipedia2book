@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-dance",
+   "name": "Dance",
+   "book_title": "Dance",
+   "main_articles": [
+    {
+     "title": "Dance",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Dance",
+     "selected": true
+    },
+    {
+     "title": "Ballet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ballet",
+     "selected": true
+    },
+    {
+     "title": "Tango",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tango",
+     "selected": true
+    },
+    {
+     "title": "Flamenco",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Flamenco",
+     "selected": true
+    },
+    {
+     "title": "Waltz",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Waltz",
+     "selected": true
+    },
+    {
+     "title": "Hip-hop dance",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+     "selected": true
+    },
+    {
+     "title": "Maurice Béjart",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Maurice_B%C3%A9jart",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Nureyev",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rudolf_Nureyev",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:dance",
+    "en:title:ballet",
+    "en:title:tango",
+    "en:title:flamenco",
+    "en:title:waltz",
+    "en:title:hip-hop dance",
+    "en:title:maurice béjart",
+    "en:title:rudolf nureyev"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

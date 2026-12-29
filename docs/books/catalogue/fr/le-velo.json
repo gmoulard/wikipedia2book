@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-velo",
+   "name": "Le vélo",
+   "book_title": "Le vélo",
+   "main_articles": [
+    {
+     "title": "Vélo",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9lo",
+     "selected": true
+    },
+    {
+     "title": "Cyclisme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cyclisme",
+     "selected": true
+    },
+    {
+     "title": "Tour de France",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tour_de_France",
+     "selected": true
+    },
+    {
+     "title": "Eddy Merckx",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Eddy_Merckx",
+     "selected": true
+    },
+    {
+     "title": "Bernard Hinault",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Hinault",
+     "selected": true
+    },
+    {
+     "title": "Vélo tout-terrain",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9lo_tout-terrain",
+     "selected": true
+    },
+    {
+     "title": "Cyclotourisme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cyclotourisme",
+     "selected": true
+    },
+    {
+     "title": "Aménagement cyclable",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9nagement_cyclable",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:vélo",
+    "fr:title:cyclisme",
+    "fr:title:tour de france",
+    "fr:title:eddy merckx",
+    "fr:title:bernard hinault",
+    "fr:title:vélo tout-terrain",
+    "fr:title:cyclotourisme",
+    "fr:title:aménagement cyclable"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

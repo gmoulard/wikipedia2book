@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-sharks",
+   "name": "Sharks",
+   "book_title": "Sharks",
+   "main_articles": [
+    {
+     "title": "Shark",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Shark",
+     "selected": true
+    },
+    {
+     "title": "Great white shark",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Great_white_shark",
+     "selected": true
+    },
+    {
+     "title": "Whale shark",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Whale_shark",
+     "selected": true
+    },
+    {
+     "title": "Hammerhead shark",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hammerhead_shark",
+     "selected": true
+    },
+    {
+     "title": "Tiger shark",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tiger_shark",
+     "selected": true
+    },
+    {
+     "title": "Megalodon",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Megalodon",
+     "selected": true
+    },
+    {
+     "title": "Shark finning",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Shark_finning",
+     "selected": true
+    },
+    {
+     "title": "Shark attack",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Shark_attack",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:shark",
+    "en:title:great white shark",
+    "en:title:whale shark",
+    "en:title:hammerhead shark",
+    "en:title:tiger shark",
+    "en:title:megalodon",
+    "en:title:shark finning",
+    "en:title:shark attack"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-systeme-solaire",
+   "name": "Le Système solaire",
+   "book_title": "Le Système solaire",
+   "main_articles": [
+    {
+     "title": "Système solaire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire",
+     "selected": true
+    },
+    {
+     "title": "Soleil",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Soleil",
+     "selected": true
+    },
+    {
+     "title": "Mercure (planète)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mercure_%28plan%C3%A8te%29",
+     "selected": true
+    },
+    {
+     "title": "Vénus (planète)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29",
+     "selected": true
+    },
+    {
+     "title": "Mars (planète)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mars_%28plan%C3%A8te%29",
+     "selected": true
+    },
+    {
+     "title": "Jupiter (planète)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jupiter_%28plan%C3%A8te%29",
+     "selected": true
+    },
+    {
+     "title": "Saturne (planète)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Saturne_%28plan%C3%A8te%29",
+     "selected": true
+    },
+    {
+     "title": "Neptune (planète)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Neptune_%28plan%C3%A8te%29",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:système solaire",
+    "fr:title:soleil",
+    "fr:title:mercure (planète)",
+    "fr:title:vénus (planète)",
+    "fr:title:mars (planète)",
+    "fr:title:jupiter (planète)",
+    "fr:title:saturne (planète)",
+    "fr:title:neptune (planète)"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

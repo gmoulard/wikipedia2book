@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-football",
+   "name": "Football",
+   "book_title": "Football",
+   "main_articles": [
+    {
+     "title": "Association football",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Association_football",
+     "selected": true
+    },
+    {
+     "title": "FIFA World Cup",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+     "selected": true
+    },
+    {
+     "title": "Pelé",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Diego Maradona",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Diego_Maradona",
+     "selected": true
+    },
+    {
+     "title": "Zinedine Zidane",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+     "selected": true
+    },
+    {
+     "title": "UEFA Champions League",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/UEFA_Champions_League",
+     "selected": true
+    },
+    {
+     "title": "Stadium",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Stadium",
+     "selected": true
+    },
+    {
+     "title": "Women's association football",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Women%27s_association_football",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:association football",
+    "en:title:fifa world cup",
+    "en:title:pelé",
+    "en:title:diego maradona",
+    "en:title:zinedine zidane",
+    "en:title:uefa champions league",
+    "en:title:stadium",
+    "en:title:women's association football"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

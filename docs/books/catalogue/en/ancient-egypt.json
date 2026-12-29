@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-ancient-egypt",
+   "name": "Ancient Egypt",
+   "book_title": "Ancient Egypt",
+   "main_articles": [
+    {
+     "title": "Ancient Egypt",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Egypt",
+     "selected": true
+    },
+    {
+     "title": "Pharaoh",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pharaoh",
+     "selected": true
+    },
+    {
+     "title": "Giza pyramid complex",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+     "selected": true
+    },
+    {
+     "title": "Tutankhamun",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tutankhamun",
+     "selected": true
+    },
+    {
+     "title": "Egyptian hieroglyphs",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs",
+     "selected": true
+    },
+    {
+     "title": "Nile",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Nile",
+     "selected": true
+    },
+    {
+     "title": "Cleopatra",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cleopatra",
+     "selected": true
+    },
+    {
+     "title": "Mummy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mummy",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:ancient egypt",
+    "en:title:pharaoh",
+    "en:title:giza pyramid complex",
+    "en:title:tutankhamun",
+    "en:title:egyptian hieroglyphs",
+    "en:title:nile",
+    "en:title:cleopatra",
+    "en:title:mummy"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

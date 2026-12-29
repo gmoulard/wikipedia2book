@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-patisserie",
+   "name": "La pâtisserie",
+   "book_title": "La pâtisserie",
+   "main_articles": [
+    {
+     "title": "Pâtisserie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tisserie",
+     "selected": true
+    },
+    {
+     "title": "Croissant (viennoiserie)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Croissant_%28viennoiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Éclair (pâtisserie)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89clair_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Macaron",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Macaron",
+     "selected": true
+    },
+    {
+     "title": "Tarte Tatin",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_Tatin",
+     "selected": true
+    },
+    {
+     "title": "Crème pâtissière",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_p%C3%A2tissi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Mille-feuille",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mille-feuille",
+     "selected": true
+    },
+    {
+     "title": "Marie-Antoine Carême",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Antoine_Car%C3%AAme",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:pâtisserie",
+    "fr:title:croissant (viennoiserie)",
+    "fr:title:éclair (pâtisserie)",
+    "fr:title:macaron",
+    "fr:title:tarte tatin",
+    "fr:title:crème pâtissière",
+    "fr:title:mille-feuille",
+    "fr:title:marie-antoine carême"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

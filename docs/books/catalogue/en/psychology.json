@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-psychology",
+   "name": "Psychology",
+   "book_title": "Psychology",
+   "main_articles": [
+    {
+     "title": "Psychology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Psychology",
+     "selected": true
+    },
+    {
+     "title": "Sigmund Freud",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sigmund_Freud",
+     "selected": true
+    },
+    {
+     "title": "Carl Jung",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Carl_Jung",
+     "selected": true
+    },
+    {
+     "title": "Jean Piaget",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+     "selected": true
+    },
+    {
+     "title": "Memory",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Memory",
+     "selected": true
+    },
+    {
+     "title": "Emotion",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Emotion",
+     "selected": true
+    },
+    {
+     "title": "Cognitive bias",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cognitive_bias",
+     "selected": true
+    },
+    {
+     "title": "Psychoanalysis",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Psychoanalysis",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:psychology",
+    "en:title:sigmund freud",
+    "en:title:carl jung",
+    "en:title:jean piaget",
+    "en:title:memory",
+    "en:title:emotion",
+    "en:title:cognitive bias",
+    "en:title:psychoanalysis"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

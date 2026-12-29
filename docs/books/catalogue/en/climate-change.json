@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-climate-change",
+   "name": "Climate change",
+   "book_title": "Climate change",
+   "main_articles": [
+    {
+     "title": "Climate change",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Climate_change",
+     "selected": true
+    },
+    {
+     "title": "Greenhouse gas",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Greenhouse_gas",
+     "selected": true
+    },
+    {
+     "title": "Greenhouse effect",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Greenhouse_effect",
+     "selected": true
+    },
+    {
+     "title": "Intergovernmental Panel on Climate Change",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change",
+     "selected": true
+    },
+    {
+     "title": "Paris Agreement",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "selected": true
+    },
+    {
+     "title": "Sea level rise",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sea_level_rise",
+     "selected": true
+    },
+    {
+     "title": "Renewable energy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Renewable_energy",
+     "selected": true
+    },
+    {
+     "title": "Net-zero emissions",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Net-zero_emissions",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:climate change",
+    "en:title:greenhouse gas",
+    "en:title:greenhouse effect",
+    "en:title:intergovernmental panel on climate change",
+    "en:title:paris agreement",
+    "en:title:sea level rise",
+    "en:title:renewable energy",
+    "en:title:net-zero emissions"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

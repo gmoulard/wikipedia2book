@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-bread",
+   "name": "Bread",
+   "book_title": "Bread",
+   "main_articles": [
+    {
+     "title": "Bread",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bread",
+     "selected": true
+    },
+    {
+     "title": "Bakery",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bakery",
+     "selected": true
+    },
+    {
+     "title": "Sourdough",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sourdough",
+     "selected": true
+    },
+    {
+     "title": "Yeast",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Yeast",
+     "selected": true
+    },
+    {
+     "title": "Wheat",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wheat",
+     "selected": true
+    },
+    {
+     "title": "Flour",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Flour",
+     "selected": true
+    },
+    {
+     "title": "Baguette",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Baguette",
+     "selected": true
+    },
+    {
+     "title": "Masonry oven",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Masonry_oven",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:bread",
+    "en:title:bakery",
+    "en:title:sourdough",
+    "en:title:yeast",
+    "en:title:wheat",
+    "en:title:flour",
+    "en:title:baguette",
+    "en:title:masonry oven"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-telecommunications",
+   "name": "Les télécommunications",
+   "book_title": "Les télécommunications",
+   "main_articles": [
+    {
+     "title": "Télécommunications",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9communications",
+     "selected": true
+    },
+    {
+     "title": "Télégraphe",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphe",
+     "selected": true
+    },
+    {
+     "title": "Code Morse international",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Code_Morse_international",
+     "selected": true
+    },
+    {
+     "title": "Radiodiffusion",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Radiodiffusion",
+     "selected": true
+    },
+    {
+     "title": "Télévision",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9vision",
+     "selected": true
+    },
+    {
+     "title": "Satellite de télécommunications",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Satellite_de_t%C3%A9l%C3%A9communications",
+     "selected": true
+    },
+    {
+     "title": "Fibre optique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fibre_optique",
+     "selected": true
+    },
+    {
+     "title": "Téléphonie mobile",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phonie_mobile",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:télécommunications",
+    "fr:title:télégraphe",
+    "fr:title:code morse international",
+    "fr:title:radiodiffusion",
+    "fr:title:télévision",
+    "fr:title:satellite de télécommunications",
+    "fr:title:fibre optique",
+    "fr:title:téléphonie mobile"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

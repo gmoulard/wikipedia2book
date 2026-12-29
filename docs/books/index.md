@@ -34,6 +34,10 @@ French Wikipedia articles on mushrooms, picking them in France, edible and poiso
 - [Open in Wikipedia2Book](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-champignons-de-France.json)
 - [Saved book (JSON)](Les-champignons-de-France.json)
 
+## Book catalogue
+
+100 subjects, each as a book in French and in English: the links are in the [README](https://github.com/gmoulard/wikipedia2book#book-catalogue), the files in [the catalogue folder](https://github.com/gmoulard/wikipedia2book/tree/main/docs/books/catalogue).
+
 "Generate the PDF" reads the JSON file published on the site, so it follows its changes.
 
 The PDF only shows up once it is complete: the browser can look idle for several minutes.

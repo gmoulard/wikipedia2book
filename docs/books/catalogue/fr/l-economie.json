@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-economie",
+   "name": "L'économie",
+   "book_title": "L'économie",
+   "main_articles": [
+    {
+     "title": "Économie (discipline)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_%28discipline%29",
+     "selected": true
+    },
+    {
+     "title": "Monnaie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Monnaie",
+     "selected": true
+    },
+    {
+     "title": "Inflation",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Inflation",
+     "selected": true
+    },
+    {
+     "title": "Banque centrale",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Banque_centrale",
+     "selected": true
+    },
+    {
+     "title": "Bourse (économie)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bourse_%28%C3%A9conomie%29",
+     "selected": true
+    },
+    {
+     "title": "Adam Smith",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Adam_Smith",
+     "selected": true
+    },
+    {
+     "title": "John Maynard Keynes",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes",
+     "selected": true
+    },
+    {
+     "title": "Mondialisation",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mondialisation",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:économie (discipline)",
+    "fr:title:monnaie",
+    "fr:title:inflation",
+    "fr:title:banque centrale",
+    "fr:title:bourse (économie)",
+    "fr:title:adam smith",
+    "fr:title:john maynard keynes",
+    "fr:title:mondialisation"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-oceans",
+   "name": "Les océans",
+   "book_title": "Les océans",
+   "main_articles": [
+    {
+     "title": "Océan",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Oc%C3%A9an",
+     "selected": true
+    },
+    {
+     "title": "Courant marin",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Courant_marin",
+     "selected": true
+    },
+    {
+     "title": "Marée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Mariannes",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
+     "selected": true
+    },
+    {
+     "title": "Récif corallien",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9cif_corallien",
+     "selected": true
+    },
+    {
+     "title": "Abysse",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Abysse",
+     "selected": true
+    },
+    {
+     "title": "Pollution marine",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Pollution_marine",
+     "selected": true
+    },
+    {
+     "title": "Gulf Stream",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Gulf_Stream",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:océan",
+    "fr:title:courant marin",
+    "fr:title:marée",
+    "fr:title:fosse des mariannes",
+    "fr:title:récif corallien",
+    "fr:title:abysse",
+    "fr:title:pollution marine",
+    "fr:title:gulf stream"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

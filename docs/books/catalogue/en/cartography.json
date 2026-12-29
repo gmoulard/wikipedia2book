@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-cartography",
+   "name": "Cartography",
+   "book_title": "Cartography",
+   "main_articles": [
+    {
+     "title": "Cartography",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cartography",
+     "selected": true
+    },
+    {
+     "title": "Map",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Map",
+     "selected": true
+    },
+    {
+     "title": "Mercator projection",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mercator_projection",
+     "selected": true
+    },
+    {
+     "title": "Ptolemy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ptolemy",
+     "selected": true
+    },
+    {
+     "title": "Latitude",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Latitude",
+     "selected": true
+    },
+    {
+     "title": "Longitude",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Longitude",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Atlas",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Atlas",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:cartography",
+    "en:title:map",
+    "en:title:mercator projection",
+    "en:title:ptolemy",
+    "en:title:latitude",
+    "en:title:longitude",
+    "en:title:global positioning system",
+    "en:title:atlas"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

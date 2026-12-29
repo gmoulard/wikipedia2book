@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-coffee",
+   "name": "Coffee",
+   "book_title": "Coffee",
+   "main_articles": [
+    {
+     "title": "Coffee",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Coffee",
+     "selected": true
+    },
+    {
+     "title": "Coffea",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Coffea",
+     "selected": true
+    },
+    {
+     "title": "Caffeine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Caffeine",
+     "selected": true
+    },
+    {
+     "title": "Coffee roasting",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Coffee_roasting",
+     "selected": true
+    },
+    {
+     "title": "Espresso",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Espresso",
+     "selected": true
+    },
+    {
+     "title": "Coffeehouse",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Coffeehouse",
+     "selected": true
+    },
+    {
+     "title": "French press",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_press",
+     "selected": true
+    },
+    {
+     "title": "Fair trade",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fair_trade",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:coffee",
+    "en:title:coffea",
+    "en:title:caffeine",
+    "en:title:coffee roasting",
+    "en:title:espresso",
+    "en:title:coffeehouse",
+    "en:title:french press",
+    "en:title:fair trade"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

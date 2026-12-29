@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-moyen-age",
+   "name": "Le Moyen Âge",
+   "book_title": "Le Moyen Âge",
+   "main_articles": [
+    {
+     "title": "Moyen Âge",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Féodalité",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Charlemagne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Croisade",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Croisade",
+     "selected": true
+    },
+    {
+     "title": "Chevalerie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Chevalerie",
+     "selected": true
+    },
+    {
+     "title": "Château fort",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_fort",
+     "selected": true
+    },
+    {
+     "title": "Peste noire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Peste_noire",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Cent Ans",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:moyen âge",
+    "fr:title:féodalité",
+    "fr:title:charlemagne",
+    "fr:title:croisade",
+    "fr:title:chevalerie",
+    "fr:title:château fort",
+    "fr:title:peste noire",
+    "fr:title:guerre de cent ans"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

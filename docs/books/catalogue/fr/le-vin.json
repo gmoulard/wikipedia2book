@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-vin",
+   "name": "Le vin",
+   "book_title": "Le vin",
+   "main_articles": [
+    {
+     "title": "Vin",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Vin",
+     "selected": true
+    },
+    {
+     "title": "Vigne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Vigne",
+     "selected": true
+    },
+    {
+     "title": "Vinification",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Vinification",
+     "selected": true
+    },
+    {
+     "title": "Vignoble de Bordeaux",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux",
+     "selected": true
+    },
+    {
+     "title": "Vignoble de Bourgogne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Vignoble_de_Bourgogne",
+     "selected": true
+    },
+    {
+     "title": "Champagne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Champagne",
+     "selected": true
+    },
+    {
+     "title": "Cépage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9page",
+     "selected": true
+    },
+    {
+     "title": "Œnologie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92nologie",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:vin",
+    "fr:title:vigne",
+    "fr:title:vinification",
+    "fr:title:vignoble de bordeaux",
+    "fr:title:vignoble de bourgogne",
+    "fr:title:champagne",
+    "fr:title:cépage",
+    "fr:title:œnologie"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

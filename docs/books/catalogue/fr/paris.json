@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-paris",
+   "name": "Paris",
+   "book_title": "Paris",
+   "main_articles": [
+    {
+     "title": "Paris",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Paris",
+     "selected": true
+    },
+    {
+     "title": "Tour Eiffel",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+     "selected": true
+    },
+    {
+     "title": "Musée du Louvre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Paris",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Seine",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Seine",
+     "selected": true
+    },
+    {
+     "title": "Montmartre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Montmartre",
+     "selected": true
+    },
+    {
+     "title": "Arc de triomphe de l'Étoile",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l%27%C3%89toile",
+     "selected": true
+    },
+    {
+     "title": "Métro de Paris",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Paris",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:paris",
+    "fr:title:tour eiffel",
+    "fr:title:musée du louvre",
+    "fr:title:cathédrale notre-dame de paris",
+    "fr:title:seine",
+    "fr:title:montmartre",
+    "fr:title:arc de triomphe de l'étoile",
+    "fr:title:métro de paris"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

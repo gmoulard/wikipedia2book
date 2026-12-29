@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-famous-shipwrecks",
+   "name": "Famous shipwrecks",
+   "book_title": "Famous shipwrecks",
+   "main_articles": [
+    {
+     "title": "Shipwreck",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Shipwreck",
+     "selected": true
+    },
+    {
+     "title": "Titanic",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Titanic",
+     "selected": true
+    },
+    {
+     "title": "RMS Lusitania",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/RMS_Lusitania",
+     "selected": true
+    },
+    {
+     "title": "French frigate Méduse (1810)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_frigate_M%C3%A9duse_%281810%29",
+     "selected": true
+    },
+    {
+     "title": "SS Andrea Doria",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/SS_Andrea_Doria",
+     "selected": true
+    },
+    {
+     "title": "Costa Concordia",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Vasa (ship)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Vasa_%28ship%29",
+     "selected": true
+    },
+    {
+     "title": "Underwater archaeology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Underwater_archaeology",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:shipwreck",
+    "en:title:titanic",
+    "en:title:rms lusitania",
+    "en:title:french frigate méduse (1810)",
+    "en:title:ss andrea doria",
+    "en:title:costa concordia",
+    "en:title:vasa (ship)",
+    "en:title:underwater archaeology"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

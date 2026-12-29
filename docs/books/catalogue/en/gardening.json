@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-gardening",
+   "name": "Gardening",
+   "book_title": "Gardening",
+   "main_articles": [
+    {
+     "title": "Gardening",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Gardening",
+     "selected": true
+    },
+    {
+     "title": "Kitchen garden",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Kitchen_garden",
+     "selected": true
+    },
+    {
+     "title": "Compost",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Compost",
+     "selected": true
+    },
+    {
+     "title": "Permaculture",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Permaculture",
+     "selected": true
+    },
+    {
+     "title": "Pruning",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pruning",
+     "selected": true
+    },
+    {
+     "title": "Cutting (plant)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cutting_%28plant%29",
+     "selected": true
+    },
+    {
+     "title": "Rose",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rose",
+     "selected": true
+    },
+    {
+     "title": "French formal garden",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_formal_garden",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:gardening",
+    "en:title:kitchen garden",
+    "en:title:compost",
+    "en:title:permaculture",
+    "en:title:pruning",
+    "en:title:cutting (plant)",
+    "en:title:rose",
+    "en:title:french formal garden"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

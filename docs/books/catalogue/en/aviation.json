@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-aviation",
+   "name": "Aviation",
+   "book_title": "Aviation",
+   "main_articles": [
+    {
+     "title": "Aviation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Aviation",
+     "selected": true
+    },
+    {
+     "title": "Wright brothers",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wright_brothers",
+     "selected": true
+    },
+    {
+     "title": "Louis Blériot",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+     "selected": true
+    },
+    {
+     "title": "Charles Lindbergh",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Amelia Earhart",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+     "selected": true
+    },
+    {
+     "title": "Concorde",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Concorde",
+     "selected": true
+    },
+    {
+     "title": "Airbus A380",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Airbus_A380",
+     "selected": true
+    },
+    {
+     "title": "Helicopter",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Helicopter",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:aviation",
+    "en:title:wright brothers",
+    "en:title:louis blériot",
+    "en:title:charles lindbergh",
+    "en:title:amelia earhart",
+    "en:title:concorde",
+    "en:title:airbus a380",
+    "en:title:helicopter"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

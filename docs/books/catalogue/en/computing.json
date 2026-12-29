@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-computing",
+   "name": "Computing",
+   "book_title": "Computing",
+   "main_articles": [
+    {
+     "title": "Computing",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Computing",
+     "selected": true
+    },
+    {
+     "title": "Computer",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Computer",
+     "selected": true
+    },
+    {
+     "title": "Internet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Internet",
+     "selected": true
+    },
+    {
+     "title": "World Wide Web",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+     "selected": true
+    },
+    {
+     "title": "Ada Lovelace",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+     "selected": true
+    },
+    {
+     "title": "Free software",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Free_software",
+     "selected": true
+    },
+    {
+     "title": "Linux",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Linux",
+     "selected": true
+    },
+    {
+     "title": "Cryptography",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cryptography",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:computing",
+    "en:title:computer",
+    "en:title:internet",
+    "en:title:world wide web",
+    "en:title:ada lovelace",
+    "en:title:free software",
+    "en:title:linux",
+    "en:title:cryptography"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

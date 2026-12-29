@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-birds",
+   "name": "Birds",
+   "book_title": "Birds",
+   "main_articles": [
+    {
+     "title": "Bird",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bird",
+     "selected": true
+    },
+    {
+     "title": "Ornithology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ornithology",
+     "selected": true
+    },
+    {
+     "title": "Bird migration",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bird_migration",
+     "selected": true
+    },
+    {
+     "title": "Golden eagle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Golden_eagle",
+     "selected": true
+    },
+    {
+     "title": "Penguin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Penguin",
+     "selected": true
+    },
+    {
+     "title": "Hummingbird",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hummingbird",
+     "selected": true
+    },
+    {
+     "title": "Swallow",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Swallow",
+     "selected": true
+    },
+    {
+     "title": "Bird nest",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bird_nest",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:bird",
+    "en:title:ornithology",
+    "en:title:bird migration",
+    "en:title:golden eagle",
+    "en:title:penguin",
+    "en:title:hummingbird",
+    "en:title:swallow",
+    "en:title:bird nest"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

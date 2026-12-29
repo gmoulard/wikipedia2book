@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-automobiles",
+   "name": "Automobiles",
+   "book_title": "Automobiles",
+   "main_articles": [
+    {
+     "title": "Car",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Car",
+     "selected": true
+    },
+    {
+     "title": "Internal combustion engine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine",
+     "selected": true
+    },
+    {
+     "title": "Ford Model T",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ford_Model_T",
+     "selected": true
+    },
+    {
+     "title": "Citroën 2CV",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_2CV",
+     "selected": true
+    },
+    {
+     "title": "Volkswagen Beetle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+     "selected": true
+    },
+    {
+     "title": "24 Hours of Le Mans",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/24_Hours_of_Le_Mans",
+     "selected": true
+    },
+    {
+     "title": "Formula One",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Formula_One",
+     "selected": true
+    },
+    {
+     "title": "Electric car",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Electric_car",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:car",
+    "en:title:internal combustion engine",
+    "en:title:ford model t",
+    "en:title:citroën 2cv",
+    "en:title:volkswagen beetle",
+    "en:title:24 hours of le mans",
+    "en:title:formula one",
+    "en:title:electric car"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

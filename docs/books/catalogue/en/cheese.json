@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-cheese",
+   "name": "Cheese",
+   "book_title": "Cheese",
+   "main_articles": [
+    {
+     "title": "Cheese",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cheese",
+     "selected": true
+    },
+    {
+     "title": "Milk",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Milk",
+     "selected": true
+    },
+    {
+     "title": "Cheese ripening",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cheese_ripening",
+     "selected": true
+    },
+    {
+     "title": "Roquefort",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Roquefort",
+     "selected": true
+    },
+    {
+     "title": "Camembert",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Camembert",
+     "selected": true
+    },
+    {
+     "title": "Comté cheese",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Comt%C3%A9_cheese",
+     "selected": true
+    },
+    {
+     "title": "Parmesan",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Parmesan",
+     "selected": true
+    },
+    {
+     "title": "Fondue",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fondue",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:cheese",
+    "en:title:milk",
+    "en:title:cheese ripening",
+    "en:title:roquefort",
+    "en:title:camembert",
+    "en:title:comté cheese",
+    "en:title:parmesan",
+    "en:title:fondue"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-trees",
+   "name": "Trees",
+   "book_title": "Trees",
+   "main_articles": [
+    {
+     "title": "Tree",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tree",
+     "selected": true
+    },
+    {
+     "title": "Forest",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Forest",
+     "selected": true
+    },
+    {
+     "title": "Oak",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Oak",
+     "selected": true
+    },
+    {
+     "title": "Beech",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Beech",
+     "selected": true
+    },
+    {
+     "title": "Sequoioideae",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sequoioideae",
+     "selected": true
+    },
+    {
+     "title": "Olive",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Olive",
+     "selected": true
+    },
+    {
+     "title": "Photosynthesis",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Photosynthesis",
+     "selected": true
+    },
+    {
+     "title": "Silviculture",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Silviculture",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:tree",
+    "en:title:forest",
+    "en:title:oak",
+    "en:title:beech",
+    "en:title:sequoioideae",
+    "en:title:olive",
+    "en:title:photosynthesis",
+    "en:title:silviculture"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

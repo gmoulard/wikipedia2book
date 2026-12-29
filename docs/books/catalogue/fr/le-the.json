@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-the",
+   "name": "Le thé",
+   "book_title": "Le thé",
+   "main_articles": [
+    {
+     "title": "Thé",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Théier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ier",
+     "selected": true
+    },
+    {
+     "title": "Thé vert",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_vert",
+     "selected": true
+    },
+    {
+     "title": "Thé noir",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_noir",
+     "selected": true
+    },
+    {
+     "title": "Cérémonie du thé",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9monie_du_th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ancienne route du thé",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ancienne_route_du_th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Boston Tea Party",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Boston_Tea_Party",
+     "selected": true
+    },
+    {
+     "title": "Théière",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9i%C3%A8re",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:thé",
+    "fr:title:théier",
+    "fr:title:thé vert",
+    "fr:title:thé noir",
+    "fr:title:cérémonie du thé",
+    "fr:title:ancienne route du thé",
+    "fr:title:boston tea party",
+    "fr:title:théière"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

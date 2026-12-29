@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-bees",
+   "name": "Bees",
+   "book_title": "Bees",
+   "main_articles": [
+    {
+     "title": "Bee",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bee",
+     "selected": true
+    },
+    {
+     "title": "Western honey bee",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Western_honey_bee",
+     "selected": true
+    },
+    {
+     "title": "Beekeeping",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Beekeeping",
+     "selected": true
+    },
+    {
+     "title": "Honey",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Honey",
+     "selected": true
+    },
+    {
+     "title": "Pollination",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pollination",
+     "selected": true
+    },
+    {
+     "title": "Beehive",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Beehive",
+     "selected": true
+    },
+    {
+     "title": "Asian hornet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Asian_hornet",
+     "selected": true
+    },
+    {
+     "title": "Colony collapse disorder",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Colony_collapse_disorder",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:bee",
+    "en:title:western honey bee",
+    "en:title:beekeeping",
+    "en:title:honey",
+    "en:title:pollination",
+    "en:title:beehive",
+    "en:title:asian hornet",
+    "en:title:colony collapse disorder"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

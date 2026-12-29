@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-tennis",
+   "name": "Tennis",
+   "book_title": "Tennis",
+   "main_articles": [
+    {
+     "title": "Tennis",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tennis",
+     "selected": true
+    },
+    {
+     "title": "French Open",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_Open",
+     "selected": true
+    },
+    {
+     "title": "Wimbledon Championships",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+     "selected": true
+    },
+    {
+     "title": "Roger Federer",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Roger_Federer",
+     "selected": true
+    },
+    {
+     "title": "Rafael Nadal",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+     "selected": true
+    },
+    {
+     "title": "Serena Williams",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Serena_Williams",
+     "selected": true
+    },
+    {
+     "title": "Suzanne Lenglen",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Suzanne_Lenglen",
+     "selected": true
+    },
+    {
+     "title": "Davis Cup",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Davis_Cup",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:tennis",
+    "en:title:french open",
+    "en:title:wimbledon championships",
+    "en:title:roger federer",
+    "en:title:rafael nadal",
+    "en:title:serena williams",
+    "en:title:suzanne lenglen",
+    "en:title:davis cup"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-football",
+   "name": "Le football",
+   "book_title": "Le football",
+   "main_articles": [
+    {
+     "title": "Football",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Football",
+     "selected": true
+    },
+    {
+     "title": "Coupe du monde de football",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football",
+     "selected": true
+    },
+    {
+     "title": "Pelé",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Pel%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Diego Maradona",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Diego_Maradona",
+     "selected": true
+    },
+    {
+     "title": "Zinédine Zidane",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
+     "selected": true
+    },
+    {
+     "title": "Ligue des champions de l'UEFA",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_des_champions_de_l%27UEFA",
+     "selected": true
+    },
+    {
+     "title": "Stade",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Stade",
+     "selected": true
+    },
+    {
+     "title": "Football féminin",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Football_f%C3%A9minin",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:football",
+    "fr:title:coupe du monde de football",
+    "fr:title:pelé",
+    "fr:title:diego maradona",
+    "fr:title:zinédine zidane",
+    "fr:title:ligue des champions de l'uefa",
+    "fr:title:stade",
+    "fr:title:football féminin"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

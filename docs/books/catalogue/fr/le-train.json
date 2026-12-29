@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-train",
+   "name": "Le train",
+   "book_title": "Le train",
+   "main_articles": [
+    {
+     "title": "Chemin de fer",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Chemin_de_fer",
+     "selected": true
+    },
+    {
+     "title": "Locomotive à vapeur",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Locomotive_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "TGV",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/TGV",
+     "selected": true
+    },
+    {
+     "title": "Orient-Express",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Orient-Express",
+     "selected": true
+    },
+    {
+     "title": "Transsibérien",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Transsib%C3%A9rien",
+     "selected": true
+    },
+    {
+     "title": "Shinkansen",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Shinkansen",
+     "selected": true
+    },
+    {
+     "title": "Tunnel sous la Manche",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche",
+     "selected": true
+    },
+    {
+     "title": "Gare",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Gare",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:chemin de fer",
+    "fr:title:locomotive à vapeur",
+    "fr:title:tgv",
+    "fr:title:orient-express",
+    "fr:title:transsibérien",
+    "fr:title:shinkansen",
+    "fr:title:tunnel sous la manche",
+    "fr:title:gare"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

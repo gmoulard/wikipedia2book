@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-automobile",
+   "name": "L'automobile",
+   "book_title": "L'automobile",
+   "main_articles": [
+    {
+     "title": "Automobile",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Automobile",
+     "selected": true
+    },
+    {
+     "title": "Moteur à combustion et explosion",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_combustion_et_explosion",
+     "selected": true
+    },
+    {
+     "title": "Ford T",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ford_T",
+     "selected": true
+    },
+    {
+     "title": "Citroën 2 CV",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Citro%C3%ABn_2_CV",
+     "selected": true
+    },
+    {
+     "title": "Volkswagen Coccinelle",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Volkswagen_Coccinelle",
+     "selected": true
+    },
+    {
+     "title": "24 Heures du Mans",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans",
+     "selected": true
+    },
+    {
+     "title": "Formule 1",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Formule_1",
+     "selected": true
+    },
+    {
+     "title": "Voiture électrique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Voiture_%C3%A9lectrique",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:automobile",
+    "fr:title:moteur à combustion et explosion",
+    "fr:title:ford t",
+    "fr:title:citroën 2 cv",
+    "fr:title:volkswagen coccinelle",
+    "fr:title:24 heures du mans",
+    "fr:title:formule 1",
+    "fr:title:voiture électrique"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

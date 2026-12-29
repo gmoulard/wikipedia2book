@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-changement-climatique",
+   "name": "Le changement climatique",
+   "book_title": "Le changement climatique",
+   "main_articles": [
+    {
+     "title": "Changement climatique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Changement_climatique",
+     "selected": true
+    },
+    {
+     "title": "Gaz à effet de serre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Gaz_%C3%A0_effet_de_serre",
+     "selected": true
+    },
+    {
+     "title": "Effet de serre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Effet_de_serre",
+     "selected": true
+    },
+    {
+     "title": "Groupe d'experts intergouvernemental sur l'évolution du climat",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_d%27experts_intergouvernemental_sur_l%27%C3%A9volution_du_climat",
+     "selected": true
+    },
+    {
+     "title": "Accord de Paris sur le climat",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat",
+     "selected": true
+    },
+    {
+     "title": "Élévation du niveau de la mer",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9vation_du_niveau_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Énergie renouvelable",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_renouvelable",
+     "selected": true
+    },
+    {
+     "title": "Neutralité carbone",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Neutralit%C3%A9_carbone",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:changement climatique",
+    "fr:title:gaz à effet de serre",
+    "fr:title:effet de serre",
+    "fr:title:groupe d'experts intergouvernemental sur l'évolution du climat",
+    "fr:title:accord de paris sur le climat",
+    "fr:title:élévation du niveau de la mer",
+    "fr:title:énergie renouvelable",
+    "fr:title:neutralité carbone"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

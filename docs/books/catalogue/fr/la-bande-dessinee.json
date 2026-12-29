@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-bande-dessinee",
+   "name": "La bande dessinée",
+   "book_title": "La bande dessinée",
+   "main_articles": [
+    {
+     "title": "Bande dessinée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bande_dessin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Hergé",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Herg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Les Aventures de Tintin",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tintin",
+     "selected": true
+    },
+    {
+     "title": "Astérix",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix",
+     "selected": true
+    },
+    {
+     "title": "René Goscinny",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Goscinny",
+     "selected": true
+    },
+    {
+     "title": "Albert Uderzo",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Uderzo",
+     "selected": true
+    },
+    {
+     "title": "Festival international de la bande dessinée d'Angoulême",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Festival_international_de_la_bande_dessin%C3%A9e_d%27Angoul%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "Manga",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Manga",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:bande dessinée",
+    "fr:title:hergé",
+    "fr:title:les aventures de tintin",
+    "fr:title:astérix",
+    "fr:title:rené goscinny",
+    "fr:title:albert uderzo",
+    "fr:title:festival international de la bande dessinée d'angoulême",
+    "fr:title:manga"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

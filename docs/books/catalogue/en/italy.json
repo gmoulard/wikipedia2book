@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-italy",
+   "name": "Italy",
+   "book_title": "Italy",
+   "main_articles": [
+    {
+     "title": "Italy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Italy",
+     "selected": true
+    },
+    {
+     "title": "Rome",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rome",
+     "selected": true
+    },
+    {
+     "title": "Venice",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Venice",
+     "selected": true
+    },
+    {
+     "title": "Florence",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Florence",
+     "selected": true
+    },
+    {
+     "title": "Tuscany",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tuscany",
+     "selected": true
+    },
+    {
+     "title": "Italian cuisine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Italian_cuisine",
+     "selected": true
+    },
+    {
+     "title": "Pompeii",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pompeii",
+     "selected": true
+    },
+    {
+     "title": "Opera",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Opera",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:italy",
+    "en:title:rome",
+    "en:title:venice",
+    "en:title:florence",
+    "en:title:tuscany",
+    "en:title:italian cuisine",
+    "en:title:pompeii",
+    "en:title:opera"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

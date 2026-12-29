@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-universe",
+   "name": "The Universe",
+   "book_title": "The Universe",
+   "main_articles": [
+    {
+     "title": "Universe",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Universe",
+     "selected": true
+    },
+    {
+     "title": "Big Bang",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Big_Bang",
+     "selected": true
+    },
+    {
+     "title": "Galaxy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Galaxy",
+     "selected": true
+    },
+    {
+     "title": "Milky Way",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Milky_Way",
+     "selected": true
+    },
+    {
+     "title": "Black hole",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Black_hole",
+     "selected": true
+    },
+    {
+     "title": "Star",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Star",
+     "selected": true
+    },
+    {
+     "title": "Exoplanet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Exoplanet",
+     "selected": true
+    },
+    {
+     "title": "Dark matter",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Dark_matter",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:universe",
+    "en:title:big bang",
+    "en:title:galaxy",
+    "en:title:milky way",
+    "en:title:black hole",
+    "en:title:star",
+    "en:title:exoplanet",
+    "en:title:dark matter"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

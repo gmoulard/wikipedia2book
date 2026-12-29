@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-corps-humain",
+   "name": "Le corps humain",
+   "book_title": "Le corps humain",
+   "main_articles": [
+    {
+     "title": "Corps humain",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Corps_humain",
+     "selected": true
+    },
+    {
+     "title": "Cœur",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Cerveau humain",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cerveau_humain",
+     "selected": true
+    },
+    {
+     "title": "Poumon",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Poumon",
+     "selected": true
+    },
+    {
+     "title": "Système immunitaire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire",
+     "selected": true
+    },
+    {
+     "title": "Squelette humain",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Squelette_humain",
+     "selected": true
+    },
+    {
+     "title": "Appareil digestif",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_digestif",
+     "selected": true
+    },
+    {
+     "title": "Sommeil",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sommeil",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:corps humain",
+    "fr:title:cœur",
+    "fr:title:cerveau humain",
+    "fr:title:poumon",
+    "fr:title:système immunitaire",
+    "fr:title:squelette humain",
+    "fr:title:appareil digestif",
+    "fr:title:sommeil"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-fishing",
+   "name": "Fishing",
+   "book_title": "Fishing",
+   "main_articles": [
+    {
+     "title": "Fishing",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fishing",
+     "selected": true
+    },
+    {
+     "title": "Recreational fishing",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Recreational_fishing",
+     "selected": true
+    },
+    {
+     "title": "Fishing trawler",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fishing_trawler",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Aquaculture",
+     "selected": true
+    },
+    {
+     "title": "Cod",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cod",
+     "selected": true
+    },
+    {
+     "title": "Tuna",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tuna",
+     "selected": true
+    },
+    {
+     "title": "Overfishing",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Overfishing",
+     "selected": true
+    },
+    {
+     "title": "Salmon",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Salmon",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:fishing",
+    "en:title:recreational fishing",
+    "en:title:fishing trawler",
+    "en:title:aquaculture",
+    "en:title:cod",
+    "en:title:tuna",
+    "en:title:overfishing",
+    "en:title:salmon"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

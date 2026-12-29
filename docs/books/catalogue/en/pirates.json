@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-pirates",
+   "name": "Pirates",
+   "book_title": "Pirates",
+   "main_articles": [
+    {
+     "title": "Piracy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Piracy",
+     "selected": true
+    },
+    {
+     "title": "Privateer",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Privateer",
+     "selected": true
+    },
+    {
+     "title": "Blackbeard",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Blackbeard",
+     "selected": true
+    },
+    {
+     "title": "Anne Bonny",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Anne_Bonny",
+     "selected": true
+    },
+    {
+     "title": "Robert Surcouf",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Robert_Surcouf",
+     "selected": true
+    },
+    {
+     "title": "Jean Bart",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jean_Bart",
+     "selected": true
+    },
+    {
+     "title": "Tortuga",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tortuga",
+     "selected": true
+    },
+    {
+     "title": "Buccaneer",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Buccaneer",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:piracy",
+    "en:title:privateer",
+    "en:title:blackbeard",
+    "en:title:anne bonny",
+    "en:title:robert surcouf",
+    "en:title:jean bart",
+    "en:title:tortuga",
+    "en:title:buccaneer"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

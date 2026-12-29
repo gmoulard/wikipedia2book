@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-economics",
+   "name": "Economics",
+   "book_title": "Economics",
+   "main_articles": [
+    {
+     "title": "Economics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Economics",
+     "selected": true
+    },
+    {
+     "title": "Money",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Money",
+     "selected": true
+    },
+    {
+     "title": "Inflation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Inflation",
+     "selected": true
+    },
+    {
+     "title": "Central bank",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Central_bank",
+     "selected": true
+    },
+    {
+     "title": "Stock market",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Stock_market",
+     "selected": true
+    },
+    {
+     "title": "Adam Smith",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Adam_Smith",
+     "selected": true
+    },
+    {
+     "title": "John Maynard Keynes",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/John_Maynard_Keynes",
+     "selected": true
+    },
+    {
+     "title": "Globalization",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Globalization",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:economics",
+    "en:title:money",
+    "en:title:inflation",
+    "en:title:central bank",
+    "en:title:stock market",
+    "en:title:adam smith",
+    "en:title:john maynard keynes",
+    "en:title:globalization"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

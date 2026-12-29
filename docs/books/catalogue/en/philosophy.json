@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-philosophy",
+   "name": "Philosophy",
+   "book_title": "Philosophy",
+   "main_articles": [
+    {
+     "title": "Philosophy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Philosophy",
+     "selected": true
+    },
+    {
+     "title": "Socrates",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Socrates",
+     "selected": true
+    },
+    {
+     "title": "Plato",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Plato",
+     "selected": true
+    },
+    {
+     "title": "Aristotle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Aristotle",
+     "selected": true
+    },
+    {
+     "title": "René Descartes",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+     "selected": true
+    },
+    {
+     "title": "Immanuel Kant",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Immanuel_Kant",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Nietzsche",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche",
+     "selected": true
+    },
+    {
+     "title": "Simone de Beauvoir",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Simone_de_Beauvoir",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:philosophy",
+    "en:title:socrates",
+    "en:title:plato",
+    "en:title:aristotle",
+    "en:title:rené descartes",
+    "en:title:immanuel kant",
+    "en:title:friedrich nietzsche",
+    "en:title:simone de beauvoir"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-volcans",
+   "name": "Les volcans",
+   "book_title": "Les volcans",
+   "main_articles": [
+    {
+     "title": "Volcan",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Volcan",
+     "selected": true
+    },
+    {
+     "title": "Éruption volcanique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_volcanique",
+     "selected": true
+    },
+    {
+     "title": "Lave",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Lave",
+     "selected": true
+    },
+    {
+     "title": "Vésuve",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9suve",
+     "selected": true
+    },
+    {
+     "title": "Etna",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Etna",
+     "selected": true
+    },
+    {
+     "title": "Piton de la Fournaise",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise",
+     "selected": true
+    },
+    {
+     "title": "Montagne Pelée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Montagne_Pel%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Tectonique des plaques",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:volcan",
+    "fr:title:éruption volcanique",
+    "fr:title:lave",
+    "fr:title:vésuve",
+    "fr:title:etna",
+    "fr:title:piton de la fournaise",
+    "fr:title:montagne pelée",
+    "fr:title:tectonique des plaques"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

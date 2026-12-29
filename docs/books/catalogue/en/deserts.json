@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-deserts",
+   "name": "Deserts",
+   "book_title": "Deserts",
+   "main_articles": [
+    {
+     "title": "Desert",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Desert",
+     "selected": true
+    },
+    {
+     "title": "Sahara",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sahara",
+     "selected": true
+    },
+    {
+     "title": "Gobi Desert",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Gobi_Desert",
+     "selected": true
+    },
+    {
+     "title": "Atacama Desert",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+     "selected": true
+    },
+    {
+     "title": "Dune",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Dune",
+     "selected": true
+    },
+    {
+     "title": "Oasis",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Oasis",
+     "selected": true
+    },
+    {
+     "title": "Dromedary",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Dromedary",
+     "selected": true
+    },
+    {
+     "title": "Tuareg people",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tuareg_people",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:desert",
+    "en:title:sahara",
+    "en:title:gobi desert",
+    "en:title:atacama desert",
+    "en:title:dune",
+    "en:title:oasis",
+    "en:title:dromedary",
+    "en:title:tuareg people"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

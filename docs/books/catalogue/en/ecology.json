@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-ecology",
+   "name": "Ecology",
+   "book_title": "Ecology",
+   "main_articles": [
+    {
+     "title": "Ecology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ecology",
+     "selected": true
+    },
+    {
+     "title": "Biodiversity",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Biodiversity",
+     "selected": true
+    },
+    {
+     "title": "Ecosystem",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ecosystem",
+     "selected": true
+    },
+    {
+     "title": "Sustainable development",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sustainable_development",
+     "selected": true
+    },
+    {
+     "title": "Recycling",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Recycling",
+     "selected": true
+    },
+    {
+     "title": "Deforestation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Deforestation",
+     "selected": true
+    },
+    {
+     "title": "National park",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/National_park",
+     "selected": true
+    },
+    {
+     "title": "Endangered species",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Endangered_species",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:ecology",
+    "en:title:biodiversity",
+    "en:title:ecosystem",
+    "en:title:sustainable development",
+    "en:title:recycling",
+    "en:title:deforestation",
+    "en:title:national park",
+    "en:title:endangered species"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

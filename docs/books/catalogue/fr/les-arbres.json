@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-arbres",
+   "name": "Les arbres",
+   "book_title": "Les arbres",
+   "main_articles": [
+    {
+     "title": "Arbre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Arbre",
+     "selected": true
+    },
+    {
+     "title": "Forêt",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Chêne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne",
+     "selected": true
+    },
+    {
+     "title": "Hêtre commun",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%AAtre_commun",
+     "selected": true
+    },
+    {
+     "title": "Séquoia",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9quoia",
+     "selected": true
+    },
+    {
+     "title": "Olivier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Olivier",
+     "selected": true
+    },
+    {
+     "title": "Photosynthèse",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Sylviculture",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sylviculture",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:arbre",
+    "fr:title:forêt",
+    "fr:title:chêne",
+    "fr:title:hêtre commun",
+    "fr:title:séquoia",
+    "fr:title:olivier",
+    "fr:title:photosynthèse",
+    "fr:title:sylviculture"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

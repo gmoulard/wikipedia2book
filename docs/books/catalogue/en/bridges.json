@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-bridges",
+   "name": "Bridges",
+   "book_title": "Bridges",
+   "main_articles": [
+    {
+     "title": "Bridge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bridge",
+     "selected": true
+    },
+    {
+     "title": "Pont du Gard",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pont_du_Gard",
+     "selected": true
+    },
+    {
+     "title": "Millau Viaduct",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+     "selected": true
+    },
+    {
+     "title": "Golden Gate Bridge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Suspension bridge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Suspension_bridge",
+     "selected": true
+    },
+    {
+     "title": "Cable-stayed bridge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cable-stayed_bridge",
+     "selected": true
+    },
+    {
+     "title": "Brooklyn Bridge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Rialto Bridge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:bridge",
+    "en:title:pont du gard",
+    "en:title:millau viaduct",
+    "en:title:golden gate bridge",
+    "en:title:suspension bridge",
+    "en:title:cable-stayed bridge",
+    "en:title:brooklyn bridge",
+    "en:title:rialto bridge"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-metiers-d-art",
+   "name": "Les métiers d'art",
+   "book_title": "Les métiers d'art",
+   "main_articles": [
+    {
+     "title": "Artisanat",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Artisanat",
+     "selected": true
+    },
+    {
+     "title": "Poterie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Poterie",
+     "selected": true
+    },
+    {
+     "title": "Tissage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tissage",
+     "selected": true
+    },
+    {
+     "title": "Forge",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Forge",
+     "selected": true
+    },
+    {
+     "title": "Ébéniste",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89b%C3%A9niste",
+     "selected": true
+    },
+    {
+     "title": "Verrerie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Verrerie",
+     "selected": true
+    },
+    {
+     "title": "Dentelle",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Dentelle",
+     "selected": true
+    },
+    {
+     "title": "Compagnons du Devoir",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Compagnons_du_Devoir",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:artisanat",
+    "fr:title:poterie",
+    "fr:title:tissage",
+    "fr:title:forge",
+    "fr:title:ébéniste",
+    "fr:title:verrerie",
+    "fr:title:dentelle",
+    "fr:title:compagnons du devoir"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

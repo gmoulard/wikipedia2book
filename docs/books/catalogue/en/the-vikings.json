@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-vikings",
+   "name": "The Vikings",
+   "book_title": "The Vikings",
+   "main_articles": [
+    {
+     "title": "Vikings",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Vikings",
+     "selected": true
+    },
+    {
+     "title": "Longship",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Longship",
+     "selected": true
+    },
+    {
+     "title": "Runes",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Runes",
+     "selected": true
+    },
+    {
+     "title": "Norse mythology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Norse_mythology",
+     "selected": true
+    },
+    {
+     "title": "Leif Erikson",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Leif_Erikson",
+     "selected": true
+    },
+    {
+     "title": "Normandy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Normandy",
+     "selected": true
+    },
+    {
+     "title": "Rollo",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rollo",
+     "selected": true
+    },
+    {
+     "title": "Bayeux Tapestry",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:vikings",
+    "en:title:longship",
+    "en:title:runes",
+    "en:title:norse mythology",
+    "en:title:leif erikson",
+    "en:title:normandy",
+    "en:title:rollo",
+    "en:title:bayeux tapestry"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

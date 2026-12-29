@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-randonnee",
+   "name": "La randonnée",
+   "book_title": "La randonnée",
+   "main_articles": [
+    {
+     "title": "Randonnée pédestre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Randonn%C3%A9e_p%C3%A9destre",
+     "selected": true
+    },
+    {
+     "title": "Sentier de grande randonnée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sentier_de_grande_randonn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Sentier de grande randonnée 20",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sentier_de_grande_randonn%C3%A9e_20",
+     "selected": true
+    },
+    {
+     "title": "Pèlerinage de Saint-Jacques-de-Compostelle",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage_de_Saint-Jacques-de-Compostelle",
+     "selected": true
+    },
+    {
+     "title": "Boussole",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Boussole",
+     "selected": true
+    },
+    {
+     "title": "Carte topographique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Carte_topographique",
+     "selected": true
+    },
+    {
+     "title": "Refuge de montagne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Refuge_de_montagne",
+     "selected": true
+    },
+    {
+     "title": "Bivouac",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bivouac",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:randonnée pédestre",
+    "fr:title:sentier de grande randonnée",
+    "fr:title:sentier de grande randonnée 20",
+    "fr:title:pèlerinage de saint-jacques-de-compostelle",
+    "fr:title:boussole",
+    "fr:title:carte topographique",
+    "fr:title:refuge de montagne",
+    "fr:title:bivouac"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

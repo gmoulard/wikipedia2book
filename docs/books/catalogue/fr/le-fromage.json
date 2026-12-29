@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-fromage",
+   "name": "Le fromage",
+   "book_title": "Le fromage",
+   "main_articles": [
+    {
+     "title": "Fromage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fromage",
+     "selected": true
+    },
+    {
+     "title": "Lait",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Lait",
+     "selected": true
+    },
+    {
+     "title": "Affinage du fromage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Affinage_du_fromage",
+     "selected": true
+    },
+    {
+     "title": "Roquefort (fromage)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Roquefort_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Camembert (fromage)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Camembert_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Comté (fromage)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Parmigiano Reggiano",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Parmigiano_Reggiano",
+     "selected": true
+    },
+    {
+     "title": "Fondue savoyarde",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fondue_savoyarde",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:fromage",
+    "fr:title:lait",
+    "fr:title:affinage du fromage",
+    "fr:title:roquefort (fromage)",
+    "fr:title:camembert (fromage)",
+    "fr:title:comté (fromage)",
+    "fr:title:parmigiano reggiano",
+    "fr:title:fondue savoyarde"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

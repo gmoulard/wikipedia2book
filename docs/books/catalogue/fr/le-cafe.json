@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-cafe",
+   "name": "Le café",
+   "book_title": "Le café",
+   "main_articles": [
+    {
+     "title": "Café",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Caféier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ier",
+     "selected": true
+    },
+    {
+     "title": "Caféine",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Torréfaction",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Torr%C3%A9faction",
+     "selected": true
+    },
+    {
+     "title": "Expresso",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Expresso",
+     "selected": true
+    },
+    {
+     "title": "Café (établissement)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9_%28%C3%A9tablissement%29",
+     "selected": true
+    },
+    {
+     "title": "Cafetière",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cafeti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Commerce équitable",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Commerce_%C3%A9quitable",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:café",
+    "fr:title:caféier",
+    "fr:title:caféine",
+    "fr:title:torréfaction",
+    "fr:title:expresso",
+    "fr:title:café (établissement)",
+    "fr:title:cafetière",
+    "fr:title:commerce équitable"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

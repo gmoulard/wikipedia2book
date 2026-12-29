@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-antilles",
+   "name": "Les Antilles",
+   "book_title": "Les Antilles",
+   "main_articles": [
+    {
+     "title": "Antilles",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Antilles",
+     "selected": true
+    },
+    {
+     "title": "Martinique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Martinique",
+     "selected": true
+    },
+    {
+     "title": "Guadeloupe",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Guadeloupe",
+     "selected": true
+    },
+    {
+     "title": "Haïti",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ha%C3%AFti",
+     "selected": true
+    },
+    {
+     "title": "Cuba",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cuba",
+     "selected": true
+    },
+    {
+     "title": "Jamaïque",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jama%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Langues créoles",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Langues_cr%C3%A9oles",
+     "selected": true
+    },
+    {
+     "title": "Carnaval",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Carnaval",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:antilles",
+    "fr:title:martinique",
+    "fr:title:guadeloupe",
+    "fr:title:haïti",
+    "fr:title:cuba",
+    "fr:title:jamaïque",
+    "fr:title:langues créoles",
+    "fr:title:carnaval"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

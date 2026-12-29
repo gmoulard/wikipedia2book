@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-intelligence-artificielle",
+   "name": "L'intelligence artificielle",
+   "book_title": "L'intelligence artificielle",
+   "main_articles": [
+    {
+     "title": "Intelligence artificielle",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Apprentissage automatique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
+     "selected": true
+    },
+    {
+     "title": "Réseau de neurones artificiels",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
+     "selected": true
+    },
+    {
+     "title": "Alan Turing",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Alan_Turing",
+     "selected": true
+    },
+    {
+     "title": "Test de Turing",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Test_de_Turing",
+     "selected": true
+    },
+    {
+     "title": "Apprentissage profond",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
+     "selected": true
+    },
+    {
+     "title": "Grand modèle de langage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage",
+     "selected": true
+    },
+    {
+     "title": "Éthique de l'intelligence artificielle",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_l%27intelligence_artificielle",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:intelligence artificielle",
+    "fr:title:apprentissage automatique",
+    "fr:title:réseau de neurones artificiels",
+    "fr:title:alan turing",
+    "fr:title:test de turing",
+    "fr:title:apprentissage profond",
+    "fr:title:grand modèle de langage",
+    "fr:title:éthique de l'intelligence artificielle"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

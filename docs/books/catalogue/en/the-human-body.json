@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-human-body",
+   "name": "The human body",
+   "book_title": "The human body",
+   "main_articles": [
+    {
+     "title": "Human body",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Human_body",
+     "selected": true
+    },
+    {
+     "title": "Heart",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Heart",
+     "selected": true
+    },
+    {
+     "title": "Human brain",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Human_brain",
+     "selected": true
+    },
+    {
+     "title": "Lung",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Lung",
+     "selected": true
+    },
+    {
+     "title": "Immune system",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Immune_system",
+     "selected": true
+    },
+    {
+     "title": "Human skeleton",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Human_skeleton",
+     "selected": true
+    },
+    {
+     "title": "Human digestive system",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Human_digestive_system",
+     "selected": true
+    },
+    {
+     "title": "Sleep",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sleep",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:human body",
+    "en:title:heart",
+    "en:title:human brain",
+    "en:title:lung",
+    "en:title:immune system",
+    "en:title:human skeleton",
+    "en:title:human digestive system",
+    "en:title:sleep"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

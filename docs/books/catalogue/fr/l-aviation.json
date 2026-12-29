@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-aviation",
+   "name": "L'aviation",
+   "book_title": "L'aviation",
+   "main_articles": [
+    {
+     "title": "Aviation",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Aviation",
+     "selected": true
+    },
+    {
+     "title": "Orville et Wilbur Wright",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Orville_et_Wilbur_Wright",
+     "selected": true
+    },
+    {
+     "title": "Louis Blériot",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+     "selected": true
+    },
+    {
+     "title": "Charles Lindbergh",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Amelia Earhart",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Amelia_Earhart",
+     "selected": true
+    },
+    {
+     "title": "Concorde (avion)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Concorde_%28avion%29",
+     "selected": true
+    },
+    {
+     "title": "Airbus A380",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Airbus_A380",
+     "selected": true
+    },
+    {
+     "title": "Hélicoptère",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9licopt%C3%A8re",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:aviation",
+    "fr:title:orville et wilbur wright",
+    "fr:title:louis blériot",
+    "fr:title:charles lindbergh",
+    "fr:title:amelia earhart",
+    "fr:title:concorde (avion)",
+    "fr:title:airbus a380",
+    "fr:title:hélicoptère"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

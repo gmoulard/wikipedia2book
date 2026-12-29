@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-japanese-cuisine",
+   "name": "Japanese cuisine",
+   "book_title": "Japanese cuisine",
+   "main_articles": [
+    {
+     "title": "Japanese cuisine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Japanese_cuisine",
+     "selected": true
+    },
+    {
+     "title": "Sushi",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sushi",
+     "selected": true
+    },
+    {
+     "title": "Ramen",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ramen",
+     "selected": true
+    },
+    {
+     "title": "Miso",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Miso",
+     "selected": true
+    },
+    {
+     "title": "Sake",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sake",
+     "selected": true
+    },
+    {
+     "title": "Wasabi",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wasabi",
+     "selected": true
+    },
+    {
+     "title": "Tempura",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tempura",
+     "selected": true
+    },
+    {
+     "title": "Bento",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bento",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:japanese cuisine",
+    "en:title:sushi",
+    "en:title:ramen",
+    "en:title:miso",
+    "en:title:sake",
+    "en:title:wasabi",
+    "en:title:tempura",
+    "en:title:bento"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

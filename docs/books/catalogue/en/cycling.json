@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-cycling",
+   "name": "Cycling",
+   "book_title": "Cycling",
+   "main_articles": [
+    {
+     "title": "Bicycle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bicycle",
+     "selected": true
+    },
+    {
+     "title": "Cycle sport",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cycle_sport",
+     "selected": true
+    },
+    {
+     "title": "Tour de France",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tour_de_France",
+     "selected": true
+    },
+    {
+     "title": "Eddy Merckx",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Eddy_Merckx",
+     "selected": true
+    },
+    {
+     "title": "Bernard Hinault",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bernard_Hinault",
+     "selected": true
+    },
+    {
+     "title": "Mountain bike",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mountain_bike",
+     "selected": true
+    },
+    {
+     "title": "Bicycle touring",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bicycle_touring",
+     "selected": true
+    },
+    {
+     "title": "Bike lane",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bike_lane",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:bicycle",
+    "en:title:cycle sport",
+    "en:title:tour de france",
+    "en:title:eddy merckx",
+    "en:title:bernard hinault",
+    "en:title:mountain bike",
+    "en:title:bicycle touring",
+    "en:title:bike lane"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

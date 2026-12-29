@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-bretagne",
+   "name": "La Bretagne",
+   "book_title": "La Bretagne",
+   "main_articles": [
+    {
+     "title": "Bretagne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Breton",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Breton",
+     "selected": true
+    },
+    {
+     "title": "Mont Saint-Michel",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Saint-Michel",
+     "selected": true
+    },
+    {
+     "title": "Saint-Malo",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Malo",
+     "selected": true
+    },
+    {
+     "title": "Alignements de Carnac",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac",
+     "selected": true
+    },
+    {
+     "title": "Crêpe",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%AApe",
+     "selected": true
+    },
+    {
+     "title": "Fest-noz",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fest-noz",
+     "selected": true
+    },
+    {
+     "title": "Belle-Île-en-Mer",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Belle-%C3%8Ele-en-Mer",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:bretagne",
+    "fr:title:breton",
+    "fr:title:mont saint-michel",
+    "fr:title:saint-malo",
+    "fr:title:alignements de carnac",
+    "fr:title:crêpe",
+    "fr:title:fest-noz",
+    "fr:title:belle-île-en-mer"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-robotics",
+   "name": "Robotics",
+   "book_title": "Robotics",
+   "main_articles": [
+    {
+     "title": "Robotics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Robotics",
+     "selected": true
+    },
+    {
+     "title": "Robot",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Robot",
+     "selected": true
+    },
+    {
+     "title": "Automaton",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Automaton",
+     "selected": true
+    },
+    {
+     "title": "Unmanned aerial vehicle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
+     "selected": true
+    },
+    {
+     "title": "Humanoid robot",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+     "selected": true
+    },
+    {
+     "title": "Isaac Asimov",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Isaac_Asimov",
+     "selected": true
+    },
+    {
+     "title": "Three Laws of Robotics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics",
+     "selected": true
+    },
+    {
+     "title": "Rover (space exploration)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rover_%28space_exploration%29",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:robotics",
+    "en:title:robot",
+    "en:title:automaton",
+    "en:title:unmanned aerial vehicle",
+    "en:title:humanoid robot",
+    "en:title:isaac asimov",
+    "en:title:three laws of robotics",
+    "en:title:rover (space exploration)"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

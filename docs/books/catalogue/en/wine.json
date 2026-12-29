@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-wine",
+   "name": "Wine",
+   "book_title": "Wine",
+   "main_articles": [
+    {
+     "title": "Wine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wine",
+     "selected": true
+    },
+    {
+     "title": "Vitis vinifera",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Vitis_vinifera",
+     "selected": true
+    },
+    {
+     "title": "Winemaking",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Winemaking",
+     "selected": true
+    },
+    {
+     "title": "Bordeaux wine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bordeaux_wine",
+     "selected": true
+    },
+    {
+     "title": "Burgundy wine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Burgundy_wine",
+     "selected": true
+    },
+    {
+     "title": "Champagne",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Champagne",
+     "selected": true
+    },
+    {
+     "title": "List of grape varieties",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/List_of_grape_varieties",
+     "selected": true
+    },
+    {
+     "title": "Oenology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Oenology",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:wine",
+    "en:title:vitis vinifera",
+    "en:title:winemaking",
+    "en:title:bordeaux wine",
+    "en:title:burgundy wine",
+    "en:title:champagne",
+    "en:title:list of grape varieties",
+    "en:title:oenology"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

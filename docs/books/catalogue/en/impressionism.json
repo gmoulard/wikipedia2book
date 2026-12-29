@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-impressionism",
+   "name": "Impressionism",
+   "book_title": "Impressionism",
+   "main_articles": [
+    {
+     "title": "Impressionism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Impressionism",
+     "selected": true
+    },
+    {
+     "title": "Claude Monet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Claude_Monet",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Auguste Renoir",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir",
+     "selected": true
+    },
+    {
+     "title": "Edgar Degas",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Edgar_Degas",
+     "selected": true
+    },
+    {
+     "title": "Camille Pissarro",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Camille_Pissarro",
+     "selected": true
+    },
+    {
+     "title": "Berthe Morisot",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Berthe_Morisot",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Orsay",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+     "selected": true
+    },
+    {
+     "title": "Impression, Sunrise",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Impression%2C_Sunrise",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:impressionism",
+    "en:title:claude monet",
+    "en:title:pierre-auguste renoir",
+    "en:title:edgar degas",
+    "en:title:camille pissarro",
+    "en:title:berthe morisot",
+    "en:title:musée d'orsay",
+    "en:title:impression, sunrise"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

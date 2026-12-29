@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-univers",
+   "name": "L'Univers",
+   "book_title": "L'Univers",
+   "main_articles": [
+    {
+     "title": "Univers",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Univers",
+     "selected": true
+    },
+    {
+     "title": "Big Bang",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Big_Bang",
+     "selected": true
+    },
+    {
+     "title": "Galaxie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Galaxie",
+     "selected": true
+    },
+    {
+     "title": "Voie lactée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Voie_lact%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Trou noir",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Trou_noir",
+     "selected": true
+    },
+    {
+     "title": "Étoile",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile",
+     "selected": true
+    },
+    {
+     "title": "Exoplanète",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Exoplan%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Matière noire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_noire",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:univers",
+    "fr:title:big bang",
+    "fr:title:galaxie",
+    "fr:title:voie lactée",
+    "fr:title:trou noir",
+    "fr:title:étoile",
+    "fr:title:exoplanète",
+    "fr:title:matière noire"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-space-exploration",
+   "name": "Space exploration",
+   "book_title": "Space exploration",
+   "main_articles": [
+    {
+     "title": "Space exploration",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Space_exploration",
+     "selected": true
+    },
+    {
+     "title": "Sputnik 1",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+     "selected": true
+    },
+    {
+     "title": "Yuri Gagarin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+     "selected": true
+    },
+    {
+     "title": "Apollo program",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Apollo_program",
+     "selected": true
+    },
+    {
+     "title": "Neil Armstrong",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+     "selected": true
+    },
+    {
+     "title": "International Space Station",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+     "selected": true
+    },
+    {
+     "title": "Ariane (rocket family)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ariane_%28rocket_family%29",
+     "selected": true
+    },
+    {
+     "title": "James Webb Space Telescope",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:space exploration",
+    "en:title:sputnik 1",
+    "en:title:yuri gagarin",
+    "en:title:apollo program",
+    "en:title:neil armstrong",
+    "en:title:international space station",
+    "en:title:ariane (rocket family)",
+    "en:title:james webb space telescope"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

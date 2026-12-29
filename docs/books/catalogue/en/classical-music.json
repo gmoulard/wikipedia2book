@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-classical-music",
+   "name": "Classical music",
+   "book_title": "Classical music",
+   "main_articles": [
+    {
+     "title": "Classical music",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Classical_music",
+     "selected": true
+    },
+    {
+     "title": "Johann Sebastian Bach",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+     "selected": true
+    },
+    {
+     "title": "Wolfgang Amadeus Mozart",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+     "selected": true
+    },
+    {
+     "title": "Ludwig van Beethoven",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Chopin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin",
+     "selected": true
+    },
+    {
+     "title": "Claude Debussy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Claude_Debussy",
+     "selected": true
+    },
+    {
+     "title": "Orchestra",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Orchestra",
+     "selected": true
+    },
+    {
+     "title": "Opera",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Opera",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:classical music",
+    "en:title:johann sebastian bach",
+    "en:title:wolfgang amadeus mozart",
+    "en:title:ludwig van beethoven",
+    "en:title:frédéric chopin",
+    "en:title:claude debussy",
+    "en:title:orchestra",
+    "en:title:opera"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

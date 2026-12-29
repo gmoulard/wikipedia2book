@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-agriculture",
+   "name": "Agriculture",
+   "book_title": "Agriculture",
+   "main_articles": [
+    {
+     "title": "Agriculture",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Agriculture",
+     "selected": true
+    },
+    {
+     "title": "Neolithic",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Neolithic",
+     "selected": true
+    },
+    {
+     "title": "Irrigation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Irrigation",
+     "selected": true
+    },
+    {
+     "title": "Tractor",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tractor",
+     "selected": true
+    },
+    {
+     "title": "Rice",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Rice",
+     "selected": true
+    },
+    {
+     "title": "Maize",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Maize",
+     "selected": true
+    },
+    {
+     "title": "Organic farming",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Organic_farming",
+     "selected": true
+    },
+    {
+     "title": "Animal husbandry",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Animal_husbandry",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:agriculture",
+    "en:title:neolithic",
+    "en:title:irrigation",
+    "en:title:tractor",
+    "en:title:rice",
+    "en:title:maize",
+    "en:title:organic farming",
+    "en:title:animal husbandry"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

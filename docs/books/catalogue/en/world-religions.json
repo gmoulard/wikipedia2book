@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-world-religions",
+   "name": "World religions",
+   "book_title": "World religions",
+   "main_articles": [
+    {
+     "title": "Religion",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Religion",
+     "selected": true
+    },
+    {
+     "title": "Christianity",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Christianity",
+     "selected": true
+    },
+    {
+     "title": "Islam",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Islam",
+     "selected": true
+    },
+    {
+     "title": "Judaism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Judaism",
+     "selected": true
+    },
+    {
+     "title": "Buddhism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Buddhism",
+     "selected": true
+    },
+    {
+     "title": "Hinduism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hinduism",
+     "selected": true
+    },
+    {
+     "title": "Sikhism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sikhism",
+     "selected": true
+    },
+    {
+     "title": "Secularism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Secularism",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:religion",
+    "en:title:christianity",
+    "en:title:islam",
+    "en:title:judaism",
+    "en:title:buddhism",
+    "en:title:hinduism",
+    "en:title:sikhism",
+    "en:title:secularism"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

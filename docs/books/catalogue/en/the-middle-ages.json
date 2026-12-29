@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-middle-ages",
+   "name": "The Middle Ages",
+   "book_title": "The Middle Ages",
+   "main_articles": [
+    {
+     "title": "Middle Ages",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Middle_Ages",
+     "selected": true
+    },
+    {
+     "title": "Feudalism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Feudalism",
+     "selected": true
+    },
+    {
+     "title": "Charlemagne",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Crusades",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Crusades",
+     "selected": true
+    },
+    {
+     "title": "Chivalry",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Chivalry",
+     "selected": true
+    },
+    {
+     "title": "Castle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Castle",
+     "selected": true
+    },
+    {
+     "title": "Black Death",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Black_Death",
+     "selected": true
+    },
+    {
+     "title": "Hundred Years' War",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:middle ages",
+    "en:title:feudalism",
+    "en:title:charlemagne",
+    "en:title:crusades",
+    "en:title:chivalry",
+    "en:title:castle",
+    "en:title:black death",
+    "en:title:hundred years' war"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

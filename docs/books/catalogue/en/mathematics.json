@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-mathematics",
+   "name": "Mathematics",
+   "book_title": "Mathematics",
+   "main_articles": [
+    {
+     "title": "Mathematics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mathematics",
+     "selected": true
+    },
+    {
+     "title": "Prime number",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Prime_number",
+     "selected": true
+    },
+    {
+     "title": "Pi",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pi",
+     "selected": true
+    },
+    {
+     "title": "Golden ratio",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Golden_ratio",
+     "selected": true
+    },
+    {
+     "title": "Pythagorean theorem",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+     "selected": true
+    },
+    {
+     "title": "Infinity",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Infinity",
+     "selected": true
+    },
+    {
+     "title": "Geometry",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Geometry",
+     "selected": true
+    },
+    {
+     "title": "Probability",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Probability",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:mathematics",
+    "en:title:prime number",
+    "en:title:pi",
+    "en:title:golden ratio",
+    "en:title:pythagorean theorem",
+    "en:title:infinity",
+    "en:title:geometry",
+    "en:title:probability"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

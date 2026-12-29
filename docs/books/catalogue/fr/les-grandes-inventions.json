@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-grandes-inventions",
+   "name": "Les grandes inventions",
+   "book_title": "Les grandes inventions",
+   "main_articles": [
+    {
+     "title": "Invention",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Invention",
+     "selected": true
+    },
+    {
+     "title": "Roue",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Roue",
+     "selected": true
+    },
+    {
+     "title": "Imprimerie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Imprimerie",
+     "selected": true
+    },
+    {
+     "title": "Machine à vapeur",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Téléphone",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone",
+     "selected": true
+    },
+    {
+     "title": "Lampe à incandescence",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Lampe_%C3%A0_incandescence",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Brevet d'invention",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Brevet_d%27invention",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:invention",
+    "fr:title:roue",
+    "fr:title:imprimerie",
+    "fr:title:machine à vapeur",
+    "fr:title:téléphone",
+    "fr:title:lampe à incandescence",
+    "fr:title:transistor",
+    "fr:title:brevet d'invention"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

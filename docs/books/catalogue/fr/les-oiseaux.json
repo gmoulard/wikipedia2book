@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-oiseaux",
+   "name": "Les oiseaux",
+   "book_title": "Les oiseaux",
+   "main_articles": [
+    {
+     "title": "Oiseau",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Oiseau",
+     "selected": true
+    },
+    {
+     "title": "Ornithologie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ornithologie",
+     "selected": true
+    },
+    {
+     "title": "Migration des oiseaux",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Migration_des_oiseaux",
+     "selected": true
+    },
+    {
+     "title": "Aigle royal",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_royal",
+     "selected": true
+    },
+    {
+     "title": "Sphenisciformes",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sphenisciformes",
+     "selected": true
+    },
+    {
+     "title": "Colibri",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Colibri",
+     "selected": true
+    },
+    {
+     "title": "Hirondelle",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Hirondelle",
+     "selected": true
+    },
+    {
+     "title": "Nid",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Nid",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:oiseau",
+    "fr:title:ornithologie",
+    "fr:title:migration des oiseaux",
+    "fr:title:aigle royal",
+    "fr:title:sphenisciformes",
+    "fr:title:colibri",
+    "fr:title:hirondelle",
+    "fr:title:nid"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

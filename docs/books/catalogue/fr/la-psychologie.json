@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-psychologie",
+   "name": "La psychologie",
+   "book_title": "La psychologie",
+   "main_articles": [
+    {
+     "title": "Psychologie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Psychologie",
+     "selected": true
+    },
+    {
+     "title": "Sigmund Freud",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sigmund_Freud",
+     "selected": true
+    },
+    {
+     "title": "Carl Gustav Jung",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung",
+     "selected": true
+    },
+    {
+     "title": "Jean Piaget",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Piaget",
+     "selected": true
+    },
+    {
+     "title": "Mémoire (psychologie)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%28psychologie%29",
+     "selected": true
+    },
+    {
+     "title": "Émotion",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89motion",
+     "selected": true
+    },
+    {
+     "title": "Biais cognitif",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Biais_cognitif",
+     "selected": true
+    },
+    {
+     "title": "Psychanalyse",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Psychanalyse",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:psychologie",
+    "fr:title:sigmund freud",
+    "fr:title:carl gustav jung",
+    "fr:title:jean piaget",
+    "fr:title:mémoire (psychologie)",
+    "fr:title:émotion",
+    "fr:title:biais cognitif",
+    "fr:title:psychanalyse"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-langues-du-monde",
+   "name": "Les langues du monde",
+   "book_title": "Les langues du monde",
+   "main_articles": [
+    {
+     "title": "Langue",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Langue",
+     "selected": true
+    },
+    {
+     "title": "Linguistique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Linguistique",
+     "selected": true
+    },
+    {
+     "title": "Alphabet",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Alphabet",
+     "selected": true
+    },
+    {
+     "title": "Français",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Anglais",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Anglais",
+     "selected": true
+    },
+    {
+     "title": "Espéranto",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A9ranto",
+     "selected": true
+    },
+    {
+     "title": "Langue des signes",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Langue_des_signes",
+     "selected": true
+    },
+    {
+     "title": "Langues en voie de disparition",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Langues_en_voie_de_disparition",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:langue",
+    "fr:title:linguistique",
+    "fr:title:alphabet",
+    "fr:title:français",
+    "fr:title:anglais",
+    "fr:title:espéranto",
+    "fr:title:langue des signes",
+    "fr:title:langues en voie de disparition"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

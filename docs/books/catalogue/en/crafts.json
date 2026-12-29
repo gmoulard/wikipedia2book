@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-crafts",
+   "name": "Crafts",
+   "book_title": "Crafts",
+   "main_articles": [
+    {
+     "title": "Handicraft",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Handicraft",
+     "selected": true
+    },
+    {
+     "title": "Pottery",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pottery",
+     "selected": true
+    },
+    {
+     "title": "Weaving",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Weaving",
+     "selected": true
+    },
+    {
+     "title": "Forge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Forge",
+     "selected": true
+    },
+    {
+     "title": "Cabinetry",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cabinetry",
+     "selected": true
+    },
+    {
+     "title": "Glass production",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Glass_production",
+     "selected": true
+    },
+    {
+     "title": "Lace",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Lace",
+     "selected": true
+    },
+    {
+     "title": "Compagnons du Devoir",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Compagnons_du_Devoir",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:handicraft",
+    "en:title:pottery",
+    "en:title:weaving",
+    "en:title:forge",
+    "en:title:cabinetry",
+    "en:title:glass production",
+    "en:title:lace",
+    "en:title:compagnons du devoir"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

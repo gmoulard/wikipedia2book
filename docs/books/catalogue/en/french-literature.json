@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-french-literature",
+   "name": "French literature",
+   "book_title": "French literature",
+   "main_articles": [
+    {
+     "title": "French literature",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_literature",
+     "selected": true
+    },
+    {
+     "title": "Molière",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Moli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Victor Hugo",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Victor_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Honoré de Balzac",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+     "selected": true
+    },
+    {
+     "title": "Gustave Flaubert",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Gustave_Flaubert",
+     "selected": true
+    },
+    {
+     "title": "Émile Zola",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/%C3%89mile_Zola",
+     "selected": true
+    },
+    {
+     "title": "Marcel Proust",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Marcel_Proust",
+     "selected": true
+    },
+    {
+     "title": "Albert Camus",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Albert_Camus",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:french literature",
+    "en:title:molière",
+    "en:title:victor hugo",
+    "en:title:honoré de balzac",
+    "en:title:gustave flaubert",
+    "en:title:émile zola",
+    "en:title:marcel proust",
+    "en:title:albert camus"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

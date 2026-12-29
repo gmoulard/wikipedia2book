@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-deserts",
+   "name": "Les déserts",
+   "book_title": "Les déserts",
+   "main_articles": [
+    {
+     "title": "Désert",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Sahara",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sahara",
+     "selected": true
+    },
+    {
+     "title": "Désert de Gobi",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Gobi",
+     "selected": true
+    },
+    {
+     "title": "Désert d'Atacama",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d%27Atacama",
+     "selected": true
+    },
+    {
+     "title": "Dune",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Dune",
+     "selected": true
+    },
+    {
+     "title": "Oasis",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Oasis",
+     "selected": true
+    },
+    {
+     "title": "Dromadaire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Dromadaire",
+     "selected": true
+    },
+    {
+     "title": "Touaregs",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Touaregs",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:désert",
+    "fr:title:sahara",
+    "fr:title:désert de gobi",
+    "fr:title:désert d'atacama",
+    "fr:title:dune",
+    "fr:title:oasis",
+    "fr:title:dromadaire",
+    "fr:title:touaregs"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

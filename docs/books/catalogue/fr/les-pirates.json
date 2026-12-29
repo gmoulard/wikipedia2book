@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-pirates",
+   "name": "Les pirates",
+   "book_title": "Les pirates",
+   "main_articles": [
+    {
+     "title": "Piraterie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Piraterie",
+     "selected": true
+    },
+    {
+     "title": "Corsaire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Corsaire",
+     "selected": true
+    },
+    {
+     "title": "Barbe Noire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Barbe_Noire",
+     "selected": true
+    },
+    {
+     "title": "Anne Bonny",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Bonny",
+     "selected": true
+    },
+    {
+     "title": "Robert Surcouf",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Surcouf",
+     "selected": true
+    },
+    {
+     "title": "Jean Bart",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Bart",
+     "selected": true
+    },
+    {
+     "title": "Île de la Tortue",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_la_Tortue",
+     "selected": true
+    },
+    {
+     "title": "Flibustier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Flibustier",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:piraterie",
+    "fr:title:corsaire",
+    "fr:title:barbe noire",
+    "fr:title:anne bonny",
+    "fr:title:robert surcouf",
+    "fr:title:jean bart",
+    "fr:title:île de la tortue",
+    "fr:title:flibustier"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

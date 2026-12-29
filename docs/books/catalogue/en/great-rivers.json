@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-great-rivers",
+   "name": "Great rivers",
+   "book_title": "Great rivers",
+   "main_articles": [
+    {
+     "title": "River",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/River",
+     "selected": true
+    },
+    {
+     "title": "Nile",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Nile",
+     "selected": true
+    },
+    {
+     "title": "Amazon River",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Amazon_River",
+     "selected": true
+    },
+    {
+     "title": "Mississippi River",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mississippi_River",
+     "selected": true
+    },
+    {
+     "title": "Yangtze",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Yangtze",
+     "selected": true
+    },
+    {
+     "title": "Ganges",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ganges",
+     "selected": true
+    },
+    {
+     "title": "Danube",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Danube",
+     "selected": true
+    },
+    {
+     "title": "Loire",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Loire",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:river",
+    "en:title:nile",
+    "en:title:amazon river",
+    "en:title:mississippi river",
+    "en:title:yangtze",
+    "en:title:ganges",
+    "en:title:danube",
+    "en:title:loire"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

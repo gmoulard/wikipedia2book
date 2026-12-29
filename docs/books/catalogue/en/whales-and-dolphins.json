@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-whales-and-dolphins",
+   "name": "Whales and dolphins",
+   "book_title": "Whales and dolphins",
+   "main_articles": [
+    {
+     "title": "Cetacean",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cetacean",
+     "selected": true
+    },
+    {
+     "title": "Blue whale",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Blue_whale",
+     "selected": true
+    },
+    {
+     "title": "Sperm whale",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sperm_whale",
+     "selected": true
+    },
+    {
+     "title": "Orca",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Orca",
+     "selected": true
+    },
+    {
+     "title": "Common bottlenose dolphin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin",
+     "selected": true
+    },
+    {
+     "title": "Humpback whale",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Humpback_whale",
+     "selected": true
+    },
+    {
+     "title": "Animal echolocation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Animal_echolocation",
+     "selected": true
+    },
+    {
+     "title": "Whaling",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Whaling",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:cetacean",
+    "en:title:blue whale",
+    "en:title:sperm whale",
+    "en:title:orca",
+    "en:title:common bottlenose dolphin",
+    "en:title:humpback whale",
+    "en:title:animal echolocation",
+    "en:title:whaling"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

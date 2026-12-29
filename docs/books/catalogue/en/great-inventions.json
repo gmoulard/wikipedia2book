@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-great-inventions",
+   "name": "Great inventions",
+   "book_title": "Great inventions",
+   "main_articles": [
+    {
+     "title": "Invention",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Invention",
+     "selected": true
+    },
+    {
+     "title": "Wheel",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wheel",
+     "selected": true
+    },
+    {
+     "title": "Printing press",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Printing_press",
+     "selected": true
+    },
+    {
+     "title": "Steam engine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Steam_engine",
+     "selected": true
+    },
+    {
+     "title": "Telephone",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Telephone",
+     "selected": true
+    },
+    {
+     "title": "Incandescent light bulb",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Patent",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Patent",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:invention",
+    "en:title:wheel",
+    "en:title:printing press",
+    "en:title:steam engine",
+    "en:title:telephone",
+    "en:title:incandescent light bulb",
+    "en:title:transistor",
+    "en:title:patent"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

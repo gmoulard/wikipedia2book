@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-hiking",
+   "name": "Hiking",
+   "book_title": "Hiking",
+   "main_articles": [
+    {
+     "title": "Hiking",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hiking",
+     "selected": true
+    },
+    {
+     "title": "GR footpath",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/GR_footpath",
+     "selected": true
+    },
+    {
+     "title": "GR 20",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/GR_20",
+     "selected": true
+    },
+    {
+     "title": "Camino de Santiago",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+     "selected": true
+    },
+    {
+     "title": "Compass",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Compass",
+     "selected": true
+    },
+    {
+     "title": "Topographic map",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Topographic_map",
+     "selected": true
+    },
+    {
+     "title": "Mountain hut",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mountain_hut",
+     "selected": true
+    },
+    {
+     "title": "Bivouac shelter",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bivouac_shelter",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:hiking",
+    "en:title:gr footpath",
+    "en:title:gr 20",
+    "en:title:camino de santiago",
+    "en:title:compass",
+    "en:title:topographic map",
+    "en:title:mountain hut",
+    "en:title:bivouac shelter"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

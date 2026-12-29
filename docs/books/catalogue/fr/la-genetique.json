@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-genetique",
+   "name": "La génétique",
+   "book_title": "La génétique",
+   "main_articles": [
+    {
+     "title": "Génétique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Acide désoxyribonucléique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique",
+     "selected": true
+    },
+    {
+     "title": "Gène",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Chromosome",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Chromosome",
+     "selected": true
+    },
+    {
+     "title": "Gregor Mendel",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel",
+     "selected": true
+    },
+    {
+     "title": "Génome humain",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nome_humain",
+     "selected": true
+    },
+    {
+     "title": "Mutation génétique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mutation_g%C3%A9n%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "CRISPR",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/CRISPR",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:génétique",
+    "fr:title:acide désoxyribonucléique",
+    "fr:title:gène",
+    "fr:title:chromosome",
+    "fr:title:gregor mendel",
+    "fr:title:génome humain",
+    "fr:title:mutation génétique",
+    "fr:title:crispr"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

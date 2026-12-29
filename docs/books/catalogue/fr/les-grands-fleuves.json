@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-grands-fleuves",
+   "name": "Les grands fleuves",
+   "book_title": "Les grands fleuves",
+   "main_articles": [
+    {
+     "title": "Fleuve",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fleuve",
+     "selected": true
+    },
+    {
+     "title": "Nil",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Nil",
+     "selected": true
+    },
+    {
+     "title": "Amazone (fleuve)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Amazone_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Mississippi (fleuve)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mississippi_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Yangtsé",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Yangts%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gange",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Gange",
+     "selected": true
+    },
+    {
+     "title": "Danube",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Danube",
+     "selected": true
+    },
+    {
+     "title": "Loire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Loire",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:fleuve",
+    "fr:title:nil",
+    "fr:title:amazone (fleuve)",
+    "fr:title:mississippi (fleuve)",
+    "fr:title:yangtsé",
+    "fr:title:gange",
+    "fr:title:danube",
+    "fr:title:loire"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-chess",
+   "name": "Chess",
+   "book_title": "Chess",
+   "main_articles": [
+    {
+     "title": "Chess",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Chess",
+     "selected": true
+    },
+    {
+     "title": "Garry Kasparov",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+     "selected": true
+    },
+    {
+     "title": "Bobby Fischer",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+     "selected": true
+    },
+    {
+     "title": "Magnus Carlsen",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen",
+     "selected": true
+    },
+    {
+     "title": "Chess opening",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Chess_opening",
+     "selected": true
+    },
+    {
+     "title": "Chess endgame",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Chess_endgame",
+     "selected": true
+    },
+    {
+     "title": "Deep Blue (chess computer)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Deep_Blue_%28chess_computer%29",
+     "selected": true
+    },
+    {
+     "title": "Judit Polgár",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Judit_Polg%C3%A1r",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:chess",
+    "en:title:garry kasparov",
+    "en:title:bobby fischer",
+    "en:title:magnus carlsen",
+    "en:title:chess opening",
+    "en:title:chess endgame",
+    "en:title:deep blue (chess computer)",
+    "en:title:judit polgár"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

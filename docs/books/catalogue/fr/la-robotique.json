@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-robotique",
+   "name": "La robotique",
+   "book_title": "La robotique",
+   "main_articles": [
+    {
+     "title": "Robotique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Robotique",
+     "selected": true
+    },
+    {
+     "title": "Robot",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Robot",
+     "selected": true
+    },
+    {
+     "title": "Automate",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Automate",
+     "selected": true
+    },
+    {
+     "title": "Drone",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Drone",
+     "selected": true
+    },
+    {
+     "title": "Androïde",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Andro%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Isaac Asimov",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Isaac_Asimov",
+     "selected": true
+    },
+    {
+     "title": "Trois lois de la robotique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Trois_lois_de_la_robotique",
+     "selected": true
+    },
+    {
+     "title": "Astromobile",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Astromobile",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:robotique",
+    "fr:title:robot",
+    "fr:title:automate",
+    "fr:title:drone",
+    "fr:title:androïde",
+    "fr:title:isaac asimov",
+    "fr:title:trois lois de la robotique",
+    "fr:title:astromobile"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

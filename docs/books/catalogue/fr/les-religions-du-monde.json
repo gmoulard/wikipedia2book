@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-religions-du-monde",
+   "name": "Les religions du monde",
+   "book_title": "Les religions du monde",
+   "main_articles": [
+    {
+     "title": "Religion",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Religion",
+     "selected": true
+    },
+    {
+     "title": "Christianisme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Christianisme",
+     "selected": true
+    },
+    {
+     "title": "Islam",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Islam",
+     "selected": true
+    },
+    {
+     "title": "Judaïsme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Juda%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme",
+     "selected": true
+    },
+    {
+     "title": "Hindouisme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Hindouisme",
+     "selected": true
+    },
+    {
+     "title": "Sikhisme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Sikhisme",
+     "selected": true
+    },
+    {
+     "title": "Laïcité",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/La%C3%AFcit%C3%A9",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:religion",
+    "fr:title:christianisme",
+    "fr:title:islam",
+    "fr:title:judaïsme",
+    "fr:title:bouddhisme",
+    "fr:title:hindouisme",
+    "fr:title:sikhisme",
+    "fr:title:laïcité"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

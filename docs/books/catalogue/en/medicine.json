@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-medicine",
+   "name": "Medicine",
+   "book_title": "Medicine",
+   "main_articles": [
+    {
+     "title": "Medicine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Medicine",
+     "selected": true
+    },
+    {
+     "title": "Hippocrates",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hippocrates",
+     "selected": true
+    },
+    {
+     "title": "Vaccine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Vaccine",
+     "selected": true
+    },
+    {
+     "title": "Antibiotic",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Antibiotic",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Anesthesia",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Anesthesia",
+     "selected": true
+    },
+    {
+     "title": "Surgery",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Surgery",
+     "selected": true
+    },
+    {
+     "title": "Penicillin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Penicillin",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:medicine",
+    "en:title:hippocrates",
+    "en:title:vaccine",
+    "en:title:antibiotic",
+    "en:title:louis pasteur",
+    "en:title:anesthesia",
+    "en:title:surgery",
+    "en:title:penicillin"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

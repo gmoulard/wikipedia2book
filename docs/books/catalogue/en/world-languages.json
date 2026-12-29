@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-world-languages",
+   "name": "World languages",
+   "book_title": "World languages",
+   "main_articles": [
+    {
+     "title": "Language",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Language",
+     "selected": true
+    },
+    {
+     "title": "Linguistics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Linguistics",
+     "selected": true
+    },
+    {
+     "title": "Alphabet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Alphabet",
+     "selected": true
+    },
+    {
+     "title": "French language",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_language",
+     "selected": true
+    },
+    {
+     "title": "English language",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/English_language",
+     "selected": true
+    },
+    {
+     "title": "Esperanto",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Esperanto",
+     "selected": true
+    },
+    {
+     "title": "Sign language",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sign_language",
+     "selected": true
+    },
+    {
+     "title": "Endangered language",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Endangered_language",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:language",
+    "en:title:linguistics",
+    "en:title:alphabet",
+    "en:title:french language",
+    "en:title:english language",
+    "en:title:esperanto",
+    "en:title:sign language",
+    "en:title:endangered language"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

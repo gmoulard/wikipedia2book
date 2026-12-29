@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-chocolat",
+   "name": "Le chocolat",
+   "book_title": "Le chocolat",
+   "main_articles": [
+    {
+     "title": "Chocolat",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat",
+     "selected": true
+    },
+    {
+     "title": "Cacao",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cacao",
+     "selected": true
+    },
+    {
+     "title": "Cacaoyer",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cacaoyer",
+     "selected": true
+    },
+    {
+     "title": "Praline",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Praline",
+     "selected": true
+    },
+    {
+     "title": "Ganache",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Ganache",
+     "selected": true
+    },
+    {
+     "title": "Chocolaterie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Chocolaterie",
+     "selected": true
+    },
+    {
+     "title": "Chocolat au lait",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat_au_lait",
+     "selected": true
+    },
+    {
+     "title": "Mayas",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mayas",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:chocolat",
+    "fr:title:cacao",
+    "fr:title:cacaoyer",
+    "fr:title:praline",
+    "fr:title:ganache",
+    "fr:title:chocolaterie",
+    "fr:title:chocolat au lait",
+    "fr:title:mayas"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

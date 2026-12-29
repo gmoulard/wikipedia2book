@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-champignons",
+   "name": "Les champignons",
+   "book_title": "Les champignons",
+   "main_articles": [
+    {
+     "title": "Champignon",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Champignon",
+     "selected": true
+    },
+    {
+     "title": "Mycologie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mycologie",
+     "selected": true
+    },
+    {
+     "title": "Mycélium",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Myc%C3%A9lium",
+     "selected": true
+    },
+    {
+     "title": "Mycorhize",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mycorhize",
+     "selected": true
+    },
+    {
+     "title": "Amanite phalloïde",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Morille",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Morille",
+     "selected": true
+    },
+    {
+     "title": "Truffe",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Truffe",
+     "selected": true
+    },
+    {
+     "title": "Boletus edulis",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Boletus_edulis",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:champignon",
+    "fr:title:mycologie",
+    "fr:title:mycélium",
+    "fr:title:mycorhize",
+    "fr:title:amanite phalloïde",
+    "fr:title:morille",
+    "fr:title:truffe",
+    "fr:title:boletus edulis"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

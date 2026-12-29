@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-comics",
+   "name": "Comics",
+   "book_title": "Comics",
+   "main_articles": [
+    {
+     "title": "Comics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Comics",
+     "selected": true
+    },
+    {
+     "title": "Hergé",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Herg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "The Adventures of Tintin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Tintin",
+     "selected": true
+    },
+    {
+     "title": "Asterix",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Asterix",
+     "selected": true
+    },
+    {
+     "title": "René Goscinny",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Goscinny",
+     "selected": true
+    },
+    {
+     "title": "Albert Uderzo",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Albert_Uderzo",
+     "selected": true
+    },
+    {
+     "title": "Angoulême Bande Dessinée Festival",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Angoul%C3%AAme_Bande_Dessin%C3%A9e_Festival",
+     "selected": true
+    },
+    {
+     "title": "Manga",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Manga",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:comics",
+    "en:title:hergé",
+    "en:title:the adventures of tintin",
+    "en:title:asterix",
+    "en:title:rené goscinny",
+    "en:title:albert uderzo",
+    "en:title:angoulême bande dessinée festival",
+    "en:title:manga"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

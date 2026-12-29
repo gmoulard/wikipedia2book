@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-japon",
+   "name": "Le Japon",
+   "book_title": "Le Japon",
+   "main_articles": [
+    {
+     "title": "Japon",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Japon",
+     "selected": true
+    },
+    {
+     "title": "Tokyo",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Tokyo",
+     "selected": true
+    },
+    {
+     "title": "Kyoto",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Kyoto",
+     "selected": true
+    },
+    {
+     "title": "Mont Fuji",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Fuji",
+     "selected": true
+    },
+    {
+     "title": "Samouraï",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Samoura%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Manga",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Manga",
+     "selected": true
+    },
+    {
+     "title": "Cérémonie du thé japonaise",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9monie_du_th%C3%A9_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Shintoïsme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Shinto%C3%AFsme",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:japon",
+    "fr:title:tokyo",
+    "fr:title:kyoto",
+    "fr:title:mont fuji",
+    "fr:title:samouraï",
+    "fr:title:manga",
+    "fr:title:cérémonie du thé japonaise",
+    "fr:title:shintoïsme"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

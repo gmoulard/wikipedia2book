@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-energies-renouvelables",
+   "name": "Les énergies renouvelables",
+   "book_title": "Les énergies renouvelables",
+   "main_articles": [
+    {
+     "title": "Énergie renouvelable",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_renouvelable",
+     "selected": true
+    },
+    {
+     "title": "Énergie solaire",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_solaire",
+     "selected": true
+    },
+    {
+     "title": "Énergie éolienne",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9olienne",
+     "selected": true
+    },
+    {
+     "title": "Énergie hydroélectrique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_hydro%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Géothermie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9othermie",
+     "selected": true
+    },
+    {
+     "title": "Biomasse",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Biomasse",
+     "selected": true
+    },
+    {
+     "title": "Énergie marémotrice",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_mar%C3%A9motrice",
+     "selected": true
+    },
+    {
+     "title": "Hydrogène",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:énergie renouvelable",
+    "fr:title:énergie solaire",
+    "fr:title:énergie éolienne",
+    "fr:title:énergie hydroélectrique",
+    "fr:title:géothermie",
+    "fr:title:biomasse",
+    "fr:title:énergie marémotrice",
+    "fr:title:hydrogène"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

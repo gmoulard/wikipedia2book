@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-ecologie",
+   "name": "L'écologie",
+   "book_title": "L'écologie",
+   "main_articles": [
+    {
+     "title": "Écologie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cologie",
+     "selected": true
+    },
+    {
+     "title": "Biodiversité",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Biodiversit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Écosystème",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Développement durable",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_durable",
+     "selected": true
+    },
+    {
+     "title": "Recyclage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Recyclage",
+     "selected": true
+    },
+    {
+     "title": "Déforestation",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9forestation",
+     "selected": true
+    },
+    {
+     "title": "Parc national",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national",
+     "selected": true
+    },
+    {
+     "title": "Espèce menacée",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_menac%C3%A9e",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:écologie",
+    "fr:title:biodiversité",
+    "fr:title:écosystème",
+    "fr:title:développement durable",
+    "fr:title:recyclage",
+    "fr:title:déforestation",
+    "fr:title:parc national",
+    "fr:title:espèce menacée"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

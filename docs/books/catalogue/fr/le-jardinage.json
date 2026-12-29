@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-le-jardinage",
+   "name": "Le jardinage",
+   "book_title": "Le jardinage",
+   "main_articles": [
+    {
+     "title": "Jardinage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jardinage",
+     "selected": true
+    },
+    {
+     "title": "Jardin potager",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_potager",
+     "selected": true
+    },
+    {
+     "title": "Compostage (biologie)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Compostage_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Permaculture",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Permaculture",
+     "selected": true
+    },
+    {
+     "title": "Taille (arboriculture)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Taille_%28arboriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Bouturage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bouturage",
+     "selected": true
+    },
+    {
+     "title": "Rosier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Rosier",
+     "selected": true
+    },
+    {
+     "title": "Jardin à la française",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_%C3%A0_la_fran%C3%A7aise",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:jardinage",
+    "fr:title:jardin potager",
+    "fr:title:compostage (biologie)",
+    "fr:title:permaculture",
+    "fr:title:taille (arboriculture)",
+    "fr:title:bouturage",
+    "fr:title:rosier",
+    "fr:title:jardin à la française"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

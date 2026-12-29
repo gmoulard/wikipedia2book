@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-genetics",
+   "name": "Genetics",
+   "book_title": "Genetics",
+   "main_articles": [
+    {
+     "title": "Genetics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Genetics",
+     "selected": true
+    },
+    {
+     "title": "DNA",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/DNA",
+     "selected": true
+    },
+    {
+     "title": "Gene",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Gene",
+     "selected": true
+    },
+    {
+     "title": "Chromosome",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Chromosome",
+     "selected": true
+    },
+    {
+     "title": "Gregor Mendel",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+     "selected": true
+    },
+    {
+     "title": "Human genome",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Human_genome",
+     "selected": true
+    },
+    {
+     "title": "Mutation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mutation",
+     "selected": true
+    },
+    {
+     "title": "CRISPR",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/CRISPR",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:genetics",
+    "en:title:dna",
+    "en:title:gene",
+    "en:title:chromosome",
+    "en:title:gregor mendel",
+    "en:title:human genome",
+    "en:title:mutation",
+    "en:title:crispr"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

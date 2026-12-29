@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-materiaux",
+   "name": "Les matériaux",
+   "book_title": "Les matériaux",
+   "main_articles": [
+    {
+     "title": "Matériau",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Acier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Acier",
+     "selected": true
+    },
+    {
+     "title": "Verre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Verre",
+     "selected": true
+    },
+    {
+     "title": "Béton de ciment",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_ciment",
+     "selected": true
+    },
+    {
+     "title": "Matière plastique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_plastique",
+     "selected": true
+    },
+    {
+     "title": "Céramique",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique",
+     "selected": true
+    },
+    {
+     "title": "Aluminium",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium",
+     "selected": true
+    },
+    {
+     "title": "Graphène",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Graph%C3%A8ne",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:matériau",
+    "fr:title:acier",
+    "fr:title:verre",
+    "fr:title:béton de ciment",
+    "fr:title:matière plastique",
+    "fr:title:céramique",
+    "fr:title:aluminium",
+    "fr:title:graphène"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

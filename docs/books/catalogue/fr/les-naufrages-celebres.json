@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-naufrages-celebres",
+   "name": "Les naufrages célèbres",
+   "book_title": "Les naufrages célèbres",
+   "main_articles": [
+    {
+     "title": "Naufrage",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Naufrage",
+     "selected": true
+    },
+    {
+     "title": "Titanic",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Titanic",
+     "selected": true
+    },
+    {
+     "title": "RMS Lusitania",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/RMS_Lusitania",
+     "selected": true
+    },
+    {
+     "title": "Le Radeau de la Méduse",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Le_Radeau_de_la_M%C3%A9duse",
+     "selected": true
+    },
+    {
+     "title": "Andrea Doria (paquebot)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Andrea_Doria_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Costa Concordia",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Vasa",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Vasa",
+     "selected": true
+    },
+    {
+     "title": "Archéologie sous-marine",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9ologie_sous-marine",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:naufrage",
+    "fr:title:titanic",
+    "fr:title:rms lusitania",
+    "fr:title:le radeau de la méduse",
+    "fr:title:andrea doria (paquebot)",
+    "fr:title:costa concordia",
+    "fr:title:vasa",
+    "fr:title:archéologie sous-marine"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

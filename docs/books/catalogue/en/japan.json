@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-japan",
+   "name": "Japan",
+   "book_title": "Japan",
+   "main_articles": [
+    {
+     "title": "Japan",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Japan",
+     "selected": true
+    },
+    {
+     "title": "Tokyo",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tokyo",
+     "selected": true
+    },
+    {
+     "title": "Kyoto",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Kyoto",
+     "selected": true
+    },
+    {
+     "title": "Mount Fuji",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mount_Fuji",
+     "selected": true
+    },
+    {
+     "title": "Samurai",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Samurai",
+     "selected": true
+    },
+    {
+     "title": "Manga",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Manga",
+     "selected": true
+    },
+    {
+     "title": "Japanese tea ceremony",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Japanese_tea_ceremony",
+     "selected": true
+    },
+    {
+     "title": "Shinto",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Shinto",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:japan",
+    "en:title:tokyo",
+    "en:title:kyoto",
+    "en:title:mount fuji",
+    "en:title:samurai",
+    "en:title:manga",
+    "en:title:japanese tea ceremony",
+    "en:title:shinto"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

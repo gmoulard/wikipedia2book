@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-volcanoes",
+   "name": "Volcanoes",
+   "book_title": "Volcanoes",
+   "main_articles": [
+    {
+     "title": "Volcano",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volcano",
+     "selected": true
+    },
+    {
+     "title": "Volcanic eruption",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Volcanic_eruption",
+     "selected": true
+    },
+    {
+     "title": "Lava",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Lava",
+     "selected": true
+    },
+    {
+     "title": "Mount Vesuvius",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+     "selected": true
+    },
+    {
+     "title": "Mount Etna",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mount_Etna",
+     "selected": true
+    },
+    {
+     "title": "Piton de la Fournaise",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Piton_de_la_Fournaise",
+     "selected": true
+    },
+    {
+     "title": "Mount Pelée",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mount_Pel%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Plate tectonics",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Plate_tectonics",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:volcano",
+    "en:title:volcanic eruption",
+    "en:title:lava",
+    "en:title:mount vesuvius",
+    "en:title:mount etna",
+    "en:title:piton de la fournaise",
+    "en:title:mount pelée",
+    "en:title:plate tectonics"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

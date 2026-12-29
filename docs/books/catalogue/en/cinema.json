@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-cinema",
+   "name": "Cinema",
+   "book_title": "Cinema",
+   "main_articles": [
+    {
+     "title": "Film",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Film",
+     "selected": true
+    },
+    {
+     "title": "Lumière brothers",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Lumi%C3%A8re_brothers",
+     "selected": true
+    },
+    {
+     "title": "Georges Méliès",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Charlie Chaplin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
+     "selected": true
+    },
+    {
+     "title": "Alfred Hitchcock",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
+     "selected": true
+    },
+    {
+     "title": "French New Wave",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_New_Wave",
+     "selected": true
+    },
+    {
+     "title": "Cannes Film Festival",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cannes_Film_Festival",
+     "selected": true
+    },
+    {
+     "title": "Animation",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Animation",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:film",
+    "en:title:lumière brothers",
+    "en:title:georges méliès",
+    "en:title:charlie chaplin",
+    "en:title:alfred hitchcock",
+    "en:title:french new wave",
+    "en:title:cannes film festival",
+    "en:title:animation"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-dinosaurs",
+   "name": "Dinosaurs",
+   "book_title": "Dinosaurs",
+   "main_articles": [
+    {
+     "title": "Dinosaur",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Dinosaur",
+     "selected": true
+    },
+    {
+     "title": "Tyrannosaurus",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+     "selected": true
+    },
+    {
+     "title": "Triceratops",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Triceratops",
+     "selected": true
+    },
+    {
+     "title": "Diplodocus",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Diplodocus",
+     "selected": true
+    },
+    {
+     "title": "Velociraptor",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Velociraptor",
+     "selected": true
+    },
+    {
+     "title": "Fossil",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fossil",
+     "selected": true
+    },
+    {
+     "title": "Paleontology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Paleontology",
+     "selected": true
+    },
+    {
+     "title": "Cretaceous–Paleogene extinction event",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:dinosaur",
+    "en:title:tyrannosaurus",
+    "en:title:triceratops",
+    "en:title:diplodocus",
+    "en:title:velociraptor",
+    "en:title:fossil",
+    "en:title:paleontology",
+    "en:title:cretaceous–paleogene extinction event"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

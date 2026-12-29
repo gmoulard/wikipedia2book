@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-provence",
+   "name": "Provence",
+   "book_title": "Provence",
+   "main_articles": [
+    {
+     "title": "Provence",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Provence",
+     "selected": true
+    },
+    {
+     "title": "Marseille",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Marseille",
+     "selected": true
+    },
+    {
+     "title": "Avignon",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Avignon",
+     "selected": true
+    },
+    {
+     "title": "Lavandula",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Lavandula",
+     "selected": true
+    },
+    {
+     "title": "Camargue",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Camargue",
+     "selected": true
+    },
+    {
+     "title": "Verdon Gorge",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Verdon_Gorge",
+     "selected": true
+    },
+    {
+     "title": "Paul Cézanne",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+     "selected": true
+    },
+    {
+     "title": "Pétanque",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/P%C3%A9tanque",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:provence",
+    "en:title:marseille",
+    "en:title:avignon",
+    "en:title:lavandula",
+    "en:title:camargue",
+    "en:title:verdon gorge",
+    "en:title:paul cézanne",
+    "en:title:pétanque"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

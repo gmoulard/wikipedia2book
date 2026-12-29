@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-renaissance",
+   "name": "La Renaissance",
+   "book_title": "La Renaissance",
+   "main_articles": [
+    {
+     "title": "Renaissance",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Renaissance",
+     "selected": true
+    },
+    {
+     "title": "Léonard de Vinci",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Michel-Ange",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Michel-Ange",
+     "selected": true
+    },
+    {
+     "title": "Raphaël (peintre)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_%28peintre%29",
+     "selected": true
+    },
+    {
+     "title": "Maison de Médicis",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Maison_de_M%C3%A9dicis",
+     "selected": true
+    },
+    {
+     "title": "François Ier (roi de France)",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_%28roi_de_France%29",
+     "selected": true
+    },
+    {
+     "title": "Humanisme de la Renaissance",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Humanisme_de_la_Renaissance",
+     "selected": true
+    },
+    {
+     "title": "Imprimerie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Imprimerie",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:renaissance",
+    "fr:title:léonard de vinci",
+    "fr:title:michel-ange",
+    "fr:title:raphaël (peintre)",
+    "fr:title:maison de médicis",
+    "fr:title:françois ier (roi de france)",
+    "fr:title:humanisme de la renaissance",
+    "fr:title:imprimerie"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

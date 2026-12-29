@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-ancient-greece",
+   "name": "Ancient Greece",
+   "book_title": "Ancient Greece",
+   "main_articles": [
+    {
+     "title": "Ancient Greece",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Greece",
+     "selected": true
+    },
+    {
+     "title": "Athens",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Athens",
+     "selected": true
+    },
+    {
+     "title": "Sparta",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sparta",
+     "selected": true
+    },
+    {
+     "title": "Alexander the Great",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+     "selected": true
+    },
+    {
+     "title": "Athenian democracy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Athenian_democracy",
+     "selected": true
+    },
+    {
+     "title": "Greek mythology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+     "selected": true
+    },
+    {
+     "title": "Ancient Olympic Games",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games",
+     "selected": true
+    },
+    {
+     "title": "Parthenon",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Parthenon",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:ancient greece",
+    "en:title:athens",
+    "en:title:sparta",
+    "en:title:alexander the great",
+    "en:title:athenian democracy",
+    "en:title:greek mythology",
+    "en:title:ancient olympic games",
+    "en:title:parthenon"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

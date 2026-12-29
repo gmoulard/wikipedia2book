@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-jazz",
+   "name": "Jazz",
+   "book_title": "Jazz",
+   "main_articles": [
+    {
+     "title": "Jazz",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jazz",
+     "selected": true
+    },
+    {
+     "title": "Louis Armstrong",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+     "selected": true
+    },
+    {
+     "title": "Duke Ellington",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Duke_Ellington",
+     "selected": true
+    },
+    {
+     "title": "Miles Davis",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Miles_Davis",
+     "selected": true
+    },
+    {
+     "title": "Ella Fitzgerald",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ella_Fitzgerald",
+     "selected": true
+    },
+    {
+     "title": "Django Reinhardt",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Django_Reinhardt",
+     "selected": true
+    },
+    {
+     "title": "Swing music",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Swing_music",
+     "selected": true
+    },
+    {
+     "title": "Blues",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Blues",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:jazz",
+    "en:title:louis armstrong",
+    "en:title:duke ellington",
+    "en:title:miles davis",
+    "en:title:ella fitzgerald",
+    "en:title:django reinhardt",
+    "en:title:swing music",
+    "en:title:blues"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

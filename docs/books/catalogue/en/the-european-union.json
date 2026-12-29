@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-european-union",
+   "name": "The European Union",
+   "book_title": "The European Union",
+   "main_articles": [
+    {
+     "title": "European Union",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/European_Union",
+     "selected": true
+    },
+    {
+     "title": "European Parliament",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/European_Parliament",
+     "selected": true
+    },
+    {
+     "title": "European Commission",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/European_Commission",
+     "selected": true
+    },
+    {
+     "title": "Euro",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Euro",
+     "selected": true
+    },
+    {
+     "title": "Robert Schuman",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Robert_Schuman",
+     "selected": true
+    },
+    {
+     "title": "Jean Monnet",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jean_Monnet",
+     "selected": true
+    },
+    {
+     "title": "Schengen Area",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Schengen_Area",
+     "selected": true
+    },
+    {
+     "title": "Maastricht Treaty",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Maastricht_Treaty",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:european union",
+    "en:title:european parliament",
+    "en:title:european commission",
+    "en:title:euro",
+    "en:title:robert schuman",
+    "en:title:jean monnet",
+    "en:title:schengen area",
+    "en:title:maastricht treaty"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

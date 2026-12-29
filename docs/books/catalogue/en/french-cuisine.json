@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-french-cuisine",
+   "name": "French cuisine",
+   "book_title": "French cuisine",
+   "main_articles": [
+    {
+     "title": "French cuisine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_cuisine",
+     "selected": true
+    },
+    {
+     "title": "Haute cuisine",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Haute_cuisine",
+     "selected": true
+    },
+    {
+     "title": "Auguste Escoffier",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Auguste_Escoffier",
+     "selected": true
+    },
+    {
+     "title": "Paul Bocuse",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Paul_Bocuse",
+     "selected": true
+    },
+    {
+     "title": "Michelin Guide",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Michelin_Guide",
+     "selected": true
+    },
+    {
+     "title": "Pot-au-feu",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pot-au-feu",
+     "selected": true
+    },
+    {
+     "title": "Ratatouille",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ratatouille",
+     "selected": true
+    },
+    {
+     "title": "Foie gras",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Foie_gras",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:french cuisine",
+    "en:title:haute cuisine",
+    "en:title:auguste escoffier",
+    "en:title:paul bocuse",
+    "en:title:michelin guide",
+    "en:title:pot-au-feu",
+    "en:title:ratatouille",
+    "en:title:foie gras"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

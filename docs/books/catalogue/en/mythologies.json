@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-mythologies",
+   "name": "Mythologies",
+   "book_title": "Mythologies",
+   "main_articles": [
+    {
+     "title": "Myth",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Myth",
+     "selected": true
+    },
+    {
+     "title": "Greek mythology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+     "selected": true
+    },
+    {
+     "title": "Norse mythology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Norse_mythology",
+     "selected": true
+    },
+    {
+     "title": "Egyptian mythology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Egyptian_mythology",
+     "selected": true
+    },
+    {
+     "title": "Celtic mythology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Celtic_mythology",
+     "selected": true
+    },
+    {
+     "title": "Zeus",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Zeus",
+     "selected": true
+    },
+    {
+     "title": "Odin",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Odin",
+     "selected": true
+    },
+    {
+     "title": "Minotaur",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Minotaur",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:myth",
+    "en:title:greek mythology",
+    "en:title:norse mythology",
+    "en:title:egyptian mythology",
+    "en:title:celtic mythology",
+    "en:title:zeus",
+    "en:title:odin",
+    "en:title:minotaur"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

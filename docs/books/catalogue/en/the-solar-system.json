@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-solar-system",
+   "name": "The Solar System",
+   "book_title": "The Solar System",
+   "main_articles": [
+    {
+     "title": "Solar System",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Solar_System",
+     "selected": true
+    },
+    {
+     "title": "Sun",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sun",
+     "selected": true
+    },
+    {
+     "title": "Mercury (planet)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+     "selected": true
+    },
+    {
+     "title": "Venus",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Venus",
+     "selected": true
+    },
+    {
+     "title": "Mars",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mars",
+     "selected": true
+    },
+    {
+     "title": "Jupiter",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Jupiter",
+     "selected": true
+    },
+    {
+     "title": "Saturn",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Saturn",
+     "selected": true
+    },
+    {
+     "title": "Neptune",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Neptune",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:solar system",
+    "en:title:sun",
+    "en:title:mercury (planet)",
+    "en:title:venus",
+    "en:title:mars",
+    "en:title:jupiter",
+    "en:title:saturn",
+    "en:title:neptune"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

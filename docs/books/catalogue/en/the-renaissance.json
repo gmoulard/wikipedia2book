@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-the-renaissance",
+   "name": "The Renaissance",
+   "book_title": "The Renaissance",
+   "main_articles": [
+    {
+     "title": "Renaissance",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Renaissance",
+     "selected": true
+    },
+    {
+     "title": "Leonardo da Vinci",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Michelangelo",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Michelangelo",
+     "selected": true
+    },
+    {
+     "title": "Raphael",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Raphael",
+     "selected": true
+    },
+    {
+     "title": "House of Medici",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/House_of_Medici",
+     "selected": true
+    },
+    {
+     "title": "Francis I of France",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Francis_I_of_France",
+     "selected": true
+    },
+    {
+     "title": "Renaissance humanism",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_humanism",
+     "selected": true
+    },
+    {
+     "title": "Printing press",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Printing_press",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:renaissance",
+    "en:title:leonardo da vinci",
+    "en:title:michelangelo",
+    "en:title:raphael",
+    "en:title:house of medici",
+    "en:title:francis i of france",
+    "en:title:renaissance humanism",
+    "en:title:printing press"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-fashion",
+   "name": "Fashion",
+   "book_title": "Fashion",
+   "main_articles": [
+    {
+     "title": "Fashion",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fashion",
+     "selected": true
+    },
+    {
+     "title": "Haute couture",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Haute_couture",
+     "selected": true
+    },
+    {
+     "title": "Coco Chanel",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Coco_Chanel",
+     "selected": true
+    },
+    {
+     "title": "Christian Dior",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Christian_Dior",
+     "selected": true
+    },
+    {
+     "title": "Yves Saint Laurent (designer)",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_%28designer%29",
+     "selected": true
+    },
+    {
+     "title": "Denim",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Denim",
+     "selected": true
+    },
+    {
+     "title": "Silk",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Silk",
+     "selected": true
+    },
+    {
+     "title": "Fashion week",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Fashion_week",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:fashion",
+    "en:title:haute couture",
+    "en:title:coco chanel",
+    "en:title:christian dior",
+    "en:title:yves saint laurent (designer)",
+    "en:title:denim",
+    "en:title:silk",
+    "en:title:fashion week"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

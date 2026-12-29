@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-la-premiere-guerre-mondiale",
+   "name": "La Première Guerre mondiale",
+   "book_title": "La Première Guerre mondiale",
+   "main_articles": [
+    {
+     "title": "Première Guerre mondiale",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_Guerre_mondiale",
+     "selected": true
+    },
+    {
+     "title": "Guerre de tranchées",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_tranch%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Verdun",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Somme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Somme",
+     "selected": true
+    },
+    {
+     "title": "Traité de Versailles",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Poilu",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Poilu",
+     "selected": true
+    },
+    {
+     "title": "Armistice du 11 novembre 1918",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918",
+     "selected": true
+    },
+    {
+     "title": "Grippe espagnole",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Grippe_espagnole",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:première guerre mondiale",
+    "fr:title:guerre de tranchées",
+    "fr:title:bataille de verdun",
+    "fr:title:bataille de la somme",
+    "fr:title:traité de versailles",
+    "fr:title:poilu",
+    "fr:title:armistice du 11 novembre 1918",
+    "fr:title:grippe espagnole"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

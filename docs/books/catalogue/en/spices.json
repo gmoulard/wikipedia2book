@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-spices",
+   "name": "Spices",
+   "book_title": "Spices",
+   "main_articles": [
+    {
+     "title": "Spice",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Spice",
+     "selected": true
+    },
+    {
+     "title": "Black pepper",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Black_pepper",
+     "selected": true
+    },
+    {
+     "title": "Cinnamon",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cinnamon",
+     "selected": true
+    },
+    {
+     "title": "Saffron",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Saffron",
+     "selected": true
+    },
+    {
+     "title": "Vanilla",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Vanilla",
+     "selected": true
+    },
+    {
+     "title": "Nutmeg",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Nutmeg",
+     "selected": true
+    },
+    {
+     "title": "Turmeric",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Turmeric",
+     "selected": true
+    },
+    {
+     "title": "Spice trade",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Spice_trade",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:spice",
+    "en:title:black pepper",
+    "en:title:cinnamon",
+    "en:title:saffron",
+    "en:title:vanilla",
+    "en:title:nutmeg",
+    "en:title:turmeric",
+    "en:title:spice trade"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

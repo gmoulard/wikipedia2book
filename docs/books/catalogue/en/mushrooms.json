@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-mushrooms",
+   "name": "Mushrooms",
+   "book_title": "Mushrooms",
+   "main_articles": [
+    {
+     "title": "Mushroom",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mushroom",
+     "selected": true
+    },
+    {
+     "title": "Mycology",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mycology",
+     "selected": true
+    },
+    {
+     "title": "Mycelium",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mycelium",
+     "selected": true
+    },
+    {
+     "title": "Mycorrhiza",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mycorrhiza",
+     "selected": true
+    },
+    {
+     "title": "Amanita phalloides",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Amanita_phalloides",
+     "selected": true
+    },
+    {
+     "title": "Morchella",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Morchella",
+     "selected": true
+    },
+    {
+     "title": "Truffle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Truffle",
+     "selected": true
+    },
+    {
+     "title": "Boletus edulis",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Boletus_edulis",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:mushroom",
+    "en:title:mycology",
+    "en:title:mycelium",
+    "en:title:mycorrhiza",
+    "en:title:amanita phalloides",
+    "en:title:morchella",
+    "en:title:truffle",
+    "en:title:boletus edulis"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

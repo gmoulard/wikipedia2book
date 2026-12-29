@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-l-ecriture-et-le-livre",
+   "name": "L'écriture et le livre",
+   "book_title": "L'écriture et le livre",
+   "main_articles": [
+    {
+     "title": "Écriture",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89criture",
+     "selected": true
+    },
+    {
+     "title": "Cunéiforme",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Cun%C3%A9iforme",
+     "selected": true
+    },
+    {
+     "title": "Papyrus",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Papyrus",
+     "selected": true
+    },
+    {
+     "title": "Papier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Papier",
+     "selected": true
+    },
+    {
+     "title": "Johannes Gutenberg",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg",
+     "selected": true
+    },
+    {
+     "title": "Livre",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Livre",
+     "selected": true
+    },
+    {
+     "title": "Bibliothèque",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Typographie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Typographie",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:écriture",
+    "fr:title:cunéiforme",
+    "fr:title:papyrus",
+    "fr:title:papier",
+    "fr:title:johannes gutenberg",
+    "fr:title:livre",
+    "fr:title:bibliothèque",
+    "fr:title:typographie"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

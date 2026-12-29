@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-mountains",
+   "name": "Mountains",
+   "book_title": "Mountains",
+   "main_articles": [
+    {
+     "title": "Mountain",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mountain",
+     "selected": true
+    },
+    {
+     "title": "Alps",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Alps",
+     "selected": true
+    },
+    {
+     "title": "Himalayas",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Himalayas",
+     "selected": true
+    },
+    {
+     "title": "Mont Blanc",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mont_Blanc",
+     "selected": true
+    },
+    {
+     "title": "Mount Everest",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+     "selected": true
+    },
+    {
+     "title": "Mountaineering",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mountaineering",
+     "selected": true
+    },
+    {
+     "title": "Glacier",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Glacier",
+     "selected": true
+    },
+    {
+     "title": "Avalanche",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Avalanche",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:mountain",
+    "en:title:alps",
+    "en:title:himalayas",
+    "en:title:mont blanc",
+    "en:title:mount everest",
+    "en:title:mountaineering",
+    "en:title:glacier",
+    "en:title:avalanche"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

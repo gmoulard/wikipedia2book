@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-materials",
+   "name": "Materials",
+   "book_title": "Materials",
+   "main_articles": [
+    {
+     "title": "Material",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Material",
+     "selected": true
+    },
+    {
+     "title": "Steel",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Steel",
+     "selected": true
+    },
+    {
+     "title": "Glass",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Glass",
+     "selected": true
+    },
+    {
+     "title": "Concrete",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Concrete",
+     "selected": true
+    },
+    {
+     "title": "Plastic",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Plastic",
+     "selected": true
+    },
+    {
+     "title": "Ceramic",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ceramic",
+     "selected": true
+    },
+    {
+     "title": "Aluminium",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Aluminium",
+     "selected": true
+    },
+    {
+     "title": "Graphene",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Graphene",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:material",
+    "en:title:steel",
+    "en:title:glass",
+    "en:title:concrete",
+    "en:title:plastic",
+    "en:title:ceramic",
+    "en:title:aluminium",
+    "en:title:graphene"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

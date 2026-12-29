@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-oceans",
+   "name": "Oceans",
+   "book_title": "Oceans",
+   "main_articles": [
+    {
+     "title": "Ocean",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ocean",
+     "selected": true
+    },
+    {
+     "title": "Ocean current",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ocean_current",
+     "selected": true
+    },
+    {
+     "title": "Tide",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tide",
+     "selected": true
+    },
+    {
+     "title": "Mariana Trench",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+     "selected": true
+    },
+    {
+     "title": "Coral reef",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Coral_reef",
+     "selected": true
+    },
+    {
+     "title": "Abyssal zone",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Abyssal_zone",
+     "selected": true
+    },
+    {
+     "title": "Marine pollution",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Marine_pollution",
+     "selected": true
+    },
+    {
+     "title": "Gulf Stream",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Gulf_Stream",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:ocean",
+    "en:title:ocean current",
+    "en:title:tide",
+    "en:title:mariana trench",
+    "en:title:coral reef",
+    "en:title:abyssal zone",
+    "en:title:marine pollution",
+    "en:title:gulf stream"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

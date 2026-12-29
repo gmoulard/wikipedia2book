@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-world-war-ii",
+   "name": "World War II",
+   "book_title": "World War II",
+   "main_articles": [
+    {
+     "title": "World War II",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/World_War_II",
+     "selected": true
+    },
+    {
+     "title": "French Resistance",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/French_Resistance",
+     "selected": true
+    },
+    {
+     "title": "Charles de Gaulle",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Charles_de_Gaulle",
+     "selected": true
+    },
+    {
+     "title": "Normandy landings",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Normandy_landings",
+     "selected": true
+    },
+    {
+     "title": "Battle of Stalingrad",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+     "selected": true
+    },
+    {
+     "title": "The Holocaust",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/The_Holocaust",
+     "selected": true
+    },
+    {
+     "title": "Winston Churchill",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Winston_Churchill",
+     "selected": true
+    },
+    {
+     "title": "Atomic bombings of Hiroshima and Nagasaki",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:world war ii",
+    "en:title:french resistance",
+    "en:title:charles de gaulle",
+    "en:title:normandy landings",
+    "en:title:battle of stalingrad",
+    "en:title:the holocaust",
+    "en:title:winston churchill",
+    "en:title:atomic bombings of hiroshima and nagasaki"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

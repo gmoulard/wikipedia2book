@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-renewable-energy",
+   "name": "Renewable energy",
+   "book_title": "Renewable energy",
+   "main_articles": [
+    {
+     "title": "Renewable energy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Renewable_energy",
+     "selected": true
+    },
+    {
+     "title": "Solar energy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Solar_energy",
+     "selected": true
+    },
+    {
+     "title": "Wind power",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Wind_power",
+     "selected": true
+    },
+    {
+     "title": "Hydroelectricity",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hydroelectricity",
+     "selected": true
+    },
+    {
+     "title": "Geothermal energy",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Geothermal_energy",
+     "selected": true
+    },
+    {
+     "title": "Biomass",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Biomass",
+     "selected": true
+    },
+    {
+     "title": "Tidal power",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Tidal_power",
+     "selected": true
+    },
+    {
+     "title": "Hydrogen",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Hydrogen",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:renewable energy",
+    "en:title:solar energy",
+    "en:title:wind power",
+    "en:title:hydroelectricity",
+    "en:title:geothermal energy",
+    "en:title:biomass",
+    "en:title:tidal power",
+    "en:title:hydrogen"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-cats",
+   "name": "Cats",
+   "book_title": "Cats",
+   "main_articles": [
+    {
+     "title": "Cat",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cat",
+     "selected": true
+    },
+    {
+     "title": "Domestication of the cat",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Domestication_of_the_cat",
+     "selected": true
+    },
+    {
+     "title": "Siamese cat",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Siamese_cat",
+     "selected": true
+    },
+    {
+     "title": "Maine Coon",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Maine_Coon",
+     "selected": true
+    },
+    {
+     "title": "Persian cat",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Persian_cat",
+     "selected": true
+    },
+    {
+     "title": "Purr",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Purr",
+     "selected": true
+    },
+    {
+     "title": "Cats in ancient Egypt",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Cats_in_ancient_Egypt",
+     "selected": true
+    },
+    {
+     "title": "Feral cat",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Feral_cat",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:cat",
+    "en:title:domestication of the cat",
+    "en:title:siamese cat",
+    "en:title:maine coon",
+    "en:title:persian cat",
+    "en:title:purr",
+    "en:title:cats in ancient egypt",
+    "en:title:feral cat"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

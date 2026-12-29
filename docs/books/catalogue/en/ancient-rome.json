@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-ancient-rome",
+   "name": "Ancient Rome",
+   "book_title": "Ancient Rome",
+   "main_articles": [
+    {
+     "title": "Ancient Rome",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Rome",
+     "selected": true
+    },
+    {
+     "title": "Roman Republic",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Roman_Republic",
+     "selected": true
+    },
+    {
+     "title": "Roman Empire",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Roman_Empire",
+     "selected": true
+    },
+    {
+     "title": "Julius Caesar",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Julius_Caesar",
+     "selected": true
+    },
+    {
+     "title": "Augustus",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Augustus",
+     "selected": true
+    },
+    {
+     "title": "Colosseum",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Colosseum",
+     "selected": true
+    },
+    {
+     "title": "Roman legion",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Roman_legion",
+     "selected": true
+    },
+    {
+     "title": "Pompeii",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Pompeii",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:ancient rome",
+    "en:title:roman republic",
+    "en:title:roman empire",
+    "en:title:julius caesar",
+    "en:title:augustus",
+    "en:title:colosseum",
+    "en:title:roman legion",
+    "en:title:pompeii"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

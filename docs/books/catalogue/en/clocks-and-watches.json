@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "en-clocks-and-watches",
+   "name": "Clocks and watches",
+   "book_title": "Clocks and watches",
+   "main_articles": [
+    {
+     "title": "Chronometry",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Chronometry",
+     "selected": true
+    },
+    {
+     "title": "Clock",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Clock",
+     "selected": true
+    },
+    {
+     "title": "Watch",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Watch",
+     "selected": true
+    },
+    {
+     "title": "Sundial",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Sundial",
+     "selected": true
+    },
+    {
+     "title": "Water clock",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Water_clock",
+     "selected": true
+    },
+    {
+     "title": "Atomic clock",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Atomic_clock",
+     "selected": true
+    },
+    {
+     "title": "John Harrison",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/John_Harrison",
+     "selected": true
+    },
+    {
+     "title": "Time zone",
+     "language": "en",
+     "url": "https://en.wikipedia.org/wiki/Time_zone",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "en:title:chronometry",
+    "en:title:clock",
+    "en:title:watch",
+    "en:title:sundial",
+    "en:title:water clock",
+    "en:title:atomic clock",
+    "en:title:john harrison",
+    "en:title:time zone"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}

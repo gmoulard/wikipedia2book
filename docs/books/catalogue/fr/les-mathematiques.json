@@ -1,0 +1,72 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fr-les-mathematiques",
+   "name": "Les mathématiques",
+   "book_title": "Les mathématiques",
+   "main_articles": [
+    {
+     "title": "Mathématiques",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Math%C3%A9matiques",
+     "selected": true
+    },
+    {
+     "title": "Nombre premier",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Nombre_premier",
+     "selected": true
+    },
+    {
+     "title": "Pi",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Pi",
+     "selected": true
+    },
+    {
+     "title": "Nombre d'or",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Nombre_d%27or",
+     "selected": true
+    },
+    {
+     "title": "Théorème de Pythagore",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Pythagore",
+     "selected": true
+    },
+    {
+     "title": "Infini",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Infini",
+     "selected": true
+    },
+    {
+     "title": "Géométrie",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Probabilité",
+     "language": "fr",
+     "url": "https://fr.wikipedia.org/wiki/Probabilit%C3%A9",
+     "selected": true
+    }
+   ],
+   "article_order": [
+    "fr:title:mathématiques",
+    "fr:title:nombre premier",
+    "fr:title:pi",
+    "fr:title:nombre d'or",
+    "fr:title:théorème de pythagore",
+    "fr:title:infini",
+    "fr:title:géométrie",
+    "fr:title:probabilité"
+   ],
+   "page_format": "A4"
+  }
+ ]
+}
