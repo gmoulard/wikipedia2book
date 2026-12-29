@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-bretagne",
+   "id": "catalogue-fr-la-bretagne",
    "name": "La Bretagne",
    "book_title": "La Bretagne",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Terre de granit, de phares et de légendes, la Bretagne regarde la mer. Sa langue et ses fêtes vivent encore.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Bretagne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bretagne",
      "selected": true
     },
     {
      "title": "Breton",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Breton",
      "selected": true
     },
     {
      "title": "Mont Saint-Michel",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mont_Saint-Michel",
      "selected": true
     },
     {
      "title": "Saint-Malo",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Saint-Malo",
      "selected": true
     },
     {
      "title": "Alignements de Carnac",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Alignements_de_Carnac",
      "selected": true
     },
     {
      "title": "Crêpe",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cr%C3%AApe",
      "selected": true
     },
     {
      "title": "Fest-noz",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fest-noz",
      "selected": true
     },
     {
      "title": "Belle-Île-en-Mer",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Belle-%C3%8Ele-en-Mer",
      "selected": true
+    },
+    {
+     "title": "Le Buffet",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Buffet",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le buffet"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:alignements de carnac",
     "fr:title:crêpe",
     "fr:title:fest-noz",
-    "fr:title:belle-île-en-mer"
+    "fr:title:belle-île-en-mer",
+    "wikisource:fr:title:le buffet"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Menez_Dregan01.JPG",
+    "title": "Menez_Dregan01.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Menez_Dregan01.JPG",
+    "title": "Menez_Dregan01.JPG"
+   }
   }
  ]
 }

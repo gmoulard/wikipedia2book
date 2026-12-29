@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-intelligence-artificielle",
+   "id": "catalogue-fr-l-intelligence-artificielle",
    "name": "L'intelligence artificielle",
    "book_title": "L'intelligence artificielle",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "L'intelligence artificielle transforme le travail, le savoir et la création. Voici ses origines et ses enjeux.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Intelligence artificielle",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle",
      "selected": true
     },
     {
      "title": "Apprentissage automatique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
      "selected": true
     },
     {
      "title": "Réseau de neurones artificiels",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
      "selected": true
     },
     {
      "title": "Alan Turing",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Alan_Turing",
      "selected": true
     },
     {
      "title": "Test de Turing",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Test_de_Turing",
      "selected": true
     },
     {
      "title": "Apprentissage profond",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
      "selected": true
     },
     {
      "title": "Grand modèle de langage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage",
      "selected": true
     },
     {
      "title": "Éthique de l'intelligence artificielle",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_l%27intelligence_artificielle",
      "selected": true
+    },
+    {
+     "title": "L’Invitation au voyage (Les Fleurs du mal)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Invitation_au_voyage_%28Les_Fleurs_du_mal%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’invitation au voyage (les fleurs du mal)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:test de turing",
     "fr:title:apprentissage profond",
     "fr:title:grand modèle de langage",
-    "fr:title:éthique de l'intelligence artificielle"
+    "fr:title:éthique de l'intelligence artificielle",
+    "wikisource:fr:title:l’invitation au voyage (les fleurs du mal)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Digesting_Duck.jpg",
+    "title": "Digesting_Duck.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Digesting_Duck.jpg",
+    "title": "Digesting_Duck.jpg"
+   }
   }
  ]
 }

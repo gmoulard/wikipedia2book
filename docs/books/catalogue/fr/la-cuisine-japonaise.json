@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-cuisine-japonaise",
+   "id": "catalogue-fr-la-cuisine-japonaise",
    "name": "La cuisine japonaise",
    "book_title": "La cuisine japonaise",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Fraîcheur, saisons et précision : la cuisine japonaise est un art de vivre.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Cuisine japonaise",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cuisine_japonaise",
      "selected": true
     },
     {
      "title": "Sushi",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sushi",
      "selected": true
     },
     {
      "title": "Rāmen",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/R%C4%81men",
      "selected": true
     },
     {
      "title": "Miso",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Miso",
      "selected": true
     },
     {
      "title": "Saké",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sak%C3%A9",
      "selected": true
     },
     {
      "title": "Wasabi",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Wasabi",
      "selected": true
     },
     {
      "title": "Tempura",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tempura",
      "selected": true
     },
     {
      "title": "Bento (cuisine)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bento_%28cuisine%29",
      "selected": true
+    },
+    {
+     "title": "La Cigale et la Fourmi (La Fontaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_Cigale_et_la_Fourmi_%28La_Fontaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la cigale et la fourmi (la fontaine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:saké",
     "fr:title:wasabi",
     "fr:title:tempura",
-    "fr:title:bento (cuisine)"
+    "fr:title:bento (cuisine)",
+    "wikisource:fr:title:la cigale et la fourmi (la fontaine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Japanese_Osechi.jpg",
+    "title": "Japanese_Osechi.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Japanese_Osechi.jpg",
+    "title": "Japanese_Osechi.jpg"
+   }
   }
  ]
 }

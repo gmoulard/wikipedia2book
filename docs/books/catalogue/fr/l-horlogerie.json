@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-horlogerie",
+   "id": "catalogue-fr-l-horlogerie",
    "name": "L'horlogerie",
    "book_title": "L'horlogerie",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Mesurer le temps fut un défi immense. Des cadrans solaires à l'atome.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Horlogerie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Horlogerie",
      "selected": true
     },
     {
      "title": "Horloge",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Horloge",
      "selected": true
     },
     {
      "title": "Montre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Montre",
      "selected": true
     },
     {
      "title": "Cadran solaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cadran_solaire",
      "selected": true
     },
     {
      "title": "Clepsydre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Clepsydre",
      "selected": true
     },
     {
      "title": "Horloge atomique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Horloge_atomique",
      "selected": true
     },
     {
      "title": "John Harrison",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/John_Harrison",
      "selected": true
     },
     {
      "title": "Fuseau horaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fuseau_horaire",
      "selected": true
+    },
+    {
+     "title": "L’Horloge (Les Fleurs du mal)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Horloge_%28Les_Fleurs_du_mal%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’horloge (les fleurs du mal)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:clepsydre",
     "fr:title:horloge atomique",
     "fr:title:john harrison",
-    "fr:title:fuseau horaire"
+    "fr:title:fuseau horaire",
+    "wikisource:fr:title:l’horloge (les fleurs du mal)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Czech-2013-Prague-Astronomical_clock_face.jpg",
+    "title": "Czech-2013-Prague-Astronomical_clock_face.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Czech-2013-Prague-Astronomical_clock_face.jpg",
+    "title": "Czech-2013-Prague-Astronomical_clock_face.jpg"
+   }
   }
  ]
 }

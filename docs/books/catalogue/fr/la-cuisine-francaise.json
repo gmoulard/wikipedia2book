@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-cuisine-francaise",
+   "id": "catalogue-fr-la-cuisine-francaise",
    "name": "La cuisine française",
    "book_title": "La cuisine française",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La cuisine française marie terroirs et savoir-faire. Voici ses chefs et ses plats emblématiques.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Cuisine française",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cuisine_fran%C3%A7aise",
      "selected": true
     },
     {
      "title": "Grande cuisine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Grande_cuisine",
      "selected": true
     },
     {
      "title": "Auguste Escoffier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Auguste_Escoffier",
      "selected": true
     },
     {
      "title": "Paul Bocuse",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Paul_Bocuse",
      "selected": true
     },
     {
      "title": "Guide Michelin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Guide_Michelin",
      "selected": true
     },
     {
      "title": "Pot-au-feu",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pot-au-feu",
      "selected": true
     },
     {
      "title": "Ratatouille",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ratatouille",
      "selected": true
     },
     {
      "title": "Foie gras",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Foie_gras",
      "selected": true
+    },
+    {
+     "title": "Les Trophées/Les Conquérants",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Les_Conqu%C3%A9rants",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les trophées/les conquérants"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:guide michelin",
     "fr:title:pot-au-feu",
     "fr:title:ratatouille",
-    "fr:title:foie gras"
+    "fr:title:foie gras",
+    "wikisource:fr:title:les trophées/les conquérants"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pot-au-feu2.jpg",
+    "title": "Pot-au-feu2.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pot-au-feu2.jpg",
+    "title": "Pot-au-feu2.jpg"
+   }
   }
  ]
 }

@@ -1,0 +1,141 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-oyapock",
+   "name": "Oyapock et ses affluents",
+   "book_title": "Oyapock et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Oyapock et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (11 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Oyapock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oyapock",
+     "selected": true
+    },
+    {
+     "title": "Rio Iaué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rio_Iau%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Rio Uaçá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rio_Ua%C3%A7%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Yaloupi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yaloupi",
+     "selected": true
+    },
+    {
+     "title": "Camopi (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camopi_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Crique Farouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crique_Farouche",
+     "selected": true
+    },
+    {
+     "title": "Crique Grand Tamouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crique_Grand_Tamouri",
+     "selected": true
+    },
+    {
+     "title": "Crique Continent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crique_Continent",
+     "selected": true
+    },
+    {
+     "title": "Crique Inipi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crique_Inipi",
+     "selected": true
+    },
+    {
+     "title": "Crique Noussiri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crique_Noussiri",
+     "selected": true
+    },
+    {
+     "title": "Crique Armontabo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crique_Armontabo",
+     "selected": true
+    },
+    {
+     "title": "Ouanary (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouanary_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Le Bateau ivre",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Bateau_ivre",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le bateau ivre"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:oyapock",
+    "fr:title:rio iaué",
+    "fr:title:rio uaçá",
+    "fr:title:yaloupi",
+    "fr:title:camopi (rivière)",
+    "fr:title:crique farouche",
+    "fr:title:crique grand tamouri",
+    "fr:title:crique continent",
+    "fr:title:crique inipi",
+    "fr:title:crique noussiri",
+    "fr:title:crique armontabo",
+    "fr:title:ouanary (rivière)",
+    "wikisource:fr:title:le bateau ivre"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Oyapock_maripa_falls_tree.jpg",
+    "title": "Oyapock_maripa_falls_tree.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Oyapock_maripa_falls_tree.jpg",
+    "title": "Oyapock_maripa_falls_tree.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-vilaine",
+   "name": "Vilaine et ses affluents",
+   "book_title": "Vilaine et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Vilaine et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (0 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Vilaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vilaine",
+     "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:vilaine",
+    "wikisource:fr:title:l’homme et la mer"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+    "title": "Loire_à_Bréhémont2.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+    "title": "Loire_à_Bréhémont2.JPG"
+   }
+  }
+ ]
+}

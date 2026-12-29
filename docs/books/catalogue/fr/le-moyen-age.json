@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-moyen-age",
+   "id": "catalogue-fr-le-moyen-age",
    "name": "Le Moyen Âge",
    "book_title": "Le Moyen Âge",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Mille ans de châteaux, de cathédrales et de foires : le Moyen Âge est bien plus lumineux qu'on ne croit.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Moyen Âge",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge",
      "selected": true
     },
     {
      "title": "Féodalité",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9",
      "selected": true
     },
     {
      "title": "Charlemagne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Charlemagne",
      "selected": true
     },
     {
      "title": "Croisade",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Croisade",
      "selected": true
     },
     {
      "title": "Chevalerie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chevalerie",
      "selected": true
     },
     {
      "title": "Château fort",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_fort",
      "selected": true
     },
     {
      "title": "Peste noire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Peste_noire",
      "selected": true
     },
     {
      "title": "Guerre de Cent Ans",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
      "selected": true
+    },
+    {
+     "title": "Anthologie des matinées poétiques/Ballade des dames du temps jadis",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Anthologie_des_matin%C3%A9es_po%C3%A9tiques/Ballade_des_dames_du_temps_jadis",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:anthologie des matinées poétiques/ballade des dames du temps jadis"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:chevalerie",
     "fr:title:château fort",
     "fr:title:peste noire",
-    "fr:title:guerre de cent ans"
+    "fr:title:guerre de cent ans",
+    "wikisource:fr:title:anthologie des matinées poétiques/ballade des dames du temps jadis"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg",
+    "title": "Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg",
+    "title": "Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg"
+   }
   }
  ]
 }

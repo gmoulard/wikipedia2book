@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-medecine",
+   "id": "catalogue-fr-la-medecine",
    "name": "La médecine",
    "book_title": "La médecine",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La médecine a fait reculer la douleur et la mort. Voici ses grandes victoires et leurs pionniers.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Médecine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine",
      "selected": true
     },
     {
      "title": "Hippocrate",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Hippocrate",
      "selected": true
     },
     {
      "title": "Vaccin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vaccin",
      "selected": true
     },
     {
      "title": "Antibiotique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Antibiotique",
      "selected": true
     },
     {
      "title": "Louis Pasteur",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
      "selected": true
     },
     {
      "title": "Anesthésie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie",
      "selected": true
     },
     {
      "title": "Chirurgie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chirurgie",
      "selected": true
     },
     {
      "title": "Pénicilline",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
      "selected": true
+    },
+    {
+     "title": "Fables de La Fontaine (éd. 1874)/La Mort et le Mourant",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._1874%29/La_Mort_et_le_Mourant",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:fables de la fontaine (éd. 1874)/la mort et le mourant"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:louis pasteur",
     "fr:title:anesthésie",
     "fr:title:chirurgie",
-    "fr:title:pénicilline"
+    "fr:title:pénicilline",
+    "wikisource:fr:title:fables de la fontaine (éd. 1874)/la mort et le mourant"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:P%C3%A9diatre.jpg",
+    "title": "Pédiatre.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:P%C3%A9diatre.jpg",
+    "title": "Pédiatre.jpg"
+   }
   }
  ]
 }

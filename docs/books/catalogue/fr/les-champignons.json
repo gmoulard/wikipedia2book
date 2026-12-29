@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-champignons",
+   "id": "catalogue-fr-les-champignons",
    "name": "Les champignons",
    "book_title": "Les champignons",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Ni plante ni animal, le champignon vit caché et nourrit les forêts. Ce livre explore ce règne étrange, ses bienfaits et ses dangers.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Champignon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Champignon",
      "selected": true
     },
     {
      "title": "Mycologie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mycologie",
      "selected": true
     },
     {
      "title": "Mycélium",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Myc%C3%A9lium",
      "selected": true
     },
     {
      "title": "Mycorhize",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mycorhize",
      "selected": true
     },
     {
      "title": "Amanite phalloïde",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde",
      "selected": true
     },
     {
      "title": "Morille",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Morille",
      "selected": true
     },
     {
      "title": "Truffe",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Truffe",
      "selected": true
     },
     {
      "title": "Boletus edulis",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Boletus_edulis",
      "selected": true
+    },
+    {
+     "title": "Chanson d’automne (Verlaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Chanson_d%E2%80%99automne_%28Verlaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:chanson d’automne (verlaine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:amanite phalloïde",
     "fr:title:morille",
     "fr:title:truffe",
-    "fr:title:boletus edulis"
+    "fr:title:boletus edulis",
+    "wikisource:fr:title:chanson d’automne (verlaine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Champignons-Larousse-Medica.jpg",
+    "title": "Champignons-Larousse-Medica.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Champignons-Larousse-Medica.jpg",
+    "title": "Champignons-Larousse-Medica.jpg"
+   }
   }
  ]
 }

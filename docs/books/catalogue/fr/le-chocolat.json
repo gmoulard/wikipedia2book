@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-chocolat",
+   "id": "catalogue-fr-le-chocolat",
    "name": "Le chocolat",
    "book_title": "Le chocolat",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Né en Amérique, le chocolat a conquis le monde. De la fève à la ganache.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Chocolat",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chocolat",
      "selected": true
     },
     {
      "title": "Cacao",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cacao",
      "selected": true
     },
     {
      "title": "Cacaoyer",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cacaoyer",
      "selected": true
     },
     {
      "title": "Praline",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Praline",
      "selected": true
     },
     {
      "title": "Ganache",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ganache",
      "selected": true
     },
     {
      "title": "Chocolaterie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chocolaterie",
      "selected": true
     },
     {
      "title": "Chocolat au lait",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chocolat_au_lait",
      "selected": true
     },
     {
      "title": "Mayas",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mayas",
      "selected": true
+    },
+    {
+     "title": "Les Effarés",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Effar%C3%A9s",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les effarés"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:ganache",
     "fr:title:chocolaterie",
     "fr:title:chocolat au lait",
-    "fr:title:mayas"
+    "fr:title:mayas",
+    "wikisource:fr:title:les effarés"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:00_Ganach%C3%A9_de_chocolate.jpg",
+    "title": "00_Ganaché_de_chocolate.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:00_Ganach%C3%A9_de_chocolate.jpg",
+    "title": "00_Ganaché_de_chocolate.jpg"
+   }
   }
  ]
 }

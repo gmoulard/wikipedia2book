@@ -1,0 +1,189 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-orne",
+   "name": "Orne et ses affluents",
+   "book_title": "Orne et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Orne et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (17 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Orne (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orne_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Dan (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dan_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Odon (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odon_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Ajon (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ajon_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Laize (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laize_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Noireau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noireau",
+     "selected": true
+    },
+    {
+     "title": "Vère (rivière, affluent du Noireau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A8re_%28rivi%C3%A8re%2C_affluent_du_Noireau%29",
+     "selected": true
+    },
+    {
+     "title": "Diane (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diane_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Rouvre (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouvre_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Baize (affluent de l'Orne en rive droite)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baize_%28affluent_de_l%27Orne_en_rive_droite%29",
+     "selected": true
+    },
+    {
+     "title": "Maire (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maire_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Udon (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Udon_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Cance (Orne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cance_%28Orne%29",
+     "selected": true
+    },
+    {
+     "title": "Baize (affluent de l'Orne en rive gauche)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baize_%28affluent_de_l%27Orne_en_rive_gauche%29",
+     "selected": true
+    },
+    {
+     "title": "Ure (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ure_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Don (affluent de l'Orne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Don_%28affluent_de_l%27Orne%29",
+     "selected": true
+    },
+    {
+     "title": "Thouanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thouanne",
+     "selected": true
+    },
+    {
+     "title": "Sennevière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sennevi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Les Rayons et les Ombres/Oceano nox",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Rayons_et_les_Ombres/Oceano_nox",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les rayons et les ombres/oceano nox"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:orne (fleuve)",
+    "fr:title:dan (rivière)",
+    "fr:title:odon (rivière)",
+    "fr:title:ajon (rivière)",
+    "fr:title:laize (rivière)",
+    "fr:title:noireau",
+    "fr:title:vère (rivière, affluent du noireau)",
+    "fr:title:diane (rivière)",
+    "fr:title:rouvre (rivière)",
+    "fr:title:baize (affluent de l'orne en rive droite)",
+    "fr:title:maire (rivière)",
+    "fr:title:udon (rivière)",
+    "fr:title:cance (orne)",
+    "fr:title:baize (affluent de l'orne en rive gauche)",
+    "fr:title:ure (rivière)",
+    "fr:title:don (affluent de l'orne)",
+    "fr:title:thouanne",
+    "fr:title:sennevière",
+    "wikisource:fr:title:les rayons et les ombres/oceano nox"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:FranceNormandieRabodangesLac.jpg",
+    "title": "FranceNormandieRabodangesLac.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:FranceNormandieRabodangesLac.jpg",
+    "title": "FranceNormandieRabodangesLac.jpg"
+   }
+  }
+ ]
+}

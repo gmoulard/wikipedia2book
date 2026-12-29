@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-telecommunications",
+   "id": "catalogue-fr-les-telecommunications",
    "name": "Les télécommunications",
    "book_title": "Les télécommunications",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Du télégraphe au mobile, nos voix traversent la planète.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Télécommunications",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9communications",
      "selected": true
     },
     {
      "title": "Télégraphe",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphe",
      "selected": true
     },
     {
      "title": "Code Morse international",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Code_Morse_international",
      "selected": true
     },
     {
      "title": "Radiodiffusion",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Radiodiffusion",
      "selected": true
     },
     {
      "title": "Télévision",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9vision",
      "selected": true
     },
     {
      "title": "Satellite de télécommunications",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Satellite_de_t%C3%A9l%C3%A9communications",
      "selected": true
     },
     {
      "title": "Fibre optique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fibre_optique",
      "selected": true
     },
     {
      "title": "Téléphonie mobile",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phonie_mobile",
      "selected": true
+    },
+    {
+     "title": "Le Télégraphe",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_T%C3%A9l%C3%A9graphe",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le télégraphe"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:télévision",
     "fr:title:satellite de télécommunications",
     "fr:title:fibre optique",
-    "fr:title:téléphonie mobile"
+    "fr:title:téléphonie mobile",
+    "wikisource:fr:title:le télégraphe"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Erdfunkstelle_Raisting_2.jpg",
+    "title": "Erdfunkstelle_Raisting_2.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Erdfunkstelle_Raisting_2.jpg",
+    "title": "Erdfunkstelle_Raisting_2.jpg"
+   }
   }
  ]
 }

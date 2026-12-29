@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-grandes-inventions",
+   "id": "catalogue-fr-les-grandes-inventions",
    "name": "Les grandes inventions",
    "book_title": "Les grandes inventions",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Quelques inventions ont bouleversé l'histoire. Voici comment elles sont nées.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Invention",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Invention",
      "selected": true
     },
     {
      "title": "Roue",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Roue",
      "selected": true
     },
     {
      "title": "Imprimerie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Imprimerie",
      "selected": true
     },
     {
      "title": "Machine à vapeur",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur",
      "selected": true
     },
     {
      "title": "Téléphone",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone",
      "selected": true
     },
     {
      "title": "Lampe à incandescence",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Lampe_%C3%A0_incandescence",
      "selected": true
     },
     {
      "title": "Transistor",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Transistor",
      "selected": true
     },
     {
      "title": "Brevet d'invention",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Brevet_d%27invention",
      "selected": true
+    },
+    {
+     "title": "Le Progrès",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Progr%C3%A8s",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le progrès"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:téléphone",
     "fr:title:lampe à incandescence",
     "fr:title:transistor",
-    "fr:title:brevet d'invention"
+    "fr:title:brevet d'invention",
+    "wikisource:fr:title:le progrès"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Roue.jpg",
+    "title": "Roue.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Roue.jpg",
+    "title": "Roue.jpg"
+   }
   }
  ]
 }

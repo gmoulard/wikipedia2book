@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-arbres",
+   "id": "catalogue-fr-les-arbres",
    "name": "Les arbres",
    "book_title": "Les arbres",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les arbres sont les plus grands et les plus vieux êtres vivants. Ils abritent, nourrissent et rafraîchissent le monde.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Arbre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Arbre",
      "selected": true
     },
     {
      "title": "Forêt",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/For%C3%AAt",
      "selected": true
     },
     {
      "title": "Chêne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne",
      "selected": true
     },
     {
      "title": "Hêtre commun",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/H%C3%AAtre_commun",
      "selected": true
     },
     {
      "title": "Séquoia",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/S%C3%A9quoia",
      "selected": true
     },
     {
      "title": "Olivier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Olivier",
      "selected": true
     },
     {
      "title": "Photosynthèse",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
      "selected": true
     },
     {
      "title": "Sylviculture",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sylviculture",
      "selected": true
+    },
+    {
+     "title": "Au Cabaret-Vert, cinq heures du soir",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Au_Cabaret-Vert%2C_cinq_heures_du_soir",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:au cabaret-vert, cinq heures du soir"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:séquoia",
     "fr:title:olivier",
     "fr:title:photosynthèse",
-    "fr:title:sylviculture"
+    "fr:title:sylviculture",
+    "wikisource:fr:title:au cabaret-vert, cinq heures du soir"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jacaranda_trees_in_Montagu_Ave%2C_Harare%2C_Zimbabwe_in_1975.jpg",
+    "title": "Jacaranda_trees_in_Montagu_Ave,_Harare,_Zimbabwe_in_1975.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jacaranda_trees_in_Montagu_Ave%2C_Harare%2C_Zimbabwe_in_1975.jpg",
+    "title": "Jacaranda_trees_in_Montagu_Ave,_Harare,_Zimbabwe_in_1975.jpg"
+   }
   }
  ]
 }

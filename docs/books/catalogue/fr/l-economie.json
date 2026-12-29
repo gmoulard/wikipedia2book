@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-economie",
+   "id": "catalogue-fr-l-economie",
    "name": "L'économie",
    "book_title": "L'économie",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Monnaie, marchés et crises : l'économie touche chacun de nous.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Économie (discipline)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_%28discipline%29",
      "selected": true
     },
     {
      "title": "Monnaie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Monnaie",
      "selected": true
     },
     {
      "title": "Inflation",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Inflation",
      "selected": true
     },
     {
      "title": "Banque centrale",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Banque_centrale",
      "selected": true
     },
     {
      "title": "Bourse (économie)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bourse_%28%C3%A9conomie%29",
      "selected": true
     },
     {
      "title": "Adam Smith",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Adam_Smith",
      "selected": true
     },
     {
      "title": "John Maynard Keynes",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/John_Maynard_Keynes",
      "selected": true
     },
     {
      "title": "Mondialisation",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mondialisation",
      "selected": true
+    },
+    {
+     "title": "Fables de La Fontaine (éd. 1874)/Le Savetier et le Financier",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._1874%29/Le_Savetier_et_le_Financier",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:fables de la fontaine (éd. 1874)/le savetier et le financier"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:bourse (économie)",
     "fr:title:adam smith",
     "fr:title:john maynard keynes",
-    "fr:title:mondialisation"
+    "fr:title:mondialisation",
+    "wikisource:fr:title:fables de la fontaine (éd. 1874)/le savetier et le financier"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ballard_Farmers%27_Market_-_vegetables.jpg",
+    "title": "Ballard_Farmers'_Market_-_vegetables.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ballard_Farmers%27_Market_-_vegetables.jpg",
+    "title": "Ballard_Farmers'_Market_-_vegetables.jpg"
+   }
   }
  ]
 }

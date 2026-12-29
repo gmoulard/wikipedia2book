@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-patisserie",
+   "id": "catalogue-fr-la-patisserie",
    "name": "La pâtisserie",
    "book_title": "La pâtisserie",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La pâtisserie est un art précis et gourmand. Voici ses classiques et ses maîtres.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Pâtisserie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/P%C3%A2tisserie",
      "selected": true
     },
     {
      "title": "Croissant (viennoiserie)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Croissant_%28viennoiserie%29",
      "selected": true
     },
     {
      "title": "Éclair (pâtisserie)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89clair_%28p%C3%A2tisserie%29",
      "selected": true
     },
     {
      "title": "Macaron",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Macaron",
      "selected": true
     },
     {
      "title": "Tarte Tatin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tarte_Tatin",
      "selected": true
     },
     {
      "title": "Crème pâtissière",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_p%C3%A2tissi%C3%A8re",
      "selected": true
     },
     {
      "title": "Mille-feuille",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mille-feuille",
      "selected": true
     },
     {
      "title": "Marie-Antoine Carême",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Marie-Antoine_Car%C3%AAme",
      "selected": true
+    },
+    {
+     "title": "Le Buffet",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Buffet",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le buffet"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:tarte tatin",
     "fr:title:crème pâtissière",
     "fr:title:mille-feuille",
-    "fr:title:marie-antoine carême"
+    "fr:title:marie-antoine carême",
+    "wikisource:fr:title:le buffet"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Palmeras_de_hojaldre_1.jpg",
+    "title": "Palmeras_de_hojaldre_1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Palmeras_de_hojaldre_1.jpg",
+    "title": "Palmeras_de_hojaldre_1.jpg"
+   }
   }
  ]
 }

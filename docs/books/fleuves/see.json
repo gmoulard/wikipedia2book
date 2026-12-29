@@ -1,0 +1,69 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-see",
+   "name": "Sée et ses affluents",
+   "book_title": "Sée et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Sée et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (2 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Braize (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Braize_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Ruisseau de Saint-Laurent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruisseau_de_Saint-Laurent",
+     "selected": true
+    },
+    {
+     "title": "Les Rayons et les Ombres/Oceano nox",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Rayons_et_les_Ombres/Oceano_nox",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les rayons et les ombres/oceano nox"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sée",
+    "fr:title:braize (rivière)",
+    "fr:title:ruisseau de saint-laurent",
+    "wikisource:fr:title:les rayons et les ombres/oceano nox"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:AvranchesVue.JPG",
+    "title": "AvranchesVue.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:AvranchesVue.JPG",
+    "title": "AvranchesVue.JPG"
+   }
+  }
+ ]
+}

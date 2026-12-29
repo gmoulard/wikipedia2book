@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-cafe",
+   "id": "catalogue-fr-le-cafe",
    "name": "Le café",
    "book_title": "Le café",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Boisson du matin et des rencontres, le café a une longue histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Café",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9",
      "selected": true
     },
     {
      "title": "Caféier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ier",
      "selected": true
     },
     {
      "title": "Caféine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ine",
      "selected": true
     },
     {
      "title": "Torréfaction",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Torr%C3%A9faction",
      "selected": true
     },
     {
      "title": "Expresso",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Expresso",
      "selected": true
     },
     {
      "title": "Café (établissement)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9_%28%C3%A9tablissement%29",
      "selected": true
     },
     {
      "title": "Cafetière",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cafeti%C3%A8re",
      "selected": true
     },
     {
      "title": "Commerce équitable",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Commerce_%C3%A9quitable",
      "selected": true
+    },
+    {
+     "title": "Au Cabaret-Vert, cinq heures du soir",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Au_Cabaret-Vert%2C_cinq_heures_du_soir",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:au cabaret-vert, cinq heures du soir"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:expresso",
     "fr:title:café (établissement)",
     "fr:title:cafetière",
-    "fr:title:commerce équitable"
+    "fr:title:commerce équitable",
+    "wikisource:fr:title:au cabaret-vert, cinq heures du soir"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:A_small_cup_of_coffee.JPG",
+    "title": "A_small_cup_of_coffee.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:A_small_cup_of_coffee.JPG",
+    "title": "A_small_cup_of_coffee.JPG"
+   }
   }
  ]
 }

@@ -114,6 +114,13 @@
           "origin_title": null,
           "depth": 0,
           "selected": true
+        },
+        {
+          "title": "Vers et Prose (Mallarmé)/Brise marine",
+          "language": "fr",
+          "site": "wikisource",
+          "url": "https://fr.wikisource.org/wiki/Vers_et_Prose_%28Mallarm%C3%A9%29/Brise_marine",
+          "selected": true
         }
       ],
       "discovered_articles": [],
@@ -330,8 +337,8 @@
       ],
       "book_title": "Les bateaux Edel",
       "book_subtitle": "Le chantier et les voiliers Edel",
-      "book_author": "",
-      "introduction": "",
+      "book_author": "Généré par Wikipedia2Book - MCP",
+      "introduction": "Les voiliers Edel, construits par les frères Edel, ont fait naviguer des milliers de familles. Ce livre rassemble leur histoire et leurs modèles.",
       "conclusion": "",
       "cover_image": {
         "title": "Edel 4 en navigation",
@@ -390,7 +397,8 @@
         "doc:d21",
         "doc:d22",
         "doc:d23",
-        "doc:a1"
+        "doc:a1",
+        "wikisource:fr:title:vers et prose (mallarmé)/brise marine"
       ],
       "chapters": [
         {
@@ -449,6 +457,13 @@
           "title": "L'ancien site Edel voiliers",
           "article_keys": [
             "doc:a1"
+          ]
+        },
+        {
+          "id": "poem",
+          "title": "Poème",
+          "article_keys": [
+            "wikisource:fr:title:vers et prose (mallarmé)/brise marine"
           ]
         }
       ],

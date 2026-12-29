@@ -1,0 +1,149 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-seine",
+   "name": "Seine et ses affluents",
+   "book_title": "Seine et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Seine et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (12 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Seine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seine",
+     "selected": true
+    },
+    {
+     "title": "Module (hydrologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Module_%28hydrologie%29",
+     "selected": true
+    },
+    {
+     "title": "Ource",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ource",
+     "selected": true
+    },
+    {
+     "title": "Aube (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aube_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Yonne (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yonne_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Loing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loing",
+     "selected": true
+    },
+    {
+     "title": "Essonne (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essonne_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Yerres (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yerres_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Marne (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marne_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Oise (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oise_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Epte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Epte",
+     "selected": true
+    },
+    {
+     "title": "Eure (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eure_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Risle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risle",
+     "selected": true
+    },
+    {
+     "title": "Le Lac (Lamartine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Lac_%28Lamartine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le lac (lamartine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:seine",
+    "fr:title:module (hydrologie)",
+    "fr:title:ource",
+    "fr:title:aube (rivière)",
+    "fr:title:yonne (rivière)",
+    "fr:title:loing",
+    "fr:title:essonne (rivière)",
+    "fr:title:yerres (rivière)",
+    "fr:title:marne (rivière)",
+    "fr:title:oise (rivière)",
+    "fr:title:epte",
+    "fr:title:eure (rivière)",
+    "fr:title:risle",
+    "wikisource:fr:title:le lac (lamartine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_au_Change_and_Palais_de_justice%2C_Paris_20_April_2021_001.jpg",
+    "title": "Pont_au_Change_and_Palais_de_justice,_Paris_20_April_2021_001.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_au_Change_and_Palais_de_justice%2C_Paris_20_April_2021_001.jpg",
+    "title": "Pont_au_Change_and_Palais_de_justice,_Paris_20_April_2021_001.jpg"
+   }
+  }
+ ]
+}

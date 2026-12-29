@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-pirates",
+   "id": "catalogue-fr-les-pirates",
    "name": "Les pirates",
    "book_title": "Les pirates",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Corsaires et flibustiers ont écumé les mers. Voici l'histoire derrière la légende.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Piraterie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Piraterie",
      "selected": true
     },
     {
      "title": "Corsaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Corsaire",
      "selected": true
     },
     {
      "title": "Barbe Noire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Barbe_Noire",
      "selected": true
     },
     {
      "title": "Anne Bonny",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Anne_Bonny",
      "selected": true
     },
     {
      "title": "Robert Surcouf",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Robert_Surcouf",
      "selected": true
     },
     {
      "title": "Jean Bart",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jean_Bart",
      "selected": true
     },
     {
      "title": "Île de la Tortue",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_la_Tortue",
      "selected": true
     },
     {
      "title": "Flibustier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Flibustier",
      "selected": true
+    },
+    {
+     "title": "La Fin",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_Fin",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la fin"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:robert surcouf",
     "fr:title:jean bart",
     "fr:title:île de la tortue",
-    "fr:title:flibustier"
+    "fr:title:flibustier",
+    "wikisource:fr:title:la fin"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:US_Navy_111219-N-ZZ999-076_A_visit%2C_board%2C_search_and_seizure_team_from_the_guided-missile_destroyer_USS_Pinckney_%28DDG_91%29_approaches_a_suspected_p.jpg",
+    "title": "US_Navy_111219-N-ZZ999-076_A_visit,_board,_search_and_seizure_team_from_the_guided-missile_destroyer_USS_Pinckney_(DDG_91)_approaches_a_suspected_p.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:US_Navy_111219-N-ZZ999-076_A_visit%2C_board%2C_search_and_seizure_team_from_the_guided-missile_destroyer_USS_Pinckney_%28DDG_91%29_approaches_a_suspected_p.jpg",
+    "title": "US_Navy_111219-N-ZZ999-076_A_visit,_board,_search_and_seizure_team_from_the_guided-missile_destroyer_USS_Pinckney_(DDG_91)_approaches_a_suspected_p.jpg"
+   }
   }
  ]
 }

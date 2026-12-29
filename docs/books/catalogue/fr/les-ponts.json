@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-ponts",
+   "id": "catalogue-fr-les-ponts",
    "name": "Les ponts",
    "book_title": "Les ponts",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les ponts relient les rives et les peuples. Voici de grandes prouesses.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Pont",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pont",
      "selected": true
     },
     {
      "title": "Pont du Gard",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pont_du_Gard",
      "selected": true
     },
     {
      "title": "Viaduc de Millau",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Viaduc_de_Millau",
      "selected": true
     },
     {
      "title": "Pont du Golden Gate",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pont_du_Golden_Gate",
      "selected": true
     },
     {
      "title": "Pont suspendu",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pont_suspendu",
      "selected": true
     },
     {
      "title": "Pont à haubans",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pont_%C3%A0_haubans",
      "selected": true
     },
     {
      "title": "Pont de Brooklyn",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pont_de_Brooklyn",
      "selected": true
     },
     {
      "title": "Rialto",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Rialto",
      "selected": true
+    },
+    {
+     "title": "Les Contemplations/Le Pont",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Le_Pont",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les contemplations/le pont"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:pont suspendu",
     "fr:title:pont à haubans",
     "fr:title:pont de brooklyn",
-    "fr:title:rialto"
+    "fr:title:rialto",
+    "wikisource:fr:title:les contemplations/le pont"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   }
   }
  ]
 }

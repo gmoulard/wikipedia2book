@@ -1,0 +1,93 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "france-31-haute-garonne-tome-3",
+   "name": "Les communes : Haute-Garonne (31) (tome 3/3)",
+   "book_title": "Les communes : Haute-Garonne (31) (tome 3/3)",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Haute-Garonne (code 31), région Occitanie : ce livre réunit les 586 communes du territoire, dans l'ordre alphabétique, avec pour chacune son histoire, ses paysages et son patrimoine d'après Wikipédia. C'est un tour du pays village par village.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Villemur-sur-Tarn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villemur-sur-Tarn",
+     "selected": true
+    },
+    {
+     "title": "Villeneuve-de-Rivière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villeneuve-de-Rivi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Villeneuve-Lécussan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villeneuve-L%C3%A9cussan",
+     "selected": true
+    },
+    {
+     "title": "Villeneuve-lès-Bouloc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villeneuve-l%C3%A8s-Bouloc",
+     "selected": true
+    },
+    {
+     "title": "Villeneuve-Tolosane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villeneuve-Tolosane",
+     "selected": true
+    },
+    {
+     "title": "Villenouvelle (Haute-Garonne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villenouvelle_%28Haute-Garonne%29",
+     "selected": true
+    },
+    {
+     "title": "Soleils couchants (Verlaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Soleils_couchants_%28Verlaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:soleils couchants (verlaine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:villemur-sur-tarn",
+    "fr:title:villeneuve-de-rivière",
+    "fr:title:villeneuve-lécussan",
+    "fr:title:villeneuve-lès-bouloc",
+    "fr:title:villeneuve-tolosane",
+    "fr:title:villenouvelle (haute-garonne)",
+    "wikisource:fr:title:soleils couchants (verlaine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Montage_Toulouse_3.jpg",
+    "title": "Montage_Toulouse_3.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Montage_Toulouse_3.jpg",
+    "title": "Montage_Toulouse_3.jpg"
+   }
+  }
+ ]
+}

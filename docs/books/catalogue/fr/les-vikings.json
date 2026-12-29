@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-vikings",
+   "id": "catalogue-fr-les-vikings",
    "name": "Les Vikings",
    "book_title": "Les Vikings",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Marins, marchands et guerriers, les Vikings ont atteint l'Amérique avant Colomb. Voici leur monde.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Vikings",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vikings",
      "selected": true
     },
     {
      "title": "Bateau viking",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bateau_viking",
      "selected": true
     },
     {
      "title": "Rune",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Rune",
      "selected": true
     },
     {
      "title": "Mythologie nordique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mythologie_nordique",
      "selected": true
     },
     {
      "title": "Leif Erikson",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Leif_Erikson",
      "selected": true
     },
     {
      "title": "Normandie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Normandie",
      "selected": true
     },
     {
      "title": "Rollon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Rollon",
      "selected": true
     },
     {
      "title": "Tapisserie de Bayeux",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux",
      "selected": true
+    },
+    {
+     "title": "Le Parnasse contemporain/1866/Le Cœur de Hialmar",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Parnasse_contemporain/1866/Le_C%C5%93ur_de_Hialmar",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le parnasse contemporain/1866/le cœur de hialmar"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:leif erikson",
     "fr:title:normandie",
     "fr:title:rollon",
-    "fr:title:tapisserie de bayeux"
+    "fr:title:tapisserie de bayeux",
+    "wikisource:fr:title:le parnasse contemporain/1866/le cœur de hialmar"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hammars_%28I%29.JPG",
+    "title": "Hammars_(I).JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hammars_%28I%29.JPG",
+    "title": "Hammars_(I).JPG"
+   }
   }
  ]
 }

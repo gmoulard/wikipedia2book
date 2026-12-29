@@ -1,0 +1,149 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-loire",
+   "name": "Loire et ses affluents",
+   "book_title": "Loire et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Loire et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (12 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Loire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loire",
+     "selected": true
+    },
+    {
+     "title": "Garonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garonne",
+     "selected": true
+    },
+    {
+     "title": "Seine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seine",
+     "selected": true
+    },
+    {
+     "title": "Module (hydrologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Module_%28hydrologie%29",
+     "selected": true
+    },
+    {
+     "title": "Arroux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arroux",
+     "selected": true
+    },
+    {
+     "title": "Besbre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Besbre",
+     "selected": true
+    },
+    {
+     "title": "Allier (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allier_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Beuvron (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beuvron_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Cher (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cher_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Indre (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indre_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Thouet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thouet",
+     "selected": true
+    },
+    {
+     "title": "Maine (affluent de la Loire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maine_%28affluent_de_la_Loire%29",
+     "selected": true
+    },
+    {
+     "title": "Sèvre Nantaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A8vre_Nantaise",
+     "selected": true
+    },
+    {
+     "title": "Le Bateau ivre",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Bateau_ivre",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le bateau ivre"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:loire",
+    "fr:title:garonne",
+    "fr:title:seine",
+    "fr:title:module (hydrologie)",
+    "fr:title:arroux",
+    "fr:title:besbre",
+    "fr:title:allier (rivière)",
+    "fr:title:beuvron (rivière)",
+    "fr:title:cher (rivière)",
+    "fr:title:indre (rivière)",
+    "fr:title:thouet",
+    "fr:title:maine (affluent de la loire)",
+    "fr:title:sèvre nantaise",
+    "wikisource:fr:title:le bateau ivre"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+    "title": "Loire_à_Bréhémont2.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+    "title": "Loire_à_Bréhémont2.JPG"
+   }
+  }
+ ]
+}

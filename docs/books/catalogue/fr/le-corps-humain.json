@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-corps-humain",
+   "id": "catalogue-fr-le-corps-humain",
    "name": "Le corps humain",
    "book_title": "Le corps humain",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Notre corps est une machine vivante d'une précision étonnante. Mieux le connaître, c'est mieux en prendre soin.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Corps humain",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Corps_humain",
      "selected": true
     },
     {
      "title": "Cœur",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/C%C5%93ur",
      "selected": true
     },
     {
      "title": "Cerveau humain",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cerveau_humain",
      "selected": true
     },
     {
      "title": "Poumon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Poumon",
      "selected": true
     },
     {
      "title": "Système immunitaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire",
      "selected": true
     },
     {
      "title": "Squelette humain",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Squelette_humain",
      "selected": true
     },
     {
      "title": "Appareil digestif",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Appareil_digestif",
      "selected": true
     },
     {
      "title": "Sommeil",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sommeil",
      "selected": true
+    },
+    {
+     "title": "Le Sommeil du condor",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Sommeil_du_condor",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le sommeil du condor"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:système immunitaire",
     "fr:title:squelette humain",
     "fr:title:appareil digestif",
-    "fr:title:sommeil"
+    "fr:title:sommeil",
+    "wikisource:fr:title:le sommeil du condor"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tapir_heart_%28Tapirus_terrestris%29.jpg",
+    "title": "Tapir_heart_(Tapirus_terrestris).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tapir_heart_%28Tapirus_terrestris%29.jpg",
+    "title": "Tapir_heart_(Tapirus_terrestris).jpg"
+   }
   }
  ]
 }

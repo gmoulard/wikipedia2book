@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-univers",
+   "id": "catalogue-fr-l-univers",
    "name": "L'Univers",
    "book_title": "L'Univers",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "D'où vient tout ce qui existe ? Galaxies, trous noirs et Big Bang : voici les grandes questions du cosmos.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Univers",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Univers",
      "selected": true
     },
     {
      "title": "Big Bang",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Big_Bang",
      "selected": true
     },
     {
      "title": "Galaxie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Galaxie",
      "selected": true
     },
     {
      "title": "Voie lactée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Voie_lact%C3%A9e",
      "selected": true
     },
     {
      "title": "Trou noir",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Trou_noir",
      "selected": true
     },
     {
      "title": "Étoile",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89toile",
      "selected": true
     },
     {
      "title": "Exoplanète",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Exoplan%C3%A8te",
      "selected": true
     },
     {
      "title": "Matière noire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_noire",
      "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:trou noir",
     "fr:title:étoile",
     "fr:title:exoplanète",
-    "fr:title:matière noire"
+    "fr:title:matière noire",
+    "wikisource:fr:title:l’homme et la mer"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+    "title": "NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg",
+    "title": "NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg"
+   }
   }
  ]
 }

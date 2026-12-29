@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-grandes-decouvertes",
+   "id": "catalogue-fr-les-grandes-decouvertes",
    "name": "Les grandes découvertes",
    "book_title": "Les grandes découvertes",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Aux XVe et XVIe siècles, des navires relient des mondes qui s'ignoraient, avec gloire et drames.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Grandes découvertes",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Grandes_d%C3%A9couvertes",
      "selected": true
     },
     {
      "title": "Christophe Colomb",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
      "selected": true
     },
     {
      "title": "Vasco de Gama",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vasco_de_Gama",
      "selected": true
     },
     {
      "title": "Fernand de Magellan",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan",
      "selected": true
     },
     {
      "title": "Caravelle",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Caravelle",
      "selected": true
     },
     {
      "title": "Astrolabe",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Astrolabe",
      "selected": true
     },
     {
      "title": "Jacques Cartier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier",
      "selected": true
     },
     {
      "title": "James Cook",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/James_Cook",
      "selected": true
+    },
+    {
+     "title": "Les Trophées/Les Conquérants",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Les_Conqu%C3%A9rants",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les trophées/les conquérants"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:caravelle",
     "fr:title:astrolabe",
     "fr:title:jacques cartier",
-    "fr:title:james cook"
+    "fr:title:james cook",
+    "wikisource:fr:title:les trophées/les conquérants"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Silk_route.jpg",
+    "title": "Silk_route.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Silk_route.jpg",
+    "title": "Silk_route.jpg"
+   }
   }
  ]
 }

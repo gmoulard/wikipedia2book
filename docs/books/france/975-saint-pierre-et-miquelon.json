@@ -1,0 +1,61 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "france-975-saint-pierre-et-miquelon",
+   "name": "Les communes : Saint-Pierre-et-Miquelon (975)",
+   "book_title": "Les communes : Saint-Pierre-et-Miquelon (975)",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Saint-Pierre-et-Miquelon (code 975), région Saint-Pierre-et-Miquelon : ce livre réunit les 2 communes du territoire, dans l'ordre alphabétique, avec pour chacune son histoire, ses paysages et son patrimoine d'après Wikipédia. C'est un tour du pays village par village.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Miquelon-Langlade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miquelon-Langlade",
+     "selected": true
+    },
+    {
+     "title": "Saint-Pierre (Saint-Pierre-et-Miquelon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Pierre_%28Saint-Pierre-et-Miquelon%29",
+     "selected": true
+    },
+    {
+     "title": "Le Dormeur du val",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Dormeur_du_val",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le dormeur du val"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:miquelon-langlade",
+    "fr:title:saint-pierre (saint-pierre-et-miquelon)",
+    "wikisource:fr:title:le dormeur du val"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Saint-Pierre%2C_Saint_Pierre_and_Miquelon%2C_France_%28cropped%29.jpg",
+    "title": "Saint-Pierre,_Saint_Pierre_and_Miquelon,_France_(cropped).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Saint-Pierre%2C_Saint_Pierre_and_Miquelon%2C_France_%28cropped%29.jpg",
+    "title": "Saint-Pierre,_Saint_Pierre_and_Miquelon,_France_(cropped).jpg"
+   }
+  }
+ ]
+}

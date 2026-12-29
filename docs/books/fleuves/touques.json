@@ -1,0 +1,133 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-touques",
+   "name": "Touques et ses affluents",
+   "book_title": "Touques et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Touques et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (10 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Touques (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touques_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Tholon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tholon",
+     "selected": true
+    },
+    {
+     "title": "Touloubre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touloubre",
+     "selected": true
+    },
+    {
+     "title": "Orbiquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orbiquet",
+     "selected": true
+    },
+    {
+     "title": "Calonne (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calonne_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Maure (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maure_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Courtonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courtonne",
+     "selected": true
+    },
+    {
+     "title": "Paquine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paquine",
+     "selected": true
+    },
+    {
+     "title": "Chaussey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaussey",
+     "selected": true
+    },
+    {
+     "title": "Douet Tourtelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douet_Tourtelle",
+     "selected": true
+    },
+    {
+     "title": "Yvie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yvie",
+     "selected": true
+    },
+    {
+     "title": "Le Bateau ivre",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Bateau_ivre",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le bateau ivre"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:touques (fleuve)",
+    "fr:title:tholon",
+    "fr:title:touloubre",
+    "fr:title:orbiquet",
+    "fr:title:calonne (rivière)",
+    "fr:title:maure (rivière)",
+    "fr:title:courtonne",
+    "fr:title:paquine",
+    "fr:title:chaussey",
+    "fr:title:douet tourtelle",
+    "fr:title:yvie",
+    "wikisource:fr:title:le bateau ivre"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:La_Touques-Fervaques.jpg",
+    "title": "La_Touques-Fervaques.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:La_Touques-Fervaques.jpg",
+    "title": "La_Touques-Fervaques.jpg"
+   }
+  }
+ ]
+}

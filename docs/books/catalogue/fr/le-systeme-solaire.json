@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-systeme-solaire",
+   "id": "catalogue-fr-le-systeme-solaire",
    "name": "Le Système solaire",
    "book_title": "Le Système solaire",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Huit planètes tournent autour d'une étoile ordinaire, la nôtre. Voici le voisinage de la Terre.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Système solaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire",
      "selected": true
     },
     {
      "title": "Soleil",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Soleil",
      "selected": true
     },
     {
      "title": "Mercure (planète)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mercure_%28plan%C3%A8te%29",
      "selected": true
     },
     {
      "title": "Vénus (planète)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28plan%C3%A8te%29",
      "selected": true
     },
     {
      "title": "Mars (planète)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mars_%28plan%C3%A8te%29",
      "selected": true
     },
     {
      "title": "Jupiter (planète)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jupiter_%28plan%C3%A8te%29",
      "selected": true
     },
     {
      "title": "Saturne (planète)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Saturne_%28plan%C3%A8te%29",
      "selected": true
     },
     {
      "title": "Neptune (planète)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Neptune_%28plan%C3%A8te%29",
      "selected": true
+    },
+    {
+     "title": "Harmonie du soir",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Harmonie_du_soir",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:harmonie du soir"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:mars (planète)",
     "fr:title:jupiter (planète)",
     "fr:title:saturne (planète)",
-    "fr:title:neptune (planète)"
+    "fr:title:neptune (planète)",
+    "wikisource:fr:title:harmonie du soir"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Solar_System_planets%2C_dual_scale.jpg",
+    "title": "Solar_System_planets,_dual_scale.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Solar_System_planets%2C_dual_scale.jpg",
+    "title": "Solar_System_planets,_dual_scale.jpg"
+   }
   }
  ]
 }

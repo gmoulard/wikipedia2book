@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-fromage",
+   "id": "catalogue-fr-le-fromage",
    "name": "Le fromage",
    "book_title": "Le fromage",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Du lait et de la patience naissent des centaines de fromages.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Fromage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fromage",
      "selected": true
     },
     {
      "title": "Lait",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Lait",
      "selected": true
     },
     {
      "title": "Affinage du fromage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Affinage_du_fromage",
      "selected": true
     },
     {
      "title": "Roquefort (fromage)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Roquefort_%28fromage%29",
      "selected": true
     },
     {
      "title": "Camembert (fromage)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Camembert_%28fromage%29",
      "selected": true
     },
     {
      "title": "Comté (fromage)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_%28fromage%29",
      "selected": true
     },
     {
      "title": "Parmigiano Reggiano",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Parmigiano_Reggiano",
      "selected": true
     },
     {
      "title": "Fondue savoyarde",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fondue_savoyarde",
      "selected": true
+    },
+    {
+     "title": "Le Corbeau et le Renard (La Fontaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Corbeau_et_le_Renard_%28La_Fontaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le corbeau et le renard (la fontaine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:camembert (fromage)",
     "fr:title:comté (fromage)",
     "fr:title:parmigiano reggiano",
-    "fr:title:fondue savoyarde"
+    "fr:title:fondue savoyarde",
+    "wikisource:fr:title:le corbeau et le renard (la fontaine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg",
+    "title": "Chèvre_affiné_crémeux.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ch%C3%A8vre_affin%C3%A9_cr%C3%A9meux.jpg",
+    "title": "Chèvre_affiné_crémeux.jpg"
+   }
   }
  ]
 }

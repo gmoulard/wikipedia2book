@@ -1,0 +1,125 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-vire",
+   "name": "Vire et ses affluents",
+   "book_title": "Vire et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Vire et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (9 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Vire (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vire_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Aure (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aure_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Drôme (affluent de l'Aure)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr%C3%B4me_%28affluent_de_l%27Aure%29",
+     "selected": true
+    },
+    {
+     "title": "Elle (rivière, affluent de la Vire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elle_%28rivi%C3%A8re%2C_affluent_de_la_Vire%29",
+     "selected": true
+    },
+    {
+     "title": "Virène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vir%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Allière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Brévogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Br%C3%A9vogne",
+     "selected": true
+    },
+    {
+     "title": "Souleuvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souleuvre",
+     "selected": true
+    },
+    {
+     "title": "Drôme (affluent de la Vire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr%C3%B4me_%28affluent_de_la_Vire%29",
+     "selected": true
+    },
+    {
+     "title": "Joigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joigne",
+     "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:vire (fleuve)",
+    "fr:title:aure (rivière)",
+    "fr:title:drôme (affluent de l'aure)",
+    "fr:title:elle (rivière, affluent de la vire)",
+    "fr:title:virène",
+    "fr:title:allière",
+    "fr:title:brévogne",
+    "fr:title:souleuvre",
+    "fr:title:drôme (affluent de la vire)",
+    "fr:title:joigne",
+    "wikisource:fr:title:l’homme et la mer"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:FranceNormandieCond%C3%A9SurVireBrectouvilleTroisgotsRochesDeHamLaVire.jpg",
+    "title": "FranceNormandieCondéSurVireBrectouvilleTroisgotsRochesDeHamLaVire.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:FranceNormandieCond%C3%A9SurVireBrectouvilleTroisgotsRochesDeHamLaVire.jpg",
+    "title": "FranceNormandieCondéSurVireBrectouvilleTroisgotsRochesDeHamLaVire.jpg"
+   }
+  }
+ ]
+}

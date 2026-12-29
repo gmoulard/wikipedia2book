@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-volcans",
+   "id": "catalogue-fr-les-volcans",
    "name": "Les volcans",
    "book_title": "Les volcans",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les volcans détruisent et fertilisent à la fois. Ils ouvrent une fenêtre sur le cœur brûlant de la Terre.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Volcan",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Volcan",
      "selected": true
     },
     {
      "title": "Éruption volcanique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_volcanique",
      "selected": true
     },
     {
      "title": "Lave",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Lave",
      "selected": true
     },
     {
      "title": "Vésuve",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/V%C3%A9suve",
      "selected": true
     },
     {
      "title": "Etna",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Etna",
      "selected": true
     },
     {
      "title": "Piton de la Fournaise",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise",
      "selected": true
     },
     {
      "title": "Montagne Pelée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Montagne_Pel%C3%A9e",
      "selected": true
     },
     {
      "title": "Tectonique des plaques",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tectonique_des_plaques",
      "selected": true
+    },
+    {
+     "title": "Chanson d’automne (Verlaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Chanson_d%E2%80%99automne_%28Verlaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:chanson d’automne (verlaine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:etna",
     "fr:title:piton de la fournaise",
     "fr:title:montagne pelée",
-    "fr:title:tectonique des plaques"
+    "fr:title:tectonique des plaques",
+    "wikisource:fr:title:chanson d’automne (verlaine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg",
+    "title": "Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg",
+    "title": "Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg"
+   }
   }
  ]
 }

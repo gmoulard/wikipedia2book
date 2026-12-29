@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-oceans",
+   "id": "catalogue-fr-les-oceans",
    "name": "Les océans",
    "book_title": "Les océans",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les océans couvrent la plus grande partie de la planète et restent en partie inexplorés. Ils règlent notre climat.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Océan",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Oc%C3%A9an",
      "selected": true
     },
     {
      "title": "Courant marin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Courant_marin",
      "selected": true
     },
     {
      "title": "Marée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9e",
      "selected": true
     },
     {
      "title": "Fosse des Mariannes",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
      "selected": true
     },
     {
      "title": "Récif corallien",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/R%C3%A9cif_corallien",
      "selected": true
     },
     {
      "title": "Abysse",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Abysse",
      "selected": true
     },
     {
      "title": "Pollution marine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pollution_marine",
      "selected": true
     },
     {
      "title": "Gulf Stream",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Gulf_Stream",
      "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:récif corallien",
     "fr:title:abysse",
     "fr:title:pollution marine",
-    "fr:title:gulf stream"
+    "fr:title:gulf stream",
+    "wikisource:fr:title:l’homme et la mer"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Boelge_stor.jpg",
+    "title": "Boelge_stor.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Boelge_stor.jpg",
+    "title": "Boelge_stor.jpg"
+   }
   }
  ]
 }

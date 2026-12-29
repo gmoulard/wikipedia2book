@@ -1,0 +1,53 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-gironde",
+   "name": "Gironde et ses affluents",
+   "book_title": "Gironde et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Gironde et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (0 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Gironde (estuaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gironde_%28estuaire%29",
+     "selected": true
+    },
+    {
+     "title": "Le Lac (Lamartine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Lac_%28Lamartine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le lac (lamartine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:gironde (estuaire)",
+    "wikisource:fr:title:le lac (lamartine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2010-10-25_Gironde_Estuary.jpg",
+    "title": "2010-10-25_Gironde_Estuary.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2010-10-25_Gironde_Estuary.jpg",
+    "title": "2010-10-25_Gironde_Estuary.jpg"
+   }
+  }
+ ]
+}

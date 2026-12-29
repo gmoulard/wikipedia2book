@@ -1,0 +1,125 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-selune",
+   "name": "Sélune et ses affluents",
+   "book_title": "Sélune et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Sélune et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (9 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sélune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9lune",
+     "selected": true
+    },
+    {
+     "title": "Varenne (affluent de la Mayenne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varenne_%28affluent_de_la_Mayenne%29",
+     "selected": true
+    },
+    {
+     "title": "Colmont (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colmont_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Ernée (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ern%C3%A9e_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Couesnon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couesnon",
+     "selected": true
+    },
+    {
+     "title": "Cance (Sélune)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cance_%28S%C3%A9lune%29",
+     "selected": true
+    },
+    {
+     "title": "Argonce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argonce",
+     "selected": true
+    },
+    {
+     "title": "Airon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Airon",
+     "selected": true
+    },
+    {
+     "title": "Beuvron (affluent de la Sélune)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beuvron_%28affluent_de_la_S%C3%A9lune%29",
+     "selected": true
+    },
+    {
+     "title": "Oir (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oir_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Les Contemplations/Le Pont",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Le_Pont",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les contemplations/le pont"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sélune",
+    "fr:title:varenne (affluent de la mayenne)",
+    "fr:title:colmont (rivière)",
+    "fr:title:ernée (rivière)",
+    "fr:title:couesnon",
+    "fr:title:cance (sélune)",
+    "fr:title:argonce",
+    "fr:title:airon",
+    "fr:title:beuvron (affluent de la sélune)",
+    "fr:title:oir (rivière)",
+    "wikisource:fr:title:les contemplations/le pont"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:S%C3%A9lune_%C3%A0_Ducey.jpg",
+    "title": "Sélune_à_Ducey.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:S%C3%A9lune_%C3%A0_Ducey.jpg",
+    "title": "Sélune_à_Ducey.jpg"
+   }
+  }
+ ]
+}

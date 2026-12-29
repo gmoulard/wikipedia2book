@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-phares",
+   "id": "catalogue-fr-les-phares",
    "name": "Les phares",
    "book_title": "Les phares",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Sentinelles des côtes, les phares ont sauvé d'innombrables marins.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Phare",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Phare",
      "selected": true
     },
     {
      "title": "Phare de Cordouan",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Phare_de_Cordouan",
      "selected": true
     },
     {
      "title": "Phare d'Ar-Men",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Phare_d%27Ar-Men",
      "selected": true
     },
     {
      "title": "Phare d'Alexandrie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Phare_d%27Alexandrie",
      "selected": true
     },
     {
      "title": "Lentille de Fresnel",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Lentille_de_Fresnel",
      "selected": true
     },
     {
      "title": "Augustin Fresnel",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Augustin_Fresnel",
      "selected": true
     },
     {
      "title": "Bouée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bou%C3%A9e",
      "selected": true
     },
     {
      "title": "Gardien de phare",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Gardien_de_phare",
      "selected": true
+    },
+    {
+     "title": "Le Phare",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Phare",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le phare"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:lentille de fresnel",
     "fr:title:augustin fresnel",
     "fr:title:bouée",
-    "fr:title:gardien de phare"
+    "fr:title:gardien de phare",
+    "wikisource:fr:title:le phare"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pointe_Saint_Mathieu_-_Phare.jpg",
+    "title": "Pointe_Saint_Mathieu_-_Phare.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pointe_Saint_Mathieu_-_Phare.jpg",
+    "title": "Pointe_Saint_Mathieu_-_Phare.jpg"
+   }
   }
  ]
 }

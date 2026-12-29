@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-jeux-olympiques",
+   "id": "catalogue-fr-les-jeux-olympiques",
    "name": "Les Jeux olympiques",
    "book_title": "Les Jeux olympiques",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Des cités grecques à nos stades, les Jeux célèbrent le dépassement de soi.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Jeux olympiques",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques",
      "selected": true
     },
     {
      "title": "Pierre de Coubertin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin",
      "selected": true
     },
     {
      "title": "Jeux olympiques d'été",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9",
      "selected": true
     },
     {
      "title": "Jeux olympiques d'hiver",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver",
      "selected": true
     },
     {
      "title": "Jeux paralympiques",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jeux_paralympiques",
      "selected": true
     },
     {
      "title": "Flamme olympique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Flamme_olympique",
      "selected": true
     },
     {
      "title": "Marathon (sport)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Marathon_%28sport%29",
      "selected": true
     },
     {
      "title": "Jesse Owens",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jesse_Owens",
      "selected": true
+    },
+    {
+     "title": "Rêveries d’un païen mystique/L’Athlète",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/R%C3%AAveries_d%E2%80%99un_pa%C3%AFen_mystique/L%E2%80%99Athl%C3%A8te",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:rêveries d’un païen mystique/l’athlète"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:jeux paralympiques",
     "fr:title:flamme olympique",
     "fr:title:marathon (sport)",
-    "fr:title:jesse owens"
+    "fr:title:jesse owens",
+    "wikisource:fr:title:rêveries d’un païen mystique/l’athlète"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:OlympicRaceTrackOlympia.JPG",
+    "title": "OlympicRaceTrackOlympia.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:OlympicRaceTrackOlympia.JPG",
+    "title": "OlympicRaceTrackOlympia.JPG"
+   }
   }
  ]
 }

@@ -1,0 +1,221 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-garonne",
+   "name": "Garonne et ses affluents",
+   "book_title": "Garonne et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Garonne et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (21 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Garonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garonne",
+     "selected": true
+    },
+    {
+     "title": "Neste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neste",
+     "selected": true
+    },
+    {
+     "title": "Aussonnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aussonnelle",
+     "selected": true
+    },
+    {
+     "title": "Auvignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auvignon",
+     "selected": true
+    },
+    {
+     "title": "Salat (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salat_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Hers-Mort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hers-Mort",
+     "selected": true
+    },
+    {
+     "title": "Baïse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ba%C3%AFse",
+     "selected": true
+    },
+    {
+     "title": "Arize",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arize",
+     "selected": true
+    },
+    {
+     "title": "Tarn (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarn_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Lot (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lot_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Louge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louge",
+     "selected": true
+    },
+    {
+     "title": "Arrats",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arrats",
+     "selected": true
+    },
+    {
+     "title": "Avance (Garonne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avance_%28Garonne%29",
+     "selected": true
+    },
+    {
+     "title": "Ariège (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ari%C3%A8ge_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Barguelonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barguelonne",
+     "selected": true
+    },
+    {
+     "title": "Touch (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touch_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Auroue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auroue",
+     "selected": true
+    },
+    {
+     "title": "Ciron (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciron_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Save (Garonne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Save_%28Garonne%29",
+     "selected": true
+    },
+    {
+     "title": "Séoune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9oune",
+     "selected": true
+    },
+    {
+     "title": "Gimone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gimone",
+     "selected": true
+    },
+    {
+     "title": "Gers (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gers_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Les Contemplations/Le Pont",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Le_Pont",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les contemplations/le pont"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:garonne",
+    "fr:title:neste",
+    "fr:title:aussonnelle",
+    "fr:title:auvignon",
+    "fr:title:salat (rivière)",
+    "fr:title:hers-mort",
+    "fr:title:baïse",
+    "fr:title:arize",
+    "fr:title:tarn (rivière)",
+    "fr:title:lot (rivière)",
+    "fr:title:louge",
+    "fr:title:arrats",
+    "fr:title:avance (garonne)",
+    "fr:title:ariège (rivière)",
+    "fr:title:barguelonne",
+    "fr:title:touch (rivière)",
+    "fr:title:auroue",
+    "fr:title:ciron (rivière)",
+    "fr:title:save (garonne)",
+    "fr:title:séoune",
+    "fr:title:gimone",
+    "fr:title:gers (rivière)",
+    "wikisource:fr:title:les contemplations/le pont"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont-Neuf_de_Toulouse_3.jpg",
+    "title": "Pont-Neuf_de_Toulouse_3.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont-Neuf_de_Toulouse_3.jpg",
+    "title": "Pont-Neuf_de_Toulouse_3.jpg"
+   }
+  }
+ ]
+}

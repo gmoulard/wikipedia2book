@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-pain",
+   "id": "catalogue-fr-le-pain",
    "name": "Le pain",
    "book_title": "Le pain",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Farine, eau, sel et temps : le pain accompagne l'humanité depuis des millénaires.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Pain",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pain",
      "selected": true
     },
     {
      "title": "Boulangerie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Boulangerie",
      "selected": true
     },
     {
      "title": "Levain panaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Levain_panaire",
      "selected": true
     },
     {
      "title": "Levure",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Levure",
      "selected": true
     },
     {
      "title": "Blé",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9",
      "selected": true
     },
     {
      "title": "Farine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Farine",
      "selected": true
     },
     {
      "title": "Baguette (pain)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Baguette_%28pain%29",
      "selected": true
     },
     {
      "title": "Four à bois (alimentaire)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Four_%C3%A0_bois_%28alimentaire%29",
      "selected": true
+    },
+    {
+     "title": "Les Effarés",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Effar%C3%A9s",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les effarés"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:blé",
     "fr:title:farine",
     "fr:title:baguette (pain)",
-    "fr:title:four à bois (alimentaire)"
+    "fr:title:four à bois (alimentaire)",
+    "wikisource:fr:title:les effarés"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pain_000.JPG",
+    "title": "Pain_000.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pain_000.JPG",
+    "title": "Pain_000.JPG"
+   }
   }
  ]
 }

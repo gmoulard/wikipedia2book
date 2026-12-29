@@ -1,0 +1,189 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-meuse",
+   "name": "Meuse et ses affluents",
+   "book_title": "Meuse et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Meuse et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (17 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Meuse (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meuse_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Saônelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sa%C3%B4nelle",
+     "selected": true
+    },
+    {
+     "title": "Mouzon (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouzon_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Vair (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vair_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Chiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chiers",
+     "selected": true
+    },
+    {
+     "title": "Semois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semois",
+     "selected": true
+    },
+    {
+     "title": "Lesse (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lesse_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Hoyoux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hoyoux",
+     "selected": true
+    },
+    {
+     "title": "Ourthe (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ourthe_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Rour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rour",
+     "selected": true
+    },
+    {
+     "title": "Bar (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bar_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Sormonne (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sormonne_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Viroin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viroin",
+     "selected": true
+    },
+    {
+     "title": "Molignée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Molign%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Sambre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambre",
+     "selected": true
+    },
+    {
+     "title": "Mehaigne (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mehaigne_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Rida (ruisseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rida_%28ruisseau%29",
+     "selected": true
+    },
+    {
+     "title": "Geer (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geer_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Le Lac (Lamartine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Lac_%28Lamartine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le lac (lamartine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:meuse (fleuve)",
+    "fr:title:saônelle",
+    "fr:title:mouzon (rivière)",
+    "fr:title:vair (rivière)",
+    "fr:title:chiers",
+    "fr:title:semois",
+    "fr:title:lesse (rivière)",
+    "fr:title:hoyoux",
+    "fr:title:ourthe (rivière)",
+    "fr:title:rour",
+    "fr:title:bar (rivière)",
+    "fr:title:sormonne (rivière)",
+    "fr:title:viroin",
+    "fr:title:molignée",
+    "fr:title:sambre",
+    "fr:title:mehaigne (rivière)",
+    "fr:title:rida (ruisseau)",
+    "fr:title:geer (rivière)",
+    "wikisource:fr:title:le lac (lamartine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Meuse_Montherme.jpg",
+    "title": "Meuse_Montherme.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Meuse_Montherme.jpg",
+    "title": "Meuse_Montherme.jpg"
+   }
+  }
+ ]
+}

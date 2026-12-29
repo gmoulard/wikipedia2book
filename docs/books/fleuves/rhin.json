@@ -1,0 +1,117 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-rhin",
+   "name": "Rhin et ses affluents",
+   "book_title": "Rhin et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Rhin et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (8 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhin",
+     "selected": true
+    },
+    {
+     "title": "Aar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aar",
+     "selected": true
+    },
+    {
+     "title": "Ill (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ill_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Neckar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neckar",
+     "selected": true
+    },
+    {
+     "title": "Main (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Main_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Lahn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lahn",
+     "selected": true
+    },
+    {
+     "title": "Moselle (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moselle_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Ruhr (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruhr_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Lippe (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lippe_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:rhin",
+    "fr:title:aar",
+    "fr:title:ill (france)",
+    "fr:title:neckar",
+    "fr:title:main (rivière)",
+    "fr:title:lahn",
+    "fr:title:moselle (rivière)",
+    "fr:title:ruhr (rivière)",
+    "fr:title:lippe (rivière)",
+    "wikisource:fr:title:l’homme et la mer"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Rhine_Rhein_Basel_2006_871.JPG",
+    "title": "Rhine_Rhein_Basel_2006_871.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Rhine_Rhein_Basel_2006_871.JPG",
+    "title": "Rhine_Rhein_Basel_2006_871.JPG"
+   }
+  }
+ ]
+}

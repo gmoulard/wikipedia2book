@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-religions-du-monde",
+   "id": "catalogue-fr-les-religions-du-monde",
    "name": "Les religions du monde",
    "book_title": "Les religions du monde",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les grandes religions structurent cultures et calendriers. Les connaître aide à vivre ensemble.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Religion",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Religion",
      "selected": true
     },
     {
      "title": "Christianisme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Christianisme",
      "selected": true
     },
     {
      "title": "Islam",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Islam",
      "selected": true
     },
     {
      "title": "Judaïsme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Juda%C3%AFsme",
      "selected": true
     },
     {
      "title": "Bouddhisme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bouddhisme",
      "selected": true
     },
     {
      "title": "Hindouisme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Hindouisme",
      "selected": true
     },
     {
      "title": "Sikhisme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sikhisme",
      "selected": true
     },
     {
      "title": "Laïcité",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/La%C3%AFcit%C3%A9",
      "selected": true
+    },
+    {
+     "title": "Les Feuilles d’automne/La Prière pour tous",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Feuilles_d%E2%80%99automne/La_Pri%C3%A8re_pour_tous",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les feuilles d’automne/la prière pour tous"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:bouddhisme",
     "fr:title:hindouisme",
     "fr:title:sikhisme",
-    "fr:title:laïcité"
+    "fr:title:laïcité",
+    "wikisource:fr:title:les feuilles d’automne/la prière pour tous"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg",
+    "title": "Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg",
+    "title": "Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg"
+   }
   }
  ]
 }

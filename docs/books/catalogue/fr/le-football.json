@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-football",
+   "id": "catalogue-fr-le-football",
    "name": "Le football",
    "book_title": "Le football",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Sport le plus populaire du monde, le football rassemble les foules.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Football",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Football",
      "selected": true
     },
     {
      "title": "Coupe du monde de football",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football",
      "selected": true
     },
     {
      "title": "Pelé",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pel%C3%A9",
      "selected": true
     },
     {
      "title": "Diego Maradona",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Diego_Maradona",
      "selected": true
     },
     {
      "title": "Zinédine Zidane",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
      "selected": true
     },
     {
      "title": "Ligue des champions de l'UEFA",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ligue_des_champions_de_l%27UEFA",
      "selected": true
     },
     {
      "title": "Stade",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Stade",
      "selected": true
     },
     {
      "title": "Football féminin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Football_f%C3%A9minin",
      "selected": true
+    },
+    {
+     "title": "Rêveries d’un païen mystique/L’Athlète",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/R%C3%AAveries_d%E2%80%99un_pa%C3%AFen_mystique/L%E2%80%99Athl%C3%A8te",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:rêveries d’un païen mystique/l’athlète"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:zinédine zidane",
     "fr:title:ligue des champions de l'uefa",
     "fr:title:stade",
-    "fr:title:football féminin"
+    "fr:title:football féminin",
+    "wikisource:fr:title:rêveries d’un païen mystique/l’athlète"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+    "title": "Football_in_Bloomington,_Indiana,_1995.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+    "title": "Football_in_Bloomington,_Indiana,_1995.jpg"
+   }
   }
  ]
 }

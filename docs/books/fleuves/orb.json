@@ -1,0 +1,125 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-orb",
+   "name": "Orb et ses affluents",
+   "book_title": "Orb et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Orb et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (9 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Orb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orb",
+     "selected": true
+    },
+    {
+     "title": "Lunas (Hérault)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lunas_%28H%C3%A9rault%29",
+     "selected": true
+    },
+    {
+     "title": "Graveson (ruisseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graveson_%28ruisseau%29",
+     "selected": true
+    },
+    {
+     "title": "Mare (affluent de l'Orb)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mare_%28affluent_de_l%27Orb%29",
+     "selected": true
+    },
+    {
+     "title": "Bitoulet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bitoulet",
+     "selected": true
+    },
+    {
+     "title": "Héric (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9ric_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Jaur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaur",
+     "selected": true
+    },
+    {
+     "title": "Vernazobres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernazobres",
+     "selected": true
+    },
+    {
+     "title": "Taurou (affluent de l'Orb)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taurou_%28affluent_de_l%27Orb%29",
+     "selected": true
+    },
+    {
+     "title": "Lirou (affluent de l'Orb)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lirou_%28affluent_de_l%27Orb%29",
+     "selected": true
+    },
+    {
+     "title": "Le Lac (Lamartine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Lac_%28Lamartine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le lac (lamartine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:orb",
+    "fr:title:lunas (hérault)",
+    "fr:title:graveson (ruisseau)",
+    "fr:title:mare (affluent de l'orb)",
+    "fr:title:bitoulet",
+    "fr:title:héric (rivière)",
+    "fr:title:jaur",
+    "fr:title:vernazobres",
+    "fr:title:taurou (affluent de l'orb)",
+    "fr:title:lirou (affluent de l'orb)",
+    "wikisource:fr:title:le lac (lamartine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Cath%C3%A9drale_Saint-Nazaire_de_B%C3%A9ziers_et_Pont_Vieux_de_B%C3%A9ziers_2005-08-29.jpg",
+    "title": "Cathédrale_Saint-Nazaire_de_Béziers_et_Pont_Vieux_de_Béziers_2005-08-29.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Cath%C3%A9drale_Saint-Nazaire_de_B%C3%A9ziers_et_Pont_Vieux_de_B%C3%A9ziers_2005-08-29.jpg",
+    "title": "Cathédrale_Saint-Nazaire_de_Béziers_et_Pont_Vieux_de_Béziers_2005-08-29.jpg"
+   }
+  }
+ ]
+}

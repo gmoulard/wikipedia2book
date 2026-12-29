@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-egypte-antique",
+   "id": "catalogue-fr-l-egypte-antique",
    "name": "L'Égypte antique",
    "book_title": "L'Égypte antique",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Pendant trois mille ans, l'Égypte des pharaons a prospéré au bord du Nil. Ses monuments défient encore le temps.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Égypte antique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique",
      "selected": true
     },
     {
      "title": "Pharaon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pharaon",
      "selected": true
     },
     {
      "title": "Pyramides de Gizeh",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pyramides_de_Gizeh",
      "selected": true
     },
     {
      "title": "Toutânkhamon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon",
      "selected": true
     },
     {
      "title": "Écriture hiéroglyphique égyptienne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89criture_hi%C3%A9roglyphique_%C3%A9gyptienne",
      "selected": true
     },
     {
      "title": "Nil",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Nil",
      "selected": true
     },
     {
      "title": "Cléopâtre VII",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII",
      "selected": true
     },
     {
      "title": "Momie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Momie",
      "selected": true
+    },
+    {
+     "title": "La Maison du berger",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_Maison_du_berger",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la maison du berger"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:écriture hiéroglyphique égyptienne",
     "fr:title:nil",
     "fr:title:cléopâtre vii",
-    "fr:title:momie"
+    "fr:title:momie",
+    "wikisource:fr:title:la maison du berger"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Egypt.Giza.Sphinx.02.jpg",
+    "title": "Egypt.Giza.Sphinx.02.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Egypt.Giza.Sphinx.02.jpg",
+    "title": "Egypt.Giza.Sphinx.02.jpg"
+   }
   }
  ]
 }

@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-impressionnisme",
+   "id": "catalogue-fr-l-impressionnisme",
    "name": "L'impressionnisme",
    "book_title": "L'impressionnisme",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les impressionnistes ont peint la lumière qui passe. Voici leur révolution.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Impressionnisme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Impressionnisme",
      "selected": true
     },
     {
      "title": "Claude Monet",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Claude_Monet",
      "selected": true
     },
     {
      "title": "Auguste Renoir",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Auguste_Renoir",
      "selected": true
     },
     {
      "title": "Edgar Degas",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Edgar_Degas",
      "selected": true
     },
     {
      "title": "Camille Pissarro",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Camille_Pissarro",
      "selected": true
     },
     {
      "title": "Berthe Morisot",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Berthe_Morisot",
      "selected": true
     },
     {
      "title": "Musée d'Orsay",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
      "selected": true
     },
     {
      "title": "Impression, Soleil levant",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Impression%2C_Soleil_levant",
      "selected": true
+    },
+    {
+     "title": "Soleils couchants (Verlaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Soleils_couchants_%28Verlaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:soleils couchants (verlaine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:camille pissarro",
     "fr:title:berthe morisot",
     "fr:title:musée d'orsay",
-    "fr:title:impression, soleil levant"
+    "fr:title:impression, soleil levant",
+    "wikisource:fr:title:soleils couchants (verlaine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Claude_Monet%2C_Impression%2C_soleil_levant.jpg",
+    "title": "Claude_Monet,_Impression,_soleil_levant.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Claude_Monet%2C_Impression%2C_soleil_levant.jpg",
+    "title": "Claude_Monet,_Impression,_soleil_levant.jpg"
+   }
   }
  ]
 }

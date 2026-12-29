@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-randonnee",
+   "id": "catalogue-fr-la-randonnee",
    "name": "La randonnée",
    "book_title": "La randonnée",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Marcher, c'est retrouver le rythme du monde.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Randonnée pédestre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Randonn%C3%A9e_p%C3%A9destre",
      "selected": true
     },
     {
      "title": "Sentier de grande randonnée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sentier_de_grande_randonn%C3%A9e",
      "selected": true
     },
     {
      "title": "Sentier de grande randonnée 20",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sentier_de_grande_randonn%C3%A9e_20",
      "selected": true
     },
     {
      "title": "Pèlerinage de Saint-Jacques-de-Compostelle",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage_de_Saint-Jacques-de-Compostelle",
      "selected": true
     },
     {
      "title": "Boussole",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Boussole",
      "selected": true
     },
     {
      "title": "Carte topographique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Carte_topographique",
      "selected": true
     },
     {
      "title": "Refuge de montagne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Refuge_de_montagne",
      "selected": true
     },
     {
      "title": "Bivouac",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bivouac",
      "selected": true
+    },
+    {
+     "title": "Sensation",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Sensation",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:sensation"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:boussole",
     "fr:title:carte topographique",
     "fr:title:refuge de montagne",
-    "fr:title:bivouac"
+    "fr:title:bivouac",
+    "wikisource:fr:title:sensation"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Alta_via_meranese_2005-05.JPG",
+    "title": "Alta_via_meranese_2005-05.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Alta_via_meranese_2005-05.JPG",
+    "title": "Alta_via_meranese_2005-05.JPG"
+   }
   }
  ]
 }

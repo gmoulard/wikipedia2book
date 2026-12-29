@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-japon",
+   "id": "catalogue-fr-le-japon",
    "name": "Le Japon",
    "book_title": "Le Japon",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Entre temples anciens et villes futuristes, le Japon unit tradition et invention.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Japon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Japon",
      "selected": true
     },
     {
      "title": "Tokyo",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tokyo",
      "selected": true
     },
     {
      "title": "Kyoto",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Kyoto",
      "selected": true
     },
     {
      "title": "Mont Fuji",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mont_Fuji",
      "selected": true
     },
     {
      "title": "Samouraï",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Samoura%C3%AF",
      "selected": true
     },
     {
      "title": "Manga",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Manga",
      "selected": true
     },
     {
      "title": "Cérémonie du thé japonaise",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9monie_du_th%C3%A9_japonaise",
      "selected": true
     },
     {
      "title": "Shintoïsme",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Shinto%C3%AFsme",
      "selected": true
+    },
+    {
+     "title": "La Mort des amants",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_Mort_des_amants",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la mort des amants"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:samouraï",
     "fr:title:manga",
     "fr:title:cérémonie du thé japonaise",
-    "fr:title:shintoïsme"
+    "fr:title:shintoïsme",
+    "wikisource:fr:title:la mort des amants"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Takezaki_suenaga_ekotoba3.jpg",
+    "title": "Takezaki_suenaga_ekotoba3.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Takezaki_suenaga_ekotoba3.jpg",
+    "title": "Takezaki_suenaga_ekotoba3.jpg"
+   }
   }
  ]
 }

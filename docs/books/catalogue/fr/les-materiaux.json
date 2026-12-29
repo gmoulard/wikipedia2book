@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-materiaux",
+   "id": "catalogue-fr-les-materiaux",
    "name": "Les matériaux",
    "book_title": "Les matériaux",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Acier, verre, plastique : les matériaux façonnent chaque époque.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Matériau",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau",
      "selected": true
     },
     {
      "title": "Acier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Acier",
      "selected": true
     },
     {
      "title": "Verre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Verre",
      "selected": true
     },
     {
      "title": "Béton de ciment",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_ciment",
      "selected": true
     },
     {
      "title": "Matière plastique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_plastique",
      "selected": true
     },
     {
      "title": "Céramique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique",
      "selected": true
     },
     {
      "title": "Aluminium",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Aluminium",
      "selected": true
     },
     {
      "title": "Graphène",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Graph%C3%A8ne",
      "selected": true
+    },
+    {
+     "title": "Les Feuilles d’automne/La Prière pour tous",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Feuilles_d%E2%80%99automne/La_Pri%C3%A8re_pour_tous",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les feuilles d’automne/la prière pour tous"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:matière plastique",
     "fr:title:céramique",
     "fr:title:aluminium",
-    "fr:title:graphène"
+    "fr:title:graphène",
+    "wikisource:fr:title:les feuilles d’automne/la prière pour tous"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kaltbandcoils.jpg",
+    "title": "Kaltbandcoils.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kaltbandcoils.jpg",
+    "title": "Kaltbandcoils.jpg"
+   }
   }
  ]
 }

@@ -1,0 +1,117 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-tet",
+   "name": "Têt et ses affluents",
+   "book_title": "Têt et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Têt et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (8 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Têt (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAt_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Carança",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caran%C3%A7a",
+     "selected": true
+    },
+    {
+     "title": "Rotjà",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotj%C3%A0",
+     "selected": true
+    },
+    {
+     "title": "Cady (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cady_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Llitera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Llitera",
+     "selected": true
+    },
+    {
+     "title": "Castellane (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castellane_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Boulès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boul%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Caillan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caillan",
+     "selected": true
+    },
+    {
+     "title": "Basse (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basse_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Le Lac (Lamartine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Lac_%28Lamartine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le lac (lamartine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:têt (fleuve)",
+    "fr:title:carança",
+    "fr:title:rotjà",
+    "fr:title:cady (rivière)",
+    "fr:title:llitera",
+    "fr:title:castellane (rivière)",
+    "fr:title:boulès",
+    "fr:title:caillan",
+    "fr:title:basse (rivière)",
+    "wikisource:fr:title:le lac (lamartine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:T%C3%AAt_in_Perpignan_04.jpg",
+    "title": "Têt_in_Perpignan_04.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:T%C3%AAt_in_Perpignan_04.jpg",
+    "title": "Têt_in_Perpignan_04.jpg"
+   }
+  }
+ ]
+}

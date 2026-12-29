@@ -1,0 +1,93 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-escaut",
+   "name": "Escaut et ses affluents",
+   "book_title": "Escaut et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Escaut et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (5 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Escaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escaut",
+     "selected": true
+    },
+    {
+     "title": "Lys (affluent de l'Escaut)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lys_%28affluent_de_l%27Escaut%29",
+     "selected": true
+    },
+    {
+     "title": "Sensée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sens%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Scarpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scarpe",
+     "selected": true
+    },
+    {
+     "title": "Sambre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambre",
+     "selected": true
+    },
+    {
+     "title": "Louvain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louvain",
+     "selected": true
+    },
+    {
+     "title": "Les Contemplations/Le Pont",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Le_Pont",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les contemplations/le pont"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:escaut",
+    "fr:title:lys (affluent de l'escaut)",
+    "fr:title:sensée",
+    "fr:title:scarpe",
+    "fr:title:sambre",
+    "fr:title:louvain",
+    "wikisource:fr:title:les contemplations/le pont"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tournai_JPG05c.jpg",
+    "title": "Tournai_JPG05c.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tournai_JPG05c.jpg",
+    "title": "Tournai_JPG05c.jpg"
+   }
+  }
+ ]
+}

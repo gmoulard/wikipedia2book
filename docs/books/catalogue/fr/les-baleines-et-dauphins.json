@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-baleines-et-dauphins",
+   "id": "catalogue-fr-les-baleines-et-dauphins",
    "name": "Les baleines et dauphins",
    "book_title": "Les baleines et dauphins",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Géants doux et voyageurs, baleines et dauphins chantent sous la mer. Ils révèlent une intelligence qui nous ressemble.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Cetacea",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cetacea",
      "selected": true
     },
     {
      "title": "Baleine bleue",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Baleine_bleue",
      "selected": true
     },
     {
      "title": "Grand cachalot",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Grand_cachalot",
      "selected": true
     },
     {
      "title": "Orque",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Orque",
      "selected": true
     },
     {
      "title": "Louis de France (1661-1711)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Louis_de_France_%281661-1711%29",
      "selected": true
     },
     {
      "title": "Baleine à bosse",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bosse",
      "selected": true
     },
     {
      "title": "Écholocalisation",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89cholocalisation",
      "selected": true
     },
     {
      "title": "Chasse à la baleine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chasse_%C3%A0_la_baleine",
      "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:louis de france (1661-1711)",
     "fr:title:baleine à bosse",
     "fr:title:écholocalisation",
-    "fr:title:chasse à la baleine"
+    "fr:title:chasse à la baleine",
+    "wikisource:fr:title:l’homme et la mer"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:The_Cetacea.jpg",
+    "title": "The_Cetacea.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:The_Cetacea.jpg",
+    "title": "The_Cetacea.jpg"
+   }
   }
  ]
 }

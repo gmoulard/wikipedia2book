@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-naufrages-celebres",
+   "id": "catalogue-fr-les-naufrages-celebres",
    "name": "Les naufrages célèbres",
    "book_title": "Les naufrages célèbres",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Chaque naufrage célèbre raconte une époque, ses espoirs et ses erreurs.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Naufrage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Naufrage",
      "selected": true
     },
     {
      "title": "Titanic",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Titanic",
      "selected": true
     },
     {
      "title": "RMS Lusitania",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/RMS_Lusitania",
      "selected": true
     },
     {
      "title": "Le Radeau de la Méduse",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Le_Radeau_de_la_M%C3%A9duse",
      "selected": true
     },
     {
      "title": "Andrea Doria (paquebot)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Andrea_Doria_%28paquebot%29",
      "selected": true
     },
     {
      "title": "Costa Concordia",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Costa_Concordia",
      "selected": true
     },
     {
      "title": "Vasa",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vasa",
      "selected": true
     },
     {
      "title": "Archéologie sous-marine",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9ologie_sous-marine",
      "selected": true
+    },
+    {
+     "title": "Émile Nelligan et son œuvre/L’âme du poète/Le Vaisseau d’Or",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/%C3%89mile_Nelligan_et_son_%C5%93uvre/L%E2%80%99%C3%A2me_du_po%C3%A8te/Le_Vaisseau_d%E2%80%99Or",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:émile nelligan et son œuvre/l’âme du poète/le vaisseau d’or"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:andrea doria (paquebot)",
     "fr:title:costa concordia",
     "fr:title:vasa",
-    "fr:title:archéologie sous-marine"
+    "fr:title:archéologie sous-marine",
+    "wikisource:fr:title:émile nelligan et son œuvre/l’âme du poète/le vaisseau d’or"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Explorer-sinking-2.jpg",
+    "title": "Explorer-sinking-2.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Explorer-sinking-2.jpg",
+    "title": "Explorer-sinking-2.jpg"
+   }
   }
  ]
 }

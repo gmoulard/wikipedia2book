@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-grands-fleuves",
+   "id": "catalogue-fr-les-grands-fleuves",
    "name": "Les grands fleuves",
    "book_title": "Les grands fleuves",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les fleuves ont fait naître les civilisations. Voici les plus grands et les plus célèbres.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Fleuve",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fleuve",
      "selected": true
     },
     {
      "title": "Nil",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Nil",
      "selected": true
     },
     {
      "title": "Amazone (fleuve)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Amazone_%28fleuve%29",
      "selected": true
     },
     {
      "title": "Mississippi (fleuve)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mississippi_%28fleuve%29",
      "selected": true
     },
     {
      "title": "Yangtsé",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Yangts%C3%A9",
      "selected": true
     },
     {
      "title": "Gange",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Gange",
      "selected": true
     },
     {
      "title": "Danube",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Danube",
      "selected": true
     },
     {
      "title": "Loire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Loire",
      "selected": true
+    },
+    {
+     "title": "Le Lac (Lamartine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Lac_%28Lamartine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le lac (lamartine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:yangtsé",
     "fr:title:gange",
     "fr:title:danube",
-    "fr:title:loire"
+    "fr:title:loire",
+    "wikisource:fr:title:le lac (lamartine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Agilkia.jpg",
+    "title": "Agilkia.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Agilkia.jpg",
+    "title": "Agilkia.jpg"
+   }
   }
  ]
 }

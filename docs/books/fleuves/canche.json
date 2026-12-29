@@ -1,0 +1,53 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-canche",
+   "name": "Canche et ses affluents",
+   "book_title": "Canche et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Canche et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (0 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Canche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canche",
+     "selected": true
+    },
+    {
+     "title": "Le Bateau ivre",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Bateau_ivre",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le bateau ivre"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:canche",
+    "wikisource:fr:title:le bateau ivre"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+    "title": "Loire_à_Bréhémont2.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+    "title": "Loire_à_Bréhémont2.JPG"
+   }
+  }
+ ]
+}

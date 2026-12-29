@@ -1,0 +1,85 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-lay",
+   "name": "Lay et ses affluents",
+   "book_title": "Lay et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Lay et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (4 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Lay (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lay_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Loing (affluent du Lay)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loing_%28affluent_du_Lay%29",
+     "selected": true
+    },
+    {
+     "title": "Petit Lay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_Lay",
+     "selected": true
+    },
+    {
+     "title": "Smagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Smagne",
+     "selected": true
+    },
+    {
+     "title": "Yon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yon",
+     "selected": true
+    },
+    {
+     "title": "L’Homme et la Mer",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Homme_et_la_Mer",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’homme et la mer"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:lay (fleuve)",
+    "fr:title:loing (affluent du lay)",
+    "fr:title:petit lay",
+    "fr:title:smagne",
+    "fr:title:yon",
+    "wikisource:fr:title:l’homme et la mer"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mareuil-sur-Lay-Dissais_001.JPG",
+    "title": "Mareuil-sur-Lay-Dissais_001.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mareuil-sur-Lay-Dissais_001.JPG",
+    "title": "Mareuil-sur-Lay-Dissais_001.JPG"
+   }
+  }
+ ]
+}

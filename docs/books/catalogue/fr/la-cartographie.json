@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-cartographie",
+   "id": "catalogue-fr-la-cartographie",
    "name": "La cartographie",
    "book_title": "La cartographie",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Cartographier, c'est comprendre où l'on est. De Ptolémée au GPS.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Cartographie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cartographie",
      "selected": true
     },
     {
      "title": "Carte géographique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Carte_g%C3%A9ographique",
      "selected": true
     },
     {
      "title": "Projection de Mercator",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Projection_de_Mercator",
      "selected": true
     },
     {
      "title": "Claude Ptolémée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Claude_Ptol%C3%A9m%C3%A9e",
      "selected": true
     },
     {
      "title": "Latitude",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Latitude",
      "selected": true
     },
     {
      "title": "Longitude",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Longitude",
      "selected": true
     },
     {
      "title": "Global Positioning System",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
      "selected": true
     },
     {
      "title": "Atlas (livre)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Atlas_%28livre%29",
      "selected": true
+    },
+    {
+     "title": "L’Invitation au voyage (Les Fleurs du mal)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99Invitation_au_voyage_%28Les_Fleurs_du_mal%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’invitation au voyage (les fleurs du mal)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:latitude",
     "fr:title:longitude",
     "fr:title:global positioning system",
-    "fr:title:atlas (livre)"
+    "fr:title:atlas (livre)",
+    "wikisource:fr:title:l’invitation au voyage (les fleurs du mal)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CD-001a-Tablette_de_Ga-Sur.jpg",
+    "title": "CD-001a-Tablette_de_Ga-Sur.jpg"
+   }
   }
  ]
 }

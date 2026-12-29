@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-mode",
+   "id": "catalogue-fr-la-mode",
    "name": "La mode",
    "book_title": "La mode",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La mode reflète une époque. Créateurs, matières et icônes.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Mode (habillement)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Mode_%28habillement%29",
      "selected": true
     },
     {
      "title": "Haute couture",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Haute_couture",
      "selected": true
     },
     {
      "title": "Coco Chanel",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Coco_Chanel",
      "selected": true
     },
     {
      "title": "Christian Dior",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Christian_Dior",
      "selected": true
     },
     {
      "title": "Yves Saint Laurent",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Yves_Saint_Laurent",
      "selected": true
     },
     {
      "title": "Jean (tissu)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Jean_%28tissu%29",
      "selected": true
     },
     {
      "title": "Soie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Soie",
      "selected": true
     },
     {
      "title": "Semaine de la mode",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Semaine_de_la_mode",
      "selected": true
+    },
+    {
+     "title": "À une passante (Baudelaire)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/%C3%80_une_passante_%28Baudelaire%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:à une passante (baudelaire)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:yves saint laurent",
     "fr:title:jean (tissu)",
     "fr:title:soie",
-    "fr:title:semaine de la mode"
+    "fr:title:semaine de la mode",
+    "wikisource:fr:title:à une passante (baudelaire)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Gisele_B%C3%BCndchen_at_the_Fashion_Rio_Inverno_2006.jpg",
+    "title": "Gisele_Bündchen_at_the_Fashion_Rio_Inverno_2006.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Gisele_B%C3%BCndchen_at_the_Fashion_Rio_Inverno_2006.jpg",
+    "title": "Gisele_Bündchen_at_the_Fashion_Rio_Inverno_2006.jpg"
+   }
   }
  ]
 }

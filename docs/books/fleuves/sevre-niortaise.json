@@ -1,0 +1,109 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "fleuves-sevre-niortaise",
+   "name": "Sèvre Niortaise et ses affluents",
+   "book_title": "Sèvre Niortaise et ses affluents",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Sèvre Niortaise et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (7 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sèvre Niortaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A8vre_Niortaise",
+     "selected": true
+    },
+    {
+     "title": "Chambon (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chambon_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Lambon (Sèvre Niortaise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambon_%28S%C3%A8vre_Niortaise%29",
+     "selected": true
+    },
+    {
+     "title": "Égray",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89gray",
+     "selected": true
+    },
+    {
+     "title": "Mignon (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mignon_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Autize",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autize",
+     "selected": true
+    },
+    {
+     "title": "Vendée (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Mère (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A8re_%28rivi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Les Contemplations/Le Pont",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Le_Pont",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les contemplations/le pont"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sèvre niortaise",
+    "fr:title:chambon (rivière)",
+    "fr:title:lambon (sèvre niortaise)",
+    "fr:title:égray",
+    "fr:title:mignon (rivière)",
+    "fr:title:autize",
+    "fr:title:vendée (rivière)",
+    "fr:title:mère (rivière)",
+    "wikisource:fr:title:les contemplations/le pont"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:S%C3%A8vre_niortaise.jpg",
+    "title": "Sèvre_niortaise.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:S%C3%A8vre_niortaise.jpg",
+    "title": "Sèvre_niortaise.jpg"
+   }
+  }
+ ]
+}

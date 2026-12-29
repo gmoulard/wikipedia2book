@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-ecologie",
+   "id": "catalogue-fr-l-ecologie",
    "name": "L'écologie",
    "book_title": "L'écologie",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "L'écologie étudie les liens entre les êtres vivants et leur milieu. Elle nous invite à en prendre soin.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Écologie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89cologie",
      "selected": true
     },
     {
      "title": "Biodiversité",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Biodiversit%C3%A9",
      "selected": true
     },
     {
      "title": "Écosystème",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me",
      "selected": true
     },
     {
      "title": "Développement durable",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_durable",
      "selected": true
     },
     {
      "title": "Recyclage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Recyclage",
      "selected": true
     },
     {
      "title": "Déforestation",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/D%C3%A9forestation",
      "selected": true
     },
     {
      "title": "Parc national",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Parc_national",
      "selected": true
     },
     {
      "title": "Espèce menacée",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_menac%C3%A9e",
      "selected": true
+    },
+    {
+     "title": "La Mort du loup",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_Mort_du_loup",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la mort du loup"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:recyclage",
     "fr:title:déforestation",
     "fr:title:parc national",
-    "fr:title:espèce menacée"
+    "fr:title:espèce menacée",
+    "wikisource:fr:title:la mort du loup"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Earth-Erde.jpg",
+    "title": "Earth-Erde.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Earth-Erde.jpg",
+    "title": "Earth-Erde.jpg"
+   }
   }
  ]
 }

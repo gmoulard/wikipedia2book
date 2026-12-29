@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-metiers-d-art",
+   "id": "catalogue-fr-les-metiers-d-art",
    "name": "Les métiers d'art",
    "book_title": "Les métiers d'art",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les métiers d'art transmettent des gestes patients et précis.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Artisanat",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Artisanat",
      "selected": true
     },
     {
      "title": "Poterie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Poterie",
      "selected": true
     },
     {
      "title": "Tissage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Tissage",
      "selected": true
     },
     {
      "title": "Forge",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Forge",
      "selected": true
     },
     {
      "title": "Ébéniste",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89b%C3%A9niste",
      "selected": true
     },
     {
      "title": "Verrerie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Verrerie",
      "selected": true
     },
     {
      "title": "Dentelle",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Dentelle",
      "selected": true
     },
     {
      "title": "Compagnons du Devoir",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Compagnons_du_Devoir",
      "selected": true
+    },
+    {
+     "title": "Le Forgeron",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Forgeron",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le forgeron"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:ébéniste",
     "fr:title:verrerie",
     "fr:title:dentelle",
-    "fr:title:compagnons du devoir"
+    "fr:title:compagnons du devoir",
+    "wikisource:fr:title:le forgeron"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Iranian_handicraft.jpg",
+    "title": "Iranian_handicraft.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Iranian_handicraft.jpg",
+    "title": "Iranian_handicraft.jpg"
+   }
   }
  ]
 }

@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-vin",
+   "id": "catalogue-fr-le-vin",
    "name": "Le vin",
    "book_title": "Le vin",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Le vin est une culture autant qu'une boisson, liée aux paysages et aux saisons. À consommer avec modération.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Vin",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vin",
      "selected": true
     },
     {
      "title": "Vigne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vigne",
      "selected": true
     },
     {
      "title": "Vinification",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vinification",
      "selected": true
     },
     {
      "title": "Vignoble de Bordeaux",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vignoble_de_Bordeaux",
      "selected": true
     },
     {
      "title": "Vignoble de Bourgogne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vignoble_de_Bourgogne",
      "selected": true
     },
     {
      "title": "Champagne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Champagne",
      "selected": true
     },
     {
      "title": "Cépage",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/C%C3%A9page",
      "selected": true
     },
     {
      "title": "Œnologie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C5%92nologie",
      "selected": true
+    },
+    {
+     "title": "L’Âme du vin",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/L%E2%80%99%C3%82me_du_vin",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:l’âme du vin"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:vignoble de bourgogne",
     "fr:title:champagne",
     "fr:title:cépage",
-    "fr:title:œnologie"
+    "fr:title:œnologie",
+    "wikisource:fr:title:l’âme du vin"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Glass_of_Red_Wine_with_a_bottle_of_Red_Wine_-_Evan_Swigart.jpg",
+    "title": "Glass_of_Red_Wine_with_a_bottle_of_Red_Wine_-_Evan_Swigart.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Glass_of_Red_Wine_with_a_bottle_of_Red_Wine_-_Evan_Swigart.jpg",
+    "title": "Glass_of_Red_Wine_with_a_bottle_of_Red_Wine_-_Evan_Swigart.jpg"
+   }
   }
  ]
 }

@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-peche",
+   "id": "catalogue-fr-la-peche",
    "name": "La pêche",
    "book_title": "La pêche",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La pêche nourrit des millions de personnes. Elle doit aujourd'hui préserver la ressource.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Pêche (halieutique)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%28halieutique%29",
      "selected": true
     },
     {
      "title": "Pêche sportive",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_sportive",
      "selected": true
     },
     {
      "title": "Chalutier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Chalutier",
      "selected": true
     },
     {
      "title": "Aquaculture",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Aquaculture",
      "selected": true
     },
     {
      "title": "Morue",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Morue",
      "selected": true
     },
     {
      "title": "Thon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Thon",
      "selected": true
     },
     {
      "title": "Surpêche",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Surp%C3%AAche",
      "selected": true
     },
     {
      "title": "Saumon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Saumon",
      "selected": true
+    },
+    {
+     "title": "Le Livre de jade (1867)/Les Amoureux/Le Pêcheur",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Livre_de_jade_%281867%29/Les_Amoureux/Le_P%C3%AAcheur",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le livre de jade (1867)/les amoureux/le pêcheur"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:morue",
     "fr:title:thon",
     "fr:title:surpêche",
-    "fr:title:saumon"
+    "fr:title:saumon",
+    "wikisource:fr:title:le livre de jade (1867)/les amoureux/le pêcheur"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Johannes_Fabritius_-_Still_life_of_fish%2C_eels%2C_and_fishing_nets.jpg",
+    "title": "Johannes_Fabritius_-_Still_life_of_fish,_eels,_and_fishing_nets.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Johannes_Fabritius_-_Still_life_of_fish%2C_eels%2C_and_fishing_nets.jpg",
+    "title": "Johannes_Fabritius_-_Still_life_of_fish,_eels,_and_fishing_nets.jpg"
+   }
   }
  ]
 }

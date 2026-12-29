@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-robotique",
+   "id": "catalogue-fr-la-robotique",
    "name": "La robotique",
    "book_title": "La robotique",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Des automates aux humanoïdes, les robots nous imitent et nous aident.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Robotique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Robotique",
      "selected": true
     },
     {
      "title": "Robot",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Robot",
      "selected": true
     },
     {
      "title": "Automate",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Automate",
      "selected": true
     },
     {
      "title": "Drone",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Drone",
      "selected": true
     },
     {
      "title": "Androïde",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Andro%C3%AFde",
      "selected": true
     },
     {
      "title": "Isaac Asimov",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Isaac_Asimov",
      "selected": true
     },
     {
      "title": "Trois lois de la robotique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Trois_lois_de_la_robotique",
      "selected": true
     },
     {
      "title": "Astromobile",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Astromobile",
      "selected": true
+    },
+    {
+     "title": "La Légende des siècles/Le Satyre",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_L%C3%A9gende_des_si%C3%A8cles/Le_Satyre",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la légende des siècles/le satyre"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:androïde",
     "fr:title:isaac asimov",
     "fr:title:trois lois de la robotique",
-    "fr:title:astromobile"
+    "fr:title:astromobile",
+    "wikisource:fr:title:la légende des siècles/le satyre"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Additive_manufacturing_%286790413239%29.jpg",
+    "title": "Additive_manufacturing_(6790413239).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Additive_manufacturing_%286790413239%29.jpg",
+    "title": "Additive_manufacturing_(6790413239).jpg"
+   }
   }
  ]
 }

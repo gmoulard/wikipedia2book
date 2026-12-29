@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-l-informatique",
+   "id": "catalogue-fr-l-informatique",
    "name": "L'informatique",
    "book_title": "L'informatique",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "En moins d'un siècle, l'informatique a changé nos vies. De la première programmeuse au Web, voici son histoire.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Informatique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Informatique",
      "selected": true
     },
     {
      "title": "Ordinateur",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ordinateur",
      "selected": true
     },
     {
      "title": "Internet",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Internet",
      "selected": true
     },
     {
      "title": "World Wide Web",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/World_Wide_Web",
      "selected": true
     },
     {
      "title": "Ada Lovelace",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
      "selected": true
     },
     {
      "title": "Logiciel libre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Logiciel_libre",
      "selected": true
     },
     {
      "title": "Linux",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Linux",
      "selected": true
     },
     {
      "title": "Cryptographie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cryptographie",
      "selected": true
+    },
+    {
+     "title": "Le Progrès",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Progr%C3%A8s",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le progrès"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:ada lovelace",
     "fr:title:logiciel libre",
     "fr:title:linux",
-    "fr:title:cryptographie"
+    "fr:title:cryptographie",
+    "wikisource:fr:title:le progrès"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg",
+    "title": "Salle_informatique_de_la_bibliothèque_d'Art_et_d'Archéologie_de_Genève.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg",
+    "title": "Salle_informatique_de_la_bibliothèque_d'Art_et_d'Archéologie_de_Genève.jpg"
+   }
   }
  ]
 }

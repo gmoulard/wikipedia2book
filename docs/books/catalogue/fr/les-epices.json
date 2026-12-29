@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-epices",
+   "id": "catalogue-fr-les-epices",
    "name": "Les épices",
    "book_title": "Les épices",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Pour elles on a traversé les mers. Les épices racontent le commerce du monde.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Épice",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89pice",
      "selected": true
     },
     {
      "title": "Poivre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Poivre",
      "selected": true
     },
     {
      "title": "Cannelle",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cannelle",
      "selected": true
     },
     {
      "title": "Safran (épice)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Safran_%28%C3%A9pice%29",
      "selected": true
     },
     {
      "title": "Vanille",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vanille",
      "selected": true
     },
     {
      "title": "Noix de muscade",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Noix_de_muscade",
      "selected": true
     },
     {
      "title": "Curcuma",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Curcuma",
      "selected": true
     },
     {
      "title": "Histoire du commerce des épices",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Histoire_du_commerce_des_%C3%A9pices",
      "selected": true
+    },
+    {
+     "title": "Parfum exotique",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Parfum_exotique",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:parfum exotique"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:vanille",
     "fr:title:noix de muscade",
     "fr:title:curcuma",
-    "fr:title:histoire du commerce des épices"
+    "fr:title:histoire du commerce des épices",
+    "wikisource:fr:title:parfum exotique"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Spice%21_%2845645850944%29.jpg",
+    "title": "Spice!_(45645850944).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Spice%21_%2845645850944%29.jpg",
+    "title": "Spice!_(45645850944).jpg"
+   }
   }
  ]
 }

@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-le-the",
+   "id": "catalogue-fr-le-the",
    "name": "Le thé",
    "book_title": "Le thé",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Le thé rassemble et apaise, de la Chine à l'Angleterre.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Thé",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9",
      "selected": true
     },
     {
      "title": "Théier",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ier",
      "selected": true
     },
     {
      "title": "Thé vert",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_vert",
      "selected": true
     },
     {
      "title": "Thé noir",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_noir",
      "selected": true
     },
     {
      "title": "Cérémonie du thé",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9monie_du_th%C3%A9",
      "selected": true
     },
     {
      "title": "Ancienne route du thé",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ancienne_route_du_th%C3%A9",
      "selected": true
     },
     {
      "title": "Boston Tea Party",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Boston_Tea_Party",
      "selected": true
     },
     {
      "title": "Théière",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Th%C3%A9i%C3%A8re",
      "selected": true
+    },
+    {
+     "title": "Ma Bohême",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Ma_Boh%C3%AAme",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:ma bohême"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:cérémonie du thé",
     "fr:title:ancienne route du thé",
     "fr:title:boston tea party",
-    "fr:title:théière"
+    "fr:title:théière",
+    "wikisource:fr:title:ma bohême"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Herbal_tea_for_refreshing_moment.jpg",
+    "title": "Herbal_tea_for_refreshing_moment.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Herbal_tea_for_refreshing_moment.jpg",
+    "title": "Herbal_tea_for_refreshing_moment.jpg"
+   }
   }
  ]
 }

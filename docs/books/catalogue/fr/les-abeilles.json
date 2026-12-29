@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-abeilles",
+   "id": "catalogue-fr-les-abeilles",
    "name": "Les abeilles",
    "book_title": "Les abeilles",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Sans les abeilles, une grande part de nos fruits disparaîtrait. Découvrez leur société, leur miel et les menaces qui pèsent sur elles.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Abeille",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Abeille",
      "selected": true
     },
     {
      "title": "Apis mellifera",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Apis_mellifera",
      "selected": true
     },
     {
      "title": "Apiculture",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Apiculture",
      "selected": true
     },
     {
      "title": "Miel",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Miel",
      "selected": true
     },
     {
      "title": "Pollinisation",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pollinisation",
      "selected": true
     },
     {
      "title": "Ruche",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ruche",
      "selected": true
     },
     {
      "title": "Vespa velutina",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vespa_velutina",
      "selected": true
     },
     {
      "title": "Syndrome d'effondrement des colonies d'abeilles",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27effondrement_des_colonies_d%27abeilles",
      "selected": true
+    },
+    {
+     "title": "Les Abeilles (Fénelon)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Les_Abeilles_%28F%C3%A9nelon%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:les abeilles (fénelon)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:pollinisation",
     "fr:title:ruche",
     "fr:title:vespa velutina",
-    "fr:title:syndrome d'effondrement des colonies d'abeilles"
+    "fr:title:syndrome d'effondrement des colonies d'abeilles",
+    "wikisource:fr:title:les abeilles (fénelon)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bee_montage.jpg",
+    "title": "Bee_montage.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bee_montage.jpg",
+    "title": "Bee_montage.jpg"
+   }
   }
  ]
 }

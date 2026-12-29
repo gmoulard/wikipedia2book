@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-provence",
+   "id": "catalogue-fr-la-provence",
    "name": "La Provence",
    "book_title": "La Provence",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Lavande, cigales et lumière : la Provence a inspiré les peintres. Voici ses paysages et ses villes.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Provence",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Provence",
      "selected": true
     },
     {
      "title": "Marseille",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Marseille",
      "selected": true
     },
     {
      "title": "Avignon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Avignon",
      "selected": true
     },
     {
      "title": "Lavande",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Lavande",
      "selected": true
     },
     {
      "title": "Camargue",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Camargue",
      "selected": true
     },
     {
      "title": "Gorges du Verdon",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Gorges_du_Verdon",
      "selected": true
     },
     {
      "title": "Paul Cézanne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Paul_C%C3%A9zanne",
      "selected": true
     },
     {
      "title": "Pétanque",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/P%C3%A9tanque",
      "selected": true
+    },
+    {
+     "title": "Le Corbeau et le Renard (La Fontaine)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Le_Corbeau_et_le_Renard_%28La_Fontaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:le corbeau et le renard (la fontaine)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:camargue",
     "fr:title:gorges du verdon",
     "fr:title:paul cézanne",
-    "fr:title:pétanque"
+    "fr:title:pétanque",
+    "wikisource:fr:title:le corbeau et le renard (la fontaine)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mont_Ventoux_Vaison-la-Romaine_Provence_France_1.jpg",
+    "title": "Mont_Ventoux_Vaison-la-Romaine_Provence_France_1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mont_Ventoux_Vaison-la-Romaine_Provence_France_1.jpg",
+    "title": "Mont_Ventoux_Vaison-la-Romaine_Provence_France_1.jpg"
+   }
   }
  ]
 }

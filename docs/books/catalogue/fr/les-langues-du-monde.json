@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-langues-du-monde",
+   "id": "catalogue-fr-les-langues-du-monde",
    "name": "Les langues du monde",
    "book_title": "Les langues du monde",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Des milliers de langues disent le monde, chacune à sa façon.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Langue",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Langue",
      "selected": true
     },
     {
      "title": "Linguistique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Linguistique",
      "selected": true
     },
     {
      "title": "Alphabet",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Alphabet",
      "selected": true
     },
     {
      "title": "Français",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ais",
      "selected": true
     },
     {
      "title": "Anglais",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Anglais",
      "selected": true
     },
     {
      "title": "Espéranto",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Esp%C3%A9ranto",
      "selected": true
     },
     {
      "title": "Langue des signes",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Langue_des_signes",
      "selected": true
     },
     {
      "title": "Langues en voie de disparition",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Langues_en_voie_de_disparition",
      "selected": true
+    },
+    {
+     "title": "Correspondances",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Correspondances",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:correspondances"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:anglais",
     "fr:title:espéranto",
     "fr:title:langue des signes",
-    "fr:title:langues en voie de disparition"
+    "fr:title:langues en voie de disparition",
+    "wikisource:fr:title:correspondances"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Noam_Chomsky_portrait_2017_retouched.jpg",
+    "title": "Noam_Chomsky_portrait_2017_retouched.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Noam_Chomsky_portrait_2017_retouched.jpg",
+    "title": "Noam_Chomsky_portrait_2017_retouched.jpg"
+   }
   }
  ]
 }

@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-les-energies-renouvelables",
+   "id": "catalogue-fr-les-energies-renouvelables",
    "name": "Les énergies renouvelables",
    "book_title": "Les énergies renouvelables",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Soleil, vent, eau : les énergies qui se renouvellent préparent l'avenir.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Énergie renouvelable",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_renouvelable",
      "selected": true
     },
     {
      "title": "Énergie solaire",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_solaire",
      "selected": true
     },
     {
      "title": "Énergie éolienne",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_%C3%A9olienne",
      "selected": true
     },
     {
      "title": "Énergie hydroélectrique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_hydro%C3%A9lectrique",
      "selected": true
     },
     {
      "title": "Géothermie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/G%C3%A9othermie",
      "selected": true
     },
     {
      "title": "Biomasse",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Biomasse",
      "selected": true
     },
     {
      "title": "Énergie marémotrice",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_mar%C3%A9motrice",
      "selected": true
     },
     {
      "title": "Hydrogène",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Hydrog%C3%A8ne",
      "selected": true
+    },
+    {
+     "title": "Stella (Hugo)",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Stella_%28Hugo%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:stella (hugo)"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:géothermie",
     "fr:title:biomasse",
     "fr:title:énergie marémotrice",
-    "fr:title:hydrogène"
+    "fr:title:hydrogène",
+    "wikisource:fr:title:stella (hugo)"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Alternative_Energies.jpg",
+    "title": "Alternative_Energies.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Alternative_Energies.jpg",
+    "title": "Alternative_Energies.jpg"
+   }
   }
  ]
 }

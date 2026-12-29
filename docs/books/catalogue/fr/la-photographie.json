@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-photographie",
+   "id": "catalogue-fr-la-photographie",
    "name": "La photographie",
    "book_title": "La photographie",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La photographie arrête le temps. Voici ses inventeurs et ses grands regards.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Photographie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Photographie",
      "selected": true
     },
     {
      "title": "Nicéphore Niépce",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce",
      "selected": true
     },
     {
      "title": "Louis Daguerre",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Louis_Daguerre",
      "selected": true
     },
     {
      "title": "Henri Cartier-Bresson",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Henri_Cartier-Bresson",
      "selected": true
     },
     {
      "title": "Robert Capa",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Robert_Capa",
      "selected": true
     },
     {
      "title": "Appareil photographique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Appareil_photographique",
      "selected": true
     },
     {
      "title": "Photographie numérique",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Photographie_num%C3%A9rique",
      "selected": true
     },
     {
      "title": "Robert Doisneau",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Robert_Doisneau",
      "selected": true
+    },
+    {
+     "title": "La Légende des siècles/Plein ciel",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/La_L%C3%A9gende_des_si%C3%A8cles/Plein_ciel",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:la légende des siècles/plein ciel"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:robert capa",
     "fr:title:appareil photographique",
     "fr:title:photographie numérique",
-    "fr:title:robert doisneau"
+    "fr:title:robert doisneau",
+    "wikisource:fr:title:la légende des siècles/plein ciel"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Winterswijk_%28NL%29%2C_Woold%2C_Boven_Slinge_--_2014_--_3170.jpg",
+    "title": "Winterswijk_(NL),_Woold,_Boven_Slinge_--_2014_--_3170.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Winterswijk_%28NL%29%2C_Woold%2C_Boven_Slinge_--_2014_--_3170.jpg",
+    "title": "Winterswijk_(NL),_Woold,_Boven_Slinge_--_2014_--_3170.jpg"
+   }
   }
  ]
 }

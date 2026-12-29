@@ -3,57 +3,86 @@
  "version": 1,
  "projects": [
   {
-   "id": "fr-la-renaissance",
+   "id": "catalogue-fr-la-renaissance",
    "name": "La Renaissance",
    "book_title": "La Renaissance",
+   "book_subtitle": "",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "La Renaissance remet l'homme au centre des arts et des sciences. Une époque d'audace et de beauté.",
+   "page_format": "A4",
+   "unassigned_first": true,
    "main_articles": [
     {
      "title": "Renaissance",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Renaissance",
      "selected": true
     },
     {
      "title": "Léonard de Vinci",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
      "selected": true
     },
     {
      "title": "Michel-Ange",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Michel-Ange",
      "selected": true
     },
     {
      "title": "Raphaël (peintre)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_%28peintre%29",
      "selected": true
     },
     {
      "title": "Maison de Médicis",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Maison_de_M%C3%A9dicis",
      "selected": true
     },
     {
      "title": "François Ier (roi de France)",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ier_%28roi_de_France%29",
      "selected": true
     },
     {
      "title": "Humanisme de la Renaissance",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Humanisme_de_la_Renaissance",
      "selected": true
     },
     {
      "title": "Imprimerie",
      "language": "fr",
+     "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Imprimerie",
      "selected": true
+    },
+    {
+     "title": "Mignonne, allons voir si la rose",
+     "language": "fr",
+     "site": "wikisource",
+     "url": "https://fr.wikisource.org/wiki/Mignonne%2C_allons_voir_si_la_rose",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "poem",
+     "title": "Poème",
+     "article_keys": [
+      "wikisource:fr:title:mignonne, allons voir si la rose"
+     ]
     }
    ],
    "article_order": [
@@ -64,9 +93,17 @@
     "fr:title:maison de médicis",
     "fr:title:françois ier (roi de france)",
     "fr:title:humanisme de la renaissance",
-    "fr:title:imprimerie"
+    "fr:title:imprimerie",
+    "wikisource:fr:title:mignonne, allons voir si la rose"
    ],
-   "page_format": "A4"
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+    "title": "Da_Vinci_Vitruve_Luc_Viatour.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+    "title": "Da_Vinci_Vitruve_Luc_Viatour.jpg"
+   }
   }
  ]
 }
