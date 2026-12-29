@@ -18,6 +18,14 @@ Same book, plus the 2016 archive of the old Edel website. "Generate the PDF" cur
 - [Open in Wikipedia2Book](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-bateaux-Edel-avec-archive.json)
 - [Saved book (JSON)](Les-bateaux-Edel-avec-archive.json)
 
+## La cuisine antillaise
+
+Recipes from Wikibooks in French, Wikipedia articles on the dishes and drinks of the Antilles and Haiti, and Caribbean recipes from the English Wikibooks (206 pages).
+
+- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLa-cuisine-antillaise.json)
+- [Open in Wikipedia2Book](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLa-cuisine-antillaise.json)
+- [Saved book (JSON)](La-cuisine-antillaise.json)
+
 "Generate the PDF" reads the JSON file published on the site, so it follows its changes.
 
 The PDF only shows up once it is complete: the browser can look idle for several minutes.
