@@ -32,7 +32,7 @@ Wählen Sie ein Thema.
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Erfindungen und Handwerk</h4></a><p>5 Bücher</p></div>
 </div>
 
-Jedes Buch wird auf Anfrage aus Wikipedia und Wikisource erzeugt: **PDF** erstellt es (das kann mehrere Minuten dauern, ohne Anzeige), **Öffnen** lädt es in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), **YAML** zeigt den Inhalt.
+Jedes Buch ist aus Wikipedia und Wikisource zusammengestellt: **Öffnen** lädt es in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), wo Sie das PDF erzeugen können; **YAML** zeigt den Inhalt.
 
 Eigenes Buch erstellen: [Vorlagen zum Kopieren](prompts.md).
 

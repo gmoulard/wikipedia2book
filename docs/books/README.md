@@ -33,7 +33,7 @@ Choose a theme.
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventions and crafts</h4></a><p>5 books</p></div>
 </div>
 
-Each book is built on demand from Wikipedia and Wikisource: **PDF** generates it (this can take several minutes, with nothing shown), **Open** loads it in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), **YAML** lists its contents.
+Each book is built from Wikipedia and Wikisource: **Open** loads it in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), where you can generate the PDF; **YAML** lists its contents.
 
 Make your own book: [prompts to copy](prompts.md).
 

@@ -32,7 +32,7 @@ Scegli un tema.
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Invenzioni e mestieri</h4></a><p>5 libri</p></div>
 </div>
 
-Ogni libro viene creato su richiesta da Wikipedia e Wikisource: **PDF** lo genera (può richiedere diversi minuti, senza mostrare nulla), **Apri** lo carica in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), **YAML** ne elenca il contenuto.
+Ogni libro è composto da Wikipedia e Wikisource: **Apri** lo carica in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), dove puoi generare il PDF; **YAML** ne elenca il contenuto.
 
 Crea il tuo libro: [istruzioni da copiare](prompts.md).
 
