@@ -32,6 +32,6 @@ Wählen Sie ein Thema.
 
 Jedes Buch wird auf Anfrage aus Wikipedia und Wikisource erzeugt: **PDF** erstellt es (das kann mehrere Minuten dauern, ohne Anzeige), **Öffnen** lädt es in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), **YAML** zeigt den Inhalt.
 
-Eigenes Buch erstellen: [Vorlagen zum Kopieren](prompts.md) (Englisch und Französisch).
+Eigenes Buch erstellen: [Vorlagen zum Kopieren](prompts.md).
 
 Fotos: Wikimedia Commons und Wikipedia; Urheber und Lizenz auf der Seite der jeweiligen Datei. Artikeltexte: CC BY-SA 4.0.

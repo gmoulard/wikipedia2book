@@ -32,6 +32,6 @@ Elija un tema.
 
 Cada libro se crea al momento a partir de Wikipedia y Wikisource: **PDF** lo genera (puede tardar varios minutos, sin mostrar nada), **Abrir** lo carga en [Wikipedia2Book](https://wikipedia2book.toolforge.org/) y **YAML** muestra su contenido.
 
-Cree su propio libro: [instrucciones para copiar](prompts.md) (en inglés y francés).
+Cree su propio libro: [instrucciones para copiar](prompts.md).
 
 Fotos: Wikimedia Commons y Wikipedia; autor y licencia en la página de cada archivo. Textos de los artículos: CC BY-SA 4.0.
