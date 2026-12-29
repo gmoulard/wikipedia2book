@@ -46,7 +46,9 @@ Presentación
 - Usa capítulos cuando ayuden a organizar el libro (territorios, familias, temas,
   o lo esencial primero).
 - Autor: «Generado por Wikipedia2Book - MCP».
-- Introducción en la primera página: unas frases sobre el tema y su interés.
+- Nota de cubierta en la primera página: unas frases sobre el tema y su interés.
+- Introducción: explica cómo se han elegido los artículos, en una página como
+  máximo (600 palabras).
 - Una foto bonita del tema en la primera página y otra distinta en la última
   (dirección de la página del archivo en Wikipedia).
 - Como conclusión, el TEXTO de un poema existente sobre el tema, tomado de

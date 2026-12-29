@@ -45,8 +45,9 @@ Gestaltung
 - Verwende Kapitel, wenn sie das Buch ordnen (Gebiete, Familien, Themen oder das
   Wichtigste zuerst).
 - Autor: „Erstellt von Wikipedia2Book - MCP“.
-- Einleitung auf der ersten Seite: einige Sätze zum Thema und warum es
+- Umschlagtext auf der ersten Seite: einige Sätze zum Thema und warum es
   interessant ist.
+- Einleitung: erkläre die Auswahl der Artikel, höchstens eine Seite (600 Wörter).
 - Ein schönes Foto zum Thema auf der ersten Seite und ein anderes auf der letzten
   (Adresse der Dateiseite auf Wikipedia).
 - Als Schluss der TEXT eines vorhandenen Gedichts zum Thema von Wikisource, mit

@@ -45,8 +45,10 @@ Présentation
 - Utilise des chapitres quand cela aide à organiser le livre (territoires,
   familles, thèmes, ou l'essentiel d'abord).
 - Auteur : « Généré par Wikipedia2Book - MCP ».
-- Introduction sur la première page : quelques phrases sur le sujet et ce qui fait
-  son intérêt.
+- Note de couverture en première page : quelques phrases sur le sujet et ce qui
+  fait son intérêt.
+- Introduction : explique le choix des articles, sur une page au plus (600 mots
+  au maximum).
 - Une belle photo du sujet en première page et une autre, différente, en dernière
   page (adresse de la page du fichier sur Wikipédia).
 - En conclusion, le TEXTE d'un poème existant sur le thème, pris sur Wikisource,

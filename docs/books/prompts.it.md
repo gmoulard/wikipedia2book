@@ -45,7 +45,10 @@ Presentazione
 - Usa i capitoli quando aiutano a organizzare il libro (territori, famiglie,
   temi, o prima l'essenziale).
 - Autore: «Generato da Wikipedia2Book - MCP».
-- Introduzione nella prima pagina: alcune frasi sull'argomento e sul suo interesse.
+- Nota di copertina nella prima pagina: alcune frasi sull'argomento e sul suo
+  interesse.
+- Introduzione: spiega come sono state scelte le voci, in una pagina al massimo
+  (600 parole).
 - Una bella foto del soggetto nella prima pagina e un'altra, diversa, nell'ultima
   (indirizzo della pagina del file su Wikipedia).
 - Come conclusione, il TESTO di una poesia esistente sul tema, presa da
