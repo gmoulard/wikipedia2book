@@ -560,13 +560,6 @@
      "selected": true
     },
     {
-     "title": "Internet Archive's Children's Library",
-     "language": "en",
-     "site": "wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Internet_Archive%27s_Children%27s_Library",
-     "selected": true
-    },
-    {
      "title": "National library",
      "language": "en",
      "site": "wikipedia",
@@ -1988,13 +1981,6 @@
      "selected": true
     },
     {
-     "title": "ISBN",
-     "language": "en",
-     "site": "wikipedia",
-     "url": "https://en.wikipedia.org/wiki/ISBN",
-     "selected": true
-    },
-    {
      "title": "Folio",
      "language": "en",
      "site": "wikipedia",
@@ -2041,6 +2027,20 @@
      "language": "en",
      "site": "wikipedia",
      "url": "https://en.wikipedia.org/wiki/Bibliographic_database",
+     "selected": true
+    },
+    {
+     "title": "Librarian",
+     "language": "en",
+     "site": "wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Librarian",
+     "selected": true
+    },
+    {
+     "title": "Dewey Decimal Classification",
+     "language": "en",
+     "site": "wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dewey_Decimal_Classification",
      "selected": true
     }
    ],
@@ -2124,7 +2124,6 @@
     "en:title:district of columbia public library",
     "en:title:academic library",
     "en:title:robarts library",
-    "en:title:internet archive's children's library",
     "en:title:national library",
     "en:title:national library of wales",
     "en:title:european library",
@@ -2328,14 +2327,15 @@
     "en:title:cassette tape",
     "en:title:visual impairment",
     "en:title:recto and verso",
-    "en:title:isbn",
     "en:title:folio",
     "en:title:special collections",
     "en:title:archive",
     "en:title:textbook",
     "en:title:young adult fiction",
     "en:title:cd",
-    "en:title:bibliographic database"
+    "en:title:bibliographic database",
+    "en:title:librarian",
+    "en:title:dewey decimal classification"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Gudea_of_Lagash_Girsu.jpg",

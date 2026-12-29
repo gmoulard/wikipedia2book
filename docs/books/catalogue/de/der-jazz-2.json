@@ -1,0 +1,46 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-der-jazz-2",
+   "name": "Der Jazz (tome 2/2)",
+   "book_title": "Der Jazz (tome 2/2)",
+   "book_subtitle": "Kunst : Südstaaten, Rock ’n’ Roll",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "introduction": "Der Jazz entstand aus afroamerikanischen Wurzeln und lebt von der Improvisation. Er hat die Musik des 20. Jahrhunderts befreit.",
+   "conclusion": "Der Schmetterling\n\nDer Schmetterling.\n\nEin Veilchen blühte still verborgen,\nDa fliegt ein Schmetterling vorbei\nUnd setzt sich fern, sitzt bang voll Sorgen;\nDas Veilchen grüsst: „Recht guten Morgen!“\nUnd fragt, warum er traurig sei.\n\n„Ich komm’ herauf von jener Heide,\nDa sind sie alle schön geschmückt\nMit Gold auf ihrem Flügelkleide –\nDen stolzen Blumen ihre Freude –\nNur mich hat keine angeblickt.\n\n„Ich hab’ kein Gold auf meinem Flügel,\nEs hat’s der Mond, der Sterne Licht,\nEs hat’s der Baum auf jenem Hügel,\nEs hat’s der Bach auf seinem Spiegel –\nNur ich bin arm, ich hab’ es nicht!“\n\nDoch bei der ersten Sterne Schimmer\nLag er beim Veilchen, duftberauscht,\nUnd diese eine Nacht hätt’ nimmer\nUm all’ des Goldes Glanz und Flimmer\nDer arme Falter eingetauscht.\nHerm. v. Gilm.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Der_Schmetterling_%28Gilm%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Südstaaten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCdstaaten",
+     "selected": true
+    },
+    {
+     "title": "Rock ’n’ Roll",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rock_%E2%80%99n%E2%80%99_Roll",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "de:title:südstaaten",
+    "de:title:rock ’n’ roll"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Duke_Ellington_Aventure_du_Jazz.jpg",
+    "title": "Duke_Ellington_Aventure_du_Jazz.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Duke_Ellington_Aventure_du_Jazz.jpg",
+    "title": "Duke_Ellington_Aventure_du_Jazz.jpg"
+   }
+  }
+ ]
+}

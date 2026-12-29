@@ -1,0 +1,1590 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-los-buques-de-guerra",
+   "name": "Los buques de guerra",
+   "book_title": "Los buques de guerra",
+   "book_subtitle": "Máquinas y barcos : Buque de guerra, Acorazado, Crucero (buque de guerra), …",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "introduction": "De las galeras antiguas a las fragatas furtivas, los buques de guerra han marcado el destino de los imperios. Concentran el saber marítimo, industrial y estratégico de su época.",
+   "conclusion": "Canción del pirata\n\nCon diez cañones por banda,\nViento en popa á toda vela\nNo corta el mar, sino vuela\nMi velero bergantin:\nBajel pirata que llaman\nPor su bravura el Temido,\nEn todo mar conocido\nDel uno al otro confin.\n\nLa luna en el mar riela,\nEn la lona gime el viento,\nY alza en blando movimiento\nOlas de plata y azul;\nY ve el capitan pirata,\nCantando alegre en la popa,\nAsia á un lado, al otro Europa,\nY allá á su frente Stambul.[1]\n\n«Navega, velero mio,\nSin temor,\nQue ni enemigo navío,\nNi tormenta, ni bonanza\nTu rumbo á torcer alcanza,\nNi á sujetar tu valor.\n\n»Veinte presas\nHemos hecho\nA despecho\nDel inglés,\nY han rendido\nSus pendones\nCien naciones\nA mis piés.\n\n»Que es mi barco mi tesoro.\nQue es mi Dios la libertad,\nMi ley la fuerza y el viento.\nMi única patria la mar.\n\n»Allá muevan feroz guerra,\nCiegos reyes\nPor un palmo mas de tierra:\nQue yo tengo aquí por mio\nCuanto abarca el mar bravío.\nA quien nadie impuso leyes.\n\n»Y no hay playa,\nSea cualquiera,\nNi bandera\nDe esplendor,\nQue no sienta\nMi derecho,\nY dé pecho\nA mi valor.\n\n»Que es mi barco mi tesoro...\n\n«A la voz de «¡barco viene!»\nEs de ver\nComo vira y se previene\nA todo trapo á escapar:\nQue yo soy el rey del mar,\nY mi furia es de temer.\n\n»En las presas,\nYo divido\nLo cogido\nPor igual:\nSolo quiero\nPor riqueza,\nLa belleza\nSin rival.\n\n»Que es mi barco mi tesoro...\n\n»¡Sentenciado estoy á muerte!\nYo me rio:\nNo me abandone la suerte,\nY al mismo que me condena,\nColgaré de alguna entena,\nQuizá en su propio navío.\n\n»Y si caigo,\n¿Qué es la vida?\nPor perdida\nYa la dí,\nCuando el yugo\nDel esclavo,\nComo un bravo\nSacudí.\n\n»Que es mi barco mi tesoro...\n\n»Son mi música mejor\nAquilones:\nEl estrépito y temblor\nDe los cables sacudidos,\nDel negro mar los bramidos,\nY el rugir de mis cañones.\n\n»Y del trueno\nAl son violento,\nY del viento\nAl rebramar,\nYo me duermo\nSosegado,\nArrullado\nPor el mar.\n\n»Que es mi barco mi tesoro,\nQue es mi Dios la libertad.\nMi ley la fuerza y el viento.\nMi única patria la mar.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Canci%C3%B3n_del_pirata",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Buque de guerra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_de_guerra",
+     "selected": true
+    },
+    {
+     "title": "Acorazado",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acorazado",
+     "selected": true
+    },
+    {
+     "title": "Crucero (buque de guerra)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_%28buque_de_guerra%29",
+     "selected": true
+    },
+    {
+     "title": "Destructor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Destructor",
+     "selected": true
+    },
+    {
+     "title": "Fragata",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragata",
+     "selected": true
+    },
+    {
+     "title": "Corbeta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Corbeta",
+     "selected": true
+    },
+    {
+     "title": "Bismarck (1940)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bismarck_%281940%29",
+     "selected": true
+    },
+    {
+     "title": "Navío de línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nav%C3%ADo_de_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Segunda Guerra Mundial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Segunda_Guerra_Mundial",
+     "selected": true
+    },
+    {
+     "title": "Primera Guerra Mundial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Primera_Guerra_Mundial",
+     "selected": true
+    },
+    {
+     "title": "Crucero de batalla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_de_batalla",
+     "selected": true
+    },
+    {
+     "title": "Portaaviones",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Portaaviones",
+     "selected": true
+    },
+    {
+     "title": "Capitán de navío",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Capit%C3%A1n_de_nav%C3%ADo",
+     "selected": true
+    },
+    {
+     "title": "Buque capital",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_capital",
+     "selected": true
+    },
+    {
+     "title": "Destructor de escolta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Destructor_de_escolta",
+     "selected": true
+    },
+    {
+     "title": "Crucero acorazado",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_acorazado",
+     "selected": true
+    },
+    {
+     "title": "Crucero ligero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_ligero",
+     "selected": true
+    },
+    {
+     "title": "Crucero pesado",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_pesado",
+     "selected": true
+    },
+    {
+     "title": "Guerra Fría",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_Fr%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Casco (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Casco_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Desplazamiento (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Desplazamiento_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "KulturNav",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/KulturNav",
+     "selected": true
+    },
+    {
+     "title": "Tonelada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tonelada",
+     "selected": true
+    },
+    {
+     "title": "Fragata de hélice",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragata_de_h%C3%A9lice",
+     "selected": true
+    },
+    {
+     "title": "Buque torpedero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_torpedero",
+     "selected": true
+    },
+    {
+     "title": "Guerra antisubmarina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_antisubmarina",
+     "selected": true
+    },
+    {
+     "title": "Buque de escolta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_de_escolta",
+     "selected": true
+    },
+    {
+     "title": "Guerra naval",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_naval",
+     "selected": true
+    },
+    {
+     "title": "Crucero protegido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_protegido",
+     "selected": true
+    },
+    {
+     "title": "Proa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Proa",
+     "selected": true
+    },
+    {
+     "title": "Nudo (unidad)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nudo_%28unidad%29",
+     "selected": true
+    },
+    {
+     "title": "Popa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Popa",
+     "selected": true
+    },
+    {
+     "title": "Cañón (artillería)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ca%C3%B1%C3%B3n_%28artiller%C3%ADa%29",
+     "selected": true
+    },
+    {
+     "title": "Hélice (dispositivo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/H%C3%A9lice_%28dispositivo%29",
+     "selected": true
+    },
+    {
+     "title": "Ironclad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ironclad",
+     "selected": true
+    },
+    {
+     "title": "Torpedo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Torpedo",
+     "selected": true
+    },
+    {
+     "title": "Turbina de vapor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbina_de_vapor",
+     "selected": true
+    },
+    {
+     "title": "Pre-dreadnought",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pre-dreadnought",
+     "selected": true
+    },
+    {
+     "title": "Submarino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Submarino",
+     "selected": true
+    },
+    {
+     "title": "Barco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco",
+     "selected": true
+    },
+    {
+     "title": "Marina Real británica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marina_Real_brit%C3%A1nica",
+     "selected": true
+    },
+    {
+     "title": "Radar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Radar",
+     "selected": true
+    },
+    {
+     "title": "Buque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque",
+     "selected": true
+    },
+    {
+     "title": "Buque mercante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_mercante",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Crimea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Crimea",
+     "selected": true
+    },
+    {
+     "title": "Destructor (1887)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Destructor_%281887%29",
+     "selected": true
+    },
+    {
+     "title": "Crucero desprotegido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_desprotegido",
+     "selected": true
+    },
+    {
+     "title": "Aliados de la Segunda Guerra Mundial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aliados_de_la_Segunda_Guerra_Mundial",
+     "selected": true
+    },
+    {
+     "title": "Línea (ejército)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/L%C3%ADnea_%28ej%C3%A9rcito%29",
+     "selected": true
+    },
+    {
+     "title": "Clase Bismarck",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_Bismarck",
+     "selected": true
+    },
+    {
+     "title": "Buque museo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_museo",
+     "selected": true
+    },
+    {
+     "title": "Crucero Canarias",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_Canarias",
+     "selected": true
+    },
+    {
+     "title": "Guerras napoleónicas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerras_napole%C3%B3nicas",
+     "selected": true
+    },
+    {
+     "title": "Mástil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/M%C3%A1stil",
+     "selected": true
+    },
+    {
+     "title": "Mar Mediterráneo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar_Mediterr%C3%A1neo",
+     "selected": true
+    },
+    {
+     "title": "Máquina de vapor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/M%C3%A1quina_de_vapor",
+     "selected": true
+    },
+    {
+     "title": "La Gloire",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/La_Gloire",
+     "selected": true
+    },
+    {
+     "title": "HMS Warrior (1860)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HMS_Warrior_%281860%29",
+     "selected": true
+    },
+    {
+     "title": "Torreta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Torreta",
+     "selected": true
+    },
+    {
+     "title": "HMS Dreadnought (1906)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HMS_Dreadnought_%281906%29",
+     "selected": true
+    },
+    {
+     "title": "Dreadnought",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dreadnought",
+     "selected": true
+    },
+    {
+     "title": "Batalla de Jutlandia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_de_Jutlandia",
+     "selected": true
+    },
+    {
+     "title": "Armada de los Estados Unidos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Armada_de_los_Estados_Unidos",
+     "selected": true
+    },
+    {
+     "title": "John Arbuthnot Fisher",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/John_Arbuthnot_Fisher",
+     "selected": true
+    },
+    {
+     "title": "Mar Báltico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar_B%C3%A1ltico",
+     "selected": true
+    },
+    {
+     "title": "Corsario",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Corsario",
+     "selected": true
+    },
+    {
+     "title": "Armada española",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Armada_espa%C3%B1ola",
+     "selected": true
+    },
+    {
+     "title": "Océano Atlántico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_Atl%C3%A1ntico",
+     "selected": true
+    },
+    {
+     "title": "HMS Hood (51)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HMS_Hood_%2851%29",
+     "selected": true
+    },
+    {
+     "title": "Santabárbara",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Santab%C3%A1rbara",
+     "selected": true
+    },
+    {
+     "title": "Escolta (recurso militar)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escolta_%28recurso_militar%29",
+     "selected": true
+    },
+    {
+     "title": "Guerra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra",
+     "selected": true
+    },
+    {
+     "title": "Buques-Q",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buques-Q",
+     "selected": true
+    },
+    {
+     "title": "Fragata blindada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragata_blindada",
+     "selected": true
+    },
+    {
+     "title": "Guerra submarina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_submarina",
+     "selected": true
+    },
+    {
+     "title": "Navío",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nav%C3%ADo",
+     "selected": true
+    },
+    {
+     "title": "Buque blindado",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_blindado",
+     "selected": true
+    },
+    {
+     "title": "Crucero lanzamisiles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_lanzamisiles",
+     "selected": true
+    },
+    {
+     "title": "Buque de asalto anfibio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_de_asalto_anfibio",
+     "selected": true
+    },
+    {
+     "title": "Buque nodriza de submarinos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_nodriza_de_submarinos",
+     "selected": true
+    },
+    {
+     "title": "Buque hospital",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_hospital",
+     "selected": true
+    },
+    {
+     "title": "Buque escuela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_escuela",
+     "selected": true
+    },
+    {
+     "title": "Potencias del Eje en la Segunda Guerra Mundial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Potencias_del_Eje_en_la_Segunda_Guerra_Mundial",
+     "selected": true
+    },
+    {
+     "title": "Guerra ruso-japonesa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_ruso-japonesa",
+     "selected": true
+    },
+    {
+     "title": "Línea de crujía",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/L%C3%ADnea_de_cruj%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Guerra civil española",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_civil_espa%C3%B1ola",
+     "selected": true
+    },
+    {
+     "title": "Acorazado de bolsillo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acorazado_de_bolsillo",
+     "selected": true
+    },
+    {
+     "title": "Fragatas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragatas",
+     "selected": true
+    },
+    {
+     "title": "Acorazado Giulio Cesare",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acorazado_Giulio_Cesare",
+     "selected": true
+    },
+    {
+     "title": "Acorazado Almirante Latorre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acorazado_Almirante_Latorre",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Corea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Corea",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Vietnam",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Vietnam",
+     "selected": true
+    },
+    {
+     "title": "Acorazado rápido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acorazado_r%C3%A1pido",
+     "selected": true
+    },
+    {
+     "title": "Crucero (buque de pasajeros)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_%28buque_de_pasajeros%29",
+     "selected": true
+    },
+    {
+     "title": "Cruceros de batalla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cruceros_de_batalla",
+     "selected": true
+    },
+    {
+     "title": "Acorazados de bolsillo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acorazados_de_bolsillo",
+     "selected": true
+    },
+    {
+     "title": "Marina de Guerra del Perú",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marina_de_Guerra_del_Per%C3%BA",
+     "selected": true
+    },
+    {
+     "title": "Buque de carga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_de_carga",
+     "selected": true
+    },
+    {
+     "title": "Cruceros clase Cervera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cruceros_clase_Cervera",
+     "selected": true
+    },
+    {
+     "title": "Buque de cruceros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_de_cruceros",
+     "selected": true
+    },
+    {
+     "title": "Teniente de navío",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Teniente_de_nav%C3%ADo",
+     "selected": true
+    },
+    {
+     "title": "Destructor (Buque contratorpedero)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Destructor_%28Buque_contratorpedero%29",
+     "selected": true
+    },
+    {
+     "title": "Guerra submarina sin restricciones",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_submarina_sin_restricciones",
+     "selected": true
+    },
+    {
+     "title": "Misil de crucero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Misil_de_crucero",
+     "selected": true
+    },
+    {
+     "title": "Guerra de los Ochenta Años",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Ochenta_A%C3%B1os",
+     "selected": true
+    },
+    {
+     "title": "Guerra de sucesión austríaca",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_sucesi%C3%B3n_austr%C3%ADaca",
+     "selected": true
+    },
+    {
+     "title": "Fragata Tipo 23",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragata_Tipo_23",
+     "selected": true
+    },
+    {
+     "title": "Fragata Presidente Sarmiento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragata_Presidente_Sarmiento",
+     "selected": true
+    },
+    {
+     "title": "Fragata Corsaria \"Dromedario\"",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fragata_Corsaria_%22Dromedario%22",
+     "selected": true
+    },
+    {
+     "title": "Buque patrullero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_patrullero",
+     "selected": true
+    },
+    {
+     "title": "Otto von Bismarck",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Otto_von_Bismarck",
+     "selected": true
+    },
+    {
+     "title": "Batalla del Bismarck",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_del_Bismarck",
+     "selected": true
+    },
+    {
+     "title": "Sink the Bismarck!",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sink_the_Bismarck%21",
+     "selected": true
+    },
+    {
+     "title": "Línea de batalla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/L%C3%ADnea_de_batalla",
+     "selected": true
+    },
+    {
+     "title": "Marina de guerra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marina_de_guerra",
+     "selected": true
+    },
+    {
+     "title": "Navio Santísima Trinidad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Navio_Sant%C3%ADsima_Trinidad",
+     "selected": true
+    },
+    {
+     "title": "Línea de flotación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/L%C3%ADnea_de_flotaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Galeón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gale%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Mar territorial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar_territorial",
+     "selected": true
+    },
+    {
+     "title": "Roda (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roda_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Espolón (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Espol%C3%B3n_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Vela cuadra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_cuadra",
+     "selected": true
+    },
+    {
+     "title": "Eslora",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eslora",
+     "selected": true
+    },
+    {
+     "title": "Manga (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manga_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Timón (dispositivo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tim%C3%B3n_%28dispositivo%29",
+     "selected": true
+    },
+    {
+     "title": "Escandinavia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escandinavia",
+     "selected": true
+    },
+    {
+     "title": "Artillería naval",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Artiller%C3%ADa_naval",
+     "selected": true
+    },
+    {
+     "title": "Bergantín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bergant%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Vapor de ruedas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vapor_de_ruedas",
+     "selected": true
+    },
+    {
+     "title": "Obús (proyectil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ob%C3%BAs_%28proyectil%29",
+     "selected": true
+    },
+    {
+     "title": "Fernando Villaamil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fernando_Villaamil",
+     "selected": true
+    },
+    {
+     "title": "Fueloil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fueloil",
+     "selected": true
+    },
+    {
+     "title": "Kriegsmarine",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kriegsmarine",
+     "selected": true
+    },
+    {
+     "title": "Portaviones",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Portaviones",
+     "selected": true
+    },
+    {
+     "title": "Batalla de Tarento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_de_Tarento",
+     "selected": true
+    },
+    {
+     "title": "Ataque a Pearl Harbor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ataque_a_Pearl_Harbor",
+     "selected": true
+    },
+    {
+     "title": "Era de la navegación a vela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Era_de_la_navegaci%C3%B3n_a_vela",
+     "selected": true
+    },
+    {
+     "title": "Cofa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cofa",
+     "selected": true
+    },
+    {
+     "title": "Goleta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Goleta",
+     "selected": true
+    },
+    {
+     "title": "Armada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Armada",
+     "selected": true
+    },
+    {
+     "title": "Monitor (barco)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Monitor_%28barco%29",
+     "selected": true
+    },
+    {
+     "title": "Minador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Minador",
+     "selected": true
+    },
+    {
+     "title": "Cañonero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ca%C3%B1onero",
+     "selected": true
+    },
+    {
+     "title": "Aviación militar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aviaci%C3%B3n_militar",
+     "selected": true
+    },
+    {
+     "title": "Lancha rápida de ataque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lancha_r%C3%A1pida_de_ataque",
+     "selected": true
+    },
+    {
+     "title": "Dragaminas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dragaminas",
+     "selected": true
+    },
+    {
+     "title": "Blindaje",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Blindaje",
+     "selected": true
+    },
+    {
+     "title": "Batería (artillería)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bater%C3%ADa_%28artiller%C3%ADa%29",
+     "selected": true
+    },
+    {
+     "title": "Calibre (armas de fuego)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Calibre_%28armas_de_fuego%29",
+     "selected": true
+    },
+    {
+     "title": "Avión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Avi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "HMS Vanguard (23)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HMS_Vanguard_%2823%29",
+     "selected": true
+    },
+    {
+     "title": "Embarcación a vela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Embarcaci%C3%B3n_a_vela",
+     "selected": true
+    },
+    {
+     "title": "Carronada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carronada",
+     "selected": true
+    },
+    {
+     "title": "Imperio otomano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_otomano",
+     "selected": true
+    },
+    {
+     "title": "Batalla de Lissa (1866)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_de_Lissa_%281866%29",
+     "selected": true
+    },
+    {
+     "title": "Bauprés",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Baupr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Trinquete (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Trinquete_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Imperio alemán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_alem%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Armada Imperial Japonesa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Armada_Imperial_Japonesa",
+     "selected": true
+    },
+    {
+     "title": "Batalla de Tsushima",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_de_Tsushima",
+     "selected": true
+    },
+    {
+     "title": "Flota de Alta Mar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Flota_de_Alta_Mar",
+     "selected": true
+    },
+    {
+     "title": "Mar del Norte",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar_del_Norte",
+     "selected": true
+    },
+    {
+     "title": "Mediterráneo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mediterr%C3%A1neo",
+     "selected": true
+    },
+    {
+     "title": "Batalla de Galípoli",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_de_Gal%C3%ADpoli",
+     "selected": true
+    },
+    {
+     "title": "Scapa Flow",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Scapa_Flow",
+     "selected": true
+    },
+    {
+     "title": "Período de entreguerras",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_de_entreguerras",
+     "selected": true
+    },
+    {
+     "title": "Tratado Naval de Washington",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tratado_Naval_de_Washington",
+     "selected": true
+    },
+    {
+     "title": "Telémetro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tel%C3%A9metro",
+     "selected": true
+    },
+    {
+     "title": "Clase Iowa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_Iowa",
+     "selected": true
+    },
+    {
+     "title": "Admiral Scheer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Admiral_Scheer",
+     "selected": true
+    },
+    {
+     "title": "Scharnhorst (1939)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Scharnhorst_%281939%29",
+     "selected": true
+    },
+    {
+     "title": "Gneisenau (1938)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gneisenau_%281938%29",
+     "selected": true
+    },
+    {
+     "title": "Fairey Swordfish",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fairey_Swordfish",
+     "selected": true
+    },
+    {
+     "title": "Hundimiento del HMS Prince of Wales y del HMS Repulse",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hundimiento_del_HMS_Prince_of_Wales_y_del_HMS_Repulse",
+     "selected": true
+    },
+    {
+     "title": "HMS Repulse (1916)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HMS_Repulse_%281916%29",
+     "selected": true
+    },
+    {
+     "title": "Avión torpedero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Avi%C3%B3n_torpedero",
+     "selected": true
+    },
+    {
+     "title": "Pruebas de mar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pruebas_de_mar",
+     "selected": true
+    },
+    {
+     "title": "SMS Schlesien",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SMS_Schlesien",
+     "selected": true
+    },
+    {
+     "title": "Barco museo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco_museo",
+     "selected": true
+    },
+    {
+     "title": "Annapolis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Annapolis",
+     "selected": true
+    },
+    {
+     "title": "Clase Kírov (1980)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_K%C3%ADrov_%281980%29",
+     "selected": true
+    },
+    {
+     "title": "Balandra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Balandra",
+     "selected": true
+    },
+    {
+     "title": "Antisubmarina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Antisubmarina",
+     "selected": true
+    },
+    {
+     "title": "Clase Ticonderoga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_Ticonderoga",
+     "selected": true
+    },
+    {
+     "title": "Clase Spruance",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_Spruance",
+     "selected": true
+    },
+    {
+     "title": "Clase Zumwalt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_Zumwalt",
+     "selected": true
+    },
+    {
+     "title": "Cubierta (barco)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cubierta_%28barco%29",
+     "selected": true
+    },
+    {
+     "title": "La Habana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/La_Habana",
+     "selected": true
+    },
+    {
+     "title": "Royal Navy",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Royal_Navy",
+     "selected": true
+    },
+    {
+     "title": "Enciclopedia Libre Universal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enciclopedia_Libre_Universal",
+     "selected": true
+    },
+    {
+     "title": "Sonar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sonar",
+     "selected": true
+    },
+    {
+     "title": "Erizo (arma)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Erizo_%28arma%29",
+     "selected": true
+    },
+    {
+     "title": "Gdynia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gdynia",
+     "selected": true
+    },
+    {
+     "title": "Clase Álvaro de Bazán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_%C3%81lvaro_de_Baz%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Mortero (arma)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mortero_%28arma%29",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "es:title:buque de guerra",
+    "es:title:acorazado",
+    "es:title:crucero (buque de guerra)",
+    "es:title:destructor",
+    "es:title:fragata",
+    "es:title:corbeta",
+    "es:title:bismarck (1940)",
+    "es:title:navío de línea",
+    "es:title:segunda guerra mundial",
+    "es:title:primera guerra mundial",
+    "es:title:crucero de batalla",
+    "es:title:portaaviones",
+    "es:title:capitán de navío",
+    "es:title:buque capital",
+    "es:title:destructor de escolta",
+    "es:title:crucero acorazado",
+    "es:title:crucero ligero",
+    "es:title:crucero pesado",
+    "es:title:guerra fría",
+    "es:title:casco (náutica)",
+    "es:title:desplazamiento (náutica)",
+    "es:title:kulturnav",
+    "es:title:tonelada",
+    "es:title:fragata de hélice",
+    "es:title:buque torpedero",
+    "es:title:guerra antisubmarina",
+    "es:title:buque de escolta",
+    "es:title:guerra naval",
+    "es:title:crucero protegido",
+    "es:title:proa",
+    "es:title:nudo (unidad)",
+    "es:title:popa",
+    "es:title:cañón (artillería)",
+    "es:title:hélice (dispositivo)",
+    "es:title:ironclad",
+    "es:title:torpedo",
+    "es:title:turbina de vapor",
+    "es:title:pre-dreadnought",
+    "es:title:submarino",
+    "es:title:barco",
+    "es:title:marina real británica",
+    "es:title:radar",
+    "es:title:buque",
+    "es:title:buque mercante",
+    "es:title:guerra de crimea",
+    "es:title:destructor (1887)",
+    "es:title:crucero desprotegido",
+    "es:title:aliados de la segunda guerra mundial",
+    "es:title:línea (ejército)",
+    "es:title:clase bismarck",
+    "es:title:buque museo",
+    "es:title:crucero canarias",
+    "es:title:guerras napoleónicas",
+    "es:title:mástil",
+    "es:title:mar mediterráneo",
+    "es:title:máquina de vapor",
+    "es:title:la gloire",
+    "es:title:hms warrior (1860)",
+    "es:title:torreta",
+    "es:title:hms dreadnought (1906)",
+    "es:title:dreadnought",
+    "es:title:batalla de jutlandia",
+    "es:title:armada de los estados unidos",
+    "es:title:john arbuthnot fisher",
+    "es:title:mar báltico",
+    "es:title:corsario",
+    "es:title:armada española",
+    "es:title:océano atlántico",
+    "es:title:hms hood (51)",
+    "es:title:santabárbara",
+    "es:title:escolta (recurso militar)",
+    "es:title:guerra",
+    "es:title:buques-q",
+    "es:title:fragata blindada",
+    "es:title:guerra submarina",
+    "es:title:navío",
+    "es:title:buque blindado",
+    "es:title:crucero lanzamisiles",
+    "es:title:buque de asalto anfibio",
+    "es:title:buque nodriza de submarinos",
+    "es:title:buque hospital",
+    "es:title:buque escuela",
+    "es:title:potencias del eje en la segunda guerra mundial",
+    "es:title:guerra ruso-japonesa",
+    "es:title:línea de crujía",
+    "es:title:guerra civil española",
+    "es:title:acorazado de bolsillo",
+    "es:title:fragatas",
+    "es:title:acorazado giulio cesare",
+    "es:title:acorazado almirante latorre",
+    "es:title:guerra de corea",
+    "es:title:guerra de vietnam",
+    "es:title:acorazado rápido",
+    "es:title:crucero (buque de pasajeros)",
+    "es:title:cruceros de batalla",
+    "es:title:acorazados de bolsillo",
+    "es:title:marina de guerra del perú",
+    "es:title:buque de carga",
+    "es:title:cruceros clase cervera",
+    "es:title:buque de cruceros",
+    "es:title:teniente de navío",
+    "es:title:destructor (buque contratorpedero)",
+    "es:title:guerra submarina sin restricciones",
+    "es:title:misil de crucero",
+    "es:title:guerra de los ochenta años",
+    "es:title:guerra de sucesión austríaca",
+    "es:title:fragata tipo 23",
+    "es:title:fragata presidente sarmiento",
+    "es:title:fragata corsaria \"dromedario\"",
+    "es:title:buque patrullero",
+    "es:title:otto von bismarck",
+    "es:title:batalla del bismarck",
+    "es:title:sink the bismarck!",
+    "es:title:línea de batalla",
+    "es:title:marina de guerra",
+    "es:title:navio santísima trinidad",
+    "es:title:línea de flotación",
+    "es:title:galeón",
+    "es:title:mar territorial",
+    "es:title:roda (náutica)",
+    "es:title:espolón (náutica)",
+    "es:title:vela cuadra",
+    "es:title:eslora",
+    "es:title:manga (náutica)",
+    "es:title:timón (dispositivo)",
+    "es:title:escandinavia",
+    "es:title:artillería naval",
+    "es:title:bergantín",
+    "es:title:vapor de ruedas",
+    "es:title:obús (proyectil)",
+    "es:title:fernando villaamil",
+    "es:title:fueloil",
+    "es:title:kriegsmarine",
+    "es:title:portaviones",
+    "es:title:batalla de tarento",
+    "es:title:ataque a pearl harbor",
+    "es:title:era de la navegación a vela",
+    "es:title:cofa",
+    "es:title:goleta",
+    "es:title:armada",
+    "es:title:monitor (barco)",
+    "es:title:minador",
+    "es:title:cañonero",
+    "es:title:aviación militar",
+    "es:title:lancha rápida de ataque",
+    "es:title:dragaminas",
+    "es:title:blindaje",
+    "es:title:batería (artillería)",
+    "es:title:calibre (armas de fuego)",
+    "es:title:avión",
+    "es:title:hms vanguard (23)",
+    "es:title:embarcación a vela",
+    "es:title:carronada",
+    "es:title:imperio otomano",
+    "es:title:batalla de lissa (1866)",
+    "es:title:bauprés",
+    "es:title:trinquete (náutica)",
+    "es:title:imperio alemán",
+    "es:title:armada imperial japonesa",
+    "es:title:batalla de tsushima",
+    "es:title:flota de alta mar",
+    "es:title:mar del norte",
+    "es:title:mediterráneo",
+    "es:title:batalla de galípoli",
+    "es:title:scapa flow",
+    "es:title:período de entreguerras",
+    "es:title:tratado naval de washington",
+    "es:title:telémetro",
+    "es:title:clase iowa",
+    "es:title:admiral scheer",
+    "es:title:scharnhorst (1939)",
+    "es:title:gneisenau (1938)",
+    "es:title:fairey swordfish",
+    "es:title:hundimiento del hms prince of wales y del hms repulse",
+    "es:title:hms repulse (1916)",
+    "es:title:avión torpedero",
+    "es:title:pruebas de mar",
+    "es:title:sms schlesien",
+    "es:title:barco museo",
+    "es:title:annapolis",
+    "es:title:clase kírov (1980)",
+    "es:title:balandra",
+    "es:title:antisubmarina",
+    "es:title:clase ticonderoga",
+    "es:title:clase spruance",
+    "es:title:clase zumwalt",
+    "es:title:cubierta (barco)",
+    "es:title:la habana",
+    "es:title:royal navy",
+    "es:title:enciclopedia libre universal",
+    "es:title:sonar",
+    "es:title:erizo (arma)",
+    "es:title:gdynia",
+    "es:title:clase álvaro de bazán",
+    "es:title:mortero (arma)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:BB61_USS_Iowa_BB61_broadside_USN.jpg",
+    "title": "BB61_USS_Iowa_BB61_broadside_USN.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:BB61_USS_Iowa_BB61_broadside_USN.jpg",
+    "title": "BB61_USS_Iowa_BB61_broadside_USN.jpg"
+   }
+  }
+ ]
+}

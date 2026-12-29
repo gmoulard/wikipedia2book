@@ -1,0 +1,982 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-die-schmetterlinge",
+   "name": "Die Schmetterlinge",
+   "book_title": "Die Schmetterlinge",
+   "book_subtitle": "Pflanzen und Schmetterlinge : Schmetterlinge, Raupe (Schmetterling), Puppe (Insekt), …",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "introduction": "Schmetterlinge durchlaufen eine spektakuläre Verwandlung vom Ei über die Raupe zur Puppe, bevor sie ihre Flügel entfalten. Weil sie empfindlich auf Veränderungen reagieren, verraten sie auch viel über den Zustand der Natur.",
+   "conclusion": "Der Schmetterling\n\nDer Schmetterling.\n\nEin Veilchen blühte still verborgen,\nDa fliegt ein Schmetterling vorbei\nUnd setzt sich fern, sitzt bang voll Sorgen;\nDas Veilchen grüsst: „Recht guten Morgen!“\nUnd fragt, warum er traurig sei.\n\n„Ich komm’ herauf von jener Heide,\nDa sind sie alle schön geschmückt\nMit Gold auf ihrem Flügelkleide –\nDen stolzen Blumen ihre Freude –\nNur mich hat keine angeblickt.\n\n„Ich hab’ kein Gold auf meinem Flügel,\nEs hat’s der Mond, der Sterne Licht,\nEs hat’s der Baum auf jenem Hügel,\nEs hat’s der Bach auf seinem Spiegel –\nNur ich bin arm, ich hab’ es nicht!“\n\nDoch bei der ersten Sterne Schimmer\nLag er beim Veilchen, duftberauscht,\nUnd diese eine Nacht hätt’ nimmer\nUm all’ des Goldes Glanz und Flimmer\nDer arme Falter eingetauscht.\nHerm. v. Gilm.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Der_Schmetterling_%28Gilm%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Schmetterlinge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schmetterlinge",
+     "selected": true
+    },
+    {
+     "title": "Raupe (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Raupe_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Puppe (Insekt)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Puppe_%28Insekt%29",
+     "selected": true
+    },
+    {
+     "title": "Metamorphose (Zoologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Metamorphose_%28Zoologie%29",
+     "selected": true
+    },
+    {
+     "title": "Monarchfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Monarchfalter",
+     "selected": true
+    },
+    {
+     "title": "Schwalbenschwanz (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schwalbenschwanz_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Tagpfauenauge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tagpfauenauge",
+     "selected": true
+    },
+    {
+     "title": "Seidenspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seidenspinner",
+     "selected": true
+    },
+    {
+     "title": "Insekten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Insekten",
+     "selected": true
+    },
+    {
+     "title": "Carl von Linné",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Carl_von_Linn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Puppe (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Puppe_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Systematik (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Systematik_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Ordnung (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ordnung_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Nomenklatur (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nomenklatur_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Art (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Art_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Familie (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Familie_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Klasse (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Klasse_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Tagfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tagfalter",
+     "selected": true
+    },
+    {
+     "title": "Imago (Zoologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Imago_%28Zoologie%29",
+     "selected": true
+    },
+    {
+     "title": "Kokon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kokon",
+     "selected": true
+    },
+    {
+     "title": "Parasitismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Parasitismus",
+     "selected": true
+    },
+    {
+     "title": "Schlupfwespen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schlupfwespen",
+     "selected": true
+    },
+    {
+     "title": "Larve",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Larve",
+     "selected": true
+    },
+    {
+     "title": "Gattung (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gattung_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Zweiflügler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zweifl%C3%BCgler",
+     "selected": true
+    },
+    {
+     "title": "Käfer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%A4fer",
+     "selected": true
+    },
+    {
+     "title": "Mitteleuropa",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mitteleuropa",
+     "selected": true
+    },
+    {
+     "title": "Thorax (Gliederfüßer)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Thorax_%28Gliederf%C3%BC%C3%9Fer%29",
+     "selected": true
+    },
+    {
+     "title": "Abdomen (Gliederfüßer)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abdomen_%28Gliederf%C3%BC%C3%9Fer%29",
+     "selected": true
+    },
+    {
+     "title": "Insektenpheromone",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Insektenpheromone",
+     "selected": true
+    },
+    {
+     "title": "Edelfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Edelfalter",
+     "selected": true
+    },
+    {
+     "title": "Seide",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seide",
+     "selected": true
+    },
+    {
+     "title": "Bauchbein",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bauchbein",
+     "selected": true
+    },
+    {
+     "title": "Nachschieber",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nachschieber",
+     "selected": true
+    },
+    {
+     "title": "Mimikry",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mimikry",
+     "selected": true
+    },
+    {
+     "title": "Mimese",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mimese",
+     "selected": true
+    },
+    {
+     "title": "Rotes Ordensband",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rotes_Ordensband",
+     "selected": true
+    },
+    {
+     "title": "Großer Schillerfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Schillerfalter",
+     "selected": true
+    },
+    {
+     "title": "Aurorafalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aurorafalter",
+     "selected": true
+    },
+    {
+     "title": "Wanderfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wanderfalter",
+     "selected": true
+    },
+    {
+     "title": "Kleines Nachtpfauenauge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kleines_Nachtpfauenauge",
+     "selected": true
+    },
+    {
+     "title": "Erzwespen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Erzwespen",
+     "selected": true
+    },
+    {
+     "title": "Kleiner Fuchs",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kleiner_Fuchs",
+     "selected": true
+    },
+    {
+     "title": "Großer Fuchs",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Fuchs",
+     "selected": true
+    },
+    {
+     "title": "Dunkler Wiesenknopf-Ameisenbläuling",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dunkler_Wiesenknopf-Ameisenbl%C3%A4uling",
+     "selected": true
+    },
+    {
+     "title": "IUCN",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/IUCN",
+     "selected": true
+    },
+    {
+     "title": "Hautflügler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hautfl%C3%BCgler",
+     "selected": true
+    },
+    {
+     "title": "Seidenbau",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seidenbau",
+     "selected": true
+    },
+    {
+     "title": "Heiko Bellmann",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Heiko_Bellmann",
+     "selected": true
+    },
+    {
+     "title": "Fauna Europaea",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fauna_Europaea",
+     "selected": true
+    },
+    {
+     "title": "Augenfleck (Abwehr)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Augenfleck_%28Abwehr%29",
+     "selected": true
+    },
+    {
+     "title": "Griechische Mythologie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Griechische_Mythologie",
+     "selected": true
+    },
+    {
+     "title": "Systematik der Schmetterlinge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Systematik_der_Schmetterlinge",
+     "selected": true
+    },
+    {
+     "title": "Der Raupen wunderbare Verwandelung und sonderbare Blumennahrung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Der_Raupen_wunderbare_Verwandelung_und_sonderbare_Blumennahrung",
+     "selected": true
+    },
+    {
+     "title": "Korsischer Schwalbenschwanz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Korsischer_Schwalbenschwanz",
+     "selected": true
+    },
+    {
+     "title": "Südlicher Schwalbenschwanz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCdlicher_Schwalbenschwanz",
+     "selected": true
+    },
+    {
+     "title": "Stamm (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Stamm_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Sechsfüßer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sechsf%C3%BC%C3%9Fer",
+     "selected": true
+    },
+    {
+     "title": "Holometabole Insekten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Holometabole_Insekten",
+     "selected": true
+    },
+    {
+     "title": "Aberglauben",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aberglauben",
+     "selected": true
+    },
+    {
+     "title": "Chitin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chitin",
+     "selected": true
+    },
+    {
+     "title": "Sklerit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sklerit",
+     "selected": true
+    },
+    {
+     "title": "Segmentierung (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Segmentierung_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Fühler (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/F%C3%BChler_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Facettenauge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Facettenauge",
+     "selected": true
+    },
+    {
+     "title": "Eulenfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eulenfalter",
+     "selected": true
+    },
+    {
+     "title": "Atlasspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Atlasspinner",
+     "selected": true
+    },
+    {
+     "title": "Urmotten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Urmotten",
+     "selected": true
+    },
+    {
+     "title": "Schwärmer (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schw%C3%A4rmer_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Orchideen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Orchideen",
+     "selected": true
+    },
+    {
+     "title": "Ocellus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ocellus",
+     "selected": true
+    },
+    {
+     "title": "Metathorax",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Metathorax",
+     "selected": true
+    },
+    {
+     "title": "Tarsus (Gliederfüßer)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tarsus_%28Gliederf%C3%BC%C3%9Fer%29",
+     "selected": true
+    },
+    {
+     "title": "Bärenspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/B%C3%A4renspinner",
+     "selected": true
+    },
+    {
+     "title": "Schuppe (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schuppe_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Spanner (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Spanner_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Hämolymphe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/H%C3%A4molymphe",
+     "selected": true
+    },
+    {
+     "title": "Trachee (Wirbellose)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trachee_%28Wirbellose%29",
+     "selected": true
+    },
+    {
+     "title": "Achateule",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Achateule",
+     "selected": true
+    },
+    {
+     "title": "Blattwespen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Blattwespen",
+     "selected": true
+    },
+    {
+     "title": "Schneckenspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schneckenspinner",
+     "selected": true
+    },
+    {
+     "title": "Nacktschnecke",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nacktschnecke",
+     "selected": true
+    },
+    {
+     "title": "Ritterfalter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ritterfalter",
+     "selected": true
+    },
+    {
+     "title": "Trägspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tr%C3%A4gspinner",
+     "selected": true
+    },
+    {
+     "title": "Tarnung (Biologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tarnung_%28Biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Aposematismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aposematismus",
+     "selected": true
+    },
+    {
+     "title": "Nadelbaum",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nadelbaum",
+     "selected": true
+    },
+    {
+     "title": "Echte Spinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Echte_Spinner",
+     "selected": true
+    },
+    {
+     "title": "Schlangen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schlangen",
+     "selected": true
+    },
+    {
+     "title": "Taubenschwänzchen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Taubenschw%C3%A4nzchen",
+     "selected": true
+    },
+    {
+     "title": "Admiral (Schmetterling)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Admiral_%28Schmetterling%29",
+     "selected": true
+    },
+    {
+     "title": "Südeuropa",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCdeuropa",
+     "selected": true
+    },
+    {
+     "title": "Nordafrika",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nordafrika",
+     "selected": true
+    },
+    {
+     "title": "Mikropyle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mikropyle",
+     "selected": true
+    },
+    {
+     "title": "Schlehen-Bürstenspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schlehen-B%C3%BCrstenspinner",
+     "selected": true
+    },
+    {
+     "title": "Prozessionsspinner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Prozessionsspinner",
+     "selected": true
+    },
+    {
+     "title": "Fressfeind",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fressfeind",
+     "selected": true
+    },
+    {
+     "title": "Trockenrasen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trockenrasen",
+     "selected": true
+    },
+    {
+     "title": "Landwirtschaft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Landwirtschaft",
+     "selected": true
+    },
+    {
+     "title": "Transgener Mais",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Transgener_Mais",
+     "selected": true
+    },
+    {
+     "title": "Natural History Museum",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Natural_History_Museum",
+     "selected": true
+    },
+    {
+     "title": "Köcherfliegen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6cherfliegen",
+     "selected": true
+    },
+    {
+     "title": "Garn",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Garn",
+     "selected": true
+    },
+    {
+     "title": "Neophyt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Neophyt",
+     "selected": true
+    },
+    {
+     "title": "Johann Wolfgang von Goethe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+     "selected": true
+    },
+    {
+     "title": "Häutung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/H%C3%A4utung",
+     "selected": true
+    },
+    {
+     "title": "Mandibel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mandibel",
+     "selected": true
+    },
+    {
+     "title": "Zoologie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zoologie",
+     "selected": true
+    },
+    {
+     "title": "Hormon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hormon",
+     "selected": true
+    },
+    {
+     "title": "Ei",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ei",
+     "selected": true
+    },
+    {
+     "title": "Rote Liste gefährdeter Arten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rote_Liste_gef%C3%A4hrdeter_Arten",
+     "selected": true
+    },
+    {
+     "title": "Diapause",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Diapause",
+     "selected": true
+    },
+    {
+     "title": "Parasitoid",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Parasitoid",
+     "selected": true
+    },
+    {
+     "title": "Raupenfliegen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Raupenfliegen",
+     "selected": true
+    },
+    {
+     "title": "Trichogrammatidae",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trichogrammatidae",
+     "selected": true
+    },
+    {
+     "title": "Ameisen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ameisen",
+     "selected": true
+    },
+    {
+     "title": "Epitheton",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Epitheton",
+     "selected": true
+    },
+    {
+     "title": "Flügelspannweite",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fl%C3%BCgelspannweite",
+     "selected": true
+    },
+    {
+     "title": "Schmetterling des Jahres",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schmetterling_des_Jahres",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "de:title:schmetterlinge",
+    "de:title:raupe (schmetterling)",
+    "de:title:puppe (insekt)",
+    "de:title:metamorphose (zoologie)",
+    "de:title:monarchfalter",
+    "de:title:schwalbenschwanz (schmetterling)",
+    "de:title:tagpfauenauge",
+    "de:title:seidenspinner",
+    "de:title:insekten",
+    "de:title:carl von linné",
+    "de:title:puppe (schmetterling)",
+    "de:title:systematik (biologie)",
+    "de:title:ordnung (biologie)",
+    "de:title:nomenklatur (biologie)",
+    "de:title:art (biologie)",
+    "de:title:familie (biologie)",
+    "de:title:klasse (biologie)",
+    "de:title:tagfalter",
+    "de:title:imago (zoologie)",
+    "de:title:kokon",
+    "de:title:parasitismus",
+    "de:title:schlupfwespen",
+    "de:title:larve",
+    "de:title:gattung (biologie)",
+    "de:title:zweiflügler",
+    "de:title:käfer",
+    "de:title:mitteleuropa",
+    "de:title:thorax (gliederfüßer)",
+    "de:title:abdomen (gliederfüßer)",
+    "de:title:insektenpheromone",
+    "de:title:edelfalter",
+    "de:title:seide",
+    "de:title:bauchbein",
+    "de:title:nachschieber",
+    "de:title:mimikry",
+    "de:title:mimese",
+    "de:title:rotes ordensband",
+    "de:title:großer schillerfalter",
+    "de:title:aurorafalter",
+    "de:title:wanderfalter",
+    "de:title:kleines nachtpfauenauge",
+    "de:title:erzwespen",
+    "de:title:kleiner fuchs",
+    "de:title:großer fuchs",
+    "de:title:dunkler wiesenknopf-ameisenbläuling",
+    "de:title:iucn",
+    "de:title:hautflügler",
+    "de:title:seidenbau",
+    "de:title:heiko bellmann",
+    "de:title:fauna europaea",
+    "de:title:augenfleck (abwehr)",
+    "de:title:griechische mythologie",
+    "de:title:systematik der schmetterlinge",
+    "de:title:der raupen wunderbare verwandelung und sonderbare blumennahrung",
+    "de:title:korsischer schwalbenschwanz",
+    "de:title:südlicher schwalbenschwanz",
+    "de:title:stamm (biologie)",
+    "de:title:sechsfüßer",
+    "de:title:holometabole insekten",
+    "de:title:aberglauben",
+    "de:title:chitin",
+    "de:title:sklerit",
+    "de:title:segmentierung (biologie)",
+    "de:title:fühler (biologie)",
+    "de:title:facettenauge",
+    "de:title:eulenfalter",
+    "de:title:atlasspinner",
+    "de:title:urmotten",
+    "de:title:schwärmer (schmetterling)",
+    "de:title:orchideen",
+    "de:title:ocellus",
+    "de:title:metathorax",
+    "de:title:tarsus (gliederfüßer)",
+    "de:title:bärenspinner",
+    "de:title:schuppe (schmetterling)",
+    "de:title:spanner (schmetterling)",
+    "de:title:hämolymphe",
+    "de:title:trachee (wirbellose)",
+    "de:title:achateule",
+    "de:title:blattwespen",
+    "de:title:schneckenspinner",
+    "de:title:nacktschnecke",
+    "de:title:ritterfalter",
+    "de:title:trägspinner",
+    "de:title:tarnung (biologie)",
+    "de:title:aposematismus",
+    "de:title:nadelbaum",
+    "de:title:echte spinner",
+    "de:title:schlangen",
+    "de:title:taubenschwänzchen",
+    "de:title:admiral (schmetterling)",
+    "de:title:südeuropa",
+    "de:title:nordafrika",
+    "de:title:mikropyle",
+    "de:title:schlehen-bürstenspinner",
+    "de:title:prozessionsspinner",
+    "de:title:fressfeind",
+    "de:title:trockenrasen",
+    "de:title:landwirtschaft",
+    "de:title:transgener mais",
+    "de:title:natural history museum",
+    "de:title:köcherfliegen",
+    "de:title:garn",
+    "de:title:neophyt",
+    "de:title:johann wolfgang von goethe",
+    "de:title:häutung",
+    "de:title:mandibel",
+    "de:title:zoologie",
+    "de:title:hormon",
+    "de:title:ei",
+    "de:title:rote liste gefährdeter arten",
+    "de:title:diapause",
+    "de:title:parasitoid",
+    "de:title:raupenfliegen",
+    "de:title:trichogrammatidae",
+    "de:title:ameisen",
+    "de:title:epitheton",
+    "de:title:flügelspannweite",
+    "de:title:schmetterling des jahres"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Papilio_machaon_-_Schwalbenschwanz_auf_Gew%C3%B6hnlichem_Natternkopf_-20190629-RM-163802.jpg",
+    "title": "Papilio_machaon_-_Schwalbenschwanz_auf_Gewöhnlichem_Natternkopf_-20190629-RM-163802.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Papilio_machaon_-_Schwalbenschwanz_auf_Gew%C3%B6hnlichem_Natternkopf_-20190629-RM-163802.jpg",
+    "title": "Papilio_machaon_-_Schwalbenschwanz_auf_Gewöhnlichem_Natternkopf_-20190629-RM-163802.jpg"
+   }
+  }
+ ]
+}
