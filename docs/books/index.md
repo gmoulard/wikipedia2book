@@ -26,6 +26,14 @@ Recipes from Wikibooks in French, Wikipedia articles on the dishes and drinks of
 - [Open in Wikipedia2Book](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLa-cuisine-antillaise.json)
 - [Saved book (JSON)](La-cuisine-antillaise.json)
 
+## Les champignons de France
+
+French Wikipedia articles on mushrooms, picking them in France, edible and poisonous species (670 pages). The book cannot be used to identify a mushroom to eat.
+
+- [Generate the PDF](https://wikipedia2book.toolforge.org/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-champignons-de-France.json)
+- [Open in Wikipedia2Book](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-champignons-de-France.json)
+- [Saved book (JSON)](Les-champignons-de-France.json)
+
 "Generate the PDF" reads the JSON file published on the site, so it follows its changes.
 
 The PDF only shows up once it is complete: the browser can look idle for several minutes.

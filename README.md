@@ -47,6 +47,7 @@ Assemble the official PDFs of Wikipedia (and other Wikimedia projects) pages int
 - [web app](https://wikipedia2book.toolforge.org) - exemple  [PDF](https://wikipedia2book.toolforge.org/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fstatic%2FWrecks-of-Saint-Pierre-harbor.json
 ) / [website](https://wikipedia2book.toolforge.org/?json=https://gmoulard.github.io/wikipedia2book/static/Wrecks-of-Saint-Pierre-harbor.json)
 - Book *La cuisine antillaise*: [PDF](https://wikipedia2book.toolforge.org/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLa-cuisine-antillaise.json) / [website](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLa-cuisine-antillaise.json)
+- Book *Les champignons de France*: [PDF](https://wikipedia2book.toolforge.org/api/pdf/from-json?url=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-champignons-de-France.json) / [website](https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2FLes-champignons-de-France.json)
 - [API](https://wikipedia2book.toolforge.org/docs)
 - [Toolforge usage](https://gmoulard.github.io/wikipedia2book/stats.html)
 
