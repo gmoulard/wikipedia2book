@@ -128,6 +128,7 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.25.1  | 2026-12-27 | TMoulard  | Home page: the sentence under the "Use with an AI assistant (MCP)" button is removed; the button stays. |
 
 End of the document
+| 1.27.4  | 2026-12-29 | GMoulard  | Security update of the PDF library (pypdf 7.4.2, CVE-2026-150312). Clickable links of pages resized to the book format are now at the right place. |
 | 1.27.3  | 2026-12-28 | GMoulard  | A connection failure is no longer tried again: the attempts made the generation longer without recovering the pages. |
 | 1.27.2  | 2026-12-28 | GMoulard  | After a connection failure, a document or image given by its address is tried again 5 times, 5 seconds apart. |
 | 1.27.1  | 2026-12-28 | GMoulard  | In the table of contents, a document replaced by an error page is followed by "(generation error)". |
@@ -136,4 +137,3 @@ End of the document
 | 1.26.0  | 2026-12-28 | GMoulard  | Web pages added as documents have a "Related articles" button that suggests the pages of the same site they link to (new endpoint /api/documents/links, also an MCP tool). |
 | 1.25.3  | 2026-12-28 | GMoulard  | Web pages added as documents no longer lose lines of text: CSS grid layouts are turned into plain blocks before rendering. |
 | 1.25.2  | 2026-12-28 | GMoulard  | Statistics page: new "AI assistants (MCP)" section, with the tool calls of the MCP server per day and per month, per tool, and the PDF links opened. The server only writes the name of the called tool in its log, with nothing about the caller or the book (TODO-28dec26-07:59-757). |
-| 1.27.4  | 2026-12-29 | GMoulard  | Security update of the PDF library (pypdf 7.4.2, CVE-2026-150312). Clickable links of pages resized to the book format are now at the right place. |
