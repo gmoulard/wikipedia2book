@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import pymupdf
-from pypdf import PageObject, PdfReader, PdfWriter, Transformation
+from pypdf import PdfReader, PdfWriter, Transformation
 from pypdf.generic import RectangleObject
 from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader
@@ -42,7 +42,7 @@ def generate_pdf(html_document: str) -> bytes:
 FORMAT_TOLERANCE_PT = 1.0
 
 
-def fit_page_to_format(source_page, width_pt: float, height_pt: float) -> PageObject:
+def fit_page_to_format(source_page, width_pt: float, height_pt: float, writer: PdfWriter) -> None:
     # NE PAS déplacer ce test après transfer_rotation_to_content : cet appel réécrit tout le contenu de la page, c'est lui qui coûte cher.
     if (
         source_page.rotation % 360 == 0
@@ -57,8 +57,10 @@ def fit_page_to_format(source_page, width_pt: float, height_pt: float) -> PageOb
         for name in ("/TrimBox", "/BleedBox", "/ArtBox"):
             if name in source_page:
                 del source_page[name]
-        return source_page
-    # NE PAS corriger le DeprecationWarning pypdf de cette ligne : attendu avec pypdf<7 (voir CLAUDE.md).
+        writer.add_page(source_page)
+        return
+    # NE PAS modifier le contenu d'une page non rattachée à un PdfWriter : pypdf 7 le refuse.
+    source_page = PdfWriter().add_page(source_page)
     source_page.transfer_rotation_to_content()
     source_width = float(source_page.mediabox.width)
     source_height = float(source_page.mediabox.height)
@@ -66,9 +68,7 @@ def fit_page_to_format(source_page, width_pt: float, height_pt: float) -> PageOb
     tx = (width_pt - source_width * scale) / 2
     ty = (height_pt - source_height * scale) / 2
     transformation = Transformation().scale(scale, scale).translate(tx, ty)
-    target = PageObject.create_blank_page(width=width_pt, height=height_pt)
-    target.merge_transformed_page(source_page, transformation)
-    return target
+    writer.add_blank_page(width=width_pt, height=height_pt).merge_transformed_page(source_page, transformation)
 
 
 def fit_pdf_to_format(pdf_data: bytes, width_mm: float, height_mm: float) -> bytes:
@@ -76,7 +76,7 @@ def fit_pdf_to_format(pdf_data: bytes, width_mm: float, height_mm: float) -> byt
     reader = PdfReader(BytesIO(pdf_data))
     writer = PdfWriter()
     for page in reader.pages:
-        writer.add_page(fit_page_to_format(page, width_pt, height_pt))
+        fit_page_to_format(page, width_pt, height_pt, writer)
     buffer = BytesIO()
     writer.write(buffer)
     buffer.seek(0)

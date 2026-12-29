@@ -46,7 +46,7 @@ Relance après un plantage (`generatePdf` dans `app.js`, appelé par `exportPdf`
 
 Les boutons « Générer le PDF » (`#topExportButton`, `#exportButton`) ne sont **jamais** désactivés pour cause de sélection vide — seulement pendant une génération en cours (double-soumission). Le cas « rien de sélectionné » est géré par un message dans `exportPdf()`, pas par `disabled`.
 
-`fit_page_to_format` déclenche un `pypdf.DeprecationWarning` sur `transfer_rotation_to_content()` (appelé sur une page pas encore attachée à un writer) : attendu avec `pypdf` 5/6.x, inoffensif, et hors de portée tant que `requirements.txt` épingle `pypdf` en 6.x (versions des dépendances directes figées, `==`) — ne pas « corriger » sans qu'une migration pypdf 7 soit explicitement demandée.
+`fit_page_to_format` écrit la page dans le `PdfWriter` qu'on lui passe : `pypdf` 7 refuse de modifier le contenu d'une page non rattachée à un writer. Les versions des dépendances directes sont figées (`==`) dans `requirements.txt`.
 
 ## Serveur MCP
 
