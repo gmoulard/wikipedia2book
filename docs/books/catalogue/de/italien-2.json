@@ -6,7 +6,7 @@
    "id": "catalogue-de-italien-2",
    "name": "Italien (tome 2/3)",
    "book_title": "Italien (tome 2/3)",
-   "book_subtitle": "Geografie und Reisen : Regionalparks in Italien, Italienischer Wolf, Demografie Italiens, …",
+   "book_subtitle": "Geografie und Reisen : Geschichte von Florenz, Gewerkschaften in Italien, Ghirlandina, …",
    "book_author": "Erstellt von Wikipedia2Book - MCP",
    "introduction": "Italien ist ein Freilichtmuseum und zugleich ein Land der Lebensfreude. Kunst, Geschichte und Küche begegnen sich hier auf Schritt und Tritt.",
    "conclusion": "Kennst du das Land? wo die Citronen blühn\n\nKennst du das Land? wo die Citronen blühn,\nIm dunkeln Laub die Gold-Orangen glühn,\nEin sanfter Wind vom blauen Himmel weht,\nDie Myrthe still und hoch der Lorbeer steht.\nKennst du es wohl?\nDahin! Dahin!\nMögt ich mit dir, o mein Geliebter, ziehn.\n\nKennst du das Haus? auf Säulen ruht sein Dach,\nEs glänzt der Saal, es schimmert das Gemach,\nUnd Marmorbilder stehn und sehn mich an:\nWas hat man dir, du armes Kind, gethan?\nKennst du es wohl?\nDahin! Dahin!\nMögt ich mit dir, o mein Beschützer, ziehn.\n\nKennst du den Berg und seinen Wolkensteg?\nDas Maulthier sucht im Nebel seinen Weg,\nIn Hölen wohnt der Drachen alte Brut,\nEs stürzt der Fels und über ihn die Fluth.\nKennst du ihn wohl?\nDahin! Dahin!\nGeht unser Weg! o Vater, laß uns ziehn!\n\nSource : Wikisource, https://de.wikisource.org/wiki/Kennst_du_das_Land%3F_wo_die_Citronen_bl%C3%BChn",
@@ -14,24 +14,360 @@
    "unassigned_first": true,
    "main_articles": [
     {
-     "title": "Regionalparks in Italien",
+     "title": "Geschichte von Florenz",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Regionalparks_in_Italien",
+     "url": "https://de.wikipedia.org/wiki/Geschichte_von_Florenz",
      "selected": true
     },
     {
-     "title": "Italienischer Wolf",
+     "title": "Gewerkschaften in Italien",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienischer_Wolf",
+     "url": "https://de.wikipedia.org/wiki/Gewerkschaften_in_Italien",
      "selected": true
     },
     {
-     "title": "Demografie Italiens",
+     "title": "Ghirlandina",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Demografie_Italiens",
+     "url": "https://de.wikipedia.org/wiki/Ghirlandina",
+     "selected": true
+    },
+    {
+     "title": "Giacomo Leopardi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giacomo_Leopardi",
+     "selected": true
+    },
+    {
+     "title": "Giacomo Puccini",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giacomo_Puccini",
+     "selected": true
+    },
+    {
+     "title": "Gioachino Rossini",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gioachino_Rossini",
+     "selected": true
+    },
+    {
+     "title": "Giotto di Bondone",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giotto_di_Bondone",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Battista Piazzetta",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giovanni_Battista_Piazzetta",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Battista Tiepolo",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giovanni_Battista_Tiepolo",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Bellini",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giovanni_Bellini",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Boccaccio",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giovanni_Boccaccio",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Pierluigi da Palestrina",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giovanni_Pierluigi_da_Palestrina",
+     "selected": true
+    },
+    {
+     "title": "Giro d’Italia",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giro_d%E2%80%99Italia",
+     "selected": true
+    },
+    {
+     "title": "Giuseppe Garibaldi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giuseppe_Garibaldi",
+     "selected": true
+    },
+    {
+     "title": "Giuseppe Tornatore",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giuseppe_Tornatore",
+     "selected": true
+    },
+    {
+     "title": "Giuseppe Verdi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Giuseppe_Verdi",
+     "selected": true
+    },
+    {
+     "title": "Gladiator",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gladiator",
+     "selected": true
+    },
+    {
+     "title": "Goldbrasse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Goldbrasse",
+     "selected": true
+    },
+    {
+     "title": "Golf von Neapel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Golf_von_Neapel",
+     "selected": true
+    },
+    {
+     "title": "Golf von Tarent",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Golf_von_Tarent",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola (Käse)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gorgonzola_%28K%C3%A4se%29",
+     "selected": true
+    },
+    {
+     "title": "Goten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Goten",
+     "selected": true
+    },
+    {
+     "title": "Gotenkrieg (535–554)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gotenkrieg_%28535%E2%80%93554%29",
+     "selected": true
+    },
+    {
+     "title": "Göttliche Komödie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/G%C3%B6ttliche_Kom%C3%B6die",
+     "selected": true
+    },
+    {
+     "title": "Grenze zwischen Frankreich und Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grenze_zwischen_Frankreich_und_Italien",
+     "selected": true
+    },
+    {
+     "title": "Grenze zwischen Italien und der Schweiz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grenze_zwischen_Italien_und_der_Schweiz",
+     "selected": true
+    },
+    {
+     "title": "Grenze zwischen Italien und Österreich",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grenze_zwischen_Italien_und_%C3%96sterreich",
+     "selected": true
+    },
+    {
+     "title": "Grenze zwischen Italien und Slowenien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grenze_zwischen_Italien_und_Slowenien",
+     "selected": true
+    },
+    {
+     "title": "Greve in Chianti",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Greve_in_Chianti",
+     "selected": true
+    },
+    {
+     "title": "Große Synagoge von Florenz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Synagoge_von_Florenz",
+     "selected": true
+    },
+    {
+     "title": "Großer Preis von Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Preis_von_Italien",
+     "selected": true
+    },
+    {
+     "title": "Großherzogtum Toskana",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fherzogtum_Toskana",
+     "selected": true
+    },
+    {
+     "title": "Guardia di Finanza",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Guardia_di_Finanza",
+     "selected": true
+    },
+    {
+     "title": "Gucci",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gucci",
+     "selected": true
+    },
+    {
+     "title": "Habsburg-Lothringen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Habsburg-Lothringen",
+     "selected": true
+    },
+    {
+     "title": "Häuser in Pompeji",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/H%C3%A4user_in_Pompeji",
+     "selected": true
+    },
+    {
+     "title": "Herculaneum",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Herculaneum",
+     "selected": true
+    },
+    {
+     "title": "Hinduismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hinduismus",
+     "selected": true
+    },
+    {
+     "title": "Historischer Stadtkern",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Historischer_Stadtkern",
+     "selected": true
+    },
+    {
+     "title": "Historisches Zentrum Roms, die extraterritorialen Stätten des Heiligen Stuhls in der Stadt und Sankt Paul vor den Mauern",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Historisches_Zentrum_Roms%2C_die_extraterritorialen_St%C3%A4tten_des_Heiligen_Stuhls_in_der_Stadt_und_Sankt_Paul_vor_den_Mauern",
+     "selected": true
+    },
+    {
+     "title": "Hochrenaissance",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hochrenaissance",
+     "selected": true
+    },
+    {
+     "title": "Hymne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hymne",
+     "selected": true
+    },
+    {
+     "title": "Il barbiere di Siviglia",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Il_barbiere_di_Siviglia",
+     "selected": true
+    },
+    {
+     "title": "Il Gazzettino",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Il_Gazzettino",
+     "selected": true
+    },
+    {
+     "title": "Il Messaggero",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Il_Messaggero",
+     "selected": true
+    },
+    {
+     "title": "Il trovatore",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Il_trovatore",
+     "selected": true
+    },
+    {
+     "title": "Internationale Filmfestspiele von Venedig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Internationale_Filmfestspiele_von_Venedig",
+     "selected": true
+    },
+    {
+     "title": "Ischia (Insel)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ischia_%28Insel%29",
+     "selected": true
+    },
+    {
+     "title": "Islam in Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Islam_in_Italien",
+     "selected": true
+    },
+    {
+     "title": "Istituto Nazionale di Statistica",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Istituto_Nazionale_di_Statistica",
+     "selected": true
+    },
+    {
+     "title": "ITA Airways",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/ITA_Airways",
      "selected": true
     },
     {
@@ -42,66 +378,10 @@
      "selected": true
     },
     {
-     "title": "COVID-19-Pandemie in Italien",
+     "title": "Italiener in der Schweiz",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/COVID-19-Pandemie_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Bildungssystem in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Bildungssystem_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Verfassung der Italienischen Republik",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Verfassung_der_Italienischen_Republik",
-     "selected": true
-    },
-    {
-     "title": "Römisch-katholische Kirche in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/R%C3%B6misch-katholische_Kirche_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Orthodoxe Kirchen in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Orthodoxe_Kirchen_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Baptisten in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Baptisten_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Araber in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Araber_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Italienische Auswanderung",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Auswanderung",
-     "selected": true
-    },
-    {
-     "title": "Italienische Staatsbürgerschaft",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Staatsb%C3%BCrgerschaft",
+     "url": "https://de.wikipedia.org/wiki/Italiener_in_der_Schweiz",
      "selected": true
     },
     {
@@ -112,45 +392,10 @@
      "selected": true
     },
     {
-     "title": "Italiener in der Schweiz",
+     "title": "Italienfeldzug (Erster Koalitionskrieg)",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italiener_in_der_Schweiz",
-     "selected": true
-    },
-    {
-     "title": "Urgeschichte Italiens",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Urgeschichte_Italiens",
-     "selected": true
-    },
-    {
-     "title": "König von Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/K%C3%B6nig_von_Italien",
-     "selected": true
-    },
-    {
-     "title": "Italienische Unabhängigkeitskriege",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Unabh%C3%A4ngigkeitskriege",
-     "selected": true
-    },
-    {
-     "title": "Dritter Italienischer Unabhängigkeitskrieg",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Dritter_Italienischer_Unabh%C3%A4ngigkeitskrieg",
-     "selected": true
-    },
-    {
-     "title": "Italienisch-Ostafrika",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienisch-Ostafrika",
+     "url": "https://de.wikipedia.org/wiki/Italienfeldzug_%28Erster_Koalitionskrieg%29",
      "selected": true
     },
     {
@@ -161,31 +406,10 @@
      "selected": true
     },
     {
-     "title": "Deutsche Besetzung Italiens",
+     "title": "Italienisch-Ostafrika",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Deutsche_Besetzung_Italiens",
-     "selected": true
-    },
-    {
-     "title": "Deutsche Kriegsverbrechen in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Deutsche_Kriegsverbrechen_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Kriegserklärung Italiens an das Deutsche Reich (1943)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kriegserkl%C3%A4rung_Italiens_an_das_Deutsche_Reich_%281943%29",
-     "selected": true
-    },
-    {
-     "title": "Frühjahrsoffensive in Italien 1945",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Fr%C3%BChjahrsoffensive_in_Italien_1945",
+     "url": "https://de.wikipedia.org/wiki/Italienisch-Ostafrika",
      "selected": true
     },
     {
@@ -203,150 +427,10 @@
      "selected": true
     },
     {
-     "title": "Italienisches Wirtschaftswunder",
+     "title": "Italienische Auswanderung",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienisches_Wirtschaftswunder",
-     "selected": true
-    },
-    {
-     "title": "Referendum über Verfassungsreformen in Italien 2016",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Referendum_%C3%BCber_Verfassungsreformen_in_Italien_2016",
-     "selected": true
-    },
-    {
-     "title": "Parlamentswahlen in Italien 2018",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Parlamentswahlen_in_Italien_2018",
-     "selected": true
-    },
-    {
-     "title": "Staatssymbole Italiens",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Staatssymbole_Italiens",
-     "selected": true
-    },
-    {
-     "title": "Politische Parteien in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Politische_Parteien_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Rechtsgeschichte Italiens",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Rechtsgeschichte_Italiens",
-     "selected": true
-    },
-    {
-     "title": "Italienisches Verfassungsgericht",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienisches_Verfassungsgericht",
-     "selected": true
-    },
-    {
-     "title": "Nachrichtendienste Italiens",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Nachrichtendienste_Italiens",
-     "selected": true
-    },
-    {
-     "title": "Italienische EU-Ratspräsidentschaft 2014",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_EU-Ratspr%C3%A4sidentschaft_2014",
-     "selected": true
-    },
-    {
-     "title": "Wirtschaft Italiens",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Wirtschaft_Italiens",
-     "selected": true
-    },
-    {
-     "title": "Drittes Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Drittes_Italien",
-     "selected": true
-    },
-    {
-     "title": "Italienische Mafia",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Mafia",
-     "selected": true
-    },
-    {
-     "title": "Gewerkschaften in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Gewerkschaften_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Italienische Lira",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Lira",
-     "selected": true
-    },
-    {
-     "title": "Geschichte der Eisenbahn in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Geschichte_der_Eisenbahn_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Flughafen Venedig-Tessera",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Flughafen_Venedig-Tessera",
-     "selected": true
-    },
-    {
-     "title": "Italienische Literatur",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Literatur",
-     "selected": true
-    },
-    {
-     "title": "Museen in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Museen_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Italienische populäre Musik",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_popul%C3%A4re_Musik",
-     "selected": true
-    },
-    {
-     "title": "Italienischer Film",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienischer_Film",
-     "selected": true
-    },
-    {
-     "title": "Italienischer Neorealismus",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienischer_Neorealismus",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Auswanderung",
      "selected": true
     },
     {
@@ -357,38 +441,17 @@
      "selected": true
     },
     {
-     "title": "Logical Channel Numbering in Italien",
+     "title": "Italienische Cricket-Nationalmannschaft",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Logical_Channel_Numbering_in_Italien",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Cricket-Nationalmannschaft",
      "selected": true
     },
     {
-     "title": "Special Olympics Italien",
+     "title": "Italienische EU-Ratspräsidentschaft 2014",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Special_Olympics_Italien",
-     "selected": true
-    },
-    {
-     "title": "Olympische Geschichte Italiens",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Olympische_Geschichte_Italiens",
-     "selected": true
-    },
-    {
-     "title": "Fußball in Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball_in_Italien",
-     "selected": true
-    },
-    {
-     "title": "Großer Preis von Italien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Preis_von_Italien",
+     "url": "https://de.wikipedia.org/wiki/Italienische_EU-Ratspr%C3%A4sidentschaft_2014",
      "selected": true
     },
     {
@@ -399,185 +462,136 @@
      "selected": true
     },
     {
-     "title": "Italienische Cricket-Nationalmannschaft",
+     "title": "Italienische Fußballnationalmannschaft",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienische_Cricket-Nationalmannschaft",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Fu%C3%9Fballnationalmannschaft",
      "selected": true
     },
     {
-     "title": "Feiertage in Italien",
+     "title": "Italienische Gemeinden",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Feiertage_in_Italien",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Gemeinden",
      "selected": true
     },
     {
-     "title": "Deutsch-italienische Beziehungen",
+     "title": "Italienische Kolonien",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Deutsch-italienische_Beziehungen",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Kolonien",
      "selected": true
     },
     {
-     "title": "Italienzug",
+     "title": "Italienische Lira",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienzug",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Lira",
      "selected": true
     },
     {
-     "title": "Kommunalwahlen in Italien 2021",
+     "title": "Italienische Literatur",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2021",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Literatur",
      "selected": true
     },
     {
-     "title": "Kommunalwahlen in Italien 2016",
+     "title": "Italienische Mafia",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2016",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Mafia",
      "selected": true
     },
     {
-     "title": "Kommunalwahlen in Italien 2013",
+     "title": "Italienische Metropolitanstädte",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2013",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Metropolitanst%C3%A4dte",
      "selected": true
     },
     {
-     "title": "Kommunalwahlen in Italien 2008",
+     "title": "Italienische populäre Musik",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2008",
+     "url": "https://de.wikipedia.org/wiki/Italienische_popul%C3%A4re_Musik",
      "selected": true
     },
     {
-     "title": "Metropolitanstadt Venedig",
+     "title": "Italienische Provinzen",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Metropolitanstadt_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Provinzen",
      "selected": true
     },
     {
-     "title": "Doge von Venedig",
+     "title": "Italienische Regierung",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Doge_von_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Regierung",
      "selected": true
     },
     {
-     "title": "Flughafen Venedig-Marco Polo",
+     "title": "Italienische Regionen",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Flughafen_Venedig-Marco_Polo",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Regionen",
      "selected": true
     },
     {
-     "title": "Wasserwege in Venedig",
+     "title": "Italienische Reise",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Wasserwege_in_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Reise",
      "selected": true
     },
     {
-     "title": "Kanäle in Venedig",
+     "title": "Italienische Rugby-Union-Nationalmannschaft",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kan%C3%A4le_in_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Rugby-Union-Nationalmannschaft",
      "selected": true
     },
     {
-     "title": "Brücken von Venedig",
+     "title": "Italienische Sozialrepublik",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Br%C3%BCcken_von_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Sozialrepublik",
      "selected": true
     },
     {
-     "title": "Verfassung der Republik Venedig",
+     "title": "Italienische Staatsbürgerschaft",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Verfassung_der_Republik_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Staatsb%C3%BCrgerschaft",
      "selected": true
     },
     {
-     "title": "Wirtschaftsgeschichte der Republik Venedig",
+     "title": "Italienische Streitkräfte",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Wirtschaftsgeschichte_der_Republik_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Streitkr%C3%A4fte",
      "selected": true
     },
     {
-     "title": "Eisenbahnbrücke Venedig",
+     "title": "Italienische Unabhängigkeitskriege",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Eisenbahnbr%C3%BCcke_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienische_Unabh%C3%A4ngigkeitskriege",
      "selected": true
     },
     {
-     "title": "Universität Venedig",
+     "title": "Italienischer Faschismus",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Universit%C3%A4t_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienischer_Faschismus",
      "selected": true
     },
     {
-     "title": "Patriarchat von Venedig",
+     "title": "Italienischer Film",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Patriarchat_von_Venedig",
-     "selected": true
-    },
-    {
-     "title": "Italienisches Außenministerium",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienisches_Au%C3%9Fenministerium",
-     "selected": true
-    },
-    {
-     "title": "Straßenbahn Venedig",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Venedig",
-     "selected": true
-    },
-    {
-     "title": "Staatsarchiv Venedig",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Staatsarchiv_Venedig",
-     "selected": true
-    },
-    {
-     "title": "Deutsches Studienzentrum in Venedig",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Deutsches_Studienzentrum_in_Venedig",
-     "selected": true
-    },
-    {
-     "title": "Archäologisches Nationalmuseum Venedig",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Arch%C3%A4ologisches_Nationalmuseum_Venedig",
-     "selected": true
-    },
-    {
-     "title": "Buchdruck in Venedig",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Buchdruck_in_Venedig",
-     "selected": true
-    },
-    {
-     "title": "FC Venedig",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/FC_Venedig",
+     "url": "https://de.wikipedia.org/wiki/Italienischer_Film",
      "selected": true
     },
     {
@@ -588,108 +602,10 @@
      "selected": true
     },
     {
-     "title": "Überschwemmung in Florenz 1966",
+     "title": "Italienischer Neorealismus",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/%C3%9Cberschwemmung_in_Florenz_1966",
-     "selected": true
-    },
-    {
-     "title": "Flughafen Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Flughafen_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Große Synagoge von Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Synagoge_von_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Geschichte von Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Geschichte_von_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Landschulheim Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Landschulheim_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Universität Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Universit%C3%A4t_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Kunsthistorisches Institut in Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Kunsthistorisches_Institut_in_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Straßenbahn Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Direttissima Florenz–Rom",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Direttissima_Florenz%E2%80%93Rom",
-     "selected": true
-    },
-    {
-     "title": "Florenz-Marathon",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Florenz-Marathon",
-     "selected": true
-    },
-    {
-     "title": "Die Medici – Herrscher von Florenz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Die_Medici_%E2%80%93_Herrscher_von_Florenz",
-     "selected": true
-    },
-    {
-     "title": "Regionalwahl in der Toskana 2025",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Regionalwahl_in_der_Toskana_2025",
-     "selected": true
-    },
-    {
-     "title": "Thüringer Toskana",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Th%C3%BCringer_Toskana",
-     "selected": true
-    },
-    {
-     "title": "Fränkische Toskana",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_Toskana",
-     "selected": true
-    },
-    {
-     "title": "Toskana-Fraktion",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Toskana-Fraktion",
+     "url": "https://de.wikipedia.org/wiki/Italienischer_Neorealismus",
      "selected": true
     },
     {
@@ -700,17 +616,409 @@
      "selected": true
     },
     {
-     "title": "Trüffeljagd in Italien",
+     "title": "Italienischer Wolf",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Tr%C3%BCffeljagd_in_Italien",
+     "url": "https://de.wikipedia.org/wiki/Italienischer_Wolf",
      "selected": true
     },
     {
-     "title": "Häuser in Pompeji",
+     "title": "Italienisches Außenministerium",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/H%C3%A4user_in_Pompeji",
+     "url": "https://de.wikipedia.org/wiki/Italienisches_Au%C3%9Fenministerium",
+     "selected": true
+    },
+    {
+     "title": "Italienisches Parlament",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Italienisches_Parlament",
+     "selected": true
+    },
+    {
+     "title": "Italienisches Verfassungsgericht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Italienisches_Verfassungsgericht",
+     "selected": true
+    },
+    {
+     "title": "Italienisches Wirtschaftswunder",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Italienisches_Wirtschaftswunder",
+     "selected": true
+    },
+    {
+     "title": "Italienzug",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Italienzug",
+     "selected": true
+    },
+    {
+     "title": "Ivrea",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ivrea",
+     "selected": true
+    },
+    {
+     "title": "Jacopo Peri",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacopo_Peri",
+     "selected": true
+    },
+    {
+     "title": "Jacopo Tintoretto",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacopo_Tintoretto",
+     "selected": true
+    },
+    {
+     "title": "Kalabrien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kalabrien",
+     "selected": true
+    },
+    {
+     "title": "Kampanien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kampanien",
+     "selected": true
+    },
+    {
+     "title": "Kanäle in Venedig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kan%C3%A4le_in_Venedig",
+     "selected": true
+    },
+    {
+     "title": "Karneval in Venedig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Karneval_in_Venedig",
+     "selected": true
+    },
+    {
+     "title": "Kartause von Padula",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kartause_von_Padula",
+     "selected": true
+    },
+    {
+     "title": "Kastrat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kastrat",
+     "selected": true
+    },
+    {
+     "title": "Kathedrale von Florenz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Florenz",
+     "selected": true
+    },
+    {
+     "title": "Kathedrale von Modena",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Modena",
+     "selected": true
+    },
+    {
+     "title": "Kiew",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "selected": true
+    },
+    {
+     "title": "Kirchenstaat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kirchenstaat",
+     "selected": true
+    },
+    {
+     "title": "Klassizismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Klassizismus",
+     "selected": true
+    },
+    {
+     "title": "Kolosseum",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kolosseum",
+     "selected": true
+    },
+    {
+     "title": "Komische Oper Berlin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Komische_Oper_Berlin",
+     "selected": true
+    },
+    {
+     "title": "Kommunalwahlen in Italien 2008",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2008",
+     "selected": true
+    },
+    {
+     "title": "Kommunalwahlen in Italien 2013",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2013",
+     "selected": true
+    },
+    {
+     "title": "Kommunalwahlen in Italien 2016",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2016",
+     "selected": true
+    },
+    {
+     "title": "Kommunalwahlen in Italien 2021",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kommunalwahlen_in_Italien_2021",
+     "selected": true
+    },
+    {
+     "title": "König von Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nig_von_Italien",
+     "selected": true
+    },
+    {
+     "title": "Königliche Oper (Stockholm)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigliche_Oper_%28Stockholm%29",
+     "selected": true
+    },
+    {
+     "title": "Königreich Italien (1805–1814)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Italien_%281805%E2%80%931814%29",
+     "selected": true
+    },
+    {
+     "title": "Königreich Italien (1861–1946)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Italien_%281861%E2%80%931946%29",
+     "selected": true
+    },
+    {
+     "title": "Königreich Neapel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Neapel",
+     "selected": true
+    },
+    {
+     "title": "Königreich Sardinien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Sardinien",
+     "selected": true
+    },
+    {
+     "title": "Kriegserklärung Italiens an das Deutsche Reich (1943)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kriegserkl%C3%A4rung_Italiens_an_das_Deutsche_Reich_%281943%29",
+     "selected": true
+    },
+    {
+     "title": "Kunsthistorisches Institut in Florenz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kunsthistorisches_Institut_in_Florenz",
+     "selected": true
+    },
+    {
+     "title": "KZ Auschwitz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Auschwitz",
+     "selected": true
+    },
+    {
+     "title": "La Repubblica",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/La_Repubblica",
+     "selected": true
+    },
+    {
+     "title": "Lagune",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lagune",
+     "selected": true
+    },
+    {
+     "title": "Lagune von Venedig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lagune_von_Venedig",
+     "selected": true
+    },
+    {
+     "title": "Landschulheim Florenz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Landschulheim_Florenz",
+     "selected": true
+    },
+    {
+     "title": "Langhe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Langhe",
+     "selected": true
+    },
+    {
+     "title": "Langobarden",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Langobarden",
+     "selected": true
+    },
+    {
+     "title": "Lateranbasilika",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lateranbasilika",
+     "selected": true
+    },
+    {
+     "title": "Latium",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Latium",
+     "selected": true
+    },
+    {
+     "title": "Lazio Rom",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lazio_Rom",
+     "selected": true
+    },
+    {
+     "title": "Le Strade Nuove",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Le_Strade_Nuove",
+     "selected": true
+    },
+    {
+     "title": "Lega Nord",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lega_Nord",
+     "selected": true
+    },
+    {
+     "title": "Leon Battista Alberti",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leon_Battista_Alberti",
+     "selected": true
+    },
+    {
+     "title": "Leonardo S.p.A.",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leonardo_S.p.A.",
+     "selected": true
+    },
+    {
+     "title": "Libretto",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Libretto",
+     "selected": true
+    },
+    {
+     "title": "Lido di Venezia",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lido_di_Venezia",
+     "selected": true
+    },
+    {
+     "title": "Ligurien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ligurien",
+     "selected": true
+    },
+    {
+     "title": "Liparische Inseln",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Liparische_Inseln",
+     "selected": true
+    },
+    {
+     "title": "Livorno",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Livorno",
+     "selected": true
+    },
+    {
+     "title": "Logical Channel Numbering in Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Logical_Channel_Numbering_in_Italien",
+     "selected": true
+    },
+    {
+     "title": "Lombardei",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lombardei",
+     "selected": true
+    },
+    {
+     "title": "Lucca",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lucca",
+     "selected": true
+    },
+    {
+     "title": "Luigi Nono",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Luigi_Nono",
+     "selected": true
+    },
+    {
+     "title": "Macchina di Santa Rosa",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Macchina_di_Santa_Rosa",
      "selected": true
     },
     {
@@ -721,6 +1029,356 @@
      "selected": true
     },
     {
+     "title": "Mantua",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mantua",
+     "selected": true
+    },
+    {
+     "title": "Marco Tullio Giordana",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marco_Tullio_Giordana",
+     "selected": true
+    },
+    {
+     "title": "Marken",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marken",
+     "selected": true
+    },
+    {
+     "title": "Markusplatz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Markusplatz",
+     "selected": true
+    },
+    {
+     "title": "Mars (Mythologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mars_%28Mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Marsch auf Rom",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marsch_auf_Rom",
+     "selected": true
+    },
+    {
+     "title": "Masaccio",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Masaccio",
+     "selected": true
+    },
+    {
+     "title": "Massa (Toskana)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Massa_%28Toskana%29",
+     "selected": true
+    },
+    {
+     "title": "Matera",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Matera",
+     "selected": true
+    },
+    {
+     "title": "Matteo Renzi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Matteo_Renzi",
+     "selected": true
+    },
+    {
+     "title": "Maurus Servius Honoratus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maurus_Servius_Honoratus",
+     "selected": true
+    },
+    {
+     "title": "Medici-Villen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Medici-Villen",
+     "selected": true
+    },
+    {
+     "title": "Meeresoberflächentemperatur",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Meeresoberfl%C3%A4chentemperatur",
+     "selected": true
+    },
+    {
+     "title": "Metropolitana di Roma",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Metropolitana_di_Roma",
+     "selected": true
+    },
+    {
+     "title": "Metropolitanstadt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Metropolitanstadt",
+     "selected": true
+    },
+    {
+     "title": "Metropolitanstadt Florenz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Metropolitanstadt_Florenz",
+     "selected": true
+    },
+    {
+     "title": "Metropolitanstadt Venedig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Metropolitanstadt_Venedig",
+     "selected": true
+    },
+    {
+     "title": "Michelangelo",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Michelangelo",
+     "selected": true
+    },
+    {
+     "title": "Michelangelo Antonioni",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Michelangelo_Antonioni",
+     "selected": true
+    },
+    {
+     "title": "Mittelitalien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mittelitalien",
+     "selected": true
+    },
+    {
+     "title": "Mittelmeerküche",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mittelmeerk%C3%BCche",
+     "selected": true
+    },
+    {
+     "title": "Molise",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Molise",
+     "selected": true
+    },
+    {
+     "title": "Monatsmitteltemperatur",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Monatsmitteltemperatur",
+     "selected": true
+    },
+    {
+     "title": "Montaione",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Montaione",
+     "selected": true
+    },
+    {
+     "title": "Montalcino",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Montalcino",
+     "selected": true
+    },
+    {
+     "title": "Monte San Giorgio",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Monte_San_Giorgio",
+     "selected": true
+    },
+    {
+     "title": "Montecatini Terme",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Montecatini_Terme",
+     "selected": true
+    },
+    {
+     "title": "Monteriggioni",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Monteriggioni",
+     "selected": true
+    },
+    {
+     "title": "Mortadella",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mortadella",
+     "selected": true
+    },
+    {
+     "title": "Moschee",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Moschee",
+     "selected": true
+    },
+    {
+     "title": "Movimento 5 Stelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Movimento_5_Stelle",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Museen in Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Museen_in_Italien",
+     "selected": true
+    },
+    {
+     "title": "Museo Nazionale Romano",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Museo_Nazionale_Romano",
+     "selected": true
+    },
+    {
+     "title": "Musik in Venedig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Musik_in_Venedig",
+     "selected": true
+    },
+    {
+     "title": "Nachrichtendienste Italiens",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nachrichtendienste_Italiens",
+     "selected": true
+    },
+    {
+     "title": "Napoleon Bonaparte",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Napoleon_Bonaparte",
+     "selected": true
+    },
+    {
+     "title": "Nationalpark Cilento und Vallo di Diano",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nationalpark_Cilento_und_Vallo_di_Diano",
+     "selected": true
+    },
+    {
+     "title": "Nationalparks in Italien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nationalparks_in_Italien",
+     "selected": true
+    },
+    {
+     "title": "Neandertaler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Neandertaler",
+     "selected": true
+    },
+    {
+     "title": "Neapel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Neapel",
+     "selected": true
+    },
+    {
+     "title": "Nero",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nero",
+     "selected": true
+    },
+    {
+     "title": "Niccolò Machiavelli",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+     "selected": true
+    },
+    {
+     "title": "Nino Rota",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nino_Rota",
+     "selected": true
+    },
+    {
+     "title": "Nola (Kampanien)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nola_%28Kampanien%29",
+     "selected": true
+    },
+    {
+     "title": "Novelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Novelle",
+     "selected": true
+    },
+    {
+     "title": "Nuraghe Su Nuraxi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nuraghe_Su_Nuraxi",
+     "selected": true
+    },
+    {
+     "title": "Oberitalien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Oberitalien",
+     "selected": true
+    },
+    {
+     "title": "OECD",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/OECD",
+     "selected": true
+    },
+    {
+     "title": "Offene Stadt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Offene_Stadt",
+     "selected": true
+    },
+    {
      "title": "Öffentliche Thermen in Pompeji",
      "language": "de",
      "site": "wikipedia",
@@ -728,31 +1386,38 @@
      "selected": true
     },
     {
-     "title": "Pompeji Lakshmi",
+     "title": "Olivenöl",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Pompeji_Lakshmi",
+     "url": "https://de.wikipedia.org/wiki/Oliven%C3%B6l",
      "selected": true
     },
     {
-     "title": "Pompeji (Roman)",
+     "title": "Olympiastadion Rom",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Pompeji_%28Roman%29",
+     "url": "https://de.wikipedia.org/wiki/Olympiastadion_Rom",
      "selected": true
     },
     {
-     "title": "Die letzten Tage von Pompeji (1959)",
+     "title": "Olympische Geschichte Italiens",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Die_letzten_Tage_von_Pompeji_%281959%29",
+     "url": "https://de.wikipedia.org/wiki/Olympische_Geschichte_Italiens",
      "selected": true
     },
     {
-     "title": "Andres Oper",
+     "title": "Olympische Sommerspiele 1960",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Andres_Oper",
+     "url": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1960",
+     "selected": true
+    },
+    {
+     "title": "OPER!",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/OPER%21",
      "selected": true
     },
     {
@@ -760,6 +1425,13 @@
      "language": "de",
      "site": "wikipedia",
      "url": "https://de.wikipedia.org/wiki/Oper_am_G%C3%A4nsemarkt",
+     "selected": true
+    },
+    {
+     "title": "Oper Graz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Oper_Graz",
      "selected": true
     },
     {
@@ -777,136 +1449,31 @@
      "selected": true
     },
     {
-     "title": "Oper Graz",
+     "title": "Oratorium",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Oper_Graz",
+     "url": "https://de.wikipedia.org/wiki/Oratorium",
      "selected": true
     },
     {
-     "title": "Pariser Oper",
+     "title": "Orgel",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Pariser_Oper",
+     "url": "https://de.wikipedia.org/wiki/Orgel",
      "selected": true
     },
     {
-     "title": "Königliche Oper (Stockholm)",
+     "title": "Orthodoxe Kirchen",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigliche_Oper_%28Stockholm%29",
+     "url": "https://de.wikipedia.org/wiki/Orthodoxe_Kirchen",
      "selected": true
     },
     {
-     "title": "Komische Oper Berlin",
+     "title": "Orthodoxe Kirchen in Italien",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Komische_Oper_Berlin",
-     "selected": true
-    },
-    {
-     "title": "Semi-Oper",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Semi-Oper",
-     "selected": true
-    },
-    {
-     "title": "Chinesische Oper",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Chinesische_Oper",
-     "selected": true
-    },
-    {
-     "title": "Peking-Oper",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Peking-Oper",
-     "selected": true
-    },
-    {
-     "title": "OPER!",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/OPER%21",
-     "selected": true
-    },
-    {
-     "title": "Republik",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Republik",
-     "selected": true
-    },
-    {
-     "title": "Präsident des Ministerrats",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Pr%C3%A4sident_des_Ministerrats",
-     "selected": true
-    },
-    {
-     "title": "Senato della Repubblica",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Senato_della_Repubblica",
-     "selected": true
-    },
-    {
-     "title": "Vatikanstadt",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Vatikanstadt",
-     "selected": true
-    },
-    {
-     "title": "Klassizismus",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Klassizismus",
-     "selected": true
-    },
-    {
-     "title": "Ancona",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Ancona",
-     "selected": true
-    },
-    {
-     "title": "Livorno",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Livorno",
-     "selected": true
-    },
-    {
-     "title": "Tyrrhenisches Meer",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Tyrrhenisches_Meer",
-     "selected": true
-    },
-    {
-     "title": "Adriatisches Meer",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Adriatisches_Meer",
-     "selected": true
-    },
-    {
-     "title": "Capri",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Capri",
-     "selected": true
-    },
-    {
-     "title": "Elba",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Elba",
+     "url": "https://de.wikipedia.org/wiki/Orthodoxe_Kirchen_in_Italien",
      "selected": true
     },
     {
@@ -917,793 +1484,466 @@
      "selected": true
     },
     {
-     "title": "Dionysios von Halikarnassos",
+     "title": "Ottavio Rinuccini",
      "language": "de",
      "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Dionysios_von_Halikarnassos",
-     "selected": true
-    },
-    {
-     "title": "Antiochos von Syrakus",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Antiochos_von_Syrakus",
-     "selected": true
-    },
-    {
-     "title": "Golf von Tarent",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Golf_von_Tarent",
-     "selected": true
-    },
-    {
-     "title": "Oberitalien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Oberitalien",
-     "selected": true
-    },
-    {
-     "title": "Mittelitalien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Mittelitalien",
-     "selected": true
-    },
-    {
-     "title": "Golf von Neapel",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Golf_von_Neapel",
-     "selected": true
-    },
-    {
-     "title": "Po (Fluss)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Po_%28Fluss%29",
-     "selected": true
-    },
-    {
-     "title": "Etsch",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Etsch",
-     "selected": true
-    },
-    {
-     "title": "Tiber",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Tiber",
-     "selected": true
-    },
-    {
-     "title": "Ischia (Insel)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Ischia_%28Insel%29",
-     "selected": true
-    },
-    {
-     "title": "Toskanischer Archipel",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Toskanischer_Archipel",
-     "selected": true
-    },
-    {
-     "title": "Portici",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Portici",
-     "selected": true
-    },
-    {
-     "title": "Basilikata",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Basilikata",
-     "selected": true
-    },
-    {
-     "title": "Vesuv",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Vesuv",
-     "selected": true
-    },
-    {
-     "title": "Phlegräische Felder",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Phlegr%C3%A4ische_Felder",
-     "selected": true
-    },
-    {
-     "title": "Pinie",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Pinie",
-     "selected": true
-    },
-    {
-     "title": "Suburbanisierung",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Suburbanisierung",
-     "selected": true
-    },
-    {
-     "title": "Trentino",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Trentino",
-     "selected": true
-    },
-    {
-     "title": "Scuola Normale Superiore",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Scuola_Normale_Superiore",
-     "selected": true
-    },
-    {
-     "title": "Universität La Sapienza",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Universit%C3%A4t_La_Sapienza",
-     "selected": true
-    },
-    {
-     "title": "Lateranbasilika",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Lateranbasilika",
-     "selected": true
-    },
-    {
-     "title": "Zeugen Jehovas",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Zeugen_Jehovas",
-     "selected": true
-    },
-    {
-     "title": "Bistum Rom",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Bistum_Rom",
-     "selected": true
-    },
-    {
-     "title": "Völkerrechtssubjekt",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/V%C3%B6lkerrechtssubjekt",
-     "selected": true
-    },
-    {
-     "title": "Hinduismus",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Hinduismus",
-     "selected": true
-    },
-    {
-     "title": "Neandertaler",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Neandertaler",
-     "selected": true
-    },
-    {
-     "title": "Etrurien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Etrurien",
-     "selected": true
-    },
-    {
-     "title": "Sklaverei im Römischen Reich",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Sklaverei_im_R%C3%B6mischen_Reich",
-     "selected": true
-    },
-    {
-     "title": "Markusplatz",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Markusplatz",
-     "selected": true
-    },
-    {
-     "title": "Goten",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Goten",
-     "selected": true
-    },
-    {
-     "title": "Reichsitalien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Reichsitalien",
-     "selected": true
-    },
-    {
-     "title": "Staufer",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Staufer",
-     "selected": true
-    },
-    {
-     "title": "Königreich Neapel",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Neapel",
-     "selected": true
-    },
-    {
-     "title": "Italienfeldzug (Erster Koalitionskrieg)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Italienfeldzug_%28Erster_Koalitionskrieg%29",
-     "selected": true
-    },
-    {
-     "title": "Königreich Sardinien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Sardinien",
-     "selected": true
-    },
-    {
-     "title": "Bersaglieri",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Bersaglieri",
-     "selected": true
-    },
-    {
-     "title": "Benito Mussolini",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Benito_Mussolini",
-     "selected": true
-    },
-    {
-     "title": "Marsch auf Rom",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Marsch_auf_Rom",
-     "selected": true
-    },
-    {
-     "title": "Resistenza",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Resistenza",
-     "selected": true
-    },
-    {
-     "title": "Democrazia Cristiana",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Democrazia_Cristiana",
-     "selected": true
-    },
-    {
-     "title": "Matteo Renzi",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Matteo_Renzi",
-     "selected": true
-    },
-    {
-     "title": "Alcide De Gasperi",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Alcide_De_Gasperi",
-     "selected": true
-    },
-    {
-     "title": "Quirinalspalast",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Quirinalspalast",
-     "selected": true
-    },
-    {
-     "title": "Palazzo Chigi (Rom)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Palazzo_Chigi_%28Rom%29",
-     "selected": true
-    },
-    {
-     "title": "Palazzo Montecitorio",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Palazzo_Montecitorio",
-     "selected": true
-    },
-    {
-     "title": "Palazzo Madama (Rom)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Palazzo_Madama_%28Rom%29",
-     "selected": true
-    },
-    {
-     "title": "Römisches Recht",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/R%C3%B6misches_Recht",
-     "selected": true
-    },
-    {
-     "title": "Carabinieri",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Carabinieri",
-     "selected": true
-    },
-    {
-     "title": "Polizia di Stato",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Polizia_di_Stato",
-     "selected": true
-    },
-    {
-     "title": "Guardia di Finanza",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Guardia_di_Finanza",
-     "selected": true
-    },
-    {
-     "title": "Polizia Municipale",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Polizia_Municipale",
-     "selected": true
-    },
-    {
-     "title": "Autonome Region Sizilien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Autonome_Region_Sizilien",
-     "selected": true
-    },
-    {
-     "title": "Autonome Region Sardinien",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Autonome_Region_Sardinien",
-     "selected": true
-    },
-    {
-     "title": "Aosta",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Aosta",
-     "selected": true
-    },
-    {
-     "title": "Agglomeration",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Agglomeration",
-     "selected": true
-    },
-    {
-     "title": "Piacenza",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Piacenza",
-     "selected": true
-    },
-    {
-     "title": "Syrakus",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Syrakus",
-     "selected": true
-    },
-    {
-     "title": "Apuanische Alpen",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Apuanische_Alpen",
-     "selected": true
-    },
-    {
-     "title": "Eni (Unternehmen)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Eni_%28Unternehmen%29",
-     "selected": true
-    },
-    {
-     "title": "Enel",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Enel",
-     "selected": true
-    },
-    {
-     "title": "Parmesan",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Parmesan",
-     "selected": true
-    },
-    {
-     "title": "Pecorino (Käse)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Pecorino_%28K%C3%A4se%29",
-     "selected": true
-    },
-    {
-     "title": "Zucchini",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Zucchini",
-     "selected": true
-    },
-    {
-     "title": "Leonardo S.p.A.",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Leonardo_S.p.A.",
-     "selected": true
-    },
-    {
-     "title": "Fincantieri",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Fincantieri",
-     "selected": true
-    },
-    {
-     "title": "Gucci",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Gucci",
-     "selected": true
-    },
-    {
-     "title": "Prada",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Prada",
-     "selected": true
-    },
-    {
-     "title": "Unicredit",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Unicredit",
-     "selected": true
-    },
-    {
-     "title": "Calcio storico",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Calcio_storico",
-     "selected": true
-    },
-    {
-     "title": "Arbeitslosenquote",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Arbeitslosenquote",
-     "selected": true
-    },
-    {
-     "title": "Basilicata",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Basilicata",
-     "selected": true
-    },
-    {
-     "title": "Poste Italiane",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Poste_Italiane",
-     "selected": true
-    },
-    {
-     "title": "TIM (Unternehmen)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/TIM_%28Unternehmen%29",
-     "selected": true
-    },
-    {
-     "title": "Cinecittà",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Cinecitt%C3%A0",
-     "selected": true
-    },
-    {
-     "title": "Autostrada A1 (Italien)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Autostrada_A1_%28Italien%29",
-     "selected": true
-    },
-    {
-     "title": "Metropolitana di Roma",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Metropolitana_di_Roma",
-     "selected": true
-    },
-    {
-     "title": "Flughafen Rom-Fiumicino",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Flughafen_Rom-Fiumicino",
-     "selected": true
-    },
-    {
-     "title": "Flughafen Rom-Ciampino",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Flughafen_Rom-Ciampino",
-     "selected": true
-    },
-    {
-     "title": "Regata storica",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Regata_storica",
-     "selected": true
-    },
-    {
-     "title": "Macchina di Santa Rosa",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Macchina_di_Santa_Rosa",
-     "selected": true
-    },
-    {
-     "title": "Varia di Palmi",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Varia_di_Palmi",
-     "selected": true
-    },
-    {
-     "title": "Nola (Kampanien)",
-     "language": "de",
-     "site": "wikipedia",
-     "url": "https://de.wikipedia.org/wiki/Nola_%28Kampanien%29",
+     "url": "https://de.wikipedia.org/wiki/Ottavio_Rinuccini",
      "selected": true
     }
    ],
-   "chapters": [],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Zum Weiterlesen: G – H",
+     "level": 1,
+     "article_keys": [
+      "de:title:geschichte von florenz",
+      "de:title:gewerkschaften in italien",
+      "de:title:ghirlandina",
+      "de:title:giacomo leopardi",
+      "de:title:giacomo puccini",
+      "de:title:gioachino rossini",
+      "de:title:giotto di bondone",
+      "de:title:giovanni battista piazzetta",
+      "de:title:giovanni battista tiepolo",
+      "de:title:giovanni bellini",
+      "de:title:giovanni boccaccio",
+      "de:title:giovanni pierluigi da palestrina",
+      "de:title:giro d’italia",
+      "de:title:giuseppe garibaldi",
+      "de:title:giuseppe tornatore",
+      "de:title:giuseppe verdi",
+      "de:title:gladiator",
+      "de:title:goldbrasse",
+      "de:title:golf von neapel",
+      "de:title:golf von tarent",
+      "de:title:gorgonzola (käse)",
+      "de:title:goten",
+      "de:title:gotenkrieg (535–554)",
+      "de:title:göttliche komödie",
+      "de:title:grenze zwischen frankreich und italien",
+      "de:title:grenze zwischen italien und der schweiz",
+      "de:title:grenze zwischen italien und österreich",
+      "de:title:grenze zwischen italien und slowenien",
+      "de:title:greve in chianti",
+      "de:title:große synagoge von florenz",
+      "de:title:großer preis von italien",
+      "de:title:großherzogtum toskana",
+      "de:title:guardia di finanza",
+      "de:title:gucci",
+      "de:title:habsburg-lothringen",
+      "de:title:häuser in pompeji",
+      "de:title:herculaneum",
+      "de:title:hinduismus",
+      "de:title:historischer stadtkern",
+      "de:title:historisches zentrum roms, die extraterritorialen stätten des heiligen stuhls in der stadt und sankt paul vor den mauern",
+      "de:title:hochrenaissance",
+      "de:title:hymne"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Zum Weiterlesen: I",
+     "level": 1,
+     "article_keys": [
+      "de:title:il barbiere di siviglia",
+      "de:title:il gazzettino",
+      "de:title:il messaggero",
+      "de:title:il trovatore",
+      "de:title:internationale filmfestspiele von venedig",
+      "de:title:ischia (insel)",
+      "de:title:islam in italien",
+      "de:title:istituto nazionale di statistica",
+      "de:title:ita airways",
+      "de:title:italiener",
+      "de:title:italiener in der schweiz",
+      "de:title:italiener in deutschland",
+      "de:title:italienfeldzug (erster koalitionskrieg)",
+      "de:title:italienisch-libyen",
+      "de:title:italienisch-ostafrika",
+      "de:title:italienisch-somaliland",
+      "de:title:italienische ägäis-inseln",
+      "de:title:italienische auswanderung",
+      "de:title:italienische bischofskonferenz",
+      "de:title:italienische cricket-nationalmannschaft",
+      "de:title:italienische eu-ratspräsidentschaft 2014",
+      "de:title:italienische frauen-rugby-union-nationalmannschaft",
+      "de:title:italienische fußballnationalmannschaft",
+      "de:title:italienische gemeinden",
+      "de:title:italienische kolonien",
+      "de:title:italienische lira",
+      "de:title:italienische literatur",
+      "de:title:italienische mafia",
+      "de:title:italienische metropolitanstädte",
+      "de:title:italienische populäre musik",
+      "de:title:italienische provinzen",
+      "de:title:italienische regierung",
+      "de:title:italienische regionen",
+      "de:title:italienische reise",
+      "de:title:italienische rugby-union-nationalmannschaft",
+      "de:title:italienische sozialrepublik",
+      "de:title:italienische staatsbürgerschaft",
+      "de:title:italienische streitkräfte",
+      "de:title:italienische unabhängigkeitskriege",
+      "de:title:italienischer faschismus",
+      "de:title:italienischer film",
+      "de:title:italienischer meister (basketball)",
+      "de:title:italienischer neorealismus",
+      "de:title:italienischer operngesang",
+      "de:title:italienischer wolf",
+      "de:title:italienisches außenministerium",
+      "de:title:italienisches parlament",
+      "de:title:italienisches verfassungsgericht",
+      "de:title:italienisches wirtschaftswunder",
+      "de:title:italienzug",
+      "de:title:ivrea"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Zum Weiterlesen: J – L",
+     "level": 1,
+     "article_keys": [
+      "de:title:jacopo peri",
+      "de:title:jacopo tintoretto",
+      "de:title:kalabrien",
+      "de:title:kampanien",
+      "de:title:kanäle in venedig",
+      "de:title:karneval in venedig",
+      "de:title:kartause von padula",
+      "de:title:kastrat",
+      "de:title:kathedrale von florenz",
+      "de:title:kathedrale von modena",
+      "de:title:kiew",
+      "de:title:kirchenstaat",
+      "de:title:klassizismus",
+      "de:title:kolosseum",
+      "de:title:komische oper berlin",
+      "de:title:kommunalwahlen in italien 2008",
+      "de:title:kommunalwahlen in italien 2013",
+      "de:title:kommunalwahlen in italien 2016",
+      "de:title:kommunalwahlen in italien 2021",
+      "de:title:könig von italien",
+      "de:title:königliche oper (stockholm)",
+      "de:title:königreich italien (1805–1814)",
+      "de:title:königreich italien (1861–1946)",
+      "de:title:königreich neapel",
+      "de:title:königreich sardinien",
+      "de:title:kriegserklärung italiens an das deutsche reich (1943)",
+      "de:title:kunsthistorisches institut in florenz",
+      "de:title:kz auschwitz",
+      "de:title:la repubblica",
+      "de:title:lagune",
+      "de:title:lagune von venedig",
+      "de:title:landschulheim florenz",
+      "de:title:langhe",
+      "de:title:langobarden",
+      "de:title:lateranbasilika",
+      "de:title:latium",
+      "de:title:lazio rom",
+      "de:title:le strade nuove",
+      "de:title:lega nord",
+      "de:title:leon battista alberti",
+      "de:title:leonardo s.p.a.",
+      "de:title:libretto",
+      "de:title:lido di venezia",
+      "de:title:ligurien",
+      "de:title:liparische inseln",
+      "de:title:livorno",
+      "de:title:logical channel numbering in italien",
+      "de:title:lombardei",
+      "de:title:lucca",
+      "de:title:luigi nono"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Zum Weiterlesen: M – O",
+     "level": 1,
+     "article_keys": [
+      "de:title:macchina di santa rosa",
+      "de:title:macellum von pompeji",
+      "de:title:mantua",
+      "de:title:marco tullio giordana",
+      "de:title:marken",
+      "de:title:markusplatz",
+      "de:title:mars (mythologie)",
+      "de:title:marsch auf rom",
+      "de:title:masaccio",
+      "de:title:massa (toskana)",
+      "de:title:matera",
+      "de:title:matteo renzi",
+      "de:title:maurus servius honoratus",
+      "de:title:medici-villen",
+      "de:title:meeresoberflächentemperatur",
+      "de:title:metropolitana di roma",
+      "de:title:metropolitanstadt",
+      "de:title:metropolitanstadt florenz",
+      "de:title:metropolitanstadt venedig",
+      "de:title:michelangelo",
+      "de:title:michelangelo antonioni",
+      "de:title:mittelitalien",
+      "de:title:mittelmeerküche",
+      "de:title:molise",
+      "de:title:monatsmitteltemperatur",
+      "de:title:montaione",
+      "de:title:montalcino",
+      "de:title:monte san giorgio",
+      "de:title:montecatini terme",
+      "de:title:monteriggioni",
+      "de:title:mortadella",
+      "de:title:moschee",
+      "de:title:movimento 5 stelle",
+      "de:title:mozzarella",
+      "de:title:museen in italien",
+      "de:title:museo nazionale romano",
+      "de:title:musik in venedig",
+      "de:title:nachrichtendienste italiens",
+      "de:title:napoleon bonaparte",
+      "de:title:nationalpark cilento und vallo di diano",
+      "de:title:nationalparks in italien",
+      "de:title:neandertaler",
+      "de:title:neapel",
+      "de:title:nero",
+      "de:title:niccolò machiavelli",
+      "de:title:nino rota",
+      "de:title:nola (kampanien)",
+      "de:title:novelle",
+      "de:title:nuraghe su nuraxi",
+      "de:title:oberitalien",
+      "de:title:oecd",
+      "de:title:offene stadt",
+      "de:title:öffentliche thermen in pompeji",
+      "de:title:olivenöl",
+      "de:title:olympiastadion rom",
+      "de:title:olympische geschichte italiens",
+      "de:title:olympische sommerspiele 1960",
+      "de:title:oper!",
+      "de:title:oper am gänsemarkt",
+      "de:title:oper graz",
+      "de:title:oper oslo",
+      "de:title:oper und drama",
+      "de:title:oratorium",
+      "de:title:orgel",
+      "de:title:orthodoxe kirchen",
+      "de:title:orthodoxe kirchen in italien",
+      "de:title:oskische sprache",
+      "de:title:ottavio rinuccini"
+     ]
+    }
+   ],
    "article_order": [
-    "de:title:regionalparks in italien",
-    "de:title:italienischer wolf",
-    "de:title:demografie italiens",
+    "de:title:geschichte von florenz",
+    "de:title:gewerkschaften in italien",
+    "de:title:ghirlandina",
+    "de:title:giacomo leopardi",
+    "de:title:giacomo puccini",
+    "de:title:gioachino rossini",
+    "de:title:giotto di bondone",
+    "de:title:giovanni battista piazzetta",
+    "de:title:giovanni battista tiepolo",
+    "de:title:giovanni bellini",
+    "de:title:giovanni boccaccio",
+    "de:title:giovanni pierluigi da palestrina",
+    "de:title:giro d’italia",
+    "de:title:giuseppe garibaldi",
+    "de:title:giuseppe tornatore",
+    "de:title:giuseppe verdi",
+    "de:title:gladiator",
+    "de:title:goldbrasse",
+    "de:title:golf von neapel",
+    "de:title:golf von tarent",
+    "de:title:gorgonzola (käse)",
+    "de:title:goten",
+    "de:title:gotenkrieg (535–554)",
+    "de:title:göttliche komödie",
+    "de:title:grenze zwischen frankreich und italien",
+    "de:title:grenze zwischen italien und der schweiz",
+    "de:title:grenze zwischen italien und österreich",
+    "de:title:grenze zwischen italien und slowenien",
+    "de:title:greve in chianti",
+    "de:title:große synagoge von florenz",
+    "de:title:großer preis von italien",
+    "de:title:großherzogtum toskana",
+    "de:title:guardia di finanza",
+    "de:title:gucci",
+    "de:title:habsburg-lothringen",
+    "de:title:häuser in pompeji",
+    "de:title:herculaneum",
+    "de:title:hinduismus",
+    "de:title:historischer stadtkern",
+    "de:title:historisches zentrum roms, die extraterritorialen stätten des heiligen stuhls in der stadt und sankt paul vor den mauern",
+    "de:title:hochrenaissance",
+    "de:title:hymne",
+    "de:title:il barbiere di siviglia",
+    "de:title:il gazzettino",
+    "de:title:il messaggero",
+    "de:title:il trovatore",
+    "de:title:internationale filmfestspiele von venedig",
+    "de:title:ischia (insel)",
+    "de:title:islam in italien",
+    "de:title:istituto nazionale di statistica",
+    "de:title:ita airways",
     "de:title:italiener",
-    "de:title:covid-19-pandemie in italien",
-    "de:title:bildungssystem in italien",
-    "de:title:verfassung der italienischen republik",
-    "de:title:römisch-katholische kirche in italien",
-    "de:title:orthodoxe kirchen in italien",
-    "de:title:baptisten in italien",
-    "de:title:araber in italien",
-    "de:title:italienische auswanderung",
-    "de:title:italienische staatsbürgerschaft",
-    "de:title:italiener in deutschland",
     "de:title:italiener in der schweiz",
-    "de:title:urgeschichte italiens",
-    "de:title:könig von italien",
-    "de:title:italienische unabhängigkeitskriege",
-    "de:title:dritter italienischer unabhängigkeitskrieg",
-    "de:title:italienisch-ostafrika",
+    "de:title:italiener in deutschland",
+    "de:title:italienfeldzug (erster koalitionskrieg)",
     "de:title:italienisch-libyen",
-    "de:title:deutsche besetzung italiens",
-    "de:title:deutsche kriegsverbrechen in italien",
-    "de:title:kriegserklärung italiens an das deutsche reich (1943)",
-    "de:title:frühjahrsoffensive in italien 1945",
+    "de:title:italienisch-ostafrika",
     "de:title:italienisch-somaliland",
     "de:title:italienische ägäis-inseln",
-    "de:title:italienisches wirtschaftswunder",
-    "de:title:referendum über verfassungsreformen in italien 2016",
-    "de:title:parlamentswahlen in italien 2018",
-    "de:title:staatssymbole italiens",
-    "de:title:politische parteien in italien",
-    "de:title:rechtsgeschichte italiens",
-    "de:title:italienisches verfassungsgericht",
-    "de:title:nachrichtendienste italiens",
-    "de:title:italienische eu-ratspräsidentschaft 2014",
-    "de:title:wirtschaft italiens",
-    "de:title:drittes italien",
-    "de:title:italienische mafia",
-    "de:title:gewerkschaften in italien",
-    "de:title:italienische lira",
-    "de:title:geschichte der eisenbahn in italien",
-    "de:title:flughafen venedig-tessera",
-    "de:title:italienische literatur",
-    "de:title:museen in italien",
-    "de:title:italienische populäre musik",
-    "de:title:italienischer film",
-    "de:title:italienischer neorealismus",
+    "de:title:italienische auswanderung",
     "de:title:italienische bischofskonferenz",
-    "de:title:logical channel numbering in italien",
-    "de:title:special olympics italien",
-    "de:title:olympische geschichte italiens",
-    "de:title:fußball in italien",
-    "de:title:großer preis von italien",
-    "de:title:italienische frauen-rugby-union-nationalmannschaft",
     "de:title:italienische cricket-nationalmannschaft",
-    "de:title:feiertage in italien",
-    "de:title:deutsch-italienische beziehungen",
-    "de:title:italienzug",
-    "de:title:kommunalwahlen in italien 2021",
-    "de:title:kommunalwahlen in italien 2016",
-    "de:title:kommunalwahlen in italien 2013",
-    "de:title:kommunalwahlen in italien 2008",
-    "de:title:metropolitanstadt venedig",
-    "de:title:doge von venedig",
-    "de:title:flughafen venedig-marco polo",
-    "de:title:wasserwege in venedig",
-    "de:title:kanäle in venedig",
-    "de:title:brücken von venedig",
-    "de:title:verfassung der republik venedig",
-    "de:title:wirtschaftsgeschichte der republik venedig",
-    "de:title:eisenbahnbrücke venedig",
-    "de:title:universität venedig",
-    "de:title:patriarchat von venedig",
-    "de:title:italienisches außenministerium",
-    "de:title:straßenbahn venedig",
-    "de:title:staatsarchiv venedig",
-    "de:title:deutsches studienzentrum in venedig",
-    "de:title:archäologisches nationalmuseum venedig",
-    "de:title:buchdruck in venedig",
-    "de:title:fc venedig",
+    "de:title:italienische eu-ratspräsidentschaft 2014",
+    "de:title:italienische frauen-rugby-union-nationalmannschaft",
+    "de:title:italienische fußballnationalmannschaft",
+    "de:title:italienische gemeinden",
+    "de:title:italienische kolonien",
+    "de:title:italienische lira",
+    "de:title:italienische literatur",
+    "de:title:italienische mafia",
+    "de:title:italienische metropolitanstädte",
+    "de:title:italienische populäre musik",
+    "de:title:italienische provinzen",
+    "de:title:italienische regierung",
+    "de:title:italienische regionen",
+    "de:title:italienische reise",
+    "de:title:italienische rugby-union-nationalmannschaft",
+    "de:title:italienische sozialrepublik",
+    "de:title:italienische staatsbürgerschaft",
+    "de:title:italienische streitkräfte",
+    "de:title:italienische unabhängigkeitskriege",
+    "de:title:italienischer faschismus",
+    "de:title:italienischer film",
     "de:title:italienischer meister (basketball)",
-    "de:title:überschwemmung in florenz 1966",
-    "de:title:flughafen florenz",
-    "de:title:große synagoge von florenz",
-    "de:title:geschichte von florenz",
-    "de:title:landschulheim florenz",
-    "de:title:universität florenz",
-    "de:title:kunsthistorisches institut in florenz",
-    "de:title:straßenbahn florenz",
-    "de:title:direttissima florenz–rom",
-    "de:title:florenz-marathon",
-    "de:title:die medici – herrscher von florenz",
-    "de:title:regionalwahl in der toskana 2025",
-    "de:title:thüringer toskana",
-    "de:title:fränkische toskana",
-    "de:title:toskana-fraktion",
+    "de:title:italienischer neorealismus",
     "de:title:italienischer operngesang",
-    "de:title:trüffeljagd in italien",
-    "de:title:häuser in pompeji",
+    "de:title:italienischer wolf",
+    "de:title:italienisches außenministerium",
+    "de:title:italienisches parlament",
+    "de:title:italienisches verfassungsgericht",
+    "de:title:italienisches wirtschaftswunder",
+    "de:title:italienzug",
+    "de:title:ivrea",
+    "de:title:jacopo peri",
+    "de:title:jacopo tintoretto",
+    "de:title:kalabrien",
+    "de:title:kampanien",
+    "de:title:kanäle in venedig",
+    "de:title:karneval in venedig",
+    "de:title:kartause von padula",
+    "de:title:kastrat",
+    "de:title:kathedrale von florenz",
+    "de:title:kathedrale von modena",
+    "de:title:kiew",
+    "de:title:kirchenstaat",
+    "de:title:klassizismus",
+    "de:title:kolosseum",
+    "de:title:komische oper berlin",
+    "de:title:kommunalwahlen in italien 2008",
+    "de:title:kommunalwahlen in italien 2013",
+    "de:title:kommunalwahlen in italien 2016",
+    "de:title:kommunalwahlen in italien 2021",
+    "de:title:könig von italien",
+    "de:title:königliche oper (stockholm)",
+    "de:title:königreich italien (1805–1814)",
+    "de:title:königreich italien (1861–1946)",
+    "de:title:königreich neapel",
+    "de:title:königreich sardinien",
+    "de:title:kriegserklärung italiens an das deutsche reich (1943)",
+    "de:title:kunsthistorisches institut in florenz",
+    "de:title:kz auschwitz",
+    "de:title:la repubblica",
+    "de:title:lagune",
+    "de:title:lagune von venedig",
+    "de:title:landschulheim florenz",
+    "de:title:langhe",
+    "de:title:langobarden",
+    "de:title:lateranbasilika",
+    "de:title:latium",
+    "de:title:lazio rom",
+    "de:title:le strade nuove",
+    "de:title:lega nord",
+    "de:title:leon battista alberti",
+    "de:title:leonardo s.p.a.",
+    "de:title:libretto",
+    "de:title:lido di venezia",
+    "de:title:ligurien",
+    "de:title:liparische inseln",
+    "de:title:livorno",
+    "de:title:logical channel numbering in italien",
+    "de:title:lombardei",
+    "de:title:lucca",
+    "de:title:luigi nono",
+    "de:title:macchina di santa rosa",
     "de:title:macellum von pompeji",
+    "de:title:mantua",
+    "de:title:marco tullio giordana",
+    "de:title:marken",
+    "de:title:markusplatz",
+    "de:title:mars (mythologie)",
+    "de:title:marsch auf rom",
+    "de:title:masaccio",
+    "de:title:massa (toskana)",
+    "de:title:matera",
+    "de:title:matteo renzi",
+    "de:title:maurus servius honoratus",
+    "de:title:medici-villen",
+    "de:title:meeresoberflächentemperatur",
+    "de:title:metropolitana di roma",
+    "de:title:metropolitanstadt",
+    "de:title:metropolitanstadt florenz",
+    "de:title:metropolitanstadt venedig",
+    "de:title:michelangelo",
+    "de:title:michelangelo antonioni",
+    "de:title:mittelitalien",
+    "de:title:mittelmeerküche",
+    "de:title:molise",
+    "de:title:monatsmitteltemperatur",
+    "de:title:montaione",
+    "de:title:montalcino",
+    "de:title:monte san giorgio",
+    "de:title:montecatini terme",
+    "de:title:monteriggioni",
+    "de:title:mortadella",
+    "de:title:moschee",
+    "de:title:movimento 5 stelle",
+    "de:title:mozzarella",
+    "de:title:museen in italien",
+    "de:title:museo nazionale romano",
+    "de:title:musik in venedig",
+    "de:title:nachrichtendienste italiens",
+    "de:title:napoleon bonaparte",
+    "de:title:nationalpark cilento und vallo di diano",
+    "de:title:nationalparks in italien",
+    "de:title:neandertaler",
+    "de:title:neapel",
+    "de:title:nero",
+    "de:title:niccolò machiavelli",
+    "de:title:nino rota",
+    "de:title:nola (kampanien)",
+    "de:title:novelle",
+    "de:title:nuraghe su nuraxi",
+    "de:title:oberitalien",
+    "de:title:oecd",
+    "de:title:offene stadt",
     "de:title:öffentliche thermen in pompeji",
-    "de:title:pompeji lakshmi",
-    "de:title:pompeji (roman)",
-    "de:title:die letzten tage von pompeji (1959)",
-    "de:title:andres oper",
+    "de:title:olivenöl",
+    "de:title:olympiastadion rom",
+    "de:title:olympische geschichte italiens",
+    "de:title:olympische sommerspiele 1960",
+    "de:title:oper!",
     "de:title:oper am gänsemarkt",
+    "de:title:oper graz",
     "de:title:oper oslo",
     "de:title:oper und drama",
-    "de:title:oper graz",
-    "de:title:pariser oper",
-    "de:title:königliche oper (stockholm)",
-    "de:title:komische oper berlin",
-    "de:title:semi-oper",
-    "de:title:chinesische oper",
-    "de:title:peking-oper",
-    "de:title:oper!",
-    "de:title:republik",
-    "de:title:präsident des ministerrats",
-    "de:title:senato della repubblica",
-    "de:title:vatikanstadt",
-    "de:title:klassizismus",
-    "de:title:ancona",
-    "de:title:livorno",
-    "de:title:tyrrhenisches meer",
-    "de:title:adriatisches meer",
-    "de:title:capri",
-    "de:title:elba",
+    "de:title:oratorium",
+    "de:title:orgel",
+    "de:title:orthodoxe kirchen",
+    "de:title:orthodoxe kirchen in italien",
     "de:title:oskische sprache",
-    "de:title:dionysios von halikarnassos",
-    "de:title:antiochos von syrakus",
-    "de:title:golf von tarent",
-    "de:title:oberitalien",
-    "de:title:mittelitalien",
-    "de:title:golf von neapel",
-    "de:title:po (fluss)",
-    "de:title:etsch",
-    "de:title:tiber",
-    "de:title:ischia (insel)",
-    "de:title:toskanischer archipel",
-    "de:title:portici",
-    "de:title:basilikata",
-    "de:title:vesuv",
-    "de:title:phlegräische felder",
-    "de:title:pinie",
-    "de:title:suburbanisierung",
-    "de:title:trentino",
-    "de:title:scuola normale superiore",
-    "de:title:universität la sapienza",
-    "de:title:lateranbasilika",
-    "de:title:zeugen jehovas",
-    "de:title:bistum rom",
-    "de:title:völkerrechtssubjekt",
-    "de:title:hinduismus",
-    "de:title:neandertaler",
-    "de:title:etrurien",
-    "de:title:sklaverei im römischen reich",
-    "de:title:markusplatz",
-    "de:title:goten",
-    "de:title:reichsitalien",
-    "de:title:staufer",
-    "de:title:königreich neapel",
-    "de:title:italienfeldzug (erster koalitionskrieg)",
-    "de:title:königreich sardinien",
-    "de:title:bersaglieri",
-    "de:title:benito mussolini",
-    "de:title:marsch auf rom",
-    "de:title:resistenza",
-    "de:title:democrazia cristiana",
-    "de:title:matteo renzi",
-    "de:title:alcide de gasperi",
-    "de:title:quirinalspalast",
-    "de:title:palazzo chigi (rom)",
-    "de:title:palazzo montecitorio",
-    "de:title:palazzo madama (rom)",
-    "de:title:römisches recht",
-    "de:title:carabinieri",
-    "de:title:polizia di stato",
-    "de:title:guardia di finanza",
-    "de:title:polizia municipale",
-    "de:title:autonome region sizilien",
-    "de:title:autonome region sardinien",
-    "de:title:aosta",
-    "de:title:agglomeration",
-    "de:title:piacenza",
-    "de:title:syrakus",
-    "de:title:apuanische alpen",
-    "de:title:eni (unternehmen)",
-    "de:title:enel",
-    "de:title:parmesan",
-    "de:title:pecorino (käse)",
-    "de:title:zucchini",
-    "de:title:leonardo s.p.a.",
-    "de:title:fincantieri",
-    "de:title:gucci",
-    "de:title:prada",
-    "de:title:unicredit",
-    "de:title:calcio storico",
-    "de:title:arbeitslosenquote",
-    "de:title:basilicata",
-    "de:title:poste italiane",
-    "de:title:tim (unternehmen)",
-    "de:title:cinecittà",
-    "de:title:autostrada a1 (italien)",
-    "de:title:metropolitana di roma",
-    "de:title:flughafen rom-fiumicino",
-    "de:title:flughafen rom-ciampino",
-    "de:title:regata storica",
-    "de:title:macchina di santa rosa",
-    "de:title:varia di palmi",
-    "de:title:nola (kampanien)"
+    "de:title:ottavio rinuccini"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Matera_boenisch_nov_2005.jpg",

@@ -14,38 +14,10 @@
    "unassigned_first": true,
    "main_articles": [
     {
-     "title": "Apatou",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Apatou",
-     "selected": true
-    },
-    {
-     "title": "Awala-Yalimapo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Awala-Yalimapo",
-     "selected": true
-    },
-    {
-     "title": "Camopi",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Camopi",
-     "selected": true
-    },
-    {
      "title": "Cayenne",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Cayenne",
-     "selected": true
-    },
-    {
-     "title": "Grand-Santi",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Grand-Santi",
      "selected": true
     },
     {
@@ -70,20 +42,6 @@
      "selected": true
     },
     {
-     "title": "Mana (Guyane)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mana_%28Guyane%29",
-     "selected": true
-    },
-    {
-     "title": "Maripasoula",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Maripasoula",
-     "selected": true
-    },
-    {
      "title": "Matoury",
      "language": "fr",
      "site": "wikipedia",
@@ -95,27 +53,6 @@
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Montsin%C3%A9ry-Tonnegrande",
-     "selected": true
-    },
-    {
-     "title": "Ouanary",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Ouanary",
-     "selected": true
-    },
-    {
-     "title": "Papaichton",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Papaichton",
-     "selected": true
-    },
-    {
-     "title": "Régina",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gina",
      "selected": true
     },
     {
@@ -140,10 +77,80 @@
      "selected": true
     },
     {
+     "title": "Sinnamary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sinnamary",
+     "selected": true
+    },
+    {
+     "title": "Camopi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camopi",
+     "selected": true
+    },
+    {
+     "title": "Ouanary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouanary",
+     "selected": true
+    },
+    {
+     "title": "Régina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gina",
+     "selected": true
+    },
+    {
      "title": "Saint-Georges (Guyane)",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Saint-Georges_%28Guyane%29",
+     "selected": true
+    },
+    {
+     "title": "Apatou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apatou",
+     "selected": true
+    },
+    {
+     "title": "Awala-Yalimapo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Awala-Yalimapo",
+     "selected": true
+    },
+    {
+     "title": "Grand-Santi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-Santi",
+     "selected": true
+    },
+    {
+     "title": "Mana (Guyane)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mana_%28Guyane%29",
+     "selected": true
+    },
+    {
+     "title": "Maripasoula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maripasoula",
+     "selected": true
+    },
+    {
+     "title": "Papaichton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papaichton",
      "selected": true
     },
     {
@@ -159,39 +166,76 @@
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sa%C3%BCl_%28Guyane%29",
      "selected": true
-    },
-    {
-     "title": "Sinnamary",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Sinnamary",
-     "selected": true
     }
    ],
-   "chapters": [],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Arrondissement de Cayenne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cayenne",
+      "fr:title:iracoubo",
+      "fr:title:kourou",
+      "fr:title:macouria",
+      "fr:title:matoury",
+      "fr:title:montsinéry-tonnegrande",
+      "fr:title:remire-montjoly",
+      "fr:title:roura",
+      "fr:title:saint-élie",
+      "fr:title:sinnamary"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Arrondissement de Saint-Georges",
+     "level": 1,
+     "article_keys": [
+      "fr:title:camopi",
+      "fr:title:ouanary",
+      "fr:title:régina",
+      "fr:title:saint-georges (guyane)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Arrondissement de Saint-Laurent-du-Maroni",
+     "level": 1,
+     "article_keys": [
+      "fr:title:apatou",
+      "fr:title:awala-yalimapo",
+      "fr:title:grand-santi",
+      "fr:title:mana (guyane)",
+      "fr:title:maripasoula",
+      "fr:title:papaichton",
+      "fr:title:saint-laurent-du-maroni",
+      "fr:title:saül (guyane)"
+     ]
+    }
+   ],
    "article_order": [
-    "fr:title:apatou",
-    "fr:title:awala-yalimapo",
-    "fr:title:camopi",
     "fr:title:cayenne",
-    "fr:title:grand-santi",
     "fr:title:iracoubo",
     "fr:title:kourou",
     "fr:title:macouria",
-    "fr:title:mana (guyane)",
-    "fr:title:maripasoula",
     "fr:title:matoury",
     "fr:title:montsinéry-tonnegrande",
-    "fr:title:ouanary",
-    "fr:title:papaichton",
-    "fr:title:régina",
     "fr:title:remire-montjoly",
     "fr:title:roura",
     "fr:title:saint-élie",
+    "fr:title:sinnamary",
+    "fr:title:camopi",
+    "fr:title:ouanary",
+    "fr:title:régina",
     "fr:title:saint-georges (guyane)",
+    "fr:title:apatou",
+    "fr:title:awala-yalimapo",
+    "fr:title:grand-santi",
+    "fr:title:mana (guyane)",
+    "fr:title:maripasoula",
+    "fr:title:papaichton",
     "fr:title:saint-laurent-du-maroni",
-    "fr:title:saül (guyane)",
-    "fr:title:sinnamary"
+    "fr:title:saül (guyane)"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Cayenne_av_G%C3%A9n%C3%A9ral-de-Gaulle.jpg",

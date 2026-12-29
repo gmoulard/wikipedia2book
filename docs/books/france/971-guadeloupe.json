@@ -14,13 +14,6 @@
    "unassigned_first": true,
    "main_articles": [
     {
-     "title": "Anse-Bertrand",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Anse-Bertrand",
-     "selected": true
-    },
-    {
      "title": "Baie-Mahault",
      "language": "fr",
      "site": "wikipedia",
@@ -56,13 +49,6 @@
      "selected": true
     },
     {
-     "title": "Capesterre-de-Marie-Galante",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Capesterre-de-Marie-Galante",
-     "selected": true
-    },
-    {
      "title": "Deshaies",
      "language": "fr",
      "site": "wikipedia",
@@ -84,52 +70,10 @@
      "selected": true
     },
     {
-     "title": "Grand-Bourg",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Grand-Bourg",
-     "selected": true
-    },
-    {
-     "title": "La Désirade (commune)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/La_D%C3%A9sirade_%28commune%29",
-     "selected": true
-    },
-    {
      "title": "Lamentin (Guadeloupe)",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Lamentin_%28Guadeloupe%29",
-     "selected": true
-    },
-    {
-     "title": "Le Gosier",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Gosier",
-     "selected": true
-    },
-    {
-     "title": "Le Moule",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Moule",
-     "selected": true
-    },
-    {
-     "title": "Les Abymes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Les_Abymes",
-     "selected": true
-    },
-    {
-     "title": "Morne-à-l'Eau",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Morne-%C3%A0-l%27Eau",
      "selected": true
     },
     {
@@ -140,31 +84,10 @@
      "selected": true
     },
     {
-     "title": "Petit-Canal",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Petit-Canal",
-     "selected": true
-    },
-    {
-     "title": "Pointe-à-Pitre",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pointe-%C3%A0-Pitre",
-     "selected": true
-    },
-    {
      "title": "Pointe-Noire (Guadeloupe)",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Pointe-Noire_%28Guadeloupe%29",
-     "selected": true
-    },
-    {
-     "title": "Port-Louis (Guadeloupe)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Port-Louis_%28Guadeloupe%29",
      "selected": true
     },
     {
@@ -175,31 +98,10 @@
      "selected": true
     },
     {
-     "title": "Sainte-Anne (Guadeloupe)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Sainte-Anne_%28Guadeloupe%29",
-     "selected": true
-    },
-    {
      "title": "Sainte-Rose (Guadeloupe)",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Sainte-Rose_%28Guadeloupe%29",
-     "selected": true
-    },
-    {
-     "title": "Saint-François (Guadeloupe)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Saint-Fran%C3%A7ois_%28Guadeloupe%29",
-     "selected": true
-    },
-    {
-     "title": "Saint-Louis (Guadeloupe)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Saint-Louis_%28Guadeloupe%29",
      "selected": true
     },
     {
@@ -236,42 +138,187 @@
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Vieux-Habitants",
      "selected": true
+    },
+    {
+     "title": "Anse-Bertrand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anse-Bertrand",
+     "selected": true
+    },
+    {
+     "title": "Capesterre-de-Marie-Galante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capesterre-de-Marie-Galante",
+     "selected": true
+    },
+    {
+     "title": "Grand-Bourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-Bourg",
+     "selected": true
+    },
+    {
+     "title": "La Désirade (commune)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_D%C3%A9sirade_%28commune%29",
+     "selected": true
+    },
+    {
+     "title": "Le Gosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Gosier",
+     "selected": true
+    },
+    {
+     "title": "Le Moule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Moule",
+     "selected": true
+    },
+    {
+     "title": "Les Abymes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Abymes",
+     "selected": true
+    },
+    {
+     "title": "Morne-à-l'Eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morne-%C3%A0-l%27Eau",
+     "selected": true
+    },
+    {
+     "title": "Petit-Canal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit-Canal",
+     "selected": true
+    },
+    {
+     "title": "Pointe-à-Pitre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pointe-%C3%A0-Pitre",
+     "selected": true
+    },
+    {
+     "title": "Port-Louis (Guadeloupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Port-Louis_%28Guadeloupe%29",
+     "selected": true
+    },
+    {
+     "title": "Sainte-Anne (Guadeloupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sainte-Anne_%28Guadeloupe%29",
+     "selected": true
+    },
+    {
+     "title": "Saint-François (Guadeloupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Fran%C3%A7ois_%28Guadeloupe%29",
+     "selected": true
+    },
+    {
+     "title": "Saint-Louis (Guadeloupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Louis_%28Guadeloupe%29",
+     "selected": true
     }
    ],
-   "chapters": [],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Arrondissement de Basse-Terre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:baie-mahault",
+      "fr:title:baillif",
+      "fr:title:basse-terre",
+      "fr:title:bouillante",
+      "fr:title:capesterre-belle-eau",
+      "fr:title:deshaies",
+      "fr:title:gourbeyre",
+      "fr:title:goyave (guadeloupe)",
+      "fr:title:lamentin (guadeloupe)",
+      "fr:title:petit-bourg",
+      "fr:title:pointe-noire (guadeloupe)",
+      "fr:title:saint-claude (guadeloupe)",
+      "fr:title:sainte-rose (guadeloupe)",
+      "fr:title:terre-de-bas",
+      "fr:title:terre-de-haut",
+      "fr:title:trois-rivières (guadeloupe)",
+      "fr:title:vieux-fort",
+      "fr:title:vieux-habitants"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Arrondissement de Pointe-à-Pitre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:anse-bertrand",
+      "fr:title:capesterre-de-marie-galante",
+      "fr:title:grand-bourg",
+      "fr:title:la désirade (commune)",
+      "fr:title:le gosier",
+      "fr:title:le moule",
+      "fr:title:les abymes",
+      "fr:title:morne-à-l'eau",
+      "fr:title:petit-canal",
+      "fr:title:pointe-à-pitre",
+      "fr:title:port-louis (guadeloupe)",
+      "fr:title:sainte-anne (guadeloupe)",
+      "fr:title:saint-françois (guadeloupe)",
+      "fr:title:saint-louis (guadeloupe)"
+     ]
+    }
+   ],
    "article_order": [
-    "fr:title:anse-bertrand",
     "fr:title:baie-mahault",
     "fr:title:baillif",
     "fr:title:basse-terre",
     "fr:title:bouillante",
     "fr:title:capesterre-belle-eau",
-    "fr:title:capesterre-de-marie-galante",
     "fr:title:deshaies",
     "fr:title:gourbeyre",
     "fr:title:goyave (guadeloupe)",
-    "fr:title:grand-bourg",
-    "fr:title:la désirade (commune)",
     "fr:title:lamentin (guadeloupe)",
-    "fr:title:le gosier",
-    "fr:title:le moule",
-    "fr:title:les abymes",
-    "fr:title:morne-à-l'eau",
     "fr:title:petit-bourg",
-    "fr:title:petit-canal",
-    "fr:title:pointe-à-pitre",
     "fr:title:pointe-noire (guadeloupe)",
-    "fr:title:port-louis (guadeloupe)",
     "fr:title:saint-claude (guadeloupe)",
-    "fr:title:sainte-anne (guadeloupe)",
     "fr:title:sainte-rose (guadeloupe)",
-    "fr:title:saint-françois (guadeloupe)",
-    "fr:title:saint-louis (guadeloupe)",
     "fr:title:terre-de-bas",
     "fr:title:terre-de-haut",
     "fr:title:trois-rivières (guadeloupe)",
     "fr:title:vieux-fort",
-    "fr:title:vieux-habitants"
+    "fr:title:vieux-habitants",
+    "fr:title:anse-bertrand",
+    "fr:title:capesterre-de-marie-galante",
+    "fr:title:grand-bourg",
+    "fr:title:la désirade (commune)",
+    "fr:title:le gosier",
+    "fr:title:le moule",
+    "fr:title:les abymes",
+    "fr:title:morne-à-l'eau",
+    "fr:title:petit-canal",
+    "fr:title:pointe-à-pitre",
+    "fr:title:port-louis (guadeloupe)",
+    "fr:title:sainte-anne (guadeloupe)",
+    "fr:title:saint-françois (guadeloupe)",
+    "fr:title:saint-louis (guadeloupe)"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Monts_Cara%C3%AFbes_depuis_le_Fort_Louis_Delgr%C3%A8s_%C3%A0_Basse-Terre.jpg",

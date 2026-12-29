@@ -6,13 +6,958 @@
    "id": "catalogue-fr-la-litterature-francaise-2",
    "name": "La littérature française (tome 2/3)",
    "book_title": "La littérature française (tome 2/3)",
-   "book_subtitle": "Arts : Littérature géorgienne, Littérature hongkongaise, Littérature indienne, …",
+   "book_subtitle": "Arts : Gustave Courbet, Gustave Doré, Gustave Guiches, …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "introduction": "De Molière à Camus, la littérature française interroge l'homme.",
    "conclusion": "À une passante — Baudelaire\n\nLa rue assourdissante autour de moi hurlait.\nLongue, mince, en grand deuil, douleur majestueuse,\nUne femme passa, d’une main fastueuse\nSoulevant, balançant le feston et l’ourlet ;\n\nAgile et noble, avec sa jambe de statue.\nMoi, je buvais, crispé comme un extravagant,\nDans son œil, ciel livide où germe l’ouragan,\nLa douceur qui fascine et le plaisir qui tue.\n\nUn éclair… puis la nuit ! — Fugitive beauté\nDont le regard m’a fait soudainement renaître,\nNe te verrai-je plus que dans l’éternité ?\nAilleurs, bien loin d’ici ! trop tard ! jamais peut-être !\nCar j’ignore où tu fuis, tu ne sais où je vais,\nÔ toi que j’eusse aimée, ô toi qui le savais !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_%281861%29/%C3%80_une_passante",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
+    {
+     "title": "Gustave Courbet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Courbet",
+     "selected": true
+    },
+    {
+     "title": "Gustave Doré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gustave Guiches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Guiches",
+     "selected": true
+    },
+    {
+     "title": "Gustave Lanson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Lanson",
+     "selected": true
+    },
+    {
+     "title": "Gustave Moreau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Moreau",
+     "selected": true
+    },
+    {
+     "title": "Gustave Planche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Planche",
+     "selected": true
+    },
+    {
+     "title": "Guy de Maupassant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant",
+     "selected": true
+    },
+    {
+     "title": "Harold Pinter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harold_Pinter",
+     "selected": true
+    },
+    {
+     "title": "Hector Berlioz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hector_Berlioz",
+     "selected": true
+    },
+    {
+     "title": "Henri Bergson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Bergson",
+     "selected": true
+    },
+    {
+     "title": "Henri Chapu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Chapu",
+     "selected": true
+    },
+    {
+     "title": "Henri Guillemin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Guillemin",
+     "selected": true
+    },
+    {
+     "title": "Herbert R. Lottman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbert_R._Lottman",
+     "selected": true
+    },
+    {
+     "title": "Hernani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hernani",
+     "selected": true
+    },
+    {
+     "title": "Hippolyte Taine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippolyte_Taine",
+     "selected": true
+    },
+    {
+     "title": "Honoré d'Urfé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honor%C3%A9_d%27Urf%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Honoré Daumier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honor%C3%A9_Daumier",
+     "selected": true
+    },
+    {
+     "title": "Honoré-Gabriel Riqueti de Mirabeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honor%C3%A9-Gabriel_Riqueti_de_Mirabeau",
+     "selected": true
+    },
+    {
+     "title": "Horace Vernet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horace_Vernet",
+     "selected": true
+    },
+    {
+     "title": "Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugo",
+     "selected": true
+    },
+    {
+     "title": "Hugo (cratère)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugo_%28crat%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Humour chez Victor Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humour_chez_Victor_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Index librorum prohibitorum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Index_librorum_prohibitorum",
+     "selected": true
+    },
+    {
+     "title": "Ivan Tourgueniev",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivan_Tourgueniev",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Bénigne Bossuet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-B%C3%A9nigne_Bossuet",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Émile Blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-%C3%89mile_Blanche",
+     "selected": true
+    },
+    {
+     "title": "Jan Václav Hugo Voříšek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jan_V%C3%A1clav_Hugo_Vo%C5%99%C3%AD%C5%A1ek",
+     "selected": true
+    },
+    {
+     "title": "Jargon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jargon",
+     "selected": true
+    },
+    {
+     "title": "Jean Cocteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Cocteau",
+     "selected": true
+    },
+    {
+     "title": "Jean-Jacques Rousseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+     "selected": true
+    },
+    {
+     "title": "Jean Négroni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_N%C3%A9groni",
+     "selected": true
+    },
+    {
+     "title": "Jean Perrin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Perrin",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Richard (critique littéraire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Richard_%28critique_litt%C3%A9raire%29",
+     "selected": true
+    },
+    {
+     "title": "Jean Racine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Racine",
+     "selected": true
+    },
+    {
+     "title": "Jeanne Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Jeanne Weil Proust",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_Weil_Proust",
+     "selected": true
+    },
+    {
+     "title": "Jeunesse d'Émile Zola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeunesse_d%27%C3%89mile_Zola",
+     "selected": true
+    },
+    {
+     "title": "Joris-Karl Huysmans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joris-Karl_Huysmans",
+     "selected": true
+    },
+    {
+     "title": "Joseph Léopold Sigisbert Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_L%C3%A9opold_Sigisbert_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Jules Claretie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Claretie",
+     "selected": true
+    },
+    {
+     "title": "Jules de Goncourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_de_Goncourt",
+     "selected": true
+    },
+    {
+     "title": "Jules-Gustave Besson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules-Gustave_Besson",
+     "selected": true
+    },
+    {
+     "title": "Jules Massenet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Massenet",
+     "selected": true
+    },
+    {
+     "title": "L'Affaire Dreyfus (téléfilm)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Affaire_Dreyfus_%28t%C3%A9l%C3%A9film%29",
+     "selected": true
+    },
+    {
+     "title": "L'Année balzacienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Ann%C3%A9e_balzacienne",
+     "selected": true
+    },
+    {
+     "title": "L'Astrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Astr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "La Comédie humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Com%C3%A9die_humaine",
+     "selected": true
+    },
+    {
+     "title": "La Correspondance de Flaubert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Correspondance_de_Flaubert",
+     "selected": true
+    },
+    {
+     "title": "La Cousine Bette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cousine_Bette",
+     "selected": true
+    },
+    {
+     "title": "La Duchesse de Langeais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Duchesse_de_Langeais",
+     "selected": true
+    },
+    {
+     "title": "La Femme de trente ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Femme_de_trente_ans",
+     "selected": true
+    },
+    {
+     "title": "La Gazette (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Gazette_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "La Mort de Balzac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Mort_de_Balzac",
+     "selected": true
+    },
+    {
+     "title": "La Nouvelle Revue française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Nouvelle_Revue_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "La Recherche de l'absolu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Recherche_de_l%27absolu",
+     "selected": true
+    },
+    {
+     "title": "La Vie d'Émile Zola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Vie_d%27%C3%89mile_Zola",
+     "selected": true
+    },
+    {
+     "title": "Lavis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lavis",
+     "selected": true
+    },
+    {
+     "title": "Le Deuxième Sexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe",
+     "selected": true
+    },
+    {
+     "title": "Le Lys dans la vallée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Lys_dans_la_vall%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Le Marais (quartier parisien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Marais_%28quartier_parisien%29",
+     "selected": true
+    },
+    {
+     "title": "Le Mois Molière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Mois_Moli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Le Molière imaginaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Moli%C3%A8re_imaginaire",
+     "selected": true
+    },
+    {
+     "title": "Le Père Goriot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_P%C3%A8re_Goriot",
+     "selected": true
+    },
+    {
+     "title": "Le Roman de monsieur de Molière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Roman_de_monsieur_de_Moli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Léon Daudet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Daudet",
+     "selected": true
+    },
+    {
+     "title": "Léon Gambetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Gambetta",
+     "selected": true
+    },
+    {
+     "title": "Léopoldine Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9opoldine_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Les Cahiers Albert Camus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Cahiers_Albert_Camus",
+     "selected": true
+    },
+    {
+     "title": "Les Derniers Jours de la vie d'Albert Camus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Derniers_Jours_de_la_vie_d%27Albert_Camus",
+     "selected": true
+    },
+    {
+     "title": "Les Grands Classiques de la littérature en bande dessinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Grands_Classiques_de_la_litt%C3%A9rature_en_bande_dessin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Littérature africaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_africaine",
+     "selected": true
+    },
+    {
+     "title": "Littérature albanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_albanaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature algérienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_alg%C3%A9rienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature alsacienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_alsacienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature américaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_am%C3%A9ricaine",
+     "selected": true
+    },
+    {
+     "title": "Littérature anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_anglaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature argentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_argentine",
+     "selected": true
+    },
+    {
+     "title": "Littérature arménienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_arm%C3%A9nienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature asiatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_asiatique",
+     "selected": true
+    },
+    {
+     "title": "Littérature australienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_australienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature autrichienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_autrichienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature azerbaïdjanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_azerba%C3%AFdjanaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature basque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_basque",
+     "selected": true
+    },
+    {
+     "title": "Littérature béarnaise et gasconne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_b%C3%A9arnaise_et_gasconne",
+     "selected": true
+    },
+    {
+     "title": "Littérature belge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_belge",
+     "selected": true
+    },
+    {
+     "title": "Littérature béninoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_b%C3%A9ninoise",
+     "selected": true
+    },
+    {
+     "title": "Littérature biélorusse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_bi%C3%A9lorusse",
+     "selected": true
+    },
+    {
+     "title": "Littérature birmane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_birmane",
+     "selected": true
+    },
+    {
+     "title": "Littérature bissau-guinéenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_bissau-guin%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Littérature bolivienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_bolivienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature brésilienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_br%C3%A9silienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature bretonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_bretonne",
+     "selected": true
+    },
+    {
+     "title": "Littérature britannique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_britannique",
+     "selected": true
+    },
+    {
+     "title": "Littérature bulgare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_bulgare",
+     "selected": true
+    },
+    {
+     "title": "Littérature burkinabè",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_burkinab%C3%A8",
+     "selected": true
+    },
+    {
+     "title": "Littérature byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Littérature cachoube",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_cachoube",
+     "selected": true
+    },
+    {
+     "title": "Littérature cambodgienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_cambodgienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature camerounaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_camerounaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature canadienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_canadienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature cap-verdienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_cap-verdienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature catalane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_catalane",
+     "selected": true
+    },
+    {
+     "title": "Littérature chilienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_chilienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Littérature chypriote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_chypriote",
+     "selected": true
+    },
+    {
+     "title": "Littérature colombienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_colombienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature congolaise (RDC)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_congolaise_%28RDC%29",
+     "selected": true
+    },
+    {
+     "title": "Littérature coréenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_cor%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Littérature courtoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_courtoise",
+     "selected": true
+    },
+    {
+     "title": "Littérature croate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_croate",
+     "selected": true
+    },
+    {
+     "title": "Littérature cubaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_cubaine",
+     "selected": true
+    },
+    {
+     "title": "Littérature danoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_danoise",
+     "selected": true
+    },
+    {
+     "title": "Littérature de Bosnie-Herzégovine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_de_Bosnie-Herz%C3%A9govine",
+     "selected": true
+    },
+    {
+     "title": "Littérature de langue allemande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_de_langue_allemande",
+     "selected": true
+    },
+    {
+     "title": "Littérature de langue comtoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_de_langue_comtoise",
+     "selected": true
+    },
+    {
+     "title": "Littérature de langue française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_de_langue_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Littérature de terroir française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_de_terroir_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Littérature des Amériques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_des_Am%C3%A9riques",
+     "selected": true
+    },
+    {
+     "title": "Littérature écossaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_%C3%A9cossaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature égyptienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_%C3%A9gyptienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature en francique lorrain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_en_francique_lorrain",
+     "selected": true
+    },
+    {
+     "title": "Littérature engagée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_engag%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Littérature équatoguinéenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_%C3%A9quatoguin%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Littérature équatorienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_%C3%A9quatorienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature espagnole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_espagnole",
+     "selected": true
+    },
+    {
+     "title": "Littérature est-allemande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_est-allemande",
+     "selected": true
+    },
+    {
+     "title": "Littérature estonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_estonienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature éthiopienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_%C3%A9thiopienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature européenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_europ%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Littérature finlandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_finlandaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature flamande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_flamande",
+     "selected": true
+    },
+    {
+     "title": "Littérature française du Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_fran%C3%A7aise_du_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Littérature francique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_francique",
+     "selected": true
+    },
+    {
+     "title": "Littérature gabonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_gabonaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature galloise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_galloise",
+     "selected": true
+    },
     {
      "title": "Littérature géorgienne",
      "language": "fr",
@@ -21,10 +966,73 @@
      "selected": true
     },
     {
+     "title": "Littérature grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_grecque",
+     "selected": true
+    },
+    {
+     "title": "Littérature grecque antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_grecque_antique",
+     "selected": true
+    },
+    {
+     "title": "Littérature grecque contemporaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_grecque_contemporaine",
+     "selected": true
+    },
+    {
+     "title": "Littérature guadeloupéenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_guadeloup%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Littérature guinéenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_guin%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Littérature guyanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_guyanaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature haïtienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_ha%C3%AFtienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature hawaïenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_hawa%C3%AFenne",
+     "selected": true
+    },
+    {
      "title": "Littérature hongkongaise",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_hongkongaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature hongroise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_hongroise",
      "selected": true
     },
     {
@@ -49,10 +1057,17 @@
      "selected": true
     },
     {
-     "title": "Littérature persane",
+     "title": "Littérature irlandaise",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_persane",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_irlandaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature islandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_islandaise",
      "selected": true
     },
     {
@@ -60,6 +1075,20 @@
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_isra%C3%A9lienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_italienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature ivoirienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_ivoirienne",
      "selected": true
     },
     {
@@ -84,6 +1113,13 @@
      "selected": true
     },
     {
+     "title": "Littérature kényane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_k%C3%A9nyane",
+     "selected": true
+    },
+    {
      "title": "Littérature kirghize",
      "language": "fr",
      "site": "wikipedia",
@@ -98,10 +1134,45 @@
      "selected": true
     },
     {
+     "title": "Littérature lettone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_lettone",
+     "selected": true
+    },
+    {
      "title": "Littérature libanaise",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_libanaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature lituanienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_lituanienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature lusophone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_lusophone",
+     "selected": true
+    },
+    {
+     "title": "Littérature luxembourgeoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_luxembourgeoise",
+     "selected": true
+    },
+    {
+     "title": "Littérature macédonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_mac%C3%A9donienne",
      "selected": true
     },
     {
@@ -112,10 +1183,129 @@
      "selected": true
     },
     {
+     "title": "Littérature malgache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_malgache",
+     "selected": true
+    },
+    {
+     "title": "Littérature malienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_malienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature marocaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_marocaine",
+     "selected": true
+    },
+    {
+     "title": "Littérature martiniquaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_martiniquaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature mauricienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_mauricienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature mauritanienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_mauritanienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature mexicaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_mexicaine",
+     "selected": true
+    },
+    {
      "title": "Littérature mongole",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_mongole",
+     "selected": true
+    },
+    {
+     "title": "Littérature monténégrine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_mont%C3%A9n%C3%A9grine",
+     "selected": true
+    },
+    {
+     "title": "Littérature néerlandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_n%C3%A9erlandaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature néo-calédonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_n%C3%A9o-cal%C3%A9donienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature néo-zélandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_n%C3%A9o-z%C3%A9landaise",
+     "selected": true
+    },
+    {
+     "title": "Littérature nigériane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_nig%C3%A9riane",
+     "selected": true
+    },
+    {
+     "title": "Littérature norroise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_norroise",
+     "selected": true
+    },
+    {
+     "title": "Littérature norvégienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_norv%C3%A9gienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature occitane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_occitane",
+     "selected": true
+    },
+    {
+     "title": "Littérature océanienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_oc%C3%A9anienne",
+     "selected": true
+    },
+    {
+     "title": "Littérature orale polynésienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_orale_polyn%C3%A9sienne",
      "selected": true
     },
     {
@@ -140,6 +1330,27 @@
      "selected": true
     },
     {
+     "title": "Littérature paraguayenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_paraguayenne",
+     "selected": true
+    },
+    {
+     "title": "Littérature persane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_persane",
+     "selected": true
+    },
+    {
+     "title": "Littérature péruvienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_p%C3%A9ruvienne",
+     "selected": true
+    },
+    {
      "title": "Littérature philippine",
      "language": "fr",
      "site": "wikipedia",
@@ -147,703 +1358,31 @@
      "selected": true
     },
     {
-     "title": "Littérature singapourienne",
+     "title": "Littérature polonaise",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_singapourienne",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_polonaise",
      "selected": true
     },
     {
-     "title": "Littérature srilankaise",
+     "title": "Littérature provençale",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_srilankaise",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_proven%C3%A7ale",
      "selected": true
     },
     {
-     "title": "Littérature syrienne",
+     "title": "Littérature québécoise",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_syrienne",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_qu%C3%A9b%C3%A9coise",
      "selected": true
     },
     {
-     "title": "Littérature taïwanaise",
+     "title": "Littérature rom",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_ta%C3%AFwanaise",
-     "selected": true
-    },
-    {
-     "title": "Littérature tadjike",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_tadjike",
-     "selected": true
-    },
-    {
-     "title": "Littérature thaïlandaise",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_tha%C3%AFlandaise",
-     "selected": true
-    },
-    {
-     "title": "Littérature turkmène",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_turkm%C3%A8ne",
-     "selected": true
-    },
-    {
-     "title": "Littérature turque",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_turque",
-     "selected": true
-    },
-    {
-     "title": "Littérature vietnamienne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_vietnamienne",
-     "selected": true
-    },
-    {
-     "title": "Littérature océanienne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_oc%C3%A9anienne",
-     "selected": true
-    },
-    {
-     "title": "Littérature australienne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_australienne",
-     "selected": true
-    },
-    {
-     "title": "Littérature hawaïenne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_hawa%C3%AFenne",
-     "selected": true
-    },
-    {
-     "title": "Littérature néo-calédonienne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_n%C3%A9o-cal%C3%A9donienne",
-     "selected": true
-    },
-    {
-     "title": "Littérature néo-zélandaise",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_n%C3%A9o-z%C3%A9landaise",
-     "selected": true
-    },
-    {
-     "title": "Littérature orale polynésienne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_orale_polyn%C3%A9sienne",
-     "selected": true
-    },
-    {
-     "title": "Rue Saint-Honoré",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Saint-Honor%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Troupe de Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Troupe_de_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "François de Molière d'Essertines",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_Moli%C3%A8re_d%27Essertines",
-     "selected": true
-    },
-    {
-     "title": "Mort de Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mort_de_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "Émile Faguet",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Faguet",
-     "selected": true
-    },
-    {
-     "title": "Paternité des œuvres de Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Paternit%C3%A9_des_%C5%93uvres_de_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "Fontaine Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fontaine_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "Rue Molière (Paris)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Moli%C3%A8re_%28Paris%29",
-     "selected": true
-    },
-    {
-     "title": "Molières 2019",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8res_2019",
-     "selected": true
-    },
-    {
-     "title": "Molière, l'opéra urbain",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re%2C_l%27op%C3%A9ra_urbain",
-     "selected": true
-    },
-    {
-     "title": "Le Roman de monsieur de Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Roman_de_monsieur_de_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "Molière, sa vie, son œuvre",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re%2C_sa_vie%2C_son_%C5%93uvre",
-     "selected": true
-    },
-    {
-     "title": "Molière (film, 1978)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re_%28film%2C_1978%29",
-     "selected": true
-    },
-    {
-     "title": "Molière (film, 2007)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re_%28film%2C_2007%29",
-     "selected": true
-    },
-    {
-     "title": "Le Molière imaginaire",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Moli%C3%A8re_imaginaire",
-     "selected": true
-    },
-    {
-     "title": "Marcel Camus",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Marcel_Camus",
-     "selected": true
-    },
-    {
-     "title": "Molière pour rire et pour pleurer",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re_pour_rire_et_pour_pleurer",
-     "selected": true
-    },
-    {
-     "title": "Adaptations des œuvres de Molière au cinéma et à la télévision",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Adaptations_des_%C5%93uvres_de_Moli%C3%A8re_au_cin%C3%A9ma_et_%C3%A0_la_t%C3%A9l%C3%A9vision",
-     "selected": true
-    },
-    {
-     "title": "Émile Chautard",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Chautard",
-     "selected": true
-    },
-    {
-     "title": "Billet de 500 francs Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Billet_de_500_francs_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "(3046) Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%283046%29_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "Molière (cratère)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re_%28crat%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Nuit des Molières",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Nuit_des_Moli%C3%A8res",
-     "selected": true
-    },
-    {
-     "title": "Le Mois Molière",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Mois_Moli%C3%A8re",
-     "selected": true
-    },
-    {
-     "title": "Rue Molière (Nantes)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Moli%C3%A8re_%28Nantes%29",
-     "selected": true
-    },
-    {
-     "title": "Fonds Molière de la Bibliothèque de Toulouse",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fonds_Moli%C3%A8re_de_la_Biblioth%C3%A8que_de_Toulouse",
-     "selected": true
-    },
-    {
-     "title": "Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Hugo",
-     "selected": true
-    },
-    {
-     "title": "Famille Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Famille_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Maison natale de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Maison_natale_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Maison de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Maison_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Avenue Victor-Hugo (Paris)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Avenue_Victor-Hugo_%28Paris%29",
-     "selected": true
-    },
-    {
-     "title": "Joseph Léopold Sigisbert Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Joseph_L%C3%A9opold_Sigisbert_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Abel Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Abel_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Eugène Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Léopoldine Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/L%C3%A9opoldine_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Charles Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Charles_Hugo",
-     "selected": true
-    },
-    {
-     "title": "François-Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Adèle Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Ad%C3%A8le_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Littérature engagée",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_engag%C3%A9e",
-     "selected": true
-    },
-    {
-     "title": "Exil de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Exil_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Funérailles de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fun%C3%A9railles_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Place Victor-Hugo (Besançon)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_%28Besan%C3%A7on%29",
-     "selected": true
-    },
-    {
-     "title": "Victor Fanneau de La Horie",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Fanneau_de_La_Horie",
-     "selected": true
-    },
-    {
-     "title": "Charles-Émile Callande de Champmartin",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Charles-%C3%89mile_Callande_de_Champmartin",
-     "selected": true
-    },
-    {
-     "title": "Victoria (reine)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victoria_%28reine%29",
-     "selected": true
-    },
-    {
-     "title": "Georges Victor-Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Georges_Victor-Hugo",
-     "selected": true
-    },
-    {
-     "title": "Jeanne Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Jeanne_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Victor Hugo (Bonnat)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo_%28Bonnat%29",
-     "selected": true
-    },
-    {
-     "title": "Albert Besnard",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Besnard",
-     "selected": true
-    },
-    {
-     "title": "Victor Masson (1849 - 1917)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Masson_%281849_-_1917%29",
-     "selected": true
-    },
-    {
-     "title": "Émile Bayard (illustrateur)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Bayard_%28illustrateur%29",
-     "selected": true
-    },
-    {
-     "title": "Voyages de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Voyages_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Émile Allix",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Allix",
-     "selected": true
-    },
-    {
-     "title": "Musée Victor-Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Victor-Hugo",
-     "selected": true
-    },
-    {
-     "title": "Place Victor-Hugo (Paris)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_%28Paris%29",
-     "selected": true
-    },
-    {
-     "title": "Fontaine de la place Victor-Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fontaine_de_la_place_Victor-Hugo",
-     "selected": true
-    },
-    {
-     "title": "Colonne Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Colonne_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Souvenir de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Souvenir_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Rue Victor-Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Victor-Hugo",
-     "selected": true
-    },
-    {
-     "title": "Cours Victor-Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Cours_Victor-Hugo",
-     "selected": true
-    },
-    {
-     "title": "Rue Victor-Hugo (Lyon)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Victor-Hugo_%28Lyon%29",
-     "selected": true
-    },
-    {
-     "title": "Place Victor-Hugo (Toulouse)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Place_Victor-Hugo_%28Toulouse%29",
-     "selected": true
-    },
-    {
-     "title": "Rue Victor Hugo (Bruxelles)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Victor_Hugo_%28Bruxelles%29",
-     "selected": true
-    },
-    {
-     "title": "Billet de 5 nouveaux francs Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Billet_de_5_nouveaux_francs_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Pièce de 10 francs Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pi%C3%A8ce_de_10_francs_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "(2106) Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%282106%29_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Hugo (cratère)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Hugo_%28crat%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Victor Hugo, ennemi d'État",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo%2C_ennemi_d%27%C3%89tat",
-     "selected": true
-    },
-    {
-     "title": "Adaptations des œuvres de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Adaptations_des_%C5%93uvres_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Albert Capellani",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Capellani",
-     "selected": true
-    },
-    {
-     "title": "Les Grands Classiques de la littérature en bande dessinée",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Les_Grands_Classiques_de_la_litt%C3%A9rature_en_bande_dessin%C3%A9e",
-     "selected": true
-    },
-    {
-     "title": "Édition de l'œuvre complète de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89dition_de_l%27%C5%93uvre_compl%C3%A8te_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Victor Hugo (Gallo)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo_%28Gallo%29",
-     "selected": true
-    },
-    {
-     "title": "Caricatures de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Caricatures_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Humour chez Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Humour_chez_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Victor Hugo en Russie et en URSS",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo_en_Russie_et_en_URSS",
-     "selected": true
-    },
-    {
-     "title": "Point de vue de Victor Hugo sur la conquête de l'Algérie",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Point_de_vue_de_Victor_Hugo_sur_la_conqu%C3%AAte_de_l%27Alg%C3%A9rie",
-     "selected": true
-    },
-    {
-     "title": "Louis-Joseph Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Louis-Joseph_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Buste de Victor Hugo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Buste_de_Victor_Hugo",
-     "selected": true
-    },
-    {
-     "title": "Émile Augier",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Augier",
-     "selected": true
-    },
-    {
-     "title": "Victor Cherbuliez",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Cherbuliez",
-     "selected": true
-    },
-    {
-     "title": "Émile Ollivier (homme politique)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Ollivier_%28homme_politique%29",
-     "selected": true
-    },
-    {
-     "title": "Victorien Sardou",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victorien_Sardou",
-     "selected": true
-    },
-    {
-     "title": "Victor Duruy",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Duruy",
-     "selected": true
-    },
-    {
-     "title": "Jan Václav Hugo Voříšek",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Jan_V%C3%A1clav_Hugo_Vo%C5%99%C3%AD%C5%A1ek",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_rom",
      "selected": true
     },
     {
@@ -854,824 +1393,507 @@
      "selected": true
     },
     {
-     "title": "Bernard-François Balzac",
+     "title": "Littérature roumaine",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Bernard-Fran%C3%A7ois_Balzac",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_roumaine",
      "selected": true
     },
     {
-     "title": "Rue Balzac",
+     "title": "Littérature russe",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Rue_Balzac",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_russe",
      "selected": true
     },
     {
-     "title": "Films basés sur l'œuvre d'Honoré de Balzac",
+     "title": "Littérature rwandaise",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Films_bas%C3%A9s_sur_l%27%C5%93uvre_d%27Honor%C3%A9_de_Balzac",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_rwandaise",
      "selected": true
     },
     {
-     "title": "Œuvres de jeunesse de Balzac",
+     "title": "Littérature santoméenne",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C5%92uvres_de_jeunesse_de_Balzac",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_santom%C3%A9enne",
      "selected": true
     },
     {
-     "title": "Émile de Girardin",
+     "title": "Littérature sénégalaise",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_de_Girardin",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_s%C3%A9n%C3%A9galaise",
      "selected": true
     },
     {
-     "title": "Gustave Doré",
+     "title": "Littérature serbe",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Gustave_Dor%C3%A9",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_serbe",
      "selected": true
     },
     {
-     "title": "Maison de Balzac",
+     "title": "Littérature singapourienne",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Maison_de_Balzac",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_singapourienne",
      "selected": true
     },
     {
-     "title": "Albert Savarus",
+     "title": "Littérature slovaque",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Savarus",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_slovaque",
      "selected": true
     },
     {
-     "title": "Balzac au théâtre",
+     "title": "Littérature slovène",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Balzac_au_th%C3%A9%C3%A2tre",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_slov%C3%A8ne",
      "selected": true
     },
     {
-     "title": "Buste de Balzac (Alexandre Falguière)",
+     "title": "Littérature somalienne",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Buste_de_Balzac_%28Alexandre_Falgui%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Albert Dupuis",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Dupuis",
-     "selected": true
-    },
-    {
-     "title": "(18430) Balzac",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%2818430%29_Balzac",
-     "selected": true
-    },
-    {
-     "title": "Balzac (cratère)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Balzac_%28crat%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Balzac et la Petite Tailleuse chinoise",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Balzac_et_la_Petite_Tailleuse_chinoise",
-     "selected": true
-    },
-    {
-     "title": "Cité scolaire internationale Honoré-de-Balzac",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_scolaire_internationale_Honor%C3%A9-de-Balzac",
-     "selected": true
-    },
-    {
-     "title": "Généalogie d'Honoré de Balzac",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9alogie_d%27Honor%C3%A9_de_Balzac",
-     "selected": true
-    },
-    {
-     "title": "Catherine Henriette de Balzac d'Entragues",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Catherine_Henriette_de_Balzac_d%27Entragues",
-     "selected": true
-    },
-    {
-     "title": "Marcel Bouteron",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Marcel_Bouteron",
-     "selected": true
-    },
-    {
-     "title": "Albert Béguin",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_B%C3%A9guin",
-     "selected": true
-    },
-    {
-     "title": "Albert Skira",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Skira",
-     "selected": true
-    },
-    {
-     "title": "La Mort de Balzac",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/La_Mort_de_Balzac",
-     "selected": true
-    },
-    {
-     "title": "Albert Savarus (téléfilm, 1993)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Savarus_%28t%C3%A9l%C3%A9film%2C_1993%29",
-     "selected": true
-    },
-    {
-     "title": "Un grand amour de Balzac",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Un_grand_amour_de_Balzac",
-     "selected": true
-    },
-    {
-     "title": "Balzac (téléfilm, 1999)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Balzac_%28t%C3%A9l%C3%A9film%2C_1999%29",
-     "selected": true
-    },
-    {
-     "title": "Achille Cléophas Flaubert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Achille_Cl%C3%A9ophas_Flaubert",
-     "selected": true
-    },
-    {
-     "title": "La Correspondance de Flaubert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/La_Correspondance_de_Flaubert",
-     "selected": true
-    },
-    {
-     "title": "Correspondance de Flaubert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Correspondance_de_Flaubert",
-     "selected": true
-    },
-    {
-     "title": "Albert Thibaudet",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Thibaudet",
-     "selected": true
-    },
-    {
-     "title": "Musée Flaubert et d'histoire de la médecine",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Flaubert_et_d%27histoire_de_la_m%C3%A9decine",
-     "selected": true
-    },
-    {
-     "title": "(11379) Flaubert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%2811379%29_Flaubert",
-     "selected": true
-    },
-    {
-     "title": "Flaubert (cratère)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Flaubert_%28crat%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Victor Brombert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Brombert",
-     "selected": true
-    },
-    {
-     "title": "Pavillon Flaubert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pavillon_Flaubert",
-     "selected": true
-    },
-    {
-     "title": "Pont Gustave-Flaubert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pont_Gustave-Flaubert",
-     "selected": true
-    },
-    {
-     "title": "François Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Zola",
-     "selected": true
-    },
-    {
-     "title": "Alexandrine Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Alexandrine_Zola",
-     "selected": true
-    },
-    {
-     "title": "Émile Zola dans l'affaire Dreyfus",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Zola_dans_l%27affaire_Dreyfus",
-     "selected": true
-    },
-    {
-     "title": "Jeunesse d'Émile Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Jeunesse_d%27%C3%89mile_Zola",
-     "selected": true
-    },
-    {
-     "title": "Barrage Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Barrage_Zola",
-     "selected": true
-    },
-    {
-     "title": "Maison d'Émile Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Maison_d%27%C3%89mile_Zola",
-     "selected": true
-    },
-    {
-     "title": "Mort d'Émile Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mort_d%27%C3%89mile_Zola",
-     "selected": true
-    },
-    {
-     "title": "Gustave Courbet",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Gustave_Courbet",
-     "selected": true
-    },
-    {
-     "title": "Émile Deschanel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Deschanel",
-     "selected": true
-    },
-    {
-     "title": "Portrait d'Émile Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Portrait_d%27%C3%89mile_Zola",
-     "selected": true
-    },
-    {
-     "title": "Gustave Guiches",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Gustave_Guiches",
-     "selected": true
-    },
-    {
-     "title": "La Vie d'Émile Zola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/La_Vie_d%27%C3%89mile_Zola",
-     "selected": true
-    },
-    {
-     "title": "Victor Sjöström",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Sj%C3%B6str%C3%B6m",
-     "selected": true
-    },
-    {
-     "title": "Émile Zola (film)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Zola_%28film%29",
-     "selected": true
-    },
-    {
-     "title": "Marcel Pagnol",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Marcel_Pagnol",
-     "selected": true
-    },
-    {
-     "title": "(8096) Émilezola",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%288096%29_%C3%89milezola",
-     "selected": true
-    },
-    {
-     "title": "Albert Laborde",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Laborde",
-     "selected": true
-    },
-    {
-     "title": "Émile Zola ou la Conscience humaine",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Zola_ou_la_Conscience_humaine",
-     "selected": true
-    },
-    {
-     "title": "Adrien Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Adrien_Proust",
-     "selected": true
-    },
-    {
-     "title": "Jeanne Weil Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Jeanne_Weil_Proust",
-     "selected": true
-    },
-    {
-     "title": "Robert Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Robert_Proust",
-     "selected": true
-    },
-    {
-     "title": "Victor Cucheval-Clarigny",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victor_Cucheval-Clarigny",
-     "selected": true
-    },
-    {
-     "title": "Albert Sorel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Sorel",
-     "selected": true
-    },
-    {
-     "title": "Albertine disparue",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albertine_disparue",
-     "selected": true
-    },
-    {
-     "title": "Musée Marcel Proust - Maison de tante Léonie",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Marcel_Proust_-_Maison_de_tante_L%C3%A9onie",
-     "selected": true
-    },
-    {
-     "title": "Faubourg Saint-Honoré",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Faubourg_Saint-Honor%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Gustave Caillebotte",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Gustave_Caillebotte",
-     "selected": true
-    },
-    {
-     "title": "Jacques-Émile Blanche",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Jacques-%C3%89mile_Blanche",
-     "selected": true
-    },
-    {
-     "title": "Portrait de Marcel Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Portrait_de_Marcel_Proust",
-     "selected": true
-    },
-    {
-     "title": "Questionnaire de Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Questionnaire_de_Proust",
-     "selected": true
-    },
-    {
-     "title": "Avenue Marcel-Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Avenue_Marcel-Proust",
-     "selected": true
-    },
-    {
-     "title": "Allée Marcel-Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/All%C3%A9e_Marcel-Proust",
-     "selected": true
-    },
-    {
-     "title": "Prix Marcel-Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Prix_Marcel-Proust",
-     "selected": true
-    },
-    {
-     "title": "Souvenir de Marcel Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Souvenir_de_Marcel_Proust",
-     "selected": true
-    },
-    {
-     "title": "Proust (cratère)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Proust_%28crat%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Marcel Arland",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Marcel_Arland",
-     "selected": true
-    },
-    {
-     "title": "Dictionnaire égoïste de la littérature française",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Dictionnaire_%C3%A9go%C3%AFste_de_la_litt%C3%A9rature_fran%C3%A7aise",
-     "selected": true
-    },
-    {
-     "title": "Bibliographie sur Marcel Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Bibliographie_sur_Marcel_Proust",
-     "selected": true
-    },
-    {
-     "title": "Proust, l'art et la douleur",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Proust%2C_l%27art_et_la_douleur",
-     "selected": true
-    },
-    {
-     "title": "Entourage de Marcel Proust",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Entourage_de_Marcel_Proust",
-     "selected": true
-    },
-    {
-     "title": "Albertine Simonet",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albertine_Simonet",
-     "selected": true
-    },
-    {
-     "title": "Albert Bloch",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Bloch",
-     "selected": true
-    },
-    {
-     "title": "Gustave Moreau",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Gustave_Moreau",
-     "selected": true
-    },
-    {
-     "title": "Jules-Gustave Besson",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Jules-Gustave_Besson",
-     "selected": true
-    },
-    {
-     "title": "Émile Delobre",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Delobre",
-     "selected": true
-    },
-    {
-     "title": "Albert Huyot",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Huyot",
-     "selected": true
-    },
-    {
-     "title": "Pierre Marcel-Béronneau",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pierre_Marcel-B%C3%A9ronneau",
-     "selected": true
-    },
-    {
-     "title": "Albert Marquet",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Albert_Marquet",
-     "selected": true
-    },
-    {
-     "title": "Musée Gustave-Moreau",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Gustave-Moreau",
-     "selected": true
-    },
-    {
-     "title": "Victoria and Albert Museum",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Victoria_and_Albert_Museum",
-     "selected": true
-    },
-    {
-     "title": "Portrait de Gustave Moreau",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Portrait_de_Gustave_Moreau",
-     "selected": true
-    },
-    {
-     "title": "Philosophie d'Albert Camus",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Philosophie_d%27Albert_Camus",
-     "selected": true
-    },
-    {
-     "title": "Correspondance Albert Camus, Jean Grenier",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Correspondance_Albert_Camus%2C_Jean_Grenier",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_somalienne",
      "selected": true
     }
    ],
-   "chapters": [],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Pour aller plus loin : G – J",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gustave courbet",
+      "fr:title:gustave doré",
+      "fr:title:gustave guiches",
+      "fr:title:gustave lanson",
+      "fr:title:gustave moreau",
+      "fr:title:gustave planche",
+      "fr:title:guy de maupassant",
+      "fr:title:harold pinter",
+      "fr:title:hector berlioz",
+      "fr:title:henri bergson",
+      "fr:title:henri chapu",
+      "fr:title:henri guillemin",
+      "fr:title:herbert r. lottman",
+      "fr:title:hernani",
+      "fr:title:hippolyte taine",
+      "fr:title:honoré d'urfé",
+      "fr:title:honoré daumier",
+      "fr:title:honoré-gabriel riqueti de mirabeau",
+      "fr:title:horace vernet",
+      "fr:title:hugo",
+      "fr:title:hugo (cratère)",
+      "fr:title:humour chez victor hugo",
+      "fr:title:index librorum prohibitorum",
+      "fr:title:ivan tourgueniev",
+      "fr:title:jacques-bénigne bossuet",
+      "fr:title:jacques-émile blanche",
+      "fr:title:jan václav hugo voříšek",
+      "fr:title:jargon",
+      "fr:title:jean cocteau",
+      "fr:title:jean-jacques rousseau",
+      "fr:title:jean négroni",
+      "fr:title:jean perrin",
+      "fr:title:jean-pierre richard (critique littéraire)",
+      "fr:title:jean racine",
+      "fr:title:jeanne hugo",
+      "fr:title:jeanne weil proust",
+      "fr:title:jeunesse d'émile zola",
+      "fr:title:joris-karl huysmans",
+      "fr:title:joseph léopold sigisbert hugo",
+      "fr:title:jules claretie",
+      "fr:title:jules de goncourt",
+      "fr:title:jules-gustave besson",
+      "fr:title:jules massenet"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Pour aller plus loin : L",
+     "level": 1,
+     "article_keys": [
+      "fr:title:l'affaire dreyfus (téléfilm)",
+      "fr:title:l'année balzacienne",
+      "fr:title:l'astrée",
+      "fr:title:la comédie humaine",
+      "fr:title:la correspondance de flaubert",
+      "fr:title:la cousine bette",
+      "fr:title:la duchesse de langeais",
+      "fr:title:la femme de trente ans",
+      "fr:title:la gazette (france)",
+      "fr:title:la mort de balzac",
+      "fr:title:la nouvelle revue française",
+      "fr:title:la recherche de l'absolu",
+      "fr:title:la vie d'émile zola",
+      "fr:title:lavis",
+      "fr:title:le deuxième sexe",
+      "fr:title:le lys dans la vallée",
+      "fr:title:le marais (quartier parisien)",
+      "fr:title:le mois molière",
+      "fr:title:le molière imaginaire",
+      "fr:title:le père goriot",
+      "fr:title:le roman de monsieur de molière",
+      "fr:title:léon daudet",
+      "fr:title:léon gambetta",
+      "fr:title:léopoldine hugo",
+      "fr:title:les cahiers albert camus",
+      "fr:title:les derniers jours de la vie d'albert camus",
+      "fr:title:les grands classiques de la littérature en bande dessinée",
+      "fr:title:littérature africaine",
+      "fr:title:littérature albanaise",
+      "fr:title:littérature algérienne",
+      "fr:title:littérature alsacienne",
+      "fr:title:littérature américaine",
+      "fr:title:littérature anglaise",
+      "fr:title:littérature argentine",
+      "fr:title:littérature arménienne",
+      "fr:title:littérature asiatique",
+      "fr:title:littérature australienne",
+      "fr:title:littérature autrichienne",
+      "fr:title:littérature azerbaïdjanaise",
+      "fr:title:littérature basque",
+      "fr:title:littérature béarnaise et gasconne",
+      "fr:title:littérature belge",
+      "fr:title:littérature béninoise",
+      "fr:title:littérature biélorusse",
+      "fr:title:littérature birmane",
+      "fr:title:littérature bissau-guinéenne",
+      "fr:title:littérature bolivienne",
+      "fr:title:littérature brésilienne",
+      "fr:title:littérature bretonne",
+      "fr:title:littérature britannique",
+      "fr:title:littérature bulgare",
+      "fr:title:littérature burkinabè",
+      "fr:title:littérature byzantine",
+      "fr:title:littérature cachoube",
+      "fr:title:littérature cambodgienne",
+      "fr:title:littérature camerounaise",
+      "fr:title:littérature canadienne",
+      "fr:title:littérature cap-verdienne",
+      "fr:title:littérature catalane",
+      "fr:title:littérature chilienne",
+      "fr:title:littérature chinoise",
+      "fr:title:littérature chypriote",
+      "fr:title:littérature colombienne",
+      "fr:title:littérature congolaise (rdc)",
+      "fr:title:littérature coréenne",
+      "fr:title:littérature courtoise",
+      "fr:title:littérature croate",
+      "fr:title:littérature cubaine",
+      "fr:title:littérature danoise",
+      "fr:title:littérature de bosnie-herzégovine",
+      "fr:title:littérature de langue allemande",
+      "fr:title:littérature de langue comtoise",
+      "fr:title:littérature de langue française",
+      "fr:title:littérature de terroir française",
+      "fr:title:littérature des amériques",
+      "fr:title:littérature écossaise",
+      "fr:title:littérature égyptienne",
+      "fr:title:littérature en francique lorrain",
+      "fr:title:littérature engagée",
+      "fr:title:littérature équatoguinéenne",
+      "fr:title:littérature équatorienne",
+      "fr:title:littérature espagnole",
+      "fr:title:littérature est-allemande",
+      "fr:title:littérature estonienne",
+      "fr:title:littérature éthiopienne",
+      "fr:title:littérature européenne",
+      "fr:title:littérature finlandaise",
+      "fr:title:littérature flamande",
+      "fr:title:littérature française du moyen âge",
+      "fr:title:littérature francique",
+      "fr:title:littérature gabonaise",
+      "fr:title:littérature galloise",
+      "fr:title:littérature géorgienne",
+      "fr:title:littérature grecque",
+      "fr:title:littérature grecque antique",
+      "fr:title:littérature grecque contemporaine",
+      "fr:title:littérature guadeloupéenne",
+      "fr:title:littérature guinéenne",
+      "fr:title:littérature guyanaise",
+      "fr:title:littérature haïtienne",
+      "fr:title:littérature hawaïenne",
+      "fr:title:littérature hongkongaise",
+      "fr:title:littérature hongroise",
+      "fr:title:littérature indienne",
+      "fr:title:littérature indonésienne",
+      "fr:title:littérature irakienne",
+      "fr:title:littérature irlandaise",
+      "fr:title:littérature islandaise",
+      "fr:title:littérature israélienne",
+      "fr:title:littérature italienne",
+      "fr:title:littérature ivoirienne",
+      "fr:title:littérature japonaise",
+      "fr:title:littérature jordanienne",
+      "fr:title:littérature kazakhe",
+      "fr:title:littérature kényane",
+      "fr:title:littérature kirghize",
+      "fr:title:littérature laotienne",
+      "fr:title:littérature lettone",
+      "fr:title:littérature libanaise",
+      "fr:title:littérature lituanienne",
+      "fr:title:littérature lusophone",
+      "fr:title:littérature luxembourgeoise",
+      "fr:title:littérature macédonienne",
+      "fr:title:littérature malaisienne",
+      "fr:title:littérature malgache",
+      "fr:title:littérature malienne",
+      "fr:title:littérature marocaine",
+      "fr:title:littérature martiniquaise",
+      "fr:title:littérature mauricienne",
+      "fr:title:littérature mauritanienne",
+      "fr:title:littérature mexicaine",
+      "fr:title:littérature mongole",
+      "fr:title:littérature monténégrine",
+      "fr:title:littérature néerlandaise",
+      "fr:title:littérature néo-calédonienne",
+      "fr:title:littérature néo-zélandaise",
+      "fr:title:littérature nigériane",
+      "fr:title:littérature norroise",
+      "fr:title:littérature norvégienne",
+      "fr:title:littérature occitane",
+      "fr:title:littérature océanienne",
+      "fr:title:littérature orale polynésienne",
+      "fr:title:littérature ouzbèke",
+      "fr:title:littérature pakistanaise",
+      "fr:title:littérature palestinienne",
+      "fr:title:littérature paraguayenne",
+      "fr:title:littérature persane",
+      "fr:title:littérature péruvienne",
+      "fr:title:littérature philippine",
+      "fr:title:littérature polonaise",
+      "fr:title:littérature provençale",
+      "fr:title:littérature québécoise",
+      "fr:title:littérature rom",
+      "fr:title:littérature romantique en anglais",
+      "fr:title:littérature roumaine",
+      "fr:title:littérature russe",
+      "fr:title:littérature rwandaise",
+      "fr:title:littérature santoméenne",
+      "fr:title:littérature sénégalaise",
+      "fr:title:littérature serbe",
+      "fr:title:littérature singapourienne",
+      "fr:title:littérature slovaque",
+      "fr:title:littérature slovène",
+      "fr:title:littérature somalienne"
+     ]
+    }
+   ],
    "article_order": [
+    "fr:title:gustave courbet",
+    "fr:title:gustave doré",
+    "fr:title:gustave guiches",
+    "fr:title:gustave lanson",
+    "fr:title:gustave moreau",
+    "fr:title:gustave planche",
+    "fr:title:guy de maupassant",
+    "fr:title:harold pinter",
+    "fr:title:hector berlioz",
+    "fr:title:henri bergson",
+    "fr:title:henri chapu",
+    "fr:title:henri guillemin",
+    "fr:title:herbert r. lottman",
+    "fr:title:hernani",
+    "fr:title:hippolyte taine",
+    "fr:title:honoré d'urfé",
+    "fr:title:honoré daumier",
+    "fr:title:honoré-gabriel riqueti de mirabeau",
+    "fr:title:horace vernet",
+    "fr:title:hugo",
+    "fr:title:hugo (cratère)",
+    "fr:title:humour chez victor hugo",
+    "fr:title:index librorum prohibitorum",
+    "fr:title:ivan tourgueniev",
+    "fr:title:jacques-bénigne bossuet",
+    "fr:title:jacques-émile blanche",
+    "fr:title:jan václav hugo voříšek",
+    "fr:title:jargon",
+    "fr:title:jean cocteau",
+    "fr:title:jean-jacques rousseau",
+    "fr:title:jean négroni",
+    "fr:title:jean perrin",
+    "fr:title:jean-pierre richard (critique littéraire)",
+    "fr:title:jean racine",
+    "fr:title:jeanne hugo",
+    "fr:title:jeanne weil proust",
+    "fr:title:jeunesse d'émile zola",
+    "fr:title:joris-karl huysmans",
+    "fr:title:joseph léopold sigisbert hugo",
+    "fr:title:jules claretie",
+    "fr:title:jules de goncourt",
+    "fr:title:jules-gustave besson",
+    "fr:title:jules massenet",
+    "fr:title:l'affaire dreyfus (téléfilm)",
+    "fr:title:l'année balzacienne",
+    "fr:title:l'astrée",
+    "fr:title:la comédie humaine",
+    "fr:title:la correspondance de flaubert",
+    "fr:title:la cousine bette",
+    "fr:title:la duchesse de langeais",
+    "fr:title:la femme de trente ans",
+    "fr:title:la gazette (france)",
+    "fr:title:la mort de balzac",
+    "fr:title:la nouvelle revue française",
+    "fr:title:la recherche de l'absolu",
+    "fr:title:la vie d'émile zola",
+    "fr:title:lavis",
+    "fr:title:le deuxième sexe",
+    "fr:title:le lys dans la vallée",
+    "fr:title:le marais (quartier parisien)",
+    "fr:title:le mois molière",
+    "fr:title:le molière imaginaire",
+    "fr:title:le père goriot",
+    "fr:title:le roman de monsieur de molière",
+    "fr:title:léon daudet",
+    "fr:title:léon gambetta",
+    "fr:title:léopoldine hugo",
+    "fr:title:les cahiers albert camus",
+    "fr:title:les derniers jours de la vie d'albert camus",
+    "fr:title:les grands classiques de la littérature en bande dessinée",
+    "fr:title:littérature africaine",
+    "fr:title:littérature albanaise",
+    "fr:title:littérature algérienne",
+    "fr:title:littérature alsacienne",
+    "fr:title:littérature américaine",
+    "fr:title:littérature anglaise",
+    "fr:title:littérature argentine",
+    "fr:title:littérature arménienne",
+    "fr:title:littérature asiatique",
+    "fr:title:littérature australienne",
+    "fr:title:littérature autrichienne",
+    "fr:title:littérature azerbaïdjanaise",
+    "fr:title:littérature basque",
+    "fr:title:littérature béarnaise et gasconne",
+    "fr:title:littérature belge",
+    "fr:title:littérature béninoise",
+    "fr:title:littérature biélorusse",
+    "fr:title:littérature birmane",
+    "fr:title:littérature bissau-guinéenne",
+    "fr:title:littérature bolivienne",
+    "fr:title:littérature brésilienne",
+    "fr:title:littérature bretonne",
+    "fr:title:littérature britannique",
+    "fr:title:littérature bulgare",
+    "fr:title:littérature burkinabè",
+    "fr:title:littérature byzantine",
+    "fr:title:littérature cachoube",
+    "fr:title:littérature cambodgienne",
+    "fr:title:littérature camerounaise",
+    "fr:title:littérature canadienne",
+    "fr:title:littérature cap-verdienne",
+    "fr:title:littérature catalane",
+    "fr:title:littérature chilienne",
+    "fr:title:littérature chinoise",
+    "fr:title:littérature chypriote",
+    "fr:title:littérature colombienne",
+    "fr:title:littérature congolaise (rdc)",
+    "fr:title:littérature coréenne",
+    "fr:title:littérature courtoise",
+    "fr:title:littérature croate",
+    "fr:title:littérature cubaine",
+    "fr:title:littérature danoise",
+    "fr:title:littérature de bosnie-herzégovine",
+    "fr:title:littérature de langue allemande",
+    "fr:title:littérature de langue comtoise",
+    "fr:title:littérature de langue française",
+    "fr:title:littérature de terroir française",
+    "fr:title:littérature des amériques",
+    "fr:title:littérature écossaise",
+    "fr:title:littérature égyptienne",
+    "fr:title:littérature en francique lorrain",
+    "fr:title:littérature engagée",
+    "fr:title:littérature équatoguinéenne",
+    "fr:title:littérature équatorienne",
+    "fr:title:littérature espagnole",
+    "fr:title:littérature est-allemande",
+    "fr:title:littérature estonienne",
+    "fr:title:littérature éthiopienne",
+    "fr:title:littérature européenne",
+    "fr:title:littérature finlandaise",
+    "fr:title:littérature flamande",
+    "fr:title:littérature française du moyen âge",
+    "fr:title:littérature francique",
+    "fr:title:littérature gabonaise",
+    "fr:title:littérature galloise",
     "fr:title:littérature géorgienne",
+    "fr:title:littérature grecque",
+    "fr:title:littérature grecque antique",
+    "fr:title:littérature grecque contemporaine",
+    "fr:title:littérature guadeloupéenne",
+    "fr:title:littérature guinéenne",
+    "fr:title:littérature guyanaise",
+    "fr:title:littérature haïtienne",
+    "fr:title:littérature hawaïenne",
     "fr:title:littérature hongkongaise",
+    "fr:title:littérature hongroise",
     "fr:title:littérature indienne",
     "fr:title:littérature indonésienne",
     "fr:title:littérature irakienne",
-    "fr:title:littérature persane",
+    "fr:title:littérature irlandaise",
+    "fr:title:littérature islandaise",
     "fr:title:littérature israélienne",
+    "fr:title:littérature italienne",
+    "fr:title:littérature ivoirienne",
     "fr:title:littérature japonaise",
     "fr:title:littérature jordanienne",
     "fr:title:littérature kazakhe",
+    "fr:title:littérature kényane",
     "fr:title:littérature kirghize",
     "fr:title:littérature laotienne",
+    "fr:title:littérature lettone",
     "fr:title:littérature libanaise",
+    "fr:title:littérature lituanienne",
+    "fr:title:littérature lusophone",
+    "fr:title:littérature luxembourgeoise",
+    "fr:title:littérature macédonienne",
     "fr:title:littérature malaisienne",
+    "fr:title:littérature malgache",
+    "fr:title:littérature malienne",
+    "fr:title:littérature marocaine",
+    "fr:title:littérature martiniquaise",
+    "fr:title:littérature mauricienne",
+    "fr:title:littérature mauritanienne",
+    "fr:title:littérature mexicaine",
     "fr:title:littérature mongole",
+    "fr:title:littérature monténégrine",
+    "fr:title:littérature néerlandaise",
+    "fr:title:littérature néo-calédonienne",
+    "fr:title:littérature néo-zélandaise",
+    "fr:title:littérature nigériane",
+    "fr:title:littérature norroise",
+    "fr:title:littérature norvégienne",
+    "fr:title:littérature occitane",
+    "fr:title:littérature océanienne",
+    "fr:title:littérature orale polynésienne",
     "fr:title:littérature ouzbèke",
     "fr:title:littérature pakistanaise",
     "fr:title:littérature palestinienne",
+    "fr:title:littérature paraguayenne",
+    "fr:title:littérature persane",
+    "fr:title:littérature péruvienne",
     "fr:title:littérature philippine",
-    "fr:title:littérature singapourienne",
-    "fr:title:littérature srilankaise",
-    "fr:title:littérature syrienne",
-    "fr:title:littérature taïwanaise",
-    "fr:title:littérature tadjike",
-    "fr:title:littérature thaïlandaise",
-    "fr:title:littérature turkmène",
-    "fr:title:littérature turque",
-    "fr:title:littérature vietnamienne",
-    "fr:title:littérature océanienne",
-    "fr:title:littérature australienne",
-    "fr:title:littérature hawaïenne",
-    "fr:title:littérature néo-calédonienne",
-    "fr:title:littérature néo-zélandaise",
-    "fr:title:littérature orale polynésienne",
-    "fr:title:rue saint-honoré",
-    "fr:title:troupe de molière",
-    "fr:title:françois de molière d'essertines",
-    "fr:title:mort de molière",
-    "fr:title:émile faguet",
-    "fr:title:paternité des œuvres de molière",
-    "fr:title:fontaine molière",
-    "fr:title:rue molière (paris)",
-    "fr:title:molières 2019",
-    "fr:title:molière, l'opéra urbain",
-    "fr:title:le roman de monsieur de molière",
-    "fr:title:molière, sa vie, son œuvre",
-    "fr:title:molière (film, 1978)",
-    "fr:title:molière (film, 2007)",
-    "fr:title:le molière imaginaire",
-    "fr:title:marcel camus",
-    "fr:title:molière pour rire et pour pleurer",
-    "fr:title:adaptations des œuvres de molière au cinéma et à la télévision",
-    "fr:title:émile chautard",
-    "fr:title:billet de 500 francs molière",
-    "fr:title:(3046) molière",
-    "fr:title:molière (cratère)",
-    "fr:title:nuit des molières",
-    "fr:title:le mois molière",
-    "fr:title:rue molière (nantes)",
-    "fr:title:fonds molière de la bibliothèque de toulouse",
-    "fr:title:hugo",
-    "fr:title:famille hugo",
-    "fr:title:maison natale de victor hugo",
-    "fr:title:maison de victor hugo",
-    "fr:title:avenue victor-hugo (paris)",
-    "fr:title:joseph léopold sigisbert hugo",
-    "fr:title:abel hugo",
-    "fr:title:eugène hugo",
-    "fr:title:léopoldine hugo",
-    "fr:title:charles hugo",
-    "fr:title:françois-victor hugo",
-    "fr:title:adèle hugo",
-    "fr:title:littérature engagée",
-    "fr:title:exil de victor hugo",
-    "fr:title:funérailles de victor hugo",
-    "fr:title:place victor-hugo (besançon)",
-    "fr:title:victor fanneau de la horie",
-    "fr:title:charles-émile callande de champmartin",
-    "fr:title:victoria (reine)",
-    "fr:title:georges victor-hugo",
-    "fr:title:jeanne hugo",
-    "fr:title:victor hugo (bonnat)",
-    "fr:title:albert besnard",
-    "fr:title:victor masson (1849 - 1917)",
-    "fr:title:émile bayard (illustrateur)",
-    "fr:title:voyages de victor hugo",
-    "fr:title:émile allix",
-    "fr:title:musée victor-hugo",
-    "fr:title:place victor-hugo (paris)",
-    "fr:title:fontaine de la place victor-hugo",
-    "fr:title:colonne victor hugo",
-    "fr:title:souvenir de victor hugo",
-    "fr:title:rue victor-hugo",
-    "fr:title:cours victor-hugo",
-    "fr:title:rue victor-hugo (lyon)",
-    "fr:title:place victor-hugo (toulouse)",
-    "fr:title:rue victor hugo (bruxelles)",
-    "fr:title:billet de 5 nouveaux francs victor hugo",
-    "fr:title:pièce de 10 francs victor hugo",
-    "fr:title:(2106) hugo",
-    "fr:title:hugo (cratère)",
-    "fr:title:victor hugo, ennemi d'état",
-    "fr:title:adaptations des œuvres de victor hugo",
-    "fr:title:albert capellani",
-    "fr:title:les grands classiques de la littérature en bande dessinée",
-    "fr:title:édition de l'œuvre complète de victor hugo",
-    "fr:title:victor hugo (gallo)",
-    "fr:title:caricatures de victor hugo",
-    "fr:title:humour chez victor hugo",
-    "fr:title:victor hugo en russie et en urss",
-    "fr:title:point de vue de victor hugo sur la conquête de l'algérie",
-    "fr:title:louis-joseph hugo",
-    "fr:title:buste de victor hugo",
-    "fr:title:émile augier",
-    "fr:title:victor cherbuliez",
-    "fr:title:émile ollivier (homme politique)",
-    "fr:title:victorien sardou",
-    "fr:title:victor duruy",
-    "fr:title:jan václav hugo voříšek",
+    "fr:title:littérature polonaise",
+    "fr:title:littérature provençale",
+    "fr:title:littérature québécoise",
+    "fr:title:littérature rom",
     "fr:title:littérature romantique en anglais",
-    "fr:title:bernard-françois balzac",
-    "fr:title:rue balzac",
-    "fr:title:films basés sur l'œuvre d'honoré de balzac",
-    "fr:title:œuvres de jeunesse de balzac",
-    "fr:title:émile de girardin",
-    "fr:title:gustave doré",
-    "fr:title:maison de balzac",
-    "fr:title:albert savarus",
-    "fr:title:balzac au théâtre",
-    "fr:title:buste de balzac (alexandre falguière)",
-    "fr:title:albert dupuis",
-    "fr:title:(18430) balzac",
-    "fr:title:balzac (cratère)",
-    "fr:title:balzac et la petite tailleuse chinoise",
-    "fr:title:cité scolaire internationale honoré-de-balzac",
-    "fr:title:généalogie d'honoré de balzac",
-    "fr:title:catherine henriette de balzac d'entragues",
-    "fr:title:marcel bouteron",
-    "fr:title:albert béguin",
-    "fr:title:albert skira",
-    "fr:title:la mort de balzac",
-    "fr:title:albert savarus (téléfilm, 1993)",
-    "fr:title:un grand amour de balzac",
-    "fr:title:balzac (téléfilm, 1999)",
-    "fr:title:achille cléophas flaubert",
-    "fr:title:la correspondance de flaubert",
-    "fr:title:correspondance de flaubert",
-    "fr:title:albert thibaudet",
-    "fr:title:musée flaubert et d'histoire de la médecine",
-    "fr:title:(11379) flaubert",
-    "fr:title:flaubert (cratère)",
-    "fr:title:victor brombert",
-    "fr:title:pavillon flaubert",
-    "fr:title:pont gustave-flaubert",
-    "fr:title:françois zola",
-    "fr:title:alexandrine zola",
-    "fr:title:émile zola dans l'affaire dreyfus",
-    "fr:title:jeunesse d'émile zola",
-    "fr:title:barrage zola",
-    "fr:title:maison d'émile zola",
-    "fr:title:mort d'émile zola",
-    "fr:title:gustave courbet",
-    "fr:title:émile deschanel",
-    "fr:title:portrait d'émile zola",
-    "fr:title:gustave guiches",
-    "fr:title:la vie d'émile zola",
-    "fr:title:victor sjöström",
-    "fr:title:émile zola (film)",
-    "fr:title:marcel pagnol",
-    "fr:title:(8096) émilezola",
-    "fr:title:albert laborde",
-    "fr:title:émile zola ou la conscience humaine",
-    "fr:title:adrien proust",
-    "fr:title:jeanne weil proust",
-    "fr:title:robert proust",
-    "fr:title:victor cucheval-clarigny",
-    "fr:title:albert sorel",
-    "fr:title:albertine disparue",
-    "fr:title:musée marcel proust - maison de tante léonie",
-    "fr:title:faubourg saint-honoré",
-    "fr:title:gustave caillebotte",
-    "fr:title:jacques-émile blanche",
-    "fr:title:portrait de marcel proust",
-    "fr:title:questionnaire de proust",
-    "fr:title:avenue marcel-proust",
-    "fr:title:allée marcel-proust",
-    "fr:title:prix marcel-proust",
-    "fr:title:souvenir de marcel proust",
-    "fr:title:proust (cratère)",
-    "fr:title:marcel arland",
-    "fr:title:dictionnaire égoïste de la littérature française",
-    "fr:title:bibliographie sur marcel proust",
-    "fr:title:proust, l'art et la douleur",
-    "fr:title:entourage de marcel proust",
-    "fr:title:albertine simonet",
-    "fr:title:albert bloch",
-    "fr:title:gustave moreau",
-    "fr:title:jules-gustave besson",
-    "fr:title:émile delobre",
-    "fr:title:albert huyot",
-    "fr:title:pierre marcel-béronneau",
-    "fr:title:albert marquet",
-    "fr:title:musée gustave-moreau",
-    "fr:title:victoria and albert museum",
-    "fr:title:portrait de gustave moreau",
-    "fr:title:philosophie d'albert camus",
-    "fr:title:correspondance albert camus, jean grenier"
+    "fr:title:littérature roumaine",
+    "fr:title:littérature russe",
+    "fr:title:littérature rwandaise",
+    "fr:title:littérature santoméenne",
+    "fr:title:littérature sénégalaise",
+    "fr:title:littérature serbe",
+    "fr:title:littérature singapourienne",
+    "fr:title:littérature slovaque",
+    "fr:title:littérature slovène",
+    "fr:title:littérature somalienne"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Ludwigslied_Manuscript_Valenciennes_p._1%2B2.jpg",
