@@ -11,6 +11,8 @@ Chaque livre se fabrique à la demande à partir de Wikipédia et Wikisource : *
 
 *Each book is built on demand: **PDF** generates it, **Open** loads it in Wikipedia2Book, **YAML** lists its contents.*
 
+Faire votre propre livre : [les prompts à copier](prompts.md) · *Make your own book: [prompts to copy](prompts.md).*
+
 Photos : Wikimedia Commons et Wikipédia ; auteur et licence sur la page de chaque fichier. Textes des articles : CC BY-SA 4.0.
 
 [Nos livres](#nos-livres) · [France par département](#la-france-par-département) · [Fleuves](#les-fleuves-français) · [L'eau](#leau) · [Arbres](#les-arbres) · [Catalogue de 119 sujets](#catalogue)
