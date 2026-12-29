@@ -47,7 +47,9 @@ Gestaltung
 - Autor: „Erstellt von Wikipedia2Book - MCP“.
 - Umschlagtext auf der ersten Seite: einige Sätze zum Thema und warum es
   interessant ist.
-- Einleitung: erkläre die Auswahl der Artikel, höchstens eine Seite (600 Wörter).
+- Einleitung: 300 bis 350 Wörter auf einer einzigen Seite; erkläre die Auswahl
+  der Artikel, den Aufbau, die Grenzen und die Lizenz. Schreibe nur, was für
+  dieses Buch zutrifft.
 - Ein schönes Foto zum Thema auf der ersten Seite und ein anderes auf der letzten
   (Adresse der Dateiseite auf Wikipedia).
 - Als Schluss der TEXT eines vorhandenen Gedichts zum Thema von Wikisource, mit
@@ -68,8 +70,9 @@ Mit Claude Code zusätzlich:
 
 ```text
 Speichere JSON und YAML in docs/books des Repositorys gmoulard/wikipedia2book,
-füge auf der Seite des Themas eine Karte mit Foto hinzu (nicht in der README des
-Projekts) und pushe dann nach main.
+füge auf der Seite des Themas (nicht in der README des Projekts) eine Karte
+hinzu: ein Foto, das das Buch öffnet, eine Schaltfläche „Öffnen“ und einen
+YAML-Link, ohne direkten PDF-Download. Pushe dann nach main.
 ```
 
 ## Grenzen

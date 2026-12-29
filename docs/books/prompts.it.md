@@ -47,8 +47,9 @@ Presentazione
 - Autore: «Generato da Wikipedia2Book - MCP».
 - Nota di copertina nella prima pagina: alcune frasi sull'argomento e sul suo
   interesse.
-- Introduzione: spiega come sono state scelte le voci, in una pagina al massimo
-  (600 parole).
+- Introduzione: tra 300 e 350 parole, in una sola pagina, che spieghi la scelta
+  delle voci, l'organizzazione del libro, i suoi limiti e la licenza. Scrivi solo
+  ciò che è vero per questo libro.
 - Una bella foto del soggetto nella prima pagina e un'altra, diversa, nell'ultima
   (indirizzo della pagina del file su Wikipedia).
 - Come conclusione, il TESTO di una poesia esistente sul tema, presa da
@@ -69,7 +70,9 @@ Con Claude Code, aggiungi:
 
 ```text
 Salva il JSON e lo YAML in docs/books del repository gmoulard/wikipedia2book,
-aggiungi una scheda con foto alla pagina del suo tema (non al README del progetto),
+aggiungi alla pagina del suo tema (non al README del progetto) una scheda: una
+foto che apre il libro, un pulsante «Apri» e un collegamento YAML, senza link di
+download diretto del PDF,
 poi fai push su main.
 ```
 
