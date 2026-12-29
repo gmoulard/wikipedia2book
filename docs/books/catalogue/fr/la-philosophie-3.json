@@ -6,13 +6,909 @@
    "id": "catalogue-fr-la-philosophie-3",
    "name": "La philosophie (tome 3/3)",
    "book_title": "La philosophie (tome 3/3)",
-   "book_subtitle": "Société et idées : Argument du troisième homme, Allégorie de la caverne, Analogie de la ligne, …",
+   "book_subtitle": "Société et idées : Albert Camus, Matérialisme, Alchimie, …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "introduction": "Philosopher, c'est apprendre à s'étonner. Voici quelques grands penseurs.",
    "conclusion": "L’Oranger\n\nPaule Riversdale\n\nLe soleil, qui s’éteint parmi les orangers,\nAttriste obliquement leurs feuillages légers ;\nLa vigne a recueilli des rires de Bacchante.\n\nLa mer vient exhaler sous le myrte et l’acanthe\nSes longs gémissements et ses chants passagers.\nL’or vert du crépuscule estompe les vergers\nEt le soir a versé sa torpeur enivrante.\n\nL’âme grave en qui sourd le sanglot du désir\nEt qui sait l’anxiété lourde de choisir,\nRecèle le poison des coupes de Locuste.\nLe fondu vespéral apaise les couleurs\nEt s’attarde, pareil aux regrets, sur l’arbuste\nQui porte altièrement les fruits blonds et les fleurs.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C3%89chos_et_reflets/L%E2%80%99Oranger",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
+    {
+     "title": "Albert Camus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Camus",
+     "selected": true
+    },
+    {
+     "title": "Matérialisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9rialisme",
+     "selected": true
+    },
+    {
+     "title": "Alchimie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alchimie",
+     "selected": true
+    },
+    {
+     "title": "Mary Wollstonecraft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Wollstonecraft",
+     "selected": true
+    },
+    {
+     "title": "Susanne Langer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Susanne_Langer",
+     "selected": true
+    },
+    {
+     "title": "Judith Butler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Judith_Butler",
+     "selected": true
+    },
+    {
+     "title": "Nancy Fraser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nancy_Fraser",
+     "selected": true
+    },
+    {
+     "title": "Carol Gilligan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carol_Gilligan",
+     "selected": true
+    },
+    {
+     "title": "Donna Haraway",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donna_Haraway",
+     "selected": true
+    },
+    {
+     "title": "Monique Dixsaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monique_Dixsaut",
+     "selected": true
+    },
+    {
+     "title": "Correspondance avec Élisabeth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Correspondance_avec_%C3%89lisabeth",
+     "selected": true
+    },
+    {
+     "title": "Discours de la méthode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discours_de_la_m%C3%A9thode",
+     "selected": true
+    },
+    {
+     "title": "Méditations métaphysiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
+     "selected": true
+    },
+    {
+     "title": "Généalogie de la morale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9alogie_de_la_morale",
+     "selected": true
+    },
+    {
+     "title": "Émile Bréhier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Br%C3%A9hier",
+     "selected": true
+    },
+    {
+     "title": "Étienne Gilson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Gilson",
+     "selected": true
+    },
+    {
+     "title": "Marie-Dominique Chenu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Dominique_Chenu",
+     "selected": true
+    },
+    {
+     "title": "Arléa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arl%C3%A9a",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Joseph Proudhon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Joseph_Proudhon",
+     "selected": true
+    },
+    {
+     "title": "Ainsi parlait Zarathoustra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ainsi_parlait_Zarathoustra",
+     "selected": true
+    },
+    {
+     "title": "Yvon Belaval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yvon_Belaval",
+     "selected": true
+    },
+    {
+     "title": "Université Marie-et-Louis-Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Marie-et-Louis-Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Criticisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criticisme",
+     "selected": true
+    },
+    {
+     "title": "Éthique déontologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_d%C3%A9ontologique",
+     "selected": true
+    },
+    {
+     "title": "Relativisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relativisme",
+     "selected": true
+    },
+    {
+     "title": "Déisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9isme",
+     "selected": true
+    },
+    {
+     "title": "Déterminisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9terminisme",
+     "selected": true
+    },
+    {
+     "title": "Émanatisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89manatisme",
+     "selected": true
+    },
+    {
+     "title": "Naturalisme (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naturalisme_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Théorie des ensembles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_ensembles",
+     "selected": true
+    },
+    {
+     "title": "Théorie de la démonstration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_d%C3%A9monstration",
+     "selected": true
+    },
+    {
+     "title": "Théorie des modèles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_mod%C3%A8les",
+     "selected": true
+    },
+    {
+     "title": "Logique philosophique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logique_philosophique",
+     "selected": true
+    },
+    {
+     "title": "Logique informelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logique_informelle",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la logique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_logique",
+     "selected": true
+    },
+    {
+     "title": "Abduction (logique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abduction_%28logique%29",
+     "selected": true
+    },
+    {
+     "title": "Conclusion (logique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conclusion_%28logique%29",
+     "selected": true
+    },
+    {
+     "title": "Démonstration (logique et mathématiques)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9monstration_%28logique_et_math%C3%A9matiques%29",
+     "selected": true
+    },
+    {
+     "title": "Description",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Description",
+     "selected": true
+    },
+    {
+     "title": "Implication (logique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Implication_%28logique%29",
+     "selected": true
+    },
+    {
+     "title": "Inférence (logique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inf%C3%A9rence_%28logique%29",
+     "selected": true
+    },
+    {
+     "title": "Sens (linguistique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sens_%28linguistique%29",
+     "selected": true
+    },
+    {
+     "title": "Paradoxe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paradoxe",
+     "selected": true
+    },
+    {
+     "title": "Prédicat (logique mathématique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9dicat_%28logique_math%C3%A9matique%29",
+     "selected": true
+    },
+    {
+     "title": "Proposition (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proposition_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Mondes possibles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mondes_possibles",
+     "selected": true
+    },
+    {
+     "title": "Présupposition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9supposition",
+     "selected": true
+    },
+    {
+     "title": "Référence (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rence_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Sémantique formelle (logique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9mantique_formelle_%28logique%29",
+     "selected": true
+    },
+    {
+     "title": "Syntaxe (logique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syntaxe_%28logique%29",
+     "selected": true
+    },
+    {
+     "title": "Syllogisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syllogisme",
+     "selected": true
+    },
+    {
+     "title": "Logique modale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logique_modale",
+     "selected": true
+    },
+    {
+     "title": "Bien commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bien_commun",
+     "selected": true
+    },
+    {
+     "title": "Constitution",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constitution",
+     "selected": true
+    },
+    {
+     "title": "Régime politique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_politique",
+     "selected": true
+    },
+    {
+     "title": "Féminisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9minisme",
+     "selected": true
+    },
+    {
+     "title": "Républicanisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publicanisme",
+     "selected": true
+    },
+    {
+     "title": "Edmund Burke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmund_Burke",
+     "selected": true
+    },
+    {
+     "title": "Olympe de Gouges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olympe_de_Gouges",
+     "selected": true
+    },
+    {
+     "title": "Marsile de Padoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marsile_de_Padoue",
+     "selected": true
+    },
+    {
+     "title": "Mikhaïl Bakounine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mikha%C3%AFl_Bakounine",
+     "selected": true
+    },
+    {
+     "title": "Jean Baudrillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Baudrillard",
+     "selected": true
+    },
+    {
+     "title": "Cornelius Castoriadis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornelius_Castoriadis",
+     "selected": true
+    },
+    {
+     "title": "Jürgen Habermas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%BCrgen_Habermas",
+     "selected": true
+    },
+    {
+     "title": "Ayn Rand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ayn_Rand",
+     "selected": true
+    },
+    {
+     "title": "Jacques Rancière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Ranci%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Iris Marion Young",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iris_Marion_Young",
+     "selected": true
+    },
+    {
+     "title": "Le Politique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Politique",
+     "selected": true
+    },
+    {
+     "title": "Le Deuxième Sexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe",
+     "selected": true
+    },
+    {
+     "title": "Antisthène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antisth%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "API á",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/API_%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Maxime de Tyr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maxime_de_Tyr",
+     "selected": true
+    },
+    {
+     "title": "Olympiade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olympiade",
+     "selected": true
+    },
+    {
+     "title": "Dème (Athènes antique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A8me_%28Ath%C3%A8nes_antique%29",
+     "selected": true
+    },
+    {
+     "title": "Sage-femme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sage-femme",
+     "selected": true
+    },
+    {
+     "title": "Maïeutique (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFeutique_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Les Trente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trente",
+     "selected": true
+    },
+    {
+     "title": "Histoire d'Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_d%27Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Gymnase (Grèce antique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnase_%28Gr%C3%A8ce_antique%29",
+     "selected": true
+    },
+    {
+     "title": "Delphes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Delphes",
+     "selected": true
+    },
+    {
+     "title": "Anytos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anytos",
+     "selected": true
+    },
+    {
+     "title": "Louis-André Dorion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Andr%C3%A9_Dorion",
+     "selected": true
+    },
+    {
+     "title": "Charmide (personnage historique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charmide_%28personnage_historique%29",
+     "selected": true
+    },
+    {
+     "title": "Critias",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critias",
+     "selected": true
+    },
+    {
+     "title": "Criton (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criton_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Cosmopolitisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cosmopolitisme",
+     "selected": true
+    },
+    {
+     "title": "Euclide de Mégare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euclide_de_M%C3%A9gare",
+     "selected": true
+    },
+    {
+     "title": "Aristippe de Cyrène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristippe_de_Cyr%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Phédon d'Élis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9don_d%27%C3%89lis",
+     "selected": true
+    },
+    {
+     "title": "Dialogue socratique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dialogue_socratique",
+     "selected": true
+    },
+    {
+     "title": "Théétète d'Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A9t%C3%A8te_d%27Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Coriscos de Scepsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coriscos_de_Scepsis",
+     "selected": true
+    },
+    {
+     "title": "Charmide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charmide",
+     "selected": true
+    },
+    {
+     "title": "Euthyphron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euthyphron",
+     "selected": true
+    },
+    {
+     "title": "Gorgias (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorgias_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Hippias mineur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippias_mineur",
+     "selected": true
+    },
+    {
+     "title": "Ion (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ion_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Euthydème (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euthyd%C3%A8me_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Lysis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lysis",
+     "selected": true
+    },
+    {
+     "title": "Ménexène (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9nex%C3%A8ne_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Ménon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9non",
+     "selected": true
+    },
+    {
+     "title": "Cratyle (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cratyle_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Parménide (Platon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parm%C3%A9nide_%28Platon%29",
+     "selected": true
+    },
+    {
+     "title": "Cosmos (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cosmos_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Apulée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apul%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Alcibiade majeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcibiade_majeur",
+     "selected": true
+    },
+    {
+     "title": "Misogynie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Misogynie",
+     "selected": true
+    },
+    {
+     "title": "Réminiscence (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9miniscence_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Technè",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Techn%C3%A8",
+     "selected": true
+    },
+    {
+     "title": "Dionysiaque (philosophie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dionysiaque_%28philosophie%29",
+     "selected": true
+    },
+    {
+     "title": "Ironie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ironie",
+     "selected": true
+    },
+    {
+     "title": "Crépuscule des idoles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9puscule_des_idoles",
+     "selected": true
+    },
+    {
+     "title": "Louis-Sébastien Mercier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-S%C3%A9bastien_Mercier",
+     "selected": true
+    },
+    {
+     "title": "Roberto Rossellini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roberto_Rossellini",
+     "selected": true
+    },
+    {
+     "title": "Périclès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ricl%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Le Sophiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Sophiste",
+     "selected": true
+    },
+    {
+     "title": "Philodème de Gadara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philod%C3%A8me_de_Gadara",
+     "selected": true
+    },
+    {
+     "title": "Pamphlet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pamphlet",
+     "selected": true
+    },
+    {
+     "title": "François Châtelet (philosophe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Ch%C3%A2telet_%28philosophe%29",
+     "selected": true
+    },
+    {
+     "title": "La Naissance de la tragédie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Naissance_de_la_trag%C3%A9die",
+     "selected": true
+    },
+    {
+     "title": "Émile Boutroux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Boutroux",
+     "selected": true
+    },
+    {
+     "title": "André-Jean Festugière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9-Jean_Festugi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Favorinus d'Arles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Favorinus_d%27Arles",
+     "selected": true
+    },
+    {
+     "title": "Archytas de Tarente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archytas_de_Tarente",
+     "selected": true
+    },
+    {
+     "title": "Philèbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phil%C3%A8be",
+     "selected": true
+    },
+    {
+     "title": "Le Gai Savoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Gai_Savoir",
+     "selected": true
+    },
+    {
+     "title": "Sage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sage",
+     "selected": true
+    },
+    {
+     "title": "Ménédème d'Érétrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9n%C3%A9d%C3%A8me_d%27%C3%89r%C3%A9trie",
+     "selected": true
+    },
     {
      "title": "Argument du troisième homme",
      "language": "fr",
@@ -702,6 +1598,134 @@
    ],
    "chapters": [],
    "article_order": [
+    "fr:title:albert camus",
+    "fr:title:matérialisme",
+    "fr:title:alchimie",
+    "fr:title:mary wollstonecraft",
+    "fr:title:susanne langer",
+    "fr:title:judith butler",
+    "fr:title:nancy fraser",
+    "fr:title:carol gilligan",
+    "fr:title:donna haraway",
+    "fr:title:monique dixsaut",
+    "fr:title:correspondance avec élisabeth",
+    "fr:title:discours de la méthode",
+    "fr:title:méditations métaphysiques",
+    "fr:title:généalogie de la morale",
+    "fr:title:émile bréhier",
+    "fr:title:étienne gilson",
+    "fr:title:marie-dominique chenu",
+    "fr:title:arléa",
+    "fr:title:pierre-joseph proudhon",
+    "fr:title:ainsi parlait zarathoustra",
+    "fr:title:yvon belaval",
+    "fr:title:université marie-et-louis-pasteur",
+    "fr:title:criticisme",
+    "fr:title:éthique déontologique",
+    "fr:title:relativisme",
+    "fr:title:déisme",
+    "fr:title:déterminisme",
+    "fr:title:émanatisme",
+    "fr:title:naturalisme (philosophie)",
+    "fr:title:théorie des ensembles",
+    "fr:title:théorie de la démonstration",
+    "fr:title:théorie des modèles",
+    "fr:title:logique philosophique",
+    "fr:title:logique informelle",
+    "fr:title:histoire de la logique",
+    "fr:title:abduction (logique)",
+    "fr:title:conclusion (logique)",
+    "fr:title:démonstration (logique et mathématiques)",
+    "fr:title:description",
+    "fr:title:implication (logique)",
+    "fr:title:inférence (logique)",
+    "fr:title:sens (linguistique)",
+    "fr:title:paradoxe",
+    "fr:title:prédicat (logique mathématique)",
+    "fr:title:proposition (philosophie)",
+    "fr:title:mondes possibles",
+    "fr:title:présupposition",
+    "fr:title:référence (philosophie)",
+    "fr:title:sémantique formelle (logique)",
+    "fr:title:syntaxe (logique)",
+    "fr:title:syllogisme",
+    "fr:title:logique modale",
+    "fr:title:bien commun",
+    "fr:title:constitution",
+    "fr:title:régime politique",
+    "fr:title:féminisme",
+    "fr:title:républicanisme",
+    "fr:title:edmund burke",
+    "fr:title:olympe de gouges",
+    "fr:title:marsile de padoue",
+    "fr:title:mikhaïl bakounine",
+    "fr:title:jean baudrillard",
+    "fr:title:cornelius castoriadis",
+    "fr:title:jürgen habermas",
+    "fr:title:ayn rand",
+    "fr:title:jacques rancière",
+    "fr:title:iris marion young",
+    "fr:title:le politique",
+    "fr:title:le deuxième sexe",
+    "fr:title:antisthène",
+    "fr:title:api á",
+    "fr:title:maxime de tyr",
+    "fr:title:olympiade",
+    "fr:title:dème (athènes antique)",
+    "fr:title:sage-femme",
+    "fr:title:maïeutique (philosophie)",
+    "fr:title:les trente",
+    "fr:title:histoire d'athènes",
+    "fr:title:gymnase (grèce antique)",
+    "fr:title:delphes",
+    "fr:title:anytos",
+    "fr:title:louis-andré dorion",
+    "fr:title:charmide (personnage historique)",
+    "fr:title:critias",
+    "fr:title:criton (platon)",
+    "fr:title:cosmopolitisme",
+    "fr:title:euclide de mégare",
+    "fr:title:aristippe de cyrène",
+    "fr:title:phédon d'élis",
+    "fr:title:dialogue socratique",
+    "fr:title:théétète d'athènes",
+    "fr:title:coriscos de scepsis",
+    "fr:title:charmide",
+    "fr:title:euthyphron",
+    "fr:title:gorgias (platon)",
+    "fr:title:hippias mineur",
+    "fr:title:ion (platon)",
+    "fr:title:euthydème (platon)",
+    "fr:title:lysis",
+    "fr:title:ménexène (platon)",
+    "fr:title:ménon",
+    "fr:title:cratyle (platon)",
+    "fr:title:parménide (platon)",
+    "fr:title:cosmos (philosophie)",
+    "fr:title:apulée",
+    "fr:title:alcibiade majeur",
+    "fr:title:misogynie",
+    "fr:title:réminiscence (philosophie)",
+    "fr:title:technè",
+    "fr:title:dionysiaque (philosophie)",
+    "fr:title:ironie",
+    "fr:title:crépuscule des idoles",
+    "fr:title:louis-sébastien mercier",
+    "fr:title:roberto rossellini",
+    "fr:title:périclès",
+    "fr:title:le sophiste",
+    "fr:title:philodème de gadara",
+    "fr:title:pamphlet",
+    "fr:title:françois châtelet (philosophe)",
+    "fr:title:la naissance de la tragédie",
+    "fr:title:émile boutroux",
+    "fr:title:andré-jean festugière",
+    "fr:title:favorinus d'arles",
+    "fr:title:archytas de tarente",
+    "fr:title:philèbe",
+    "fr:title:le gai savoir",
+    "fr:title:sage",
+    "fr:title:ménédème d'érétrie",
     "fr:title:argument du troisième homme",
     "fr:title:allégorie de la caverne",
     "fr:title:analogie de la ligne",

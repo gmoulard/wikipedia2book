@@ -1,12 +1,16 @@
 title: "Vilaine et ses affluents"
-subtitle: "De la source à la mer"
 language: fr
 author: "Généré par Wikipedia2Book - MCP"
 category: "Fleuves de France"
 introduction: "Vilaine et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (0 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire."
 cover_photo: "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG"
 back_photo: "https://fr.wikipedia.org/wiki/Fichier:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG"
-articles:
-  - title: "Vilaine"
-    url: "https://fr.wikipedia.org/wiki/Vilaine"
 conclusion: "Le Bateau ivre — Rimbaud\n\nWikipédia\nCommons\nDonnées structurées\npoème d’Arthur Rimbaud (1871)\n\nÉditions en français :\n\nEn espagnol :\nEl barco ebrio (1921, trad. Mauricio Bacarisse)\nEn finnois :\n\nHumaltunut venhe (1934, trad. Kaarlo Sarkia)\nEn hongrois :\n\nA részeg hajó (1917, trad. Árpád Tóth)\nÉditions\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Bateau_ivre"
+volumes:
+  - tome: 1
+    json: "vilaine.json"
+    title: "Vilaine et ses affluents"
+    subtitle: "De la source à la mer"
+    articles:
+      - title: "Vilaine"
+        url: "https://fr.wikipedia.org/wiki/Vilaine"

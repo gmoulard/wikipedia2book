@@ -6,13 +6,734 @@
    "id": "catalogue-fr-les-mythologies-2",
    "name": "Les mythologies (tome 2/2)",
    "book_title": "Les mythologies (tome 2/2)",
-   "book_subtitle": "Société et idées : Hydromel poétique, Hœnir, Mímir, …",
+   "book_subtitle": "Société et idées : Pyrrha (mythologie), Pandore, Mont Olympe, …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "introduction": "Dieux, héros et monstres : les mythes expliquent le monde en histoires.",
    "conclusion": "La Jeune Tarentine — Chénier\n\nPleurez, doux alcyons ! ô vous, oiseaux sacrés,\nOiseaux chers à Thétis, doux alcyons, pleurez !\n\nElle a vécu, Myrto, la jeune Tarentine !\nUn vaisseau la portait aux bords de Camarine :\nLà, l’hymen, les chansons, les flûtes, lentement\nDevaient la reconduire au seuil de son amant.\nUne clef vigilante a, pour cette journée,\nDans le cèdre enfermé sa robe d’hyménée,\nEt l’or dont au festin ses bras seraient parés,\nEt pour ses blonds cheveux les parfums préparés.\nMais, seule sur la proue, invoquant les étoiles,\nLe vent impétueux qui soufflait dans les voiles\nL’enveloppe ; étonnée et loin des matelots,\nElle crie, elle tombe, elle est au sein des flots.\n\nElle est au sein des flots, la jeune Tarentine !\nSon beau corps a roulé sous la vague marine.\nThétis, les yeux en pleurs, dans le creux d’un rocher,\nAux monstres dévorants eut soin de le cacher.\nPar ses ordres bientôt les belles Néréides\nL’élèvent au-dessus des demeures humides,\nLe portent au rivage, et dans ce monument\nL’ont au cap du Zéphyr déposé mollement ;\nPuis de loin, à grands cris appelant leurs compagnes,\nEt les nymphes des bois, des sources, des montagnes,\nToutes, frappant leur sein et traînant un long deuil,\nRépétèrent, hélas ! autour de son cercueil :\n\n« Hélas ! chez ton amant tu n’es point ramenée ;\nTu n’as point revêtu ta robe d’hyménée ;\nL’or autour de tes bras n’a point serré de nœuds ;\nLes doux parfums n’ont point coulé sur tes cheveux. »\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_choisies_de_Andr%C3%A9_Ch%C3%A9nier/Derocquigny%2C_1907/La_Jeune_Tarentine",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
+    {
+     "title": "Pyrrha (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrrha_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Pandore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pandore",
+     "selected": true
+    },
+    {
+     "title": "Mont Olympe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Olympe",
+     "selected": true
+    },
+    {
+     "title": "Divinités olympiennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Divinit%C3%A9s_olympiennes",
+     "selected": true
+    },
+    {
+     "title": "Hadès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Had%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Perséphone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pers%C3%A9phone",
+     "selected": true
+    },
+    {
+     "title": "Pénélope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9n%C3%A9lope",
+     "selected": true
+    },
+    {
+     "title": "Pausanias le Périégète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pausanias_le_P%C3%A9ri%C3%A9g%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Tartare (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tartare_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Ménélas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9n%C3%A9las",
+     "selected": true
+    },
+    {
+     "title": "Proclus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proclus",
+     "selected": true
+    },
+    {
+     "title": "Thétis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9tis",
+     "selected": true
+    },
+    {
+     "title": "Chryséléphantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrys%C3%A9l%C3%A9phantin",
+     "selected": true
+    },
+    {
+     "title": "Aphrodite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphrodite",
+     "selected": true
+    },
+    {
+     "title": "Rhéa (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rh%C3%A9a_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Déméter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9m%C3%A9ter",
+     "selected": true
+    },
+    {
+     "title": "Métis (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tis_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Artémis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A9mis",
+     "selected": true
+    },
+    {
+     "title": "Léto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9to",
+     "selected": true
+    },
+    {
+     "title": "Arès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ar%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Dioné (mère d'Aphrodite)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dion%C3%A9_%28m%C3%A8re_d%27Aphrodite%29",
+     "selected": true
+    },
+    {
+     "title": "Culte héroïque grec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culte_h%C3%A9ro%C3%AFque_grec",
+     "selected": true
+    },
+    {
+     "title": "Thèbes (Grèce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A8bes_%28Gr%C3%A8ce%29",
+     "selected": true
+    },
+    {
+     "title": "Mètis (Grèce antique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A8tis_%28Gr%C3%A8ce_antique%29",
+     "selected": true
+    },
+    {
+     "title": "Phénicie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nicie",
+     "selected": true
+    },
+    {
+     "title": "Cadmos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadmos",
+     "selected": true
+    },
+    {
+     "title": "Élide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lide",
+     "selected": true
+    },
+    {
+     "title": "Érichthonios (Athènes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89richthonios_%28Ath%C3%A8nes%29",
+     "selected": true
+    },
+    {
+     "title": "Égée (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89g%C3%A9e_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Sanglier de Calydon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanglier_de_Calydon",
+     "selected": true
+    },
+    {
+     "title": "Jason",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jason",
+     "selected": true
+    },
+    {
+     "title": "Argo (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argo_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Hélène (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Pâris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2ris",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Max Müller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friedrich_Max_M%C3%BCller",
+     "selected": true
+    },
+    {
+     "title": "Linéaire B",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lin%C3%A9aire_B",
+     "selected": true
+    },
+    {
+     "title": "Titanomachie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titanomachie",
+     "selected": true
+    },
+    {
+     "title": "Apollonios de Rhodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apollonios_de_Rhodes",
+     "selected": true
+    },
+    {
+     "title": "Argonautiques (Apollonios de Rhodes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argonautiques_%28Apollonios_de_Rhodes%29",
+     "selected": true
+    },
+    {
+     "title": "Callimaque de Cyrène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Callimaque_de_Cyr%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Nonnos de Panopolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nonnos_de_Panopolis",
+     "selected": true
+    },
+    {
+     "title": "Dionysiaques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dionysiaques",
+     "selected": true
+    },
+    {
+     "title": "Darès le Phrygien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dar%C3%A8s_le_Phrygien",
+     "selected": true
+    },
+    {
+     "title": "Caius Julius Hyginus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caius_Julius_Hyginus",
+     "selected": true
+    },
+    {
+     "title": "Lexicon Iconographicum Mythologiae Classicae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lexicon_Iconographicum_Mythologiae_Classicae",
+     "selected": true
+    },
+    {
+     "title": "Diomède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diom%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Calypso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calypso",
+     "selected": true
+    },
+    {
+     "title": "Scamandre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scamandre",
+     "selected": true
+    },
+    {
+     "title": "Marabout (maison d'édition)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marabout_%28maison_d%27%C3%A9dition%29",
+     "selected": true
+    },
+    {
+     "title": "Pierre Grimal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Grimal",
+     "selected": true
+    },
+    {
+     "title": "Timothy Gantz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Timothy_Gantz",
+     "selected": true
+    },
+    {
+     "title": "Divinité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Divinit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Chimère (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chim%C3%A8re_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Poésie scaldique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Po%C3%A9sie_scaldique",
+     "selected": true
+    },
+    {
+     "title": "Edda poétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edda_po%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Snorri Sturluson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Snorri_Sturluson",
+     "selected": true
+    },
+    {
+     "title": "Edda de Snorri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edda_de_Snorri",
+     "selected": true
+    },
+    {
+     "title": "Vieux norrois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vieux_norrois",
+     "selected": true
+    },
+    {
+     "title": "Saga des Ynglingar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saga_des_Ynglingar",
+     "selected": true
+    },
+    {
+     "title": "Ases",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ases",
+     "selected": true
+    },
+    {
+     "title": "Gesta Hammaburgensis ecclesiae pontificum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gesta_Hammaburgensis_ecclesiae_pontificum",
+     "selected": true
+    },
+    {
+     "title": "Adam de Brême",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adam_de_Br%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "Jacob Grimm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacob_Grimm",
+     "selected": true
+    },
+    {
+     "title": "Vanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanes",
+     "selected": true
+    },
+    {
+     "title": "Hermod",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hermod",
+     "selected": true
+    },
+    {
+     "title": "Týr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%BDr",
+     "selected": true
+    },
+    {
+     "title": "Ragnarök",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ragnar%C3%B6k",
+     "selected": true
+    },
+    {
+     "title": "Guerre entre les Ases et les Vanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_entre_les_Ases_et_les_Vanes",
+     "selected": true
+    },
+    {
+     "title": "Yggdrasil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yggdrasil",
+     "selected": true
+    },
+    {
+     "title": "Asgard (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asgard_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Midgard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Midgard",
+     "selected": true
+    },
+    {
+     "title": "Jötunheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B6tunheim",
+     "selected": true
+    },
+    {
+     "title": "Géant (mythologie nordique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ant_%28mythologie_nordique%29",
+     "selected": true
+    },
+    {
+     "title": "Svartalfheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Svartalfheim",
+     "selected": true
+    },
+    {
+     "title": "Muspellheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muspellheim",
+     "selected": true
+    },
+    {
+     "title": "Surt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surt",
+     "selected": true
+    },
+    {
+     "title": "Valaskjálf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valaskj%C3%A1lf",
+     "selected": true
+    },
+    {
+     "title": "Gungnir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gungnir",
+     "selected": true
+    },
+    {
+     "title": "Hugin et Munin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugin_et_Munin",
+     "selected": true
+    },
+    {
+     "title": "Geri et Freki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geri_et_Freki",
+     "selected": true
+    },
+    {
+     "title": "Sleipnir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sleipnir",
+     "selected": true
+    },
+    {
+     "title": "Frigg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frigg",
+     "selected": true
+    },
+    {
+     "title": "Loki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loki",
+     "selected": true
+    },
+    {
+     "title": "Baldr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baldr",
+     "selected": true
+    },
+    {
+     "title": "Freyr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freyr",
+     "selected": true
+    },
+    {
+     "title": "Freyja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freyja",
+     "selected": true
+    },
+    {
+     "title": "Njörd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nj%C3%B6rd",
+     "selected": true
+    },
+    {
+     "title": "Heimdall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heimdall",
+     "selected": true
+    },
+    {
+     "title": "Nornes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nornes",
+     "selected": true
+    },
+    {
+     "title": "Fenrir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenrir",
+     "selected": true
+    },
+    {
+     "title": "Vidar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vidar",
+     "selected": true
+    },
+    {
+     "title": "Völuspá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%B6lusp%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Lorenz Frølich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lorenz_Fr%C3%B8lich",
+     "selected": true
+    },
+    {
+     "title": "Nain (mythologie nordique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nain_%28mythologie_nordique%29",
+     "selected": true
+    },
+    {
+     "title": "Ymir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ymir",
+     "selected": true
+    },
+    {
+     "title": "Gylfaginning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gylfaginning",
+     "selected": true
+    },
+    {
+     "title": "Ginnungagap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginnungagap",
+     "selected": true
+    },
+    {
+     "title": "Búri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%BAri",
+     "selected": true
+    },
+    {
+     "title": "Bur (mythologie nordique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bur_%28mythologie_nordique%29",
+     "selected": true
+    },
+    {
+     "title": "Vili (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vili_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Vé (dieu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9_%28dieu%29",
+     "selected": true
+    },
+    {
+     "title": "Gullveig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gullveig",
+     "selected": true
+    },
+    {
+     "title": "Kvasir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kvasir",
+     "selected": true
+    },
     {
      "title": "Hydromel poétique",
      "language": "fr",
@@ -611,6 +1332,109 @@
    ],
    "chapters": [],
    "article_order": [
+    "fr:title:pyrrha (mythologie)",
+    "fr:title:pandore",
+    "fr:title:mont olympe",
+    "fr:title:divinités olympiennes",
+    "fr:title:hadès",
+    "fr:title:perséphone",
+    "fr:title:pénélope",
+    "fr:title:pausanias le périégète",
+    "fr:title:tartare (mythologie)",
+    "fr:title:ménélas",
+    "fr:title:proclus",
+    "fr:title:thétis",
+    "fr:title:chryséléphantin",
+    "fr:title:aphrodite",
+    "fr:title:rhéa (mythologie)",
+    "fr:title:déméter",
+    "fr:title:métis (mythologie)",
+    "fr:title:artémis",
+    "fr:title:léto",
+    "fr:title:arès",
+    "fr:title:dioné (mère d'aphrodite)",
+    "fr:title:culte héroïque grec",
+    "fr:title:thèbes (grèce)",
+    "fr:title:mètis (grèce antique)",
+    "fr:title:phénicie",
+    "fr:title:cadmos",
+    "fr:title:élide",
+    "fr:title:érichthonios (athènes)",
+    "fr:title:égée (mythologie)",
+    "fr:title:sanglier de calydon",
+    "fr:title:jason",
+    "fr:title:argo (mythologie)",
+    "fr:title:hélène (mythologie)",
+    "fr:title:pâris",
+    "fr:title:friedrich max müller",
+    "fr:title:linéaire b",
+    "fr:title:titanomachie",
+    "fr:title:apollonios de rhodes",
+    "fr:title:argonautiques (apollonios de rhodes)",
+    "fr:title:callimaque de cyrène",
+    "fr:title:nonnos de panopolis",
+    "fr:title:dionysiaques",
+    "fr:title:darès le phrygien",
+    "fr:title:caius julius hyginus",
+    "fr:title:lexicon iconographicum mythologiae classicae",
+    "fr:title:diomède",
+    "fr:title:calypso",
+    "fr:title:scamandre",
+    "fr:title:marabout (maison d'édition)",
+    "fr:title:pierre grimal",
+    "fr:title:timothy gantz",
+    "fr:title:divinité",
+    "fr:title:chimère (mythologie)",
+    "fr:title:poésie scaldique",
+    "fr:title:edda poétique",
+    "fr:title:snorri sturluson",
+    "fr:title:edda de snorri",
+    "fr:title:vieux norrois",
+    "fr:title:saga des ynglingar",
+    "fr:title:ases",
+    "fr:title:gesta hammaburgensis ecclesiae pontificum",
+    "fr:title:adam de brême",
+    "fr:title:jacob grimm",
+    "fr:title:vanes",
+    "fr:title:hermod",
+    "fr:title:týr",
+    "fr:title:ragnarök",
+    "fr:title:guerre entre les ases et les vanes",
+    "fr:title:yggdrasil",
+    "fr:title:asgard (mythologie)",
+    "fr:title:midgard",
+    "fr:title:jötunheim",
+    "fr:title:géant (mythologie nordique)",
+    "fr:title:svartalfheim",
+    "fr:title:muspellheim",
+    "fr:title:surt",
+    "fr:title:valaskjálf",
+    "fr:title:gungnir",
+    "fr:title:hugin et munin",
+    "fr:title:geri et freki",
+    "fr:title:sleipnir",
+    "fr:title:frigg",
+    "fr:title:loki",
+    "fr:title:baldr",
+    "fr:title:freyr",
+    "fr:title:freyja",
+    "fr:title:njörd",
+    "fr:title:heimdall",
+    "fr:title:nornes",
+    "fr:title:fenrir",
+    "fr:title:vidar",
+    "fr:title:völuspá",
+    "fr:title:lorenz frølich",
+    "fr:title:nain (mythologie nordique)",
+    "fr:title:ymir",
+    "fr:title:gylfaginning",
+    "fr:title:ginnungagap",
+    "fr:title:búri",
+    "fr:title:bur (mythologie nordique)",
+    "fr:title:vili (mythologie)",
+    "fr:title:vé (dieu)",
+    "fr:title:gullveig",
+    "fr:title:kvasir",
     "fr:title:hydromel poétique",
     "fr:title:hœnir",
     "fr:title:mímir",

@@ -1,18 +1,22 @@
 title: "Authie et ses affluents"
-subtitle: "De la source à la mer : le cours d'eau et ses 3 affluents"
 language: fr
 author: "Généré par Wikipedia2Book - MCP"
 category: "Fleuves de France"
 introduction: "Authie et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (3 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire."
 cover_photo: "https://fr.wikipedia.org/wiki/Fichier:Hem-Hardinval%2C_Somme%2C_Fr%2C_L%27Authie1.jpg"
 back_photo: "https://fr.wikipedia.org/wiki/Fichier:Hem-Hardinval%2C_Somme%2C_Fr%2C_L%27Authie1.jpg"
-articles:
-  - title: "Authie (fleuve)"
-    url: "https://fr.wikipedia.org/wiki/Authie_%28fleuve%29"
-  - title: "Quilliene"
-    url: "https://fr.wikipedia.org/wiki/Quilliene"
-  - title: "Fliers"
-    url: "https://fr.wikipedia.org/wiki/Fliers"
-  - title: "Grouche"
-    url: "https://fr.wikipedia.org/wiki/Grouche"
 conclusion: "Le Bateau ivre — Rimbaud\n\nWikipédia\nCommons\nDonnées structurées\npoème d’Arthur Rimbaud (1871)\n\nÉditions en français :\n\nEn espagnol :\nEl barco ebrio (1921, trad. Mauricio Bacarisse)\nEn finnois :\n\nHumaltunut venhe (1934, trad. Kaarlo Sarkia)\nEn hongrois :\n\nA részeg hajó (1917, trad. Árpád Tóth)\nÉditions\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Bateau_ivre"
+volumes:
+  - tome: 1
+    json: "authie.json"
+    title: "Authie et ses affluents"
+    subtitle: "De la source à la mer : le cours d'eau et ses 3 affluents"
+    articles:
+      - title: "Authie (fleuve)"
+        url: "https://fr.wikipedia.org/wiki/Authie_%28fleuve%29"
+      - title: "Quilliene"
+        url: "https://fr.wikipedia.org/wiki/Quilliene"
+      - title: "Fliers"
+        url: "https://fr.wikipedia.org/wiki/Fliers"
+      - title: "Grouche"
+        url: "https://fr.wikipedia.org/wiki/Grouche"

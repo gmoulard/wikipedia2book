@@ -4,43 +4,15 @@
  "projects": [
   {
    "id": "catalogue-fr-la-rome-antique-3",
-   "name": "La Rome antique (tome 3/5)",
-   "book_title": "La Rome antique (tome 3/5)",
-   "book_subtitle": "Histoire : Chute de l'Empire romain d'Occident, Villes fondées par des légions romaines, Cavalerie au temps de la Rome antique, …",
+   "name": "La Rome antique (tome 3/4)",
+   "book_title": "La Rome antique (tome 3/4)",
+   "book_subtitle": "Histoire : Séisme du 5 février 62 à Pompéi, Destruction de Pompéi, Inscriptions de Pompéi, …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "introduction": "Des sept collines à un immense empire, Rome a façonné l'Europe. Droit, routes et langues en viennent.",
    "conclusion": "Soir de Bataille — Hérédia\n\nJosé-Maria de Heredia\n\nEt les centurions, ralliant les cohortes,\nHumaient encor dans l’air où vibraient leurs voix fortes\nLa chaleur du carnage et ses âcres parfums.\n\nD’un œil morne, comptant leurs compagnons défunts,\nLes soldats regardaient, comme des feuilles mortes,\nAu loin, tourbillonner les archers de Phraortes ;\nEt la sueur coulait de leurs visages bruns.\n\nC’est alors qu’apparut, tout hérissé de flèches,\nRouge du flux vermeil de ses blessures fraîches,\nSous la pourpre flottante et l’airain rutilant,\n\nAu fracas des buccins qui sonnaient leur fanfare,\nSuperbe, maîtrisant son cheval qui s’effare,\nSur le ciel enflammé, l’Imperator sanglant.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Soir_de_Bataille",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
-    {
-     "title": "Chute de l'Empire romain d'Occident",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Chute_de_l%27Empire_romain_d%27Occident",
-     "selected": true
-    },
-    {
-     "title": "Villes fondées par des légions romaines",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Villes_fond%C3%A9es_par_des_l%C3%A9gions_romaines",
-     "selected": true
-    },
-    {
-     "title": "Cavalerie au temps de la Rome antique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Cavalerie_au_temps_de_la_Rome_antique",
-     "selected": true
-    },
-    {
-     "title": "Pompei",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pompei",
-     "selected": true
-    },
     {
      "title": "Séisme du 5 février 62 à Pompéi",
      "language": "fr",
@@ -2042,14 +2014,52 @@
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Ar%C3%A8nes_de_N%C3%AEmes",
      "selected": true
+    },
+    {
+     "title": "Cardo maximus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardo_maximus",
+     "selected": true
+    },
+    {
+     "title": "Decumanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Decumanus",
+     "selected": true
+    },
+    {
+     "title": "Céramique sigillée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_sigill%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Abrittus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Abrittus",
+     "selected": true
+    },
+    {
+     "title": "Trente Tyrans (Rome)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trente_Tyrans_%28Rome%29",
+     "selected": true
+    },
+    {
+     "title": "Alamans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alamans",
+     "selected": true
     }
    ],
    "chapters": [],
    "article_order": [
-    "fr:title:chute de l'empire romain d'occident",
-    "fr:title:villes fondées par des légions romaines",
-    "fr:title:cavalerie au temps de la rome antique",
-    "fr:title:pompei",
     "fr:title:séisme du 5 février 62 à pompéi",
     "fr:title:destruction de pompéi",
     "fr:title:inscriptions de pompéi",
@@ -2335,7 +2345,13 @@
     "fr:title:villa suburbaine",
     "fr:title:voûte",
     "fr:title:opus caementicium",
-    "fr:title:arènes de nîmes"
+    "fr:title:arènes de nîmes",
+    "fr:title:cardo maximus",
+    "fr:title:decumanus",
+    "fr:title:céramique sigillée",
+    "fr:title:bataille d'abrittus",
+    "fr:title:trente tyrans (rome)",
+    "fr:title:alamans"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Rome_antique_%28larousse_modf%29.jpg",

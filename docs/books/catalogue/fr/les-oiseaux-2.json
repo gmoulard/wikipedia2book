@@ -4,29 +4,15 @@
  "projects": [
   {
    "id": "catalogue-fr-les-oiseaux-2",
-   "name": "Les oiseaux (tome 2/3)",
-   "book_title": "Les oiseaux (tome 2/3)",
-   "book_subtitle": "Nature : Colibri de Taczanowski, Colibri de Tumbes, Colibri de Xantus, …",
+   "name": "Les oiseaux (tome 2/2)",
+   "book_title": "Les oiseaux (tome 2/2)",
+   "book_subtitle": "Nature : Colibri de Xantus, Colibri demi-deuil, Colibri des Bahamas, …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "introduction": "Descendants des dinosaures, les oiseaux ont conquis tous les ciels. Leur chant et leurs voyages fascinent depuis toujours.",
    "conclusion": "L’Albatros — Baudelaire\n\nWikipédia\nDonnées structurées\n\nÉditions en français :\n\nEn tchèque :\n\nEn allemand :\n\nDer Albatros (trad. Stefan George)\nEn grec :\n\nΤο Αλμπατρός\nEn espagnol :\n\nEn hongrois :\n\nAz albatrosz (trad. Árpád Tóth)\nEn polonais :\n\nEn portugais :\n\nO albatroz (trad. Delfim de Brito Guimarães)\nEn roumain :\nÉditions\nAlbatrosul (trad. Alexandru Philippide)\nEn russe :\n\nАльбатрос (trad. Piotr Yakoubovitch)\nАльбатрос (Бодлер; Чюмина)/1905 (ВТ:Ё) (trad. Olga Chumina)\n\nSource : Wikisource, https://fr.wikisource.org/wiki/L%E2%80%99Albatros",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
-    {
-     "title": "Colibri de Taczanowski",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Colibri_de_Taczanowski",
-     "selected": true
-    },
-    {
-     "title": "Colibri de Tumbes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Colibri_de_Tumbes",
-     "selected": true
-    },
     {
      "title": "Colibri de Xantus",
      "language": "fr",
@@ -2042,12 +2028,38 @@
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/La_Marche_de_l%27empereur_%28documentaire%29",
      "selected": true
+    },
+    {
+     "title": "Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d%27extinction",
+     "selected": true
+    },
+    {
+     "title": "Écureuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cureuil",
+     "selected": true
+    },
+    {
+     "title": "Renard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renard",
+     "selected": true
+    },
+    {
+     "title": "Union internationale des ornithologues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_internationale_des_ornithologues",
+     "selected": true
     }
    ],
    "chapters": [],
    "article_order": [
-    "fr:title:colibri de taczanowski",
-    "fr:title:colibri de tumbes",
     "fr:title:colibri de xantus",
     "fr:title:colibri demi-deuil",
     "fr:title:colibri des bahamas",
@@ -2335,7 +2347,11 @@
     "fr:title:alouette (oiseau)",
     "fr:title:coucou",
     "fr:title:el niño",
-    "fr:title:la marche de l'empereur (documentaire)"
+    "fr:title:la marche de l'empereur (documentaire)",
+    "fr:title:convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+    "fr:title:écureuil",
+    "fr:title:renard",
+    "fr:title:union internationale des ornithologues"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Deyrolle_948417.jpg",
