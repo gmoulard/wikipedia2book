@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | strip_html }} | {{ site.title }}</title>
-<script>location.replace("{{ parts[0] }}.html?lang={{ parts[1] }}" + location.hash);</script>
+{% assign name = parts[0] | split: "/" | last %}{% assign target = name | append: ".html" %}{% if name == "books" %}{% assign target = "./" %}{% endif %}
+<script>location.replace("{{ target }}?lang={{ parts[1] }}" + location.hash);</script>
 </head>
 <body>
 <main{% if parts[1] == "ar" or parts[1] == "fa" %} dir="rtl"{% endif %}>
