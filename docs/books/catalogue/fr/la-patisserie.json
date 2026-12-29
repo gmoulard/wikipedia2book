@@ -6,9 +6,10 @@
    "id": "catalogue-fr-la-patisserie",
    "name": "La pâtisserie",
    "book_title": "La pâtisserie",
-   "book_subtitle": "",
+   "book_subtitle": "Cuisine et boissons : Pâtisserie, Croissant (viennoiserie), Éclair (pâtisserie), …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "introduction": "La pâtisserie est un art précis et gourmand. Voici ses classiques et ses maîtres.",
+   "conclusion": "Le Buffet — Rimbaud\n\nArthur Rimbaud\n\nC’est un large buffet sculpté ; le chêne sombre,\nTrès vieux, a pris cet air si bon des vieilles gens ;\nLe buffet est ouvert, et verse dans son ombre\nComme un flot de vin vieux, des parfums engageants ;\n\nTout plein, c’est un fouillis de vieilles vieilleries,\nDe linges odorants et jaunes, de chiffons\nDe femmes ou d’enfants, de dentelles flétries,\nDe fichus de grand’mère où sont peints des griffons ;\n\n— C’est là qu’on trouverait les médaillons, les mèches\nDe cheveux blancs ou blonds, les portraits, les fleurs sèches\nDont le parfum se mêle à des parfums de fruits.\n\n— Ô buffet du vieux temps, tu sais bien des histoires,\nEt tu voudrais conter tes contes, et tu bruis\nQuand s’ouvrent lentement tes grandes portes noires.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Le_Buffet",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
@@ -69,22 +70,595 @@
      "selected": true
     },
     {
-     "title": "Le Buffet",
+     "title": "Beurre",
      "language": "fr",
-     "site": "wikisource",
-     "url": "https://fr.wikisource.org/wiki/Le_Buffet",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurre",
+     "selected": true
+    },
+    {
+     "title": "Pâte feuilletée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_feuillet%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Crème chantilly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_chantilly",
+     "selected": true
+    },
+    {
+     "title": "Dessert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dessert",
+     "selected": true
+    },
+    {
+     "title": "Chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat",
+     "selected": true
+    },
+    {
+     "title": "Vanille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanille",
+     "selected": true
+    },
+    {
+     "title": "Tarte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte",
+     "selected": true
+    },
+    {
+     "title": "Crème fraîche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_fra%C3%AEche",
+     "selected": true
+    },
+    {
+     "title": "Crèmes pour pâtisserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8mes_pour_p%C3%A2tisserie",
+     "selected": true
+    },
+    {
+     "title": "Marie-Antoinette d'Autriche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d%27Autriche",
+     "selected": true
+    },
+    {
+     "title": "Crème chiboust",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_chiboust",
+     "selected": true
+    },
+    {
+     "title": "Chou à la crème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chou_%C3%A0_la_cr%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Crème au beurre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_au_beurre",
+     "selected": true
+    },
+    {
+     "title": "Pâte (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Pâtissier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tissier",
+     "selected": true
+    },
+    {
+     "title": "Glaçage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gla%C3%A7age",
+     "selected": true
+    },
+    {
+     "title": "Confiture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiture",
+     "selected": true
+    },
+    {
+     "title": "Religieuse (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religieuse_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Sucre glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_glace",
+     "selected": true
+    },
+    {
+     "title": "Meringue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meringue",
+     "selected": true
+    },
+    {
+     "title": "Pâtisserie marocaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tisserie_marocaine",
+     "selected": true
+    },
+    {
+     "title": "Rouleau à pâtisserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouleau_%C3%A0_p%C3%A2tisserie",
+     "selected": true
+    },
+    {
+     "title": "Feuille d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Croissant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissant",
+     "selected": true
+    },
+    {
+     "title": "Pâte levée feuilletée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_lev%C3%A9e_feuillet%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Croissant au jambon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissant_au_jambon",
+     "selected": true
+    },
+    {
+     "title": "Croissant aux amandes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissant_aux_amandes",
+     "selected": true
+    },
+    {
+     "title": "Croissant de Saint-Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissant_de_Saint-Martin",
+     "selected": true
+    },
+    {
+     "title": "Éclair",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89clair",
+     "selected": true
+    },
+    {
+     "title": "Éclair au chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89clair_au_chocolat",
+     "selected": true
+    },
+    {
+     "title": "Crème fleurette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_fleurette",
+     "selected": true
+    },
+    {
+     "title": "Crème de marrons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_de_marrons",
+     "selected": true
+    },
+    {
+     "title": "Tarte au chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_au_chocolat",
+     "selected": true
+    },
+    {
+     "title": "Macaron de Cormery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_de_Cormery",
+     "selected": true
+    },
+    {
+     "title": "Macaroni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaroni",
+     "selected": true
+    },
+    {
+     "title": "Macaron d'Amiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_d%27Amiens",
+     "selected": true
+    },
+    {
+     "title": "Macaron de Joyeuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_de_Joyeuse",
+     "selected": true
+    },
+    {
+     "title": "Macaron de Saint-Émilion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_de_Saint-%C3%89milion",
+     "selected": true
+    },
+    {
+     "title": "Macaron de Montmorillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_de_Montmorillon",
+     "selected": true
+    },
+    {
+     "title": "Macaron de Nancy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_de_Nancy",
+     "selected": true
+    },
+    {
+     "title": "Macaron de Boulay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaron_de_Boulay",
+     "selected": true
+    },
+    {
+     "title": "Macarons des Dominicains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macarons_des_Dominicains",
+     "selected": true
+    },
+    {
+     "title": "Tarte aux pommes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_aux_pommes",
+     "selected": true
+    },
+    {
+     "title": "Crème glacée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_glac%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Crème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Tarte tropézienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_trop%C3%A9zienne",
+     "selected": true
+    },
+    {
+     "title": "Crème anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_anglaise",
+     "selected": true
+    },
+    {
+     "title": "Crème princesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_princesse",
+     "selected": true
+    },
+    {
+     "title": "Crème diplomate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_diplomate",
+     "selected": true
+    },
+    {
+     "title": "Crème d'amandes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_d%27amandes",
+     "selected": true
+    },
+    {
+     "title": "Crème mousseline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_mousseline",
+     "selected": true
+    },
+    {
+     "title": "Mille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mille",
+     "selected": true
+    },
+    {
+     "title": "Feuille de brick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_de_brick",
+     "selected": true
+    },
+    {
+     "title": "Passage Antoine-Carême",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_Antoine-Car%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "Antoine Beauvilliers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Beauvilliers",
+     "selected": true
+    },
+    {
+     "title": "Carême (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Car%C3%AAme_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Repas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Repas",
+     "selected": true
+    },
+    {
+     "title": "Pâte phyllo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_phyllo",
+     "selected": true
+    },
+    {
+     "title": "Brioche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brioche",
+     "selected": true
+    },
+    {
+     "title": "Kouign-amann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kouign-amann",
+     "selected": true
+    },
+    {
+     "title": "Bûche de Noël",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl",
+     "selected": true
+    },
+    {
+     "title": "Blanc d'œuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanc_d%27%C5%93uf",
+     "selected": true
+    },
+    {
+     "title": "Farine de blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_de_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ganache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ganache",
+     "selected": true
+    },
+    {
+     "title": "Saint-honoré (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-honor%C3%A9_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Pâte à choux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_%C3%A0_choux",
+     "selected": true
+    },
+    {
+     "title": "Poche à douille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poche_%C3%A0_douille",
+     "selected": true
+    },
+    {
+     "title": "Viennoiserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viennoiserie",
+     "selected": true
+    },
+    {
+     "title": "Boulangerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulangerie",
+     "selected": true
+    },
+    {
+     "title": "Chef cuisinier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chef_cuisinier",
+     "selected": true
+    },
+    {
+     "title": "Gaston Lenôtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_Len%C3%B4tre",
+     "selected": true
+    },
+    {
+     "title": "Christophe Felder",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christophe_Felder",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la cuisine française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_cuisine_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Pain au chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_au_chocolat",
+     "selected": true
+    },
+    {
+     "title": "Oranais (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oranais_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Œuf (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Jules Gouffé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Gouff%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Croquembouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croquembouche",
+     "selected": true
+    },
+    {
+     "title": "Fondant (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondant_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Kirsch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirsch",
+     "selected": true
+    },
+    {
+     "title": "Salambo (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salambo_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Divorcé (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Divorc%C3%A9_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Opéra (pâtisserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_%28p%C3%A2tisserie%29",
+     "selected": true
+    },
+    {
+     "title": "Charles-Maurice de Talleyrand-Périgord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles-Maurice_de_Talleyrand-P%C3%A9rigord",
      "selected": true
     }
    ],
-   "chapters": [
-    {
-     "id": "poem",
-     "title": "Poème",
-     "article_keys": [
-      "wikisource:fr:title:le buffet"
-     ]
-    }
-   ],
+   "chapters": [],
    "article_order": [
     "fr:title:pâtisserie",
     "fr:title:croissant (viennoiserie)",
@@ -94,7 +668,90 @@
     "fr:title:crème pâtissière",
     "fr:title:mille-feuille",
     "fr:title:marie-antoine carême",
-    "wikisource:fr:title:le buffet"
+    "fr:title:beurre",
+    "fr:title:pâte feuilletée",
+    "fr:title:crème chantilly",
+    "fr:title:dessert",
+    "fr:title:chocolat",
+    "fr:title:vanille",
+    "fr:title:tarte",
+    "fr:title:crème fraîche",
+    "fr:title:crèmes pour pâtisserie",
+    "fr:title:marie-antoinette d'autriche",
+    "fr:title:crème chiboust",
+    "fr:title:chou à la crème",
+    "fr:title:crème au beurre",
+    "fr:title:pâte (pâtisserie)",
+    "fr:title:pâtissier",
+    "fr:title:glaçage",
+    "fr:title:confiture",
+    "fr:title:religieuse (pâtisserie)",
+    "fr:title:sucre glace",
+    "fr:title:meringue",
+    "fr:title:pâtisserie marocaine",
+    "fr:title:rouleau à pâtisserie",
+    "fr:title:feuille d'aluminium",
+    "fr:title:croissant",
+    "fr:title:pâte levée feuilletée",
+    "fr:title:croissant au jambon",
+    "fr:title:croissant aux amandes",
+    "fr:title:croissant de saint-martin",
+    "fr:title:éclair",
+    "fr:title:éclair au chocolat",
+    "fr:title:crème fleurette",
+    "fr:title:crème de marrons",
+    "fr:title:tarte au chocolat",
+    "fr:title:macaron de cormery",
+    "fr:title:macaroni",
+    "fr:title:macaron d'amiens",
+    "fr:title:macaron de joyeuse",
+    "fr:title:macaron de saint-émilion",
+    "fr:title:macaron de montmorillon",
+    "fr:title:macaron de nancy",
+    "fr:title:macaron de boulay",
+    "fr:title:macarons des dominicains",
+    "fr:title:tarte aux pommes",
+    "fr:title:crème glacée",
+    "fr:title:crème",
+    "fr:title:tarte tropézienne",
+    "fr:title:crème anglaise",
+    "fr:title:crème princesse",
+    "fr:title:crème diplomate",
+    "fr:title:crème d'amandes",
+    "fr:title:crème mousseline",
+    "fr:title:mille",
+    "fr:title:feuille de brick",
+    "fr:title:passage antoine-carême",
+    "fr:title:antoine beauvilliers",
+    "fr:title:carême (série télévisée)",
+    "fr:title:repas",
+    "fr:title:pâte phyllo",
+    "fr:title:brioche",
+    "fr:title:kouign-amann",
+    "fr:title:bûche de noël",
+    "fr:title:blanc d'œuf",
+    "fr:title:farine de blé",
+    "fr:title:ganache",
+    "fr:title:saint-honoré (pâtisserie)",
+    "fr:title:pâte à choux",
+    "fr:title:poche à douille",
+    "fr:title:viennoiserie",
+    "fr:title:boulangerie",
+    "fr:title:chef cuisinier",
+    "fr:title:gaston lenôtre",
+    "fr:title:christophe felder",
+    "fr:title:histoire de la cuisine française",
+    "fr:title:pain au chocolat",
+    "fr:title:oranais (pâtisserie)",
+    "fr:title:œuf (cuisine)",
+    "fr:title:jules gouffé",
+    "fr:title:croquembouche",
+    "fr:title:fondant (pâtisserie)",
+    "fr:title:kirsch",
+    "fr:title:salambo (pâtisserie)",
+    "fr:title:divorcé (pâtisserie)",
+    "fr:title:opéra (pâtisserie)",
+    "fr:title:charles-maurice de talleyrand-périgord"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Palmeras_de_hojaldre_1.jpg",

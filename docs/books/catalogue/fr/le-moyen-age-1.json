@@ -1,0 +1,2350 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-moyen-age-1",
+   "name": "Le Moyen Âge (tome 1/3)",
+   "book_title": "Le Moyen Âge (tome 1/3)",
+   "book_subtitle": "Histoire : Moyen Âge, Féodalité, Charlemagne, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Mille ans de châteaux, de cathédrales et de foires : le Moyen Âge est bien plus lumineux qu'on ne croit.",
+   "conclusion": "Ballade des dames du temps jadis — Villon\n\nDictes-moy où, n’en quel pays,\nEst Flora, la belle Romaine ;\nArchipiada, ne Thaïs\nQui fut sa cousine germaine ;\nEcho, parlant quand bruyt on maine\nDessus rivière ou sus estan,\nQui beauté eut trop plus qu’humaine ?\nMais où sont les neiges d’antan !\n\nOù est la très sage Héloïs,\nPour qui fut chastré et puis moyne\nPierre Esbaillart à Sainct-Denys ?\nPour son amour eut cest essoyne.\nSemblablement, où est la royne\nQui commanda que Buridan\nFust jetté en ung sac en Seine ?\nMais où sont les neiges d’antan ?\n\nLa royne Blanche comme ung lys\nQui chantoit à voix de sereine ;\nBerthe au grand pied, Bietris, Allys ;\nHarembourges, qui tint le Mayne,\nEt Jehanne, la bonne Lorraine,\nQu’Anglois bruslèrent à Rouen ;\nOù sont-ilz, Vierge souveraine ?…\nMais où sont les neiges d’antan !\n\nPrince, n’enquerez de sepmaine\nOù elles sont, ne de cest an,\nQue ce refrain ne vous remaine :\nMais où sont les neiges d’antan !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Anthologie_des_matin%C3%A9es_po%C3%A9tiques/Ballade_des_dames_du_temps_jadis",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Féodalité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade",
+     "selected": true
+    },
+    {
+     "title": "Chevalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevalerie",
+     "selected": true
+    },
+    {
+     "title": "Château fort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_fort",
+     "selected": true
+    },
+    {
+     "title": "Peste noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_noire",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Cent Ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
+     "selected": true
+    },
+    {
+     "title": "Sarrasins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrasins",
+     "selected": true
+    },
+    {
+     "title": "Noblesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noblesse",
+     "selected": true
+    },
+    {
+     "title": "Empire carolingien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_carolingien",
+     "selected": true
+    },
+    {
+     "title": "Saint-Empire romain germanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Empire_romain_germanique",
+     "selected": true
+    },
+    {
+     "title": "Philippe II Auguste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_II_Auguste",
+     "selected": true
+    },
+    {
+     "title": "Pèlerinage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage",
+     "selected": true
+    },
+    {
+     "title": "Vassalité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vassalit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Première croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_croisade",
+     "selected": true
+    },
+    {
+     "title": "Époque moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89poque_moderne",
+     "selected": true
+    },
+    {
+     "title": "Carolingiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carolingiens",
+     "selected": true
+    },
+    {
+     "title": "Francs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francs",
+     "selected": true
+    },
+    {
+     "title": "Jacques Le Goff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Le_Goff",
+     "selected": true
+    },
+    {
+     "title": "Servage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Servage",
+     "selected": true
+    },
+    {
+     "title": "Pape",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pape",
+     "selected": true
+    },
+    {
+     "title": "Évêque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89v%C3%AAque",
+     "selected": true
+    },
+    {
+     "title": "Cologne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cologne",
+     "selected": true
+    },
+    {
+     "title": "Louis IX",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_IX",
+     "selected": true
+    },
+    {
+     "title": "Reconquista",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reconquista",
+     "selected": true
+    },
+    {
+     "title": "États latins d'Orient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tats_latins_d%27Orient",
+     "selected": true
+    },
+    {
+     "title": "Bruges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruges",
+     "selected": true
+    },
+    {
+     "title": "Georges Duby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Duby",
+     "selected": true
+    },
+    {
+     "title": "Haut Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haut_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Vocabulaire des croisades et de la Reconquista",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vocabulaire_des_croisades_et_de_la_Reconquista",
+     "selected": true
+    },
+    {
+     "title": "Clergé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clerg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Empire byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Occident chrétien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Occident_chr%C3%A9tien",
+     "selected": true
+    },
+    {
+     "title": "An mille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An_mille",
+     "selected": true
+    },
+    {
+     "title": "Suzeraineté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suzerainet%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Réforme protestante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_protestante",
+     "selected": true
+    },
+    {
+     "title": "Historiographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Historiographie",
+     "selected": true
+    },
+    {
+     "title": "Germains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germains",
+     "selected": true
+    },
+    {
+     "title": "Augustin d'Hippone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Augustin_d%27Hippone",
+     "selected": true
+    },
+    {
+     "title": "Al-Andalus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al-Andalus",
+     "selected": true
+    },
+    {
+     "title": "Manuscrit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manuscrit",
+     "selected": true
+    },
+    {
+     "title": "Abbé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abb%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Charles Martel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Martel",
+     "selected": true
+    },
+    {
+     "title": "Latin médiéval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latin_m%C3%A9di%C3%A9val",
+     "selected": true
+    },
+    {
+     "title": "Charles II le Chauve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_II_le_Chauve",
+     "selected": true
+    },
+    {
+     "title": "Capétiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cap%C3%A9tiens",
+     "selected": true
+    },
+    {
+     "title": "Royaume de Navarre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_de_Navarre",
+     "selected": true
+    },
+    {
+     "title": "Enluminure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enluminure",
+     "selected": true
+    },
+    {
+     "title": "Urbain II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urbain_II",
+     "selected": true
+    },
+    {
+     "title": "Famine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famine",
+     "selected": true
+    },
+    {
+     "title": "Antipape",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antipape",
+     "selected": true
+    },
+    {
+     "title": "Mercenaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mercenaire",
+     "selected": true
+    },
+    {
+     "title": "Éditions Points",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ditions_Points",
+     "selected": true
+    },
+    {
+     "title": "Michel Balard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Balard",
+     "selected": true
+    },
+    {
+     "title": "British Library",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/British_Library",
+     "selected": true
+    },
+    {
+     "title": "Jean II le Bon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_II_le_Bon",
+     "selected": true
+    },
+    {
+     "title": "Comte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comte",
+     "selected": true
+    },
+    {
+     "title": "Bulle pontificale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulle_pontificale",
+     "selected": true
+    },
+    {
+     "title": "Philippe Contamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Contamine",
+     "selected": true
+    },
+    {
+     "title": "Lombardie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lombardie",
+     "selected": true
+    },
+    {
+     "title": "Loire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loire",
+     "selected": true
+    },
+    {
+     "title": "Patrick Boucheron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patrick_Boucheron",
+     "selected": true
+    },
+    {
+     "title": "Philippe VI de Valois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois",
+     "selected": true
+    },
+    {
+     "title": "Languedoc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Languedoc",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_central",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge tardif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_tardif",
+     "selected": true
+    },
+    {
+     "title": "Crise de la fin du Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_de_la_fin_du_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Peste de Justinien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_de_Justinien",
+     "selected": true
+    },
+    {
+     "title": "Persécution des Juifs pendant la première croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pers%C3%A9cution_des_Juifs_pendant_la_premi%C3%A8re_croisade",
+     "selected": true
+    },
+    {
+     "title": "Croisades baltes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisades_baltes",
+     "selected": true
+    },
+    {
+     "title": "Troisième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Quatrième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Septième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Septi%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Huitième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huiti%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Croisades contre les hussites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisades_contre_les_hussites",
+     "selected": true
+    },
+    {
+     "title": "Guerre au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste",
+     "selected": true
+    },
+    {
+     "title": "Éducation au Moyen Âge en Occident",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ducation_au_Moyen_%C3%82ge_en_Occident",
+     "selected": true
+    },
+    {
+     "title": "Deuxième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Rançon au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ran%C3%A7on_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Ordre de chevalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_chevalerie",
+     "selected": true
+    },
+    {
+     "title": "Fortifications des croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fortifications_des_croisades",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Cent Ans en Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans_en_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Barberousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Barberousse",
+     "selected": true
+    },
+    {
+     "title": "Henri VI (empereur du Saint-Empire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_VI_%28empereur_du_Saint-Empire%29",
+     "selected": true
+    },
+    {
+     "title": "Motte castrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motte_castrale",
+     "selected": true
+    },
+    {
+     "title": "Califat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Califat",
+     "selected": true
+    },
+    {
+     "title": "Fief",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fief",
+     "selected": true
+    },
+    {
+     "title": "Empereur romain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empereur_romain",
+     "selected": true
+    },
+    {
+     "title": "Liturgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liturgie",
+     "selected": true
+    },
+    {
+     "title": "Renaissance carolingienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renaissance_carolingienne",
+     "selected": true
+    },
+    {
+     "title": "Pépinides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9pinides",
+     "selected": true
+    },
+    {
+     "title": "Aix-la-Chapelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aix-la-Chapelle",
+     "selected": true
+    },
+    {
+     "title": "Missi dominici",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Missi_dominici",
+     "selected": true
+    },
+    {
+     "title": "Louis le Pieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_le_Pieux",
+     "selected": true
+    },
+    {
+     "title": "Francie occidentale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francie_occidentale",
+     "selected": true
+    },
+    {
+     "title": "Hugues Capet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugues_Capet",
+     "selected": true
+    },
+    {
+     "title": "Otton Ier (empereur du Saint-Empire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otton_Ier_%28empereur_du_Saint-Empire%29",
+     "selected": true
+    },
+    {
+     "title": "Épée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89p%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Pogrom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pogrom",
+     "selected": true
+    },
+    {
+     "title": "Royaume d'Angleterre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_d%27Angleterre",
+     "selected": true
+    },
+    {
+     "title": "Henri IV (empereur du Saint-Empire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_IV_%28empereur_du_Saint-Empire%29",
+     "selected": true
+    },
+    {
+     "title": "Querelle des Investitures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Querelle_des_Investitures",
+     "selected": true
+    },
+    {
+     "title": "Frédéric II (empereur du Saint-Empire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_II_%28empereur_du_Saint-Empire%29",
+     "selected": true
+    },
+    {
+     "title": "Duché de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Henri II (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_II_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Richard Cœur de Lion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_C%C5%93ur_de_Lion",
+     "selected": true
+    },
+    {
+     "title": "Maison Plantagenêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Plantagen%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Jean sans Terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_sans_Terre",
+     "selected": true
+    },
+    {
+     "title": "Magna Carta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magna_Carta",
+     "selected": true
+    },
+    {
+     "title": "Krak des Chevaliers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krak_des_Chevaliers",
+     "selected": true
+    },
+    {
+     "title": "Ordre de Saint-Jean de Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_Saint-Jean_de_J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Concile de Clermont (1095)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concile_de_Clermont_%281095%29",
+     "selected": true
+    },
+    {
+     "title": "Siège de Jérusalem (1099)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_J%C3%A9rusalem_%281099%29",
+     "selected": true
+    },
+    {
+     "title": "Saladin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saladin",
+     "selected": true
+    },
+    {
+     "title": "Ordre militaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_militaire",
+     "selected": true
+    },
+    {
+     "title": "Ordre du Temple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_du_Temple",
+     "selected": true
+    },
+    {
+     "title": "Chanson de geste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chanson_de_geste",
+     "selected": true
+    },
+    {
+     "title": "Droit canonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_canonique",
+     "selected": true
+    },
+    {
+     "title": "Arbalète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbal%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Heaume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heaume",
+     "selected": true
+    },
+    {
+     "title": "Siège (militaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_%28militaire%29",
+     "selected": true
+    },
+    {
+     "title": "Ordre des Frères mineurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_des_Fr%C3%A8res_mineurs",
+     "selected": true
+    },
+    {
+     "title": "Ordre des Prêcheurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_des_Pr%C3%AAcheurs",
+     "selected": true
+    },
+    {
+     "title": "États généraux (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tats_g%C3%A9n%C3%A9raux_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Guyenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guyenne",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Poitiers (1356)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_%281356%29",
+     "selected": true
+    },
+    {
+     "title": "Grandes compagnies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grandes_compagnies",
+     "selected": true
+    },
+    {
+     "title": "Miniature (enluminure)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miniature_%28enluminure%29",
+     "selected": true
+    },
+    {
+     "title": "Papauté d'Avignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papaut%C3%A9_d%27Avignon",
+     "selected": true
+    },
+    {
+     "title": "Philippe IV le Bel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel",
+     "selected": true
+    },
+    {
+     "title": "Compagnie d'ordonnance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_d%27ordonnance",
+     "selected": true
+    },
+    {
+     "title": "Pierre Riché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Rich%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Jacques Heers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Heers",
+     "selected": true
+    },
+    {
+     "title": "Jean Verdon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Verdon",
+     "selected": true
+    },
+    {
+     "title": "Fortification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fortification",
+     "selected": true
+    },
+    {
+     "title": "Hommage féodal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hommage_f%C3%A9odal",
+     "selected": true
+    },
+    {
+     "title": "Adoubement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adoubement",
+     "selected": true
+    },
+    {
+     "title": "Principauté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Principaut%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roi",
+     "selected": true
+    },
+    {
+     "title": "Paix de Dieu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paix_de_Dieu",
+     "selected": true
+    },
+    {
+     "title": "Apocalypse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apocalypse",
+     "selected": true
+    },
+    {
+     "title": "Bernard de Clairvaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_de_Clairvaux",
+     "selected": true
+    },
+    {
+     "title": "Champagne (province)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champagne_%28province%29",
+     "selected": true
+    },
+    {
+     "title": "Duché d'Aquitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_d%27Aquitaine",
+     "selected": true
+    },
+    {
+     "title": "Duché de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Flamands",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flamands",
+     "selected": true
+    },
+    {
+     "title": "Laurent Theis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Theis",
+     "selected": true
+    },
+    {
+     "title": "Georges Minois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Minois",
+     "selected": true
+    },
+    {
+     "title": "Lance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lance",
+     "selected": true
+    },
+    {
+     "title": "Duc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duc",
+     "selected": true
+    },
+    {
+     "title": "Église (organisation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_%28organisation%29",
+     "selected": true
+    },
+    {
+     "title": "Empire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire",
+     "selected": true
+    },
+    {
+     "title": "Califat abbasside",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Califat_abbasside",
+     "selected": true
+    },
+    {
+     "title": "Pèlerinage de Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage_de_J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Croisé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crois%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Jean Favier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Favier",
+     "selected": true
+    },
+    {
+     "title": "Louis VII le Jeune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_VII_le_Jeune",
+     "selected": true
+    },
+    {
+     "title": "Charles VI (roi de France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_VI_%28roi_de_France%29",
+     "selected": true
+    },
+    {
+     "title": "Sidon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sidon",
+     "selected": true
+    },
+    {
+     "title": "Djihad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Djihad",
+     "selected": true
+    },
+    {
+     "title": "Édouard Ier (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Ier_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Ban (Moyen Âge)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ban_%28Moyen_%C3%82ge%29",
+     "selected": true
+    },
+    {
+     "title": "Fin du Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fin_du_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Esclavage au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esclavage_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Architecture chrétienne au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_chr%C3%A9tienne_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Femmes au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Femmes_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Écosse au Moyen Âge central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cosse_au_Moyen_%C3%82ge_central",
+     "selected": true
+    },
+    {
+     "title": "Croisade des Albigeois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_des_Albigeois",
+     "selected": true
+    },
+    {
+     "title": "Science au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Science_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Cheval au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Théâtre au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge au cinéma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_au_cin%C3%A9ma",
+     "selected": true
+    },
+    {
+     "title": "Figure de la Terre au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figure_de_la_Terre_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_chinois",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge au cinéma et à la télévision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_au_cin%C3%A9ma_et_%C3%A0_la_t%C3%A9l%C3%A9vision",
+     "selected": true
+    },
+    {
+     "title": "Féodalité en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9_en_France",
+     "selected": true
+    },
+    {
+     "title": "Féodalité au Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9odalit%C3%A9_au_Japon",
+     "selected": true
+    },
+    {
+     "title": "La Victoire de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Victoire_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Châsse de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2sse_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Talisman de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Talisman_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Pèlerinage de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la route en Gaule au haut Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_route_en_Gaule_au_haut_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Statuette équestre dite de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statuette_%C3%A9questre_dite_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Buste de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buste_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "33e division SS Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/33e_division_SS_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Prix international Charlemagne d'Aix-la-Chapelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prix_international_Charlemagne_d%27Aix-la-Chapelle",
+     "selected": true
+    },
+    {
+     "title": "Charlemagne, le prince à cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charlemagne%2C_le_prince_%C3%A0_cheval",
+     "selected": true
+    },
+    {
+     "title": "Littérature française du Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_fran%C3%A7aise_du_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Sacré Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacr%C3%A9_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Charlemagne et ses Leudes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charlemagne_et_ses_Leudes",
+     "selected": true
+    },
+    {
+     "title": "Statue équestre de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_%C3%A9questre_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Douze preux de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douze_preux_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Croisade populaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_populaire",
+     "selected": true
+    },
+    {
+     "title": "Croisades populaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisades_populaires",
+     "selected": true
+    },
+    {
+     "title": "Cinquième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cinqui%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Croisade des enfants (expédition)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_des_enfants_%28exp%C3%A9dition%29",
+     "selected": true
+    },
+    {
+     "title": "Sixième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sixi%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Croisade des barons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_des_barons",
+     "selected": true
+    },
+    {
+     "title": "Croisade des pastoureaux de 1251",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_des_pastoureaux_de_1251",
+     "selected": true
+    },
+    {
+     "title": "Neuvième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuvi%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Filmographie sur les Croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filmographie_sur_les_Croisades",
+     "selected": true
+    },
+    {
+     "title": "Les Croisades vues par les Arabes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Croisades_vues_par_les_Arabes",
+     "selected": true
+    },
+    {
+     "title": "Histoire des croisades et du royaume franc de Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_des_croisades_et_du_royaume_franc_de_J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Chefs musulmans face aux croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chefs_musulmans_face_aux_croisades",
+     "selected": true
+    },
+    {
+     "title": "Sources arabes sur les croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sources_arabes_sur_les_croisades",
+     "selected": true
+    },
+    {
+     "title": "Pèlerins de Jérusalem antérieurs aux Croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerins_de_J%C3%A9rusalem_ant%C3%A9rieurs_aux_Croisades",
+     "selected": true
+    },
+    {
+     "title": "Historiographie des Croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Historiographie_des_Croisades",
+     "selected": true
+    },
+    {
+     "title": "Croisade géorgienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_g%C3%A9orgienne",
+     "selected": true
+    },
+    {
+     "title": "Croisade norvégienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_norv%C3%A9gienne",
+     "selected": true
+    },
+    {
+     "title": "Croisade des Wendes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_des_Wendes",
+     "selected": true
+    },
+    {
+     "title": "Croisade livonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_livonienne",
+     "selected": true
+    },
+    {
+     "title": "Croisade prussienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_prussienne",
+     "selected": true
+    },
+    {
+     "title": "Croisade lituanienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_lituanienne",
+     "selected": true
+    },
+    {
+     "title": "Croisade de Bosnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_de_Bosnie",
+     "selected": true
+    },
+    {
+     "title": "Croisade de Varna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_de_Varna",
+     "selected": true
+    },
+    {
+     "title": "Croisade contre les vaudois de 1488",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_contre_les_vaudois_de_1488",
+     "selected": true
+    },
+    {
+     "title": "Croisade de Barbastro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_de_Barbastro",
+     "selected": true
+    },
+    {
+     "title": "Croisade d'Aragon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_d%27Aragon",
+     "selected": true
+    },
+    {
+     "title": "Croisade de Mahdia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_de_Mahdia",
+     "selected": true
+    },
+    {
+     "title": "Croisade de Tedelis (1398)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_de_Tedelis_%281398%29",
+     "selected": true
+    },
+    {
+     "title": "Croisade de Bona (1399)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_de_Bona_%281399%29",
+     "selected": true
+    },
+    {
+     "title": "Recueil des historiens des croisades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recueil_des_historiens_des_croisades",
+     "selected": true
+    },
+    {
+     "title": "Croisades de secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisades_de_secours",
+     "selected": true
+    },
+    {
+     "title": "Croisade vénitienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_v%C3%A9nitienne",
+     "selected": true
+    },
+    {
+     "title": "Croisade d'Henri VI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_d%27Henri_VI",
+     "selected": true
+    },
+    {
+     "title": "Croisade des enfants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_des_enfants",
+     "selected": true
+    },
+    {
+     "title": "Croisades smyrniotes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisades_smyrniotes",
+     "selected": true
+    },
+    {
+     "title": "Croisade d'Alexandrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_d%27Alexandrie",
+     "selected": true
+    },
+    {
+     "title": "Croisade savoyarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_savoyarde",
+     "selected": true
+    },
+    {
+     "title": "Capitulaires de Charlemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capitulaires_de_Charlemagne",
+     "selected": true
+    },
+    {
+     "title": "Roman de chevalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roman_de_chevalerie",
+     "selected": true
+    },
+    {
+     "title": "L'Ordène de chevalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Ord%C3%A8ne_de_chevalerie",
+     "selected": true
+    },
+    {
+     "title": "Fort de Paphos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fort_de_Paphos",
+     "selected": true
+    },
+    {
+     "title": "Peste bubonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_bubonique",
+     "selected": true
+    },
+    {
+     "title": "Deuxième pandémie de peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_pand%C3%A9mie_de_peste",
+     "selected": true
+    },
+    {
+     "title": "Peste septicémique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_septic%C3%A9mique",
+     "selected": true
+    },
+    {
+     "title": "Peste pneumonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_pneumonique",
+     "selected": true
+    },
+    {
+     "title": "Peste d'Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_d%27Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Peste de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Rhin moyen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhin_moyen",
+     "selected": true
+    },
+    {
+     "title": "Croix et colonnes de peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_et_colonnes_de_peste",
+     "selected": true
+    },
+    {
+     "title": "Peste de Marseille (1720)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_%281720%29",
+     "selected": true
+    },
+    {
+     "title": "La Peste écarlate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Peste_%C3%A9carlate",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge (magazine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_%28magazine%29",
+     "selected": true
+    },
+    {
+     "title": "Les Animaux malades de la peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Animaux_malades_de_la_peste",
+     "selected": true
+    },
+    {
+     "title": "Peste de Cyprien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_de_Cyprien",
+     "selected": true
+    },
+    {
+     "title": "Peste d'Emmaüs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_d%27Emma%C3%BCs",
+     "selected": true
+    },
+    {
+     "title": "Peste d'Arles (1579-1581)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_d%27Arles_%281579-1581%29",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste à Malte en 1592-1593",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_%C3%A0_Malte_en_1592-1593",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste en Italie de 1629-1631",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_en_Italie_de_1629-1631",
+     "selected": true
+    },
+    {
+     "title": "Grande peste de Naples",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_peste_de_Naples",
+     "selected": true
+    },
+    {
+     "title": "Grande peste de Londres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_peste_de_Londres",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste à Malte en 1675-1676",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_%C3%A0_Malte_en_1675-1676",
+     "selected": true
+    },
+    {
+     "title": "Grande peste de Vienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_peste_de_Vienne",
+     "selected": true
+    },
+    {
+     "title": "Peste perse de 1772-1773",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_perse_de_1772-1773",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste de 1812-1819 dans l'Empire ottoman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_de_1812-1819_dans_l%27Empire_ottoman",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste à Malte en 1813-1814",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_%C3%A0_Malte_en_1813-1814",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste de San Francisco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_de_San_Francisco",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de peste de 1920 à Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_peste_de_1920_%C3%A0_Paris",
+     "selected": true
+    },
+    {
+     "title": "Médecin de peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decin_de_peste",
+     "selected": true
+    },
+    {
+     "title": "Costume du médecin de peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Costume_du_m%C3%A9decin_de_peste",
+     "selected": true
+    },
+    {
+     "title": "La Peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Peste",
+     "selected": true
+    },
+    {
+     "title": "Peste antonine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_antonine",
+     "selected": true
+    },
+    {
+     "title": "Peste en Lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_en_Lorraine",
+     "selected": true
+    },
+    {
+     "title": "Épidémies de peste à Malte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mies_de_peste_%C3%A0_Malte",
+     "selected": true
+    },
+    {
+     "title": "Médecine arabe au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_arabe_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Première guerre de Cent Ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_de_Cent_Ans",
+     "selected": true
+    },
+    {
+     "title": "Seconde guerre de Cent Ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seconde_guerre_de_Cent_Ans",
+     "selected": true
+    },
+    {
+     "title": "Cent-Jours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cent-Jours",
+     "selected": true
+    },
+    {
+     "title": "Croisade d'Henri le Despenser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_d%27Henri_le_Despenser",
+     "selected": true
+    },
+    {
+     "title": "Grande Peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Peste",
+     "selected": true
+    },
+    {
+     "title": "Adémaï au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ad%C3%A9ma%C3%AF_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Les chemins de la guerre de Cent Ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_chemins_de_la_guerre_de_Cent_Ans",
+     "selected": true
+    },
+    {
+     "title": "Société médiévale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_m%C3%A9di%C3%A9vale",
+     "selected": true
+    },
+    {
+     "title": "Société d'ordres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_d%27ordres",
+     "selected": true
+    },
+    {
+     "title": "Barbare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbare",
+     "selected": true
+    },
+    {
+     "title": "Royaumes barbares",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaumes_barbares",
+     "selected": true
+    },
+    {
+     "title": "Expansion de l'islam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expansion_de_l%27islam",
+     "selected": true
+    },
+    {
+     "title": "Seigneurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seigneurie",
+     "selected": true
+    },
+    {
+     "title": "Grande famine de 1315-1317",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_famine_de_1315-1317",
+     "selected": true
+    },
+    {
+     "title": "Eschatologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eschatologie",
+     "selected": true
+    },
+    {
+     "title": "Sassanides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sassanides",
+     "selected": true
+    },
+    {
+     "title": "Cavalerie au temps de la Rome antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavalerie_au_temps_de_la_Rome_antique",
+     "selected": true
+    },
+    {
+     "title": "Dioclétien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diocl%C3%A9tien",
+     "selected": true
+    },
+    {
+     "title": "Société romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_romaine",
+     "selected": true
+    },
+    {
+     "title": "Ostrogoths",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ostrogoths",
+     "selected": true
+    },
+    {
+     "title": "Huns",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huns",
+     "selected": true
+    },
+    {
+     "title": "Province romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Province_romaine",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:moyen âge",
+    "fr:title:féodalité",
+    "fr:title:charlemagne",
+    "fr:title:croisade",
+    "fr:title:chevalerie",
+    "fr:title:château fort",
+    "fr:title:peste noire",
+    "fr:title:guerre de cent ans",
+    "fr:title:sarrasins",
+    "fr:title:noblesse",
+    "fr:title:empire carolingien",
+    "fr:title:saint-empire romain germanique",
+    "fr:title:philippe ii auguste",
+    "fr:title:pèlerinage",
+    "fr:title:vassalité",
+    "fr:title:première croisade",
+    "fr:title:époque moderne",
+    "fr:title:carolingiens",
+    "fr:title:francs",
+    "fr:title:jacques le goff",
+    "fr:title:servage",
+    "fr:title:pape",
+    "fr:title:évêque",
+    "fr:title:cologne",
+    "fr:title:louis ix",
+    "fr:title:reconquista",
+    "fr:title:états latins d'orient",
+    "fr:title:bruges",
+    "fr:title:georges duby",
+    "fr:title:haut moyen âge",
+    "fr:title:vocabulaire des croisades et de la reconquista",
+    "fr:title:clergé",
+    "fr:title:empire byzantin",
+    "fr:title:occident chrétien",
+    "fr:title:an mille",
+    "fr:title:suzeraineté",
+    "fr:title:réforme protestante",
+    "fr:title:historiographie",
+    "fr:title:germains",
+    "fr:title:augustin d'hippone",
+    "fr:title:al-andalus",
+    "fr:title:manuscrit",
+    "fr:title:abbé",
+    "fr:title:charles martel",
+    "fr:title:latin médiéval",
+    "fr:title:charles ii le chauve",
+    "fr:title:capétiens",
+    "fr:title:royaume de navarre",
+    "fr:title:enluminure",
+    "fr:title:urbain ii",
+    "fr:title:famine",
+    "fr:title:antipape",
+    "fr:title:mercenaire",
+    "fr:title:éditions points",
+    "fr:title:michel balard",
+    "fr:title:british library",
+    "fr:title:jean ii le bon",
+    "fr:title:comte",
+    "fr:title:bulle pontificale",
+    "fr:title:philippe contamine",
+    "fr:title:lombardie",
+    "fr:title:loire",
+    "fr:title:patrick boucheron",
+    "fr:title:philippe vi de valois",
+    "fr:title:languedoc",
+    "fr:title:moyen âge central",
+    "fr:title:moyen âge tardif",
+    "fr:title:crise de la fin du moyen âge",
+    "fr:title:peste de justinien",
+    "fr:title:persécution des juifs pendant la première croisade",
+    "fr:title:croisades baltes",
+    "fr:title:troisième croisade",
+    "fr:title:quatrième croisade",
+    "fr:title:septième croisade",
+    "fr:title:huitième croisade",
+    "fr:title:croisades contre les hussites",
+    "fr:title:guerre au moyen âge",
+    "fr:title:peste",
+    "fr:title:éducation au moyen âge en occident",
+    "fr:title:deuxième croisade",
+    "fr:title:rançon au moyen âge",
+    "fr:title:ordre de chevalerie",
+    "fr:title:fortifications des croisades",
+    "fr:title:guerre de cent ans en normandie",
+    "fr:title:frédéric barberousse",
+    "fr:title:henri vi (empereur du saint-empire)",
+    "fr:title:motte castrale",
+    "fr:title:califat",
+    "fr:title:fief",
+    "fr:title:empereur romain",
+    "fr:title:liturgie",
+    "fr:title:renaissance carolingienne",
+    "fr:title:pépinides",
+    "fr:title:aix-la-chapelle",
+    "fr:title:missi dominici",
+    "fr:title:louis le pieux",
+    "fr:title:francie occidentale",
+    "fr:title:hugues capet",
+    "fr:title:otton ier (empereur du saint-empire)",
+    "fr:title:épée",
+    "fr:title:pogrom",
+    "fr:title:royaume d'angleterre",
+    "fr:title:henri iv (empereur du saint-empire)",
+    "fr:title:querelle des investitures",
+    "fr:title:frédéric ii (empereur du saint-empire)",
+    "fr:title:duché de normandie",
+    "fr:title:henri ii (roi d'angleterre)",
+    "fr:title:richard cœur de lion",
+    "fr:title:maison plantagenêt",
+    "fr:title:jean sans terre",
+    "fr:title:magna carta",
+    "fr:title:krak des chevaliers",
+    "fr:title:ordre de saint-jean de jérusalem",
+    "fr:title:concile de clermont (1095)",
+    "fr:title:siège de jérusalem (1099)",
+    "fr:title:saladin",
+    "fr:title:ordre militaire",
+    "fr:title:ordre du temple",
+    "fr:title:chanson de geste",
+    "fr:title:droit canonique",
+    "fr:title:arbalète",
+    "fr:title:heaume",
+    "fr:title:siège (militaire)",
+    "fr:title:ordre des frères mineurs",
+    "fr:title:ordre des prêcheurs",
+    "fr:title:états généraux (france)",
+    "fr:title:guyenne",
+    "fr:title:bataille de poitiers (1356)",
+    "fr:title:grandes compagnies",
+    "fr:title:miniature (enluminure)",
+    "fr:title:papauté d'avignon",
+    "fr:title:philippe iv le bel",
+    "fr:title:compagnie d'ordonnance",
+    "fr:title:pierre riché",
+    "fr:title:jacques heers",
+    "fr:title:jean verdon",
+    "fr:title:fortification",
+    "fr:title:hommage féodal",
+    "fr:title:adoubement",
+    "fr:title:principauté",
+    "fr:title:roi",
+    "fr:title:paix de dieu",
+    "fr:title:apocalypse",
+    "fr:title:bernard de clairvaux",
+    "fr:title:champagne (province)",
+    "fr:title:duché d'aquitaine",
+    "fr:title:duché de bretagne",
+    "fr:title:flamands",
+    "fr:title:laurent theis",
+    "fr:title:georges minois",
+    "fr:title:lance",
+    "fr:title:duc",
+    "fr:title:église (organisation)",
+    "fr:title:empire",
+    "fr:title:califat abbasside",
+    "fr:title:pèlerinage de jérusalem",
+    "fr:title:croisé",
+    "fr:title:jean favier",
+    "fr:title:louis vii le jeune",
+    "fr:title:charles vi (roi de france)",
+    "fr:title:sidon",
+    "fr:title:djihad",
+    "fr:title:édouard ier (roi d'angleterre)",
+    "fr:title:ban (moyen âge)",
+    "fr:title:fin du moyen âge",
+    "fr:title:esclavage au moyen âge",
+    "fr:title:architecture chrétienne au moyen âge",
+    "fr:title:femmes au moyen âge",
+    "fr:title:écosse au moyen âge central",
+    "fr:title:croisade des albigeois",
+    "fr:title:science au moyen âge",
+    "fr:title:cheval au moyen âge",
+    "fr:title:théâtre au moyen âge",
+    "fr:title:moyen âge au cinéma",
+    "fr:title:figure de la terre au moyen âge",
+    "fr:title:moyen âge chinois",
+    "fr:title:moyen âge au cinéma et à la télévision",
+    "fr:title:féodalité en france",
+    "fr:title:féodalité au japon",
+    "fr:title:la victoire de charlemagne",
+    "fr:title:châsse de charlemagne",
+    "fr:title:talisman de charlemagne",
+    "fr:title:pèlerinage de charlemagne",
+    "fr:title:histoire de la route en gaule au haut moyen âge",
+    "fr:title:statuette équestre dite de charlemagne",
+    "fr:title:buste de charlemagne",
+    "fr:title:33e division ss charlemagne",
+    "fr:title:prix international charlemagne d'aix-la-chapelle",
+    "fr:title:charlemagne, le prince à cheval",
+    "fr:title:littérature française du moyen âge",
+    "fr:title:sacré charlemagne",
+    "fr:title:charlemagne et ses leudes",
+    "fr:title:statue équestre de charlemagne",
+    "fr:title:douze preux de charlemagne",
+    "fr:title:croisade populaire",
+    "fr:title:croisades populaires",
+    "fr:title:cinquième croisade",
+    "fr:title:croisade des enfants (expédition)",
+    "fr:title:sixième croisade",
+    "fr:title:croisade des barons",
+    "fr:title:croisade des pastoureaux de 1251",
+    "fr:title:neuvième croisade",
+    "fr:title:filmographie sur les croisades",
+    "fr:title:les croisades vues par les arabes",
+    "fr:title:histoire des croisades et du royaume franc de jérusalem",
+    "fr:title:chefs musulmans face aux croisades",
+    "fr:title:sources arabes sur les croisades",
+    "fr:title:pèlerins de jérusalem antérieurs aux croisades",
+    "fr:title:historiographie des croisades",
+    "fr:title:croisade géorgienne",
+    "fr:title:croisade norvégienne",
+    "fr:title:croisade des wendes",
+    "fr:title:croisade livonienne",
+    "fr:title:croisade prussienne",
+    "fr:title:croisade lituanienne",
+    "fr:title:croisade de bosnie",
+    "fr:title:croisade de varna",
+    "fr:title:croisade contre les vaudois de 1488",
+    "fr:title:croisade de barbastro",
+    "fr:title:croisade d'aragon",
+    "fr:title:croisade de mahdia",
+    "fr:title:croisade de tedelis (1398)",
+    "fr:title:croisade de bona (1399)",
+    "fr:title:recueil des historiens des croisades",
+    "fr:title:croisades de secours",
+    "fr:title:croisade vénitienne",
+    "fr:title:croisade d'henri vi",
+    "fr:title:croisade des enfants",
+    "fr:title:croisades smyrniotes",
+    "fr:title:croisade d'alexandrie",
+    "fr:title:croisade savoyarde",
+    "fr:title:capitulaires de charlemagne",
+    "fr:title:roman de chevalerie",
+    "fr:title:l'ordène de chevalerie",
+    "fr:title:fort de paphos",
+    "fr:title:peste bubonique",
+    "fr:title:deuxième pandémie de peste",
+    "fr:title:peste septicémique",
+    "fr:title:peste pneumonique",
+    "fr:title:peste d'athènes",
+    "fr:title:peste de chine",
+    "fr:title:rhin moyen",
+    "fr:title:croix et colonnes de peste",
+    "fr:title:peste de marseille (1720)",
+    "fr:title:la peste écarlate",
+    "fr:title:moyen âge (magazine)",
+    "fr:title:les animaux malades de la peste",
+    "fr:title:peste de cyprien",
+    "fr:title:peste d'emmaüs",
+    "fr:title:peste d'arles (1579-1581)",
+    "fr:title:épidémie de peste à malte en 1592-1593",
+    "fr:title:épidémie de peste en italie de 1629-1631",
+    "fr:title:grande peste de naples",
+    "fr:title:grande peste de londres",
+    "fr:title:épidémie de peste à malte en 1675-1676",
+    "fr:title:grande peste de vienne",
+    "fr:title:peste perse de 1772-1773",
+    "fr:title:épidémie de peste de 1812-1819 dans l'empire ottoman",
+    "fr:title:épidémie de peste à malte en 1813-1814",
+    "fr:title:épidémie de peste de san francisco",
+    "fr:title:épidémie de peste de 1920 à paris",
+    "fr:title:médecin de peste",
+    "fr:title:costume du médecin de peste",
+    "fr:title:la peste",
+    "fr:title:peste antonine",
+    "fr:title:peste en lorraine",
+    "fr:title:épidémies de peste à malte",
+    "fr:title:médecine arabe au moyen âge",
+    "fr:title:première guerre de cent ans",
+    "fr:title:seconde guerre de cent ans",
+    "fr:title:cent-jours",
+    "fr:title:croisade d'henri le despenser",
+    "fr:title:grande peste",
+    "fr:title:adémaï au moyen âge",
+    "fr:title:les chemins de la guerre de cent ans",
+    "fr:title:société médiévale",
+    "fr:title:société d'ordres",
+    "fr:title:barbare",
+    "fr:title:royaumes barbares",
+    "fr:title:expansion de l'islam",
+    "fr:title:seigneurie",
+    "fr:title:grande famine de 1315-1317",
+    "fr:title:eschatologie",
+    "fr:title:sassanides",
+    "fr:title:cavalerie au temps de la rome antique",
+    "fr:title:dioclétien",
+    "fr:title:société romaine",
+    "fr:title:ostrogoths",
+    "fr:title:huns",
+    "fr:title:province romaine"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg",
+    "title": "Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg",
+    "title": "Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg"
+   }
+  }
+ ]
+}

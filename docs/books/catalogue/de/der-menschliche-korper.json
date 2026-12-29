@@ -1,0 +1,94 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-der-menschliche-korper",
+   "name": "Der menschliche Körper",
+   "book_title": "Der menschliche Körper",
+   "book_subtitle": "Wissenschaft und Weltraum : Menschlicher Körper, Herz, Gehirn, …",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "introduction": "Unser Körper ist eine lebendige Maschine von erstaunlicher Genauigkeit. Wer ihn besser kennt, kann besser für ihn sorgen.",
+   "conclusion": "Der Weihnachtsbaum\n\nDer Weihnachtsbaum.\nDezember.\n\nJuchheissassa, juchheissassa,\nWir bringen ihn gebracht\nDen Christbaum, den Tannenbaum,\nDer alles lustig macht! –\n\nDu armer, armer Tannenbaum,\nWie war dir draußen weh! –\nDu strecktest deine Arme aus\nUnd trugst doch nichts als Schnee!\n\nSo sag uns doch, du schmucker Baum,\nWas wirst du morgen tragen?\nHoho, so darf man Narren wohl,\nDoch keinen Christbaum fragen. –\n\nJuchheissassa, juchheissassa!\nWie ist der Schnee so weiß,\nWie grün ist doch der Tannenbaum!\nDer weiß schon, was er weiß! – –\n\nSource : Wikisource, https://de.wikisource.org/wiki/Der_Weihnachtsbaum_%28Reinick%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Menschlicher Körper",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Menschlicher_K%C3%B6rper",
+     "selected": true
+    },
+    {
+     "title": "Herz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Herz",
+     "selected": true
+    },
+    {
+     "title": "Gehirn",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gehirn",
+     "selected": true
+    },
+    {
+     "title": "Lunge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lunge",
+     "selected": true
+    },
+    {
+     "title": "Immunsystem",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Immunsystem",
+     "selected": true
+    },
+    {
+     "title": "Skelett",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Skelett",
+     "selected": true
+    },
+    {
+     "title": "Verdauungstrakt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Verdauungstrakt",
+     "selected": true
+    },
+    {
+     "title": "Schlaf",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schlaf",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "de:title:menschlicher körper",
+    "de:title:herz",
+    "de:title:gehirn",
+    "de:title:lunge",
+    "de:title:immunsystem",
+    "de:title:skelett",
+    "de:title:verdauungstrakt",
+    "de:title:schlaf"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tapir_heart_%28Tapirus_terrestris%29.jpg",
+    "title": "Tapir_heart_(Tapirus_terrestris).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tapir_heart_%28Tapirus_terrestris%29.jpg",
+    "title": "Tapir_heart_(Tapirus_terrestris).jpg"
+   }
+  }
+ ]
+}

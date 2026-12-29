@@ -1,0 +1,2350 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-materiaux-1",
+   "name": "Les matériaux (tome 1/2)",
+   "book_title": "Les matériaux (tome 1/2)",
+   "book_subtitle": "Inventions et techniques : Matériau, Acier, Verre, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Acier, verre, plastique : les matériaux façonnent chaque époque.",
+   "conclusion": "Le Pont — Hugo\n\nJ’avais devant les yeux les ténèbres. L’abîme\nQui n’a pas de rivage et qui n’a pas de cime\nÉtait là, morne, immense ; et rien n’y remuait.\nJe me sentais perdu dans l’infini muet.\nAu fond, à travers l’ombre, impénétrable voile,\nOn apercevait Dieu comme une sombre étoile.\nJe m’écriai : — Mon âme, ô mon âme ! il faudrait,\nPour traverser ce gouffre où nul bord n’apparaît,\nEt pour qu’en cette nuit jusqu’à ton Dieu tu marches,\nBâtir un pont géant sur des millions d’arches.\nQui le pourra jamais ? Personne ! Ô deuil ! effroi !\nPleure ! — Un fantôme blanc se dressa devant moi\nPendant que je jetai sur l’ombre un œil d’alarme,\nEt ce fantôme avait la forme d’une larme ;\nC’était un front de vierge avec des mains d’enfant ;\nIl ressemblait au lys que sa blancheur défend ;\nSes mains en se joignant faisaient de la lumière.\nIl me montra l’abîme où va toute poussière,\nSi profond que jamais un écho n’y répond,\nEt me dit : — Si tu veux, je bâtirai le pont.\nVers ce pâle inconnu je levai ma paupière.\n— Quel est ton nom ? lui dis-je. Il me dit : — La prière.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Contemplations/Le_Pont",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Matériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier",
+     "selected": true
+    },
+    {
+     "title": "Verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre",
+     "selected": true
+    },
+    {
+     "title": "Béton de ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_ciment",
+     "selected": true
+    },
+    {
+     "title": "Matière plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_plastique",
+     "selected": true
+    },
+    {
+     "title": "Céramique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique",
+     "selected": true
+    },
+    {
+     "title": "Aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium",
+     "selected": true
+    },
+    {
+     "title": "Graphène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graph%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Conductivité thermique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conductivit%C3%A9_thermique",
+     "selected": true
+    },
+    {
+     "title": "Matériau composite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_composite",
+     "selected": true
+    },
+    {
+     "title": "Silicium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silicium",
+     "selected": true
+    },
+    {
+     "title": "Masse volumique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masse_volumique",
+     "selected": true
+    },
+    {
+     "title": "Science des matériaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Science_des_mat%C3%A9riaux",
+     "selected": true
+    },
+    {
+     "title": "Résistance des matériaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_des_mat%C3%A9riaux",
+     "selected": true
+    },
+    {
+     "title": "Matière amorphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_amorphe",
+     "selected": true
+    },
+    {
+     "title": "Nickel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nickel",
+     "selected": true
+    },
+    {
+     "title": "Ductilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ductilit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Dureté (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duret%C3%A9_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Point de fusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_de_fusion",
+     "selected": true
+    },
+    {
+     "title": "Dioxyde de silicium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioxyde_de_silicium",
+     "selected": true
+    },
+    {
+     "title": "Céramique technique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_technique",
+     "selected": true
+    },
+    {
+     "title": "Matériau réfractaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_r%C3%A9fractaire",
+     "selected": true
+    },
+    {
+     "title": "Fibre de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibre_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Polymère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polym%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Pascal (unité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pascal_%28unit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Coefficient de dilatation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coefficient_de_dilatation",
+     "selected": true
+    },
+    {
+     "title": "Conductivité électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conductivit%C3%A9_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Étain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tain",
+     "selected": true
+    },
+    {
+     "title": "Densité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Densit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Recyclage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recyclage",
+     "selected": true
+    },
+    {
+     "title": "Titane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titane",
+     "selected": true
+    },
+    {
+     "title": "Couleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleur",
+     "selected": true
+    },
+    {
+     "title": "Construction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Construction",
+     "selected": true
+    },
+    {
+     "title": "Matière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Mise en forme d'un matériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mise_en_forme_d%27un_mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Matière première",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_premi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Matériau de construction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_de_construction",
+     "selected": true
+    },
+    {
+     "title": "Plastique renforcé de fibres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plastique_renforc%C3%A9_de_fibres",
+     "selected": true
+    },
+    {
+     "title": "Béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Béton armé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_arm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment",
+     "selected": true
+    },
+    {
+     "title": "Caractérisation d'un matériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caract%C3%A9risation_d%27un_mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Déformation plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9formation_plastique",
+     "selected": true
+    },
+    {
+     "title": "Verre blindé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_blind%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Granulat de verre cellulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granulat_de_verre_cellulaire",
+     "selected": true
+    },
+    {
+     "title": "Pollution par le plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollution_par_le_plastique",
+     "selected": true
+    },
+    {
+     "title": "Hydroxyde d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroxyde_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Alliage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliage",
+     "selected": true
+    },
+    {
+     "title": "Granulométrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granulom%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Rhéologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rh%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Thermostabilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermostabilit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Écoconception",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89coconception",
+     "selected": true
+    },
+    {
+     "title": "Diamant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diamant",
+     "selected": true
+    },
+    {
+     "title": "Thermoplastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermoplastique",
+     "selected": true
+    },
+    {
+     "title": "Thermodurcissable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermodurcissable",
+     "selected": true
+    },
+    {
+     "title": "Silicone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silicone",
+     "selected": true
+    },
+    {
+     "title": "Nanomatériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanomat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Fragilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fragilit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Polyéthylène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poly%C3%A9thyl%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Polystyrène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polystyr%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Polyamide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyamide",
+     "selected": true
+    },
+    {
+     "title": "Polycarbonate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polycarbonate",
+     "selected": true
+    },
+    {
+     "title": "Température de transition vitreuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%A9rature_de_transition_vitreuse",
+     "selected": true
+    },
+    {
+     "title": "Réticulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9ticulation",
+     "selected": true
+    },
+    {
+     "title": "Coefficient de Poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coefficient_de_Poisson",
+     "selected": true
+    },
+    {
+     "title": "Module de Young",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Module_de_Young",
+     "selected": true
+    },
+    {
+     "title": "Porosité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porosit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ténacité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9nacit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Antimoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antimoine",
+     "selected": true
+    },
+    {
+     "title": "Frittage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frittage",
+     "selected": true
+    },
+    {
+     "title": "Limite d'élasticité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limite_d%27%C3%A9lasticit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Corrosion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corrosion",
+     "selected": true
+    },
+    {
+     "title": "Cristallite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cristallite",
+     "selected": true
+    },
+    {
+     "title": "Traitement de surface",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_de_surface",
+     "selected": true
+    },
+    {
+     "title": "Résilience (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9silience_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Graphite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graphite",
+     "selected": true
+    },
+    {
+     "title": "État solide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_solide",
+     "selected": true
+    },
+    {
+     "title": "Transparence (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transparence_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Oxyde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyde",
+     "selected": true
+    },
+    {
+     "title": "Anion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anion",
+     "selected": true
+    },
+    {
+     "title": "Métal de transition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tal_de_transition",
+     "selected": true
+    },
+    {
+     "title": "Zirconium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zirconium",
+     "selected": true
+    },
+    {
+     "title": "Kaolin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaolin",
+     "selected": true
+    },
+    {
+     "title": "Liant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liant",
+     "selected": true
+    },
+    {
+     "title": "Formulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formulation",
+     "selected": true
+    },
+    {
+     "title": "Additif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Additif",
+     "selected": true
+    },
+    {
+     "title": "Matériau intelligent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_intelligent",
+     "selected": true
+    },
+    {
+     "title": "Sélection des matériaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9lection_des_mat%C3%A9riaux",
+     "selected": true
+    },
+    {
+     "title": "Plastique à renfort fibre de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plastique_%C3%A0_renfort_fibre_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Stabilité dimensionnelle d'un matériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stabilit%C3%A9_dimensionnelle_d%27un_mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la production de l'acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_production_de_l%27acier",
+     "selected": true
+    },
+    {
+     "title": "Acier de cémentation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_de_c%C3%A9mentation",
+     "selected": true
+    },
+    {
+     "title": "Aciérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aci%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Acier fondu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_fondu",
+     "selected": true
+    },
+    {
+     "title": "Acier inoxydable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_inoxydable",
+     "selected": true
+    },
+    {
+     "title": "Acier duplex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_duplex",
+     "selected": true
+    },
+    {
+     "title": "Acier rapide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_rapide",
+     "selected": true
+    },
+    {
+     "title": "Acier Corten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_Corten",
+     "selected": true
+    },
+    {
+     "title": "Acier maraging",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_maraging",
+     "selected": true
+    },
+    {
+     "title": "Production d'acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_d%27acier",
+     "selected": true
+    },
+    {
+     "title": "Gris acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gris_acier",
+     "selected": true
+    },
+    {
+     "title": "Aciérie électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aci%C3%A9rie_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Construction en acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Construction_en_acier",
+     "selected": true
+    },
+    {
+     "title": "Acier au carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_au_carbone",
+     "selected": true
+    },
+    {
+     "title": "Acier électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Acier à outils",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acier_%C3%A0_outils",
+     "selected": true
+    },
+    {
+     "title": "Verrerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verrerie",
+     "selected": true
+    },
+    {
+     "title": "Verre sodocalcique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_sodocalcique",
+     "selected": true
+    },
+    {
+     "title": "Verrerie de laboratoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verrerie_de_laboratoire",
+     "selected": true
+    },
+    {
+     "title": "Verre (horlogerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_%28horlogerie%29",
+     "selected": true
+    },
+    {
+     "title": "Verre saphir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_saphir",
+     "selected": true
+    },
+    {
+     "title": "Laine de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laine_de_verre",
+     "selected": true
+    },
+    {
+     "title": "État de la matière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_de_la_mati%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Verre métallique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_m%C3%A9tallique",
+     "selected": true
+    },
+    {
+     "title": "Types de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Types_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Histoire du verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_verre",
+     "selected": true
+    },
+    {
+     "title": "Verre borosilicate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_borosilicate",
+     "selected": true
+    },
+    {
+     "title": "Verre de fluorure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_de_fluorure",
+     "selected": true
+    },
+    {
+     "title": "Verre phosphosilicate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_phosphosilicate",
+     "selected": true
+    },
+    {
+     "title": "Verre de chalcogénure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_de_chalcog%C3%A9nure",
+     "selected": true
+    },
+    {
+     "title": "Verre de quartz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_de_quartz",
+     "selected": true
+    },
+    {
+     "title": "Verre de spin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_de_spin",
+     "selected": true
+    },
+    {
+     "title": "Papier de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papier_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Refroidissement du verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refroidissement_du_verre",
+     "selected": true
+    },
+    {
+     "title": "Soufflage du verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soufflage_du_verre",
+     "selected": true
+    },
+    {
+     "title": "Verre trempé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_tremp%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre volcanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_volcanique",
+     "selected": true
+    },
+    {
+     "title": "Verre bioactif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_bioactif",
+     "selected": true
+    },
+    {
+     "title": "Verre organique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_organique",
+     "selected": true
+    },
+    {
+     "title": "Verre creux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_creux",
+     "selected": true
+    },
+    {
+     "title": "Verre plat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_plat",
+     "selected": true
+    },
+    {
+     "title": "Brique de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brique_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Verre autonettoyant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_autonettoyant",
+     "selected": true
+    },
+    {
+     "title": "Verre flotté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_flott%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre moulé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_moul%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre étiré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_%C3%A9tir%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre feuilleté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_feuillet%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre bombé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_bomb%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Peinture sur verre inversé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peinture_sur_verre_invers%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre pilé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_pil%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cendrillon ou la Petite Pantoufle de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cendrillon_ou_la_Petite_Pantoufle_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Collage du verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collage_du_verre",
+     "selected": true
+    },
+    {
+     "title": "Microbille de verre pour marquage routier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microbille_de_verre_pour_marquage_routier",
+     "selected": true
+    },
+    {
+     "title": "Verre (récipient)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_%28r%C3%A9cipient%29",
+     "selected": true
+    },
+    {
+     "title": "Verre cannelé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_cannel%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre craquelé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_craquel%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre filé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_fil%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre mercuré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_mercur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre optique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_optique",
+     "selected": true
+    },
+    {
+     "title": "Verre parfait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_parfait",
+     "selected": true
+    },
+    {
+     "title": "Verrerie en Nord-Pas-de-Calais-Picardie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verrerie_en_Nord-Pas-de-Calais-Picardie",
+     "selected": true
+    },
+    {
+     "title": "Verre laminé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_lamin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre imprimé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_imprim%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre cellulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_cellulaire",
+     "selected": true
+    },
+    {
+     "title": "Classification des verres optiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_des_verres_optiques",
+     "selected": true
+    },
+    {
+     "title": "Verre crown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_crown",
+     "selected": true
+    },
+    {
+     "title": "Verre flint",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_flint",
+     "selected": true
+    },
+    {
+     "title": "Verre de sécurité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_de_s%C3%A9curit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Verre armé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_arm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Défaut du verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9faut_du_verre",
+     "selected": true
+    },
+    {
+     "title": "Types de béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Types_de_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Béton (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "Beton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beton",
+     "selected": true
+    },
+    {
+     "title": "Histoire du béton de ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_b%C3%A9ton_de_ciment",
+     "selected": true
+    },
+    {
+     "title": "Ciment naturel prompt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_naturel_prompt",
+     "selected": true
+    },
+    {
+     "title": "Ciment romain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_romain",
+     "selected": true
+    },
+    {
+     "title": "Ciment Portland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_Portland",
+     "selected": true
+    },
+    {
+     "title": "Plastifiant pour matériau cimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plastifiant_pour_mat%C3%A9riau_cimentaire",
+     "selected": true
+    },
+    {
+     "title": "Béton hautes performances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_hautes_performances",
+     "selected": true
+    },
+    {
+     "title": "Adjuvant pour matériau cimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adjuvant_pour_mat%C3%A9riau_cimentaire",
+     "selected": true
+    },
+    {
+     "title": "Rapport eau-ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rapport_eau-ciment",
+     "selected": true
+    },
+    {
+     "title": "Diffusion de la matière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diffusion_de_la_mati%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Béton léger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_l%C3%A9ger",
+     "selected": true
+    },
+    {
+     "title": "Béton lourd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_lourd",
+     "selected": true
+    },
+    {
+     "title": "Pont en béton précontraint",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_en_b%C3%A9ton_pr%C3%A9contraint",
+     "selected": true
+    },
+    {
+     "title": "Composite ciment verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Composite_ciment_verre",
+     "selected": true
+    },
+    {
+     "title": "Bateau en béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateau_en_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Pompe à béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_%C3%A0_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Béton compacté au rouleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_compact%C3%A9_au_rouleau",
+     "selected": true
+    },
+    {
+     "title": "Béton projeté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_projet%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Carbonatation du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carbonatation_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Cancer du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cancer_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Corrosion des aciers dans le béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corrosion_des_aciers_dans_le_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Béton extrudé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_extrud%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Union nationale des industries de carrières et matériaux de construction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_nationale_des_industries_de_carri%C3%A8res_et_mat%C3%A9riaux_de_construction",
+     "selected": true
+    },
+    {
+     "title": "Centre d'études et de recherches de l'industrie du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_d%27%C3%A9tudes_et_de_recherches_de_l%27industrie_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Bloc de béton manufacturé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bloc_de_b%C3%A9ton_manufactur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Béton autoplaçant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_autopla%C3%A7ant",
+     "selected": true
+    },
+    {
+     "title": "Béton bas carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_bas_carbone",
+     "selected": true
+    },
+    {
+     "title": "Béton caverneux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_caverneux",
+     "selected": true
+    },
+    {
+     "title": "Béton cyclopéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_cyclop%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Béton mousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_mousse",
+     "selected": true
+    },
+    {
+     "title": "Béton réfractaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_r%C3%A9fractaire",
+     "selected": true
+    },
+    {
+     "title": "Béton translucide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_translucide",
+     "selected": true
+    },
+    {
+     "title": "Fluage du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fluage_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Retrait du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retrait_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Commission du ciment armé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commission_du_ciment_arm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Musée du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Béton de terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_terre",
+     "selected": true
+    },
+    {
+     "title": "Dalle en béton de chaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dalle_en_b%C3%A9ton_de_chaux",
+     "selected": true
+    },
+    {
+     "title": "Béton tabby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_tabby",
+     "selected": true
+    },
+    {
+     "title": "Béton de soufre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_soufre",
+     "selected": true
+    },
+    {
+     "title": "Accélérateur pour matériau cimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9rateur_pour_mat%C3%A9riau_cimentaire",
+     "selected": true
+    },
+    {
+     "title": "Béton cellulaire durci en autoclave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_cellulaire_durci_en_autoclave",
+     "selected": true
+    },
+    {
+     "title": "Béton de granulats légers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_de_granulats_l%C3%A9gers",
+     "selected": true
+    },
+    {
+     "title": "Béton renforcé de fibres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ton_renforc%C3%A9_de_fibres",
+     "selected": true
+    },
+    {
+     "title": "Tapis convoyeur à béton embarqué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapis_convoyeur_%C3%A0_b%C3%A9ton_embarqu%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Plancher béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plancher_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Pont en béton armé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_en_b%C3%A9ton_arm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pont voûté en béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_vo%C3%BBt%C3%A9_en_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Pont mixte acier-béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_mixte_acier-b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Recyclage du béton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recyclage_du_b%C3%A9ton",
+     "selected": true
+    },
+    {
+     "title": "Ciment de calcaire et d'argile calcinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_de_calcaire_et_d%27argile_calcin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Ciment d'aluminates de calcium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_d%27aluminates_de_calcium",
+     "selected": true
+    },
+    {
+     "title": "Ciment sulfo-alumineux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_sulfo-alumineux",
+     "selected": true
+    },
+    {
+     "title": "Ciment géopolymère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciment_g%C3%A9opolym%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Essai de prise du ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essai_de_prise_du_ciment",
+     "selected": true
+    },
+    {
+     "title": "Carreau ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carreau_ciment",
+     "selected": true
+    },
+    {
+     "title": "Panneau de particules liées au ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panneau_de_particules_li%C3%A9es_au_ciment",
+     "selected": true
+    },
+    {
+     "title": "Amiante-ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amiante-ciment",
+     "selected": true
+    },
+    {
+     "title": "Fibre ciment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibre_ciment",
+     "selected": true
+    },
+    {
+     "title": "Plastifiant pour matière plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plastifiant_pour_mati%C3%A8re_plastique",
+     "selected": true
+    },
+    {
+     "title": "Revêtement en plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rev%C3%AAtement_en_plastique",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_plastique",
+     "selected": true
+    },
+    {
+     "title": "Plastique à renfort de verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plastique_%C3%A0_renfort_de_verre",
+     "selected": true
+    },
+    {
+     "title": "Valorisation des déchets en matière plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valorisation_des_d%C3%A9chets_en_mati%C3%A8re_plastique",
+     "selected": true
+    },
+    {
+     "title": "Granulé plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granul%C3%A9_plastique",
+     "selected": true
+    },
+    {
+     "title": "Retrait plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retrait_plastique",
+     "selected": true
+    },
+    {
+     "title": "Contamination du milieu marin par les plastiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contamination_du_milieu_marin_par_les_plastiques",
+     "selected": true
+    },
+    {
+     "title": "Déformation d'un matériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9formation_d%27un_mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Extrusion d'un plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Extrusion_d%27un_plastique",
+     "selected": true
+    },
+    {
+     "title": "Injection d'un plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Injection_d%27un_plastique",
+     "selected": true
+    },
+    {
+     "title": "Bouteille en plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouteille_en_plastique",
+     "selected": true
+    },
+    {
+     "title": "Soudure plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soudure_plastique",
+     "selected": true
+    },
+    {
+     "title": "Matière plastique de grande diffusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_plastique_de_grande_diffusion",
+     "selected": true
+    },
+    {
+     "title": "Matériau biosourcé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_biosourc%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Matière dangereuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_dangereuse",
+     "selected": true
+    },
+    {
+     "title": "Sac plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_plastique",
+     "selected": true
+    },
+    {
+     "title": "Microbille de plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microbille_de_plastique",
+     "selected": true
+    },
+    {
+     "title": "Traité international contre la pollution plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_international_contre_la_pollution_plastique",
+     "selected": true
+    },
+    {
+     "title": "Industrie du plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Industrie_du_plastique",
+     "selected": true
+    },
+    {
+     "title": "Soudage de plastiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soudage_de_plastiques",
+     "selected": true
+    },
+    {
+     "title": "Matériau électroformable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_%C3%A9lectroformable",
+     "selected": true
+    },
+    {
+     "title": "Céramique (Athènes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_%28Ath%C3%A8nes%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la céramique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_c%C3%A9ramique",
+     "selected": true
+    },
+    {
+     "title": "Céramique chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Céramique d'art",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_d%27art",
+     "selected": true
+    },
+    {
+     "title": "Isotopes de l'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isotopes_de_l%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Aluminium 26",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium_26",
+     "selected": true
+    },
+    {
+     "title": "Aluminium 27",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium_27",
+     "selected": true
+    },
+    {
+     "title": "Système d'information sur les matières dangereuses utilisées au travail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_sur_les_mati%C3%A8res_dangereuses_utilis%C3%A9es_au_travail",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la production d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_production_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Production de l'aluminium par électrolyse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_de_l%27aluminium_par_%C3%A9lectrolyse",
+     "selected": true
+    },
+    {
+     "title": "Inclusion minérale riche en calcium et en aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inclusion_min%C3%A9rale_riche_en_calcium_et_en_aluminium",
+     "selected": true
+    },
+    {
+     "title": "Alliages d'aluminium pour corroyage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliages_d%27aluminium_pour_corroyage",
+     "selected": true
+    },
+    {
+     "title": "Alliages d'aluminium pour fonderie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliages_d%27aluminium_pour_fonderie",
+     "selected": true
+    },
+    {
+     "title": "Chlorure d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorure_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Phosphate d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phosphate_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Silicate d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silicate_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Sulfate d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sulfate_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Aluminium, notre poison quotidien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium%2C_notre_poison_quotidien",
+     "selected": true
+    },
+    {
+     "title": "Chlorhydrate d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorhydrate_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Chlorohydrate d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorohydrate_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Alliage d'aluminium pour corroyage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliage_d%27aluminium_pour_corroyage",
+     "selected": true
+    },
+    {
+     "title": "Alliage d'aluminium pour fonderie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliage_d%27aluminium_pour_fonderie",
+     "selected": true
+    },
+    {
+     "title": "Feuille d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Recyclage de l'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recyclage_de_l%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Aluminium Corporation of China Limited",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium_Corporation_of_China_Limited",
+     "selected": true
+    },
+    {
+     "title": "Accident de l'usine d'aluminium d'Ajka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_de_l%27usine_d%27aluminium_d%27Ajka",
+     "selected": true
+    },
+    {
+     "title": "Oxyde d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyde_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Aluminium natif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluminium_natif",
+     "selected": true
+    },
+    {
+     "title": "Institut d'histoire de l'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_d%27histoire_de_l%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Institut pour l'histoire de l'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_pour_l%27histoire_de_l%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Fonderie d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonderie_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Fabrication des feuilles et bandes d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabrication_des_feuilles_et_bandes_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Matériau bidimensionnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riau_bidimensionnel",
+     "selected": true
+    },
+    {
+     "title": "Graphene Flagship",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graphene_Flagship",
+     "selected": true
+    },
+    {
+     "title": "Nanocomposite graphène-vanadium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanocomposite_graph%C3%A8ne-vanadium",
+     "selected": true
+    },
+    {
+     "title": "Phase (matière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phase_%28mati%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "État de surface (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_de_surface_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Substance chimique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substance_chimique",
+     "selected": true
+    },
+    {
+     "title": "Fluide (matière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fluide_%28mati%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Viscoélasticité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Visco%C3%A9lasticit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Revue d'études",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Revue_d%27%C3%A9tudes",
+     "selected": true
+    },
+    {
+     "title": "Fonte (métallurgie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonte_%28m%C3%A9tallurgie%29",
+     "selected": true
+    },
+    {
+     "title": "Liaison covalente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liaison_covalente",
+     "selected": true
+    },
+    {
+     "title": "Caténation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cat%C3%A9nation",
+     "selected": true
+    },
+    {
+     "title": "Caoutchouc (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caoutchouc_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Liaison ionique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liaison_ionique",
+     "selected": true
+    },
+    {
+     "title": "Plâtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pl%C3%A2tre",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:matériau",
+    "fr:title:acier",
+    "fr:title:verre",
+    "fr:title:béton de ciment",
+    "fr:title:matière plastique",
+    "fr:title:céramique",
+    "fr:title:aluminium",
+    "fr:title:graphène",
+    "fr:title:conductivité thermique",
+    "fr:title:matériau composite",
+    "fr:title:silicium",
+    "fr:title:masse volumique",
+    "fr:title:science des matériaux",
+    "fr:title:résistance des matériaux",
+    "fr:title:matière amorphe",
+    "fr:title:nickel",
+    "fr:title:ductilité",
+    "fr:title:dureté (matériau)",
+    "fr:title:point de fusion",
+    "fr:title:dioxyde de silicium",
+    "fr:title:céramique technique",
+    "fr:title:matériau réfractaire",
+    "fr:title:fibre de verre",
+    "fr:title:polymère",
+    "fr:title:pascal (unité)",
+    "fr:title:coefficient de dilatation",
+    "fr:title:conductivité électrique",
+    "fr:title:étain",
+    "fr:title:densité",
+    "fr:title:recyclage",
+    "fr:title:titane",
+    "fr:title:couleur",
+    "fr:title:construction",
+    "fr:title:matière",
+    "fr:title:mise en forme d'un matériau",
+    "fr:title:matière première",
+    "fr:title:matériau de construction",
+    "fr:title:plastique renforcé de fibres",
+    "fr:title:béton",
+    "fr:title:béton armé",
+    "fr:title:ciment",
+    "fr:title:caractérisation d'un matériau",
+    "fr:title:déformation plastique",
+    "fr:title:verre blindé",
+    "fr:title:granulat de verre cellulaire",
+    "fr:title:pollution par le plastique",
+    "fr:title:hydroxyde d'aluminium",
+    "fr:title:alliage",
+    "fr:title:granulométrie",
+    "fr:title:rhéologie",
+    "fr:title:thermostabilité",
+    "fr:title:écoconception",
+    "fr:title:diamant",
+    "fr:title:thermoplastique",
+    "fr:title:thermodurcissable",
+    "fr:title:silicone",
+    "fr:title:nanomatériau",
+    "fr:title:fragilité",
+    "fr:title:polyéthylène",
+    "fr:title:polystyrène",
+    "fr:title:polyamide",
+    "fr:title:polycarbonate",
+    "fr:title:température de transition vitreuse",
+    "fr:title:réticulation",
+    "fr:title:coefficient de poisson",
+    "fr:title:module de young",
+    "fr:title:porosité",
+    "fr:title:ténacité",
+    "fr:title:antimoine",
+    "fr:title:frittage",
+    "fr:title:limite d'élasticité",
+    "fr:title:corrosion",
+    "fr:title:cristallite",
+    "fr:title:traitement de surface",
+    "fr:title:résilience (physique)",
+    "fr:title:graphite",
+    "fr:title:état solide",
+    "fr:title:transparence (physique)",
+    "fr:title:oxyde",
+    "fr:title:anion",
+    "fr:title:métal de transition",
+    "fr:title:zirconium",
+    "fr:title:kaolin",
+    "fr:title:liant",
+    "fr:title:formulation",
+    "fr:title:additif",
+    "fr:title:matériau intelligent",
+    "fr:title:sélection des matériaux",
+    "fr:title:plastique à renfort fibre de carbone",
+    "fr:title:stabilité dimensionnelle d'un matériau",
+    "fr:title:histoire de la production de l'acier",
+    "fr:title:acier de cémentation",
+    "fr:title:aciérie",
+    "fr:title:acier fondu",
+    "fr:title:acier inoxydable",
+    "fr:title:acier duplex",
+    "fr:title:acier rapide",
+    "fr:title:acier corten",
+    "fr:title:acier maraging",
+    "fr:title:production d'acier",
+    "fr:title:gris acier",
+    "fr:title:aciérie électrique",
+    "fr:title:construction en acier",
+    "fr:title:acier au carbone",
+    "fr:title:acier électrique",
+    "fr:title:acier à outils",
+    "fr:title:verrerie",
+    "fr:title:verre sodocalcique",
+    "fr:title:verrerie de laboratoire",
+    "fr:title:verre (horlogerie)",
+    "fr:title:verre saphir",
+    "fr:title:laine de verre",
+    "fr:title:état de la matière",
+    "fr:title:verre métallique",
+    "fr:title:types de verre",
+    "fr:title:histoire du verre",
+    "fr:title:verre borosilicate",
+    "fr:title:verre de fluorure",
+    "fr:title:verre phosphosilicate",
+    "fr:title:verre de chalcogénure",
+    "fr:title:verre de quartz",
+    "fr:title:verre de spin",
+    "fr:title:papier de verre",
+    "fr:title:refroidissement du verre",
+    "fr:title:soufflage du verre",
+    "fr:title:verre trempé",
+    "fr:title:verre volcanique",
+    "fr:title:verre bioactif",
+    "fr:title:verre organique",
+    "fr:title:verre creux",
+    "fr:title:verre plat",
+    "fr:title:brique de verre",
+    "fr:title:verre autonettoyant",
+    "fr:title:verre flotté",
+    "fr:title:verre moulé",
+    "fr:title:verre étiré",
+    "fr:title:verre feuilleté",
+    "fr:title:verre bombé",
+    "fr:title:peinture sur verre inversé",
+    "fr:title:verre pilé",
+    "fr:title:cendrillon ou la petite pantoufle de verre",
+    "fr:title:collage du verre",
+    "fr:title:microbille de verre pour marquage routier",
+    "fr:title:verre (récipient)",
+    "fr:title:verre cannelé",
+    "fr:title:verre craquelé",
+    "fr:title:verre filé",
+    "fr:title:verre mercuré",
+    "fr:title:verre optique",
+    "fr:title:verre parfait",
+    "fr:title:verrerie en nord-pas-de-calais-picardie",
+    "fr:title:verre laminé",
+    "fr:title:verre imprimé",
+    "fr:title:verre cellulaire",
+    "fr:title:classification des verres optiques",
+    "fr:title:verre crown",
+    "fr:title:verre flint",
+    "fr:title:verre de sécurité",
+    "fr:title:verre armé",
+    "fr:title:défaut du verre",
+    "fr:title:types de béton",
+    "fr:title:béton (roman)",
+    "fr:title:beton",
+    "fr:title:histoire du béton de ciment",
+    "fr:title:ciment naturel prompt",
+    "fr:title:ciment romain",
+    "fr:title:ciment portland",
+    "fr:title:plastifiant pour matériau cimentaire",
+    "fr:title:béton hautes performances",
+    "fr:title:adjuvant pour matériau cimentaire",
+    "fr:title:rapport eau-ciment",
+    "fr:title:diffusion de la matière",
+    "fr:title:béton léger",
+    "fr:title:béton lourd",
+    "fr:title:pont en béton précontraint",
+    "fr:title:composite ciment verre",
+    "fr:title:bateau en béton",
+    "fr:title:pompe à béton",
+    "fr:title:béton compacté au rouleau",
+    "fr:title:béton projeté",
+    "fr:title:carbonatation du béton",
+    "fr:title:cancer du béton",
+    "fr:title:corrosion des aciers dans le béton",
+    "fr:title:béton extrudé",
+    "fr:title:union nationale des industries de carrières et matériaux de construction",
+    "fr:title:centre d'études et de recherches de l'industrie du béton",
+    "fr:title:bloc de béton manufacturé",
+    "fr:title:béton autoplaçant",
+    "fr:title:béton bas carbone",
+    "fr:title:béton caverneux",
+    "fr:title:béton cyclopéen",
+    "fr:title:béton mousse",
+    "fr:title:béton réfractaire",
+    "fr:title:béton translucide",
+    "fr:title:fluage du béton",
+    "fr:title:retrait du béton",
+    "fr:title:commission du ciment armé",
+    "fr:title:musée du béton",
+    "fr:title:béton de terre",
+    "fr:title:dalle en béton de chaux",
+    "fr:title:béton tabby",
+    "fr:title:béton de soufre",
+    "fr:title:accélérateur pour matériau cimentaire",
+    "fr:title:béton cellulaire durci en autoclave",
+    "fr:title:béton de granulats légers",
+    "fr:title:béton renforcé de fibres",
+    "fr:title:tapis convoyeur à béton embarqué",
+    "fr:title:plancher béton",
+    "fr:title:pont en béton armé",
+    "fr:title:pont voûté en béton",
+    "fr:title:pont mixte acier-béton",
+    "fr:title:recyclage du béton",
+    "fr:title:ciment de calcaire et d'argile calcinée",
+    "fr:title:ciment d'aluminates de calcium",
+    "fr:title:ciment sulfo-alumineux",
+    "fr:title:ciment géopolymère",
+    "fr:title:essai de prise du ciment",
+    "fr:title:carreau ciment",
+    "fr:title:panneau de particules liées au ciment",
+    "fr:title:amiante-ciment",
+    "fr:title:fibre ciment",
+    "fr:title:plastifiant pour matière plastique",
+    "fr:title:revêtement en plastique",
+    "fr:title:chirurgie plastique",
+    "fr:title:plastique à renfort de verre",
+    "fr:title:valorisation des déchets en matière plastique",
+    "fr:title:granulé plastique",
+    "fr:title:retrait plastique",
+    "fr:title:contamination du milieu marin par les plastiques",
+    "fr:title:déformation d'un matériau",
+    "fr:title:extrusion d'un plastique",
+    "fr:title:injection d'un plastique",
+    "fr:title:bouteille en plastique",
+    "fr:title:soudure plastique",
+    "fr:title:matière plastique de grande diffusion",
+    "fr:title:matériau biosourcé",
+    "fr:title:matière dangereuse",
+    "fr:title:sac plastique",
+    "fr:title:microbille de plastique",
+    "fr:title:traité international contre la pollution plastique",
+    "fr:title:industrie du plastique",
+    "fr:title:soudage de plastiques",
+    "fr:title:matériau électroformable",
+    "fr:title:céramique (athènes)",
+    "fr:title:histoire de la céramique",
+    "fr:title:céramique chinoise",
+    "fr:title:céramique d'art",
+    "fr:title:isotopes de l'aluminium",
+    "fr:title:aluminium 26",
+    "fr:title:aluminium 27",
+    "fr:title:système d'information sur les matières dangereuses utilisées au travail",
+    "fr:title:histoire de la production d'aluminium",
+    "fr:title:production de l'aluminium par électrolyse",
+    "fr:title:inclusion minérale riche en calcium et en aluminium",
+    "fr:title:alliages d'aluminium pour corroyage",
+    "fr:title:alliages d'aluminium pour fonderie",
+    "fr:title:chlorure d'aluminium",
+    "fr:title:phosphate d'aluminium",
+    "fr:title:silicate d'aluminium",
+    "fr:title:sulfate d'aluminium",
+    "fr:title:aluminium, notre poison quotidien",
+    "fr:title:chlorhydrate d'aluminium",
+    "fr:title:chlorohydrate d'aluminium",
+    "fr:title:alliage d'aluminium pour corroyage",
+    "fr:title:alliage d'aluminium pour fonderie",
+    "fr:title:feuille d'aluminium",
+    "fr:title:recyclage de l'aluminium",
+    "fr:title:aluminium corporation of china limited",
+    "fr:title:accident de l'usine d'aluminium d'ajka",
+    "fr:title:oxyde d'aluminium",
+    "fr:title:aluminium natif",
+    "fr:title:institut d'histoire de l'aluminium",
+    "fr:title:institut pour l'histoire de l'aluminium",
+    "fr:title:fonderie d'aluminium",
+    "fr:title:fabrication des feuilles et bandes d'aluminium",
+    "fr:title:matériau bidimensionnel",
+    "fr:title:graphene flagship",
+    "fr:title:nanocomposite graphène-vanadium",
+    "fr:title:phase (matière)",
+    "fr:title:état de surface (mécanique)",
+    "fr:title:substance chimique",
+    "fr:title:fluide (matière)",
+    "fr:title:viscoélasticité",
+    "fr:title:revue d'études",
+    "fr:title:fonte (métallurgie)",
+    "fr:title:liaison covalente",
+    "fr:title:caténation",
+    "fr:title:caoutchouc (matériau)",
+    "fr:title:liaison ionique",
+    "fr:title:plâtre"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kaltbandcoils.jpg",
+    "title": "Kaltbandcoils.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kaltbandcoils.jpg",
+    "title": "Kaltbandcoils.jpg"
+   }
+  }
+ ]
+}

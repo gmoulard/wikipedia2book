@@ -1,0 +1,2278 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-informatique-2",
+   "name": "L'informatique (tome 2/2)",
+   "book_title": "L'informatique (tome 2/2)",
+   "book_subtitle": "Sciences et espace : Universalité de l'Internet, Internet Information Services, Processus informatique, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "En moins d'un siècle, l'informatique a changé nos vies. De la première programmeuse au Web, voici son histoire.",
+   "conclusion": "Le Progrès — Hugo\n\nÀ quoi servent, grand Dieu ! Les leçons de l’histoire\nPour l’avenir des citoyens,\nEt tous les faits notés dans une page noire\nPar la main des historiens,\nSi les mêmes excès et les mêmes misères\nReparaissent dans tous les temps,\nEt si de tous les temps les exemples des pères\nSont imités par leurs enfants ?\n\nÔ pauvres insensés ! qui, le front ceint de chêne\nDevant l’univers enchanté,\nVoilà six ans bientôt, entonnions d’une haleine\nL’hymne brûlant de liberté !\nNous chantions tous en chœur, dans une sainte ivresse,\nLa vierge pure comme l’or,\nSans penser que plus tard l’immortelle déesse\nDevait tant nous coûter encor.\nNous rêvions un ciel doux, un ciel exempt d’orages,\nUn éternel et vaste azur,\nTandis que sur nos fronts s’amassaient les nuages :\nL’avenir devenait obscur.\n\nEt nous avons revu ce qu’avaient vu nos pères,\nLe sang humain dans les ruisseaux,\nEt l’angoisse des nuits glaçant le cœur des mères,\nQuand le plomb battait les carreaux ;\nLe régicide infect aux vengeances infâmes\nEt ses stupides attentats,\nLa baïonnette ardente entrant au sein des femmes,\nLes enfants percés dans leurs bras :\nEnfin les vieux forfaits d’une époque cruelle\nSe sont tous relevés, hélas !\nPour nous faire douter qu’en sa marche éternelle\nLe monde ait avancé d’un pas.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Progr%C3%A8s",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Universalité de l'Internet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universalit%C3%A9_de_l%27Internet",
+     "selected": true
+    },
+    {
+     "title": "Internet Information Services",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Internet_Information_Services",
+     "selected": true
+    },
+    {
+     "title": "Processus informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Processus_informatique",
+     "selected": true
+    },
+    {
+     "title": "World Wide Web Conference",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/World_Wide_Web_Conference",
+     "selected": true
+    },
+    {
+     "title": "Lovelace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lovelace",
+     "selected": true
+    },
+    {
+     "title": "Institut national de recherche en informatique et en automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_national_de_recherche_en_informatique_et_en_automatique",
+     "selected": true
+    },
+    {
+     "title": "Ada Lovelace Day",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace_Day",
+     "selected": true
+    },
+    {
+     "title": "Prix Lovelace-Babbage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prix_Lovelace-Babbage",
+     "selected": true
+    },
+    {
+     "title": "Société informatique de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_informatique_de_France",
+     "selected": true
+    },
+    {
+     "title": "Free/Libre Open Source Software",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Free/Libre_Open_Source_Software",
+     "selected": true
+    },
+    {
+     "title": "Logiciel gratuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_gratuit",
+     "selected": true
+    },
+    {
+     "title": "Logiciel librement redistribuable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_librement_redistribuable",
+     "selected": true
+    },
+    {
+     "title": "Mouvement du logiciel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_du_logiciel_libre",
+     "selected": true
+    },
+    {
+     "title": "Licence libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_libre",
+     "selected": true
+    },
+    {
+     "title": "Communauté d'un logiciel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_d%27un_logiciel_libre",
+     "selected": true
+    },
+    {
+     "title": "Principes du logiciel libre selon Debian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Principes_du_logiciel_libre_selon_Debian",
+     "selected": true
+    },
+    {
+     "title": "Éditeur de logiciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89diteur_de_logiciel",
+     "selected": true
+    },
+    {
+     "title": "Système d’exploitation libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%E2%80%99exploitation_libre",
+     "selected": true
+    },
+    {
+     "title": "Association francophone des utilisateurs de logiciels libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_francophone_des_utilisateurs_de_logiciels_libres",
+     "selected": true
+    },
+    {
+     "title": "Société de services en logiciels libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_de_services_en_logiciels_libres",
+     "selected": true
+    },
+    {
+     "title": "Modèles d'affaires des logiciels open source",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8les_d%27affaires_des_logiciels_open_source",
+     "selected": true
+    },
+    {
+     "title": "Socle interministériel de logiciels libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Socle_interminist%C3%A9riel_de_logiciels_libres",
+     "selected": true
+    },
+    {
+     "title": "Culture libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_libre",
+     "selected": true
+    },
+    {
+     "title": "Matériel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riel_libre",
+     "selected": true
+    },
+    {
+     "title": "Alternatives libres aux logiciels propriétaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alternatives_libres_aux_logiciels_propri%C3%A9taires",
+     "selected": true
+    },
+    {
+     "title": "Méthode d'évaluation de logiciels libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_d%27%C3%A9valuation_de_logiciels_libres",
+     "selected": true
+    },
+    {
+     "title": "Journée du logiciel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_du_logiciel_libre",
+     "selected": true
+    },
+    {
+     "title": "Ressources éducatives libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ressources_%C3%A9ducatives_libres",
+     "selected": true
+    },
+    {
+     "title": "Œuvre libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uvre_libre",
+     "selected": true
+    },
+    {
+     "title": "Licence de libre diffusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_de_libre_diffusion",
+     "selected": true
+    },
+    {
+     "title": "Musique libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_libre",
+     "selected": true
+    },
+    {
+     "title": "La bataille du libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_bataille_du_libre",
+     "selected": true
+    },
+    {
+     "title": "Logiciel abandonné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_abandonn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Logiciel semi-libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_semi-libre",
+     "selected": true
+    },
+    {
+     "title": "Logiciel espion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciel_espion",
+     "selected": true
+    },
+    {
+     "title": "Licence Art Libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_Art_Libre",
+     "selected": true
+    },
+    {
+     "title": "Licence de documentation libre GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_de_documentation_libre_GNU",
+     "selected": true
+    },
+    {
+     "title": "Licences libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licences_libres",
+     "selected": true
+    },
+    {
+     "title": "Logiciels libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logiciels_libres",
+     "selected": true
+    },
+    {
+     "title": "Communauté du logiciel libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Communaut%C3%A9_du_logiciel_libre",
+     "selected": true
+    },
+    {
+     "title": "Virus informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virus_informatique",
+     "selected": true
+    },
+    {
+     "title": "Grille informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grille_informatique",
+     "selected": true
+    },
+    {
+     "title": "Groupe d'utilisateurs de logiciels libres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_d%27utilisateurs_de_logiciels_libres",
+     "selected": true
+    },
+    {
+     "title": "Cryptographie asymétrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptographie_asym%C3%A9trique",
+     "selected": true
+    },
+    {
+     "title": "Cryptographie quantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptographie_quantique",
+     "selected": true
+    },
+    {
+     "title": "Cryptographie post-quantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique",
+     "selected": true
+    },
+    {
+     "title": "Cryptographie symétrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptographie_sym%C3%A9trique",
+     "selected": true
+    },
+    {
+     "title": "Théorie du calcul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_du_calcul",
+     "selected": true
+    },
+    {
+     "title": "Système de traitement de l'information",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_traitement_de_l%27information",
+     "selected": true
+    },
+    {
+     "title": "Automate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automate",
+     "selected": true
+    },
+    {
+     "title": "Interactions humain-machine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interactions_humain-machine",
+     "selected": true
+    },
+    {
+     "title": "Traitement du signal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_du_signal",
+     "selected": true
+    },
+    {
+     "title": "Enseignement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enseignement",
+     "selected": true
+    },
+    {
+     "title": "Bull (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bull_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Donnée (informatique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donn%C3%A9e_%28informatique%29",
+     "selected": true
+    },
+    {
+     "title": "Calculatrice mécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calculatrice_m%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Carte perforée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_perfor%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automatique",
+     "selected": true
+    },
+    {
+     "title": "Mécanographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canographie",
+     "selected": true
+    },
+    {
+     "title": "Électromécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectrom%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "ENIAC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ENIAC",
+     "selected": true
+    },
+    {
+     "title": "Transistor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transistor",
+     "selected": true
+    },
+    {
+     "title": "Relais électromécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relais_%C3%A9lectrom%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Tube électronique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tube_%C3%A9lectronique",
+     "selected": true
+    },
+    {
+     "title": "Architecture de von Neumann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_de_von_Neumann",
+     "selected": true
+    },
+    {
+     "title": "ARPANET",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ARPANET",
+     "selected": true
+    },
+    {
+     "title": "Cyclades (réseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclades_%28r%C3%A9seau%29",
+     "selected": true
+    },
+    {
+     "title": "Distributed system architecture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distributed_system_architecture",
+     "selected": true
+    },
+    {
+     "title": "Modèle OSI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_OSI",
+     "selected": true
+    },
+    {
+     "title": "Microprocesseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microprocesseur",
+     "selected": true
+    },
+    {
+     "title": "Datagramme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Datagramme",
+     "selected": true
+    },
+    {
+     "title": "Finance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finance",
+     "selected": true
+    },
+    {
+     "title": "Xerox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xerox",
+     "selected": true
+    },
+    {
+     "title": "Interface en ligne de commande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interface_en_ligne_de_commande",
+     "selected": true
+    },
+    {
+     "title": "Plan Calcul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_Calcul",
+     "selected": true
+    },
+    {
+     "title": "Lambda-calcul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambda-calcul",
+     "selected": true
+    },
+    {
+     "title": "FLOPS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FLOPS",
+     "selected": true
+    },
+    {
+     "title": "Thèse de Church",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A8se_de_Church",
+     "selected": true
+    },
+    {
+     "title": "Donnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Cryptologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptologie",
+     "selected": true
+    },
+    {
+     "title": "Logique mathématique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logique_math%C3%A9matique",
+     "selected": true
+    },
+    {
+     "title": "Correspondance de Curry-Howard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Correspondance_de_Curry-Howard",
+     "selected": true
+    },
+    {
+     "title": "Électronique numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectronique_num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Système binaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_binaire",
+     "selected": true
+    },
+    {
+     "title": "Électronique analogique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectronique_analogique",
+     "selected": true
+    },
+    {
+     "title": "Balistique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balistique",
+     "selected": true
+    },
+    {
+     "title": "Carte mère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_m%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Mémoire vive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_vive",
+     "selected": true
+    },
+    {
+     "title": "Carte graphique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_graphique",
+     "selected": true
+    },
+    {
+     "title": "Circuit imprimé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circuit_imprim%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Bit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bit",
+     "selected": true
+    },
+    {
+     "title": "Mémoire (informatique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%28informatique%29",
+     "selected": true
+    },
+    {
+     "title": "Mémoire de masse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_de_masse",
+     "selected": true
+    },
+    {
+     "title": "Disque dur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Disque_dur",
+     "selected": true
+    },
+    {
+     "title": "Mémoire morte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_morte",
+     "selected": true
+    },
+    {
+     "title": "Microprocesseur multi-cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microprocesseur_multi-c%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Convertisseur numérique-analogique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convertisseur_num%C3%A9rique-analogique",
+     "selected": true
+    },
+    {
+     "title": "Haut-parleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haut-parleur",
+     "selected": true
+    },
+    {
+     "title": "Carte son",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_son",
+     "selected": true
+    },
+    {
+     "title": "Convertisseur analogique-numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convertisseur_analogique-num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Microphone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microphone",
+     "selected": true
+    },
+    {
+     "title": "Satellite de télécommunications",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Satellite_de_t%C3%A9l%C3%A9communications",
+     "selected": true
+    },
+    {
+     "title": "Fibre optique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibre_optique",
+     "selected": true
+    },
+    {
+     "title": "Carte réseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_r%C3%A9seau",
+     "selected": true
+    },
+    {
+     "title": "Chimie numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chimie_num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Recherche d'information",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recherche_d%27information",
+     "selected": true
+    },
+    {
+     "title": "Interface de programmation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation",
+     "selected": true
+    },
+    {
+     "title": "Multitâche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Multit%C3%A2che",
+     "selected": true
+    },
+    {
+     "title": "POSIX",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/POSIX",
+     "selected": true
+    },
+    {
+     "title": "Unix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unix",
+     "selected": true
+    },
+    {
+     "title": "Souris (informatique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souris_%28informatique%29",
+     "selected": true
+    },
+    {
+     "title": "Entrées-sorties",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entr%C3%A9es-sorties",
+     "selected": true
+    },
+    {
+     "title": "Mémoire flash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_flash",
+     "selected": true
+    },
+    {
+     "title": "C (langage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C_%28langage%29",
+     "selected": true
+    },
+    {
+     "title": "Gestion des connaissances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gestion_des_connaissances",
+     "selected": true
+    },
+    {
+     "title": "Moteur de recherche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_de_recherche",
+     "selected": true
+    },
+    {
+     "title": "Bureautique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bureautique",
+     "selected": true
+    },
+    {
+     "title": "Gestion de contenu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gestion_de_contenu",
+     "selected": true
+    },
+    {
+     "title": "Abréviation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abr%C3%A9viation",
+     "selected": true
+    },
+    {
+     "title": "Apple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apple",
+     "selected": true
+    },
+    {
+     "title": "Oracle Corporation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oracle_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Hewlett-Packard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hewlett-Packard",
+     "selected": true
+    },
+    {
+     "title": "Advanced Micro Devices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Advanced_Micro_Devices",
+     "selected": true
+    },
+    {
+     "title": "Loi de Moore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_de_Moore",
+     "selected": true
+    },
+    {
+     "title": "Fujitsu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fujitsu",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "Acer (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acer_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Progiciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Progiciel",
+     "selected": true
+    },
+    {
+     "title": "Shareware",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shareware",
+     "selected": true
+    },
+    {
+     "title": "Licence (juridique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_%28juridique%29",
+     "selected": true
+    },
+    {
+     "title": "Harceliciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harceliciel",
+     "selected": true
+    },
+    {
+     "title": "Microsoft Windows",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microsoft_Windows",
+     "selected": true
+    },
+    {
+     "title": "GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GNU",
+     "selected": true
+    },
+    {
+     "title": "Système d'information",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information",
+     "selected": true
+    },
+    {
+     "title": "Gartner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gartner",
+     "selected": true
+    },
+    {
+     "title": "Ingénieur système",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ing%C3%A9nieur_syst%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Dématérialisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mat%C3%A9rialisation",
+     "selected": true
+    },
+    {
+     "title": "Représentation des connaissances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Repr%C3%A9sentation_des_connaissances",
+     "selected": true
+    },
+    {
+     "title": "Web sémantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Web_s%C3%A9mantique",
+     "selected": true
+    },
+    {
+     "title": "John von Neumann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_von_Neumann",
+     "selected": true
+    },
+    {
+     "title": "ADSL",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ADSL",
+     "selected": true
+    },
+    {
+     "title": "Bus de contrôle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bus_de_contr%C3%B4le",
+     "selected": true
+    },
+    {
+     "title": "Bus de données",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bus_de_donn%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Carte d'extension",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_d%27extension",
+     "selected": true
+    },
+    {
+     "title": "Débit binaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9bit_binaire",
+     "selected": true
+    },
+    {
+     "title": "Calculateur quantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calculateur_quantique",
+     "selected": true
+    },
+    {
+     "title": "Plantage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantage",
+     "selected": true
+    },
+    {
+     "title": "Mémoire cache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_cache",
+     "selected": true
+    },
+    {
+     "title": "Mini PC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mini_PC",
+     "selected": true
+    },
+    {
+     "title": "Ontologie (informatique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ontologie_%28informatique%29",
+     "selected": true
+    },
+    {
+     "title": "Sécurité du système d'information",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_du_syst%C3%A8me_d%27information",
+     "selected": true
+    },
+    {
+     "title": "Ultraportable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ultraportable",
+     "selected": true
+    },
+    {
+     "title": "Intégration à très grande échelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Int%C3%A9gration_%C3%A0_tr%C3%A8s_grande_%C3%A9chelle",
+     "selected": true
+    },
+    {
+     "title": "Circuit logique programmable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circuit_logique_programmable",
+     "selected": true
+    },
+    {
+     "title": "Architecture matérielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_mat%C3%A9rielle",
+     "selected": true
+    },
+    {
+     "title": "Architecture de processeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_de_processeur",
+     "selected": true
+    },
+    {
+     "title": "Calculateur analogique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calculateur_analogique",
+     "selected": true
+    },
+    {
+     "title": "Calculatrice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calculatrice",
+     "selected": true
+    },
+    {
+     "title": "Sûreté de fonctionnement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%BBret%C3%A9_de_fonctionnement",
+     "selected": true
+    },
+    {
+     "title": "Architecture de réseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_de_r%C3%A9seau",
+     "selected": true
+    },
+    {
+     "title": "Service réseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_r%C3%A9seau",
+     "selected": true
+    },
+    {
+     "title": "Interprète (informatique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interpr%C3%A8te_%28informatique%29",
+     "selected": true
+    },
+    {
+     "title": "Middleware",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Middleware",
+     "selected": true
+    },
+    {
+     "title": "Machine virtuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_virtuelle",
+     "selected": true
+    },
+    {
+     "title": "Théorie des langages de programmation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_langages_de_programmation",
+     "selected": true
+    },
+    {
+     "title": "Outil de programmation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Outil_de_programmation",
+     "selected": true
+    },
+    {
+     "title": "Paradigme (programmation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paradigme_%28programmation%29",
+     "selected": true
+    },
+    {
+     "title": "Processeur graphique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Processeur_graphique",
+     "selected": true
+    },
+    {
+     "title": "Charles Babbage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Babbage",
+     "selected": true
+    },
+    {
+     "title": "Structure de contrôle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Structure_de_contr%C3%B4le",
+     "selected": true
+    },
+    {
+     "title": "Machine analytique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_analytique",
+     "selected": true
+    },
+    {
+     "title": "Métier Jacquard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tier_Jacquard",
+     "selected": true
+    },
+    {
+     "title": "Nombre de Bernoulli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nombre_de_Bernoulli",
+     "selected": true
+    },
+    {
+     "title": "Machine de Turing universelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_de_Turing_universelle",
+     "selected": true
+    },
+    {
+     "title": "Digital Equipment Corporation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digital_Equipment_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Traitement de texte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_de_texte",
+     "selected": true
+    },
+    {
+     "title": "Langage machine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langage_machine",
+     "selected": true
+    },
+    {
+     "title": "Langage C",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langage_C",
+     "selected": true
+    },
+    {
+     "title": "Macintosh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macintosh",
+     "selected": true
+    },
+    {
+     "title": "Assistant personnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assistant_personnel",
+     "selected": true
+    },
+    {
+     "title": "Amiga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amiga",
+     "selected": true
+    },
+    {
+     "title": "Atari ST",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atari_ST",
+     "selected": true
+    },
+    {
+     "title": "Compatible PC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compatible_PC",
+     "selected": true
+    },
+    {
+     "title": "Architecture SPARC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_SPARC",
+     "selected": true
+    },
+    {
+     "title": "Webcam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Webcam",
+     "selected": true
+    },
+    {
+     "title": "Courrier électronique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courrier_%C3%A9lectronique",
+     "selected": true
+    },
+    {
+     "title": "Majuscule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Majuscule",
+     "selected": true
+    },
+    {
+     "title": "Commission d'enrichissement de la langue française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commission_d%27enrichissement_de_la_langue_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Microsoft Office",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microsoft_Office",
+     "selected": true
+    },
+    {
+     "title": "Hypertexte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypertexte",
+     "selected": true
+    },
+    {
+     "title": "TCP/IP",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/TCP/IP",
+     "selected": true
+    },
+    {
+     "title": "Domain Name System",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domain_Name_System",
+     "selected": true
+    },
+    {
+     "title": "Organisation européenne pour la recherche nucléaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_europ%C3%A9enne_pour_la_recherche_nucl%C3%A9aire",
+     "selected": true
+    },
+    {
+     "title": "CERN",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CERN",
+     "selected": true
+    },
+    {
+     "title": "Hyperlien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyperlien",
+     "selected": true
+    },
+    {
+     "title": "Uniform Resource Locator",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uniform_Resource_Locator",
+     "selected": true
+    },
+    {
+     "title": "Hypertext Transfer Protocol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol",
+     "selected": true
+    },
+    {
+     "title": "Tim Berners-Lee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tim_Berners-Lee",
+     "selected": true
+    },
+    {
+     "title": "Robert Cailliau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Cailliau",
+     "selected": true
+    },
+    {
+     "title": "National Center for Supercomputing Applications",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/National_Center_for_Supercomputing_Applications",
+     "selected": true
+    },
+    {
+     "title": "Marc Andreessen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_Andreessen",
+     "selected": true
+    },
+    {
+     "title": "Eric Bina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eric_Bina",
+     "selected": true
+    },
+    {
+     "title": "NCSA Mosaic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NCSA_Mosaic",
+     "selected": true
+    },
+    {
+     "title": "Yahoo!",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yahoo%21",
+     "selected": true
+    },
+    {
+     "title": "Neutralité du réseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neutralit%C3%A9_du_r%C3%A9seau",
+     "selected": true
+    },
+    {
+     "title": "Liberté d'expression",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libert%C3%A9_d%27expression",
+     "selected": true
+    },
+    {
+     "title": "Données personnelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donn%C3%A9es_personnelles",
+     "selected": true
+    },
+    {
+     "title": "Pair-à-pair",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pair-%C3%A0-pair",
+     "selected": true
+    },
+    {
+     "title": "Pare-feu (informatique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pare-feu_%28informatique%29",
+     "selected": true
+    },
+    {
+     "title": "Page web",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Page_web",
+     "selected": true
+    },
+    {
+     "title": "Secure Shell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secure_Shell",
+     "selected": true
+    },
+    {
+     "title": "Web 2.0",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Web_2.0",
+     "selected": true
+    },
+    {
+     "title": "Wiki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wiki",
+     "selected": true
+    },
+    {
+     "title": "Framasoft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Framasoft",
+     "selected": true
+    },
+    {
+     "title": "ZDNet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ZDNet",
+     "selected": true
+    },
+    {
+     "title": "Formation en ligne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formation_en_ligne",
+     "selected": true
+    },
+    {
+     "title": "Web profond",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Web_profond",
+     "selected": true
+    },
+    {
+     "title": "Authentification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Authentification",
+     "selected": true
+    },
+    {
+     "title": "Compression de données",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compression_de_donn%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Client de messagerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Client_de_messagerie",
+     "selected": true
+    },
+    {
+     "title": "Windows 95",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Windows_95",
+     "selected": true
+    },
+    {
+     "title": "Domaine public, en droit de la propriété intellectuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_public%2C_en_droit_de_la_propri%C3%A9t%C3%A9_intellectuelle",
+     "selected": true
+    },
+    {
+     "title": "MacOS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MacOS",
+     "selected": true
+    },
+    {
+     "title": "Mozilla (chronique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozilla_%28chronique%29",
+     "selected": true
+    },
+    {
+     "title": "Opera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opera",
+     "selected": true
+    },
+    {
+     "title": "Théorie des graphes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_graphes",
+     "selected": true
+    },
+    {
+     "title": "Applet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Applet",
+     "selected": true
+    },
+    {
+     "title": "Portable Document Format",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portable_Document_Format",
+     "selected": true
+    },
+    {
+     "title": "Microsoft Word",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microsoft_Word",
+     "selected": true
+    },
+    {
+     "title": "Adobe Flash Player",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adobe_Flash_Player",
+     "selected": true
+    },
+    {
+     "title": "Langage de script",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langage_de_script",
+     "selected": true
+    },
+    {
+     "title": "Ruby on Rails",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruby_on_Rails",
+     "selected": true
+    },
+    {
+     "title": "Perl (langage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perl_%28langage%29",
+     "selected": true
+    },
+    {
+     "title": "PostgreSQL",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/PostgreSQL",
+     "selected": true
+    },
+    {
+     "title": "Métadonnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Développeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9veloppeur",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "Cardano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardano",
+     "selected": true
+    },
+    {
+     "title": "Ada & Zangemann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ada_%26_Zangemann",
+     "selected": true
+    },
+    {
+     "title": "LibreOffice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LibreOffice",
+     "selected": true
+    },
+    {
+     "title": "Projet GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_GNU",
+     "selected": true
+    },
+    {
+     "title": "Free Software Foundation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Free_Software_Foundation",
+     "selected": true
+    },
+    {
+     "title": "Benjamin Mako Hill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benjamin_Mako_Hill",
+     "selected": true
+    },
+    {
+     "title": "Richard Stallman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Stallman",
+     "selected": true
+    },
+    {
+     "title": "Linus Torvalds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linus_Torvalds",
+     "selected": true
+    },
+    {
+     "title": "OpenOffice.org",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/OpenOffice.org",
+     "selected": true
+    },
+    {
+     "title": "Debian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Debian",
+     "selected": true
+    },
+    {
+     "title": "Bruce Perens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruce_Perens",
+     "selected": true
+    },
+    {
+     "title": "Open Source Initiative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Source_Initiative",
+     "selected": true
+    },
+    {
+     "title": "Licence publique générale GNU",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU",
+     "selected": true
+    },
+    {
+     "title": "Emacs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emacs",
+     "selected": true
+    },
+    {
+     "title": "Noyau de système d'exploitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_de_syst%C3%A8me_d%27exploitation",
+     "selected": true
+    },
+    {
+     "title": "GNU Hurd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GNU_Hurd",
+     "selected": true
+    },
+    {
+     "title": "Trisquel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trisquel",
+     "selected": true
+    },
+    {
+     "title": "Distribution GNU/Linux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distribution_GNU/Linux",
+     "selected": true
+    },
+    {
+     "title": "Ubuntu (système d'exploitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ubuntu_%28syst%C3%A8me_d%27exploitation%29",
+     "selected": true
+    },
+    {
+     "title": "Red Hat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Red_Hat",
+     "selected": true
+    },
+    {
+     "title": "Format ouvert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Format_ouvert",
+     "selected": true
+    },
+    {
+     "title": "OpenDocument",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/OpenDocument",
+     "selected": true
+    },
+    {
+     "title": "GNU/Linux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GNU/Linux",
+     "selected": true
+    },
+    {
+     "title": "Sécurité par l'obscurité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_par_l%27obscurit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Copyleft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Copyleft",
+     "selected": true
+    },
+    {
+     "title": "Gestion des droits numériques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gestion_des_droits_num%C3%A9riques",
+     "selected": true
+    },
+    {
+     "title": "Noyau Linux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_Linux",
+     "selected": true
+    },
+    {
+     "title": "VLC media player",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/VLC_media_player",
+     "selected": true
+    },
+    {
+     "title": "GIMP",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GIMP",
+     "selected": true
+    },
+    {
+     "title": "Blender",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blender",
+     "selected": true
+    },
+    {
+     "title": "Mozilla Thunderbird",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozilla_Thunderbird",
+     "selected": true
+    },
+    {
+     "title": "GNOME",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GNOME",
+     "selected": true
+    },
+    {
+     "title": "KDE",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/KDE",
+     "selected": true
+    },
+    {
+     "title": "Python (langage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_%28langage%29",
+     "selected": true
+    },
+    {
+     "title": "FreeBSD",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FreeBSD",
+     "selected": true
+    },
+    {
+     "title": "OpenBSD",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/OpenBSD",
+     "selected": true
+    },
+    {
+     "title": "NetBSD",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NetBSD",
+     "selected": true
+    },
+    {
+     "title": "Environnement de bureau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Environnement_de_bureau",
+     "selected": true
+    },
+    {
+     "title": "VA Linux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/VA_Linux",
+     "selected": true
+    },
+    {
+     "title": "Philippe Aigrain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Aigrain",
+     "selected": true
+    },
+    {
+     "title": "Florent Latrive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Florent_Latrive",
+     "selected": true
+    },
+    {
+     "title": "Du bon usage de la piraterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Du_bon_usage_de_la_piraterie",
+     "selected": true
+    },
+    {
+     "title": "Calligra Suite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calligra_Suite",
+     "selected": true
+    },
+    {
+     "title": "Bruce Schneier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruce_Schneier",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:universalité de l'internet",
+    "fr:title:internet information services",
+    "fr:title:processus informatique",
+    "fr:title:world wide web conference",
+    "fr:title:lovelace",
+    "fr:title:institut national de recherche en informatique et en automatique",
+    "fr:title:ada lovelace day",
+    "fr:title:prix lovelace-babbage",
+    "fr:title:société informatique de france",
+    "fr:title:free/libre open source software",
+    "fr:title:logiciel gratuit",
+    "fr:title:logiciel librement redistribuable",
+    "fr:title:mouvement du logiciel libre",
+    "fr:title:licence libre",
+    "fr:title:communauté d'un logiciel libre",
+    "fr:title:principes du logiciel libre selon debian",
+    "fr:title:éditeur de logiciel",
+    "fr:title:système d’exploitation libre",
+    "fr:title:association francophone des utilisateurs de logiciels libres",
+    "fr:title:société de services en logiciels libres",
+    "fr:title:modèles d'affaires des logiciels open source",
+    "fr:title:socle interministériel de logiciels libres",
+    "fr:title:culture libre",
+    "fr:title:matériel libre",
+    "fr:title:alternatives libres aux logiciels propriétaires",
+    "fr:title:méthode d'évaluation de logiciels libres",
+    "fr:title:journée du logiciel libre",
+    "fr:title:ressources éducatives libres",
+    "fr:title:œuvre libre",
+    "fr:title:licence de libre diffusion",
+    "fr:title:musique libre",
+    "fr:title:la bataille du libre",
+    "fr:title:logiciel abandonné",
+    "fr:title:logiciel semi-libre",
+    "fr:title:logiciel espion",
+    "fr:title:licence art libre",
+    "fr:title:licence de documentation libre gnu",
+    "fr:title:licences libres",
+    "fr:title:logiciels libres",
+    "fr:title:communauté du logiciel libre",
+    "fr:title:virus informatique",
+    "fr:title:grille informatique",
+    "fr:title:groupe d'utilisateurs de logiciels libres",
+    "fr:title:cryptographie asymétrique",
+    "fr:title:cryptographie quantique",
+    "fr:title:cryptographie post-quantique",
+    "fr:title:cryptographie symétrique",
+    "fr:title:théorie du calcul",
+    "fr:title:système de traitement de l'information",
+    "fr:title:automate",
+    "fr:title:interactions humain-machine",
+    "fr:title:traitement du signal",
+    "fr:title:enseignement",
+    "fr:title:bull (entreprise)",
+    "fr:title:donnée (informatique)",
+    "fr:title:calculatrice mécanique",
+    "fr:title:carte perforée",
+    "fr:title:automatique",
+    "fr:title:mécanographie",
+    "fr:title:électromécanique",
+    "fr:title:eniac",
+    "fr:title:transistor",
+    "fr:title:relais électromécanique",
+    "fr:title:tube électronique",
+    "fr:title:architecture de von neumann",
+    "fr:title:arpanet",
+    "fr:title:cyclades (réseau)",
+    "fr:title:distributed system architecture",
+    "fr:title:modèle osi",
+    "fr:title:microprocesseur",
+    "fr:title:datagramme",
+    "fr:title:finance",
+    "fr:title:xerox",
+    "fr:title:interface en ligne de commande",
+    "fr:title:plan calcul",
+    "fr:title:lambda-calcul",
+    "fr:title:flops",
+    "fr:title:thèse de church",
+    "fr:title:donnée",
+    "fr:title:cryptologie",
+    "fr:title:logique mathématique",
+    "fr:title:correspondance de curry-howard",
+    "fr:title:électronique numérique",
+    "fr:title:système binaire",
+    "fr:title:électronique analogique",
+    "fr:title:balistique",
+    "fr:title:carte mère",
+    "fr:title:mémoire vive",
+    "fr:title:carte graphique",
+    "fr:title:circuit imprimé",
+    "fr:title:bit",
+    "fr:title:mémoire (informatique)",
+    "fr:title:mémoire de masse",
+    "fr:title:disque dur",
+    "fr:title:mémoire morte",
+    "fr:title:microprocesseur multi-cœur",
+    "fr:title:convertisseur numérique-analogique",
+    "fr:title:haut-parleur",
+    "fr:title:carte son",
+    "fr:title:convertisseur analogique-numérique",
+    "fr:title:microphone",
+    "fr:title:satellite de télécommunications",
+    "fr:title:fibre optique",
+    "fr:title:carte réseau",
+    "fr:title:chimie numérique",
+    "fr:title:recherche d'information",
+    "fr:title:interface de programmation",
+    "fr:title:multitâche",
+    "fr:title:posix",
+    "fr:title:unix",
+    "fr:title:souris (informatique)",
+    "fr:title:entrées-sorties",
+    "fr:title:mémoire flash",
+    "fr:title:c (langage)",
+    "fr:title:gestion des connaissances",
+    "fr:title:moteur de recherche",
+    "fr:title:bureautique",
+    "fr:title:gestion de contenu",
+    "fr:title:abréviation",
+    "fr:title:apple",
+    "fr:title:oracle corporation",
+    "fr:title:hewlett-packard",
+    "fr:title:advanced micro devices",
+    "fr:title:loi de moore",
+    "fr:title:fujitsu",
+    "fr:title:sony",
+    "fr:title:acer (entreprise)",
+    "fr:title:progiciel",
+    "fr:title:shareware",
+    "fr:title:licence (juridique)",
+    "fr:title:harceliciel",
+    "fr:title:microsoft windows",
+    "fr:title:gnu",
+    "fr:title:système d'information",
+    "fr:title:gartner",
+    "fr:title:ingénieur système",
+    "fr:title:dématérialisation",
+    "fr:title:représentation des connaissances",
+    "fr:title:web sémantique",
+    "fr:title:john von neumann",
+    "fr:title:adsl",
+    "fr:title:bus de contrôle",
+    "fr:title:bus de données",
+    "fr:title:carte d'extension",
+    "fr:title:débit binaire",
+    "fr:title:calculateur quantique",
+    "fr:title:plantage",
+    "fr:title:mémoire cache",
+    "fr:title:mini pc",
+    "fr:title:ontologie (informatique)",
+    "fr:title:sécurité du système d'information",
+    "fr:title:ultraportable",
+    "fr:title:intégration à très grande échelle",
+    "fr:title:circuit logique programmable",
+    "fr:title:architecture matérielle",
+    "fr:title:architecture de processeur",
+    "fr:title:calculateur analogique",
+    "fr:title:calculatrice",
+    "fr:title:sûreté de fonctionnement",
+    "fr:title:architecture de réseau",
+    "fr:title:service réseau",
+    "fr:title:interprète (informatique)",
+    "fr:title:middleware",
+    "fr:title:machine virtuelle",
+    "fr:title:théorie des langages de programmation",
+    "fr:title:outil de programmation",
+    "fr:title:paradigme (programmation)",
+    "fr:title:processeur graphique",
+    "fr:title:charles babbage",
+    "fr:title:structure de contrôle",
+    "fr:title:machine analytique",
+    "fr:title:métier jacquard",
+    "fr:title:nombre de bernoulli",
+    "fr:title:machine de turing universelle",
+    "fr:title:digital equipment corporation",
+    "fr:title:traitement de texte",
+    "fr:title:langage machine",
+    "fr:title:langage c",
+    "fr:title:macintosh",
+    "fr:title:assistant personnel",
+    "fr:title:amiga",
+    "fr:title:atari st",
+    "fr:title:compatible pc",
+    "fr:title:architecture sparc",
+    "fr:title:webcam",
+    "fr:title:courrier électronique",
+    "fr:title:majuscule",
+    "fr:title:commission d'enrichissement de la langue française",
+    "fr:title:microsoft office",
+    "fr:title:hypertexte",
+    "fr:title:tcp/ip",
+    "fr:title:domain name system",
+    "fr:title:organisation européenne pour la recherche nucléaire",
+    "fr:title:cern",
+    "fr:title:hyperlien",
+    "fr:title:uniform resource locator",
+    "fr:title:hypertext transfer protocol",
+    "fr:title:tim berners-lee",
+    "fr:title:robert cailliau",
+    "fr:title:national center for supercomputing applications",
+    "fr:title:marc andreessen",
+    "fr:title:eric bina",
+    "fr:title:ncsa mosaic",
+    "fr:title:yahoo!",
+    "fr:title:neutralité du réseau",
+    "fr:title:liberté d'expression",
+    "fr:title:données personnelles",
+    "fr:title:pair-à-pair",
+    "fr:title:pare-feu (informatique)",
+    "fr:title:page web",
+    "fr:title:secure shell",
+    "fr:title:web 2.0",
+    "fr:title:wiki",
+    "fr:title:framasoft",
+    "fr:title:zdnet",
+    "fr:title:formation en ligne",
+    "fr:title:web profond",
+    "fr:title:authentification",
+    "fr:title:compression de données",
+    "fr:title:client de messagerie",
+    "fr:title:windows 95",
+    "fr:title:domaine public, en droit de la propriété intellectuelle",
+    "fr:title:macos",
+    "fr:title:mozilla (chronique)",
+    "fr:title:opera",
+    "fr:title:théorie des graphes",
+    "fr:title:applet",
+    "fr:title:portable document format",
+    "fr:title:microsoft word",
+    "fr:title:adobe flash player",
+    "fr:title:langage de script",
+    "fr:title:ruby on rails",
+    "fr:title:perl (langage)",
+    "fr:title:postgresql",
+    "fr:title:métadonnée",
+    "fr:title:développeur",
+    "fr:title:nvidia",
+    "fr:title:cardano",
+    "fr:title:ada & zangemann",
+    "fr:title:libreoffice",
+    "fr:title:projet gnu",
+    "fr:title:free software foundation",
+    "fr:title:benjamin mako hill",
+    "fr:title:richard stallman",
+    "fr:title:linus torvalds",
+    "fr:title:openoffice.org",
+    "fr:title:debian",
+    "fr:title:bruce perens",
+    "fr:title:open source initiative",
+    "fr:title:licence publique générale gnu",
+    "fr:title:emacs",
+    "fr:title:noyau de système d'exploitation",
+    "fr:title:gnu hurd",
+    "fr:title:trisquel",
+    "fr:title:distribution gnu/linux",
+    "fr:title:ubuntu (système d'exploitation)",
+    "fr:title:red hat",
+    "fr:title:format ouvert",
+    "fr:title:opendocument",
+    "fr:title:gnu/linux",
+    "fr:title:sécurité par l'obscurité",
+    "fr:title:copyleft",
+    "fr:title:gestion des droits numériques",
+    "fr:title:noyau linux",
+    "fr:title:vlc media player",
+    "fr:title:gimp",
+    "fr:title:blender",
+    "fr:title:mozilla thunderbird",
+    "fr:title:gnome",
+    "fr:title:kde",
+    "fr:title:python (langage)",
+    "fr:title:freebsd",
+    "fr:title:openbsd",
+    "fr:title:netbsd",
+    "fr:title:environnement de bureau",
+    "fr:title:va linux",
+    "fr:title:philippe aigrain",
+    "fr:title:florent latrive",
+    "fr:title:du bon usage de la piraterie",
+    "fr:title:calligra suite",
+    "fr:title:bruce schneier"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg",
+    "title": "Salle_informatique_de_la_bibliothèque_d'Art_et_d'Archéologie_de_Genève.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg",
+    "title": "Salle_informatique_de_la_bibliothèque_d'Art_et_d'Archéologie_de_Genève.jpg"
+   }
+  }
+ ]
+}

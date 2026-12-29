@@ -1,0 +1,606 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-moyen-age-3",
+   "name": "Le Moyen Âge (tome 3/3)",
+   "book_title": "Le Moyen Âge (tome 3/3)",
+   "book_subtitle": "Histoire : Francie, Émir, Avoué du Saint-Sépulcre, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Mille ans de châteaux, de cathédrales et de foires : le Moyen Âge est bien plus lumineux qu'on ne croit.",
+   "conclusion": "Ballade des dames du temps jadis — Villon\n\nDictes-moy où, n’en quel pays,\nEst Flora, la belle Romaine ;\nArchipiada, ne Thaïs\nQui fut sa cousine germaine ;\nEcho, parlant quand bruyt on maine\nDessus rivière ou sus estan,\nQui beauté eut trop plus qu’humaine ?\nMais où sont les neiges d’antan !\n\nOù est la très sage Héloïs,\nPour qui fut chastré et puis moyne\nPierre Esbaillart à Sainct-Denys ?\nPour son amour eut cest essoyne.\nSemblablement, où est la royne\nQui commanda que Buridan\nFust jetté en ung sac en Seine ?\nMais où sont les neiges d’antan ?\n\nLa royne Blanche comme ung lys\nQui chantoit à voix de sereine ;\nBerthe au grand pied, Bietris, Allys ;\nHarembourges, qui tint le Mayne,\nEt Jehanne, la bonne Lorraine,\nQu’Anglois bruslèrent à Rouen ;\nOù sont-ilz, Vierge souveraine ?…\nMais où sont les neiges d’antan !\n\nPrince, n’enquerez de sepmaine\nOù elles sont, ne de cest an,\nQue ce refrain ne vous remaine :\nMais où sont les neiges d’antan !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Anthologie_des_matin%C3%A9es_po%C3%A9tiques/Ballade_des_dames_du_temps_jadis",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Francie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francie",
+     "selected": true
+    },
+    {
+     "title": "Émir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mir",
+     "selected": true
+    },
+    {
+     "title": "Avoué du Saint-Sépulcre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avou%C3%A9_du_Saint-S%C3%A9pulcre",
+     "selected": true
+    },
+    {
+     "title": "Citadelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citadelle",
+     "selected": true
+    },
+    {
+     "title": "Césarée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Comté de Tripoli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Tripoli",
+     "selected": true
+    },
+    {
+     "title": "Acre (Israël)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acre_%28Isra%C3%ABl%29",
+     "selected": true
+    },
+    {
+     "title": "Comté d'Édesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_d%27%C3%89desse",
+     "selected": true
+    },
+    {
+     "title": "Baron (noblesse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baron_%28noblesse%29",
+     "selected": true
+    },
+    {
+     "title": "Vizir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vizir",
+     "selected": true
+    },
+    {
+     "title": "Royaume de Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_de_J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Lèpre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A8pre",
+     "selected": true
+    },
+    {
+     "title": "Guerre sainte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_sainte",
+     "selected": true
+    },
+    {
+     "title": "Tripoli (Liban)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tripoli_%28Liban%29",
+     "selected": true
+    },
+    {
+     "title": "Messine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messine",
+     "selected": true
+    },
+    {
+     "title": "Ayyoubides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ayyoubides",
+     "selected": true
+    },
+    {
+     "title": "Principauté d'Achaïe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Principaut%C3%A9_d%27Acha%C3%AFe",
+     "selected": true
+    },
+    {
+     "title": "Aigues-Mortes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigues-Mortes",
+     "selected": true
+    },
+    {
+     "title": "Mamelouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mamelouk",
+     "selected": true
+    },
+    {
+     "title": "Raymond Lulle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raymond_Lulle",
+     "selected": true
+    },
+    {
+     "title": "Millénarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mill%C3%A9narisme",
+     "selected": true
+    },
+    {
+     "title": "Parousie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parousie",
+     "selected": true
+    },
+    {
+     "title": "Chapel de fer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapel_de_fer",
+     "selected": true
+    },
+    {
+     "title": "Haubert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haubert",
+     "selected": true
+    },
+    {
+     "title": "Arbalétrier (histoire militaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbal%C3%A9trier_%28histoire_militaire%29",
+     "selected": true
+    },
+    {
+     "title": "Hospitaliers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hospitaliers",
+     "selected": true
+    },
+    {
+     "title": "Jean de Salisbury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Salisbury",
+     "selected": true
+    },
+    {
+     "title": "Doctrine de la guerre juste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doctrine_de_la_guerre_juste",
+     "selected": true
+    },
+    {
+     "title": "Jean Flori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Flori",
+     "selected": true
+    },
+    {
+     "title": "Martin Aurell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martin_Aurell",
+     "selected": true
+    },
+    {
+     "title": "Jean Richard (historien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Richard_%28historien%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la marine française de l'Antiquité à la Renaissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_marine_fran%C3%A7aise_de_l%27Antiquit%C3%A9_%C3%A0_la_Renaissance",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Marj Ayoun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marj_Ayoun",
+     "selected": true
+    },
+    {
+     "title": "Cavalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavalerie",
+     "selected": true
+    },
+    {
+     "title": "Anoblissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anoblissement",
+     "selected": true
+    },
+    {
+     "title": "Rite funéraire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rite_fun%C3%A9raire",
+     "selected": true
+    },
+    {
+     "title": "Crémation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9mation",
+     "selected": true
+    },
+    {
+     "title": "Musée de Cluny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Cluny",
+     "selected": true
+    },
+    {
+     "title": "Archer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archer",
+     "selected": true
+    },
+    {
+     "title": "Coutilier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coutilier",
+     "selected": true
+    },
+    {
+     "title": "Page (serviteur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Page_%28serviteur%29",
+     "selected": true
+    },
+    {
+     "title": "Franc-archer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franc-archer",
+     "selected": true
+    },
+    {
+     "title": "Langue d'oïl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langue_d%27o%C3%AFl",
+     "selected": true
+    },
+    {
+     "title": "Lancelot du Lac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lancelot_du_Lac",
+     "selected": true
+    },
+    {
+     "title": "Végèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Epitoma rei militaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Epitoma_rei_militaris",
+     "selected": true
+    },
+    {
+     "title": "Édouard II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_II",
+     "selected": true
+    },
+    {
+     "title": "Tournoi de Vannes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tournoi_de_Vannes",
+     "selected": true
+    },
+    {
+     "title": "Charles le Téméraire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_le_T%C3%A9m%C3%A9raire",
+     "selected": true
+    },
+    {
+     "title": "Reggio d'Émilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reggio_d%27%C3%89milie",
+     "selected": true
+    },
+    {
+     "title": "Alain Demurger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Demurger",
+     "selected": true
+    },
+    {
+     "title": "Dauphin (titre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dauphin_%28titre%29",
+     "selected": true
+    },
+    {
+     "title": "Régence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gence",
+     "selected": true
+    },
+    {
+     "title": "Sacre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacre",
+     "selected": true
+    },
+    {
+     "title": "Vicomte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vicomte",
+     "selected": true
+    },
+    {
+     "title": "Bailli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bailli",
+     "selected": true
+    },
+    {
+     "title": "Royauté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaut%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Mâcon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A2con",
+     "selected": true
+    },
+    {
+     "title": "Escaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escaut",
+     "selected": true
+    },
+    {
+     "title": "Rouergue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouergue",
+     "selected": true
+    },
+    {
+     "title": "Arnaud de Cervole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arnaud_de_Cervole",
+     "selected": true
+    },
+    {
+     "title": "Boris Bove",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boris_Bove",
+     "selected": true
+    },
+    {
+     "title": "Angoumois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angoumois",
+     "selected": true
+    },
+    {
+     "title": "Béarn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9arn",
+     "selected": true
+    },
+    {
+     "title": "Dauphiné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dauphin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Castille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castille",
+     "selected": true
+    },
+    {
+     "title": "Clément VI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_VI",
+     "selected": true
+    },
+    {
+     "title": "Chinon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chinon",
+     "selected": true
+    },
+    {
+     "title": "Gisant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gisant",
+     "selected": true
+    },
+    {
+     "title": "Ken Follett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ken_Follett",
+     "selected": true
+    },
+    {
+     "title": "Un monde sans fin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_monde_sans_fin",
+     "selected": true
+    },
+    {
+     "title": "Édilarge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89dilarge",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:francie",
+    "fr:title:émir",
+    "fr:title:avoué du saint-sépulcre",
+    "fr:title:citadelle",
+    "fr:title:césarée",
+    "fr:title:comté de tripoli",
+    "fr:title:acre (israël)",
+    "fr:title:comté d'édesse",
+    "fr:title:baron (noblesse)",
+    "fr:title:vizir",
+    "fr:title:royaume de jérusalem",
+    "fr:title:lèpre",
+    "fr:title:guerre sainte",
+    "fr:title:tripoli (liban)",
+    "fr:title:messine",
+    "fr:title:ayyoubides",
+    "fr:title:principauté d'achaïe",
+    "fr:title:aigues-mortes",
+    "fr:title:mamelouk",
+    "fr:title:raymond lulle",
+    "fr:title:millénarisme",
+    "fr:title:parousie",
+    "fr:title:chapel de fer",
+    "fr:title:haubert",
+    "fr:title:arbalétrier (histoire militaire)",
+    "fr:title:hospitaliers",
+    "fr:title:jean de salisbury",
+    "fr:title:doctrine de la guerre juste",
+    "fr:title:jean flori",
+    "fr:title:martin aurell",
+    "fr:title:jean richard (historien)",
+    "fr:title:histoire de la marine française de l'antiquité à la renaissance",
+    "fr:title:bataille de marj ayoun",
+    "fr:title:cavalerie",
+    "fr:title:anoblissement",
+    "fr:title:rite funéraire",
+    "fr:title:crémation",
+    "fr:title:musée de cluny",
+    "fr:title:archer",
+    "fr:title:coutilier",
+    "fr:title:page (serviteur)",
+    "fr:title:franc-archer",
+    "fr:title:langue d'oïl",
+    "fr:title:lancelot du lac",
+    "fr:title:végèce",
+    "fr:title:epitoma rei militaris",
+    "fr:title:édouard ii",
+    "fr:title:tournoi de vannes",
+    "fr:title:charles le téméraire",
+    "fr:title:reggio d'émilie",
+    "fr:title:alain demurger",
+    "fr:title:dauphin (titre)",
+    "fr:title:régence",
+    "fr:title:sacre",
+    "fr:title:vicomte",
+    "fr:title:bailli",
+    "fr:title:royauté",
+    "fr:title:mâcon",
+    "fr:title:escaut",
+    "fr:title:rouergue",
+    "fr:title:arnaud de cervole",
+    "fr:title:boris bove",
+    "fr:title:angoumois",
+    "fr:title:béarn",
+    "fr:title:dauphiné",
+    "fr:title:castille",
+    "fr:title:clément vi",
+    "fr:title:chinon",
+    "fr:title:gisant",
+    "fr:title:ken follett",
+    "fr:title:un monde sans fin",
+    "fr:title:édilarge"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg",
+    "title": "Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg",
+    "title": "Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-la-matematica",
+   "name": "La matematica",
+   "book_title": "La matematica",
+   "book_subtitle": "Scienze e spazio : Matematica, Numero primo, Pi greco, …",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "introduction": "La matematica descrive l'ordine nascosto del mondo. È insieme uno strumento e un gioco della mente.",
+   "conclusion": "Il cane\n\nGiovanni Pascoli - Myricae (1891)\nL'ultima passeggiata - Il cane\n\nIl cane\n\nNoi, mentre il mondo va per la sua strada,\nnoi ci rodiamo, e in cuor doppio è l’affanno,\ne perchè vada, e perchè lento vada.\n\nTal, quando passa il grave carro avanti\ndel casolare, che il rozzon normanno\nstampa il suolo con zoccoli sonanti,\n\nsbuca il can dalla fratta, come il vento;\nlo precorre, rincorre; uggiola, abbaia.\nIl carro è dilungato lento lento;\nil cane torna sternutando all’aia.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Myricae/L%27ultima_passeggiata/Il_cane",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Matematica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Matematica",
+     "selected": true
+    },
+    {
+     "title": "Numero primo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Numero_primo",
+     "selected": true
+    },
+    {
+     "title": "Pi greco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pi_greco",
+     "selected": true
+    },
+    {
+     "title": "Sezione aurea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sezione_aurea",
+     "selected": true
+    },
+    {
+     "title": "Teorema di Pitagora",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Teorema_di_Pitagora",
+     "selected": true
+    },
+    {
+     "title": "Infinito (matematica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Infinito_%28matematica%29",
+     "selected": true
+    },
+    {
+     "title": "Geometria",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Geometria",
+     "selected": true
+    },
+    {
+     "title": "Probabilità",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Probabilit%C3%A0",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "it:title:matematica",
+    "it:title:numero primo",
+    "it:title:pi greco",
+    "it:title:sezione aurea",
+    "it:title:teorema di pitagora",
+    "it:title:infinito (matematica)",
+    "it:title:geometria",
+    "it:title:probabilità"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Euklid2.jpg",
+    "title": "Euklid2.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Euklid2.jpg",
+    "title": "Euklid2.jpg"
+   }
+  }
+ ]
+}

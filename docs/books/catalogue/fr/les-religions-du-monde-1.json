@@ -1,0 +1,2350 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-religions-du-monde-1",
+   "name": "Les religions du monde (tome 1/3)",
+   "book_title": "Les religions du monde (tome 1/3)",
+   "book_subtitle": "Société et idées : Religion, Christianisme, Islam, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les grandes religions structurent cultures et calendriers. Les connaître aide à vivre ensemble.",
+   "conclusion": "La Marseillaise — Rouget de Lisle\n\nClaude Joseph Rouget de Lisle\n\nAllons, enfans de la Patrie !\nLe jour de gloire est arrivé.\nContre nous de la tyrannie\nL’étendard sanglant est levé.\n\nEntendez-vous dans les campagnes\nMugir ces féroces soldats ?\nIls viennent jusque dans nos bras,\nÉgorger vos fils, vos compagnes !…\nAux armes, citoyens ! formez vos bataillons.\nMarchons (bis), qu’un sang impur abreuve nos sillons !\n\nQue veut cette horde d’esclaves\nDe traîtres, de rois conjurés ?\nPour qui ces ignobles entraves,\n\n(bis)\nCes fers dès longtemps préparés ?\n\nFrançais ! pour nous, ah ! quel outrage !\nQuels transports il doit exciter ?\nC’est nous qu’on ose méditer\nDe rendre à l’antique esclavage…\nAux armes, citoyens ! etc.\n\nQuoi des cohortes étrangères\nFeraient la loi dans nos foyers !\nQuoi ces phalanges mercenaires\n\n(bis)\nTerrasseraient nos fiers guerriers !\nGrand Dieu !.. Par des mains enchainées.\nNos fronts sous le joug ploiraient ;\nDe vils despotes deviendraient\nLes maîtres de nos destinées !…\nAux armes, citoyens ! etc.\n\nTremble, tyrans ! et vous, perfides.\nL’opprobre de tous les partis.\nTremblez !… Vos projets parricides\nVont enfin recevoir leur prix.\n\nTout est soldat pour vous combattre.\nS’ils tombent nos jeunes héros,\nLa terre en produit de nouveaux\nContre vous tous prêts à se battre\nAux armes, citoyens ! etc.\n\nFrançais ! en guerriers magnanimes\nPortez ou retenez vos coups.\nÉpargnez ces tristes victimes\nÀ regret s’armant contre nous.\n\nMais le despote sanguinaire !\nMais les complices de Bouillé !\nTous ces tigres qui sans pitié\nDéchirent le sein de leur mère.\nAux armes, citoyens ! forme ; vos bataillons.\nMarchons (bis) ; que tout leur sang abreuve nos sillons !\n\nAmour sacré de la Patrie,\nConduis, soutiens nos bras vengeurs :\nLiberté ! liberté chérie\n\n(bis)\nCombats avec tes défenseurs.\n\nSous nos drapeaux que la Victoire\nAccoure à tes mâles accents :\nQue tes ennemis expirants\nVoient ton triomphe et notre gloire.\nAux armes citoyens !…\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Marseillaise_%281792%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Religion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion",
+     "selected": true
+    },
+    {
+     "title": "Christianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisme",
+     "selected": true
+    },
+    {
+     "title": "Islam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam",
+     "selected": true
+    },
+    {
+     "title": "Judaïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juda%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme",
+     "selected": true
+    },
+    {
+     "title": "Hindouisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hindouisme",
+     "selected": true
+    },
+    {
+     "title": "Sikhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sikhisme",
+     "selected": true
+    },
+    {
+     "title": "Laïcité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La%C3%AFcit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Shintoïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shinto%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Taoïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tao%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Jaïnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ja%C3%AFnisme",
+     "selected": true
+    },
+    {
+     "title": "Confucianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confucianisme",
+     "selected": true
+    },
+    {
+     "title": "Zoroastrisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zoroastrisme",
+     "selected": true
+    },
+    {
+     "title": "Monothéisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monoth%C3%A9isme",
+     "selected": true
+    },
+    {
+     "title": "Caodaïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caoda%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Révélation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9v%C3%A9lation",
+     "selected": true
+    },
+    {
+     "title": "Jésus de Nazareth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus_de_Nazareth",
+     "selected": true
+    },
+    {
+     "title": "Âme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82me",
+     "selected": true
+    },
+    {
+     "title": "Religion aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Religion abrahamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_abrahamique",
+     "selected": true
+    },
+    {
+     "title": "Christianisme en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisme_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Expansion de l'islam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expansion_de_l%27islam",
+     "selected": true
+    },
+    {
+     "title": "Islam au Bangladesh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_au_Bangladesh",
+     "selected": true
+    },
+    {
+     "title": "Islam au Bhoutan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_au_Bhoutan",
+     "selected": true
+    },
+    {
+     "title": "Islam en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Islam aux Maldives",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_aux_Maldives",
+     "selected": true
+    },
+    {
+     "title": "Islam au Népal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_au_N%C3%A9pal",
+     "selected": true
+    },
+    {
+     "title": "Islam au Pakistan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_au_Pakistan",
+     "selected": true
+    },
+    {
+     "title": "Islam au Sri Lanka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_au_Sri_Lanka",
+     "selected": true
+    },
+    {
+     "title": "Religion dharmique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_dharmique",
+     "selected": true
+    },
+    {
+     "title": "Histoire du bouddhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_bouddhisme",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme au Sri Lanka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_au_Sri_Lanka",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme au Népal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_au_N%C3%A9pal",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme au Bhoutan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_au_Bhoutan",
+     "selected": true
+    },
+    {
+     "title": "Sunnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sunnisme",
+     "selected": true
+    },
+    {
+     "title": "Luthéranisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luth%C3%A9ranisme",
+     "selected": true
+    },
+    {
+     "title": "Foi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foi",
+     "selected": true
+    },
+    {
+     "title": "Bouddha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddha",
+     "selected": true
+    },
+    {
+     "title": "Syncrétisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syncr%C3%A9tisme",
+     "selected": true
+    },
+    {
+     "title": "Tantrisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tantrisme",
+     "selected": true
+    },
+    {
+     "title": "Abraham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abraham",
+     "selected": true
+    },
+    {
+     "title": "Torah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torah",
+     "selected": true
+    },
+    {
+     "title": "Moïse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mo%C3%AFse",
+     "selected": true
+    },
+    {
+     "title": "Élie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lie",
+     "selected": true
+    },
+    {
+     "title": "Veda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veda",
+     "selected": true
+    },
+    {
+     "title": "Réincarnation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9incarnation",
+     "selected": true
+    },
+    {
+     "title": "Musulman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musulman",
+     "selected": true
+    },
+    {
+     "title": "Athéisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9isme",
+     "selected": true
+    },
+    {
+     "title": "Théologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Enfer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enfer",
+     "selected": true
+    },
+    {
+     "title": "Paradis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paradis",
+     "selected": true
+    },
+    {
+     "title": "Clergé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clerg%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Éditions du Cerf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ditions_du_Cerf",
+     "selected": true
+    },
+    {
+     "title": "Sous-continent indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sous-continent_indien",
+     "selected": true
+    },
+    {
+     "title": "Sanskrit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanskrit",
+     "selected": true
+    },
+    {
+     "title": "Religion en Roumanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Roumanie",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme vajrayāna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_vajray%C4%81na",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme theravāda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_therav%C4%81da",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme mahāyāna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_mah%C4%81y%C4%81na",
+     "selected": true
+    },
+    {
+     "title": "Civilisation islamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_islamique",
+     "selected": true
+    },
+    {
+     "title": "Histoire des religions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_des_religions",
+     "selected": true
+    },
+    {
+     "title": "Religion comparée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_compar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Christianisme orthodoxe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisme_orthodoxe",
+     "selected": true
+    },
+    {
+     "title": "Critique de la religion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critique_de_la_religion",
+     "selected": true
+    },
+    {
+     "title": "Religion athée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_ath%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Relation entre science et religion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relation_entre_science_et_religion",
+     "selected": true
+    },
+    {
+     "title": "Religion officielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_officielle",
+     "selected": true
+    },
+    {
+     "title": "Messie dans le judaïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messie_dans_le_juda%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Christianisme primitif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisme_primitif",
+     "selected": true
+    },
+    {
+     "title": "Judaïsme rabbinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juda%C3%AFsme_rabbinique",
+     "selected": true
+    },
+    {
+     "title": "Critique du christianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critique_du_christianisme",
+     "selected": true
+    },
+    {
+     "title": "Apostasie dans l'islam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apostasie_dans_l%27islam",
+     "selected": true
+    },
+    {
+     "title": "Religion d'État",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_d%27%C3%89tat",
+     "selected": true
+    },
+    {
+     "title": "Division du monde dans l'islam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Division_du_monde_dans_l%27islam",
+     "selected": true
+    },
+    {
+     "title": "Critique de l'islam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critique_de_l%27islam",
+     "selected": true
+    },
+    {
+     "title": "Judaïsme orthodoxe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juda%C3%AFsme_orthodoxe",
+     "selected": true
+    },
+    {
+     "title": "Critique du judaïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critique_du_juda%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme au Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_au_Japon",
+     "selected": true
+    },
+    {
+     "title": "Critique du bouddhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Critique_du_bouddhisme",
+     "selected": true
+    },
+    {
+     "title": "Gurus du sikhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gurus_du_sikhisme",
+     "selected": true
+    },
+    {
+     "title": "Trois Piliers du Sikhisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_Piliers_du_Sikhisme",
+     "selected": true
+    },
+    {
+     "title": "Christianisme au Bhoutan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisme_au_Bhoutan",
+     "selected": true
+    },
+    {
+     "title": "Liberté de religion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libert%C3%A9_de_religion",
+     "selected": true
+    },
+    {
+     "title": "Croyance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croyance",
+     "selected": true
+    },
+    {
+     "title": "Culte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culte",
+     "selected": true
+    },
+    {
+     "title": "Divinité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Divinit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Raison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raison",
+     "selected": true
+    },
+    {
+     "title": "Superstition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Superstition",
+     "selected": true
+    },
+    {
+     "title": "Chiisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chiisme",
+     "selected": true
+    },
+    {
+     "title": "Calvinisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calvinisme",
+     "selected": true
+    },
+    {
+     "title": "Anabaptisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anabaptisme",
+     "selected": true
+    },
+    {
+     "title": "Mircea Eliade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mircea_Eliade",
+     "selected": true
+    },
+    {
+     "title": "Prière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Évangélisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89vang%C3%A9lisme",
+     "selected": true
+    },
+    {
+     "title": "Sécularisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9cularisation",
+     "selected": true
+    },
+    {
+     "title": "Odon Vallet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odon_Vallet",
+     "selected": true
+    },
+    {
+     "title": "Indifférence religieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indiff%C3%A9rence_religieuse",
+     "selected": true
+    },
+    {
+     "title": "Jean Delumeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Delumeau",
+     "selected": true
+    },
+    {
+     "title": "Shiva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shiva",
+     "selected": true
+    },
+    {
+     "title": "Upanishad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Upanishad",
+     "selected": true
+    },
+    {
+     "title": "Puja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puja",
+     "selected": true
+    },
+    {
+     "title": "Bénarès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9nar%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Dharma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dharma",
+     "selected": true
+    },
+    {
+     "title": "Animisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Animisme",
+     "selected": true
+    },
+    {
+     "title": "Bible hébraïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bible_h%C3%A9bra%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Joseph (fils de Jacob)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_%28fils_de_Jacob%29",
+     "selected": true
+    },
+    {
+     "title": "Messie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messie",
+     "selected": true
+    },
+    {
+     "title": "Allah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allah",
+     "selected": true
+    },
+    {
+     "title": "Brahmā",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brahm%C4%81",
+     "selected": true
+    },
+    {
+     "title": "Vishnou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vishnou",
+     "selected": true
+    },
+    {
+     "title": "Agnosticisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agnosticisme",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Lenoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Lenoir",
+     "selected": true
+    },
+    {
+     "title": "Secte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secte",
+     "selected": true
+    },
+    {
+     "title": "Transcendance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transcendance",
+     "selected": true
+    },
+    {
+     "title": "Miracle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miracle",
+     "selected": true
+    },
+    {
+     "title": "Ange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ange",
+     "selected": true
+    },
+    {
+     "title": "Diable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diable",
+     "selected": true
+    },
+    {
+     "title": "Rédemption",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9demption",
+     "selected": true
+    },
+    {
+     "title": "Jugement dernier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jugement_dernier",
+     "selected": true
+    },
+    {
+     "title": "Prophète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proph%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Jésus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus",
+     "selected": true
+    },
+    {
+     "title": "Dogme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dogme",
+     "selected": true
+    },
+    {
+     "title": "Schisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schisme",
+     "selected": true
+    },
+    {
+     "title": "Puritanisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puritanisme",
+     "selected": true
+    },
+    {
+     "title": "Pierre Chavot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Chavot",
+     "selected": true
+    },
+    {
+     "title": "Destin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Destin",
+     "selected": true
+    },
+    {
+     "title": "Soufisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soufisme",
+     "selected": true
+    },
+    {
+     "title": "Averroès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Averro%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Chishtiyya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chishtiyya",
+     "selected": true
+    },
+    {
+     "title": "Naqshbandiyya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naqshbandiyya",
+     "selected": true
+    },
+    {
+     "title": "Qadiriyya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qadiriyya",
+     "selected": true
+    },
+    {
+     "title": "Qalandariyya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qalandariyya",
+     "selected": true
+    },
+    {
+     "title": "Deobandi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deobandi",
+     "selected": true
+    },
+    {
+     "title": "Ahmadisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahmadisme",
+     "selected": true
+    },
+    {
+     "title": "Dîn-i-Ilâhî",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%AEn-i-Il%C3%A2h%C3%AE",
+     "selected": true
+    },
+    {
+     "title": "Khojas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Khojas",
+     "selected": true
+    },
+    {
+     "title": "Histoire des Juifs en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_des_Juifs_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Brahmanisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brahmanisme",
+     "selected": true
+    },
+    {
+     "title": "Védisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9disme",
+     "selected": true
+    },
+    {
+     "title": "Ajivika",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ajivika",
+     "selected": true
+    },
+    {
+     "title": "Saṃsāra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sa%E1%B9%83s%C4%81ra",
+     "selected": true
+    },
+    {
+     "title": "Karma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karma",
+     "selected": true
+    },
+    {
+     "title": "Trois Joyaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_Joyaux",
+     "selected": true
+    },
+    {
+     "title": "Mouvement bouddhiste dalit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_bouddhiste_dalit",
+     "selected": true
+    },
+    {
+     "title": "Conciles bouddhiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conciles_bouddhiques",
+     "selected": true
+    },
+    {
+     "title": "Athéisme dans la philosophie indienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9isme_dans_la_philosophie_indienne",
+     "selected": true
+    },
+    {
+     "title": "Religion (album)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%28album%29",
+     "selected": true
+    },
+    {
+     "title": "Religion en Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Afrique",
+     "selected": true
+    },
+    {
+     "title": "Religion en Afrique du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Afrique_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Religion en Algérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Alg%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Angola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Angola",
+     "selected": true
+    },
+    {
+     "title": "Religion au Bénin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_B%C3%A9nin",
+     "selected": true
+    },
+    {
+     "title": "Religion au Botswana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Botswana",
+     "selected": true
+    },
+    {
+     "title": "Religion au Burkina Faso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Burkina_Faso",
+     "selected": true
+    },
+    {
+     "title": "Religion au Burundi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Burundi",
+     "selected": true
+    },
+    {
+     "title": "Religion au Cameroun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Cameroun",
+     "selected": true
+    },
+    {
+     "title": "Religion en République centrafricaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_R%C3%A9publique_centrafricaine",
+     "selected": true
+    },
+    {
+     "title": "Religion en république démocratique du Congo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
+     "selected": true
+    },
+    {
+     "title": "Religion en république du Congo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_r%C3%A9publique_du_Congo",
+     "selected": true
+    },
+    {
+     "title": "Religion en Côte d'Ivoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_C%C3%B4te_d%27Ivoire",
+     "selected": true
+    },
+    {
+     "title": "Religion à Djibouti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Djibouti",
+     "selected": true
+    },
+    {
+     "title": "Religion en Égypte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_%C3%89gypte",
+     "selected": true
+    },
+    {
+     "title": "Religion en Érythrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_%C3%89rythr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Religion en Éthiopie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_%C3%89thiopie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Guinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Guin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Religion en Guinée-Bissau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Guin%C3%A9e-Bissau",
+     "selected": true
+    },
+    {
+     "title": "Religion en Guinée équatoriale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Guin%C3%A9e_%C3%A9quatoriale",
+     "selected": true
+    },
+    {
+     "title": "Religion au Kenya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Kenya",
+     "selected": true
+    },
+    {
+     "title": "Religion à Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Religion au Malawi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Malawi",
+     "selected": true
+    },
+    {
+     "title": "Religion au Mali",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Mali",
+     "selected": true
+    },
+    {
+     "title": "Religion à Maurice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Maurice",
+     "selected": true
+    },
+    {
+     "title": "Religion en Mauritanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Mauritanie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Religion au Mozambique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Mozambique",
+     "selected": true
+    },
+    {
+     "title": "Religion en Namibie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Namibie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Niger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Niger",
+     "selected": true
+    },
+    {
+     "title": "Religion au Nigeria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Nigeria",
+     "selected": true
+    },
+    {
+     "title": "Religion en Ouganda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Ouganda",
+     "selected": true
+    },
+    {
+     "title": "Religion au Rwanda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Rwanda",
+     "selected": true
+    },
+    {
+     "title": "Religion en République arabe sahraouie démocratique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_R%C3%A9publique_arabe_sahraouie_d%C3%A9mocratique",
+     "selected": true
+    },
+    {
+     "title": "Religion à Sao Tomé-et-Principe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Sao_Tom%C3%A9-et-Principe",
+     "selected": true
+    },
+    {
+     "title": "Religion au Sénégal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_S%C3%A9n%C3%A9gal",
+     "selected": true
+    },
+    {
+     "title": "Religion en Sierra Leone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Sierra_Leone",
+     "selected": true
+    },
+    {
+     "title": "Religion en Somalie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Somalie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Soudan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Soudan",
+     "selected": true
+    },
+    {
+     "title": "Religion au Soudan du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Soudan_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Religion en Tanzanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Tanzanie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Tchad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Tchad",
+     "selected": true
+    },
+    {
+     "title": "Religion au Togo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Togo",
+     "selected": true
+    },
+    {
+     "title": "Religion en Tunisie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Tunisie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Zambie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Zambie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Zimbabwe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Zimbabwe",
+     "selected": true
+    },
+    {
+     "title": "Religion en Bolivie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Bolivie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Brésil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Br%C3%A9sil",
+     "selected": true
+    },
+    {
+     "title": "Religion au Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Canada",
+     "selected": true
+    },
+    {
+     "title": "Religion en Colombie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Colombie",
+     "selected": true
+    },
+    {
+     "title": "Religion à Cuba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Cuba",
+     "selected": true
+    },
+    {
+     "title": "Religion au Guatemala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Guatemala",
+     "selected": true
+    },
+    {
+     "title": "Religion en Haïti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Ha%C3%AFti",
+     "selected": true
+    },
+    {
+     "title": "Religion au Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Religion au Venezuela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Venezuela",
+     "selected": true
+    },
+    {
+     "title": "Religion en Afghanistan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Afghanistan",
+     "selected": true
+    },
+    {
+     "title": "Religion en Arabie saoudite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Arabie_saoudite",
+     "selected": true
+    },
+    {
+     "title": "Religion en Arménie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Arm%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Azerbaïdjan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Azerba%C3%AFdjan",
+     "selected": true
+    },
+    {
+     "title": "Religion à Bahreïn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Bahre%C3%AFn",
+     "selected": true
+    },
+    {
+     "title": "Religion au Bhoutan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Bhoutan",
+     "selected": true
+    },
+    {
+     "title": "Religion au Brunei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Brunei",
+     "selected": true
+    },
+    {
+     "title": "Religion au Cambodge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Cambodge",
+     "selected": true
+    },
+    {
+     "title": "Religion en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Religion à Chypre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Chypre",
+     "selected": true
+    },
+    {
+     "title": "Religion en Corée du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Cor%C3%A9e_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Religion en Corée du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Cor%C3%A9e_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Religion aux Émirats arabes unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_%C3%89mirats_arabes_unis",
+     "selected": true
+    },
+    {
+     "title": "Religion en Géorgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_G%C3%A9orgie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Religion en Indonésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Indon%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Iran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Iran",
+     "selected": true
+    },
+    {
+     "title": "Religion en Israël et dans les territoires occupés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Isra%C3%ABl_et_dans_les_territoires_occup%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Religion au Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Japon",
+     "selected": true
+    },
+    {
+     "title": "Religion au Kazakhstan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Kazakhstan",
+     "selected": true
+    },
+    {
+     "title": "Religion au Koweït",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Kowe%C3%AFt",
+     "selected": true
+    },
+    {
+     "title": "Religion au Liban",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Liban",
+     "selected": true
+    },
+    {
+     "title": "Religion en Mongolie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Mongolie",
+     "selected": true
+    },
+    {
+     "title": "Religion à Macao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Macao",
+     "selected": true
+    },
+    {
+     "title": "Religion au Népal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_N%C3%A9pal",
+     "selected": true
+    },
+    {
+     "title": "Religion au Pakistan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Pakistan",
+     "selected": true
+    },
+    {
+     "title": "Religion aux Philippines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_Philippines",
+     "selected": true
+    },
+    {
+     "title": "Religion au Qatar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Qatar",
+     "selected": true
+    },
+    {
+     "title": "Religion en Turquie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Turquie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Vietnam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Vietnam",
+     "selected": true
+    },
+    {
+     "title": "Religion en Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Europe",
+     "selected": true
+    },
+    {
+     "title": "Religion en Albanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Albanie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Allemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Allemagne",
+     "selected": true
+    },
+    {
+     "title": "Religion en Andorre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Andorre",
+     "selected": true
+    },
+    {
+     "title": "Religion en Autriche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Autriche",
+     "selected": true
+    },
+    {
+     "title": "Religion en Belgique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Belgique",
+     "selected": true
+    },
+    {
+     "title": "Religion en Bosnie-Herzégovine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Bosnie-Herz%C3%A9govine",
+     "selected": true
+    },
+    {
+     "title": "Religion en Bulgarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Bulgarie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Croatie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Croatie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Danemark",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Danemark",
+     "selected": true
+    },
+    {
+     "title": "Religion en Écosse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_%C3%89cosse",
+     "selected": true
+    },
+    {
+     "title": "Religion en Espagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Espagne",
+     "selected": true
+    },
+    {
+     "title": "Religion en Estonie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Estonie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Finlande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Finlande",
+     "selected": true
+    },
+    {
+     "title": "Religion en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_France",
+     "selected": true
+    },
+    {
+     "title": "Religion en Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Religion en Hongrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Hongrie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Irlande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Irlande",
+     "selected": true
+    },
+    {
+     "title": "Religion en Irlande du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Irlande_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Religion en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Islande",
+     "selected": true
+    },
+    {
+     "title": "Religion en Italie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Italie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Lettonie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Lettonie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Liechtenstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Liechtenstein",
+     "selected": true
+    },
+    {
+     "title": "Religion en Lituanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Lituanie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Luxembourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Luxembourg",
+     "selected": true
+    },
+    {
+     "title": "Religion en Macédoine du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Mac%C3%A9doine_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Religion à Malte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%C3%A0_Malte",
+     "selected": true
+    },
+    {
+     "title": "Religion en Moldavie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Moldavie",
+     "selected": true
+    },
+    {
+     "title": "Religion au Monténégro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Mont%C3%A9n%C3%A9gro",
+     "selected": true
+    },
+    {
+     "title": "Religion en Norvège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Norv%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Religion aux Pays-Bas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_Pays-Bas",
+     "selected": true
+    },
+    {
+     "title": "Religion en Pologne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Pologne",
+     "selected": true
+    },
+    {
+     "title": "Religion au Portugal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Portugal",
+     "selected": true
+    },
+    {
+     "title": "Religion au Royaume-Uni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Royaume-Uni",
+     "selected": true
+    },
+    {
+     "title": "Religion en Russie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Russie",
+     "selected": true
+    },
+    {
+     "title": "Religions en Union soviétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religions_en_Union_sovi%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Religion en Serbie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Serbie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Slovaquie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Slovaquie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Slovénie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Slov%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Suède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Su%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Religion en Suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Suisse",
+     "selected": true
+    },
+    {
+     "title": "Religion en Tchéquie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Tch%C3%A9quie",
+     "selected": true
+    },
+    {
+     "title": "Religion en Ukraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Ukraine",
+     "selected": true
+    },
+    {
+     "title": "Religion en Australie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Australie",
+     "selected": true
+    },
+    {
+     "title": "Religion aux Fidji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_Fidji",
+     "selected": true
+    },
+    {
+     "title": "Religion aux États fédérés de Micronésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_%C3%89tats_f%C3%A9d%C3%A9r%C3%A9s_de_Micron%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Religion aux Îles Salomon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_%C3%8Eles_Salomon",
+     "selected": true
+    },
+    {
+     "title": "Religion en Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_en_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Religion aux Tuvalu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_aux_Tuvalu",
+     "selected": true
+    },
+    {
+     "title": "Religion au Vanuatu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_au_Vanuatu",
+     "selected": true
+    },
+    {
+     "title": "Religions en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religions_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Religions traditionnelles africaines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religions_traditionnelles_africaines",
+     "selected": true
+    },
+    {
+     "title": "Religion (histoire des idées)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_%28histoire_des_id%C3%A9es%29",
+     "selected": true
+    },
+    {
+     "title": "Étymologie de religion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tymologie_de_religion",
+     "selected": true
+    },
+    {
+     "title": "Sciences des religions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sciences_des_religions",
+     "selected": true
+    },
+    {
+     "title": "Religion de la Rome antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_de_la_Rome_antique",
+     "selected": true
+    },
+    {
+     "title": "Guerres de Religions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_de_Religions",
+     "selected": true
+    },
+    {
+     "title": "Philosophie de la religion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philosophie_de_la_religion",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:religion",
+    "fr:title:christianisme",
+    "fr:title:islam",
+    "fr:title:judaïsme",
+    "fr:title:bouddhisme",
+    "fr:title:hindouisme",
+    "fr:title:sikhisme",
+    "fr:title:laïcité",
+    "fr:title:shintoïsme",
+    "fr:title:taoïsme",
+    "fr:title:jaïnisme",
+    "fr:title:confucianisme",
+    "fr:title:zoroastrisme",
+    "fr:title:monothéisme",
+    "fr:title:caodaïsme",
+    "fr:title:révélation",
+    "fr:title:jésus de nazareth",
+    "fr:title:âme",
+    "fr:title:religion aux états-unis",
+    "fr:title:religion abrahamique",
+    "fr:title:christianisme en inde",
+    "fr:title:expansion de l'islam",
+    "fr:title:islam au bangladesh",
+    "fr:title:islam au bhoutan",
+    "fr:title:islam en inde",
+    "fr:title:islam aux maldives",
+    "fr:title:islam au népal",
+    "fr:title:islam au pakistan",
+    "fr:title:islam au sri lanka",
+    "fr:title:religion dharmique",
+    "fr:title:histoire du bouddhisme",
+    "fr:title:bouddhisme au sri lanka",
+    "fr:title:bouddhisme au népal",
+    "fr:title:bouddhisme au bhoutan",
+    "fr:title:sunnisme",
+    "fr:title:luthéranisme",
+    "fr:title:foi",
+    "fr:title:bouddha",
+    "fr:title:syncrétisme",
+    "fr:title:tantrisme",
+    "fr:title:abraham",
+    "fr:title:torah",
+    "fr:title:moïse",
+    "fr:title:élie",
+    "fr:title:veda",
+    "fr:title:réincarnation",
+    "fr:title:musulman",
+    "fr:title:athéisme",
+    "fr:title:théologie",
+    "fr:title:enfer",
+    "fr:title:paradis",
+    "fr:title:clergé",
+    "fr:title:éditions du cerf",
+    "fr:title:sous-continent indien",
+    "fr:title:sanskrit",
+    "fr:title:religion en roumanie",
+    "fr:title:bouddhisme vajrayāna",
+    "fr:title:bouddhisme theravāda",
+    "fr:title:bouddhisme mahāyāna",
+    "fr:title:civilisation islamique",
+    "fr:title:histoire des religions",
+    "fr:title:religion comparée",
+    "fr:title:christianisme orthodoxe",
+    "fr:title:critique de la religion",
+    "fr:title:religion athée",
+    "fr:title:relation entre science et religion",
+    "fr:title:religion officielle",
+    "fr:title:messie dans le judaïsme",
+    "fr:title:christianisme primitif",
+    "fr:title:judaïsme rabbinique",
+    "fr:title:critique du christianisme",
+    "fr:title:apostasie dans l'islam",
+    "fr:title:religion d'état",
+    "fr:title:division du monde dans l'islam",
+    "fr:title:critique de l'islam",
+    "fr:title:judaïsme orthodoxe",
+    "fr:title:critique du judaïsme",
+    "fr:title:bouddhisme au japon",
+    "fr:title:critique du bouddhisme",
+    "fr:title:gurus du sikhisme",
+    "fr:title:trois piliers du sikhisme",
+    "fr:title:christianisme au bhoutan",
+    "fr:title:liberté de religion",
+    "fr:title:croyance",
+    "fr:title:culte",
+    "fr:title:divinité",
+    "fr:title:raison",
+    "fr:title:superstition",
+    "fr:title:chiisme",
+    "fr:title:calvinisme",
+    "fr:title:anabaptisme",
+    "fr:title:mircea eliade",
+    "fr:title:prière",
+    "fr:title:évangélisme",
+    "fr:title:sécularisation",
+    "fr:title:odon vallet",
+    "fr:title:indifférence religieuse",
+    "fr:title:jean delumeau",
+    "fr:title:shiva",
+    "fr:title:upanishad",
+    "fr:title:puja",
+    "fr:title:bénarès",
+    "fr:title:dharma",
+    "fr:title:animisme",
+    "fr:title:bible hébraïque",
+    "fr:title:joseph (fils de jacob)",
+    "fr:title:messie",
+    "fr:title:allah",
+    "fr:title:brahmā",
+    "fr:title:vishnou",
+    "fr:title:agnosticisme",
+    "fr:title:frédéric lenoir",
+    "fr:title:secte",
+    "fr:title:transcendance",
+    "fr:title:miracle",
+    "fr:title:ange",
+    "fr:title:diable",
+    "fr:title:rédemption",
+    "fr:title:jugement dernier",
+    "fr:title:prophète",
+    "fr:title:jésus",
+    "fr:title:dogme",
+    "fr:title:schisme",
+    "fr:title:puritanisme",
+    "fr:title:pierre chavot",
+    "fr:title:destin",
+    "fr:title:soufisme",
+    "fr:title:averroès",
+    "fr:title:chishtiyya",
+    "fr:title:naqshbandiyya",
+    "fr:title:qadiriyya",
+    "fr:title:qalandariyya",
+    "fr:title:deobandi",
+    "fr:title:ahmadisme",
+    "fr:title:dîn-i-ilâhî",
+    "fr:title:khojas",
+    "fr:title:histoire des juifs en inde",
+    "fr:title:brahmanisme",
+    "fr:title:védisme",
+    "fr:title:ajivika",
+    "fr:title:saṃsāra",
+    "fr:title:karma",
+    "fr:title:trois joyaux",
+    "fr:title:mouvement bouddhiste dalit",
+    "fr:title:conciles bouddhiques",
+    "fr:title:athéisme dans la philosophie indienne",
+    "fr:title:religion (album)",
+    "fr:title:religion en afrique",
+    "fr:title:religion en afrique du sud",
+    "fr:title:religion en algérie",
+    "fr:title:religion en angola",
+    "fr:title:religion au bénin",
+    "fr:title:religion au botswana",
+    "fr:title:religion au burkina faso",
+    "fr:title:religion au burundi",
+    "fr:title:religion au cameroun",
+    "fr:title:religion en république centrafricaine",
+    "fr:title:religion en république démocratique du congo",
+    "fr:title:religion en république du congo",
+    "fr:title:religion en côte d'ivoire",
+    "fr:title:religion à djibouti",
+    "fr:title:religion en égypte",
+    "fr:title:religion en érythrée",
+    "fr:title:religion en éthiopie",
+    "fr:title:religion en guinée",
+    "fr:title:religion en guinée-bissau",
+    "fr:title:religion en guinée équatoriale",
+    "fr:title:religion au kenya",
+    "fr:title:religion à madagascar",
+    "fr:title:religion au malawi",
+    "fr:title:religion au mali",
+    "fr:title:religion à maurice",
+    "fr:title:religion en mauritanie",
+    "fr:title:religion au maroc",
+    "fr:title:religion au mozambique",
+    "fr:title:religion en namibie",
+    "fr:title:religion au niger",
+    "fr:title:religion au nigeria",
+    "fr:title:religion en ouganda",
+    "fr:title:religion au rwanda",
+    "fr:title:religion en république arabe sahraouie démocratique",
+    "fr:title:religion à sao tomé-et-principe",
+    "fr:title:religion au sénégal",
+    "fr:title:religion en sierra leone",
+    "fr:title:religion en somalie",
+    "fr:title:religion au soudan",
+    "fr:title:religion au soudan du sud",
+    "fr:title:religion en tanzanie",
+    "fr:title:religion au tchad",
+    "fr:title:religion au togo",
+    "fr:title:religion en tunisie",
+    "fr:title:religion en zambie",
+    "fr:title:religion au zimbabwe",
+    "fr:title:religion en bolivie",
+    "fr:title:religion au brésil",
+    "fr:title:religion au canada",
+    "fr:title:religion en colombie",
+    "fr:title:religion à cuba",
+    "fr:title:religion au guatemala",
+    "fr:title:religion en haïti",
+    "fr:title:religion au mexique",
+    "fr:title:religion au venezuela",
+    "fr:title:religion en afghanistan",
+    "fr:title:religion en arabie saoudite",
+    "fr:title:religion en arménie",
+    "fr:title:religion en azerbaïdjan",
+    "fr:title:religion à bahreïn",
+    "fr:title:religion au bhoutan",
+    "fr:title:religion au brunei",
+    "fr:title:religion au cambodge",
+    "fr:title:religion en chine",
+    "fr:title:religion à chypre",
+    "fr:title:religion en corée du nord",
+    "fr:title:religion en corée du sud",
+    "fr:title:religion aux émirats arabes unis",
+    "fr:title:religion en géorgie",
+    "fr:title:religion en inde",
+    "fr:title:religion en indonésie",
+    "fr:title:religion en iran",
+    "fr:title:religion en israël et dans les territoires occupés",
+    "fr:title:religion au japon",
+    "fr:title:religion au kazakhstan",
+    "fr:title:religion au koweït",
+    "fr:title:religion au liban",
+    "fr:title:religion en mongolie",
+    "fr:title:religion à macao",
+    "fr:title:religion au népal",
+    "fr:title:religion au pakistan",
+    "fr:title:religion aux philippines",
+    "fr:title:religion au qatar",
+    "fr:title:religion en turquie",
+    "fr:title:religion au vietnam",
+    "fr:title:religion en europe",
+    "fr:title:religion en albanie",
+    "fr:title:religion en allemagne",
+    "fr:title:religion en andorre",
+    "fr:title:religion en autriche",
+    "fr:title:religion en belgique",
+    "fr:title:religion en bosnie-herzégovine",
+    "fr:title:religion en bulgarie",
+    "fr:title:religion en croatie",
+    "fr:title:religion au danemark",
+    "fr:title:religion en écosse",
+    "fr:title:religion en espagne",
+    "fr:title:religion en estonie",
+    "fr:title:religion en finlande",
+    "fr:title:religion en france",
+    "fr:title:religion en grèce",
+    "fr:title:religion en hongrie",
+    "fr:title:religion en irlande",
+    "fr:title:religion en irlande du nord",
+    "fr:title:religion en islande",
+    "fr:title:religion en italie",
+    "fr:title:religion en lettonie",
+    "fr:title:religion au liechtenstein",
+    "fr:title:religion en lituanie",
+    "fr:title:religion au luxembourg",
+    "fr:title:religion en macédoine du nord",
+    "fr:title:religion à malte",
+    "fr:title:religion en moldavie",
+    "fr:title:religion au monténégro",
+    "fr:title:religion en norvège",
+    "fr:title:religion aux pays-bas",
+    "fr:title:religion en pologne",
+    "fr:title:religion au portugal",
+    "fr:title:religion au royaume-uni",
+    "fr:title:religion en russie",
+    "fr:title:religions en union soviétique",
+    "fr:title:religion en serbie",
+    "fr:title:religion en slovaquie",
+    "fr:title:religion en slovénie",
+    "fr:title:religion en suède",
+    "fr:title:religion en suisse",
+    "fr:title:religion en tchéquie",
+    "fr:title:religion en ukraine",
+    "fr:title:religion en australie",
+    "fr:title:religion aux fidji",
+    "fr:title:religion aux états fédérés de micronésie",
+    "fr:title:religion aux îles salomon",
+    "fr:title:religion en nouvelle-zélande",
+    "fr:title:religion aux tuvalu",
+    "fr:title:religion au vanuatu",
+    "fr:title:religions en chine",
+    "fr:title:religions traditionnelles africaines",
+    "fr:title:religion (histoire des idées)",
+    "fr:title:étymologie de religion",
+    "fr:title:sciences des religions",
+    "fr:title:religion de la rome antique",
+    "fr:title:guerres de religions",
+    "fr:title:philosophie de la religion"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg",
+    "title": "Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg",
+    "title": "Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg"
+   }
+  }
+ ]
+}

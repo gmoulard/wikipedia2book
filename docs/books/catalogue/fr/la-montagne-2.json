@@ -1,0 +1,966 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-montagne-2",
+   "name": "La montagne (tome 2/2)",
+   "book_title": "La montagne (tome 2/2)",
+   "book_subtitle": "Géographie et voyages : Crampon (alpinisme), Piolet, Cotation en escalade, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "Les montagnes sont les châteaux d'eau du monde. Elles attirent les alpinistes et protègent une vie rare.",
+   "conclusion": "La Montagne — Lamartine\n\nFils de mon hôte, âme rêveuse et franche,\nUn homme en vous grandit sous l’écolier.\nVous souvient-il qu’on nous vit un dimanche\nGravir le roc comme un grand escalier ?\nPrintemps, congé, votre âge et la campagne\nVous font oiseau, je grimpe, vous sautez ;\nPour vous l’étude est une autre montagne !\nMontez gaîment, mon jeune ami, montez !\n\nLa pierre aiguë obstruait le voyage\nEt les buissons dardant leurs ongles secs,\nD’autres buissons vous barrent le passage :\nÉquations, vers latins, thèmes grecs.\nPour enjamber que d’efforts il en coûte ;\nMais regardez la cime aux reflets d’or ;\nUn cœur vaillant ne peut rester en route,\nMon jeune ami, montez, montez encor !\n\nVous accrochant aux pousses du mélèze,\nDans les zigzags que le sentier décrit,\nVous me disiez : Comme on respire à l’aise !\nPour qu’il respire, élevons notre esprit\nLoin des bas-fonds où l’erreur se promène ;\nLa vérité ne se prend qu’à l’assaut ;\nC’est le grand air pour la pensée humaine,\nMon jeune ami, montez, montez plus haut !\n\nVoyez ces troncs disposés en arcades,\nCes blocs taillés par un sculpteur brutal :\nAu crâne nu d’un rocher, la cascade\nMet en tombant des cheveux de cristal.\nPar notre soif la source en fut bénie,\nCe filet d’eau sera fleuve en son cours.\nPour aller boire aux sources du génie,\nMon jeune ami, montez, montez toujours !\n\nAutour de vous que d’ici votre œil plonge,\nTout fasciné d’espace et de soleil.\nLes eaux, les bois, les lointains, c’est un songe,\nAs-tu, féerie, un spectacle pareil ?\nL’homme grandit pour l’infini qu’il sonde,\nSur ses hauteurs la Science l’admet.\nLà, face à face, il contemple le monde,\nMon jeune ami, montez jusqu’au sommet !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Montagne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Crampon (alpinisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crampon_%28alpinisme%29",
+     "selected": true
+    },
+    {
+     "title": "Piolet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piolet",
+     "selected": true
+    },
+    {
+     "title": "Cotation en escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotation_en_escalade",
+     "selected": true
+    },
+    {
+     "title": "Assurage (alpinisme et escalade)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assurage_%28alpinisme_et_escalade%29",
+     "selected": true
+    },
+    {
+     "title": "Escalade glaciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_glaciaire",
+     "selected": true
+    },
+    {
+     "title": "Escalade mixte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_mixte",
+     "selected": true
+    },
+    {
+     "title": "Dry-tooling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dry-tooling",
+     "selected": true
+    },
+    {
+     "title": "Refuge de montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refuge_de_montagne",
+     "selected": true
+    },
+    {
+     "title": "Bivouac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bivouac",
+     "selected": true
+    },
+    {
+     "title": "Parapente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parapente",
+     "selected": true
+    },
+    {
+     "title": "Le Brévent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Br%C3%A9vent",
+     "selected": true
+    },
+    {
+     "title": "Parachute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parachute",
+     "selected": true
+    },
+    {
+     "title": "Canyoning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canyoning",
+     "selected": true
+    },
+    {
+     "title": "Descente en rappel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Descente_en_rappel",
+     "selected": true
+    },
+    {
+     "title": "Cinéma de montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma_de_montagne",
+     "selected": true
+    },
+    {
+     "title": "Premier de cordée (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_de_cord%C3%A9e_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "Roger Frison-Roche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roger_Frison-Roche",
+     "selected": true
+    },
+    {
+     "title": "Premier de cordée (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_de_cord%C3%A9e_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Club alpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Club_alpin",
+     "selected": true
+    },
+    {
+     "title": "Chaîne des Puys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_des_Puys",
+     "selected": true
+    },
+    {
+     "title": "Shiva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shiva",
+     "selected": true
+    },
+    {
+     "title": "Parvati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parvati",
+     "selected": true
+    },
+    {
+     "title": "Mont Kailash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Kailash",
+     "selected": true
+    },
+    {
+     "title": "Jaïnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ja%C3%AFnisme",
+     "selected": true
+    },
+    {
+     "title": "Les Horizons perdus (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Horizons_perdus_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "James Hilton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Hilton",
+     "selected": true
+    },
+    {
+     "title": "Shangri-La",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shangri-La",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Sagarmatha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Sagarmatha",
+     "selected": true
+    },
+    {
+     "title": "Talweg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Talweg",
+     "selected": true
+    },
+    {
+     "title": "Esker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esker",
+     "selected": true
+    },
+    {
+     "title": "Verrou glaciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verrou_glaciaire",
+     "selected": true
+    },
+    {
+     "title": "Exposition (géographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exposition_%28g%C3%A9ographie%29",
+     "selected": true
+    },
+    {
+     "title": "Vallée d'Aoste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_d%27Aoste",
+     "selected": true
+    },
+    {
+     "title": "Canton du Valais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canton_du_Valais",
+     "selected": true
+    },
+    {
+     "title": "Schiste vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schiste_vert",
+     "selected": true
+    },
+    {
+     "title": "Chamois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamois",
+     "selected": true
+    },
+    {
+     "title": "Lagopède alpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lagop%C3%A8de_alpin",
+     "selected": true
+    },
+    {
+     "title": "Accenteur alpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accenteur_alpin",
+     "selected": true
+    },
+    {
+     "title": "Ranunculus glacialis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ranunculus_glacialis",
+     "selected": true
+    },
+    {
+     "title": "Tourisme de masse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourisme_de_masse",
+     "selected": true
+    },
+    {
+     "title": "Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_national_de_recherche_en_sciences_et_technologies_pour_l%27environnement_et_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Morvan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morvan",
+     "selected": true
+    },
+    {
+     "title": "Népalais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9palais",
+     "selected": true
+    },
+    {
+     "title": "Tibétain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tib%C3%A9tain",
+     "selected": true
+    },
+    {
+     "title": "Région autonome du Tibet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gion_autonome_du_Tibet",
+     "selected": true
+    },
+    {
+     "title": "Frontière entre la République populaire de Chine et le Népal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_la_R%C3%A9publique_populaire_de_Chine_et_le_N%C3%A9pal",
+     "selected": true
+    },
+    {
+     "title": "Nuptse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuptse",
+     "selected": true
+    },
+    {
+     "title": "Nanda Devi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanda_Devi",
+     "selected": true
+    },
+    {
+     "title": "Sommet ultra-proéminent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommet_ultra-pro%C3%A9minent",
+     "selected": true
+    },
+    {
+     "title": "Bengale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bengale",
+     "selected": true
+    },
+    {
+     "title": "Annapurna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annapurna",
+     "selected": true
+    },
+    {
+     "title": "Teraï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tera%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Route Lhassa – Katmandou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_Lhassa_%E2%80%93_Katmandou",
+     "selected": true
+    },
+    {
+     "title": "Heinrich Harrer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heinrich_Harrer",
+     "selected": true
+    },
+    {
+     "title": "Maurice Herzog",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Herzog",
+     "selected": true
+    },
+    {
+     "title": "Erhard Loretan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erhard_Loretan",
+     "selected": true
+    },
+    {
+     "title": "Jean Troillet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Troillet",
+     "selected": true
+    },
+    {
+     "title": "Bön",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%B6n",
+     "selected": true
+    },
+    {
+     "title": "Bouddhisme tibétain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhisme_tib%C3%A9tain",
+     "selected": true
+    },
+    {
+     "title": "Le Sommet des dieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Sommet_des_dieux",
+     "selected": true
+    },
+    {
+     "title": "2012 (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/2012_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Massif du Mont-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massif_du_Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Refuge du Goûter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refuge_du_Go%C3%BBter",
+     "selected": true
+    },
+    {
+     "title": "Saint-Gervais-les-Bains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Gervais-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Point culminant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_culminant",
+     "selected": true
+    },
+    {
+     "title": "Dykh-Taou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dykh-Taou",
+     "selected": true
+    },
+    {
+     "title": "Grandes Jorasses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grandes_Jorasses",
+     "selected": true
+    },
+    {
+     "title": "Orogenèse alpine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orogen%C3%A8se_alpine",
+     "selected": true
+    },
+    {
+     "title": "Ordovicien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordovicien",
+     "selected": true
+    },
+    {
+     "title": "Micaschiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micaschiste",
+     "selected": true
+    },
+    {
+     "title": "Biotite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biotite",
+     "selected": true
+    },
+    {
+     "title": "Petit âge glaciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_%C3%A2ge_glaciaire",
+     "selected": true
+    },
+    {
+     "title": "Cristallier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cristallier",
+     "selected": true
+    },
+    {
+     "title": "Mont Buet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Buet",
+     "selected": true
+    },
+    {
+     "title": "Nivellement (topographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nivellement_%28topographie%29",
+     "selected": true
+    },
+    {
+     "title": "Henriette d'Angeville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henriette_d%27Angeville",
+     "selected": true
+    },
+    {
+     "title": "Plaque à vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaque_%C3%A0_vent",
+     "selected": true
+    },
+    {
+     "title": "Compagnie des guides de Chamonix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_des_guides_de_Chamonix",
+     "selected": true
+    },
+    {
+     "title": "Eugène Viollet-le-Duc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Viollet-le-Duc",
+     "selected": true
+    },
+    {
+     "title": "Institut des géosciences de l'environnement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_des_g%C3%A9osciences_de_l%27environnement",
+     "selected": true
+    },
+    {
+     "title": "Melchior Anderegg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melchior_Anderegg",
+     "selected": true
+    },
+    {
+     "title": "Ascension hivernale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascension_hivernale",
+     "selected": true
+    },
+    {
+     "title": "Walter Bonatti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walter_Bonatti",
+     "selected": true
+    },
+    {
+     "title": "Photogrammétrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photogramm%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Géomètre-expert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A8tre-expert",
+     "selected": true
+    },
+    {
+     "title": "Dominique Lejeune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dominique_Lejeune",
+     "selected": true
+    },
+    {
+     "title": "Yves Ballu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yves_Ballu",
+     "selected": true
+    },
+    {
+     "title": "Mont Kosciuszko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Kosciuszko",
+     "selected": true
+    },
+    {
+     "title": "Andrew Irvine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrew_Irvine",
+     "selected": true
+    },
+    {
+     "title": "Sherpa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sherpa",
+     "selected": true
+    },
+    {
+     "title": "Strate (géologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strate_%28g%C3%A9ologie%29",
+     "selected": true
+    },
+    {
+     "title": "Tempête de neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_de_neige",
+     "selected": true
+    },
+    {
+     "title": "Tempête de sable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_de_sable",
+     "selected": true
+    },
+    {
+     "title": "Crevasse (glacier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crevasse_%28glacier%29",
+     "selected": true
+    },
+    {
+     "title": "Edward Felix Norton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Felix_Norton",
+     "selected": true
+    },
+    {
+     "title": "Bill Tilman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bill_Tilman",
+     "selected": true
+    },
+    {
+     "title": "Peter Habeler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Habeler",
+     "selected": true
+    },
+    {
+     "title": "Style alpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Style_alpin",
+     "selected": true
+    },
+    {
+     "title": "Jean-Marc Boivin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Marc_Boivin",
+     "selected": true
+    },
+    {
+     "title": "Marco Siffredi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marco_Siffredi",
+     "selected": true
+    },
+    {
+     "title": "Œdème cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92d%C3%A8me_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Camp de base",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camp_de_base",
+     "selected": true
+    },
+    {
+     "title": "Corde fixe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corde_fixe",
+     "selected": true
+    },
+    {
+     "title": "Jumar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jumar",
+     "selected": true
+    },
+    {
+     "title": "Matériel d'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riel_d%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Rue89",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rue89",
+     "selected": true
+    },
+    {
+     "title": "Aiguille Verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aiguille_Verte",
+     "selected": true
+    },
+    {
+     "title": "Entorse (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entorse_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Fracture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fracture",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Asphyxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asphyxie",
+     "selected": true
+    },
+    {
+     "title": "Hypoxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypoxie",
+     "selected": true
+    },
+    {
+     "title": "Premiers secours (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premiers_secours_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Poids",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poids",
+     "selected": true
+    },
+    {
+     "title": "Catastrophe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catastrophe",
+     "selected": true
+    },
+    {
+     "title": "Risque géologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risque_g%C3%A9ologique",
+     "selected": true
+    },
+    {
+     "title": "Glaciologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glaciologie",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:crampon (alpinisme)",
+    "fr:title:piolet",
+    "fr:title:cotation en escalade",
+    "fr:title:assurage (alpinisme et escalade)",
+    "fr:title:escalade glaciaire",
+    "fr:title:escalade mixte",
+    "fr:title:dry-tooling",
+    "fr:title:refuge de montagne",
+    "fr:title:bivouac",
+    "fr:title:parapente",
+    "fr:title:le brévent",
+    "fr:title:parachute",
+    "fr:title:canyoning",
+    "fr:title:descente en rappel",
+    "fr:title:cinéma de montagne",
+    "fr:title:premier de cordée (roman)",
+    "fr:title:roger frison-roche",
+    "fr:title:premier de cordée (film)",
+    "fr:title:club alpin",
+    "fr:title:chaîne des puys",
+    "fr:title:shiva",
+    "fr:title:parvati",
+    "fr:title:mont kailash",
+    "fr:title:jaïnisme",
+    "fr:title:les horizons perdus (roman)",
+    "fr:title:james hilton",
+    "fr:title:shangri-la",
+    "fr:title:parc national de sagarmatha",
+    "fr:title:talweg",
+    "fr:title:esker",
+    "fr:title:verrou glaciaire",
+    "fr:title:exposition (géographie)",
+    "fr:title:vallée d'aoste",
+    "fr:title:canton du valais",
+    "fr:title:schiste vert",
+    "fr:title:chamois",
+    "fr:title:lagopède alpin",
+    "fr:title:accenteur alpin",
+    "fr:title:ranunculus glacialis",
+    "fr:title:tourisme de masse",
+    "fr:title:institut national de recherche en sciences et technologies pour l'environnement et l'agriculture",
+    "fr:title:morvan",
+    "fr:title:népalais",
+    "fr:title:tibétain",
+    "fr:title:région autonome du tibet",
+    "fr:title:frontière entre la république populaire de chine et le népal",
+    "fr:title:nuptse",
+    "fr:title:nanda devi",
+    "fr:title:sommet ultra-proéminent",
+    "fr:title:bengale",
+    "fr:title:annapurna",
+    "fr:title:teraï",
+    "fr:title:route lhassa – katmandou",
+    "fr:title:heinrich harrer",
+    "fr:title:maurice herzog",
+    "fr:title:erhard loretan",
+    "fr:title:jean troillet",
+    "fr:title:bön",
+    "fr:title:bouddhisme tibétain",
+    "fr:title:le sommet des dieux",
+    "fr:title:2012 (film)",
+    "fr:title:massif du mont-blanc",
+    "fr:title:refuge du goûter",
+    "fr:title:saint-gervais-les-bains",
+    "fr:title:point culminant",
+    "fr:title:dykh-taou",
+    "fr:title:grandes jorasses",
+    "fr:title:orogenèse alpine",
+    "fr:title:ordovicien",
+    "fr:title:micaschiste",
+    "fr:title:biotite",
+    "fr:title:petit âge glaciaire",
+    "fr:title:cristallier",
+    "fr:title:mont buet",
+    "fr:title:nivellement (topographie)",
+    "fr:title:henriette d'angeville",
+    "fr:title:plaque à vent",
+    "fr:title:compagnie des guides de chamonix",
+    "fr:title:eugène viollet-le-duc",
+    "fr:title:institut des géosciences de l'environnement",
+    "fr:title:melchior anderegg",
+    "fr:title:ascension hivernale",
+    "fr:title:walter bonatti",
+    "fr:title:photogrammétrie",
+    "fr:title:géomètre-expert",
+    "fr:title:dominique lejeune",
+    "fr:title:yves ballu",
+    "fr:title:mont kosciuszko",
+    "fr:title:andrew irvine",
+    "fr:title:sherpa",
+    "fr:title:strate (géologie)",
+    "fr:title:tempête de neige",
+    "fr:title:tempête de sable",
+    "fr:title:crevasse (glacier)",
+    "fr:title:edward felix norton",
+    "fr:title:bill tilman",
+    "fr:title:peter habeler",
+    "fr:title:style alpin",
+    "fr:title:jean-marc boivin",
+    "fr:title:marco siffredi",
+    "fr:title:œdème cérébral",
+    "fr:title:camp de base",
+    "fr:title:corde fixe",
+    "fr:title:jumar",
+    "fr:title:matériel d'escalade",
+    "fr:title:rue89",
+    "fr:title:aiguille verte",
+    "fr:title:entorse (médecine)",
+    "fr:title:fracture",
+    "fr:title:hypothermie",
+    "fr:title:asphyxie",
+    "fr:title:hypoxie",
+    "fr:title:premiers secours (médecine)",
+    "fr:title:poids",
+    "fr:title:catastrophe",
+    "fr:title:risque géologique",
+    "fr:title:glaciologie"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Himalayas.jpg",
+    "title": "Himalayas.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Himalayas.jpg",
+    "title": "Himalayas.jpg"
+   }
+  }
+ ]
+}

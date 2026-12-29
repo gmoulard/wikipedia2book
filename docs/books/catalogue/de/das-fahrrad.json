@@ -1,0 +1,94 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-das-fahrrad",
+   "name": "Das Fahrrad",
+   "book_title": "Das Fahrrad",
+   "book_subtitle": "Meer und Verkehr : Fahrrad, Radsport, Tour de France, …",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "introduction": "Das Fahrrad ist einfach, sauber und genial. Es dient dem Alltag, dem Reisen und großen sportlichen Heldentaten.",
+   "conclusion": "Columbus\n\nColumbus.\n\nSteure muthiger Segler! Es mag der Witz dich verhöhnen,\nUnd der Schiffer am Steur senken die lässige Hand.\nImmer, immer nach West! Dort muß die Küste sich zeigen,\nLiegt sie doch deutlich und liegt schimmernd vor deinem Verstand.\nTraue dem leitenden Gott, und folge dem schweigenden Weltmeer,\nWär’ sie noch nicht, sie stieg’ jetzt aus den Fluten empor,\nMit dem Genius steht die Natur in ewigem Bunde,\nWas der Eine verspricht, leistet die andre gewiß.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Columbus",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Fahrrad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrrad",
+     "selected": true
+    },
+    {
+     "title": "Radsport",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Radsport",
+     "selected": true
+    },
+    {
+     "title": "Tour de France",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tour_de_France",
+     "selected": true
+    },
+    {
+     "title": "Eddy Merckx",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eddy_Merckx",
+     "selected": true
+    },
+    {
+     "title": "Bernard Hinault",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bernard_Hinault",
+     "selected": true
+    },
+    {
+     "title": "Mountainbike",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mountainbike",
+     "selected": true
+    },
+    {
+     "title": "Fahrradtourismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrradtourismus",
+     "selected": true
+    },
+    {
+     "title": "Radverkehrsanlage",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Radverkehrsanlage",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "de:title:fahrrad",
+    "de:title:radsport",
+    "de:title:tour de france",
+    "de:title:eddy merckx",
+    "de:title:bernard hinault",
+    "de:title:mountainbike",
+    "de:title:fahrradtourismus",
+    "de:title:radverkehrsanlage"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Cycliste_%C3%A0_place_d%27Italie-Paris.jpg",
+    "title": "Cycliste_à_place_d'Italie-Paris.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Cycliste_%C3%A0_place_d%27Italie-Paris.jpg",
+    "title": "Cycliste_à_place_d'Italie-Paris.jpg"
+   }
+  }
+ ]
+}

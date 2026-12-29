@@ -1,0 +1,2350 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-agriculture-1",
+   "name": "L'agriculture (tome 1/3)",
+   "book_title": "L'agriculture (tome 1/3)",
+   "book_subtitle": "Inventions et techniques : Agriculture, Néolithique, Irrigation, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "introduction": "L'agriculture nourrit le monde depuis dix mille ans.",
+   "conclusion": "« Lorsque l’enfant paraît » — Hugo\n\nLorsque l’enfant paraît, le cercle de famille\nApplaudit à grands cris. Son doux regard qui brille\nFait briller tous les yeux,\nEt les plus tristes fronts, les plus souillés peut-être,\nSe dérident soudain à voir l’enfant paraître,\nInnocent et joyeux.\n\nSoit que juin ait verdi mon seuil, ou que novembre\nFasse autour d’un grand feu vacillant dans la chambre\nLes chaises se toucher,\nQuand l’enfant vient, la joie arrive et nous éclaire.\nOn rit, on se récrie, on l’appelle, et sa mère\nTremble à le voir marcher.\n\nQuelquefois nous parlons, en remuant la flamme,\nDe patrie et de Dieu, des poëtes, de l’âme\nQui s’élève en priant ;\nL’enfant paraît, adieu le ciel et la patrie\nEt les poëtes saints ! la grave causerie\nS’arrête en souriant.\n\nLa nuit, quand l’homme dort, quand l’esprit rêve, à l’heure\nOù l’on entend gémir, comme une voix qui pleure,\nL’onde entre les roseaux,\nSi l’aube tout à coup là-bas luit comme un phare,\nSa clarté dans les champs éveille une fanfare\nDe cloches et d’oiseaux.\n\nEnfant, vous êtes l’aube et mon âme est la plaine\nQui des plus douces fleurs embaume son haleine\nQuand vous la respirez ;\nMon âme est la forêt dont les sombres ramures\nS’emplissent pour vous seul de suaves murmures\nEt de rayons dorés !\n\nCar vos beaux yeux sont pleins de douceurs infinies,\nCar vos petites mains, joyeuses et bénies\nN’ont point mal fait encor ;\nJamais vos jeunes pas n’ont touché notre fange,\nTête sacrée ! enfant aux cheveux blonds ! bel ange\nÀ l’auréole d’or !\n\nVous êtes parmi nous la colombe de l’arche.\nVos pieds tendres et purs n’ont point l’âge où l’on marche,\nVos ailes sont d’azur.\nSans le comprendre encor vous regardez le monde.\nDouble virginité ! corps où rien n’est immonde,\nÂme où rien n’est impur !\n\nIl est si beau, l’enfant, avec son doux sourire,\nSa douce bonne foi, sa voix qui veut tout dire,\nSes pleurs vite apaisés,\nLaissant errer sa vue étonnée et ravie,\nOffrant de toutes parts sa jeune âme à la vie\nEt sa bouche aux baisers !\n\nSeigneur ! préservez-moi, préservez ceux que j’aime,\nFrères, parents, amis, et mes ennemis même\nDans le mal triomphants,\nDe jamais voir, Seigneur ! l’été sans fleurs vermeilles,\nLa cage sans oiseaux, la ruche sans abeilles,\nLa maison sans enfants !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Feuilles_d%E2%80%99automne/%C2%AB_Lorsque_l%E2%80%99enfant_para%C3%AEt_%C2%BB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture",
+     "selected": true
+    },
+    {
+     "title": "Néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Irrigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation",
+     "selected": true
+    },
+    {
+     "title": "Tracteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Agriculture biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_biologique",
+     "selected": true
+    },
+    {
+     "title": "Élevage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Impact environnemental de l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impact_environnemental_de_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Agriculture itinérante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_itin%C3%A9rante",
+     "selected": true
+    },
+    {
+     "title": "Engrais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engrais",
+     "selected": true
+    },
+    {
+     "title": "Céréale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Horticulture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horticulture",
+     "selected": true
+    },
+    {
+     "title": "Alimentation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation",
+     "selected": true
+    },
+    {
+     "title": "Soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soja",
+     "selected": true
+    },
+    {
+     "title": "Adventice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adventice",
+     "selected": true
+    },
+    {
+     "title": "Organisme génétiquement modifié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_g%C3%A9n%C3%A9tiquement_modifi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Agriculture intensive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_intensive",
+     "selected": true
+    },
+    {
+     "title": "Agriculture urbaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_urbaine",
+     "selected": true
+    },
+    {
+     "title": "Révolution néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_n%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture durable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_durable",
+     "selected": true
+    },
+    {
+     "title": "Agriculture paysanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_paysanne",
+     "selected": true
+    },
+    {
+     "title": "Agriculture biodynamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_biodynamique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture extensive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_extensive",
+     "selected": true
+    },
+    {
+     "title": "Agriculture familiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_familiale",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de précision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_pr%C3%A9cision",
+     "selected": true
+    },
+    {
+     "title": "Agriculture raisonnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_raisonn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Agriculture vivrière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_vivri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Micro-agriculture biointensive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micro-agriculture_biointensive",
+     "selected": true
+    },
+    {
+     "title": "Élevage sélectif des animaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_s%C3%A9lectif_des_animaux",
+     "selected": true
+    },
+    {
+     "title": "Impact environnemental de l'élevage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impact_environnemental_de_l%27%C3%A9levage",
+     "selected": true
+    },
+    {
+     "title": "Département de l'Agriculture des États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9partement_de_l%27Agriculture_des_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de proximité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_proximit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Agriculture naturelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_naturelle",
+     "selected": true
+    },
+    {
+     "title": "Agriculture pacifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_pacifique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture syntropique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_syntropique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture tropicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_tropicale",
+     "selected": true
+    },
+    {
+     "title": "Élevage biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_biologique",
+     "selected": true
+    },
+    {
+     "title": "Canal d'irrigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_d%27irrigation",
+     "selected": true
+    },
+    {
+     "title": "Lutte biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutte_biologique",
+     "selected": true
+    },
+    {
+     "title": "Domestication",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domestication",
+     "selected": true
+    },
+    {
+     "title": "Sol (pédologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sol_%28p%C3%A9dologie%29",
+     "selected": true
+    },
+    {
+     "title": "Sylviculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylviculture",
+     "selected": true
+    },
+    {
+     "title": "Hydroponie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroponie",
+     "selected": true
+    },
+    {
+     "title": "Culture du riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_du_riz",
+     "selected": true
+    },
+    {
+     "title": "Vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vigne",
+     "selected": true
+    },
+    {
+     "title": "Fourrage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourrage",
+     "selected": true
+    },
+    {
+     "title": "Arboriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboriculture",
+     "selected": true
+    },
+    {
+     "title": "Lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait",
+     "selected": true
+    },
+    {
+     "title": "Orge commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orge_commune",
+     "selected": true
+    },
+    {
+     "title": "Millet (graminée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Millet_%28gramin%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Tournesol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tournesol",
+     "selected": true
+    },
+    {
+     "title": "Insecte ravageur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte_ravageur",
+     "selected": true
+    },
+    {
+     "title": "Machinisme agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machinisme_agricole",
+     "selected": true
+    },
+    {
+     "title": "Agrosylvopastoralisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agrosylvopastoralisme",
+     "selected": true
+    },
+    {
+     "title": "Polyculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyculture",
+     "selected": true
+    },
+    {
+     "title": "Antibiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antibiotique",
+     "selected": true
+    },
+    {
+     "title": "Monoculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monoculture",
+     "selected": true
+    },
+    {
+     "title": "Glucide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glucide",
+     "selected": true
+    },
+    {
+     "title": "Nappe phréatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nappe_phr%C3%A9atique",
+     "selected": true
+    },
+    {
+     "title": "Méthane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thane",
+     "selected": true
+    },
+    {
+     "title": "Aquaponie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaponie",
+     "selected": true
+    },
+    {
+     "title": "Politique agricole commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_agricole_commune",
+     "selected": true
+    },
+    {
+     "title": "Agropastoralisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agropastoralisme",
+     "selected": true
+    },
+    {
+     "title": "Dry farming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dry_farming",
+     "selected": true
+    },
+    {
+     "title": "Arboriculture fruitière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboriculture_fruiti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Cacao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacao",
+     "selected": true
+    },
+    {
+     "title": "Castanea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castanea",
+     "selected": true
+    },
+    {
+     "title": "Lin cultivé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lin_cultiv%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Phoenix dactylifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoenix_dactylifera",
+     "selected": true
+    },
+    {
+     "title": "Pomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme",
+     "selected": true
+    },
+    {
+     "title": "Transhumance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transhumance",
+     "selected": true
+    },
+    {
+     "title": "Oie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oie",
+     "selected": true
+    },
+    {
+     "title": "Nitrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nitrate",
+     "selected": true
+    },
+    {
+     "title": "Herbicide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbicide",
+     "selected": true
+    },
+    {
+     "title": "Résistance aux antibiotiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_aux_antibiotiques",
+     "selected": true
+    },
+    {
+     "title": "Rizière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rizi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Élevage hors-sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_hors-sol",
+     "selected": true
+    },
+    {
+     "title": "Agriculture traditionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_traditionnelle",
+     "selected": true
+    },
+    {
+     "title": "Agriculture sur brûlis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_sur_br%C3%BBlis",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Mésopotamie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_M%C3%A9sopotamie",
+     "selected": true
+    },
+    {
+     "title": "Tracteur agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur_agricole",
+     "selected": true
+    },
+    {
+     "title": "Élevage intensif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_intensif",
+     "selected": true
+    },
+    {
+     "title": "Élevage bovin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_bovin",
+     "selected": true
+    },
+    {
+     "title": "Élevage porcin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_porcin",
+     "selected": true
+    },
+    {
+     "title": "Élevage ovin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_ovin",
+     "selected": true
+    },
+    {
+     "title": "Élevage caprin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_caprin",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de conservation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_conservation",
+     "selected": true
+    },
+    {
+     "title": "Élevage équin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_%C3%A9quin",
+     "selected": true
+    },
+    {
+     "title": "Élevage laitier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_laitier",
+     "selected": true
+    },
+    {
+     "title": "Agriculture pluviale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_pluviale",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'agriculture biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27agriculture_biologique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Italie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Italie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture biologique dans le monde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_biologique_dans_le_monde",
+     "selected": true
+    },
+    {
+     "title": "Agriculture industrielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_industrielle",
+     "selected": true
+    },
+    {
+     "title": "Agriculture régénératrice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_r%C3%A9g%C3%A9n%C3%A9ratrice",
+     "selected": true
+    },
+    {
+     "title": "Irrigation par jarre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation_par_jarre",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaculture_biologique",
+     "selected": true
+    },
+    {
+     "title": "Élevage de crevettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_crevettes",
+     "selected": true
+    },
+    {
+     "title": "Élevage à la main",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_%C3%A0_la_main",
+     "selected": true
+    },
+    {
+     "title": "Élevage avec des marionnettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_avec_des_marionnettes",
+     "selected": true
+    },
+    {
+     "title": "Élevage champêtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_champ%C3%AAtre",
+     "selected": true
+    },
+    {
+     "title": "Élevage extensif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_extensif",
+     "selected": true
+    },
+    {
+     "title": "Élevage en batterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_en_batterie",
+     "selected": true
+    },
+    {
+     "title": "Élevage de reines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_reines",
+     "selected": true
+    },
+    {
+     "title": "Élevage des animaux à fourrure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_des_animaux_%C3%A0_fourrure",
+     "selected": true
+    },
+    {
+     "title": "Élevage de l'oie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_l%27oie",
+     "selected": true
+    },
+    {
+     "title": "Élevage d'arthropodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_d%27arthropodes",
+     "selected": true
+    },
+    {
+     "title": "Élevage de l'athérure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_l%27ath%C3%A9rure",
+     "selected": true
+    },
+    {
+     "title": "Élevage du chameau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_du_chameau",
+     "selected": true
+    },
+    {
+     "title": "Élevage canin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_canin",
+     "selected": true
+    },
+    {
+     "title": "Élevage de chinchillas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_chinchillas",
+     "selected": true
+    },
+    {
+     "title": "Élevage félin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_f%C3%A9lin",
+     "selected": true
+    },
+    {
+     "title": "Élevage des fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_des_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Élevage de renards",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_renards",
+     "selected": true
+    },
+    {
+     "title": "Élevage de visons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_visons",
+     "selected": true
+    },
+    {
+     "title": "Irrigation gravitaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation_gravitaire",
+     "selected": true
+    },
+    {
+     "title": "Irrigation à pivot central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation_%C3%A0_pivot_central",
+     "selected": true
+    },
+    {
+     "title": "Méthodes d'irrigation traditionnelles en Iran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thodes_d%27irrigation_traditionnelles_en_Iran",
+     "selected": true
+    },
+    {
+     "title": "Système d'irrigation de Dujiangyan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27irrigation_de_Dujiangyan",
+     "selected": true
+    },
+    {
+     "title": "Systèmes d'irrigation aflaj d'Oman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8mes_d%27irrigation_aflaj_d%27Oman",
+     "selected": true
+    },
+    {
+     "title": "Micro tracteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micro_tracteur",
+     "selected": true
+    },
+    {
+     "title": "Néolithique du Proche-Orient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_du_Proche-Orient",
+     "selected": true
+    },
+    {
+     "title": "Maïs doux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_doux",
+     "selected": true
+    },
+    {
+     "title": "Salon international de l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salon_international_de_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Ministère de l'Agriculture (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minist%C3%A8re_de_l%27Agriculture_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Culture (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Agronomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agronomie",
+     "selected": true
+    },
+    {
+     "title": "Fruit (alimentation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_%28alimentation%29",
+     "selected": true
+    },
+    {
+     "title": "Ferme verticale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferme_verticale",
+     "selected": true
+    },
+    {
+     "title": "Prairie (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prairie_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Haricot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot",
+     "selected": true
+    },
+    {
+     "title": "Fertilisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fertilisation",
+     "selected": true
+    },
+    {
+     "title": "Terre arable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_arable",
+     "selected": true
+    },
+    {
+     "title": "Moissonneuse-batteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moissonneuse-batteuse",
+     "selected": true
+    },
+    {
+     "title": "Révolution verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_verte",
+     "selected": true
+    },
+    {
+     "title": "Intrant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intrant",
+     "selected": true
+    },
+    {
+     "title": "Agroécologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agro%C3%A9cologie",
+     "selected": true
+    },
+    {
+     "title": "Rendement agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rendement_agricole",
+     "selected": true
+    },
+    {
+     "title": "Moisson (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moisson_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Fumier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fumier",
+     "selected": true
+    },
+    {
+     "title": "Engrais vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engrais_vert",
+     "selected": true
+    },
+    {
+     "title": "Floriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Floriculture",
+     "selected": true
+    },
+    {
+     "title": "Viticulture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viticulture",
+     "selected": true
+    },
+    {
+     "title": "Surface agricole utilisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surface_agricole_utilis%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Sorgo commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorgo_commun",
+     "selected": true
+    },
+    {
+     "title": "Poulet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet",
+     "selected": true
+    },
+    {
+     "title": "Buffle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buffle",
+     "selected": true
+    },
+    {
+     "title": "Abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille",
+     "selected": true
+    },
+    {
+     "title": "Pâturage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2turage",
+     "selected": true
+    },
+    {
+     "title": "Pluviométrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pluviom%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Organisme auxiliaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_auxiliaire",
+     "selected": true
+    },
+    {
+     "title": "Agroforesterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agroforesterie",
+     "selected": true
+    },
+    {
+     "title": "Culture sélective des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_s%C3%A9lective_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Fungiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fungiculture",
+     "selected": true
+    },
+    {
+     "title": "Carence nutritionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carence_nutritionnelle",
+     "selected": true
+    },
+    {
+     "title": "Désherbage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sherbage",
+     "selected": true
+    },
+    {
+     "title": "Osiériculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osi%C3%A9riculture",
+     "selected": true
+    },
+    {
+     "title": "Érosion des sols",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rosion_des_sols",
+     "selected": true
+    },
+    {
+     "title": "Permaculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Permaculture",
+     "selected": true
+    },
+    {
+     "title": "Agriculteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculteur",
+     "selected": true
+    },
+    {
+     "title": "Produit fertilisant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Produit_fertilisant",
+     "selected": true
+    },
+    {
+     "title": "Push-pull (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Push-pull_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Phœniciculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C5%93niciculture",
+     "selected": true
+    },
+    {
+     "title": "Rizipisciculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rizipisciculture",
+     "selected": true
+    },
+    {
+     "title": "Économie de subsistance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_subsistance",
+     "selected": true
+    },
+    {
+     "title": "Forêt urbaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_urbaine",
+     "selected": true
+    },
+    {
+     "title": "Guerrilla gardening",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerrilla_gardening",
+     "selected": true
+    },
+    {
+     "title": "Microforêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microfor%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Trois sœurs (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_s%C5%93urs_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Muvuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muvuca",
+     "selected": true
+    },
+    {
+     "title": "Serriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serriculture",
+     "selected": true
+    },
+    {
+     "title": "Viticulture raisonnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viticulture_raisonn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Viticulture biodynamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viticulture_biodynamique",
+     "selected": true
+    },
+    {
+     "title": "Acériculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ac%C3%A9riculture",
+     "selected": true
+    },
+    {
+     "title": "Érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable",
+     "selected": true
+    },
+    {
+     "title": "Agrume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agrume",
+     "selected": true
+    },
+    {
+     "title": "Maraîchage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mara%C3%AEchage",
+     "selected": true
+    },
+    {
+     "title": "Goutte-à-goutte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goutte-%C3%A0-goutte",
+     "selected": true
+    },
+    {
+     "title": "Pédologie (géoscience)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9dologie_%28g%C3%A9oscience%29",
+     "selected": true
+    },
+    {
+     "title": "Compostage (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compostage_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Purin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Purin",
+     "selected": true
+    },
+    {
+     "title": "Culture associée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_associ%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Rotation culturale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotation_culturale",
+     "selected": true
+    },
+    {
+     "title": "Sarclage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarclage",
+     "selected": true
+    },
+    {
+     "title": "Travail du sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_du_sol",
+     "selected": true
+    },
+    {
+     "title": "Cueillette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cueillette",
+     "selected": true
+    },
+    {
+     "title": "Faucille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucille",
+     "selected": true
+    },
+    {
+     "title": "Mil à chandelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mil_%C3%A0_chandelle",
+     "selected": true
+    },
+    {
+     "title": "Millet commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Millet_commun",
+     "selected": true
+    },
+    {
+     "title": "Teff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teff",
+     "selected": true
+    },
+    {
+     "title": "Éleusine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89leusine",
+     "selected": true
+    },
+    {
+     "title": "Mil (céréale)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mil_%28c%C3%A9r%C3%A9ale%29",
+     "selected": true
+    },
+    {
+     "title": "Quinoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quinoa",
+     "selected": true
+    },
+    {
+     "title": "Pépinière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Acide gras saturé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_gras_satur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Oméga-3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Om%C3%A9ga-3",
+     "selected": true
+    },
+    {
+     "title": "Bore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bore",
+     "selected": true
+    },
+    {
+     "title": "Food Standards Agency",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Food_Standards_Agency",
+     "selected": true
+    },
+    {
+     "title": "Bacillus thuringiensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacillus_thuringiensis",
+     "selected": true
+    },
+    {
+     "title": "Transgénèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transg%C3%A9n%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Agriculture dans l'Égypte antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_dans_l%27%C3%89gypte_antique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de la Rome antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_la_Rome_antique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture intégrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_int%C3%A9gr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Agriculture hors-sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_hors-sol",
+     "selected": true
+    },
+    {
+     "title": "Activation biologique du sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Activation_biologique_du_sol",
+     "selected": true
+    },
+    {
+     "title": "Agriculture et Agroalimentaire Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_et_Agroalimentaire_Canada",
+     "selected": true
+    },
+    {
+     "title": "Place des femmes dans l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Place_des_femmes_dans_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Académie d'agriculture de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_d%27agriculture_de_France",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Afrique du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Afrique_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Algérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Alg%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Allemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Allemagne",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Arabie saoudite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Arabie_saoudite",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Argentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Argentine",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Arménie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Arm%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Bénin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_B%C3%A9nin",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Brésil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Br%C3%A9sil",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Bulgarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Bulgarie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Burkina Faso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Burkina_Faso",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Cameroun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Cameroun",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Canada",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Chili",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Chili",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Colombie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Colombie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Corée du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Cor%C3%A9e_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Côte d'Ivoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_C%C3%B4te_d%27Ivoire",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Croatie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Croatie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Espagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Espagne",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Estonie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Estonie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Éthiopie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_%C3%89thiopie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_France",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Grèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Gr%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Hongrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Hongrie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Iran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Iran",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Irlande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Irlande",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Islande",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Israël",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Isra%C3%ABl",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Lituanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Lituanie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Macédoine du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Mac%C3%A9doine_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Malaisie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Malaisie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Moldavie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Moldavie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Mongolie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Mongolie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Pakistan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Pakistan",
+     "selected": true
+    },
+    {
+     "title": "Agriculture aux Pays-Bas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_aux_Pays-Bas",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Pologne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Pologne",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en république démocratique du Congo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_r%C3%A9publique_d%C3%A9mocratique_du_Congo",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Roumanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Roumanie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Royaume-Uni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Royaume-Uni",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Russie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Russie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Sénégal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_S%C3%A9n%C3%A9gal",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Thaïlande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Tha%C3%AFlande",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Tunisie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Tunisie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture en Ukraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_en_Ukraine",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Venezuela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Venezuela",
+     "selected": true
+    },
+    {
+     "title": "Agriculture au Vietnam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_au_Vietnam",
+     "selected": true
+    },
+    {
+     "title": "Agriculture contractuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_contractuelle",
+     "selected": true
+    },
+    {
+     "title": "Agriculture du désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_du_d%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Agriculture mécanisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_m%C3%A9canis%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Agriculture numérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_num%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture zéro déchet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_z%C3%A9ro_d%C3%A9chet",
+     "selected": true
+    },
+    {
+     "title": "Cahiers Agricultures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cahiers_Agricultures",
+     "selected": true
+    },
+    {
+     "title": "Traité international sur les ressources phytogénétiques pour l'alimentation et l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_international_sur_les_ressources_phytog%C3%A9n%C3%A9tiques_pour_l%27alimentation_et_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Élevage de crustacés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_crustac%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Élevage de tortues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_tortues",
+     "selected": true
+    },
+    {
+     "title": "Élevage des crevettes d'eau douce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_des_crevettes_d%27eau_douce",
+     "selected": true
+    },
+    {
+     "title": "Utilisation des antibiotiques en agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utilisation_des_antibiotiques_en_agriculture",
+     "selected": true
+    },
+    {
+     "title": "Néolithique en Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_en_Europe",
+     "selected": true
+    },
+    {
+     "title": "Néolithique en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Néolithique précéramique A",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_pr%C3%A9c%C3%A9ramique_A",
+     "selected": true
+    },
+    {
+     "title": "Néolithique précéramique B",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_pr%C3%A9c%C3%A9ramique_B",
+     "selected": true
+    },
+    {
+     "title": "Débuts de l'agriculture au Proche-Orient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9buts_de_l%27agriculture_au_Proche-Orient",
+     "selected": true
+    },
+    {
+     "title": "Débuts de l'agriculture en Nouvelle-Guinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9buts_de_l%27agriculture_en_Nouvelle-Guin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Néolithique pastoral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_pastoral",
+     "selected": true
+    },
+    {
+     "title": "Néolithique en Égypte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9olithique_en_%C3%89gypte",
+     "selected": true
+    },
+    {
+     "title": "Débuts de l'agriculture en Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9buts_de_l%27agriculture_en_Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Art néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_n%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Cultures fondatrices du Néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cultures_fondatrices_du_N%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Europe néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Europe_n%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Impact environnemental de l'irrigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impact_environnemental_de_l%27irrigation",
+     "selected": true
+    },
+    {
+     "title": "Organisation des Nations unies pour l’alimentation et l’agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies_pour_l%E2%80%99alimentation_et_l%E2%80%99agriculture",
+     "selected": true
+    },
+    {
+     "title": "Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_national_de_recherche_en_sciences_et_technologies_pour_l%27environnement_et_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Tracteur routier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur_routier",
+     "selected": true
+    },
+    {
+     "title": "Tracteur d'artillerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur_d%27artillerie",
+     "selected": true
+    },
+    {
+     "title": "Tracteur-érecteur-lanceur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur-%C3%A9recteur-lanceur",
+     "selected": true
+    },
+    {
+     "title": "Rayon tracteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rayon_tracteur",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "fr:title:agriculture",
+    "fr:title:néolithique",
+    "fr:title:irrigation",
+    "fr:title:tracteur",
+    "fr:title:riz",
+    "fr:title:maïs",
+    "fr:title:agriculture biologique",
+    "fr:title:élevage",
+    "fr:title:histoire de l'agriculture",
+    "fr:title:impact environnemental de l'agriculture",
+    "fr:title:agriculture itinérante",
+    "fr:title:engrais",
+    "fr:title:céréale",
+    "fr:title:horticulture",
+    "fr:title:alimentation",
+    "fr:title:soja",
+    "fr:title:adventice",
+    "fr:title:organisme génétiquement modifié",
+    "fr:title:agriculture intensive",
+    "fr:title:agriculture urbaine",
+    "fr:title:révolution néolithique",
+    "fr:title:agriculture durable",
+    "fr:title:agriculture paysanne",
+    "fr:title:agriculture biodynamique",
+    "fr:title:agriculture extensive",
+    "fr:title:agriculture familiale",
+    "fr:title:agriculture de précision",
+    "fr:title:agriculture raisonnée",
+    "fr:title:agriculture vivrière",
+    "fr:title:micro-agriculture biointensive",
+    "fr:title:élevage sélectif des animaux",
+    "fr:title:impact environnemental de l'élevage",
+    "fr:title:département de l'agriculture des états-unis",
+    "fr:title:agriculture de proximité",
+    "fr:title:agriculture naturelle",
+    "fr:title:agriculture pacifique",
+    "fr:title:agriculture syntropique",
+    "fr:title:agriculture tropicale",
+    "fr:title:élevage biologique",
+    "fr:title:canal d'irrigation",
+    "fr:title:lutte biologique",
+    "fr:title:domestication",
+    "fr:title:sol (pédologie)",
+    "fr:title:sylviculture",
+    "fr:title:hydroponie",
+    "fr:title:culture du riz",
+    "fr:title:vigne",
+    "fr:title:fourrage",
+    "fr:title:arboriculture",
+    "fr:title:lait",
+    "fr:title:orge commune",
+    "fr:title:millet (graminée)",
+    "fr:title:tournesol",
+    "fr:title:insecte ravageur",
+    "fr:title:machinisme agricole",
+    "fr:title:agrosylvopastoralisme",
+    "fr:title:polyculture",
+    "fr:title:antibiotique",
+    "fr:title:monoculture",
+    "fr:title:glucide",
+    "fr:title:nappe phréatique",
+    "fr:title:méthane",
+    "fr:title:aquaponie",
+    "fr:title:politique agricole commune",
+    "fr:title:agropastoralisme",
+    "fr:title:dry farming",
+    "fr:title:arboriculture fruitière",
+    "fr:title:cacao",
+    "fr:title:castanea",
+    "fr:title:lin cultivé",
+    "fr:title:phoenix dactylifera",
+    "fr:title:pomme",
+    "fr:title:transhumance",
+    "fr:title:oie",
+    "fr:title:nitrate",
+    "fr:title:herbicide",
+    "fr:title:résistance aux antibiotiques",
+    "fr:title:rizière",
+    "fr:title:élevage hors-sol",
+    "fr:title:agriculture traditionnelle",
+    "fr:title:agriculture sur brûlis",
+    "fr:title:agriculture en mésopotamie",
+    "fr:title:tracteur agricole",
+    "fr:title:élevage intensif",
+    "fr:title:élevage bovin",
+    "fr:title:élevage porcin",
+    "fr:title:élevage ovin",
+    "fr:title:élevage caprin",
+    "fr:title:agriculture de conservation",
+    "fr:title:élevage équin",
+    "fr:title:élevage laitier",
+    "fr:title:agriculture pluviale",
+    "fr:title:histoire de l'agriculture biologique",
+    "fr:title:agriculture en italie",
+    "fr:title:agriculture biologique dans le monde",
+    "fr:title:agriculture industrielle",
+    "fr:title:agriculture régénératrice",
+    "fr:title:irrigation par jarre",
+    "fr:title:aquaculture biologique",
+    "fr:title:élevage de crevettes",
+    "fr:title:élevage à la main",
+    "fr:title:élevage avec des marionnettes",
+    "fr:title:élevage champêtre",
+    "fr:title:élevage extensif",
+    "fr:title:élevage en batterie",
+    "fr:title:élevage de reines",
+    "fr:title:élevage des animaux à fourrure",
+    "fr:title:élevage de l'oie",
+    "fr:title:élevage d'arthropodes",
+    "fr:title:élevage de l'athérure",
+    "fr:title:élevage du chameau",
+    "fr:title:élevage canin",
+    "fr:title:élevage de chinchillas",
+    "fr:title:élevage félin",
+    "fr:title:élevage des fourmis",
+    "fr:title:élevage de renards",
+    "fr:title:élevage de visons",
+    "fr:title:irrigation gravitaire",
+    "fr:title:irrigation à pivot central",
+    "fr:title:méthodes d'irrigation traditionnelles en iran",
+    "fr:title:système d'irrigation de dujiangyan",
+    "fr:title:systèmes d'irrigation aflaj d'oman",
+    "fr:title:micro tracteur",
+    "fr:title:néolithique du proche-orient",
+    "fr:title:maïs doux",
+    "fr:title:salon international de l'agriculture",
+    "fr:title:ministère de l'agriculture (france)",
+    "fr:title:culture (agriculture)",
+    "fr:title:agronomie",
+    "fr:title:fruit (alimentation)",
+    "fr:title:ferme verticale",
+    "fr:title:prairie (agriculture)",
+    "fr:title:haricot",
+    "fr:title:fertilisation",
+    "fr:title:terre arable",
+    "fr:title:moissonneuse-batteuse",
+    "fr:title:révolution verte",
+    "fr:title:intrant",
+    "fr:title:agroécologie",
+    "fr:title:rendement agricole",
+    "fr:title:moisson (agriculture)",
+    "fr:title:fumier",
+    "fr:title:engrais vert",
+    "fr:title:floriculture",
+    "fr:title:viticulture",
+    "fr:title:surface agricole utilisée",
+    "fr:title:sorgo commun",
+    "fr:title:poulet",
+    "fr:title:buffle",
+    "fr:title:abeille",
+    "fr:title:pâturage",
+    "fr:title:pluviométrie",
+    "fr:title:organisme auxiliaire",
+    "fr:title:agroforesterie",
+    "fr:title:culture sélective des plantes",
+    "fr:title:fungiculture",
+    "fr:title:carence nutritionnelle",
+    "fr:title:désherbage",
+    "fr:title:osiériculture",
+    "fr:title:érosion des sols",
+    "fr:title:permaculture",
+    "fr:title:agriculteur",
+    "fr:title:produit fertilisant",
+    "fr:title:push-pull (agriculture)",
+    "fr:title:phœniciculture",
+    "fr:title:rizipisciculture",
+    "fr:title:économie de subsistance",
+    "fr:title:forêt urbaine",
+    "fr:title:guerrilla gardening",
+    "fr:title:microforêt",
+    "fr:title:trois sœurs (agriculture)",
+    "fr:title:muvuca",
+    "fr:title:serriculture",
+    "fr:title:viticulture raisonnée",
+    "fr:title:viticulture biodynamique",
+    "fr:title:acériculture",
+    "fr:title:érable",
+    "fr:title:agrume",
+    "fr:title:maraîchage",
+    "fr:title:goutte-à-goutte",
+    "fr:title:pédologie (géoscience)",
+    "fr:title:compostage (biologie)",
+    "fr:title:purin",
+    "fr:title:culture associée",
+    "fr:title:rotation culturale",
+    "fr:title:sarclage",
+    "fr:title:travail du sol",
+    "fr:title:cueillette",
+    "fr:title:faucille",
+    "fr:title:mil à chandelle",
+    "fr:title:millet commun",
+    "fr:title:teff",
+    "fr:title:éleusine",
+    "fr:title:mil (céréale)",
+    "fr:title:quinoa",
+    "fr:title:pépinière",
+    "fr:title:acide gras saturé",
+    "fr:title:oméga-3",
+    "fr:title:bore",
+    "fr:title:food standards agency",
+    "fr:title:bacillus thuringiensis",
+    "fr:title:transgénèse",
+    "fr:title:agriculture dans l'égypte antique",
+    "fr:title:agriculture en chine",
+    "fr:title:agriculture de la rome antique",
+    "fr:title:agriculture intégrée",
+    "fr:title:agriculture hors-sol",
+    "fr:title:activation biologique du sol",
+    "fr:title:agriculture et agroalimentaire canada",
+    "fr:title:place des femmes dans l'agriculture",
+    "fr:title:académie d'agriculture de france",
+    "fr:title:agriculture en afrique du sud",
+    "fr:title:agriculture en algérie",
+    "fr:title:agriculture en allemagne",
+    "fr:title:agriculture en arabie saoudite",
+    "fr:title:agriculture en argentine",
+    "fr:title:agriculture en arménie",
+    "fr:title:agriculture au bénin",
+    "fr:title:agriculture au brésil",
+    "fr:title:agriculture en bulgarie",
+    "fr:title:agriculture au burkina faso",
+    "fr:title:agriculture au cameroun",
+    "fr:title:agriculture au canada",
+    "fr:title:agriculture au chili",
+    "fr:title:agriculture en colombie",
+    "fr:title:agriculture en corée du sud",
+    "fr:title:agriculture en côte d'ivoire",
+    "fr:title:agriculture en croatie",
+    "fr:title:agriculture en espagne",
+    "fr:title:agriculture en estonie",
+    "fr:title:agriculture aux états-unis",
+    "fr:title:agriculture en éthiopie",
+    "fr:title:agriculture en france",
+    "fr:title:agriculture en grèce",
+    "fr:title:agriculture en hongrie",
+    "fr:title:agriculture en inde",
+    "fr:title:agriculture en iran",
+    "fr:title:agriculture en irlande",
+    "fr:title:agriculture en islande",
+    "fr:title:agriculture en israël",
+    "fr:title:agriculture en lituanie",
+    "fr:title:agriculture en macédoine du nord",
+    "fr:title:agriculture en malaisie",
+    "fr:title:agriculture au maroc",
+    "fr:title:agriculture au mexique",
+    "fr:title:agriculture en moldavie",
+    "fr:title:agriculture en mongolie",
+    "fr:title:agriculture au pakistan",
+    "fr:title:agriculture aux pays-bas",
+    "fr:title:agriculture en pologne",
+    "fr:title:agriculture en république démocratique du congo",
+    "fr:title:agriculture en roumanie",
+    "fr:title:agriculture au royaume-uni",
+    "fr:title:agriculture en russie",
+    "fr:title:agriculture au sénégal",
+    "fr:title:agriculture en thaïlande",
+    "fr:title:agriculture en tunisie",
+    "fr:title:agriculture en ukraine",
+    "fr:title:agriculture au venezuela",
+    "fr:title:agriculture au vietnam",
+    "fr:title:agriculture contractuelle",
+    "fr:title:agriculture du désert",
+    "fr:title:agriculture mécanisée",
+    "fr:title:agriculture numérique",
+    "fr:title:agriculture zéro déchet",
+    "fr:title:cahiers agricultures",
+    "fr:title:traité international sur les ressources phytogénétiques pour l'alimentation et l'agriculture",
+    "fr:title:élevage de crustacés",
+    "fr:title:élevage de tortues",
+    "fr:title:élevage des crevettes d'eau douce",
+    "fr:title:utilisation des antibiotiques en agriculture",
+    "fr:title:néolithique en europe",
+    "fr:title:néolithique en chine",
+    "fr:title:néolithique précéramique a",
+    "fr:title:néolithique précéramique b",
+    "fr:title:débuts de l'agriculture au proche-orient",
+    "fr:title:débuts de l'agriculture en nouvelle-guinée",
+    "fr:title:néolithique pastoral",
+    "fr:title:néolithique en égypte",
+    "fr:title:débuts de l'agriculture en amérique",
+    "fr:title:art néolithique",
+    "fr:title:cultures fondatrices du néolithique",
+    "fr:title:europe néolithique",
+    "fr:title:impact environnemental de l'irrigation",
+    "fr:title:organisation des nations unies pour l’alimentation et l’agriculture",
+    "fr:title:institut national de recherche en sciences et technologies pour l'environnement et l'agriculture",
+    "fr:title:tracteur routier",
+    "fr:title:tracteur d'artillerie",
+    "fr:title:tracteur-érecteur-lanceur",
+    "fr:title:rayon tracteur"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tractors_in_Potato_Field.jpg",
+    "title": "Tractors_in_Potato_Field.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Tractors_in_Potato_Field.jpg",
+    "title": "Tractors_in_Potato_Field.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-la-medicina",
+   "name": "La medicina",
+   "book_title": "La medicina",
+   "book_subtitle": "Ciencias y espacio : Medicina, Hipócrates, Vacuna, …",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "introduction": "La medicina ha hecho retroceder el dolor y la muerte. Estas son sus grandes victorias y sus pioneros.",
+   "conclusion": "Desengaño\n\nLlegó ya el curso de la vida mía\npor tempestuoso mar, en frágil barca,\nal común puerto, en el que se da parca\ncuenta de toda acción, injusta o pía.\n\n¡Cuánto ello la amorosa fantasía\nque del arte hizo su ídolo y monarca!\nQue en cuanto alumbra el sol y el mar abarca\nes todo error cuanto el mortal ansía.\n\nDevaneos de amor, triunfos del arte,\n¿qué sois, hoy que a dos muertos me avecino?\nUna es segura, la otra me amenaza.\n\nNo habrá pintar, no hay esculpir que hoy harte\nal alma vuelta a aquel amor divino\nque de la cruz al universo abraza.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Desenga%C3%B1o_%28Miguel_%C3%81ngel%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Medicina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Medicina",
+     "selected": true
+    },
+    {
+     "title": "Hipócrates",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hip%C3%B3crates",
+     "selected": true
+    },
+    {
+     "title": "Vacuna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vacuna",
+     "selected": true
+    },
+    {
+     "title": "Antibiótico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Antibi%C3%B3tico",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Anestesia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anestesia",
+     "selected": true
+    },
+    {
+     "title": "Cirugía",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cirug%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Penicilina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Penicilina",
+     "selected": true
+    }
+   ],
+   "chapters": [],
+   "article_order": [
+    "es:title:medicina",
+    "es:title:hipócrates",
+    "es:title:vacuna",
+    "es:title:antibiótico",
+    "es:title:louis pasteur",
+    "es:title:anestesia",
+    "es:title:cirugía",
+    "es:title:penicilina"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:P%C3%A9diatre.jpg",
+    "title": "Pédiatre.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:P%C3%A9diatre.jpg",
+    "title": "Pédiatre.jpg"
+   }
+  }
+ ]
+}
