@@ -1,0 +1,452 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-aviacion-y-literatura",
+   "name": "Aviación y literatura",
+   "book_title": "Aviación y literatura",
+   "book_subtitle": "De Saint-Exupéry a los relatos de los pilotos",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Hubo escritores que tomaron los mandos y pilotos que tomaron la pluma. De los vuelos nocturnos de Saint-Exupéry a las grandes travesías, el cielo contado por quienes lo soñaron o lo cruzaron.",
+   "introduction": "Cómo se han elegido los artículos de este libro\n\nEste libro sigue el encuentro entre el avión y la escritura. La lista se ha preparado artículo por artículo en torno a ese tema, y no mediante una recogida automática de enlaces: cada página trata de un escritor que voló, de un aviador que lo contó, de una obra o de una hazaña que alimentó esos relatos.\n\nSeis capítulos ordenan la lectura. El primero está dedicado a Antoine de Saint-Exupéry y sus libros. El segundo presenta la Aeropostal, sus hombres y sus aviones, escenario de varias de esas obras. Vienen después escritores que volaron o escribieron sobre el vuelo, y luego pilotos de guerra, algunos de los cuales publicaron sus recuerdos. El quinto capítulo reúne las grandes travesías, varias de ellas españolas o sudamericanas, y el último vuelve al mito de Ícaro y a la historia del vuelo.\n\nQué contiene cada artículo\n\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\n\nLa primera página muestra a Saint-Exupéry y la última un avión Latécoère 28. La conclusión es el poema «El aviador», del libro «Rojeces de Marte», tomado de Wikisource y fechado en 1913: admira la audacia del piloto y le recuerda que su espíritu sigue en tierra.\n\nLímites que conviene conocer\n\nLa selección no está completa: faltan muchos autores y relatos de vuelo, a veces por falta de artículo. Las páginas no se han releído enteras. Wikipedia la escriben voluntarios: compruebe en las referencias la información que le importe.\n\nAdaptar este libro\n\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "El aviador\n\nInventaste una máquina ligera\nimitando del pájaro las alas;\ncon tu capricho sólo por frontera,\npor el espacio a tu placer resbalas.\nAdmiro tu industriosa diligencia,\ntu audacia y tu desprecio de la muerte.\nTodo lo vence al cabo la paciencia\ny el curso cambia de la misma suerte.\n\nMinúsculo sin duda el universo\naparece a tus ojos cuando subes.\nEres del metafísico el reverso,\n\ncuyo pensar por los espacios rueda:\ntu cuerpo se remonta hasta las nubes,\npero en tierra tu espíritu se queda.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Rojeces_de_Marte/El_aviador",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Antoine de Saint-Exupéry",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Correo del Sur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Correo_del_Sur",
+     "selected": true
+    },
+    {
+     "title": "Vuelo nocturno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vuelo_nocturno",
+     "selected": true
+    },
+    {
+     "title": "Tierra de hombres (libro)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tierra_de_hombres_%28libro%29",
+     "selected": true
+    },
+    {
+     "title": "Piloto de guerra (libro)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Piloto_de_guerra_%28libro%29",
+     "selected": true
+    },
+    {
+     "title": "El principito",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/El_principito",
+     "selected": true
+    },
+    {
+     "title": "Consuelo de Saint-Exupéry",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Consuelo_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Compagnie Générale Aéropostale",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Compagnie_G%C3%A9n%C3%A9rale_A%C3%A9ropostale",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Georges Latécoère",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pierre-Georges_Lat%C3%A9co%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Jean Mermoz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jean_Mermoz",
+     "selected": true
+    },
+    {
+     "title": "Henri Guillaumet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Henri_Guillaumet",
+     "selected": true
+    },
+    {
+     "title": "Latécoère 25",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_25",
+     "selected": true
+    },
+    {
+     "title": "Joseph Kessel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Joseph_Kessel",
+     "selected": true
+    },
+    {
+     "title": "Romain Gary",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Romain_Gary",
+     "selected": true
+    },
+    {
+     "title": "Roald Dahl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roald_Dahl",
+     "selected": true
+    },
+    {
+     "title": "Volando solo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Volando_solo",
+     "selected": true
+    },
+    {
+     "title": "Richard Bach",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Richard_Bach",
+     "selected": true
+    },
+    {
+     "title": "Juan Salvador Gaviota",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juan_Salvador_Gaviota",
+     "selected": true
+    },
+    {
+     "title": "William Faulkner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/William_Faulkner",
+     "selected": true
+    },
+    {
+     "title": "Gabriele D'Annunzio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gabriele_D%27Annunzio",
+     "selected": true
+    },
+    {
+     "title": "Ignacio Hidalgo de Cisneros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ignacio_Hidalgo_de_Cisneros",
+     "selected": true
+    },
+    {
+     "title": "Manfred von Richthofen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manfred_von_Richthofen",
+     "selected": true
+    },
+    {
+     "title": "Pierre Clostermann",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pierre_Clostermann",
+     "selected": true
+    },
+    {
+     "title": "Joaquín García-Morato",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Joaqu%C3%ADn_Garc%C3%ADa-Morato",
+     "selected": true
+    },
+    {
+     "title": "Georges Guynemer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Georges_Guynemer",
+     "selected": true
+    },
+    {
+     "title": "Ernst Udet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ernst_Udet",
+     "selected": true
+    },
+    {
+     "title": "Plus Ultra (hidroavión)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Plus_Ultra_%28hidroavi%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Ramón Franco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Franco",
+     "selected": true
+    },
+    {
+     "title": "Jorge Chávez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jorge_Ch%C3%A1vez",
+     "selected": true
+    },
+    {
+     "title": "Alberto Santos Dumont",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alberto_Santos_Dumont",
+     "selected": true
+    },
+    {
+     "title": "Louis Blériot",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+     "selected": true
+    },
+    {
+     "title": "Charles Lindbergh",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Charles_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Spirit of St. Louis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Spirit_of_St._Louis",
+     "selected": true
+    },
+    {
+     "title": "Amelia Earhart",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Amelia_Earhart",
+     "selected": true
+    },
+    {
+     "title": "Beryl Markham",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Beryl_Markham",
+     "selected": true
+    },
+    {
+     "title": "Anne Morrow Lindbergh",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anne_Morrow_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Jesús del Gran Poder (avión)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jes%C3%BAs_del_Gran_Poder_%28avi%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Vuelo del Cuatro Vientos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vuelo_del_Cuatro_Vientos",
+     "selected": true
+    },
+    {
+     "title": "Ícaro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%8Dcaro",
+     "selected": true
+    },
+    {
+     "title": "Dédalo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/D%C3%A9dalo",
+     "selected": true
+    },
+    {
+     "title": "Leonardo da Vinci",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Leonardo_da_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Historia de la aviación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Historia_de_la_aviaci%C3%B3n",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Saint-Exupéry, piloto y escritor",
+     "level": 1,
+     "article_keys": [
+      "es:title:antoine de saint-exupéry",
+      "es:title:correo del sur",
+      "es:title:vuelo nocturno",
+      "es:title:tierra de hombres (libro)",
+      "es:title:piloto de guerra (libro)",
+      "es:title:el principito",
+      "es:title:consuelo de saint-exupéry"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La Aeropostal",
+     "level": 1,
+     "article_keys": [
+      "es:title:compagnie générale aéropostale",
+      "es:title:pierre-georges latécoère",
+      "es:title:jean mermoz",
+      "es:title:henri guillaumet",
+      "es:title:latécoère 25"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Escritores del aire",
+     "level": 1,
+     "article_keys": [
+      "es:title:joseph kessel",
+      "es:title:romain gary",
+      "es:title:roald dahl",
+      "es:title:volando solo",
+      "es:title:richard bach",
+      "es:title:juan salvador gaviota",
+      "es:title:william faulkner",
+      "es:title:gabriele d'annunzio",
+      "es:title:ignacio hidalgo de cisneros"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Combates en el cielo",
+     "level": 1,
+     "article_keys": [
+      "es:title:manfred von richthofen",
+      "es:title:pierre clostermann",
+      "es:title:joaquín garcía-morato",
+      "es:title:georges guynemer",
+      "es:title:ernst udet"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Grandes vuelos",
+     "level": 1,
+     "article_keys": [
+      "es:title:plus ultra (hidroavión)",
+      "es:title:ramón franco",
+      "es:title:jorge chávez",
+      "es:title:alberto santos dumont",
+      "es:title:louis blériot",
+      "es:title:charles lindbergh",
+      "es:title:spirit of st. louis",
+      "es:title:amelia earhart",
+      "es:title:beryl markham",
+      "es:title:anne morrow lindbergh",
+      "es:title:jesús del gran poder (avión)",
+      "es:title:vuelo del cuatro vientos"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "El sueño de volar",
+     "level": 1,
+     "article_keys": [
+      "es:title:ícaro",
+      "es:title:dédalo",
+      "es:title:leonardo da vinci",
+      "es:title:historia de la aviación"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:antoine de saint-exupéry",
+    "es:title:correo del sur",
+    "es:title:vuelo nocturno",
+    "es:title:tierra de hombres (libro)",
+    "es:title:piloto de guerra (libro)",
+    "es:title:el principito",
+    "es:title:consuelo de saint-exupéry",
+    "es:title:compagnie générale aéropostale",
+    "es:title:pierre-georges latécoère",
+    "es:title:jean mermoz",
+    "es:title:henri guillaumet",
+    "es:title:latécoère 25",
+    "es:title:joseph kessel",
+    "es:title:romain gary",
+    "es:title:roald dahl",
+    "es:title:volando solo",
+    "es:title:richard bach",
+    "es:title:juan salvador gaviota",
+    "es:title:william faulkner",
+    "es:title:gabriele d'annunzio",
+    "es:title:ignacio hidalgo de cisneros",
+    "es:title:manfred von richthofen",
+    "es:title:pierre clostermann",
+    "es:title:joaquín garcía-morato",
+    "es:title:georges guynemer",
+    "es:title:ernst udet",
+    "es:title:plus ultra (hidroavión)",
+    "es:title:ramón franco",
+    "es:title:jorge chávez",
+    "es:title:alberto santos dumont",
+    "es:title:louis blériot",
+    "es:title:charles lindbergh",
+    "es:title:spirit of st. louis",
+    "es:title:amelia earhart",
+    "es:title:beryl markham",
+    "es:title:anne morrow lindbergh",
+    "es:title:jesús del gran poder (avión)",
+    "es:title:vuelo del cuatro vientos",
+    "es:title:ícaro",
+    "es:title:dédalo",
+    "es:title:leonardo da vinci",
+    "es:title:historia de la aviación"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Antoine_de_Saint-Euxpery_(1920).jpg",
+    "title": "Antoine_de_Saint-Euxpery_(1920).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:1Fi1056_-_Lat%C3%A9co%C3%A8re_28_%C3%A0_Montaudran.jpg",
+    "title": "1Fi1056_-_Latécoère_28_à_Montaudran.jpg"
+   }
+  }
+ ]
+}
