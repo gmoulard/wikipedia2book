@@ -155,7 +155,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-09:54-994](item/TODO-30dec26-09h54-994.md)**: Bibliothèque en portugais : les livres existants des contributeurs (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-230](item/TODO-30dec26-09h54-230.md)**: Bibliothèque en néerlandais : les livres existants des contributeurs (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-38](item/TODO-30dec26-09h54-38.md)**: Bibliothèque en turc : les livres existants des contributeurs (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
-- [~] **[TODO-30dec26-09:54-494](item/TODO-30dec26-09h54-494.md)**: Bibliothèque en chinois : les livres existants des contributeurs (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-417](item/TODO-30dec26-09h54-417.md)**: Bibliothèque en japonais : les livres existants des contributeurs (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-928](item/TODO-30dec26-09h54-928.md)**: Bibliothèque en arabe : les livres existants des contributeurs (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-344](item/TODO-30dec26-09h54-344.md)**: Bibliothèque en persan : les livres existants des contributeurs (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.

@@ -5,3 +5,7 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 ## 0. Suivi et statistiques
 
 - [?] **[TODO-28dec26-07:59-757](item/TODO-28dec26-07h59-757.md)**: Statistique d'usage du serveur MCP par jour et par mois (section 1 de la spécification technique). Dépend de : aucune.
+
+## 1. Nouvelles fonctionnalités
+
+- [?] **[TODO-30dec26-09:54-494](item/TODO-30dec26-09h54-494.md)**: Bibliothèque en chinois : les livres existants des contributeurs (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
