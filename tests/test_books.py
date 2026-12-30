@@ -196,6 +196,19 @@ class ArrangeTest(unittest.TestCase):
         self.assertNotIn("alphab", complete["introduction"])
         self.assertIn(f'<p class="note count">{len(planned)} articles · 2 volumes</p>', (self.pages / "sea.fr.md").read_text(encoding="utf-8"))
 
+    def test_card_count_in_the_language_of_the_page(self):
+        path = self.root / "docs" / "books" / "fleuves" / "vie.yaml"
+        path.parent.mkdir(exist_ok=True)
+        for suffix in (".yaml", ".json"):
+            shutil.copy(ROOT / "docs" / "books" / "fleuves" / f"vie{suffix}", path.with_suffix(suffix))
+        for page in ("sea.md", "sea.de.md", "sea.es.md"):
+            shutil.copy(ROOT / "docs" / "books" / page, self.pages / page)
+        before = {page: (self.pages / page).read_text(encoding="utf-8") for page in ("sea.md", "sea.de.md", "sea.es.md")}
+        book = arrange.ExistingBook(path)
+        self.plan.write_text("# La Vie\n" + "\n".join(book.titles()) + "\n", encoding="utf-8")
+        self.run_quietly(arrange.arrange, book, FakeWiki(), self.plan)
+        self.assertEqual({page: (self.pages / page).read_text(encoding="utf-8") for page in before}, before)
+
     def test_numbers_and_translation(self):
         titles = self.book.titles()
         self.plan.write_text(f"# Fin\n@ {len(titles) - 1}-{len(titles)} 1\n# Reste\n@ 2-{len(titles) - 2}\n", encoding="utf-8")
@@ -224,7 +237,18 @@ class ArrangeTest(unittest.TestCase):
         chapters = [(name, ["x"] * size) for name, size in (("a", 200), ("b", 90), ("c", 150), ("d", 140))]
         self.assertEqual([[name for name, _ in part] for part in arrange.share(chapters, 2)], [["a", "b"], ["c", "d"]])
         with self.assertRaises(SystemExit):
-            arrange.share([("a", ["x"] * 301), ("b", ["x"])], 2)
+            arrange.share([("a", ["x"] * 601)], 2)
+
+    def test_chapter_cut_between_volumes_when_whole_chapters_do_not_fit(self):
+        def sizes(parts):
+            return [[(name, len(titles)) for name, titles in part] for part in parts]
+
+        chapters = [(name, [f"{name}{number}" for number in range(size)]) for name, size in (("a", 103), ("b", 199), ("c", 250))]
+        parts = arrange.share(chapters, 2)
+        self.assertEqual(sizes(parts), [[("a", 103), ("b", 173)], [("b", 26), ("c", 250)]])
+        self.assertEqual([title for part in parts for _, titles in part for title in titles], [title for _, titles in chapters for title in titles])
+        self.assertEqual(sizes(arrange.share([("a", ["x"] * 301), ("b", ["x"])], 2)), [[("a", 151)], [("a", 150), ("b", 1)]])
+        self.assertEqual(sizes(arrange.share([("a", ["x"] * 295), ("b", ["x"] * 305)], 2)), [[("a", 295), ("b", 5)], [("b", 300)]])
 
     def test_files_are_rewritten_identically(self):
         for name in ("les-oceans", "le-kayak", "la-corse"):

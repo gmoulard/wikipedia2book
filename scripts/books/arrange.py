@@ -165,8 +165,9 @@ def translate(book, wiki, plan, model, model_plan):
 
 def share(chapters, count):
     sizes = [len(titles) for _, titles in chapters]
-    if len(chapters) < count:
-        raise SystemExit(f"{len(chapters)} chapitres pour {count} volumes : il en faut au moins autant")
+    total = sum(sizes)
+    if not count <= total <= count * VOLUME_LIMIT:
+        raise SystemExit(f"{total} articles ne tiennent pas dans {count} volume(s) de {VOLUME_LIMIT} articles")
 
     def cut(limit):
         parts, size = [[]], 0
@@ -183,7 +184,26 @@ def share(chapters, count):
         parts = cut(limit)
         if parts:
             return parts
-    raise SystemExit(f"chapitres trop gros pour {count} volume(s) de {VOLUME_LIMIT} articles : les découper")
+    return share_articles(chapters, count, total)
+
+
+def share_articles(chapters, count, total):
+    parts, waiting = [], list(chapters)
+    for volumes in range(count, 0, -1):
+        wanted, least = round(total / volumes), total - VOLUME_LIMIT * (volumes - 1)
+        ends = [sum(len(titles) for _, titles in waiting[:number]) for number in range(1, len(waiting) + 1)]
+        ends = [end for end in ends if max(least, volumes == 1 and total) <= end <= min(VOLUME_LIMIT, total - volumes + 1)]
+        size = min(ends, key=lambda end: abs(end - wanted), default=wanted)
+        total -= size
+        part = []
+        while size:
+            name, titles = waiting.pop(0)
+            part.append((name, titles[:size]))
+            if titles[size:]:
+                waiting.insert(0, (name, titles[size:]))
+            size -= len(part[-1][1])
+        parts.append(part)
+    return parts
 
 
 def introduction(book, text, old, new):
@@ -234,8 +254,8 @@ def arrange(book, wiki, plan, text=None):
     files[book.path] = books.summary_text(book.summary)
     folder = books.ROOT / "docs" / "books"
     link = f'href="{book.path.relative_to(folder).as_posix()}"' if book.path.is_relative_to(folder) else None
-    count = books.count_line(language, new, len(parts))
     for page in sorted(folder.glob("*.md")) if link else []:
+        count = books.count_line(page.name.split(".")[1] if page.name.count(".") > 1 else "en", new, len(parts))
         rows = page.read_text(encoding="utf-8").splitlines(keepends=True)
         changed = [re.sub(r'<p class="note count">.*?</p>', count, row) if link in row else row for row in rows]
         if changed != rows:
