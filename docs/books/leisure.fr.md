@@ -15,7 +15,7 @@ nav_exclude: true
 ## Les livres des contributeurs
 
 <div class="grid contrib">
-<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FThe_Legend_of_Zelda"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/ChessSet.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>The Legend of Zelda</h4><p class="note count">22 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/The_Legend_of_Zelda">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FThe_Legend_of_Zelda">Ouvrir</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FThe_Legend_of_Zelda"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/ChessSet.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>The Legend of Zelda</h4><p class="sub">Loisirs : Hyrule, Triforce, Link, …</p><p class="note">La série The Legend of Zelda : univers, jeux, personnages, lieux, objets et personnalités.</p><p class="note count">22 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/The_Legend_of_Zelda">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FThe_Legend_of_Zelda">Ouvrir</a></p></div>
 </div>
 
 ## Livres générés
