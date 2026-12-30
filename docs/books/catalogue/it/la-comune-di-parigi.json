@@ -1,0 +1,1512 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-la-comune-di-parigi",
+   "name": "La Comune di Parigi",
+   "book_title": "La Comune di Parigi",
+   "book_subtitle": "Settantadue giorni di insurrezione",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Dal 18 marzo al 28 maggio 1871 Parigi si governa da sola. L'assedio, Louise Michel, Varlin, Courbet, la Settimana di sangue, la Nuova Caledonia e la memoria.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro racconta la Comune di Parigi, l'insurrezione che dura settantadue giorni, dal 18 marzo al 28 maggio 1871. Le voci sono state scelte una per una intorno a questo tema, e non con una raccolta automatica di collegamenti: ognuna riguarda una causa, un'istituzione, un'idea, una persona, uno scontro, un luogo, un libro, una canzone o un'opera legati all'avvenimento.\n\nI capitoli sono sette. Il primo va dal Secondo Impero all'assedio di Parigi. Il secondo descrive i luoghi e le idee della Comune. Il terzo presenta i protagonisti, da Louise Michel a Eugène Varlin. Il quarto segue l'esercito di Versailles fino alla Settimana di sangue. Il quinto riunisce le province, la Nuova Caledonia e la vita politica successiva. Gli ultimi due sono dedicati ai pensatori e agli scrittori, poi alle canzoni, alle immagini e alla memoria.\n\nChe cosa contiene ogni voce\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è il giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\nLa copertina mostra una barricata fotografata il 18 marzo 1871, e l'ultima pagina il muro dei Federati, nel cimitero del Père-Lachaise. La conclusione è «Il canto dei lavoratori» di Filippo Turati, preso da Wikisource: scritto nel 1886, è uno dei primi inni del movimento operaio italiano, che celebrava la Comune.\n\nLimiti da conoscere\nLa selezione non è completa e le voci non sono state lette per intero. Wikipedia è scritta da volontari: verifica nelle fonti citate le informazioni che ti interessano. Il numero dei morti è ancora discusso.\n\nAdattare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare le voci, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi sono distribuiti con licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del file.",
+   "conclusion": "Il canto dei lavoratori — Turati\n\nSu fratelli, su compagne,\nsu, venite in fitta schiera:\nsulla libera bandiera\nsplende il sol dell'avvenir.\n\nNelle pene e nell'insulto\nci stringemmo in mutuo patto,\nla gran causa del riscatto\nniun di noi vorrà tradir.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nLa risaia e la miniera\nci han fiaccati ad ogni stento\ncome i bruti d'un armento\nsiam sfruttati dai signor.\n\nI signor per cui pugnammo\nci han rubato il nostro pane,\nci han promessa una dimane:\nla diman si aspetta ancor.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nL'esecrato capitale\nnelle macchine ci schiaccia,\nl'altrui solco queste braccia\nson dannate a fecondar.\n\nLo strumento del lavoro\nnelle mani dei redenti\nspenga gli odii e fra le genti\nchiami il dritto a trionfar.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nSe divisi siam canaglia,\nstretti in fascio siam potenti;\nsono il nerbo delle genti\nquei che han braccio e che han cor.\n\nOgni cosa è sudor nostro,\nnoi disfar, rifar possiamo;\nla consegna sia: sorgiamo\ntroppo lungo fu il dolor.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nMaledetto chi gavazza\nnell'ebbrezza e nei festini,\nfin che i giorni un uom trascini\nsenza pane e senza amor.\n\nMaledetto chi non geme\ndello scempio dei fratelli,\nchi di pace ne favelli\nsotto il pie dell'oppressor.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nI confini scellerati\ncancelliam dagli emisferi;\ni nemici, gli stranieri\nnon son lungi ma son qui.\n\nGuerra al regno della Guerra,\nmorte al regno della morte;\ncontro il dritto del più forte,\nforza amici, è giunto il dì.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nO sorelle di fatica\no consorti negli affanni\nche ai negrieri, che ai tiranni\ndeste il sangue e la beltà.\n\nAgli imbelli, ai proni al giogo\nmai non splenda il vostro riso:\nun esercito diviso\nla vittoria non corrà.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nSe eguaglianza non è frode,\nfratellanza un'ironia,\nse pugnar non fu follia\nper la santa libertà;\n\nSu fratelli, su compagne,\ntutti i poveri son servi:\ncogli ignavi e coi protervi\nil transigere è viltà.\n\nIl riscatto del lavoro\ndei suoi figli opra sarà:\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\no vivremo del lavoro\no pugnando si morrà.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Il_canto_dei_lavoratori",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Comune di Parigi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Comune_di_Parigi",
+     "selected": true
+    },
+    {
+     "title": "Secondo Impero francese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Secondo_Impero_francese",
+     "selected": true
+    },
+    {
+     "title": "Napoleone III di Francia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Napoleone_III_di_Francia",
+     "selected": true
+    },
+    {
+     "title": "Trasformazione di Parigi sotto il Secondo Impero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trasformazione_di_Parigi_sotto_il_Secondo_Impero",
+     "selected": true
+    },
+    {
+     "title": "Barone Haussmann",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barone_Haussmann",
+     "selected": true
+    },
+    {
+     "title": "Associazione Internazionale dei Lavoratori",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Associazione_Internazionale_dei_Lavoratori",
+     "selected": true
+    },
+    {
+     "title": "Guerra franco-prussiana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_franco-prussiana",
+     "selected": true
+    },
+    {
+     "title": "Dispaccio di Ems",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dispaccio_di_Ems",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Sedan",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Sedan",
+     "selected": true
+    },
+    {
+     "title": "Louis-Jules Trochu",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louis-Jules_Trochu",
+     "selected": true
+    },
+    {
+     "title": "Jules Favre",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jules_Favre",
+     "selected": true
+    },
+    {
+     "title": "Léon Gambetta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/L%C3%A9on_Gambetta",
+     "selected": true
+    },
+    {
+     "title": "Jules Ferry",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jules_Ferry",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Parigi (1870)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Parigi_%281870%29",
+     "selected": true
+    },
+    {
+     "title": "Ballon monté",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ballon_mont%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Guardia nazionale francese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guardia_nazionale_francese",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Buzenval",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Buzenval",
+     "selected": true
+    },
+    {
+     "title": "Elezioni legislative in Francia del 1871",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elezioni_legislative_in_Francia_del_1871",
+     "selected": true
+    },
+    {
+     "title": "Adolphe Thiers",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Adolphe_Thiers",
+     "selected": true
+    },
+    {
+     "title": "Trattato di Francoforte",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trattato_di_Francoforte",
+     "selected": true
+    },
+    {
+     "title": "Proclamazione dell'Impero tedesco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Proclamazione_dell%27Impero_tedesco",
+     "selected": true
+    },
+    {
+     "title": "Otto von Bismarck",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Otto_von_Bismarck",
+     "selected": true
+    },
+    {
+     "title": "Terza Repubblica francese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Terza_Repubblica_francese",
+     "selected": true
+    },
+    {
+     "title": "Victor Noir",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Victor_Noir",
+     "selected": true
+    },
+    {
+     "title": "Giuseppe Garibaldi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giuseppe_Garibaldi",
+     "selected": true
+    },
+    {
+     "title": "Ricciotti Garibaldi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ricciotti_Garibaldi",
+     "selected": true
+    },
+    {
+     "title": "Menotti Garibaldi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Menotti_Garibaldi",
+     "selected": true
+    },
+    {
+     "title": "Montmartre",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Montmartre",
+     "selected": true
+    },
+    {
+     "title": "Claude Lecomte",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Claude_Lecomte",
+     "selected": true
+    },
+    {
+     "title": "Clément Thomas",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cl%C3%A9ment_Thomas",
+     "selected": true
+    },
+    {
+     "title": "Belleville (Parigi)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Belleville_%28Parigi%29",
+     "selected": true
+    },
+    {
+     "title": "Hôtel de Ville (Parigi)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/H%C3%B4tel_de_Ville_%28Parigi%29",
+     "selected": true
+    },
+    {
+     "title": "Bandiera rossa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bandiera_rossa",
+     "selected": true
+    },
+    {
+     "title": "Calendario rivoluzionario francese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Calendario_rivoluzionario_francese",
+     "selected": true
+    },
+    {
+     "title": "Suffragio universale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Suffragio_universale",
+     "selected": true
+    },
+    {
+     "title": "Separazione tra Stato e Chiesa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Separazione_tra_Stato_e_Chiesa",
+     "selected": true
+    },
+    {
+     "title": "Place Vendôme",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Place_Vend%C3%B4me",
+     "selected": true
+    },
+    {
+     "title": "Banca di Francia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Banca_di_Francia",
+     "selected": true
+    },
+    {
+     "title": "Autogestione dei lavoratori",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Autogestione_dei_lavoratori",
+     "selected": true
+    },
+    {
+     "title": "Giacobinismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giacobinismo",
+     "selected": true
+    },
+    {
+     "title": "Blanquismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Blanquismo",
+     "selected": true
+    },
+    {
+     "title": "Socialismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Socialismo",
+     "selected": true
+    },
+    {
+     "title": "Anarchismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anarchismo",
+     "selected": true
+    },
+    {
+     "title": "Mutualismo (economia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mutualismo_%28economia%29",
+     "selected": true
+    },
+    {
+     "title": "Comitato di salute pubblica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Comitato_di_salute_pubblica",
+     "selected": true
+    },
+    {
+     "title": "Louise Michel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louise_Michel",
+     "selected": true
+    },
+    {
+     "title": "Eugène Varlin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eug%C3%A8ne_Varlin",
+     "selected": true
+    },
+    {
+     "title": "Louis Charles Delescluze",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louis_Charles_Delescluze",
+     "selected": true
+    },
+    {
+     "title": "Jaroslaw Dombrowski",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jaroslaw_Dombrowski",
+     "selected": true
+    },
+    {
+     "title": "Walery Wroblewski",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Walery_Wroblewski",
+     "selected": true
+    },
+    {
+     "title": "Leó Frankel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Le%C3%B3_Frankel",
+     "selected": true
+    },
+    {
+     "title": "Élisabeth Dmitrieff",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89lisabeth_Dmitrieff",
+     "selected": true
+    },
+    {
+     "title": "Nathalie Lemel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nathalie_Lemel",
+     "selected": true
+    },
+    {
+     "title": "Paule Mink",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paule_Mink",
+     "selected": true
+    },
+    {
+     "title": "André Léo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andr%C3%A9_L%C3%A9o",
+     "selected": true
+    },
+    {
+     "title": "Anna Jaclard",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anna_Jaclard",
+     "selected": true
+    },
+    {
+     "title": "Gustave Courbet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gustave_Courbet",
+     "selected": true
+    },
+    {
+     "title": "Jules Vallès",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jules_Vall%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Raoul Rigault",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Raoul_Rigault",
+     "selected": true
+    },
+    {
+     "title": "Théophile Ferré",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Th%C3%A9ophile_Ferr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gustave Flourens",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gustave_Flourens",
+     "selected": true
+    },
+    {
+     "title": "Édouard Vaillant",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89douard_Vaillant",
+     "selected": true
+    },
+    {
+     "title": "Benoît Malon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Beno%C3%AEt_Malon",
+     "selected": true
+    },
+    {
+     "title": "Louis Rossel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louis_Rossel",
+     "selected": true
+    },
+    {
+     "title": "Gustave Cluseret",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gustave_Cluseret",
+     "selected": true
+    },
+    {
+     "title": "Napoléon La Cécilia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Napol%C3%A9on_La_C%C3%A9cilia",
+     "selected": true
+    },
+    {
+     "title": "Émile Eudes",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89mile_Eudes",
+     "selected": true
+    },
+    {
+     "title": "Félix Pyat",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/F%C3%A9lix_Pyat",
+     "selected": true
+    },
+    {
+     "title": "Auguste Blanqui",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Auguste_Blanqui",
+     "selected": true
+    },
+    {
+     "title": "Eugène Pottier",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eug%C3%A8ne_Pottier",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Clément",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean-Baptiste_Cl%C3%A9ment",
+     "selected": true
+    },
+    {
+     "title": "Élisée Reclus",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89lis%C3%A9e_Reclus",
+     "selected": true
+    },
+    {
+     "title": "Henri Rochefort",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Henri_Rochefort",
+     "selected": true
+    },
+    {
+     "title": "Paschal Grousset",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paschal_Grousset",
+     "selected": true
+    },
+    {
+     "title": "Zéphirin Camélinat",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Z%C3%A9phirin_Cam%C3%A9linat",
+     "selected": true
+    },
+    {
+     "title": "Gustave Lefrançais",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gustave_Lefran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Arthur Arnould",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arthur_Arnould",
+     "selected": true
+    },
+    {
+     "title": "Charles Longuet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Longuet",
+     "selected": true
+    },
+    {
+     "title": "Paul Lafargue",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paul_Lafargue",
+     "selected": true
+    },
+    {
+     "title": "Prosper-Olivier Lissagaray",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Prosper-Olivier_Lissagaray",
+     "selected": true
+    },
+    {
+     "title": "Maxime Vuillaume",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maxime_Vuillaume",
+     "selected": true
+    },
+    {
+     "title": "Jean Allemane",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean_Allemane",
+     "selected": true
+    },
+    {
+     "title": "Georges Clemenceau",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Georges_Clemenceau",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Joseph Proudhon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pierre-Joseph_Proudhon",
+     "selected": true
+    },
+    {
+     "title": "Michail Bakunin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Michail_Bakunin",
+     "selected": true
+    },
+    {
+     "title": "Amilcare Cipriani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Amilcare_Cipriani",
+     "selected": true
+    },
+    {
+     "title": "Versailles (comune francese)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Versailles_%28comune_francese%29",
+     "selected": true
+    },
+    {
+     "title": "Patrice de Mac-Mahon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Patrice_de_Mac-Mahon",
+     "selected": true
+    },
+    {
+     "title": "Ernest Courtot de Cissey",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ernest_Courtot_de_Cissey",
+     "selected": true
+    },
+    {
+     "title": "Joseph Vinoy",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Joseph_Vinoy",
+     "selected": true
+    },
+    {
+     "title": "Gaston de Galliffet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gaston_de_Galliffet",
+     "selected": true
+    },
+    {
+     "title": "Semaine sanglante",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Semaine_sanglante",
+     "selected": true
+    },
+    {
+     "title": "Barricata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barricata",
+     "selected": true
+    },
+    {
+     "title": "Forte d'Issy",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Forte_d%27Issy",
+     "selected": true
+    },
+    {
+     "title": "Fortezza di Mont-Valérien",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fortezza_di_Mont-Val%C3%A9rien",
+     "selected": true
+    },
+    {
+     "title": "Pétroleuse",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/P%C3%A9troleuse",
+     "selected": true
+    },
+    {
+     "title": "Palazzo delle Tuileries",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_delle_Tuileries",
+     "selected": true
+    },
+    {
+     "title": "Parc des Buttes-Chaumont",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Parc_des_Buttes-Chaumont",
+     "selected": true
+    },
+    {
+     "title": "Georges Darboy",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Georges_Darboy",
+     "selected": true
+    },
+    {
+     "title": "Cimitero di Père-Lachaise",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cimitero_di_P%C3%A8re-Lachaise",
+     "selected": true
+    },
+    {
+     "title": "Palazzo del Lussemburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_del_Lussemburgo",
+     "selected": true
+    },
+    {
+     "title": "Butte-aux-Cailles",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Butte-aux-Cailles",
+     "selected": true
+    },
+    {
+     "title": "Corte dei conti (Francia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corte_dei_conti_%28Francia%29",
+     "selected": true
+    },
+    {
+     "title": "Palazzo di Giustizia (Parigi)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_di_Giustizia_%28Parigi%29",
+     "selected": true
+    },
+    {
+     "title": "Comune di Besançon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Comune_di_Besan%C3%A7on",
+     "selected": true
+    },
+    {
+     "title": "Gaston Crémieux",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gaston_Cr%C3%A9mieux",
+     "selected": true
+    },
+    {
+     "title": "Nuova Caledonia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nuova_Caledonia",
+     "selected": true
+    },
+    {
+     "title": "Deportazione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Deportazione",
+     "selected": true
+    },
+    {
+     "title": "Numea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Numea",
+     "selected": true
+    },
+    {
+     "title": "Isola dei Pini",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Isola_dei_Pini",
+     "selected": true
+    },
+    {
+     "title": "Canachi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Canachi",
+     "selected": true
+    },
+    {
+     "title": "Amnistia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Amnistia",
+     "selected": true
+    },
+    {
+     "title": "Fort Boyard",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fort_Boyard",
+     "selected": true
+    },
+    {
+     "title": "Federazione del Giura",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Federazione_del_Giura",
+     "selected": true
+    },
+    {
+     "title": "Congresso dell'Aia (1872)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Congresso_dell%27Aia_%281872%29",
+     "selected": true
+    },
+    {
+     "title": "Jules Guesde",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jules_Guesde",
+     "selected": true
+    },
+    {
+     "title": "Partito Operaio Francese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Partito_Operaio_Francese",
+     "selected": true
+    },
+    {
+     "title": "Jules Grévy",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jules_Gr%C3%A9vy",
+     "selected": true
+    },
+    {
+     "title": "Georges Boulanger",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Georges_Boulanger",
+     "selected": true
+    },
+    {
+     "title": "Anarco-sindacalismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anarco-sindacalismo",
+     "selected": true
+    },
+    {
+     "title": "Andrea Costa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andrea_Costa",
+     "selected": true
+    },
+    {
+     "title": "Osvaldo Gnocchi Viani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Osvaldo_Gnocchi_Viani",
+     "selected": true
+    },
+    {
+     "title": "La Plebe",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_Plebe",
+     "selected": true
+    },
+    {
+     "title": "Karl Marx",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Karl_Marx",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Engels",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Friedrich_Engels",
+     "selected": true
+    },
+    {
+     "title": "La guerra civile in Francia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_guerra_civile_in_Francia",
+     "selected": true
+    },
+    {
+     "title": "Lenin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lenin",
+     "selected": true
+    },
+    {
+     "title": "Stato e rivoluzione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Stato_e_rivoluzione",
+     "selected": true
+    },
+    {
+     "title": "Dittatura del proletariato",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dittatura_del_proletariato",
+     "selected": true
+    },
+    {
+     "title": "Pëtr Alekseevič Kropotkin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/P%C3%ABtr_Alekseevi%C4%8D_Kropotkin",
+     "selected": true
+    },
+    {
+     "title": "Rivoluzione russa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rivoluzione_russa",
+     "selected": true
+    },
+    {
+     "title": "Émile Zola",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89mile_Zola",
+     "selected": true
+    },
+    {
+     "title": "La disfatta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_disfatta",
+     "selected": true
+    },
+    {
+     "title": "Victor Hugo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Victor_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Arthur Rimbaud",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arthur_Rimbaud",
+     "selected": true
+    },
+    {
+     "title": "Paul Verlaine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paul_Verlaine",
+     "selected": true
+    },
+    {
+     "title": "Gustave Flaubert",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gustave_Flaubert",
+     "selected": true
+    },
+    {
+     "title": "Edmond de Goncourt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Edmond_de_Goncourt",
+     "selected": true
+    },
+    {
+     "title": "George Sand",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/George_Sand",
+     "selected": true
+    },
+    {
+     "title": "Alphonse Daudet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alphonse_Daudet",
+     "selected": true
+    },
+    {
+     "title": "Maxime Du Camp",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maxime_Du_Camp",
+     "selected": true
+    },
+    {
+     "title": "Manifesto del Partito Comunista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Manifesto_del_Partito_Comunista",
+     "selected": true
+    },
+    {
+     "title": "L'Internazionale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/L%27Internazionale",
+     "selected": true
+    },
+    {
+     "title": "Basilica del Sacro Cuore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilica_del_Sacro_Cuore",
+     "selected": true
+    },
+    {
+     "title": "Édouard Manet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89douard_Manet",
+     "selected": true
+    },
+    {
+     "title": "Honoré Daumier",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Honor%C3%A9_Daumier",
+     "selected": true
+    },
+    {
+     "title": "André Gill",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andr%C3%A9_Gill",
+     "selected": true
+    },
+    {
+     "title": "Maximilien Luce",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maximilien_Luce",
+     "selected": true
+    },
+    {
+     "title": "Théophile Alexandre Steinlen",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Th%C3%A9ophile_Alexandre_Steinlen",
+     "selected": true
+    },
+    {
+     "title": "Ernest Meissonier",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ernest_Meissonier",
+     "selected": true
+    },
+    {
+     "title": "André-Adolphe-Eugène Disdéri",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andr%C3%A9-Adolphe-Eug%C3%A8ne_Disd%C3%A9ri",
+     "selected": true
+    },
+    {
+     "title": "La nuova Babilonia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_nuova_Babilonia",
+     "selected": true
+    },
+    {
+     "title": "La Commune (Paris, 1871)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_Commune_%28Paris%2C_1871%29",
+     "selected": true
+    },
+    {
+     "title": "Peter Watkins",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Peter_Watkins",
+     "selected": true
+    },
+    {
+     "title": "Il pranzo di Babette (film)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Il_pranzo_di_Babette_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Jean Ferrat",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean_Ferrat",
+     "selected": true
+    },
+    {
+     "title": "Jacques Tardi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jacques_Tardi",
+     "selected": true
+    },
+    {
+     "title": "Museo Carnavalet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Museo_Carnavalet",
+     "selected": true
+    },
+    {
+     "title": "Partito Comunista Francese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Partito_Comunista_Francese",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Dall'Impero all'assedio di Parigi",
+     "level": 1,
+     "article_keys": [
+      "it:title:comune di parigi",
+      "it:title:secondo impero francese",
+      "it:title:napoleone iii di francia",
+      "it:title:trasformazione di parigi sotto il secondo impero",
+      "it:title:barone haussmann",
+      "it:title:associazione internazionale dei lavoratori",
+      "it:title:guerra franco-prussiana",
+      "it:title:dispaccio di ems",
+      "it:title:battaglia di sedan",
+      "it:title:louis-jules trochu",
+      "it:title:jules favre",
+      "it:title:léon gambetta",
+      "it:title:jules ferry",
+      "it:title:assedio di parigi (1870)",
+      "it:title:ballon monté",
+      "it:title:guardia nazionale francese",
+      "it:title:battaglia di buzenval",
+      "it:title:elezioni legislative in francia del 1871",
+      "it:title:adolphe thiers",
+      "it:title:trattato di francoforte",
+      "it:title:proclamazione dell'impero tedesco",
+      "it:title:otto von bismarck",
+      "it:title:terza repubblica francese",
+      "it:title:victor noir",
+      "it:title:giuseppe garibaldi",
+      "it:title:ricciotti garibaldi",
+      "it:title:menotti garibaldi"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Il 18 marzo e la Comune",
+     "level": 1,
+     "article_keys": [
+      "it:title:montmartre",
+      "it:title:claude lecomte",
+      "it:title:clément thomas",
+      "it:title:belleville (parigi)",
+      "it:title:hôtel de ville (parigi)",
+      "it:title:bandiera rossa",
+      "it:title:calendario rivoluzionario francese",
+      "it:title:suffragio universale",
+      "it:title:separazione tra stato e chiesa",
+      "it:title:place vendôme",
+      "it:title:banca di francia",
+      "it:title:autogestione dei lavoratori",
+      "it:title:giacobinismo",
+      "it:title:blanquismo",
+      "it:title:socialismo",
+      "it:title:anarchismo",
+      "it:title:mutualismo (economia)",
+      "it:title:comitato di salute pubblica"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Comunardi e comunarde",
+     "level": 1,
+     "article_keys": [
+      "it:title:louise michel",
+      "it:title:eugène varlin",
+      "it:title:louis charles delescluze",
+      "it:title:jaroslaw dombrowski",
+      "it:title:walery wroblewski",
+      "it:title:leó frankel",
+      "it:title:élisabeth dmitrieff",
+      "it:title:nathalie lemel",
+      "it:title:paule mink",
+      "it:title:andré léo",
+      "it:title:anna jaclard",
+      "it:title:gustave courbet",
+      "it:title:jules vallès",
+      "it:title:raoul rigault",
+      "it:title:théophile ferré",
+      "it:title:gustave flourens",
+      "it:title:édouard vaillant",
+      "it:title:benoît malon",
+      "it:title:louis rossel",
+      "it:title:gustave cluseret",
+      "it:title:napoléon la cécilia",
+      "it:title:émile eudes",
+      "it:title:félix pyat",
+      "it:title:auguste blanqui",
+      "it:title:eugène pottier",
+      "it:title:jean-baptiste clément",
+      "it:title:élisée reclus",
+      "it:title:henri rochefort",
+      "it:title:paschal grousset",
+      "it:title:zéphirin camélinat",
+      "it:title:gustave lefrançais",
+      "it:title:arthur arnould",
+      "it:title:charles longuet",
+      "it:title:paul lafargue",
+      "it:title:prosper-olivier lissagaray",
+      "it:title:maxime vuillaume",
+      "it:title:jean allemane",
+      "it:title:georges clemenceau",
+      "it:title:pierre-joseph proudhon",
+      "it:title:michail bakunin",
+      "it:title:amilcare cipriani"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Versailles e la Settimana di sangue",
+     "level": 1,
+     "article_keys": [
+      "it:title:versailles (comune francese)",
+      "it:title:patrice de mac-mahon",
+      "it:title:ernest courtot de cissey",
+      "it:title:joseph vinoy",
+      "it:title:gaston de galliffet",
+      "it:title:semaine sanglante",
+      "it:title:barricata",
+      "it:title:forte d'issy",
+      "it:title:fortezza di mont-valérien",
+      "it:title:pétroleuse",
+      "it:title:palazzo delle tuileries",
+      "it:title:parc des buttes-chaumont",
+      "it:title:georges darboy",
+      "it:title:cimitero di père-lachaise",
+      "it:title:palazzo del lussemburgo",
+      "it:title:butte-aux-cailles",
+      "it:title:corte dei conti (francia)",
+      "it:title:palazzo di giustizia (parigi)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Province, deportazione e partiti",
+     "level": 1,
+     "article_keys": [
+      "it:title:comune di besançon",
+      "it:title:gaston crémieux",
+      "it:title:nuova caledonia",
+      "it:title:deportazione",
+      "it:title:numea",
+      "it:title:isola dei pini",
+      "it:title:canachi",
+      "it:title:amnistia",
+      "it:title:fort boyard",
+      "it:title:federazione del giura",
+      "it:title:congresso dell'aia (1872)",
+      "it:title:jules guesde",
+      "it:title:partito operaio francese",
+      "it:title:jules grévy",
+      "it:title:georges boulanger",
+      "it:title:anarco-sindacalismo",
+      "it:title:andrea costa",
+      "it:title:osvaldo gnocchi viani",
+      "it:title:la plebe"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Pensare e raccontare la Comune",
+     "level": 1,
+     "article_keys": [
+      "it:title:karl marx",
+      "it:title:friedrich engels",
+      "it:title:la guerra civile in francia",
+      "it:title:lenin",
+      "it:title:stato e rivoluzione",
+      "it:title:dittatura del proletariato",
+      "it:title:pëtr alekseevič kropotkin",
+      "it:title:rivoluzione russa",
+      "it:title:émile zola",
+      "it:title:la disfatta",
+      "it:title:victor hugo",
+      "it:title:arthur rimbaud",
+      "it:title:paul verlaine",
+      "it:title:gustave flaubert",
+      "it:title:edmond de goncourt",
+      "it:title:george sand",
+      "it:title:alphonse daudet",
+      "it:title:maxime du camp",
+      "it:title:manifesto del partito comunista"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Canzoni, immagini e memoria",
+     "level": 1,
+     "article_keys": [
+      "it:title:l'internazionale",
+      "it:title:basilica del sacro cuore",
+      "it:title:édouard manet",
+      "it:title:honoré daumier",
+      "it:title:andré gill",
+      "it:title:maximilien luce",
+      "it:title:théophile alexandre steinlen",
+      "it:title:ernest meissonier",
+      "it:title:andré-adolphe-eugène disdéri",
+      "it:title:la nuova babilonia",
+      "it:title:la commune (paris, 1871)",
+      "it:title:peter watkins",
+      "it:title:il pranzo di babette (film)",
+      "it:title:jean ferrat",
+      "it:title:jacques tardi",
+      "it:title:museo carnavalet",
+      "it:title:partito comunista francese"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:comune di parigi",
+    "it:title:secondo impero francese",
+    "it:title:napoleone iii di francia",
+    "it:title:trasformazione di parigi sotto il secondo impero",
+    "it:title:barone haussmann",
+    "it:title:associazione internazionale dei lavoratori",
+    "it:title:guerra franco-prussiana",
+    "it:title:dispaccio di ems",
+    "it:title:battaglia di sedan",
+    "it:title:louis-jules trochu",
+    "it:title:jules favre",
+    "it:title:léon gambetta",
+    "it:title:jules ferry",
+    "it:title:assedio di parigi (1870)",
+    "it:title:ballon monté",
+    "it:title:guardia nazionale francese",
+    "it:title:battaglia di buzenval",
+    "it:title:elezioni legislative in francia del 1871",
+    "it:title:adolphe thiers",
+    "it:title:trattato di francoforte",
+    "it:title:proclamazione dell'impero tedesco",
+    "it:title:otto von bismarck",
+    "it:title:terza repubblica francese",
+    "it:title:victor noir",
+    "it:title:giuseppe garibaldi",
+    "it:title:ricciotti garibaldi",
+    "it:title:menotti garibaldi",
+    "it:title:montmartre",
+    "it:title:claude lecomte",
+    "it:title:clément thomas",
+    "it:title:belleville (parigi)",
+    "it:title:hôtel de ville (parigi)",
+    "it:title:bandiera rossa",
+    "it:title:calendario rivoluzionario francese",
+    "it:title:suffragio universale",
+    "it:title:separazione tra stato e chiesa",
+    "it:title:place vendôme",
+    "it:title:banca di francia",
+    "it:title:autogestione dei lavoratori",
+    "it:title:giacobinismo",
+    "it:title:blanquismo",
+    "it:title:socialismo",
+    "it:title:anarchismo",
+    "it:title:mutualismo (economia)",
+    "it:title:comitato di salute pubblica",
+    "it:title:louise michel",
+    "it:title:eugène varlin",
+    "it:title:louis charles delescluze",
+    "it:title:jaroslaw dombrowski",
+    "it:title:walery wroblewski",
+    "it:title:leó frankel",
+    "it:title:élisabeth dmitrieff",
+    "it:title:nathalie lemel",
+    "it:title:paule mink",
+    "it:title:andré léo",
+    "it:title:anna jaclard",
+    "it:title:gustave courbet",
+    "it:title:jules vallès",
+    "it:title:raoul rigault",
+    "it:title:théophile ferré",
+    "it:title:gustave flourens",
+    "it:title:édouard vaillant",
+    "it:title:benoît malon",
+    "it:title:louis rossel",
+    "it:title:gustave cluseret",
+    "it:title:napoléon la cécilia",
+    "it:title:émile eudes",
+    "it:title:félix pyat",
+    "it:title:auguste blanqui",
+    "it:title:eugène pottier",
+    "it:title:jean-baptiste clément",
+    "it:title:élisée reclus",
+    "it:title:henri rochefort",
+    "it:title:paschal grousset",
+    "it:title:zéphirin camélinat",
+    "it:title:gustave lefrançais",
+    "it:title:arthur arnould",
+    "it:title:charles longuet",
+    "it:title:paul lafargue",
+    "it:title:prosper-olivier lissagaray",
+    "it:title:maxime vuillaume",
+    "it:title:jean allemane",
+    "it:title:georges clemenceau",
+    "it:title:pierre-joseph proudhon",
+    "it:title:michail bakunin",
+    "it:title:amilcare cipriani",
+    "it:title:versailles (comune francese)",
+    "it:title:patrice de mac-mahon",
+    "it:title:ernest courtot de cissey",
+    "it:title:joseph vinoy",
+    "it:title:gaston de galliffet",
+    "it:title:semaine sanglante",
+    "it:title:barricata",
+    "it:title:forte d'issy",
+    "it:title:fortezza di mont-valérien",
+    "it:title:pétroleuse",
+    "it:title:palazzo delle tuileries",
+    "it:title:parc des buttes-chaumont",
+    "it:title:georges darboy",
+    "it:title:cimitero di père-lachaise",
+    "it:title:palazzo del lussemburgo",
+    "it:title:butte-aux-cailles",
+    "it:title:corte dei conti (francia)",
+    "it:title:palazzo di giustizia (parigi)",
+    "it:title:comune di besançon",
+    "it:title:gaston crémieux",
+    "it:title:nuova caledonia",
+    "it:title:deportazione",
+    "it:title:numea",
+    "it:title:isola dei pini",
+    "it:title:canachi",
+    "it:title:amnistia",
+    "it:title:fort boyard",
+    "it:title:federazione del giura",
+    "it:title:congresso dell'aia (1872)",
+    "it:title:jules guesde",
+    "it:title:partito operaio francese",
+    "it:title:jules grévy",
+    "it:title:georges boulanger",
+    "it:title:anarco-sindacalismo",
+    "it:title:andrea costa",
+    "it:title:osvaldo gnocchi viani",
+    "it:title:la plebe",
+    "it:title:karl marx",
+    "it:title:friedrich engels",
+    "it:title:la guerra civile in francia",
+    "it:title:lenin",
+    "it:title:stato e rivoluzione",
+    "it:title:dittatura del proletariato",
+    "it:title:pëtr alekseevič kropotkin",
+    "it:title:rivoluzione russa",
+    "it:title:émile zola",
+    "it:title:la disfatta",
+    "it:title:victor hugo",
+    "it:title:arthur rimbaud",
+    "it:title:paul verlaine",
+    "it:title:gustave flaubert",
+    "it:title:edmond de goncourt",
+    "it:title:george sand",
+    "it:title:alphonse daudet",
+    "it:title:maxime du camp",
+    "it:title:manifesto del partito comunista",
+    "it:title:l'internazionale",
+    "it:title:basilica del sacro cuore",
+    "it:title:édouard manet",
+    "it:title:honoré daumier",
+    "it:title:andré gill",
+    "it:title:maximilien luce",
+    "it:title:théophile alexandre steinlen",
+    "it:title:ernest meissonier",
+    "it:title:andré-adolphe-eugène disdéri",
+    "it:title:la nuova babilonia",
+    "it:title:la commune (paris, 1871)",
+    "it:title:peter watkins",
+    "it:title:il pranzo di babette (film)",
+    "it:title:jean ferrat",
+    "it:title:jacques tardi",
+    "it:title:museo carnavalet",
+    "it:title:partito comunista francese"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Barricade18March1871_(cropped).jpg",
+    "title": "Barricade18March1871_(cropped).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Communards%27_Wall.jpg",
+    "title": "Communards'_Wall.jpg"
+   }
+  }
+ ]
+}
