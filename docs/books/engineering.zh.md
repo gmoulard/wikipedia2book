@@ -21,5 +21,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E5%25B5%258C%25E5%2585%25A5%25E5%25BC%258F%25E7%25B3%25BB%25E7%25BB%259F"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Intel_8742_153056995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>嵌入式系统</h4><p class="sub">微处理器与嵌入式编程</p><p class="note">介绍嵌入式系统基础、微处理器架构、存储以及 C51 等系列。</p><p class="note count">16 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E5%25B5%258C%25E5%2585%25A5%25E5%25BC%258F%25E7%25B3%25BB%25E7%25BB%259F">打开</a></p></div>
 </div>
 
+## 生成的图书
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fqiaoliang.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>桥梁</h4><p class="sub">工程与技术：拱桥、悬索桥、斜拉桥……</p><p class="note">桥连接两岸，也连接人。本书从古罗马的加尔桥一路走到明石海峡大桥和西堠门大桥，看看人们怎样越过河谷与海峡。</p><p class="note count">105 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fqiaoliang.json">打开</a><a class="yaml" href="catalogue/zh/qiaoliang.yaml">YAML</a></p></div>
+</div>
+
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
