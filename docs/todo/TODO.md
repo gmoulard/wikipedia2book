@@ -36,6 +36,25 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot26 · claude/sharp-bell-xprhl5 · 2026-12-30 09:38 |
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot27 · claude/sharp-bell-xprhl5 · 2026-12-30 09:38 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot28 · claude/sharp-bell-xprhl5 · 2026-12-30 09:38 |
+| LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [!] |
+| LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [!] |
+| LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [!] |
+| LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [!] |
+| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [!] |
+| LOT-34 | Bibliothèque des livres existants : néerlandais (nl) | TODO-30dec26-09:54-230 | LOT-29 | [!] |
+| LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [!] |
+| LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [!] |
+| LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [!] |
+| LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [!] |
+| LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [!] |
+| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [!] |
+| LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [!] |
+| LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [!] |
+| LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [!] |
+| LOT-44 | Bibliothèque des livres existants : coréen (ko) | TODO-30dec26-09:54-592 | LOT-29 | [!] |
+| LOT-45 | Bibliothèque des livres existants : vietnamien (vi) | TODO-30dec26-09:54-440 | LOT-29 | [!] |
+| LOT-46 | Bibliothèque des livres existants : ukrainien (uk) | TODO-30dec26-09:54-482 | LOT-29 | [!] |
+| LOT-47 | Bibliothèque des livres existants : hongrois (hu) | TODO-30dec26-09:54-316 | LOT-29 | [!] |
 
 ## 0. Suivi et statistiques
 
@@ -326,6 +345,25 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:26-316](item/TODO-30dec26-00h26-316.md)**: Livre « Le BDSM » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:26-21](item/TODO-30dec26-00h26-21.md)**: Livre « La littérature érotique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-09:40-200](item/TODO-30dec26-09h40-200.md)**: Livre « Le libertinage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [!] **[TODO-30dec26-09:54-961](item/TODO-30dec26-09h54-961.md)**: Bibliothèque en anglais : les livres existants des contributeurs (en) (demande du 30/12/2026). Dépend de : aucune. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-253](item/TODO-30dec26-09h54-253.md)**: Bibliothèque en espagnol : les livres existants des contributeurs (es) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-283](item/TODO-30dec26-09h54-283.md)**: Bibliothèque en italien : les livres existants des contributeurs (it) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-235](item/TODO-30dec26-09h54-235.md)**: Bibliothèque en allemand : les livres existants des contributeurs (de) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-994](item/TODO-30dec26-09h54-994.md)**: Bibliothèque en portugais : les livres existants des contributeurs (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-230](item/TODO-30dec26-09h54-230.md)**: Bibliothèque en néerlandais : les livres existants des contributeurs (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-38](item/TODO-30dec26-09h54-38.md)**: Bibliothèque en turc : les livres existants des contributeurs (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-494](item/TODO-30dec26-09h54-494.md)**: Bibliothèque en chinois : les livres existants des contributeurs (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-417](item/TODO-30dec26-09h54-417.md)**: Bibliothèque en japonais : les livres existants des contributeurs (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-928](item/TODO-30dec26-09h54-928.md)**: Bibliothèque en arabe : les livres existants des contributeurs (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-344](item/TODO-30dec26-09h54-344.md)**: Bibliothèque en persan : les livres existants des contributeurs (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-479](item/TODO-30dec26-09h54-479.md)**: Bibliothèque en russe : les livres existants des contributeurs (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-789](item/TODO-30dec26-09h54-789.md)**: Bibliothèque en polonais : les livres existants des contributeurs (pl) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-881](item/TODO-30dec26-09h54-881.md)**: Bibliothèque en indonésien : les livres existants des contributeurs (id) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-892](item/TODO-30dec26-09h54-892.md)**: Bibliothèque en tchèque : les livres existants des contributeurs (cs) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-592](item/TODO-30dec26-09h54-592.md)**: Bibliothèque en coréen : les livres existants des contributeurs (ko) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-440](item/TODO-30dec26-09h54-440.md)**: Bibliothèque en vietnamien : les livres existants des contributeurs (vi) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-482](item/TODO-30dec26-09h54-482.md)**: Bibliothèque en ukrainien : les livres existants des contributeurs (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
+- [!] **[TODO-30dec26-09:54-316](item/TODO-30dec26-09h54-316.md)**: Bibliothèque en hongrois : les livres existants des contributeurs (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
 
 ## 2. Améliorations possibles
 
