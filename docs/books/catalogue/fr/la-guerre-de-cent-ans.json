@@ -1,0 +1,2086 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-guerre-de-cent-ans",
+   "name": "La guerre de Cent Ans",
+   "book_title": "La guerre de Cent Ans",
+   "book_subtitle": "De Crécy à Castillon",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "De 1337 à 1453, les rois de France et d'Angleterre se disputent une couronne. Voici Crécy, Azincourt, Jeanne d'Arc, la peste et Castillon, la dernière bataille.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte la guerre de Cent Ans, qui oppose les rois de France et d'Angleterre de 1337 à 1453. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : chacun porte sur un roi, un capitaine, une bataille, un siège, un traité, une révolte, une arme ou un chroniqueur.\n\nHuit chapitres se suivent. Le premier explique la querelle : la fin des Capétiens directs, la Guyenne et la Flandre. Les six suivants racontent la guerre dans l'ordre : Crécy et Calais, puis Poitiers et les révoltes, la reconquête de Charles V, Azincourt et la guerre civile, Jeanne d'Arc, enfin Castillon et ses suites. Le dernier réunit les armes, l'impôt, les chroniqueurs et les œuvres nées de cette époque.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la Jeanne d'Arc d'Emmanuel Frémiet, à Paris, et la dernière page le donjon de Vincennes. La conclusion est une ballade de Charles d'Orléans, prise sur Wikisource : prisonnier en Angleterre après Azincourt, il aperçoit la France depuis Douvres.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les chiffres d'armées et de pertes varient beaucoup selon les sources.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "En regardant vers le pays de France — Charles d’Orléans\n\nEn regardant vers le pays de France,\nUng jour m’avint, à Dovre sur la mer,\nQu’il me souvint de la doulce plaisance\nQue souloie oudit pays trouver ;\nSi commençay de cueur à souspirer,\nCombien certes que grant bien me faisoit\nDe veoir France que mon cueur amer doit.\n\nJe m’avisay que c’estoit non savance\nDe telz souspirs dedens mon cueur garder,\nVeu que je voy que la voye commence\nDe bonne paix, qui tous biens peut donner ;\nPource, tournay en confort mon penser,\nMais non pourtant, mon cueur ne se lassoit\nDe veoir France que mon cueur amer doit.\n\nAlors chargay en la nef d’Esperance\nTous mes souhays en leur priant d’aler\nOultre la mer, sans faire demourance,\nEt à France de me recommander.\nOr nous doint Dieu bonne paix sans tarder,\nAdonc auray loisir, mais qu’ainsi soit,\nDe veoir France que mon cueur amer doit.\n\nENVOI.\n\nPaix est tresor qu’on ne peut trop loer,\nJe hé guerre, point ne la dois prisier,\nDestourbé m’a long temps, soit tort ou droit.\nDe veoir France que mon cueur amer doit.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Ballades_(Charles_d%E2%80%99Orl%C3%A9ans)/Ballade_XXIV",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Guerre de Cent Ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
+     "selected": true
+    },
+    {
+     "title": "Moyen Âge tardif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_%C3%82ge_tardif",
+     "selected": true
+    },
+    {
+     "title": "Royaume de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_de_France",
+     "selected": true
+    },
+    {
+     "title": "Royaume d'Angleterre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_d%27Angleterre",
+     "selected": true
+    },
+    {
+     "title": "Capétiens directs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cap%C3%A9tiens_directs",
+     "selected": true
+    },
+    {
+     "title": "Maison de Valois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_de_Valois",
+     "selected": true
+    },
+    {
+     "title": "Maison Plantagenêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Plantagen%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Philippe IV le Bel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_IV_le_Bel",
+     "selected": true
+    },
+    {
+     "title": "Louis X",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_X",
+     "selected": true
+    },
+    {
+     "title": "Jean Ier le Posthume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Ier_le_Posthume",
+     "selected": true
+    },
+    {
+     "title": "Philippe V le Long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_V_le_Long",
+     "selected": true
+    },
+    {
+     "title": "Charles IV le Bel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_IV_le_Bel",
+     "selected": true
+    },
+    {
+     "title": "Isabelle de France (1295-1358)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isabelle_de_France_%281295-1358%29",
+     "selected": true
+    },
+    {
+     "title": "Édouard II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_II",
+     "selected": true
+    },
+    {
+     "title": "Philippe VI de Valois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_VI_de_Valois",
+     "selected": true
+    },
+    {
+     "title": "Édouard III",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_III",
+     "selected": true
+    },
+    {
+     "title": "Philippa de Hainaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippa_de_Hainaut",
+     "selected": true
+    },
+    {
+     "title": "Loi salique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_salique",
+     "selected": true
+    },
+    {
+     "title": "Hommage féodal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hommage_f%C3%A9odal",
+     "selected": true
+    },
+    {
+     "title": "Duché d'Aquitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_d%27Aquitaine",
+     "selected": true
+    },
+    {
+     "title": "Gascogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gascogne",
+     "selected": true
+    },
+    {
+     "title": "Guyenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guyenne",
+     "selected": true
+    },
+    {
+     "title": "Traité de Paris (1259)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Paris_%281259%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Saint-Sardos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Saint-Sardos",
+     "selected": true
+    },
+    {
+     "title": "Comté de Flandre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Flandre",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Courtrai (1302)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Courtrai_%281302%29",
+     "selected": true
+    },
+    {
+     "title": "Jacob van Artevelde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacob_van_Artevelde",
+     "selected": true
+    },
+    {
+     "title": "Auld Alliance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auld_Alliance",
+     "selected": true
+    },
+    {
+     "title": "David II (roi d'Écosse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_II_%28roi_d%27%C3%89cosse%29",
+     "selected": true
+    },
+    {
+     "title": "Robert III d'Artois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_III_d%27Artois",
+     "selected": true
+    },
+    {
+     "title": "Papauté d'Avignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papaut%C3%A9_d%27Avignon",
+     "selected": true
+    },
+    {
+     "title": "Bataille de L'Écluse (1340)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_L%27%C3%89cluse_%281340%29",
+     "selected": true
+    },
+    {
+     "title": "Siège de Tournai (1340)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Tournai_%281340%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Succession de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Succession_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Charles de Blois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_de_Blois",
+     "selected": true
+    },
+    {
+     "title": "Jean de Montfort (1294-1345)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Montfort_%281294-1345%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Morlaix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Morlaix",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Auberoche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Auberoche",
+     "selected": true
+    },
+    {
+     "title": "Henri de Grosmont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_de_Grosmont",
+     "selected": true
+    },
+    {
+     "title": "Chevauchée d'Édouard III (1346)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevauch%C3%A9e_d%27%C3%89douard_III_%281346%29",
+     "selected": true
+    },
+    {
+     "title": "Siège de Caen (1346)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Caen_%281346%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille du gué de Blanquetaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_gu%C3%A9_de_Blanquetaque",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Crécy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cr%C3%A9cy",
+     "selected": true
+    },
+    {
+     "title": "Jean Ier (roi de Bohême)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Ier_%28roi_de_Boh%C3%AAme%29",
+     "selected": true
+    },
+    {
+     "title": "Louis Ier de Flandre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Ier_de_Flandre",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Neville's Cross",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Neville%27s_Cross",
+     "selected": true
+    },
+    {
+     "title": "Siège de Calais (1346-1347)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calais_%281346-1347%29",
+     "selected": true
+    },
+    {
+     "title": "Les Bourgeois de Calais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Bourgeois_de_Calais",
+     "selected": true
+    },
+    {
+     "title": "Bataille de La Roche-Derrien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_La_Roche-Derrien",
+     "selected": true
+    },
+    {
+     "title": "Combat des Trente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combat_des_Trente",
+     "selected": true
+    },
+    {
+     "title": "Bataille de L'Espagnols sur Mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_L%27Espagnols_sur_Mer",
+     "selected": true
+    },
+    {
+     "title": "Peste noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_noire",
+     "selected": true
+    },
+    {
+     "title": "Ordre de la Jarretière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_la_Jarreti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Ordre de l'Étoile (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_l%27%C3%89toile_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Mauron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Mauron",
+     "selected": true
+    },
+    {
+     "title": "Jeanne de Flandre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_de_Flandre",
+     "selected": true
+    },
+    {
+     "title": "Jean II le Bon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_II_le_Bon",
+     "selected": true
+    },
+    {
+     "title": "Édouard de Woodstock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_de_Woodstock",
+     "selected": true
+    },
+    {
+     "title": "Charles II (roi de Navarre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_II_%28roi_de_Navarre%29",
+     "selected": true
+    },
+    {
+     "title": "Chevauchée du Prince Noir (1355)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevauch%C3%A9e_du_Prince_Noir_%281355%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Poitiers (1356)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Poitiers_%281356%29",
+     "selected": true
+    },
+    {
+     "title": "États généraux (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tats_g%C3%A9n%C3%A9raux_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Étienne Marcel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Marcel",
+     "selected": true
+    },
+    {
+     "title": "Robert Le Coq",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Le_Coq",
+     "selected": true
+    },
+    {
+     "title": "Grande Jacquerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Jacquerie",
+     "selected": true
+    },
+    {
+     "title": "Jacques Bonhomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Bonhomme",
+     "selected": true
+    },
+    {
+     "title": "Chevauchée d'Édouard III (1359-1360)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevauch%C3%A9e_d%27%C3%89douard_III_%281359-1360%29",
+     "selected": true
+    },
+    {
+     "title": "Siège de Chartres (1360)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Chartres_%281360%29",
+     "selected": true
+    },
+    {
+     "title": "Traité de Brétigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Br%C3%A9tigny",
+     "selected": true
+    },
+    {
+     "title": "Grandes compagnies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grandes_compagnies",
+     "selected": true
+    },
+    {
+     "title": "Louis Ier d'Anjou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Ier_d%27Anjou",
+     "selected": true
+    },
+    {
+     "title": "Jean de Berry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Berry",
+     "selected": true
+    },
+    {
+     "title": "Philippe II de Bourgogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_II_de_Bourgogne",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Brignais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Brignais",
+     "selected": true
+    },
+    {
+     "title": "Arnaud de Cervole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arnaud_de_Cervole",
+     "selected": true
+    },
+    {
+     "title": "Grande Compagnia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Compagnia",
+     "selected": true
+    },
+    {
+     "title": "John Hawkwood",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Hawkwood",
+     "selected": true
+    },
+    {
+     "title": "John Chandos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Chandos",
+     "selected": true
+    },
+    {
+     "title": "Charles V le Sage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_V_le_Sage",
+     "selected": true
+    },
+    {
+     "title": "Bertrand du Guesclin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bertrand_du_Guesclin",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Cocherel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cocherel",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Auray (1364)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Auray_%281364%29",
+     "selected": true
+    },
+    {
+     "title": "Première guerre civile de Castille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_civile_de_Castille",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Deux Pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Deux_Pierre",
+     "selected": true
+    },
+    {
+     "title": "Pierre Ier (roi de Castille)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Ier_%28roi_de_Castille%29",
+     "selected": true
+    },
+    {
+     "title": "Henri II (roi de Castille)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_II_%28roi_de_Castille%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Nájera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_N%C3%A1jera",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Montiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Montiel",
+     "selected": true
+    },
+    {
+     "title": "Pero López de Ayala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pero_L%C3%B3pez_de_Ayala",
+     "selected": true
+    },
+    {
+     "title": "Jeanne de Kent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_de_Kent",
+     "selected": true
+    },
+    {
+     "title": "Olivier V de Clisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier_V_de_Clisson",
+     "selected": true
+    },
+    {
+     "title": "Jean de Vienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Vienne",
+     "selected": true
+    },
+    {
+     "title": "Louis de Sancerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_de_Sancerre",
+     "selected": true
+    },
+    {
+     "title": "Sac de Limoges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_de_Limoges",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Pontvallain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Pontvallain",
+     "selected": true
+    },
+    {
+     "title": "Bataille de La Rochelle (1372)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_La_Rochelle_%281372%29",
+     "selected": true
+    },
+    {
+     "title": "Owain Lawgoch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Owain_Lawgoch",
+     "selected": true
+    },
+    {
+     "title": "Jean de Gand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Gand",
+     "selected": true
+    },
+    {
+     "title": "Chevauchée de Lancastre (1373)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevauch%C3%A9e_de_Lancastre_%281373%29",
+     "selected": true
+    },
+    {
+     "title": "Jean de Grailly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Grailly",
+     "selected": true
+    },
+    {
+     "title": "Robert Knolles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Knolles",
+     "selected": true
+    },
+    {
+     "title": "Hugues de Calveley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugues_de_Calveley",
+     "selected": true
+    },
+    {
+     "title": "Enguerrand VII de Coucy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enguerrand_VII_de_Coucy",
+     "selected": true
+    },
+    {
+     "title": "Richard II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_II",
+     "selected": true
+    },
+    {
+     "title": "Révolte des paysans anglais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_paysans_anglais",
+     "selected": true
+    },
+    {
+     "title": "Révolte de la Harelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_de_la_Harelle",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Roosebeke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Roosebeke",
+     "selected": true
+    },
+    {
+     "title": "Philippe van Artevelde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_van_Artevelde",
+     "selected": true
+    },
+    {
+     "title": "Grand schisme d'Occident",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_schisme_d%27Occident",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Aljubarrota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Aljubarrota",
+     "selected": true
+    },
+    {
+     "title": "Croisade d'Henri le Despenser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade_d%27Henri_le_Despenser",
+     "selected": true
+    },
+    {
+     "title": "Trêve de Leulinghem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_Leulinghem",
+     "selected": true
+    },
+    {
+     "title": "Charles VI (roi de France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_VI_%28roi_de_France%29",
+     "selected": true
+    },
+    {
+     "title": "Isabeau de Bavière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isabeau_de_Bavi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Marmouset (conseiller du roi)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmouset_%28conseiller_du_roi%29",
+     "selected": true
+    },
+    {
+     "title": "Bal des ardents",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bal_des_ardents",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Nicopolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Nicopolis",
+     "selected": true
+    },
+    {
+     "title": "Louis Ier d'Orléans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Ier_d%27Orl%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Jean sans Peur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_sans_Peur",
+     "selected": true
+    },
+    {
+     "title": "Guerre civile entre les Armagnacs et les Bourguignons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_civile_entre_les_Armagnacs_et_les_Bourguignons",
+     "selected": true
+    },
+    {
+     "title": "Révolte des Cabochiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Cabochiens",
+     "selected": true
+    },
+    {
+     "title": "Bernard VII d'Armagnac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_VII_d%27Armagnac",
+     "selected": true
+    },
+    {
+     "title": "Henri IV (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_IV_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Owain Glyndŵr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Owain_Glynd%C5%B5r",
+     "selected": true
+    },
+    {
+     "title": "Henri V (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_V_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Siège d'Harfleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Harfleur",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Azincourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt",
+     "selected": true
+    },
+    {
+     "title": "Charles Ier d'Orléans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Ier_d%27Orl%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Jean II Le Meingre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_II_Le_Meingre",
+     "selected": true
+    },
+    {
+     "title": "Charles Ier d'Albret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Ier_d%27Albret",
+     "selected": true
+    },
+    {
+     "title": "Siège de Rouen (1418-1419)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_%281418-1419%29",
+     "selected": true
+    },
+    {
+     "title": "Philippe le Bon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_le_Bon",
+     "selected": true
+    },
+    {
+     "title": "État bourguignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_bourguignon",
+     "selected": true
+    },
+    {
+     "title": "Traité de Troyes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Troyes",
+     "selected": true
+    },
+    {
+     "title": "Catherine de France (1401-1437)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catherine_de_France_%281401-1437%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Baugé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Baug%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Double monarchie franco-anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Double_monarchie_franco-anglaise",
+     "selected": true
+    },
+    {
+     "title": "Jean de Lancastre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Lancastre",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Cravant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cravant",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Verneuil (1424)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verneuil_%281424%29",
+     "selected": true
+    },
+    {
+     "title": "Yolande d'Aragon (morte en 1442)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yolande_d%27Aragon_%28morte_en_1442%29",
+     "selected": true
+    },
+    {
+     "title": "Charles VII (roi de France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_VII_%28roi_de_France%29",
+     "selected": true
+    },
+    {
+     "title": "Henri VI (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_VI_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Domrémy-la-Pucelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domr%C3%A9my-la-Pucelle",
+     "selected": true
+    },
+    {
+     "title": "Vaucouleurs (Meuse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaucouleurs_%28Meuse%29",
+     "selected": true
+    },
+    {
+     "title": "Robert de Baudricourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_de_Baudricourt",
+     "selected": true
+    },
+    {
+     "title": "Jeanne d'Arc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc",
+     "selected": true
+    },
+    {
+     "title": "Siège d'Orléans (1428-1429)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Orl%C3%A9ans_%281428-1429%29",
+     "selected": true
+    },
+    {
+     "title": "Journée des Harengs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_des_Harengs",
+     "selected": true
+    },
+    {
+     "title": "Jean de Dunois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Dunois",
+     "selected": true
+    },
+    {
+     "title": "Étienne de Vignolles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_de_Vignolles",
+     "selected": true
+    },
+    {
+     "title": "Jean Poton de Xaintrailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Poton_de_Xaintrailles",
+     "selected": true
+    },
+    {
+     "title": "Gilles de Rais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilles_de_Rais",
+     "selected": true
+    },
+    {
+     "title": "Campagne de la Loire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_la_Loire",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Jargeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Jargeau",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Meung-sur-Loire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Meung-sur-Loire",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Beaugency",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Beaugency",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Patay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Patay",
+     "selected": true
+    },
+    {
+     "title": "John Fastolf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Fastolf",
+     "selected": true
+    },
+    {
+     "title": "John Talbot (1er comte de Shrewsbury)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Talbot_%281er_comte_de_Shrewsbury%29",
+     "selected": true
+    },
+    {
+     "title": "Chevauchée vers Reims",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevauch%C3%A9e_vers_Reims",
+     "selected": true
+    },
+    {
+     "title": "Siège de Paris (1429)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Paris_%281429%29",
+     "selected": true
+    },
+    {
+     "title": "Siège de Compiègne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Compi%C3%A8gne",
+     "selected": true
+    },
+    {
+     "title": "Jean II de Luxembourg-Ligny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_II_de_Luxembourg-Ligny",
+     "selected": true
+    },
+    {
+     "title": "Procès de condamnation de Jeanne d'Arc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_condamnation_de_Jeanne_d%27Arc",
+     "selected": true
+    },
+    {
+     "title": "Pierre Cauchon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Cauchon",
+     "selected": true
+    },
+    {
+     "title": "Procès en nullité de la condamnation de Jeanne d'Arc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_en_nullit%C3%A9_de_la_condamnation_de_Jeanne_d%27Arc",
+     "selected": true
+    },
+    {
+     "title": "Traité d'Arras (1435)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d%27Arras_%281435%29",
+     "selected": true
+    },
+    {
+     "title": "Arthur III de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthur_III_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Praguerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Praguerie",
+     "selected": true
+    },
+    {
+     "title": "Écorcheurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89corcheurs",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Birse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Birse",
+     "selected": true
+    },
+    {
+     "title": "Trêve de Tours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_Tours",
+     "selected": true
+    },
+    {
+     "title": "Marguerite d'Anjou (1430-1482)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marguerite_d%27Anjou_%281430-1482%29",
+     "selected": true
+    },
+    {
+     "title": "Jacques Cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_C%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Agnès Sorel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agn%C3%A8s_Sorel",
+     "selected": true
+    },
+    {
+     "title": "Compagnie d'ordonnance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_d%27ordonnance",
+     "selected": true
+    },
+    {
+     "title": "Franc-archer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franc-archer",
+     "selected": true
+    },
+    {
+     "title": "Jean Bureau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Bureau",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Formigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Formigny",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Castillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Castillon",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Deux-Roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Deux-Roses",
+     "selected": true
+    },
+    {
+     "title": "Louis XI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_XI",
+     "selected": true
+    },
+    {
+     "title": "Charles le Téméraire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_le_T%C3%A9m%C3%A9raire",
+     "selected": true
+    },
+    {
+     "title": "Guerres de Bourgogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_de_Bourgogne",
+     "selected": true
+    },
+    {
+     "title": "Traité de Picquigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Picquigny",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Gerberoy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gerberoy",
+     "selected": true
+    },
+    {
+     "title": "Calaisis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calaisis",
+     "selected": true
+    },
+    {
+     "title": "Siège de Calais (1558)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Calais_%281558%29",
+     "selected": true
+    },
+    {
+     "title": "Revendication anglaise du trône français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Revendication_anglaise_du_tr%C3%B4ne_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Siège de Cherbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Cherbourg",
+     "selected": true
+    },
+    {
+     "title": "Chevauchée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevauch%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Arc long anglais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arc_long_anglais",
+     "selected": true
+    },
+    {
+     "title": "Arbalète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbal%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Homme d'armes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homme_d%27armes",
+     "selected": true
+    },
+    {
+     "title": "Plate (armure)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plate_%28armure%29",
+     "selected": true
+    },
+    {
+     "title": "Bassinet (casque)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassinet_%28casque%29",
+     "selected": true
+    },
+    {
+     "title": "Pavois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pavois",
+     "selected": true
+    },
+    {
+     "title": "Bombarde (militaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombarde_%28militaire%29",
+     "selected": true
+    },
+    {
+     "title": "Ribaudequin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ribaudequin",
+     "selected": true
+    },
+    {
+     "title": "Engin de siège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engin_de_si%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Chevalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevalerie",
+     "selected": true
+    },
+    {
+     "title": "Rançon (prix)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ran%C3%A7on_%28prix%29",
+     "selected": true
+    },
+    {
+     "title": "Oriflamme de Saint-Denis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oriflamme_de_Saint-Denis",
+     "selected": true
+    },
+    {
+     "title": "Gabelle du sel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabelle_du_sel",
+     "selected": true
+    },
+    {
+     "title": "Taille (impôt)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_%28imp%C3%B4t%29",
+     "selected": true
+    },
+    {
+     "title": "Franc (unité monétaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franc_%28unit%C3%A9_mon%C3%A9taire%29",
+     "selected": true
+    },
+    {
+     "title": "Jean Froissart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Froissart",
+     "selected": true
+    },
+    {
+     "title": "Enguerrand de Monstrelet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enguerrand_de_Monstrelet",
+     "selected": true
+    },
+    {
+     "title": "Christine de Pizan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christine_de_Pizan",
+     "selected": true
+    },
+    {
+     "title": "Alain Chartier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Chartier",
+     "selected": true
+    },
+    {
+     "title": "Eustache Deschamps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eustache_Deschamps",
+     "selected": true
+    },
+    {
+     "title": "Georges Chastelain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Chastelain",
+     "selected": true
+    },
+    {
+     "title": "Journal d'un bourgeois de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journal_d%27un_bourgeois_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Grandes Chroniques de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grandes_Chroniques_de_France",
+     "selected": true
+    },
+    {
+     "title": "Les Très Riches Heures du duc de Berry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry",
+     "selected": true
+    },
+    {
+     "title": "Jean Fouquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Fouquet",
+     "selected": true
+    },
+    {
+     "title": "Tenture de l'Apocalypse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tenture_de_l%27Apocalypse",
+     "selected": true
+    },
+    {
+     "title": "Château de Vincennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Vincennes",
+     "selected": true
+    },
+    {
+     "title": "Bastille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bastille",
+     "selected": true
+    },
+    {
+     "title": "Henri V (Shakespeare)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_V_%28Shakespeare%29",
+     "selected": true
+    },
+    {
+     "title": "La Pucelle d'Orléans (Schiller)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Pucelle_d%27Orl%C3%A9ans_%28Schiller%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Deux rois pour une couronne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guerre de cent ans",
+      "fr:title:moyen âge tardif",
+      "fr:title:royaume de france",
+      "fr:title:royaume d'angleterre",
+      "fr:title:capétiens directs",
+      "fr:title:maison de valois",
+      "fr:title:maison plantagenêt",
+      "fr:title:philippe iv le bel",
+      "fr:title:louis x",
+      "fr:title:jean ier le posthume",
+      "fr:title:philippe v le long",
+      "fr:title:charles iv le bel",
+      "fr:title:isabelle de france (1295-1358)",
+      "fr:title:édouard ii",
+      "fr:title:philippe vi de valois",
+      "fr:title:édouard iii",
+      "fr:title:philippa de hainaut",
+      "fr:title:loi salique",
+      "fr:title:hommage féodal",
+      "fr:title:duché d'aquitaine",
+      "fr:title:gascogne",
+      "fr:title:guyenne",
+      "fr:title:traité de paris (1259)",
+      "fr:title:guerre de saint-sardos",
+      "fr:title:comté de flandre",
+      "fr:title:bataille de courtrai (1302)",
+      "fr:title:jacob van artevelde",
+      "fr:title:auld alliance",
+      "fr:title:david ii (roi d'écosse)",
+      "fr:title:robert iii d'artois",
+      "fr:title:papauté d'avignon"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Crécy, Calais et la peste",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bataille de l'écluse (1340)",
+      "fr:title:siège de tournai (1340)",
+      "fr:title:guerre de succession de bretagne",
+      "fr:title:charles de blois",
+      "fr:title:jean de montfort (1294-1345)",
+      "fr:title:bataille de morlaix",
+      "fr:title:bataille d'auberoche",
+      "fr:title:henri de grosmont",
+      "fr:title:chevauchée d'édouard iii (1346)",
+      "fr:title:siège de caen (1346)",
+      "fr:title:bataille du gué de blanquetaque",
+      "fr:title:bataille de crécy",
+      "fr:title:jean ier (roi de bohême)",
+      "fr:title:louis ier de flandre",
+      "fr:title:bataille de neville's cross",
+      "fr:title:siège de calais (1346-1347)",
+      "fr:title:les bourgeois de calais",
+      "fr:title:bataille de la roche-derrien",
+      "fr:title:combat des trente",
+      "fr:title:bataille de l'espagnols sur mer",
+      "fr:title:peste noire",
+      "fr:title:ordre de la jarretière",
+      "fr:title:ordre de l'étoile (france)",
+      "fr:title:bataille de mauron",
+      "fr:title:jeanne de flandre"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Poitiers et le royaume en crise",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jean ii le bon",
+      "fr:title:édouard de woodstock",
+      "fr:title:charles ii (roi de navarre)",
+      "fr:title:chevauchée du prince noir (1355)",
+      "fr:title:bataille de poitiers (1356)",
+      "fr:title:états généraux (france)",
+      "fr:title:étienne marcel",
+      "fr:title:robert le coq",
+      "fr:title:grande jacquerie",
+      "fr:title:jacques bonhomme",
+      "fr:title:chevauchée d'édouard iii (1359-1360)",
+      "fr:title:siège de chartres (1360)",
+      "fr:title:traité de brétigny",
+      "fr:title:grandes compagnies",
+      "fr:title:louis ier d'anjou",
+      "fr:title:jean de berry",
+      "fr:title:philippe ii de bourgogne",
+      "fr:title:bataille de brignais",
+      "fr:title:arnaud de cervole",
+      "fr:title:grande compagnia",
+      "fr:title:john hawkwood",
+      "fr:title:john chandos"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Charles V et du Guesclin",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charles v le sage",
+      "fr:title:bertrand du guesclin",
+      "fr:title:bataille de cocherel",
+      "fr:title:bataille d'auray (1364)",
+      "fr:title:première guerre civile de castille",
+      "fr:title:guerre des deux pierre",
+      "fr:title:pierre ier (roi de castille)",
+      "fr:title:henri ii (roi de castille)",
+      "fr:title:bataille de nájera",
+      "fr:title:bataille de montiel",
+      "fr:title:pero lópez de ayala",
+      "fr:title:jeanne de kent",
+      "fr:title:olivier v de clisson",
+      "fr:title:jean de vienne",
+      "fr:title:louis de sancerre",
+      "fr:title:sac de limoges",
+      "fr:title:bataille de pontvallain",
+      "fr:title:bataille de la rochelle (1372)",
+      "fr:title:owain lawgoch",
+      "fr:title:jean de gand",
+      "fr:title:chevauchée de lancastre (1373)",
+      "fr:title:jean de grailly",
+      "fr:title:robert knolles",
+      "fr:title:hugues de calveley",
+      "fr:title:enguerrand vii de coucy",
+      "fr:title:richard ii",
+      "fr:title:révolte des paysans anglais",
+      "fr:title:révolte de la harelle",
+      "fr:title:bataille de roosebeke",
+      "fr:title:philippe van artevelde",
+      "fr:title:grand schisme d'occident",
+      "fr:title:bataille d'aljubarrota",
+      "fr:title:croisade d'henri le despenser",
+      "fr:title:trêve de leulinghem"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "D'Azincourt à Troyes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charles vi (roi de france)",
+      "fr:title:isabeau de bavière",
+      "fr:title:marmouset (conseiller du roi)",
+      "fr:title:bal des ardents",
+      "fr:title:bataille de nicopolis",
+      "fr:title:louis ier d'orléans",
+      "fr:title:jean sans peur",
+      "fr:title:guerre civile entre les armagnacs et les bourguignons",
+      "fr:title:révolte des cabochiens",
+      "fr:title:bernard vii d'armagnac",
+      "fr:title:henri iv (roi d'angleterre)",
+      "fr:title:owain glyndŵr",
+      "fr:title:henri v (roi d'angleterre)",
+      "fr:title:siège d'harfleur",
+      "fr:title:bataille d'azincourt",
+      "fr:title:charles ier d'orléans",
+      "fr:title:jean ii le meingre",
+      "fr:title:charles ier d'albret",
+      "fr:title:siège de rouen (1418-1419)",
+      "fr:title:philippe le bon",
+      "fr:title:état bourguignon",
+      "fr:title:traité de troyes",
+      "fr:title:catherine de france (1401-1437)",
+      "fr:title:bataille de baugé",
+      "fr:title:double monarchie franco-anglaise",
+      "fr:title:jean de lancastre",
+      "fr:title:bataille de cravant",
+      "fr:title:bataille de verneuil (1424)",
+      "fr:title:yolande d'aragon (morte en 1442)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Jeanne d'Arc",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charles vii (roi de france)",
+      "fr:title:henri vi (roi d'angleterre)",
+      "fr:title:domrémy-la-pucelle",
+      "fr:title:vaucouleurs (meuse)",
+      "fr:title:robert de baudricourt",
+      "fr:title:jeanne d'arc",
+      "fr:title:siège d'orléans (1428-1429)",
+      "fr:title:journée des harengs",
+      "fr:title:jean de dunois",
+      "fr:title:étienne de vignolles",
+      "fr:title:jean poton de xaintrailles",
+      "fr:title:gilles de rais",
+      "fr:title:campagne de la loire",
+      "fr:title:bataille de jargeau",
+      "fr:title:bataille de meung-sur-loire",
+      "fr:title:bataille de beaugency",
+      "fr:title:bataille de patay",
+      "fr:title:john fastolf",
+      "fr:title:john talbot (1er comte de shrewsbury)",
+      "fr:title:chevauchée vers reims",
+      "fr:title:siège de paris (1429)",
+      "fr:title:siège de compiègne",
+      "fr:title:jean ii de luxembourg-ligny",
+      "fr:title:procès de condamnation de jeanne d'arc",
+      "fr:title:pierre cauchon",
+      "fr:title:procès en nullité de la condamnation de jeanne d'arc",
+      "fr:title:traité d'arras (1435)",
+      "fr:title:arthur iii de bretagne"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "De la reconquête à Castillon",
+     "level": 1,
+     "article_keys": [
+      "fr:title:praguerie",
+      "fr:title:écorcheurs",
+      "fr:title:bataille de la birse",
+      "fr:title:trêve de tours",
+      "fr:title:marguerite d'anjou (1430-1482)",
+      "fr:title:jacques cœur",
+      "fr:title:agnès sorel",
+      "fr:title:compagnie d'ordonnance",
+      "fr:title:franc-archer",
+      "fr:title:jean bureau",
+      "fr:title:bataille de formigny",
+      "fr:title:bataille de castillon",
+      "fr:title:guerre des deux-roses",
+      "fr:title:louis xi",
+      "fr:title:charles le téméraire",
+      "fr:title:guerres de bourgogne",
+      "fr:title:traité de picquigny",
+      "fr:title:bataille de gerberoy",
+      "fr:title:calaisis",
+      "fr:title:siège de calais (1558)",
+      "fr:title:revendication anglaise du trône français",
+      "fr:title:siège de cherbourg"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Armes, argent et mémoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chevauchée",
+      "fr:title:arc long anglais",
+      "fr:title:arbalète",
+      "fr:title:homme d'armes",
+      "fr:title:plate (armure)",
+      "fr:title:bassinet (casque)",
+      "fr:title:pavois",
+      "fr:title:bombarde (militaire)",
+      "fr:title:ribaudequin",
+      "fr:title:engin de siège",
+      "fr:title:chevalerie",
+      "fr:title:rançon (prix)",
+      "fr:title:oriflamme de saint-denis",
+      "fr:title:gabelle du sel",
+      "fr:title:taille (impôt)",
+      "fr:title:franc (unité monétaire)",
+      "fr:title:jean froissart",
+      "fr:title:enguerrand de monstrelet",
+      "fr:title:christine de pizan",
+      "fr:title:alain chartier",
+      "fr:title:eustache deschamps",
+      "fr:title:georges chastelain",
+      "fr:title:journal d'un bourgeois de paris",
+      "fr:title:grandes chroniques de france",
+      "fr:title:les très riches heures du duc de berry",
+      "fr:title:jean fouquet",
+      "fr:title:tenture de l'apocalypse",
+      "fr:title:château de vincennes",
+      "fr:title:bastille",
+      "fr:title:henri v (shakespeare)",
+      "fr:title:la pucelle d'orléans (schiller)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:guerre de cent ans",
+    "fr:title:moyen âge tardif",
+    "fr:title:royaume de france",
+    "fr:title:royaume d'angleterre",
+    "fr:title:capétiens directs",
+    "fr:title:maison de valois",
+    "fr:title:maison plantagenêt",
+    "fr:title:philippe iv le bel",
+    "fr:title:louis x",
+    "fr:title:jean ier le posthume",
+    "fr:title:philippe v le long",
+    "fr:title:charles iv le bel",
+    "fr:title:isabelle de france (1295-1358)",
+    "fr:title:édouard ii",
+    "fr:title:philippe vi de valois",
+    "fr:title:édouard iii",
+    "fr:title:philippa de hainaut",
+    "fr:title:loi salique",
+    "fr:title:hommage féodal",
+    "fr:title:duché d'aquitaine",
+    "fr:title:gascogne",
+    "fr:title:guyenne",
+    "fr:title:traité de paris (1259)",
+    "fr:title:guerre de saint-sardos",
+    "fr:title:comté de flandre",
+    "fr:title:bataille de courtrai (1302)",
+    "fr:title:jacob van artevelde",
+    "fr:title:auld alliance",
+    "fr:title:david ii (roi d'écosse)",
+    "fr:title:robert iii d'artois",
+    "fr:title:papauté d'avignon",
+    "fr:title:bataille de l'écluse (1340)",
+    "fr:title:siège de tournai (1340)",
+    "fr:title:guerre de succession de bretagne",
+    "fr:title:charles de blois",
+    "fr:title:jean de montfort (1294-1345)",
+    "fr:title:bataille de morlaix",
+    "fr:title:bataille d'auberoche",
+    "fr:title:henri de grosmont",
+    "fr:title:chevauchée d'édouard iii (1346)",
+    "fr:title:siège de caen (1346)",
+    "fr:title:bataille du gué de blanquetaque",
+    "fr:title:bataille de crécy",
+    "fr:title:jean ier (roi de bohême)",
+    "fr:title:louis ier de flandre",
+    "fr:title:bataille de neville's cross",
+    "fr:title:siège de calais (1346-1347)",
+    "fr:title:les bourgeois de calais",
+    "fr:title:bataille de la roche-derrien",
+    "fr:title:combat des trente",
+    "fr:title:bataille de l'espagnols sur mer",
+    "fr:title:peste noire",
+    "fr:title:ordre de la jarretière",
+    "fr:title:ordre de l'étoile (france)",
+    "fr:title:bataille de mauron",
+    "fr:title:jeanne de flandre",
+    "fr:title:jean ii le bon",
+    "fr:title:édouard de woodstock",
+    "fr:title:charles ii (roi de navarre)",
+    "fr:title:chevauchée du prince noir (1355)",
+    "fr:title:bataille de poitiers (1356)",
+    "fr:title:états généraux (france)",
+    "fr:title:étienne marcel",
+    "fr:title:robert le coq",
+    "fr:title:grande jacquerie",
+    "fr:title:jacques bonhomme",
+    "fr:title:chevauchée d'édouard iii (1359-1360)",
+    "fr:title:siège de chartres (1360)",
+    "fr:title:traité de brétigny",
+    "fr:title:grandes compagnies",
+    "fr:title:louis ier d'anjou",
+    "fr:title:jean de berry",
+    "fr:title:philippe ii de bourgogne",
+    "fr:title:bataille de brignais",
+    "fr:title:arnaud de cervole",
+    "fr:title:grande compagnia",
+    "fr:title:john hawkwood",
+    "fr:title:john chandos",
+    "fr:title:charles v le sage",
+    "fr:title:bertrand du guesclin",
+    "fr:title:bataille de cocherel",
+    "fr:title:bataille d'auray (1364)",
+    "fr:title:première guerre civile de castille",
+    "fr:title:guerre des deux pierre",
+    "fr:title:pierre ier (roi de castille)",
+    "fr:title:henri ii (roi de castille)",
+    "fr:title:bataille de nájera",
+    "fr:title:bataille de montiel",
+    "fr:title:pero lópez de ayala",
+    "fr:title:jeanne de kent",
+    "fr:title:olivier v de clisson",
+    "fr:title:jean de vienne",
+    "fr:title:louis de sancerre",
+    "fr:title:sac de limoges",
+    "fr:title:bataille de pontvallain",
+    "fr:title:bataille de la rochelle (1372)",
+    "fr:title:owain lawgoch",
+    "fr:title:jean de gand",
+    "fr:title:chevauchée de lancastre (1373)",
+    "fr:title:jean de grailly",
+    "fr:title:robert knolles",
+    "fr:title:hugues de calveley",
+    "fr:title:enguerrand vii de coucy",
+    "fr:title:richard ii",
+    "fr:title:révolte des paysans anglais",
+    "fr:title:révolte de la harelle",
+    "fr:title:bataille de roosebeke",
+    "fr:title:philippe van artevelde",
+    "fr:title:grand schisme d'occident",
+    "fr:title:bataille d'aljubarrota",
+    "fr:title:croisade d'henri le despenser",
+    "fr:title:trêve de leulinghem",
+    "fr:title:charles vi (roi de france)",
+    "fr:title:isabeau de bavière",
+    "fr:title:marmouset (conseiller du roi)",
+    "fr:title:bal des ardents",
+    "fr:title:bataille de nicopolis",
+    "fr:title:louis ier d'orléans",
+    "fr:title:jean sans peur",
+    "fr:title:guerre civile entre les armagnacs et les bourguignons",
+    "fr:title:révolte des cabochiens",
+    "fr:title:bernard vii d'armagnac",
+    "fr:title:henri iv (roi d'angleterre)",
+    "fr:title:owain glyndŵr",
+    "fr:title:henri v (roi d'angleterre)",
+    "fr:title:siège d'harfleur",
+    "fr:title:bataille d'azincourt",
+    "fr:title:charles ier d'orléans",
+    "fr:title:jean ii le meingre",
+    "fr:title:charles ier d'albret",
+    "fr:title:siège de rouen (1418-1419)",
+    "fr:title:philippe le bon",
+    "fr:title:état bourguignon",
+    "fr:title:traité de troyes",
+    "fr:title:catherine de france (1401-1437)",
+    "fr:title:bataille de baugé",
+    "fr:title:double monarchie franco-anglaise",
+    "fr:title:jean de lancastre",
+    "fr:title:bataille de cravant",
+    "fr:title:bataille de verneuil (1424)",
+    "fr:title:yolande d'aragon (morte en 1442)",
+    "fr:title:charles vii (roi de france)",
+    "fr:title:henri vi (roi d'angleterre)",
+    "fr:title:domrémy-la-pucelle",
+    "fr:title:vaucouleurs (meuse)",
+    "fr:title:robert de baudricourt",
+    "fr:title:jeanne d'arc",
+    "fr:title:siège d'orléans (1428-1429)",
+    "fr:title:journée des harengs",
+    "fr:title:jean de dunois",
+    "fr:title:étienne de vignolles",
+    "fr:title:jean poton de xaintrailles",
+    "fr:title:gilles de rais",
+    "fr:title:campagne de la loire",
+    "fr:title:bataille de jargeau",
+    "fr:title:bataille de meung-sur-loire",
+    "fr:title:bataille de beaugency",
+    "fr:title:bataille de patay",
+    "fr:title:john fastolf",
+    "fr:title:john talbot (1er comte de shrewsbury)",
+    "fr:title:chevauchée vers reims",
+    "fr:title:siège de paris (1429)",
+    "fr:title:siège de compiègne",
+    "fr:title:jean ii de luxembourg-ligny",
+    "fr:title:procès de condamnation de jeanne d'arc",
+    "fr:title:pierre cauchon",
+    "fr:title:procès en nullité de la condamnation de jeanne d'arc",
+    "fr:title:traité d'arras (1435)",
+    "fr:title:arthur iii de bretagne",
+    "fr:title:praguerie",
+    "fr:title:écorcheurs",
+    "fr:title:bataille de la birse",
+    "fr:title:trêve de tours",
+    "fr:title:marguerite d'anjou (1430-1482)",
+    "fr:title:jacques cœur",
+    "fr:title:agnès sorel",
+    "fr:title:compagnie d'ordonnance",
+    "fr:title:franc-archer",
+    "fr:title:jean bureau",
+    "fr:title:bataille de formigny",
+    "fr:title:bataille de castillon",
+    "fr:title:guerre des deux-roses",
+    "fr:title:louis xi",
+    "fr:title:charles le téméraire",
+    "fr:title:guerres de bourgogne",
+    "fr:title:traité de picquigny",
+    "fr:title:bataille de gerberoy",
+    "fr:title:calaisis",
+    "fr:title:siège de calais (1558)",
+    "fr:title:revendication anglaise du trône français",
+    "fr:title:siège de cherbourg",
+    "fr:title:chevauchée",
+    "fr:title:arc long anglais",
+    "fr:title:arbalète",
+    "fr:title:homme d'armes",
+    "fr:title:plate (armure)",
+    "fr:title:bassinet (casque)",
+    "fr:title:pavois",
+    "fr:title:bombarde (militaire)",
+    "fr:title:ribaudequin",
+    "fr:title:engin de siège",
+    "fr:title:chevalerie",
+    "fr:title:rançon (prix)",
+    "fr:title:oriflamme de saint-denis",
+    "fr:title:gabelle du sel",
+    "fr:title:taille (impôt)",
+    "fr:title:franc (unité monétaire)",
+    "fr:title:jean froissart",
+    "fr:title:enguerrand de monstrelet",
+    "fr:title:christine de pizan",
+    "fr:title:alain chartier",
+    "fr:title:eustache deschamps",
+    "fr:title:georges chastelain",
+    "fr:title:journal d'un bourgeois de paris",
+    "fr:title:grandes chroniques de france",
+    "fr:title:les très riches heures du duc de berry",
+    "fr:title:jean fouquet",
+    "fr:title:tenture de l'apocalypse",
+    "fr:title:château de vincennes",
+    "fr:title:bastille",
+    "fr:title:henri v (shakespeare)",
+    "fr:title:la pucelle d'orléans (schiller)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Joan_of_Arc_Emmanuel_Fremiet.jpg",
+    "title": "Joan_of_Arc_Emmanuel_Fremiet.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Vincennes_-_Chateau_02.jpg",
+    "title": "Vincennes_-_Chateau_02.jpg"
+   }
+  }
+ ]
+}
