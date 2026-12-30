@@ -33,5 +33,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3ACpsimoes%2FLivros%2Fgripe"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/CDC-11214-swine-flu.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>A gripe</h4><p class="sub">Saúde e corpo: Gripe, Resfriado, Rinite, …</p><p class="note">Os vírus, as pandemias, os sintomas e os tratamentos.</p><p class="note count">25 artigos</p><p class="note"><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio%28a%29:Cpsimoes/Livros/gripe">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3ACpsimoes%2FLivros%2Fgripe">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fo-cerebro-e-as-neurociencias.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>O cérebro e as neurociências</h4><p class="sub">Neurónios, memória, doenças e descobertas</p><p class="note">Anatomia do cérebro, neurónios e sinapses, memória e consciência, imagiologia, doenças neurológicas, cientistas e doentes célebres: como é feito o cérebro e como foi sendo compreendido.</p><p class="note count">259 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fo-cerebro-e-as-neurociencias.json">Abrir</a><a class="yaml" href="catalogue/pt/o-cerebro-e-as-neurociencias.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.
