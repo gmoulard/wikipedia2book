@@ -1,0 +1,2313 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-alsace",
+   "name": "L'Alsace",
+   "book_title": "L'Alsace",
+   "book_subtitle": "Du Rhin aux ballons des Vosges",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Strasbourg, Colmar et la route des vins. Le Rhin et les Vosges, la cathédrale, le retable d'Issenheim, la Marseillaise, les Malgré-nous, l'alsacien, les cigognes et la tarte flambée.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente l'Alsace : ses paysages, ses villes, son histoire et ses traditions. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un lieu, une ville, un épisode, un monument, une personne, une œuvre, une fête ou un produit liés à la région.\n\nSept chapitres se suivent. Le premier va du Rhin aux ballons des Vosges, le deuxième de Strasbourg aux villages du vignoble. Le troisième raconte l'histoire ancienne, d'Argentoratum aux traités de Westphalie. Le quatrième suit la région entre deux pays, de la Marseillaise aux Malgré-nous et aux institutions européennes. Le cinquième visite la cathédrale, les châteaux et les musées, dont le retable d'Issenheim. Le sixième réunit la langue alsacienne, les écrivains, les artistes et les savants. Le dernier parle des cigognes, de Noël, de la cuisine et des vins.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le château du Haut-Koenigsbourg, et la dernière page le quartier des Tanneurs à Colmar. La conclusion est « Le Départ des cigognes », du Strasbourgeois Paul Ristelhuber, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup de villages manquent.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Départ des cigognes — Paul Ristelhuber\n\nLe char de la moisson fléchissant sous les herbes,\nÀ peine dans la grange a-t-il couché les gerbes\nBrillantes comme l’or.\nQue la blanche cigogne, en son haut domicile,\nPensive, sur un pied, songe à quitter l’asile\nOù naquit son trésor.\n\nLes créneaux des castels, nos tours, nos cheminées,\nPar ce paisible ami vont être abandonnées\nPour d’autres régions ;\nPlus de chasse au lézard dans le jardin aride,\nPlus de pêche aux séjours de la raine timide\nEt des petits poissons.\n\nPour faire ses adieux je l’entends qui claquète,\nEt jette au vent du soir son bruit de castagnette,\nSec et réitéré.\nComme aux jours de printemps quand, joyeuse, elle apporte\nAux galetas poudreux, que sa voix réconforte,\nLe bonheur imploré,\n\nQuand au sommet du toit, après un long voyage,\nElle aperçoit le lit dressé pour son usage\nPar l’hôte prévoyant,\nQu’elle l’orne de brins de roseaux, et s’empresse\nD’entourer de transports et de chaude tendresse\nUn époux confiant.\n\nMais aujourd’hui, craignant la froidure et la glace,\nLe peuple entier va fuir les plaines de l’Alsace\nEt ses clochers aigus ;\nLe sable égyptien blanchira sous leur plume,\nEt la vague du Nil roulera dans l’écume\nDes mets à leurs tribus.\n\nSans doute elle pourrait, changeant ses habitudes,\nRéjouir nos villas au lieu des solitudes\nOù se complaît son vol,\nEt, faisant le métier d’un obscur domestique,\nDélivrer nos buissons de l’insecte aquatique,\nRebut du rossignol.\n\nMais non ; pourquoi te rendre à plaisir triste et morne,\nOiseau chéri ? pourquoi t’incliner sous la borne\nQui sépare deux champs ?\nCultive en paix dans l’air tes vertus naturelles,\nSoulage un père infirme, et sur tes longues ailes\nPrends tes faibles enfants.\n\nNous y perdrons de voir les nôtres, en leur ronde,\nT’entrainer aux ébats d’une gaieté féconde\nEt de folâtres jeux ;\nAu moins tu garderas ton premier caractère,\nCelui de contempler d’un œil calme la terre\nEt les flots orageux ;\n\nPars, vole à ton désir, et fends l’espace immense,\nQue ta course s’achève ainsi qu’elle commence,\nExempte de dangers,\nToi dont le meurtrier mourut en Thessalie,\nEt dont les Lucullus respectèrent la vie,\nSecours de leurs vergers.\n\nMais tandis que sans bruit tu te perds dans la nue,\nA d’autres voyageurs s’attache encor ma vue :\nIls partent en chantant,\nCeux-là ; jeunes et vieux, à leur tête le maire,\nTous s’éloignent du sein de leur commune mère,\nLe cœur quasi content.\n\nCar, démentis vivants du sire à plume blanche,\nIls n’ont point savouré « la poule du dimanche »\nSous un lambris joyeux ;\nBœufs haletants rongés du vautour de l’usure.\nIls vont chercher bien loin un sol qui leur mesure\nSes faveurs un peu mieux.\n\nEt peut-être en chemin la mer, dans une trombe,\nViendra les balayer et leur donner pour tombe\nLe flot alourdissant ;\nOu, si le destin laisse aborder leur navire,\nIls seront salués par la Fraude, vampire\nQui sucera leur sang.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Po%C3%A8tes_du_terroir_T_I/Paul_Ristelhuber",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alsace",
+     "selected": true
+    },
+    {
+     "title": "Bas-Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bas-Rhin",
+     "selected": true
+    },
+    {
+     "title": "Haut-Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haut-Rhin",
+     "selected": true
+    },
+    {
+     "title": "Collectivité européenne d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collectivit%C3%A9_europ%C3%A9enne_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhin",
+     "selected": true
+    },
+    {
+     "title": "Ill (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ill_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Massif des Vosges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massif_des_Vosges",
+     "selected": true
+    },
+    {
+     "title": "Parc naturel régional des Ballons des Vosges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_des_Ballons_des_Vosges",
+     "selected": true
+    },
+    {
+     "title": "Parc naturel régional des Vosges du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_des_Vosges_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Grand Ballon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Ballon",
+     "selected": true
+    },
+    {
+     "title": "Hohneck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hohneck",
+     "selected": true
+    },
+    {
+     "title": "Ballon d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Champ du Feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champ_du_Feu",
+     "selected": true
+    },
+    {
+     "title": "Donon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donon",
+     "selected": true
+    },
+    {
+     "title": "Mont Sainte-Odile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Sainte-Odile",
+     "selected": true
+    },
+    {
+     "title": "Sundgau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sundgau",
+     "selected": true
+    },
+    {
+     "title": "Col de la Schlucht",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Col_de_la_Schlucht",
+     "selected": true
+    },
+    {
+     "title": "Route des Crêtes (massif des Vosges)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_des_Cr%C3%AAtes_%28massif_des_Vosges%29",
+     "selected": true
+    },
+    {
+     "title": "Lac Blanc (massif des Vosges)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Blanc_%28massif_des_Vosges%29",
+     "selected": true
+    },
+    {
+     "title": "Forêt de Haguenau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_Haguenau",
+     "selected": true
+    },
+    {
+     "title": "Grand canal d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_canal_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Canal du Rhône au Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_du_Rh%C3%B4ne_au_Rhin",
+     "selected": true
+    },
+    {
+     "title": "Canal de la Marne au Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_de_la_Marne_au_Rhin",
+     "selected": true
+    },
+    {
+     "title": "Outre-Forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Outre-For%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Alsace bossue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alsace_bossue",
+     "selected": true
+    },
+    {
+     "title": "Plaine d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaine_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Vignoble d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vignoble_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Forêt de la Hardt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_la_Hardt",
+     "selected": true
+    },
+    {
+     "title": "Vallée de Munster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_Munster",
+     "selected": true
+    },
+    {
+     "title": "Vallée de la Bruche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_la_Bruche",
+     "selected": true
+    },
+    {
+     "title": "Le Markstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Markstein",
+     "selected": true
+    },
+    {
+     "title": "Réserve naturelle nationale de la petite Camargue alsacienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_de_la_petite_Camargue_alsacienne",
+     "selected": true
+    },
+    {
+     "title": "Club vosgien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Club_vosgien",
+     "selected": true
+    },
+    {
+     "title": "Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Mulhouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mulhouse",
+     "selected": true
+    },
+    {
+     "title": "Colmar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colmar",
+     "selected": true
+    },
+    {
+     "title": "Haguenau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haguenau",
+     "selected": true
+    },
+    {
+     "title": "Sélestat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9lestat",
+     "selected": true
+    },
+    {
+     "title": "Wissembourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wissembourg",
+     "selected": true
+    },
+    {
+     "title": "Saverne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saverne",
+     "selected": true
+    },
+    {
+     "title": "Molsheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Molsheim",
+     "selected": true
+    },
+    {
+     "title": "Obernai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Obernai",
+     "selected": true
+    },
+    {
+     "title": "Dambach-la-Ville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dambach-la-Ville",
+     "selected": true
+    },
+    {
+     "title": "Mittelbergheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mittelbergheim",
+     "selected": true
+    },
+    {
+     "title": "Andlau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andlau",
+     "selected": true
+    },
+    {
+     "title": "Ribeauvillé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ribeauvill%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riquewihr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riquewihr",
+     "selected": true
+    },
+    {
+     "title": "Kaysersberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaysersberg",
+     "selected": true
+    },
+    {
+     "title": "Turckheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turckheim",
+     "selected": true
+    },
+    {
+     "title": "Eguisheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eguisheim",
+     "selected": true
+    },
+    {
+     "title": "Rouffach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouffach",
+     "selected": true
+    },
+    {
+     "title": "Guebwiller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guebwiller",
+     "selected": true
+    },
+    {
+     "title": "Thann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thann",
+     "selected": true
+    },
+    {
+     "title": "Munster (Haut-Rhin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Munster_%28Haut-Rhin%29",
+     "selected": true
+    },
+    {
+     "title": "Neuf-Brisach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuf-Brisach",
+     "selected": true
+    },
+    {
+     "title": "Ensisheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ensisheim",
+     "selected": true
+    },
+    {
+     "title": "Ferrette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferrette",
+     "selected": true
+    },
+    {
+     "title": "Hunawihr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hunawihr",
+     "selected": true
+    },
+    {
+     "title": "Sainte-Marie-aux-Mines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sainte-Marie-aux-Mines",
+     "selected": true
+    },
+    {
+     "title": "Hunspach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hunspach",
+     "selected": true
+    },
+    {
+     "title": "Betschdorf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betschdorf",
+     "selected": true
+    },
+    {
+     "title": "Soufflenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soufflenheim",
+     "selected": true
+    },
+    {
+     "title": "Marmoutier (Bas-Rhin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmoutier_%28Bas-Rhin%29",
+     "selected": true
+    },
+    {
+     "title": "Kintzheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kintzheim",
+     "selected": true
+    },
+    {
+     "title": "La Petite-Pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Petite-Pierre",
+     "selected": true
+    },
+    {
+     "title": "Petite France (Strasbourg)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petite_France_%28Strasbourg%29",
+     "selected": true
+    },
+    {
+     "title": "Neustadt (Strasbourg)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neustadt_%28Strasbourg%29",
+     "selected": true
+    },
+    {
+     "title": "Grande Île de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_%C3%8Ele_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Place Kléber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Place_Kl%C3%A9ber",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Triboques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triboques",
+     "selected": true
+    },
+    {
+     "title": "Argentoratum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argentoratum",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Argentoratum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Argentoratum",
+     "selected": true
+    },
+    {
+     "title": "Alamans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alamans",
+     "selected": true
+    },
+    {
+     "title": "Duché d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Odile de Hohenbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odile_de_Hohenbourg",
+     "selected": true
+    },
+    {
+     "title": "Étichonides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tichonides",
+     "selected": true
+    },
+    {
+     "title": "Serments de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serments_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Saint-Empire romain germanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Empire_romain_germanique",
+     "selected": true
+    },
+    {
+     "title": "Maison de Habsbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_de_Habsbourg",
+     "selected": true
+    },
+    {
+     "title": "Décapole (Saint-Empire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9capole_%28Saint-Empire%29",
+     "selected": true
+    },
+    {
+     "title": "Principauté épiscopale de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Principaut%C3%A9_%C3%A9piscopale_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Léon IX",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_IX",
+     "selected": true
+    },
+    {
+     "title": "Comté de Ferrette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comt%C3%A9_de_Ferrette",
+     "selected": true
+    },
+    {
+     "title": "Pogrom de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pogrom_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Épidémie dansante de 1518",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518",
+     "selected": true
+    },
+    {
+     "title": "Conjurations du Bundschuh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conjurations_du_Bundschuh",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Paysans allemands",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Paysans_allemands",
+     "selected": true
+    },
+    {
+     "title": "Pierre de Hagenbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_de_Hagenbach",
+     "selected": true
+    },
+    {
+     "title": "Réforme protestante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_protestante",
+     "selected": true
+    },
+    {
+     "title": "Martin Bucer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martin_Bucer",
+     "selected": true
+    },
+    {
+     "title": "Beatus Rhenanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beatus_Rhenanus",
+     "selected": true
+    },
+    {
+     "title": "Bibliothèque humaniste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_humaniste",
+     "selected": true
+    },
+    {
+     "title": "Traités de Westphalie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Westphalie",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Turckheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Turckheim",
+     "selected": true
+    },
+    {
+     "title": "République de Mulhouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_de_Mulhouse",
+     "selected": true
+    },
+    {
+     "title": "Météorite d'Ensisheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orite_d%27Ensisheim",
+     "selected": true
+    },
+    {
+     "title": "Histoire des Juifs en Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_des_Juifs_en_Alsace",
+     "selected": true
+    },
+    {
+     "title": "Histoire de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Province d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Province_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Réunion de Mulhouse à la France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9union_de_Mulhouse_%C3%A0_la_France",
+     "selected": true
+    },
+    {
+     "title": "Seigneurie de Ribeaupierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seigneurie_de_Ribeaupierre",
+     "selected": true
+    },
+    {
+     "title": "La Marseillaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Marseillaise",
+     "selected": true
+    },
+    {
+     "title": "Claude Joseph Rouget de Lisle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Joseph_Rouget_de_Lisle",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Kléber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Kl%C3%A9ber",
+     "selected": true
+    },
+    {
+     "title": "François Christophe Kellermann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Christophe_Kellermann",
+     "selected": true
+    },
+    {
+     "title": "Jean Rapp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Rapp",
+     "selected": true
+    },
+    {
+     "title": "Siège de Strasbourg (1870)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Strasbourg_%281870%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Frœschwiller-Wœrth (1870)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fr%C5%93schwiller-W%C5%93rth_%281870%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre franco-allemande de 1870",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_franco-allemande_de_1870",
+     "selected": true
+    },
+    {
+     "title": "Traité de Francfort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Francfort",
+     "selected": true
+    },
+    {
+     "title": "Alsace-Lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alsace-Lorraine",
+     "selected": true
+    },
+    {
+     "title": "Incident de Saverne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incident_de_Saverne",
+     "selected": true
+    },
+    {
+     "title": "Revanchisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Revanchisme",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Mulhouse (1914)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Mulhouse_%281914%29",
+     "selected": true
+    },
+    {
+     "title": "Hartmannswillerkopf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hartmannswillerkopf",
+     "selected": true
+    },
+    {
+     "title": "Ligne Maginot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligne_Maginot",
+     "selected": true
+    },
+    {
+     "title": "Ouvrage de Schœnenbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouvrage_de_Sch%C5%93nenbourg",
+     "selected": true
+    },
+    {
+     "title": "Malgré-nous",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malgr%C3%A9-nous",
+     "selected": true
+    },
+    {
+     "title": "Camp de concentration de Natzweiler-Struthof",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camp_de_concentration_de_Natzweiler-Struthof",
+     "selected": true
+    },
+    {
+     "title": "Poche de Colmar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poche_de_Colmar",
+     "selected": true
+    },
+    {
+     "title": "Opération Nordwind",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Nordwind",
+     "selected": true
+    },
+    {
+     "title": "Libération de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Droit local en Alsace et en Moselle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_local_en_Alsace_et_en_Moselle",
+     "selected": true
+    },
+    {
+     "title": "Concordat en Alsace-Moselle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concordat_en_Alsace-Moselle",
+     "selected": true
+    },
+    {
+     "title": "Conseil de l'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conseil_de_l%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Parlement européen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parlement_europ%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Palais de l'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_l%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Cour européenne des droits de l'homme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cour_europ%C3%A9enne_des_droits_de_l%27homme",
+     "selected": true
+    },
+    {
+     "title": "Pierre Pflimlin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Pflimlin",
+     "selected": true
+    },
+    {
+     "title": "Arte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arte",
+     "selected": true
+    },
+    {
+     "title": "Bataille du Linge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_Linge",
+     "selected": true
+    },
+    {
+     "title": "Révolution de 1918 en Alsace-Lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_de_1918_en_Alsace-Lorraine",
+     "selected": true
+    },
+    {
+     "title": "Mémorial de l'Alsace-Moselle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_l%27Alsace-Moselle",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Horloge astronomique de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horloge_astronomique_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Erwin de Steinbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erwin_de_Steinbach",
+     "selected": true
+    },
+    {
+     "title": "Palais Rohan (Strasbourg)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_Rohan_%28Strasbourg%29",
+     "selected": true
+    },
+    {
+     "title": "Maison Kammerzell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Kammerzell",
+     "selected": true
+    },
+    {
+     "title": "Barrage Vauban",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barrage_Vauban",
+     "selected": true
+    },
+    {
+     "title": "Ponts couverts (Strasbourg)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ponts_couverts_%28Strasbourg%29",
+     "selected": true
+    },
+    {
+     "title": "Musée de l'Œuvre Notre-Dame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27%C5%92uvre_Notre-Dame",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Art moderne et contemporain de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Art_moderne_et_contemporain_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Université de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Château du Haut-Koenigsbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Haut-Koenigsbourg",
+     "selected": true
+    },
+    {
+     "title": "Retable d'Issenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retable_d%27Issenheim",
+     "selected": true
+    },
+    {
+     "title": "Matthias Grünewald",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matthias_Gr%C3%BCnewald",
+     "selected": true
+    },
+    {
+     "title": "Musée Unterlinden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Unterlinden",
+     "selected": true
+    },
+    {
+     "title": "Musée Bartholdi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Bartholdi",
+     "selected": true
+    },
+    {
+     "title": "Collégiale Saint-Martin de Colmar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coll%C3%A9giale_Saint-Martin_de_Colmar",
+     "selected": true
+    },
+    {
+     "title": "Koïfhus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ko%C3%AFfhus",
+     "selected": true
+    },
+    {
+     "title": "Abbaye de Murbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Murbach",
+     "selected": true
+    },
+    {
+     "title": "Abbaye d'Andlau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_d%27Andlau",
+     "selected": true
+    },
+    {
+     "title": "Abbaye de Hohenbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Hohenbourg",
+     "selected": true
+    },
+    {
+     "title": "Église Sainte-Foy de Sélestat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Sainte-Foy_de_S%C3%A9lestat",
+     "selected": true
+    },
+    {
+     "title": "Château de Fleckenstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Fleckenstein",
+     "selected": true
+    },
+    {
+     "title": "Château des Rohan (Saverne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_des_Rohan_%28Saverne%29",
+     "selected": true
+    },
+    {
+     "title": "Musée national de l'Automobile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_de_l%27Automobile",
+     "selected": true
+    },
+    {
+     "title": "Cité du train",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_du_train",
+     "selected": true
+    },
+    {
+     "title": "Écomusée d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89comus%C3%A9e_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Collégiale Saint-Thiébaut de Thann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coll%C3%A9giale_Saint-Thi%C3%A9baut_de_Thann",
+     "selected": true
+    },
+    {
+     "title": "Maison Pfister",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Pfister",
+     "selected": true
+    },
+    {
+     "title": "Château du Haut-Barr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Haut-Barr",
+     "selected": true
+    },
+    {
+     "title": "Château de Kintzheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Kintzheim",
+     "selected": true
+    },
+    {
+     "title": "Volerie des aigles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volerie_des_aigles",
+     "selected": true
+    },
+    {
+     "title": "Musée alsacien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_alsacien",
+     "selected": true
+    },
+    {
+     "title": "Plan incliné de Saint-Louis-Arzviller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_inclin%C3%A9_de_Saint-Louis-Arzviller",
+     "selected": true
+    },
+    {
+     "title": "Alsacien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alsacien",
+     "selected": true
+    },
+    {
+     "title": "Alémanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al%C3%A9manique",
+     "selected": true
+    },
+    {
+     "title": "Gottfried von Straßburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gottfried_von_Stra%C3%9Fburg",
+     "selected": true
+    },
+    {
+     "title": "Herrade de Landsberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herrade_de_Landsberg",
+     "selected": true
+    },
+    {
+     "title": "Hortus deliciarum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hortus_deliciarum",
+     "selected": true
+    },
+    {
+     "title": "Jean Tauler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Tauler",
+     "selected": true
+    },
+    {
+     "title": "Johannes Gutenberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Gutenberg",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Brant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Brant",
+     "selected": true
+    },
+    {
+     "title": "La Nef des fous (Brant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Nef_des_fous_%28Brant%29",
+     "selected": true
+    },
+    {
+     "title": "Jean Geiler de Kaysersberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Geiler_de_Kaysersberg",
+     "selected": true
+    },
+    {
+     "title": "Thomas Murner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Murner",
+     "selected": true
+    },
+    {
+     "title": "Johann Fischart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johann_Fischart",
+     "selected": true
+    },
+    {
+     "title": "Martin Schongauer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martin_Schongauer",
+     "selected": true
+    },
+    {
+     "title": "Hans Baldung",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_Baldung",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Stoskopff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Stoskopff",
+     "selected": true
+    },
+    {
+     "title": "Johann Wolfgang von Goethe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+     "selected": true
+    },
+    {
+     "title": "Frédérique Brion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rique_Brion",
+     "selected": true
+    },
+    {
+     "title": "Erckmann-Chatrian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erckmann-Chatrian",
+     "selected": true
+    },
+    {
+     "title": "Gustave Doré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Hansi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hansi",
+     "selected": true
+    },
+    {
+     "title": "Auguste Bartholdi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Bartholdi",
+     "selected": true
+    },
+    {
+     "title": "Jean Arp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Arp",
+     "selected": true
+    },
+    {
+     "title": "Jean-Jacques Henner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Henner",
+     "selected": true
+    },
+    {
+     "title": "Charles Spindler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Spindler",
+     "selected": true
+    },
+    {
+     "title": "Tomi Ungerer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tomi_Ungerer",
+     "selected": true
+    },
+    {
+     "title": "René Schickele",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Schickele",
+     "selected": true
+    },
+    {
+     "title": "Albert Schweitzer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Schweitzer",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Jean-Marie Lehn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Marie_Lehn",
+     "selected": true
+    },
+    {
+     "title": "Ettore Bugatti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ettore_Bugatti",
+     "selected": true
+    },
+    {
+     "title": "Marcel Marceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcel_Marceau",
+     "selected": true
+    },
+    {
+     "title": "Germain Muller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germain_Muller",
+     "selected": true
+    },
+    {
+     "title": "Jean-Frédéric Oberlin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Fr%C3%A9d%C3%A9ric_Oberlin",
+     "selected": true
+    },
+    {
+     "title": "André Silbermann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Silbermann",
+     "selected": true
+    },
+    {
+     "title": "Littérature alsacienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_alsacienne",
+     "selected": true
+    },
+    {
+     "title": "Otfried de Wissembourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otfried_de_Wissembourg",
+     "selected": true
+    },
+    {
+     "title": "Albert et Adolphe Matthis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_et_Adolphe_Matthis",
+     "selected": true
+    },
+    {
+     "title": "Gustave Stoskopf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Stoskopf",
+     "selected": true
+    },
+    {
+     "title": "Nathan Katz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nathan_Katz",
+     "selected": true
+    },
+    {
+     "title": "André Weckmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Weckmann",
+     "selected": true
+    },
+    {
+     "title": "Henri Loux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Loux",
+     "selected": true
+    },
+    {
+     "title": "Auguste Stoeber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Stoeber",
+     "selected": true
+    },
+    {
+     "title": "Roger Siffer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roger_Siffer",
+     "selected": true
+    },
+    {
+     "title": "Théâtre alsacien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_alsacien",
+     "selected": true
+    },
+    {
+     "title": "Orchestre philharmonique de Strasbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orchestre_philharmonique_de_Strasbourg",
+     "selected": true
+    },
+    {
+     "title": "Cigogne blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cigogne_blanche",
+     "selected": true
+    },
+    {
+     "title": "Christkindelsmärik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christkindelsm%C3%A4rik",
+     "selected": true
+    },
+    {
+     "title": "Christkindel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christkindel",
+     "selected": true
+    },
+    {
+     "title": "Saint-Nicolas (fête)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Nicolas_%28f%C3%AAte%29",
+     "selected": true
+    },
+    {
+     "title": "Sapin de Noël",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapin_de_No%C3%ABl",
+     "selected": true
+    },
+    {
+     "title": "Tarte flambée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_flamb%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Baeckeoffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baeckeoffe",
+     "selected": true
+    },
+    {
+     "title": "Kougelhopf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kougelhopf",
+     "selected": true
+    },
+    {
+     "title": "Bretzel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bretzel",
+     "selected": true
+    },
+    {
+     "title": "Bredele",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bredele",
+     "selected": true
+    },
+    {
+     "title": "Munster (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Munster_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Foie gras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foie_gras",
+     "selected": true
+    },
+    {
+     "title": "Spätzle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sp%C3%A4tzle",
+     "selected": true
+    },
+    {
+     "title": "Brasseries Kronenbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brasseries_Kronenbourg",
+     "selected": true
+    },
+    {
+     "title": "Alsace grand cru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alsace_grand_cru",
+     "selected": true
+    },
+    {
+     "title": "Crémant d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9mant_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Riesling (cépage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riesling_%28c%C3%A9page%29",
+     "selected": true
+    },
+    {
+     "title": "Gewurztraminer (cépage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gewurztraminer_%28c%C3%A9page%29",
+     "selected": true
+    },
+    {
+     "title": "Sylvaner (cépage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylvaner_%28c%C3%A9page%29",
+     "selected": true
+    },
+    {
+     "title": "Klevener de Heiligenstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Klevener_de_Heiligenstein",
+     "selected": true
+    },
+    {
+     "title": "Kirsch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirsch",
+     "selected": true
+    },
+    {
+     "title": "Mannele",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mannele",
+     "selected": true
+    },
+    {
+     "title": "Racing Club de Strasbourg Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Racing_Club_de_Strasbourg_Alsace",
+     "selected": true
+    },
+    {
+     "title": "Cuisine alsacienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_alsacienne",
+     "selected": true
+    },
+    {
+     "title": "Pain d'épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_d%27%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Choucroute d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choucroute_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Bibeleskæs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bibelesk%C3%A6s",
+     "selected": true
+    },
+    {
+     "title": "Alsace (AOC)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alsace_%28AOC%29",
+     "selected": true
+    },
+    {
+     "title": "Route des vins d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_des_vins_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Bière d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Kelsch d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kelsch_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Foire aux vins d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foire_aux_vins_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Winstub",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winstub",
+     "selected": true
+    },
+    {
+     "title": "Dernières Nouvelles d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Derni%C3%A8res_Nouvelles_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Carpe frite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpe_frite",
+     "selected": true
+    },
+    {
+     "title": "Fleischschnacka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleischschnacka",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le Rhin, les Vosges et le Sundgau",
+     "level": 1,
+     "article_keys": [
+      "fr:title:alsace",
+      "fr:title:bas-rhin",
+      "fr:title:haut-rhin",
+      "fr:title:collectivité européenne d'alsace",
+      "fr:title:rhin",
+      "fr:title:ill (france)",
+      "fr:title:massif des vosges",
+      "fr:title:parc naturel régional des ballons des vosges",
+      "fr:title:parc naturel régional des vosges du nord",
+      "fr:title:grand ballon",
+      "fr:title:hohneck",
+      "fr:title:ballon d'alsace",
+      "fr:title:champ du feu",
+      "fr:title:donon",
+      "fr:title:mont sainte-odile",
+      "fr:title:sundgau",
+      "fr:title:col de la schlucht",
+      "fr:title:route des crêtes (massif des vosges)",
+      "fr:title:lac blanc (massif des vosges)",
+      "fr:title:forêt de haguenau",
+      "fr:title:grand canal d'alsace",
+      "fr:title:canal du rhône au rhin",
+      "fr:title:canal de la marne au rhin",
+      "fr:title:outre-forêt",
+      "fr:title:alsace bossue",
+      "fr:title:plaine d'alsace",
+      "fr:title:vignoble d'alsace",
+      "fr:title:forêt de la hardt",
+      "fr:title:vallée de munster",
+      "fr:title:vallée de la bruche",
+      "fr:title:le markstein",
+      "fr:title:réserve naturelle nationale de la petite camargue alsacienne",
+      "fr:title:club vosgien"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes et villages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:strasbourg",
+      "fr:title:mulhouse",
+      "fr:title:colmar",
+      "fr:title:haguenau",
+      "fr:title:sélestat",
+      "fr:title:wissembourg",
+      "fr:title:saverne",
+      "fr:title:molsheim",
+      "fr:title:obernai",
+      "fr:title:dambach-la-ville",
+      "fr:title:mittelbergheim",
+      "fr:title:andlau",
+      "fr:title:ribeauvillé",
+      "fr:title:riquewihr",
+      "fr:title:kaysersberg",
+      "fr:title:turckheim",
+      "fr:title:eguisheim",
+      "fr:title:rouffach",
+      "fr:title:guebwiller",
+      "fr:title:thann",
+      "fr:title:munster (haut-rhin)",
+      "fr:title:neuf-brisach",
+      "fr:title:ensisheim",
+      "fr:title:ferrette",
+      "fr:title:hunawihr",
+      "fr:title:sainte-marie-aux-mines",
+      "fr:title:hunspach",
+      "fr:title:betschdorf",
+      "fr:title:soufflenheim",
+      "fr:title:marmoutier (bas-rhin)",
+      "fr:title:kintzheim",
+      "fr:title:la petite-pierre",
+      "fr:title:petite france (strasbourg)",
+      "fr:title:neustadt (strasbourg)",
+      "fr:title:grande île de strasbourg",
+      "fr:title:place kléber"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Des Triboques à la province française",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de l'alsace",
+      "fr:title:triboques",
+      "fr:title:argentoratum",
+      "fr:title:bataille d'argentoratum",
+      "fr:title:alamans",
+      "fr:title:duché d'alsace",
+      "fr:title:odile de hohenbourg",
+      "fr:title:étichonides",
+      "fr:title:serments de strasbourg",
+      "fr:title:saint-empire romain germanique",
+      "fr:title:maison de habsbourg",
+      "fr:title:décapole (saint-empire)",
+      "fr:title:principauté épiscopale de strasbourg",
+      "fr:title:léon ix",
+      "fr:title:comté de ferrette",
+      "fr:title:pogrom de strasbourg",
+      "fr:title:épidémie dansante de 1518",
+      "fr:title:conjurations du bundschuh",
+      "fr:title:guerre des paysans allemands",
+      "fr:title:pierre de hagenbach",
+      "fr:title:réforme protestante",
+      "fr:title:martin bucer",
+      "fr:title:beatus rhenanus",
+      "fr:title:bibliothèque humaniste",
+      "fr:title:traités de westphalie",
+      "fr:title:bataille de turckheim",
+      "fr:title:république de mulhouse",
+      "fr:title:météorite d'ensisheim",
+      "fr:title:histoire des juifs en alsace",
+      "fr:title:histoire de strasbourg",
+      "fr:title:province d'alsace",
+      "fr:title:réunion de mulhouse à la france",
+      "fr:title:seigneurie de ribeaupierre"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Entre la France et l'Allemagne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:la marseillaise",
+      "fr:title:claude joseph rouget de lisle",
+      "fr:title:jean-baptiste kléber",
+      "fr:title:françois christophe kellermann",
+      "fr:title:jean rapp",
+      "fr:title:siège de strasbourg (1870)",
+      "fr:title:bataille de frœschwiller-wœrth (1870)",
+      "fr:title:guerre franco-allemande de 1870",
+      "fr:title:traité de francfort",
+      "fr:title:alsace-lorraine",
+      "fr:title:incident de saverne",
+      "fr:title:revanchisme",
+      "fr:title:bataille de mulhouse (1914)",
+      "fr:title:hartmannswillerkopf",
+      "fr:title:ligne maginot",
+      "fr:title:ouvrage de schœnenbourg",
+      "fr:title:malgré-nous",
+      "fr:title:camp de concentration de natzweiler-struthof",
+      "fr:title:poche de colmar",
+      "fr:title:opération nordwind",
+      "fr:title:libération de strasbourg",
+      "fr:title:droit local en alsace et en moselle",
+      "fr:title:concordat en alsace-moselle",
+      "fr:title:conseil de l'europe",
+      "fr:title:parlement européen",
+      "fr:title:palais de l'europe",
+      "fr:title:cour européenne des droits de l'homme",
+      "fr:title:pierre pflimlin",
+      "fr:title:arte",
+      "fr:title:bataille du linge",
+      "fr:title:révolution de 1918 en alsace-lorraine",
+      "fr:title:mémorial de l'alsace-moselle"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Cathédrale, châteaux et musées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cathédrale notre-dame de strasbourg",
+      "fr:title:horloge astronomique de strasbourg",
+      "fr:title:erwin de steinbach",
+      "fr:title:palais rohan (strasbourg)",
+      "fr:title:maison kammerzell",
+      "fr:title:barrage vauban",
+      "fr:title:ponts couverts (strasbourg)",
+      "fr:title:musée de l'œuvre notre-dame",
+      "fr:title:musée d'art moderne et contemporain de strasbourg",
+      "fr:title:université de strasbourg",
+      "fr:title:château du haut-koenigsbourg",
+      "fr:title:retable d'issenheim",
+      "fr:title:matthias grünewald",
+      "fr:title:musée unterlinden",
+      "fr:title:musée bartholdi",
+      "fr:title:collégiale saint-martin de colmar",
+      "fr:title:koïfhus",
+      "fr:title:abbaye de murbach",
+      "fr:title:abbaye d'andlau",
+      "fr:title:abbaye de hohenbourg",
+      "fr:title:église sainte-foy de sélestat",
+      "fr:title:château de fleckenstein",
+      "fr:title:château des rohan (saverne)",
+      "fr:title:musée national de l'automobile",
+      "fr:title:cité du train",
+      "fr:title:écomusée d'alsace",
+      "fr:title:collégiale saint-thiébaut de thann",
+      "fr:title:maison pfister",
+      "fr:title:château du haut-barr",
+      "fr:title:château de kintzheim",
+      "fr:title:volerie des aigles",
+      "fr:title:musée alsacien",
+      "fr:title:plan incliné de saint-louis-arzviller"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Langue, écrivains, artistes et savants",
+     "level": 1,
+     "article_keys": [
+      "fr:title:alsacien",
+      "fr:title:alémanique",
+      "fr:title:gottfried von straßburg",
+      "fr:title:herrade de landsberg",
+      "fr:title:hortus deliciarum",
+      "fr:title:jean tauler",
+      "fr:title:johannes gutenberg",
+      "fr:title:sébastien brant",
+      "fr:title:la nef des fous (brant)",
+      "fr:title:jean geiler de kaysersberg",
+      "fr:title:thomas murner",
+      "fr:title:johann fischart",
+      "fr:title:martin schongauer",
+      "fr:title:hans baldung",
+      "fr:title:sébastien stoskopff",
+      "fr:title:johann wolfgang von goethe",
+      "fr:title:frédérique brion",
+      "fr:title:erckmann-chatrian",
+      "fr:title:gustave doré",
+      "fr:title:hansi",
+      "fr:title:auguste bartholdi",
+      "fr:title:jean arp",
+      "fr:title:jean-jacques henner",
+      "fr:title:charles spindler",
+      "fr:title:tomi ungerer",
+      "fr:title:rené schickele",
+      "fr:title:albert schweitzer",
+      "fr:title:louis pasteur",
+      "fr:title:jean-marie lehn",
+      "fr:title:ettore bugatti",
+      "fr:title:marcel marceau",
+      "fr:title:germain muller",
+      "fr:title:jean-frédéric oberlin",
+      "fr:title:andré silbermann",
+      "fr:title:littérature alsacienne",
+      "fr:title:otfried de wissembourg",
+      "fr:title:albert et adolphe matthis",
+      "fr:title:gustave stoskopf",
+      "fr:title:nathan katz",
+      "fr:title:andré weckmann",
+      "fr:title:henri loux",
+      "fr:title:auguste stoeber",
+      "fr:title:roger siffer",
+      "fr:title:théâtre alsacien",
+      "fr:title:orchestre philharmonique de strasbourg"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Fêtes, table et vins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cigogne blanche",
+      "fr:title:christkindelsmärik",
+      "fr:title:christkindel",
+      "fr:title:saint-nicolas (fête)",
+      "fr:title:sapin de noël",
+      "fr:title:tarte flambée",
+      "fr:title:baeckeoffe",
+      "fr:title:kougelhopf",
+      "fr:title:bretzel",
+      "fr:title:bredele",
+      "fr:title:munster (fromage)",
+      "fr:title:foie gras",
+      "fr:title:spätzle",
+      "fr:title:brasseries kronenbourg",
+      "fr:title:alsace grand cru",
+      "fr:title:crémant d'alsace",
+      "fr:title:riesling (cépage)",
+      "fr:title:gewurztraminer (cépage)",
+      "fr:title:sylvaner (cépage)",
+      "fr:title:klevener de heiligenstein",
+      "fr:title:kirsch",
+      "fr:title:mannele",
+      "fr:title:racing club de strasbourg alsace",
+      "fr:title:cuisine alsacienne",
+      "fr:title:pain d'épices",
+      "fr:title:choucroute d'alsace",
+      "fr:title:bibeleskæs",
+      "fr:title:alsace (aoc)",
+      "fr:title:route des vins d'alsace",
+      "fr:title:bière d'alsace",
+      "fr:title:kelsch d'alsace",
+      "fr:title:foire aux vins d'alsace",
+      "fr:title:winstub",
+      "fr:title:dernières nouvelles d'alsace",
+      "fr:title:carpe frite",
+      "fr:title:fleischschnacka"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:alsace",
+    "fr:title:bas-rhin",
+    "fr:title:haut-rhin",
+    "fr:title:collectivité européenne d'alsace",
+    "fr:title:rhin",
+    "fr:title:ill (france)",
+    "fr:title:massif des vosges",
+    "fr:title:parc naturel régional des ballons des vosges",
+    "fr:title:parc naturel régional des vosges du nord",
+    "fr:title:grand ballon",
+    "fr:title:hohneck",
+    "fr:title:ballon d'alsace",
+    "fr:title:champ du feu",
+    "fr:title:donon",
+    "fr:title:mont sainte-odile",
+    "fr:title:sundgau",
+    "fr:title:col de la schlucht",
+    "fr:title:route des crêtes (massif des vosges)",
+    "fr:title:lac blanc (massif des vosges)",
+    "fr:title:forêt de haguenau",
+    "fr:title:grand canal d'alsace",
+    "fr:title:canal du rhône au rhin",
+    "fr:title:canal de la marne au rhin",
+    "fr:title:outre-forêt",
+    "fr:title:alsace bossue",
+    "fr:title:plaine d'alsace",
+    "fr:title:vignoble d'alsace",
+    "fr:title:forêt de la hardt",
+    "fr:title:vallée de munster",
+    "fr:title:vallée de la bruche",
+    "fr:title:le markstein",
+    "fr:title:réserve naturelle nationale de la petite camargue alsacienne",
+    "fr:title:club vosgien",
+    "fr:title:strasbourg",
+    "fr:title:mulhouse",
+    "fr:title:colmar",
+    "fr:title:haguenau",
+    "fr:title:sélestat",
+    "fr:title:wissembourg",
+    "fr:title:saverne",
+    "fr:title:molsheim",
+    "fr:title:obernai",
+    "fr:title:dambach-la-ville",
+    "fr:title:mittelbergheim",
+    "fr:title:andlau",
+    "fr:title:ribeauvillé",
+    "fr:title:riquewihr",
+    "fr:title:kaysersberg",
+    "fr:title:turckheim",
+    "fr:title:eguisheim",
+    "fr:title:rouffach",
+    "fr:title:guebwiller",
+    "fr:title:thann",
+    "fr:title:munster (haut-rhin)",
+    "fr:title:neuf-brisach",
+    "fr:title:ensisheim",
+    "fr:title:ferrette",
+    "fr:title:hunawihr",
+    "fr:title:sainte-marie-aux-mines",
+    "fr:title:hunspach",
+    "fr:title:betschdorf",
+    "fr:title:soufflenheim",
+    "fr:title:marmoutier (bas-rhin)",
+    "fr:title:kintzheim",
+    "fr:title:la petite-pierre",
+    "fr:title:petite france (strasbourg)",
+    "fr:title:neustadt (strasbourg)",
+    "fr:title:grande île de strasbourg",
+    "fr:title:place kléber",
+    "fr:title:histoire de l'alsace",
+    "fr:title:triboques",
+    "fr:title:argentoratum",
+    "fr:title:bataille d'argentoratum",
+    "fr:title:alamans",
+    "fr:title:duché d'alsace",
+    "fr:title:odile de hohenbourg",
+    "fr:title:étichonides",
+    "fr:title:serments de strasbourg",
+    "fr:title:saint-empire romain germanique",
+    "fr:title:maison de habsbourg",
+    "fr:title:décapole (saint-empire)",
+    "fr:title:principauté épiscopale de strasbourg",
+    "fr:title:léon ix",
+    "fr:title:comté de ferrette",
+    "fr:title:pogrom de strasbourg",
+    "fr:title:épidémie dansante de 1518",
+    "fr:title:conjurations du bundschuh",
+    "fr:title:guerre des paysans allemands",
+    "fr:title:pierre de hagenbach",
+    "fr:title:réforme protestante",
+    "fr:title:martin bucer",
+    "fr:title:beatus rhenanus",
+    "fr:title:bibliothèque humaniste",
+    "fr:title:traités de westphalie",
+    "fr:title:bataille de turckheim",
+    "fr:title:république de mulhouse",
+    "fr:title:météorite d'ensisheim",
+    "fr:title:histoire des juifs en alsace",
+    "fr:title:histoire de strasbourg",
+    "fr:title:province d'alsace",
+    "fr:title:réunion de mulhouse à la france",
+    "fr:title:seigneurie de ribeaupierre",
+    "fr:title:la marseillaise",
+    "fr:title:claude joseph rouget de lisle",
+    "fr:title:jean-baptiste kléber",
+    "fr:title:françois christophe kellermann",
+    "fr:title:jean rapp",
+    "fr:title:siège de strasbourg (1870)",
+    "fr:title:bataille de frœschwiller-wœrth (1870)",
+    "fr:title:guerre franco-allemande de 1870",
+    "fr:title:traité de francfort",
+    "fr:title:alsace-lorraine",
+    "fr:title:incident de saverne",
+    "fr:title:revanchisme",
+    "fr:title:bataille de mulhouse (1914)",
+    "fr:title:hartmannswillerkopf",
+    "fr:title:ligne maginot",
+    "fr:title:ouvrage de schœnenbourg",
+    "fr:title:malgré-nous",
+    "fr:title:camp de concentration de natzweiler-struthof",
+    "fr:title:poche de colmar",
+    "fr:title:opération nordwind",
+    "fr:title:libération de strasbourg",
+    "fr:title:droit local en alsace et en moselle",
+    "fr:title:concordat en alsace-moselle",
+    "fr:title:conseil de l'europe",
+    "fr:title:parlement européen",
+    "fr:title:palais de l'europe",
+    "fr:title:cour européenne des droits de l'homme",
+    "fr:title:pierre pflimlin",
+    "fr:title:arte",
+    "fr:title:bataille du linge",
+    "fr:title:révolution de 1918 en alsace-lorraine",
+    "fr:title:mémorial de l'alsace-moselle",
+    "fr:title:cathédrale notre-dame de strasbourg",
+    "fr:title:horloge astronomique de strasbourg",
+    "fr:title:erwin de steinbach",
+    "fr:title:palais rohan (strasbourg)",
+    "fr:title:maison kammerzell",
+    "fr:title:barrage vauban",
+    "fr:title:ponts couverts (strasbourg)",
+    "fr:title:musée de l'œuvre notre-dame",
+    "fr:title:musée d'art moderne et contemporain de strasbourg",
+    "fr:title:université de strasbourg",
+    "fr:title:château du haut-koenigsbourg",
+    "fr:title:retable d'issenheim",
+    "fr:title:matthias grünewald",
+    "fr:title:musée unterlinden",
+    "fr:title:musée bartholdi",
+    "fr:title:collégiale saint-martin de colmar",
+    "fr:title:koïfhus",
+    "fr:title:abbaye de murbach",
+    "fr:title:abbaye d'andlau",
+    "fr:title:abbaye de hohenbourg",
+    "fr:title:église sainte-foy de sélestat",
+    "fr:title:château de fleckenstein",
+    "fr:title:château des rohan (saverne)",
+    "fr:title:musée national de l'automobile",
+    "fr:title:cité du train",
+    "fr:title:écomusée d'alsace",
+    "fr:title:collégiale saint-thiébaut de thann",
+    "fr:title:maison pfister",
+    "fr:title:château du haut-barr",
+    "fr:title:château de kintzheim",
+    "fr:title:volerie des aigles",
+    "fr:title:musée alsacien",
+    "fr:title:plan incliné de saint-louis-arzviller",
+    "fr:title:alsacien",
+    "fr:title:alémanique",
+    "fr:title:gottfried von straßburg",
+    "fr:title:herrade de landsberg",
+    "fr:title:hortus deliciarum",
+    "fr:title:jean tauler",
+    "fr:title:johannes gutenberg",
+    "fr:title:sébastien brant",
+    "fr:title:la nef des fous (brant)",
+    "fr:title:jean geiler de kaysersberg",
+    "fr:title:thomas murner",
+    "fr:title:johann fischart",
+    "fr:title:martin schongauer",
+    "fr:title:hans baldung",
+    "fr:title:sébastien stoskopff",
+    "fr:title:johann wolfgang von goethe",
+    "fr:title:frédérique brion",
+    "fr:title:erckmann-chatrian",
+    "fr:title:gustave doré",
+    "fr:title:hansi",
+    "fr:title:auguste bartholdi",
+    "fr:title:jean arp",
+    "fr:title:jean-jacques henner",
+    "fr:title:charles spindler",
+    "fr:title:tomi ungerer",
+    "fr:title:rené schickele",
+    "fr:title:albert schweitzer",
+    "fr:title:louis pasteur",
+    "fr:title:jean-marie lehn",
+    "fr:title:ettore bugatti",
+    "fr:title:marcel marceau",
+    "fr:title:germain muller",
+    "fr:title:jean-frédéric oberlin",
+    "fr:title:andré silbermann",
+    "fr:title:littérature alsacienne",
+    "fr:title:otfried de wissembourg",
+    "fr:title:albert et adolphe matthis",
+    "fr:title:gustave stoskopf",
+    "fr:title:nathan katz",
+    "fr:title:andré weckmann",
+    "fr:title:henri loux",
+    "fr:title:auguste stoeber",
+    "fr:title:roger siffer",
+    "fr:title:théâtre alsacien",
+    "fr:title:orchestre philharmonique de strasbourg",
+    "fr:title:cigogne blanche",
+    "fr:title:christkindelsmärik",
+    "fr:title:christkindel",
+    "fr:title:saint-nicolas (fête)",
+    "fr:title:sapin de noël",
+    "fr:title:tarte flambée",
+    "fr:title:baeckeoffe",
+    "fr:title:kougelhopf",
+    "fr:title:bretzel",
+    "fr:title:bredele",
+    "fr:title:munster (fromage)",
+    "fr:title:foie gras",
+    "fr:title:spätzle",
+    "fr:title:brasseries kronenbourg",
+    "fr:title:alsace grand cru",
+    "fr:title:crémant d'alsace",
+    "fr:title:riesling (cépage)",
+    "fr:title:gewurztraminer (cépage)",
+    "fr:title:sylvaner (cépage)",
+    "fr:title:klevener de heiligenstein",
+    "fr:title:kirsch",
+    "fr:title:mannele",
+    "fr:title:racing club de strasbourg alsace",
+    "fr:title:cuisine alsacienne",
+    "fr:title:pain d'épices",
+    "fr:title:choucroute d'alsace",
+    "fr:title:bibeleskæs",
+    "fr:title:alsace (aoc)",
+    "fr:title:route des vins d'alsace",
+    "fr:title:bière d'alsace",
+    "fr:title:kelsch d'alsace",
+    "fr:title:foire aux vins d'alsace",
+    "fr:title:winstub",
+    "fr:title:dernières nouvelles d'alsace",
+    "fr:title:carpe frite",
+    "fr:title:fleischschnacka"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:France_Haut-Koenigsbourg_aerial_view_(cropped).jpg",
+    "title": "France_Haut-Koenigsbourg_aerial_view_(cropped).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2009_02_28_Colmar%2C_quartier_des_Tanneurs.JPG",
+    "title": "2009_02_28_Colmar,_quartier_des_Tanneurs.JPG"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2178 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-l-alsazia",
+   "name": "L'Alsazia",
+   "book_title": "L'Alsazia",
+   "book_subtitle": "Dal Reno ai Vosgi",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Strasburgo, Colmar e i paesi del vino. Il Reno e i Vosgi, la cattedrale, l'altare di Issenheim, la Marsigliese, la linea Maginot, il dialetto alsaziano, le cicogne e la Flammkuchen.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro presenta l'Alsazia: i suoi paesaggi, le sue città, la sua storia e le sue tradizioni. Le voci sono state scelte una per una intorno a questo tema, senza raccolta automatica di collegamenti: ognuna riguarda un luogo, una città, un episodio, un monumento, una persona, un'opera, una festa o un prodotto legati alla regione.\n\nI capitoli sono sette. Il primo va dal Reno alle cime dei Vosgi, il secondo da Strasburgo ai paesi delle vigne. Il terzo racconta la storia antica, da Argentoratae alla pace di Vestfalia. Il quarto segue la regione tra due paesi, dalla Marsigliese alla linea Maginot e alle istituzioni europee. Il quinto visita la cattedrale, i castelli e i musei, con l'altare di Issenheim. Il sesto riunisce il dialetto alsaziano, gli scrittori, gli artisti e gli scienziati. L'ultimo parla delle cicogne, del Natale, della cucina e dei vini.\n\nChe cosa contiene ogni voce\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è il giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\nLa copertina mostra il castello di Haut-Koenigsbourg, e l'ultima pagina il quartiere dei conciatori di Colmar. La conclusione è una versione italiana de «La Marsigliese», scritta a Strasburgo nel 1792, ripresa da Wikisource.\n\nLimiti da conoscere\nLa selezione non è completa e le voci non sono state lette per intero. Wikipedia è scritta da volontari: verifica nelle fonti citate le informazioni che ti interessano. Mancano molti paesi e molte persone.\n\nAdattare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare le voci, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi sono distribuiti con licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del file.",
+   "conclusion": "La Marsigliese — Rouget de Lisle, versione italiana\n\nPronti all’armi! magnanimi figli!\nL’alba è sorta di gloria foriera!\nEcco già contro voi la bandiera\nSanguinosa i tiranni innalzâr!\nNon udite pei campi vermigli\nIl muggir di feroci coorti?\nVoglion dessi le vostre consorti,\nEssi vengono i figli a scannar!\n\nLe schiere spiegate: campioni alla guerra!\nDel sangue dei vili bagniam questa terra.\n\nE chi cerca quest’orda venale\nDi spergiuri e di re congiurati?\nPer chi son questi ceppi esecrati,\nPer chi i ferri da tempo aguzzâr?\nAh! per noi, o Francesi! Sia uguale\nLa vendetta e il furore all’oltraggio!\nNoi dell’onta del prisco servaggio\nTentan essi di nuovo gravar.\n\nLe schiere spiegate: campioni alla guerra!\nDel sangue dei vili bagniam questa terra.\n\nVoleremo alla fiera tenzone,\nIn quel dì che fia ai padri l’estremo;\nLa lor polvere noi bacieremo,\nConsacrata dal loro martîr.\nBen contenti morrem nell’agone\nPer non piangerli schiavi di morte:\nAspiriamo a quest’inclita sorte\nVendicarli o con loro morir!\n\nLe schiere spiegate: campioni alla guerra!\nDel sangue dei vili bagniam questa terra.\n\nAmor santo di patria! sii guida,\nSii sostegno nell'aspra vendetta!\nLibertà, libertade diletta,\nTu combatti co’ tuoi difensor!\nEd al suon di tue voci sorrida\nLa vittoria agli alzati stendardi:\nDeh! tu fa che, morendo, i codardi\nCi rimirin recinti d’allôr!\n\nLe schiere spiegate: campioni alla guerra!\nDel sangue dei vili bagniam questa terra.\n\nSource : Wikisource, https://it.wikisource.org/wiki/La_Marsigliese",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Alsazia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alsazia",
+     "selected": true
+    },
+    {
+     "title": "Basso Reno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basso_Reno",
+     "selected": true
+    },
+    {
+     "title": "Alto Reno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alto_Reno",
+     "selected": true
+    },
+    {
+     "title": "Grand Est",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Grand_Est",
+     "selected": true
+    },
+    {
+     "title": "Reno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Reno",
+     "selected": true
+    },
+    {
+     "title": "Ill (Francia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ill_%28Francia%29",
+     "selected": true
+    },
+    {
+     "title": "Fossa Renana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fossa_Renana",
+     "selected": true
+    },
+    {
+     "title": "Vosgi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vosgi",
+     "selected": true
+    },
+    {
+     "title": "Grand Ballon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Grand_Ballon",
+     "selected": true
+    },
+    {
+     "title": "Hohneck",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hohneck",
+     "selected": true
+    },
+    {
+     "title": "Ballon d'Alsace",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ballon_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Mont Sainte-Odile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mont_Sainte-Odile",
+     "selected": true
+    },
+    {
+     "title": "Sundgau",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sundgau",
+     "selected": true
+    },
+    {
+     "title": "Massiccio del Giura",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Massiccio_del_Giura",
+     "selected": true
+    },
+    {
+     "title": "Col de la Schlucht",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Col_de_la_Schlucht",
+     "selected": true
+    },
+    {
+     "title": "Route des Crêtes",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Route_des_Cr%C3%AAtes",
+     "selected": true
+    },
+    {
+     "title": "Thur (Francia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Thur_%28Francia%29",
+     "selected": true
+    },
+    {
+     "title": "Zorn (fiume)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Zorn_%28fiume%29",
+     "selected": true
+    },
+    {
+     "title": "Lauter (Reno)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lauter_%28Reno%29",
+     "selected": true
+    },
+    {
+     "title": "Canale Marna-Reno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Canale_Marna-Reno",
+     "selected": true
+    },
+    {
+     "title": "Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Mulhouse",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mulhouse",
+     "selected": true
+    },
+    {
+     "title": "Colmar",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Colmar",
+     "selected": true
+    },
+    {
+     "title": "Haguenau",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Haguenau",
+     "selected": true
+    },
+    {
+     "title": "Sélestat",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/S%C3%A9lestat",
+     "selected": true
+    },
+    {
+     "title": "Wissembourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Wissembourg",
+     "selected": true
+    },
+    {
+     "title": "Saverne",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Saverne",
+     "selected": true
+    },
+    {
+     "title": "Molsheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Molsheim",
+     "selected": true
+    },
+    {
+     "title": "Obernai",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Obernai",
+     "selected": true
+    },
+    {
+     "title": "Rosheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rosheim",
+     "selected": true
+    },
+    {
+     "title": "Barr",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barr",
+     "selected": true
+    },
+    {
+     "title": "Dambach-la-Ville",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dambach-la-Ville",
+     "selected": true
+    },
+    {
+     "title": "Mittelbergheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mittelbergheim",
+     "selected": true
+    },
+    {
+     "title": "Andlau",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andlau",
+     "selected": true
+    },
+    {
+     "title": "Ribeauvillé",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ribeauvill%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riquewihr",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Riquewihr",
+     "selected": true
+    },
+    {
+     "title": "Kaysersberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Kaysersberg",
+     "selected": true
+    },
+    {
+     "title": "Turckheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Turckheim",
+     "selected": true
+    },
+    {
+     "title": "Eguisheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eguisheim",
+     "selected": true
+    },
+    {
+     "title": "Rouffach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rouffach",
+     "selected": true
+    },
+    {
+     "title": "Guebwiller",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guebwiller",
+     "selected": true
+    },
+    {
+     "title": "Thann",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Thann",
+     "selected": true
+    },
+    {
+     "title": "Munster (Alto Reno)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Munster_%28Alto_Reno%29",
+     "selected": true
+    },
+    {
+     "title": "Neuf-Brisach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Neuf-Brisach",
+     "selected": true
+    },
+    {
+     "title": "Ensisheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ensisheim",
+     "selected": true
+    },
+    {
+     "title": "Altkirch",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Altkirch",
+     "selected": true
+    },
+    {
+     "title": "Ferrette",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ferrette",
+     "selected": true
+    },
+    {
+     "title": "Saint-Louis (Alto Reno)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Saint-Louis_%28Alto_Reno%29",
+     "selected": true
+    },
+    {
+     "title": "Huningue",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Huningue",
+     "selected": true
+    },
+    {
+     "title": "Ottmarsheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ottmarsheim",
+     "selected": true
+    },
+    {
+     "title": "Hunawihr",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hunawihr",
+     "selected": true
+    },
+    {
+     "title": "Bergheim (Francia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bergheim_%28Francia%29",
+     "selected": true
+    },
+    {
+     "title": "Sainte-Marie-aux-Mines",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sainte-Marie-aux-Mines",
+     "selected": true
+    },
+    {
+     "title": "Masevaux",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Masevaux",
+     "selected": true
+    },
+    {
+     "title": "Murbach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Murbach",
+     "selected": true
+    },
+    {
+     "title": "Soultzmatt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Soultzmatt",
+     "selected": true
+    },
+    {
+     "title": "Hunspach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hunspach",
+     "selected": true
+    },
+    {
+     "title": "Seebach (Francia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Seebach_%28Francia%29",
+     "selected": true
+    },
+    {
+     "title": "Betschdorf",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Betschdorf",
+     "selected": true
+    },
+    {
+     "title": "Soufflenheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Soufflenheim",
+     "selected": true
+    },
+    {
+     "title": "Bouxwiller (Basso Reno)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bouxwiller_%28Basso_Reno%29",
+     "selected": true
+    },
+    {
+     "title": "Niederbronn-les-Bains",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Niederbronn-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Marmoutier",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marmoutier",
+     "selected": true
+    },
+    {
+     "title": "Lautenbach (Francia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lautenbach_%28Francia%29",
+     "selected": true
+    },
+    {
+     "title": "Kintzheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Kintzheim",
+     "selected": true
+    },
+    {
+     "title": "La Petite-Pierre",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_Petite-Pierre",
+     "selected": true
+    },
+    {
+     "title": "Marlenheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marlenheim",
+     "selected": true
+    },
+    {
+     "title": "Pfaffenhoffen",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pfaffenhoffen",
+     "selected": true
+    },
+    {
+     "title": "Petite France",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Petite_France",
+     "selected": true
+    },
+    {
+     "title": "Neustadt (Strasburgo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Neustadt_%28Strasburgo%29",
+     "selected": true
+    },
+    {
+     "title": "Triboci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Triboci",
+     "selected": true
+    },
+    {
+     "title": "Raurici",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Raurici",
+     "selected": true
+    },
+    {
+     "title": "Germania superiore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Germania_superiore",
+     "selected": true
+    },
+    {
+     "title": "Argentoratae",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Argentoratae",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Alamanni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alamanni",
+     "selected": true
+    },
+    {
+     "title": "Langraviato d'Alsazia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Langraviato_d%27Alsazia",
+     "selected": true
+    },
+    {
+     "title": "Ottilia di Hohenbourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ottilia_di_Hohenbourg",
+     "selected": true
+    },
+    {
+     "title": "Eticonidi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eticonidi",
+     "selected": true
+    },
+    {
+     "title": "Giuramenti di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giuramenti_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Sacro Romano Impero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sacro_Romano_Impero",
+     "selected": true
+    },
+    {
+     "title": "Austria Anteriore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Austria_Anteriore",
+     "selected": true
+    },
+    {
+     "title": "Casa d'Asburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Casa_d%27Asburgo",
+     "selected": true
+    },
+    {
+     "title": "Decapoli (Alsazia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Decapoli_%28Alsazia%29",
+     "selected": true
+    },
+    {
+     "title": "Città libera dell'Impero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Citt%C3%A0_libera_dell%27Impero",
+     "selected": true
+    },
+    {
+     "title": "Principato vescovile di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Principato_vescovile_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Papa Leone IX",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Papa_Leone_IX",
+     "selected": true
+    },
+    {
+     "title": "Hohenstaufen",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hohenstaufen",
+     "selected": true
+    },
+    {
+     "title": "Hanau-Lichtenberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hanau-Lichtenberg",
+     "selected": true
+    },
+    {
+     "title": "Piaga del ballo del 1518",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Piaga_del_ballo_del_1518",
+     "selected": true
+    },
+    {
+     "title": "Bundschuh",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bundschuh",
+     "selected": true
+    },
+    {
+     "title": "Guerra dei contadini tedeschi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_dei_contadini_tedeschi",
+     "selected": true
+    },
+    {
+     "title": "Pietro di Hagenbach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pietro_di_Hagenbach",
+     "selected": true
+    },
+    {
+     "title": "Riforma protestante",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Riforma_protestante",
+     "selected": true
+    },
+    {
+     "title": "Martin Bucer",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Martin_Bucer",
+     "selected": true
+    },
+    {
+     "title": "Confessione Tetrapolitana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Confessione_Tetrapolitana",
+     "selected": true
+    },
+    {
+     "title": "Beato Renano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Beato_Renano",
+     "selected": true
+    },
+    {
+     "title": "Guerra dei trent'anni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_dei_trent%27anni",
+     "selected": true
+    },
+    {
+     "title": "Pace di Vestfalia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pace_di_Vestfalia",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Turckheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Turckheim",
+     "selected": true
+    },
+    {
+     "title": "Camera di riunione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Camera_di_riunione",
+     "selected": true
+    },
+    {
+     "title": "Repubblica di Mulhouse",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Repubblica_di_Mulhouse",
+     "selected": true
+    },
+    {
+     "title": "Louis-René-Édouard de Rohan-Guéménée",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louis-Ren%C3%A9-%C3%89douard_de_Rohan-Gu%C3%A9m%C3%A9n%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Storia degli ebrei in Alsazia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Storia_degli_ebrei_in_Alsazia",
+     "selected": true
+    },
+    {
+     "title": "La Marsigliese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_Marsigliese",
+     "selected": true
+    },
+    {
+     "title": "Claude Joseph Rouget de Lisle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Claude_Joseph_Rouget_de_Lisle",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Kléber",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean-Baptiste_Kl%C3%A9ber",
+     "selected": true
+    },
+    {
+     "title": "François Christophe Kellermann",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fran%C3%A7ois_Christophe_Kellermann",
+     "selected": true
+    },
+    {
+     "title": "Jean Rapp",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean_Rapp",
+     "selected": true
+    },
+    {
+     "title": "François Joseph Lefebvre",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fran%C3%A7ois_Joseph_Lefebvre",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Wissembourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Wissembourg",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Wœrth",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_W%C5%93rth",
+     "selected": true
+    },
+    {
+     "title": "Guerra franco-prussiana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_franco-prussiana",
+     "selected": true
+    },
+    {
+     "title": "Trattato di Francoforte",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trattato_di_Francoforte",
+     "selected": true
+    },
+    {
+     "title": "Alsazia-Lorena",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alsazia-Lorena",
+     "selected": true
+    },
+    {
+     "title": "Revanscismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Revanscismo",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Mulhouse",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Mulhouse",
+     "selected": true
+    },
+    {
+     "title": "Linea Maginot",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Linea_Maginot",
+     "selected": true
+    },
+    {
+     "title": "Opera Schoenenbourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Opera_Schoenenbourg",
+     "selected": true
+    },
+    {
+     "title": "Campo di concentramento di Natzweiler",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campo_di_concentramento_di_Natzweiler",
+     "selected": true
+    },
+    {
+     "title": "Robert Heinrich Wagner",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Robert_Heinrich_Wagner",
+     "selected": true
+    },
+    {
+     "title": "Sacca di Colmar",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sacca_di_Colmar",
+     "selected": true
+    },
+    {
+     "title": "Operazione Nordwind",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Operazione_Nordwind",
+     "selected": true
+    },
+    {
+     "title": "Philippe Leclerc de Hauteclocque",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+     "selected": true
+    },
+    {
+     "title": "Concordato dell'Alsazia-Mosella",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Concordato_dell%27Alsazia-Mosella",
+     "selected": true
+    },
+    {
+     "title": "Concordato del 1801",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Concordato_del_1801",
+     "selected": true
+    },
+    {
+     "title": "Consiglio d'Europa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Consiglio_d%27Europa",
+     "selected": true
+    },
+    {
+     "title": "Parlamento europeo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Parlamento_europeo",
+     "selected": true
+    },
+    {
+     "title": "Palazzo d'Europa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_d%27Europa",
+     "selected": true
+    },
+    {
+     "title": "Corte europea dei diritti dell'uomo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corte_europea_dei_diritti_dell%27uomo",
+     "selected": true
+    },
+    {
+     "title": "Pierre Pflimlin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pierre_Pflimlin",
+     "selected": true
+    },
+    {
+     "title": "Robert Schuman",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Robert_Schuman",
+     "selected": true
+    },
+    {
+     "title": "Brigata franco-tedesca",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brigata_franco-tedesca",
+     "selected": true
+    },
+    {
+     "title": "Eurocorps",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eurocorps",
+     "selected": true
+    },
+    {
+     "title": "Arte (rete televisiva)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arte_%28rete_televisiva%29",
+     "selected": true
+    },
+    {
+     "title": "Cattedrale di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cattedrale_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Orologio astronomico di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Orologio_astronomico_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Erwin von Steinbach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Erwin_von_Steinbach",
+     "selected": true
+    },
+    {
+     "title": "Temple Neuf",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Temple_Neuf",
+     "selected": true
+    },
+    {
+     "title": "Chiesa protestante di Saint-Pierre-le-Jeune",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiesa_protestante_di_Saint-Pierre-le-Jeune",
+     "selected": true
+    },
+    {
+     "title": "Palazzo dei Rohan",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_dei_Rohan",
+     "selected": true
+    },
+    {
+     "title": "Casa Kammerzell",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Casa_Kammerzell",
+     "selected": true
+    },
+    {
+     "title": "Barrage Vauban",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barrage_Vauban",
+     "selected": true
+    },
+    {
+     "title": "Ponts Couverts",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ponts_Couverts",
+     "selected": true
+    },
+    {
+     "title": "Palais du Rhin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palais_du_Rhin",
+     "selected": true
+    },
+    {
+     "title": "Musée de l'Œuvre Notre-Dame",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mus%C3%A9e_de_l%27%C5%92uvre_Notre-Dame",
+     "selected": true
+    },
+    {
+     "title": "Museo di arte moderna e contemporanea (Strasburgo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Museo_di_arte_moderna_e_contemporanea_%28Strasburgo%29",
+     "selected": true
+    },
+    {
+     "title": "Università di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Universit%C3%A0_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Castello di Haut-Kœnigsbourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Castello_di_Haut-K%C5%93nigsbourg",
+     "selected": true
+    },
+    {
+     "title": "Altare di Issenheim",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Altare_di_Issenheim",
+     "selected": true
+    },
+    {
+     "title": "Matthias Grünewald",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Matthias_Gr%C3%BCnewald",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Unterlinden",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mus%C3%A9e_d%27Unterlinden",
+     "selected": true
+    },
+    {
+     "title": "Collegiata di San Martino (Colmar)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Collegiata_di_San_Martino_%28Colmar%29",
+     "selected": true
+    },
+    {
+     "title": "Vecchia Dogana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vecchia_Dogana",
+     "selected": true
+    },
+    {
+     "title": "Abbazia di Murbach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Abbazia_di_Murbach",
+     "selected": true
+    },
+    {
+     "title": "Abbazia di Hohenbourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Abbazia_di_Hohenbourg",
+     "selected": true
+    },
+    {
+     "title": "Musée National de l'Automobile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mus%C3%A9e_National_de_l%27Automobile",
+     "selected": true
+    },
+    {
+     "title": "Cité du train",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cit%C3%A9_du_train",
+     "selected": true
+    },
+    {
+     "title": "Dialetto alsaziano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dialetto_alsaziano",
+     "selected": true
+    },
+    {
+     "title": "Lingue tedesche alemanne",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingue_tedesche_alemanne",
+     "selected": true
+    },
+    {
+     "title": "Dialetto francone meridionale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dialetto_francone_meridionale",
+     "selected": true
+    },
+    {
+     "title": "Goffredo di Strasburgo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Goffredo_di_Strasburgo",
+     "selected": true
+    },
+    {
+     "title": "Herrad von Landsberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Herrad_von_Landsberg",
+     "selected": true
+    },
+    {
+     "title": "Hortus deliciarum",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hortus_deliciarum",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Taulero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_Taulero",
+     "selected": true
+    },
+    {
+     "title": "Johannes Gutenberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Johannes_Gutenberg",
+     "selected": true
+    },
+    {
+     "title": "Sebastian Brant",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sebastian_Brant",
+     "selected": true
+    },
+    {
+     "title": "La nave dei folli (Brant)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_nave_dei_folli_%28Brant%29",
+     "selected": true
+    },
+    {
+     "title": "Johann Geiler von Kaysersberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Johann_Geiler_von_Kaysersberg",
+     "selected": true
+    },
+    {
+     "title": "Thomas Murner",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Thomas_Murner",
+     "selected": true
+    },
+    {
+     "title": "Johann Fischart",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Johann_Fischart",
+     "selected": true
+    },
+    {
+     "title": "Martin Schongauer",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Martin_Schongauer",
+     "selected": true
+    },
+    {
+     "title": "Hans Baldung",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hans_Baldung",
+     "selected": true
+    },
+    {
+     "title": "Sebastian Stoskopff",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sebastian_Stoskopff",
+     "selected": true
+    },
+    {
+     "title": "Johann Wolfgang von Goethe",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe",
+     "selected": true
+    },
+    {
+     "title": "Erckmann-Chatrian",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Erckmann-Chatrian",
+     "selected": true
+    },
+    {
+     "title": "Gustave Doré",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gustave_Dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Auguste Bartholdi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Auguste_Bartholdi",
+     "selected": true
+    },
+    {
+     "title": "Hans Arp",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hans_Arp",
+     "selected": true
+    },
+    {
+     "title": "Jean-Jacques Henner",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean-Jacques_Henner",
+     "selected": true
+    },
+    {
+     "title": "Charles Spindler",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Spindler",
+     "selected": true
+    },
+    {
+     "title": "Tomi Ungerer",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tomi_Ungerer",
+     "selected": true
+    },
+    {
+     "title": "René Schickele",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ren%C3%A9_Schickele",
+     "selected": true
+    },
+    {
+     "title": "Ernst Stadler",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ernst_Stadler",
+     "selected": true
+    },
+    {
+     "title": "Yvan Goll",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Yvan_Goll",
+     "selected": true
+    },
+    {
+     "title": "Albert Schweitzer",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Albert_Schweitzer",
+     "selected": true
+    },
+    {
+     "title": "Charles Frédéric Gerhardt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Fr%C3%A9d%C3%A9ric_Gerhardt",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Charles Friedel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Friedel",
+     "selected": true
+    },
+    {
+     "title": "Carl Ferdinand Braun",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Carl_Ferdinand_Braun",
+     "selected": true
+    },
+    {
+     "title": "Alfred Kastler",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alfred_Kastler",
+     "selected": true
+    },
+    {
+     "title": "Hans Bethe",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hans_Bethe",
+     "selected": true
+    },
+    {
+     "title": "Jean-Marie Lehn",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean-Marie_Lehn",
+     "selected": true
+    },
+    {
+     "title": "Ettore Bugatti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ettore_Bugatti",
+     "selected": true
+    },
+    {
+     "title": "Émile Waldteufel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/%C3%89mile_Waldteufel",
+     "selected": true
+    },
+    {
+     "title": "Charles Münch",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_M%C3%BCnch",
+     "selected": true
+    },
+    {
+     "title": "Marcel Marceau",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marcel_Marceau",
+     "selected": true
+    },
+    {
+     "title": "William Wyler",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/William_Wyler",
+     "selected": true
+    },
+    {
+     "title": "Germain Muller",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Germain_Muller",
+     "selected": true
+    },
+    {
+     "title": "Alfred Dreyfus",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alfred_Dreyfus",
+     "selected": true
+    },
+    {
+     "title": "J. F. Oberlin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/J._F._Oberlin",
+     "selected": true
+    },
+    {
+     "title": "Philipp Jacob Spener",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Philipp_Jacob_Spener",
+     "selected": true
+    },
+    {
+     "title": "Marie Tussaud",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marie_Tussaud",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Érard",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/S%C3%A9bastien_%C3%89rard",
+     "selected": true
+    },
+    {
+     "title": "Ciconia ciconia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ciconia_ciconia",
+     "selected": true
+    },
+    {
+     "title": "Mercatino di Natale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mercatino_di_Natale",
+     "selected": true
+    },
+    {
+     "title": "Christkindelsmärik",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Christkindelsm%C3%A4rik",
+     "selected": true
+    },
+    {
+     "title": "Christkind",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Christkind",
+     "selected": true
+    },
+    {
+     "title": "Albero di Natale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Albero_di_Natale",
+     "selected": true
+    },
+    {
+     "title": "Flammkuchen",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Flammkuchen",
+     "selected": true
+    },
+    {
+     "title": "Crauti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Crauti",
+     "selected": true
+    },
+    {
+     "title": "Gugelhupf",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gugelhupf",
+     "selected": true
+    },
+    {
+     "title": "Brezel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brezel",
+     "selected": true
+    },
+    {
+     "title": "Munster (formaggio)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Munster_%28formaggio%29",
+     "selected": true
+    },
+    {
+     "title": "Foie gras",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Foie_gras",
+     "selected": true
+    },
+    {
+     "title": "Spätzle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sp%C3%A4tzle",
+     "selected": true
+    },
+    {
+     "title": "Brasseries Kronenbourg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brasseries_Kronenbourg",
+     "selected": true
+    },
+    {
+     "title": "Brasserie Fischer",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brasserie_Fischer",
+     "selected": true
+    },
+    {
+     "title": "Riesling",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Riesling",
+     "selected": true
+    },
+    {
+     "title": "Traminer aromatico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Traminer_aromatico",
+     "selected": true
+    },
+    {
+     "title": "Pinot grigio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pinot_grigio",
+     "selected": true
+    },
+    {
+     "title": "Pinot bianco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pinot_bianco",
+     "selected": true
+    },
+    {
+     "title": "Moscato",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Moscato",
+     "selected": true
+    },
+    {
+     "title": "Sylvaner",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sylvaner",
+     "selected": true
+    },
+    {
+     "title": "Pinot nero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pinot_nero",
+     "selected": true
+    },
+    {
+     "title": "Kirsch",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Kirsch",
+     "selected": true
+    },
+    {
+     "title": "Stutenkerl",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Stutenkerl",
+     "selected": true
+    },
+    {
+     "title": "Racing Club de Strasbourg Alsace",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Racing_Club_de_Strasbourg_Alsace",
+     "selected": true
+    },
+    {
+     "title": "Football Club de Mulhouse",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Football_Club_de_Mulhouse",
+     "selected": true
+    },
+    {
+     "title": "Strasbourg Illkirch-Graffenstaden Basket",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Strasbourg_Illkirch-Graffenstaden_Basket",
+     "selected": true
+    },
+    {
+     "title": "Cucina alsaziana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cucina_alsaziana",
+     "selected": true
+    },
+    {
+     "title": "Alsazia AOC",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alsazia_AOC",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Il Reno, i Vosgi e il Sundgau",
+     "level": 1,
+     "article_keys": [
+      "it:title:alsazia",
+      "it:title:basso reno",
+      "it:title:alto reno",
+      "it:title:grand est",
+      "it:title:reno",
+      "it:title:ill (francia)",
+      "it:title:fossa renana",
+      "it:title:vosgi",
+      "it:title:grand ballon",
+      "it:title:hohneck",
+      "it:title:ballon d'alsace",
+      "it:title:mont sainte-odile",
+      "it:title:sundgau",
+      "it:title:massiccio del giura",
+      "it:title:col de la schlucht",
+      "it:title:route des crêtes",
+      "it:title:thur (francia)",
+      "it:title:zorn (fiume)",
+      "it:title:lauter (reno)",
+      "it:title:canale marna-reno"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Città e paesi",
+     "level": 1,
+     "article_keys": [
+      "it:title:strasburgo",
+      "it:title:mulhouse",
+      "it:title:colmar",
+      "it:title:haguenau",
+      "it:title:sélestat",
+      "it:title:wissembourg",
+      "it:title:saverne",
+      "it:title:molsheim",
+      "it:title:obernai",
+      "it:title:rosheim",
+      "it:title:barr",
+      "it:title:dambach-la-ville",
+      "it:title:mittelbergheim",
+      "it:title:andlau",
+      "it:title:ribeauvillé",
+      "it:title:riquewihr",
+      "it:title:kaysersberg",
+      "it:title:turckheim",
+      "it:title:eguisheim",
+      "it:title:rouffach",
+      "it:title:guebwiller",
+      "it:title:thann",
+      "it:title:munster (alto reno)",
+      "it:title:neuf-brisach",
+      "it:title:ensisheim",
+      "it:title:altkirch",
+      "it:title:ferrette",
+      "it:title:saint-louis (alto reno)",
+      "it:title:huningue",
+      "it:title:ottmarsheim",
+      "it:title:hunawihr",
+      "it:title:bergheim (francia)",
+      "it:title:sainte-marie-aux-mines",
+      "it:title:masevaux",
+      "it:title:murbach",
+      "it:title:soultzmatt",
+      "it:title:hunspach",
+      "it:title:seebach (francia)",
+      "it:title:betschdorf",
+      "it:title:soufflenheim",
+      "it:title:bouxwiller (basso reno)",
+      "it:title:niederbronn-les-bains",
+      "it:title:marmoutier",
+      "it:title:lautenbach (francia)",
+      "it:title:kintzheim",
+      "it:title:la petite-pierre",
+      "it:title:marlenheim",
+      "it:title:pfaffenhoffen",
+      "it:title:petite france",
+      "it:title:neustadt (strasburgo)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Dai Triboci all'età moderna",
+     "level": 1,
+     "article_keys": [
+      "it:title:triboci",
+      "it:title:raurici",
+      "it:title:germania superiore",
+      "it:title:argentoratae",
+      "it:title:battaglia di strasburgo",
+      "it:title:alamanni",
+      "it:title:langraviato d'alsazia",
+      "it:title:ottilia di hohenbourg",
+      "it:title:eticonidi",
+      "it:title:giuramenti di strasburgo",
+      "it:title:sacro romano impero",
+      "it:title:austria anteriore",
+      "it:title:casa d'asburgo",
+      "it:title:decapoli (alsazia)",
+      "it:title:città libera dell'impero",
+      "it:title:principato vescovile di strasburgo",
+      "it:title:papa leone ix",
+      "it:title:hohenstaufen",
+      "it:title:hanau-lichtenberg",
+      "it:title:piaga del ballo del 1518",
+      "it:title:bundschuh",
+      "it:title:guerra dei contadini tedeschi",
+      "it:title:pietro di hagenbach",
+      "it:title:riforma protestante",
+      "it:title:martin bucer",
+      "it:title:confessione tetrapolitana",
+      "it:title:beato renano",
+      "it:title:guerra dei trent'anni",
+      "it:title:pace di vestfalia",
+      "it:title:battaglia di turckheim",
+      "it:title:camera di riunione",
+      "it:title:repubblica di mulhouse",
+      "it:title:louis-rené-édouard de rohan-guéménée",
+      "it:title:storia degli ebrei in alsazia"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Tra Francia e Germania",
+     "level": 1,
+     "article_keys": [
+      "it:title:la marsigliese",
+      "it:title:claude joseph rouget de lisle",
+      "it:title:jean-baptiste kléber",
+      "it:title:françois christophe kellermann",
+      "it:title:jean rapp",
+      "it:title:françois joseph lefebvre",
+      "it:title:assedio di strasburgo",
+      "it:title:battaglia di wissembourg",
+      "it:title:battaglia di wœrth",
+      "it:title:guerra franco-prussiana",
+      "it:title:trattato di francoforte",
+      "it:title:alsazia-lorena",
+      "it:title:revanscismo",
+      "it:title:battaglia di mulhouse",
+      "it:title:linea maginot",
+      "it:title:opera schoenenbourg",
+      "it:title:campo di concentramento di natzweiler",
+      "it:title:robert heinrich wagner",
+      "it:title:sacca di colmar",
+      "it:title:operazione nordwind",
+      "it:title:philippe leclerc de hauteclocque",
+      "it:title:concordato dell'alsazia-mosella",
+      "it:title:concordato del 1801",
+      "it:title:consiglio d'europa",
+      "it:title:parlamento europeo",
+      "it:title:palazzo d'europa",
+      "it:title:corte europea dei diritti dell'uomo",
+      "it:title:pierre pflimlin",
+      "it:title:robert schuman",
+      "it:title:brigata franco-tedesca",
+      "it:title:eurocorps",
+      "it:title:arte (rete televisiva)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Cattedrale, castelli e musei",
+     "level": 1,
+     "article_keys": [
+      "it:title:cattedrale di strasburgo",
+      "it:title:orologio astronomico di strasburgo",
+      "it:title:erwin von steinbach",
+      "it:title:temple neuf",
+      "it:title:chiesa protestante di saint-pierre-le-jeune",
+      "it:title:palazzo dei rohan",
+      "it:title:casa kammerzell",
+      "it:title:barrage vauban",
+      "it:title:ponts couverts",
+      "it:title:palais du rhin",
+      "it:title:musée de l'œuvre notre-dame",
+      "it:title:museo di arte moderna e contemporanea (strasburgo)",
+      "it:title:università di strasburgo",
+      "it:title:castello di haut-kœnigsbourg",
+      "it:title:altare di issenheim",
+      "it:title:matthias grünewald",
+      "it:title:musée d'unterlinden",
+      "it:title:collegiata di san martino (colmar)",
+      "it:title:vecchia dogana",
+      "it:title:abbazia di murbach",
+      "it:title:abbazia di hohenbourg",
+      "it:title:musée national de l'automobile",
+      "it:title:cité du train"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Lingua, scrittori, artisti e scienziati",
+     "level": 1,
+     "article_keys": [
+      "it:title:dialetto alsaziano",
+      "it:title:lingue tedesche alemanne",
+      "it:title:dialetto francone meridionale",
+      "it:title:goffredo di strasburgo",
+      "it:title:herrad von landsberg",
+      "it:title:hortus deliciarum",
+      "it:title:giovanni taulero",
+      "it:title:johannes gutenberg",
+      "it:title:sebastian brant",
+      "it:title:la nave dei folli (brant)",
+      "it:title:johann geiler von kaysersberg",
+      "it:title:thomas murner",
+      "it:title:johann fischart",
+      "it:title:martin schongauer",
+      "it:title:hans baldung",
+      "it:title:sebastian stoskopff",
+      "it:title:johann wolfgang von goethe",
+      "it:title:erckmann-chatrian",
+      "it:title:gustave doré",
+      "it:title:auguste bartholdi",
+      "it:title:hans arp",
+      "it:title:jean-jacques henner",
+      "it:title:charles spindler",
+      "it:title:tomi ungerer",
+      "it:title:rené schickele",
+      "it:title:ernst stadler",
+      "it:title:yvan goll",
+      "it:title:albert schweitzer",
+      "it:title:charles frédéric gerhardt",
+      "it:title:louis pasteur",
+      "it:title:charles friedel",
+      "it:title:carl ferdinand braun",
+      "it:title:alfred kastler",
+      "it:title:hans bethe",
+      "it:title:jean-marie lehn",
+      "it:title:ettore bugatti",
+      "it:title:émile waldteufel",
+      "it:title:charles münch",
+      "it:title:marcel marceau",
+      "it:title:william wyler",
+      "it:title:germain muller",
+      "it:title:alfred dreyfus",
+      "it:title:j. f. oberlin",
+      "it:title:philipp jacob spener",
+      "it:title:marie tussaud",
+      "it:title:sébastien érard"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Feste, tavola e vini",
+     "level": 1,
+     "article_keys": [
+      "it:title:ciconia ciconia",
+      "it:title:mercatino di natale",
+      "it:title:christkindelsmärik",
+      "it:title:christkind",
+      "it:title:albero di natale",
+      "it:title:flammkuchen",
+      "it:title:crauti",
+      "it:title:gugelhupf",
+      "it:title:brezel",
+      "it:title:munster (formaggio)",
+      "it:title:foie gras",
+      "it:title:spätzle",
+      "it:title:brasseries kronenbourg",
+      "it:title:brasserie fischer",
+      "it:title:riesling",
+      "it:title:traminer aromatico",
+      "it:title:pinot grigio",
+      "it:title:pinot bianco",
+      "it:title:moscato",
+      "it:title:sylvaner",
+      "it:title:pinot nero",
+      "it:title:kirsch",
+      "it:title:stutenkerl",
+      "it:title:racing club de strasbourg alsace",
+      "it:title:football club de mulhouse",
+      "it:title:strasbourg illkirch-graffenstaden basket",
+      "it:title:cucina alsaziana",
+      "it:title:alsazia aoc"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:alsazia",
+    "it:title:basso reno",
+    "it:title:alto reno",
+    "it:title:grand est",
+    "it:title:reno",
+    "it:title:ill (francia)",
+    "it:title:fossa renana",
+    "it:title:vosgi",
+    "it:title:grand ballon",
+    "it:title:hohneck",
+    "it:title:ballon d'alsace",
+    "it:title:mont sainte-odile",
+    "it:title:sundgau",
+    "it:title:massiccio del giura",
+    "it:title:col de la schlucht",
+    "it:title:route des crêtes",
+    "it:title:thur (francia)",
+    "it:title:zorn (fiume)",
+    "it:title:lauter (reno)",
+    "it:title:canale marna-reno",
+    "it:title:strasburgo",
+    "it:title:mulhouse",
+    "it:title:colmar",
+    "it:title:haguenau",
+    "it:title:sélestat",
+    "it:title:wissembourg",
+    "it:title:saverne",
+    "it:title:molsheim",
+    "it:title:obernai",
+    "it:title:rosheim",
+    "it:title:barr",
+    "it:title:dambach-la-ville",
+    "it:title:mittelbergheim",
+    "it:title:andlau",
+    "it:title:ribeauvillé",
+    "it:title:riquewihr",
+    "it:title:kaysersberg",
+    "it:title:turckheim",
+    "it:title:eguisheim",
+    "it:title:rouffach",
+    "it:title:guebwiller",
+    "it:title:thann",
+    "it:title:munster (alto reno)",
+    "it:title:neuf-brisach",
+    "it:title:ensisheim",
+    "it:title:altkirch",
+    "it:title:ferrette",
+    "it:title:saint-louis (alto reno)",
+    "it:title:huningue",
+    "it:title:ottmarsheim",
+    "it:title:hunawihr",
+    "it:title:bergheim (francia)",
+    "it:title:sainte-marie-aux-mines",
+    "it:title:masevaux",
+    "it:title:murbach",
+    "it:title:soultzmatt",
+    "it:title:hunspach",
+    "it:title:seebach (francia)",
+    "it:title:betschdorf",
+    "it:title:soufflenheim",
+    "it:title:bouxwiller (basso reno)",
+    "it:title:niederbronn-les-bains",
+    "it:title:marmoutier",
+    "it:title:lautenbach (francia)",
+    "it:title:kintzheim",
+    "it:title:la petite-pierre",
+    "it:title:marlenheim",
+    "it:title:pfaffenhoffen",
+    "it:title:petite france",
+    "it:title:neustadt (strasburgo)",
+    "it:title:triboci",
+    "it:title:raurici",
+    "it:title:germania superiore",
+    "it:title:argentoratae",
+    "it:title:battaglia di strasburgo",
+    "it:title:alamanni",
+    "it:title:langraviato d'alsazia",
+    "it:title:ottilia di hohenbourg",
+    "it:title:eticonidi",
+    "it:title:giuramenti di strasburgo",
+    "it:title:sacro romano impero",
+    "it:title:austria anteriore",
+    "it:title:casa d'asburgo",
+    "it:title:decapoli (alsazia)",
+    "it:title:città libera dell'impero",
+    "it:title:principato vescovile di strasburgo",
+    "it:title:papa leone ix",
+    "it:title:hohenstaufen",
+    "it:title:hanau-lichtenberg",
+    "it:title:piaga del ballo del 1518",
+    "it:title:bundschuh",
+    "it:title:guerra dei contadini tedeschi",
+    "it:title:pietro di hagenbach",
+    "it:title:riforma protestante",
+    "it:title:martin bucer",
+    "it:title:confessione tetrapolitana",
+    "it:title:beato renano",
+    "it:title:guerra dei trent'anni",
+    "it:title:pace di vestfalia",
+    "it:title:battaglia di turckheim",
+    "it:title:camera di riunione",
+    "it:title:repubblica di mulhouse",
+    "it:title:louis-rené-édouard de rohan-guéménée",
+    "it:title:storia degli ebrei in alsazia",
+    "it:title:la marsigliese",
+    "it:title:claude joseph rouget de lisle",
+    "it:title:jean-baptiste kléber",
+    "it:title:françois christophe kellermann",
+    "it:title:jean rapp",
+    "it:title:françois joseph lefebvre",
+    "it:title:assedio di strasburgo",
+    "it:title:battaglia di wissembourg",
+    "it:title:battaglia di wœrth",
+    "it:title:guerra franco-prussiana",
+    "it:title:trattato di francoforte",
+    "it:title:alsazia-lorena",
+    "it:title:revanscismo",
+    "it:title:battaglia di mulhouse",
+    "it:title:linea maginot",
+    "it:title:opera schoenenbourg",
+    "it:title:campo di concentramento di natzweiler",
+    "it:title:robert heinrich wagner",
+    "it:title:sacca di colmar",
+    "it:title:operazione nordwind",
+    "it:title:philippe leclerc de hauteclocque",
+    "it:title:concordato dell'alsazia-mosella",
+    "it:title:concordato del 1801",
+    "it:title:consiglio d'europa",
+    "it:title:parlamento europeo",
+    "it:title:palazzo d'europa",
+    "it:title:corte europea dei diritti dell'uomo",
+    "it:title:pierre pflimlin",
+    "it:title:robert schuman",
+    "it:title:brigata franco-tedesca",
+    "it:title:eurocorps",
+    "it:title:arte (rete televisiva)",
+    "it:title:cattedrale di strasburgo",
+    "it:title:orologio astronomico di strasburgo",
+    "it:title:erwin von steinbach",
+    "it:title:temple neuf",
+    "it:title:chiesa protestante di saint-pierre-le-jeune",
+    "it:title:palazzo dei rohan",
+    "it:title:casa kammerzell",
+    "it:title:barrage vauban",
+    "it:title:ponts couverts",
+    "it:title:palais du rhin",
+    "it:title:musée de l'œuvre notre-dame",
+    "it:title:museo di arte moderna e contemporanea (strasburgo)",
+    "it:title:università di strasburgo",
+    "it:title:castello di haut-kœnigsbourg",
+    "it:title:altare di issenheim",
+    "it:title:matthias grünewald",
+    "it:title:musée d'unterlinden",
+    "it:title:collegiata di san martino (colmar)",
+    "it:title:vecchia dogana",
+    "it:title:abbazia di murbach",
+    "it:title:abbazia di hohenbourg",
+    "it:title:musée national de l'automobile",
+    "it:title:cité du train",
+    "it:title:dialetto alsaziano",
+    "it:title:lingue tedesche alemanne",
+    "it:title:dialetto francone meridionale",
+    "it:title:goffredo di strasburgo",
+    "it:title:herrad von landsberg",
+    "it:title:hortus deliciarum",
+    "it:title:giovanni taulero",
+    "it:title:johannes gutenberg",
+    "it:title:sebastian brant",
+    "it:title:la nave dei folli (brant)",
+    "it:title:johann geiler von kaysersberg",
+    "it:title:thomas murner",
+    "it:title:johann fischart",
+    "it:title:martin schongauer",
+    "it:title:hans baldung",
+    "it:title:sebastian stoskopff",
+    "it:title:johann wolfgang von goethe",
+    "it:title:erckmann-chatrian",
+    "it:title:gustave doré",
+    "it:title:auguste bartholdi",
+    "it:title:hans arp",
+    "it:title:jean-jacques henner",
+    "it:title:charles spindler",
+    "it:title:tomi ungerer",
+    "it:title:rené schickele",
+    "it:title:ernst stadler",
+    "it:title:yvan goll",
+    "it:title:albert schweitzer",
+    "it:title:charles frédéric gerhardt",
+    "it:title:louis pasteur",
+    "it:title:charles friedel",
+    "it:title:carl ferdinand braun",
+    "it:title:alfred kastler",
+    "it:title:hans bethe",
+    "it:title:jean-marie lehn",
+    "it:title:ettore bugatti",
+    "it:title:émile waldteufel",
+    "it:title:charles münch",
+    "it:title:marcel marceau",
+    "it:title:william wyler",
+    "it:title:germain muller",
+    "it:title:alfred dreyfus",
+    "it:title:j. f. oberlin",
+    "it:title:philipp jacob spener",
+    "it:title:marie tussaud",
+    "it:title:sébastien érard",
+    "it:title:ciconia ciconia",
+    "it:title:mercatino di natale",
+    "it:title:christkindelsmärik",
+    "it:title:christkind",
+    "it:title:albero di natale",
+    "it:title:flammkuchen",
+    "it:title:crauti",
+    "it:title:gugelhupf",
+    "it:title:brezel",
+    "it:title:munster (formaggio)",
+    "it:title:foie gras",
+    "it:title:spätzle",
+    "it:title:brasseries kronenbourg",
+    "it:title:brasserie fischer",
+    "it:title:riesling",
+    "it:title:traminer aromatico",
+    "it:title:pinot grigio",
+    "it:title:pinot bianco",
+    "it:title:moscato",
+    "it:title:sylvaner",
+    "it:title:pinot nero",
+    "it:title:kirsch",
+    "it:title:stutenkerl",
+    "it:title:racing club de strasbourg alsace",
+    "it:title:football club de mulhouse",
+    "it:title:strasbourg illkirch-graffenstaden basket",
+    "it:title:cucina alsaziana",
+    "it:title:alsazia aoc"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:France_Haut-Koenigsbourg_aerial_view_(cropped).jpg",
+    "title": "France_Haut-Koenigsbourg_aerial_view_(cropped).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2009_02_28_Colmar%2C_quartier_des_Tanneurs.JPG",
+    "title": "2009_02_28_Colmar,_quartier_des_Tanneurs.JPG"
+   }
+  }
+ ]
+}
