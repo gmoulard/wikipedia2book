@@ -16,17 +16,17 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 |-----|-------|---------|-----------|------|
 | LOT-48 | Livres des contributeurs en français : recherche des livres restants | TODO-30dec26-10:03-930, TODO-30dec26-10:03-935, TODO-30dec26-10:03-674 | aucun | [~] session_014quUWUwgmZkTbHMyLzWDEL-lot48 · claude/dazzling-mayer-6txz2a · 2026-12-30 12:01 |
 | LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] agent-lot29-en-5d2 · claude/pensive-cray-1zau6l · 2026-12-30 16:29 |
-| LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [ ] |
+| LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot30 · claude/zealous-fermi-gzczyj · 2026-12-30 16:40 |
 | LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [ ] |
 | LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [ ] |
-| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [ ] |
+| LOT-33 | Bibliothèque des livres existants : portugais (pt) | TODO-30dec26-09:54-994 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot33 · claude/zealous-fermi-gzczyj · 2026-12-30 16:38 |
 | LOT-34 | Bibliothèque des livres existants : néerlandais (nl) | TODO-30dec26-09:54-230 | LOT-29 | [ ] |
 | LOT-35 | Bibliothèque des livres existants : turc (tr) | TODO-30dec26-09:54-38 | LOT-29 | [ ] |
-| LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [ ] |
+| LOT-36 | Bibliothèque des livres existants : chinois (zh) | TODO-30dec26-09:54-494 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot36 · claude/zealous-fermi-gzczyj · 2026-12-30 16:38 |
 | LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [ ] |
 | LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [ ] |
 | LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [ ] |
-| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [ ] |
+| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot40 · claude/zealous-fermi-gzczyj · 2026-12-30 16:39 |
 | LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [ ] |
 | LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [ ] |
 | LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [ ] |
