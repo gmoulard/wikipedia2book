@@ -1,0 +1,857 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-basket-ball",
+   "name": "Le basket-ball",
+   "book_title": "Le basket-ball",
+   "book_subtitle": "De James Naismith à la NBA et aux grandes compétitions",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Né en 1891 dans un gymnase américain, le basket est devenu un sport mondial. Les règles, la NBA, les grands joueurs et les compétitions.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte le basket-ball, imaginé en 1891 par James Naismith et devenu l'un des sports les plus pratiqués au monde. La liste a été établie article par article autour de ce sujet, et non par une collecte automatique de liens : chaque page retenue porte sur le jeu, une ligue, un club, un joueur, un entraîneur ou une compétition.\n\nSix chapitres se suivent. Le premier présente le jeu, son matériel, les postes et les gestes. Le deuxième est consacré à la NBA, à son fonctionnement et à quelques franchises. Le troisième réunit des joueurs et des entraîneurs qui ont marqué l'histoire. Viennent ensuite les compétitions internationales, puis le basket en France, et enfin d'autres façons de jouer : féminin, à trois, en fauteuil roulant ou dans la rue.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre Michael Jordan, la dernière James Naismith tenant un ballon. La conclusion est le poème « L'Athlète » de Louis Ménard, pris sur Wikisource : il parle de la lutte et de l'effort, et non du basket lui-même.\n\nLes limites à connaître\nLa sélection n'est pas complète : de nombreux joueurs, clubs et compétitions n'y figurent pas, et les articles n'ont pas été relus en entier. Les résultats sportifs changent vite et Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Athlète — Louis Ménard\n\nJe suis initié, je connais le mystère\nDe la vie : une arène où l’immortalité\nEst le prix de la lutte, et je m’y suis jeté\nLibrement, voulant naître et vivre sur la terre.\n\nLes héros demi-Dieux ont souffert et lutté\nPour conquérir au ciel leur place héréditaire :\nQue la lutte virile et la douleur austère\nTrempent comme l’airain ma libre volonté.\n\nSuivons sans peur le cours de nos metempsycoses,\nEt de l’ascension montons le dur chemin,\nSous les yeux de nos morts qui nous tendent la main.\n\nIls recevront, du haut de leurs apothéoses,\nDans l’Olympe étoilé conquis par leur vertu,\nL’âme qui combattra comme ils ont combattu.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/R%C3%AAveries_d%E2%80%99un_pa%C3%AFen_mystique/L%E2%80%99Athl%C3%A8te",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basket-ball",
+     "selected": true
+    },
+    {
+     "title": "James Naismith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Naismith",
+     "selected": true
+    },
+    {
+     "title": "Marcher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcher",
+     "selected": true
+    },
+    {
+     "title": "Terrain de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terrain_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Ballon de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Panier (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panier_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Position (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Position_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Meneur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meneur",
+     "selected": true
+    },
+    {
+     "title": "Arrière (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arri%C3%A8re_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Ailier (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ailier_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Ailier fort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ailier_fort",
+     "selected": true
+    },
+    {
+     "title": "Pivot (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pivot_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Slam dunk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Slam_dunk",
+     "selected": true
+    },
+    {
+     "title": "Panier à trois points",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panier_%C3%A0_trois_points",
+     "selected": true
+    },
+    {
+     "title": "Rebond (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rebond_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Passe décisive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passe_d%C3%A9cisive",
+     "selected": true
+    },
+    {
+     "title": "Contre (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contre_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Interception (basket-ball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interception_%28basket-ball%29",
+     "selected": true
+    },
+    {
+     "title": "Entraîneur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entra%C3%AEneur",
+     "selected": true
+    },
+    {
+     "title": "National Basketball Association",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Draft de la NBA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Draft_de_la_NBA",
+     "selected": true
+    },
+    {
+     "title": "Playoffs NBA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Playoffs_NBA",
+     "selected": true
+    },
+    {
+     "title": "Finales NBA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finales_NBA",
+     "selected": true
+    },
+    {
+     "title": "NBA All-Star Game",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NBA_All-Star_Game",
+     "selected": true
+    },
+    {
+     "title": "NBA Most Valuable Player",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+     "selected": true
+    },
+    {
+     "title": "American Basketball Association",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/American_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Celtics de Boston",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtics_de_Boston",
+     "selected": true
+    },
+    {
+     "title": "Lakers de Los Angeles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lakers_de_Los_Angeles",
+     "selected": true
+    },
+    {
+     "title": "Bulls de Chicago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulls_de_Chicago",
+     "selected": true
+    },
+    {
+     "title": "Warriors de Golden State",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Warriors_de_Golden_State",
+     "selected": true
+    },
+    {
+     "title": "Spurs de San Antonio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spurs_de_San_Antonio",
+     "selected": true
+    },
+    {
+     "title": "Knicks de New York",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knicks_de_New_York",
+     "selected": true
+    },
+    {
+     "title": "Heat de Miami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heat_de_Miami",
+     "selected": true
+    },
+    {
+     "title": "Rivalité entre les Celtics et les Lakers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rivalit%C3%A9_entre_les_Celtics_et_les_Lakers",
+     "selected": true
+    },
+    {
+     "title": "George Mikan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Mikan",
+     "selected": true
+    },
+    {
+     "title": "Bill Russell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bill_Russell",
+     "selected": true
+    },
+    {
+     "title": "Wilt Chamberlain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilt_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "Jerry West",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jerry_West",
+     "selected": true
+    },
+    {
+     "title": "Oscar Robertson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oscar_Robertson",
+     "selected": true
+    },
+    {
+     "title": "Kareem Abdul-Jabbar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+     "selected": true
+    },
+    {
+     "title": "Julius Erving",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Julius_Erving",
+     "selected": true
+    },
+    {
+     "title": "Magic Johnson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magic_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Larry Bird",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larry_Bird",
+     "selected": true
+    },
+    {
+     "title": "Michael Jordan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Jordan",
+     "selected": true
+    },
+    {
+     "title": "Hakeem Olajuwon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hakeem_Olajuwon",
+     "selected": true
+    },
+    {
+     "title": "Shaquille O'Neal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shaquille_O%27Neal",
+     "selected": true
+    },
+    {
+     "title": "Tim Duncan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tim_Duncan",
+     "selected": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+     "selected": true
+    },
+    {
+     "title": "LeBron James",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LeBron_James",
+     "selected": true
+    },
+    {
+     "title": "Stephen Curry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stephen_Curry",
+     "selected": true
+    },
+    {
+     "title": "Kevin Durant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kevin_Durant",
+     "selected": true
+    },
+    {
+     "title": "Dirk Nowitzki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dirk_Nowitzki",
+     "selected": true
+    },
+    {
+     "title": "Giánnis Antetokoúnmpo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gi%C3%A1nnis_Antetoko%C3%BAnmpo",
+     "selected": true
+    },
+    {
+     "title": "Nikola Jokić",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nikola_Joki%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Pat Riley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pat_Riley",
+     "selected": true
+    },
+    {
+     "title": "Phil Jackson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phil_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Red Auerbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Red_Auerbach",
+     "selected": true
+    },
+    {
+     "title": "Fédération internationale de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_internationale_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Coupe du monde masculine de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_masculine_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Coupe du monde féminine de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_f%C3%A9minine_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Basket-ball aux Jeux olympiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basket-ball_aux_Jeux_olympiques",
+     "selected": true
+    },
+    {
+     "title": "Championnat d'Europe masculin de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_masculin_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Euroligue de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euroligue_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "EuroCoupe masculine de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/EuroCoupe_masculine_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Championnat NCAA masculin de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_NCAA_masculin_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Équipe des États-Unis masculine de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_des_%C3%89tats-Unis_masculine_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Basket-ball aux Jeux olympiques d'été de 1992",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basket-ball_aux_Jeux_olympiques_d%27%C3%A9t%C3%A9_de_1992",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Championnat de France masculin de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_masculin_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de France de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de France féminine de basket-ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_f%C3%A9minine_de_basket-ball",
+     "selected": true
+    },
+    {
+     "title": "Tony Parker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tony_Parker",
+     "selected": true
+    },
+    {
+     "title": "Boris Diaw",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boris_Diaw",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Batum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Batum",
+     "selected": true
+    },
+    {
+     "title": "Rudy Gobert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rudy_Gobert",
+     "selected": true
+    },
+    {
+     "title": "Victor Wembanyama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Wembanyama",
+     "selected": true
+    },
+    {
+     "title": "ASVEL Lyon-Villeurbanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ASVEL_Lyon-Villeurbanne",
+     "selected": true
+    },
+    {
+     "title": "Élan béarnais Pau-Lacq-Orthez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lan_b%C3%A9arnais_Pau-Lacq-Orthez",
+     "selected": true
+    },
+    {
+     "title": "Limoges Cercle Saint-Pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limoges_Cercle_Saint-Pierre",
+     "selected": true
+    },
+    {
+     "title": "Women's National Basketball Association",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Women%27s_National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Basket-ball à trois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basket-ball_%C3%A0_trois",
+     "selected": true
+    },
+    {
+     "title": "Basket-ball en fauteuil roulant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basket-ball_en_fauteuil_roulant",
+     "selected": true
+    },
+    {
+     "title": "Streetball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Streetball",
+     "selected": true
+    },
+    {
+     "title": "Globetrotters de Harlem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Globetrotters_de_Harlem",
+     "selected": true
+    },
+    {
+     "title": "Sheryl Swoopes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sheryl_Swoopes",
+     "selected": true
+    },
+    {
+     "title": "Lisa Leslie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lisa_Leslie",
+     "selected": true
+    },
+    {
+     "title": "Diana Taurasi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diana_Taurasi",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le jeu et ses règles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:basket-ball",
+      "fr:title:james naismith",
+      "fr:title:marcher",
+      "fr:title:terrain de basket-ball",
+      "fr:title:ballon de basket-ball",
+      "fr:title:panier (basket-ball)",
+      "fr:title:position (basket-ball)",
+      "fr:title:meneur",
+      "fr:title:arrière (basket-ball)",
+      "fr:title:ailier (basket-ball)",
+      "fr:title:ailier fort",
+      "fr:title:pivot (basket-ball)",
+      "fr:title:slam dunk",
+      "fr:title:panier à trois points",
+      "fr:title:rebond (basket-ball)",
+      "fr:title:passe décisive",
+      "fr:title:contre (basket-ball)",
+      "fr:title:interception (basket-ball)",
+      "fr:title:entraîneur"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La NBA",
+     "level": 1,
+     "article_keys": [
+      "fr:title:national basketball association",
+      "fr:title:draft de la nba",
+      "fr:title:playoffs nba",
+      "fr:title:finales nba",
+      "fr:title:nba all-star game",
+      "fr:title:nba most valuable player",
+      "fr:title:american basketball association",
+      "fr:title:celtics de boston",
+      "fr:title:lakers de los angeles",
+      "fr:title:bulls de chicago",
+      "fr:title:warriors de golden state",
+      "fr:title:spurs de san antonio",
+      "fr:title:knicks de new york",
+      "fr:title:heat de miami",
+      "fr:title:rivalité entre les celtics et les lakers"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les légendes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:george mikan",
+      "fr:title:bill russell",
+      "fr:title:wilt chamberlain",
+      "fr:title:jerry west",
+      "fr:title:oscar robertson",
+      "fr:title:kareem abdul-jabbar",
+      "fr:title:julius erving",
+      "fr:title:magic johnson",
+      "fr:title:larry bird",
+      "fr:title:michael jordan",
+      "fr:title:hakeem olajuwon",
+      "fr:title:shaquille o'neal",
+      "fr:title:tim duncan",
+      "fr:title:kobe bryant",
+      "fr:title:lebron james",
+      "fr:title:stephen curry",
+      "fr:title:kevin durant",
+      "fr:title:dirk nowitzki",
+      "fr:title:giánnis antetokoúnmpo",
+      "fr:title:nikola jokić",
+      "fr:title:pat riley",
+      "fr:title:phil jackson",
+      "fr:title:red auerbach"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les compétitions internationales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fédération internationale de basket-ball",
+      "fr:title:coupe du monde masculine de basket-ball",
+      "fr:title:coupe du monde féminine de basket-ball",
+      "fr:title:basket-ball aux jeux olympiques",
+      "fr:title:championnat d'europe masculin de basket-ball",
+      "fr:title:euroligue de basket-ball",
+      "fr:title:eurocoupe masculine de basket-ball",
+      "fr:title:championnat ncaa masculin de basket-ball",
+      "fr:title:équipe des états-unis masculine de basket-ball",
+      "fr:title:basket-ball aux jeux olympiques d'été de 1992"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le basket en France",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fédération française de basket-ball",
+      "fr:title:championnat de france masculin de basket-ball",
+      "fr:title:équipe de france de basket-ball",
+      "fr:title:équipe de france féminine de basket-ball",
+      "fr:title:tony parker",
+      "fr:title:boris diaw",
+      "fr:title:nicolas batum",
+      "fr:title:rudy gobert",
+      "fr:title:victor wembanyama",
+      "fr:title:asvel lyon-villeurbanne",
+      "fr:title:élan béarnais pau-lacq-orthez",
+      "fr:title:limoges cercle saint-pierre"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "D'autres façons de jouer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:women's national basketball association",
+      "fr:title:basket-ball à trois",
+      "fr:title:basket-ball en fauteuil roulant",
+      "fr:title:streetball",
+      "fr:title:globetrotters de harlem",
+      "fr:title:sheryl swoopes",
+      "fr:title:lisa leslie",
+      "fr:title:diana taurasi"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:basket-ball",
+    "fr:title:james naismith",
+    "fr:title:marcher",
+    "fr:title:terrain de basket-ball",
+    "fr:title:ballon de basket-ball",
+    "fr:title:panier (basket-ball)",
+    "fr:title:position (basket-ball)",
+    "fr:title:meneur",
+    "fr:title:arrière (basket-ball)",
+    "fr:title:ailier (basket-ball)",
+    "fr:title:ailier fort",
+    "fr:title:pivot (basket-ball)",
+    "fr:title:slam dunk",
+    "fr:title:panier à trois points",
+    "fr:title:rebond (basket-ball)",
+    "fr:title:passe décisive",
+    "fr:title:contre (basket-ball)",
+    "fr:title:interception (basket-ball)",
+    "fr:title:entraîneur",
+    "fr:title:national basketball association",
+    "fr:title:draft de la nba",
+    "fr:title:playoffs nba",
+    "fr:title:finales nba",
+    "fr:title:nba all-star game",
+    "fr:title:nba most valuable player",
+    "fr:title:american basketball association",
+    "fr:title:celtics de boston",
+    "fr:title:lakers de los angeles",
+    "fr:title:bulls de chicago",
+    "fr:title:warriors de golden state",
+    "fr:title:spurs de san antonio",
+    "fr:title:knicks de new york",
+    "fr:title:heat de miami",
+    "fr:title:rivalité entre les celtics et les lakers",
+    "fr:title:george mikan",
+    "fr:title:bill russell",
+    "fr:title:wilt chamberlain",
+    "fr:title:jerry west",
+    "fr:title:oscar robertson",
+    "fr:title:kareem abdul-jabbar",
+    "fr:title:julius erving",
+    "fr:title:magic johnson",
+    "fr:title:larry bird",
+    "fr:title:michael jordan",
+    "fr:title:hakeem olajuwon",
+    "fr:title:shaquille o'neal",
+    "fr:title:tim duncan",
+    "fr:title:kobe bryant",
+    "fr:title:lebron james",
+    "fr:title:stephen curry",
+    "fr:title:kevin durant",
+    "fr:title:dirk nowitzki",
+    "fr:title:giánnis antetokoúnmpo",
+    "fr:title:nikola jokić",
+    "fr:title:pat riley",
+    "fr:title:phil jackson",
+    "fr:title:red auerbach",
+    "fr:title:fédération internationale de basket-ball",
+    "fr:title:coupe du monde masculine de basket-ball",
+    "fr:title:coupe du monde féminine de basket-ball",
+    "fr:title:basket-ball aux jeux olympiques",
+    "fr:title:championnat d'europe masculin de basket-ball",
+    "fr:title:euroligue de basket-ball",
+    "fr:title:eurocoupe masculine de basket-ball",
+    "fr:title:championnat ncaa masculin de basket-ball",
+    "fr:title:équipe des états-unis masculine de basket-ball",
+    "fr:title:basket-ball aux jeux olympiques d'été de 1992",
+    "fr:title:fédération française de basket-ball",
+    "fr:title:championnat de france masculin de basket-ball",
+    "fr:title:équipe de france de basket-ball",
+    "fr:title:équipe de france féminine de basket-ball",
+    "fr:title:tony parker",
+    "fr:title:boris diaw",
+    "fr:title:nicolas batum",
+    "fr:title:rudy gobert",
+    "fr:title:victor wembanyama",
+    "fr:title:asvel lyon-villeurbanne",
+    "fr:title:élan béarnais pau-lacq-orthez",
+    "fr:title:limoges cercle saint-pierre",
+    "fr:title:women's national basketball association",
+    "fr:title:basket-ball à trois",
+    "fr:title:basket-ball en fauteuil roulant",
+    "fr:title:streetball",
+    "fr:title:globetrotters de harlem",
+    "fr:title:sheryl swoopes",
+    "fr:title:lisa leslie",
+    "fr:title:diana taurasi"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}
