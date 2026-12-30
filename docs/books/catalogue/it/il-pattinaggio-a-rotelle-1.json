@@ -1,0 +1,1622 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-il-pattinaggio-a-rotelle-1",
+   "name": "Il pattinaggio a rotelle (tome 1/2)",
+   "book_title": "Il pattinaggio a rotelle (tome 1/2)",
+   "book_subtitle": "Sport e tempo libero : Pattinaggio a rotelle, Pattinaggio in linea, Pattini in linea, …",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Su quattro ruote o in linea, il pattinaggio a rotelle è un passatempo, un modo di scivolare in città e una famiglia di sport: corsa, hockey, roller derby, artistico e freestyle.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro è stato composto con un assistente IA a partire da Wikipedia in italiano. Parte dalle voci principali sul pattinaggio a rotelle: pattini, pattinaggio corsa, hockey su pista e in-line, roller derby, pattinaggio artistico e freestyle. Le voci candidate vengono dai collegamenti di queste pagine, poi dalle pagine di campionati e squadre che citano, e da ricerche in Wikipedia. Una voce è tenuta quando il titolo o l'introduzione riguarda il pattinaggio a rotelle o uno sport che ne deriva. Un'ulteriore selezione ha tolto le pagine di disambiguazione, quelle troppo generali o fuori tema e quelle dedicate a una sola edizione annuale di una competizione. Lo skateboard e il pattinaggio su ghiaccio non sono trattati per sé stessi.\nIn tutto sono riunite 345 voci, in 2 volumi. Prima viene «L'essenziale», poi le discipline, l'attrezzatura e gli impianti, i pattinatori e personaggi, le competizioni, le nazionali, i club e le leghe e le federazioni; in ogni capitolo l'ordine è alfabetico. La suddivisione è in gran parte automatica: una voce può trovarsi nel capitolo sbagliato.\nLimiti da conoscere\nLa selezione non è esaustiva: può mancare una voce che questi collegamenti e ricerche non raggiungono, o la cui introduzione non parla di pattini. Ogni voce è il PDF ufficiale di Wikipedia del giorno in cui generi il libro.\nLe foto e la poesia\nLa prima e l'ultima pagina riportano due foto diverse tratte da Wikimedia Commons. La conclusione riproduce una poesia esistente di Guido Gozzano, «Invernale», presa da Wikisource: parla di pattinaggio su ghiaccio, non di rotelle.\nRiutilizzare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare voci e per cambiare titoli, capitoli o foto, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi delle voci sono sotto licenza CC BY-SA 4.0: puoi condividerli e modificarli citando Wikipedia.",
+   "conclusion": "Invernale — Guido Gozzano\n\n«.... cri.... i.... i.... i.... icch....\nl’incrinatura\nil ghiaccio rabescò, stridula e viva.\n«A riva!» Ognuno guadagnò la riva\ndisertando la crosta malsicura.\n«A riva! A riva!...» Un soffio di paura\ndisperse la brigata fuggitiva.\n\n«Resta!» Ella chiuse il mio braccio conserto,\nle sue dita intrecciò, vivi legami,\nalle mie dita. «Resta, se tu m’ami!»\nE sullo specchio subdolo e deserto\nsoli restammo, in largo volo aperto,\nebbri d’immensità, sordi ai richiami.\n\nFatto lieve così come uno spetro,\nsenza passato più, senza ricordo,\nm’abbandonai con lei, nel folle accordo,\ndi larghe rote disegnando il vetro.\nDall’orlo il ghiaccio fece cricch, più tetro....\ndall’orlo il ghiaccio fece cricch, più sordo...\n\nRabbrividii così, come chi ascolti\nlo stridulo sogghigno della Morte,\ne mi chinai, con le pupille assorte,\ne trasparire vidi i nostri volti\ngià risupini lividi sepolti....\nDall’orlo il ghiaccio fece cricch, più forte....\n\nOh! Come, come, a quelle dita avvinto,\nrimpiansi il mondo e la mia dolce vita!\nO voce imperïosa dell’istinto!\nO voluttà di vivere infinita!\nLe dita liberai da quelle dita,\ne guadagnai la ripa, ansante, vinto....\n\nElla sola restò, sorda al suo nome,\nrotando a lungo nel suo regno solo.\n\nLe piacque, alfine, ritoccare il suolo;\ne ridendo approdò, sfatta le chiome,\ne bella ardita palpitante come\nla procellaria che raccoglie il volo.\n\nNon curante l’affanno e le riprese\ndello stuolo gaietto femminile,\nmi cercò, mi raggiunse tra le file\ndegli amici con ridere cortese:\n«Signor mio caro, grazie!» E mi protese\nla mano breve, sibilando: - Vile! -\n\nSource : Wikisource, https://it.wikisource.org/wiki/I_colloqui/I._Il_giovenile_errore/Invernale",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Pattinaggio a rotelle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_a_rotelle",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio in linea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_in_linea",
+     "selected": true
+    },
+    {
+     "title": "Pattini in linea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattini_in_linea",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio corsa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_corsa",
+     "selected": true
+    },
+    {
+     "title": "Hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Hockey in-line",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_in-line",
+     "selected": true
+    },
+    {
+     "title": "Roller derby",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roller_derby",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio freestyle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_freestyle",
+     "selected": true
+    },
+    {
+     "title": "Roller freestyle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roller_freestyle",
+     "selected": true
+    },
+    {
+     "title": "World Skate",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/World_Skate",
+     "selected": true
+    },
+    {
+     "title": "Amatori Wasken Lodi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Amatori_Wasken_Lodi",
+     "selected": true
+    },
+    {
+     "title": "CSP Copa America",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/CSP_Copa_America",
+     "selected": true
+    },
+    {
+     "title": "CSP Copa America femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/CSP_Copa_America_femminile",
+     "selected": true
+    },
+    {
+     "title": "Hockey Pattinaggio Matera",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_Pattinaggio_Matera",
+     "selected": true
+    },
+    {
+     "title": "Hockey Pattinaggio Matera femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_Pattinaggio_Matera_femminile",
+     "selected": true
+    },
+    {
+     "title": "Inline alpine slalom",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Inline_alpine_slalom",
+     "selected": true
+    },
+    {
+     "title": "João Pinto (hockeista su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jo%C3%A3o_Pinto_%28hockeista_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Julie Brandt-Glass",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Julie_Brandt-Glass",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio artistico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_artistico",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio di velocità in linea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_di_velocit%C3%A0_in_linea",
+     "selected": true
+    },
+    {
+     "title": "Roller Hockey Scandiano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roller_Hockey_Scandiano",
+     "selected": true
+    },
+    {
+     "title": "Rollershop Valkenswaard Dennenberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollershop_Valkenswaard_Dennenberg",
+     "selected": true
+    },
+    {
+     "title": "Rollhockey Club Dornbirn",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollhockey_Club_Dornbirn",
+     "selected": true
+    },
+    {
+     "title": "Rollhockey Club Villach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollhockey_Club_Villach",
+     "selected": true
+    },
+    {
+     "title": "Rollhockey Club Wolfurt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollhockey_Club_Wolfurt",
+     "selected": true
+    },
+    {
+     "title": "Slide (pattinaggio)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Slide_%28pattinaggio%29",
+     "selected": true
+    },
+    {
+     "title": "Storia della Serie A1 di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Storia_della_Serie_A1_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Bastone da hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bastone_da_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campo da hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campo_da_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Palla da hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palla_da_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Roces",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roces",
+     "selected": true
+    },
+    {
+     "title": "Rollerblade",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollerblade",
+     "selected": true
+    },
+    {
+     "title": "Roxa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roxa",
+     "selected": true
+    },
+    {
+     "title": "Alejandro Domínguez (hockeista su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alejandro_Dom%C3%ADnguez_%28hockeista_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Alessandro Bertolucci (hockeista su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alessandro_Bertolucci_%28hockeista_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Daniel Morandin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Daniel_Morandin",
+     "selected": true
+    },
+    {
+     "title": "Danilo Decembrini",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Danilo_Decembrini",
+     "selected": true
+    },
+    {
+     "title": "Elia Campagna",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elia_Campagna",
+     "selected": true
+    },
+    {
+     "title": "Enrico Perano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Enrico_Perano",
+     "selected": true
+    },
+    {
+     "title": "Erin Jackson",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Erin_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Francesco Amato (hockeista su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Francesco_Amato_%28hockeista_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Luca D'Alisera",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Luca_D%27Alisera",
+     "selected": true
+    },
+    {
+     "title": "Marc Gual (hockeista su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marc_Gual_%28hockeista_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Marco Santucci (pattinatore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marco_Santucci_%28pattinatore%29",
+     "selected": true
+    },
+    {
+     "title": "Matteo Guarise",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Matteo_Guarise",
+     "selected": true
+    },
+    {
+     "title": "Roberto Riva (pattinatore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roberto_Riva_%28pattinatore%29",
+     "selected": true
+    },
+    {
+     "title": "Sandro Guerra",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sandro_Guerra",
+     "selected": true
+    },
+    {
+     "title": "Sergio Franchi (hockeista su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sergio_Franchi_%28hockeista_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Umberto Paganelli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Umberto_Paganelli",
+     "selected": true
+    },
+    {
+     "title": "1ª Divisão (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/1%C2%AA_Divis%C3%A3o_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Campionati europei di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_europei_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionati europei Under-17 di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_europei_Under-17_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionati europei Under-19 di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_europei_Under-19_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionati europei Under-20 di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_europei_Under-20_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionati mondiali di hockey in-line",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_mondiali_di_hockey_in-line",
+     "selected": true
+    },
+    {
+     "title": "Campionati mondiali di pattinaggio di velocità a rotelle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_mondiali_di_pattinaggio_di_velocit%C3%A0_a_rotelle",
+     "selected": true
+    },
+    {
+     "title": "Campionato Africano (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_Africano_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Campionato angolano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_angolano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato argentino di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_argentino_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato asiatico di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_asiatico_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato austriaco di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_austriaco_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato brasiliano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_brasiliano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato cileno di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_cileno_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato colombiano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_colombiano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato del mondo di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_del_mondo_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato del mondo di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_del_mondo_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionato del mondo under-20 di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_del_mondo_under-20_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato della Provincia di San Juan di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_della_Provincia_di_San_Juan_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato egiziano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_egiziano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato europeo di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_europeo_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionato europeo di roller derby",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_europeo_di_roller_derby",
+     "selected": true
+    },
+    {
+     "title": "Campionato femminile (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_femminile_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Campionato francese di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_francese_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato francese di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_francese_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionato giapponese di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_giapponese_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato inglese di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_inglese_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato italiano di hockey in-line",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_italiano_di_hockey_in-line",
+     "selected": true
+    },
+    {
+     "title": "Campionato italiano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_italiano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato italiano femminile di hockey in-line",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_italiano_femminile_di_hockey_in-line",
+     "selected": true
+    },
+    {
+     "title": "Campionato italiano maschile di hockey in-line",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_italiano_maschile_di_hockey_in-line",
+     "selected": true
+    },
+    {
+     "title": "Campionato messicano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_messicano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato mondiale di roller derby",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_mondiale_di_roller_derby",
+     "selected": true
+    },
+    {
+     "title": "Campionato mondiale di roller derby giovanile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_mondiale_di_roller_derby_giovanile",
+     "selected": true
+    },
+    {
+     "title": "Campionato mondiale di roller derby maschile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_mondiale_di_roller_derby_maschile",
+     "selected": true
+    },
+    {
+     "title": "Campionato mozambicano di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_mozambicano_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato olandese di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_olandese_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato Panamericano (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_Panamericano_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Campionato portoghese di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_portoghese_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato portoghese di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_portoghese_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionato Riserve (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_Riserve_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Campionato spagnolo di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_spagnolo_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato spagnolo di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_spagnolo_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionato statunitense di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_statunitense_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato sudamericano di club di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_sudamericano_di_club_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato svizzero di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_svizzero_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato svizzero di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_svizzero_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Campionato tedesco di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_tedesco_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Campionato tedesco di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_tedesco_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Coppa Continentale (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Continentale_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa del Mondo per club (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_del_Mondo_per_club_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa del Portogallo (hockey su pista femminile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_del_Portogallo_%28hockey_su_pista_femminile%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa del Portogallo (hockey su pista maschile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_del_Portogallo_%28hockey_su_pista_maschile%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa del Re (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_del_Re_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa della Regina (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_della_Regina_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa delle Coppe (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_delle_Coppe_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa delle Nazioni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_delle_Nazioni",
+     "selected": true
+    },
+    {
+     "title": "Coppa di Francia (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_di_Francia_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa di Germania di hockey su pista femminile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_di_Germania_di_hockey_su_pista_femminile",
+     "selected": true
+    },
+    {
+     "title": "Coppa di Germania (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_di_Germania_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa di Lega (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_di_Lega_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa FIRS (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_FIRS_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Intercontinentale (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Intercontinentale_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Italia (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Italia_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Italia (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Italia_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Italia (hockey su pista femminile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Italia_%28hockey_su_pista_femminile%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Latina (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Latina_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Svizzera (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Svizzera_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa Svizzera (hockey su pista femminile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_Svizzera_%28hockey_su_pista_femminile%29",
+     "selected": true
+    },
+    {
+     "title": "Coppa WSE",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Coppa_WSE",
+     "selected": true
+    },
+    {
+     "title": "Eerste Haagse Rolschaats Club Marathon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eerste_Haagse_Rolschaats_Club_Marathon",
+     "selected": true
+    },
+    {
+     "title": "Elite Cup (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elite_Cup_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Eurolega (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eurolega_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Hockey in-line ai World Skate Games",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_in-line_ai_World_Skate_Games",
+     "selected": true
+    },
+    {
+     "title": "Hockey su pista ai Giochi mondiali",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_su_pista_ai_Giochi_mondiali",
+     "selected": true
+    },
+    {
+     "title": "Hockey su pista ai World Skate Games",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hockey_su_pista_ai_World_Skate_Games",
+     "selected": true
+    },
+    {
+     "title": "Intercontinental Cup (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Intercontinental_Cup_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Lega Nazionale A (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lega_Nazionale_A_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Lega Nazionale A (hockey su pista femminile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lega_Nazionale_A_%28hockey_su_pista_femminile%29",
+     "selected": true
+    },
+    {
+     "title": "Lega Nazionale B (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lega_Nazionale_B_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Lega Nazionale C (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lega_Nazionale_C_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "National Cup di hockey su pista",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/National_Cup_di_hockey_su_pista",
+     "selected": true
+    },
+    {
+     "title": "Nationale 1 (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nationale_1_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "OK Liga",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/OK_Liga",
+     "selected": true
+    },
+    {
+     "title": "Pattinaggio freestyle ai World Skate Games",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pattinaggio_freestyle_ai_World_Skate_Games",
+     "selected": true
+    },
+    {
+     "title": "President Cup (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/President_Cup_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Roller derby ai World Skate Games",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roller_derby_ai_World_Skate_Games",
+     "selected": true
+    },
+    {
+     "title": "Roller Hockey Africa Club Championship",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roller_Hockey_Africa_Club_Championship",
+     "selected": true
+    },
+    {
+     "title": "Roller Hockey Premier League",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roller_Hockey_Premier_League",
+     "selected": true
+    },
+    {
+     "title": "Rollhockey-Bundesliga",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollhockey-Bundesliga",
+     "selected": true
+    },
+    {
+     "title": "Serie A (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Serie A1 (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Serie_A1_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Serie A2 (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Serie_A2_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Serie B (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Serie_B_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Serie B (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Serie_B_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Supercoppa del Portogallo (hockey su pista femminile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Supercoppa_del_Portogallo_%28hockey_su_pista_femminile%29",
+     "selected": true
+    },
+    {
+     "title": "Supercoppa del Portogallo (hockey su pista maschile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Supercoppa_del_Portogallo_%28hockey_su_pista_maschile%29",
+     "selected": true
+    },
+    {
+     "title": "Supercoppa di Spagna (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Supercoppa_di_Spagna_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Supercoppa italiana (hockey in-line)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Supercoppa_italiana_%28hockey_in-line%29",
+     "selected": true
+    },
+    {
+     "title": "Supercoppa italiana (hockey su pista)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Supercoppa_italiana_%28hockey_su_pista%29",
+     "selected": true
+    },
+    {
+     "title": "Supercoppa italiana (hockey su pista femminile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Supercoppa_italiana_%28hockey_su_pista_femminile%29",
+     "selected": true
+    },
+    {
+     "title": "World Skate Games",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/World_Skate_Games",
+     "selected": true
+    },
+    {
+     "title": "WSE Champions League",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/WSE_Champions_League",
+     "selected": true
+    },
+    {
+     "title": "WSE Trophy",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/WSE_Trophy",
+     "selected": true
+    },
+    {
+     "title": "WSE Women's Champions League",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/WSE_Women%27s_Champions_League",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista degli Stati Uniti d'America",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_degli_Stati_Uniti_d%27America",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista del Brasile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_del_Brasile",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista del Cile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_del_Cile",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista del Giappone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_del_Giappone",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista del Messico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_del_Messico",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista del Portogallo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_del_Portogallo",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista del Sudafrica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_del_Sudafrica",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Angola",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Angola",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Argentina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Argentina",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Austria",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Austria",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Egitto",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Egitto",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Inghilterra",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Inghilterra",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Italia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Italia",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista dell'Uruguay",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_dell%27Uruguay",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista della Colombia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_della_Colombia",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista della Francia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_della_Francia",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di hockey su pista della Germania",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_hockey_su_pista_della_Germania",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'essenziale",
+     "level": 1,
+     "article_keys": [
+      "it:title:pattinaggio a rotelle",
+      "it:title:pattinaggio in linea",
+      "it:title:pattini in linea",
+      "it:title:pattinaggio corsa",
+      "it:title:hockey su pista",
+      "it:title:hockey in-line",
+      "it:title:roller derby",
+      "it:title:pattinaggio freestyle",
+      "it:title:roller freestyle",
+      "it:title:world skate"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Discipline e pratica",
+     "level": 1,
+     "article_keys": [
+      "it:title:amatori wasken lodi",
+      "it:title:csp copa america",
+      "it:title:csp copa america femminile",
+      "it:title:hockey pattinaggio matera",
+      "it:title:hockey pattinaggio matera femminile",
+      "it:title:inline alpine slalom",
+      "it:title:joão pinto (hockeista su pista)",
+      "it:title:julie brandt-glass",
+      "it:title:pattinaggio",
+      "it:title:pattinaggio artistico",
+      "it:title:pattinaggio di velocità in linea",
+      "it:title:roller hockey scandiano",
+      "it:title:rollershop valkenswaard dennenberg",
+      "it:title:rollhockey club dornbirn",
+      "it:title:rollhockey club villach",
+      "it:title:rollhockey club wolfurt",
+      "it:title:slide (pattinaggio)",
+      "it:title:storia della serie a1 di hockey su pista"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Attrezzatura e impianti",
+     "level": 1,
+     "article_keys": [
+      "it:title:bastone da hockey su pista",
+      "it:title:campo da hockey su pista",
+      "it:title:palla da hockey su pista",
+      "it:title:roces",
+      "it:title:rollerblade",
+      "it:title:roxa"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pattinatori e personaggi",
+     "level": 1,
+     "article_keys": [
+      "it:title:alejandro domínguez (hockeista su pista)",
+      "it:title:alessandro bertolucci (hockeista su pista)",
+      "it:title:daniel morandin",
+      "it:title:danilo decembrini",
+      "it:title:elia campagna",
+      "it:title:enrico perano",
+      "it:title:erin jackson",
+      "it:title:francesco amato (hockeista su pista)",
+      "it:title:luca d'alisera",
+      "it:title:marc gual (hockeista su pista)",
+      "it:title:marco santucci (pattinatore)",
+      "it:title:matteo guarise",
+      "it:title:roberto riva (pattinatore)",
+      "it:title:sandro guerra",
+      "it:title:sergio franchi (hockeista su pista)",
+      "it:title:umberto paganelli"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Competizioni",
+     "level": 1,
+     "article_keys": [
+      "it:title:1ª divisão (hockey su pista)",
+      "it:title:campionati europei di hockey su pista",
+      "it:title:campionati europei under-17 di hockey su pista",
+      "it:title:campionati europei under-19 di hockey su pista",
+      "it:title:campionati europei under-20 di hockey su pista femminile",
+      "it:title:campionati mondiali di hockey in-line",
+      "it:title:campionati mondiali di pattinaggio di velocità a rotelle",
+      "it:title:campionato africano (hockey su pista)",
+      "it:title:campionato angolano di hockey su pista",
+      "it:title:campionato argentino di hockey su pista",
+      "it:title:campionato asiatico di hockey su pista",
+      "it:title:campionato austriaco di hockey su pista",
+      "it:title:campionato brasiliano di hockey su pista",
+      "it:title:campionato cileno di hockey su pista",
+      "it:title:campionato colombiano di hockey su pista",
+      "it:title:campionato del mondo di hockey su pista",
+      "it:title:campionato del mondo di hockey su pista femminile",
+      "it:title:campionato del mondo under-20 di hockey su pista",
+      "it:title:campionato della provincia di san juan di hockey su pista",
+      "it:title:campionato egiziano di hockey su pista",
+      "it:title:campionato europeo di hockey su pista femminile",
+      "it:title:campionato europeo di roller derby",
+      "it:title:campionato femminile (hockey su pista)",
+      "it:title:campionato francese di hockey su pista",
+      "it:title:campionato francese di hockey su pista femminile",
+      "it:title:campionato giapponese di hockey su pista",
+      "it:title:campionato inglese di hockey su pista",
+      "it:title:campionato italiano di hockey in-line",
+      "it:title:campionato italiano di hockey su pista",
+      "it:title:campionato italiano femminile di hockey in-line",
+      "it:title:campionato italiano maschile di hockey in-line",
+      "it:title:campionato messicano di hockey su pista",
+      "it:title:campionato mondiale di roller derby",
+      "it:title:campionato mondiale di roller derby giovanile",
+      "it:title:campionato mondiale di roller derby maschile",
+      "it:title:campionato mozambicano di hockey su pista",
+      "it:title:campionato olandese di hockey su pista",
+      "it:title:campionato panamericano (hockey su pista)",
+      "it:title:campionato portoghese di hockey su pista",
+      "it:title:campionato portoghese di hockey su pista femminile",
+      "it:title:campionato riserve (hockey su pista)",
+      "it:title:campionato spagnolo di hockey su pista",
+      "it:title:campionato spagnolo di hockey su pista femminile",
+      "it:title:campionato statunitense di hockey su pista",
+      "it:title:campionato sudamericano di club di hockey su pista",
+      "it:title:campionato svizzero di hockey su pista",
+      "it:title:campionato svizzero di hockey su pista femminile",
+      "it:title:campionato tedesco di hockey su pista",
+      "it:title:campionato tedesco di hockey su pista femminile",
+      "it:title:coppa continentale (hockey su pista)",
+      "it:title:coppa del mondo per club (hockey su pista)",
+      "it:title:coppa del portogallo (hockey su pista femminile)",
+      "it:title:coppa del portogallo (hockey su pista maschile)",
+      "it:title:coppa del re (hockey su pista)",
+      "it:title:coppa della regina (hockey su pista)",
+      "it:title:coppa delle coppe (hockey su pista)",
+      "it:title:coppa delle nazioni",
+      "it:title:coppa di francia (hockey su pista)",
+      "it:title:coppa di germania di hockey su pista femminile",
+      "it:title:coppa di germania (hockey su pista)",
+      "it:title:coppa di lega (hockey su pista)",
+      "it:title:coppa firs (hockey in-line)",
+      "it:title:coppa intercontinentale (hockey su pista)",
+      "it:title:coppa italia (hockey in-line)",
+      "it:title:coppa italia (hockey su pista)",
+      "it:title:coppa italia (hockey su pista femminile)",
+      "it:title:coppa latina (hockey su pista)",
+      "it:title:coppa svizzera (hockey su pista)",
+      "it:title:coppa svizzera (hockey su pista femminile)",
+      "it:title:coppa wse",
+      "it:title:eerste haagse rolschaats club marathon",
+      "it:title:elite cup (hockey su pista)",
+      "it:title:eurolega (hockey in-line)",
+      "it:title:hockey in-line ai world skate games",
+      "it:title:hockey su pista ai giochi mondiali",
+      "it:title:hockey su pista ai world skate games",
+      "it:title:intercontinental cup (hockey su pista)",
+      "it:title:lega nazionale a (hockey su pista)",
+      "it:title:lega nazionale a (hockey su pista femminile)",
+      "it:title:lega nazionale b (hockey su pista)",
+      "it:title:lega nazionale c (hockey su pista)",
+      "it:title:national cup di hockey su pista",
+      "it:title:nationale 1 (hockey su pista)",
+      "it:title:ok liga",
+      "it:title:pattinaggio freestyle ai world skate games",
+      "it:title:president cup (hockey in-line)",
+      "it:title:roller derby ai world skate games",
+      "it:title:roller hockey africa club championship",
+      "it:title:roller hockey premier league",
+      "it:title:rollhockey-bundesliga",
+      "it:title:serie a (hockey in-line)",
+      "it:title:serie a1 (hockey su pista)",
+      "it:title:serie a2 (hockey su pista)",
+      "it:title:serie b (hockey in-line)",
+      "it:title:serie b (hockey su pista)",
+      "it:title:supercoppa del portogallo (hockey su pista femminile)",
+      "it:title:supercoppa del portogallo (hockey su pista maschile)",
+      "it:title:supercoppa di spagna (hockey su pista)",
+      "it:title:supercoppa italiana (hockey in-line)",
+      "it:title:supercoppa italiana (hockey su pista)",
+      "it:title:supercoppa italiana (hockey su pista femminile)",
+      "it:title:world skate games",
+      "it:title:wse champions league",
+      "it:title:wse trophy",
+      "it:title:wse women's champions league"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Nazionali",
+     "level": 1,
+     "article_keys": [
+      "it:title:nazionale femminile di hockey su pista degli stati uniti d'america",
+      "it:title:nazionale femminile di hockey su pista del brasile",
+      "it:title:nazionale femminile di hockey su pista del cile",
+      "it:title:nazionale femminile di hockey su pista del giappone",
+      "it:title:nazionale femminile di hockey su pista del messico",
+      "it:title:nazionale femminile di hockey su pista del portogallo",
+      "it:title:nazionale femminile di hockey su pista del sudafrica",
+      "it:title:nazionale femminile di hockey su pista dell'angola",
+      "it:title:nazionale femminile di hockey su pista dell'argentina",
+      "it:title:nazionale femminile di hockey su pista dell'austria",
+      "it:title:nazionale femminile di hockey su pista dell'egitto",
+      "it:title:nazionale femminile di hockey su pista dell'inghilterra",
+      "it:title:nazionale femminile di hockey su pista dell'italia",
+      "it:title:nazionale femminile di hockey su pista dell'uruguay",
+      "it:title:nazionale femminile di hockey su pista della colombia",
+      "it:title:nazionale femminile di hockey su pista della francia",
+      "it:title:nazionale femminile di hockey su pista della germania"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:pattinaggio a rotelle",
+    "it:title:pattinaggio in linea",
+    "it:title:pattini in linea",
+    "it:title:pattinaggio corsa",
+    "it:title:hockey su pista",
+    "it:title:hockey in-line",
+    "it:title:roller derby",
+    "it:title:pattinaggio freestyle",
+    "it:title:roller freestyle",
+    "it:title:world skate",
+    "it:title:amatori wasken lodi",
+    "it:title:csp copa america",
+    "it:title:csp copa america femminile",
+    "it:title:hockey pattinaggio matera",
+    "it:title:hockey pattinaggio matera femminile",
+    "it:title:inline alpine slalom",
+    "it:title:joão pinto (hockeista su pista)",
+    "it:title:julie brandt-glass",
+    "it:title:pattinaggio",
+    "it:title:pattinaggio artistico",
+    "it:title:pattinaggio di velocità in linea",
+    "it:title:roller hockey scandiano",
+    "it:title:rollershop valkenswaard dennenberg",
+    "it:title:rollhockey club dornbirn",
+    "it:title:rollhockey club villach",
+    "it:title:rollhockey club wolfurt",
+    "it:title:slide (pattinaggio)",
+    "it:title:storia della serie a1 di hockey su pista",
+    "it:title:bastone da hockey su pista",
+    "it:title:campo da hockey su pista",
+    "it:title:palla da hockey su pista",
+    "it:title:roces",
+    "it:title:rollerblade",
+    "it:title:roxa",
+    "it:title:alejandro domínguez (hockeista su pista)",
+    "it:title:alessandro bertolucci (hockeista su pista)",
+    "it:title:daniel morandin",
+    "it:title:danilo decembrini",
+    "it:title:elia campagna",
+    "it:title:enrico perano",
+    "it:title:erin jackson",
+    "it:title:francesco amato (hockeista su pista)",
+    "it:title:luca d'alisera",
+    "it:title:marc gual (hockeista su pista)",
+    "it:title:marco santucci (pattinatore)",
+    "it:title:matteo guarise",
+    "it:title:roberto riva (pattinatore)",
+    "it:title:sandro guerra",
+    "it:title:sergio franchi (hockeista su pista)",
+    "it:title:umberto paganelli",
+    "it:title:1ª divisão (hockey su pista)",
+    "it:title:campionati europei di hockey su pista",
+    "it:title:campionati europei under-17 di hockey su pista",
+    "it:title:campionati europei under-19 di hockey su pista",
+    "it:title:campionati europei under-20 di hockey su pista femminile",
+    "it:title:campionati mondiali di hockey in-line",
+    "it:title:campionati mondiali di pattinaggio di velocità a rotelle",
+    "it:title:campionato africano (hockey su pista)",
+    "it:title:campionato angolano di hockey su pista",
+    "it:title:campionato argentino di hockey su pista",
+    "it:title:campionato asiatico di hockey su pista",
+    "it:title:campionato austriaco di hockey su pista",
+    "it:title:campionato brasiliano di hockey su pista",
+    "it:title:campionato cileno di hockey su pista",
+    "it:title:campionato colombiano di hockey su pista",
+    "it:title:campionato del mondo di hockey su pista",
+    "it:title:campionato del mondo di hockey su pista femminile",
+    "it:title:campionato del mondo under-20 di hockey su pista",
+    "it:title:campionato della provincia di san juan di hockey su pista",
+    "it:title:campionato egiziano di hockey su pista",
+    "it:title:campionato europeo di hockey su pista femminile",
+    "it:title:campionato europeo di roller derby",
+    "it:title:campionato femminile (hockey su pista)",
+    "it:title:campionato francese di hockey su pista",
+    "it:title:campionato francese di hockey su pista femminile",
+    "it:title:campionato giapponese di hockey su pista",
+    "it:title:campionato inglese di hockey su pista",
+    "it:title:campionato italiano di hockey in-line",
+    "it:title:campionato italiano di hockey su pista",
+    "it:title:campionato italiano femminile di hockey in-line",
+    "it:title:campionato italiano maschile di hockey in-line",
+    "it:title:campionato messicano di hockey su pista",
+    "it:title:campionato mondiale di roller derby",
+    "it:title:campionato mondiale di roller derby giovanile",
+    "it:title:campionato mondiale di roller derby maschile",
+    "it:title:campionato mozambicano di hockey su pista",
+    "it:title:campionato olandese di hockey su pista",
+    "it:title:campionato panamericano (hockey su pista)",
+    "it:title:campionato portoghese di hockey su pista",
+    "it:title:campionato portoghese di hockey su pista femminile",
+    "it:title:campionato riserve (hockey su pista)",
+    "it:title:campionato spagnolo di hockey su pista",
+    "it:title:campionato spagnolo di hockey su pista femminile",
+    "it:title:campionato statunitense di hockey su pista",
+    "it:title:campionato sudamericano di club di hockey su pista",
+    "it:title:campionato svizzero di hockey su pista",
+    "it:title:campionato svizzero di hockey su pista femminile",
+    "it:title:campionato tedesco di hockey su pista",
+    "it:title:campionato tedesco di hockey su pista femminile",
+    "it:title:coppa continentale (hockey su pista)",
+    "it:title:coppa del mondo per club (hockey su pista)",
+    "it:title:coppa del portogallo (hockey su pista femminile)",
+    "it:title:coppa del portogallo (hockey su pista maschile)",
+    "it:title:coppa del re (hockey su pista)",
+    "it:title:coppa della regina (hockey su pista)",
+    "it:title:coppa delle coppe (hockey su pista)",
+    "it:title:coppa delle nazioni",
+    "it:title:coppa di francia (hockey su pista)",
+    "it:title:coppa di germania di hockey su pista femminile",
+    "it:title:coppa di germania (hockey su pista)",
+    "it:title:coppa di lega (hockey su pista)",
+    "it:title:coppa firs (hockey in-line)",
+    "it:title:coppa intercontinentale (hockey su pista)",
+    "it:title:coppa italia (hockey in-line)",
+    "it:title:coppa italia (hockey su pista)",
+    "it:title:coppa italia (hockey su pista femminile)",
+    "it:title:coppa latina (hockey su pista)",
+    "it:title:coppa svizzera (hockey su pista)",
+    "it:title:coppa svizzera (hockey su pista femminile)",
+    "it:title:coppa wse",
+    "it:title:eerste haagse rolschaats club marathon",
+    "it:title:elite cup (hockey su pista)",
+    "it:title:eurolega (hockey in-line)",
+    "it:title:hockey in-line ai world skate games",
+    "it:title:hockey su pista ai giochi mondiali",
+    "it:title:hockey su pista ai world skate games",
+    "it:title:intercontinental cup (hockey su pista)",
+    "it:title:lega nazionale a (hockey su pista)",
+    "it:title:lega nazionale a (hockey su pista femminile)",
+    "it:title:lega nazionale b (hockey su pista)",
+    "it:title:lega nazionale c (hockey su pista)",
+    "it:title:national cup di hockey su pista",
+    "it:title:nationale 1 (hockey su pista)",
+    "it:title:ok liga",
+    "it:title:pattinaggio freestyle ai world skate games",
+    "it:title:president cup (hockey in-line)",
+    "it:title:roller derby ai world skate games",
+    "it:title:roller hockey africa club championship",
+    "it:title:roller hockey premier league",
+    "it:title:rollhockey-bundesliga",
+    "it:title:serie a (hockey in-line)",
+    "it:title:serie a1 (hockey su pista)",
+    "it:title:serie a2 (hockey su pista)",
+    "it:title:serie b (hockey in-line)",
+    "it:title:serie b (hockey su pista)",
+    "it:title:supercoppa del portogallo (hockey su pista femminile)",
+    "it:title:supercoppa del portogallo (hockey su pista maschile)",
+    "it:title:supercoppa di spagna (hockey su pista)",
+    "it:title:supercoppa italiana (hockey in-line)",
+    "it:title:supercoppa italiana (hockey su pista)",
+    "it:title:supercoppa italiana (hockey su pista femminile)",
+    "it:title:world skate games",
+    "it:title:wse champions league",
+    "it:title:wse trophy",
+    "it:title:wse women's champions league",
+    "it:title:nazionale femminile di hockey su pista degli stati uniti d'america",
+    "it:title:nazionale femminile di hockey su pista del brasile",
+    "it:title:nazionale femminile di hockey su pista del cile",
+    "it:title:nazionale femminile di hockey su pista del giappone",
+    "it:title:nazionale femminile di hockey su pista del messico",
+    "it:title:nazionale femminile di hockey su pista del portogallo",
+    "it:title:nazionale femminile di hockey su pista del sudafrica",
+    "it:title:nazionale femminile di hockey su pista dell'angola",
+    "it:title:nazionale femminile di hockey su pista dell'argentina",
+    "it:title:nazionale femminile di hockey su pista dell'austria",
+    "it:title:nazionale femminile di hockey su pista dell'egitto",
+    "it:title:nazionale femminile di hockey su pista dell'inghilterra",
+    "it:title:nazionale femminile di hockey su pista dell'italia",
+    "it:title:nazionale femminile di hockey su pista dell'uruguay",
+    "it:title:nazionale femminile di hockey su pista della colombia",
+    "it:title:nazionale femminile di hockey su pista della francia",
+    "it:title:nazionale femminile di hockey su pista della germania"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2013-06-29_-_Blocka_Nostra_vs_Herault_Derby_Girlz_-_7649.jpg",
+    "title": "2013-06-29_-_Blocka_Nostra_vs_Herault_Derby_Girlz_-_7649.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Randonn%C3%A9e_parisienne_%C3%A0_roller.jpg",
+    "title": "Randonnée_parisienne_à_roller.jpg"
+   }
+  }
+ ]
+}

@@ -28,7 +28,7 @@ Choisissez un thème.
 <div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>Idées et lettres</h4></a><p>5 livres</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Arts</h4></a><p>9 livres</p></div>
 <div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Cuisine et boissons</h4></a><p>12 livres</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports et jeux</h4></a><p>6 livres</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports et jeux</h4></a><p>7 livres</p></div>
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventions et métiers</h4></a><p>5 livres</p></div>
 </div>
 

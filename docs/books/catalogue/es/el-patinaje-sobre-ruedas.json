@@ -1,0 +1,1888 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-el-patinaje-sobre-ruedas",
+   "name": "El patinaje sobre ruedas",
+   "book_title": "El patinaje sobre ruedas",
+   "book_subtitle": "Deportes y ocio : Patín sobre ruedas, Patinaje de velocidad sobre patines en línea, Hockey sobre patines, …",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Con cuatro ruedas o en línea, el patín es un ocio, una forma de deslizarse por la ciudad y una familia de deportes: velocidad, hockey, roller derby, artístico y agresivo.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro se ha compuesto con un asistente de IA a partir de Wikipedia en español. Parte de las páginas principales sobre el patinaje sobre ruedas: patines, patinaje de velocidad, hockey sobre patines y en línea, roller derby, patinaje artístico y agresivo. Los candidatos proceden de los enlaces de esas páginas, después de las páginas de campeonatos y ligas que citan, y de búsquedas en Wikipedia. Una página se conserva cuando su título o su introducción trata del patinaje sobre ruedas o de un deporte derivado. Otra revisión ha quitado las páginas de desambiguación, las demasiado generales o ajenas al tema y las dedicadas a una sola edición anual de una competición. El monopatín y el patinaje sobre hielo no se tratan por sí mismos.\nEn total se reúnen 200 artículos. Primero va «Lo esencial» y luego las disciplinas, el material y los recintos, los patinadores y personas, las competiciones, las selecciones nacionales, los clubes y ligas y las federaciones; dentro de cada capítulo se sigue el orden alfabético. Esta clasificación es en gran parte automática: una página puede estar en el capítulo equivocado.\nLímites que conviene conocer\nLa selección no es exhaustiva: puede faltar una página a la que no llegan esos enlaces y búsquedas, o cuya introducción no habla del patín. Cada artículo es el PDF oficial de Wikipedia del día en que genera el libro.\nLas fotos y el poema\nLa primera y la última página llevan dos fotos distintas de Wikimedia Commons. La conclusión reproduce un poema existente de Wikisource, «El ferrocarril», sobre la velocidad: no habla de patines, porque las búsquedas en Wikisource en español no dieron un poema sobre ellos.\nReutilizar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere su PDF y exporte el archivo JSON para conservarlo. Los textos de los artículos tienen licencia CC BY-SA 4.0.",
+   "conclusion": "El ferrocarril\n\nLanzó a los vientos su pendón de fuego,\nrasgó los aires su silbido agudo;\nsu aliento de humo es el fecundo riego\nque anima el seno del desierto mudo\n\n¡Miradlo!... Va tragando las distancias,\nparece apenas que la tierra toca,\ny devorado por febriles ansias,\nnubes vomita por su ardiente boca.\n\n¡Miradlo!... Es el guerrero del presente\nel genio armado de la nueva idea\nla ley del porvenir brilla en su frente\ny su penacho de vapor ondea.\n\n¡Miradlo!... Es el centauro del progreso,\nes el audaz conquistador moderno.\n¡Está de sangre su pendón ileso,\nsu gloria brilla con fulgor eterno!\n\n¡La barbarie se esconde amedrentada\nal divisar su enseña brilladora,\ncomo las sombras de la noche alada\nal centellear un rayo de la aurora!\n\nLos tiempos del futuro, que dormitan\ndel desierto en las vírgenes entrañas,\na su acento despiertan y palpitan,\ncual palpita el volcán en las montañas.\n\n¡Es del progreso la primera aurora\nque irradia en esta tierra bendecida,\nen esta tierra, siempre vencedora,\nen esta tierra, hidrópica de vida!\n\n¡Es el acento de la audacia humana\nque crece, se duplica, se agiganta;\nque pone de la vida en la mañana\nlas alas del relámpago a su planta!\n\nSource : Wikisource, https://es.wikisource.org/wiki/El_ferrocarril",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Patín sobre ruedas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pat%C3%ADn_sobre_ruedas",
+     "selected": true
+    },
+    {
+     "title": "Patinaje de velocidad sobre patines en línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Patinaje_de_velocidad_sobre_patines_en_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Hockey sobre patines en línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_sobre_patines_en_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Roller derby",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roller_derby",
+     "selected": true
+    },
+    {
+     "title": "Patinaje artístico sobre ruedas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Patinaje_art%C3%ADstico_sobre_ruedas",
+     "selected": true
+    },
+    {
+     "title": "Freestyle slalom",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freestyle_slalom",
+     "selected": true
+    },
+    {
+     "title": "Patín en línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pat%C3%ADn_en_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "World Skate",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/World_Skate",
+     "selected": true
+    },
+    {
+     "title": "AFP Giovinazzo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/AFP_Giovinazzo",
+     "selected": true
+    },
+    {
+     "title": "Carles Trullols",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carles_Trullols",
+     "selected": true
+    },
+    {
+     "title": "Caso Fresno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Caso_Fresno",
+     "selected": true
+    },
+    {
+     "title": "Follonica Hockey",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Follonica_Hockey",
+     "selected": true
+    },
+    {
+     "title": "GoldenCat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/GoldenCat",
+     "selected": true
+    },
+    {
+     "title": "Grupos-Show",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Grupos-Show",
+     "selected": true
+    },
+    {
+     "title": "José Luis Páez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_P%C3%A1ez",
+     "selected": true
+    },
+    {
+     "title": "Lluís Gallén Balaguer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Llu%C3%ADs_Gall%C3%A9n_Balaguer",
+     "selected": true
+    },
+    {
+     "title": "Parejas de artístico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Parejas_de_art%C3%ADstico",
+     "selected": true
+    },
+    {
+     "title": "Patín sobre ruedas tradicional",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pat%C3%ADn_sobre_ruedas_tradicional",
+     "selected": true
+    },
+    {
+     "title": "Roller derby en Colombia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roller_derby_en_Colombia",
+     "selected": true
+    },
+    {
+     "title": "Union Sportive Coutras",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Union_Sportive_Coutras",
+     "selected": true
+    },
+    {
+     "title": "Coliseo de Hockey en Línea Miguel Calero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Coliseo_de_Hockey_en_L%C3%ADnea_Miguel_Calero",
+     "selected": true
+    },
+    {
+     "title": "Dragão Arena",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Drag%C3%A3o_Arena",
+     "selected": true
+    },
+    {
+     "title": "Estadio Aldo Cantoni",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estadio_Aldo_Cantoni",
+     "selected": true
+    },
+    {
+     "title": "Palau Blaugrana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Palau_Blaugrana",
+     "selected": true
+    },
+    {
+     "title": "Patinaje agresivo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Patinaje_agresivo",
+     "selected": true
+    },
+    {
+     "title": "Patinaje artístico de línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Patinaje_art%C3%ADstico_de_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Patinaje callejero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Patinaje_callejero",
+     "selected": true
+    },
+    {
+     "title": "Aitor Egurrola",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aitor_Egurrola",
+     "selected": true
+    },
+    {
+     "title": "Andrés Felipe Muñoz Franco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Felipe_Mu%C3%B1oz_Franco",
+     "selected": true
+    },
+    {
+     "title": "Camila Coscarelli",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Camila_Coscarelli",
+     "selected": true
+    },
+    {
+     "title": "Carles Folguera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carles_Folguera",
+     "selected": true
+    },
+    {
+     "title": "Carlos Feriche",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carlos_Feriche",
+     "selected": true
+    },
+    {
+     "title": "Dalia Soberanis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dalia_Soberanis",
+     "selected": true
+    },
+    {
+     "title": "Daniel Martinazzo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Daniel_Martinazzo",
+     "selected": true
+    },
+    {
+     "title": "Diego Robles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Diego_Robles",
+     "selected": true
+    },
+    {
+     "title": "Erika Alarcón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Erika_Alarc%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Ewen Fernandez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ewen_Fernandez",
+     "selected": true
+    },
+    {
+     "title": "Felix Rijhnen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Felix_Rijhnen",
+     "selected": true
+    },
+    {
+     "title": "Gabriela Rueda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gabriela_Rueda",
+     "selected": true
+    },
+    {
+     "title": "Guillermo Herrmann",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guillermo_Herrmann",
+     "selected": true
+    },
+    {
+     "title": "Ignacio Alabart",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ignacio_Alabart",
+     "selected": true
+    },
+    {
+     "title": "Juan Francisco Sánchez (patinador)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juan_Francisco_S%C3%A1nchez_%28patinador%29",
+     "selected": true
+    },
+    {
+     "title": "Maria Majo Merino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Maria_Majo_Merino",
+     "selected": true
+    },
+    {
+     "title": "Natalia Baldizzone",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Natalia_Baldizzone",
+     "selected": true
+    },
+    {
+     "title": "Pau Bargalló",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pau_Bargall%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Roberto Roldán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roberto_Rold%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Samia Álava",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Samia_%C3%81lava",
+     "selected": true
+    },
+    {
+     "title": "Sergi Fernández",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sergi_Fern%C3%A1ndez",
+     "selected": true
+    },
+    {
+     "title": "Xavi Barroso",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Xavi_Barroso",
+     "selected": true
+    },
+    {
+     "title": "Blanes Golden Cup",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Blanes_Golden_Cup",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Asiático de Hockey sobre Patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Asi%C3%A1tico_de_Hockey_sobre_Patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonato de Chile de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_de_Chile_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonato de España de hockey sobre patines femenino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_de_Espa%C3%B1a_de_hockey_sobre_patines_femenino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato de España de selecciones de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_de_Espa%C3%B1a_de_selecciones_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonato europeo de hockey sobre patines femenino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_europeo_de_hockey_sobre_patines_femenino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato europeo de hockey sobre patines masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_europeo_de_hockey_sobre_patines_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato europeo de hockey sobre patines Sub 17 masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_europeo_de_hockey_sobre_patines_Sub_17_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato europeo de hockey sobre patines Sub 19 masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_europeo_de_hockey_sobre_patines_Sub_19_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato europeo de hockey sobre patines Sub 23 masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_europeo_de_hockey_sobre_patines_Sub_23_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato mundial B de hockey sobre patines masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_mundial_B_de_hockey_sobre_patines_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Clubes de Hockey Patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Clubes_de_Hockey_Patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonato mundial de hockey sobre patines femenino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_mundial_de_hockey_sobre_patines_femenino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato mundial de hockey sobre patines masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_mundial_de_hockey_sobre_patines_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de patinaje de velocidad en línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_patinaje_de_velocidad_en_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Campeonato mundial junior de hockey sobre patines masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_mundial_junior_de_hockey_sobre_patines_masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Panamericano de Hockey sobre Patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Panamericano_de_Hockey_sobre_Patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Sudamericano de Clubes de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_de_Clubes_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Sudamericano de Hockey sobre Patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_de_Hockey_sobre_Patines",
+     "selected": true
+    },
+    {
+     "title": "Campeonatos de Europa de patinaje de velocidad en línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonatos_de_Europa_de_patinaje_de_velocidad_en_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Copa América (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Copa Barón de Güell",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Bar%C3%B3n_de_G%C3%BCell",
+     "selected": true
+    },
+    {
+     "title": "Copa Continental de Hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Continental_de_Hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Copa de Europa de hockey sobre patines femenino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_de_Europa_de_hockey_sobre_patines_femenino",
+     "selected": true
+    },
+    {
+     "title": "Copa de la CERS",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_de_la_CERS",
+     "selected": true
+    },
+    {
+     "title": "Copa de la Reina de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_de_la_Reina_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Copa de las Naciones de Montreux",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_de_las_Naciones_de_Montreux",
+     "selected": true
+    },
+    {
+     "title": "Copa del Rey de hockey línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Rey_de_hockey_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Copa del Rey de hockey patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Rey_de_hockey_patines",
+     "selected": true
+    },
+    {
+     "title": "Copa Ibérica de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Ib%C3%A9rica_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Copa Intercontinental de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Intercontinental_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Copa Latina (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Latina_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Hockey sobre patines en los Juegos Panamericanos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_sobre_patines_en_los_Juegos_Panamericanos",
+     "selected": true
+    },
+    {
+     "title": "Liga Argentina de Hockey sobre Patines – Serie A1",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_Argentina_de_Hockey_sobre_Patines_%E2%80%93_Serie_A1",
+     "selected": true
+    },
+    {
+     "title": "Liga Élite de hockey línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_%C3%89lite_de_hockey_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Liga Élite Femenina de hockey línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_%C3%89lite_Femenina_de_hockey_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Liga Europea de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_Europea_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Liga Nacional de Hockey (Chile)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_Nacional_de_Hockey_%28Chile%29",
+     "selected": true
+    },
+    {
+     "title": "Liga Nacional de hockey sobre patines (España)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_Nacional_de_hockey_sobre_patines_%28Espa%C3%B1a%29",
+     "selected": true
+    },
+    {
+     "title": "OK Liga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OK_Liga",
+     "selected": true
+    },
+    {
+     "title": "OK Liga Bronce",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OK_Liga_Bronce",
+     "selected": true
+    },
+    {
+     "title": "OK Liga Femenina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OK_Liga_Femenina",
+     "selected": true
+    },
+    {
+     "title": "OK Liga Plata",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OK_Liga_Plata",
+     "selected": true
+    },
+    {
+     "title": "OK Liga Plata Femenina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OK_Liga_Plata_Femenina",
+     "selected": true
+    },
+    {
+     "title": "Recopa de Europa de hockey sobre patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Recopa_de_Europa_de_hockey_sobre_patines",
+     "selected": true
+    },
+    {
+     "title": "Supercopa de España de hockey patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a_de_hockey_patines",
+     "selected": true
+    },
+    {
+     "title": "Supercopa de España femenina de hockey patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Supercopa_de_Espa%C3%B1a_femenina_de_hockey_patines",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey patín masculino de España",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_pat%C3%ADn_masculino_de_Espa%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey patines de Cataluña",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_patines_de_Catalu%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Alemania",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Alemania",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Colombia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Colombia",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Costa Rica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Costa_Rica",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Ecuador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Ecuador",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Estados Unidos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Estados_Unidos",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Francia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Francia",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Inglaterra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Inglaterra",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Italia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Italia",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de los Países Bajos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_los_Pa%C3%ADses_Bajos",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de México",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_M%C3%A9xico",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Portugal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Portugal",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Suiza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Suiza",
+     "selected": true
+    },
+    {
+     "title": "Selección de hockey sobre patines de Uruguay",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_hockey_sobre_patines_de_Uruguay",
+     "selected": true
+    },
+    {
+     "title": "Selección de roller derby de Escocia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_roller_derby_de_Escocia",
+     "selected": true
+    },
+    {
+     "title": "Selección de roller derby de Inglaterra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_roller_derby_de_Inglaterra",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de hockey sobre patines de Argentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_hockey_sobre_patines_de_Argentina",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de hockey sobre patines de España",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_hockey_sobre_patines_de_Espa%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de roller derby de Colombia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_roller_derby_de_Colombia",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de roller derby de Escocia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_roller_derby_de_Escocia",
+     "selected": true
+    },
+    {
+     "title": "Selección masculina de hockey patín de Chile",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_masculina_de_hockey_pat%C3%ADn_de_Chile",
+     "selected": true
+    },
+    {
+     "title": "Selección masculina de hockey sobre patines de Argentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_masculina_de_hockey_sobre_patines_de_Argentina",
+     "selected": true
+    },
+    {
+     "title": "Selecciones nacionales masculinas de hockey patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecciones_nacionales_masculinas_de_hockey_patines",
+     "selected": true
+    },
+    {
+     "title": "Team Spain (roller derby)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Team_Spain_%28roller_derby%29",
+     "selected": true
+    },
+    {
+     "title": "2×4 Roller Derby",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/2%C3%974_Roller_Derby",
+     "selected": true
+    },
+    {
+     "title": "Amatori Lodi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Amatori_Lodi",
+     "selected": true
+    },
+    {
+     "title": "Associação Desportiva de Oeiras",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_de_Oeiras",
+     "selected": true
+    },
+    {
+     "title": "Associação Desportiva de Valongo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_de_Valongo",
+     "selected": true
+    },
+    {
+     "title": "Associação Desportiva Sanjoanense (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Sanjoanense_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Asturhockey Club Patín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asturhockey_Club_Pat%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Blanes HCF",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Blanes_HCF",
+     "selected": true
+    },
+    {
+     "title": "CE Arenys de Munt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/CE_Arenys_de_Munt",
+     "selected": true
+    },
+    {
+     "title": "CH Cerdanyola",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/CH_Cerdanyola",
+     "selected": true
+    },
+    {
+     "title": "Club A.A. Dominicos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_A.A._Dominicos",
+     "selected": true
+    },
+    {
+     "title": "Club Atlético Huracán (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Club Esportiu Lleida Llista Blava",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Esportiu_Lleida_Llista_Blava",
+     "selected": true
+    },
+    {
+     "title": "Club Esportiu Noia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Esportiu_Noia",
+     "selected": true
+    },
+    {
+     "title": "Club Hoquei Caldes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Hoquei_Caldes",
+     "selected": true
+    },
+    {
+     "title": "Club Hoquei Lloret",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Hoquei_Lloret",
+     "selected": true
+    },
+    {
+     "title": "Club Hoquei Mataró",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Hoquei_Matar%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Club Hoquei Palafrugell",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Hoquei_Palafrugell",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Calafell",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Calafell",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Manlleu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Manlleu",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Taradell",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Taradell",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Tordera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Tordera",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Vic",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Vic",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Vilafranca",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Vilafranca",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Vilanova",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Vilanova",
+     "selected": true
+    },
+    {
+     "title": "Club Patí Voltregà",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%AD_Voltreg%C3%A0",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Alcobendas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Alcobendas",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Alcorcón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Alcorc%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Areces",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Areces",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Cerceda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Cerceda",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Cibeles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Cibeles",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Fraga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Fraga",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Gijón Solimar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Gij%C3%B3n_Solimar",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Mieres",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Mieres",
+     "selected": true
+    },
+    {
+     "title": "Club Patín Tenerife",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Pat%C3%ADn_Tenerife",
+     "selected": true
+    },
+    {
+     "title": "Club Patinaje en Línea Valladolid",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Patinaje_en_L%C3%ADnea_Valladolid",
+     "selected": true
+    },
+    {
+     "title": "Club sportif Noisy-le-Grand",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_sportif_Noisy-le-Grand",
+     "selected": true
+    },
+    {
+     "title": "Concepción Patín Club",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Concepci%C3%B3n_Pat%C3%ADn_Club",
+     "selected": true
+    },
+    {
+     "title": "Fútbol Club Barcelona (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_Barcelona_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Fútbol Club Oporto (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_Oporto_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Girona Club de Hoquei",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Girona_Club_de_Hoquei",
+     "selected": true
+    },
+    {
+     "title": "Grupo Desportivo de Maputo (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Grupo_Desportivo_de_Maputo_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Gruppo Sportivo Hockey Trissino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gruppo_Sportivo_Hockey_Trissino",
+     "selected": true
+    },
+    {
+     "title": "HC Sentmenat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HC_Sentmenat",
+     "selected": true
+    },
+    {
+     "title": "HC Seregno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HC_Seregno",
+     "selected": true
+    },
+    {
+     "title": "Hockey Club Amatori Vercelli",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_Club_Amatori_Vercelli",
+     "selected": true
+    },
+    {
+     "title": "Hockey Club Liceo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_Club_Liceo",
+     "selected": true
+    },
+    {
+     "title": "Hockey Club Monza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_Club_Monza",
+     "selected": true
+    },
+    {
+     "title": "Hockey Club San Jorge",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_Club_San_Jorge",
+     "selected": true
+    },
+    {
+     "title": "Hockey Novara",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_Novara",
+     "selected": true
+    },
+    {
+     "title": "Hockey Valdagno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hockey_Valdagno",
+     "selected": true
+    },
+    {
+     "title": "Hoquei Club Alpicat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hoquei_Club_Alpicat",
+     "selected": true
+    },
+    {
+     "title": "Hoquei Club Palau de Plegamans (femenino)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hoquei_Club_Palau_de_Plegamans_%28femenino%29",
+     "selected": true
+    },
+    {
+     "title": "Hoquei Club Sant Just",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hoquei_Club_Sant_Just",
+     "selected": true
+    },
+    {
+     "title": "Igualada Hoquei Club",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Igualada_Hoquei_Club",
+     "selected": true
+    },
+    {
+     "title": "OC Barcelos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OC_Barcelos",
+     "selected": true
+    },
+    {
+     "title": "Patín Alcodiam Salesiano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pat%C3%ADn_Alcodiam_Salesiano",
+     "selected": true
+    },
+    {
+     "title": "Real Club Jolaseta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Real_Club_Jolaseta",
+     "selected": true
+    },
+    {
+     "title": "RESG Walsum",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RESG_Walsum",
+     "selected": true
+    },
+    {
+     "title": "Reus Deportiu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Reus_Deportiu",
+     "selected": true
+    },
+    {
+     "title": "RH Rolta Louvain",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RH_Rolta_Louvain",
+     "selected": true
+    },
+    {
+     "title": "Rock And Roller Queens",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rock_And_Roller_Queens",
+     "selected": true
+    },
+    {
+     "title": "Roller Derby Madrid",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roller_Derby_Madrid",
+     "selected": true
+    },
+    {
+     "title": "Roller Monza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roller_Monza",
+     "selected": true
+    },
+    {
+     "title": "Royal Sunday's Club de Bruxelles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Royal_Sunday%27s_Club_de_Bruxelles",
+     "selected": true
+    },
+    {
+     "title": "Sferic Terrassa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sferic_Terrassa",
+     "selected": true
+    },
+    {
+     "title": "Sistema de ligas de hockey patines de España",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_ligas_de_hockey_patines_de_Espa%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Sport Club Thunerstern",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sport_Club_Thunerstern",
+     "selected": true
+    },
+    {
+     "title": "Sporting de Portugal (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sporting_de_Portugal_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "União Desportiva Oliveirense (hockey sobre patines)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Uni%C3%A3o_Desportiva_Oliveirense_%28hockey_sobre_patines%29",
+     "selected": true
+    },
+    {
+     "title": "Unione Sportiva Triestina Hockey",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Unione_Sportiva_Triestina_Hockey",
+     "selected": true
+    },
+    {
+     "title": "UVP Hockey Città di Bassano del Grappa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/UVP_Hockey_Citt%C3%A0_di_Bassano_del_Grappa",
+     "selected": true
+    },
+    {
+     "title": "Comité Europeo de Hockey sobre Patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Comit%C3%A9_Europeo_de_Hockey_sobre_Patines",
+     "selected": true
+    },
+    {
+     "title": "Comité Internacional de Hockey sobre Patines",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Comit%C3%A9_Internacional_de_Hockey_sobre_Patines",
+     "selected": true
+    },
+    {
+     "title": "Confederación Europea de Patinaje",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Europea_de_Patinaje",
+     "selected": true
+    },
+    {
+     "title": "Federación Colombiana de Patinaje",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Colombiana_de_Patinaje",
+     "selected": true
+    },
+    {
+     "title": "Federación Internacional de Patinaje",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Internacional_de_Patinaje",
+     "selected": true
+    },
+    {
+     "title": "Real Federación Española de Patinaje",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Real_Federaci%C3%B3n_Espa%C3%B1ola_de_Patinaje",
+     "selected": true
+    },
+    {
+     "title": "Women's Flat Track Derby Association (WFTDA)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Women%27s_Flat_Track_Derby_Association_%28WFTDA%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Lo esencial",
+     "level": 1,
+     "article_keys": [
+      "es:title:patín sobre ruedas",
+      "es:title:patinaje de velocidad sobre patines en línea",
+      "es:title:hockey sobre patines",
+      "es:title:hockey sobre patines en línea",
+      "es:title:roller derby",
+      "es:title:patinaje artístico sobre ruedas",
+      "es:title:freestyle slalom",
+      "es:title:patín en línea",
+      "es:title:world skate"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Disciplinas y práctica",
+     "level": 1,
+     "article_keys": [
+      "es:title:afp giovinazzo",
+      "es:title:carles trullols",
+      "es:title:caso fresno",
+      "es:title:follonica hockey",
+      "es:title:goldencat",
+      "es:title:grupos-show",
+      "es:title:josé luis páez",
+      "es:title:lluís gallén balaguer",
+      "es:title:parejas de artístico",
+      "es:title:patín sobre ruedas tradicional",
+      "es:title:roller derby en colombia",
+      "es:title:union sportive coutras"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Material y recintos",
+     "level": 1,
+     "article_keys": [
+      "es:title:coliseo de hockey en línea miguel calero",
+      "es:title:dragão arena",
+      "es:title:estadio aldo cantoni",
+      "es:title:palau blaugrana",
+      "es:title:patinaje agresivo",
+      "es:title:patinaje artístico de línea",
+      "es:title:patinaje callejero"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Patinadores y personas",
+     "level": 1,
+     "article_keys": [
+      "es:title:aitor egurrola",
+      "es:title:andrés felipe muñoz franco",
+      "es:title:camila coscarelli",
+      "es:title:carles folguera",
+      "es:title:carlos feriche",
+      "es:title:dalia soberanis",
+      "es:title:daniel martinazzo",
+      "es:title:diego robles",
+      "es:title:erika alarcón",
+      "es:title:ewen fernandez",
+      "es:title:felix rijhnen",
+      "es:title:gabriela rueda",
+      "es:title:guillermo herrmann",
+      "es:title:ignacio alabart",
+      "es:title:juan francisco sánchez (patinador)",
+      "es:title:maria majo merino",
+      "es:title:natalia baldizzone",
+      "es:title:pau bargalló",
+      "es:title:roberto roldán",
+      "es:title:samia álava",
+      "es:title:sergi fernández",
+      "es:title:xavi barroso"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Competiciones",
+     "level": 1,
+     "article_keys": [
+      "es:title:blanes golden cup",
+      "es:title:campeonato asiático de hockey sobre patines",
+      "es:title:campeonato de chile de hockey sobre patines",
+      "es:title:campeonato de españa de hockey sobre patines femenino",
+      "es:title:campeonato de españa de selecciones de hockey sobre patines",
+      "es:title:campeonato europeo de hockey sobre patines femenino",
+      "es:title:campeonato europeo de hockey sobre patines masculino",
+      "es:title:campeonato europeo de hockey sobre patines sub 17 masculino",
+      "es:title:campeonato europeo de hockey sobre patines sub 19 masculino",
+      "es:title:campeonato europeo de hockey sobre patines sub 23 masculino",
+      "es:title:campeonato mundial b de hockey sobre patines masculino",
+      "es:title:campeonato mundial de clubes de hockey patines",
+      "es:title:campeonato mundial de hockey sobre patines femenino",
+      "es:title:campeonato mundial de hockey sobre patines masculino",
+      "es:title:campeonato mundial de patinaje de velocidad en línea",
+      "es:title:campeonato mundial junior de hockey sobre patines masculino",
+      "es:title:campeonato panamericano de hockey sobre patines",
+      "es:title:campeonato sudamericano de clubes de hockey sobre patines",
+      "es:title:campeonato sudamericano de hockey sobre patines",
+      "es:title:campeonatos de europa de patinaje de velocidad en línea",
+      "es:title:copa américa (hockey sobre patines)",
+      "es:title:copa barón de güell",
+      "es:title:copa continental de hockey sobre patines",
+      "es:title:copa de europa de hockey sobre patines femenino",
+      "es:title:copa de la cers",
+      "es:title:copa de la reina de hockey sobre patines",
+      "es:title:copa de las naciones de montreux",
+      "es:title:copa del rey de hockey línea",
+      "es:title:copa del rey de hockey patines",
+      "es:title:copa ibérica de hockey sobre patines",
+      "es:title:copa intercontinental de hockey sobre patines",
+      "es:title:copa latina (hockey sobre patines)",
+      "es:title:hockey sobre patines en los juegos panamericanos",
+      "es:title:liga argentina de hockey sobre patines – serie a1",
+      "es:title:liga élite de hockey línea",
+      "es:title:liga élite femenina de hockey línea",
+      "es:title:liga europea de hockey sobre patines",
+      "es:title:liga nacional de hockey (chile)",
+      "es:title:liga nacional de hockey sobre patines (españa)",
+      "es:title:ok liga",
+      "es:title:ok liga bronce",
+      "es:title:ok liga femenina",
+      "es:title:ok liga plata",
+      "es:title:ok liga plata femenina",
+      "es:title:recopa de europa de hockey sobre patines",
+      "es:title:supercopa de españa de hockey patines",
+      "es:title:supercopa de españa femenina de hockey patines"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Selecciones nacionales",
+     "level": 1,
+     "article_keys": [
+      "es:title:selección de hockey patín masculino de españa",
+      "es:title:selección de hockey patines de cataluña",
+      "es:title:selección de hockey sobre patines de alemania",
+      "es:title:selección de hockey sobre patines de colombia",
+      "es:title:selección de hockey sobre patines de costa rica",
+      "es:title:selección de hockey sobre patines de ecuador",
+      "es:title:selección de hockey sobre patines de estados unidos",
+      "es:title:selección de hockey sobre patines de francia",
+      "es:title:selección de hockey sobre patines de inglaterra",
+      "es:title:selección de hockey sobre patines de italia",
+      "es:title:selección de hockey sobre patines de los países bajos",
+      "es:title:selección de hockey sobre patines de méxico",
+      "es:title:selección de hockey sobre patines de portugal",
+      "es:title:selección de hockey sobre patines de suiza",
+      "es:title:selección de hockey sobre patines de uruguay",
+      "es:title:selección de roller derby de escocia",
+      "es:title:selección de roller derby de inglaterra",
+      "es:title:selección femenina de hockey sobre patines de argentina",
+      "es:title:selección femenina de hockey sobre patines de españa",
+      "es:title:selección femenina de roller derby de colombia",
+      "es:title:selección femenina de roller derby de escocia",
+      "es:title:selección masculina de hockey patín de chile",
+      "es:title:selección masculina de hockey sobre patines de argentina",
+      "es:title:selecciones nacionales masculinas de hockey patines",
+      "es:title:team spain (roller derby)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Clubes y ligas",
+     "level": 1,
+     "article_keys": [
+      "es:title:2×4 roller derby",
+      "es:title:amatori lodi",
+      "es:title:associação desportiva de oeiras",
+      "es:title:associação desportiva de valongo",
+      "es:title:associação desportiva sanjoanense (hockey sobre patines)",
+      "es:title:asturhockey club patín",
+      "es:title:blanes hcf",
+      "es:title:ce arenys de munt",
+      "es:title:ch cerdanyola",
+      "es:title:club a.a. dominicos",
+      "es:title:club atlético huracán (hockey sobre patines)",
+      "es:title:club esportiu lleida llista blava",
+      "es:title:club esportiu noia",
+      "es:title:club hoquei caldes",
+      "es:title:club hoquei lloret",
+      "es:title:club hoquei mataró",
+      "es:title:club hoquei palafrugell",
+      "es:title:club patí calafell",
+      "es:title:club patí manlleu",
+      "es:title:club patí taradell",
+      "es:title:club patí tordera",
+      "es:title:club patí vic",
+      "es:title:club patí vilafranca",
+      "es:title:club patí vilanova",
+      "es:title:club patí voltregà",
+      "es:title:club patín alcobendas",
+      "es:title:club patín alcorcón",
+      "es:title:club patín areces",
+      "es:title:club patín cerceda",
+      "es:title:club patín cibeles",
+      "es:title:club patín fraga",
+      "es:title:club patín gijón solimar",
+      "es:title:club patín mieres",
+      "es:title:club patín tenerife",
+      "es:title:club patinaje en línea valladolid",
+      "es:title:club sportif noisy-le-grand",
+      "es:title:concepción patín club",
+      "es:title:fútbol club barcelona (hockey sobre patines)",
+      "es:title:fútbol club oporto (hockey sobre patines)",
+      "es:title:girona club de hoquei",
+      "es:title:grupo desportivo de maputo (hockey sobre patines)",
+      "es:title:gruppo sportivo hockey trissino",
+      "es:title:hc sentmenat",
+      "es:title:hc seregno",
+      "es:title:hockey club amatori vercelli",
+      "es:title:hockey club liceo",
+      "es:title:hockey club monza",
+      "es:title:hockey club san jorge",
+      "es:title:hockey novara",
+      "es:title:hockey valdagno",
+      "es:title:hoquei club alpicat",
+      "es:title:hoquei club palau de plegamans (femenino)",
+      "es:title:hoquei club sant just",
+      "es:title:igualada hoquei club",
+      "es:title:oc barcelos",
+      "es:title:patín alcodiam salesiano",
+      "es:title:real club jolaseta",
+      "es:title:resg walsum",
+      "es:title:reus deportiu",
+      "es:title:rh rolta louvain",
+      "es:title:rock and roller queens",
+      "es:title:roller derby madrid",
+      "es:title:roller monza",
+      "es:title:royal sunday's club de bruxelles",
+      "es:title:sferic terrassa",
+      "es:title:sistema de ligas de hockey patines de españa",
+      "es:title:sport club thunerstern",
+      "es:title:sporting de portugal (hockey sobre patines)",
+      "es:title:união desportiva oliveirense (hockey sobre patines)",
+      "es:title:unione sportiva triestina hockey",
+      "es:title:uvp hockey città di bassano del grappa"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Federaciones y organismos",
+     "level": 1,
+     "article_keys": [
+      "es:title:comité europeo de hockey sobre patines",
+      "es:title:comité internacional de hockey sobre patines",
+      "es:title:confederación europea de patinaje",
+      "es:title:federación colombiana de patinaje",
+      "es:title:federación internacional de patinaje",
+      "es:title:real federación española de patinaje",
+      "es:title:women's flat track derby association (wftda)"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:patín sobre ruedas",
+    "es:title:patinaje de velocidad sobre patines en línea",
+    "es:title:hockey sobre patines",
+    "es:title:hockey sobre patines en línea",
+    "es:title:roller derby",
+    "es:title:patinaje artístico sobre ruedas",
+    "es:title:freestyle slalom",
+    "es:title:patín en línea",
+    "es:title:world skate",
+    "es:title:afp giovinazzo",
+    "es:title:carles trullols",
+    "es:title:caso fresno",
+    "es:title:follonica hockey",
+    "es:title:goldencat",
+    "es:title:grupos-show",
+    "es:title:josé luis páez",
+    "es:title:lluís gallén balaguer",
+    "es:title:parejas de artístico",
+    "es:title:patín sobre ruedas tradicional",
+    "es:title:roller derby en colombia",
+    "es:title:union sportive coutras",
+    "es:title:coliseo de hockey en línea miguel calero",
+    "es:title:dragão arena",
+    "es:title:estadio aldo cantoni",
+    "es:title:palau blaugrana",
+    "es:title:patinaje agresivo",
+    "es:title:patinaje artístico de línea",
+    "es:title:patinaje callejero",
+    "es:title:aitor egurrola",
+    "es:title:andrés felipe muñoz franco",
+    "es:title:camila coscarelli",
+    "es:title:carles folguera",
+    "es:title:carlos feriche",
+    "es:title:dalia soberanis",
+    "es:title:daniel martinazzo",
+    "es:title:diego robles",
+    "es:title:erika alarcón",
+    "es:title:ewen fernandez",
+    "es:title:felix rijhnen",
+    "es:title:gabriela rueda",
+    "es:title:guillermo herrmann",
+    "es:title:ignacio alabart",
+    "es:title:juan francisco sánchez (patinador)",
+    "es:title:maria majo merino",
+    "es:title:natalia baldizzone",
+    "es:title:pau bargalló",
+    "es:title:roberto roldán",
+    "es:title:samia álava",
+    "es:title:sergi fernández",
+    "es:title:xavi barroso",
+    "es:title:blanes golden cup",
+    "es:title:campeonato asiático de hockey sobre patines",
+    "es:title:campeonato de chile de hockey sobre patines",
+    "es:title:campeonato de españa de hockey sobre patines femenino",
+    "es:title:campeonato de españa de selecciones de hockey sobre patines",
+    "es:title:campeonato europeo de hockey sobre patines femenino",
+    "es:title:campeonato europeo de hockey sobre patines masculino",
+    "es:title:campeonato europeo de hockey sobre patines sub 17 masculino",
+    "es:title:campeonato europeo de hockey sobre patines sub 19 masculino",
+    "es:title:campeonato europeo de hockey sobre patines sub 23 masculino",
+    "es:title:campeonato mundial b de hockey sobre patines masculino",
+    "es:title:campeonato mundial de clubes de hockey patines",
+    "es:title:campeonato mundial de hockey sobre patines femenino",
+    "es:title:campeonato mundial de hockey sobre patines masculino",
+    "es:title:campeonato mundial de patinaje de velocidad en línea",
+    "es:title:campeonato mundial junior de hockey sobre patines masculino",
+    "es:title:campeonato panamericano de hockey sobre patines",
+    "es:title:campeonato sudamericano de clubes de hockey sobre patines",
+    "es:title:campeonato sudamericano de hockey sobre patines",
+    "es:title:campeonatos de europa de patinaje de velocidad en línea",
+    "es:title:copa américa (hockey sobre patines)",
+    "es:title:copa barón de güell",
+    "es:title:copa continental de hockey sobre patines",
+    "es:title:copa de europa de hockey sobre patines femenino",
+    "es:title:copa de la cers",
+    "es:title:copa de la reina de hockey sobre patines",
+    "es:title:copa de las naciones de montreux",
+    "es:title:copa del rey de hockey línea",
+    "es:title:copa del rey de hockey patines",
+    "es:title:copa ibérica de hockey sobre patines",
+    "es:title:copa intercontinental de hockey sobre patines",
+    "es:title:copa latina (hockey sobre patines)",
+    "es:title:hockey sobre patines en los juegos panamericanos",
+    "es:title:liga argentina de hockey sobre patines – serie a1",
+    "es:title:liga élite de hockey línea",
+    "es:title:liga élite femenina de hockey línea",
+    "es:title:liga europea de hockey sobre patines",
+    "es:title:liga nacional de hockey (chile)",
+    "es:title:liga nacional de hockey sobre patines (españa)",
+    "es:title:ok liga",
+    "es:title:ok liga bronce",
+    "es:title:ok liga femenina",
+    "es:title:ok liga plata",
+    "es:title:ok liga plata femenina",
+    "es:title:recopa de europa de hockey sobre patines",
+    "es:title:supercopa de españa de hockey patines",
+    "es:title:supercopa de españa femenina de hockey patines",
+    "es:title:selección de hockey patín masculino de españa",
+    "es:title:selección de hockey patines de cataluña",
+    "es:title:selección de hockey sobre patines de alemania",
+    "es:title:selección de hockey sobre patines de colombia",
+    "es:title:selección de hockey sobre patines de costa rica",
+    "es:title:selección de hockey sobre patines de ecuador",
+    "es:title:selección de hockey sobre patines de estados unidos",
+    "es:title:selección de hockey sobre patines de francia",
+    "es:title:selección de hockey sobre patines de inglaterra",
+    "es:title:selección de hockey sobre patines de italia",
+    "es:title:selección de hockey sobre patines de los países bajos",
+    "es:title:selección de hockey sobre patines de méxico",
+    "es:title:selección de hockey sobre patines de portugal",
+    "es:title:selección de hockey sobre patines de suiza",
+    "es:title:selección de hockey sobre patines de uruguay",
+    "es:title:selección de roller derby de escocia",
+    "es:title:selección de roller derby de inglaterra",
+    "es:title:selección femenina de hockey sobre patines de argentina",
+    "es:title:selección femenina de hockey sobre patines de españa",
+    "es:title:selección femenina de roller derby de colombia",
+    "es:title:selección femenina de roller derby de escocia",
+    "es:title:selección masculina de hockey patín de chile",
+    "es:title:selección masculina de hockey sobre patines de argentina",
+    "es:title:selecciones nacionales masculinas de hockey patines",
+    "es:title:team spain (roller derby)",
+    "es:title:2×4 roller derby",
+    "es:title:amatori lodi",
+    "es:title:associação desportiva de oeiras",
+    "es:title:associação desportiva de valongo",
+    "es:title:associação desportiva sanjoanense (hockey sobre patines)",
+    "es:title:asturhockey club patín",
+    "es:title:blanes hcf",
+    "es:title:ce arenys de munt",
+    "es:title:ch cerdanyola",
+    "es:title:club a.a. dominicos",
+    "es:title:club atlético huracán (hockey sobre patines)",
+    "es:title:club esportiu lleida llista blava",
+    "es:title:club esportiu noia",
+    "es:title:club hoquei caldes",
+    "es:title:club hoquei lloret",
+    "es:title:club hoquei mataró",
+    "es:title:club hoquei palafrugell",
+    "es:title:club patí calafell",
+    "es:title:club patí manlleu",
+    "es:title:club patí taradell",
+    "es:title:club patí tordera",
+    "es:title:club patí vic",
+    "es:title:club patí vilafranca",
+    "es:title:club patí vilanova",
+    "es:title:club patí voltregà",
+    "es:title:club patín alcobendas",
+    "es:title:club patín alcorcón",
+    "es:title:club patín areces",
+    "es:title:club patín cerceda",
+    "es:title:club patín cibeles",
+    "es:title:club patín fraga",
+    "es:title:club patín gijón solimar",
+    "es:title:club patín mieres",
+    "es:title:club patín tenerife",
+    "es:title:club patinaje en línea valladolid",
+    "es:title:club sportif noisy-le-grand",
+    "es:title:concepción patín club",
+    "es:title:fútbol club barcelona (hockey sobre patines)",
+    "es:title:fútbol club oporto (hockey sobre patines)",
+    "es:title:girona club de hoquei",
+    "es:title:grupo desportivo de maputo (hockey sobre patines)",
+    "es:title:gruppo sportivo hockey trissino",
+    "es:title:hc sentmenat",
+    "es:title:hc seregno",
+    "es:title:hockey club amatori vercelli",
+    "es:title:hockey club liceo",
+    "es:title:hockey club monza",
+    "es:title:hockey club san jorge",
+    "es:title:hockey novara",
+    "es:title:hockey valdagno",
+    "es:title:hoquei club alpicat",
+    "es:title:hoquei club palau de plegamans (femenino)",
+    "es:title:hoquei club sant just",
+    "es:title:igualada hoquei club",
+    "es:title:oc barcelos",
+    "es:title:patín alcodiam salesiano",
+    "es:title:real club jolaseta",
+    "es:title:resg walsum",
+    "es:title:reus deportiu",
+    "es:title:rh rolta louvain",
+    "es:title:rock and roller queens",
+    "es:title:roller derby madrid",
+    "es:title:roller monza",
+    "es:title:royal sunday's club de bruxelles",
+    "es:title:sferic terrassa",
+    "es:title:sistema de ligas de hockey patines de españa",
+    "es:title:sport club thunerstern",
+    "es:title:sporting de portugal (hockey sobre patines)",
+    "es:title:união desportiva oliveirense (hockey sobre patines)",
+    "es:title:unione sportiva triestina hockey",
+    "es:title:uvp hockey città di bassano del grappa",
+    "es:title:comité europeo de hockey sobre patines",
+    "es:title:comité internacional de hockey sobre patines",
+    "es:title:confederación europea de patinaje",
+    "es:title:federación colombiana de patinaje",
+    "es:title:federación internacional de patinaje",
+    "es:title:real federación española de patinaje",
+    "es:title:women's flat track derby association (wftda)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2013-06-29_-_Blocka_Nostra_vs_Herault_Derby_Girlz_-_7649.jpg",
+    "title": "2013-06-29_-_Blocka_Nostra_vs_Herault_Derby_Girlz_-_7649.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Randonn%C3%A9e_parisienne_%C3%A0_roller.jpg",
+    "title": "Randonnée_parisienne_à_roller.jpg"
+   }
+  }
+ ]
+}
