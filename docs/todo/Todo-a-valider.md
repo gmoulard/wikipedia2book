@@ -5,3 +5,7 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 ## 0. Suivi et statistiques
 
 - [?] **[TODO-28dec26-07:59-757](item/TODO-28dec26-07h59-757.md)**: Statistique d'usage du serveur MCP par jour et par mois (section 1 de la spécification technique). Dépend de : aucune.
+
+## 1. Nouvelles fonctionnalités
+
+- [?] **[TODO-30dec26-22:24-958](item/TODO-30dec26-22h24-958.md)**: Livre « Les camps de concentration nazis » (Mauthausen, Melk, Ebensee) en français, thème Histoire (section 1.15 de la spécification technique). Dépend de : aucune.
