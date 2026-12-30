@@ -1,0 +1,2482 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-nutrition",
+   "name": "La nutrition",
+   "book_title": "La nutrition",
+   "book_subtitle": "Aliments, vitamines et équilibre",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Glucides, lipides, protéines, vitamines et minéraux, groupes d'aliments, repas à chaque âge, régimes, carences et excès, étiquettes et chercheurs : ce que l'on mange et ce que le corps en fait.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la nutrition humaine. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur une fonction du corps, un nutriment, un aliment, une habitude, une maladie, une organisation ou une personne.\n\nHuit chapitres se suivent. Le premier explique la faim, la digestion et l'énergie. Les deux suivants décrivent les glucides, les lipides et les protéines, puis les vitamines et les minéraux. Le quatrième présente les groupes d'aliments, le cinquième les repas et l'alimentation à différents moments de la vie. Le sixième réunit les régimes et les habitudes du monde. Le septième traite des carences et des excès, le dernier des recommandations, des étiquettes et des chercheurs.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des tranches d'agrumes, riches en vitamine C. La dernière page montre un étal de fruits dans un marché de Barcelone. La conclusion est « Rien de trop », une fable de Jean de La Fontaine sur l'excès, prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre informe et ne remplace pas l'avis d'un médecin ou d'un diététicien. Les régimes sont décrits, pas recommandés ; plusieurs sont critiqués par les autorités de santé.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Rien de trop — Jean de La Fontaine\n\nJe ne vois point de créature\nSe comporter modérément.\nIl est certain tempérament\nQue le maître de la nature\nVeut que l’on garde en tout. Le fait-on ? nullement :\nSoit en bien, soit en mal, cela n’arrive guère.\nLe blé, riche présent de la blonde Cérès,\nTrop touffu bien souvent épuise les guérets :\nEn superfluités s’épandant d’ordinaire,\nEt poussant trop abondamment,\nIl ôte à son fruit l’aliment.\nL’arbre n’en fait pas moins : tant le luxe sait plaire !\nPour corriger le blé, Dieu permit aux moutons\nDe retrancher l’excès des prodigues moissons.\nTout au travers ils se jetèrent,\nGâtèrent tout, et tout broutèrent ;\nTant que le ciel permit aux loups\nD’en croquer quelques-uns : ils les croquèrent tous ;\nS’ils ne le firent pas, du moins ils y tâchèrent.\nPuis le ciel permit aux humains\nDe punir ces derniers : les humains abusèrent\nÀ leur tour des ordres divins.\nDe tous les animaux, l’homme a le plus de pente\nÀ se porter dedans l’excès.\nIl faudrait faire le procès\nAux petits comme aux grands. Il n’est âme vivante\nQui ne pêche en ceci. Rien de trop est un point\nDont on parle sans cesse, et qu’on n’observe point.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Rien_de_trop",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Nutrition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutrition",
+     "selected": true
+    },
+    {
+     "title": "Alimentation humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_humaine",
+     "selected": true
+    },
+    {
+     "title": "Nutriment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutriment",
+     "selected": true
+    },
+    {
+     "title": "Diététique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Di%C3%A9t%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Régime alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Faim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faim",
+     "selected": true
+    },
+    {
+     "title": "Appétit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/App%C3%A9tit",
+     "selected": true
+    },
+    {
+     "title": "Soif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soif",
+     "selected": true
+    },
+    {
+     "title": "Digestion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digestion",
+     "selected": true
+    },
+    {
+     "title": "Appareil digestif humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_digestif_humain",
+     "selected": true
+    },
+    {
+     "title": "Estomac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estomac",
+     "selected": true
+    },
+    {
+     "title": "Intestin grêle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intestin_gr%C3%AAle",
+     "selected": true
+    },
+    {
+     "title": "Côlon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4lon",
+     "selected": true
+    },
+    {
+     "title": "Microbiote intestinal humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microbiote_intestinal_humain",
+     "selected": true
+    },
+    {
+     "title": "Métabolisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolisme",
+     "selected": true
+    },
+    {
+     "title": "Métabolisme de base",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolisme_de_base",
+     "selected": true
+    },
+    {
+     "title": "Valeur énergétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valeur_%C3%A9nerg%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Calorie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calorie",
+     "selected": true
+    },
+    {
+     "title": "Apports journaliers recommandés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apports_journaliers_recommand%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Indice glycémique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_glyc%C3%A9mique",
+     "selected": true
+    },
+    {
+     "title": "Densité nutritionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Densit%C3%A9_nutritionnelle",
+     "selected": true
+    },
+    {
+     "title": "Densité d'énergie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Densit%C3%A9_d%27%C3%A9nergie",
+     "selected": true
+    },
+    {
+     "title": "Indice de masse corporelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_de_masse_corporelle",
+     "selected": true
+    },
+    {
+     "title": "Nutrition parentérale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutrition_parent%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Nutrition entérale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutrition_ent%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Nutriment essentiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutriment_essentiel",
+     "selected": true
+    },
+    {
+     "title": "Chrononutrition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrononutrition",
+     "selected": true
+    },
+    {
+     "title": "Aliment fonctionnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliment_fonctionnel",
+     "selected": true
+    },
+    {
+     "title": "Ghréline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ghr%C3%A9line",
+     "selected": true
+    },
+    {
+     "title": "Leptine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leptine",
+     "selected": true
+    },
+    {
+     "title": "Insuline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insuline",
+     "selected": true
+    },
+    {
+     "title": "Glycémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glyc%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Glucide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glucide",
+     "selected": true
+    },
+    {
+     "title": "Glucose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glucose",
+     "selected": true
+    },
+    {
+     "title": "Fructose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fructose",
+     "selected": true
+    },
+    {
+     "title": "Saccharose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharose",
+     "selected": true
+    },
+    {
+     "title": "Lactose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactose",
+     "selected": true
+    },
+    {
+     "title": "Amidon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidon",
+     "selected": true
+    },
+    {
+     "title": "Sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre",
+     "selected": true
+    },
+    {
+     "title": "Fibres alimentaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibres_alimentaires",
+     "selected": true
+    },
+    {
+     "title": "Pectine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pectine",
+     "selected": true
+    },
+    {
+     "title": "Prébiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9biotique",
+     "selected": true
+    },
+    {
+     "title": "Probiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Probiotique",
+     "selected": true
+    },
+    {
+     "title": "Lipide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lipide",
+     "selected": true
+    },
+    {
+     "title": "Acide gras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_gras",
+     "selected": true
+    },
+    {
+     "title": "Acide gras essentiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_gras_essentiel",
+     "selected": true
+    },
+    {
+     "title": "Acide gras saturé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_gras_satur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Oméga-3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Om%C3%A9ga-3",
+     "selected": true
+    },
+    {
+     "title": "Oméga-6",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Om%C3%A9ga-6",
+     "selected": true
+    },
+    {
+     "title": "Acide gras trans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_gras_trans",
+     "selected": true
+    },
+    {
+     "title": "Cholestérol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cholest%C3%A9rol",
+     "selected": true
+    },
+    {
+     "title": "Protéine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Acide aminé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_amin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Acide aminé essentiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_amin%C3%A9_essentiel",
+     "selected": true
+    },
+    {
+     "title": "Gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gluten",
+     "selected": true
+    },
+    {
+     "title": "Eau potable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_potable",
+     "selected": true
+    },
+    {
+     "title": "Lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait",
+     "selected": true
+    },
+    {
+     "title": "Huile alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Beurre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurre",
+     "selected": true
+    },
+    {
+     "title": "Margarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Margarine",
+     "selected": true
+    },
+    {
+     "title": "Édulcorant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89dulcorant",
+     "selected": true
+    },
+    {
+     "title": "Aspartame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspartame",
+     "selected": true
+    },
+    {
+     "title": "Stevia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stevia",
+     "selected": true
+    },
+    {
+     "title": "Amidon résistant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidon_r%C3%A9sistant",
+     "selected": true
+    },
+    {
+     "title": "Cétose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9tose",
+     "selected": true
+    },
+    {
+     "title": "Vitamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine",
+     "selected": true
+    },
+    {
+     "title": "Vitamine A",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_A",
+     "selected": true
+    },
+    {
+     "title": "Bêta-Carotène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%AAta-Carot%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B1",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B1",
+     "selected": true
+    },
+    {
+     "title": "Riboflavine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riboflavine",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B3",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B5",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B5",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B6",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B6",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B8",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B8",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B9",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B9",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B12",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B12",
+     "selected": true
+    },
+    {
+     "title": "Vitamine C",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_C",
+     "selected": true
+    },
+    {
+     "title": "Vitamine D",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_D",
+     "selected": true
+    },
+    {
+     "title": "Vitamine E",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_E",
+     "selected": true
+    },
+    {
+     "title": "Vitamine K",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_K",
+     "selected": true
+    },
+    {
+     "title": "Nutriments minéraux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutriments_min%C3%A9raux",
+     "selected": true
+    },
+    {
+     "title": "Oligo-élément",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oligo-%C3%A9l%C3%A9ment",
+     "selected": true
+    },
+    {
+     "title": "Métabolisme du fer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolisme_du_fer",
+     "selected": true
+    },
+    {
+     "title": "Sel alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sel_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Sel iodé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sel_iod%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Antioxydant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antioxydant",
+     "selected": true
+    },
+    {
+     "title": "Polyphénol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyph%C3%A9nol",
+     "selected": true
+    },
+    {
+     "title": "Flavonoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flavono%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Caroténoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carot%C3%A9no%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Lycopène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycop%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Complément alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compl%C3%A9ment_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Biofortification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biofortification",
+     "selected": true
+    },
+    {
+     "title": "Riz doré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Choline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choline",
+     "selected": true
+    },
+    {
+     "title": "Acide phytique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_phytique",
+     "selected": true
+    },
+    {
+     "title": "Facteur antinutritionnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facteur_antinutritionnel",
+     "selected": true
+    },
+    {
+     "title": "Fruit (alimentation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_%28alimentation%29",
+     "selected": true
+    },
+    {
+     "title": "Légume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume",
+     "selected": true
+    },
+    {
+     "title": "Légume sec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume_sec",
+     "selected": true
+    },
+    {
+     "title": "Céréale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Céréale entière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale_enti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Pain complet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_complet",
+     "selected": true
+    },
+    {
+     "title": "Pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain",
+     "selected": true
+    },
+    {
+     "title": "Pâtes alimentaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_alimentaires",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Pomme de terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_de_terre",
+     "selected": true
+    },
+    {
+     "title": "Lentille cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentille_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Haricot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot",
+     "selected": true
+    },
+    {
+     "title": "Pois chiche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pois_chiche",
+     "selected": true
+    },
+    {
+     "title": "Soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soja",
+     "selected": true
+    },
+    {
+     "title": "Noix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix",
+     "selected": true
+    },
+    {
+     "title": "Fruit à coque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_%C3%A0_coque",
+     "selected": true
+    },
+    {
+     "title": "Produit laitier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Produit_laitier",
+     "selected": true
+    },
+    {
+     "title": "Yaourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yaourt",
+     "selected": true
+    },
+    {
+     "title": "Fromage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage",
+     "selected": true
+    },
+    {
+     "title": "Viande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande",
+     "selected": true
+    },
+    {
+     "title": "Viande rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_rouge",
+     "selected": true
+    },
+    {
+     "title": "Viande transformée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_transform%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Charcuterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charcuterie",
+     "selected": true
+    },
+    {
+     "title": "Poisson (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Fruits de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruits_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Œuf (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Matière grasse alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_grasse_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat",
+     "selected": true
+    },
+    {
+     "title": "Boisson gazeuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boisson_gazeuse",
+     "selected": true
+    },
+    {
+     "title": "Jus de fruits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jus_de_fruits",
+     "selected": true
+    },
+    {
+     "title": "Boisson alcoolisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boisson_alcoolis%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Algue alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Spiruline alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spiruline_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Super-aliment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Super-aliment",
+     "selected": true
+    },
+    {
+     "title": "Entomophagie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entomophagie",
+     "selected": true
+    },
+    {
+     "title": "Aliment fermenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliment_ferment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aliment ultratransformé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliment_ultratransform%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Restauration rapide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Restauration_rapide",
+     "selected": true
+    },
+    {
+     "title": "Additif alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Additif_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Conservateur alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conservateur_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Exhausteur de goût",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exhausteur_de_go%C3%BBt",
+     "selected": true
+    },
+    {
+     "title": "Goût",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go%C3%BBt",
+     "selected": true
+    },
+    {
+     "title": "Umami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umami",
+     "selected": true
+    },
+    {
+     "title": "Lait maternel humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_maternel_humain",
+     "selected": true
+    },
+    {
+     "title": "Tomate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tomate",
+     "selected": true
+    },
+    {
+     "title": "Pomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme",
+     "selected": true
+    },
+    {
+     "title": "Agrume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agrume",
+     "selected": true
+    },
+    {
+     "title": "Repas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Repas",
+     "selected": true
+    },
+    {
+     "title": "Déjeuner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9jeuner",
+     "selected": true
+    },
+    {
+     "title": "Dîner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%AEner",
+     "selected": true
+    },
+    {
+     "title": "Goûter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go%C3%BBter",
+     "selected": true
+    },
+    {
+     "title": "Allaitement maternel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allaitement_maternel",
+     "selected": true
+    },
+    {
+     "title": "Substitut du lait maternel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substitut_du_lait_maternel",
+     "selected": true
+    },
+    {
+     "title": "Alimentation du sportif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_du_sportif",
+     "selected": true
+    },
+    {
+     "title": "Restauration scolaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Restauration_scolaire",
+     "selected": true
+    },
+    {
+     "title": "Commensalité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commensalit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Néophobie alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9ophobie_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Cuisson des aliments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisson_des_aliments",
+     "selected": true
+    },
+    {
+     "title": "Cuisson à la vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisson_%C3%A0_la_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Jeûne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Je%C3%BBne",
+     "selected": true
+    },
+    {
+     "title": "Jeûne intermittent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Je%C3%BBne_intermittent",
+     "selected": true
+    },
+    {
+     "title": "Ration alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ration_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Boisson énergétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boisson_%C3%A9nerg%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Boisson énergisante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boisson_%C3%A9nergisante",
+     "selected": true
+    },
+    {
+     "title": "Nourriture spatiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nourriture_spatiale",
+     "selected": true
+    },
+    {
+     "title": "Tabou alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tabou_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Religion et alimentation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_et_alimentation",
+     "selected": true
+    },
+    {
+     "title": "Régime méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Régime DASH",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_DASH",
+     "selected": true
+    },
+    {
+     "title": "Paradoxe français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paradoxe_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme",
+     "selected": true
+    },
+    {
+     "title": "Végétalisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9talisme",
+     "selected": true
+    },
+    {
+     "title": "Véganisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9ganisme",
+     "selected": true
+    },
+    {
+     "title": "Flexitarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flexitarisme",
+     "selected": true
+    },
+    {
+     "title": "Crudivorisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crudivorisme",
+     "selected": true
+    },
+    {
+     "title": "Macrobiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrobiotique",
+     "selected": true
+    },
+    {
+     "title": "Régime sans gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_sans_gluten",
+     "selected": true
+    },
+    {
+     "title": "Régime pauvre en glucides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_pauvre_en_glucides",
+     "selected": true
+    },
+    {
+     "title": "Diète cétogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Di%C3%A8te_c%C3%A9tog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Régime paléolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_pal%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Régime Atkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_Atkins",
+     "selected": true
+    },
+    {
+     "title": "Régime Dukan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_Dukan",
+     "selected": true
+    },
+    {
+     "title": "Weight Watchers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Weight_Watchers",
+     "selected": true
+    },
+    {
+     "title": "Régime hyperprotéiné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_hyperprot%C3%A9in%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Régime amaigrissant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_amaigrissant",
+     "selected": true
+    },
+    {
+     "title": "Restriction calorique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Restriction_calorique",
+     "selected": true
+    },
+    {
+     "title": "Alimentation durable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_durable",
+     "selected": true
+    },
+    {
+     "title": "Cacherout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacherout",
+     "selected": true
+    },
+    {
+     "title": "Substitut de viande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substitut_de_viande",
+     "selected": true
+    },
+    {
+     "title": "Transition alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transition_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Malnutrition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malnutrition",
+     "selected": true
+    },
+    {
+     "title": "Dénutrition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9nutrition",
+     "selected": true
+    },
+    {
+     "title": "Kwashiorkor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kwashiorkor",
+     "selected": true
+    },
+    {
+     "title": "Famine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famine",
+     "selected": true
+    },
+    {
+     "title": "Anémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Anémie ferriprive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mie_ferriprive",
+     "selected": true
+    },
+    {
+     "title": "Carence en vitamine D",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carence_en_vitamine_D",
+     "selected": true
+    },
+    {
+     "title": "Rachitisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rachitisme",
+     "selected": true
+    },
+    {
+     "title": "Ostéomalacie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ost%C3%A9omalacie",
+     "selected": true
+    },
+    {
+     "title": "Scorbut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scorbut",
+     "selected": true
+    },
+    {
+     "title": "Béribéri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9rib%C3%A9ri",
+     "selected": true
+    },
+    {
+     "title": "Pellagre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pellagre",
+     "selected": true
+    },
+    {
+     "title": "Goitre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goitre",
+     "selected": true
+    },
+    {
+     "title": "Carence en iode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carence_en_iode",
+     "selected": true
+    },
+    {
+     "title": "Carence en vitamine A",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carence_en_vitamine_A",
+     "selected": true
+    },
+    {
+     "title": "Anémie pernicieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mie_pernicieuse",
+     "selected": true
+    },
+    {
+     "title": "Avitaminose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avitaminose",
+     "selected": true
+    },
+    {
+     "title": "Hypervitaminose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypervitaminose",
+     "selected": true
+    },
+    {
+     "title": "Carence en magnésium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carence_en_magn%C3%A9sium",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de renutrition inappropriée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_renutrition_inappropri%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Obésité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ob%C3%A9sit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Surpoids",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surpoids",
+     "selected": true
+    },
+    {
+     "title": "Diabète de type 2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diab%C3%A8te_de_type_2",
+     "selected": true
+    },
+    {
+     "title": "Hypertension artérielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypertension_art%C3%A9rielle",
+     "selected": true
+    },
+    {
+     "title": "Maladie cardiovasculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_cardiovasculaire",
+     "selected": true
+    },
+    {
+     "title": "Athérosclérose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9roscl%C3%A9rose",
+     "selected": true
+    },
+    {
+     "title": "Hypercholestérolémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypercholest%C3%A9rol%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Carie dentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carie_dentaire",
+     "selected": true
+    },
+    {
+     "title": "Ostéoporose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ost%C3%A9oporose",
+     "selected": true
+    },
+    {
+     "title": "Allergie alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allergie_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Allergie à l'arachide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allergie_%C3%A0_l%27arachide",
+     "selected": true
+    },
+    {
+     "title": "Intolérance alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intol%C3%A9rance_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Intolérance au lactose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intol%C3%A9rance_au_lactose",
+     "selected": true
+    },
+    {
+     "title": "Maladie cœliaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_c%C5%93liaque",
+     "selected": true
+    },
+    {
+     "title": "Anorexie mentale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anorexie_mentale",
+     "selected": true
+    },
+    {
+     "title": "Boulimie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulimie",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'hyperphagie incontrôlée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27hyperphagie_incontr%C3%B4l%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Orthorexie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orthorexie",
+     "selected": true
+    },
+    {
+     "title": "Pica (maladie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pica_%28maladie%29",
+     "selected": true
+    },
+    {
+     "title": "Intoxication alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Phénylcétonurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nylc%C3%A9tonurie",
+     "selected": true
+    },
+    {
+     "title": "Retard de croissance staturo-pondérale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retard_de_croissance_staturo-pond%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Pyramide alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Nutri-score",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutri-score",
+     "selected": true
+    },
+    {
+     "title": "Information nutritionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Information_nutritionnelle",
+     "selected": true
+    },
+    {
+     "title": "Programme national nutrition santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Programme_national_nutrition_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cinq fruits et légumes par jour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cinq_fruits_et_l%C3%A9gumes_par_jour",
+     "selected": true
+    },
+    {
+     "title": "Allégations nutritionnelles et de santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/All%C3%A9gations_nutritionnelles_et_de_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Open Food Facts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Open_Food_Facts",
+     "selected": true
+    },
+    {
+     "title": "Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_nationale_de_s%C3%A9curit%C3%A9_sanitaire_de_l%27alimentation%2C_de_l%27environnement_et_du_travail",
+     "selected": true
+    },
+    {
+     "title": "Autorité européenne de sécurité des aliments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autorit%C3%A9_europ%C3%A9enne_de_s%C3%A9curit%C3%A9_des_aliments",
+     "selected": true
+    },
+    {
+     "title": "Codex Alimentarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_Alimentarius",
+     "selected": true
+    },
+    {
+     "title": "Programme alimentaire mondial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Programme_alimentaire_mondial",
+     "selected": true
+    },
+    {
+     "title": "Organisation mondiale de la santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_de_la_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sécurité alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Banque alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banque_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Aliment thérapeutique prêt à l'emploi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliment_th%C3%A9rapeutique_pr%C3%AAt_%C3%A0_l%27emploi",
+     "selected": true
+    },
+    {
+     "title": "Action contre la faim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Action_contre_la_faim",
+     "selected": true
+    },
+    {
+     "title": "Taxe soda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taxe_soda",
+     "selected": true
+    },
+    {
+     "title": "Diététicien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Di%C3%A9t%C3%A9ticien",
+     "selected": true
+    },
+    {
+     "title": "Serge Hercberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serge_Hercberg",
+     "selected": true
+    },
+    {
+     "title": "Mathilde Touvier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mathilde_Touvier",
+     "selected": true
+    },
+    {
+     "title": "Ancel Keys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancel_Keys",
+     "selected": true
+    },
+    {
+     "title": "Antoine Lavoisier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier",
+     "selected": true
+    },
+    {
+     "title": "Justus von Liebig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justus_von_Liebig",
+     "selected": true
+    },
+    {
+     "title": "James Lind",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Lind",
+     "selected": true
+    },
+    {
+     "title": "Christiaan Eijkman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christiaan_Eijkman",
+     "selected": true
+    },
+    {
+     "title": "Frederick Gowland Hopkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Gowland_Hopkins",
+     "selected": true
+    },
+    {
+     "title": "Kazimierz Funk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kazimierz_Funk",
+     "selected": true
+    },
+    {
+     "title": "Elmer McCollum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elmer_McCollum",
+     "selected": true
+    },
+    {
+     "title": "Joseph Goldberger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Goldberger",
+     "selected": true
+    },
+    {
+     "title": "Lucy Wills",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucy_Wills",
+     "selected": true
+    },
+    {
+     "title": "Antoine Parmentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Parmentier",
+     "selected": true
+    },
+    {
+     "title": "Jean Anthelme Brillat-Savarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Anthelme_Brillat-Savarin",
+     "selected": true
+    },
+    {
+     "title": "Josué de Castro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Josu%C3%A9_de_Castro",
+     "selected": true
+    },
+    {
+     "title": "Max Rubner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Max_Rubner",
+     "selected": true
+    },
+    {
+     "title": "Albert Szent-Györgyi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Szent-Gy%C3%B6rgyi",
+     "selected": true
+    },
+    {
+     "title": "John Harvey Kellogg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Harvey_Kellogg",
+     "selected": true
+    },
+    {
+     "title": "Elsie Widdowson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elsie_Widdowson",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les bases de la nutrition",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nutrition",
+      "fr:title:alimentation humaine",
+      "fr:title:nutriment",
+      "fr:title:diététique",
+      "fr:title:régime alimentaire",
+      "fr:title:faim",
+      "fr:title:appétit",
+      "fr:title:soif",
+      "fr:title:digestion",
+      "fr:title:appareil digestif humain",
+      "fr:title:estomac",
+      "fr:title:intestin grêle",
+      "fr:title:côlon",
+      "fr:title:microbiote intestinal humain",
+      "fr:title:métabolisme",
+      "fr:title:métabolisme de base",
+      "fr:title:valeur énergétique",
+      "fr:title:calorie",
+      "fr:title:apports journaliers recommandés",
+      "fr:title:indice glycémique",
+      "fr:title:densité nutritionnelle",
+      "fr:title:densité d'énergie",
+      "fr:title:indice de masse corporelle",
+      "fr:title:nutrition parentérale",
+      "fr:title:nutrition entérale",
+      "fr:title:nutriment essentiel",
+      "fr:title:chrononutrition",
+      "fr:title:aliment fonctionnel",
+      "fr:title:ghréline",
+      "fr:title:leptine",
+      "fr:title:insuline",
+      "fr:title:glycémie"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Glucides, lipides, protéines et fibres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:glucide",
+      "fr:title:glucose",
+      "fr:title:fructose",
+      "fr:title:saccharose",
+      "fr:title:lactose",
+      "fr:title:amidon",
+      "fr:title:sucre",
+      "fr:title:fibres alimentaires",
+      "fr:title:pectine",
+      "fr:title:prébiotique",
+      "fr:title:probiotique",
+      "fr:title:lipide",
+      "fr:title:acide gras",
+      "fr:title:acide gras essentiel",
+      "fr:title:acide gras saturé",
+      "fr:title:oméga-3",
+      "fr:title:oméga-6",
+      "fr:title:acide gras trans",
+      "fr:title:cholestérol",
+      "fr:title:protéine",
+      "fr:title:acide aminé",
+      "fr:title:acide aminé essentiel",
+      "fr:title:gluten",
+      "fr:title:eau potable",
+      "fr:title:lait",
+      "fr:title:huile alimentaire",
+      "fr:title:huile d'olive",
+      "fr:title:beurre",
+      "fr:title:margarine",
+      "fr:title:édulcorant",
+      "fr:title:aspartame",
+      "fr:title:stevia",
+      "fr:title:amidon résistant",
+      "fr:title:cétose"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Vitamines et minéraux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vitamine",
+      "fr:title:vitamine a",
+      "fr:title:bêta-carotène",
+      "fr:title:vitamine b1",
+      "fr:title:riboflavine",
+      "fr:title:vitamine b3",
+      "fr:title:vitamine b5",
+      "fr:title:vitamine b6",
+      "fr:title:vitamine b8",
+      "fr:title:vitamine b9",
+      "fr:title:vitamine b12",
+      "fr:title:vitamine c",
+      "fr:title:vitamine d",
+      "fr:title:vitamine e",
+      "fr:title:vitamine k",
+      "fr:title:nutriments minéraux",
+      "fr:title:oligo-élément",
+      "fr:title:métabolisme du fer",
+      "fr:title:sel alimentaire",
+      "fr:title:sel iodé",
+      "fr:title:antioxydant",
+      "fr:title:polyphénol",
+      "fr:title:flavonoïde",
+      "fr:title:caroténoïde",
+      "fr:title:lycopène",
+      "fr:title:complément alimentaire",
+      "fr:title:biofortification",
+      "fr:title:riz doré",
+      "fr:title:choline",
+      "fr:title:acide phytique",
+      "fr:title:facteur antinutritionnel"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les groupes d'aliments",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fruit (alimentation)",
+      "fr:title:légume",
+      "fr:title:légume sec",
+      "fr:title:céréale",
+      "fr:title:céréale entière",
+      "fr:title:pain complet",
+      "fr:title:pain",
+      "fr:title:pâtes alimentaires",
+      "fr:title:riz",
+      "fr:title:pomme de terre",
+      "fr:title:lentille cultivée",
+      "fr:title:haricot",
+      "fr:title:pois chiche",
+      "fr:title:soja",
+      "fr:title:noix",
+      "fr:title:fruit à coque",
+      "fr:title:produit laitier",
+      "fr:title:yaourt",
+      "fr:title:fromage",
+      "fr:title:viande",
+      "fr:title:viande rouge",
+      "fr:title:viande transformée",
+      "fr:title:charcuterie",
+      "fr:title:poisson (aliment)",
+      "fr:title:fruits de mer",
+      "fr:title:œuf (aliment)",
+      "fr:title:matière grasse alimentaire",
+      "fr:title:chocolat",
+      "fr:title:boisson gazeuse",
+      "fr:title:jus de fruits",
+      "fr:title:boisson alcoolisée",
+      "fr:title:algue alimentaire",
+      "fr:title:spiruline alimentaire",
+      "fr:title:super-aliment",
+      "fr:title:entomophagie",
+      "fr:title:aliment fermenté",
+      "fr:title:aliment ultratransformé",
+      "fr:title:restauration rapide",
+      "fr:title:additif alimentaire",
+      "fr:title:conservateur alimentaire",
+      "fr:title:exhausteur de goût",
+      "fr:title:goût",
+      "fr:title:umami",
+      "fr:title:lait maternel humain",
+      "fr:title:tomate",
+      "fr:title:pomme",
+      "fr:title:agrume"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Manger au fil de la vie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:repas",
+      "fr:title:déjeuner",
+      "fr:title:dîner",
+      "fr:title:goûter",
+      "fr:title:allaitement maternel",
+      "fr:title:substitut du lait maternel",
+      "fr:title:alimentation du sportif",
+      "fr:title:restauration scolaire",
+      "fr:title:commensalité",
+      "fr:title:néophobie alimentaire",
+      "fr:title:cuisson des aliments",
+      "fr:title:cuisson à la vapeur",
+      "fr:title:jeûne",
+      "fr:title:jeûne intermittent",
+      "fr:title:ration alimentaire",
+      "fr:title:boisson énergétique",
+      "fr:title:boisson énergisante",
+      "fr:title:nourriture spatiale",
+      "fr:title:tabou alimentaire",
+      "fr:title:religion et alimentation"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les régimes et les habitudes du monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:régime méditerranéen",
+      "fr:title:régime dash",
+      "fr:title:paradoxe français",
+      "fr:title:végétarisme",
+      "fr:title:végétalisme",
+      "fr:title:véganisme",
+      "fr:title:flexitarisme",
+      "fr:title:crudivorisme",
+      "fr:title:macrobiotique",
+      "fr:title:régime sans gluten",
+      "fr:title:régime pauvre en glucides",
+      "fr:title:diète cétogène",
+      "fr:title:régime paléolithique",
+      "fr:title:régime atkins",
+      "fr:title:régime dukan",
+      "fr:title:weight watchers",
+      "fr:title:régime hyperprotéiné",
+      "fr:title:régime amaigrissant",
+      "fr:title:restriction calorique",
+      "fr:title:alimentation durable",
+      "fr:title:cacherout",
+      "fr:title:substitut de viande",
+      "fr:title:transition alimentaire"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Carences, excès et maladies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:malnutrition",
+      "fr:title:dénutrition",
+      "fr:title:kwashiorkor",
+      "fr:title:famine",
+      "fr:title:anémie",
+      "fr:title:anémie ferriprive",
+      "fr:title:carence en vitamine d",
+      "fr:title:rachitisme",
+      "fr:title:ostéomalacie",
+      "fr:title:scorbut",
+      "fr:title:béribéri",
+      "fr:title:pellagre",
+      "fr:title:goitre",
+      "fr:title:carence en iode",
+      "fr:title:carence en vitamine a",
+      "fr:title:anémie pernicieuse",
+      "fr:title:avitaminose",
+      "fr:title:hypervitaminose",
+      "fr:title:carence en magnésium",
+      "fr:title:syndrome de renutrition inappropriée",
+      "fr:title:obésité",
+      "fr:title:surpoids",
+      "fr:title:diabète de type 2",
+      "fr:title:hypertension artérielle",
+      "fr:title:maladie cardiovasculaire",
+      "fr:title:athérosclérose",
+      "fr:title:hypercholestérolémie",
+      "fr:title:carie dentaire",
+      "fr:title:ostéoporose",
+      "fr:title:allergie alimentaire",
+      "fr:title:allergie à l'arachide",
+      "fr:title:intolérance alimentaire",
+      "fr:title:intolérance au lactose",
+      "fr:title:maladie cœliaque",
+      "fr:title:anorexie mentale",
+      "fr:title:boulimie",
+      "fr:title:syndrome d'hyperphagie incontrôlée",
+      "fr:title:orthorexie",
+      "fr:title:pica (maladie)",
+      "fr:title:intoxication alimentaire",
+      "fr:title:phénylcétonurie",
+      "fr:title:retard de croissance staturo-pondérale"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Informer, mesurer et protéger",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pyramide alimentaire",
+      "fr:title:nutri-score",
+      "fr:title:information nutritionnelle",
+      "fr:title:programme national nutrition santé",
+      "fr:title:cinq fruits et légumes par jour",
+      "fr:title:allégations nutritionnelles et de santé",
+      "fr:title:open food facts",
+      "fr:title:agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail",
+      "fr:title:autorité européenne de sécurité des aliments",
+      "fr:title:codex alimentarius",
+      "fr:title:programme alimentaire mondial",
+      "fr:title:organisation mondiale de la santé",
+      "fr:title:sécurité alimentaire",
+      "fr:title:banque alimentaire",
+      "fr:title:aliment thérapeutique prêt à l'emploi",
+      "fr:title:action contre la faim",
+      "fr:title:taxe soda",
+      "fr:title:diététicien",
+      "fr:title:serge hercberg",
+      "fr:title:mathilde touvier",
+      "fr:title:ancel keys",
+      "fr:title:antoine lavoisier",
+      "fr:title:justus von liebig",
+      "fr:title:james lind",
+      "fr:title:christiaan eijkman",
+      "fr:title:frederick gowland hopkins",
+      "fr:title:kazimierz funk",
+      "fr:title:elmer mccollum",
+      "fr:title:joseph goldberger",
+      "fr:title:lucy wills",
+      "fr:title:antoine parmentier",
+      "fr:title:jean anthelme brillat-savarin",
+      "fr:title:josué de castro",
+      "fr:title:max rubner",
+      "fr:title:albert szent-györgyi",
+      "fr:title:john harvey kellogg",
+      "fr:title:elsie widdowson"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:nutrition",
+    "fr:title:alimentation humaine",
+    "fr:title:nutriment",
+    "fr:title:diététique",
+    "fr:title:régime alimentaire",
+    "fr:title:faim",
+    "fr:title:appétit",
+    "fr:title:soif",
+    "fr:title:digestion",
+    "fr:title:appareil digestif humain",
+    "fr:title:estomac",
+    "fr:title:intestin grêle",
+    "fr:title:côlon",
+    "fr:title:microbiote intestinal humain",
+    "fr:title:métabolisme",
+    "fr:title:métabolisme de base",
+    "fr:title:valeur énergétique",
+    "fr:title:calorie",
+    "fr:title:apports journaliers recommandés",
+    "fr:title:indice glycémique",
+    "fr:title:densité nutritionnelle",
+    "fr:title:densité d'énergie",
+    "fr:title:indice de masse corporelle",
+    "fr:title:nutrition parentérale",
+    "fr:title:nutrition entérale",
+    "fr:title:nutriment essentiel",
+    "fr:title:chrononutrition",
+    "fr:title:aliment fonctionnel",
+    "fr:title:ghréline",
+    "fr:title:leptine",
+    "fr:title:insuline",
+    "fr:title:glycémie",
+    "fr:title:glucide",
+    "fr:title:glucose",
+    "fr:title:fructose",
+    "fr:title:saccharose",
+    "fr:title:lactose",
+    "fr:title:amidon",
+    "fr:title:sucre",
+    "fr:title:fibres alimentaires",
+    "fr:title:pectine",
+    "fr:title:prébiotique",
+    "fr:title:probiotique",
+    "fr:title:lipide",
+    "fr:title:acide gras",
+    "fr:title:acide gras essentiel",
+    "fr:title:acide gras saturé",
+    "fr:title:oméga-3",
+    "fr:title:oméga-6",
+    "fr:title:acide gras trans",
+    "fr:title:cholestérol",
+    "fr:title:protéine",
+    "fr:title:acide aminé",
+    "fr:title:acide aminé essentiel",
+    "fr:title:gluten",
+    "fr:title:eau potable",
+    "fr:title:lait",
+    "fr:title:huile alimentaire",
+    "fr:title:huile d'olive",
+    "fr:title:beurre",
+    "fr:title:margarine",
+    "fr:title:édulcorant",
+    "fr:title:aspartame",
+    "fr:title:stevia",
+    "fr:title:amidon résistant",
+    "fr:title:cétose",
+    "fr:title:vitamine",
+    "fr:title:vitamine a",
+    "fr:title:bêta-carotène",
+    "fr:title:vitamine b1",
+    "fr:title:riboflavine",
+    "fr:title:vitamine b3",
+    "fr:title:vitamine b5",
+    "fr:title:vitamine b6",
+    "fr:title:vitamine b8",
+    "fr:title:vitamine b9",
+    "fr:title:vitamine b12",
+    "fr:title:vitamine c",
+    "fr:title:vitamine d",
+    "fr:title:vitamine e",
+    "fr:title:vitamine k",
+    "fr:title:nutriments minéraux",
+    "fr:title:oligo-élément",
+    "fr:title:métabolisme du fer",
+    "fr:title:sel alimentaire",
+    "fr:title:sel iodé",
+    "fr:title:antioxydant",
+    "fr:title:polyphénol",
+    "fr:title:flavonoïde",
+    "fr:title:caroténoïde",
+    "fr:title:lycopène",
+    "fr:title:complément alimentaire",
+    "fr:title:biofortification",
+    "fr:title:riz doré",
+    "fr:title:choline",
+    "fr:title:acide phytique",
+    "fr:title:facteur antinutritionnel",
+    "fr:title:fruit (alimentation)",
+    "fr:title:légume",
+    "fr:title:légume sec",
+    "fr:title:céréale",
+    "fr:title:céréale entière",
+    "fr:title:pain complet",
+    "fr:title:pain",
+    "fr:title:pâtes alimentaires",
+    "fr:title:riz",
+    "fr:title:pomme de terre",
+    "fr:title:lentille cultivée",
+    "fr:title:haricot",
+    "fr:title:pois chiche",
+    "fr:title:soja",
+    "fr:title:noix",
+    "fr:title:fruit à coque",
+    "fr:title:produit laitier",
+    "fr:title:yaourt",
+    "fr:title:fromage",
+    "fr:title:viande",
+    "fr:title:viande rouge",
+    "fr:title:viande transformée",
+    "fr:title:charcuterie",
+    "fr:title:poisson (aliment)",
+    "fr:title:fruits de mer",
+    "fr:title:œuf (aliment)",
+    "fr:title:matière grasse alimentaire",
+    "fr:title:chocolat",
+    "fr:title:boisson gazeuse",
+    "fr:title:jus de fruits",
+    "fr:title:boisson alcoolisée",
+    "fr:title:algue alimentaire",
+    "fr:title:spiruline alimentaire",
+    "fr:title:super-aliment",
+    "fr:title:entomophagie",
+    "fr:title:aliment fermenté",
+    "fr:title:aliment ultratransformé",
+    "fr:title:restauration rapide",
+    "fr:title:additif alimentaire",
+    "fr:title:conservateur alimentaire",
+    "fr:title:exhausteur de goût",
+    "fr:title:goût",
+    "fr:title:umami",
+    "fr:title:lait maternel humain",
+    "fr:title:tomate",
+    "fr:title:pomme",
+    "fr:title:agrume",
+    "fr:title:repas",
+    "fr:title:déjeuner",
+    "fr:title:dîner",
+    "fr:title:goûter",
+    "fr:title:allaitement maternel",
+    "fr:title:substitut du lait maternel",
+    "fr:title:alimentation du sportif",
+    "fr:title:restauration scolaire",
+    "fr:title:commensalité",
+    "fr:title:néophobie alimentaire",
+    "fr:title:cuisson des aliments",
+    "fr:title:cuisson à la vapeur",
+    "fr:title:jeûne",
+    "fr:title:jeûne intermittent",
+    "fr:title:ration alimentaire",
+    "fr:title:boisson énergétique",
+    "fr:title:boisson énergisante",
+    "fr:title:nourriture spatiale",
+    "fr:title:tabou alimentaire",
+    "fr:title:religion et alimentation",
+    "fr:title:régime méditerranéen",
+    "fr:title:régime dash",
+    "fr:title:paradoxe français",
+    "fr:title:végétarisme",
+    "fr:title:végétalisme",
+    "fr:title:véganisme",
+    "fr:title:flexitarisme",
+    "fr:title:crudivorisme",
+    "fr:title:macrobiotique",
+    "fr:title:régime sans gluten",
+    "fr:title:régime pauvre en glucides",
+    "fr:title:diète cétogène",
+    "fr:title:régime paléolithique",
+    "fr:title:régime atkins",
+    "fr:title:régime dukan",
+    "fr:title:weight watchers",
+    "fr:title:régime hyperprotéiné",
+    "fr:title:régime amaigrissant",
+    "fr:title:restriction calorique",
+    "fr:title:alimentation durable",
+    "fr:title:cacherout",
+    "fr:title:substitut de viande",
+    "fr:title:transition alimentaire",
+    "fr:title:malnutrition",
+    "fr:title:dénutrition",
+    "fr:title:kwashiorkor",
+    "fr:title:famine",
+    "fr:title:anémie",
+    "fr:title:anémie ferriprive",
+    "fr:title:carence en vitamine d",
+    "fr:title:rachitisme",
+    "fr:title:ostéomalacie",
+    "fr:title:scorbut",
+    "fr:title:béribéri",
+    "fr:title:pellagre",
+    "fr:title:goitre",
+    "fr:title:carence en iode",
+    "fr:title:carence en vitamine a",
+    "fr:title:anémie pernicieuse",
+    "fr:title:avitaminose",
+    "fr:title:hypervitaminose",
+    "fr:title:carence en magnésium",
+    "fr:title:syndrome de renutrition inappropriée",
+    "fr:title:obésité",
+    "fr:title:surpoids",
+    "fr:title:diabète de type 2",
+    "fr:title:hypertension artérielle",
+    "fr:title:maladie cardiovasculaire",
+    "fr:title:athérosclérose",
+    "fr:title:hypercholestérolémie",
+    "fr:title:carie dentaire",
+    "fr:title:ostéoporose",
+    "fr:title:allergie alimentaire",
+    "fr:title:allergie à l'arachide",
+    "fr:title:intolérance alimentaire",
+    "fr:title:intolérance au lactose",
+    "fr:title:maladie cœliaque",
+    "fr:title:anorexie mentale",
+    "fr:title:boulimie",
+    "fr:title:syndrome d'hyperphagie incontrôlée",
+    "fr:title:orthorexie",
+    "fr:title:pica (maladie)",
+    "fr:title:intoxication alimentaire",
+    "fr:title:phénylcétonurie",
+    "fr:title:retard de croissance staturo-pondérale",
+    "fr:title:pyramide alimentaire",
+    "fr:title:nutri-score",
+    "fr:title:information nutritionnelle",
+    "fr:title:programme national nutrition santé",
+    "fr:title:cinq fruits et légumes par jour",
+    "fr:title:allégations nutritionnelles et de santé",
+    "fr:title:open food facts",
+    "fr:title:agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail",
+    "fr:title:autorité européenne de sécurité des aliments",
+    "fr:title:codex alimentarius",
+    "fr:title:programme alimentaire mondial",
+    "fr:title:organisation mondiale de la santé",
+    "fr:title:sécurité alimentaire",
+    "fr:title:banque alimentaire",
+    "fr:title:aliment thérapeutique prêt à l'emploi",
+    "fr:title:action contre la faim",
+    "fr:title:taxe soda",
+    "fr:title:diététicien",
+    "fr:title:serge hercberg",
+    "fr:title:mathilde touvier",
+    "fr:title:ancel keys",
+    "fr:title:antoine lavoisier",
+    "fr:title:justus von liebig",
+    "fr:title:james lind",
+    "fr:title:christiaan eijkman",
+    "fr:title:frederick gowland hopkins",
+    "fr:title:kazimierz funk",
+    "fr:title:elmer mccollum",
+    "fr:title:joseph goldberger",
+    "fr:title:lucy wills",
+    "fr:title:antoine parmentier",
+    "fr:title:jean anthelme brillat-savarin",
+    "fr:title:josué de castro",
+    "fr:title:max rubner",
+    "fr:title:albert szent-györgyi",
+    "fr:title:john harvey kellogg",
+    "fr:title:elsie widdowson"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Citrus_fruits.jpg",
+    "title": "Citrus_fruits.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Fruit_Stall_in_Barcelona_Market.jpg",
+    "title": "Fruit_Stall_in_Barcelona_Market.jpg"
+   }
+  }
+ ]
+}
