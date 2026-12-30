@@ -2,6 +2,12 @@
 
 Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les actions faites dont seul un constat humain reste (`[?]`) sont dans [Actions à valider](Todo-a-valider.md) et arrivent ici une fois le constat fait, retirées du TODO pour le garder lisible. Une action réalisée dont un point reste ouvert reste dans le TODO. Reprises le 2026-12-22 de l'ancien fichier `todo.md`, avec la version ou la date qui les a faites.
 
+## Lots réalisés
+
+| Lot | Titre | Actions | Dépend de |
+|-----|-------|---------|-----------|
+| LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun |
+
 ## 0. Suivi et statistiques
 
 - [x] **Admin : trier les générations** par date de début, de la plus récente à la plus ancienne — déjà en place dans le code (2/12/2026) : `all_generations()` trie par `started`, `admin_summary_payload()` l'inverse, et `admin.js` affiche `data.recent` tel quel ; non vérifié sur la production ni par les tests (WeasyPrint absent de ce poste Windows).
@@ -22,6 +28,8 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] Accepter les compilations de Wikilivres (`Wikilivres:Compilations/…`) et lire comme un livre toute page faite de lignes `: [[…]]` (1.13.0).
 - [x] Logo de la licence à fond transparent (fichiers d'origine gardés), dernière page sans numéro, logo Wikipédia en bas à droite (1.13.0) ; le logo Wikipedia2Book sur la couverture et la dernière page, ajouté en 1.13.0, est retiré à la demande.
 - [x] **Étape Édition en deux modes, « Simple » et « Étendu »** — 1.24.0 (17/12/2026), d'après la maquette du 17/12/2026 « Wikipedia2Book – étape Édition simplifiée » : sélecteur de mode, encadré « Le reste est déjà réglé » avec le nombre de réglages étendus modifiés et « Revenir aux valeurs par défaut », quatre blocs repliables avec leur résumé, aperçu de la couverture ; libellés dans les 20 langues ; modèle `Project`, JSON et API inchangés ; décrit aux sections 11.1 et 12 des spécifications et en 8.11 à 8.14 des tests manuels. Choix de l'utilisateur : l'étape s'ouvre toujours en mode « Simple » (rien n'est gardé dans le navigateur). Vérifié dans Chromium (clair, sombre, arabe, téléphone) ; pas encore en production.
+- [x] **TODO-30dec26-00:51-217** Page d'accueil : boutons Bibliothèque, Exemple, FAQ, Ouvrir et pied de page — 1.29.0 ([fiche](item/TODO-30dec26-00h51-217.md))
+- [x] **TODO-22dec26-04:40-940** Étape Édition : sélecteur « Simple » / « Étendu » à côté du titre, tous les réglages étendus affichés — 1.30.0 ([fiche](item/TODO-22dec26-04h40-940.md))
 
 ## 2. Améliorations possibles
 

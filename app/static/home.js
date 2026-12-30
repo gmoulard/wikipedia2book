@@ -37,6 +37,12 @@ window.addEventListener('beforeinstallprompt', (event) => {
   installPrompt = event;
 });
 
+async function readJson(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(t('common.httpError', { status: response.status }));
+  return response.json();
+}
+
 function setupInstallLink() {
   const button = document.getElementById('installButton');
   const hint = document.getElementById('installHint');
@@ -59,5 +65,6 @@ function setupInstallLink() {
 document.addEventListener('DOMContentLoaded', () => {
   applyTranslations();
   setupInstallLink();
+  if (document.getElementById('appVersion')) fillFooter(readJson);
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch((error) => console.error('Service worker', error));
 });
