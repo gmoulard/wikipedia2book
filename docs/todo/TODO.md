@@ -15,7 +15,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
 | LOT-48 | Livres des contributeurs en français : recherche des livres restants | TODO-30dec26-10:03-930, TODO-30dec26-10:03-935, TODO-30dec26-10:03-674 | aucun | [~] session_014quUWUwgmZkTbHMyLzWDEL-lot48 · claude/dazzling-mayer-6txz2a · 2026-12-30 12:01 |
-| LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] agent-lot29-en-5d2 · claude/pensive-cray-1zau6l · 2026-12-30 16:29 |
+| LOT-29 | Bibliothèque des livres existants : anglais (en) | TODO-30dec26-09:54-961 | aucun | [~] claude/pensive-cray-1zau6l |
 | LOT-30 | Bibliothèque des livres existants : espagnol (es) | TODO-30dec26-09:54-253 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot30 · claude/zealous-fermi-gzczyj · 2026-12-30 16:40 |
 | LOT-31 | Bibliothèque des livres existants : italien (it) | TODO-30dec26-09:54-283 | LOT-29 | [~] agent-lot31-it-d45 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
 | LOT-32 | Bibliothèque des livres existants : allemand (de) | TODO-30dec26-09:54-235 | LOT-29 | [~] agent-lot32-de-b71 · claude/pensive-cray-1zau6l · 2026-12-30 17:11 |
