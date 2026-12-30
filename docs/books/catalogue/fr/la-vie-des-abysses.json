@@ -1,0 +1,2696 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-vie-des-abysses",
+   "name": "La vie des abysses",
+   "book_title": "La vie des abysses",
+   "book_subtitle": "Créatures et explorateurs des grandes profondeurs",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Fosses et plaines sans lumière, sources chaudes, baudroies, calmars géants, méduses et concombres de mer, bathyscaphes et robots : la vie des grandes profondeurs et ceux qui l'explorent.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la vie des grandes profondeurs de l'océan, là où la lumière du soleil n'arrive plus. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un milieu, une façon de vivre, un animal, un engin, une personne ou une menace.\n\nNeuf chapitres se suivent. Le premier décrit les zones, les fosses et le fond de la mer, le deuxième les moyens d'y vivre, comme la bioluminescence. Le troisième est consacré aux sources chaudes. Les deux suivants présentent les poissons, des baudroies au requin-lutin. Le sixième réunit les calmars et les pieuvres, le septième les méduses, les coraux, les holothuries et les crustacés. Le huitième raconte l'exploration, du Challenger aux robots. Le dernier traite des menaces et de la protection.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un siphonophore de l'océan Arctique. La dernière page montre des vers géants des sources chaudes, près des Galápagos. La conclusion est « Le Récif de corail » de José-Maria de Heredia, pris sur Wikisource ; il décrit une mer moins profonde.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup d'espèces des abysses restent inconnues ou n'ont qu'une courte page. Les requins et les baleines ont leurs propres livres.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Récif de corail — José-Maria de Heredia\n\nLe soleil sous la mer, mystérieuse aurore,\nÉclaire la forêt des coraux abyssins\nQui mêle, aux profondeurs de ses tièdes bassins,\nLa bête épanouie et la vivante flore.\n\nEt tout ce que le sel ou l’iode colore,\nMousse, algue chevelue, anémones, oursins,\nCouvre de pourpre sombre, en somptueux dessins,\nLe fond vermiculé du pâle madrépore.\n\nDe sa splendide écaille éteignant les émaux,\nUn grand poisson navigue à travers les rameaux ;\nDans l’ombre transparente indolemment il rôde ;\n\nEt, brusquement, d’un coup de sa nageoire en feu,\nIl fait, par le cristal morne, immobile et bleu,\nCourir un frisson d’or, de nacre et d’émeraude.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Le_R%C3%A9cif_de_corail",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Abysse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abysse",
+     "selected": true
+    },
+    {
+     "title": "Plaine abyssale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaine_abyssale",
+     "selected": true
+    },
+    {
+     "title": "Zone bathypélagique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_bathyp%C3%A9lagique",
+     "selected": true
+    },
+    {
+     "title": "Zone hadale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_hadale",
+     "selected": true
+    },
+    {
+     "title": "Zone abyssale (hydrologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_abyssale_%28hydrologie%29",
+     "selected": true
+    },
+    {
+     "title": "Zone aphotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_aphotique",
+     "selected": true
+    },
+    {
+     "title": "Zone benthique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_benthique",
+     "selected": true
+    },
+    {
+     "title": "Fosse océanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_oc%C3%A9anique",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Mariannes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
+     "selected": true
+    },
+    {
+     "title": "Challenger Deep",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Challenger_Deep",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Tonga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Tonga",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Kermadec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Kermadec",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Kouriles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Kouriles",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Philippines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Philippines",
+     "selected": true
+    },
+    {
+     "title": "Fosse de Porto Rico",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_de_Porto_Rico",
+     "selected": true
+    },
+    {
+     "title": "Fosse du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Fosse d'Izu-Ogasawara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_d%27Izu-Ogasawara",
+     "selected": true
+    },
+    {
+     "title": "Fosse des Sandwich du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_des_Sandwich_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Fosse de la Sonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fosse_de_la_Sonde",
+     "selected": true
+    },
+    {
+     "title": "Dorsale (géologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorsale_%28g%C3%A9ologie%29",
+     "selected": true
+    },
+    {
+     "title": "Dorsale médio-atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorsale_m%C3%A9dio-atlantique",
+     "selected": true
+    },
+    {
+     "title": "Mont sous-marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_sous-marin",
+     "selected": true
+    },
+    {
+     "title": "Canyon sous-marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canyon_sous-marin",
+     "selected": true
+    },
+    {
+     "title": "Neige marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neige_marine",
+     "selected": true
+    },
+    {
+     "title": "Eaux profondes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eaux_profondes",
+     "selected": true
+    },
+    {
+     "title": "Fond marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fond_marin",
+     "selected": true
+    },
+    {
+     "title": "Oxygène noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyg%C3%A8ne_noir",
+     "selected": true
+    },
+    {
+     "title": "Lac de saumure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_de_saumure",
+     "selected": true
+    },
+    {
+     "title": "Thermocline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thermocline",
+     "selected": true
+    },
+    {
+     "title": "Hydrate de méthane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrate_de_m%C3%A9thane",
+     "selected": true
+    },
+    {
+     "title": "Bathymétrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathym%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Circulation thermohaline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_thermohaline",
+     "selected": true
+    },
+    {
+     "title": "Zone de minimum d'oxygène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_de_minimum_d%27oxyg%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Bioluminescence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bioluminescence",
+     "selected": true
+    },
+    {
+     "title": "Bactérie bioluminescente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bact%C3%A9rie_bioluminescente",
+     "selected": true
+    },
+    {
+     "title": "Photophore (zoologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photophore_%28zoologie%29",
+     "selected": true
+    },
+    {
+     "title": "Photocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photocyte",
+     "selected": true
+    },
+    {
+     "title": "Micronecton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micronecton",
+     "selected": true
+    },
+    {
+     "title": "Luciférine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucif%C3%A9rine",
+     "selected": true
+    },
+    {
+     "title": "Luciférase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucif%C3%A9rase",
+     "selected": true
+    },
+    {
+     "title": "Contre-illumination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contre-illumination",
+     "selected": true
+    },
+    {
+     "title": "Gigantisme abyssal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gigantisme_abyssal",
+     "selected": true
+    },
+    {
+     "title": "Migration verticale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_verticale",
+     "selected": true
+    },
+    {
+     "title": "Faune abyssale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faune_abyssale",
+     "selected": true
+    },
+    {
+     "title": "Carcasse de baleine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carcasse_de_baleine",
+     "selected": true
+    },
+    {
+     "title": "Piézophile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%A9zophile",
+     "selected": true
+    },
+    {
+     "title": "Extrémophile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Extr%C3%A9mophile",
+     "selected": true
+    },
+    {
+     "title": "Psychrophile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psychrophile",
+     "selected": true
+    },
+    {
+     "title": "Chimiotrophie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chimiotrophie",
+     "selected": true
+    },
+    {
+     "title": "Pompe biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_biologique",
+     "selected": true
+    },
+    {
+     "title": "Benthos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benthos",
+     "selected": true
+    },
+    {
+     "title": "Necton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Necton",
+     "selected": true
+    },
+    {
+     "title": "Poisson abyssal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_abyssal",
+     "selected": true
+    },
+    {
+     "title": "Oxyde de triméthylamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyde_de_trim%C3%A9thylamine",
+     "selected": true
+    },
+    {
+     "title": "Aliivibrio fischeri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliivibrio_fischeri",
+     "selected": true
+    },
+    {
+     "title": "Tapetum lucidum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapetum_lucidum",
+     "selected": true
+    },
+    {
+     "title": "Mont hydrothermal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_hydrothermal",
+     "selected": true
+    },
+    {
+     "title": "Suintement froid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suintement_froid",
+     "selected": true
+    },
+    {
+     "title": "Riftia pachyptila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riftia_pachyptila",
+     "selected": true
+    },
+    {
+     "title": "Siboglinidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siboglinidae",
+     "selected": true
+    },
+    {
+     "title": "Lamellibrachia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamellibrachia",
+     "selected": true
+    },
+    {
+     "title": "Osedax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osedax",
+     "selected": true
+    },
+    {
+     "title": "Ver de Pompéi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ver_de_Pomp%C3%A9i",
+     "selected": true
+    },
+    {
+     "title": "Rimicaris exoculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rimicaris_exoculata",
+     "selected": true
+    },
+    {
+     "title": "Kiwa hirsuta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiwa_hirsuta",
+     "selected": true
+    },
+    {
+     "title": "Kiwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiwa",
+     "selected": true
+    },
+    {
+     "title": "Kiwa tyleri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiwa_tyleri",
+     "selected": true
+    },
+    {
+     "title": "Bythograea thermydron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bythograea_thermydron",
+     "selected": true
+    },
+    {
+     "title": "Bathymodiolus thermophilus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathymodiolus_thermophilus",
+     "selected": true
+    },
+    {
+     "title": "Calyptogena magnifica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calyptogena_magnifica",
+     "selected": true
+    },
+    {
+     "title": "Chrysomallon squamiferum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysomallon_squamiferum",
+     "selected": true
+    },
+    {
+     "title": "Sirsoe methanicola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirsoe_methanicola",
+     "selected": true
+    },
+    {
+     "title": "Munidopsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Munidopsis",
+     "selected": true
+    },
+    {
+     "title": "Vulcanoctopus hydrothermalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vulcanoctopus_hydrothermalis",
+     "selected": true
+    },
+    {
+     "title": "Pyrolobus fumarii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrolobus_fumarii",
+     "selected": true
+    },
+    {
+     "title": "Methanopyrus kandleri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Methanopyrus_kandleri",
+     "selected": true
+    },
+    {
+     "title": "Pyrococcus abyssi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrococcus_abyssi",
+     "selected": true
+    },
+    {
+     "title": "Promethearchaeaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Promethearchaeaceae",
+     "selected": true
+    },
+    {
+     "title": "Origine de la vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Origine_de_la_vie",
+     "selected": true
+    },
+    {
+     "title": "Thiomargarita namibiensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thiomargarita_namibiensis",
+     "selected": true
+    },
+    {
+     "title": "Endosymbiote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endosymbiote",
+     "selected": true
+    },
+    {
+     "title": "Lophiiformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lophiiformes",
+     "selected": true
+    },
+    {
+     "title": "Melanocetus johnsonii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melanocetus_johnsonii",
+     "selected": true
+    },
+    {
+     "title": "Ceratias holboelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratias_holboelli",
+     "selected": true
+    },
+    {
+     "title": "Cryptopsaras couesii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptopsaras_couesii",
+     "selected": true
+    },
+    {
+     "title": "Himantolophus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Himantolophus",
+     "selected": true
+    },
+    {
+     "title": "Linophryne lucifer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linophryne_lucifer",
+     "selected": true
+    },
+    {
+     "title": "Caulophryne jordani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caulophryne_jordani",
+     "selected": true
+    },
+    {
+     "title": "Gigantactis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gigantactis",
+     "selected": true
+    },
+    {
+     "title": "Chauliodus sloani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chauliodus_sloani",
+     "selected": true
+    },
+    {
+     "title": "Eurypharynx pelecanoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eurypharynx_pelecanoides",
+     "selected": true
+    },
+    {
+     "title": "Stomiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stomiidae",
+     "selected": true
+    },
+    {
+     "title": "Stomiiformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stomiiformes",
+     "selected": true
+    },
+    {
+     "title": "Malacosteus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malacosteus",
+     "selected": true
+    },
+    {
+     "title": "Anoplogaster cornuta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anoplogaster_cornuta",
+     "selected": true
+    },
+    {
+     "title": "Argyropelecus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argyropelecus",
+     "selected": true
+    },
+    {
+     "title": "Cyclothone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclothone",
+     "selected": true
+    },
+    {
+     "title": "Myctophidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myctophidae",
+     "selected": true
+    },
+    {
+     "title": "Opisthoproctidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opisthoproctidae",
+     "selected": true
+    },
+    {
+     "title": "Macropinna microstoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macropinna_microstoma",
+     "selected": true
+    },
+    {
+     "title": "Poisson trépied",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_tr%C3%A9pied",
+     "selected": true
+    },
+    {
+     "title": "Bathypterois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathypterois",
+     "selected": true
+    },
+    {
+     "title": "Ipnops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ipnops",
+     "selected": true
+    },
+    {
+     "title": "Bathysaurus ferox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathysaurus_ferox",
+     "selected": true
+    },
+    {
+     "title": "Alepisaurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alepisaurus",
+     "selected": true
+    },
+    {
+     "title": "Cavalo féroce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavalo_f%C3%A9roce",
+     "selected": true
+    },
+    {
+     "title": "Grand avaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_avaleur",
+     "selected": true
+    },
+    {
+     "title": "Pseudoliparis swirei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudoliparis_swirei",
+     "selected": true
+    },
+    {
+     "title": "Pseudoliparis amblystomopsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudoliparis_amblystomopsis",
+     "selected": true
+    },
+    {
+     "title": "Liparidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liparidae",
+     "selected": true
+    },
+    {
+     "title": "Blobfish",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blobfish",
+     "selected": true
+    },
+    {
+     "title": "Psychrolutidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psychrolutidae",
+     "selected": true
+    },
+    {
+     "title": "Macrouridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrouridae",
+     "selected": true
+    },
+    {
+     "title": "Coryphaenoides rupestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coryphaenoides_rupestris",
+     "selected": true
+    },
+    {
+     "title": "Grenadier abyssal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenadier_abyssal",
+     "selected": true
+    },
+    {
+     "title": "Hoplostèthe orange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hoplost%C3%A8the_orange",
+     "selected": true
+    },
+    {
+     "title": "Trachichthyidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trachichthyidae",
+     "selected": true
+    },
+    {
+     "title": "Béryx long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ryx_long",
+     "selected": true
+    },
+    {
+     "title": "Aphanopus carbo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphanopus_carbo",
+     "selected": true
+    },
+    {
+     "title": "Lingue bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lingue_bleue",
+     "selected": true
+    },
+    {
+     "title": "Régalec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9galec",
+     "selected": true
+    },
+    {
+     "title": "Coelacanthiformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coelacanthiformes",
+     "selected": true
+    },
+    {
+     "title": "Latimeria chalumnae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latimeria_chalumnae",
+     "selected": true
+    },
+    {
+     "title": "Chimaeriformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chimaeriformes",
+     "selected": true
+    },
+    {
+     "title": "Chimère monstrueuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chim%C3%A8re_monstrueuse",
+     "selected": true
+    },
+    {
+     "title": "Harriotta raleighana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harriotta_raleighana",
+     "selected": true
+    },
+    {
+     "title": "Requin-lutin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Requin-lutin",
+     "selected": true
+    },
+    {
+     "title": "Requin-lézard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Requin-l%C3%A9zard",
+     "selected": true
+    },
+    {
+     "title": "Requin grande-gueule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Requin_grande-gueule",
+     "selected": true
+    },
+    {
+     "title": "Requin du Groenland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Requin_du_Groenland",
+     "selected": true
+    },
+    {
+     "title": "Squalelet féroce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squalelet_f%C3%A9roce",
+     "selected": true
+    },
+    {
+     "title": "Etmopterus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Etmopterus",
+     "selected": true
+    },
+    {
+     "title": "Etmopterus spinax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Etmopterus_spinax",
+     "selected": true
+    },
+    {
+     "title": "Requin griset",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Requin_griset",
+     "selected": true
+    },
+    {
+     "title": "Anguille à nez court",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille_%C3%A0_nez_court",
+     "selected": true
+    },
+    {
+     "title": "Myxiniformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myxiniformes",
+     "selected": true
+    },
+    {
+     "title": "Ophidiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophidiidae",
+     "selected": true
+    },
+    {
+     "title": "Bythitidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bythitidae",
+     "selected": true
+    },
+    {
+     "title": "Zoarcidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zoarcidae",
+     "selected": true
+    },
+    {
+     "title": "Légine australe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gine_australe",
+     "selected": true
+    },
+    {
+     "title": "Ruvettus pretiosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruvettus_pretiosus",
+     "selected": true
+    },
+    {
+     "title": "Epigonus telescopus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Epigonus_telescopus",
+     "selected": true
+    },
+    {
+     "title": "Dolichopteryx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolichopteryx",
+     "selected": true
+    },
+    {
+     "title": "Barbourisia rufa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbourisia_rufa",
+     "selected": true
+    },
+    {
+     "title": "Cetomimidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cetomimidae",
+     "selected": true
+    },
+    {
+     "title": "Bathylagidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathylagidae",
+     "selected": true
+    },
+    {
+     "title": "Calmar géant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calmar_g%C3%A9ant",
+     "selected": true
+    },
+    {
+     "title": "Calmar colossal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calmar_colossal",
+     "selected": true
+    },
+    {
+     "title": "Vampire des abysses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vampire_des_abysses",
+     "selected": true
+    },
+    {
+     "title": "Magnapinna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magnapinna",
+     "selected": true
+    },
+    {
+     "title": "Taningia danae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taningia_danae",
+     "selected": true
+    },
+    {
+     "title": "Dosidicus gigas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dosidicus_gigas",
+     "selected": true
+    },
+    {
+     "title": "Histioteuthis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histioteuthis",
+     "selected": true
+    },
+    {
+     "title": "Cranchiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cranchiidae",
+     "selected": true
+    },
+    {
+     "title": "Grimpoteuthis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grimpoteuthis",
+     "selected": true
+    },
+    {
+     "title": "Cirrina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cirrina",
+     "selected": true
+    },
+    {
+     "title": "Bolitaeninae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bolitaeninae",
+     "selected": true
+    },
+    {
+     "title": "Graneledone boreopacifica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graneledone_boreopacifica",
+     "selected": true
+    },
+    {
+     "title": "Haliphron atlanticus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haliphron_atlanticus",
+     "selected": true
+    },
+    {
+     "title": "Spirule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spirule",
+     "selected": true
+    },
+    {
+     "title": "Monoplacophora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monoplacophora",
+     "selected": true
+    },
+    {
+     "title": "Physeteroidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Physeteroidea",
+     "selected": true
+    },
+    {
+     "title": "Kraken",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kraken",
+     "selected": true
+    },
+    {
+     "title": "Muusoctopus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muusoctopus",
+     "selected": true
+    },
+    {
+     "title": "Atolla wyvillei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atolla_wyvillei",
+     "selected": true
+    },
+    {
+     "title": "Deepstaria enigmatica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deepstaria_enigmatica",
+     "selected": true
+    },
+    {
+     "title": "Stygiomedusa gigantea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stygiomedusa_gigantea",
+     "selected": true
+    },
+    {
+     "title": "Tiburonia granrojo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiburonia_granrojo",
+     "selected": true
+    },
+    {
+     "title": "Siphonophorae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siphonophorae",
+     "selected": true
+    },
+    {
+     "title": "Siphonophore géant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siphonophore_g%C3%A9ant",
+     "selected": true
+    },
+    {
+     "title": "Apolemia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apolemia",
+     "selected": true
+    },
+    {
+     "title": "Marrus orthocanna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marrus_orthocanna",
+     "selected": true
+    },
+    {
+     "title": "Bathocyroe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathocyroe",
+     "selected": true
+    },
+    {
+     "title": "Récif corallien d'eau froide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9cif_corallien_d%27eau_froide",
+     "selected": true
+    },
+    {
+     "title": "Desmophyllum pertusum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Desmophyllum_pertusum",
+     "selected": true
+    },
+    {
+     "title": "Madrepora oculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madrepora_oculata",
+     "selected": true
+    },
+    {
+     "title": "Antipatharia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antipatharia",
+     "selected": true
+    },
+    {
+     "title": "Leiopathes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leiopathes",
+     "selected": true
+    },
+    {
+     "title": "Pennatuloidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pennatuloidea",
+     "selected": true
+    },
+    {
+     "title": "Isididae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isididae",
+     "selected": true
+    },
+    {
+     "title": "Hexactinellida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hexactinellida",
+     "selected": true
+    },
+    {
+     "title": "Euplectella aspergillum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euplectella_aspergillum",
+     "selected": true
+    },
+    {
+     "title": "Monorhaphis chuni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monorhaphis_chuni",
+     "selected": true
+    },
+    {
+     "title": "Cladorhizidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cladorhizidae",
+     "selected": true
+    },
+    {
+     "title": "Chondrocladia lyra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chondrocladia_lyra",
+     "selected": true
+    },
+    {
+     "title": "Holothurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Holothurie",
+     "selected": true
+    },
+    {
+     "title": "Elasipodida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elasipodida",
+     "selected": true
+    },
+    {
+     "title": "Scotoplanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scotoplanes",
+     "selected": true
+    },
+    {
+     "title": "Enypniastes eximia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enypniastes_eximia",
+     "selected": true
+    },
+    {
+     "title": "Pelagothuria natatrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelagothuria_natatrix",
+     "selected": true
+    },
+    {
+     "title": "Psychropotes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psychropotes",
+     "selected": true
+    },
+    {
+     "title": "Elpidiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elpidiidae",
+     "selected": true
+    },
+    {
+     "title": "Crinoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crinoidea",
+     "selected": true
+    },
+    {
+     "title": "Freyella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freyella",
+     "selected": true
+    },
+    {
+     "title": "Brisingida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brisingida",
+     "selected": true
+    },
+    {
+     "title": "Gorgonocephalus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorgonocephalus",
+     "selected": true
+    },
+    {
+     "title": "Pourtalesiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pourtalesiidae",
+     "selected": true
+    },
+    {
+     "title": "Bathynome géant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathynome_g%C3%A9ant",
+     "selected": true
+    },
+    {
+     "title": "Alicella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alicella",
+     "selected": true
+    },
+    {
+     "title": "Macrocheira kaempferi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrocheira_kaempferi",
+     "selected": true
+    },
+    {
+     "title": "Colossendeis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colossendeis",
+     "selected": true
+    },
+    {
+     "title": "Lithodidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithodidae",
+     "selected": true
+    },
+    {
+     "title": "Xénophyophore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/X%C3%A9nophyophore",
+     "selected": true
+    },
+    {
+     "title": "Syringammina fragilissima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syringammina_fragilissima",
+     "selected": true
+    },
+    {
+     "title": "Bathochordaeus charon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathochordaeus_charon",
+     "selected": true
+    },
+    {
+     "title": "Pyrosoma atlanticum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrosoma_atlanticum",
+     "selected": true
+    },
+    {
+     "title": "Loricifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loricifera",
+     "selected": true
+    },
+    {
+     "title": "Spinoloricus cinziae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spinoloricus_cinziae",
+     "selected": true
+    },
+    {
+     "title": "Mésoscaphe Ben Franklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9soscaphe_Ben_Franklin",
+     "selected": true
+    },
+    {
+     "title": "Trieste II (bathyscaphe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trieste_II_%28bathyscaphe%29",
+     "selected": true
+    },
+    {
+     "title": "Épaulard (sous-marin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89paulard_%28sous-marin%29",
+     "selected": true
+    },
+    {
+     "title": "Océanographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oc%C3%A9anographie",
+     "selected": true
+    },
+    {
+     "title": "Expédition du Challenger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_du_Challenger",
+     "selected": true
+    },
+    {
+     "title": "HMS Challenger (1858)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HMS_Challenger_%281858%29",
+     "selected": true
+    },
+    {
+     "title": "Charles Wyville Thomson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Wyville_Thomson",
+     "selected": true
+    },
+    {
+     "title": "John Murray (océanographe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Murray_%28oc%C3%A9anographe%29",
+     "selected": true
+    },
+    {
+     "title": "Edward Forbes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Forbes",
+     "selected": true
+    },
+    {
+     "title": "Michael Sars",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Sars",
+     "selected": true
+    },
+    {
+     "title": "Georg Sars",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georg_Sars",
+     "selected": true
+    },
+    {
+     "title": "Alphonse Milne-Edwards",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alphonse_Milne-Edwards",
+     "selected": true
+    },
+    {
+     "title": "Albert Ier (prince de Monaco)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Ier_%28prince_de_Monaco%29",
+     "selected": true
+    },
+    {
+     "title": "Institut océanographique de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_oc%C3%A9anographique_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Musée océanographique de Monaco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_oc%C3%A9anographique_de_Monaco",
+     "selected": true
+    },
+    {
+     "title": "Carl Chun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Chun",
+     "selected": true
+    },
+    {
+     "title": "Expéditions Galathea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9ditions_Galathea",
+     "selected": true
+    },
+    {
+     "title": "William Beebe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Beebe",
+     "selected": true
+    },
+    {
+     "title": "Otis Barton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otis_Barton",
+     "selected": true
+    },
+    {
+     "title": "Bathysphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathysph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Bathyscaphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bathyscaphe",
+     "selected": true
+    },
+    {
+     "title": "Auguste Piccard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Piccard",
+     "selected": true
+    },
+    {
+     "title": "Jacques Piccard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Piccard",
+     "selected": true
+    },
+    {
+     "title": "Don Walsh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Don_Walsh",
+     "selected": true
+    },
+    {
+     "title": "Trieste (bathyscaphe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trieste_%28bathyscaphe%29",
+     "selected": true
+    },
+    {
+     "title": "FNRS-3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FNRS-3",
+     "selected": true
+    },
+    {
+     "title": "Georges Houot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Houot",
+     "selected": true
+    },
+    {
+     "title": "Pierre Willm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Willm",
+     "selected": true
+    },
+    {
+     "title": "Alvin (DSV-2)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alvin_%28DSV-2%29",
+     "selected": true
+    },
+    {
+     "title": "Cyana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyana",
+     "selected": true
+    },
+    {
+     "title": "Nautile (sous-marin de poche)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nautile_%28sous-marin_de_poche%29",
+     "selected": true
+    },
+    {
+     "title": "Shinkai 6500",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shinkai_6500",
+     "selected": true
+    },
+    {
+     "title": "Kaikō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaik%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Mir (sous-marin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mir_%28sous-marin%29",
+     "selected": true
+    },
+    {
+     "title": "Jiaolong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jiaolong",
+     "selected": true
+    },
+    {
+     "title": "Deepsea Challenger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deepsea_Challenger",
+     "selected": true
+    },
+    {
+     "title": "Victor Vescovo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Vescovo",
+     "selected": true
+    },
+    {
+     "title": "James Cameron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Cameron",
+     "selected": true
+    },
+    {
+     "title": "Robert Duane Ballard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Duane_Ballard",
+     "selected": true
+    },
+    {
+     "title": "Kathryn D. Sullivan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kathryn_D._Sullivan",
+     "selected": true
+    },
+    {
+     "title": "Sylvia Earle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylvia_Earle",
+     "selected": true
+    },
+    {
+     "title": "Cindy Lee Van Dover",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cindy_Lee_Van_Dover",
+     "selected": true
+    },
+    {
+     "title": "Edith Widder",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edith_Widder",
+     "selected": true
+    },
+    {
+     "title": "Marie Tharp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Tharp",
+     "selected": true
+    },
+    {
+     "title": "Bruce C. Heezen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruce_C._Heezen",
+     "selected": true
+    },
+    {
+     "title": "Claire Nouvian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claire_Nouvian",
+     "selected": true
+    },
+    {
+     "title": "Daniel Desbruyères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Desbruy%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Lucien Laubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucien_Laubier",
+     "selected": true
+    },
+    {
+     "title": "Françoise Gaill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7oise_Gaill",
+     "selected": true
+    },
+    {
+     "title": "Institut océanographique de Woods Hole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_oc%C3%A9anographique_de_Woods_Hole",
+     "selected": true
+    },
+    {
+     "title": "Institut français de recherche pour l'exploitation de la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_fran%C3%A7ais_de_recherche_pour_l%27exploitation_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Japan Agency for Marine-Earth Science and Technology",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Japan_Agency_for_Marine-Earth_Science_and_Technology",
+     "selected": true
+    },
+    {
+     "title": "Véhicule sous-marin téléopéré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_sous-marin_t%C3%A9l%C3%A9op%C3%A9r%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Victor 6000",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_6000",
+     "selected": true
+    },
+    {
+     "title": "Tara (goélette)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tara_%28go%C3%A9lette%29",
+     "selected": true
+    },
+    {
+     "title": "Recensement de la vie marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recensement_de_la_vie_marine",
+     "selected": true
+    },
+    {
+     "title": "Bloop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bloop",
+     "selected": true
+    },
+    {
+     "title": "Abyss (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abyss_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Vingt Mille Lieues sous les mers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vingt_Mille_Lieues_sous_les_mers",
+     "selected": true
+    },
+    {
+     "title": "Volcans des abysses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volcans_des_abysses",
+     "selected": true
+    },
+    {
+     "title": "Aliens of the Deep",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliens_of_the_Deep",
+     "selected": true
+    },
+    {
+     "title": "Exploitation minière des fonds marins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exploitation_mini%C3%A8re_des_fonds_marins",
+     "selected": true
+    },
+    {
+     "title": "Nodule polymétallique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nodule_polym%C3%A9tallique",
+     "selected": true
+    },
+    {
+     "title": "Encroûtement cobaltifère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encro%C3%BBtement_cobaltif%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Zone de fracture de Clipperton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_de_fracture_de_Clipperton",
+     "selected": true
+    },
+    {
+     "title": "Autorité internationale des fonds marins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autorit%C3%A9_internationale_des_fonds_marins",
+     "selected": true
+    },
+    {
+     "title": "Convention des Nations unies sur le droit de la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_des_Nations_unies_sur_le_droit_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Haute mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haute_mer",
+     "selected": true
+    },
+    {
+     "title": "Chalut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chalut",
+     "selected": true
+    },
+    {
+     "title": "Pêche profonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_profonde",
+     "selected": true
+    },
+    {
+     "title": "Aire marine protégée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aire_marine_prot%C3%A9g%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Déchet en mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9chet_en_mer",
+     "selected": true
+    },
+    {
+     "title": "Pollution par le plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollution_par_le_plastique",
+     "selected": true
+    },
+    {
+     "title": "Microplastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microplastique",
+     "selected": true
+    },
+    {
+     "title": "Immersion de déchets radioactifs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immersion_de_d%C3%A9chets_radioactifs",
+     "selected": true
+    },
+    {
+     "title": "Acidification des océans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acidification_des_oc%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Deepwater Horizon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deepwater_Horizon",
+     "selected": true
+    },
+    {
+     "title": "Câble sous-marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A2ble_sous-marin",
+     "selected": true
+    },
+    {
+     "title": "Glomar Explorer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glomar_Explorer",
+     "selected": true
+    },
+    {
+     "title": "Projet Azorian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_Azorian",
+     "selected": true
+    },
+    {
+     "title": "The Metals Company",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Metals_Company",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le monde sans lumière",
+     "level": 1,
+     "article_keys": [
+      "fr:title:abysse",
+      "fr:title:plaine abyssale",
+      "fr:title:zone bathypélagique",
+      "fr:title:zone hadale",
+      "fr:title:zone abyssale (hydrologie)",
+      "fr:title:zone aphotique",
+      "fr:title:zone benthique",
+      "fr:title:fosse océanique",
+      "fr:title:fosse des mariannes",
+      "fr:title:challenger deep",
+      "fr:title:fosse des tonga",
+      "fr:title:fosse des kermadec",
+      "fr:title:fosse des kouriles",
+      "fr:title:fosse des philippines",
+      "fr:title:fosse de porto rico",
+      "fr:title:fosse du japon",
+      "fr:title:fosse d'izu-ogasawara",
+      "fr:title:fosse des sandwich du sud",
+      "fr:title:fosse de la sonde",
+      "fr:title:dorsale (géologie)",
+      "fr:title:dorsale médio-atlantique",
+      "fr:title:mont sous-marin",
+      "fr:title:canyon sous-marin",
+      "fr:title:neige marine",
+      "fr:title:eaux profondes",
+      "fr:title:fond marin",
+      "fr:title:oxygène noir",
+      "fr:title:lac de saumure",
+      "fr:title:thermocline",
+      "fr:title:hydrate de méthane",
+      "fr:title:bathymétrie",
+      "fr:title:circulation thermohaline",
+      "fr:title:zone de minimum d'oxygène"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Vivre dans les profondeurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bioluminescence",
+      "fr:title:bactérie bioluminescente",
+      "fr:title:photophore (zoologie)",
+      "fr:title:photocyte",
+      "fr:title:micronecton",
+      "fr:title:luciférine",
+      "fr:title:luciférase",
+      "fr:title:contre-illumination",
+      "fr:title:gigantisme abyssal",
+      "fr:title:migration verticale",
+      "fr:title:faune abyssale",
+      "fr:title:carcasse de baleine",
+      "fr:title:piézophile",
+      "fr:title:extrémophile",
+      "fr:title:psychrophile",
+      "fr:title:chimiotrophie",
+      "fr:title:pompe biologique",
+      "fr:title:benthos",
+      "fr:title:necton",
+      "fr:title:poisson abyssal",
+      "fr:title:oxyde de triméthylamine",
+      "fr:title:aliivibrio fischeri",
+      "fr:title:tapetum lucidum"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les sources chaudes et les suintements froids",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mont hydrothermal",
+      "fr:title:suintement froid",
+      "fr:title:riftia pachyptila",
+      "fr:title:siboglinidae",
+      "fr:title:lamellibrachia",
+      "fr:title:osedax",
+      "fr:title:ver de pompéi",
+      "fr:title:rimicaris exoculata",
+      "fr:title:kiwa hirsuta",
+      "fr:title:kiwa",
+      "fr:title:kiwa tyleri",
+      "fr:title:bythograea thermydron",
+      "fr:title:bathymodiolus thermophilus",
+      "fr:title:calyptogena magnifica",
+      "fr:title:chrysomallon squamiferum",
+      "fr:title:sirsoe methanicola",
+      "fr:title:munidopsis",
+      "fr:title:vulcanoctopus hydrothermalis",
+      "fr:title:pyrolobus fumarii",
+      "fr:title:methanopyrus kandleri",
+      "fr:title:pyrococcus abyssi",
+      "fr:title:promethearchaeaceae",
+      "fr:title:origine de la vie",
+      "fr:title:thiomargarita namibiensis",
+      "fr:title:endosymbiote"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Baudroies, dragons et poissons-vipères",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lophiiformes",
+      "fr:title:melanocetus johnsonii",
+      "fr:title:ceratias holboelli",
+      "fr:title:cryptopsaras couesii",
+      "fr:title:himantolophus",
+      "fr:title:linophryne lucifer",
+      "fr:title:caulophryne jordani",
+      "fr:title:gigantactis",
+      "fr:title:chauliodus sloani",
+      "fr:title:eurypharynx pelecanoides",
+      "fr:title:stomiidae",
+      "fr:title:stomiiformes",
+      "fr:title:malacosteus",
+      "fr:title:anoplogaster cornuta",
+      "fr:title:argyropelecus",
+      "fr:title:cyclothone",
+      "fr:title:myctophidae",
+      "fr:title:opisthoproctidae",
+      "fr:title:macropinna microstoma",
+      "fr:title:poisson trépied",
+      "fr:title:bathypterois",
+      "fr:title:ipnops",
+      "fr:title:bathysaurus ferox",
+      "fr:title:alepisaurus",
+      "fr:title:cavalo féroce",
+      "fr:title:grand avaleur"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Autres poissons des grands fonds",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pseudoliparis swirei",
+      "fr:title:pseudoliparis amblystomopsis",
+      "fr:title:liparidae",
+      "fr:title:blobfish",
+      "fr:title:psychrolutidae",
+      "fr:title:macrouridae",
+      "fr:title:coryphaenoides rupestris",
+      "fr:title:grenadier abyssal",
+      "fr:title:hoplostèthe orange",
+      "fr:title:trachichthyidae",
+      "fr:title:béryx long",
+      "fr:title:aphanopus carbo",
+      "fr:title:lingue bleue",
+      "fr:title:régalec",
+      "fr:title:coelacanthiformes",
+      "fr:title:latimeria chalumnae",
+      "fr:title:chimaeriformes",
+      "fr:title:chimère monstrueuse",
+      "fr:title:harriotta raleighana",
+      "fr:title:requin-lutin",
+      "fr:title:requin-lézard",
+      "fr:title:requin grande-gueule",
+      "fr:title:requin du groenland",
+      "fr:title:squalelet féroce",
+      "fr:title:etmopterus",
+      "fr:title:etmopterus spinax",
+      "fr:title:requin griset",
+      "fr:title:anguille à nez court",
+      "fr:title:myxiniformes",
+      "fr:title:ophidiidae",
+      "fr:title:bythitidae",
+      "fr:title:zoarcidae",
+      "fr:title:légine australe",
+      "fr:title:ruvettus pretiosus",
+      "fr:title:epigonus telescopus",
+      "fr:title:dolichopteryx",
+      "fr:title:barbourisia rufa",
+      "fr:title:cetomimidae",
+      "fr:title:bathylagidae"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Calmars, pieuvres et autres mollusques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:calmar géant",
+      "fr:title:calmar colossal",
+      "fr:title:vampire des abysses",
+      "fr:title:magnapinna",
+      "fr:title:taningia danae",
+      "fr:title:dosidicus gigas",
+      "fr:title:histioteuthis",
+      "fr:title:cranchiidae",
+      "fr:title:grimpoteuthis",
+      "fr:title:cirrina",
+      "fr:title:bolitaeninae",
+      "fr:title:graneledone boreopacifica",
+      "fr:title:haliphron atlanticus",
+      "fr:title:spirule",
+      "fr:title:monoplacophora",
+      "fr:title:physeteroidea",
+      "fr:title:kraken",
+      "fr:title:muusoctopus"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Méduses, coraux, vers et crustacés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:atolla wyvillei",
+      "fr:title:deepstaria enigmatica",
+      "fr:title:stygiomedusa gigantea",
+      "fr:title:tiburonia granrojo",
+      "fr:title:siphonophorae",
+      "fr:title:siphonophore géant",
+      "fr:title:apolemia",
+      "fr:title:marrus orthocanna",
+      "fr:title:bathocyroe",
+      "fr:title:récif corallien d'eau froide",
+      "fr:title:desmophyllum pertusum",
+      "fr:title:madrepora oculata",
+      "fr:title:antipatharia",
+      "fr:title:leiopathes",
+      "fr:title:pennatuloidea",
+      "fr:title:isididae",
+      "fr:title:hexactinellida",
+      "fr:title:euplectella aspergillum",
+      "fr:title:monorhaphis chuni",
+      "fr:title:cladorhizidae",
+      "fr:title:chondrocladia lyra",
+      "fr:title:holothurie",
+      "fr:title:elasipodida",
+      "fr:title:scotoplanes",
+      "fr:title:enypniastes eximia",
+      "fr:title:pelagothuria natatrix",
+      "fr:title:psychropotes",
+      "fr:title:elpidiidae",
+      "fr:title:crinoidea",
+      "fr:title:freyella",
+      "fr:title:brisingida",
+      "fr:title:gorgonocephalus",
+      "fr:title:pourtalesiidae",
+      "fr:title:bathynome géant",
+      "fr:title:alicella",
+      "fr:title:macrocheira kaempferi",
+      "fr:title:colossendeis",
+      "fr:title:lithodidae",
+      "fr:title:xénophyophore",
+      "fr:title:syringammina fragilissima",
+      "fr:title:bathochordaeus charon",
+      "fr:title:pyrosoma atlanticum",
+      "fr:title:loricifera",
+      "fr:title:spinoloricus cinziae"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les explorateurs des grands fonds",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mésoscaphe ben franklin",
+      "fr:title:trieste ii (bathyscaphe)",
+      "fr:title:épaulard (sous-marin)",
+      "fr:title:océanographie",
+      "fr:title:expédition du challenger",
+      "fr:title:hms challenger (1858)",
+      "fr:title:charles wyville thomson",
+      "fr:title:john murray (océanographe)",
+      "fr:title:edward forbes",
+      "fr:title:michael sars",
+      "fr:title:georg sars",
+      "fr:title:alphonse milne-edwards",
+      "fr:title:albert ier (prince de monaco)",
+      "fr:title:institut océanographique de paris",
+      "fr:title:musée océanographique de monaco",
+      "fr:title:carl chun",
+      "fr:title:expéditions galathea",
+      "fr:title:william beebe",
+      "fr:title:otis barton",
+      "fr:title:bathysphère",
+      "fr:title:bathyscaphe",
+      "fr:title:auguste piccard",
+      "fr:title:jacques piccard",
+      "fr:title:don walsh",
+      "fr:title:trieste (bathyscaphe)",
+      "fr:title:fnrs-3",
+      "fr:title:georges houot",
+      "fr:title:pierre willm",
+      "fr:title:alvin (dsv-2)",
+      "fr:title:cyana",
+      "fr:title:nautile (sous-marin de poche)",
+      "fr:title:shinkai 6500",
+      "fr:title:kaikō",
+      "fr:title:mir (sous-marin)",
+      "fr:title:jiaolong",
+      "fr:title:deepsea challenger",
+      "fr:title:victor vescovo",
+      "fr:title:james cameron",
+      "fr:title:robert duane ballard",
+      "fr:title:kathryn d. sullivan",
+      "fr:title:sylvia earle",
+      "fr:title:cindy lee van dover",
+      "fr:title:edith widder",
+      "fr:title:marie tharp",
+      "fr:title:bruce c. heezen",
+      "fr:title:claire nouvian",
+      "fr:title:daniel desbruyères",
+      "fr:title:lucien laubier",
+      "fr:title:françoise gaill",
+      "fr:title:institut océanographique de woods hole",
+      "fr:title:institut français de recherche pour l'exploitation de la mer",
+      "fr:title:japan agency for marine-earth science and technology",
+      "fr:title:véhicule sous-marin téléopéré",
+      "fr:title:victor 6000",
+      "fr:title:tara (goélette)",
+      "fr:title:recensement de la vie marine",
+      "fr:title:bloop",
+      "fr:title:abyss (film)",
+      "fr:title:vingt mille lieues sous les mers",
+      "fr:title:volcans des abysses",
+      "fr:title:aliens of the deep"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Des profondeurs à protéger",
+     "level": 1,
+     "article_keys": [
+      "fr:title:exploitation minière des fonds marins",
+      "fr:title:nodule polymétallique",
+      "fr:title:encroûtement cobaltifère",
+      "fr:title:zone de fracture de clipperton",
+      "fr:title:autorité internationale des fonds marins",
+      "fr:title:convention des nations unies sur le droit de la mer",
+      "fr:title:haute mer",
+      "fr:title:chalut",
+      "fr:title:pêche profonde",
+      "fr:title:aire marine protégée",
+      "fr:title:déchet en mer",
+      "fr:title:pollution par le plastique",
+      "fr:title:microplastique",
+      "fr:title:immersion de déchets radioactifs",
+      "fr:title:acidification des océans",
+      "fr:title:deepwater horizon",
+      "fr:title:câble sous-marin",
+      "fr:title:glomar explorer",
+      "fr:title:projet azorian",
+      "fr:title:the metals company"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:abysse",
+    "fr:title:plaine abyssale",
+    "fr:title:zone bathypélagique",
+    "fr:title:zone hadale",
+    "fr:title:zone abyssale (hydrologie)",
+    "fr:title:zone aphotique",
+    "fr:title:zone benthique",
+    "fr:title:fosse océanique",
+    "fr:title:fosse des mariannes",
+    "fr:title:challenger deep",
+    "fr:title:fosse des tonga",
+    "fr:title:fosse des kermadec",
+    "fr:title:fosse des kouriles",
+    "fr:title:fosse des philippines",
+    "fr:title:fosse de porto rico",
+    "fr:title:fosse du japon",
+    "fr:title:fosse d'izu-ogasawara",
+    "fr:title:fosse des sandwich du sud",
+    "fr:title:fosse de la sonde",
+    "fr:title:dorsale (géologie)",
+    "fr:title:dorsale médio-atlantique",
+    "fr:title:mont sous-marin",
+    "fr:title:canyon sous-marin",
+    "fr:title:neige marine",
+    "fr:title:eaux profondes",
+    "fr:title:fond marin",
+    "fr:title:oxygène noir",
+    "fr:title:lac de saumure",
+    "fr:title:thermocline",
+    "fr:title:hydrate de méthane",
+    "fr:title:bathymétrie",
+    "fr:title:circulation thermohaline",
+    "fr:title:zone de minimum d'oxygène",
+    "fr:title:bioluminescence",
+    "fr:title:bactérie bioluminescente",
+    "fr:title:photophore (zoologie)",
+    "fr:title:photocyte",
+    "fr:title:micronecton",
+    "fr:title:luciférine",
+    "fr:title:luciférase",
+    "fr:title:contre-illumination",
+    "fr:title:gigantisme abyssal",
+    "fr:title:migration verticale",
+    "fr:title:faune abyssale",
+    "fr:title:carcasse de baleine",
+    "fr:title:piézophile",
+    "fr:title:extrémophile",
+    "fr:title:psychrophile",
+    "fr:title:chimiotrophie",
+    "fr:title:pompe biologique",
+    "fr:title:benthos",
+    "fr:title:necton",
+    "fr:title:poisson abyssal",
+    "fr:title:oxyde de triméthylamine",
+    "fr:title:aliivibrio fischeri",
+    "fr:title:tapetum lucidum",
+    "fr:title:mont hydrothermal",
+    "fr:title:suintement froid",
+    "fr:title:riftia pachyptila",
+    "fr:title:siboglinidae",
+    "fr:title:lamellibrachia",
+    "fr:title:osedax",
+    "fr:title:ver de pompéi",
+    "fr:title:rimicaris exoculata",
+    "fr:title:kiwa hirsuta",
+    "fr:title:kiwa",
+    "fr:title:kiwa tyleri",
+    "fr:title:bythograea thermydron",
+    "fr:title:bathymodiolus thermophilus",
+    "fr:title:calyptogena magnifica",
+    "fr:title:chrysomallon squamiferum",
+    "fr:title:sirsoe methanicola",
+    "fr:title:munidopsis",
+    "fr:title:vulcanoctopus hydrothermalis",
+    "fr:title:pyrolobus fumarii",
+    "fr:title:methanopyrus kandleri",
+    "fr:title:pyrococcus abyssi",
+    "fr:title:promethearchaeaceae",
+    "fr:title:origine de la vie",
+    "fr:title:thiomargarita namibiensis",
+    "fr:title:endosymbiote",
+    "fr:title:lophiiformes",
+    "fr:title:melanocetus johnsonii",
+    "fr:title:ceratias holboelli",
+    "fr:title:cryptopsaras couesii",
+    "fr:title:himantolophus",
+    "fr:title:linophryne lucifer",
+    "fr:title:caulophryne jordani",
+    "fr:title:gigantactis",
+    "fr:title:chauliodus sloani",
+    "fr:title:eurypharynx pelecanoides",
+    "fr:title:stomiidae",
+    "fr:title:stomiiformes",
+    "fr:title:malacosteus",
+    "fr:title:anoplogaster cornuta",
+    "fr:title:argyropelecus",
+    "fr:title:cyclothone",
+    "fr:title:myctophidae",
+    "fr:title:opisthoproctidae",
+    "fr:title:macropinna microstoma",
+    "fr:title:poisson trépied",
+    "fr:title:bathypterois",
+    "fr:title:ipnops",
+    "fr:title:bathysaurus ferox",
+    "fr:title:alepisaurus",
+    "fr:title:cavalo féroce",
+    "fr:title:grand avaleur",
+    "fr:title:pseudoliparis swirei",
+    "fr:title:pseudoliparis amblystomopsis",
+    "fr:title:liparidae",
+    "fr:title:blobfish",
+    "fr:title:psychrolutidae",
+    "fr:title:macrouridae",
+    "fr:title:coryphaenoides rupestris",
+    "fr:title:grenadier abyssal",
+    "fr:title:hoplostèthe orange",
+    "fr:title:trachichthyidae",
+    "fr:title:béryx long",
+    "fr:title:aphanopus carbo",
+    "fr:title:lingue bleue",
+    "fr:title:régalec",
+    "fr:title:coelacanthiformes",
+    "fr:title:latimeria chalumnae",
+    "fr:title:chimaeriformes",
+    "fr:title:chimère monstrueuse",
+    "fr:title:harriotta raleighana",
+    "fr:title:requin-lutin",
+    "fr:title:requin-lézard",
+    "fr:title:requin grande-gueule",
+    "fr:title:requin du groenland",
+    "fr:title:squalelet féroce",
+    "fr:title:etmopterus",
+    "fr:title:etmopterus spinax",
+    "fr:title:requin griset",
+    "fr:title:anguille à nez court",
+    "fr:title:myxiniformes",
+    "fr:title:ophidiidae",
+    "fr:title:bythitidae",
+    "fr:title:zoarcidae",
+    "fr:title:légine australe",
+    "fr:title:ruvettus pretiosus",
+    "fr:title:epigonus telescopus",
+    "fr:title:dolichopteryx",
+    "fr:title:barbourisia rufa",
+    "fr:title:cetomimidae",
+    "fr:title:bathylagidae",
+    "fr:title:calmar géant",
+    "fr:title:calmar colossal",
+    "fr:title:vampire des abysses",
+    "fr:title:magnapinna",
+    "fr:title:taningia danae",
+    "fr:title:dosidicus gigas",
+    "fr:title:histioteuthis",
+    "fr:title:cranchiidae",
+    "fr:title:grimpoteuthis",
+    "fr:title:cirrina",
+    "fr:title:bolitaeninae",
+    "fr:title:graneledone boreopacifica",
+    "fr:title:haliphron atlanticus",
+    "fr:title:spirule",
+    "fr:title:monoplacophora",
+    "fr:title:physeteroidea",
+    "fr:title:kraken",
+    "fr:title:muusoctopus",
+    "fr:title:atolla wyvillei",
+    "fr:title:deepstaria enigmatica",
+    "fr:title:stygiomedusa gigantea",
+    "fr:title:tiburonia granrojo",
+    "fr:title:siphonophorae",
+    "fr:title:siphonophore géant",
+    "fr:title:apolemia",
+    "fr:title:marrus orthocanna",
+    "fr:title:bathocyroe",
+    "fr:title:récif corallien d'eau froide",
+    "fr:title:desmophyllum pertusum",
+    "fr:title:madrepora oculata",
+    "fr:title:antipatharia",
+    "fr:title:leiopathes",
+    "fr:title:pennatuloidea",
+    "fr:title:isididae",
+    "fr:title:hexactinellida",
+    "fr:title:euplectella aspergillum",
+    "fr:title:monorhaphis chuni",
+    "fr:title:cladorhizidae",
+    "fr:title:chondrocladia lyra",
+    "fr:title:holothurie",
+    "fr:title:elasipodida",
+    "fr:title:scotoplanes",
+    "fr:title:enypniastes eximia",
+    "fr:title:pelagothuria natatrix",
+    "fr:title:psychropotes",
+    "fr:title:elpidiidae",
+    "fr:title:crinoidea",
+    "fr:title:freyella",
+    "fr:title:brisingida",
+    "fr:title:gorgonocephalus",
+    "fr:title:pourtalesiidae",
+    "fr:title:bathynome géant",
+    "fr:title:alicella",
+    "fr:title:macrocheira kaempferi",
+    "fr:title:colossendeis",
+    "fr:title:lithodidae",
+    "fr:title:xénophyophore",
+    "fr:title:syringammina fragilissima",
+    "fr:title:bathochordaeus charon",
+    "fr:title:pyrosoma atlanticum",
+    "fr:title:loricifera",
+    "fr:title:spinoloricus cinziae",
+    "fr:title:mésoscaphe ben franklin",
+    "fr:title:trieste ii (bathyscaphe)",
+    "fr:title:épaulard (sous-marin)",
+    "fr:title:océanographie",
+    "fr:title:expédition du challenger",
+    "fr:title:hms challenger (1858)",
+    "fr:title:charles wyville thomson",
+    "fr:title:john murray (océanographe)",
+    "fr:title:edward forbes",
+    "fr:title:michael sars",
+    "fr:title:georg sars",
+    "fr:title:alphonse milne-edwards",
+    "fr:title:albert ier (prince de monaco)",
+    "fr:title:institut océanographique de paris",
+    "fr:title:musée océanographique de monaco",
+    "fr:title:carl chun",
+    "fr:title:expéditions galathea",
+    "fr:title:william beebe",
+    "fr:title:otis barton",
+    "fr:title:bathysphère",
+    "fr:title:bathyscaphe",
+    "fr:title:auguste piccard",
+    "fr:title:jacques piccard",
+    "fr:title:don walsh",
+    "fr:title:trieste (bathyscaphe)",
+    "fr:title:fnrs-3",
+    "fr:title:georges houot",
+    "fr:title:pierre willm",
+    "fr:title:alvin (dsv-2)",
+    "fr:title:cyana",
+    "fr:title:nautile (sous-marin de poche)",
+    "fr:title:shinkai 6500",
+    "fr:title:kaikō",
+    "fr:title:mir (sous-marin)",
+    "fr:title:jiaolong",
+    "fr:title:deepsea challenger",
+    "fr:title:victor vescovo",
+    "fr:title:james cameron",
+    "fr:title:robert duane ballard",
+    "fr:title:kathryn d. sullivan",
+    "fr:title:sylvia earle",
+    "fr:title:cindy lee van dover",
+    "fr:title:edith widder",
+    "fr:title:marie tharp",
+    "fr:title:bruce c. heezen",
+    "fr:title:claire nouvian",
+    "fr:title:daniel desbruyères",
+    "fr:title:lucien laubier",
+    "fr:title:françoise gaill",
+    "fr:title:institut océanographique de woods hole",
+    "fr:title:institut français de recherche pour l'exploitation de la mer",
+    "fr:title:japan agency for marine-earth science and technology",
+    "fr:title:véhicule sous-marin téléopéré",
+    "fr:title:victor 6000",
+    "fr:title:tara (goélette)",
+    "fr:title:recensement de la vie marine",
+    "fr:title:bloop",
+    "fr:title:abyss (film)",
+    "fr:title:vingt mille lieues sous les mers",
+    "fr:title:volcans des abysses",
+    "fr:title:aliens of the deep",
+    "fr:title:exploitation minière des fonds marins",
+    "fr:title:nodule polymétallique",
+    "fr:title:encroûtement cobaltifère",
+    "fr:title:zone de fracture de clipperton",
+    "fr:title:autorité internationale des fonds marins",
+    "fr:title:convention des nations unies sur le droit de la mer",
+    "fr:title:haute mer",
+    "fr:title:chalut",
+    "fr:title:pêche profonde",
+    "fr:title:aire marine protégée",
+    "fr:title:déchet en mer",
+    "fr:title:pollution par le plastique",
+    "fr:title:microplastique",
+    "fr:title:immersion de déchets radioactifs",
+    "fr:title:acidification des océans",
+    "fr:title:deepwater horizon",
+    "fr:title:câble sous-marin",
+    "fr:title:glomar explorer",
+    "fr:title:projet azorian",
+    "fr:title:the metals company"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Marrus_orthocanna.jpg",
+    "title": "Marrus_orthocanna.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Riftia_tube_worms_Galapagos_2011.jpg",
+    "title": "Riftia_tube_worms_Galapagos_2011.jpg"
+   }
+  }
+ ]
+}

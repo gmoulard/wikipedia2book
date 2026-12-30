@@ -1,0 +1,2266 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-elephants",
+   "name": "Les éléphants",
+   "book_title": "Les éléphants",
+   "book_subtitle": "Mammouths, intelligence, ivoire et protection",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Les éléphants d'Afrique et d'Asie, leurs cousins mammouths, leur mémoire et leurs outils, le commerce de l'ivoire, les parcs, les éléphants de guerre, Ganesh, Babar et Dumbo.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les éléphants, d'Afrique et d'Asie, ainsi que les mammouths et leurs ancêtres. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur l'animal, un fossile, un parc, un éléphant célèbre, une bataille, un symbole ou une œuvre.\n\nHuit chapitres se suivent. Le premier présente les espèces d'aujourd'hui, le deuxième leur corps et leur intelligence. Les deux suivants remontent le temps, avec les mammouths puis les ancêtres disparus. Le cinquième traite de l'ivoire, du braconnage et de la protection dans les parcs. Le sixième réunit les éléphants de guerre, de cour et de cirque. Les deux derniers vont des dieux et des monuments aux livres, aux chansons et aux films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des éléphants de forêt dans un marais du parc de Nouabalé-Ndoki, au Congo. La dernière page montre des éléphants au bain à Pinnawala, au Sri Lanka. La conclusion est « Le Rat et l'Éléphant », fable de La Fontaine prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les grands parcs cités ne protègent pas que des éléphants.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Rat et l'Éléphant — Jean de La Fontaine\n\nSe croire un personnage est fort commun en France\nOn y fait l’homme d’importance,\nEt l’on n’est souvent qu’un bourgeois.\nC’est proprement le mal françois :\nLa sotte vanité nous est particulière.\nLes Espagnols sont vains, mais d’une autre manière :\nLeur orgueil me semble, en un mot,\nBeaucoup plus fou, mais pas si sot.\nDonnons quelque image du nôtre.\nQui sans doute en vaut bien un autre.\nUn rat des plus petits voyait un éléphant\nDes plus gros, et raillait le marcher un peu lent\nDe la bête de haut parage,\nQui marchait à gros équipage.\nSur l’animal à triple étage\nUne sultane de renom,\nSon chien, son chat, et sa guenon,\nSon perroquet, sa vieille, et toute sa maison,\nS’en allait en pèlerinage.\nLe rat s’étonnait que les gens\nFussent touchés de voir cette pesante masse :\nComme si d’occuper ou plus ou moins de place\nNous rendait, disait-il, plus ou moins importants !\nMais qu’admirez-vous tant en lui, vous autres hommes ?\nSerait-ce grand corps qui fait peur aux enfants ?\nNous ne nous prisons pas, tout petits que nous sommes,\nD’un grain moins que les éléphants.\nIl en aurait dit davantage ;\nMais le chat sortant de sa cage,\nLui fit voir en moins d’un instant\nQu’un rat n’est pas un éléphant.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Rat_et_l%E2%80%99%C3%89l%C3%A9phant",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Elephantidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elephantidae",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de savane d'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_savane_d%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "Éléphant d'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_d%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de forêt d'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_for%C3%AAt_d%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "Éléphant d'Asie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_d%27Asie",
+     "selected": true
+    },
+    {
+     "title": "Éléphant indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_indien",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de Sumatra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_Sumatra",
+     "selected": true
+    },
+    {
+     "title": "Éléphant du Sri Lanka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_du_Sri_Lanka",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de Bornéo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_Born%C3%A9o",
+     "selected": true
+    },
+    {
+     "title": "Éléphant du désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_du_d%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Éléphant d'Afrique du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_d%27Afrique_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Éléphant blanc (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_blanc_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Proboscidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proboscidea",
+     "selected": true
+    },
+    {
+     "title": "Tethytheria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tethytheria",
+     "selected": true
+    },
+    {
+     "title": "Paenungulata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paenungulata",
+     "selected": true
+    },
+    {
+     "title": "Afrotheria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Afrotheria",
+     "selected": true
+    },
+    {
+     "title": "Hyracoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyracoidea",
+     "selected": true
+    },
+    {
+     "title": "Éléphant en Côte d'Ivoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_en_C%C3%B4te_d%27Ivoire",
+     "selected": true
+    },
+    {
+     "title": "Motty",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motty",
+     "selected": true
+    },
+    {
+     "title": "Cognition des éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cognition_des_%C3%A9l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "Défense (dent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fense_%28dent%29",
+     "selected": true
+    },
+    {
+     "title": "Bouse d'éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouse_d%27%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Cimetière des éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_des_%C3%A9l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "Musth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musth",
+     "selected": true
+    },
+    {
+     "title": "Infrason",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infrason",
+     "selected": true
+    },
+    {
+     "title": "Pachyderme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachyderme",
+     "selected": true
+    },
+    {
+     "title": "Mégafaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9gafaune",
+     "selected": true
+    },
+    {
+     "title": "Mégaherbivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9gaherbivore",
+     "selected": true
+    },
+    {
+     "title": "Test du miroir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Test_du_miroir",
+     "selected": true
+    },
+    {
+     "title": "Paradoxe de Peto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_Peto",
+     "selected": true
+    },
+    {
+     "title": "Iain Douglas-Hamilton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iain_Douglas-Hamilton",
+     "selected": true
+    },
+    {
+     "title": "Espèce ingénieure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_ing%C3%A9nieure",
+     "selected": true
+    },
+    {
+     "title": "Espèce clé de voûte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_cl%C3%A9_de_vo%C3%BBte",
+     "selected": true
+    },
+    {
+     "title": "Intelligence animale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_animale",
+     "selected": true
+    },
+    {
+     "title": "Caitlin O'Connell-Rodwell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caitlin_O%27Connell-Rodwell",
+     "selected": true
+    },
+    {
+     "title": "Mammouth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth",
+     "selected": true
+    },
+    {
+     "title": "Mammouth laineux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_laineux",
+     "selected": true
+    },
+    {
+     "title": "Mammouth de Colomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_de_Colomb",
+     "selected": true
+    },
+    {
+     "title": "Mammouth méridional",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_m%C3%A9ridional",
+     "selected": true
+    },
+    {
+     "title": "Mammouth nain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_nain",
+     "selected": true
+    },
+    {
+     "title": "Mammuthus rumanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammuthus_rumanus",
+     "selected": true
+    },
+    {
+     "title": "Mammuthus sungari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammuthus_sungari",
+     "selected": true
+    },
+    {
+     "title": "Recréation du mammouth laineux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recr%C3%A9ation_du_mammouth_laineux",
+     "selected": true
+    },
+    {
+     "title": "Konstantin Adamovitch Vollossovitch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Konstantin_Adamovitch_Vollossovitch",
+     "selected": true
+    },
+    {
+     "title": "Waco Mammoth National Monument",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waco_Mammoth_National_Monument",
+     "selected": true
+    },
+    {
+     "title": "Mammouth d'Adams",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_d%27Adams",
+     "selected": true
+    },
+    {
+     "title": "Mammouth de Durfort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_de_Durfort",
+     "selected": true
+    },
+    {
+     "title": "Lyuba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lyuba",
+     "selected": true
+    },
+    {
+     "title": "Yuka (mammouth)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yuka_%28mammouth%29",
+     "selected": true
+    },
+    {
+     "title": "Mammouth de Choulans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammouth_de_Choulans",
+     "selected": true
+    },
+    {
+     "title": "Extinction du Quaternaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Extinction_du_Quaternaire",
+     "selected": true
+    },
+    {
+     "title": "Steppe à mammouths",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steppe_%C3%A0_mammouths",
+     "selected": true
+    },
+    {
+     "title": "Île Wrangel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Wrangel",
+     "selected": true
+    },
+    {
+     "title": "Grotte de Rouffignac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_Rouffignac",
+     "selected": true
+    },
+    {
+     "title": "Mejyritch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mejyritch",
+     "selected": true
+    },
+    {
+     "title": "Vénus de Lespugue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Lespugue",
+     "selected": true
+    },
+    {
+     "title": "Colossal Biosciences",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colossal_Biosciences",
+     "selected": true
+    },
+    {
+     "title": "Mastodonte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mastodonte",
+     "selected": true
+    },
+    {
+     "title": "Mammut americanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mammut_americanum",
+     "selected": true
+    },
+    {
+     "title": "Gravettien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gravettien",
+     "selected": true
+    },
+    {
+     "title": "Parc du Pléistocène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_du_Pl%C3%A9istoc%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Culture Clovis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_Clovis",
+     "selected": true
+    },
+    {
+     "title": "Moeritherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moeritherium",
+     "selected": true
+    },
+    {
+     "title": "Eritherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eritherium",
+     "selected": true
+    },
+    {
+     "title": "Phosphatherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phosphatherium",
+     "selected": true
+    },
+    {
+     "title": "Phosphatheriidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phosphatheriidae",
+     "selected": true
+    },
+    {
+     "title": "Barytherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barytherium",
+     "selected": true
+    },
+    {
+     "title": "Deinotherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deinotherium",
+     "selected": true
+    },
+    {
+     "title": "Deinotheriidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deinotheriidae",
+     "selected": true
+    },
+    {
+     "title": "Gomphotherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gomphotherium",
+     "selected": true
+    },
+    {
+     "title": "Gomphotheriidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gomphotheriidae",
+     "selected": true
+    },
+    {
+     "title": "Platybelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platybelodon",
+     "selected": true
+    },
+    {
+     "title": "Amebelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amebelodon",
+     "selected": true
+    },
+    {
+     "title": "Archaeobelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archaeobelodon",
+     "selected": true
+    },
+    {
+     "title": "Afrochoerodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Afrochoerodon",
+     "selected": true
+    },
+    {
+     "title": "Choerolophodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choerolophodon",
+     "selected": true
+    },
+    {
+     "title": "Konobelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Konobelodon",
+     "selected": true
+    },
+    {
+     "title": "Serbelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serbelodon",
+     "selected": true
+    },
+    {
+     "title": "Protanancus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protanancus",
+     "selected": true
+    },
+    {
+     "title": "Cuvieronius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuvieronius",
+     "selected": true
+    },
+    {
+     "title": "Stegomastodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stegomastodon",
+     "selected": true
+    },
+    {
+     "title": "Notiomastodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Notiomastodon",
+     "selected": true
+    },
+    {
+     "title": "Rhynchotherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhynchotherium",
+     "selected": true
+    },
+    {
+     "title": "Eubelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eubelodon",
+     "selected": true
+    },
+    {
+     "title": "Anancus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anancus",
+     "selected": true
+    },
+    {
+     "title": "Tetralophodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetralophodon",
+     "selected": true
+    },
+    {
+     "title": "Stegotetrabelodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stegotetrabelodon",
+     "selected": true
+    },
+    {
+     "title": "Primelephas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Primelephas",
+     "selected": true
+    },
+    {
+     "title": "Stégodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9godon",
+     "selected": true
+    },
+    {
+     "title": "Stegodontidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stegodontidae",
+     "selected": true
+    },
+    {
+     "title": "Stegolophodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stegolophodon",
+     "selected": true
+    },
+    {
+     "title": "Zygolophodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zygolophodon",
+     "selected": true
+    },
+    {
+     "title": "Loxodonta adaurora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxodonta_adaurora",
+     "selected": true
+    },
+    {
+     "title": "Loxodonta atlantica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxodonta_atlantica",
+     "selected": true
+    },
+    {
+     "title": "Loxodonta cookei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxodonta_cookei",
+     "selected": true
+    },
+    {
+     "title": "Palaeoloxodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palaeoloxodon",
+     "selected": true
+    },
+    {
+     "title": "Palaeoloxodon antiquus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palaeoloxodon_antiquus",
+     "selected": true
+    },
+    {
+     "title": "Palaeoloxodon namadicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palaeoloxodon_namadicus",
+     "selected": true
+    },
+    {
+     "title": "Palaeoloxodon falconeri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palaeoloxodon_falconeri",
+     "selected": true
+    },
+    {
+     "title": "Éléphant nain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_nain",
+     "selected": true
+    },
+    {
+     "title": "Palaeoloxodon naumanni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palaeoloxodon_naumanni",
+     "selected": true
+    },
+    {
+     "title": "Elephas planifrons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elephas_planifrons",
+     "selected": true
+    },
+    {
+     "title": "Ivoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivoire",
+     "selected": true
+    },
+    {
+     "title": "Commerce de l'ivoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commerce_de_l%27ivoire",
+     "selected": true
+    },
+    {
+     "title": "Destruction de l'ivoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Destruction_de_l%27ivoire",
+     "selected": true
+    },
+    {
+     "title": "Ivoire (sculpture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivoire_%28sculpture%29",
+     "selected": true
+    },
+    {
+     "title": "Lignes de Schreger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lignes_de_Schreger",
+     "selected": true
+    },
+    {
+     "title": "Ivoire végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivoire_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Chryséléphantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrys%C3%A9l%C3%A9phantin",
+     "selected": true
+    },
+    {
+     "title": "Olifant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olifant",
+     "selected": true
+    },
+    {
+     "title": "Boule de Canton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boule_de_Canton",
+     "selected": true
+    },
+    {
+     "title": "Diptyque consulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diptyque_consulaire",
+     "selected": true
+    },
+    {
+     "title": "Triptyque Harbaville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triptyque_Harbaville",
+     "selected": true
+    },
+    {
+     "title": "Ivoire Barberini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivoire_Barberini",
+     "selected": true
+    },
+    {
+     "title": "Braconnage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Braconnage",
+     "selected": true
+    },
+    {
+     "title": "Chasse aux trophées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse_aux_troph%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Big five (chasse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Big_five_%28chasse%29",
+     "selected": true
+    },
+    {
+     "title": "Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d%27extinction",
+     "selected": true
+    },
+    {
+     "title": "Save the Elephants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Save_the_Elephants",
+     "selected": true
+    },
+    {
+     "title": "Journée mondiale de l'éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_mondiale_de_l%27%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Fondation Aïravata pour les éléphants khmers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondation_A%C3%AFravata_pour_les_%C3%A9l%C3%A9phants_khmers",
+     "selected": true
+    },
+    {
+     "title": "Parc national d'Amboseli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_d%27Amboseli",
+     "selected": true
+    },
+    {
+     "title": "Parc national des Éléphants d'Addo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_des_%C3%89l%C3%A9phants_d%27Addo",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Chobe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Chobe",
+     "selected": true
+    },
+    {
+     "title": "Parc national Hwange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_Hwange",
+     "selected": true
+    },
+    {
+     "title": "Parc national de la Garamba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Garamba",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Zakouma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Zakouma",
+     "selected": true
+    },
+    {
+     "title": "Parc national d'Uda Walawe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_d%27Uda_Walawe",
+     "selected": true
+    },
+    {
+     "title": "Elephant Nature Park",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elephant_Nature_Park",
+     "selected": true
+    },
+    {
+     "title": "Lawrence Anthony",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lawrence_Anthony",
+     "selected": true
+    },
+    {
+     "title": "Project Elephant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Project_Elephant",
+     "selected": true
+    },
+    {
+     "title": "Parc national Kruger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_Kruger",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Periyar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Periyar",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Nagarhole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Nagarhole",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Bandipur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Bandipur",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Kaziranga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Kaziranga",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Khao Yai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Khao_Yai",
+     "selected": true
+    },
+    {
+     "title": "Réserve de faune à okapis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_de_faune_%C3%A0_okapis",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Nouabalé-Ndoki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Nouabal%C3%A9-Ndoki",
+     "selected": true
+    },
+    {
+     "title": "Parc national du W du Niger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_du_W_du_Niger",
+     "selected": true
+    },
+    {
+     "title": "Parc national de la Pendjari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Pendjari",
+     "selected": true
+    },
+    {
+     "title": "African Parks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/African_Parks",
+     "selected": true
+    },
+    {
+     "title": "Wayne Lotter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wayne_Lotter",
+     "selected": true
+    },
+    {
+     "title": "Esmond Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esmond_Martin",
+     "selected": true
+    },
+    {
+     "title": "Traffic (organisation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traffic_%28organisation%29",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de guerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_guerre",
+     "selected": true
+    },
+    {
+     "title": "Surus (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surus_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Gaugamèles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gaugam%C3%A8les",
+     "selected": true
+    },
+    {
+     "title": "Bataille de l'Hydaspe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_l%27Hydaspe",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Ipsos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Ipsos",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Raphia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Raphia",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Zama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Zama",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Héraclée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27H%C3%A9racl%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Thapsus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Thapsus",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Magnésie du Sipyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Magn%C3%A9sie_du_Sipyle",
+     "selected": true
+    },
+    {
+     "title": "Passage des Alpes par Hannibal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_des_Alpes_par_Hannibal",
+     "selected": true
+    },
+    {
+     "title": "Hannibal Barca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hannibal_Barca",
+     "selected": true
+    },
+    {
+     "title": "Pyrrhus Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrrhus_Ier",
+     "selected": true
+    },
+    {
+     "title": "Howdah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Howdah",
+     "selected": true
+    },
+    {
+     "title": "Exécution par éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ex%C3%A9cution_par_%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Abul-Abbas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abul-Abbas",
+     "selected": true
+    },
+    {
+     "title": "Hanno (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanno_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de Crémone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_Cr%C3%A9mone",
+     "selected": true
+    },
+    {
+     "title": "Siam (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siam_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Hans et Parkie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_et_Parkie",
+     "selected": true
+    },
+    {
+     "title": "Castor et Pollux (éléphants)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castor_et_Pollux_%28%C3%A9l%C3%A9phants%29",
+     "selected": true
+    },
+    {
+     "title": "Lizzie (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lizzie_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Jumbo (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jumbo_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Topsy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Topsy",
+     "selected": true
+    },
+    {
+     "title": "Electrocuting an Elephant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Electrocuting_an_Elephant",
+     "selected": true
+    },
+    {
+     "title": "Mary (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Samuel Lockhart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_Lockhart",
+     "selected": true
+    },
+    {
+     "title": "Gangala na Bodio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gangala_na_Bodio",
+     "selected": true
+    },
+    {
+     "title": "Soliman (éléphant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soliman_%28%C3%A9l%C3%A9phant%29",
+     "selected": true
+    },
+    {
+     "title": "Ménagerie royale de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9nagerie_royale_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Ringling Bros. and Barnum & Bailey Circus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ringling_Bros._and_Barnum_%26_Bailey_Circus",
+     "selected": true
+    },
+    {
+     "title": "Cornac (métier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornac_%28m%C3%A9tier%29",
+     "selected": true
+    },
+    {
+     "title": "Éléphant dans la culture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_dans_la_culture",
+     "selected": true
+    },
+    {
+     "title": "Ganesh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ganesh",
+     "selected": true
+    },
+    {
+     "title": "Airavata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Airavata",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Erawan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Erawan",
+     "selected": true
+    },
+    {
+     "title": "Éléphant blanc (expression)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_blanc_%28expression%29",
+     "selected": true
+    },
+    {
+     "title": "Éléphant dans la pièce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_dans_la_pi%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Les Aveugles et l'Éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Aveugles_et_l%27%C3%89l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Éléphants du Dasara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phants_du_Dasara",
+     "selected": true
+    },
+    {
+     "title": "Thechikottukavu Ramachandran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thechikottukavu_Ramachandran",
+     "selected": true
+    },
+    {
+     "title": "Éléphant de la Bastille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_la_Bastille",
+     "selected": true
+    },
+    {
+     "title": "Fontaine des Éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontaine_des_%C3%89l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "Ordre de l'Éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_l%27%C3%89l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Ordre de l'Éléphant blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_l%27%C3%89l%C3%A9phant_blanc",
+     "selected": true
+    },
+    {
+     "title": "Éléphant rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_rose",
+     "selected": true
+    },
+    {
+     "title": "Éléphant du Parti socialiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_du_Parti_socialiste",
+     "selected": true
+    },
+    {
+     "title": "Immeuble éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immeuble_%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Grand éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Les Machines de l'île",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Machines_de_l%27%C3%AEle",
+     "selected": true
+    },
+    {
+     "title": "Grottes d'Éléphanta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_d%27%C3%89l%C3%A9phanta",
+     "selected": true
+    },
+    {
+     "title": "Île d'Éléphanta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_d%27%C3%89l%C3%A9phanta",
+     "selected": true
+    },
+    {
+     "title": "Gajasimha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gajasimha",
+     "selected": true
+    },
+    {
+     "title": "Pinnawala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinnawala",
+     "selected": true
+    },
+    {
+     "title": "Babar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Babar",
+     "selected": true
+    },
+    {
+     "title": "Jean de Brunhoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Brunhoff",
+     "selected": true
+    },
+    {
+     "title": "Laurent de Brunhoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_de_Brunhoff",
+     "selected": true
+    },
+    {
+     "title": "Elmer, l'éléphant bariolé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elmer%2C_l%27%C3%A9l%C3%A9phant_bariol%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "David McKee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_McKee",
+     "selected": true
+    },
+    {
+     "title": "L'Enfant d'éléphant (Kipling)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Enfant_d%27%C3%A9l%C3%A9phant_%28Kipling%29",
+     "selected": true
+    },
+    {
+     "title": "Histoires comme ça",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoires_comme_%C3%A7a",
+     "selected": true
+    },
+    {
+     "title": "Colonel Hathi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonel_Hathi",
+     "selected": true
+    },
+    {
+     "title": "Dumbo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dumbo",
+     "selected": true
+    },
+    {
+     "title": "Dumbo (film, 1941)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dumbo_%28film%2C_1941%29",
+     "selected": true
+    },
+    {
+     "title": "Dumbo (film, 2019)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dumbo_%28film%2C_2019%29",
+     "selected": true
+    },
+    {
+     "title": "Horton (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horton_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "La Famille Trompette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Famille_Trompette",
+     "selected": true
+    },
+    {
+     "title": "Les Racines du ciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Racines_du_ciel",
+     "selected": true
+    },
+    {
+     "title": "Les Racines du ciel (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Racines_du_ciel_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Joseph Merrick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Merrick",
+     "selected": true
+    },
+    {
+     "title": "Le Rat et l'Éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Rat_et_l%27%C3%89l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "L'Éléphant et le Singe de Jupiter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%89l%C3%A9phant_et_le_Singe_de_Jupiter",
+     "selected": true
+    },
+    {
+     "title": "Le Voyage de l'éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Voyage_de_l%27%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Un éléphant qui se balançait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_%C3%A9l%C3%A9phant_qui_se_balan%C3%A7ait",
+     "selected": true
+    },
+    {
+     "title": "Hatari !",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hatari_%21",
+     "selected": true
+    },
+    {
+     "title": "La Piste des éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Piste_des_%C3%A9l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "La Reine des éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Reine_des_%C3%A9l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "Toumaï (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touma%C3%AF_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Elephant Boy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elephant_Boy",
+     "selected": true
+    },
+    {
+     "title": "Sabu (acteur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabu_%28acteur%29",
+     "selected": true
+    },
+    {
+     "title": "De l'eau pour les éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_l%27eau_pour_les_%C3%A9l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "De l'eau pour les éléphants (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_l%27eau_pour_les_%C3%A9l%C3%A9phants_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "L'Honneur du dragon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Honneur_du_dragon",
+     "selected": true
+    },
+    {
+     "title": "Chasseur blanc, cœur noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasseur_blanc%2C_c%C5%93ur_noir",
+     "selected": true
+    },
+    {
+     "title": "Les Éléphants (Dalí)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_%C3%89l%C3%A9phants_%28Dal%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "La Tentation de saint Antoine (Dalí)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Tentation_de_saint_Antoine_%28Dal%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "Cygnes se reflétant en éléphants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cygnes_se_refl%C3%A9tant_en_%C3%A9l%C3%A9phants",
+     "selected": true
+    },
+    {
+     "title": "L'Âge de glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%82ge_de_glace",
+     "selected": true
+    },
+    {
+     "title": "Manny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manny",
+     "selected": true
+    },
+    {
+     "title": "Winnie l'ourson et l'Éfélant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winnie_l%27ourson_et_l%27%C3%89f%C3%A9lant",
+     "selected": true
+    },
+    {
+     "title": "Mûmak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBmak",
+     "selected": true
+    },
+    {
+     "title": "Opération Dumbo Drop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Dumbo_Drop",
+     "selected": true
+    },
+    {
+     "title": "Sidney l'éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sidney_l%27%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "La Guerre du feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Guerre_du_feu",
+     "selected": true
+    },
+    {
+     "title": "Elinor veut tout savoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elinor_veut_tout_savoir",
+     "selected": true
+    },
+    {
+     "title": "La Maison à vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Maison_%C3%A0_vapeur",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les éléphants d'aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:éléphant",
+      "fr:title:elephantidae",
+      "fr:title:éléphant de savane d'afrique",
+      "fr:title:éléphant d'afrique",
+      "fr:title:éléphant de forêt d'afrique",
+      "fr:title:éléphant d'asie",
+      "fr:title:éléphant indien",
+      "fr:title:éléphant de sumatra",
+      "fr:title:éléphant du sri lanka",
+      "fr:title:éléphant de bornéo",
+      "fr:title:éléphant du désert",
+      "fr:title:éléphant d'afrique du nord",
+      "fr:title:éléphant blanc (animal)",
+      "fr:title:proboscidea",
+      "fr:title:tethytheria",
+      "fr:title:paenungulata",
+      "fr:title:afrotheria",
+      "fr:title:hyracoidea",
+      "fr:title:éléphant en côte d'ivoire",
+      "fr:title:motty"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le corps et l'intelligence",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cognition des éléphants",
+      "fr:title:défense (dent)",
+      "fr:title:bouse d'éléphant",
+      "fr:title:cimetière des éléphants",
+      "fr:title:musth",
+      "fr:title:infrason",
+      "fr:title:pachyderme",
+      "fr:title:mégafaune",
+      "fr:title:mégaherbivore",
+      "fr:title:test du miroir",
+      "fr:title:paradoxe de peto",
+      "fr:title:iain douglas-hamilton",
+      "fr:title:espèce ingénieure",
+      "fr:title:espèce clé de voûte",
+      "fr:title:intelligence animale",
+      "fr:title:caitlin o'connell-rodwell"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les mammouths",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mammouth",
+      "fr:title:mammouth laineux",
+      "fr:title:mammouth de colomb",
+      "fr:title:mammouth méridional",
+      "fr:title:mammouth nain",
+      "fr:title:mammuthus rumanus",
+      "fr:title:mammuthus sungari",
+      "fr:title:recréation du mammouth laineux",
+      "fr:title:konstantin adamovitch vollossovitch",
+      "fr:title:waco mammoth national monument",
+      "fr:title:mammouth d'adams",
+      "fr:title:mammouth de durfort",
+      "fr:title:lyuba",
+      "fr:title:yuka (mammouth)",
+      "fr:title:mammouth de choulans",
+      "fr:title:extinction du quaternaire",
+      "fr:title:steppe à mammouths",
+      "fr:title:île wrangel",
+      "fr:title:grotte de rouffignac",
+      "fr:title:mejyritch",
+      "fr:title:vénus de lespugue",
+      "fr:title:colossal biosciences",
+      "fr:title:mastodonte",
+      "fr:title:mammut americanum",
+      "fr:title:gravettien",
+      "fr:title:parc du pléistocène",
+      "fr:title:culture clovis"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les ancêtres disparus",
+     "level": 1,
+     "article_keys": [
+      "fr:title:moeritherium",
+      "fr:title:eritherium",
+      "fr:title:phosphatherium",
+      "fr:title:phosphatheriidae",
+      "fr:title:barytherium",
+      "fr:title:deinotherium",
+      "fr:title:deinotheriidae",
+      "fr:title:gomphotherium",
+      "fr:title:gomphotheriidae",
+      "fr:title:platybelodon",
+      "fr:title:amebelodon",
+      "fr:title:archaeobelodon",
+      "fr:title:afrochoerodon",
+      "fr:title:choerolophodon",
+      "fr:title:konobelodon",
+      "fr:title:serbelodon",
+      "fr:title:protanancus",
+      "fr:title:cuvieronius",
+      "fr:title:stegomastodon",
+      "fr:title:notiomastodon",
+      "fr:title:rhynchotherium",
+      "fr:title:eubelodon",
+      "fr:title:anancus",
+      "fr:title:tetralophodon",
+      "fr:title:stegotetrabelodon",
+      "fr:title:primelephas",
+      "fr:title:stégodon",
+      "fr:title:stegodontidae",
+      "fr:title:stegolophodon",
+      "fr:title:zygolophodon",
+      "fr:title:loxodonta adaurora",
+      "fr:title:loxodonta atlantica",
+      "fr:title:loxodonta cookei",
+      "fr:title:palaeoloxodon",
+      "fr:title:palaeoloxodon antiquus",
+      "fr:title:palaeoloxodon namadicus",
+      "fr:title:palaeoloxodon falconeri",
+      "fr:title:éléphant nain",
+      "fr:title:palaeoloxodon naumanni",
+      "fr:title:elephas planifrons"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "L'ivoire, le braconnage et la protection",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ivoire",
+      "fr:title:commerce de l'ivoire",
+      "fr:title:destruction de l'ivoire",
+      "fr:title:ivoire (sculpture)",
+      "fr:title:lignes de schreger",
+      "fr:title:ivoire végétal",
+      "fr:title:chryséléphantin",
+      "fr:title:olifant",
+      "fr:title:boule de canton",
+      "fr:title:diptyque consulaire",
+      "fr:title:triptyque harbaville",
+      "fr:title:ivoire barberini",
+      "fr:title:braconnage",
+      "fr:title:chasse aux trophées",
+      "fr:title:big five (chasse)",
+      "fr:title:convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+      "fr:title:save the elephants",
+      "fr:title:journée mondiale de l'éléphant",
+      "fr:title:fondation aïravata pour les éléphants khmers",
+      "fr:title:parc national d'amboseli",
+      "fr:title:parc national des éléphants d'addo",
+      "fr:title:parc national de chobe",
+      "fr:title:parc national hwange",
+      "fr:title:parc national de la garamba",
+      "fr:title:parc national de zakouma",
+      "fr:title:parc national d'uda walawe",
+      "fr:title:elephant nature park",
+      "fr:title:lawrence anthony",
+      "fr:title:project elephant",
+      "fr:title:parc national kruger",
+      "fr:title:parc national de periyar",
+      "fr:title:parc national de nagarhole",
+      "fr:title:parc national de bandipur",
+      "fr:title:parc national de kaziranga",
+      "fr:title:parc national de khao yai",
+      "fr:title:réserve de faune à okapis",
+      "fr:title:parc national de nouabalé-ndoki",
+      "fr:title:parc national du w du niger",
+      "fr:title:parc national de la pendjari",
+      "fr:title:african parks",
+      "fr:title:wayne lotter",
+      "fr:title:esmond martin",
+      "fr:title:traffic (organisation)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Éléphants de guerre, de travail et de cirque",
+     "level": 1,
+     "article_keys": [
+      "fr:title:éléphant de guerre",
+      "fr:title:surus (éléphant)",
+      "fr:title:bataille de gaugamèles",
+      "fr:title:bataille de l'hydaspe",
+      "fr:title:bataille d'ipsos",
+      "fr:title:bataille de raphia",
+      "fr:title:bataille de zama",
+      "fr:title:bataille d'héraclée",
+      "fr:title:bataille de thapsus",
+      "fr:title:bataille de magnésie du sipyle",
+      "fr:title:passage des alpes par hannibal",
+      "fr:title:hannibal barca",
+      "fr:title:pyrrhus ier",
+      "fr:title:howdah",
+      "fr:title:exécution par éléphant",
+      "fr:title:abul-abbas",
+      "fr:title:hanno (éléphant)",
+      "fr:title:éléphant de crémone",
+      "fr:title:siam (éléphant)",
+      "fr:title:hans et parkie",
+      "fr:title:castor et pollux (éléphants)",
+      "fr:title:lizzie (éléphant)",
+      "fr:title:jumbo (éléphant)",
+      "fr:title:topsy",
+      "fr:title:electrocuting an elephant",
+      "fr:title:mary (éléphant)",
+      "fr:title:samuel lockhart",
+      "fr:title:gangala na bodio",
+      "fr:title:soliman (éléphant)",
+      "fr:title:ménagerie royale de versailles",
+      "fr:title:ringling bros. and barnum & bailey circus",
+      "fr:title:cornac (métier)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Symboles, dieux et monuments",
+     "level": 1,
+     "article_keys": [
+      "fr:title:éléphant dans la culture",
+      "fr:title:ganesh",
+      "fr:title:airavata",
+      "fr:title:musée d'erawan",
+      "fr:title:éléphant blanc (expression)",
+      "fr:title:éléphant dans la pièce",
+      "fr:title:les aveugles et l'éléphant",
+      "fr:title:éléphants du dasara",
+      "fr:title:thechikottukavu ramachandran",
+      "fr:title:éléphant de la bastille",
+      "fr:title:fontaine des éléphants",
+      "fr:title:ordre de l'éléphant",
+      "fr:title:ordre de l'éléphant blanc",
+      "fr:title:éléphant rose",
+      "fr:title:éléphant du parti socialiste",
+      "fr:title:immeuble éléphant",
+      "fr:title:grand éléphant",
+      "fr:title:les machines de l'île",
+      "fr:title:grottes d'éléphanta",
+      "fr:title:île d'éléphanta",
+      "fr:title:gajasimha",
+      "fr:title:pinnawala"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Livres, chansons et films",
+     "level": 1,
+     "article_keys": [
+      "fr:title:babar",
+      "fr:title:jean de brunhoff",
+      "fr:title:laurent de brunhoff",
+      "fr:title:elmer, l'éléphant bariolé",
+      "fr:title:david mckee",
+      "fr:title:l'enfant d'éléphant (kipling)",
+      "fr:title:histoires comme ça",
+      "fr:title:colonel hathi",
+      "fr:title:dumbo",
+      "fr:title:dumbo (film, 1941)",
+      "fr:title:dumbo (film, 2019)",
+      "fr:title:horton (film)",
+      "fr:title:la famille trompette",
+      "fr:title:les racines du ciel",
+      "fr:title:les racines du ciel (film)",
+      "fr:title:joseph merrick",
+      "fr:title:le rat et l'éléphant",
+      "fr:title:l'éléphant et le singe de jupiter",
+      "fr:title:le voyage de l'éléphant",
+      "fr:title:un éléphant qui se balançait",
+      "fr:title:hatari !",
+      "fr:title:la piste des éléphants",
+      "fr:title:la reine des éléphants",
+      "fr:title:toumaï (série télévisée)",
+      "fr:title:elephant boy",
+      "fr:title:sabu (acteur)",
+      "fr:title:de l'eau pour les éléphants",
+      "fr:title:de l'eau pour les éléphants (film)",
+      "fr:title:l'honneur du dragon",
+      "fr:title:chasseur blanc, cœur noir",
+      "fr:title:les éléphants (dalí)",
+      "fr:title:la tentation de saint antoine (dalí)",
+      "fr:title:cygnes se reflétant en éléphants",
+      "fr:title:l'âge de glace",
+      "fr:title:manny",
+      "fr:title:winnie l'ourson et l'éfélant",
+      "fr:title:mûmak",
+      "fr:title:opération dumbo drop",
+      "fr:title:sidney l'éléphant",
+      "fr:title:la guerre du feu",
+      "fr:title:elinor veut tout savoir",
+      "fr:title:la maison à vapeur"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:éléphant",
+    "fr:title:elephantidae",
+    "fr:title:éléphant de savane d'afrique",
+    "fr:title:éléphant d'afrique",
+    "fr:title:éléphant de forêt d'afrique",
+    "fr:title:éléphant d'asie",
+    "fr:title:éléphant indien",
+    "fr:title:éléphant de sumatra",
+    "fr:title:éléphant du sri lanka",
+    "fr:title:éléphant de bornéo",
+    "fr:title:éléphant du désert",
+    "fr:title:éléphant d'afrique du nord",
+    "fr:title:éléphant blanc (animal)",
+    "fr:title:proboscidea",
+    "fr:title:tethytheria",
+    "fr:title:paenungulata",
+    "fr:title:afrotheria",
+    "fr:title:hyracoidea",
+    "fr:title:éléphant en côte d'ivoire",
+    "fr:title:motty",
+    "fr:title:cognition des éléphants",
+    "fr:title:défense (dent)",
+    "fr:title:bouse d'éléphant",
+    "fr:title:cimetière des éléphants",
+    "fr:title:musth",
+    "fr:title:infrason",
+    "fr:title:pachyderme",
+    "fr:title:mégafaune",
+    "fr:title:mégaherbivore",
+    "fr:title:test du miroir",
+    "fr:title:paradoxe de peto",
+    "fr:title:iain douglas-hamilton",
+    "fr:title:espèce ingénieure",
+    "fr:title:espèce clé de voûte",
+    "fr:title:intelligence animale",
+    "fr:title:caitlin o'connell-rodwell",
+    "fr:title:mammouth",
+    "fr:title:mammouth laineux",
+    "fr:title:mammouth de colomb",
+    "fr:title:mammouth méridional",
+    "fr:title:mammouth nain",
+    "fr:title:mammuthus rumanus",
+    "fr:title:mammuthus sungari",
+    "fr:title:recréation du mammouth laineux",
+    "fr:title:konstantin adamovitch vollossovitch",
+    "fr:title:waco mammoth national monument",
+    "fr:title:mammouth d'adams",
+    "fr:title:mammouth de durfort",
+    "fr:title:lyuba",
+    "fr:title:yuka (mammouth)",
+    "fr:title:mammouth de choulans",
+    "fr:title:extinction du quaternaire",
+    "fr:title:steppe à mammouths",
+    "fr:title:île wrangel",
+    "fr:title:grotte de rouffignac",
+    "fr:title:mejyritch",
+    "fr:title:vénus de lespugue",
+    "fr:title:colossal biosciences",
+    "fr:title:mastodonte",
+    "fr:title:mammut americanum",
+    "fr:title:gravettien",
+    "fr:title:parc du pléistocène",
+    "fr:title:culture clovis",
+    "fr:title:moeritherium",
+    "fr:title:eritherium",
+    "fr:title:phosphatherium",
+    "fr:title:phosphatheriidae",
+    "fr:title:barytherium",
+    "fr:title:deinotherium",
+    "fr:title:deinotheriidae",
+    "fr:title:gomphotherium",
+    "fr:title:gomphotheriidae",
+    "fr:title:platybelodon",
+    "fr:title:amebelodon",
+    "fr:title:archaeobelodon",
+    "fr:title:afrochoerodon",
+    "fr:title:choerolophodon",
+    "fr:title:konobelodon",
+    "fr:title:serbelodon",
+    "fr:title:protanancus",
+    "fr:title:cuvieronius",
+    "fr:title:stegomastodon",
+    "fr:title:notiomastodon",
+    "fr:title:rhynchotherium",
+    "fr:title:eubelodon",
+    "fr:title:anancus",
+    "fr:title:tetralophodon",
+    "fr:title:stegotetrabelodon",
+    "fr:title:primelephas",
+    "fr:title:stégodon",
+    "fr:title:stegodontidae",
+    "fr:title:stegolophodon",
+    "fr:title:zygolophodon",
+    "fr:title:loxodonta adaurora",
+    "fr:title:loxodonta atlantica",
+    "fr:title:loxodonta cookei",
+    "fr:title:palaeoloxodon",
+    "fr:title:palaeoloxodon antiquus",
+    "fr:title:palaeoloxodon namadicus",
+    "fr:title:palaeoloxodon falconeri",
+    "fr:title:éléphant nain",
+    "fr:title:palaeoloxodon naumanni",
+    "fr:title:elephas planifrons",
+    "fr:title:ivoire",
+    "fr:title:commerce de l'ivoire",
+    "fr:title:destruction de l'ivoire",
+    "fr:title:ivoire (sculpture)",
+    "fr:title:lignes de schreger",
+    "fr:title:ivoire végétal",
+    "fr:title:chryséléphantin",
+    "fr:title:olifant",
+    "fr:title:boule de canton",
+    "fr:title:diptyque consulaire",
+    "fr:title:triptyque harbaville",
+    "fr:title:ivoire barberini",
+    "fr:title:braconnage",
+    "fr:title:chasse aux trophées",
+    "fr:title:big five (chasse)",
+    "fr:title:convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+    "fr:title:save the elephants",
+    "fr:title:journée mondiale de l'éléphant",
+    "fr:title:fondation aïravata pour les éléphants khmers",
+    "fr:title:parc national d'amboseli",
+    "fr:title:parc national des éléphants d'addo",
+    "fr:title:parc national de chobe",
+    "fr:title:parc national hwange",
+    "fr:title:parc national de la garamba",
+    "fr:title:parc national de zakouma",
+    "fr:title:parc national d'uda walawe",
+    "fr:title:elephant nature park",
+    "fr:title:lawrence anthony",
+    "fr:title:project elephant",
+    "fr:title:parc national kruger",
+    "fr:title:parc national de periyar",
+    "fr:title:parc national de nagarhole",
+    "fr:title:parc national de bandipur",
+    "fr:title:parc national de kaziranga",
+    "fr:title:parc national de khao yai",
+    "fr:title:réserve de faune à okapis",
+    "fr:title:parc national de nouabalé-ndoki",
+    "fr:title:parc national du w du niger",
+    "fr:title:parc national de la pendjari",
+    "fr:title:african parks",
+    "fr:title:wayne lotter",
+    "fr:title:esmond martin",
+    "fr:title:traffic (organisation)",
+    "fr:title:éléphant de guerre",
+    "fr:title:surus (éléphant)",
+    "fr:title:bataille de gaugamèles",
+    "fr:title:bataille de l'hydaspe",
+    "fr:title:bataille d'ipsos",
+    "fr:title:bataille de raphia",
+    "fr:title:bataille de zama",
+    "fr:title:bataille d'héraclée",
+    "fr:title:bataille de thapsus",
+    "fr:title:bataille de magnésie du sipyle",
+    "fr:title:passage des alpes par hannibal",
+    "fr:title:hannibal barca",
+    "fr:title:pyrrhus ier",
+    "fr:title:howdah",
+    "fr:title:exécution par éléphant",
+    "fr:title:abul-abbas",
+    "fr:title:hanno (éléphant)",
+    "fr:title:éléphant de crémone",
+    "fr:title:siam (éléphant)",
+    "fr:title:hans et parkie",
+    "fr:title:castor et pollux (éléphants)",
+    "fr:title:lizzie (éléphant)",
+    "fr:title:jumbo (éléphant)",
+    "fr:title:topsy",
+    "fr:title:electrocuting an elephant",
+    "fr:title:mary (éléphant)",
+    "fr:title:samuel lockhart",
+    "fr:title:gangala na bodio",
+    "fr:title:soliman (éléphant)",
+    "fr:title:ménagerie royale de versailles",
+    "fr:title:ringling bros. and barnum & bailey circus",
+    "fr:title:cornac (métier)",
+    "fr:title:éléphant dans la culture",
+    "fr:title:ganesh",
+    "fr:title:airavata",
+    "fr:title:musée d'erawan",
+    "fr:title:éléphant blanc (expression)",
+    "fr:title:éléphant dans la pièce",
+    "fr:title:les aveugles et l'éléphant",
+    "fr:title:éléphants du dasara",
+    "fr:title:thechikottukavu ramachandran",
+    "fr:title:éléphant de la bastille",
+    "fr:title:fontaine des éléphants",
+    "fr:title:ordre de l'éléphant",
+    "fr:title:ordre de l'éléphant blanc",
+    "fr:title:éléphant rose",
+    "fr:title:éléphant du parti socialiste",
+    "fr:title:immeuble éléphant",
+    "fr:title:grand éléphant",
+    "fr:title:les machines de l'île",
+    "fr:title:grottes d'éléphanta",
+    "fr:title:île d'éléphanta",
+    "fr:title:gajasimha",
+    "fr:title:pinnawala",
+    "fr:title:babar",
+    "fr:title:jean de brunhoff",
+    "fr:title:laurent de brunhoff",
+    "fr:title:elmer, l'éléphant bariolé",
+    "fr:title:david mckee",
+    "fr:title:l'enfant d'éléphant (kipling)",
+    "fr:title:histoires comme ça",
+    "fr:title:colonel hathi",
+    "fr:title:dumbo",
+    "fr:title:dumbo (film, 1941)",
+    "fr:title:dumbo (film, 2019)",
+    "fr:title:horton (film)",
+    "fr:title:la famille trompette",
+    "fr:title:les racines du ciel",
+    "fr:title:les racines du ciel (film)",
+    "fr:title:joseph merrick",
+    "fr:title:le rat et l'éléphant",
+    "fr:title:l'éléphant et le singe de jupiter",
+    "fr:title:le voyage de l'éléphant",
+    "fr:title:un éléphant qui se balançait",
+    "fr:title:hatari !",
+    "fr:title:la piste des éléphants",
+    "fr:title:la reine des éléphants",
+    "fr:title:toumaï (série télévisée)",
+    "fr:title:elephant boy",
+    "fr:title:sabu (acteur)",
+    "fr:title:de l'eau pour les éléphants",
+    "fr:title:de l'eau pour les éléphants (film)",
+    "fr:title:l'honneur du dragon",
+    "fr:title:chasseur blanc, cœur noir",
+    "fr:title:les éléphants (dalí)",
+    "fr:title:la tentation de saint antoine (dalí)",
+    "fr:title:cygnes se reflétant en éléphants",
+    "fr:title:l'âge de glace",
+    "fr:title:manny",
+    "fr:title:winnie l'ourson et l'éfélant",
+    "fr:title:mûmak",
+    "fr:title:opération dumbo drop",
+    "fr:title:sidney l'éléphant",
+    "fr:title:la guerre du feu",
+    "fr:title:elinor veut tout savoir",
+    "fr:title:la maison à vapeur"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Loxodontacyclotis.jpg",
+    "title": "Loxodontacyclotis.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pinnawala_02.jpg",
+    "title": "Pinnawala_02.jpg"
+   }
+  }
+ ]
+}

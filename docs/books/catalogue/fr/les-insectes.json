@@ -1,0 +1,2669 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-insectes",
+   "name": "Les insectes",
+   "book_title": "Les insectes",
+   "book_subtitle": "Le peuple le plus nombreux du monde animal",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Coccinelles, mouches, cigales, criquets et libellules : le groupe d'animaux qui compte le plus d'espèces connues. Leur corps, leurs métamorphoses, leur rôle, leurs dégâts et ceux qui les ont étudiés.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les insectes, le groupe d'animaux qui compte le plus d'espèces connues. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur corps, leur vie, un ordre, une famille, une espèce ou un savoir qui les concerne.\n\nNeuf chapitres se suivent. Le premier décrit le corps et les métamorphoses, le deuxième la vie en société, la pollinisation et le déclin. Cinq chapitres suivent les grands ordres : coléoptères, mouches et moustiques, guêpes et abeilles, criquets, phasmes et mantes, puis libellules, punaises et cigales. Le huitième traite de la santé, des cultures et de la maison. Le dernier réunit les savants, les musées, les usages et les œuvres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une coccinelle à sept points sur une feuille. La dernière page montre un mâle de libellule déprimée, en Belgique. La conclusion est « Le Grillon », fable de Florian prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les abeilles et les papillons n'ont ici que quelques pages : chacun a son propre livre dans la bibliothèque.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Grillon — Jean-Pierre Claris de Florian\n\nUn pauvre petit grillon\nCaché dans l’herbe fleurie,\nRegardait un papillon\nVoltigeant dans la prairie.\nL’insecte ailé brillait des plus vives couleurs ;\nL’azur, le pourpre et l’or éclataient sur ses ailes ;\nJeune, beau, petit-maître, il court de fleurs en fleurs,\nPrenant et quittant les plus belles.\nAh ! disait le grillon, que son sort et le mien\nSont différents ! Dame nature\nPour lui fit tout, et pour moi rien.\nJe n’ai point de talent, encor moins de figure ;\nNul ne prend garde à moi, l’on m’ignore ici-bas :\nAutant vaudrait n’exister pas.\nComme il parlait, dans la prairie\nArrive une troupe d’enfants ;\nAussitôt les voilà courants\nAprès ce papillon dont ils ont tous envie.\nChapeaux, mouchoirs, bonnets, servent à l’attraper ;\nL’insecte vainement cherche à leur échapper,\nIl devient bientôt leur conquête.\nL’un le saisit par l’aile, un autre par le corps ;\nUn troisième survient, et le prend par la tête ;\nIl ne fallait pas tant d’efforts\nPour déchirer la pauvre bête.\nOh ! oh ! dit le grillon, je ne suis plus fâché ;\nIl en coûte trop cher pour briller dans le monde.\nCombien je vais aimer ma retraite profonde !\nPour vivre heureux vivons caché.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_Florian_(1838)/2/Le_Grillon",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Insecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte",
+     "selected": true
+    },
+    {
+     "title": "Entomologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entomologie",
+     "selected": true
+    },
+    {
+     "title": "Hexapoda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hexapoda",
+     "selected": true
+    },
+    {
+     "title": "Pancrustacea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pancrustacea",
+     "selected": true
+    },
+    {
+     "title": "Anatomie des insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anatomie_des_insectes",
+     "selected": true
+    },
+    {
+     "title": "Exosquelette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exosquelette",
+     "selected": true
+    },
+    {
+     "title": "Tête (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAte_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Œil composé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92il_compos%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aile (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aile_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Vol des insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vol_des_insectes",
+     "selected": true
+    },
+    {
+     "title": "Élytre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lytre",
+     "selected": true
+    },
+    {
+     "title": "Hémolymphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9molymphe",
+     "selected": true
+    },
+    {
+     "title": "Stridulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stridulation",
+     "selected": true
+    },
+    {
+     "title": "Diapause",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diapause",
+     "selected": true
+    },
+    {
+     "title": "Métamorphose (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tamorphose_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Holometabola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Holometabola",
+     "selected": true
+    },
+    {
+     "title": "Larve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larve",
+     "selected": true
+    },
+    {
+     "title": "Nymphe (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nymphe_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Imago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imago",
+     "selected": true
+    },
+    {
+     "title": "Asticot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asticot",
+     "selected": true
+    },
+    {
+     "title": "Exuvie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exuvie",
+     "selected": true
+    },
+    {
+     "title": "Meganeura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meganeura",
+     "selected": true
+    },
+    {
+     "title": "Cuticule (arthropodes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuticule_%28arthropodes%29",
+     "selected": true
+    },
+    {
+     "title": "Thorax (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thorax_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Abdomen (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abdomen_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Patte (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patte_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Appareil respiratoire (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_respiratoire_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Système nerveux de l'insecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_nerveux_de_l%27insecte",
+     "selected": true
+    },
+    {
+     "title": "Antenne (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antenne_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Pièces buccales (anatomie des insectes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%A8ces_buccales_%28anatomie_des_insectes%29",
+     "selected": true
+    },
+    {
+     "title": "Haltère (insecte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halt%C3%A8re_%28insecte%29",
+     "selected": true
+    },
+    {
+     "title": "Ocelle (œil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ocelle_%28%C5%93il%29",
+     "selected": true
+    },
+    {
+     "title": "Oviscapte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oviscapte",
+     "selected": true
+    },
+    {
+     "title": "Histoire évolutive des insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_%C3%A9volutive_des_insectes",
+     "selected": true
+    },
+    {
+     "title": "Insecte social",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte_social",
+     "selected": true
+    },
+    {
+     "title": "Eusocialité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eusocialit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pollinisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollinisation",
+     "selected": true
+    },
+    {
+     "title": "Phéromone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9romone",
+     "selected": true
+    },
+    {
+     "title": "Mimétisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mim%C3%A9tisme",
+     "selected": true
+    },
+    {
+     "title": "Insecte aquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte_aquatique",
+     "selected": true
+    },
+    {
+     "title": "Organisme xylophage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_xylophage",
+     "selected": true
+    },
+    {
+     "title": "Bousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bousier",
+     "selected": true
+    },
+    {
+     "title": "Parasitoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parasito%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Galle (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galle_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Mineuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mineuse",
+     "selected": true
+    },
+    {
+     "title": "Migration des insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_des_insectes",
+     "selected": true
+    },
+    {
+     "title": "Organisme hématophage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_h%C3%A9matophage",
+     "selected": true
+    },
+    {
+     "title": "Entomophagie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entomophagie",
+     "selected": true
+    },
+    {
+     "title": "Hôtel à insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_%C3%A0_insectes",
+     "selected": true
+    },
+    {
+     "title": "Déclin des populations d'insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9clin_des_populations_d%27insectes",
+     "selected": true
+    },
+    {
+     "title": "Effet pare-brise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_pare-brise",
+     "selected": true
+    },
+    {
+     "title": "Coleoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coleoptera",
+     "selected": true
+    },
+    {
+     "title": "Coccinellidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coccinellidae",
+     "selected": true
+    },
+    {
+     "title": "Coccinella septempunctata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coccinella_septempunctata",
+     "selected": true
+    },
+    {
+     "title": "Coccinelle asiatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coccinelle_asiatique",
+     "selected": true
+    },
+    {
+     "title": "Lucanus cervus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucanus_cervus",
+     "selected": true
+    },
+    {
+     "title": "Lucanidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucanidae",
+     "selected": true
+    },
+    {
+     "title": "Scarabaeidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scarabaeidae",
+     "selected": true
+    },
+    {
+     "title": "Bousier sacré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bousier_sacr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Melolonthinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melolonthinae",
+     "selected": true
+    },
+    {
+     "title": "Melolontha melolontha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melolontha_melolontha",
+     "selected": true
+    },
+    {
+     "title": "Cetoniidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cetoniidae",
+     "selected": true
+    },
+    {
+     "title": "Cétoine dorée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9toine_dor%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Lampyridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampyridae",
+     "selected": true
+    },
+    {
+     "title": "Lampyre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampyre",
+     "selected": true
+    },
+    {
+     "title": "Carabidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carabidae",
+     "selected": true
+    },
+    {
+     "title": "Carabe doré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carabe_dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cerambycidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerambycidae",
+     "selected": true
+    },
+    {
+     "title": "Rosalie des Alpes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosalie_des_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Cerambyx cerdo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerambyx_cerdo",
+     "selected": true
+    },
+    {
+     "title": "Curculionidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curculionidae",
+     "selected": true
+    },
+    {
+     "title": "Charançon rouge des palmiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charan%C3%A7on_rouge_des_palmiers",
+     "selected": true
+    },
+    {
+     "title": "Buprestidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buprestidae",
+     "selected": true
+    },
+    {
+     "title": "Dytique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dytique",
+     "selected": true
+    },
+    {
+     "title": "Dytique bordé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dytique_bord%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gyrinidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gyrinidae",
+     "selected": true
+    },
+    {
+     "title": "Silphidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silphidae",
+     "selected": true
+    },
+    {
+     "title": "Nécrophore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9crophore",
+     "selected": true
+    },
+    {
+     "title": "Staphylinidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Staphylinidae",
+     "selected": true
+    },
+    {
+     "title": "Elateridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elateridae",
+     "selected": true
+    },
+    {
+     "title": "Ténébrion meunier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9n%C3%A9brion_meunier",
+     "selected": true
+    },
+    {
+     "title": "Doryphore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doryphore",
+     "selected": true
+    },
+    {
+     "title": "Goliathus goliatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goliathus_goliatus",
+     "selected": true
+    },
+    {
+     "title": "Dynaste Hercule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynaste_Hercule",
+     "selected": true
+    },
+    {
+     "title": "Scarabée rhinocéros européen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scarab%C3%A9e_rhinoc%C3%A9ros_europ%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Titanus giganteus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titanus_giganteus",
+     "selected": true
+    },
+    {
+     "title": "Coléoptère bombardier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Col%C3%A9opt%C3%A8re_bombardier",
+     "selected": true
+    },
+    {
+     "title": "Chrysomelidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysomelidae",
+     "selected": true
+    },
+    {
+     "title": "Meloidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meloidae",
+     "selected": true
+    },
+    {
+     "title": "Cantharide officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cantharide_officinale",
+     "selected": true
+    },
+    {
+     "title": "Scolytinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scolytinae",
+     "selected": true
+    },
+    {
+     "title": "Bostryche typographe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bostryche_typographe",
+     "selected": true
+    },
+    {
+     "title": "Diptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diptera",
+     "selected": true
+    },
+    {
+     "title": "Mouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche",
+     "selected": true
+    },
+    {
+     "title": "Mouche domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche_domestique",
+     "selected": true
+    },
+    {
+     "title": "Drosophila melanogaster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosophila_melanogaster",
+     "selected": true
+    },
+    {
+     "title": "Moustique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moustique",
+     "selected": true
+    },
+    {
+     "title": "Anophèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anoph%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Aedes albopictus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aedes_albopictus",
+     "selected": true
+    },
+    {
+     "title": "Aedes aegypti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aedes_aegypti",
+     "selected": true
+    },
+    {
+     "title": "Culex pipiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culex_pipiens",
+     "selected": true
+    },
+    {
+     "title": "Syrphidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syrphidae",
+     "selected": true
+    },
+    {
+     "title": "Tipulidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tipulidae",
+     "selected": true
+    },
+    {
+     "title": "Tipula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tipula",
+     "selected": true
+    },
+    {
+     "title": "Tabanidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tabanidae",
+     "selected": true
+    },
+    {
+     "title": "Mouche tsé-tsé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche_ts%C3%A9-ts%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Simuliidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Simuliidae",
+     "selected": true
+    },
+    {
+     "title": "Phlebotominae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phlebotominae",
+     "selected": true
+    },
+    {
+     "title": "Chironomidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chironomidae",
+     "selected": true
+    },
+    {
+     "title": "Calliphoridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calliphoridae",
+     "selected": true
+    },
+    {
+     "title": "Lucilia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucilia",
+     "selected": true
+    },
+    {
+     "title": "Lucilia sericata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucilia_sericata",
+     "selected": true
+    },
+    {
+     "title": "Oestridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oestridae",
+     "selected": true
+    },
+    {
+     "title": "Asilidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asilidae",
+     "selected": true
+    },
+    {
+     "title": "Bombyliidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombyliidae",
+     "selected": true
+    },
+    {
+     "title": "Tephritidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tephritidae",
+     "selected": true
+    },
+    {
+     "title": "Ceratitis capitata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratitis_capitata",
+     "selected": true
+    },
+    {
+     "title": "Mouche bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche_bleue",
+     "selected": true
+    },
+    {
+     "title": "Ceratopogonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratopogonidae",
+     "selected": true
+    },
+    {
+     "title": "Culicoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culicoides",
+     "selected": true
+    },
+    {
+     "title": "Hymenoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hymenoptera",
+     "selected": true
+    },
+    {
+     "title": "Abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille",
+     "selected": true
+    },
+    {
+     "title": "Bombus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombus",
+     "selected": true
+    },
+    {
+     "title": "Guêpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gu%C3%AApe",
+     "selected": true
+    },
+    {
+     "title": "Vespidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespidae",
+     "selected": true
+    },
+    {
+     "title": "Vespula vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespula_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Guêpe germanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gu%C3%AApe_germanique",
+     "selected": true
+    },
+    {
+     "title": "Vespa (insecte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespa_%28insecte%29",
+     "selected": true
+    },
+    {
+     "title": "Vespa crabro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespa_crabro",
+     "selected": true
+    },
+    {
+     "title": "Vespa velutina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespa_velutina",
+     "selected": true
+    },
+    {
+     "title": "Vespa mandarinia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespa_mandarinia",
+     "selected": true
+    },
+    {
+     "title": "Polistes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polistes",
+     "selected": true
+    },
+    {
+     "title": "Sphecidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphecidae",
+     "selected": true
+    },
+    {
+     "title": "Pompilidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompilidae",
+     "selected": true
+    },
+    {
+     "title": "Ichneumonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ichneumonidae",
+     "selected": true
+    },
+    {
+     "title": "Braconidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Braconidae",
+     "selected": true
+    },
+    {
+     "title": "Chalcidoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chalcidoidea",
+     "selected": true
+    },
+    {
+     "title": "Trichogramme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichogramme",
+     "selected": true
+    },
+    {
+     "title": "Cynipidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cynipidae",
+     "selected": true
+    },
+    {
+     "title": "Tenthredinidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tenthredinidae",
+     "selected": true
+    },
+    {
+     "title": "Symphyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symphyta",
+     "selected": true
+    },
+    {
+     "title": "Sirex géant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirex_g%C3%A9ant",
+     "selected": true
+    },
+    {
+     "title": "Chrysididae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysididae",
+     "selected": true
+    },
+    {
+     "title": "Mutillidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mutillidae",
+     "selected": true
+    },
+    {
+     "title": "Xylocopa violacea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xylocopa_violacea",
+     "selected": true
+    },
+    {
+     "title": "Fourmi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi",
+     "selected": true
+    },
+    {
+     "title": "Megarhyssa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Megarhyssa",
+     "selected": true
+    },
+    {
+     "title": "Philanthus triangulum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philanthus_triangulum",
+     "selected": true
+    },
+    {
+     "title": "Orthoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orthoptera",
+     "selected": true
+    },
+    {
+     "title": "Caelifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caelifera",
+     "selected": true
+    },
+    {
+     "title": "Criquet pèlerin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criquet_p%C3%A8lerin",
+     "selected": true
+    },
+    {
+     "title": "Criquet migrateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criquet_migrateur",
+     "selected": true
+    },
+    {
+     "title": "Gryllus campestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gryllus_campestris",
+     "selected": true
+    },
+    {
+     "title": "Acheta domesticus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acheta_domesticus",
+     "selected": true
+    },
+    {
+     "title": "Tettigonia viridissima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tettigonia_viridissima",
+     "selected": true
+    },
+    {
+     "title": "Gryllotalpa gryllotalpa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gryllotalpa_gryllotalpa",
+     "selected": true
+    },
+    {
+     "title": "Dectique verrucivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dectique_verrucivore",
+     "selected": true
+    },
+    {
+     "title": "Weta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Weta",
+     "selected": true
+    },
+    {
+     "title": "Oedipoda caerulescens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oedipoda_caerulescens",
+     "selected": true
+    },
+    {
+     "title": "Phasme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phasme",
+     "selected": true
+    },
+    {
+     "title": "Phyllium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyllium",
+     "selected": true
+    },
+    {
+     "title": "Mantodea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mantodea",
+     "selected": true
+    },
+    {
+     "title": "Mante religieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mante_religieuse",
+     "selected": true
+    },
+    {
+     "title": "Hymenopus coronatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hymenopus_coronatus",
+     "selected": true
+    },
+    {
+     "title": "Empusa pennata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empusa_pennata",
+     "selected": true
+    },
+    {
+     "title": "Blattodea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blattodea",
+     "selected": true
+    },
+    {
+     "title": "Blattaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blattaria",
+     "selected": true
+    },
+    {
+     "title": "Blatte germanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blatte_germanique",
+     "selected": true
+    },
+    {
+     "title": "Blatte américaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blatte_am%C3%A9ricaine",
+     "selected": true
+    },
+    {
+     "title": "Blatte de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blatte_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Termite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termite",
+     "selected": true
+    },
+    {
+     "title": "Dermaptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dermaptera",
+     "selected": true
+    },
+    {
+     "title": "Forficula auricularia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forficula_auricularia",
+     "selected": true
+    },
+    {
+     "title": "Embioptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embioptera",
+     "selected": true
+    },
+    {
+     "title": "Plecoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plecoptera",
+     "selected": true
+    },
+    {
+     "title": "Grylloblattodea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grylloblattodea",
+     "selected": true
+    },
+    {
+     "title": "Mantophasmatodea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mantophasmatodea",
+     "selected": true
+    },
+    {
+     "title": "Zoraptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zoraptera",
+     "selected": true
+    },
+    {
+     "title": "Gryllidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gryllidae",
+     "selected": true
+    },
+    {
+     "title": "Odonata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odonata",
+     "selected": true
+    },
+    {
+     "title": "Anisoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anisoptera",
+     "selected": true
+    },
+    {
+     "title": "Zygoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zygoptera",
+     "selected": true
+    },
+    {
+     "title": "Anax empereur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anax_empereur",
+     "selected": true
+    },
+    {
+     "title": "Calopteryx virgo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calopteryx_virgo",
+     "selected": true
+    },
+    {
+     "title": "Calopteryx splendens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calopteryx_splendens",
+     "selected": true
+    },
+    {
+     "title": "Libellule déprimée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libellule_d%C3%A9prim%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Cordulegaster boltonii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cordulegaster_boltonii",
+     "selected": true
+    },
+    {
+     "title": "Aeshnidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aeshnidae",
+     "selected": true
+    },
+    {
+     "title": "Ephemeroptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ephemeroptera",
+     "selected": true
+    },
+    {
+     "title": "Trichoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichoptera",
+     "selected": true
+    },
+    {
+     "title": "Hemiptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hemiptera",
+     "selected": true
+    },
+    {
+     "title": "Heteroptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heteroptera",
+     "selected": true
+    },
+    {
+     "title": "Gendarme (insecte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gendarme_%28insecte%29",
+     "selected": true
+    },
+    {
+     "title": "Palomena prasina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palomena_prasina",
+     "selected": true
+    },
+    {
+     "title": "Nezara viridula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nezara_viridula",
+     "selected": true
+    },
+    {
+     "title": "Halyomorpha halys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halyomorpha_halys",
+     "selected": true
+    },
+    {
+     "title": "Reduviidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reduviidae",
+     "selected": true
+    },
+    {
+     "title": "Gerris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gerris",
+     "selected": true
+    },
+    {
+     "title": "Gerridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gerridae",
+     "selected": true
+    },
+    {
+     "title": "Notonectidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Notonectidae",
+     "selected": true
+    },
+    {
+     "title": "Nèpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A8pe",
+     "selected": true
+    },
+    {
+     "title": "Belostomatidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belostomatidae",
+     "selected": true
+    },
+    {
+     "title": "Cicadidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cicadidae",
+     "selected": true
+    },
+    {
+     "title": "Cicada orni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cicada_orni",
+     "selected": true
+    },
+    {
+     "title": "Magicicada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magicicada",
+     "selected": true
+    },
+    {
+     "title": "Aphididae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphididae",
+     "selected": true
+    },
+    {
+     "title": "Aphidoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphidoidea",
+     "selected": true
+    },
+    {
+     "title": "Coccoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coccoidea",
+     "selected": true
+    },
+    {
+     "title": "Phylloxéra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyllox%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Psylloidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psylloidea",
+     "selected": true
+    },
+    {
+     "title": "Membracidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Membracidae",
+     "selected": true
+    },
+    {
+     "title": "Fulgora laternaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fulgora_laternaria",
+     "selected": true
+    },
+    {
+     "title": "Thysanoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thysanoptera",
+     "selected": true
+    },
+    {
+     "title": "Neuroptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuroptera",
+     "selected": true
+    },
+    {
+     "title": "Chrysopidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysopidae",
+     "selected": true
+    },
+    {
+     "title": "Myrmeleontidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmeleontidae",
+     "selected": true
+    },
+    {
+     "title": "Ascalaphidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascalaphidae",
+     "selected": true
+    },
+    {
+     "title": "Mantispidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mantispidae",
+     "selected": true
+    },
+    {
+     "title": "Raphidioptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raphidioptera",
+     "selected": true
+    },
+    {
+     "title": "Mecoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mecoptera",
+     "selected": true
+    },
+    {
+     "title": "Panorpa communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panorpa_communis",
+     "selected": true
+    },
+    {
+     "title": "Strepsiptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strepsiptera",
+     "selected": true
+    },
+    {
+     "title": "Lepidoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepidoptera",
+     "selected": true
+    },
+    {
+     "title": "Bombyx du mûrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombyx_du_m%C3%BBrier",
+     "selected": true
+    },
+    {
+     "title": "Siphonaptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siphonaptera",
+     "selected": true
+    },
+    {
+     "title": "Pulex irritans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pulex_irritans",
+     "selected": true
+    },
+    {
+     "title": "Pou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pou",
+     "selected": true
+    },
+    {
+     "title": "Phthiraptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phthiraptera",
+     "selected": true
+    },
+    {
+     "title": "Punaise de lit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Punaise_de_lit",
+     "selected": true
+    },
+    {
+     "title": "Cimex lectularius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cimex_lectularius",
+     "selected": true
+    },
+    {
+     "title": "Paludisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paludisme",
+     "selected": true
+    },
+    {
+     "title": "Dengue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dengue",
+     "selected": true
+    },
+    {
+     "title": "Maladie du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Chagas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Chagas",
+     "selected": true
+    },
+    {
+     "title": "Peste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste",
+     "selected": true
+    },
+    {
+     "title": "Fièvre jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_jaune",
+     "selected": true
+    },
+    {
+     "title": "Vecteur (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vecteur_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Insecte ravageur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte_ravageur",
+     "selected": true
+    },
+    {
+     "title": "Insecticide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecticide",
+     "selected": true
+    },
+    {
+     "title": "Moustiquaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moustiquaire",
+     "selected": true
+    },
+    {
+     "title": "Lutte biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutte_biologique",
+     "selected": true
+    },
+    {
+     "title": "Technique de l'insecte stérile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Technique_de_l%27insecte_st%C3%A9rile",
+     "selected": true
+    },
+    {
+     "title": "Lutte antivectorielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutte_antivectorielle",
+     "selected": true
+    },
+    {
+     "title": "Piqûre d'insecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piq%C3%BBre_d%27insecte",
+     "selected": true
+    },
+    {
+     "title": "Essaim de criquets",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essaim_de_criquets",
+     "selected": true
+    },
+    {
+     "title": "Pyrale du buis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrale_du_buis",
+     "selected": true
+    },
+    {
+     "title": "Mite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mite",
+     "selected": true
+    },
+    {
+     "title": "Mite des vêtements",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mite_des_v%C3%AAtements",
+     "selected": true
+    },
+    {
+     "title": "Poisson d'argent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_d%27argent",
+     "selected": true
+    },
+    {
+     "title": "Zygentoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zygentoma",
+     "selected": true
+    },
+    {
+     "title": "Psocodea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psocodea",
+     "selected": true
+    },
+    {
+     "title": "Jean-Henri Fabre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Henri_Fabre",
+     "selected": true
+    },
+    {
+     "title": "Souvenirs entomologiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souvenirs_entomologiques",
+     "selected": true
+    },
+    {
+     "title": "Pierre-André Latreille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Andr%C3%A9_Latreille",
+     "selected": true
+    },
+    {
+     "title": "Johan Christian Fabricius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johan_Christian_Fabricius",
+     "selected": true
+    },
+    {
+     "title": "Anna Maria Sibylla Merian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anna_Maria_Sibylla_Merian",
+     "selected": true
+    },
+    {
+     "title": "Jan Swammerdam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jan_Swammerdam",
+     "selected": true
+    },
+    {
+     "title": "René-Antoine Ferchault de Réaumur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Antoine_Ferchault_de_R%C3%A9aumur",
+     "selected": true
+    },
+    {
+     "title": "Edward Osborne Wilson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Osborne_Wilson",
+     "selected": true
+    },
+    {
+     "title": "Karl von Frisch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_von_Frisch",
+     "selected": true
+    },
+    {
+     "title": "Henry Walter Bates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Walter_Bates",
+     "selected": true
+    },
+    {
+     "title": "Fritz Müller (biologiste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fritz_M%C3%BCller_%28biologiste%29",
+     "selected": true
+    },
+    {
+     "title": "Guillaume-Antoine Olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume-Antoine_Olivier",
+     "selected": true
+    },
+    {
+     "title": "Auguste Dejean",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Dejean",
+     "selected": true
+    },
+    {
+     "title": "Thomas Say",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Say",
+     "selected": true
+    },
+    {
+     "title": "Étienne Louis Geoffroy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Louis_Geoffroy",
+     "selected": true
+    },
+    {
+     "title": "Charles de Geer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_de_Geer",
+     "selected": true
+    },
+    {
+     "title": "Collection d'insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collection_d%27insectes",
+     "selected": true
+    },
+    {
+     "title": "Insectarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insectarium",
+     "selected": true
+    },
+    {
+     "title": "Insectarium de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insectarium_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Office pour les insectes et leur environnement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_pour_les_insectes_et_leur_environnement",
+     "selected": true
+    },
+    {
+     "title": "Société entomologique de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_entomologique_de_France",
+     "selected": true
+    },
+    {
+     "title": "Entomologie médico-légale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entomologie_m%C3%A9dico-l%C3%A9gale",
+     "selected": true
+    },
+    {
+     "title": "Scarabée (amulette)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scarab%C3%A9e_%28amulette%29",
+     "selected": true
+    },
+    {
+     "title": "Khépri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kh%C3%A9pri",
+     "selected": true
+    },
+    {
+     "title": "La Métamorphose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_M%C3%A9tamorphose",
+     "selected": true
+    },
+    {
+     "title": "Microcosmos : Le Peuple de l'herbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microcosmos_%3A_Le_Peuple_de_l%27herbe",
+     "selected": true
+    },
+    {
+     "title": "1 001 Pattes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/1_001_Pattes",
+     "selected": true
+    },
+    {
+     "title": "Entomoculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entomoculture",
+     "selected": true
+    },
+    {
+     "title": "Gomme-laque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gomme-laque",
+     "selected": true
+    },
+    {
+     "title": "Asticothérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asticoth%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Micropolis, la cité des insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micropolis%2C_la_cit%C3%A9_des_insectes",
+     "selected": true
+    },
+    {
+     "title": "Monsieur Fabre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monsieur_Fabre",
+     "selected": true
+    },
+    {
+     "title": "La Cigale et la Fourmi (La Fontaine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cigale_et_la_Fourmi_%28La_Fontaine%29",
+     "selected": true
+    },
+    {
+     "title": "Carmin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carmin",
+     "selected": true
+    },
+    {
+     "title": "Guerre entomologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_entomologique",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le corps et les métamorphoses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:insecte",
+      "fr:title:entomologie",
+      "fr:title:hexapoda",
+      "fr:title:pancrustacea",
+      "fr:title:anatomie des insectes",
+      "fr:title:exosquelette",
+      "fr:title:tête (anatomie des insectes)",
+      "fr:title:œil composé",
+      "fr:title:aile (anatomie des insectes)",
+      "fr:title:vol des insectes",
+      "fr:title:élytre",
+      "fr:title:hémolymphe",
+      "fr:title:stridulation",
+      "fr:title:diapause",
+      "fr:title:métamorphose (biologie)",
+      "fr:title:holometabola",
+      "fr:title:larve",
+      "fr:title:nymphe (biologie)",
+      "fr:title:imago",
+      "fr:title:asticot",
+      "fr:title:exuvie",
+      "fr:title:meganeura",
+      "fr:title:cuticule (arthropodes)",
+      "fr:title:thorax (anatomie des insectes)",
+      "fr:title:abdomen (anatomie des insectes)",
+      "fr:title:patte (anatomie des insectes)",
+      "fr:title:appareil respiratoire (anatomie des insectes)",
+      "fr:title:système nerveux de l'insecte",
+      "fr:title:antenne (anatomie des insectes)",
+      "fr:title:pièces buccales (anatomie des insectes)",
+      "fr:title:haltère (insecte)",
+      "fr:title:ocelle (œil)",
+      "fr:title:oviscapte",
+      "fr:title:histoire évolutive des insectes"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La vie et le rôle des insectes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:insecte social",
+      "fr:title:eusocialité",
+      "fr:title:pollinisation",
+      "fr:title:phéromone",
+      "fr:title:mimétisme",
+      "fr:title:insecte aquatique",
+      "fr:title:organisme xylophage",
+      "fr:title:bousier",
+      "fr:title:parasitoïde",
+      "fr:title:galle (botanique)",
+      "fr:title:mineuse",
+      "fr:title:migration des insectes",
+      "fr:title:organisme hématophage",
+      "fr:title:entomophagie",
+      "fr:title:hôtel à insectes",
+      "fr:title:déclin des populations d'insectes",
+      "fr:title:effet pare-brise"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les coléoptères",
+     "level": 1,
+     "article_keys": [
+      "fr:title:coleoptera",
+      "fr:title:coccinellidae",
+      "fr:title:coccinella septempunctata",
+      "fr:title:coccinelle asiatique",
+      "fr:title:lucanus cervus",
+      "fr:title:lucanidae",
+      "fr:title:scarabaeidae",
+      "fr:title:bousier sacré",
+      "fr:title:melolonthinae",
+      "fr:title:melolontha melolontha",
+      "fr:title:cetoniidae",
+      "fr:title:cétoine dorée",
+      "fr:title:lampyridae",
+      "fr:title:lampyre",
+      "fr:title:carabidae",
+      "fr:title:carabe doré",
+      "fr:title:cerambycidae",
+      "fr:title:rosalie des alpes",
+      "fr:title:cerambyx cerdo",
+      "fr:title:curculionidae",
+      "fr:title:charançon rouge des palmiers",
+      "fr:title:buprestidae",
+      "fr:title:dytique",
+      "fr:title:dytique bordé",
+      "fr:title:gyrinidae",
+      "fr:title:silphidae",
+      "fr:title:nécrophore",
+      "fr:title:staphylinidae",
+      "fr:title:elateridae",
+      "fr:title:ténébrion meunier",
+      "fr:title:doryphore",
+      "fr:title:goliathus goliatus",
+      "fr:title:dynaste hercule",
+      "fr:title:scarabée rhinocéros européen",
+      "fr:title:titanus giganteus",
+      "fr:title:coléoptère bombardier",
+      "fr:title:chrysomelidae",
+      "fr:title:meloidae",
+      "fr:title:cantharide officinale",
+      "fr:title:scolytinae",
+      "fr:title:bostryche typographe"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les mouches et les moustiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:diptera",
+      "fr:title:mouche",
+      "fr:title:mouche domestique",
+      "fr:title:drosophila melanogaster",
+      "fr:title:moustique",
+      "fr:title:anophèle",
+      "fr:title:aedes albopictus",
+      "fr:title:aedes aegypti",
+      "fr:title:culex pipiens",
+      "fr:title:syrphidae",
+      "fr:title:tipulidae",
+      "fr:title:tipula",
+      "fr:title:tabanidae",
+      "fr:title:mouche tsé-tsé",
+      "fr:title:simuliidae",
+      "fr:title:phlebotominae",
+      "fr:title:chironomidae",
+      "fr:title:calliphoridae",
+      "fr:title:lucilia",
+      "fr:title:lucilia sericata",
+      "fr:title:oestridae",
+      "fr:title:asilidae",
+      "fr:title:bombyliidae",
+      "fr:title:tephritidae",
+      "fr:title:ceratitis capitata",
+      "fr:title:mouche bleue",
+      "fr:title:ceratopogonidae",
+      "fr:title:culicoides"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les guêpes, les abeilles et leurs parents",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hymenoptera",
+      "fr:title:abeille",
+      "fr:title:bombus",
+      "fr:title:guêpe",
+      "fr:title:vespidae",
+      "fr:title:vespula vulgaris",
+      "fr:title:guêpe germanique",
+      "fr:title:vespa (insecte)",
+      "fr:title:vespa crabro",
+      "fr:title:vespa velutina",
+      "fr:title:vespa mandarinia",
+      "fr:title:polistes",
+      "fr:title:sphecidae",
+      "fr:title:pompilidae",
+      "fr:title:ichneumonidae",
+      "fr:title:braconidae",
+      "fr:title:chalcidoidea",
+      "fr:title:trichogramme",
+      "fr:title:cynipidae",
+      "fr:title:tenthredinidae",
+      "fr:title:symphyta",
+      "fr:title:sirex géant",
+      "fr:title:chrysididae",
+      "fr:title:mutillidae",
+      "fr:title:xylocopa violacea",
+      "fr:title:fourmi",
+      "fr:title:megarhyssa",
+      "fr:title:philanthus triangulum"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Criquets, phasmes, mantes et blattes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orthoptera",
+      "fr:title:caelifera",
+      "fr:title:criquet pèlerin",
+      "fr:title:criquet migrateur",
+      "fr:title:gryllus campestris",
+      "fr:title:acheta domesticus",
+      "fr:title:tettigonia viridissima",
+      "fr:title:gryllotalpa gryllotalpa",
+      "fr:title:dectique verrucivore",
+      "fr:title:weta",
+      "fr:title:oedipoda caerulescens",
+      "fr:title:phasme",
+      "fr:title:phyllium",
+      "fr:title:mantodea",
+      "fr:title:mante religieuse",
+      "fr:title:hymenopus coronatus",
+      "fr:title:empusa pennata",
+      "fr:title:blattodea",
+      "fr:title:blattaria",
+      "fr:title:blatte germanique",
+      "fr:title:blatte américaine",
+      "fr:title:blatte de madagascar",
+      "fr:title:termite",
+      "fr:title:dermaptera",
+      "fr:title:forficula auricularia",
+      "fr:title:embioptera",
+      "fr:title:plecoptera",
+      "fr:title:grylloblattodea",
+      "fr:title:mantophasmatodea",
+      "fr:title:zoraptera",
+      "fr:title:gryllidae"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Libellules, punaises, cigales et autres ordres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:odonata",
+      "fr:title:anisoptera",
+      "fr:title:zygoptera",
+      "fr:title:anax empereur",
+      "fr:title:calopteryx virgo",
+      "fr:title:calopteryx splendens",
+      "fr:title:libellule déprimée",
+      "fr:title:cordulegaster boltonii",
+      "fr:title:aeshnidae",
+      "fr:title:ephemeroptera",
+      "fr:title:trichoptera",
+      "fr:title:hemiptera",
+      "fr:title:heteroptera",
+      "fr:title:gendarme (insecte)",
+      "fr:title:palomena prasina",
+      "fr:title:nezara viridula",
+      "fr:title:halyomorpha halys",
+      "fr:title:reduviidae",
+      "fr:title:gerris",
+      "fr:title:gerridae",
+      "fr:title:notonectidae",
+      "fr:title:nèpe",
+      "fr:title:belostomatidae",
+      "fr:title:cicadidae",
+      "fr:title:cicada orni",
+      "fr:title:magicicada",
+      "fr:title:aphididae",
+      "fr:title:aphidoidea",
+      "fr:title:coccoidea",
+      "fr:title:phylloxéra",
+      "fr:title:psylloidea",
+      "fr:title:membracidae",
+      "fr:title:fulgora laternaria",
+      "fr:title:thysanoptera",
+      "fr:title:neuroptera",
+      "fr:title:chrysopidae",
+      "fr:title:myrmeleontidae",
+      "fr:title:ascalaphidae",
+      "fr:title:mantispidae",
+      "fr:title:raphidioptera",
+      "fr:title:mecoptera",
+      "fr:title:panorpa communis",
+      "fr:title:strepsiptera",
+      "fr:title:lepidoptera",
+      "fr:title:bombyx du mûrier"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les insectes et la santé, les cultures et la maison",
+     "level": 1,
+     "article_keys": [
+      "fr:title:siphonaptera",
+      "fr:title:pulex irritans",
+      "fr:title:pou",
+      "fr:title:phthiraptera",
+      "fr:title:punaise de lit",
+      "fr:title:cimex lectularius",
+      "fr:title:paludisme",
+      "fr:title:dengue",
+      "fr:title:maladie du sommeil",
+      "fr:title:maladie de chagas",
+      "fr:title:peste",
+      "fr:title:fièvre jaune",
+      "fr:title:vecteur (biologie)",
+      "fr:title:insecte ravageur",
+      "fr:title:insecticide",
+      "fr:title:moustiquaire",
+      "fr:title:lutte biologique",
+      "fr:title:technique de l'insecte stérile",
+      "fr:title:lutte antivectorielle",
+      "fr:title:piqûre d'insecte",
+      "fr:title:essaim de criquets",
+      "fr:title:pyrale du buis",
+      "fr:title:mite",
+      "fr:title:mite des vêtements",
+      "fr:title:poisson d'argent",
+      "fr:title:zygentoma",
+      "fr:title:psocodea"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Les insectes, la science et la culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jean-henri fabre",
+      "fr:title:souvenirs entomologiques",
+      "fr:title:pierre-andré latreille",
+      "fr:title:johan christian fabricius",
+      "fr:title:anna maria sibylla merian",
+      "fr:title:jan swammerdam",
+      "fr:title:rené-antoine ferchault de réaumur",
+      "fr:title:edward osborne wilson",
+      "fr:title:karl von frisch",
+      "fr:title:henry walter bates",
+      "fr:title:fritz müller (biologiste)",
+      "fr:title:guillaume-antoine olivier",
+      "fr:title:auguste dejean",
+      "fr:title:thomas say",
+      "fr:title:étienne louis geoffroy",
+      "fr:title:charles de geer",
+      "fr:title:collection d'insectes",
+      "fr:title:insectarium",
+      "fr:title:insectarium de montréal",
+      "fr:title:office pour les insectes et leur environnement",
+      "fr:title:société entomologique de france",
+      "fr:title:entomologie médico-légale",
+      "fr:title:scarabée (amulette)",
+      "fr:title:khépri",
+      "fr:title:la métamorphose",
+      "fr:title:microcosmos : le peuple de l'herbe",
+      "fr:title:1 001 pattes",
+      "fr:title:entomoculture",
+      "fr:title:gomme-laque",
+      "fr:title:asticothérapie",
+      "fr:title:micropolis, la cité des insectes",
+      "fr:title:monsieur fabre",
+      "fr:title:la cigale et la fourmi (la fontaine)",
+      "fr:title:carmin",
+      "fr:title:guerre entomologique"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:insecte",
+    "fr:title:entomologie",
+    "fr:title:hexapoda",
+    "fr:title:pancrustacea",
+    "fr:title:anatomie des insectes",
+    "fr:title:exosquelette",
+    "fr:title:tête (anatomie des insectes)",
+    "fr:title:œil composé",
+    "fr:title:aile (anatomie des insectes)",
+    "fr:title:vol des insectes",
+    "fr:title:élytre",
+    "fr:title:hémolymphe",
+    "fr:title:stridulation",
+    "fr:title:diapause",
+    "fr:title:métamorphose (biologie)",
+    "fr:title:holometabola",
+    "fr:title:larve",
+    "fr:title:nymphe (biologie)",
+    "fr:title:imago",
+    "fr:title:asticot",
+    "fr:title:exuvie",
+    "fr:title:meganeura",
+    "fr:title:cuticule (arthropodes)",
+    "fr:title:thorax (anatomie des insectes)",
+    "fr:title:abdomen (anatomie des insectes)",
+    "fr:title:patte (anatomie des insectes)",
+    "fr:title:appareil respiratoire (anatomie des insectes)",
+    "fr:title:système nerveux de l'insecte",
+    "fr:title:antenne (anatomie des insectes)",
+    "fr:title:pièces buccales (anatomie des insectes)",
+    "fr:title:haltère (insecte)",
+    "fr:title:ocelle (œil)",
+    "fr:title:oviscapte",
+    "fr:title:histoire évolutive des insectes",
+    "fr:title:insecte social",
+    "fr:title:eusocialité",
+    "fr:title:pollinisation",
+    "fr:title:phéromone",
+    "fr:title:mimétisme",
+    "fr:title:insecte aquatique",
+    "fr:title:organisme xylophage",
+    "fr:title:bousier",
+    "fr:title:parasitoïde",
+    "fr:title:galle (botanique)",
+    "fr:title:mineuse",
+    "fr:title:migration des insectes",
+    "fr:title:organisme hématophage",
+    "fr:title:entomophagie",
+    "fr:title:hôtel à insectes",
+    "fr:title:déclin des populations d'insectes",
+    "fr:title:effet pare-brise",
+    "fr:title:coleoptera",
+    "fr:title:coccinellidae",
+    "fr:title:coccinella septempunctata",
+    "fr:title:coccinelle asiatique",
+    "fr:title:lucanus cervus",
+    "fr:title:lucanidae",
+    "fr:title:scarabaeidae",
+    "fr:title:bousier sacré",
+    "fr:title:melolonthinae",
+    "fr:title:melolontha melolontha",
+    "fr:title:cetoniidae",
+    "fr:title:cétoine dorée",
+    "fr:title:lampyridae",
+    "fr:title:lampyre",
+    "fr:title:carabidae",
+    "fr:title:carabe doré",
+    "fr:title:cerambycidae",
+    "fr:title:rosalie des alpes",
+    "fr:title:cerambyx cerdo",
+    "fr:title:curculionidae",
+    "fr:title:charançon rouge des palmiers",
+    "fr:title:buprestidae",
+    "fr:title:dytique",
+    "fr:title:dytique bordé",
+    "fr:title:gyrinidae",
+    "fr:title:silphidae",
+    "fr:title:nécrophore",
+    "fr:title:staphylinidae",
+    "fr:title:elateridae",
+    "fr:title:ténébrion meunier",
+    "fr:title:doryphore",
+    "fr:title:goliathus goliatus",
+    "fr:title:dynaste hercule",
+    "fr:title:scarabée rhinocéros européen",
+    "fr:title:titanus giganteus",
+    "fr:title:coléoptère bombardier",
+    "fr:title:chrysomelidae",
+    "fr:title:meloidae",
+    "fr:title:cantharide officinale",
+    "fr:title:scolytinae",
+    "fr:title:bostryche typographe",
+    "fr:title:diptera",
+    "fr:title:mouche",
+    "fr:title:mouche domestique",
+    "fr:title:drosophila melanogaster",
+    "fr:title:moustique",
+    "fr:title:anophèle",
+    "fr:title:aedes albopictus",
+    "fr:title:aedes aegypti",
+    "fr:title:culex pipiens",
+    "fr:title:syrphidae",
+    "fr:title:tipulidae",
+    "fr:title:tipula",
+    "fr:title:tabanidae",
+    "fr:title:mouche tsé-tsé",
+    "fr:title:simuliidae",
+    "fr:title:phlebotominae",
+    "fr:title:chironomidae",
+    "fr:title:calliphoridae",
+    "fr:title:lucilia",
+    "fr:title:lucilia sericata",
+    "fr:title:oestridae",
+    "fr:title:asilidae",
+    "fr:title:bombyliidae",
+    "fr:title:tephritidae",
+    "fr:title:ceratitis capitata",
+    "fr:title:mouche bleue",
+    "fr:title:ceratopogonidae",
+    "fr:title:culicoides",
+    "fr:title:hymenoptera",
+    "fr:title:abeille",
+    "fr:title:bombus",
+    "fr:title:guêpe",
+    "fr:title:vespidae",
+    "fr:title:vespula vulgaris",
+    "fr:title:guêpe germanique",
+    "fr:title:vespa (insecte)",
+    "fr:title:vespa crabro",
+    "fr:title:vespa velutina",
+    "fr:title:vespa mandarinia",
+    "fr:title:polistes",
+    "fr:title:sphecidae",
+    "fr:title:pompilidae",
+    "fr:title:ichneumonidae",
+    "fr:title:braconidae",
+    "fr:title:chalcidoidea",
+    "fr:title:trichogramme",
+    "fr:title:cynipidae",
+    "fr:title:tenthredinidae",
+    "fr:title:symphyta",
+    "fr:title:sirex géant",
+    "fr:title:chrysididae",
+    "fr:title:mutillidae",
+    "fr:title:xylocopa violacea",
+    "fr:title:fourmi",
+    "fr:title:megarhyssa",
+    "fr:title:philanthus triangulum",
+    "fr:title:orthoptera",
+    "fr:title:caelifera",
+    "fr:title:criquet pèlerin",
+    "fr:title:criquet migrateur",
+    "fr:title:gryllus campestris",
+    "fr:title:acheta domesticus",
+    "fr:title:tettigonia viridissima",
+    "fr:title:gryllotalpa gryllotalpa",
+    "fr:title:dectique verrucivore",
+    "fr:title:weta",
+    "fr:title:oedipoda caerulescens",
+    "fr:title:phasme",
+    "fr:title:phyllium",
+    "fr:title:mantodea",
+    "fr:title:mante religieuse",
+    "fr:title:hymenopus coronatus",
+    "fr:title:empusa pennata",
+    "fr:title:blattodea",
+    "fr:title:blattaria",
+    "fr:title:blatte germanique",
+    "fr:title:blatte américaine",
+    "fr:title:blatte de madagascar",
+    "fr:title:termite",
+    "fr:title:dermaptera",
+    "fr:title:forficula auricularia",
+    "fr:title:embioptera",
+    "fr:title:plecoptera",
+    "fr:title:grylloblattodea",
+    "fr:title:mantophasmatodea",
+    "fr:title:zoraptera",
+    "fr:title:gryllidae",
+    "fr:title:odonata",
+    "fr:title:anisoptera",
+    "fr:title:zygoptera",
+    "fr:title:anax empereur",
+    "fr:title:calopteryx virgo",
+    "fr:title:calopteryx splendens",
+    "fr:title:libellule déprimée",
+    "fr:title:cordulegaster boltonii",
+    "fr:title:aeshnidae",
+    "fr:title:ephemeroptera",
+    "fr:title:trichoptera",
+    "fr:title:hemiptera",
+    "fr:title:heteroptera",
+    "fr:title:gendarme (insecte)",
+    "fr:title:palomena prasina",
+    "fr:title:nezara viridula",
+    "fr:title:halyomorpha halys",
+    "fr:title:reduviidae",
+    "fr:title:gerris",
+    "fr:title:gerridae",
+    "fr:title:notonectidae",
+    "fr:title:nèpe",
+    "fr:title:belostomatidae",
+    "fr:title:cicadidae",
+    "fr:title:cicada orni",
+    "fr:title:magicicada",
+    "fr:title:aphididae",
+    "fr:title:aphidoidea",
+    "fr:title:coccoidea",
+    "fr:title:phylloxéra",
+    "fr:title:psylloidea",
+    "fr:title:membracidae",
+    "fr:title:fulgora laternaria",
+    "fr:title:thysanoptera",
+    "fr:title:neuroptera",
+    "fr:title:chrysopidae",
+    "fr:title:myrmeleontidae",
+    "fr:title:ascalaphidae",
+    "fr:title:mantispidae",
+    "fr:title:raphidioptera",
+    "fr:title:mecoptera",
+    "fr:title:panorpa communis",
+    "fr:title:strepsiptera",
+    "fr:title:lepidoptera",
+    "fr:title:bombyx du mûrier",
+    "fr:title:siphonaptera",
+    "fr:title:pulex irritans",
+    "fr:title:pou",
+    "fr:title:phthiraptera",
+    "fr:title:punaise de lit",
+    "fr:title:cimex lectularius",
+    "fr:title:paludisme",
+    "fr:title:dengue",
+    "fr:title:maladie du sommeil",
+    "fr:title:maladie de chagas",
+    "fr:title:peste",
+    "fr:title:fièvre jaune",
+    "fr:title:vecteur (biologie)",
+    "fr:title:insecte ravageur",
+    "fr:title:insecticide",
+    "fr:title:moustiquaire",
+    "fr:title:lutte biologique",
+    "fr:title:technique de l'insecte stérile",
+    "fr:title:lutte antivectorielle",
+    "fr:title:piqûre d'insecte",
+    "fr:title:essaim de criquets",
+    "fr:title:pyrale du buis",
+    "fr:title:mite",
+    "fr:title:mite des vêtements",
+    "fr:title:poisson d'argent",
+    "fr:title:zygentoma",
+    "fr:title:psocodea",
+    "fr:title:jean-henri fabre",
+    "fr:title:souvenirs entomologiques",
+    "fr:title:pierre-andré latreille",
+    "fr:title:johan christian fabricius",
+    "fr:title:anna maria sibylla merian",
+    "fr:title:jan swammerdam",
+    "fr:title:rené-antoine ferchault de réaumur",
+    "fr:title:edward osborne wilson",
+    "fr:title:karl von frisch",
+    "fr:title:henry walter bates",
+    "fr:title:fritz müller (biologiste)",
+    "fr:title:guillaume-antoine olivier",
+    "fr:title:auguste dejean",
+    "fr:title:thomas say",
+    "fr:title:étienne louis geoffroy",
+    "fr:title:charles de geer",
+    "fr:title:collection d'insectes",
+    "fr:title:insectarium",
+    "fr:title:insectarium de montréal",
+    "fr:title:office pour les insectes et leur environnement",
+    "fr:title:société entomologique de france",
+    "fr:title:entomologie médico-légale",
+    "fr:title:scarabée (amulette)",
+    "fr:title:khépri",
+    "fr:title:la métamorphose",
+    "fr:title:microcosmos : le peuple de l'herbe",
+    "fr:title:1 001 pattes",
+    "fr:title:entomoculture",
+    "fr:title:gomme-laque",
+    "fr:title:asticothérapie",
+    "fr:title:micropolis, la cité des insectes",
+    "fr:title:monsieur fabre",
+    "fr:title:la cigale et la fourmi (la fontaine)",
+    "fr:title:carmin",
+    "fr:title:guerre entomologique"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:P1170487_Coccinella_septempunctata.jpg",
+    "title": "P1170487_Coccinella_septempunctata.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Libellula_depressa.jpg",
+    "title": "Libellula_depressa.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2752 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-cuisine-italienne",
+   "name": "La cuisine italienne",
+   "book_title": "La cuisine italienne",
+   "book_subtitle": "Pâtes, pizzas et cuisines des régions",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "des recettes d'Apicius aux tables d'aujourd'hui, les pâtes et leurs sauces, la pizza, les fromages, les régions, les desserts et les vins",
+   "introduction": "Comment les articles de ce livre ont été choisis\nIl n'y a pas une cuisine italienne, il y en a autant que de régions, et souvent que de villes. Ce livre fait le tour de cette table : les pâtes de toutes formes, la pizza née à Naples, le riz et la polenta du Nord, les fromages, les jambons, les gâteaux de fête.\n\nOn commence par l'histoire, d'Apicius et de la Rome antique à Pellegrino Artusi et aux chefs actuels. Viennent les pâtes, sèches ou fraîches, puis les pâtes farcies et les sauces, de la carbonara au pesto. Un chapitre va à la pizza et aux pains, un autre au risotto, aux soupes, aux viandes et aux légumes. Suivent les fromages et les charcuteries, les cuisines régionales, et pour finir les desserts, le café, les vins et les apéritifs.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, une pizza Margherita photographiée dans une pizzeria de Naples ; en dernière page, des pâtes fraîches faites à la maison, coupées en rubans.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Wikipédia en français ne traite pas toutes les régions avec la même précision : la cuisine vénitienne, par exemple, n'y a qu'un article trop court pour être repris ici. Les articles décrivent les plats, leur histoire et leurs variantes ; ce ne sont pas toujours des recettes prêtes à suivre.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Rat de ville et le Rat des champs — Jean de La Fontaine\n\nAutrefois le rat de ville\nInvita le rat des champs,\nD’une façon fort civile,\nÀ des reliefs d’ortolans.\n\nSur un tapis de Turquie\nLe couvert se trouva mis.\nJe laisse à penser la vie\nQue firent ces deux amis.\n\nLe régal fut fort honnête ;\nRien ne manquait au festin :\nMais quelqu’un troubla la fête\nPendant qu’ils étaient en train.\n\nÀ la porte de la salle\nIls entendirent du bruit :\nLe rat de ville détale ;\nSon camarade le suit.\n\nLe bruit cesse, on se retire :\nRats en campagne aussitôt ;\nEt le citadin de dire :\nAchevons tout notre rôt.\n\nC’est assez, dit le rustique :\nDemain vous viendrez chez moi.\nCe n’est pas que je me pique\nDe tous vos festins de roi :\n\nMais rien ne vient m’interrompre ;\nJe mange tout à loisir.\nAdieu donc. Fi du plaisir\nQue la crainte peut corrompre !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Rat_de_Ville%2C_et_le_Rat_des_Champs",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cuisine italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_italienne",
+     "selected": true
+    },
+    {
+     "title": "Cuisine de la Rome antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_de_la_Rome_antique",
+     "selected": true
+    },
+    {
+     "title": "De re coquinaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_re_coquinaria",
+     "selected": true
+    },
+    {
+     "title": "Bartolomeo Scappi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bartolomeo_Scappi",
+     "selected": true
+    },
+    {
+     "title": "Bartolomeo Sacchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bartolomeo_Sacchi",
+     "selected": true
+    },
+    {
+     "title": "Pellegrino Artusi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pellegrino_Artusi",
+     "selected": true
+    },
+    {
+     "title": "La scienza in cucina e l'arte di mangiar bene",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_scienza_in_cucina_e_l%27arte_di_mangiar_bene",
+     "selected": true
+    },
+    {
+     "title": "Il cucchiaio d'argento",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Il_cucchiaio_d%27argento",
+     "selected": true
+    },
+    {
+     "title": "Cuisine futuriste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_futuriste",
+     "selected": true
+    },
+    {
+     "title": "Cuisine italo-américaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_italo-am%C3%A9ricaine",
+     "selected": true
+    },
+    {
+     "title": "Mythe italien dans la cuisine française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythe_italien_dans_la_cuisine_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Fête des Sept Poissons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_des_Sept_Poissons",
+     "selected": true
+    },
+    {
+     "title": "Régime méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Slow Food",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Slow_Food",
+     "selected": true
+    },
+    {
+     "title": "Denominazione di origine protetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Denominazione_di_origine_protetta",
+     "selected": true
+    },
+    {
+     "title": "Trattoria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trattoria",
+     "selected": true
+    },
+    {
+     "title": "Osteria Francescana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osteria_Francescana",
+     "selected": true
+    },
+    {
+     "title": "Massimo Bottura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massimo_Bottura",
+     "selected": true
+    },
+    {
+     "title": "Gualtiero Marchesi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gualtiero_Marchesi",
+     "selected": true
+    },
+    {
+     "title": "Nadia Santini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nadia_Santini",
+     "selected": true
+    },
+    {
+     "title": "Carlo Cracco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carlo_Cracco",
+     "selected": true
+    },
+    {
+     "title": "Antipasti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antipasti",
+     "selected": true
+    },
+    {
+     "title": "Eataly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eataly",
+     "selected": true
+    },
+    {
+     "title": "Marcus Gavius Apicius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcus_Gavius_Apicius",
+     "selected": true
+    },
+    {
+     "title": "Pâtes alimentaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_alimentaires",
+     "selected": true
+    },
+    {
+     "title": "Al dente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al_dente",
+     "selected": true
+    },
+    {
+     "title": "Machine à pâtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_p%C3%A2tes",
+     "selected": true
+    },
+    {
+     "title": "Garofalo (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garofalo_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Barilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barilla",
+     "selected": true
+    },
+    {
+     "title": "De Cecco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_Cecco",
+     "selected": true
+    },
+    {
+     "title": "Pasta di Gragnano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_di_Gragnano",
+     "selected": true
+    },
+    {
+     "title": "Pâtes de Campanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_de_Campanie",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaghetti",
+     "selected": true
+    },
+    {
+     "title": "Linguine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linguine",
+     "selected": true
+    },
+    {
+     "title": "Bucatini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bucatini",
+     "selected": true
+    },
+    {
+     "title": "Tagliatelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tagliatelle",
+     "selected": true
+    },
+    {
+     "title": "Fettuccine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fettuccine",
+     "selected": true
+    },
+    {
+     "title": "Pappardelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pappardelle",
+     "selected": true
+    },
+    {
+     "title": "Pici",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pici",
+     "selected": true
+    },
+    {
+     "title": "Penne (pâtes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penne_%28p%C3%A2tes%29",
+     "selected": true
+    },
+    {
+     "title": "Rigatoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rigatoni",
+     "selected": true
+    },
+    {
+     "title": "Macaroni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaroni",
+     "selected": true
+    },
+    {
+     "title": "Paccheri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paccheri",
+     "selected": true
+    },
+    {
+     "title": "Fusilli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fusilli",
+     "selected": true
+    },
+    {
+     "title": "Farfalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farfalle",
+     "selected": true
+    },
+    {
+     "title": "Orecchiette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orecchiette",
+     "selected": true
+    },
+    {
+     "title": "Cavatappi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavatappi",
+     "selected": true
+    },
+    {
+     "title": "Trofie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trofie",
+     "selected": true
+    },
+    {
+     "title": "Maltagliati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maltagliati",
+     "selected": true
+    },
+    {
+     "title": "Malloreddus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malloreddus",
+     "selected": true
+    },
+    {
+     "title": "Fregula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fregula",
+     "selected": true
+    },
+    {
+     "title": "Risoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risoni",
+     "selected": true
+    },
+    {
+     "title": "Ditalini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ditalini",
+     "selected": true
+    },
+    {
+     "title": "Radiatori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiatori",
+     "selected": true
+    },
+    {
+     "title": "Busiati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Busiati",
+     "selected": true
+    },
+    {
+     "title": "Pizzoccheri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizzoccheri",
+     "selected": true
+    },
+    {
+     "title": "Testaroli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Testaroli",
+     "selected": true
+    },
+    {
+     "title": "Passatelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passatelli",
+     "selected": true
+    },
+    {
+     "title": "Ravioli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ravioli",
+     "selected": true
+    },
+    {
+     "title": "Tortellini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortellini",
+     "selected": true
+    },
+    {
+     "title": "Tortelloni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortelloni",
+     "selected": true
+    },
+    {
+     "title": "Cappelletti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cappelletti",
+     "selected": true
+    },
+    {
+     "title": "Agnolotti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agnolotti",
+     "selected": true
+    },
+    {
+     "title": "Casoncelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casoncelli",
+     "selected": true
+    },
+    {
+     "title": "Casunziei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casunziei",
+     "selected": true
+    },
+    {
+     "title": "Culurgiones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culurgiones",
+     "selected": true
+    },
+    {
+     "title": "Cannelloni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cannelloni",
+     "selected": true
+    },
+    {
+     "title": "Lasagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasagnes",
+     "selected": true
+    },
+    {
+     "title": "Timballo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Timballo",
+     "selected": true
+    },
+    {
+     "title": "Gnocchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnocchi",
+     "selected": true
+    },
+    {
+     "title": "Pâtes à la carbonara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_%C3%A0_la_carbonara",
+     "selected": true
+    },
+    {
+     "title": "Pasta alla gricia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_alla_gricia",
+     "selected": true
+    },
+    {
+     "title": "Cacio e pepe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacio_e_pepe",
+     "selected": true
+    },
+    {
+     "title": "Amatriciana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amatriciana",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti alla puttanesca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaghetti_alla_puttanesca",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti alle vongole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaghetti_alle_vongole",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti aglio e olio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaghetti_aglio_e_olio",
+     "selected": true
+    },
+    {
+     "title": "Sauce arrabbiata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_arrabbiata",
+     "selected": true
+    },
+    {
+     "title": "Pasta alla Norma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_alla_Norma",
+     "selected": true
+    },
+    {
+     "title": "Pasta con le sarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_con_le_sarde",
+     "selected": true
+    },
+    {
+     "title": "Fettuccine Alfredo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fettuccine_Alfredo",
+     "selected": true
+    },
+    {
+     "title": "Sauce bolognaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_bolognaise",
+     "selected": true
+    },
+    {
+     "title": "Ragù",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rag%C3%B9",
+     "selected": true
+    },
+    {
+     "title": "Pasta mollicata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_mollicata",
+     "selected": true
+    },
+    {
+     "title": "Pasta e fagioli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_e_fagioli",
+     "selected": true
+    },
+    {
+     "title": "Pâtes à la napolitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_%C3%A0_la_napolitaine",
+     "selected": true
+    },
+    {
+     "title": "Sauce tomate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_tomate",
+     "selected": true
+    },
+    {
+     "title": "Sauce napolitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_napolitaine",
+     "selected": true
+    },
+    {
+     "title": "Sauce marinara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_marinara",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Pesto alla trapanese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesto_alla_trapanese",
+     "selected": true
+    },
+    {
+     "title": "Bagna cauda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagna_cauda",
+     "selected": true
+    },
+    {
+     "title": "Ragoût napolitain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rago%C3%BBt_napolitain",
+     "selected": true
+    },
+    {
+     "title": "Pâtes au four",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_au_four",
+     "selected": true
+    },
+    {
+     "title": "Gnudi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnudi",
+     "selected": true
+    },
+    {
+     "title": "Rigatoni con la pajata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rigatoni_con_la_pajata",
+     "selected": true
+    },
+    {
+     "title": "Sauce génoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_g%C3%A9noise",
+     "selected": true
+    },
+    {
+     "title": "Pizza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza",
+     "selected": true
+    },
+    {
+     "title": "Pizza napoletana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_napoletana",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la pizza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_pizza",
+     "selected": true
+    },
+    {
+     "title": "Pizza Margherita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_Margherita",
+     "selected": true
+    },
+    {
+     "title": "Pizza marinara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_marinara",
+     "selected": true
+    },
+    {
+     "title": "Pizza quatre saisons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_quatre_saisons",
+     "selected": true
+    },
+    {
+     "title": "Pizza quatre fromages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_quatre_fromages",
+     "selected": true
+    },
+    {
+     "title": "Calzone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calzone",
+     "selected": true
+    },
+    {
+     "title": "Pizza à la coupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_%C3%A0_la_coupe",
+     "selected": true
+    },
+    {
+     "title": "Pizzetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizzetta",
+     "selected": true
+    },
+    {
+     "title": "Sfincione",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sfincione",
+     "selected": true
+    },
+    {
+     "title": "Sardenaira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sardenaira",
+     "selected": true
+    },
+    {
+     "title": "Panuozzo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panuozzo",
+     "selected": true
+    },
+    {
+     "title": "Panzerotti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panzerotti",
+     "selected": true
+    },
+    {
+     "title": "Pizzaïolo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza%C3%AFolo",
+     "selected": true
+    },
+    {
+     "title": "Pizzeria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizzeria",
+     "selected": true
+    },
+    {
+     "title": "Antica Pizzeria Port'Alba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antica_Pizzeria_Port%27Alba",
+     "selected": true
+    },
+    {
+     "title": "Raffaele Esposito",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raffaele_Esposito",
+     "selected": true
+    },
+    {
+     "title": "Pizza de New York",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_de_New_York",
+     "selected": true
+    },
+    {
+     "title": "Pizza de Chicago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_de_Chicago",
+     "selected": true
+    },
+    {
+     "title": "Focaccia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Focaccia",
+     "selected": true
+    },
+    {
+     "title": "Farinata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farinata",
+     "selected": true
+    },
+    {
+     "title": "Piadina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piadina",
+     "selected": true
+    },
+    {
+     "title": "Gnocco fritto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnocco_fritto",
+     "selected": true
+    },
+    {
+     "title": "Crescentina modenese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crescentina_modenese",
+     "selected": true
+    },
+    {
+     "title": "Ciabatta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciabatta",
+     "selected": true
+    },
+    {
+     "title": "Gressin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gressin",
+     "selected": true
+    },
+    {
+     "title": "Bruschetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruschetta",
+     "selected": true
+    },
+    {
+     "title": "Crostini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crostini",
+     "selected": true
+    },
+    {
+     "title": "Panini (sandwich)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panini_%28sandwich%29",
+     "selected": true
+    },
+    {
+     "title": "Tramezzino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramezzino",
+     "selected": true
+    },
+    {
+     "title": "Muffuletta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muffuletta",
+     "selected": true
+    },
+    {
+     "title": "Pane carasau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pane_carasau",
+     "selected": true
+    },
+    {
+     "title": "Tarallo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarallo",
+     "selected": true
+    },
+    {
+     "title": "Pane di Altamura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pane_di_Altamura",
+     "selected": true
+    },
+    {
+     "title": "Michetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michetta",
+     "selected": true
+    },
+    {
+     "title": "Pettole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pettole",
+     "selected": true
+    },
+    {
+     "title": "Pinsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinsa",
+     "selected": true
+    },
+    {
+     "title": "Pizza romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_romaine",
+     "selected": true
+    },
+    {
+     "title": "Pizza blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_blanche",
+     "selected": true
+    },
+    {
+     "title": "Focaccia au fromage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Focaccia_au_fromage",
+     "selected": true
+    },
+    {
+     "title": "Focaccia barese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Focaccia_barese",
+     "selected": true
+    },
+    {
+     "title": "Risotto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risotto",
+     "selected": true
+    },
+    {
+     "title": "Risotto à la milanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risotto_%C3%A0_la_milanaise",
+     "selected": true
+    },
+    {
+     "title": "Carnaroli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnaroli",
+     "selected": true
+    },
+    {
+     "title": "Arancini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arancini",
+     "selected": true
+    },
+    {
+     "title": "Supplì",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suppl%C3%AC",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Farro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farro",
+     "selected": true
+    },
+    {
+     "title": "Minestrone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minestrone",
+     "selected": true
+    },
+    {
+     "title": "Ribollita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ribollita",
+     "selected": true
+    },
+    {
+     "title": "Pappa al pomodoro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pappa_al_pomodoro",
+     "selected": true
+    },
+    {
+     "title": "Acquacotta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acquacotta",
+     "selected": true
+    },
+    {
+     "title": "Panzanella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panzanella",
+     "selected": true
+    },
+    {
+     "title": "Cacciucco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacciucco",
+     "selected": true
+    },
+    {
+     "title": "Caponata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caponata",
+     "selected": true
+    },
+    {
+     "title": "Parmigiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parmigiana",
+     "selected": true
+    },
+    {
+     "title": "Carciofi alla romana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carciofi_alla_romana",
+     "selected": true
+    },
+    {
+     "title": "Beignets de fleurs de courgette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beignets_de_fleurs_de_courgette",
+     "selected": true
+    },
+    {
+     "title": "Misticanza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Misticanza",
+     "selected": true
+    },
+    {
+     "title": "Ciambotta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciambotta",
+     "selected": true
+    },
+    {
+     "title": "Salade caprese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_caprese",
+     "selected": true
+    },
+    {
+     "title": "Carpaccio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpaccio",
+     "selected": true
+    },
+    {
+     "title": "Vitello tonnato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitello_tonnato",
+     "selected": true
+    },
+    {
+     "title": "Saltimbocca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saltimbocca",
+     "selected": true
+    },
+    {
+     "title": "Osso buco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osso_buco",
+     "selected": true
+    },
+    {
+     "title": "Escalope à la milanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalope_%C3%A0_la_milanaise",
+     "selected": true
+    },
+    {
+     "title": "Bifteck à la florentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bifteck_%C3%A0_la_florentine",
+     "selected": true
+    },
+    {
+     "title": "Bollito misto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bollito_misto",
+     "selected": true
+    },
+    {
+     "title": "Scaloppine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scaloppine",
+     "selected": true
+    },
+    {
+     "title": "Poulet à la cacciatore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_%C3%A0_la_cacciatore",
+     "selected": true
+    },
+    {
+     "title": "Coda alla vaccinara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coda_alla_vaccinara",
+     "selected": true
+    },
+    {
+     "title": "Lampredotto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampredotto",
+     "selected": true
+    },
+    {
+     "title": "Porchetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porchetta",
+     "selected": true
+    },
+    {
+     "title": "Boulettes en Italie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulettes_en_Italie",
+     "selected": true
+    },
+    {
+     "title": "Cappon magro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cappon_magro",
+     "selected": true
+    },
+    {
+     "title": "Baccalà alla vicentina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baccal%C3%A0_alla_vicentina",
+     "selected": true
+    },
+    {
+     "title": "Sarde in saor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarde_in_saor",
+     "selected": true
+    },
+    {
+     "title": "Radicchio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radicchio",
+     "selected": true
+    },
+    {
+     "title": "Poutargue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poutargue",
+     "selected": true
+    },
+    {
+     "title": "Risi e bisi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risi_e_bisi",
+     "selected": true
+    },
+    {
+     "title": "Stracciatella (soupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stracciatella_%28soupe%29",
+     "selected": true
+    },
+    {
+     "title": "Cassoeula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cassoeula",
+     "selected": true
+    },
+    {
+     "title": "Braisé au barolo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brais%C3%A9_au_barolo",
+     "selected": true
+    },
+    {
+     "title": "Peposo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peposo",
+     "selected": true
+    },
+    {
+     "title": "Abbacchio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbacchio",
+     "selected": true
+    },
+    {
+     "title": "Baccalà mantecato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baccal%C3%A0_mantecato",
+     "selected": true
+    },
+    {
+     "title": "Gâteau de pommes de terre (Italie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_de_pommes_de_terre_%28Italie%29",
+     "selected": true
+    },
+    {
+     "title": "Panelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panelle",
+     "selected": true
+    },
+    {
+     "title": "Pani câ mèusa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pani_c%C3%A2_m%C3%A8usa",
+     "selected": true
+    },
+    {
+     "title": "Basilic (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilic_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Parmigiano Reggiano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parmigiano_Reggiano",
+     "selected": true
+    },
+    {
+     "title": "Grana Padano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grana_Padano",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella di bufala campana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozzarella_di_bufala_campana",
+     "selected": true
+    },
+    {
+     "title": "Burrata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Burrata",
+     "selected": true
+    },
+    {
+     "title": "Ricotta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ricotta",
+     "selected": true
+    },
+    {
+     "title": "Mascarpone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mascarpone",
+     "selected": true
+    },
+    {
+     "title": "Pecorino romano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pecorino_romano",
+     "selected": true
+    },
+    {
+     "title": "Pecorino sardo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pecorino_sardo",
+     "selected": true
+    },
+    {
+     "title": "Pecorino toscano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pecorino_toscano",
+     "selected": true
+    },
+    {
+     "title": "Taleggio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taleggio",
+     "selected": true
+    },
+    {
+     "title": "Asiago (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asiago_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Fontine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontine",
+     "selected": true
+    },
+    {
+     "title": "Caciocavallo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caciocavallo",
+     "selected": true
+    },
+    {
+     "title": "Scamorza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scamorza",
+     "selected": true
+    },
+    {
+     "title": "Montasio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montasio",
+     "selected": true
+    },
+    {
+     "title": "Bitto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bitto",
+     "selected": true
+    },
+    {
+     "title": "Castelmagno",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castelmagno",
+     "selected": true
+    },
+    {
+     "title": "Casu martzu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casu_martzu",
+     "selected": true
+    },
+    {
+     "title": "Stracciatella (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stracciatella_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Prosciutto crudo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prosciutto_crudo",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Parme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Parme",
+     "selected": true
+    },
+    {
+     "title": "Bresaola della Valtellina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bresaola_della_Valtellina",
+     "selected": true
+    },
+    {
+     "title": "Pancetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pancetta",
+     "selected": true
+    },
+    {
+     "title": "Guanciale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guanciale",
+     "selected": true
+    },
+    {
+     "title": "Mortadelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortadelle",
+     "selected": true
+    },
+    {
+     "title": "Salami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salami",
+     "selected": true
+    },
+    {
+     "title": "'Nduja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%27Nduja",
+     "selected": true
+    },
+    {
+     "title": "Coppa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coppa",
+     "selected": true
+    },
+    {
+     "title": "Cotechino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotechino",
+     "selected": true
+    },
+    {
+     "title": "Lardo di Colonnata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lardo_di_Colonnata",
+     "selected": true
+    },
+    {
+     "title": "Finocchiona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finocchiona",
+     "selected": true
+    },
+    {
+     "title": "Soppressata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soppressata",
+     "selected": true
+    },
+    {
+     "title": "Porchetta di Ariccia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porchetta_di_Ariccia",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre balsamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre_balsamique",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorgonzola_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Provolone Valpadana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Provolone_Valpadana",
+     "selected": true
+    },
+    {
+     "title": "Stracchino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stracchino",
+     "selected": true
+    },
+    {
+     "title": "Culatello di Zibello",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culatello_di_Zibello",
+     "selected": true
+    },
+    {
+     "title": "Cuisine calabraise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_calabraise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine campanienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_campanienne",
+     "selected": true
+    },
+    {
+     "title": "Cuisine napolitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_napolitaine",
+     "selected": true
+    },
+    {
+     "title": "Cuisine frioulane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_frioulane",
+     "selected": true
+    },
+    {
+     "title": "Cuisine lombarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_lombarde",
+     "selected": true
+    },
+    {
+     "title": "Cuisine milanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_milanaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine piémontaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_pi%C3%A9montaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine des Pouilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Pouilles",
+     "selected": true
+    },
+    {
+     "title": "Cuisine sarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_sarde",
+     "selected": true
+    },
+    {
+     "title": "Cuisine sicilienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_sicilienne",
+     "selected": true
+    },
+    {
+     "title": "Cuisine toscane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_toscane",
+     "selected": true
+    },
+    {
+     "title": "Cuisine valdôtaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_vald%C3%B4taine",
+     "selected": true
+    },
+    {
+     "title": "Gragnano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gragnano",
+     "selected": true
+    },
+    {
+     "title": "Cuisine romagnole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_romagnole",
+     "selected": true
+    },
+    {
+     "title": "Cuisine ligure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_ligure",
+     "selected": true
+    },
+    {
+     "title": "Gelato (crème glacée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gelato_%28cr%C3%A8me_glac%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Granita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granita",
+     "selected": true
+    },
+    {
+     "title": "Tiramisu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiramisu",
+     "selected": true
+    },
+    {
+     "title": "Panna cotta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panna_cotta",
+     "selected": true
+    },
+    {
+     "title": "Cannolo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cannolo",
+     "selected": true
+    },
+    {
+     "title": "Cassata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cassata",
+     "selected": true
+    },
+    {
+     "title": "Panettone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panettone",
+     "selected": true
+    },
+    {
+     "title": "Pandoro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pandoro",
+     "selected": true
+    },
+    {
+     "title": "Panforte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panforte",
+     "selected": true
+    },
+    {
+     "title": "Amaretti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amaretti",
+     "selected": true
+    },
+    {
+     "title": "Biscuits de Prato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biscuits_de_Prato",
+     "selected": true
+    },
+    {
+     "title": "Sabayon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabayon",
+     "selected": true
+    },
+    {
+     "title": "Zuppa inglese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zuppa_inglese",
+     "selected": true
+    },
+    {
+     "title": "Sfogliatella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sfogliatella",
+     "selected": true
+    },
+    {
+     "title": "Pastiera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastiera",
+     "selected": true
+    },
+    {
+     "title": "Struffoli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Struffoli",
+     "selected": true
+    },
+    {
+     "title": "Bombolone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombolone",
+     "selected": true
+    },
+    {
+     "title": "Touron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touron",
+     "selected": true
+    },
+    {
+     "title": "Gianduja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gianduja",
+     "selected": true
+    },
+    {
+     "title": "Nutella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutella",
+     "selected": true
+    },
+    {
+     "title": "Ferrero",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferrero",
+     "selected": true
+    },
+    {
+     "title": "Torta caprese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torta_caprese",
+     "selected": true
+    },
+    {
+     "title": "Zeppole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zeppole",
+     "selected": true
+    },
+    {
+     "title": "Moka (cafetière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moka_%28cafeti%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Limoncello",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limoncello",
+     "selected": true
+    },
+    {
+     "title": "Grappa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grappa",
+     "selected": true
+    },
+    {
+     "title": "Amaretto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amaretto",
+     "selected": true
+    },
+    {
+     "title": "Campari Group",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campari_Group",
+     "selected": true
+    },
+    {
+     "title": "Aperol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aperol",
+     "selected": true
+    },
+    {
+     "title": "Spritz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spritz",
+     "selected": true
+    },
+    {
+     "title": "Bellini (cocktail)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bellini_%28cocktail%29",
+     "selected": true
+    },
+    {
+     "title": "Vermouth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vermouth",
+     "selected": true
+    },
+    {
+     "title": "Sambuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambuca",
+     "selected": true
+    },
+    {
+     "title": "Prosecco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prosecco",
+     "selected": true
+    },
+    {
+     "title": "Lambrusco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambrusco",
+     "selected": true
+    },
+    {
+     "title": "Marsala (DOC)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marsala_%28DOC%29",
+     "selected": true
+    },
+    {
+     "title": "Viticulture en Italie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viticulture_en_Italie",
+     "selected": true
+    },
+    {
+     "title": "Sanpellegrino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanpellegrino",
+     "selected": true
+    },
+    {
+     "title": "Colombe de Pâques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colombe_de_P%C3%A2ques",
+     "selected": true
+    },
+    {
+     "title": "Baisers de dame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baisers_de_dame",
+     "selected": true
+    },
+    {
+     "title": "Maritozzo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maritozzo",
+     "selected": true
+    },
+    {
+     "title": "Gubana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gubana",
+     "selected": true
+    },
+    {
+     "title": "Seada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seada",
+     "selected": true
+    },
+    {
+     "title": "Zuccotto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zuccotto",
+     "selected": true
+    },
+    {
+     "title": "Ricciarelli di Siena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ricciarelli_di_Siena",
+     "selected": true
+    },
+    {
+     "title": "Chocolat de Modica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat_de_Modica",
+     "selected": true
+    },
+    {
+     "title": "Frutta di Martorana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frutta_di_Martorana",
+     "selected": true
+    },
+    {
+     "title": "Cafetière napolitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cafeti%C3%A8re_napolitaine",
+     "selected": true
+    },
+    {
+     "title": "Expresso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expresso",
+     "selected": true
+    },
+    {
+     "title": "Cappuccino (café)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cappuccino_%28caf%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Barolo (DOC)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barolo_%28DOC%29",
+     "selected": true
+    },
+    {
+     "title": "Chianti (DOP)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chianti_%28DOP%29",
+     "selected": true
+    },
+    {
+     "title": "Asti spumante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asti_spumante",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Histoire, livres et cuisiniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine italienne",
+      "fr:title:cuisine de la rome antique",
+      "fr:title:de re coquinaria",
+      "fr:title:bartolomeo scappi",
+      "fr:title:bartolomeo sacchi",
+      "fr:title:pellegrino artusi",
+      "fr:title:la scienza in cucina e l'arte di mangiar bene",
+      "fr:title:il cucchiaio d'argento",
+      "fr:title:cuisine futuriste",
+      "fr:title:cuisine italo-américaine",
+      "fr:title:mythe italien dans la cuisine française",
+      "fr:title:fête des sept poissons",
+      "fr:title:régime méditerranéen",
+      "fr:title:slow food",
+      "fr:title:denominazione di origine protetta",
+      "fr:title:trattoria",
+      "fr:title:osteria francescana",
+      "fr:title:massimo bottura",
+      "fr:title:gualtiero marchesi",
+      "fr:title:nadia santini",
+      "fr:title:carlo cracco",
+      "fr:title:antipasti",
+      "fr:title:eataly",
+      "fr:title:marcus gavius apicius"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les pâtes, forme par forme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pâtes alimentaires",
+      "fr:title:al dente",
+      "fr:title:machine à pâtes",
+      "fr:title:garofalo (entreprise)",
+      "fr:title:barilla",
+      "fr:title:de cecco",
+      "fr:title:pasta di gragnano",
+      "fr:title:pâtes de campanie",
+      "fr:title:spaghetti",
+      "fr:title:linguine",
+      "fr:title:bucatini",
+      "fr:title:tagliatelle",
+      "fr:title:fettuccine",
+      "fr:title:pappardelle",
+      "fr:title:pici",
+      "fr:title:penne (pâtes)",
+      "fr:title:rigatoni",
+      "fr:title:macaroni",
+      "fr:title:paccheri",
+      "fr:title:fusilli",
+      "fr:title:farfalle",
+      "fr:title:orecchiette",
+      "fr:title:cavatappi",
+      "fr:title:trofie",
+      "fr:title:maltagliati",
+      "fr:title:malloreddus",
+      "fr:title:fregula",
+      "fr:title:risoni",
+      "fr:title:ditalini",
+      "fr:title:radiatori",
+      "fr:title:busiati",
+      "fr:title:pizzoccheri",
+      "fr:title:testaroli",
+      "fr:title:passatelli"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pâtes farcies, sauces et recettes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ravioli",
+      "fr:title:tortellini",
+      "fr:title:tortelloni",
+      "fr:title:cappelletti",
+      "fr:title:agnolotti",
+      "fr:title:casoncelli",
+      "fr:title:casunziei",
+      "fr:title:culurgiones",
+      "fr:title:cannelloni",
+      "fr:title:lasagnes",
+      "fr:title:timballo",
+      "fr:title:gnocchi",
+      "fr:title:pâtes à la carbonara",
+      "fr:title:pasta alla gricia",
+      "fr:title:cacio e pepe",
+      "fr:title:amatriciana",
+      "fr:title:spaghetti alla puttanesca",
+      "fr:title:spaghetti alle vongole",
+      "fr:title:spaghetti aglio e olio",
+      "fr:title:sauce arrabbiata",
+      "fr:title:pasta alla norma",
+      "fr:title:pasta con le sarde",
+      "fr:title:fettuccine alfredo",
+      "fr:title:sauce bolognaise",
+      "fr:title:ragù",
+      "fr:title:pasta mollicata",
+      "fr:title:pasta e fagioli",
+      "fr:title:pâtes à la napolitaine",
+      "fr:title:sauce tomate",
+      "fr:title:sauce napolitaine",
+      "fr:title:sauce marinara",
+      "fr:title:pesto",
+      "fr:title:pesto alla trapanese",
+      "fr:title:bagna cauda",
+      "fr:title:ragoût napolitain",
+      "fr:title:pâtes au four",
+      "fr:title:gnudi",
+      "fr:title:rigatoni con la pajata",
+      "fr:title:sauce génoise"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La pizza, les focaccias et les pains",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pizza",
+      "fr:title:pizza napoletana",
+      "fr:title:histoire de la pizza",
+      "fr:title:pizza margherita",
+      "fr:title:pizza marinara",
+      "fr:title:pizza quatre saisons",
+      "fr:title:pizza quatre fromages",
+      "fr:title:calzone",
+      "fr:title:pizza à la coupe",
+      "fr:title:pizzetta",
+      "fr:title:sfincione",
+      "fr:title:sardenaira",
+      "fr:title:panuozzo",
+      "fr:title:panzerotti",
+      "fr:title:pizzaïolo",
+      "fr:title:pizzeria",
+      "fr:title:antica pizzeria port'alba",
+      "fr:title:raffaele esposito",
+      "fr:title:pizza de new york",
+      "fr:title:pizza de chicago",
+      "fr:title:focaccia",
+      "fr:title:farinata",
+      "fr:title:piadina",
+      "fr:title:gnocco fritto",
+      "fr:title:crescentina modenese",
+      "fr:title:ciabatta",
+      "fr:title:gressin",
+      "fr:title:bruschetta",
+      "fr:title:crostini",
+      "fr:title:panini (sandwich)",
+      "fr:title:tramezzino",
+      "fr:title:muffuletta",
+      "fr:title:pane carasau",
+      "fr:title:tarallo",
+      "fr:title:pane di altamura",
+      "fr:title:michetta",
+      "fr:title:pettole",
+      "fr:title:pinsa",
+      "fr:title:pizza romaine",
+      "fr:title:pizza blanche",
+      "fr:title:focaccia au fromage",
+      "fr:title:focaccia barese"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Riz, polenta, soupes, viandes et légumes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:risotto",
+      "fr:title:risotto à la milanaise",
+      "fr:title:carnaroli",
+      "fr:title:arancini",
+      "fr:title:supplì",
+      "fr:title:polenta",
+      "fr:title:farro",
+      "fr:title:minestrone",
+      "fr:title:ribollita",
+      "fr:title:pappa al pomodoro",
+      "fr:title:acquacotta",
+      "fr:title:panzanella",
+      "fr:title:cacciucco",
+      "fr:title:caponata",
+      "fr:title:parmigiana",
+      "fr:title:carciofi alla romana",
+      "fr:title:beignets de fleurs de courgette",
+      "fr:title:misticanza",
+      "fr:title:ciambotta",
+      "fr:title:salade caprese",
+      "fr:title:carpaccio",
+      "fr:title:vitello tonnato",
+      "fr:title:saltimbocca",
+      "fr:title:osso buco",
+      "fr:title:escalope à la milanaise",
+      "fr:title:bifteck à la florentine",
+      "fr:title:bollito misto",
+      "fr:title:scaloppine",
+      "fr:title:poulet à la cacciatore",
+      "fr:title:coda alla vaccinara",
+      "fr:title:lampredotto",
+      "fr:title:porchetta",
+      "fr:title:boulettes en italie",
+      "fr:title:cappon magro",
+      "fr:title:baccalà alla vicentina",
+      "fr:title:sarde in saor",
+      "fr:title:radicchio",
+      "fr:title:poutargue",
+      "fr:title:risi e bisi",
+      "fr:title:stracciatella (soupe)",
+      "fr:title:cassoeula",
+      "fr:title:braisé au barolo",
+      "fr:title:peposo",
+      "fr:title:abbacchio",
+      "fr:title:baccalà mantecato",
+      "fr:title:gâteau de pommes de terre (italie)",
+      "fr:title:panelle",
+      "fr:title:pani câ mèusa",
+      "fr:title:basilic (plante)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Fromages, charcuteries et condiments",
+     "level": 1,
+     "article_keys": [
+      "fr:title:parmigiano reggiano",
+      "fr:title:grana padano",
+      "fr:title:mozzarella",
+      "fr:title:mozzarella di bufala campana",
+      "fr:title:burrata",
+      "fr:title:ricotta",
+      "fr:title:mascarpone",
+      "fr:title:pecorino romano",
+      "fr:title:pecorino sardo",
+      "fr:title:pecorino toscano",
+      "fr:title:taleggio",
+      "fr:title:asiago (fromage)",
+      "fr:title:fontine",
+      "fr:title:caciocavallo",
+      "fr:title:scamorza",
+      "fr:title:montasio",
+      "fr:title:bitto",
+      "fr:title:castelmagno",
+      "fr:title:casu martzu",
+      "fr:title:stracciatella (fromage)",
+      "fr:title:prosciutto crudo",
+      "fr:title:jambon de parme",
+      "fr:title:bresaola della valtellina",
+      "fr:title:pancetta",
+      "fr:title:guanciale",
+      "fr:title:mortadelle",
+      "fr:title:salami",
+      "fr:title:'nduja",
+      "fr:title:coppa",
+      "fr:title:cotechino",
+      "fr:title:lardo di colonnata",
+      "fr:title:finocchiona",
+      "fr:title:soppressata",
+      "fr:title:porchetta di ariccia",
+      "fr:title:vinaigre balsamique",
+      "fr:title:huile d'olive",
+      "fr:title:gorgonzola (fromage)",
+      "fr:title:provolone valpadana",
+      "fr:title:stracchino",
+      "fr:title:culatello di zibello"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les cuisines des régions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine calabraise",
+      "fr:title:cuisine campanienne",
+      "fr:title:cuisine napolitaine",
+      "fr:title:cuisine frioulane",
+      "fr:title:cuisine lombarde",
+      "fr:title:cuisine milanaise",
+      "fr:title:cuisine piémontaise",
+      "fr:title:cuisine des pouilles",
+      "fr:title:cuisine sarde",
+      "fr:title:cuisine sicilienne",
+      "fr:title:cuisine toscane",
+      "fr:title:cuisine valdôtaine",
+      "fr:title:gragnano",
+      "fr:title:cuisine romagnole",
+      "fr:title:cuisine ligure"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Desserts, cafés, vins et liqueurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gelato (crème glacée)",
+      "fr:title:granita",
+      "fr:title:tiramisu",
+      "fr:title:panna cotta",
+      "fr:title:cannolo",
+      "fr:title:cassata",
+      "fr:title:panettone",
+      "fr:title:pandoro",
+      "fr:title:panforte",
+      "fr:title:amaretti",
+      "fr:title:biscuits de prato",
+      "fr:title:sabayon",
+      "fr:title:zuppa inglese",
+      "fr:title:sfogliatella",
+      "fr:title:pastiera",
+      "fr:title:struffoli",
+      "fr:title:bombolone",
+      "fr:title:touron",
+      "fr:title:gianduja",
+      "fr:title:nutella",
+      "fr:title:ferrero",
+      "fr:title:torta caprese",
+      "fr:title:zeppole",
+      "fr:title:moka (cafetière)",
+      "fr:title:limoncello",
+      "fr:title:grappa",
+      "fr:title:amaretto",
+      "fr:title:campari group",
+      "fr:title:aperol",
+      "fr:title:spritz",
+      "fr:title:bellini (cocktail)",
+      "fr:title:vermouth",
+      "fr:title:sambuca",
+      "fr:title:prosecco",
+      "fr:title:lambrusco",
+      "fr:title:marsala (doc)",
+      "fr:title:viticulture en italie",
+      "fr:title:sanpellegrino",
+      "fr:title:colombe de pâques",
+      "fr:title:baisers de dame",
+      "fr:title:maritozzo",
+      "fr:title:gubana",
+      "fr:title:seada",
+      "fr:title:zuccotto",
+      "fr:title:ricciarelli di siena",
+      "fr:title:chocolat de modica",
+      "fr:title:frutta di martorana",
+      "fr:title:cafetière napolitaine",
+      "fr:title:expresso",
+      "fr:title:cappuccino (café)",
+      "fr:title:barolo (doc)",
+      "fr:title:chianti (dop)",
+      "fr:title:asti spumante"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cuisine italienne",
+    "fr:title:cuisine de la rome antique",
+    "fr:title:de re coquinaria",
+    "fr:title:bartolomeo scappi",
+    "fr:title:bartolomeo sacchi",
+    "fr:title:pellegrino artusi",
+    "fr:title:la scienza in cucina e l'arte di mangiar bene",
+    "fr:title:il cucchiaio d'argento",
+    "fr:title:cuisine futuriste",
+    "fr:title:cuisine italo-américaine",
+    "fr:title:mythe italien dans la cuisine française",
+    "fr:title:fête des sept poissons",
+    "fr:title:régime méditerranéen",
+    "fr:title:slow food",
+    "fr:title:denominazione di origine protetta",
+    "fr:title:trattoria",
+    "fr:title:osteria francescana",
+    "fr:title:massimo bottura",
+    "fr:title:gualtiero marchesi",
+    "fr:title:nadia santini",
+    "fr:title:carlo cracco",
+    "fr:title:antipasti",
+    "fr:title:eataly",
+    "fr:title:marcus gavius apicius",
+    "fr:title:pâtes alimentaires",
+    "fr:title:al dente",
+    "fr:title:machine à pâtes",
+    "fr:title:garofalo (entreprise)",
+    "fr:title:barilla",
+    "fr:title:de cecco",
+    "fr:title:pasta di gragnano",
+    "fr:title:pâtes de campanie",
+    "fr:title:spaghetti",
+    "fr:title:linguine",
+    "fr:title:bucatini",
+    "fr:title:tagliatelle",
+    "fr:title:fettuccine",
+    "fr:title:pappardelle",
+    "fr:title:pici",
+    "fr:title:penne (pâtes)",
+    "fr:title:rigatoni",
+    "fr:title:macaroni",
+    "fr:title:paccheri",
+    "fr:title:fusilli",
+    "fr:title:farfalle",
+    "fr:title:orecchiette",
+    "fr:title:cavatappi",
+    "fr:title:trofie",
+    "fr:title:maltagliati",
+    "fr:title:malloreddus",
+    "fr:title:fregula",
+    "fr:title:risoni",
+    "fr:title:ditalini",
+    "fr:title:radiatori",
+    "fr:title:busiati",
+    "fr:title:pizzoccheri",
+    "fr:title:testaroli",
+    "fr:title:passatelli",
+    "fr:title:ravioli",
+    "fr:title:tortellini",
+    "fr:title:tortelloni",
+    "fr:title:cappelletti",
+    "fr:title:agnolotti",
+    "fr:title:casoncelli",
+    "fr:title:casunziei",
+    "fr:title:culurgiones",
+    "fr:title:cannelloni",
+    "fr:title:lasagnes",
+    "fr:title:timballo",
+    "fr:title:gnocchi",
+    "fr:title:pâtes à la carbonara",
+    "fr:title:pasta alla gricia",
+    "fr:title:cacio e pepe",
+    "fr:title:amatriciana",
+    "fr:title:spaghetti alla puttanesca",
+    "fr:title:spaghetti alle vongole",
+    "fr:title:spaghetti aglio e olio",
+    "fr:title:sauce arrabbiata",
+    "fr:title:pasta alla norma",
+    "fr:title:pasta con le sarde",
+    "fr:title:fettuccine alfredo",
+    "fr:title:sauce bolognaise",
+    "fr:title:ragù",
+    "fr:title:pasta mollicata",
+    "fr:title:pasta e fagioli",
+    "fr:title:pâtes à la napolitaine",
+    "fr:title:sauce tomate",
+    "fr:title:sauce napolitaine",
+    "fr:title:sauce marinara",
+    "fr:title:pesto",
+    "fr:title:pesto alla trapanese",
+    "fr:title:bagna cauda",
+    "fr:title:ragoût napolitain",
+    "fr:title:pâtes au four",
+    "fr:title:gnudi",
+    "fr:title:rigatoni con la pajata",
+    "fr:title:sauce génoise",
+    "fr:title:pizza",
+    "fr:title:pizza napoletana",
+    "fr:title:histoire de la pizza",
+    "fr:title:pizza margherita",
+    "fr:title:pizza marinara",
+    "fr:title:pizza quatre saisons",
+    "fr:title:pizza quatre fromages",
+    "fr:title:calzone",
+    "fr:title:pizza à la coupe",
+    "fr:title:pizzetta",
+    "fr:title:sfincione",
+    "fr:title:sardenaira",
+    "fr:title:panuozzo",
+    "fr:title:panzerotti",
+    "fr:title:pizzaïolo",
+    "fr:title:pizzeria",
+    "fr:title:antica pizzeria port'alba",
+    "fr:title:raffaele esposito",
+    "fr:title:pizza de new york",
+    "fr:title:pizza de chicago",
+    "fr:title:focaccia",
+    "fr:title:farinata",
+    "fr:title:piadina",
+    "fr:title:gnocco fritto",
+    "fr:title:crescentina modenese",
+    "fr:title:ciabatta",
+    "fr:title:gressin",
+    "fr:title:bruschetta",
+    "fr:title:crostini",
+    "fr:title:panini (sandwich)",
+    "fr:title:tramezzino",
+    "fr:title:muffuletta",
+    "fr:title:pane carasau",
+    "fr:title:tarallo",
+    "fr:title:pane di altamura",
+    "fr:title:michetta",
+    "fr:title:pettole",
+    "fr:title:pinsa",
+    "fr:title:pizza romaine",
+    "fr:title:pizza blanche",
+    "fr:title:focaccia au fromage",
+    "fr:title:focaccia barese",
+    "fr:title:risotto",
+    "fr:title:risotto à la milanaise",
+    "fr:title:carnaroli",
+    "fr:title:arancini",
+    "fr:title:supplì",
+    "fr:title:polenta",
+    "fr:title:farro",
+    "fr:title:minestrone",
+    "fr:title:ribollita",
+    "fr:title:pappa al pomodoro",
+    "fr:title:acquacotta",
+    "fr:title:panzanella",
+    "fr:title:cacciucco",
+    "fr:title:caponata",
+    "fr:title:parmigiana",
+    "fr:title:carciofi alla romana",
+    "fr:title:beignets de fleurs de courgette",
+    "fr:title:misticanza",
+    "fr:title:ciambotta",
+    "fr:title:salade caprese",
+    "fr:title:carpaccio",
+    "fr:title:vitello tonnato",
+    "fr:title:saltimbocca",
+    "fr:title:osso buco",
+    "fr:title:escalope à la milanaise",
+    "fr:title:bifteck à la florentine",
+    "fr:title:bollito misto",
+    "fr:title:scaloppine",
+    "fr:title:poulet à la cacciatore",
+    "fr:title:coda alla vaccinara",
+    "fr:title:lampredotto",
+    "fr:title:porchetta",
+    "fr:title:boulettes en italie",
+    "fr:title:cappon magro",
+    "fr:title:baccalà alla vicentina",
+    "fr:title:sarde in saor",
+    "fr:title:radicchio",
+    "fr:title:poutargue",
+    "fr:title:risi e bisi",
+    "fr:title:stracciatella (soupe)",
+    "fr:title:cassoeula",
+    "fr:title:braisé au barolo",
+    "fr:title:peposo",
+    "fr:title:abbacchio",
+    "fr:title:baccalà mantecato",
+    "fr:title:gâteau de pommes de terre (italie)",
+    "fr:title:panelle",
+    "fr:title:pani câ mèusa",
+    "fr:title:basilic (plante)",
+    "fr:title:parmigiano reggiano",
+    "fr:title:grana padano",
+    "fr:title:mozzarella",
+    "fr:title:mozzarella di bufala campana",
+    "fr:title:burrata",
+    "fr:title:ricotta",
+    "fr:title:mascarpone",
+    "fr:title:pecorino romano",
+    "fr:title:pecorino sardo",
+    "fr:title:pecorino toscano",
+    "fr:title:taleggio",
+    "fr:title:asiago (fromage)",
+    "fr:title:fontine",
+    "fr:title:caciocavallo",
+    "fr:title:scamorza",
+    "fr:title:montasio",
+    "fr:title:bitto",
+    "fr:title:castelmagno",
+    "fr:title:casu martzu",
+    "fr:title:stracciatella (fromage)",
+    "fr:title:prosciutto crudo",
+    "fr:title:jambon de parme",
+    "fr:title:bresaola della valtellina",
+    "fr:title:pancetta",
+    "fr:title:guanciale",
+    "fr:title:mortadelle",
+    "fr:title:salami",
+    "fr:title:'nduja",
+    "fr:title:coppa",
+    "fr:title:cotechino",
+    "fr:title:lardo di colonnata",
+    "fr:title:finocchiona",
+    "fr:title:soppressata",
+    "fr:title:porchetta di ariccia",
+    "fr:title:vinaigre balsamique",
+    "fr:title:huile d'olive",
+    "fr:title:gorgonzola (fromage)",
+    "fr:title:provolone valpadana",
+    "fr:title:stracchino",
+    "fr:title:culatello di zibello",
+    "fr:title:cuisine calabraise",
+    "fr:title:cuisine campanienne",
+    "fr:title:cuisine napolitaine",
+    "fr:title:cuisine frioulane",
+    "fr:title:cuisine lombarde",
+    "fr:title:cuisine milanaise",
+    "fr:title:cuisine piémontaise",
+    "fr:title:cuisine des pouilles",
+    "fr:title:cuisine sarde",
+    "fr:title:cuisine sicilienne",
+    "fr:title:cuisine toscane",
+    "fr:title:cuisine valdôtaine",
+    "fr:title:gragnano",
+    "fr:title:cuisine romagnole",
+    "fr:title:cuisine ligure",
+    "fr:title:gelato (crème glacée)",
+    "fr:title:granita",
+    "fr:title:tiramisu",
+    "fr:title:panna cotta",
+    "fr:title:cannolo",
+    "fr:title:cassata",
+    "fr:title:panettone",
+    "fr:title:pandoro",
+    "fr:title:panforte",
+    "fr:title:amaretti",
+    "fr:title:biscuits de prato",
+    "fr:title:sabayon",
+    "fr:title:zuppa inglese",
+    "fr:title:sfogliatella",
+    "fr:title:pastiera",
+    "fr:title:struffoli",
+    "fr:title:bombolone",
+    "fr:title:touron",
+    "fr:title:gianduja",
+    "fr:title:nutella",
+    "fr:title:ferrero",
+    "fr:title:torta caprese",
+    "fr:title:zeppole",
+    "fr:title:moka (cafetière)",
+    "fr:title:limoncello",
+    "fr:title:grappa",
+    "fr:title:amaretto",
+    "fr:title:campari group",
+    "fr:title:aperol",
+    "fr:title:spritz",
+    "fr:title:bellini (cocktail)",
+    "fr:title:vermouth",
+    "fr:title:sambuca",
+    "fr:title:prosecco",
+    "fr:title:lambrusco",
+    "fr:title:marsala (doc)",
+    "fr:title:viticulture en italie",
+    "fr:title:sanpellegrino",
+    "fr:title:colombe de pâques",
+    "fr:title:baisers de dame",
+    "fr:title:maritozzo",
+    "fr:title:gubana",
+    "fr:title:seada",
+    "fr:title:zuccotto",
+    "fr:title:ricciarelli di siena",
+    "fr:title:chocolat de modica",
+    "fr:title:frutta di martorana",
+    "fr:title:cafetière napolitaine",
+    "fr:title:expresso",
+    "fr:title:cappuccino (café)",
+    "fr:title:barolo (doc)",
+    "fr:title:chianti (dop)",
+    "fr:title:asti spumante"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}

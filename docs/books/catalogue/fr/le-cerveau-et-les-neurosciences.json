@@ -1,0 +1,2734 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-cerveau-et-les-neurosciences",
+   "name": "Le cerveau et les neurosciences",
+   "book_title": "Le cerveau et les neurosciences",
+   "book_subtitle": "Neurones, mémoire et découvertes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Anatomie du cerveau, neurones et synapses, mémoire et conscience, imagerie, maladies neurologiques, savants et patients célèbres : comment le cerveau est fait, et comment on l'a compris.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le cerveau et les sciences qui l'étudient. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur une partie du système nerveux, une cellule, une fonction, une technique, une maladie ou une personne.\n\nHuit chapitres se suivent. Les deux premiers décrivent l'anatomie du cerveau, puis les neurones et les substances qui portent leurs messages. Le troisième traite de son développement et de sa plasticité. Le quatrième réunit la mémoire, les sens et la pensée. Le cinquième présente les techniques d'observation, le sixième les maladies et les troubles. Le septième est consacré aux savants et aux patients célèbres. Le dernier aborde les idées reçues, l'éthique, des livres et des films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des cellules de Purkinje, des neurones du cervelet, vues au microscope confocal. La dernière page montre Santiago Ramón y Cajal, qui a décrit les neurones. La conclusion est un poème de Charles Baudelaire sur la mémoire, « Spleen », pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre informe et ne remplace pas l'avis d'un médecin. La psychologie et la neurochirurgie ont leurs propres livres. Les connaissances évoluent vite : la date de chaque article compte.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Spleen — Charles Baudelaire\n\nJ’ai plus de souvenirs que si j’avais mille ans.\n\nUn gros meuble à tiroirs encombré de bilans,\nDe vers, de billets doux, de procès, de romances,\nAvec de lourds cheveux roulés dans des quittances,\nCache moins de secrets que mon triste cerveau.\nC’est une pyramide, un immense caveau,\nQui contient plus de morts que la fosse commune.\n— Je suis un cimetière abhorré de la lune,\nOù comme des remords se traînent de longs vers\nQui s’acharnent toujours sur mes morts les plus chers.\nJe suis un vieux boudoir plein de roses fanées,\nOù gît tout un fouillis de modes surannées,\nOù les pastels plaintifs et les pâles Boucher,\nSeuls, respirent l’odeur d’un flacon débouché.\n\nRien n’égale en longueur les boiteuses journées,\nQuand sous les lourds flocons des neigeuses années\nL’ennui, fruit de la morne incuriosité,\nPrend les proportions de l’immortalité.\n— Désormais tu n’es plus, ô matière vivante !\nQu’un granit entouré d’une vague épouvante,\nAssoupi dans le fond d’un Saharah brumeux ;\nUn vieux sphinx ignoré du monde insoucieux,\nOublié sur la carte, et dont l’humeur farouche\nNe chante qu’aux rayons du soleil qui se couche.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(%C2%AB_J%E2%80%99ai_plus_de_souvenirs_que_si_j%E2%80%99avais_mille_ans_%C2%BB)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerveau",
+     "selected": true
+    },
+    {
+     "title": "Cerveau humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerveau_humain",
+     "selected": true
+    },
+    {
+     "title": "Système nerveux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_nerveux",
+     "selected": true
+    },
+    {
+     "title": "Système nerveux central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_nerveux_central",
+     "selected": true
+    },
+    {
+     "title": "Cortex cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortex_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Néocortex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9ocortex",
+     "selected": true
+    },
+    {
+     "title": "Lobe frontal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lobe_frontal",
+     "selected": true
+    },
+    {
+     "title": "Lobe pariétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lobe_pari%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Lobe temporal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lobe_temporal",
+     "selected": true
+    },
+    {
+     "title": "Lobe occipital",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lobe_occipital",
+     "selected": true
+    },
+    {
+     "title": "Cortex préfrontal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortex_pr%C3%A9frontal",
+     "selected": true
+    },
+    {
+     "title": "Cortex moteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortex_moteur",
+     "selected": true
+    },
+    {
+     "title": "Cortex somatosensoriel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortex_somatosensoriel",
+     "selected": true
+    },
+    {
+     "title": "Cortex visuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortex_visuel",
+     "selected": true
+    },
+    {
+     "title": "Cortex insulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortex_insulaire",
+     "selected": true
+    },
+    {
+     "title": "Hippocampe (cerveau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippocampe_%28cerveau%29",
+     "selected": true
+    },
+    {
+     "title": "Amygdale (cerveau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amygdale_%28cerveau%29",
+     "selected": true
+    },
+    {
+     "title": "Corps calleux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corps_calleux",
+     "selected": true
+    },
+    {
+     "title": "Thalamus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thalamus",
+     "selected": true
+    },
+    {
+     "title": "Hypothalamus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothalamus",
+     "selected": true
+    },
+    {
+     "title": "Striatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Striatum",
+     "selected": true
+    },
+    {
+     "title": "Noyau caudé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_caud%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Substantia nigra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substantia_nigra",
+     "selected": true
+    },
+    {
+     "title": "Noyau accumbens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_accumbens",
+     "selected": true
+    },
+    {
+     "title": "Cervelet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cervelet",
+     "selected": true
+    },
+    {
+     "title": "Tronc cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tronc_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Moelle allongée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moelle_allong%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Mésencéphale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9senc%C3%A9phale",
+     "selected": true
+    },
+    {
+     "title": "Moelle spinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moelle_spinale",
+     "selected": true
+    },
+    {
+     "title": "Hypophyse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypophyse",
+     "selected": true
+    },
+    {
+     "title": "Glande pinéale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glande_pin%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Méninges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ninges",
+     "selected": true
+    },
+    {
+     "title": "Liquide cérébrospinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liquide_c%C3%A9r%C3%A9brospinal",
+     "selected": true
+    },
+    {
+     "title": "Système ventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_ventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Barrière hémato-encéphalique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barri%C3%A8re_h%C3%A9mato-enc%C3%A9phalique",
+     "selected": true
+    },
+    {
+     "title": "Substance grise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substance_grise",
+     "selected": true
+    },
+    {
+     "title": "Nerf crânien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nerf_cr%C3%A2nien",
+     "selected": true
+    },
+    {
+     "title": "Bulbe olfactif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulbe_olfactif",
+     "selected": true
+    },
+    {
+     "title": "Aire de Broca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aire_de_Broca",
+     "selected": true
+    },
+    {
+     "title": "Aire de Wernicke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aire_de_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Aires de Brodmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aires_de_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Hémisphère cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9misph%C3%A8re_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Noyau suprachiasmatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_suprachiasmatique",
+     "selected": true
+    },
+    {
+     "title": "Locus cœruleus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Locus_c%C5%93ruleus",
+     "selected": true
+    },
+    {
+     "title": "Neurone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurone",
+     "selected": true
+    },
+    {
+     "title": "Synapse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synapse",
+     "selected": true
+    },
+    {
+     "title": "Axone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Axone",
+     "selected": true
+    },
+    {
+     "title": "Dendrite (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendrite_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Épine dendritique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pine_dendritique",
+     "selected": true
+    },
+    {
+     "title": "Myéline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/My%C3%A9line",
+     "selected": true
+    },
+    {
+     "title": "Nœud de Ranvier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_Ranvier",
+     "selected": true
+    },
+    {
+     "title": "Cellule gliale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_gliale",
+     "selected": true
+    },
+    {
+     "title": "Astrocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astrocyte",
+     "selected": true
+    },
+    {
+     "title": "Oligodendrocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oligodendrocyte",
+     "selected": true
+    },
+    {
+     "title": "Microglie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microglie",
+     "selected": true
+    },
+    {
+     "title": "Cellule de Schwann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_de_Schwann",
+     "selected": true
+    },
+    {
+     "title": "Cellule pyramidale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_pyramidale",
+     "selected": true
+    },
+    {
+     "title": "Cellule de Purkinje",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_de_Purkinje",
+     "selected": true
+    },
+    {
+     "title": "Interneurone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interneurone",
+     "selected": true
+    },
+    {
+     "title": "Neurone miroir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurone_miroir",
+     "selected": true
+    },
+    {
+     "title": "Motoneurone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motoneurone",
+     "selected": true
+    },
+    {
+     "title": "Cellule de lieu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_de_lieu",
+     "selected": true
+    },
+    {
+     "title": "Cellule de grille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_de_grille",
+     "selected": true
+    },
+    {
+     "title": "Potentiel d'action",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentiel_d%27action",
+     "selected": true
+    },
+    {
+     "title": "Potentiel de repos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentiel_de_repos",
+     "selected": true
+    },
+    {
+     "title": "Potentiel postsynaptique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentiel_postsynaptique",
+     "selected": true
+    },
+    {
+     "title": "Canal ionique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_ionique",
+     "selected": true
+    },
+    {
+     "title": "Canal calcique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_calcique",
+     "selected": true
+    },
+    {
+     "title": "Neurotransmetteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurotransmetteur",
+     "selected": true
+    },
+    {
+     "title": "Dopamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dopamine",
+     "selected": true
+    },
+    {
+     "title": "Sérotonine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rotonine",
+     "selected": true
+    },
+    {
+     "title": "Acide glutamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_glutamique",
+     "selected": true
+    },
+    {
+     "title": "Acide γ-aminobutyrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_%CE%B3-aminobutyrique",
+     "selected": true
+    },
+    {
+     "title": "Acétylcholine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ac%C3%A9tylcholine",
+     "selected": true
+    },
+    {
+     "title": "Noradrénaline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noradr%C3%A9naline",
+     "selected": true
+    },
+    {
+     "title": "Endorphine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endorphine",
+     "selected": true
+    },
+    {
+     "title": "Ocytocine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ocytocine",
+     "selected": true
+    },
+    {
+     "title": "Récepteur NMDA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9cepteur_NMDA",
+     "selected": true
+    },
+    {
+     "title": "Plaque motrice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaque_motrice",
+     "selected": true
+    },
+    {
+     "title": "Modèle de Hodgkin–Huxley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_Hodgkin%E2%80%93Huxley",
+     "selected": true
+    },
+    {
+     "title": "Réflexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9flexe",
+     "selected": true
+    },
+    {
+     "title": "Facteur neurotrophique dérivé du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facteur_neurotrophique_d%C3%A9riv%C3%A9_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "Neurogenèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurogen%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Tube neural",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tube_neural",
+     "selected": true
+    },
+    {
+     "title": "Synaptogenèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synaptogen%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Élagage synaptique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lagage_synaptique",
+     "selected": true
+    },
+    {
+     "title": "Plasticité neuronale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plasticit%C3%A9_neuronale",
+     "selected": true
+    },
+    {
+     "title": "Potentialisation à long terme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentialisation_%C3%A0_long_terme",
+     "selected": true
+    },
+    {
+     "title": "Règle de Hebb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8gle_de_Hebb",
+     "selected": true
+    },
+    {
+     "title": "Cône de croissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4ne_de_croissance",
+     "selected": true
+    },
+    {
+     "title": "Période critique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9riode_critique",
+     "selected": true
+    },
+    {
+     "title": "Cellule souche neurale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_souche_neurale",
+     "selected": true
+    },
+    {
+     "title": "Quotient d'encéphalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quotient_d%27enc%C3%A9phalisation",
+     "selected": true
+    },
+    {
+     "title": "Évolution du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89volution_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "Théorie du cerveau triunique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_du_cerveau_triunique",
+     "selected": true
+    },
+    {
+     "title": "Connectome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Connectome",
+     "selected": true
+    },
+    {
+     "title": "Mémoire (psychologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%28psychologie%29",
+     "selected": true
+    },
+    {
+     "title": "Mémoire à court terme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%C3%A0_court_terme",
+     "selected": true
+    },
+    {
+     "title": "Mémoire de travail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_de_travail",
+     "selected": true
+    },
+    {
+     "title": "Mémoire à long terme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%C3%A0_long_terme",
+     "selected": true
+    },
+    {
+     "title": "Mémoire épisodique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%C3%A9pisodique",
+     "selected": true
+    },
+    {
+     "title": "Mémoire sémantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_s%C3%A9mantique",
+     "selected": true
+    },
+    {
+     "title": "Mémoire procédurale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_proc%C3%A9durale",
+     "selected": true
+    },
+    {
+     "title": "Mémoire déclarative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_d%C3%A9clarative",
+     "selected": true
+    },
+    {
+     "title": "Mémoire spatiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_spatiale",
+     "selected": true
+    },
+    {
+     "title": "Oubli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oubli",
+     "selected": true
+    },
+    {
+     "title": "Courbe de l'oubli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courbe_de_l%27oubli",
+     "selected": true
+    },
+    {
+     "title": "Habituation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Habituation",
+     "selected": true
+    },
+    {
+     "title": "Attention",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attention",
+     "selected": true
+    },
+    {
+     "title": "Conscience",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conscience",
+     "selected": true
+    },
+    {
+     "title": "Problème difficile de la conscience",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_difficile_de_la_conscience",
+     "selected": true
+    },
+    {
+     "title": "Fonctions exécutives",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonctions_ex%C3%A9cutives",
+     "selected": true
+    },
+    {
+     "title": "Émotion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89motion",
+     "selected": true
+    },
+    {
+     "title": "Système de récompense",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_r%C3%A9compense",
+     "selected": true
+    },
+    {
+     "title": "Neurolinguistique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurolinguistique",
+     "selected": true
+    },
+    {
+     "title": "Perception humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perception_humaine",
+     "selected": true
+    },
+    {
+     "title": "Somesthésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Somesth%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Proprioception",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proprioception",
+     "selected": true
+    },
+    {
+     "title": "Douleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douleur",
+     "selected": true
+    },
+    {
+     "title": "Nociception",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nociception",
+     "selected": true
+    },
+    {
+     "title": "Synesthésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synesth%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Asymétrie cérébrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asym%C3%A9trie_c%C3%A9r%C3%A9brale",
+     "selected": true
+    },
+    {
+     "title": "Syndrome du cerveau scindé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_du_cerveau_scind%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Empathie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empathie",
+     "selected": true
+    },
+    {
+     "title": "Théorie de l'esprit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit",
+     "selected": true
+    },
+    {
+     "title": "Homonculus moteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homonculus_moteur",
+     "selected": true
+    },
+    {
+     "title": "Sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommeil",
+     "selected": true
+    },
+    {
+     "title": "Rythme circadien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythme_circadien",
+     "selected": true
+    },
+    {
+     "title": "Réseau du mode par défaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_du_mode_par_d%C3%A9faut",
+     "selected": true
+    },
+    {
+     "title": "Marqueur somatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marqueur_somatique",
+     "selected": true
+    },
+    {
+     "title": "Membre fantôme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Membre_fant%C3%B4me",
+     "selected": true
+    },
+    {
+     "title": "Mémoire eidétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_eid%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Hypermnésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypermn%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Hyperthymésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyperthym%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Neurosciences cognitives",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurosciences_cognitives",
+     "selected": true
+    },
+    {
+     "title": "Neurosciences computationnelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurosciences_computationnelles",
+     "selected": true
+    },
+    {
+     "title": "Neurosciences",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurosciences",
+     "selected": true
+    },
+    {
+     "title": "Neurologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurologie",
+     "selected": true
+    },
+    {
+     "title": "Neuropsychologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuropsychologie",
+     "selected": true
+    },
+    {
+     "title": "Imagerie cérébrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imagerie_c%C3%A9r%C3%A9brale",
+     "selected": true
+    },
+    {
+     "title": "Électroencéphalographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectroenc%C3%A9phalographie",
+     "selected": true
+    },
+    {
+     "title": "Magnétoencéphalographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magn%C3%A9toenc%C3%A9phalographie",
+     "selected": true
+    },
+    {
+     "title": "Imagerie par résonance magnétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imagerie_par_r%C3%A9sonance_magn%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Imagerie par résonance magnétique fonctionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imagerie_par_r%C3%A9sonance_magn%C3%A9tique_fonctionnelle",
+     "selected": true
+    },
+    {
+     "title": "IRM de diffusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/IRM_de_diffusion",
+     "selected": true
+    },
+    {
+     "title": "Tomographie par émission de positons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tomographie_par_%C3%A9mission_de_positons",
+     "selected": true
+    },
+    {
+     "title": "Stimulation magnétique transcrânienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stimulation_magn%C3%A9tique_transcr%C3%A2nienne",
+     "selected": true
+    },
+    {
+     "title": "Stimulation transcrânienne à courant direct",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stimulation_transcr%C3%A2nienne_%C3%A0_courant_direct",
+     "selected": true
+    },
+    {
+     "title": "Stimulation cérébrale profonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stimulation_c%C3%A9r%C3%A9brale_profonde",
+     "selected": true
+    },
+    {
+     "title": "Électrophysiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectrophysiologie",
+     "selected": true
+    },
+    {
+     "title": "Patch-clamp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patch-clamp",
+     "selected": true
+    },
+    {
+     "title": "Optogénétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Optog%C3%A9n%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Coloration de Golgi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coloration_de_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Test de Wada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Test_de_Wada",
+     "selected": true
+    },
+    {
+     "title": "Human Connectome Project",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Human_Connectome_Project",
+     "selected": true
+    },
+    {
+     "title": "Human Brain Project",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Human_Brain_Project",
+     "selected": true
+    },
+    {
+     "title": "Blue Brain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blue_Brain",
+     "selected": true
+    },
+    {
+     "title": "Institut du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "NeuroSpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NeuroSpin",
+     "selected": true
+    },
+    {
+     "title": "Interface neuronale directe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interface_neuronale_directe",
+     "selected": true
+    },
+    {
+     "title": "Implant cochléaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Implant_cochl%C3%A9aire",
+     "selected": true
+    },
+    {
+     "title": "Neurone formel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neurone_formel",
+     "selected": true
+    },
+    {
+     "title": "Organoïde cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organo%C3%AFde_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Semaine internationale du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semaine_internationale_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "Maladie neuro-évolutive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_neuro-%C3%A9volutive",
+     "selected": true
+    },
+    {
+     "title": "Maladie d'Alzheimer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_d%27Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Parkinson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Huntington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Huntington",
+     "selected": true
+    },
+    {
+     "title": "Sclérose en plaques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scl%C3%A9rose_en_plaques",
+     "selected": true
+    },
+    {
+     "title": "Sclérose latérale amyotrophique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scl%C3%A9rose_lat%C3%A9rale_amyotrophique",
+     "selected": true
+    },
+    {
+     "title": "Accident vasculaire cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_vasculaire_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Épilepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pilepsie",
+     "selected": true
+    },
+    {
+     "title": "Migraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migraine",
+     "selected": true
+    },
+    {
+     "title": "Traumatisme crânien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traumatisme_cr%C3%A2nien",
+     "selected": true
+    },
+    {
+     "title": "Commotion cérébrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commotion_c%C3%A9r%C3%A9brale",
+     "selected": true
+    },
+    {
+     "title": "Coma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coma",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'enfermement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27enfermement",
+     "selected": true
+    },
+    {
+     "title": "Mort cérébrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mort_c%C3%A9r%C3%A9brale",
+     "selected": true
+    },
+    {
+     "title": "Aphasie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphasie",
+     "selected": true
+    },
+    {
+     "title": "Apraxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apraxie",
+     "selected": true
+    },
+    {
+     "title": "Agnosie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agnosie",
+     "selected": true
+    },
+    {
+     "title": "Prosopagnosie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prosopagnosie",
+     "selected": true
+    },
+    {
+     "title": "Amnésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amn%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Ictus amnésique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ictus_amn%C3%A9sique",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Korsakoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Korsakoff",
+     "selected": true
+    },
+    {
+     "title": "Démence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mence",
+     "selected": true
+    },
+    {
+     "title": "Dégénérescence lobaire frontotemporale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9g%C3%A9n%C3%A9rescence_lobaire_frontotemporale",
+     "selected": true
+    },
+    {
+     "title": "Maladie à corps de Lewy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_%C3%A0_corps_de_Lewy",
+     "selected": true
+    },
+    {
+     "title": "Négligence spatiale unilatérale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9gligence_spatiale_unilat%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Anosognosie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anosognosie",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de la main étrangère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_la_main_%C3%A9trang%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Ataxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ataxie",
+     "selected": true
+    },
+    {
+     "title": "Tremblement essentiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tremblement_essentiel",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Gilles de La Tourette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Gilles_de_La_Tourette",
+     "selected": true
+    },
+    {
+     "title": "Dyslexie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dyslexie",
+     "selected": true
+    },
+    {
+     "title": "Trouble déficit de l'attention avec ou sans hyperactivité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_d%C3%A9ficit_de_l%27attention_avec_ou_sans_hyperactivit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Trouble du spectre de l'autisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme",
+     "selected": true
+    },
+    {
+     "title": "Encéphalite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalite",
+     "selected": true
+    },
+    {
+     "title": "Méningite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ningite",
+     "selected": true
+    },
+    {
+     "title": "Encéphalite léthargique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalite_l%C3%A9thargique",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Creutzfeldt-Jakob",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Creutzfeldt-Jakob",
+     "selected": true
+    },
+    {
+     "title": "Prion (protéine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prion_%28prot%C3%A9ine%29",
+     "selected": true
+    },
+    {
+     "title": "Hydrocéphalie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroc%C3%A9phalie",
+     "selected": true
+    },
+    {
+     "title": "Tumeur du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tumeur_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "Glioblastome multiforme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glioblastome_multiforme",
+     "selected": true
+    },
+    {
+     "title": "Anévrisme intracrânien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9vrisme_intracr%C3%A2nien",
+     "selected": true
+    },
+    {
+     "title": "Narcolepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Narcolepsie",
+     "selected": true
+    },
+    {
+     "title": "Protéine tau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9ine_tau",
+     "selected": true
+    },
+    {
+     "title": "Lobotomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lobotomie",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Carl Wernicke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Douglas Adrian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edgar_Douglas_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Hallett Dale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Hallett_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Lloyd Hodgkin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alan_Lloyd_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Huxley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrew_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Carew Eccles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Carew_Eccles",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger Sperry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roger_Sperry",
+     "selected": true
+    },
+    {
+     "title": "David Hunter Hubel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Hunter_Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten Wiesel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torsten_Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Wilder Penfield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilder_Penfield",
+     "selected": true
+    },
+    {
+     "title": "Brenda Milner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brenda_Milner",
+     "selected": true
+    },
+    {
+     "title": "Donald Hebb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donald_Hebb",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Louria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Louria",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "António Damásio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+     "selected": true
+    },
+    {
+     "title": "Joseph LeDoux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_LeDoux",
+     "selected": true
+    },
+    {
+     "title": "Michael Gazzaniga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Gazzaniga",
+     "selected": true
+    },
+    {
+     "title": "Vilayanur S. Ramachandran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vilayanur_S._Ramachandran",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Changeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Changeux",
+     "selected": true
+    },
+    {
+     "title": "Stanislas Dehaene",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stanislas_Dehaene",
+     "selected": true
+    },
+    {
+     "title": "Michel Jouvet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Jouvet",
+     "selected": true
+    },
+    {
+     "title": "Giacomo Rizzolatti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giacomo_Rizzolatti",
+     "selected": true
+    },
+    {
+     "title": "John O'Keefe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_O%27Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/May-Britt_Moser",
+     "selected": true
+    },
+    {
+     "title": "Rita Levi-Montalcini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rita_Levi-Montalcini",
+     "selected": true
+    },
+    {
+     "title": "Stanley Prusiner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stanley_Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Franz Joseph Gall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Joseph_Gall",
+     "selected": true
+    },
+    {
+     "title": "Phrénologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phr%C3%A9nologie",
+     "selected": true
+    },
+    {
+     "title": "Pierre Flourens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Flourens",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann von Helmholtz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hermann_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Korbinian Brodmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Korbinian_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Louis-Antoine Ranvier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Antoine_Ranvier",
+     "selected": true
+    },
+    {
+     "title": "Alois Alzheimer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alois_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "James Parkinson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "John Hughlings Jackson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Hughlings_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Duchenne de Boulogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Duchenne_de_Boulogne",
+     "selected": true
+    },
+    {
+     "title": "Jules Dejerine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Dejerine",
+     "selected": true
+    },
+    {
+     "title": "Augusta Dejerine-Klumpke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Augusta_Dejerine-Klumpke",
+     "selected": true
+    },
+    {
+     "title": "Cécile Vogt-Mugnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9cile_Vogt-Mugnier",
+     "selected": true
+    },
+    {
+     "title": "Egas Moniz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Thomas Willis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Willis",
+     "selected": true
+    },
+    {
+     "title": "André Vésale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_V%C3%A9sale",
+     "selected": true
+    },
+    {
+     "title": "Claude Galien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Galien",
+     "selected": true
+    },
+    {
+     "title": "Hérophile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9rophile",
+     "selected": true
+    },
+    {
+     "title": "Papyrus Edwin Smith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papyrus_Edwin_Smith",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "HM (patient)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HM_%28patient%29",
+     "selected": true
+    },
+    {
+     "title": "Victor Leborgne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Leborgne",
+     "selected": true
+    },
+    {
+     "title": "Cerveau d'Albert Einstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerveau_d%27Albert_Einstein",
+     "selected": true
+    },
+    {
+     "title": "Kim Peek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kim_Peek",
+     "selected": true
+    },
+    {
+     "title": "Solomon Cherechevski",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solomon_Cherechevski",
+     "selected": true
+    },
+    {
+     "title": "Catherine Dulac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catherine_Dulac",
+     "selected": true
+    },
+    {
+     "title": "Christine Petit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christine_Petit",
+     "selected": true
+    },
+    {
+     "title": "Karl Deisseroth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_Deisseroth",
+     "selected": true
+    },
+    {
+     "title": "Lionel Naccache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lionel_Naccache",
+     "selected": true
+    },
+    {
+     "title": "Angélique Arvanitaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_Arvanitaki",
+     "selected": true
+    },
+    {
+     "title": "Neuromythe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuromythe",
+     "selected": true
+    },
+    {
+     "title": "Mythe de l'utilisation incomplète du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythe_de_l%27utilisation_incompl%C3%A8te_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "L'Homme neuronal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Homme_neuronal",
+     "selected": true
+    },
+    {
+     "title": "L'Homme qui prenait sa femme pour un chapeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Homme_qui_prenait_sa_femme_pour_un_chapeau",
+     "selected": true
+    },
+    {
+     "title": "L'Éveil (film, 1990)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%89veil_%28film%2C_1990%29",
+     "selected": true
+    },
+    {
+     "title": "Cerveau dans une cuve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerveau_dans_une_cuve",
+     "selected": true
+    },
+    {
+     "title": "Problème corps-esprit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_corps-esprit",
+     "selected": true
+    },
+    {
+     "title": "Neuroéthique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuro%C3%A9thique",
+     "selected": true
+    },
+    {
+     "title": "Neuroéducation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neuro%C3%A9ducation",
+     "selected": true
+    },
+    {
+     "title": "Le Scaphandre et le Papillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Scaphandre_et_le_Papillon",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Bauby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Dominique_Bauby",
+     "selected": true
+    },
+    {
+     "title": "Vice-versa (film, 2015)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vice-versa_%28film%2C_2015%29",
+     "selected": true
+    },
+    {
+     "title": "Nootrope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nootrope",
+     "selected": true
+    },
+    {
+     "title": "Psychochirurgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psychochirurgie",
+     "selected": true
+    },
+    {
+     "title": "Trépanation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%A9panation",
+     "selected": true
+    },
+    {
+     "title": "Une leçon clinique à la Salpêtrière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Une_le%C3%A7on_clinique_%C3%A0_la_Salp%C3%AAtri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Méthode des loci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_loci",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'anatomie du cerveau",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cerveau",
+      "fr:title:cerveau humain",
+      "fr:title:système nerveux",
+      "fr:title:système nerveux central",
+      "fr:title:cortex cérébral",
+      "fr:title:néocortex",
+      "fr:title:lobe frontal",
+      "fr:title:lobe pariétal",
+      "fr:title:lobe temporal",
+      "fr:title:lobe occipital",
+      "fr:title:cortex préfrontal",
+      "fr:title:cortex moteur",
+      "fr:title:cortex somatosensoriel",
+      "fr:title:cortex visuel",
+      "fr:title:cortex insulaire",
+      "fr:title:hippocampe (cerveau)",
+      "fr:title:amygdale (cerveau)",
+      "fr:title:corps calleux",
+      "fr:title:thalamus",
+      "fr:title:hypothalamus",
+      "fr:title:striatum",
+      "fr:title:noyau caudé",
+      "fr:title:substantia nigra",
+      "fr:title:noyau accumbens",
+      "fr:title:cervelet",
+      "fr:title:tronc cérébral",
+      "fr:title:moelle allongée",
+      "fr:title:mésencéphale",
+      "fr:title:moelle spinale",
+      "fr:title:hypophyse",
+      "fr:title:glande pinéale",
+      "fr:title:méninges",
+      "fr:title:liquide cérébrospinal",
+      "fr:title:système ventriculaire",
+      "fr:title:barrière hémato-encéphalique",
+      "fr:title:substance grise",
+      "fr:title:nerf crânien",
+      "fr:title:bulbe olfactif",
+      "fr:title:aire de broca",
+      "fr:title:aire de wernicke",
+      "fr:title:aires de brodmann",
+      "fr:title:hémisphère cérébral",
+      "fr:title:noyau suprachiasmatique",
+      "fr:title:locus cœruleus"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les neurones et leurs messages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:neurone",
+      "fr:title:synapse",
+      "fr:title:axone",
+      "fr:title:dendrite (biologie)",
+      "fr:title:épine dendritique",
+      "fr:title:myéline",
+      "fr:title:nœud de ranvier",
+      "fr:title:cellule gliale",
+      "fr:title:astrocyte",
+      "fr:title:oligodendrocyte",
+      "fr:title:microglie",
+      "fr:title:cellule de schwann",
+      "fr:title:cellule pyramidale",
+      "fr:title:cellule de purkinje",
+      "fr:title:interneurone",
+      "fr:title:neurone miroir",
+      "fr:title:motoneurone",
+      "fr:title:cellule de lieu",
+      "fr:title:cellule de grille",
+      "fr:title:potentiel d'action",
+      "fr:title:potentiel de repos",
+      "fr:title:potentiel postsynaptique",
+      "fr:title:canal ionique",
+      "fr:title:canal calcique",
+      "fr:title:neurotransmetteur",
+      "fr:title:dopamine",
+      "fr:title:sérotonine",
+      "fr:title:acide glutamique",
+      "fr:title:acide γ-aminobutyrique",
+      "fr:title:acétylcholine",
+      "fr:title:noradrénaline",
+      "fr:title:endorphine",
+      "fr:title:ocytocine",
+      "fr:title:récepteur nmda",
+      "fr:title:plaque motrice",
+      "fr:title:modèle de hodgkin–huxley",
+      "fr:title:réflexe",
+      "fr:title:facteur neurotrophique dérivé du cerveau"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Naissance et développement du système nerveux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:neurogenèse",
+      "fr:title:tube neural",
+      "fr:title:synaptogenèse",
+      "fr:title:élagage synaptique",
+      "fr:title:plasticité neuronale",
+      "fr:title:potentialisation à long terme",
+      "fr:title:règle de hebb",
+      "fr:title:cône de croissance",
+      "fr:title:période critique",
+      "fr:title:cellule souche neurale",
+      "fr:title:quotient d'encéphalisation",
+      "fr:title:évolution du cerveau",
+      "fr:title:théorie du cerveau triunique",
+      "fr:title:connectome"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Mémoire, sens et pensée",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mémoire (psychologie)",
+      "fr:title:mémoire à court terme",
+      "fr:title:mémoire de travail",
+      "fr:title:mémoire à long terme",
+      "fr:title:mémoire épisodique",
+      "fr:title:mémoire sémantique",
+      "fr:title:mémoire procédurale",
+      "fr:title:mémoire déclarative",
+      "fr:title:mémoire spatiale",
+      "fr:title:oubli",
+      "fr:title:courbe de l'oubli",
+      "fr:title:habituation",
+      "fr:title:attention",
+      "fr:title:conscience",
+      "fr:title:problème difficile de la conscience",
+      "fr:title:fonctions exécutives",
+      "fr:title:émotion",
+      "fr:title:système de récompense",
+      "fr:title:neurolinguistique",
+      "fr:title:perception humaine",
+      "fr:title:somesthésie",
+      "fr:title:proprioception",
+      "fr:title:douleur",
+      "fr:title:nociception",
+      "fr:title:synesthésie",
+      "fr:title:asymétrie cérébrale",
+      "fr:title:syndrome du cerveau scindé",
+      "fr:title:empathie",
+      "fr:title:théorie de l'esprit",
+      "fr:title:homonculus moteur",
+      "fr:title:sommeil",
+      "fr:title:rythme circadien",
+      "fr:title:réseau du mode par défaut",
+      "fr:title:marqueur somatique",
+      "fr:title:membre fantôme",
+      "fr:title:mémoire eidétique",
+      "fr:title:hypermnésie",
+      "fr:title:hyperthymésie",
+      "fr:title:neurosciences cognitives",
+      "fr:title:neurosciences computationnelles"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Regarder et mesurer le cerveau",
+     "level": 1,
+     "article_keys": [
+      "fr:title:neurosciences",
+      "fr:title:neurologie",
+      "fr:title:neuropsychologie",
+      "fr:title:imagerie cérébrale",
+      "fr:title:électroencéphalographie",
+      "fr:title:magnétoencéphalographie",
+      "fr:title:imagerie par résonance magnétique",
+      "fr:title:imagerie par résonance magnétique fonctionnelle",
+      "fr:title:irm de diffusion",
+      "fr:title:tomographie par émission de positons",
+      "fr:title:stimulation magnétique transcrânienne",
+      "fr:title:stimulation transcrânienne à courant direct",
+      "fr:title:stimulation cérébrale profonde",
+      "fr:title:électrophysiologie",
+      "fr:title:patch-clamp",
+      "fr:title:optogénétique",
+      "fr:title:coloration de golgi",
+      "fr:title:test de wada",
+      "fr:title:human connectome project",
+      "fr:title:human brain project",
+      "fr:title:blue brain",
+      "fr:title:institut du cerveau",
+      "fr:title:neurospin",
+      "fr:title:interface neuronale directe",
+      "fr:title:implant cochléaire",
+      "fr:title:neurone formel",
+      "fr:title:organoïde cérébral",
+      "fr:title:semaine internationale du cerveau"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les maladies et les troubles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maladie neuro-évolutive",
+      "fr:title:maladie d'alzheimer",
+      "fr:title:maladie de parkinson",
+      "fr:title:maladie de huntington",
+      "fr:title:sclérose en plaques",
+      "fr:title:sclérose latérale amyotrophique",
+      "fr:title:accident vasculaire cérébral",
+      "fr:title:épilepsie",
+      "fr:title:migraine",
+      "fr:title:traumatisme crânien",
+      "fr:title:commotion cérébrale",
+      "fr:title:coma",
+      "fr:title:syndrome d'enfermement",
+      "fr:title:mort cérébrale",
+      "fr:title:aphasie",
+      "fr:title:apraxie",
+      "fr:title:agnosie",
+      "fr:title:prosopagnosie",
+      "fr:title:amnésie",
+      "fr:title:ictus amnésique",
+      "fr:title:syndrome de korsakoff",
+      "fr:title:démence",
+      "fr:title:dégénérescence lobaire frontotemporale",
+      "fr:title:maladie à corps de lewy",
+      "fr:title:négligence spatiale unilatérale",
+      "fr:title:anosognosie",
+      "fr:title:syndrome de la main étrangère",
+      "fr:title:ataxie",
+      "fr:title:tremblement essentiel",
+      "fr:title:syndrome de gilles de la tourette",
+      "fr:title:dyslexie",
+      "fr:title:trouble déficit de l'attention avec ou sans hyperactivité",
+      "fr:title:trouble du spectre de l'autisme",
+      "fr:title:encéphalite",
+      "fr:title:méningite",
+      "fr:title:encéphalite léthargique",
+      "fr:title:maladie de creutzfeldt-jakob",
+      "fr:title:prion (protéine)",
+      "fr:title:hydrocéphalie",
+      "fr:title:tumeur du cerveau",
+      "fr:title:glioblastome multiforme",
+      "fr:title:anévrisme intracrânien",
+      "fr:title:narcolepsie",
+      "fr:title:protéine tau",
+      "fr:title:lobotomie"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les savants et les patients célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:santiago ramón y cajal",
+      "fr:title:camillo golgi",
+      "fr:title:paul broca",
+      "fr:title:carl wernicke",
+      "fr:title:jean-martin charcot",
+      "fr:title:charles scott sherrington",
+      "fr:title:edgar douglas adrian",
+      "fr:title:otto loewi",
+      "fr:title:henry hallett dale",
+      "fr:title:alan lloyd hodgkin",
+      "fr:title:andrew huxley",
+      "fr:title:john carew eccles",
+      "fr:title:bernard katz",
+      "fr:title:arvid carlsson",
+      "fr:title:paul greengard",
+      "fr:title:eric kandel",
+      "fr:title:roger sperry",
+      "fr:title:david hunter hubel",
+      "fr:title:torsten wiesel",
+      "fr:title:wilder penfield",
+      "fr:title:brenda milner",
+      "fr:title:donald hebb",
+      "fr:title:alexandre louria",
+      "fr:title:oliver sacks",
+      "fr:title:antónio damásio",
+      "fr:title:joseph ledoux",
+      "fr:title:michael gazzaniga",
+      "fr:title:vilayanur s. ramachandran",
+      "fr:title:jean-pierre changeux",
+      "fr:title:stanislas dehaene",
+      "fr:title:michel jouvet",
+      "fr:title:giacomo rizzolatti",
+      "fr:title:john o'keefe",
+      "fr:title:edvard moser",
+      "fr:title:may-britt moser",
+      "fr:title:rita levi-montalcini",
+      "fr:title:stanley prusiner",
+      "fr:title:franz joseph gall",
+      "fr:title:phrénologie",
+      "fr:title:pierre flourens",
+      "fr:title:luigi galvani",
+      "fr:title:hermann von helmholtz",
+      "fr:title:korbinian brodmann",
+      "fr:title:louis-antoine ranvier",
+      "fr:title:alois alzheimer",
+      "fr:title:james parkinson",
+      "fr:title:john hughlings jackson",
+      "fr:title:guillaume duchenne de boulogne",
+      "fr:title:jules dejerine",
+      "fr:title:augusta dejerine-klumpke",
+      "fr:title:cécile vogt-mugnier",
+      "fr:title:egas moniz",
+      "fr:title:thomas willis",
+      "fr:title:andré vésale",
+      "fr:title:claude galien",
+      "fr:title:hérophile",
+      "fr:title:papyrus edwin smith",
+      "fr:title:phineas gage",
+      "fr:title:hm (patient)",
+      "fr:title:victor leborgne",
+      "fr:title:cerveau d'albert einstein",
+      "fr:title:kim peek",
+      "fr:title:solomon cherechevski",
+      "fr:title:catherine dulac",
+      "fr:title:christine petit",
+      "fr:title:karl deisseroth",
+      "fr:title:lionel naccache",
+      "fr:title:angélique arvanitaki"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Idées reçues, livres et films",
+     "level": 1,
+     "article_keys": [
+      "fr:title:neuromythe",
+      "fr:title:mythe de l'utilisation incomplète du cerveau",
+      "fr:title:l'homme neuronal",
+      "fr:title:l'homme qui prenait sa femme pour un chapeau",
+      "fr:title:l'éveil (film, 1990)",
+      "fr:title:cerveau dans une cuve",
+      "fr:title:problème corps-esprit",
+      "fr:title:neuroéthique",
+      "fr:title:neuroéducation",
+      "fr:title:le scaphandre et le papillon",
+      "fr:title:jean-dominique bauby",
+      "fr:title:vice-versa (film, 2015)",
+      "fr:title:nootrope",
+      "fr:title:psychochirurgie",
+      "fr:title:trépanation",
+      "fr:title:une leçon clinique à la salpêtrière",
+      "fr:title:méthode des loci"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cerveau",
+    "fr:title:cerveau humain",
+    "fr:title:système nerveux",
+    "fr:title:système nerveux central",
+    "fr:title:cortex cérébral",
+    "fr:title:néocortex",
+    "fr:title:lobe frontal",
+    "fr:title:lobe pariétal",
+    "fr:title:lobe temporal",
+    "fr:title:lobe occipital",
+    "fr:title:cortex préfrontal",
+    "fr:title:cortex moteur",
+    "fr:title:cortex somatosensoriel",
+    "fr:title:cortex visuel",
+    "fr:title:cortex insulaire",
+    "fr:title:hippocampe (cerveau)",
+    "fr:title:amygdale (cerveau)",
+    "fr:title:corps calleux",
+    "fr:title:thalamus",
+    "fr:title:hypothalamus",
+    "fr:title:striatum",
+    "fr:title:noyau caudé",
+    "fr:title:substantia nigra",
+    "fr:title:noyau accumbens",
+    "fr:title:cervelet",
+    "fr:title:tronc cérébral",
+    "fr:title:moelle allongée",
+    "fr:title:mésencéphale",
+    "fr:title:moelle spinale",
+    "fr:title:hypophyse",
+    "fr:title:glande pinéale",
+    "fr:title:méninges",
+    "fr:title:liquide cérébrospinal",
+    "fr:title:système ventriculaire",
+    "fr:title:barrière hémato-encéphalique",
+    "fr:title:substance grise",
+    "fr:title:nerf crânien",
+    "fr:title:bulbe olfactif",
+    "fr:title:aire de broca",
+    "fr:title:aire de wernicke",
+    "fr:title:aires de brodmann",
+    "fr:title:hémisphère cérébral",
+    "fr:title:noyau suprachiasmatique",
+    "fr:title:locus cœruleus",
+    "fr:title:neurone",
+    "fr:title:synapse",
+    "fr:title:axone",
+    "fr:title:dendrite (biologie)",
+    "fr:title:épine dendritique",
+    "fr:title:myéline",
+    "fr:title:nœud de ranvier",
+    "fr:title:cellule gliale",
+    "fr:title:astrocyte",
+    "fr:title:oligodendrocyte",
+    "fr:title:microglie",
+    "fr:title:cellule de schwann",
+    "fr:title:cellule pyramidale",
+    "fr:title:cellule de purkinje",
+    "fr:title:interneurone",
+    "fr:title:neurone miroir",
+    "fr:title:motoneurone",
+    "fr:title:cellule de lieu",
+    "fr:title:cellule de grille",
+    "fr:title:potentiel d'action",
+    "fr:title:potentiel de repos",
+    "fr:title:potentiel postsynaptique",
+    "fr:title:canal ionique",
+    "fr:title:canal calcique",
+    "fr:title:neurotransmetteur",
+    "fr:title:dopamine",
+    "fr:title:sérotonine",
+    "fr:title:acide glutamique",
+    "fr:title:acide γ-aminobutyrique",
+    "fr:title:acétylcholine",
+    "fr:title:noradrénaline",
+    "fr:title:endorphine",
+    "fr:title:ocytocine",
+    "fr:title:récepteur nmda",
+    "fr:title:plaque motrice",
+    "fr:title:modèle de hodgkin–huxley",
+    "fr:title:réflexe",
+    "fr:title:facteur neurotrophique dérivé du cerveau",
+    "fr:title:neurogenèse",
+    "fr:title:tube neural",
+    "fr:title:synaptogenèse",
+    "fr:title:élagage synaptique",
+    "fr:title:plasticité neuronale",
+    "fr:title:potentialisation à long terme",
+    "fr:title:règle de hebb",
+    "fr:title:cône de croissance",
+    "fr:title:période critique",
+    "fr:title:cellule souche neurale",
+    "fr:title:quotient d'encéphalisation",
+    "fr:title:évolution du cerveau",
+    "fr:title:théorie du cerveau triunique",
+    "fr:title:connectome",
+    "fr:title:mémoire (psychologie)",
+    "fr:title:mémoire à court terme",
+    "fr:title:mémoire de travail",
+    "fr:title:mémoire à long terme",
+    "fr:title:mémoire épisodique",
+    "fr:title:mémoire sémantique",
+    "fr:title:mémoire procédurale",
+    "fr:title:mémoire déclarative",
+    "fr:title:mémoire spatiale",
+    "fr:title:oubli",
+    "fr:title:courbe de l'oubli",
+    "fr:title:habituation",
+    "fr:title:attention",
+    "fr:title:conscience",
+    "fr:title:problème difficile de la conscience",
+    "fr:title:fonctions exécutives",
+    "fr:title:émotion",
+    "fr:title:système de récompense",
+    "fr:title:neurolinguistique",
+    "fr:title:perception humaine",
+    "fr:title:somesthésie",
+    "fr:title:proprioception",
+    "fr:title:douleur",
+    "fr:title:nociception",
+    "fr:title:synesthésie",
+    "fr:title:asymétrie cérébrale",
+    "fr:title:syndrome du cerveau scindé",
+    "fr:title:empathie",
+    "fr:title:théorie de l'esprit",
+    "fr:title:homonculus moteur",
+    "fr:title:sommeil",
+    "fr:title:rythme circadien",
+    "fr:title:réseau du mode par défaut",
+    "fr:title:marqueur somatique",
+    "fr:title:membre fantôme",
+    "fr:title:mémoire eidétique",
+    "fr:title:hypermnésie",
+    "fr:title:hyperthymésie",
+    "fr:title:neurosciences cognitives",
+    "fr:title:neurosciences computationnelles",
+    "fr:title:neurosciences",
+    "fr:title:neurologie",
+    "fr:title:neuropsychologie",
+    "fr:title:imagerie cérébrale",
+    "fr:title:électroencéphalographie",
+    "fr:title:magnétoencéphalographie",
+    "fr:title:imagerie par résonance magnétique",
+    "fr:title:imagerie par résonance magnétique fonctionnelle",
+    "fr:title:irm de diffusion",
+    "fr:title:tomographie par émission de positons",
+    "fr:title:stimulation magnétique transcrânienne",
+    "fr:title:stimulation transcrânienne à courant direct",
+    "fr:title:stimulation cérébrale profonde",
+    "fr:title:électrophysiologie",
+    "fr:title:patch-clamp",
+    "fr:title:optogénétique",
+    "fr:title:coloration de golgi",
+    "fr:title:test de wada",
+    "fr:title:human connectome project",
+    "fr:title:human brain project",
+    "fr:title:blue brain",
+    "fr:title:institut du cerveau",
+    "fr:title:neurospin",
+    "fr:title:interface neuronale directe",
+    "fr:title:implant cochléaire",
+    "fr:title:neurone formel",
+    "fr:title:organoïde cérébral",
+    "fr:title:semaine internationale du cerveau",
+    "fr:title:maladie neuro-évolutive",
+    "fr:title:maladie d'alzheimer",
+    "fr:title:maladie de parkinson",
+    "fr:title:maladie de huntington",
+    "fr:title:sclérose en plaques",
+    "fr:title:sclérose latérale amyotrophique",
+    "fr:title:accident vasculaire cérébral",
+    "fr:title:épilepsie",
+    "fr:title:migraine",
+    "fr:title:traumatisme crânien",
+    "fr:title:commotion cérébrale",
+    "fr:title:coma",
+    "fr:title:syndrome d'enfermement",
+    "fr:title:mort cérébrale",
+    "fr:title:aphasie",
+    "fr:title:apraxie",
+    "fr:title:agnosie",
+    "fr:title:prosopagnosie",
+    "fr:title:amnésie",
+    "fr:title:ictus amnésique",
+    "fr:title:syndrome de korsakoff",
+    "fr:title:démence",
+    "fr:title:dégénérescence lobaire frontotemporale",
+    "fr:title:maladie à corps de lewy",
+    "fr:title:négligence spatiale unilatérale",
+    "fr:title:anosognosie",
+    "fr:title:syndrome de la main étrangère",
+    "fr:title:ataxie",
+    "fr:title:tremblement essentiel",
+    "fr:title:syndrome de gilles de la tourette",
+    "fr:title:dyslexie",
+    "fr:title:trouble déficit de l'attention avec ou sans hyperactivité",
+    "fr:title:trouble du spectre de l'autisme",
+    "fr:title:encéphalite",
+    "fr:title:méningite",
+    "fr:title:encéphalite léthargique",
+    "fr:title:maladie de creutzfeldt-jakob",
+    "fr:title:prion (protéine)",
+    "fr:title:hydrocéphalie",
+    "fr:title:tumeur du cerveau",
+    "fr:title:glioblastome multiforme",
+    "fr:title:anévrisme intracrânien",
+    "fr:title:narcolepsie",
+    "fr:title:protéine tau",
+    "fr:title:lobotomie",
+    "fr:title:santiago ramón y cajal",
+    "fr:title:camillo golgi",
+    "fr:title:paul broca",
+    "fr:title:carl wernicke",
+    "fr:title:jean-martin charcot",
+    "fr:title:charles scott sherrington",
+    "fr:title:edgar douglas adrian",
+    "fr:title:otto loewi",
+    "fr:title:henry hallett dale",
+    "fr:title:alan lloyd hodgkin",
+    "fr:title:andrew huxley",
+    "fr:title:john carew eccles",
+    "fr:title:bernard katz",
+    "fr:title:arvid carlsson",
+    "fr:title:paul greengard",
+    "fr:title:eric kandel",
+    "fr:title:roger sperry",
+    "fr:title:david hunter hubel",
+    "fr:title:torsten wiesel",
+    "fr:title:wilder penfield",
+    "fr:title:brenda milner",
+    "fr:title:donald hebb",
+    "fr:title:alexandre louria",
+    "fr:title:oliver sacks",
+    "fr:title:antónio damásio",
+    "fr:title:joseph ledoux",
+    "fr:title:michael gazzaniga",
+    "fr:title:vilayanur s. ramachandran",
+    "fr:title:jean-pierre changeux",
+    "fr:title:stanislas dehaene",
+    "fr:title:michel jouvet",
+    "fr:title:giacomo rizzolatti",
+    "fr:title:john o'keefe",
+    "fr:title:edvard moser",
+    "fr:title:may-britt moser",
+    "fr:title:rita levi-montalcini",
+    "fr:title:stanley prusiner",
+    "fr:title:franz joseph gall",
+    "fr:title:phrénologie",
+    "fr:title:pierre flourens",
+    "fr:title:luigi galvani",
+    "fr:title:hermann von helmholtz",
+    "fr:title:korbinian brodmann",
+    "fr:title:louis-antoine ranvier",
+    "fr:title:alois alzheimer",
+    "fr:title:james parkinson",
+    "fr:title:john hughlings jackson",
+    "fr:title:guillaume duchenne de boulogne",
+    "fr:title:jules dejerine",
+    "fr:title:augusta dejerine-klumpke",
+    "fr:title:cécile vogt-mugnier",
+    "fr:title:egas moniz",
+    "fr:title:thomas willis",
+    "fr:title:andré vésale",
+    "fr:title:claude galien",
+    "fr:title:hérophile",
+    "fr:title:papyrus edwin smith",
+    "fr:title:phineas gage",
+    "fr:title:hm (patient)",
+    "fr:title:victor leborgne",
+    "fr:title:cerveau d'albert einstein",
+    "fr:title:kim peek",
+    "fr:title:solomon cherechevski",
+    "fr:title:catherine dulac",
+    "fr:title:christine petit",
+    "fr:title:karl deisseroth",
+    "fr:title:lionel naccache",
+    "fr:title:angélique arvanitaki",
+    "fr:title:neuromythe",
+    "fr:title:mythe de l'utilisation incomplète du cerveau",
+    "fr:title:l'homme neuronal",
+    "fr:title:l'homme qui prenait sa femme pour un chapeau",
+    "fr:title:l'éveil (film, 1990)",
+    "fr:title:cerveau dans une cuve",
+    "fr:title:problème corps-esprit",
+    "fr:title:neuroéthique",
+    "fr:title:neuroéducation",
+    "fr:title:le scaphandre et le papillon",
+    "fr:title:jean-dominique bauby",
+    "fr:title:vice-versa (film, 2015)",
+    "fr:title:nootrope",
+    "fr:title:psychochirurgie",
+    "fr:title:trépanation",
+    "fr:title:une leçon clinique à la salpêtrière",
+    "fr:title:méthode des loci"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

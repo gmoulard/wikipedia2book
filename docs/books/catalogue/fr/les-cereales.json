@@ -1,0 +1,2642 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-cereales",
+   "name": "Les céréales",
+   "book_title": "Les céréales",
+   "book_subtitle": "Blé, riz, maïs et leurs cousines, du champ à l'assiette",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Les plantes qui nourrissent le monde : histoire, espèces et variétés, blé, riz, maïs, orge, sorgho et millets, travaux des champs, commerce, meunerie et plats.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les céréales, qui forment la base de l'alimentation d'une grande partie du monde. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nNeuf chapitres se suivent. Le premier décrit la plante et le grain. Le deuxième raconte la culture des céréales, de la préhistoire à la Révolution verte. Trois chapitres sont consacrés au blé, au riz et au maïs. Le sixième réunit l'orge, l'avoine, le seigle, le sorgho, les millets, puis le sarrasin et le quinoa, que l'on cuisine comme des céréales. Viennent ensuite les travaux des champs, les maladies, le stockage, le commerce et les moulins. Le dernier parle des farines, des plats et des boissons.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un champ de blé en Seine-et-Marne. La dernière page montre une panicule de sorgho. La conclusion est « Saison des semailles. Le soir » de Victor Hugo, prise sur Wikisource, où un vieil homme lance le grain à la nuit tombante.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le pain n'est qu'effleuré : le livre « Le pain » lui est consacré, et « L'agriculture » traite du reste des cultures.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Saison des semailles. Le soir — Victor Hugo\n\nC’est le moment crépusculaire.\nJ’admire, assis sous un portail,\nCe reste de jour dont s’éclaire\nLa dernière heure du travail.\n\nDans les terres, de nuit baignées,\nJe contemple, ému, les haillons\nD’un vieillard qui jette à poignées\nLa moisson future aux sillons.\n\nSa haute silhouette noire\nDomine les profonds labours.\nOn sent à quel point il doit croire\nÀ la fuite utile des jours.\n\nIl marche dans la plaine immense,\nVa, vient, lance la graine au loin,\nRouvre sa main, et recommence,\nEt je médite, obscur témoin,\n\nPendant que, déployant ses voiles,\nL’ombre, où se mêle une rumeur,\nSemble élargir jusqu’aux étoiles\nLe geste auguste du semeur.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Saison_des_semailles._Le_soir",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Céréale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Poaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poaceae",
+     "selected": true
+    },
+    {
+     "title": "Triticeae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticeae",
+     "selected": true
+    },
+    {
+     "title": "Grain (céréale)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grain_%28c%C3%A9r%C3%A9ale%29",
+     "selected": true
+    },
+    {
+     "title": "Caryopse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caryopse",
+     "selected": true
+    },
+    {
+     "title": "Albumen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albumen",
+     "selected": true
+    },
+    {
+     "title": "Germe des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germe_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Son (meunerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Son_%28meunerie%29",
+     "selected": true
+    },
+    {
+     "title": "Balle (céréale)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balle_%28c%C3%A9r%C3%A9ale%29",
+     "selected": true
+    },
+    {
+     "title": "Épillet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pillet",
+     "selected": true
+    },
+    {
+     "title": "Tallage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tallage",
+     "selected": true
+    },
+    {
+     "title": "Paille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paille",
+     "selected": true
+    },
+    {
+     "title": "Céréale vêtue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale_v%C3%AAtue",
+     "selected": true
+    },
+    {
+     "title": "Céréale entière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale_enti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Céréale raffinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale_raffin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gluten",
+     "selected": true
+    },
+    {
+     "title": "Amidon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidon",
+     "selected": true
+    },
+    {
+     "title": "Gliadine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gliadine",
+     "selected": true
+    },
+    {
+     "title": "Gluténine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glut%C3%A9nine",
+     "selected": true
+    },
+    {
+     "title": "Zéine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Stades de croissance des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stades_de_croissance_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Germination sur pied",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germination_sur_pied",
+     "selected": true
+    },
+    {
+     "title": "Vernalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernalisation",
+     "selected": true
+    },
+    {
+     "title": "Fixation du carbone en C4",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fixation_du_carbone_en_C4",
+     "selected": true
+    },
+    {
+     "title": "Domestication des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domestication_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Cultivar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cultivar",
+     "selected": true
+    },
+    {
+     "title": "Semence (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semence_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la culture des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_culture_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales à la préhistoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_%C3%A0_la_pr%C3%A9histoire",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales dans l'Antiquité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_dans_l%27Antiquit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au XVIe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_XVIe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au XVIIe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_XVIIe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au XVIIIe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_XVIIIe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au XIXe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_XIXe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au XXe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_XXe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Culture des céréales au XXIe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_c%C3%A9r%C3%A9ales_au_XXIe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Croissant fertile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissant_fertile",
+     "selected": true
+    },
+    {
+     "title": "Révolution néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_n%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Révolution verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_verte",
+     "selected": true
+    },
+    {
+     "title": "Norman Borlaug",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norman_Borlaug",
+     "selected": true
+    },
+    {
+     "title": "Nikolaï Vavilov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Vavilov",
+     "selected": true
+    },
+    {
+     "title": "Henry de Vilmorin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_de_Vilmorin",
+     "selected": true
+    },
+    {
+     "title": "Pierre Louis François Levêque de Vilmorin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Louis_Fran%C3%A7ois_Lev%C3%AAque_de_Vilmorin",
+     "selected": true
+    },
+    {
+     "title": "Nazareno Strampelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nazareno_Strampelli",
+     "selected": true
+    },
+    {
+     "title": "Guerre des farines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_farines",
+     "selected": true
+    },
+    {
+     "title": "Corn Laws",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corn_Laws",
+     "selected": true
+    },
+    {
+     "title": "Grenier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenier",
+     "selected": true
+    },
+    {
+     "title": "Déméter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9m%C3%A9ter",
+     "selected": true
+    },
+    {
+     "title": "Civilisation du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Réserve mondiale de semences du Svalbard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_mondiale_de_semences_du_Svalbard",
+     "selected": true
+    },
+    {
+     "title": "Blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Blé tendre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_tendre",
+     "selected": true
+    },
+    {
+     "title": "Blé dur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_dur",
+     "selected": true
+    },
+    {
+     "title": "Engrain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engrain",
+     "selected": true
+    },
+    {
+     "title": "Amidonnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidonnier",
+     "selected": true
+    },
+    {
+     "title": "Amidonnier sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidonnier_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Épeautre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89peautre",
+     "selected": true
+    },
+    {
+     "title": "Blé khorasan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_khorasan",
+     "selected": true
+    },
+    {
+     "title": "Blé poulard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_poulard",
+     "selected": true
+    },
+    {
+     "title": "Triticum polonicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticum_polonicum",
+     "selected": true
+    },
+    {
+     "title": "Triticum timopheevii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticum_timopheevii",
+     "selected": true
+    },
+    {
+     "title": "Triticum compactum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticum_compactum",
+     "selected": true
+    },
+    {
+     "title": "Triticum carthlicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticum_carthlicum",
+     "selected": true
+    },
+    {
+     "title": "Triticum aestivum subsp. sphaerococcum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticum_aestivum_subsp._sphaerococcum",
+     "selected": true
+    },
+    {
+     "title": "Farro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farro",
+     "selected": true
+    },
+    {
+     "title": "Petit épeautre de Haute-Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_%C3%A9peautre_de_Haute-Provence",
+     "selected": true
+    },
+    {
+     "title": "Blé meunier d'Apt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_meunier_d%27Apt",
+     "selected": true
+    },
+    {
+     "title": "Blé d'hiver",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_d%27hiver",
+     "selected": true
+    },
+    {
+     "title": "Blé de printemps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_de_printemps",
+     "selected": true
+    },
+    {
+     "title": "Blé barbu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_barbu",
+     "selected": true
+    },
+    {
+     "title": "Taxonomie du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taxonomie_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Blé génétiquement modifié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_g%C3%A9n%C3%A9tiquement_modifi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Grain de blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grain_de_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Herbe de blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbe_de_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Maladies du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Égilope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89gilope",
+     "selected": true
+    },
+    {
+     "title": "Triticale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triticale",
+     "selected": true
+    },
+    {
+     "title": "×Tritordeum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%97Tritordeum",
+     "selected": true
+    },
+    {
+     "title": "Centre international d'amélioration du maïs et du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_international_d%27am%C3%A9lioration_du_ma%C3%AFs_et_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Oryza sativa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oryza_sativa",
+     "selected": true
+    },
+    {
+     "title": "Oryza glaberrima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oryza_glaberrima",
+     "selected": true
+    },
+    {
+     "title": "Oryza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oryza",
+     "selected": true
+    },
+    {
+     "title": "Riz pluvial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_pluvial",
+     "selected": true
+    },
+    {
+     "title": "Culture du riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_du_riz",
+     "selected": true
+    },
+    {
+     "title": "Rizière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rizi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Riz blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_blanc",
+     "selected": true
+    },
+    {
+     "title": "Riz complet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_complet",
+     "selected": true
+    },
+    {
+     "title": "Riz étuvé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_%C3%A9tuv%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riz gluant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_gluant",
+     "selected": true
+    },
+    {
+     "title": "Riz thaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_tha%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Basmati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basmati",
+     "selected": true
+    },
+    {
+     "title": "Riz de Camargue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_de_Camargue",
+     "selected": true
+    },
+    {
+     "title": "Riz rouge de Camargue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_rouge_de_Camargue",
+     "selected": true
+    },
+    {
+     "title": "Riz noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_noir",
+     "selected": true
+    },
+    {
+     "title": "Riz rouge du Bhoutan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_rouge_du_Bhoutan",
+     "selected": true
+    },
+    {
+     "title": "Riz Arborio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_Arborio",
+     "selected": true
+    },
+    {
+     "title": "Carnaroli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnaroli",
+     "selected": true
+    },
+    {
+     "title": "Riz bomba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_bomba",
+     "selected": true
+    },
+    {
+     "title": "Riz Calrose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_Calrose",
+     "selected": true
+    },
+    {
+     "title": "Koshihikari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koshihikari",
+     "selected": true
+    },
+    {
+     "title": "Riz hybride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_hybride",
+     "selected": true
+    },
+    {
+     "title": "Riz doré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riz génétiquement modifié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_g%C3%A9n%C3%A9tiquement_modifi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riz pérenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_p%C3%A9renne",
+     "selected": true
+    },
+    {
+     "title": "IR8",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/IR8",
+     "selected": true
+    },
+    {
+     "title": "Riz nuisible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_nuisible",
+     "selected": true
+    },
+    {
+     "title": "Riz paddy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_paddy",
+     "selected": true
+    },
+    {
+     "title": "Balle de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balle_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Crise du riz de 2008",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_du_riz_de_2008",
+     "selected": true
+    },
+    {
+     "title": "Émeutes du riz de 1918",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89meutes_du_riz_de_1918",
+     "selected": true
+    },
+    {
+     "title": "Système de riziculture intensive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_riziculture_intensive",
+     "selected": true
+    },
+    {
+     "title": "Institut international de recherche sur le riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_international_de_recherche_sur_le_riz",
+     "selected": true
+    },
+    {
+     "title": "Riziculture au Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riziculture_au_Japon",
+     "selected": true
+    },
+    {
+     "title": "Civilisation du riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_du_riz",
+     "selected": true
+    },
+    {
+     "title": "Rizières en terrasses des cordillères des Philippines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rizi%C3%A8res_en_terrasses_des_cordill%C3%A8res_des_Philippines",
+     "selected": true
+    },
+    {
+     "title": "Subak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Subak",
+     "selected": true
+    },
+    {
+     "title": "Yuan Longping",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yuan_Longping",
+     "selected": true
+    },
+    {
+     "title": "Maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Zea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zea",
+     "selected": true
+    },
+    {
+     "title": "Maïs doux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_doux",
+     "selected": true
+    },
+    {
+     "title": "Maïs denté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_dent%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Maïs corné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_corn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Maïs cireux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_cireux",
+     "selected": true
+    },
+    {
+     "title": "Maïs violet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_violet",
+     "selected": true
+    },
+    {
+     "title": "Maïs ensilage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_ensilage",
+     "selected": true
+    },
+    {
+     "title": "Maïs génétiquement modifié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_g%C3%A9n%C3%A9tiquement_modifi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Hybride F1",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hybride_F1",
+     "selected": true
+    },
+    {
+     "title": "Maïs Bt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_Bt",
+     "selected": true
+    },
+    {
+     "title": "Civilisation du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Trois sœurs (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_s%C5%93urs_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Castration du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castration_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Labyrinthe de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Labyrinthe_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Allergie au maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allergie_au_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Maladies du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Charbon du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charbon_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Pyrale du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrale_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Chrysomèle des racines du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysom%C3%A8le_des_racines_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Barbara McClintock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbara_McClintock",
+     "selected": true
+    },
+    {
+     "title": "Corn Belt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corn_Belt",
+     "selected": true
+    },
+    {
+     "title": "Nixtamalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nixtamalisation",
+     "selected": true
+    },
+    {
+     "title": "Pellagre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pellagre",
+     "selected": true
+    },
+    {
+     "title": "Association générale des producteurs de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_g%C3%A9n%C3%A9rale_des_producteurs_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Huile de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Sirop de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Orge commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orge_commune",
+     "selected": true
+    },
+    {
+     "title": "Orge perlé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orge_perl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Escourgeon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escourgeon",
+     "selected": true
+    },
+    {
+     "title": "Avoine cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avoine_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Avena nuda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avena_nuda",
+     "selected": true
+    },
+    {
+     "title": "Folle avoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Folle_avoine",
+     "selected": true
+    },
+    {
+     "title": "Seigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seigle",
+     "selected": true
+    },
+    {
+     "title": "Méteil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9teil",
+     "selected": true
+    },
+    {
+     "title": "Ergot du seigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ergot_du_seigle",
+     "selected": true
+    },
+    {
+     "title": "Sorgo commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorgo_commun",
+     "selected": true
+    },
+    {
+     "title": "Millet (graminée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Millet_%28gramin%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Mil à chandelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mil_%C3%A0_chandelle",
+     "selected": true
+    },
+    {
+     "title": "Millet commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Millet_commun",
+     "selected": true
+    },
+    {
+     "title": "Setaria italica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Setaria_italica",
+     "selected": true
+    },
+    {
+     "title": "Éleusine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89leusine",
+     "selected": true
+    },
+    {
+     "title": "Fonio blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonio_blanc",
+     "selected": true
+    },
+    {
+     "title": "Fonio noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonio_noir",
+     "selected": true
+    },
+    {
+     "title": "Teff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teff",
+     "selected": true
+    },
+    {
+     "title": "Echinochloa esculenta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echinochloa_esculenta",
+     "selected": true
+    },
+    {
+     "title": "Echinochloa frumentacea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echinochloa_frumentacea",
+     "selected": true
+    },
+    {
+     "title": "Paspalum scrobiculatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paspalum_scrobiculatum",
+     "selected": true
+    },
+    {
+     "title": "Coix lacryma-jobi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coix_lacryma-jobi",
+     "selected": true
+    },
+    {
+     "title": "Alpiste des Canaries",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpiste_des_Canaries",
+     "selected": true
+    },
+    {
+     "title": "Digitaria sanguinalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digitaria_sanguinalis",
+     "selected": true
+    },
+    {
+     "title": "Bromus mango",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bromus_mango",
+     "selected": true
+    },
+    {
+     "title": "Zizanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zizanie",
+     "selected": true
+    },
+    {
+     "title": "Riz sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Agropyre intermédiaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agropyre_interm%C3%A9diaire",
+     "selected": true
+    },
+    {
+     "title": "Pseudo-céréale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudo-c%C3%A9r%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Sarrasin commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrasin_commun",
+     "selected": true
+    },
+    {
+     "title": "Sarrasin de Tartarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrasin_de_Tartarie",
+     "selected": true
+    },
+    {
+     "title": "Quinoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quinoa",
+     "selected": true
+    },
+    {
+     "title": "Amarante queue-de-renard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amarante_queue-de-renard",
+     "selected": true
+    },
+    {
+     "title": "Chenopodium pallidicaule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chenopodium_pallidicaule",
+     "selected": true
+    },
+    {
+     "title": "Allergie à l'avoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allergie_%C3%A0_l%27avoine",
+     "selected": true
+    },
+    {
+     "title": "Céréalier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9alier",
+     "selected": true
+    },
+    {
+     "title": "Labour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Labour",
+     "selected": true
+    },
+    {
+     "title": "Semis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semis",
+     "selected": true
+    },
+    {
+     "title": "Semoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semoir",
+     "selected": true
+    },
+    {
+     "title": "Moissonneuse-batteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moissonneuse-batteuse",
+     "selected": true
+    },
+    {
+     "title": "Moissonneuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moissonneuse",
+     "selected": true
+    },
+    {
+     "title": "Moissonneuse-lieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moissonneuse-lieuse",
+     "selected": true
+    },
+    {
+     "title": "Batteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batteuse",
+     "selected": true
+    },
+    {
+     "title": "Battage (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Battage_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Fléau (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fl%C3%A9au_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Faucille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucille",
+     "selected": true
+    },
+    {
+     "title": "Faux (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faux_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Gerbe (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gerbe_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Meule (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meule_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Glanage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glanage",
+     "selected": true
+    },
+    {
+     "title": "Vannage (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vannage_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Van (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Van_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Trieur alvéolaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trieur_alv%C3%A9olaire",
+     "selected": true
+    },
+    {
+     "title": "Rouille noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouille_noire",
+     "selected": true
+    },
+    {
+     "title": "Puccinia striiformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puccinia_striiformis",
+     "selected": true
+    },
+    {
+     "title": "Gibberella zeae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gibberella_zeae",
+     "selected": true
+    },
+    {
+     "title": "Septoriose du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Septoriose_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Oïdium des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/O%C3%AFdium_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Piétin-verse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%A9tin-verse",
+     "selected": true
+    },
+    {
+     "title": "Piétin-échaudage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%A9tin-%C3%A9chaudage",
+     "selected": true
+    },
+    {
+     "title": "Ravageurs de céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ravageurs_de_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Charançon du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charan%C3%A7on_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Alucite des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alucite_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Criquet pèlerin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criquet_p%C3%A8lerin",
+     "selected": true
+    },
+    {
+     "title": "Mycotoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mycotoxine",
+     "selected": true
+    },
+    {
+     "title": "Déoxynivalénol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9oxynival%C3%A9nol",
+     "selected": true
+    },
+    {
+     "title": "Stockage des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stockage_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Élévateur à grain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9vateur_%C3%A0_grain",
+     "selected": true
+    },
+    {
+     "title": "Joseph Dart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Dart",
+     "selected": true
+    },
+    {
+     "title": "Commerce des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commerce_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Chicago Board of Trade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicago_Board_of_Trade",
+     "selected": true
+    },
+    {
+     "title": "Commission canadienne du blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commission_canadienne_du_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Accord international sur les céréales de 1995",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accord_international_sur_les_c%C3%A9r%C3%A9ales_de_1995",
+     "selected": true
+    },
+    {
+     "title": "Conseil international des céréales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conseil_international_des_c%C3%A9r%C3%A9ales",
+     "selected": true
+    },
+    {
+     "title": "Crise alimentaire mondiale de 2007-2008",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_alimentaire_mondiale_de_2007-2008",
+     "selected": true
+    },
+    {
+     "title": "Embargo céréalier américain contre l'Union soviétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embargo_c%C3%A9r%C3%A9alier_am%C3%A9ricain_contre_l%27Union_sovi%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Office national interprofessionnel des grandes cultures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_national_interprofessionnel_des_grandes_cultures",
+     "selected": true
+    },
+    {
+     "title": "FranceAgriMer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FranceAgriMer",
+     "selected": true
+    },
+    {
+     "title": "Cargill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cargill",
+     "selected": true
+    },
+    {
+     "title": "Archer Daniels Midland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archer_Daniels_Midland",
+     "selected": true
+    },
+    {
+     "title": "Bunge (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bunge_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Rice Belt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rice_Belt",
+     "selected": true
+    },
+    {
+     "title": "Grenier (région)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenier_%28r%C3%A9gion%29",
+     "selected": true
+    },
+    {
+     "title": "Tchernoziom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tchernoziom",
+     "selected": true
+    },
+    {
+     "title": "Coopérative agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coop%C3%A9rative_agricole",
+     "selected": true
+    },
+    {
+     "title": "Association internationale pour la science et la technologie céréalières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_internationale_pour_la_science_et_la_technologie_c%C3%A9r%C3%A9ali%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Arvalis - Institut du végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arvalis_-_Institut_du_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Séparateur plan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9parateur_plan",
+     "selected": true
+    },
+    {
+     "title": "Temps de chute de Hagberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temps_de_chute_de_Hagberg",
+     "selected": true
+    },
+    {
+     "title": "Minoterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minoterie",
+     "selected": true
+    },
+    {
+     "title": "Moulin à vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_vent",
+     "selected": true
+    },
+    {
+     "title": "Moulin à eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_eau",
+     "selected": true
+    },
+    {
+     "title": "Meule à grains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meule_%C3%A0_grains",
+     "selected": true
+    },
+    {
+     "title": "Biocarburant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biocarburant",
+     "selected": true
+    },
+    {
+     "title": "Bioéthanol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bio%C3%A9thanol",
+     "selected": true
+    },
+    {
+     "title": "Farine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine",
+     "selected": true
+    },
+    {
+     "title": "Farine de blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_de_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Farine de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Farine de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Semoule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semoule",
+     "selected": true
+    },
+    {
+     "title": "Boulgour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulgour",
+     "selected": true
+    },
+    {
+     "title": "Couscous",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couscous",
+     "selected": true
+    },
+    {
+     "title": "Freekeh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freekeh",
+     "selected": true
+    },
+    {
+     "title": "Pâtes alimentaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_alimentaires",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Bouillie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillie",
+     "selected": true
+    },
+    {
+     "title": "Gruau (alimentation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gruau_%28alimentation%29",
+     "selected": true
+    },
+    {
+     "title": "Muesli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muesli",
+     "selected": true
+    },
+    {
+     "title": "Flocon d'avoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flocon_d%27avoine",
+     "selected": true
+    },
+    {
+     "title": "Flocon de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flocon_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Céréale soufflée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale_souffl%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Pop-corn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pop-corn",
+     "selected": true
+    },
+    {
+     "title": "Tortilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortilla",
+     "selected": true
+    },
+    {
+     "title": "Tamal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamal",
+     "selected": true
+    },
+    {
+     "title": "Injera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Injera",
+     "selected": true
+    },
+    {
+     "title": "Tsampa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsampa",
+     "selected": true
+    },
+    {
+     "title": "Dambou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dambou",
+     "selected": true
+    },
+    {
+     "title": "Pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain",
+     "selected": true
+    },
+    {
+     "title": "Galette de sarrasin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galette_de_sarrasin",
+     "selected": true
+    },
+    {
+     "title": "Soba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soba",
+     "selected": true
+    },
+    {
+     "title": "Malt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malt",
+     "selected": true
+    },
+    {
+     "title": "Bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Whisky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Whisky",
+     "selected": true
+    },
+    {
+     "title": "Saké",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sak%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sirop de riz brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_riz_brun",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Lait d'avoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_d%27avoine",
+     "selected": true
+    },
+    {
+     "title": "Lait de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Vermicelle de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vermicelle_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Risotto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risotto",
+     "selected": true
+    },
+    {
+     "title": "Cuisson du riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisson_du_riz",
+     "selected": true
+    },
+    {
+     "title": "Riz soufflé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_souffl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Seitan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seitan",
+     "selected": true
+    },
+    {
+     "title": "Maladie cœliaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_c%C5%93liaque",
+     "selected": true
+    },
+    {
+     "title": "Régime sans gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_sans_gluten",
+     "selected": true
+    },
+    {
+     "title": "Huile de germe de blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_de_germe_de_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Huile de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_de_riz",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La plante et le grain",
+     "level": 1,
+     "article_keys": [
+      "fr:title:céréale",
+      "fr:title:poaceae",
+      "fr:title:triticeae",
+      "fr:title:grain (céréale)",
+      "fr:title:caryopse",
+      "fr:title:albumen",
+      "fr:title:germe des céréales",
+      "fr:title:son (meunerie)",
+      "fr:title:balle (céréale)",
+      "fr:title:épillet",
+      "fr:title:tallage",
+      "fr:title:paille",
+      "fr:title:céréale vêtue",
+      "fr:title:céréale entière",
+      "fr:title:céréale raffinée",
+      "fr:title:gluten",
+      "fr:title:amidon",
+      "fr:title:gliadine",
+      "fr:title:gluténine",
+      "fr:title:zéine",
+      "fr:title:stades de croissance des céréales",
+      "fr:title:germination sur pied",
+      "fr:title:vernalisation",
+      "fr:title:fixation du carbone en c4",
+      "fr:title:domestication des plantes",
+      "fr:title:cultivar",
+      "fr:title:semence (agriculture)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Une longue histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la culture des céréales",
+      "fr:title:culture des céréales à la préhistoire",
+      "fr:title:culture des céréales dans l'antiquité",
+      "fr:title:culture des céréales au moyen âge",
+      "fr:title:culture des céréales au xvie siècle",
+      "fr:title:culture des céréales au xviie siècle",
+      "fr:title:culture des céréales au xviiie siècle",
+      "fr:title:culture des céréales au xixe siècle",
+      "fr:title:culture des céréales au xxe siècle",
+      "fr:title:culture des céréales au xxie siècle",
+      "fr:title:croissant fertile",
+      "fr:title:révolution néolithique",
+      "fr:title:révolution verte",
+      "fr:title:norman borlaug",
+      "fr:title:nikolaï vavilov",
+      "fr:title:henry de vilmorin",
+      "fr:title:pierre louis françois levêque de vilmorin",
+      "fr:title:nazareno strampelli",
+      "fr:title:guerre des farines",
+      "fr:title:corn laws",
+      "fr:title:grenier",
+      "fr:title:déméter",
+      "fr:title:civilisation du blé",
+      "fr:title:réserve mondiale de semences du svalbard"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le blé",
+     "level": 1,
+     "article_keys": [
+      "fr:title:blé",
+      "fr:title:blé tendre",
+      "fr:title:blé dur",
+      "fr:title:engrain",
+      "fr:title:amidonnier",
+      "fr:title:amidonnier sauvage",
+      "fr:title:épeautre",
+      "fr:title:blé khorasan",
+      "fr:title:blé poulard",
+      "fr:title:triticum polonicum",
+      "fr:title:triticum timopheevii",
+      "fr:title:triticum compactum",
+      "fr:title:triticum carthlicum",
+      "fr:title:triticum aestivum subsp. sphaerococcum",
+      "fr:title:farro",
+      "fr:title:petit épeautre de haute-provence",
+      "fr:title:blé meunier d'apt",
+      "fr:title:blé d'hiver",
+      "fr:title:blé de printemps",
+      "fr:title:blé barbu",
+      "fr:title:taxonomie du blé",
+      "fr:title:blé génétiquement modifié",
+      "fr:title:grain de blé",
+      "fr:title:herbe de blé",
+      "fr:title:maladies du blé",
+      "fr:title:égilope",
+      "fr:title:triticale",
+      "fr:title:×tritordeum",
+      "fr:title:centre international d'amélioration du maïs et du blé"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le riz",
+     "level": 1,
+     "article_keys": [
+      "fr:title:riz",
+      "fr:title:oryza sativa",
+      "fr:title:oryza glaberrima",
+      "fr:title:oryza",
+      "fr:title:riz pluvial",
+      "fr:title:culture du riz",
+      "fr:title:rizière",
+      "fr:title:riz blanc",
+      "fr:title:riz complet",
+      "fr:title:riz étuvé",
+      "fr:title:riz gluant",
+      "fr:title:riz thaï",
+      "fr:title:basmati",
+      "fr:title:riz de camargue",
+      "fr:title:riz rouge de camargue",
+      "fr:title:riz noir",
+      "fr:title:riz rouge du bhoutan",
+      "fr:title:riz arborio",
+      "fr:title:carnaroli",
+      "fr:title:riz bomba",
+      "fr:title:riz calrose",
+      "fr:title:koshihikari",
+      "fr:title:riz hybride",
+      "fr:title:riz doré",
+      "fr:title:riz génétiquement modifié",
+      "fr:title:riz pérenne",
+      "fr:title:ir8",
+      "fr:title:riz nuisible",
+      "fr:title:riz paddy",
+      "fr:title:balle de riz",
+      "fr:title:crise du riz de 2008",
+      "fr:title:émeutes du riz de 1918",
+      "fr:title:système de riziculture intensive",
+      "fr:title:institut international de recherche sur le riz",
+      "fr:title:riziculture au japon",
+      "fr:title:civilisation du riz",
+      "fr:title:rizières en terrasses des cordillères des philippines",
+      "fr:title:subak",
+      "fr:title:yuan longping"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le maïs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maïs",
+      "fr:title:zea",
+      "fr:title:maïs doux",
+      "fr:title:maïs denté",
+      "fr:title:maïs corné",
+      "fr:title:maïs cireux",
+      "fr:title:maïs violet",
+      "fr:title:maïs ensilage",
+      "fr:title:maïs génétiquement modifié",
+      "fr:title:hybride f1",
+      "fr:title:maïs bt",
+      "fr:title:civilisation du maïs",
+      "fr:title:trois sœurs (agriculture)",
+      "fr:title:castration du maïs",
+      "fr:title:labyrinthe de maïs",
+      "fr:title:allergie au maïs",
+      "fr:title:maladies du maïs",
+      "fr:title:charbon du maïs",
+      "fr:title:pyrale du maïs",
+      "fr:title:chrysomèle des racines du maïs",
+      "fr:title:barbara mcclintock",
+      "fr:title:corn belt",
+      "fr:title:nixtamalisation",
+      "fr:title:pellagre",
+      "fr:title:association générale des producteurs de maïs",
+      "fr:title:huile de maïs",
+      "fr:title:sirop de maïs"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Orge, avoine, seigle, sorgho, millets et pseudo-céréales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orge commune",
+      "fr:title:orge perlé",
+      "fr:title:escourgeon",
+      "fr:title:avoine cultivée",
+      "fr:title:avena nuda",
+      "fr:title:folle avoine",
+      "fr:title:seigle",
+      "fr:title:méteil",
+      "fr:title:ergot du seigle",
+      "fr:title:sorgo commun",
+      "fr:title:millet (graminée)",
+      "fr:title:mil à chandelle",
+      "fr:title:millet commun",
+      "fr:title:setaria italica",
+      "fr:title:éleusine",
+      "fr:title:fonio blanc",
+      "fr:title:fonio noir",
+      "fr:title:teff",
+      "fr:title:echinochloa esculenta",
+      "fr:title:echinochloa frumentacea",
+      "fr:title:paspalum scrobiculatum",
+      "fr:title:coix lacryma-jobi",
+      "fr:title:alpiste des canaries",
+      "fr:title:digitaria sanguinalis",
+      "fr:title:bromus mango",
+      "fr:title:zizanie",
+      "fr:title:riz sauvage",
+      "fr:title:agropyre intermédiaire",
+      "fr:title:pseudo-céréale",
+      "fr:title:sarrasin commun",
+      "fr:title:sarrasin de tartarie",
+      "fr:title:quinoa",
+      "fr:title:amarante queue-de-renard",
+      "fr:title:chenopodium pallidicaule",
+      "fr:title:allergie à l'avoine"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Du semis à la moisson, maladies et ravageurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:céréalier",
+      "fr:title:labour",
+      "fr:title:semis",
+      "fr:title:semoir",
+      "fr:title:moissonneuse-batteuse",
+      "fr:title:moissonneuse",
+      "fr:title:moissonneuse-lieuse",
+      "fr:title:batteuse",
+      "fr:title:battage (agriculture)",
+      "fr:title:fléau (agriculture)",
+      "fr:title:faucille",
+      "fr:title:faux (outil)",
+      "fr:title:gerbe (agriculture)",
+      "fr:title:meule (agriculture)",
+      "fr:title:glanage",
+      "fr:title:vannage (agriculture)",
+      "fr:title:van (agriculture)",
+      "fr:title:trieur alvéolaire",
+      "fr:title:rouille noire",
+      "fr:title:puccinia striiformis",
+      "fr:title:gibberella zeae",
+      "fr:title:septoriose du blé",
+      "fr:title:oïdium des céréales",
+      "fr:title:piétin-verse",
+      "fr:title:piétin-échaudage",
+      "fr:title:ravageurs de céréales",
+      "fr:title:charançon du blé",
+      "fr:title:alucite des céréales",
+      "fr:title:criquet pèlerin",
+      "fr:title:mycotoxine",
+      "fr:title:déoxynivalénol"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Stocker, vendre et moudre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:stockage des céréales",
+      "fr:title:élévateur à grain",
+      "fr:title:joseph dart",
+      "fr:title:commerce des céréales",
+      "fr:title:chicago board of trade",
+      "fr:title:commission canadienne du blé",
+      "fr:title:accord international sur les céréales de 1995",
+      "fr:title:conseil international des céréales",
+      "fr:title:crise alimentaire mondiale de 2007-2008",
+      "fr:title:embargo céréalier américain contre l'union soviétique",
+      "fr:title:office national interprofessionnel des grandes cultures",
+      "fr:title:franceagrimer",
+      "fr:title:cargill",
+      "fr:title:archer daniels midland",
+      "fr:title:bunge (entreprise)",
+      "fr:title:rice belt",
+      "fr:title:grenier (région)",
+      "fr:title:tchernoziom",
+      "fr:title:coopérative agricole",
+      "fr:title:association internationale pour la science et la technologie céréalières",
+      "fr:title:arvalis - institut du végétal",
+      "fr:title:séparateur plan",
+      "fr:title:temps de chute de hagberg",
+      "fr:title:minoterie",
+      "fr:title:moulin à vent",
+      "fr:title:moulin à eau",
+      "fr:title:meule à grains",
+      "fr:title:biocarburant",
+      "fr:title:bioéthanol"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Dans l'assiette et dans le verre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:farine",
+      "fr:title:farine de blé",
+      "fr:title:farine de riz",
+      "fr:title:farine de maïs",
+      "fr:title:semoule",
+      "fr:title:boulgour",
+      "fr:title:couscous",
+      "fr:title:freekeh",
+      "fr:title:pâtes alimentaires",
+      "fr:title:polenta",
+      "fr:title:bouillie",
+      "fr:title:gruau (alimentation)",
+      "fr:title:muesli",
+      "fr:title:flocon d'avoine",
+      "fr:title:flocon de maïs",
+      "fr:title:céréale soufflée",
+      "fr:title:pop-corn",
+      "fr:title:tortilla",
+      "fr:title:tamal",
+      "fr:title:injera",
+      "fr:title:tsampa",
+      "fr:title:dambou",
+      "fr:title:pain",
+      "fr:title:galette de sarrasin",
+      "fr:title:soba",
+      "fr:title:malt",
+      "fr:title:bière",
+      "fr:title:whisky",
+      "fr:title:saké",
+      "fr:title:sirop de riz brun",
+      "fr:title:vinaigre de riz",
+      "fr:title:lait d'avoine",
+      "fr:title:lait de riz",
+      "fr:title:vermicelle de riz",
+      "fr:title:risotto",
+      "fr:title:cuisson du riz",
+      "fr:title:riz soufflé",
+      "fr:title:seitan",
+      "fr:title:maladie cœliaque",
+      "fr:title:régime sans gluten",
+      "fr:title:huile de germe de blé",
+      "fr:title:huile de riz"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:céréale",
+    "fr:title:poaceae",
+    "fr:title:triticeae",
+    "fr:title:grain (céréale)",
+    "fr:title:caryopse",
+    "fr:title:albumen",
+    "fr:title:germe des céréales",
+    "fr:title:son (meunerie)",
+    "fr:title:balle (céréale)",
+    "fr:title:épillet",
+    "fr:title:tallage",
+    "fr:title:paille",
+    "fr:title:céréale vêtue",
+    "fr:title:céréale entière",
+    "fr:title:céréale raffinée",
+    "fr:title:gluten",
+    "fr:title:amidon",
+    "fr:title:gliadine",
+    "fr:title:gluténine",
+    "fr:title:zéine",
+    "fr:title:stades de croissance des céréales",
+    "fr:title:germination sur pied",
+    "fr:title:vernalisation",
+    "fr:title:fixation du carbone en c4",
+    "fr:title:domestication des plantes",
+    "fr:title:cultivar",
+    "fr:title:semence (agriculture)",
+    "fr:title:histoire de la culture des céréales",
+    "fr:title:culture des céréales à la préhistoire",
+    "fr:title:culture des céréales dans l'antiquité",
+    "fr:title:culture des céréales au moyen âge",
+    "fr:title:culture des céréales au xvie siècle",
+    "fr:title:culture des céréales au xviie siècle",
+    "fr:title:culture des céréales au xviiie siècle",
+    "fr:title:culture des céréales au xixe siècle",
+    "fr:title:culture des céréales au xxe siècle",
+    "fr:title:culture des céréales au xxie siècle",
+    "fr:title:croissant fertile",
+    "fr:title:révolution néolithique",
+    "fr:title:révolution verte",
+    "fr:title:norman borlaug",
+    "fr:title:nikolaï vavilov",
+    "fr:title:henry de vilmorin",
+    "fr:title:pierre louis françois levêque de vilmorin",
+    "fr:title:nazareno strampelli",
+    "fr:title:guerre des farines",
+    "fr:title:corn laws",
+    "fr:title:grenier",
+    "fr:title:déméter",
+    "fr:title:civilisation du blé",
+    "fr:title:réserve mondiale de semences du svalbard",
+    "fr:title:blé",
+    "fr:title:blé tendre",
+    "fr:title:blé dur",
+    "fr:title:engrain",
+    "fr:title:amidonnier",
+    "fr:title:amidonnier sauvage",
+    "fr:title:épeautre",
+    "fr:title:blé khorasan",
+    "fr:title:blé poulard",
+    "fr:title:triticum polonicum",
+    "fr:title:triticum timopheevii",
+    "fr:title:triticum compactum",
+    "fr:title:triticum carthlicum",
+    "fr:title:triticum aestivum subsp. sphaerococcum",
+    "fr:title:farro",
+    "fr:title:petit épeautre de haute-provence",
+    "fr:title:blé meunier d'apt",
+    "fr:title:blé d'hiver",
+    "fr:title:blé de printemps",
+    "fr:title:blé barbu",
+    "fr:title:taxonomie du blé",
+    "fr:title:blé génétiquement modifié",
+    "fr:title:grain de blé",
+    "fr:title:herbe de blé",
+    "fr:title:maladies du blé",
+    "fr:title:égilope",
+    "fr:title:triticale",
+    "fr:title:×tritordeum",
+    "fr:title:centre international d'amélioration du maïs et du blé",
+    "fr:title:riz",
+    "fr:title:oryza sativa",
+    "fr:title:oryza glaberrima",
+    "fr:title:oryza",
+    "fr:title:riz pluvial",
+    "fr:title:culture du riz",
+    "fr:title:rizière",
+    "fr:title:riz blanc",
+    "fr:title:riz complet",
+    "fr:title:riz étuvé",
+    "fr:title:riz gluant",
+    "fr:title:riz thaï",
+    "fr:title:basmati",
+    "fr:title:riz de camargue",
+    "fr:title:riz rouge de camargue",
+    "fr:title:riz noir",
+    "fr:title:riz rouge du bhoutan",
+    "fr:title:riz arborio",
+    "fr:title:carnaroli",
+    "fr:title:riz bomba",
+    "fr:title:riz calrose",
+    "fr:title:koshihikari",
+    "fr:title:riz hybride",
+    "fr:title:riz doré",
+    "fr:title:riz génétiquement modifié",
+    "fr:title:riz pérenne",
+    "fr:title:ir8",
+    "fr:title:riz nuisible",
+    "fr:title:riz paddy",
+    "fr:title:balle de riz",
+    "fr:title:crise du riz de 2008",
+    "fr:title:émeutes du riz de 1918",
+    "fr:title:système de riziculture intensive",
+    "fr:title:institut international de recherche sur le riz",
+    "fr:title:riziculture au japon",
+    "fr:title:civilisation du riz",
+    "fr:title:rizières en terrasses des cordillères des philippines",
+    "fr:title:subak",
+    "fr:title:yuan longping",
+    "fr:title:maïs",
+    "fr:title:zea",
+    "fr:title:maïs doux",
+    "fr:title:maïs denté",
+    "fr:title:maïs corné",
+    "fr:title:maïs cireux",
+    "fr:title:maïs violet",
+    "fr:title:maïs ensilage",
+    "fr:title:maïs génétiquement modifié",
+    "fr:title:hybride f1",
+    "fr:title:maïs bt",
+    "fr:title:civilisation du maïs",
+    "fr:title:trois sœurs (agriculture)",
+    "fr:title:castration du maïs",
+    "fr:title:labyrinthe de maïs",
+    "fr:title:allergie au maïs",
+    "fr:title:maladies du maïs",
+    "fr:title:charbon du maïs",
+    "fr:title:pyrale du maïs",
+    "fr:title:chrysomèle des racines du maïs",
+    "fr:title:barbara mcclintock",
+    "fr:title:corn belt",
+    "fr:title:nixtamalisation",
+    "fr:title:pellagre",
+    "fr:title:association générale des producteurs de maïs",
+    "fr:title:huile de maïs",
+    "fr:title:sirop de maïs",
+    "fr:title:orge commune",
+    "fr:title:orge perlé",
+    "fr:title:escourgeon",
+    "fr:title:avoine cultivée",
+    "fr:title:avena nuda",
+    "fr:title:folle avoine",
+    "fr:title:seigle",
+    "fr:title:méteil",
+    "fr:title:ergot du seigle",
+    "fr:title:sorgo commun",
+    "fr:title:millet (graminée)",
+    "fr:title:mil à chandelle",
+    "fr:title:millet commun",
+    "fr:title:setaria italica",
+    "fr:title:éleusine",
+    "fr:title:fonio blanc",
+    "fr:title:fonio noir",
+    "fr:title:teff",
+    "fr:title:echinochloa esculenta",
+    "fr:title:echinochloa frumentacea",
+    "fr:title:paspalum scrobiculatum",
+    "fr:title:coix lacryma-jobi",
+    "fr:title:alpiste des canaries",
+    "fr:title:digitaria sanguinalis",
+    "fr:title:bromus mango",
+    "fr:title:zizanie",
+    "fr:title:riz sauvage",
+    "fr:title:agropyre intermédiaire",
+    "fr:title:pseudo-céréale",
+    "fr:title:sarrasin commun",
+    "fr:title:sarrasin de tartarie",
+    "fr:title:quinoa",
+    "fr:title:amarante queue-de-renard",
+    "fr:title:chenopodium pallidicaule",
+    "fr:title:allergie à l'avoine",
+    "fr:title:céréalier",
+    "fr:title:labour",
+    "fr:title:semis",
+    "fr:title:semoir",
+    "fr:title:moissonneuse-batteuse",
+    "fr:title:moissonneuse",
+    "fr:title:moissonneuse-lieuse",
+    "fr:title:batteuse",
+    "fr:title:battage (agriculture)",
+    "fr:title:fléau (agriculture)",
+    "fr:title:faucille",
+    "fr:title:faux (outil)",
+    "fr:title:gerbe (agriculture)",
+    "fr:title:meule (agriculture)",
+    "fr:title:glanage",
+    "fr:title:vannage (agriculture)",
+    "fr:title:van (agriculture)",
+    "fr:title:trieur alvéolaire",
+    "fr:title:rouille noire",
+    "fr:title:puccinia striiformis",
+    "fr:title:gibberella zeae",
+    "fr:title:septoriose du blé",
+    "fr:title:oïdium des céréales",
+    "fr:title:piétin-verse",
+    "fr:title:piétin-échaudage",
+    "fr:title:ravageurs de céréales",
+    "fr:title:charançon du blé",
+    "fr:title:alucite des céréales",
+    "fr:title:criquet pèlerin",
+    "fr:title:mycotoxine",
+    "fr:title:déoxynivalénol",
+    "fr:title:stockage des céréales",
+    "fr:title:élévateur à grain",
+    "fr:title:joseph dart",
+    "fr:title:commerce des céréales",
+    "fr:title:chicago board of trade",
+    "fr:title:commission canadienne du blé",
+    "fr:title:accord international sur les céréales de 1995",
+    "fr:title:conseil international des céréales",
+    "fr:title:crise alimentaire mondiale de 2007-2008",
+    "fr:title:embargo céréalier américain contre l'union soviétique",
+    "fr:title:office national interprofessionnel des grandes cultures",
+    "fr:title:franceagrimer",
+    "fr:title:cargill",
+    "fr:title:archer daniels midland",
+    "fr:title:bunge (entreprise)",
+    "fr:title:rice belt",
+    "fr:title:grenier (région)",
+    "fr:title:tchernoziom",
+    "fr:title:coopérative agricole",
+    "fr:title:association internationale pour la science et la technologie céréalières",
+    "fr:title:arvalis - institut du végétal",
+    "fr:title:séparateur plan",
+    "fr:title:temps de chute de hagberg",
+    "fr:title:minoterie",
+    "fr:title:moulin à vent",
+    "fr:title:moulin à eau",
+    "fr:title:meule à grains",
+    "fr:title:biocarburant",
+    "fr:title:bioéthanol",
+    "fr:title:farine",
+    "fr:title:farine de blé",
+    "fr:title:farine de riz",
+    "fr:title:farine de maïs",
+    "fr:title:semoule",
+    "fr:title:boulgour",
+    "fr:title:couscous",
+    "fr:title:freekeh",
+    "fr:title:pâtes alimentaires",
+    "fr:title:polenta",
+    "fr:title:bouillie",
+    "fr:title:gruau (alimentation)",
+    "fr:title:muesli",
+    "fr:title:flocon d'avoine",
+    "fr:title:flocon de maïs",
+    "fr:title:céréale soufflée",
+    "fr:title:pop-corn",
+    "fr:title:tortilla",
+    "fr:title:tamal",
+    "fr:title:injera",
+    "fr:title:tsampa",
+    "fr:title:dambou",
+    "fr:title:pain",
+    "fr:title:galette de sarrasin",
+    "fr:title:soba",
+    "fr:title:malt",
+    "fr:title:bière",
+    "fr:title:whisky",
+    "fr:title:saké",
+    "fr:title:sirop de riz brun",
+    "fr:title:vinaigre de riz",
+    "fr:title:lait d'avoine",
+    "fr:title:lait de riz",
+    "fr:title:vermicelle de riz",
+    "fr:title:risotto",
+    "fr:title:cuisson du riz",
+    "fr:title:riz soufflé",
+    "fr:title:seitan",
+    "fr:title:maladie cœliaque",
+    "fr:title:régime sans gluten",
+    "fr:title:huile de germe de blé",
+    "fr:title:huile de riz"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Champ_de_bl%C3%A9_Seine-et-Marne.jpg",
+    "title": "Champ_de_blé_Seine-et-Marne.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sorghum_bicolor03.jpg",
+    "title": "Sorghum_bicolor03.jpg"
+   }
+  }
+ ]
+}

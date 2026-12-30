@@ -1,0 +1,2644 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-animaux-de-la-ferme",
+   "name": "Les animaux de la ferme",
+   "book_title": "Les animaux de la ferme",
+   "book_subtitle": "Vaches, moutons, chèvres, cochons et basse-cour",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Vaches, moutons, chèvres, ânes, lapins, cochons, poules, oies et canards : les races, l'élevage, les bâtiments, les maladies, et les contes où ils jouent les premiers rôles.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les animaux de la ferme, surtout ceux des campagnes de France. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un animal, une race, un soin, un métier, un bâtiment, une fable ou une œuvre.\n\nHuit chapitres se suivent. Le premier explique la domestication et l'élevage. Les deux suivants sont consacrés aux vaches, puis aux moutons et à leurs chiens. Le quatrième réunit les chèvres, les ânes, les lapins et les abeilles, le cinquième les cochons, le sixième les poules et la basse-cour. Le septième décrit la ferme, ses métiers et ses débats. Le dernier rassemble les fables, les contes, les symboles et les films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une truie et ses petits dans un pré de l'Altaï, en Russie. La dernière page montre un troupeau de moutons dans une station de recherche des États-Unis. La conclusion est « La Vache » de Victor Hugo, prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les chevaux ont leur propre livre, comme l'agriculture et les races bovines françaises. Seules les races les mieux décrites sont citées.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Vache — Victor Hugo\n\nDevant la blanche ferme où parfois vers midi\nUn vieillard vient s’asseoir sur le seuil attiédi,\nOù cent poules gaîment mêlent leurs crêtes rouges,\nOù, gardiens du sommeil, les dogues dans leurs bouges\nEcoutent les chansons du gardien du réveil,\nDu beau coq vernissé qui reluit au soleil,\nUne vache était là, tout à l’heure arrêtée.\nSuperbe, énorme, rousse et de blanc tachetée,\nDouce comme une biche avec ses jeunes faons,\nElle avait sous le ventre un beau groupe d’enfants,\nD’enfants aux dents de marbre, aux cheveux en broussailles\nFrais, et plus charbonnés que de vieilles murailles,\nQui, bruyants, tous ensemble, à grands cris appelant\nD’autres qui, tout petits, se hâtaient en tremblant,\nDérobant sans pitié quelque laitière absente,\nSous leur bouche joyeuse et peut-être blessante\nEt sous leurs doigts pressant le lait par mille trous,\nTiraient le pis fécond de la mère au poil roux.\nElle, bonne et puissante et de son trésor pleine,\nSous leurs mains par moments faisant frémir à peine\nSon beau flanc plus ombré qu’un flanc de léopard,\nDistraite, regardait vaguement quelque part.\n\nAinsi, Nature ! abri de toute créature !\nO mère universelle ! indulgente Nature !\nAinsi, tous à la fois, mystiques et charnels,\nCherchant l’ombre et le lait sous tes flancs éternels,\nNous sommes là, savants, poëtes, pêle-mêle,\nPendus de toutes parts à ta forte mamelle !\nEt tandis qu’affamés, avec des cris vainqueurs,\nA tes sources sans fin désaltérant nos cœurs,\nPour en faire plus tard notre sang et notre âme,\nNous aspirons à flots ta lumière et ta flamme,\nLes feuillages, les monts, les prés verts, le ciel bleu,\nToi, sans te déranger, tu rêves à ton Dieu !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Voix_int%C3%A9rieures/La_Vache",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Domestication",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domestication",
+     "selected": true
+    },
+    {
+     "title": "Élevage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage",
+     "selected": true
+    },
+    {
+     "title": "Animal de rente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Animal_de_rente",
+     "selected": true
+    },
+    {
+     "title": "Bétail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9tail",
+     "selected": true
+    },
+    {
+     "title": "Cheptel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheptel",
+     "selected": true
+    },
+    {
+     "title": "Ruminantia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruminantia",
+     "selected": true
+    },
+    {
+     "title": "Zootechnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zootechnie",
+     "selected": true
+    },
+    {
+     "title": "Ethnozootechnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ethnozootechnie",
+     "selected": true
+    },
+    {
+     "title": "Pastoralisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastoralisme",
+     "selected": true
+    },
+    {
+     "title": "Transhumance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transhumance",
+     "selected": true
+    },
+    {
+     "title": "Transhumance alpine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transhumance_alpine",
+     "selected": true
+    },
+    {
+     "title": "Estive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estive",
+     "selected": true
+    },
+    {
+     "title": "Unité de gros bétail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9_de_gros_b%C3%A9tail",
+     "selected": true
+    },
+    {
+     "title": "Castration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castration",
+     "selected": true
+    },
+    {
+     "title": "Insémination artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ins%C3%A9mination_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Médecine vétérinaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_v%C3%A9t%C3%A9rinaire",
+     "selected": true
+    },
+    {
+     "title": "Boucle auriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boucle_auriculaire",
+     "selected": true
+    },
+    {
+     "title": "Litière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Croisement laitier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisement_laitier",
+     "selected": true
+    },
+    {
+     "title": "Louis Jean-Marie Daubenton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Jean-Marie_Daubenton",
+     "selected": true
+    },
+    {
+     "title": "Robert Bakewell (agronome)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Bakewell_%28agronome%29",
+     "selected": true
+    },
+    {
+     "title": "Vache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vache",
+     "selected": true
+    },
+    {
+     "title": "Bœuf (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C5%93uf_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Taureau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taureau",
+     "selected": true
+    },
+    {
+     "title": "Veau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veau",
+     "selected": true
+    },
+    {
+     "title": "Zébu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9bu",
+     "selected": true
+    },
+    {
+     "title": "Élevage bovin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_bovin",
+     "selected": true
+    },
+    {
+     "title": "Élevage bovin en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_bovin_en_France",
+     "selected": true
+    },
+    {
+     "title": "Charolaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charolaise",
+     "selected": true
+    },
+    {
+     "title": "Limousine (race bovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limousine_%28race_bovine%29",
+     "selected": true
+    },
+    {
+     "title": "Prim'Holstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prim%27Holstein",
+     "selected": true
+    },
+    {
+     "title": "Normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normande",
+     "selected": true
+    },
+    {
+     "title": "Montbéliarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montb%C3%A9liarde",
+     "selected": true
+    },
+    {
+     "title": "Salers (race bovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salers_%28race_bovine%29",
+     "selected": true
+    },
+    {
+     "title": "Aubrac (race bovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aubrac_%28race_bovine%29",
+     "selected": true
+    },
+    {
+     "title": "Tarentaise (race bovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarentaise_%28race_bovine%29",
+     "selected": true
+    },
+    {
+     "title": "Abondance (race bovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abondance_%28race_bovine%29",
+     "selected": true
+    },
+    {
+     "title": "Vosgienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vosgienne",
+     "selected": true
+    },
+    {
+     "title": "Bretonne Pie Noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bretonne_Pie_Noir",
+     "selected": true
+    },
+    {
+     "title": "Jersiaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jersiaise",
+     "selected": true
+    },
+    {
+     "title": "Highland (race bovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Highland_%28race_bovine%29",
+     "selected": true
+    },
+    {
+     "title": "Aberdeen Angus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aberdeen_Angus",
+     "selected": true
+    },
+    {
+     "title": "Blanc bleu belge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanc_bleu_belge",
+     "selected": true
+    },
+    {
+     "title": "Rouge des prés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouge_des_pr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Lait de vache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_vache",
+     "selected": true
+    },
+    {
+     "title": "Machine à traire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_traire",
+     "selected": true
+    },
+    {
+     "title": "Robot de traite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robot_de_traite",
+     "selected": true
+    },
+    {
+     "title": "Encéphalopathie spongiforme bovine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalopathie_spongiforme_bovine",
+     "selected": true
+    },
+    {
+     "title": "Fièvre aphteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_aphteuse",
+     "selected": true
+    },
+    {
+     "title": "Joug",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joug",
+     "selected": true
+    },
+    {
+     "title": "Combat de reines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combat_de_reines",
+     "selected": true
+    },
+    {
+     "title": "Mouton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton",
+     "selected": true
+    },
+    {
+     "title": "Lacaune (race)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lacaune_%28race%29",
+     "selected": true
+    },
+    {
+     "title": "Bleu du Maine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bleu_du_Maine",
+     "selected": true
+    },
+    {
+     "title": "Grivette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grivette",
+     "selected": true
+    },
+    {
+     "title": "Brebis landaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brebis_landaise",
+     "selected": true
+    },
+    {
+     "title": "Mouton Charollais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton_Charollais",
+     "selected": true
+    },
+    {
+     "title": "Mouton des Landes de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton_des_Landes_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Préalpes du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9alpes_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Tarasconnaise (race ovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarasconnaise_%28race_ovine%29",
+     "selected": true
+    },
+    {
+     "title": "Mouton vendéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton_vend%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Mulesing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mulesing",
+     "selected": true
+    },
+    {
+     "title": "Lait de brebis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_brebis",
+     "selected": true
+    },
+    {
+     "title": "Bélier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9lier",
+     "selected": true
+    },
+    {
+     "title": "Agneau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agneau",
+     "selected": true
+    },
+    {
+     "title": "Élevage ovin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_ovin",
+     "selected": true
+    },
+    {
+     "title": "Mérinos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9rinos",
+     "selected": true
+    },
+    {
+     "title": "Mérinos de Rambouillet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9rinos_de_Rambouillet",
+     "selected": true
+    },
+    {
+     "title": "Mérinos d'Arles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9rinos_d%27Arles",
+     "selected": true
+    },
+    {
+     "title": "Bergerie nationale de Rambouillet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bergerie_nationale_de_Rambouillet",
+     "selected": true
+    },
+    {
+     "title": "Île-de-France (race ovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele-de-France_%28race_ovine%29",
+     "selected": true
+    },
+    {
+     "title": "Texel (race ovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Texel_%28race_ovine%29",
+     "selected": true
+    },
+    {
+     "title": "Solognote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solognote",
+     "selected": true
+    },
+    {
+     "title": "Ouessant (race ovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouessant_%28race_ovine%29",
+     "selected": true
+    },
+    {
+     "title": "Manech tête noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manech_t%C3%AAte_noire",
+     "selected": true
+    },
+    {
+     "title": "Manech tête rousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manech_t%C3%AAte_rousse",
+     "selected": true
+    },
+    {
+     "title": "Basco-béarnaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basco-b%C3%A9arnaise",
+     "selected": true
+    },
+    {
+     "title": "Corse (race ovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corse_%28race_ovine%29",
+     "selected": true
+    },
+    {
+     "title": "Blanche du Massif central",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche_du_Massif_central",
+     "selected": true
+    },
+    {
+     "title": "Rouge de l'Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouge_de_l%27Ouest",
+     "selected": true
+    },
+    {
+     "title": "Berrichon du Cher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berrichon_du_Cher",
+     "selected": true
+    },
+    {
+     "title": "Thônes et Marthod",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%B4nes_et_Marthod",
+     "selected": true
+    },
+    {
+     "title": "Caussenarde des Garrigues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caussenarde_des_Garrigues",
+     "selected": true
+    },
+    {
+     "title": "Bizet (race ovine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bizet_%28race_ovine%29",
+     "selected": true
+    },
+    {
+     "title": "Dolly (brebis)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolly_%28brebis%29",
+     "selected": true
+    },
+    {
+     "title": "Laine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laine",
+     "selected": true
+    },
+    {
+     "title": "Berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berger",
+     "selected": true
+    },
+    {
+     "title": "Bergerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bergerie",
+     "selected": true
+    },
+    {
+     "title": "Viande d'agneau de prés salés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_d%27agneau_de_pr%C3%A9s_sal%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Tremblante du mouton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tremblante_du_mouton",
+     "selected": true
+    },
+    {
+     "title": "Fièvre catarrhale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_catarrhale",
+     "selected": true
+    },
+    {
+     "title": "Chien de berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chien_de_berger",
+     "selected": true
+    },
+    {
+     "title": "Border collie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Border_collie",
+     "selected": true
+    },
+    {
+     "title": "Berger des Pyrénées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berger_des_Pyr%C3%A9n%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Berger de Beauce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berger_de_Beauce",
+     "selected": true
+    },
+    {
+     "title": "Berger de Brie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berger_de_Brie",
+     "selected": true
+    },
+    {
+     "title": "Chien de montagne des Pyrénées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chien_de_montagne_des_Pyr%C3%A9n%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Chèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Chèvre de Lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre_de_Lorraine",
+     "selected": true
+    },
+    {
+     "title": "Chèvre de Savoie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre_de_Savoie",
+     "selected": true
+    },
+    {
+     "title": "Chèvre cou-clair du Berry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre_cou-clair_du_Berry",
+     "selected": true
+    },
+    {
+     "title": "Pyrénées (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyr%C3%A9n%C3%A9es_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Bouc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouc",
+     "selected": true
+    },
+    {
+     "title": "Élevage caprin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_caprin",
+     "selected": true
+    },
+    {
+     "title": "Alpine (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpine_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Saanen (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saanen_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Poitevine (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poitevine_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Rove (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rove_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Angora (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angora_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Chèvre cachemire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre_cachemire",
+     "selected": true
+    },
+    {
+     "title": "Chèvre des fossés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre_des_foss%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Corse (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corse_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Provençale (race caprine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proven%C3%A7ale_%28race_caprine%29",
+     "selected": true
+    },
+    {
+     "title": "Chèvre naine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre_naine",
+     "selected": true
+    },
+    {
+     "title": "Mohair",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mohair",
+     "selected": true
+    },
+    {
+     "title": "Fromage de chèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage_de_ch%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Lait de chèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_ch%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne",
+     "selected": true
+    },
+    {
+     "title": "Âne du Poitou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_du_Poitou",
+     "selected": true
+    },
+    {
+     "title": "Âne grand noir du Berry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_grand_noir_du_Berry",
+     "selected": true
+    },
+    {
+     "title": "Âne des Pyrénées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_des_Pyr%C3%A9n%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Âne de Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_de_Provence",
+     "selected": true
+    },
+    {
+     "title": "Âne normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_normand",
+     "selected": true
+    },
+    {
+     "title": "Âne corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_corse",
+     "selected": true
+    },
+    {
+     "title": "Mulet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mulet",
+     "selected": true
+    },
+    {
+     "title": "Bât",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2t",
+     "selected": true
+    },
+    {
+     "title": "Lapin domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lapin_domestique",
+     "selected": true
+    },
+    {
+     "title": "Cuniculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuniculture",
+     "selected": true
+    },
+    {
+     "title": "Lapin angora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lapin_angora",
+     "selected": true
+    },
+    {
+     "title": "Géant des Flandres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ant_des_Flandres",
+     "selected": true
+    },
+    {
+     "title": "Lapin bélier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lapin_b%C3%A9lier",
+     "selected": true
+    },
+    {
+     "title": "Argenté de Champagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argent%C3%A9_de_Champagne",
+     "selected": true
+    },
+    {
+     "title": "Pigeon domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pigeon_domestique",
+     "selected": true
+    },
+    {
+     "title": "Apis mellifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis_mellifera",
+     "selected": true
+    },
+    {
+     "title": "Apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture",
+     "selected": true
+    },
+    {
+     "title": "Porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc",
+     "selected": true
+    },
+    {
+     "title": "Porc de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Porc craonnais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_craonnais",
+     "selected": true
+    },
+    {
+     "title": "Langueyage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langueyage",
+     "selected": true
+    },
+    {
+     "title": "Porc d'Auvergne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_d%27Auvergne",
+     "selected": true
+    },
+    {
+     "title": "Soue à cochons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soue_%C3%A0_cochons",
+     "selected": true
+    },
+    {
+     "title": "Porc de guerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_de_guerre",
+     "selected": true
+    },
+    {
+     "title": "Cochon de lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochon_de_lait",
+     "selected": true
+    },
+    {
+     "title": "Élevage porcin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_porcin",
+     "selected": true
+    },
+    {
+     "title": "Porcherie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porcherie",
+     "selected": true
+    },
+    {
+     "title": "Large white",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Large_white",
+     "selected": true
+    },
+    {
+     "title": "Porc de Bayeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_de_Bayeux",
+     "selected": true
+    },
+    {
+     "title": "Pie noir du Pays basque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pie_noir_du_Pays_basque",
+     "selected": true
+    },
+    {
+     "title": "Porc gascon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_gascon",
+     "selected": true
+    },
+    {
+     "title": "Cul noir limousin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cul_noir_limousin",
+     "selected": true
+    },
+    {
+     "title": "Porc blanc de l'Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_blanc_de_l%27Ouest",
+     "selected": true
+    },
+    {
+     "title": "Porc laineux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_laineux",
+     "selected": true
+    },
+    {
+     "title": "Cochon vietnamien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochon_vietnamien",
+     "selected": true
+    },
+    {
+     "title": "Cochon truffier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochon_truffier",
+     "selected": true
+    },
+    {
+     "title": "Glandée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gland%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Groin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groin",
+     "selected": true
+    },
+    {
+     "title": "Peste porcine africaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_porcine_africaine",
+     "selected": true
+    },
+    {
+     "title": "Tue-cochon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tue-cochon",
+     "selected": true
+    },
+    {
+     "title": "Procès d'animaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_d%27animaux",
+     "selected": true
+    },
+    {
+     "title": "Poule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule",
+     "selected": true
+    },
+    {
+     "title": "Bresse-Gauloise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bresse-Gauloise",
+     "selected": true
+    },
+    {
+     "title": "Faverolles française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faverolles_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Poule de Gournay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_de_Gournay",
+     "selected": true
+    },
+    {
+     "title": "Poule gasconne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_gasconne",
+     "selected": true
+    },
+    {
+     "title": "Pintade domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pintade_domestique",
+     "selected": true
+    },
+    {
+     "title": "ISA brown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ISA_brown",
+     "selected": true
+    },
+    {
+     "title": "Combattant du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combattant_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Coq",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coq",
+     "selected": true
+    },
+    {
+     "title": "Volaille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volaille",
+     "selected": true
+    },
+    {
+     "title": "Aviculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aviculture",
+     "selected": true
+    },
+    {
+     "title": "Poulailler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulailler",
+     "selected": true
+    },
+    {
+     "title": "Poule pondeuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_pondeuse",
+     "selected": true
+    },
+    {
+     "title": "Poulet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet",
+     "selected": true
+    },
+    {
+     "title": "Poulet de chair",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_de_chair",
+     "selected": true
+    },
+    {
+     "title": "Chapon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapon",
+     "selected": true
+    },
+    {
+     "title": "Poularde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poularde",
+     "selected": true
+    },
+    {
+     "title": "Œuf (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Œuf de poule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_de_poule",
+     "selected": true
+    },
+    {
+     "title": "Incubation (zoologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incubation_%28zoologie%29",
+     "selected": true
+    },
+    {
+     "title": "Combat de coqs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combat_de_coqs",
+     "selected": true
+    },
+    {
+     "title": "Volaille de Bresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volaille_de_Bresse",
+     "selected": true
+    },
+    {
+     "title": "Marans (poule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marans_%28poule%29",
+     "selected": true
+    },
+    {
+     "title": "Poule de Houdan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_de_Houdan",
+     "selected": true
+    },
+    {
+     "title": "La Flèche (poule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Fl%C3%A8che_%28poule%29",
+     "selected": true
+    },
+    {
+     "title": "Crèvecœur (poule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8vec%C5%93ur_%28poule%29",
+     "selected": true
+    },
+    {
+     "title": "Leghorn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leghorn",
+     "selected": true
+    },
+    {
+     "title": "Poule Soie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_Soie",
+     "selected": true
+    },
+    {
+     "title": "Poule Cochin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_Cochin",
+     "selected": true
+    },
+    {
+     "title": "Orpington (poule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orpington_%28poule%29",
+     "selected": true
+    },
+    {
+     "title": "Araucana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araucana",
+     "selected": true
+    },
+    {
+     "title": "Poule de Padoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_de_Padoue",
+     "selected": true
+    },
+    {
+     "title": "Poule de Barbezieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule_de_Barbezieux",
+     "selected": true
+    },
+    {
+     "title": "Coucou de Rennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coucou_de_Rennes",
+     "selected": true
+    },
+    {
+     "title": "Cou nu du Forez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cou_nu_du_Forez",
+     "selected": true
+    },
+    {
+     "title": "Géline de Touraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9line_de_Touraine",
+     "selected": true
+    },
+    {
+     "title": "Gâtinaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2tinaise",
+     "selected": true
+    },
+    {
+     "title": "Dinde domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinde_domestique",
+     "selected": true
+    },
+    {
+     "title": "Pintade de Numidie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pintade_de_Numidie",
+     "selected": true
+    },
+    {
+     "title": "Oie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oie",
+     "selected": true
+    },
+    {
+     "title": "Oie domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oie_domestique",
+     "selected": true
+    },
+    {
+     "title": "Oie de Toulouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oie_de_Toulouse",
+     "selected": true
+    },
+    {
+     "title": "Oie de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oie_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Oies du Capitole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oies_du_Capitole",
+     "selected": true
+    },
+    {
+     "title": "Canard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard",
+     "selected": true
+    },
+    {
+     "title": "Canard domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_domestique",
+     "selected": true
+    },
+    {
+     "title": "Canard de Barbarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_de_Barbarie",
+     "selected": true
+    },
+    {
+     "title": "Mulard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mulard",
+     "selected": true
+    },
+    {
+     "title": "Coureur indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coureur_indien",
+     "selected": true
+    },
+    {
+     "title": "Caille du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caille_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Foie gras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foie_gras",
+     "selected": true
+    },
+    {
+     "title": "Gavage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gavage",
+     "selected": true
+    },
+    {
+     "title": "Grippe aviaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grippe_aviaire",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Newcastle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Newcastle",
+     "selected": true
+    },
+    {
+     "title": "Mike le poulet sans tête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mike_le_poulet_sans_t%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Ferme (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferme_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Grange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grange",
+     "selected": true
+    },
+    {
+     "title": "Buron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buron",
+     "selected": true
+    },
+    {
+     "title": "Soue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soue",
+     "selected": true
+    },
+    {
+     "title": "Abreuvoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abreuvoir",
+     "selected": true
+    },
+    {
+     "title": "Mangeoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mangeoire",
+     "selected": true
+    },
+    {
+     "title": "Clôture électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%B4ture_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Pâturage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2turage",
+     "selected": true
+    },
+    {
+     "title": "Foin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foin",
+     "selected": true
+    },
+    {
+     "title": "Fenaison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenaison",
+     "selected": true
+    },
+    {
+     "title": "Fourrage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourrage",
+     "selected": true
+    },
+    {
+     "title": "Alimentation animale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_animale",
+     "selected": true
+    },
+    {
+     "title": "Vacher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vacher",
+     "selected": true
+    },
+    {
+     "title": "Comice agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comice_agricole",
+     "selected": true
+    },
+    {
+     "title": "Salon international de l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salon_international_de_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Abattoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abattoir",
+     "selected": true
+    },
+    {
+     "title": "Abattoirs de la Villette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abattoirs_de_la_Villette",
+     "selected": true
+    },
+    {
+     "title": "Élevage intensif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_intensif",
+     "selected": true
+    },
+    {
+     "title": "Ferme des mille vaches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferme_des_mille_vaches",
+     "selected": true
+    },
+    {
+     "title": "Bien-être animal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bien-%C3%AAtre_animal",
+     "selected": true
+    },
+    {
+     "title": "Élevage en batterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_en_batterie",
+     "selected": true
+    },
+    {
+     "title": "Élevage biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_biologique",
+     "selected": true
+    },
+    {
+     "title": "Élevage extensif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_extensif",
+     "selected": true
+    },
+    {
+     "title": "Ferme pédagogique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferme_p%C3%A9dagogique",
+     "selected": true
+    },
+    {
+     "title": "Transport d'animaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transport_d%27animaux",
+     "selected": true
+    },
+    {
+     "title": "Peinture animalière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peinture_animali%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Rosa Bonheur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_Bonheur",
+     "selected": true
+    },
+    {
+     "title": "Constant Troyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constant_Troyon",
+     "selected": true
+    },
+    {
+     "title": "Charles Jacque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Jacque",
+     "selected": true
+    },
+    {
+     "title": "La Ferme des animaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Ferme_des_animaux",
+     "selected": true
+    },
+    {
+     "title": "La Vache et le Prisonnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Vache_et_le_Prisonnier",
+     "selected": true
+    },
+    {
+     "title": "La vache qui rit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_vache_qui_rit",
+     "selected": true
+    },
+    {
+     "title": "Les Trois Petits Cochons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trois_Petits_Cochons",
+     "selected": true
+    },
+    {
+     "title": "Babe, le cochon devenu berger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Babe%2C_le_cochon_devenu_berger",
+     "selected": true
+    },
+    {
+     "title": "Chicken Run",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicken_Run",
+     "selected": true
+    },
+    {
+     "title": "Shaun le mouton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shaun_le_mouton",
+     "selected": true
+    },
+    {
+     "title": "La Petite Poule rousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Petite_Poule_rousse",
+     "selected": true
+    },
+    {
+     "title": "La Poule aux œufs d'or (La Fontaine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Poule_aux_%C5%93ufs_d%27or_%28La_Fontaine%29",
+     "selected": true
+    },
+    {
+     "title": "Le Vilain Petit Canard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Vilain_Petit_Canard",
+     "selected": true
+    },
+    {
+     "title": "Les Musiciens de Brême",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Musiciens_de_Br%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "La Chèvre de monsieur Seguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Ch%C3%A8vre_de_monsieur_Seguin",
+     "selected": true
+    },
+    {
+     "title": "Le Coq et la Perle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Coq_et_la_Perle",
+     "selected": true
+    },
+    {
+     "title": "Le Coq et le Renard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Coq_et_le_Renard",
+     "selected": true
+    },
+    {
+     "title": "Le Loup, la Chèvre et le Chevreau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Loup%2C_la_Ch%C3%A8vre_et_le_Chevreau",
+     "selected": true
+    },
+    {
+     "title": "L'Âne et le Petit Chien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%82ne_et_le_Petit_Chien",
+     "selected": true
+    },
+    {
+     "title": "L'Âne vêtu de la peau du lion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%82ne_v%C3%AAtu_de_la_peau_du_lion",
+     "selected": true
+    },
+    {
+     "title": "La Laitière et le pot au lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Laiti%C3%A8re_et_le_pot_au_lait",
+     "selected": true
+    },
+    {
+     "title": "Les Deux Mulets",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Deux_Mulets",
+     "selected": true
+    },
+    {
+     "title": "La Grenouille qui se veut faire aussi grosse que le bœuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Grenouille_qui_se_veut_faire_aussi_grosse_que_le_b%C5%93uf",
+     "selected": true
+    },
+    {
+     "title": "Les Deux Chèvres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Deux_Ch%C3%A8vres",
+     "selected": true
+    },
+    {
+     "title": "Le Meunier, son fils et l'Âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Meunier%2C_son_fils_et_l%27%C3%82ne",
+     "selected": true
+    },
+    {
+     "title": "Le Cochon, la Chèvre et le Mouton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cochon%2C_la_Ch%C3%A8vre_et_le_Mouton",
+     "selected": true
+    },
+    {
+     "title": "Chantecler (Rostand)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantecler_%28Rostand%29",
+     "selected": true
+    },
+    {
+     "title": "Les Contes du chat perché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Contes_du_chat_perch%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Mémoires d'un âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moires_d%27un_%C3%A2ne",
+     "selected": true
+    },
+    {
+     "title": "Peppa Pig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peppa_Pig",
+     "selected": true
+    },
+    {
+     "title": "Porky Pig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porky_Pig",
+     "selected": true
+    },
+    {
+     "title": "Coq gaulois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coq_gaulois",
+     "selected": true
+    },
+    {
+     "title": "L'Agneau mystique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Agneau_mystique",
+     "selected": true
+    },
+    {
+     "title": "Bouc émissaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouc_%C3%A9missaire",
+     "selected": true
+    },
+    {
+     "title": "Veau d'or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veau_d%27or",
+     "selected": true
+    },
+    {
+     "title": "Apis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis",
+     "selected": true
+    },
+    {
+     "title": "Fête de l'âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_de_l%27%C3%A2ne",
+     "selected": true
+    },
+    {
+     "title": "CowParade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CowParade",
+     "selected": true
+    },
+    {
+     "title": "Old MacDonald Had a Farm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Old_MacDonald_Had_a_Farm",
+     "selected": true
+    },
+    {
+     "title": "Il était une bergère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Il_%C3%A9tait_une_berg%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "La Vache (film, 1969)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Vache_%28film%2C_1969%29",
+     "selected": true
+    },
+    {
+     "title": "La ferme se rebelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_ferme_se_rebelle",
+     "selected": true
+    },
+    {
+     "title": "Au hasard Balthazar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Au_hasard_Balthazar",
+     "selected": true
+    },
+    {
+     "title": "Gunda (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gunda_%28film%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "De l'animal sauvage à la ferme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:domestication",
+      "fr:title:élevage",
+      "fr:title:animal de rente",
+      "fr:title:bétail",
+      "fr:title:cheptel",
+      "fr:title:ruminantia",
+      "fr:title:zootechnie",
+      "fr:title:ethnozootechnie",
+      "fr:title:pastoralisme",
+      "fr:title:transhumance",
+      "fr:title:transhumance alpine",
+      "fr:title:estive",
+      "fr:title:unité de gros bétail",
+      "fr:title:castration",
+      "fr:title:insémination artificielle",
+      "fr:title:médecine vétérinaire",
+      "fr:title:boucle auriculaire",
+      "fr:title:litière",
+      "fr:title:croisement laitier",
+      "fr:title:louis jean-marie daubenton",
+      "fr:title:robert bakewell (agronome)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les vaches et les bœufs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vache",
+      "fr:title:bœuf (animal)",
+      "fr:title:taureau",
+      "fr:title:veau",
+      "fr:title:zébu",
+      "fr:title:élevage bovin",
+      "fr:title:élevage bovin en france",
+      "fr:title:charolaise",
+      "fr:title:limousine (race bovine)",
+      "fr:title:prim'holstein",
+      "fr:title:normande",
+      "fr:title:montbéliarde",
+      "fr:title:salers (race bovine)",
+      "fr:title:aubrac (race bovine)",
+      "fr:title:tarentaise (race bovine)",
+      "fr:title:abondance (race bovine)",
+      "fr:title:vosgienne",
+      "fr:title:bretonne pie noir",
+      "fr:title:jersiaise",
+      "fr:title:highland (race bovine)",
+      "fr:title:aberdeen angus",
+      "fr:title:blanc bleu belge",
+      "fr:title:rouge des prés",
+      "fr:title:lait de vache",
+      "fr:title:machine à traire",
+      "fr:title:robot de traite",
+      "fr:title:encéphalopathie spongiforme bovine",
+      "fr:title:fièvre aphteuse",
+      "fr:title:joug",
+      "fr:title:combat de reines"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les moutons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mouton",
+      "fr:title:lacaune (race)",
+      "fr:title:bleu du maine",
+      "fr:title:grivette",
+      "fr:title:brebis landaise",
+      "fr:title:mouton charollais",
+      "fr:title:mouton des landes de bretagne",
+      "fr:title:préalpes du sud",
+      "fr:title:tarasconnaise (race ovine)",
+      "fr:title:mouton vendéen",
+      "fr:title:mulesing",
+      "fr:title:lait de brebis",
+      "fr:title:bélier",
+      "fr:title:agneau",
+      "fr:title:élevage ovin",
+      "fr:title:mérinos",
+      "fr:title:mérinos de rambouillet",
+      "fr:title:mérinos d'arles",
+      "fr:title:bergerie nationale de rambouillet",
+      "fr:title:île-de-france (race ovine)",
+      "fr:title:texel (race ovine)",
+      "fr:title:solognote",
+      "fr:title:ouessant (race ovine)",
+      "fr:title:manech tête noire",
+      "fr:title:manech tête rousse",
+      "fr:title:basco-béarnaise",
+      "fr:title:corse (race ovine)",
+      "fr:title:blanche du massif central",
+      "fr:title:rouge de l'ouest",
+      "fr:title:berrichon du cher",
+      "fr:title:thônes et marthod",
+      "fr:title:caussenarde des garrigues",
+      "fr:title:bizet (race ovine)",
+      "fr:title:dolly (brebis)",
+      "fr:title:laine",
+      "fr:title:berger",
+      "fr:title:bergerie",
+      "fr:title:viande d'agneau de prés salés",
+      "fr:title:tremblante du mouton",
+      "fr:title:fièvre catarrhale",
+      "fr:title:chien de berger",
+      "fr:title:border collie",
+      "fr:title:berger des pyrénées",
+      "fr:title:berger de beauce",
+      "fr:title:berger de brie",
+      "fr:title:chien de montagne des pyrénées"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les chèvres, les ânes et les autres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chèvre",
+      "fr:title:chèvre de lorraine",
+      "fr:title:chèvre de savoie",
+      "fr:title:chèvre cou-clair du berry",
+      "fr:title:pyrénées (race caprine)",
+      "fr:title:bouc",
+      "fr:title:élevage caprin",
+      "fr:title:alpine (race caprine)",
+      "fr:title:saanen (race caprine)",
+      "fr:title:poitevine (race caprine)",
+      "fr:title:rove (race caprine)",
+      "fr:title:angora (race caprine)",
+      "fr:title:chèvre cachemire",
+      "fr:title:chèvre des fossés",
+      "fr:title:corse (race caprine)",
+      "fr:title:provençale (race caprine)",
+      "fr:title:chèvre naine",
+      "fr:title:mohair",
+      "fr:title:fromage de chèvre",
+      "fr:title:lait de chèvre",
+      "fr:title:âne",
+      "fr:title:âne du poitou",
+      "fr:title:âne grand noir du berry",
+      "fr:title:âne des pyrénées",
+      "fr:title:âne de provence",
+      "fr:title:âne normand",
+      "fr:title:âne corse",
+      "fr:title:mulet",
+      "fr:title:bât",
+      "fr:title:lapin domestique",
+      "fr:title:cuniculture",
+      "fr:title:lapin angora",
+      "fr:title:géant des flandres",
+      "fr:title:lapin bélier",
+      "fr:title:argenté de champagne",
+      "fr:title:pigeon domestique",
+      "fr:title:apis mellifera",
+      "fr:title:apiculture"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les cochons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:porc",
+      "fr:title:porc de corse",
+      "fr:title:porc craonnais",
+      "fr:title:langueyage",
+      "fr:title:porc d'auvergne",
+      "fr:title:soue à cochons",
+      "fr:title:porc de guerre",
+      "fr:title:cochon de lait",
+      "fr:title:élevage porcin",
+      "fr:title:porcherie",
+      "fr:title:large white",
+      "fr:title:porc de bayeux",
+      "fr:title:pie noir du pays basque",
+      "fr:title:porc gascon",
+      "fr:title:cul noir limousin",
+      "fr:title:porc blanc de l'ouest",
+      "fr:title:porc laineux",
+      "fr:title:cochon vietnamien",
+      "fr:title:cochon truffier",
+      "fr:title:glandée",
+      "fr:title:groin",
+      "fr:title:peste porcine africaine",
+      "fr:title:tue-cochon",
+      "fr:title:procès d'animaux"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les poules et la basse-cour",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poule",
+      "fr:title:bresse-gauloise",
+      "fr:title:faverolles française",
+      "fr:title:poule de gournay",
+      "fr:title:poule gasconne",
+      "fr:title:pintade domestique",
+      "fr:title:isa brown",
+      "fr:title:combattant du nord",
+      "fr:title:coq",
+      "fr:title:volaille",
+      "fr:title:aviculture",
+      "fr:title:poulailler",
+      "fr:title:poule pondeuse",
+      "fr:title:poulet",
+      "fr:title:poulet de chair",
+      "fr:title:chapon",
+      "fr:title:poularde",
+      "fr:title:œuf (aliment)",
+      "fr:title:œuf de poule",
+      "fr:title:incubation (zoologie)",
+      "fr:title:combat de coqs",
+      "fr:title:volaille de bresse",
+      "fr:title:marans (poule)",
+      "fr:title:poule de houdan",
+      "fr:title:la flèche (poule)",
+      "fr:title:crèvecœur (poule)",
+      "fr:title:leghorn",
+      "fr:title:poule soie",
+      "fr:title:poule cochin",
+      "fr:title:orpington (poule)",
+      "fr:title:araucana",
+      "fr:title:poule de padoue",
+      "fr:title:poule de barbezieux",
+      "fr:title:coucou de rennes",
+      "fr:title:cou nu du forez",
+      "fr:title:géline de touraine",
+      "fr:title:gâtinaise",
+      "fr:title:dinde domestique",
+      "fr:title:pintade de numidie",
+      "fr:title:oie",
+      "fr:title:oie domestique",
+      "fr:title:oie de toulouse",
+      "fr:title:oie de chine",
+      "fr:title:oies du capitole",
+      "fr:title:canard",
+      "fr:title:canard domestique",
+      "fr:title:canard de barbarie",
+      "fr:title:mulard",
+      "fr:title:coureur indien",
+      "fr:title:caille du japon",
+      "fr:title:foie gras",
+      "fr:title:gavage",
+      "fr:title:grippe aviaire",
+      "fr:title:maladie de newcastle",
+      "fr:title:mike le poulet sans tête"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les bâtiments, les métiers et les marchés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ferme (agriculture)",
+      "fr:title:grange",
+      "fr:title:buron",
+      "fr:title:soue",
+      "fr:title:abreuvoir",
+      "fr:title:mangeoire",
+      "fr:title:clôture électrique",
+      "fr:title:pâturage",
+      "fr:title:foin",
+      "fr:title:fenaison",
+      "fr:title:fourrage",
+      "fr:title:alimentation animale",
+      "fr:title:vacher",
+      "fr:title:comice agricole",
+      "fr:title:salon international de l'agriculture",
+      "fr:title:abattoir",
+      "fr:title:abattoirs de la villette",
+      "fr:title:élevage intensif",
+      "fr:title:ferme des mille vaches",
+      "fr:title:bien-être animal",
+      "fr:title:élevage en batterie",
+      "fr:title:élevage biologique",
+      "fr:title:élevage extensif",
+      "fr:title:ferme pédagogique",
+      "fr:title:transport d'animaux",
+      "fr:title:peinture animalière",
+      "fr:title:rosa bonheur",
+      "fr:title:constant troyon",
+      "fr:title:charles jacque"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Contes, légendes et images",
+     "level": 1,
+     "article_keys": [
+      "fr:title:la ferme des animaux",
+      "fr:title:la vache et le prisonnier",
+      "fr:title:la vache qui rit",
+      "fr:title:les trois petits cochons",
+      "fr:title:babe, le cochon devenu berger",
+      "fr:title:chicken run",
+      "fr:title:shaun le mouton",
+      "fr:title:la petite poule rousse",
+      "fr:title:la poule aux œufs d'or (la fontaine)",
+      "fr:title:le vilain petit canard",
+      "fr:title:les musiciens de brême",
+      "fr:title:la chèvre de monsieur seguin",
+      "fr:title:le coq et la perle",
+      "fr:title:le coq et le renard",
+      "fr:title:le loup, la chèvre et le chevreau",
+      "fr:title:l'âne et le petit chien",
+      "fr:title:l'âne vêtu de la peau du lion",
+      "fr:title:la laitière et le pot au lait",
+      "fr:title:les deux mulets",
+      "fr:title:la grenouille qui se veut faire aussi grosse que le bœuf",
+      "fr:title:les deux chèvres",
+      "fr:title:le meunier, son fils et l'âne",
+      "fr:title:le cochon, la chèvre et le mouton",
+      "fr:title:chantecler (rostand)",
+      "fr:title:les contes du chat perché",
+      "fr:title:mémoires d'un âne",
+      "fr:title:peppa pig",
+      "fr:title:porky pig",
+      "fr:title:coq gaulois",
+      "fr:title:l'agneau mystique",
+      "fr:title:bouc émissaire",
+      "fr:title:veau d'or",
+      "fr:title:apis",
+      "fr:title:fête de l'âne",
+      "fr:title:cowparade",
+      "fr:title:old macdonald had a farm",
+      "fr:title:il était une bergère",
+      "fr:title:la vache (film, 1969)",
+      "fr:title:la ferme se rebelle",
+      "fr:title:au hasard balthazar",
+      "fr:title:gunda (film)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:domestication",
+    "fr:title:élevage",
+    "fr:title:animal de rente",
+    "fr:title:bétail",
+    "fr:title:cheptel",
+    "fr:title:ruminantia",
+    "fr:title:zootechnie",
+    "fr:title:ethnozootechnie",
+    "fr:title:pastoralisme",
+    "fr:title:transhumance",
+    "fr:title:transhumance alpine",
+    "fr:title:estive",
+    "fr:title:unité de gros bétail",
+    "fr:title:castration",
+    "fr:title:insémination artificielle",
+    "fr:title:médecine vétérinaire",
+    "fr:title:boucle auriculaire",
+    "fr:title:litière",
+    "fr:title:croisement laitier",
+    "fr:title:louis jean-marie daubenton",
+    "fr:title:robert bakewell (agronome)",
+    "fr:title:vache",
+    "fr:title:bœuf (animal)",
+    "fr:title:taureau",
+    "fr:title:veau",
+    "fr:title:zébu",
+    "fr:title:élevage bovin",
+    "fr:title:élevage bovin en france",
+    "fr:title:charolaise",
+    "fr:title:limousine (race bovine)",
+    "fr:title:prim'holstein",
+    "fr:title:normande",
+    "fr:title:montbéliarde",
+    "fr:title:salers (race bovine)",
+    "fr:title:aubrac (race bovine)",
+    "fr:title:tarentaise (race bovine)",
+    "fr:title:abondance (race bovine)",
+    "fr:title:vosgienne",
+    "fr:title:bretonne pie noir",
+    "fr:title:jersiaise",
+    "fr:title:highland (race bovine)",
+    "fr:title:aberdeen angus",
+    "fr:title:blanc bleu belge",
+    "fr:title:rouge des prés",
+    "fr:title:lait de vache",
+    "fr:title:machine à traire",
+    "fr:title:robot de traite",
+    "fr:title:encéphalopathie spongiforme bovine",
+    "fr:title:fièvre aphteuse",
+    "fr:title:joug",
+    "fr:title:combat de reines",
+    "fr:title:mouton",
+    "fr:title:lacaune (race)",
+    "fr:title:bleu du maine",
+    "fr:title:grivette",
+    "fr:title:brebis landaise",
+    "fr:title:mouton charollais",
+    "fr:title:mouton des landes de bretagne",
+    "fr:title:préalpes du sud",
+    "fr:title:tarasconnaise (race ovine)",
+    "fr:title:mouton vendéen",
+    "fr:title:mulesing",
+    "fr:title:lait de brebis",
+    "fr:title:bélier",
+    "fr:title:agneau",
+    "fr:title:élevage ovin",
+    "fr:title:mérinos",
+    "fr:title:mérinos de rambouillet",
+    "fr:title:mérinos d'arles",
+    "fr:title:bergerie nationale de rambouillet",
+    "fr:title:île-de-france (race ovine)",
+    "fr:title:texel (race ovine)",
+    "fr:title:solognote",
+    "fr:title:ouessant (race ovine)",
+    "fr:title:manech tête noire",
+    "fr:title:manech tête rousse",
+    "fr:title:basco-béarnaise",
+    "fr:title:corse (race ovine)",
+    "fr:title:blanche du massif central",
+    "fr:title:rouge de l'ouest",
+    "fr:title:berrichon du cher",
+    "fr:title:thônes et marthod",
+    "fr:title:caussenarde des garrigues",
+    "fr:title:bizet (race ovine)",
+    "fr:title:dolly (brebis)",
+    "fr:title:laine",
+    "fr:title:berger",
+    "fr:title:bergerie",
+    "fr:title:viande d'agneau de prés salés",
+    "fr:title:tremblante du mouton",
+    "fr:title:fièvre catarrhale",
+    "fr:title:chien de berger",
+    "fr:title:border collie",
+    "fr:title:berger des pyrénées",
+    "fr:title:berger de beauce",
+    "fr:title:berger de brie",
+    "fr:title:chien de montagne des pyrénées",
+    "fr:title:chèvre",
+    "fr:title:chèvre de lorraine",
+    "fr:title:chèvre de savoie",
+    "fr:title:chèvre cou-clair du berry",
+    "fr:title:pyrénées (race caprine)",
+    "fr:title:bouc",
+    "fr:title:élevage caprin",
+    "fr:title:alpine (race caprine)",
+    "fr:title:saanen (race caprine)",
+    "fr:title:poitevine (race caprine)",
+    "fr:title:rove (race caprine)",
+    "fr:title:angora (race caprine)",
+    "fr:title:chèvre cachemire",
+    "fr:title:chèvre des fossés",
+    "fr:title:corse (race caprine)",
+    "fr:title:provençale (race caprine)",
+    "fr:title:chèvre naine",
+    "fr:title:mohair",
+    "fr:title:fromage de chèvre",
+    "fr:title:lait de chèvre",
+    "fr:title:âne",
+    "fr:title:âne du poitou",
+    "fr:title:âne grand noir du berry",
+    "fr:title:âne des pyrénées",
+    "fr:title:âne de provence",
+    "fr:title:âne normand",
+    "fr:title:âne corse",
+    "fr:title:mulet",
+    "fr:title:bât",
+    "fr:title:lapin domestique",
+    "fr:title:cuniculture",
+    "fr:title:lapin angora",
+    "fr:title:géant des flandres",
+    "fr:title:lapin bélier",
+    "fr:title:argenté de champagne",
+    "fr:title:pigeon domestique",
+    "fr:title:apis mellifera",
+    "fr:title:apiculture",
+    "fr:title:porc",
+    "fr:title:porc de corse",
+    "fr:title:porc craonnais",
+    "fr:title:langueyage",
+    "fr:title:porc d'auvergne",
+    "fr:title:soue à cochons",
+    "fr:title:porc de guerre",
+    "fr:title:cochon de lait",
+    "fr:title:élevage porcin",
+    "fr:title:porcherie",
+    "fr:title:large white",
+    "fr:title:porc de bayeux",
+    "fr:title:pie noir du pays basque",
+    "fr:title:porc gascon",
+    "fr:title:cul noir limousin",
+    "fr:title:porc blanc de l'ouest",
+    "fr:title:porc laineux",
+    "fr:title:cochon vietnamien",
+    "fr:title:cochon truffier",
+    "fr:title:glandée",
+    "fr:title:groin",
+    "fr:title:peste porcine africaine",
+    "fr:title:tue-cochon",
+    "fr:title:procès d'animaux",
+    "fr:title:poule",
+    "fr:title:bresse-gauloise",
+    "fr:title:faverolles française",
+    "fr:title:poule de gournay",
+    "fr:title:poule gasconne",
+    "fr:title:pintade domestique",
+    "fr:title:isa brown",
+    "fr:title:combattant du nord",
+    "fr:title:coq",
+    "fr:title:volaille",
+    "fr:title:aviculture",
+    "fr:title:poulailler",
+    "fr:title:poule pondeuse",
+    "fr:title:poulet",
+    "fr:title:poulet de chair",
+    "fr:title:chapon",
+    "fr:title:poularde",
+    "fr:title:œuf (aliment)",
+    "fr:title:œuf de poule",
+    "fr:title:incubation (zoologie)",
+    "fr:title:combat de coqs",
+    "fr:title:volaille de bresse",
+    "fr:title:marans (poule)",
+    "fr:title:poule de houdan",
+    "fr:title:la flèche (poule)",
+    "fr:title:crèvecœur (poule)",
+    "fr:title:leghorn",
+    "fr:title:poule soie",
+    "fr:title:poule cochin",
+    "fr:title:orpington (poule)",
+    "fr:title:araucana",
+    "fr:title:poule de padoue",
+    "fr:title:poule de barbezieux",
+    "fr:title:coucou de rennes",
+    "fr:title:cou nu du forez",
+    "fr:title:géline de touraine",
+    "fr:title:gâtinaise",
+    "fr:title:dinde domestique",
+    "fr:title:pintade de numidie",
+    "fr:title:oie",
+    "fr:title:oie domestique",
+    "fr:title:oie de toulouse",
+    "fr:title:oie de chine",
+    "fr:title:oies du capitole",
+    "fr:title:canard",
+    "fr:title:canard domestique",
+    "fr:title:canard de barbarie",
+    "fr:title:mulard",
+    "fr:title:coureur indien",
+    "fr:title:caille du japon",
+    "fr:title:foie gras",
+    "fr:title:gavage",
+    "fr:title:grippe aviaire",
+    "fr:title:maladie de newcastle",
+    "fr:title:mike le poulet sans tête",
+    "fr:title:ferme (agriculture)",
+    "fr:title:grange",
+    "fr:title:buron",
+    "fr:title:soue",
+    "fr:title:abreuvoir",
+    "fr:title:mangeoire",
+    "fr:title:clôture électrique",
+    "fr:title:pâturage",
+    "fr:title:foin",
+    "fr:title:fenaison",
+    "fr:title:fourrage",
+    "fr:title:alimentation animale",
+    "fr:title:vacher",
+    "fr:title:comice agricole",
+    "fr:title:salon international de l'agriculture",
+    "fr:title:abattoir",
+    "fr:title:abattoirs de la villette",
+    "fr:title:élevage intensif",
+    "fr:title:ferme des mille vaches",
+    "fr:title:bien-être animal",
+    "fr:title:élevage en batterie",
+    "fr:title:élevage biologique",
+    "fr:title:élevage extensif",
+    "fr:title:ferme pédagogique",
+    "fr:title:transport d'animaux",
+    "fr:title:peinture animalière",
+    "fr:title:rosa bonheur",
+    "fr:title:constant troyon",
+    "fr:title:charles jacque",
+    "fr:title:la ferme des animaux",
+    "fr:title:la vache et le prisonnier",
+    "fr:title:la vache qui rit",
+    "fr:title:les trois petits cochons",
+    "fr:title:babe, le cochon devenu berger",
+    "fr:title:chicken run",
+    "fr:title:shaun le mouton",
+    "fr:title:la petite poule rousse",
+    "fr:title:la poule aux œufs d'or (la fontaine)",
+    "fr:title:le vilain petit canard",
+    "fr:title:les musiciens de brême",
+    "fr:title:la chèvre de monsieur seguin",
+    "fr:title:le coq et la perle",
+    "fr:title:le coq et le renard",
+    "fr:title:le loup, la chèvre et le chevreau",
+    "fr:title:l'âne et le petit chien",
+    "fr:title:l'âne vêtu de la peau du lion",
+    "fr:title:la laitière et le pot au lait",
+    "fr:title:les deux mulets",
+    "fr:title:la grenouille qui se veut faire aussi grosse que le bœuf",
+    "fr:title:les deux chèvres",
+    "fr:title:le meunier, son fils et l'âne",
+    "fr:title:le cochon, la chèvre et le mouton",
+    "fr:title:chantecler (rostand)",
+    "fr:title:les contes du chat perché",
+    "fr:title:mémoires d'un âne",
+    "fr:title:peppa pig",
+    "fr:title:porky pig",
+    "fr:title:coq gaulois",
+    "fr:title:l'agneau mystique",
+    "fr:title:bouc émissaire",
+    "fr:title:veau d'or",
+    "fr:title:apis",
+    "fr:title:fête de l'âne",
+    "fr:title:cowparade",
+    "fr:title:old macdonald had a farm",
+    "fr:title:il était une bergère",
+    "fr:title:la vache (film, 1969)",
+    "fr:title:la ferme se rebelle",
+    "fr:title:au hasard balthazar",
+    "fr:title:gunda (film)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pigs_in_the_Altai_Mountains._Village_Ortolyk.jpg",
+    "title": "Pigs_in_the_Altai_Mountains._Village_Ortolyk.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Flock_of_sheep.jpg",
+    "title": "Flock_of_sheep.jpg"
+   }
+  }
+ ]
+}
