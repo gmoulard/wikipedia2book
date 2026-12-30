@@ -25,7 +25,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "pt")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pt")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -47,6 +47,12 @@ TEXTS = {
         "pages": ("página", "páginas"), "source": "Página de origem e autores", "open": "Abrir",
         "soon": "Em breve haverá livros.", "photos": "Fotos:", "books": ("livro", "livros"),
         "stats_generated": "gerados (MCP)", "stats_contributors": "de contribuidores", "total": "",
+    },
+    "zh": {
+        "portal": "books.zh.md", "suffix": ".zh", "title": "贡献者的图书", "generated_title": "生成的图书",
+        "generated": "生成（MCP）", "wikibooks": "维基教科书", "wikipedia": "维基百科", "articles": ("篇条目",), "pages": ("页",),
+        "source": "原页面与作者", "open": "打开", "soon": "图书即将推出。", "photos": "照片", "books": ("本书",),
+        "stats_generated": "由 MCP 生成", "stats_contributors": "来自贡献者", "total": "",
     },
 }
 PLURALS = {
@@ -79,10 +85,12 @@ def text(value):
     return html.escape(value).replace("{", "&#123;")
 
 
+def form(language, forms, number):
+    return forms[min(PLURALS.get(language, lambda count: count != 1)(number), len(forms) - 1)]
+
+
 def counted(language, kind, number):
-    forms = TEXTS[language][kind]
-    form = PLURALS.get(language, lambda count: count != 1)(number)
-    return f"{number} {forms[min(form, len(forms) - 1)]}"
+    return f"{number} {form(language, TEXTS[language][kind], number)}"
 
 
 def generated_badge(language):
@@ -157,8 +165,10 @@ def theme_tiles(folder, portal, suffix):
     return re.sub(r'<div class="card"(?: style="display:none")?><a href="([a-z0-9-]+)\.html">', tile, portal)
 
 
-def hide_empty_tiles(folder=BOOKS):
+def hide_empty_tiles(folder=BOOKS, languages=None):
     for name, suffix in PORTALS:
+        if languages and (suffix[1:] or "en") not in languages:
+            continue
         path = folder / name
         path.write_text(theme_tiles(folder, path.read_text(encoding="utf-8"), suffix), encoding="utf-8")
 
@@ -181,11 +191,11 @@ def apply_language(folder, language):
     portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, counts, language), encoding="utf-8")
 
 
-def apply(folder=BOOKS):
+def apply(folder=BOOKS, languages=None):
     for language in TEXTS:
-        if contributor_books(language):
+        if (not languages or language in languages) and contributor_books(language):
             apply_language(folder, language)
-    hide_empty_tiles(folder)
+    hide_empty_tiles(folder, languages)
 
 
 if __name__ == "__main__":
