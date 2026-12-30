@@ -1,0 +1,2178 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-fermentation",
+   "name": "La fermentation",
+   "book_title": "La fermentation",
+   "book_subtitle": "Levures, bactéries et aliments vivants",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "les levures et les bactéries, l'histoire de leur découverte, les légumes et le soja, les laits, les pâtes et les poissons, les boissons et les usages hors de la cuisine",
+   "introduction": "Comment les articles de ce livre ont été choisis\nLe pain, le yaourt, la choucroute et le vin ont un point commun : des êtres vivants minuscules y ont travaillé. Privées d'air, les levures changent le sucre en alcool et en gaz carbonique ; les bactéries lactiques en font de l'acide lactique, qui aide à conserver les aliments. Ce livre présente ces ouvriers et leur travail.\n\nOn commence par les microbes et leurs enzymes, puis par les savants qui les ont compris, de Louis Pasteur à Eduard Buchner. Le livre passe ensuite en cuisine : le kimchi coréen, le tempeh d'Indonésie et la sauce de soja ; le kéfir et le koumis, tiré du lait de jument ; le levain et les sauces de poisson ; la bière, le cidre, le kombucha et le vinaigre. Le dernier chapitre sort de la cuisine, avec le compost, le biogaz et les médicaments.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, des jarres de terre dans un village traditionnel coréen ; en dernière page, la mousse d'un vin rosé en pleine fermentation.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La bière, le fromage, le pain et le vin n'ont ici que l'essentiel : la bibliothèque leur consacre d'autres livres. Ce n'est pas un guide de fabrication : une conserve mal préparée peut être dangereuse, comme le rappelle l'article sur le botulisme.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Vin des amants — Charles Baudelaire\n\nAujourd’hui l’espace est splendide !\nSans mors, sans éperons, sans bride,\nPartons à cheval sur le vin\nPour un ciel féerique et divin !\n\nComme deux anges que torture\nUne implacable calenture,\nDans le bleu cristal du matin\nSuivons le mirage lointain !\n\nMollement balancés sur l’aile\nDu tourbillon intelligent,\nDans un délire parallèle,\n\nMa sœur, côte à côte nageant,\nNous fuirons sans repos ni trêves\nVers le paradis de mes rêves !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Vin_des_amants",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Fermentation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation",
+     "selected": true
+    },
+    {
+     "title": "Fermentation alcoolique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_alcoolique",
+     "selected": true
+    },
+    {
+     "title": "Fermentation lactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_lactique",
+     "selected": true
+    },
+    {
+     "title": "Fermentation malolactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_malolactique",
+     "selected": true
+    },
+    {
+     "title": "Glycolyse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glycolyse",
+     "selected": true
+    },
+    {
+     "title": "Levure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levure",
+     "selected": true
+    },
+    {
+     "title": "Saccharomyces cerevisiae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharomyces_cerevisiae",
+     "selected": true
+    },
+    {
+     "title": "Saccharomyces pastorianus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharomyces_pastorianus",
+     "selected": true
+    },
+    {
+     "title": "Brettanomyces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brettanomyces",
+     "selected": true
+    },
+    {
+     "title": "Saccharomycetales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharomycetales",
+     "selected": true
+    },
+    {
+     "title": "Levure de bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levure_de_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Bactérie lactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bact%C3%A9rie_lactique",
+     "selected": true
+    },
+    {
+     "title": "Lactobacille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactobacille",
+     "selected": true
+    },
+    {
+     "title": "Lactobacillus acidophilus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactobacillus_acidophilus",
+     "selected": true
+    },
+    {
+     "title": "Lactobacillus delbrueckii subsp. bulgaricus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactobacillus_delbrueckii_subsp._bulgaricus",
+     "selected": true
+    },
+    {
+     "title": "Lactiplantibacillus plantarum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactiplantibacillus_plantarum",
+     "selected": true
+    },
+    {
+     "title": "Leuconostoque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leuconostoque",
+     "selected": true
+    },
+    {
+     "title": "Lactococcus lactis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactococcus_lactis",
+     "selected": true
+    },
+    {
+     "title": "Streptococcus thermophilus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Streptococcus_thermophilus",
+     "selected": true
+    },
+    {
+     "title": "Acetobacter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acetobacter",
+     "selected": true
+    },
+    {
+     "title": "Bactérie acétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bact%C3%A9rie_ac%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Gluconobacter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gluconobacter",
+     "selected": true
+    },
+    {
+     "title": "Zymomonas mobilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zymomonas_mobilis",
+     "selected": true
+    },
+    {
+     "title": "Aspergillus oryzae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspergillus_oryzae",
+     "selected": true
+    },
+    {
+     "title": "Penicillium camemberti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penicillium_camemberti",
+     "selected": true
+    },
+    {
+     "title": "Penicillium roqueforti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penicillium_roqueforti",
+     "selected": true
+    },
+    {
+     "title": "Bacillus subtilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacillus_subtilis",
+     "selected": true
+    },
+    {
+     "title": "Moisissure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moisissure",
+     "selected": true
+    },
+    {
+     "title": "SCOBY",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SCOBY",
+     "selected": true
+    },
+    {
+     "title": "Ferment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferment",
+     "selected": true
+    },
+    {
+     "title": "Enzyme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enzyme",
+     "selected": true
+    },
+    {
+     "title": "Amylase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amylase",
+     "selected": true
+    },
+    {
+     "title": "Acide lactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_lactique",
+     "selected": true
+    },
+    {
+     "title": "Acide acétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_ac%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Éthanol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thanol",
+     "selected": true
+    },
+    {
+     "title": "Dioxyde de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioxyde_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Anaérobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ana%C3%A9robie",
+     "selected": true
+    },
+    {
+     "title": "Bifidobacterium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bifidobacterium",
+     "selected": true
+    },
+    {
+     "title": "Propionibacterium freudenreichii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propionibacterium_freudenreichii",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Effet Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Antoine Béchamp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_B%C3%A9champ",
+     "selected": true
+    },
+    {
+     "title": "Charles Cagniard de Latour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Cagniard_de_Latour",
+     "selected": true
+    },
+    {
+     "title": "Theodor Schwann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theodor_Schwann",
+     "selected": true
+    },
+    {
+     "title": "Justus von Liebig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justus_von_Liebig",
+     "selected": true
+    },
+    {
+     "title": "Eduard Buchner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eduard_Buchner",
+     "selected": true
+    },
+    {
+     "title": "Émile Duclaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Duclaux",
+     "selected": true
+    },
+    {
+     "title": "Ilya Ilitch Metchnikov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ilya_Ilitch_Metchnikov",
+     "selected": true
+    },
+    {
+     "title": "Institut Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Génération spontanée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_spontan%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Sandor Katz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sandor_Katz",
+     "selected": true
+    },
+    {
+     "title": "Pasteurisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasteurisation",
+     "selected": true
+    },
+    {
+     "title": "Conservation des aliments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conservation_des_aliments",
+     "selected": true
+    },
+    {
+     "title": "Aliment fermenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliment_ferment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Probiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Probiotique",
+     "selected": true
+    },
+    {
+     "title": "Prébiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9biotique",
+     "selected": true
+    },
+    {
+     "title": "Microbiote intestinal humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microbiote_intestinal_humain",
+     "selected": true
+    },
+    {
+     "title": "Bioréacteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bior%C3%A9acteur",
+     "selected": true
+    },
+    {
+     "title": "Potentiel hydrogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentiel_hydrog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Saumure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumure",
+     "selected": true
+    },
+    {
+     "title": "Botulisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botulisme",
+     "selected": true
+    },
+    {
+     "title": "Biotechnologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biotechnologie",
+     "selected": true
+    },
+    {
+     "title": "Choucroute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choucroute",
+     "selected": true
+    },
+    {
+     "title": "Kimchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kimchi",
+     "selected": true
+    },
+    {
+     "title": "Tsukemono",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsukemono",
+     "selected": true
+    },
+    {
+     "title": "Umeboshi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umeboshi",
+     "selected": true
+    },
+    {
+     "title": "Olive de table",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive_de_table",
+     "selected": true
+    },
+    {
+     "title": "Tempeh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tempeh",
+     "selected": true
+    },
+    {
+     "title": "Miso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miso",
+     "selected": true
+    },
+    {
+     "title": "Sauce de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Nattō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natt%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Doenjang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doenjang",
+     "selected": true
+    },
+    {
+     "title": "Gochujang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gochujang",
+     "selected": true
+    },
+    {
+     "title": "Doubanjiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doubanjiang",
+     "selected": true
+    },
+    {
+     "title": "Tofu fermenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tofu_ferment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Soja noir salé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soja_noir_sal%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Oncom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncom",
+     "selected": true
+    },
+    {
+     "title": "Kōji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C5%8Dji",
+     "selected": true
+    },
+    {
+     "title": "Nuruk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuruk",
+     "selected": true
+    },
+    {
+     "title": "Tapai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapai",
+     "selected": true
+    },
+    {
+     "title": "Nata de coco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nata_de_coco",
+     "selected": true
+    },
+    {
+     "title": "Soumbala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soumbala",
+     "selected": true
+    },
+    {
+     "title": "Gari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gari",
+     "selected": true
+    },
+    {
+     "title": "Attiéké",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atti%C3%A9k%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Foufou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foufou",
+     "selected": true
+    },
+    {
+     "title": "Kenkey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kenkey",
+     "selected": true
+    },
+    {
+     "title": "Injera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Injera",
+     "selected": true
+    },
+    {
+     "title": "Dosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dosa",
+     "selected": true
+    },
+    {
+     "title": "Idli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Idli",
+     "selected": true
+    },
+    {
+     "title": "Thé post-fermenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_post-ferment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pu-erh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pu-erh",
+     "selected": true
+    },
+    {
+     "title": "Chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat",
+     "selected": true
+    },
+    {
+     "title": "Fève de cacao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A8ve_de_cacao",
+     "selected": true
+    },
+    {
+     "title": "Sauce Worcestershire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_Worcestershire",
+     "selected": true
+    },
+    {
+     "title": "Couscous el hamoum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couscous_el_hamoum",
+     "selected": true
+    },
+    {
+     "title": "Smen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Smen",
+     "selected": true
+    },
+    {
+     "title": "Lahpet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lahpet",
+     "selected": true
+    },
+    {
+     "title": "Murri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murri",
+     "selected": true
+    },
+    {
+     "title": "Naem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naem",
+     "selected": true
+    },
+    {
+     "title": "Yaourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yaourt",
+     "selected": true
+    },
+    {
+     "title": "Lait fermenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_ferment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Kéfir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%A9fir",
+     "selected": true
+    },
+    {
+     "title": "Koumis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koumis",
+     "selected": true
+    },
+    {
+     "title": "Lassi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lassi",
+     "selected": true
+    },
+    {
+     "title": "Ayran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ayran",
+     "selected": true
+    },
+    {
+     "title": "Leben",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leben",
+     "selected": true
+    },
+    {
+     "title": "Labné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Labn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lait ribot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_ribot",
+     "selected": true
+    },
+    {
+     "title": "Babeurre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Babeurre",
+     "selected": true
+    },
+    {
+     "title": "Skyr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Skyr",
+     "selected": true
+    },
+    {
+     "title": "Viili",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viili",
+     "selected": true
+    },
+    {
+     "title": "Crème aigre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_aigre",
+     "selected": true
+    },
+    {
+     "title": "Crème fraîche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_fra%C3%AEche",
+     "selected": true
+    },
+    {
+     "title": "Smetana (produit laitier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Smetana_%28produit_laitier%29",
+     "selected": true
+    },
+    {
+     "title": "Fromage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage",
+     "selected": true
+    },
+    {
+     "title": "Affinage du fromage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affinage_du_fromage",
+     "selected": true
+    },
+    {
+     "title": "Fromage à pâte persillée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage_%C3%A0_p%C3%A2te_persill%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Coagulation du lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coagulation_du_lait",
+     "selected": true
+    },
+    {
+     "title": "Présure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9sure",
+     "selected": true
+    },
+    {
+     "title": "Kashk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kashk",
+     "selected": true
+    },
+    {
+     "title": "Tarag",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarag",
+     "selected": true
+    },
+    {
+     "title": "Madzoun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madzoun",
+     "selected": true
+    },
+    {
+     "title": "Yakult",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yakult",
+     "selected": true
+    },
+    {
+     "title": "Lactose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lactose",
+     "selected": true
+    },
+    {
+     "title": "Žinčica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%BDin%C4%8Dica",
+     "selected": true
+    },
+    {
+     "title": "Calpis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calpis",
+     "selected": true
+    },
+    {
+     "title": "Cuajada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuajada",
+     "selected": true
+    },
+    {
+     "title": "Quark (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quark_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Rayeb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rayeb",
+     "selected": true
+    },
+    {
+     "title": "Chal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chal",
+     "selected": true
+    },
+    {
+     "title": "Levain panaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levain_panaire",
+     "selected": true
+    },
+    {
+     "title": "Levain naturel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levain_naturel",
+     "selected": true
+    },
+    {
+     "title": "Levure de boulanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levure_de_boulanger",
+     "selected": true
+    },
+    {
+     "title": "Pain au levain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_au_levain",
+     "selected": true
+    },
+    {
+     "title": "Pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain",
+     "selected": true
+    },
+    {
+     "title": "Fabrication du pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabrication_du_pain",
+     "selected": true
+    },
+    {
+     "title": "Panification sur levure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panification_sur_levure",
+     "selected": true
+    },
+    {
+     "title": "Pumpernickel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pumpernickel",
+     "selected": true
+    },
+    {
+     "title": "Pain de seigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_de_seigle",
+     "selected": true
+    },
+    {
+     "title": "Blini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blini",
+     "selected": true
+    },
+    {
+     "title": "Crumpet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crumpet",
+     "selected": true
+    },
+    {
+     "title": "Panettone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panettone",
+     "selected": true
+    },
+    {
+     "title": "Lavash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lavash",
+     "selected": true
+    },
+    {
+     "title": "Naan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naan",
+     "selected": true
+    },
+    {
+     "title": "Baozi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baozi",
+     "selected": true
+    },
+    {
+     "title": "Bái táng gāo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A1i_t%C3%A1ng_g%C4%81o",
+     "selected": true
+    },
+    {
+     "title": "Lussekatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lussekatt",
+     "selected": true
+    },
+    {
+     "title": "Garum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garum",
+     "selected": true
+    },
+    {
+     "title": "Sauce de poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_de_poisson",
+     "selected": true
+    },
+    {
+     "title": "Pâte de crevettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_de_crevettes",
+     "selected": true
+    },
+    {
+     "title": "Surströmming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surstr%C3%B6mming",
+     "selected": true
+    },
+    {
+     "title": "Rakfisk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rakfisk",
+     "selected": true
+    },
+    {
+     "title": "Hákarl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A1karl",
+     "selected": true
+    },
+    {
+     "title": "Kiviak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiviak",
+     "selected": true
+    },
+    {
+     "title": "Shiokara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shiokara",
+     "selected": true
+    },
+    {
+     "title": "Saucisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson",
+     "selected": true
+    },
+    {
+     "title": "Chorizo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chorizo",
+     "selected": true
+    },
+    {
+     "title": "Salami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salami",
+     "selected": true
+    },
+    {
+     "title": "Padaek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Padaek",
+     "selected": true
+    },
+    {
+     "title": "Prahok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prahok",
+     "selected": true
+    },
+    {
+     "title": "Pla ra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pla_ra",
+     "selected": true
+    },
+    {
+     "title": "Bagoong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagoong",
+     "selected": true
+    },
+    {
+     "title": "Katsuobushi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katsuobushi",
+     "selected": true
+    },
+    {
+     "title": "Vin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin",
+     "selected": true
+    },
+    {
+     "title": "Vinification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinification",
+     "selected": true
+    },
+    {
+     "title": "Levure en vinification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levure_en_vinification",
+     "selected": true
+    },
+    {
+     "title": "Bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Lambic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambic",
+     "selected": true
+    },
+    {
+     "title": "Cidre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cidre",
+     "selected": true
+    },
+    {
+     "title": "Poiré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poir%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Hydromel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydromel",
+     "selected": true
+    },
+    {
+     "title": "Saké",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sak%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Kvas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kvas",
+     "selected": true
+    },
+    {
+     "title": "Kombucha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kombucha",
+     "selected": true
+    },
+    {
+     "title": "Kéfir de fruits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%A9fir_de_fruits",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre balsamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre_balsamique",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre de cidre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre_de_cidre",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Mère de vinaigre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A8re_de_vinaigre",
+     "selected": true
+    },
+    {
+     "title": "Vin de palme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_palme",
+     "selected": true
+    },
+    {
+     "title": "Pulque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pulque",
+     "selected": true
+    },
+    {
+     "title": "Chicha de jora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicha_de_jora",
+     "selected": true
+    },
+    {
+     "title": "Tepache (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tepache_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Bière de gingembre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_gingembre",
+     "selected": true
+    },
+    {
+     "title": "Bière de mil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_mil",
+     "selected": true
+    },
+    {
+     "title": "Bière de banane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_banane",
+     "selected": true
+    },
+    {
+     "title": "Boza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boza",
+     "selected": true
+    },
+    {
+     "title": "Makgeolli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Makgeolli",
+     "selected": true
+    },
+    {
+     "title": "Huangjiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huangjiu",
+     "selected": true
+    },
+    {
+     "title": "Amazake",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amazake",
+     "selected": true
+    },
+    {
+     "title": "Şalgam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%9Ealgam",
+     "selected": true
+    },
+    {
+     "title": "Chang (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chang_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "T'edj",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%27edj",
+     "selected": true
+    },
+    {
+     "title": "Cauim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cauim",
+     "selected": true
+    },
+    {
+     "title": "Cachiri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cachiri",
+     "selected": true
+    },
+    {
+     "title": "Vin de fruits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_fruits",
+     "selected": true
+    },
+    {
+     "title": "Vin de riz de Shaoxing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_riz_de_Shaoxing",
+     "selected": true
+    },
+    {
+     "title": "Tongba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tongba",
+     "selected": true
+    },
+    {
+     "title": "Sima (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sima_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Sahti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sahti",
+     "selected": true
+    },
+    {
+     "title": "Vin jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_jaune",
+     "selected": true
+    },
+    {
+     "title": "Champagne (AOC)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champagne_%28AOC%29",
+     "selected": true
+    },
+    {
+     "title": "Méthode traditionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_traditionnelle",
+     "selected": true
+    },
+    {
+     "title": "Boisson alcoolisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boisson_alcoolis%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Chouchen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouchen",
+     "selected": true
+    },
+    {
+     "title": "Frênette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%AAnette",
+     "selected": true
+    },
+    {
+     "title": "Munkoyo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Munkoyo",
+     "selected": true
+    },
+    {
+     "title": "Sodabi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sodabi",
+     "selected": true
+    },
+    {
+     "title": "Bière d'épinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_d%27%C3%A9pinette",
+     "selected": true
+    },
+    {
+     "title": "Sikaru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sikaru",
+     "selected": true
+    },
+    {
+     "title": "Bioéthanol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bio%C3%A9thanol",
+     "selected": true
+    },
+    {
+     "title": "Biogaz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biogaz",
+     "selected": true
+    },
+    {
+     "title": "Méthanisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thanisation",
+     "selected": true
+    },
+    {
+     "title": "Ensilage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ensilage",
+     "selected": true
+    },
+    {
+     "title": "Compostage (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compostage_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Micro-organisme efficace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micro-organisme_efficace",
+     "selected": true
+    },
+    {
+     "title": "Pénicilline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
+     "selected": true
+    },
+    {
+     "title": "Acide citrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_citrique",
+     "selected": true
+    },
+    {
+     "title": "Acide glutamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_glutamique",
+     "selected": true
+    },
+    {
+     "title": "Gomme xanthane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gomme_xanthane",
+     "selected": true
+    },
+    {
+     "title": "Insuline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insuline",
+     "selected": true
+    },
+    {
+     "title": "Quorn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quorn",
+     "selected": true
+    },
+    {
+     "title": "Rouissage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouissage",
+     "selected": true
+    },
+    {
+     "title": "Indigo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indigo",
+     "selected": true
+    },
+    {
+     "title": "Butanol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Butanol",
+     "selected": true
+    },
+    {
+     "title": "Acide propanoïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_propano%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Acide polylactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_polylactique",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'auto-brasserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27auto-brasserie",
+     "selected": true
+    },
+    {
+     "title": "Panse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panse",
+     "selected": true
+    },
+    {
+     "title": "Production biologique d'hydrogène par des algues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_biologique_d%27hydrog%C3%A8ne_par_des_algues",
+     "selected": true
+    },
+    {
+     "title": "Bactériocine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bact%C3%A9riocine",
+     "selected": true
+    },
+    {
+     "title": "Nisine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nisine",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Levures, bactéries, moisissures et enzymes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fermentation",
+      "fr:title:fermentation alcoolique",
+      "fr:title:fermentation lactique",
+      "fr:title:fermentation malolactique",
+      "fr:title:glycolyse",
+      "fr:title:levure",
+      "fr:title:saccharomyces cerevisiae",
+      "fr:title:saccharomyces pastorianus",
+      "fr:title:brettanomyces",
+      "fr:title:saccharomycetales",
+      "fr:title:levure de bière",
+      "fr:title:bactérie lactique",
+      "fr:title:lactobacille",
+      "fr:title:lactobacillus acidophilus",
+      "fr:title:lactobacillus delbrueckii subsp. bulgaricus",
+      "fr:title:lactiplantibacillus plantarum",
+      "fr:title:leuconostoque",
+      "fr:title:lactococcus lactis",
+      "fr:title:streptococcus thermophilus",
+      "fr:title:acetobacter",
+      "fr:title:bactérie acétique",
+      "fr:title:gluconobacter",
+      "fr:title:zymomonas mobilis",
+      "fr:title:aspergillus oryzae",
+      "fr:title:penicillium camemberti",
+      "fr:title:penicillium roqueforti",
+      "fr:title:bacillus subtilis",
+      "fr:title:moisissure",
+      "fr:title:scoby",
+      "fr:title:ferment",
+      "fr:title:enzyme",
+      "fr:title:amylase",
+      "fr:title:acide lactique",
+      "fr:title:acide acétique",
+      "fr:title:éthanol",
+      "fr:title:dioxyde de carbone",
+      "fr:title:anaérobie",
+      "fr:title:bifidobacterium",
+      "fr:title:propionibacterium freudenreichii"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Comprendre, conserver, digérer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:louis pasteur",
+      "fr:title:effet pasteur",
+      "fr:title:antoine béchamp",
+      "fr:title:charles cagniard de latour",
+      "fr:title:theodor schwann",
+      "fr:title:justus von liebig",
+      "fr:title:eduard buchner",
+      "fr:title:émile duclaux",
+      "fr:title:ilya ilitch metchnikov",
+      "fr:title:institut pasteur",
+      "fr:title:génération spontanée",
+      "fr:title:sandor katz",
+      "fr:title:pasteurisation",
+      "fr:title:conservation des aliments",
+      "fr:title:aliment fermenté",
+      "fr:title:probiotique",
+      "fr:title:prébiotique",
+      "fr:title:microbiote intestinal humain",
+      "fr:title:bioréacteur",
+      "fr:title:potentiel hydrogène",
+      "fr:title:saumure",
+      "fr:title:botulisme",
+      "fr:title:biotechnologie"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Légumes, soja, céréales et cacao",
+     "level": 1,
+     "article_keys": [
+      "fr:title:choucroute",
+      "fr:title:kimchi",
+      "fr:title:tsukemono",
+      "fr:title:umeboshi",
+      "fr:title:olive de table",
+      "fr:title:tempeh",
+      "fr:title:miso",
+      "fr:title:sauce de soja",
+      "fr:title:nattō",
+      "fr:title:doenjang",
+      "fr:title:gochujang",
+      "fr:title:doubanjiang",
+      "fr:title:tofu fermenté",
+      "fr:title:soja noir salé",
+      "fr:title:oncom",
+      "fr:title:kōji",
+      "fr:title:nuruk",
+      "fr:title:tapai",
+      "fr:title:nata de coco",
+      "fr:title:soumbala",
+      "fr:title:gari",
+      "fr:title:attiéké",
+      "fr:title:foufou",
+      "fr:title:kenkey",
+      "fr:title:injera",
+      "fr:title:dosa",
+      "fr:title:idli",
+      "fr:title:thé post-fermenté",
+      "fr:title:pu-erh",
+      "fr:title:chocolat",
+      "fr:title:fève de cacao",
+      "fr:title:sauce worcestershire",
+      "fr:title:couscous el hamoum",
+      "fr:title:smen",
+      "fr:title:lahpet",
+      "fr:title:murri",
+      "fr:title:naem"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Laits fermentés et fromages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:yaourt",
+      "fr:title:lait fermenté",
+      "fr:title:kéfir",
+      "fr:title:koumis",
+      "fr:title:lassi",
+      "fr:title:ayran",
+      "fr:title:leben",
+      "fr:title:labné",
+      "fr:title:lait ribot",
+      "fr:title:babeurre",
+      "fr:title:skyr",
+      "fr:title:viili",
+      "fr:title:crème aigre",
+      "fr:title:crème fraîche",
+      "fr:title:smetana (produit laitier)",
+      "fr:title:fromage",
+      "fr:title:affinage du fromage",
+      "fr:title:fromage à pâte persillée",
+      "fr:title:coagulation du lait",
+      "fr:title:présure",
+      "fr:title:kashk",
+      "fr:title:tarag",
+      "fr:title:madzoun",
+      "fr:title:yakult",
+      "fr:title:lactose",
+      "fr:title:žinčica",
+      "fr:title:calpis",
+      "fr:title:cuajada",
+      "fr:title:quark (fromage)",
+      "fr:title:rayeb",
+      "fr:title:chal"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Pains, poissons et saucissons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:levain panaire",
+      "fr:title:levain naturel",
+      "fr:title:levure de boulanger",
+      "fr:title:pain au levain",
+      "fr:title:pain",
+      "fr:title:fabrication du pain",
+      "fr:title:panification sur levure",
+      "fr:title:pumpernickel",
+      "fr:title:pain de seigle",
+      "fr:title:blini",
+      "fr:title:crumpet",
+      "fr:title:panettone",
+      "fr:title:lavash",
+      "fr:title:naan",
+      "fr:title:baozi",
+      "fr:title:bái táng gāo",
+      "fr:title:lussekatt",
+      "fr:title:garum",
+      "fr:title:sauce de poisson",
+      "fr:title:pâte de crevettes",
+      "fr:title:surströmming",
+      "fr:title:rakfisk",
+      "fr:title:hákarl",
+      "fr:title:kiviak",
+      "fr:title:shiokara",
+      "fr:title:saucisson",
+      "fr:title:chorizo",
+      "fr:title:salami",
+      "fr:title:padaek",
+      "fr:title:prahok",
+      "fr:title:pla ra",
+      "fr:title:bagoong",
+      "fr:title:katsuobushi"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Boissons et vinaigres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vin",
+      "fr:title:vinification",
+      "fr:title:levure en vinification",
+      "fr:title:bière",
+      "fr:title:lambic",
+      "fr:title:cidre",
+      "fr:title:poiré",
+      "fr:title:hydromel",
+      "fr:title:saké",
+      "fr:title:kvas",
+      "fr:title:kombucha",
+      "fr:title:kéfir de fruits",
+      "fr:title:vinaigre",
+      "fr:title:vinaigre balsamique",
+      "fr:title:vinaigre de cidre",
+      "fr:title:vinaigre de riz",
+      "fr:title:mère de vinaigre",
+      "fr:title:vin de palme",
+      "fr:title:pulque",
+      "fr:title:chicha de jora",
+      "fr:title:tepache (boisson)",
+      "fr:title:bière de gingembre",
+      "fr:title:bière de mil",
+      "fr:title:bière de banane",
+      "fr:title:boza",
+      "fr:title:makgeolli",
+      "fr:title:huangjiu",
+      "fr:title:amazake",
+      "fr:title:şalgam",
+      "fr:title:chang (boisson)",
+      "fr:title:t'edj",
+      "fr:title:cauim",
+      "fr:title:cachiri",
+      "fr:title:vin de fruits",
+      "fr:title:vin de riz de shaoxing",
+      "fr:title:tongba",
+      "fr:title:sima (boisson)",
+      "fr:title:sahti",
+      "fr:title:vin jaune",
+      "fr:title:champagne (aoc)",
+      "fr:title:méthode traditionnelle",
+      "fr:title:boisson alcoolisée",
+      "fr:title:chouchen",
+      "fr:title:frênette",
+      "fr:title:munkoyo",
+      "fr:title:sodabi",
+      "fr:title:bière d'épinette",
+      "fr:title:sikaru"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Champs, usines et médicaments",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bioéthanol",
+      "fr:title:biogaz",
+      "fr:title:méthanisation",
+      "fr:title:ensilage",
+      "fr:title:compostage (biologie)",
+      "fr:title:micro-organisme efficace",
+      "fr:title:pénicilline",
+      "fr:title:acide citrique",
+      "fr:title:acide glutamique",
+      "fr:title:gomme xanthane",
+      "fr:title:insuline",
+      "fr:title:quorn",
+      "fr:title:rouissage",
+      "fr:title:indigo",
+      "fr:title:butanol",
+      "fr:title:acide propanoïque",
+      "fr:title:acide polylactique",
+      "fr:title:syndrome d'auto-brasserie",
+      "fr:title:panse",
+      "fr:title:production biologique d'hydrogène par des algues",
+      "fr:title:bactériocine",
+      "fr:title:nisine"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:fermentation",
+    "fr:title:fermentation alcoolique",
+    "fr:title:fermentation lactique",
+    "fr:title:fermentation malolactique",
+    "fr:title:glycolyse",
+    "fr:title:levure",
+    "fr:title:saccharomyces cerevisiae",
+    "fr:title:saccharomyces pastorianus",
+    "fr:title:brettanomyces",
+    "fr:title:saccharomycetales",
+    "fr:title:levure de bière",
+    "fr:title:bactérie lactique",
+    "fr:title:lactobacille",
+    "fr:title:lactobacillus acidophilus",
+    "fr:title:lactobacillus delbrueckii subsp. bulgaricus",
+    "fr:title:lactiplantibacillus plantarum",
+    "fr:title:leuconostoque",
+    "fr:title:lactococcus lactis",
+    "fr:title:streptococcus thermophilus",
+    "fr:title:acetobacter",
+    "fr:title:bactérie acétique",
+    "fr:title:gluconobacter",
+    "fr:title:zymomonas mobilis",
+    "fr:title:aspergillus oryzae",
+    "fr:title:penicillium camemberti",
+    "fr:title:penicillium roqueforti",
+    "fr:title:bacillus subtilis",
+    "fr:title:moisissure",
+    "fr:title:scoby",
+    "fr:title:ferment",
+    "fr:title:enzyme",
+    "fr:title:amylase",
+    "fr:title:acide lactique",
+    "fr:title:acide acétique",
+    "fr:title:éthanol",
+    "fr:title:dioxyde de carbone",
+    "fr:title:anaérobie",
+    "fr:title:bifidobacterium",
+    "fr:title:propionibacterium freudenreichii",
+    "fr:title:louis pasteur",
+    "fr:title:effet pasteur",
+    "fr:title:antoine béchamp",
+    "fr:title:charles cagniard de latour",
+    "fr:title:theodor schwann",
+    "fr:title:justus von liebig",
+    "fr:title:eduard buchner",
+    "fr:title:émile duclaux",
+    "fr:title:ilya ilitch metchnikov",
+    "fr:title:institut pasteur",
+    "fr:title:génération spontanée",
+    "fr:title:sandor katz",
+    "fr:title:pasteurisation",
+    "fr:title:conservation des aliments",
+    "fr:title:aliment fermenté",
+    "fr:title:probiotique",
+    "fr:title:prébiotique",
+    "fr:title:microbiote intestinal humain",
+    "fr:title:bioréacteur",
+    "fr:title:potentiel hydrogène",
+    "fr:title:saumure",
+    "fr:title:botulisme",
+    "fr:title:biotechnologie",
+    "fr:title:choucroute",
+    "fr:title:kimchi",
+    "fr:title:tsukemono",
+    "fr:title:umeboshi",
+    "fr:title:olive de table",
+    "fr:title:tempeh",
+    "fr:title:miso",
+    "fr:title:sauce de soja",
+    "fr:title:nattō",
+    "fr:title:doenjang",
+    "fr:title:gochujang",
+    "fr:title:doubanjiang",
+    "fr:title:tofu fermenté",
+    "fr:title:soja noir salé",
+    "fr:title:oncom",
+    "fr:title:kōji",
+    "fr:title:nuruk",
+    "fr:title:tapai",
+    "fr:title:nata de coco",
+    "fr:title:soumbala",
+    "fr:title:gari",
+    "fr:title:attiéké",
+    "fr:title:foufou",
+    "fr:title:kenkey",
+    "fr:title:injera",
+    "fr:title:dosa",
+    "fr:title:idli",
+    "fr:title:thé post-fermenté",
+    "fr:title:pu-erh",
+    "fr:title:chocolat",
+    "fr:title:fève de cacao",
+    "fr:title:sauce worcestershire",
+    "fr:title:couscous el hamoum",
+    "fr:title:smen",
+    "fr:title:lahpet",
+    "fr:title:murri",
+    "fr:title:naem",
+    "fr:title:yaourt",
+    "fr:title:lait fermenté",
+    "fr:title:kéfir",
+    "fr:title:koumis",
+    "fr:title:lassi",
+    "fr:title:ayran",
+    "fr:title:leben",
+    "fr:title:labné",
+    "fr:title:lait ribot",
+    "fr:title:babeurre",
+    "fr:title:skyr",
+    "fr:title:viili",
+    "fr:title:crème aigre",
+    "fr:title:crème fraîche",
+    "fr:title:smetana (produit laitier)",
+    "fr:title:fromage",
+    "fr:title:affinage du fromage",
+    "fr:title:fromage à pâte persillée",
+    "fr:title:coagulation du lait",
+    "fr:title:présure",
+    "fr:title:kashk",
+    "fr:title:tarag",
+    "fr:title:madzoun",
+    "fr:title:yakult",
+    "fr:title:lactose",
+    "fr:title:žinčica",
+    "fr:title:calpis",
+    "fr:title:cuajada",
+    "fr:title:quark (fromage)",
+    "fr:title:rayeb",
+    "fr:title:chal",
+    "fr:title:levain panaire",
+    "fr:title:levain naturel",
+    "fr:title:levure de boulanger",
+    "fr:title:pain au levain",
+    "fr:title:pain",
+    "fr:title:fabrication du pain",
+    "fr:title:panification sur levure",
+    "fr:title:pumpernickel",
+    "fr:title:pain de seigle",
+    "fr:title:blini",
+    "fr:title:crumpet",
+    "fr:title:panettone",
+    "fr:title:lavash",
+    "fr:title:naan",
+    "fr:title:baozi",
+    "fr:title:bái táng gāo",
+    "fr:title:lussekatt",
+    "fr:title:garum",
+    "fr:title:sauce de poisson",
+    "fr:title:pâte de crevettes",
+    "fr:title:surströmming",
+    "fr:title:rakfisk",
+    "fr:title:hákarl",
+    "fr:title:kiviak",
+    "fr:title:shiokara",
+    "fr:title:saucisson",
+    "fr:title:chorizo",
+    "fr:title:salami",
+    "fr:title:padaek",
+    "fr:title:prahok",
+    "fr:title:pla ra",
+    "fr:title:bagoong",
+    "fr:title:katsuobushi",
+    "fr:title:vin",
+    "fr:title:vinification",
+    "fr:title:levure en vinification",
+    "fr:title:bière",
+    "fr:title:lambic",
+    "fr:title:cidre",
+    "fr:title:poiré",
+    "fr:title:hydromel",
+    "fr:title:saké",
+    "fr:title:kvas",
+    "fr:title:kombucha",
+    "fr:title:kéfir de fruits",
+    "fr:title:vinaigre",
+    "fr:title:vinaigre balsamique",
+    "fr:title:vinaigre de cidre",
+    "fr:title:vinaigre de riz",
+    "fr:title:mère de vinaigre",
+    "fr:title:vin de palme",
+    "fr:title:pulque",
+    "fr:title:chicha de jora",
+    "fr:title:tepache (boisson)",
+    "fr:title:bière de gingembre",
+    "fr:title:bière de mil",
+    "fr:title:bière de banane",
+    "fr:title:boza",
+    "fr:title:makgeolli",
+    "fr:title:huangjiu",
+    "fr:title:amazake",
+    "fr:title:şalgam",
+    "fr:title:chang (boisson)",
+    "fr:title:t'edj",
+    "fr:title:cauim",
+    "fr:title:cachiri",
+    "fr:title:vin de fruits",
+    "fr:title:vin de riz de shaoxing",
+    "fr:title:tongba",
+    "fr:title:sima (boisson)",
+    "fr:title:sahti",
+    "fr:title:vin jaune",
+    "fr:title:champagne (aoc)",
+    "fr:title:méthode traditionnelle",
+    "fr:title:boisson alcoolisée",
+    "fr:title:chouchen",
+    "fr:title:frênette",
+    "fr:title:munkoyo",
+    "fr:title:sodabi",
+    "fr:title:bière d'épinette",
+    "fr:title:sikaru",
+    "fr:title:bioéthanol",
+    "fr:title:biogaz",
+    "fr:title:méthanisation",
+    "fr:title:ensilage",
+    "fr:title:compostage (biologie)",
+    "fr:title:micro-organisme efficace",
+    "fr:title:pénicilline",
+    "fr:title:acide citrique",
+    "fr:title:acide glutamique",
+    "fr:title:gomme xanthane",
+    "fr:title:insuline",
+    "fr:title:quorn",
+    "fr:title:rouissage",
+    "fr:title:indigo",
+    "fr:title:butanol",
+    "fr:title:acide propanoïque",
+    "fr:title:acide polylactique",
+    "fr:title:syndrome d'auto-brasserie",
+    "fr:title:panse",
+    "fr:title:production biologique d'hydrogène par des algues",
+    "fr:title:bactériocine",
+    "fr:title:nisine"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Korean.Folk.Village-Minsokchon-25.jpg",
+    "title": "Korean.Folk.Village-Minsokchon-25.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Fermentation_vin_ros%C3%A9.jpg",
+    "title": "Fermentation_vin_rosé.jpg"
+   }
+  }
+ ]
+}
