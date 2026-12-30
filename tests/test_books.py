@@ -15,19 +15,19 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 import contextlib
-import importlib.util
 import io
 import json
 import re
 import shutil
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location("books", ROOT / "scripts" / "books" / "books.py")
-books = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(books)
+sys.path.insert(0, str(ROOT / "scripts" / "books"))
+import arrange
+import books
 
 ACTION = "TODO-1jan27-10:00-1"
 
@@ -144,6 +144,77 @@ class BooksTest(unittest.TestCase):
         self.assertIn(f"- [x] a\n- [x] **{ACTION}** Livre « L'essai & <la> suite »", (todo / "Todo-done.md").read_text(encoding="utf-8"))
         self.assertIn("Constaté sur le site publié", sheet.read_text(encoding="utf-8"))
         self.assertIn("PDF complets non générés.", sheet.read_text(encoding="utf-8"))
+
+
+class FakeWiki:
+    def __init__(self, moved=()):
+        self.moved = dict(moved)
+
+    def articles(self, language, titles):
+        return {title: row(self.moved.get(title, title)) for title in titles}
+
+
+class ArrangeTest(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+        pages = self.root / "docs" / "books"
+        (pages / "catalogue" / "fr").mkdir(parents=True)
+        source = ROOT / "docs" / "books"
+        for path in (source / "catalogue" / "fr").glob("les-oceans*"):
+            shutil.copy(path, pages / "catalogue" / "fr" / path.name)
+        shutil.copy(source / "sea.fr.md", pages / "sea.fr.md")
+        original = books.ROOT
+        self.addCleanup(setattr, books, "ROOT", original)
+        books.ROOT = self.root
+        self.pages, self.plan = pages, self.root / "oceans.plan"
+        self.path = pages / "catalogue" / "fr" / "les-oceans.yaml"
+        self.book = arrange.ExistingBook(self.path)
+
+    def run_quietly(self, command, *arguments):
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            command(*arguments)
+        return output.getvalue()
+
+    def test_outline_then_arrange_in_reading_order(self):
+        titles = self.book.titles()
+        wiki = FakeWiki({titles[5]: titles[3]})
+        self.run_quietly(arrange.outline, self.book, wiki, self.plan)
+        planned = [title for _, chapter in arrange.read_plan(self.plan) for title in chapter]
+        self.assertEqual(len(planned), len(titles) - 1)
+        planned.reverse()
+        parts = [planned[:100], planned[100:200], planned[200:]]
+        self.plan.write_text("".join(f"# Partie {n}\n" + "\n".join(part) + "\n" for n, part in enumerate(parts, 1)), encoding="utf-8")
+        self.run_quietly(arrange.arrange, self.book, wiki, self.plan)
+        after = arrange.ExistingBook(self.path)
+        self.assertEqual(after.chapters(), [(f"Partie {n}", part) for n, part in enumerate(parts, 1)])
+        self.assertEqual(len(after.volumes), len(self.book.volumes))
+        complete = json.loads(after.complete.read_text(encoding="utf-8"))["projects"][0]
+        self.assertEqual([article["title"] for article in complete["main_articles"]], planned)
+        self.assertIn(f"{len(planned)} articles", complete["introduction"])
+        self.assertNotIn("alphab", complete["introduction"])
+        self.assertIn(f'<p class="note count">{len(planned)} articles · 2 volumes</p>', (self.pages / "sea.fr.md").read_text(encoding="utf-8"))
+
+    def test_plan_must_hold_the_same_articles(self):
+        self.run_quietly(arrange.outline, self.book, FakeWiki(), self.plan)
+        lines = self.plan.read_text(encoding="utf-8").splitlines()
+        self.plan.write_text("\n".join(lines[:-1] + ["Article inventé"]) + "\n", encoding="utf-8")
+        before = self.path.read_text(encoding="utf-8")
+        with self.assertRaisesRegex(SystemExit, "(?s)retirés du livre.*absents du livre : Article inventé"):
+            self.run_quietly(arrange.arrange, self.book, FakeWiki(), self.plan)
+        self.assertEqual(self.path.read_text(encoding="utf-8"), before)
+
+    def test_volumes_keep_whole_chapters(self):
+        chapters = [(name, ["x"] * size) for name, size in (("a", 200), ("b", 90), ("c", 150), ("d", 140))]
+        self.assertEqual([[name for name, _ in part] for part in arrange.share(chapters, 2)], [["a", "b"], ["c", "d"]])
+        with self.assertRaises(SystemExit):
+            arrange.share([("a", ["x"] * 301), ("b", ["x"])], 2)
+
+    def test_files_are_rewritten_identically(self):
+        for name in ("les-oceans", "le-kayak", "la-corse"):
+            path = ROOT / "docs" / "books" / "catalogue" / "fr" / f"{name}.yaml"
+            self.assertEqual(books.summary_text(arrange.ExistingBook(path).summary), path.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

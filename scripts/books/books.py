@@ -350,17 +350,57 @@ def file_page(name):
     return "https://fr.wikipedia.org/wiki/Fichier:" + quote(name.replace(" ", "_"), safe="()")
 
 
-def render(language, slug, details, chapters, cover, back):
-    def url(title):
-        return f"https://{language}.wikipedia.org/wiki/" + quote(title.replace(" ", "_"), safe="/")
+def article_url(language, title):
+    return f"https://{language}.wikipedia.org/wiki/" + quote(title.replace(" ", "_"), safe="/")
 
-    def key(title):
-        return f"{language}:title:{title.lower()}"
 
+def article_key(language, title):
+    return f"{language}:title:{title.lower()}"
+
+
+def contents(language, chapters):
+    titles = [title for _, articles in chapters for title in articles]
+    return {
+        "main_articles": [
+            {"title": title, "language": language, "site": "wikipedia", "url": article_url(language, title), "selected": True}
+            for title in titles
+        ],
+        "chapters": [
+            {"id": f"c{number}", "title": chapter, "level": 1, "article_keys": [article_key(language, title) for title in articles]}
+            for number, (chapter, articles) in enumerate(chapters, 1)
+        ],
+        "article_order": [article_key(language, title) for title in titles],
+    }
+
+
+def workspace_text(project):
+    workspace = {"format": "wikipedia2book-workspace", "version": 1, "projects": [project]}
+    return json.dumps(workspace, ensure_ascii=False, indent=1) + "\n"
+
+
+def summary_text(summary):
     def text(value):
         return json.dumps(value, ensure_ascii=False)
 
-    titles = [title for _, articles in chapters for title in articles]
+    lines = [
+        f"{key}: {value if key == 'language' else text(value)}" for key, value in summary.items() if key != "volumes"
+    ] + ["volumes:"]
+    for volume in summary["volumes"]:
+        lines.append(f"  - tome: {volume['tome']}")
+        lines += [f"    {key}: {text(volume[key])}" for key in ("json", "title", "subtitle", "conclusion") if key in volume]
+        chapters = [("        ", chapter) for chapter in volume.get("chapters", [])] or [("    ", volume)]
+        if volume.get("chapters"):
+            lines.append("    chapters:")
+        for margin, chapter in chapters:
+            if volume.get("chapters"):
+                lines.append(f"      - title: {text(chapter['title'])}")
+            lines.append(f"{margin}articles:")
+            for article in chapter["articles"]:
+                lines += [f"{margin}  - title: {text(article['title'])}", f"{margin}    url: {text(article['url'])}"]
+    return "\n".join(lines) + "\n"
+
+
+def render(language, slug, details, chapters, cover, back):
     project = {
         "id": f"catalogue-{language}-{slug}",
         "name": details["title"],
@@ -372,41 +412,32 @@ def render(language, slug, details, chapters, cover, back):
         "conclusion": details["conclusion"],
         "page_format": "A4",
         "unassigned_first": True,
-        "main_articles": [
-            {"title": title, "language": language, "site": "wikipedia", "url": url(title), "selected": True}
-            for title in titles
-        ],
-        "chapters": [
-            {"id": f"c{number}", "title": chapter, "level": 1, "article_keys": [key(title) for title in articles]}
-            for number, (chapter, articles) in enumerate(chapters, 1)
-        ],
-        "article_order": [key(title) for title in titles],
+        **contents(language, chapters),
         "cover_image": {"url": file_page(cover), "title": cover.replace(" ", "_")},
         "back_image": {"url": file_page(back), "title": back.replace(" ", "_")},
     }
-    workspace = {"format": "wikipedia2book-workspace", "version": 1, "projects": [project]}
-    lines = [
-        f"title: {text(details['title'])}",
-        f"language: {language}",
-        f"author: {text(details['author'])}",
-        f"category: {text(details['category'])}",
-        f"cover_note: {text(details['note'])}",
-        f"introduction: {text(details['introduction'])}",
-        f'cover_photo: "{file_page(cover)}"',
-        f'back_photo: "{file_page(back)}"',
-        f"conclusion: {text(details['conclusion'])}",
-        "volumes:",
-        "  - tome: 1",
-        f'    json: "{slug}.json"',
-        f"    title: {text(details['title'])}",
-        f"    subtitle: {text(details['subtitle'])}",
-        "    chapters:",
-    ]
-    for chapter, articles in chapters:
-        lines += [f"      - title: {text(chapter)}", "        articles:"]
-        for title in articles:
-            lines += [f"          - title: {text(title)}", f'            url: "{url(title)}"']
-    return json.dumps(workspace, ensure_ascii=False, indent=1) + "\n", "\n".join(lines) + "\n"
+    summary = {
+        "title": details["title"],
+        "language": language,
+        "author": details["author"],
+        "category": details["category"],
+        "cover_note": details["note"],
+        "introduction": details["introduction"],
+        "cover_photo": file_page(cover),
+        "back_photo": file_page(back),
+        "conclusion": details["conclusion"],
+        "volumes": [{
+            "tome": 1,
+            "json": f"{slug}.json",
+            "title": details["title"],
+            "subtitle": details["subtitle"],
+            "chapters": [
+                {"title": chapter, "articles": [{"title": title, "url": article_url(language, title)} for title in articles]}
+                for chapter, articles in chapters
+            ],
+        }],
+    }
+    return workspace_text(project), summary_text(summary)
 
 
 COUNT_WORDS = {

@@ -1016,6 +1016,7 @@ The 250 refusals at 500 are HTTP 503 responses from the Toolforge platform, sent
 * `check`: `Project` model, titles verified by `resolve`, identical JSON and YAML, no markup in the texts, introduction on a single page (WeasyPrint rendering, only where it is installed).
 * `open`: opens the 5 books through their **Open** button with the local files, without a server; `live`: same check on the published site.
 * `close`: closes the TODO action once `live` has succeeded (`[~]` line and sheet).
+* `arrange.py` arranges an existing book along a reading plan, with the same access to Wikipedia and the same file writing as the generation: `python scripts/books/arrange.py outline <book.yaml> <plan>` writes the current plan (`# chapter`, then one title per line) without redirect duplicates and reports the doubtful cases; once the lines are moved and the chapters renamed, `arrange` with the same files checks that the articles are the same, then rewrites the YAML file, the JSON files of each volume and of the complete book, and the number of articles in the introduction and on the cards. The number of volumes does not change (300 articles at most per volume, chapters never split), so that published addresses stay valid. `--introduction` replaces the introduction when it describes the old order.
 
 Definition file:
 
@@ -1178,6 +1179,7 @@ Wikipedia2Book/
 │   ├── benchmark.py
 │   ├── benchmark_table.py      (benchmark results table, section 1.11)
 │   ├── books/books.py          (builds and checks the docs/books books, section 1.15)
+│   ├── books/arrange.py        (reading plan of an existing book, section 1.15)
 │   ├── books/browser.js        (checks the books in Chromium, locally and on the published site)
 │   ├── limit_check.py
 │   └── perf/                  (scenarios.json, reference.json)

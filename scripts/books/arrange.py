@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+# This file is part of Wikipedia2Book
+# <https://github.com/gmoulard/wikipedia2book>.
+# Copyright (c) 2026 Guillaume Moulard.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, version 3.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+import books
+
+VOLUME_LIMIT = 300
+ORDER_SENTENCES = {
+    "fr": (
+        r"Les articles principaux viennent en premier, .*? les tranches de l'alphabet\.",
+        "Ils sont rangés en chapitres selon un plan de lecture, du plus général au plus particulier, établi d'après les titres.",
+    ),
+    "en": (
+        r"The main articles come first, .*? the letters of the alphabet\.",
+        "They are arranged in chapters that form a reading plan, from the general to the particular, based on their titles.",
+    ),
+    "es": (
+        r"Primero van los artículos principales .*? las letras del alfabeto\.",
+        "Están ordenados en capítulos según un plan de lectura, de lo general a lo particular, a partir de sus títulos.",
+    ),
+    "it": (
+        r"Prima vengono le voci principali, .*? le lettere dell'alfabeto\.",
+        "Sono ordinate in capitoli secondo un piano di lettura, dal generale al particolare, in base ai titoli.",
+    ),
+    "de": (
+        r"Zuerst kommen die Hauptartikel, .*? die Buchstaben des Alphabets\.",
+        "Sie sind nach einem Leseplan in Kapitel geordnet, vom Allgemeinen zum Besonderen, anhand ihrer Titel.",
+    ),
+}
+COUNTED = r"(?= (?:articles?|artículos?|voci|voce|articol[io]|Artikel)\b)"
+
+
+class ExistingBook:
+    def __init__(self, path):
+        import yaml
+
+        self.path = Path(path).resolve()
+        self.summary = yaml.load(self.path.read_text(encoding="utf-8"), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        self.language = self.summary["language"]
+        self.volumes = self.summary["volumes"]
+        self.complete = self.path.with_name(self.path.stem + "-complet.json")
+
+    def chapters(self):
+        found = []
+        for volume in self.volumes:
+            for chapter in volume.get("chapters") or [{"title": self.summary["title"], "articles": volume["articles"]}]:
+                titles = [article["title"] for article in chapter["articles"]]
+                if found and found[-1][0] == chapter["title"]:
+                    found[-1][1].extend(titles)
+                else:
+                    found.append((chapter["title"], titles))
+        return found
+
+    def titles(self):
+        return [title for _, titles in self.chapters() for title in titles]
+
+
+def targets(book, wiki):
+    titles = book.titles()
+    rows = wiki.articles(book.language, set(titles))
+    kept, doubtful = {}, []
+    for title in titles:
+        row = rows[title]
+        kept[title] = title if row["missing"] or row["section"] else row["title"]
+        if row["missing"] or row["section"] or row["disambiguation"]:
+            doubtful.append((title, "absent" if row["missing"] else "homonymie" if row["disambiguation"] else f"section de {row['title']}"))
+    return kept, doubtful
+
+
+def outline(book, wiki, plan):
+    kept, doubtful = targets(book, wiki)
+    seen, lines = set(), []
+    for chapter, titles in book.chapters():
+        lines.append(f"# {chapter}")
+        for title in titles:
+            if kept[title] not in seen:
+                seen.add(kept[title])
+                lines.append(kept[title])
+    plan.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    titles = book.titles()
+    print(f"{plan} : {len(titles)} articles, {len(titles) - len(seen)} doublon(s) de redirection retiré(s)")
+    for title, reason in doubtful:
+        print("   ", title, ":", reason)
+
+
+def read_plan(plan):
+    chapters = []
+    for line in plan.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line.startswith("# "):
+            chapters.append((line[2:].strip(), []))
+        elif line and not chapters:
+            raise SystemExit(f"article avant le premier chapitre : {line}")
+        elif line:
+            chapters[-1][1].append(line)
+    if not chapters or not all(titles for _, titles in chapters):
+        raise SystemExit("plan vide, ou chapitre sans article")
+    return chapters
+
+
+def share(chapters, count):
+    sizes = [len(titles) for _, titles in chapters]
+    if len(chapters) < count:
+        raise SystemExit(f"{len(chapters)} chapitres pour {count} volumes : il en faut au moins autant")
+
+    def cut(limit):
+        parts, size = [[]], 0
+        for number, chapter in enumerate(chapters):
+            left, wanted = len(chapters) - number, count - len(parts)
+            if parts[-1] and (size + sizes[number] > limit or left == wanted):
+                parts.append([])
+                size = 0
+            parts[-1].append(chapter)
+            size += sizes[number]
+        return parts if len(parts) == count else None
+
+    for limit in range(max(sizes), VOLUME_LIMIT + 1):
+        parts = cut(limit)
+        if parts:
+            return parts
+    raise SystemExit(f"chapitres trop gros pour {count} volume(s) de {VOLUME_LIMIT} articles : les découper")
+
+
+def introduction(book, text, old, new):
+    text = re.sub(rf"\b{old}{COUNTED}", str(new), text)
+    pattern, sentence = ORDER_SENTENCES[book.language]
+    return re.sub(pattern, lambda _: sentence, text)
+
+
+def arrange(book, wiki, plan, text=None):
+    kept, _ = targets(book, wiki)
+    chapters = read_plan(plan)
+    planned = [title for _, titles in chapters for title in titles]
+    wanted = set(kept.values())
+    problems = [
+        f"{label} : {', '.join(sorted(titles))}"
+        for label, titles in (
+            ("retirés du livre", wanted - set(planned)),
+            ("absents du livre", set(planned) - wanted),
+            ("en double dans le plan", {title for title in planned if planned.count(title) > 1}),
+        )
+        if titles
+    ]
+    if problems:
+        raise SystemExit("\n".join(problems))
+    old, new, language = len(book.titles()), len(planned), book.language
+    parts = share(chapters, len(book.volumes))
+    text = text or introduction(book, book.summary["introduction"], old, new)
+    book.summary["introduction"] = text
+    files = {}
+    for volume, part in zip(book.volumes, parts):
+        path = book.path.with_name(volume["json"])
+        project = json.loads(path.read_text(encoding="utf-8"))["projects"][0]
+        titles = [title for _, articles in part for title in articles]
+        listed = re.fullmatch(r"(.+? : ).+, …", volume["subtitle"])
+        if volume["tome"] > 1 and listed:
+            volume["subtitle"] = project["book_subtitle"] = listed[1] + ", ".join(titles[:3]) + ", …"
+        volume.pop("articles", None)
+        volume["chapters"] = [
+            {"title": name, "articles": [{"title": title, "url": books.article_url(language, title)} for title in articles]}
+            for name, articles in part
+        ]
+        project.update(books.contents(language, part), introduction=text)
+        files[path] = books.workspace_text(project)
+    if book.complete.exists():
+        project = json.loads(book.complete.read_text(encoding="utf-8"))["projects"][0]
+        project.update(books.contents(language, chapters), introduction=text)
+        files[book.complete] = books.workspace_text(project)
+    files[book.path] = books.summary_text(book.summary)
+    folder = books.ROOT / "docs" / "books"
+    link = f'href="{book.path.relative_to(folder).as_posix()}"' if book.path.is_relative_to(folder) else None
+    count = books.count_line(language, new, len(parts))
+    for page in sorted(folder.glob("*.md")) if link else []:
+        rows = page.read_text(encoding="utf-8").splitlines(keepends=True)
+        changed = [re.sub(r'<p class="note count">.*?</p>', count, row) if link in row else row for row in rows]
+        if changed != rows:
+            files[page] = "".join(changed)
+    for path, content in files.items():
+        path.write_text(content, encoding="utf-8")
+    print(f"{book.path.name} : {old} articles, {new} après rangement, {len(chapters)} chapitres, volumes de", [sum(len(t) for _, t in part) for part in parts])
+    paragraphs = "\n\n".join(text.split("\n\n")[:3])
+    if re.search(r"alphab|alfab|chapitre|chapter|capítulo|capitol|Kapitel", paragraphs) and ORDER_SENTENCES[language][1] not in text:
+        print("introduction à relire, elle décrit un ordre ou des chapitres (--introduction pour la remplacer) :\n" + paragraphs)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Range un livre existant de docs/books selon un plan de lecture, sans doublon.")
+    parser.add_argument("command", choices=("outline", "arrange"))
+    parser.add_argument("book", help="fichier YAML du livre")
+    parser.add_argument("plan", type=Path, help="plan de lecture, hors du dépôt : « # chapitre », puis un titre par ligne")
+    parser.add_argument("--introduction", type=Path, help="fichier de la nouvelle introduction, pour arrange")
+    arguments = parser.parse_args()
+    book, wiki = ExistingBook(arguments.book), books.Wiki(arguments.plan.resolve().parent / "cache")
+    if arguments.command == "outline":
+        outline(book, wiki, arguments.plan)
+    else:
+        text = arguments.introduction.read_text(encoding="utf-8").strip() if arguments.introduction else None
+        arrange(book, wiki, arguments.plan, text)
+
+
+if __name__ == "__main__":
+    main()

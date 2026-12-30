@@ -1016,6 +1016,7 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 * `check` : modèle `Project`, titres vérifiés par `resolve`, JSON et YAML identiques, aucune balise dans les textes, introduction sur une seule page (rendu WeasyPrint, seulement là où il est installé).
 * `open` : ouvre les 5 livres par leur bouton **Open** avec les fichiers locaux, sans serveur ; `live` : même contrôle sur le site publié.
 * `close` : clôt l'action du TODO une fois `live` réussi (ligne `[~]` et fiche).
+* `arrange.py` range un livre existant selon un plan de lecture, avec le même accès à Wikipédia et la même écriture des fichiers que la génération : `python scripts/books/arrange.py outline <livre.yaml> <plan>` écrit le plan actuel (`# chapitre`, puis un titre par ligne) sans les doublons de redirection et signale les cas douteux ; après avoir déplacé les lignes et renommé les chapitres, `arrange` avec les mêmes fichiers vérifie que les articles sont les mêmes, puis réécrit le YAML, les JSON de chaque volume et du livre complet, le nombre d'articles de l'introduction et des cartes. Le nombre de volumes ne change pas (300 articles au plus par volume, chapitres jamais coupés), pour que les adresses déjà publiées restent valables. `--introduction` remplace l'introduction quand elle décrit l'ancien ordre.
 
 Fichier de définition :
 
@@ -1178,6 +1179,7 @@ Wikipedia2Book/
 │   ├── benchmark.py
 │   ├── benchmark_table.py      (tableau des résultats du benchmark, section 1.11)
 │   ├── books/books.py          (construction et contrôle des livres de docs/books, section 1.15)
+│   ├── books/arrange.py        (plan de lecture d'un livre existant, section 1.15)
 │   ├── books/browser.js        (contrôle des livres dans Chromium, local et site publié)
 │   ├── limit_check.py
 │   └── perf/                  (scenarios.json, reference.json)
