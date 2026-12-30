@@ -1,0 +1,1906 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-mesopotamia",
+   "name": "Mesopotamia",
+   "book_title": "Mesopotamia",
+   "book_subtitle": "Sumeria, Babilonia, Asiria",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Entre el Tigris y el Éufrates nacieron ciudades, la escritura, códigos de leyes e imperios. De Sumeria a Babilonia, tres mil años de historia grabados en arcilla.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro presenta la antigua Mesopotamia, entre el Tigris y el Éufrates, en el actual Irak y las regiones vecinas. Los artículos se han elegido uno a uno en torno a ese tema, y no mediante una recogida automática de enlaces: una ciudad, un pueblo, un soberano, un dios, un relato, un objeto o un estudioso.\n\nOcho capítulos van de los ríos a los museos. El primero describe el país y sus primeras aldeas. Los tres siguientes cuentan Sumeria y Acad, luego Babilonia y sus vecinos, y después Asiria. El quinto va de Nabucodonosor II a los persas, a Alejandro y a los partos. El sexto reúne a los dioses y los grandes relatos, entre ellos el Poema de Gilgamesh. El séptimo trata de la escritura cuneiforme, las matemáticas, el cielo y el arte. El último sigue a quienes descifraron las tablillas y excavaron Nínive, Babilonia y Ur.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa portada muestra la puerta de Istar, reconstruida en el Museo de Pérgamo de Berlín, y la última página, el zigurat de Ur. La conclusión es «Super flumina Babylonis» de Clemente Althaus, tomado de Wikisource: el canto de los cautivos junto a los ríos de Babilonia.\n\nLímites que conviene conocer\nLa selección no es completa y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe. Las fechas antiguas varían según la cronología elegida.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Super flumina babylonis — Althaus\n\nJunto a tus ríos, Babilonia altiva,\nnos sentamos, mezclando a su corriente,\na su libre corriente fugitiva,\nun largo mar de nuestro lloro ardiente:\ny en vuestras ramas, sauces lloradores\nque pobláis las riberas,\nlas resonantes cítaras colgamos\ncon que en días mejores,\na las orillas de los patrios ríos,\nnuestras dichas y triunfos celebramos.\nY cuando los impíos\nque cautivos allí nos arrastraban\nnos dijeron con bárbara ironía:\n«cantadnos algún canto\nde los que alzabais en la patria un día»\ncon voz interrumpida por el llanto,\nnuestro mísero labio respondía:\n«¿Cómo cantar en servidumbre fiera\nlos himnos de la patria vencedora?\n¿Cómo cautivos levantar ahora\nlos cánticos que al viento\nun día daba nuestro libre acento?»\n¡Yerta quede mi mano,\noh dulce patria, si en comarca ajena\njamás del harpa los bordones toca!\n¡Muda quede mi lengua, si en mi boca\ntu santo nombre sin cesar no suena!\nDe mí se olvide la memoria mía,\nsi siempre no alimento\ncon tu dulce recuerdo el pensamiento,\ny el triste corazón con la esperanza\nde que a tu seno he de tornar un día,\ncuando aplaquen los cielos su venganza.\n¡Ah! ¡quién fuera, quién fuera\nel aura voladora,\nla nube pasajera,\npara volar a tu mansión querida!\n¡Envidio, envidio ahora\ndel ágil ave el presuroso vuelo,\ncual envidiaba en mi crüel partida\nla raíz de los árboles felices\nque se quedaban en el patrio suelo!\n¡O patria bella que al Edén te igualas,\ntuvieran ¡ay! tus hijos infelices,\npara volver a ti veloces alas,\npara quedarse en ti, firmes raíces!\n¡Hermosos campos del Jordán bañados!\n¡Frescos viciosos prados!\n¿Cuándo os verán mis impacientes ojos?\n¿Cuándo, campiñas santas\nos hollarán mis anhelosas plantas?\nTierra de la esperanza y del recuerdo,\nque guardas de mis padres los despojos,\n¿Será que nunca he de volver a verte,\ny que en campos ajenos\nmis tristes ojos cerrará la muerte?\n¡Ah! no, jamás, y en mi vejez postrera,\nen mis instantes últimos al menos,\nme dé el Señor que a saludarte torne,\naunque, al llegar a tus confines, muera.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Super_flumina_babylonis",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Tigris",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tigris",
+     "selected": true
+    },
+    {
+     "title": "Éufrates",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%89ufrates",
+     "selected": true
+    },
+    {
+     "title": "Marisma aluvial del Tigris-Éufrates",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marisma_aluvial_del_Tigris-%C3%89ufrates",
+     "selected": true
+    },
+    {
+     "title": "Creciente Fértil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Creciente_F%C3%A9rtil",
+     "selected": true
+    },
+    {
+     "title": "Marismas de Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marismas_de_Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Mesopotamia superior",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mesopotamia_superior",
+     "selected": true
+    },
+    {
+     "title": "Antiguo Oriente Próximo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Antiguo_Oriente_Pr%C3%B3ximo",
+     "selected": true
+    },
+    {
+     "title": "Riego",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Riego",
+     "selected": true
+    },
+    {
+     "title": "Tell",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tell",
+     "selected": true
+    },
+    {
+     "title": "Historia de Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Historia_de_Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Calcolítico en Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Calcol%C3%ADtico_en_Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Cultura Hassuna-Samarra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_Hassuna-Samarra",
+     "selected": true
+    },
+    {
+     "title": "Cultura de Halaf",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_Halaf",
+     "selected": true
+    },
+    {
+     "title": "Período de El Obeid",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_de_El_Obeid",
+     "selected": true
+    },
+    {
+     "title": "Período de Uruk",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_de_Uruk",
+     "selected": true
+    },
+    {
+     "title": "Período Yemdet Nasr",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_Yemdet_Nasr",
+     "selected": true
+    },
+    {
+     "title": "Mesopotamia inferior",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mesopotamia_inferior",
+     "selected": true
+    },
+    {
+     "title": "Sumeria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sumeria",
+     "selected": true
+    },
+    {
+     "title": "Período Dinástico Arcaico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_Din%C3%A1stico_Arcaico",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Eridu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eridu",
+     "selected": true
+    },
+    {
+     "title": "Ur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ur",
+     "selected": true
+    },
+    {
+     "title": "Lagash",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lagash",
+     "selected": true
+    },
+    {
+     "title": "Ngirsu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ngirsu",
+     "selected": true
+    },
+    {
+     "title": "Umma (ciudad)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Umma_%28ciudad%29",
+     "selected": true
+    },
+    {
+     "title": "Nippur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nippur",
+     "selected": true
+    },
+    {
+     "title": "Kish",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kish",
+     "selected": true
+    },
+    {
+     "title": "Shurupak",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Shurupak",
+     "selected": true
+    },
+    {
+     "title": "Sippar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sippar",
+     "selected": true
+    },
+    {
+     "title": "Lista Real Sumeria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lista_Real_Sumeria",
+     "selected": true
+    },
+    {
+     "title": "Eannatum",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eannatum",
+     "selected": true
+    },
+    {
+     "title": "Estela de los buitres",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estela_de_los_buitres",
+     "selected": true
+    },
+    {
+     "title": "Urukagina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Urukagina",
+     "selected": true
+    },
+    {
+     "title": "Lugalzagesi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lugalzagesi",
+     "selected": true
+    },
+    {
+     "title": "Cementerio Real de Ur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cementerio_Real_de_Ur",
+     "selected": true
+    },
+    {
+     "title": "Puabi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Puabi",
+     "selected": true
+    },
+    {
+     "title": "Estandarte de Ur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estandarte_de_Ur",
+     "selected": true
+    },
+    {
+     "title": "Imperio acadio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_acadio",
+     "selected": true
+    },
+    {
+     "title": "Agadé",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Agad%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sargón I de Acad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sarg%C3%B3n_I_de_Acad",
+     "selected": true
+    },
+    {
+     "title": "Enheduanna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enheduanna",
+     "selected": true
+    },
+    {
+     "title": "Naram-Sin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Naram-Sin",
+     "selected": true
+    },
+    {
+     "title": "Estela de Naram-Sin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estela_de_Naram-Sin",
+     "selected": true
+    },
+    {
+     "title": "Guti (tribu)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guti_%28tribu%29",
+     "selected": true
+    },
+    {
+     "title": "Gudea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gudea",
+     "selected": true
+    },
+    {
+     "title": "Ur-Nammu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ur-Nammu",
+     "selected": true
+    },
+    {
+     "title": "Shulgi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Shulgi",
+     "selected": true
+    },
+    {
+     "title": "Zigurat de Ur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zigurat_de_Ur",
+     "selected": true
+    },
+    {
+     "title": "Renacimiento sumerio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Renacimiento_sumerio",
+     "selected": true
+    },
+    {
+     "title": "Babilonia (reino)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Babilonia_%28reino%29",
+     "selected": true
+    },
+    {
+     "title": "Babilonia (ciudad)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Babilonia_%28ciudad%29",
+     "selected": true
+    },
+    {
+     "title": "Amorreos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Amorreos",
+     "selected": true
+    },
+    {
+     "title": "Isin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Isin",
+     "selected": true
+    },
+    {
+     "title": "Larsa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Larsa",
+     "selected": true
+    },
+    {
+     "title": "Ešnunna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/E%C5%A1nunna",
+     "selected": true
+    },
+    {
+     "title": "Mari (ciudad)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mari_%28ciudad%29",
+     "selected": true
+    },
+    {
+     "title": "Zimri-Lim",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zimri-Lim",
+     "selected": true
+    },
+    {
+     "title": "Imperio paleobabilónico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_paleobabil%C3%B3nico",
+     "selected": true
+    },
+    {
+     "title": "Hammurabi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hammurabi",
+     "selected": true
+    },
+    {
+     "title": "Código de Hammurabi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_de_Hammurabi",
+     "selected": true
+    },
+    {
+     "title": "Samsu-iluna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Samsu-iluna",
+     "selected": true
+    },
+    {
+     "title": "Hititas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hititas",
+     "selected": true
+    },
+    {
+     "title": "Casitas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Casitas",
+     "selected": true
+    },
+    {
+     "title": "Dur-Kurigalzu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dur-Kurigalzu",
+     "selected": true
+    },
+    {
+     "title": "Kudurru",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kudurru",
+     "selected": true
+    },
+    {
+     "title": "Mitani",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mitani",
+     "selected": true
+    },
+    {
+     "title": "Hurritas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hurritas",
+     "selected": true
+    },
+    {
+     "title": "Elam (reino)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Elam_%28reino%29",
+     "selected": true
+    },
+    {
+     "title": "Susa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Susa",
+     "selected": true
+    },
+    {
+     "title": "Nabucodonosor I",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nabucodonosor_I",
+     "selected": true
+    },
+    {
+     "title": "Caldea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Caldea",
+     "selected": true
+    },
+    {
+     "title": "Ebla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ebla",
+     "selected": true
+    },
+    {
+     "title": "Cartas de Amarna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cartas_de_Amarna",
+     "selected": true
+    },
+    {
+     "title": "Arameos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arameos",
+     "selected": true
+    },
+    {
+     "title": "Asiria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asiria",
+     "selected": true
+    },
+    {
+     "title": "Aššur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/A%C5%A1%C5%A1ur",
+     "selected": true
+    },
+    {
+     "title": "Kültepe",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/K%C3%BCltepe",
+     "selected": true
+    },
+    {
+     "title": "Shamshiadad I",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Shamshiadad_I",
+     "selected": true
+    },
+    {
+     "title": "Imperio Asirio Medio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_Asirio_Medio",
+     "selected": true
+    },
+    {
+     "title": "Tukultininurta I",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tukultininurta_I",
+     "selected": true
+    },
+    {
+     "title": "Tiglatpileser I",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tiglatpileser_I",
+     "selected": true
+    },
+    {
+     "title": "Imperio neoasirio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_neoasirio",
+     "selected": true
+    },
+    {
+     "title": "Asurnasirpal II",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asurnasirpal_II",
+     "selected": true
+    },
+    {
+     "title": "Nimrud",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nimrud",
+     "selected": true
+    },
+    {
+     "title": "Salmanasar III",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Salmanasar_III",
+     "selected": true
+    },
+    {
+     "title": "Obelisco negro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Obelisco_negro",
+     "selected": true
+    },
+    {
+     "title": "Sammuramat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sammuramat",
+     "selected": true
+    },
+    {
+     "title": "Semíramis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sem%C3%ADramis",
+     "selected": true
+    },
+    {
+     "title": "Tiglatpileser III",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tiglatpileser_III",
+     "selected": true
+    },
+    {
+     "title": "Sargón II",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sarg%C3%B3n_II",
+     "selected": true
+    },
+    {
+     "title": "Dur Sharrukin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dur_Sharrukin",
+     "selected": true
+    },
+    {
+     "title": "Lamassu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lamassu",
+     "selected": true
+    },
+    {
+     "title": "Senaquerib",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Senaquerib",
+     "selected": true
+    },
+    {
+     "title": "Nínive",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/N%C3%ADnive",
+     "selected": true
+    },
+    {
+     "title": "Asedio de Laquis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asedio_de_Laquis",
+     "selected": true
+    },
+    {
+     "title": "Asarhaddón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asarhadd%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Asurbanipal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asurbanipal",
+     "selected": true
+    },
+    {
+     "title": "Biblioteca de Asurbanipal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Biblioteca_de_Asurbanipal",
+     "selected": true
+    },
+    {
+     "title": "Cacería de leones de Asurbanipal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cacer%C3%ADa_de_leones_de_Asurbanipal",
+     "selected": true
+    },
+    {
+     "title": "Urartu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Urartu",
+     "selected": true
+    },
+    {
+     "title": "Media (región)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Media_%28regi%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Batalla de Nínive (612 a. C.)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Batalla_de_N%C3%ADnive_%28612_a._C.%29",
+     "selected": true
+    },
+    {
+     "title": "Imperio neobabilónico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_neobabil%C3%B3nico",
+     "selected": true
+    },
+    {
+     "title": "Nabopolasar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nabopolasar",
+     "selected": true
+    },
+    {
+     "title": "Nabucodonosor II",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nabucodonosor_II",
+     "selected": true
+    },
+    {
+     "title": "Puerta de Istar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Puerta_de_Istar",
+     "selected": true
+    },
+    {
+     "title": "Etemenanki",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Etemenanki",
+     "selected": true
+    },
+    {
+     "title": "Esagila",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esagila",
+     "selected": true
+    },
+    {
+     "title": "Torre de Babel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Torre_de_Babel",
+     "selected": true
+    },
+    {
+     "title": "Jardines Colgantes de Babilonia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jardines_Colgantes_de_Babilonia",
+     "selected": true
+    },
+    {
+     "title": "Cautiverio de Babilonia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cautiverio_de_Babilonia",
+     "selected": true
+    },
+    {
+     "title": "Nabonido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nabonido",
+     "selected": true
+    },
+    {
+     "title": "Baltasar de Babilonia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Baltasar_de_Babilonia",
+     "selected": true
+    },
+    {
+     "title": "Caída de Babilonia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Babilonia",
+     "selected": true
+    },
+    {
+     "title": "Ciro el Grande",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ciro_el_Grande",
+     "selected": true
+    },
+    {
+     "title": "Cilindro de Ciro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cilindro_de_Ciro",
+     "selected": true
+    },
+    {
+     "title": "Imperio aqueménida",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_aquem%C3%A9nida",
+     "selected": true
+    },
+    {
+     "title": "Alejandro Magno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alejandro_Magno",
+     "selected": true
+    },
+    {
+     "title": "Imperio seléucida",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_sel%C3%A9ucida",
+     "selected": true
+    },
+    {
+     "title": "Seleucia del Tigris",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Seleucia_del_Tigris",
+     "selected": true
+    },
+    {
+     "title": "Beroso el Caldeo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Beroso_el_Caldeo",
+     "selected": true
+    },
+    {
+     "title": "Imperio parto",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_parto",
+     "selected": true
+    },
+    {
+     "title": "Ctesifonte",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ctesifonte",
+     "selected": true
+    },
+    {
+     "title": "Hatra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hatra",
+     "selected": true
+    },
+    {
+     "title": "Religión en Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Religi%C3%B3n_en_Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Anu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anu",
+     "selected": true
+    },
+    {
+     "title": "Enlil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enlil",
+     "selected": true
+    },
+    {
+     "title": "Enki",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enki",
+     "selected": true
+    },
+    {
+     "title": "Inanna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Inanna",
+     "selected": true
+    },
+    {
+     "title": "Tammuz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tammuz",
+     "selected": true
+    },
+    {
+     "title": "Ninhursag",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ninhursag",
+     "selected": true
+    },
+    {
+     "title": "Sin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sin",
+     "selected": true
+    },
+    {
+     "title": "Shamash",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Shamash",
+     "selected": true
+    },
+    {
+     "title": "Marduk",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marduk",
+     "selected": true
+    },
+    {
+     "title": "Nabu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nabu",
+     "selected": true
+    },
+    {
+     "title": "Assur (mitología)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Assur_%28mitolog%C3%ADa%29",
+     "selected": true
+    },
+    {
+     "title": "Ninurta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ninurta",
+     "selected": true
+    },
+    {
+     "title": "Nergal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nergal",
+     "selected": true
+    },
+    {
+     "title": "Ereshkigal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ereshkigal",
+     "selected": true
+    },
+    {
+     "title": "Tiamat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tiamat",
+     "selected": true
+    },
+    {
+     "title": "Pazuzu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pazuzu",
+     "selected": true
+    },
+    {
+     "title": "Lamashtu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lamashtu",
+     "selected": true
+    },
+    {
+     "title": "Anunnaki",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anunnaki",
+     "selected": true
+    },
+    {
+     "title": "Zigurat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zigurat",
+     "selected": true
+    },
+    {
+     "title": "Akitu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Akitu",
+     "selected": true
+    },
+    {
+     "title": "Enūma Eliš",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1",
+     "selected": true
+    },
+    {
+     "title": "Atrahasis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Atrahasis",
+     "selected": true
+    },
+    {
+     "title": "Mito del diluvio de Gilgamesh",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mito_del_diluvio_de_Gilgamesh",
+     "selected": true
+    },
+    {
+     "title": "Gilgamesh",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gilgamesh",
+     "selected": true
+    },
+    {
+     "title": "Poema de Gilgamesh",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Poema_de_Gilgamesh",
+     "selected": true
+    },
+    {
+     "title": "Enkidu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enkidu",
+     "selected": true
+    },
+    {
+     "title": "Humbaba",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Humbaba",
+     "selected": true
+    },
+    {
+     "title": "Utnapishtim",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Utnapishtim",
+     "selected": true
+    },
+    {
+     "title": "Etana de Kish",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Etana_de_Kish",
+     "selected": true
+    },
+    {
+     "title": "Adapa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Adapa",
+     "selected": true
+    },
+    {
+     "title": "Escritura cuneiforme",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escritura_cuneiforme",
+     "selected": true
+    },
+    {
+     "title": "Tablilla de barro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tablilla_de_barro",
+     "selected": true
+    },
+    {
+     "title": "Sello cilíndrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sello_cil%C3%ADndrico",
+     "selected": true
+    },
+    {
+     "title": "Escriba",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escriba",
+     "selected": true
+    },
+    {
+     "title": "Idioma sumerio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Idioma_sumerio",
+     "selected": true
+    },
+    {
+     "title": "Idioma acadio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Idioma_acadio",
+     "selected": true
+    },
+    {
+     "title": "Literatura sumeria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Literatura_sumeria",
+     "selected": true
+    },
+    {
+     "title": "Literatura asirio-babilónica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Literatura_asirio-babil%C3%B3nica",
+     "selected": true
+    },
+    {
+     "title": "Matemática babilónica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Matem%C3%A1tica_babil%C3%B3nica",
+     "selected": true
+    },
+    {
+     "title": "Sistema sexagesimal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_sexagesimal",
+     "selected": true
+    },
+    {
+     "title": "Plimpton 322",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Plimpton_322",
+     "selected": true
+    },
+    {
+     "title": "Astronomía babilónica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Astronom%C3%ADa_babil%C3%B3nica",
+     "selected": true
+    },
+    {
+     "title": "MUL.APIN",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/MUL.APIN",
+     "selected": true
+    },
+    {
+     "title": "Calendario babilónico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Calendario_babil%C3%B3nico",
+     "selected": true
+    },
+    {
+     "title": "Mapa babilónico del mundo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mapa_babil%C3%B3nico_del_mundo",
+     "selected": true
+    },
+    {
+     "title": "Código de Ur-Nammu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_de_Ur-Nammu",
+     "selected": true
+    },
+    {
+     "title": "Tablilla de Ea-nasir",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tablilla_de_Ea-nasir",
+     "selected": true
+    },
+    {
+     "title": "Arte de Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arte_de_Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Arquitectura de Mesopotamia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arquitectura_de_Mesopotamia",
+     "selected": true
+    },
+    {
+     "title": "Vaso sagrado de Warka",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vaso_sagrado_de_Warka",
+     "selected": true
+    },
+    {
+     "title": "Dama de Warka",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dama_de_Warka",
+     "selected": true
+    },
+    {
+     "title": "Liras de Ur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liras_de_Ur",
+     "selected": true
+    },
+    {
+     "title": "Juego real de Ur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juego_real_de_Ur",
+     "selected": true
+    },
+    {
+     "title": "Ninkasi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ninkasi",
+     "selected": true
+    },
+    {
+     "title": "Adobe",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Adobe",
+     "selected": true
+    },
+    {
+     "title": "Asiriología",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asiriolog%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Inscripción de Behistún",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Inscripci%C3%B3n_de_Behist%C3%BAn",
+     "selected": true
+    },
+    {
+     "title": "Georg Friedrich Grotefend",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Georg_Friedrich_Grotefend",
+     "selected": true
+    },
+    {
+     "title": "Henry Rawlinson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Henry_Rawlinson",
+     "selected": true
+    },
+    {
+     "title": "Edward Hincks",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Edward_Hincks",
+     "selected": true
+    },
+    {
+     "title": "Julius Oppert",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Julius_Oppert",
+     "selected": true
+    },
+    {
+     "title": "Paul-Émile Botta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paul-%C3%89mile_Botta",
+     "selected": true
+    },
+    {
+     "title": "Austen Henry Layard",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Austen_Henry_Layard",
+     "selected": true
+    },
+    {
+     "title": "Hormuzd Rassam",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hormuzd_Rassam",
+     "selected": true
+    },
+    {
+     "title": "George Smith (asiriólogo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/George_Smith_%28asiri%C3%B3logo%29",
+     "selected": true
+    },
+    {
+     "title": "Ernest de Sarzec",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ernest_de_Sarzec",
+     "selected": true
+    },
+    {
+     "title": "Robert Koldewey",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Robert_Koldewey",
+     "selected": true
+    },
+    {
+     "title": "Walter Andrae",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Walter_Andrae",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Bell",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gertrude_Bell",
+     "selected": true
+    },
+    {
+     "title": "Leonard Woolley",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Leonard_Woolley",
+     "selected": true
+    },
+    {
+     "title": "André Parrot",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andr%C3%A9_Parrot",
+     "selected": true
+    },
+    {
+     "title": "Samuel Noah Kramer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Samuel_Noah_Kramer",
+     "selected": true
+    },
+    {
+     "title": "Jean Bottéro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jean_Bott%C3%A9ro",
+     "selected": true
+    },
+    {
+     "title": "Museo de Pérgamo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Museo_de_P%C3%A9rgamo",
+     "selected": true
+    },
+    {
+     "title": "Museo Nacional de Irak",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Museo_Nacional_de_Irak",
+     "selected": true
+    },
+    {
+     "title": "Destrucción del patrimonio cultural por Estado Islámico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Destrucci%C3%B3n_del_patrimonio_cultural_por_Estado_Isl%C3%A1mico",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "El país entre los dos ríos",
+     "level": 1,
+     "article_keys": [
+      "es:title:mesopotamia",
+      "es:title:tigris",
+      "es:title:éufrates",
+      "es:title:marisma aluvial del tigris-éufrates",
+      "es:title:creciente fértil",
+      "es:title:marismas de mesopotamia",
+      "es:title:mesopotamia superior",
+      "es:title:antiguo oriente próximo",
+      "es:title:riego",
+      "es:title:tell",
+      "es:title:historia de mesopotamia",
+      "es:title:calcolítico en mesopotamia",
+      "es:title:cultura hassuna-samarra",
+      "es:title:cultura de halaf",
+      "es:title:período de el obeid",
+      "es:title:período de uruk",
+      "es:title:período yemdet nasr",
+      "es:title:mesopotamia inferior"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sumeria y Acad",
+     "level": 1,
+     "article_keys": [
+      "es:title:sumeria",
+      "es:title:período dinástico arcaico",
+      "es:title:uruk",
+      "es:title:eridu",
+      "es:title:ur",
+      "es:title:lagash",
+      "es:title:ngirsu",
+      "es:title:umma (ciudad)",
+      "es:title:nippur",
+      "es:title:kish",
+      "es:title:shurupak",
+      "es:title:sippar",
+      "es:title:lista real sumeria",
+      "es:title:eannatum",
+      "es:title:estela de los buitres",
+      "es:title:urukagina",
+      "es:title:lugalzagesi",
+      "es:title:cementerio real de ur",
+      "es:title:puabi",
+      "es:title:estandarte de ur",
+      "es:title:imperio acadio",
+      "es:title:agadé",
+      "es:title:sargón i de acad",
+      "es:title:enheduanna",
+      "es:title:naram-sin",
+      "es:title:estela de naram-sin",
+      "es:title:guti (tribu)",
+      "es:title:gudea",
+      "es:title:ur-nammu",
+      "es:title:shulgi",
+      "es:title:zigurat de ur",
+      "es:title:renacimiento sumerio"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Babilonia y sus vecinos",
+     "level": 1,
+     "article_keys": [
+      "es:title:babilonia (reino)",
+      "es:title:babilonia (ciudad)",
+      "es:title:amorreos",
+      "es:title:isin",
+      "es:title:larsa",
+      "es:title:ešnunna",
+      "es:title:mari (ciudad)",
+      "es:title:zimri-lim",
+      "es:title:imperio paleobabilónico",
+      "es:title:hammurabi",
+      "es:title:código de hammurabi",
+      "es:title:samsu-iluna",
+      "es:title:hititas",
+      "es:title:casitas",
+      "es:title:dur-kurigalzu",
+      "es:title:kudurru",
+      "es:title:mitani",
+      "es:title:hurritas",
+      "es:title:elam (reino)",
+      "es:title:susa",
+      "es:title:nabucodonosor i",
+      "es:title:caldea",
+      "es:title:ebla",
+      "es:title:cartas de amarna",
+      "es:title:arameos"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Asiria",
+     "level": 1,
+     "article_keys": [
+      "es:title:asiria",
+      "es:title:aššur",
+      "es:title:kültepe",
+      "es:title:shamshiadad i",
+      "es:title:imperio asirio medio",
+      "es:title:tukultininurta i",
+      "es:title:tiglatpileser i",
+      "es:title:imperio neoasirio",
+      "es:title:asurnasirpal ii",
+      "es:title:nimrud",
+      "es:title:salmanasar iii",
+      "es:title:obelisco negro",
+      "es:title:sammuramat",
+      "es:title:semíramis",
+      "es:title:tiglatpileser iii",
+      "es:title:sargón ii",
+      "es:title:dur sharrukin",
+      "es:title:lamassu",
+      "es:title:senaquerib",
+      "es:title:nínive",
+      "es:title:asedio de laquis",
+      "es:title:asarhaddón",
+      "es:title:asurbanipal",
+      "es:title:biblioteca de asurbanipal",
+      "es:title:cacería de leones de asurbanipal",
+      "es:title:urartu",
+      "es:title:media (región)",
+      "es:title:batalla de nínive (612 a. c.)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "De Nabucodonosor a Alejandro",
+     "level": 1,
+     "article_keys": [
+      "es:title:imperio neobabilónico",
+      "es:title:nabopolasar",
+      "es:title:nabucodonosor ii",
+      "es:title:puerta de istar",
+      "es:title:etemenanki",
+      "es:title:esagila",
+      "es:title:torre de babel",
+      "es:title:jardines colgantes de babilonia",
+      "es:title:cautiverio de babilonia",
+      "es:title:nabonido",
+      "es:title:baltasar de babilonia",
+      "es:title:caída de babilonia",
+      "es:title:ciro el grande",
+      "es:title:cilindro de ciro",
+      "es:title:imperio aqueménida",
+      "es:title:alejandro magno",
+      "es:title:imperio seléucida",
+      "es:title:seleucia del tigris",
+      "es:title:beroso el caldeo",
+      "es:title:imperio parto",
+      "es:title:ctesifonte",
+      "es:title:hatra"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Los dioses y los relatos",
+     "level": 1,
+     "article_keys": [
+      "es:title:religión en mesopotamia",
+      "es:title:anu",
+      "es:title:enlil",
+      "es:title:enki",
+      "es:title:inanna",
+      "es:title:tammuz",
+      "es:title:ninhursag",
+      "es:title:sin",
+      "es:title:shamash",
+      "es:title:marduk",
+      "es:title:nabu",
+      "es:title:assur (mitología)",
+      "es:title:ninurta",
+      "es:title:nergal",
+      "es:title:ereshkigal",
+      "es:title:tiamat",
+      "es:title:pazuzu",
+      "es:title:lamashtu",
+      "es:title:anunnaki",
+      "es:title:zigurat",
+      "es:title:akitu",
+      "es:title:enūma eliš",
+      "es:title:atrahasis",
+      "es:title:mito del diluvio de gilgamesh",
+      "es:title:gilgamesh",
+      "es:title:poema de gilgamesh",
+      "es:title:enkidu",
+      "es:title:humbaba",
+      "es:title:utnapishtim",
+      "es:title:etana de kish",
+      "es:title:adapa"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Escribir, contar, construir",
+     "level": 1,
+     "article_keys": [
+      "es:title:escritura cuneiforme",
+      "es:title:tablilla de barro",
+      "es:title:sello cilíndrico",
+      "es:title:escriba",
+      "es:title:idioma sumerio",
+      "es:title:idioma acadio",
+      "es:title:literatura sumeria",
+      "es:title:literatura asirio-babilónica",
+      "es:title:matemática babilónica",
+      "es:title:sistema sexagesimal",
+      "es:title:plimpton 322",
+      "es:title:astronomía babilónica",
+      "es:title:mul.apin",
+      "es:title:calendario babilónico",
+      "es:title:mapa babilónico del mundo",
+      "es:title:código de ur-nammu",
+      "es:title:tablilla de ea-nasir",
+      "es:title:arte de mesopotamia",
+      "es:title:arquitectura de mesopotamia",
+      "es:title:vaso sagrado de warka",
+      "es:title:dama de warka",
+      "es:title:liras de ur",
+      "es:title:juego real de ur",
+      "es:title:ninkasi",
+      "es:title:adobe"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "El redescubrimiento",
+     "level": 1,
+     "article_keys": [
+      "es:title:asiriología",
+      "es:title:inscripción de behistún",
+      "es:title:georg friedrich grotefend",
+      "es:title:henry rawlinson",
+      "es:title:edward hincks",
+      "es:title:julius oppert",
+      "es:title:paul-émile botta",
+      "es:title:austen henry layard",
+      "es:title:hormuzd rassam",
+      "es:title:george smith (asiriólogo)",
+      "es:title:ernest de sarzec",
+      "es:title:robert koldewey",
+      "es:title:walter andrae",
+      "es:title:gertrude bell",
+      "es:title:leonard woolley",
+      "es:title:andré parrot",
+      "es:title:samuel noah kramer",
+      "es:title:jean bottéro",
+      "es:title:museo de pérgamo",
+      "es:title:museo nacional de irak",
+      "es:title:destrucción del patrimonio cultural por estado islámico"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:mesopotamia",
+    "es:title:tigris",
+    "es:title:éufrates",
+    "es:title:marisma aluvial del tigris-éufrates",
+    "es:title:creciente fértil",
+    "es:title:marismas de mesopotamia",
+    "es:title:mesopotamia superior",
+    "es:title:antiguo oriente próximo",
+    "es:title:riego",
+    "es:title:tell",
+    "es:title:historia de mesopotamia",
+    "es:title:calcolítico en mesopotamia",
+    "es:title:cultura hassuna-samarra",
+    "es:title:cultura de halaf",
+    "es:title:período de el obeid",
+    "es:title:período de uruk",
+    "es:title:período yemdet nasr",
+    "es:title:mesopotamia inferior",
+    "es:title:sumeria",
+    "es:title:período dinástico arcaico",
+    "es:title:uruk",
+    "es:title:eridu",
+    "es:title:ur",
+    "es:title:lagash",
+    "es:title:ngirsu",
+    "es:title:umma (ciudad)",
+    "es:title:nippur",
+    "es:title:kish",
+    "es:title:shurupak",
+    "es:title:sippar",
+    "es:title:lista real sumeria",
+    "es:title:eannatum",
+    "es:title:estela de los buitres",
+    "es:title:urukagina",
+    "es:title:lugalzagesi",
+    "es:title:cementerio real de ur",
+    "es:title:puabi",
+    "es:title:estandarte de ur",
+    "es:title:imperio acadio",
+    "es:title:agadé",
+    "es:title:sargón i de acad",
+    "es:title:enheduanna",
+    "es:title:naram-sin",
+    "es:title:estela de naram-sin",
+    "es:title:guti (tribu)",
+    "es:title:gudea",
+    "es:title:ur-nammu",
+    "es:title:shulgi",
+    "es:title:zigurat de ur",
+    "es:title:renacimiento sumerio",
+    "es:title:babilonia (reino)",
+    "es:title:babilonia (ciudad)",
+    "es:title:amorreos",
+    "es:title:isin",
+    "es:title:larsa",
+    "es:title:ešnunna",
+    "es:title:mari (ciudad)",
+    "es:title:zimri-lim",
+    "es:title:imperio paleobabilónico",
+    "es:title:hammurabi",
+    "es:title:código de hammurabi",
+    "es:title:samsu-iluna",
+    "es:title:hititas",
+    "es:title:casitas",
+    "es:title:dur-kurigalzu",
+    "es:title:kudurru",
+    "es:title:mitani",
+    "es:title:hurritas",
+    "es:title:elam (reino)",
+    "es:title:susa",
+    "es:title:nabucodonosor i",
+    "es:title:caldea",
+    "es:title:ebla",
+    "es:title:cartas de amarna",
+    "es:title:arameos",
+    "es:title:asiria",
+    "es:title:aššur",
+    "es:title:kültepe",
+    "es:title:shamshiadad i",
+    "es:title:imperio asirio medio",
+    "es:title:tukultininurta i",
+    "es:title:tiglatpileser i",
+    "es:title:imperio neoasirio",
+    "es:title:asurnasirpal ii",
+    "es:title:nimrud",
+    "es:title:salmanasar iii",
+    "es:title:obelisco negro",
+    "es:title:sammuramat",
+    "es:title:semíramis",
+    "es:title:tiglatpileser iii",
+    "es:title:sargón ii",
+    "es:title:dur sharrukin",
+    "es:title:lamassu",
+    "es:title:senaquerib",
+    "es:title:nínive",
+    "es:title:asedio de laquis",
+    "es:title:asarhaddón",
+    "es:title:asurbanipal",
+    "es:title:biblioteca de asurbanipal",
+    "es:title:cacería de leones de asurbanipal",
+    "es:title:urartu",
+    "es:title:media (región)",
+    "es:title:batalla de nínive (612 a. c.)",
+    "es:title:imperio neobabilónico",
+    "es:title:nabopolasar",
+    "es:title:nabucodonosor ii",
+    "es:title:puerta de istar",
+    "es:title:etemenanki",
+    "es:title:esagila",
+    "es:title:torre de babel",
+    "es:title:jardines colgantes de babilonia",
+    "es:title:cautiverio de babilonia",
+    "es:title:nabonido",
+    "es:title:baltasar de babilonia",
+    "es:title:caída de babilonia",
+    "es:title:ciro el grande",
+    "es:title:cilindro de ciro",
+    "es:title:imperio aqueménida",
+    "es:title:alejandro magno",
+    "es:title:imperio seléucida",
+    "es:title:seleucia del tigris",
+    "es:title:beroso el caldeo",
+    "es:title:imperio parto",
+    "es:title:ctesifonte",
+    "es:title:hatra",
+    "es:title:religión en mesopotamia",
+    "es:title:anu",
+    "es:title:enlil",
+    "es:title:enki",
+    "es:title:inanna",
+    "es:title:tammuz",
+    "es:title:ninhursag",
+    "es:title:sin",
+    "es:title:shamash",
+    "es:title:marduk",
+    "es:title:nabu",
+    "es:title:assur (mitología)",
+    "es:title:ninurta",
+    "es:title:nergal",
+    "es:title:ereshkigal",
+    "es:title:tiamat",
+    "es:title:pazuzu",
+    "es:title:lamashtu",
+    "es:title:anunnaki",
+    "es:title:zigurat",
+    "es:title:akitu",
+    "es:title:enūma eliš",
+    "es:title:atrahasis",
+    "es:title:mito del diluvio de gilgamesh",
+    "es:title:gilgamesh",
+    "es:title:poema de gilgamesh",
+    "es:title:enkidu",
+    "es:title:humbaba",
+    "es:title:utnapishtim",
+    "es:title:etana de kish",
+    "es:title:adapa",
+    "es:title:escritura cuneiforme",
+    "es:title:tablilla de barro",
+    "es:title:sello cilíndrico",
+    "es:title:escriba",
+    "es:title:idioma sumerio",
+    "es:title:idioma acadio",
+    "es:title:literatura sumeria",
+    "es:title:literatura asirio-babilónica",
+    "es:title:matemática babilónica",
+    "es:title:sistema sexagesimal",
+    "es:title:plimpton 322",
+    "es:title:astronomía babilónica",
+    "es:title:mul.apin",
+    "es:title:calendario babilónico",
+    "es:title:mapa babilónico del mundo",
+    "es:title:código de ur-nammu",
+    "es:title:tablilla de ea-nasir",
+    "es:title:arte de mesopotamia",
+    "es:title:arquitectura de mesopotamia",
+    "es:title:vaso sagrado de warka",
+    "es:title:dama de warka",
+    "es:title:liras de ur",
+    "es:title:juego real de ur",
+    "es:title:ninkasi",
+    "es:title:adobe",
+    "es:title:asiriología",
+    "es:title:inscripción de behistún",
+    "es:title:georg friedrich grotefend",
+    "es:title:henry rawlinson",
+    "es:title:edward hincks",
+    "es:title:julius oppert",
+    "es:title:paul-émile botta",
+    "es:title:austen henry layard",
+    "es:title:hormuzd rassam",
+    "es:title:george smith (asiriólogo)",
+    "es:title:ernest de sarzec",
+    "es:title:robert koldewey",
+    "es:title:walter andrae",
+    "es:title:gertrude bell",
+    "es:title:leonard woolley",
+    "es:title:andré parrot",
+    "es:title:samuel noah kramer",
+    "es:title:jean bottéro",
+    "es:title:museo de pérgamo",
+    "es:title:museo nacional de irak",
+    "es:title:destrucción del patrimonio cultural por estado islámico"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}
