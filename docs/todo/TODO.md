@@ -46,7 +46,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-546](item/TODO-30dec26-00h25-546.md)**: Livre « Les croisades » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-449](item/TODO-30dec26-00h25-449.md)**: Livre « La guerre de Cent Ans » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-172](item/TODO-30dec26-00h25-172.md)**: Livre « Louis XIV et le Grand Siècle » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-526](item/TODO-30dec26-00h25-526.md)**: Livre « Napoléon et l'Empire » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-526](item/TODO-30dec26-00h25-526.md)**: Livre « Napoléon et l'Empire » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-642](item/TODO-30dec26-00h25-642.md)**: Livre « La guerre froide » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-378](item/TODO-30dec26-00h25-378.md)**: Livre « La décolonisation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-478](item/TODO-30dec26-00h25-478.md)**: Livre « La guerre de Sécession » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
