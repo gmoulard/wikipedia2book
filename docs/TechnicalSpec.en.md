@@ -1012,7 +1012,7 @@ The 250 refusals at 500 are HTTP 503 responses from the Toolforge platform, sent
 
 * `resolve`: looks up each English title on Wikipedia, then its article in the other languages through Wikidata; prints the titles left out (missing, disambiguation pages, redirects to a section, under 1,200 bytes). One request at a time per site, answers kept in `cache/` next to the definition, waits on HTTP 429 and 503.
 * `poem` (`--language`): prints the poem read from Wikisource, with each page break marked `§`, to proofread the stanzas. Without `start`, the whole page is printed.
-* `build`: writes the JSON and YAML files, the card of the theme page and the count of the portal. Run again, it replaces the book and its card without duplicating anything. The introduction must be 300 to 350 words long.
+* `build`: writes the JSON and YAML files, the card of the theme page and the counts of the portal (cards of the theme, total of distinct books). Run again, it replaces the book and its card without duplicating anything. The introduction must be 300 to 350 words long.
 * `check`: `Project` model, titles verified by `resolve`, identical JSON and YAML, no markup in the texts, introduction on a single page (WeasyPrint rendering, only where it is installed).
 * `open`: opens the 5 books through their **Open** button with the local files, without a server; `live`: same check on the published site.
 * `close`: closes the TODO action once `live` has succeeded (`[~]` line and sheet).

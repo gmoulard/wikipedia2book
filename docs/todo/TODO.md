@@ -10,7 +10,6 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
-| LOT-3 | Livres : Histoire | TODO-30dec26-00:25-355, TODO-30dec26-00:25-398, TODO-30dec26-00:25-828, TODO-30dec26-00:25-819, TODO-30dec26-00:25-546, TODO-30dec26-00:25-449, TODO-30dec26-00:25-172, TODO-30dec26-00:25-526, TODO-30dec26-00:25-642, TODO-30dec26-00:25-378, TODO-30dec26-00:25-478, TODO-30dec26-00:25-729, TODO-30dec26-00:25-859, TODO-30dec26-00:25-462, TODO-30dec26-00:25-458 | aucun | [~] |
 | LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [~] |
 | LOT-5 | Livres : Exploration et aventure | TODO-30dec26-00:25-573, TODO-30dec26-00:25-233, TODO-30dec26-00:25-99, TODO-30dec26-00:25-181, TODO-30dec26-00:25-636, TODO-30dec26-00:25-276, TODO-30dec26-00:25-649, TODO-30dec26-00:25-767, TODO-30dec26-00:25-532, TODO-30dec26-00:25-929, TODO-30dec26-00:25-438, TODO-30dec26-00:25-180, TODO-30dec26-00:25-898, TODO-30dec26-00:25-835, TODO-30dec26-00:25-565 | aucun | [ ] |
 | LOT-6 | Livres : Mer et navigation | TODO-30dec26-00:25-633, TODO-30dec26-00:25-988, TODO-30dec26-00:25-174, TODO-30dec26-00:25-591, TODO-30dec26-00:25-634, TODO-30dec26-00:25-569, TODO-30dec26-00:25-519, TODO-30dec26-00:25-738, TODO-30dec26-00:25-216, TODO-30dec26-00:25-652, TODO-30dec26-00:25-103, TODO-30dec26-00:25-187, TODO-30dec26-00:25-928, TODO-30dec26-00:25-719, TODO-30dec26-00:25-944 | aucun | [ ] |
@@ -39,10 +38,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
-- [~] **[TODO-30dec26-00:25-729](item/TODO-30dec26-00h25-729.md)**: Livre « La Chine impériale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-859](item/TODO-30dec26-00h25-859.md)**: Livre « Les civilisations précolombiennes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-462](item/TODO-30dec26-00h25-462.md)**: Livre « La Commune de Paris » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-458](item/TODO-30dec26-00h25-458.md)**: Livre « La Résistance » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-511](item/TODO-30dec26-00h25-511.md)**: Livre « La Corse » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-450](item/TODO-30dec26-00h25-450.md)**: Livre « La Normandie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-337](item/TODO-30dec26-00h25-337.md)**: Livre « L'Alsace » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.

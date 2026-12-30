@@ -1012,7 +1012,7 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 
 * `resolve` : cherche chaque titre anglais sur Wikipédia, puis son article dans les autres langues par Wikidata ; affiche les titres écartés (absents, homonymies, redirections vers une section, moins de 1 200 octets). Une requête à la fois par site, réponses gardées dans `cache/` à côté de la définition, attente sur HTTP 429 et 503.
 * `poem` (`--language`) : affiche le poème lu sur Wikisource, chaque saut de page marqué `§`, pour relire les strophes. Sans `start`, toute la page est affichée.
-* `build` : écrit le JSON et le YAML, la carte de la page de thème et le compteur du portail. Relancé, il remplace le livre et sa carte sans rien doubler. L'introduction doit faire 300 à 350 mots.
+* `build` : écrit le JSON et le YAML, la carte de la page de thème et les compteurs du portail (cartes du thème, total des livres distincts). Relancé, il remplace le livre et sa carte sans rien doubler. L'introduction doit faire 300 à 350 mots.
 * `check` : modèle `Project`, titres vérifiés par `resolve`, JSON et YAML identiques, aucune balise dans les textes, introduction sur une seule page (rendu WeasyPrint, seulement là où il est installé).
 * `open` : ouvre les 5 livres par leur bouton **Open** avec les fichiers locaux, sans serveur ; `live` : même contrôle sur le site publié.
 * `close` : clôt l'action du TODO une fois `live` réussi (ligne `[~]` et fiche).

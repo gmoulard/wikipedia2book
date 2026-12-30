@@ -8,6 +8,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 |-----|-------|---------|-----------|
 | LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun |
 | LOT-2 | Livres mécanique et navigation à la voile | TODO-30dec26-00:14-120, TODO-30dec26-00:14-882, TODO-30dec26-00:14-750, TODO-30dec26-00:14-796 | aucun |
+| LOT-3 | Livres : Histoire | TODO-30dec26-00:25-355, TODO-30dec26-00:25-398, TODO-30dec26-00:25-828, TODO-30dec26-00:25-819, TODO-30dec26-00:25-546, TODO-30dec26-00:25-449, TODO-30dec26-00:25-172, TODO-30dec26-00:25-526, TODO-30dec26-00:25-642, TODO-30dec26-00:25-378, TODO-30dec26-00:25-478, TODO-30dec26-00:25-729, TODO-30dec26-00:25-859, TODO-30dec26-00:25-462, TODO-30dec26-00:25-458 | aucun |
 
 ## 0. Suivi et statistiques
 
@@ -46,6 +47,10 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:25-642** Livre « La guerre froide » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-642.md))
 - [x] **TODO-30dec26-00:25-378** Livre « La décolonisation » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-378.md))
 - [x] **TODO-30dec26-00:25-478** Livre « La guerre de Sécession » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-478.md))
+- [x] **TODO-30dec26-00:25-729** Livre « La Chine impériale » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-729.md))
+- [x] **TODO-30dec26-00:25-859** Livre « Les civilisations précolombiennes » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-859.md))
+- [x] **TODO-30dec26-00:25-462** Livre « La Commune de Paris » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-462.md))
+- [x] **TODO-30dec26-00:25-458** Livre « La Résistance » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-458.md))
 
 ## 2. Améliorations possibles
 

@@ -18,6 +18,7 @@ import contextlib
 import importlib.util
 import io
 import json
+import re
 import shutil
 import tempfile
 import unittest
@@ -44,8 +45,9 @@ class BooksTest(unittest.TestCase):
         target = self.root / "docs" / "books"
         for language in books.LANGUAGES:
             (target / "catalogue" / language).mkdir(parents=True)
-            for name in ("history.md" if language == "en" else f"history.{language}.md", "README.md" if language == "en" else f"books.{language}.md"):
-                shutil.copy(source / name, target / name)
+        for page in source.glob("*.md"):
+            shutil.copy(page, target / page.name)
+        self.total = books.book_total(target, "fr", (target / "books.fr.md").read_text(encoding="utf-8"))
         words = " ".join(["mot"] * 185)
         self.definition = {
             "todo": ACTION,
@@ -99,9 +101,22 @@ class BooksTest(unittest.TestCase):
         self.assertEqual(page.count('<div class="card">'), before + 1)
         self.assertIn("<h4>L&#x27;essai &amp; &lt;la&gt; suite</h4>", page)
         self.assertRegex((self.root / "docs/books/README.md").read_text(encoding="utf-8"), rf'<a href="history\.html">.*?</a><p>{before + 1} ')
+        portal = (self.root / "docs/books/books.fr.md").read_text(encoding="utf-8")
+        self.assertIn(f"**{self.total + 1} livres**", portal)
         project = json.loads(self.book.files("fr")[0].read_text(encoding="utf-8"))["projects"][0]
         self.assertEqual([chapter["article_keys"] for chapter in project["chapters"]], [["fr:title:alpha", "fr:title:beta"], ["fr:title:gamma", "fr:title:ajout"]])
         self.assertTrue(project["conclusion"].startswith("Poème — Auteur\n\nPremier vers\nSecond vers\n\nDernier vers\n\nSource : Wikisource, "))
+
+    def test_published_portals_match_their_theme_pages(self):
+        for language in books.LANGUAGES:
+            suffix = "" if language == "en" else f".{language}"
+            portal = (ROOT / "docs" / "books" / ("README.md" if language == "en" else f"books.{language}.md")).read_text(encoding="utf-8")
+            counts = re.findall(r'<a href="([a-z0-9-]+)\.html">.*?</a><p>(\d+) ', portal)
+            self.assertGreater(len(counts), 20)
+            for theme, count in counts:
+                page = (ROOT / "docs" / "books" / f"{theme}{suffix}.md").read_text(encoding="utf-8")
+                self.assertEqual(page.count('<div class="card">'), int(count), (language, theme))
+            self.assertRegex(portal, rf"\*\*{books.book_total(ROOT / 'docs' / 'books', language, portal)} \w+\*\*")
 
     def test_introduction_length_is_enforced(self):
         self.book.data["languages"]["fr"]["about"] = "court"
