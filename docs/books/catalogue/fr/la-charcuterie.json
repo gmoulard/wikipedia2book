@@ -1,0 +1,2495 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-charcuterie",
+   "name": "La charcuterie",
+   "book_title": "La charcuterie",
+   "book_subtitle": "Salaisons, saucissons, pâtés et terroirs",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "le porc et la salaison, les jambons, les saucissons, les saucisses, andouilles et boudins, les pâtés et rillettes, et les plats qui les emploient",
+   "introduction": "Comment les articles de ce livre ont été choisis\nLe mot vient de « chair cuite », mais la charcuterie comprend aussi des viandes crues, salées, séchées ou fumées. Le porc en fournit la plus grande part, et presque tout y sert. Ce livre fait le tour de ces produits, du jambon au boudin, et des pays qui les ont vus naître.\n\nOn commence par l'animal et les gestes : les races de porcs, le tue-cochon d'hiver, le sel, la fumée, le hachoir. Le deuxième chapitre réunit les jambons, la poitrine et les viandes séchées, de Bayonne à Parme et aux Grisons. Les saucissons, secs ou cuits, viennent ensuite, puis les saucisses, les andouilles et les boudins, qui changent de nom et de recette d'une région à l'autre. Le cinquième chapitre est celui des pâtés, des terrines, des rillettes et des confits. On finit à table, avec la choucroute, le cassoulet, la potée, et quelques maisons connues.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, des saucissons suspendus au Salon de l'agriculture, à Paris ; en dernière page, des boudins noirs et blancs au marché de Noël de Bruxelles.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup de spécialités locales n'ont pas encore d'article en français, et d'autres n'y ont que quelques lignes. Les articles sur les nitrites et les maladies ne remplacent pas l'avis d'un médecin.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Cochon — Charles Monselet\n\nCar tout est bon en toi, chair, graisse, muscle, tripe !\nOn t’aime galantine, on t’adore boudin.\nTon pied, dont une sainte a consacré le type,\nEmpruntant son arôme au sol périgourdin,\n\nEût réconcilié Socrate avec Xantippe.\nTon filet, qu’embellit le cornichon badin,\nForme le déjeuner de l’humble citadin ;\nEt tu passes avant l’oie au frère Philippe.\n\nMérites précieux et de tous reconnus !\nMorceaux marqués d’avance, innombrables, charnus ;\nPhilosophe indolent, qui mange et que l’on mange !\n\nComme, dans notre orgueil, nous sommes bien venus\nÀ vouloir, n’est-ce pas, te reprocher ta fange ?\nAdorable cochon, animal roi, — cher ange !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Anthologie_des_humoristes_fran%C3%A7ais_contemporains/Le_cochon",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Charcuterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charcuterie",
+     "selected": true
+    },
+    {
+     "title": "Salaison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salaison",
+     "selected": true
+    },
+    {
+     "title": "Fumage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fumage",
+     "selected": true
+    },
+    {
+     "title": "Séchage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9chage",
+     "selected": true
+    },
+    {
+     "title": "Saumure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumure",
+     "selected": true
+    },
+    {
+     "title": "Sel alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sel_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Nitrite de sodium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nitrite_de_sodium",
+     "selected": true
+    },
+    {
+     "title": "Nitrate de potassium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nitrate_de_potassium",
+     "selected": true
+    },
+    {
+     "title": "Conservation des aliments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conservation_des_aliments",
+     "selected": true
+    },
+    {
+     "title": "Confit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confit",
+     "selected": true
+    },
+    {
+     "title": "Viande séchée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_s%C3%A9ch%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Porc (viande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_%28viande%29",
+     "selected": true
+    },
+    {
+     "title": "Porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc",
+     "selected": true
+    },
+    {
+     "title": "Tue-cochon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tue-cochon",
+     "selected": true
+    },
+    {
+     "title": "Élevage porcin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_porcin",
+     "selected": true
+    },
+    {
+     "title": "Lard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lard",
+     "selected": true
+    },
+    {
+     "title": "Saindoux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saindoux",
+     "selected": true
+    },
+    {
+     "title": "Botulisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botulisme",
+     "selected": true
+    },
+    {
+     "title": "Listériose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/List%C3%A9riose",
+     "selected": true
+    },
+    {
+     "title": "Trichinose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichinose",
+     "selected": true
+    },
+    {
+     "title": "Hachoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hachoir",
+     "selected": true
+    },
+    {
+     "title": "Trancheuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trancheuse",
+     "selected": true
+    },
+    {
+     "title": "Embossage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embossage",
+     "selected": true
+    },
+    {
+     "title": "Chair à saucisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chair_%C3%A0_saucisse",
+     "selected": true
+    },
+    {
+     "title": "Farce (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farce_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Gelée (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Porc noir de Bigorre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_noir_de_Bigorre",
+     "selected": true
+    },
+    {
+     "title": "Porc gascon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_gascon",
+     "selected": true
+    },
+    {
+     "title": "Pie noir du Pays basque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pie_noir_du_Pays_basque",
+     "selected": true
+    },
+    {
+     "title": "Porc ibérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_ib%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Cul noir limousin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cul_noir_limousin",
+     "selected": true
+    },
+    {
+     "title": "Porc de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Large white",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Large_white",
+     "selected": true
+    },
+    {
+     "title": "Porc blanc de l'Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_blanc_de_l%27Ouest",
+     "selected": true
+    },
+    {
+     "title": "Viande transformée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_transform%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Écologie microbienne du saucisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cologie_microbienne_du_saucisson",
+     "selected": true
+    },
+    {
+     "title": "Pannage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pannage",
+     "selected": true
+    },
+    {
+     "title": "Couenne (porc)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couenne_%28porc%29",
+     "selected": true
+    },
+    {
+     "title": "Gélatine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9latine",
+     "selected": true
+    },
+    {
+     "title": "Poitrine de porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poitrine_de_porc",
+     "selected": true
+    },
+    {
+     "title": "Jarret de porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jarret_de_porc",
+     "selected": true
+    },
+    {
+     "title": "Charcuterie pâtissière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charcuterie_p%C3%A2tissi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Messe du Souvenir des Charcutiers à Saint-Eustache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messe_du_Souvenir_des_Charcutiers_%C3%A0_Saint-Eustache",
+     "selected": true
+    },
+    {
+     "title": "Norcineria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norcineria",
+     "selected": true
+    },
+    {
+     "title": "Fumeiro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fumeiro",
+     "selected": true
+    },
+    {
+     "title": "Jambon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Bayonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Bayonne",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Vendée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Vend%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Lacaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Lacaune",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Luxeuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Luxeuil",
+     "selected": true
+    },
+    {
+     "title": "Jambon sec des Ardennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_sec_des_Ardennes",
+     "selected": true
+    },
+    {
+     "title": "Jambon persillé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_persill%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Jambon d'Ardenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_d%27Ardenne",
+     "selected": true
+    },
+    {
+     "title": "Jambon de la Forêt-Noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_la_For%C3%AAt-Noire",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Parme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Parme",
+     "selected": true
+    },
+    {
+     "title": "Jambon ibérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_ib%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Jamón Serrano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jam%C3%B3n_Serrano",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Teruel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Teruel",
+     "selected": true
+    },
+    {
+     "title": "Prisuttu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prisuttu",
+     "selected": true
+    },
+    {
+     "title": "Jambonneau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambonneau",
+     "selected": true
+    },
+    {
+     "title": "Culatello di Zibello",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culatello_di_Zibello",
+     "selected": true
+    },
+    {
+     "title": "Lard fumé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lard_fum%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pancetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pancetta",
+     "selected": true
+    },
+    {
+     "title": "Guanciale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guanciale",
+     "selected": true
+    },
+    {
+     "title": "Lonzu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lonzu",
+     "selected": true
+    },
+    {
+     "title": "Coppa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coppa",
+     "selected": true
+    },
+    {
+     "title": "Coppa de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coppa_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Bresaola della Valtellina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bresaola_della_Valtellina",
+     "selected": true
+    },
+    {
+     "title": "Viande des Grisons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_des_Grisons",
+     "selected": true
+    },
+    {
+     "title": "Viande séchée du Valais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_s%C3%A9ch%C3%A9e_du_Valais",
+     "selected": true
+    },
+    {
+     "title": "Brési",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Br%C3%A9si",
+     "selected": true
+    },
+    {
+     "title": "Cecina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cecina",
+     "selected": true
+    },
+    {
+     "title": "Pastırma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Past%C4%B1rma",
+     "selected": true
+    },
+    {
+     "title": "Pastrami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastrami",
+     "selected": true
+    },
+    {
+     "title": "Biltong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biltong",
+     "selected": true
+    },
+    {
+     "title": "Jerky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jerky",
+     "selected": true
+    },
+    {
+     "title": "Magret séché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magret_s%C3%A9ch%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Speck (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Speck_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Ventrèche (porc)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventr%C3%A8che_%28porc%29",
+     "selected": true
+    },
+    {
+     "title": "Jambon de Reims",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_de_Reims",
+     "selected": true
+    },
+    {
+     "title": "Jambon cru du Valais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon_cru_du_Valais",
+     "selected": true
+    },
+    {
+     "title": "Vallée d'Aoste Lard d'Arnad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_d%27Aoste_Lard_d%27Arnad",
+     "selected": true
+    },
+    {
+     "title": "Pemmican",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pemmican",
+     "selected": true
+    },
+    {
+     "title": "Enchaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enchaud",
+     "selected": true
+    },
+    {
+     "title": "Saucisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson",
+     "selected": true
+    },
+    {
+     "title": "Saucisson de Lyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_de_Lyon",
+     "selected": true
+    },
+    {
+     "title": "Rosette (charcuterie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosette_%28charcuterie%29",
+     "selected": true
+    },
+    {
+     "title": "Jésus de Lyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9sus_de_Lyon",
+     "selected": true
+    },
+    {
+     "title": "Saucisson de l'Ardèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_de_l%27Ard%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Saucisson sec d'Auvergne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_sec_d%27Auvergne",
+     "selected": true
+    },
+    {
+     "title": "Saucisson brioché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_brioch%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Saucisson d'Arles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_d%27Arles",
+     "selected": true
+    },
+    {
+     "title": "Fouet catalan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fouet_catalan",
+     "selected": true
+    },
+    {
+     "title": "Salami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salami",
+     "selected": true
+    },
+    {
+     "title": "Finocchiona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finocchiona",
+     "selected": true
+    },
+    {
+     "title": "Soppressata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soppressata",
+     "selected": true
+    },
+    {
+     "title": "'Nduja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%27Nduja",
+     "selected": true
+    },
+    {
+     "title": "Mortadelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortadelle",
+     "selected": true
+    },
+    {
+     "title": "Chorizo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chorizo",
+     "selected": true
+    },
+    {
+     "title": "Soubressade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soubressade",
+     "selected": true
+    },
+    {
+     "title": "Lomo embuchado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lomo_embuchado",
+     "selected": true
+    },
+    {
+     "title": "Figatellu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figatellu",
+     "selected": true
+    },
+    {
+     "title": "Salaison et charcuterie de cochon corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salaison_et_charcuterie_de_cochon_corse",
+     "selected": true
+    },
+    {
+     "title": "Soudjouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soudjouk",
+     "selected": true
+    },
+    {
+     "title": "Kabanos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kabanos",
+     "selected": true
+    },
+    {
+     "title": "Saucisse italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_italienne",
+     "selected": true
+    },
+    {
+     "title": "Pepperoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pepperoni",
+     "selected": true
+    },
+    {
+     "title": "Saucisson vaudois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_vaudois",
+     "selected": true
+    },
+    {
+     "title": "Boutefas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boutefas",
+     "selected": true
+    },
+    {
+     "title": "Linguiça",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lingui%C3%A7a",
+     "selected": true
+    },
+    {
+     "title": "Justin Bridou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justin_Bridou",
+     "selected": true
+    },
+    {
+     "title": "Cochonou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochonou",
+     "selected": true
+    },
+    {
+     "title": "Saucisson d'Ardenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_d%27Ardenne",
+     "selected": true
+    },
+    {
+     "title": "Saucisson chasseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_chasseur",
+     "selected": true
+    },
+    {
+     "title": "Saucisson et saucisse de Lacaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_et_saucisse_de_Lacaune",
+     "selected": true
+    },
+    {
+     "title": "Judru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Judru",
+     "selected": true
+    },
+    {
+     "title": "Bologne (viande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bologne_%28viande%29",
+     "selected": true
+    },
+    {
+     "title": "Botelo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botelo",
+     "selected": true
+    },
+    {
+     "title": "Chorizo de León",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chorizo_de_Le%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Longanisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longanisse",
+     "selected": true
+    },
+    {
+     "title": "Longaniza de Graus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longaniza_de_Graus",
+     "selected": true
+    },
+    {
+     "title": "Mortadella Bologna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortadella_Bologna",
+     "selected": true
+    },
+    {
+     "title": "Mortadelle de Prato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortadelle_de_Prato",
+     "selected": true
+    },
+    {
+     "title": "Strolghino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strolghino",
+     "selected": true
+    },
+    {
+     "title": "Téliszalámi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9liszal%C3%A1mi",
+     "selected": true
+    },
+    {
+     "title": "Salam de Nădlac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salam_de_N%C4%83dlac",
+     "selected": true
+    },
+    {
+     "title": "Saucisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Toulouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Toulouse",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Morteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Morteau",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Montbéliard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Montb%C3%A9liard",
+     "selected": true
+    },
+    {
+     "title": "Knack (saucisse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knack_%28saucisse%29",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Francfort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Francfort",
+     "selected": true
+    },
+    {
+     "title": "Currywurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Currywurst",
+     "selected": true
+    },
+    {
+     "title": "Thüringer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%BCringer",
+     "selected": true
+    },
+    {
+     "title": "Bockwurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bockwurst",
+     "selected": true
+    },
+    {
+     "title": "Leberwurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leberwurst",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de foie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_foie",
+     "selected": true
+    },
+    {
+     "title": "Teewurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teewurst",
+     "selected": true
+    },
+    {
+     "title": "Mettwurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mettwurst",
+     "selected": true
+    },
+    {
+     "title": "Chipolata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chipolata",
+     "selected": true
+    },
+    {
+     "title": "Merguez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merguez",
+     "selected": true
+    },
+    {
+     "title": "Diot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diot",
+     "selected": true
+    },
+    {
+     "title": "Crépinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9pinette",
+     "selected": true
+    },
+    {
+     "title": "Pormonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pormonaise",
+     "selected": true
+    },
+    {
+     "title": "Saucisse aux choux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_aux_choux",
+     "selected": true
+    },
+    {
+     "title": "Longeole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longeole",
+     "selected": true
+    },
+    {
+     "title": "Saucisse d'Ajoie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_d%27Ajoie",
+     "selected": true
+    },
+    {
+     "title": "Papet vaudois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papet_vaudois",
+     "selected": true
+    },
+    {
+     "title": "Saucisson neuchâtelois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisson_neuch%C3%A2telois",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Molène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Mol%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Magland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Magland",
+     "selected": true
+    },
+    {
+     "title": "Boerewors",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boerewors",
+     "selected": true
+    },
+    {
+     "title": "Andouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andouille",
+     "selected": true
+    },
+    {
+     "title": "Andouille de Guémené",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andouille_de_Gu%C3%A9men%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Andouille de Vire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andouille_de_Vire",
+     "selected": true
+    },
+    {
+     "title": "Andouillette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andouillette",
+     "selected": true
+    },
+    {
+     "title": "Andouille de Jargeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andouille_de_Jargeau",
+     "selected": true
+    },
+    {
+     "title": "Gandeuillot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gandeuillot",
+     "selected": true
+    },
+    {
+     "title": "Sabodet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabodet",
+     "selected": true
+    },
+    {
+     "title": "Boudin noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_noir",
+     "selected": true
+    },
+    {
+     "title": "Boudin blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_blanc",
+     "selected": true
+    },
+    {
+     "title": "Boudin blanc de Rethel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_blanc_de_Rethel",
+     "selected": true
+    },
+    {
+     "title": "Boudin créole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_cr%C3%A9ole",
+     "selected": true
+    },
+    {
+     "title": "Morcilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morcilla",
+     "selected": true
+    },
+    {
+     "title": "Boutifarre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boutifarre",
+     "selected": true
+    },
+    {
+     "title": "Haggis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haggis",
+     "selected": true
+    },
+    {
+     "title": "Kiełbasa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kie%C5%82basa",
+     "selected": true
+    },
+    {
+     "title": "Murson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murson",
+     "selected": true
+    },
+    {
+     "title": "Tripou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tripou",
+     "selected": true
+    },
+    {
+     "title": "Farinheira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farinheira",
+     "selected": true
+    },
+    {
+     "title": "Lap cheong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lap_cheong",
+     "selected": true
+    },
+    {
+     "title": "Lukanka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lukanka",
+     "selected": true
+    },
+    {
+     "title": "Cotechino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotechino",
+     "selected": true
+    },
+    {
+     "title": "Boudin (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Boudin à l'oignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_%C3%A0_l%27oignon",
+     "selected": true
+    },
+    {
+     "title": "Boudin d'herbes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_d%27herbes",
+     "selected": true
+    },
+    {
+     "title": "Boudin de Bruxelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_de_Bruxelles",
+     "selected": true
+    },
+    {
+     "title": "Boudin vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudin_vert",
+     "selected": true
+    },
+    {
+     "title": "Andouille du Val-d'Ajol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andouille_du_Val-d%27Ajol",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de couenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_couenne",
+     "selected": true
+    },
+    {
+     "title": "Rookworst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rookworst",
+     "selected": true
+    },
+    {
+     "title": "Txistorra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Txistorra",
+     "selected": true
+    },
+    {
+     "title": "Extrawurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Extrawurst",
+     "selected": true
+    },
+    {
+     "title": "Falukorv",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falukorv",
+     "selected": true
+    },
+    {
+     "title": "Morcilla patatera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morcilla_patatera",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Gyula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Gyula",
+     "selected": true
+    },
+    {
+     "title": "Saucisse de Csaba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_de_Csaba",
+     "selected": true
+    },
+    {
+     "title": "Chaudin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudin",
+     "selected": true
+    },
+    {
+     "title": "Pâté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pâté de campagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_de_campagne",
+     "selected": true
+    },
+    {
+     "title": "Pâté de foie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_de_foie",
+     "selected": true
+    },
+    {
+     "title": "Pâté en croûte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_en_cro%C3%BBte",
+     "selected": true
+    },
+    {
+     "title": "Jean Hénaff SA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_H%C3%A9naff_SA",
+     "selected": true
+    },
+    {
+     "title": "Pâté lorrain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_lorrain",
+     "selected": true
+    },
+    {
+     "title": "Petit pâté de Pézenas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_p%C3%A2t%C3%A9_de_P%C3%A9zenas",
+     "selected": true
+    },
+    {
+     "title": "Terrine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terrine",
+     "selected": true
+    },
+    {
+     "title": "Rillettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rillettes",
+     "selected": true
+    },
+    {
+     "title": "Rillettes de Tours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rillettes_de_Tours",
+     "selected": true
+    },
+    {
+     "title": "Grattons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grattons",
+     "selected": true
+    },
+    {
+     "title": "Fromage de tête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage_de_t%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Potjevleesch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potjevleesch",
+     "selected": true
+    },
+    {
+     "title": "Galantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galantine",
+     "selected": true
+    },
+    {
+     "title": "Foie gras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foie_gras",
+     "selected": true
+    },
+    {
+     "title": "Confit de canard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confit_de_canard",
+     "selected": true
+    },
+    {
+     "title": "Gésier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9sier",
+     "selected": true
+    },
+    {
+     "title": "Magret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magret",
+     "selected": true
+    },
+    {
+     "title": "Fricandeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fricandeau",
+     "selected": true
+    },
+    {
+     "title": "Melsat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melsat",
+     "selected": true
+    },
+    {
+     "title": "Bougnette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bougnette",
+     "selected": true
+    },
+    {
+     "title": "Farcement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farcement",
+     "selected": true
+    },
+    {
+     "title": "Oreille de porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oreille_de_porc",
+     "selected": true
+    },
+    {
+     "title": "Pied de cochon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pied_de_cochon",
+     "selected": true
+    },
+    {
+     "title": "Petit salé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_sal%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cochonnailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochonnailles",
+     "selected": true
+    },
+    {
+     "title": "Kig ha farz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kig_ha_farz",
+     "selected": true
+    },
+    {
+     "title": "Leberkäse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leberk%C3%A4se",
+     "selected": true
+    },
+    {
+     "title": "Corned-beef",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corned-beef",
+     "selected": true
+    },
+    {
+     "title": "Scotch egg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scotch_egg",
+     "selected": true
+    },
+    {
+     "title": "Lardo di Colonnata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lardo_di_Colonnata",
+     "selected": true
+    },
+    {
+     "title": "Salo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salo",
+     "selected": true
+    },
+    {
+     "title": "Cretons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cretons",
+     "selected": true
+    },
+    {
+     "title": "Pâté gaumais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_gaumais",
+     "selected": true
+    },
+    {
+     "title": "Aspic (gastronomie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspic_%28gastronomie%29",
+     "selected": true
+    },
+    {
+     "title": "Pâté de lapin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_de_lapin",
+     "selected": true
+    },
+    {
+     "title": "Pâté vaudois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_vaudois",
+     "selected": true
+    },
+    {
+     "title": "Pâté de Houdan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2t%C3%A9_de_Houdan",
+     "selected": true
+    },
+    {
+     "title": "Oreiller de la Belle Aurore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oreiller_de_la_Belle_Aurore",
+     "selected": true
+    },
+    {
+     "title": "Grillon (pâté)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grillon_%28p%C3%A2t%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Rillauds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rillauds",
+     "selected": true
+    },
+    {
+     "title": "Grenier médocain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenier_m%C3%A9docain",
+     "selected": true
+    },
+    {
+     "title": "Coudenou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coudenou",
+     "selected": true
+    },
+    {
+     "title": "Fetge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fetge",
+     "selected": true
+    },
+    {
+     "title": "Langue écarlate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langue_%C3%A9carlate",
+     "selected": true
+    },
+    {
+     "title": "Friand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friand",
+     "selected": true
+    },
+    {
+     "title": "Mett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mett",
+     "selected": true
+    },
+    {
+     "title": "Choucroute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choucroute",
+     "selected": true
+    },
+    {
+     "title": "Choucroute d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choucroute_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Cassoulet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cassoulet",
+     "selected": true
+    },
+    {
+     "title": "Potée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pot%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Potée auvergnate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pot%C3%A9e_auvergnate",
+     "selected": true
+    },
+    {
+     "title": "Potée lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pot%C3%A9e_lorraine",
+     "selected": true
+    },
+    {
+     "title": "Raclette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raclette",
+     "selected": true
+    },
+    {
+     "title": "Tartiflette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tartiflette",
+     "selected": true
+    },
+    {
+     "title": "Garbure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garbure",
+     "selected": true
+    },
+    {
+     "title": "Croque-monsieur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croque-monsieur",
+     "selected": true
+    },
+    {
+     "title": "Jambon-beurre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambon-beurre",
+     "selected": true
+    },
+    {
+     "title": "Assiette anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assiette_anglaise",
+     "selected": true
+    },
+    {
+     "title": "Quiche lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quiche_lorraine",
+     "selected": true
+    },
+    {
+     "title": "Plat bernois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plat_bernois",
+     "selected": true
+    },
+    {
+     "title": "Baeckeoffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baeckeoffe",
+     "selected": true
+    },
+    {
+     "title": "Pasta alla gricia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_alla_gricia",
+     "selected": true
+    },
+    {
+     "title": "Pâtes à la carbonara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_%C3%A0_la_carbonara",
+     "selected": true
+    },
+    {
+     "title": "Cochon de lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochon_de_lait",
+     "selected": true
+    },
+    {
+     "title": "Porchetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porchetta",
+     "selected": true
+    },
+    {
+     "title": "Endive au jambon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endive_au_jambon",
+     "selected": true
+    },
+    {
+     "title": "Mâchon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A2chon",
+     "selected": true
+    },
+    {
+     "title": "Fleury Michon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleury_Michon",
+     "selected": true
+    },
+    {
+     "title": "Herta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herta",
+     "selected": true
+    },
+    {
+     "title": "Madrange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madrange",
+     "selected": true
+    },
+    {
+     "title": "Olida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olida",
+     "selected": true
+    },
+    {
+     "title": "Label rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Label_rouge",
+     "selected": true
+    },
+    {
+     "title": "Indication géographique protégée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indication_g%C3%A9ographique_prot%C3%A9g%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Religion et alimentation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_et_alimentation",
+     "selected": true
+    },
+    {
+     "title": "Antoine le Grand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_le_Grand",
+     "selected": true
+    },
+    {
+     "title": "Moutarde (condiment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moutarde_%28condiment%29",
+     "selected": true
+    },
+    {
+     "title": "Cornichon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornichon",
+     "selected": true
+    },
+    {
+     "title": "Assiette comtoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assiette_comtoise",
+     "selected": true
+    },
+    {
+     "title": "Torrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torr%C3%A9e",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le porc, le sel et la fumée",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charcuterie",
+      "fr:title:salaison",
+      "fr:title:fumage",
+      "fr:title:séchage",
+      "fr:title:saumure",
+      "fr:title:sel alimentaire",
+      "fr:title:nitrite de sodium",
+      "fr:title:nitrate de potassium",
+      "fr:title:conservation des aliments",
+      "fr:title:confit",
+      "fr:title:viande séchée",
+      "fr:title:porc (viande)",
+      "fr:title:porc",
+      "fr:title:tue-cochon",
+      "fr:title:élevage porcin",
+      "fr:title:lard",
+      "fr:title:saindoux",
+      "fr:title:botulisme",
+      "fr:title:listériose",
+      "fr:title:trichinose",
+      "fr:title:hachoir",
+      "fr:title:trancheuse",
+      "fr:title:embossage",
+      "fr:title:chair à saucisse",
+      "fr:title:farce (cuisine)",
+      "fr:title:gelée (cuisine)",
+      "fr:title:porc noir de bigorre",
+      "fr:title:porc gascon",
+      "fr:title:pie noir du pays basque",
+      "fr:title:porc ibérique",
+      "fr:title:cul noir limousin",
+      "fr:title:porc de corse",
+      "fr:title:large white",
+      "fr:title:porc blanc de l'ouest",
+      "fr:title:viande transformée",
+      "fr:title:écologie microbienne du saucisson",
+      "fr:title:pannage",
+      "fr:title:couenne (porc)",
+      "fr:title:gélatine",
+      "fr:title:poitrine de porc",
+      "fr:title:jarret de porc",
+      "fr:title:charcuterie pâtissière",
+      "fr:title:messe du souvenir des charcutiers à saint-eustache",
+      "fr:title:norcineria",
+      "fr:title:fumeiro"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Jambons et viandes séchées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jambon",
+      "fr:title:jambon de paris",
+      "fr:title:jambon de bayonne",
+      "fr:title:jambon de vendée",
+      "fr:title:jambon de lacaune",
+      "fr:title:jambon de luxeuil",
+      "fr:title:jambon sec des ardennes",
+      "fr:title:jambon persillé",
+      "fr:title:jambon d'ardenne",
+      "fr:title:jambon de la forêt-noire",
+      "fr:title:jambon de parme",
+      "fr:title:jambon ibérique",
+      "fr:title:jamón serrano",
+      "fr:title:jambon de teruel",
+      "fr:title:prisuttu",
+      "fr:title:jambonneau",
+      "fr:title:culatello di zibello",
+      "fr:title:lard fumé",
+      "fr:title:pancetta",
+      "fr:title:guanciale",
+      "fr:title:lonzu",
+      "fr:title:coppa",
+      "fr:title:coppa de corse",
+      "fr:title:bresaola della valtellina",
+      "fr:title:viande des grisons",
+      "fr:title:viande séchée du valais",
+      "fr:title:brési",
+      "fr:title:cecina",
+      "fr:title:pastırma",
+      "fr:title:pastrami",
+      "fr:title:biltong",
+      "fr:title:jerky",
+      "fr:title:magret séché",
+      "fr:title:speck (aliment)",
+      "fr:title:ventrèche (porc)",
+      "fr:title:jambon de reims",
+      "fr:title:jambon cru du valais",
+      "fr:title:vallée d'aoste lard d'arnad",
+      "fr:title:pemmican",
+      "fr:title:enchaud"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Saucissons secs et cuits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:saucisson",
+      "fr:title:saucisson de lyon",
+      "fr:title:rosette (charcuterie)",
+      "fr:title:jésus de lyon",
+      "fr:title:saucisson de l'ardèche",
+      "fr:title:saucisson sec d'auvergne",
+      "fr:title:saucisson brioché",
+      "fr:title:saucisson d'arles",
+      "fr:title:fouet catalan",
+      "fr:title:salami",
+      "fr:title:finocchiona",
+      "fr:title:soppressata",
+      "fr:title:'nduja",
+      "fr:title:mortadelle",
+      "fr:title:chorizo",
+      "fr:title:soubressade",
+      "fr:title:lomo embuchado",
+      "fr:title:figatellu",
+      "fr:title:salaison et charcuterie de cochon corse",
+      "fr:title:soudjouk",
+      "fr:title:kabanos",
+      "fr:title:saucisse italienne",
+      "fr:title:pepperoni",
+      "fr:title:saucisson vaudois",
+      "fr:title:boutefas",
+      "fr:title:linguiça",
+      "fr:title:justin bridou",
+      "fr:title:cochonou",
+      "fr:title:saucisson d'ardenne",
+      "fr:title:saucisson chasseur",
+      "fr:title:saucisson et saucisse de lacaune",
+      "fr:title:judru",
+      "fr:title:bologne (viande)",
+      "fr:title:botelo",
+      "fr:title:chorizo de león",
+      "fr:title:longanisse",
+      "fr:title:longaniza de graus",
+      "fr:title:mortadella bologna",
+      "fr:title:mortadelle de prato",
+      "fr:title:strolghino",
+      "fr:title:téliszalámi",
+      "fr:title:salam de nădlac"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Saucisses, andouilles et boudins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:saucisse",
+      "fr:title:saucisse de toulouse",
+      "fr:title:saucisse de morteau",
+      "fr:title:saucisse de montbéliard",
+      "fr:title:knack (saucisse)",
+      "fr:title:saucisse de francfort",
+      "fr:title:currywurst",
+      "fr:title:thüringer",
+      "fr:title:bockwurst",
+      "fr:title:leberwurst",
+      "fr:title:saucisse de foie",
+      "fr:title:teewurst",
+      "fr:title:mettwurst",
+      "fr:title:chipolata",
+      "fr:title:merguez",
+      "fr:title:diot",
+      "fr:title:crépinette",
+      "fr:title:pormonaise",
+      "fr:title:saucisse aux choux",
+      "fr:title:longeole",
+      "fr:title:saucisse d'ajoie",
+      "fr:title:papet vaudois",
+      "fr:title:saucisson neuchâtelois",
+      "fr:title:saucisse de molène",
+      "fr:title:saucisse de magland",
+      "fr:title:boerewors",
+      "fr:title:andouille",
+      "fr:title:andouille de guémené",
+      "fr:title:andouille de vire",
+      "fr:title:andouillette",
+      "fr:title:andouille de jargeau",
+      "fr:title:gandeuillot",
+      "fr:title:sabodet",
+      "fr:title:boudin noir",
+      "fr:title:boudin blanc",
+      "fr:title:boudin blanc de rethel",
+      "fr:title:boudin créole",
+      "fr:title:morcilla",
+      "fr:title:boutifarre",
+      "fr:title:haggis",
+      "fr:title:kiełbasa",
+      "fr:title:murson",
+      "fr:title:tripou",
+      "fr:title:farinheira",
+      "fr:title:lap cheong",
+      "fr:title:lukanka",
+      "fr:title:cotechino",
+      "fr:title:boudin (cuisine)",
+      "fr:title:boudin à l'oignon",
+      "fr:title:boudin d'herbes",
+      "fr:title:boudin de bruxelles",
+      "fr:title:boudin vert",
+      "fr:title:andouille du val-d'ajol",
+      "fr:title:saucisse de couenne",
+      "fr:title:rookworst",
+      "fr:title:txistorra",
+      "fr:title:extrawurst",
+      "fr:title:falukorv",
+      "fr:title:morcilla patatera",
+      "fr:title:saucisse de gyula",
+      "fr:title:saucisse de csaba",
+      "fr:title:chaudin"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Pâtés, terrines, rillettes et abats",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pâté",
+      "fr:title:pâté de campagne",
+      "fr:title:pâté de foie",
+      "fr:title:pâté en croûte",
+      "fr:title:jean hénaff sa",
+      "fr:title:pâté lorrain",
+      "fr:title:petit pâté de pézenas",
+      "fr:title:terrine",
+      "fr:title:rillettes",
+      "fr:title:rillettes de tours",
+      "fr:title:grattons",
+      "fr:title:fromage de tête",
+      "fr:title:potjevleesch",
+      "fr:title:galantine",
+      "fr:title:foie gras",
+      "fr:title:confit de canard",
+      "fr:title:gésier",
+      "fr:title:magret",
+      "fr:title:fricandeau",
+      "fr:title:melsat",
+      "fr:title:bougnette",
+      "fr:title:farcement",
+      "fr:title:oreille de porc",
+      "fr:title:pied de cochon",
+      "fr:title:petit salé",
+      "fr:title:cochonnailles",
+      "fr:title:kig ha farz",
+      "fr:title:leberkäse",
+      "fr:title:corned-beef",
+      "fr:title:scotch egg",
+      "fr:title:lardo di colonnata",
+      "fr:title:salo",
+      "fr:title:cretons",
+      "fr:title:pâté gaumais",
+      "fr:title:aspic (gastronomie)",
+      "fr:title:pâté de lapin",
+      "fr:title:pâté vaudois",
+      "fr:title:pâté de houdan",
+      "fr:title:oreiller de la belle aurore",
+      "fr:title:grillon (pâté)",
+      "fr:title:rillauds",
+      "fr:title:grenier médocain",
+      "fr:title:coudenou",
+      "fr:title:fetge",
+      "fr:title:langue écarlate",
+      "fr:title:friand",
+      "fr:title:mett"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "À table : plats, maisons et usages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:choucroute",
+      "fr:title:choucroute d'alsace",
+      "fr:title:cassoulet",
+      "fr:title:potée",
+      "fr:title:potée auvergnate",
+      "fr:title:potée lorraine",
+      "fr:title:raclette",
+      "fr:title:tartiflette",
+      "fr:title:garbure",
+      "fr:title:croque-monsieur",
+      "fr:title:jambon-beurre",
+      "fr:title:assiette anglaise",
+      "fr:title:quiche lorraine",
+      "fr:title:plat bernois",
+      "fr:title:baeckeoffe",
+      "fr:title:pasta alla gricia",
+      "fr:title:pâtes à la carbonara",
+      "fr:title:cochon de lait",
+      "fr:title:porchetta",
+      "fr:title:endive au jambon",
+      "fr:title:mâchon",
+      "fr:title:fleury michon",
+      "fr:title:herta",
+      "fr:title:madrange",
+      "fr:title:olida",
+      "fr:title:label rouge",
+      "fr:title:indication géographique protégée",
+      "fr:title:religion et alimentation",
+      "fr:title:antoine le grand",
+      "fr:title:moutarde (condiment)",
+      "fr:title:cornichon",
+      "fr:title:assiette comtoise",
+      "fr:title:torrée"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:charcuterie",
+    "fr:title:salaison",
+    "fr:title:fumage",
+    "fr:title:séchage",
+    "fr:title:saumure",
+    "fr:title:sel alimentaire",
+    "fr:title:nitrite de sodium",
+    "fr:title:nitrate de potassium",
+    "fr:title:conservation des aliments",
+    "fr:title:confit",
+    "fr:title:viande séchée",
+    "fr:title:porc (viande)",
+    "fr:title:porc",
+    "fr:title:tue-cochon",
+    "fr:title:élevage porcin",
+    "fr:title:lard",
+    "fr:title:saindoux",
+    "fr:title:botulisme",
+    "fr:title:listériose",
+    "fr:title:trichinose",
+    "fr:title:hachoir",
+    "fr:title:trancheuse",
+    "fr:title:embossage",
+    "fr:title:chair à saucisse",
+    "fr:title:farce (cuisine)",
+    "fr:title:gelée (cuisine)",
+    "fr:title:porc noir de bigorre",
+    "fr:title:porc gascon",
+    "fr:title:pie noir du pays basque",
+    "fr:title:porc ibérique",
+    "fr:title:cul noir limousin",
+    "fr:title:porc de corse",
+    "fr:title:large white",
+    "fr:title:porc blanc de l'ouest",
+    "fr:title:viande transformée",
+    "fr:title:écologie microbienne du saucisson",
+    "fr:title:pannage",
+    "fr:title:couenne (porc)",
+    "fr:title:gélatine",
+    "fr:title:poitrine de porc",
+    "fr:title:jarret de porc",
+    "fr:title:charcuterie pâtissière",
+    "fr:title:messe du souvenir des charcutiers à saint-eustache",
+    "fr:title:norcineria",
+    "fr:title:fumeiro",
+    "fr:title:jambon",
+    "fr:title:jambon de paris",
+    "fr:title:jambon de bayonne",
+    "fr:title:jambon de vendée",
+    "fr:title:jambon de lacaune",
+    "fr:title:jambon de luxeuil",
+    "fr:title:jambon sec des ardennes",
+    "fr:title:jambon persillé",
+    "fr:title:jambon d'ardenne",
+    "fr:title:jambon de la forêt-noire",
+    "fr:title:jambon de parme",
+    "fr:title:jambon ibérique",
+    "fr:title:jamón serrano",
+    "fr:title:jambon de teruel",
+    "fr:title:prisuttu",
+    "fr:title:jambonneau",
+    "fr:title:culatello di zibello",
+    "fr:title:lard fumé",
+    "fr:title:pancetta",
+    "fr:title:guanciale",
+    "fr:title:lonzu",
+    "fr:title:coppa",
+    "fr:title:coppa de corse",
+    "fr:title:bresaola della valtellina",
+    "fr:title:viande des grisons",
+    "fr:title:viande séchée du valais",
+    "fr:title:brési",
+    "fr:title:cecina",
+    "fr:title:pastırma",
+    "fr:title:pastrami",
+    "fr:title:biltong",
+    "fr:title:jerky",
+    "fr:title:magret séché",
+    "fr:title:speck (aliment)",
+    "fr:title:ventrèche (porc)",
+    "fr:title:jambon de reims",
+    "fr:title:jambon cru du valais",
+    "fr:title:vallée d'aoste lard d'arnad",
+    "fr:title:pemmican",
+    "fr:title:enchaud",
+    "fr:title:saucisson",
+    "fr:title:saucisson de lyon",
+    "fr:title:rosette (charcuterie)",
+    "fr:title:jésus de lyon",
+    "fr:title:saucisson de l'ardèche",
+    "fr:title:saucisson sec d'auvergne",
+    "fr:title:saucisson brioché",
+    "fr:title:saucisson d'arles",
+    "fr:title:fouet catalan",
+    "fr:title:salami",
+    "fr:title:finocchiona",
+    "fr:title:soppressata",
+    "fr:title:'nduja",
+    "fr:title:mortadelle",
+    "fr:title:chorizo",
+    "fr:title:soubressade",
+    "fr:title:lomo embuchado",
+    "fr:title:figatellu",
+    "fr:title:salaison et charcuterie de cochon corse",
+    "fr:title:soudjouk",
+    "fr:title:kabanos",
+    "fr:title:saucisse italienne",
+    "fr:title:pepperoni",
+    "fr:title:saucisson vaudois",
+    "fr:title:boutefas",
+    "fr:title:linguiça",
+    "fr:title:justin bridou",
+    "fr:title:cochonou",
+    "fr:title:saucisson d'ardenne",
+    "fr:title:saucisson chasseur",
+    "fr:title:saucisson et saucisse de lacaune",
+    "fr:title:judru",
+    "fr:title:bologne (viande)",
+    "fr:title:botelo",
+    "fr:title:chorizo de león",
+    "fr:title:longanisse",
+    "fr:title:longaniza de graus",
+    "fr:title:mortadella bologna",
+    "fr:title:mortadelle de prato",
+    "fr:title:strolghino",
+    "fr:title:téliszalámi",
+    "fr:title:salam de nădlac",
+    "fr:title:saucisse",
+    "fr:title:saucisse de toulouse",
+    "fr:title:saucisse de morteau",
+    "fr:title:saucisse de montbéliard",
+    "fr:title:knack (saucisse)",
+    "fr:title:saucisse de francfort",
+    "fr:title:currywurst",
+    "fr:title:thüringer",
+    "fr:title:bockwurst",
+    "fr:title:leberwurst",
+    "fr:title:saucisse de foie",
+    "fr:title:teewurst",
+    "fr:title:mettwurst",
+    "fr:title:chipolata",
+    "fr:title:merguez",
+    "fr:title:diot",
+    "fr:title:crépinette",
+    "fr:title:pormonaise",
+    "fr:title:saucisse aux choux",
+    "fr:title:longeole",
+    "fr:title:saucisse d'ajoie",
+    "fr:title:papet vaudois",
+    "fr:title:saucisson neuchâtelois",
+    "fr:title:saucisse de molène",
+    "fr:title:saucisse de magland",
+    "fr:title:boerewors",
+    "fr:title:andouille",
+    "fr:title:andouille de guémené",
+    "fr:title:andouille de vire",
+    "fr:title:andouillette",
+    "fr:title:andouille de jargeau",
+    "fr:title:gandeuillot",
+    "fr:title:sabodet",
+    "fr:title:boudin noir",
+    "fr:title:boudin blanc",
+    "fr:title:boudin blanc de rethel",
+    "fr:title:boudin créole",
+    "fr:title:morcilla",
+    "fr:title:boutifarre",
+    "fr:title:haggis",
+    "fr:title:kiełbasa",
+    "fr:title:murson",
+    "fr:title:tripou",
+    "fr:title:farinheira",
+    "fr:title:lap cheong",
+    "fr:title:lukanka",
+    "fr:title:cotechino",
+    "fr:title:boudin (cuisine)",
+    "fr:title:boudin à l'oignon",
+    "fr:title:boudin d'herbes",
+    "fr:title:boudin de bruxelles",
+    "fr:title:boudin vert",
+    "fr:title:andouille du val-d'ajol",
+    "fr:title:saucisse de couenne",
+    "fr:title:rookworst",
+    "fr:title:txistorra",
+    "fr:title:extrawurst",
+    "fr:title:falukorv",
+    "fr:title:morcilla patatera",
+    "fr:title:saucisse de gyula",
+    "fr:title:saucisse de csaba",
+    "fr:title:chaudin",
+    "fr:title:pâté",
+    "fr:title:pâté de campagne",
+    "fr:title:pâté de foie",
+    "fr:title:pâté en croûte",
+    "fr:title:jean hénaff sa",
+    "fr:title:pâté lorrain",
+    "fr:title:petit pâté de pézenas",
+    "fr:title:terrine",
+    "fr:title:rillettes",
+    "fr:title:rillettes de tours",
+    "fr:title:grattons",
+    "fr:title:fromage de tête",
+    "fr:title:potjevleesch",
+    "fr:title:galantine",
+    "fr:title:foie gras",
+    "fr:title:confit de canard",
+    "fr:title:gésier",
+    "fr:title:magret",
+    "fr:title:fricandeau",
+    "fr:title:melsat",
+    "fr:title:bougnette",
+    "fr:title:farcement",
+    "fr:title:oreille de porc",
+    "fr:title:pied de cochon",
+    "fr:title:petit salé",
+    "fr:title:cochonnailles",
+    "fr:title:kig ha farz",
+    "fr:title:leberkäse",
+    "fr:title:corned-beef",
+    "fr:title:scotch egg",
+    "fr:title:lardo di colonnata",
+    "fr:title:salo",
+    "fr:title:cretons",
+    "fr:title:pâté gaumais",
+    "fr:title:aspic (gastronomie)",
+    "fr:title:pâté de lapin",
+    "fr:title:pâté vaudois",
+    "fr:title:pâté de houdan",
+    "fr:title:oreiller de la belle aurore",
+    "fr:title:grillon (pâté)",
+    "fr:title:rillauds",
+    "fr:title:grenier médocain",
+    "fr:title:coudenou",
+    "fr:title:fetge",
+    "fr:title:langue écarlate",
+    "fr:title:friand",
+    "fr:title:mett",
+    "fr:title:choucroute",
+    "fr:title:choucroute d'alsace",
+    "fr:title:cassoulet",
+    "fr:title:potée",
+    "fr:title:potée auvergnate",
+    "fr:title:potée lorraine",
+    "fr:title:raclette",
+    "fr:title:tartiflette",
+    "fr:title:garbure",
+    "fr:title:croque-monsieur",
+    "fr:title:jambon-beurre",
+    "fr:title:assiette anglaise",
+    "fr:title:quiche lorraine",
+    "fr:title:plat bernois",
+    "fr:title:baeckeoffe",
+    "fr:title:pasta alla gricia",
+    "fr:title:pâtes à la carbonara",
+    "fr:title:cochon de lait",
+    "fr:title:porchetta",
+    "fr:title:endive au jambon",
+    "fr:title:mâchon",
+    "fr:title:fleury michon",
+    "fr:title:herta",
+    "fr:title:madrange",
+    "fr:title:olida",
+    "fr:title:label rouge",
+    "fr:title:indication géographique protégée",
+    "fr:title:religion et alimentation",
+    "fr:title:antoine le grand",
+    "fr:title:moutarde (condiment)",
+    "fr:title:cornichon",
+    "fr:title:assiette comtoise",
+    "fr:title:torrée"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salon_agriculture_2009_Saucissons.jpg",
+    "title": "Salon_agriculture_2009_Saucissons.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Boudins_noir_et_blanc_au_march%C3%A9_de_No%C3%ABl_de_Bruxelles.jpg",
+    "title": "Boudins_noir_et_blanc_au_marché_de_Noël_de_Bruxelles.jpg"
+   }
+  }
+ ]
+}
