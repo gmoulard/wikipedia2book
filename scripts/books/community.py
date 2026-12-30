@@ -25,7 +25,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "pt")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -40,6 +40,13 @@ TEXTS = {
         "pages": ("page", "pages"), "source": "Original page and authors", "open": "Open", "soon": "Books are coming soon.",
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
+    },
+    "pt": {
+        "portal": "books.pt.md", "suffix": ".pt", "title": "Livros dos contribuidores", "generated_title": "Livros gerados",
+        "generated": "Gerado (MCP)", "wikibooks": "Wikilivros", "wikipedia": "Wikipédia", "articles": ("artigo", "artigos"),
+        "pages": ("página", "páginas"), "source": "Página de origem e autores", "open": "Abrir",
+        "soon": "Em breve haverá livros.", "photos": "Fotos:", "books": ("livro", "livros"),
+        "stats_generated": "gerados (MCP)", "stats_contributors": "de contribuidores", "total": "",
     },
 }
 PLURALS = {
