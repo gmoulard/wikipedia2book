@@ -1,0 +1,830 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-la-pallacanestro",
+   "name": "La pallacanestro",
+   "book_title": "La pallacanestro",
+   "book_subtitle": "Da James Naismith alla NBA e alle grandi competizioni",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Nata nel 1891 in una palestra americana, la pallacanestro è oggi uno sport mondiale. Le regole, la NBA, i grandi giocatori e le competizioni.",
+   "introduction": "Come sono stati scelti gli articoli di questo libro\nQuesto libro racconta la pallacanestro, ideata da James Naismith nel 1891 e diventata uno degli sport più praticati al mondo. L'elenco è stato preparato voce per voce intorno a questo argomento, e non con una raccolta automatica di collegamenti: ogni pagina riguarda il gioco, una lega, una squadra, un giocatore, un allenatore o una competizione.\n\nSi susseguono sei capitoli. Il primo presenta il gioco, l'attrezzatura, i ruoli e i gesti. Il secondo è dedicato alla NBA, al suo funzionamento e ad alcune franchigie. Il terzo riunisce giocatori e allenatori che hanno fatto la storia. Seguono le competizioni internazionali, la pallacanestro in Italia e infine altri modi di giocare: femminile, tre contro tre, in carrozzina o per strada.\n\nChe cosa contiene ogni articolo\nOgni articolo è il PDF ufficiale di Wikipedia, così com'è il giorno in cui generate il libro: due copie fatte in date diverse possono quindi differire. L'indice rimanda alla prima pagina di ogni articolo e le pagine sono numerate.\n\nLe foto e la poesia\nLa prima pagina mostra Michael Jordan, l'ultima James Naismith con un pallone. La conclusione è la poesia «A un vincitore nel pallone» di Giacomo Leopardi, presa da Wikisource: parla del gioco del pallone del suo tempo, non della pallacanestro.\n\nLimiti da conoscere\nLa selezione non è completa: mancano molti giocatori, squadre e competizioni, e gli articoli non sono stati riletti per intero. I primati sportivi cambiano in fretta e Wikipedia è scritta da volontari: verificate nelle fonti citate nelle pagine le informazioni che vi interessano davvero.\n\nAdattare questo libro\nApritelo in Wikipedia2Book per togliere, aggiungere o spostare articoli, poi generate il PDF ed esportate il file JSON. I testi sono con licenza CC BY-SA 4.0; ogni foto ha una propria licenza, indicata nella pagina del suo file.",
+   "conclusion": "V. A un vincitore nel pallone — Giacomo Leopardi\n\nDi gloria il viso e la gioconda voce,\ngarzon bennato, apprendi,\ne quanto al femminile ozio sovrasti\nla sudata virtude. Attendi, attendi,\nmagnanimo campion (s’alla veloce\npiena degli anni il tuo valor contrasti\nla spoglia di tuo nome), attendi e il core\nmovi ad alto desio. Te l’echeggiante\narena e il circo, e te fremendo appella\nai fatti illustri il popolar favore;\nte rigoglioso dell’etá novella,\noggi la patria cara\ngli antichi esempi a rinnovar prepara.\n\nDel barbarico sangue in Maratona\nnon colorò la destra\nquei che gli atleti ignudi e il campo eleo,\nche stupido mirò l’ardua palestra,\nné la palma beata e la corona\nd’emula brama il punse. E nell’Alfeo\nforse le chiome polverose e i fianchi\ndelle cavalle vincitrici asterse\ntal che le greche insegne e il greco acciaro\nguidò de’ Medi fuggitivi e stanchi\nnelle pallide torme; onde sonâro\ndi sconsolato grido\nl’alto sen dell’Eufrate e il servo lido.\n\nVano dirai quel che disserra e scote\ndella virtú nativa\nle riposte faville? e che del fioco\nspirto vital negli egri petti avviva\nil caduco fervor? Le meste rote\nda poi che Febo instiga, altro che giuoco\nson l’opre de’ mortali? ed è men vano\ndella menzogna il vero? A noi di lieti\ninganni e di felici ombre soccorse\nnatura stessa: e lá dove l’insano\ncostume ai forti errori ésca non porse,\nnegli ozi oscuri e nudi\nmutò la gente i gloriosi studi.\n\nTempo forse verrá ch’alle ruine\ndelle italiche moli\ninsultino gli armenti, e che l’aratro\nsentano i sette colli; e pochi Soli\nforse fien vòlti, e le cittá latine\nabiterá la cauta volpe, e l’atro\nbosco mormorerá fra le alte mura;\nse la funesta delle patrie cose\nobblivion dalle perverse menti\nnon isgombrano i fati, e la matura\nclade non torce dalle abbiette genti\nil ciel, fatto cortese\ndal rimembrar delle passate imprese.\n\nAlla patria infelice, o buon garzone,\nsopravviver ti doglia.\nChiaro per lei stato saresti allora\nche del serto fulgea, di ch’ella è spoglia,\nnostra colpa e fatal. Passò stagione;\nché nullo di tal madre oggi s’onora:\nma per te stesso al polo ergi la mente.\nNostra vita a che val? solo a spregiarla:\nbeata allor che, ne’ perigli avvolta,\nse stessa obblia, né delle putri e lente\nore il danno misura e il flutto ascolta!\nbeata allor che, il piede\nspinto al varco leteo, piú grata riede!\n\nSource : Wikisource, https://it.wikisource.org/wiki/Canti_%28Leopardi_-_Donati%29/V._A_un_vincitore_nel_pallone",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "James Naismith",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/James_Naismith",
+     "selected": true
+    },
+    {
+     "title": "Storia della pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Storia_della_pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Campo da pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campo_da_pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Pallone da pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallone_da_pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Canestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Canestro",
+     "selected": true
+    },
+    {
+     "title": "Ruoli della pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ruoli_della_pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Playmaker",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Playmaker",
+     "selected": true
+    },
+    {
+     "title": "Guardia tiratrice",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guardia_tiratrice",
+     "selected": true
+    },
+    {
+     "title": "Ala piccola",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ala_piccola",
+     "selected": true
+    },
+    {
+     "title": "Ala grande",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ala_grande",
+     "selected": true
+    },
+    {
+     "title": "Centro (pallacanestro)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Centro_%28pallacanestro%29",
+     "selected": true
+    },
+    {
+     "title": "Schiacciata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Schiacciata",
+     "selected": true
+    },
+    {
+     "title": "Tiro da tre punti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tiro_da_tre_punti",
+     "selected": true
+    },
+    {
+     "title": "Rimbalzo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rimbalzo",
+     "selected": true
+    },
+    {
+     "title": "Assist",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assist",
+     "selected": true
+    },
+    {
+     "title": "Stoppata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Stoppata",
+     "selected": true
+    },
+    {
+     "title": "NBA",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/NBA",
+     "selected": true
+    },
+    {
+     "title": "Draft NBA",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Draft_NBA",
+     "selected": true
+    },
+    {
+     "title": "NBA Playoffs",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/NBA_Playoffs",
+     "selected": true
+    },
+    {
+     "title": "NBA Finals",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/NBA_Finals",
+     "selected": true
+    },
+    {
+     "title": "NBA All-Star Game",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/NBA_All-Star_Game",
+     "selected": true
+    },
+    {
+     "title": "NBA Most Valuable Player Award",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/NBA_Most_Valuable_Player_Award",
+     "selected": true
+    },
+    {
+     "title": "American Basketball Association",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/American_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Boston Celtics",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Boston_Celtics",
+     "selected": true
+    },
+    {
+     "title": "Los Angeles Lakers",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Los_Angeles_Lakers",
+     "selected": true
+    },
+    {
+     "title": "Chicago Bulls",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chicago_Bulls",
+     "selected": true
+    },
+    {
+     "title": "Golden State Warriors",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Golden_State_Warriors",
+     "selected": true
+    },
+    {
+     "title": "San Antonio Spurs",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/San_Antonio_Spurs",
+     "selected": true
+    },
+    {
+     "title": "New York Knicks",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/New_York_Knicks",
+     "selected": true
+    },
+    {
+     "title": "Miami Heat",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Miami_Heat",
+     "selected": true
+    },
+    {
+     "title": "Rivalità Celtics-Lakers",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rivalit%C3%A0_Celtics-Lakers",
+     "selected": true
+    },
+    {
+     "title": "George Mikan",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/George_Mikan",
+     "selected": true
+    },
+    {
+     "title": "Bill Russell",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bill_Russell",
+     "selected": true
+    },
+    {
+     "title": "Wilt Chamberlain",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Wilt_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "Jerry West",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jerry_West",
+     "selected": true
+    },
+    {
+     "title": "Oscar Robertson",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Oscar_Robertson",
+     "selected": true
+    },
+    {
+     "title": "Kareem Abdul-Jabbar",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+     "selected": true
+    },
+    {
+     "title": "Julius Erving",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Julius_Erving",
+     "selected": true
+    },
+    {
+     "title": "Magic Johnson",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Magic_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Larry Bird",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Larry_Bird",
+     "selected": true
+    },
+    {
+     "title": "Michael Jordan",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Michael_Jordan",
+     "selected": true
+    },
+    {
+     "title": "Hakeem Olajuwon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hakeem_Olajuwon",
+     "selected": true
+    },
+    {
+     "title": "Shaquille O'Neal",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Shaquille_O%27Neal",
+     "selected": true
+    },
+    {
+     "title": "Tim Duncan",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tim_Duncan",
+     "selected": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Kobe_Bryant",
+     "selected": true
+    },
+    {
+     "title": "LeBron James",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/LeBron_James",
+     "selected": true
+    },
+    {
+     "title": "Stephen Curry",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Stephen_Curry",
+     "selected": true
+    },
+    {
+     "title": "Kevin Durant",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Kevin_Durant",
+     "selected": true
+    },
+    {
+     "title": "Dirk Nowitzki",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dirk_Nowitzki",
+     "selected": true
+    },
+    {
+     "title": "Giannīs Antetokounmpo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giann%C4%ABs_Antetokounmpo",
+     "selected": true
+    },
+    {
+     "title": "Nikola Jokić",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nikola_Joki%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Pat Riley",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pat_Riley",
+     "selected": true
+    },
+    {
+     "title": "Phil Jackson",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Phil_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Red Auerbach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Red_Auerbach",
+     "selected": true
+    },
+    {
+     "title": "Federazione Internazionale Pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Federazione_Internazionale_Pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Campionati mondiali maschili di pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_mondiali_maschili_di_pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Pallacanestro ai Giochi olimpici",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallacanestro_ai_Giochi_olimpici",
+     "selected": true
+    },
+    {
+     "title": "Campionati europei maschili di pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionati_europei_maschili_di_pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Euroleague Basketball",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Euroleague_Basketball",
+     "selected": true
+    },
+    {
+     "title": "Eurocup",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eurocup",
+     "selected": true
+    },
+    {
+     "title": "Campionato di pallacanestro NCAA Division I",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Campionato_di_pallacanestro_NCAA_Division_I",
+     "selected": true
+    },
+    {
+     "title": "Nazionale maschile di pallacanestro degli Stati Uniti d'America",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_maschile_di_pallacanestro_degli_Stati_Uniti_d%27America",
+     "selected": true
+    },
+    {
+     "title": "Federazione Italiana Pallacanestro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Federazione_Italiana_Pallacanestro",
+     "selected": true
+    },
+    {
+     "title": "Serie A (pallacanestro maschile)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Serie_A_%28pallacanestro_maschile%29",
+     "selected": true
+    },
+    {
+     "title": "Nazionale di pallacanestro dell'Italia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_di_pallacanestro_dell%27Italia",
+     "selected": true
+    },
+    {
+     "title": "Nazionale femminile di pallacanestro dell'Italia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazionale_femminile_di_pallacanestro_dell%27Italia",
+     "selected": true
+    },
+    {
+     "title": "Dino Meneghin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dino_Meneghin",
+     "selected": true
+    },
+    {
+     "title": "Pierluigi Marzorati",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pierluigi_Marzorati",
+     "selected": true
+    },
+    {
+     "title": "Antonello Riva",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Antonello_Riva",
+     "selected": true
+    },
+    {
+     "title": "Andrea Bargnani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andrea_Bargnani",
+     "selected": true
+    },
+    {
+     "title": "Marco Belinelli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marco_Belinelli",
+     "selected": true
+    },
+    {
+     "title": "Danilo Gallinari",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Danilo_Gallinari",
+     "selected": true
+    },
+    {
+     "title": "Pallacanestro Olimpia Milano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallacanestro_Olimpia_Milano",
+     "selected": true
+    },
+    {
+     "title": "Virtus Pallacanestro Bologna",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Virtus_Pallacanestro_Bologna",
+     "selected": true
+    },
+    {
+     "title": "Pallacanestro Varese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallacanestro_Varese",
+     "selected": true
+    },
+    {
+     "title": "Women's National Basketball Association",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Women%27s_National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Pallacanestro 3x3",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallacanestro_3x3",
+     "selected": true
+    },
+    {
+     "title": "Pallacanestro in carrozzina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pallacanestro_in_carrozzina",
+     "selected": true
+    },
+    {
+     "title": "Streetball",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Streetball",
+     "selected": true
+    },
+    {
+     "title": "Harlem Globetrotters",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Harlem_Globetrotters",
+     "selected": true
+    },
+    {
+     "title": "Sheryl Swoopes",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sheryl_Swoopes",
+     "selected": true
+    },
+    {
+     "title": "Lisa Leslie",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lisa_Leslie",
+     "selected": true
+    },
+    {
+     "title": "Diana Taurasi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Diana_Taurasi",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Il gioco e le regole",
+     "level": 1,
+     "article_keys": [
+      "it:title:pallacanestro",
+      "it:title:james naismith",
+      "it:title:storia della pallacanestro",
+      "it:title:campo da pallacanestro",
+      "it:title:pallone da pallacanestro",
+      "it:title:canestro",
+      "it:title:ruoli della pallacanestro",
+      "it:title:playmaker",
+      "it:title:guardia tiratrice",
+      "it:title:ala piccola",
+      "it:title:ala grande",
+      "it:title:centro (pallacanestro)",
+      "it:title:schiacciata",
+      "it:title:tiro da tre punti",
+      "it:title:rimbalzo",
+      "it:title:assist",
+      "it:title:stoppata"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La NBA",
+     "level": 1,
+     "article_keys": [
+      "it:title:nba",
+      "it:title:draft nba",
+      "it:title:nba playoffs",
+      "it:title:nba finals",
+      "it:title:nba all-star game",
+      "it:title:nba most valuable player award",
+      "it:title:american basketball association",
+      "it:title:boston celtics",
+      "it:title:los angeles lakers",
+      "it:title:chicago bulls",
+      "it:title:golden state warriors",
+      "it:title:san antonio spurs",
+      "it:title:new york knicks",
+      "it:title:miami heat",
+      "it:title:rivalità celtics-lakers"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le leggende",
+     "level": 1,
+     "article_keys": [
+      "it:title:george mikan",
+      "it:title:bill russell",
+      "it:title:wilt chamberlain",
+      "it:title:jerry west",
+      "it:title:oscar robertson",
+      "it:title:kareem abdul-jabbar",
+      "it:title:julius erving",
+      "it:title:magic johnson",
+      "it:title:larry bird",
+      "it:title:michael jordan",
+      "it:title:hakeem olajuwon",
+      "it:title:shaquille o'neal",
+      "it:title:tim duncan",
+      "it:title:kobe bryant",
+      "it:title:lebron james",
+      "it:title:stephen curry",
+      "it:title:kevin durant",
+      "it:title:dirk nowitzki",
+      "it:title:giannīs antetokounmpo",
+      "it:title:nikola jokić",
+      "it:title:pat riley",
+      "it:title:phil jackson",
+      "it:title:red auerbach"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le competizioni internazionali",
+     "level": 1,
+     "article_keys": [
+      "it:title:federazione internazionale pallacanestro",
+      "it:title:campionati mondiali maschili di pallacanestro",
+      "it:title:pallacanestro ai giochi olimpici",
+      "it:title:campionati europei maschili di pallacanestro",
+      "it:title:euroleague basketball",
+      "it:title:eurocup",
+      "it:title:campionato di pallacanestro ncaa division i",
+      "it:title:nazionale maschile di pallacanestro degli stati uniti d'america"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La pallacanestro in Italia",
+     "level": 1,
+     "article_keys": [
+      "it:title:federazione italiana pallacanestro",
+      "it:title:serie a (pallacanestro maschile)",
+      "it:title:nazionale di pallacanestro dell'italia",
+      "it:title:nazionale femminile di pallacanestro dell'italia",
+      "it:title:dino meneghin",
+      "it:title:pierluigi marzorati",
+      "it:title:antonello riva",
+      "it:title:andrea bargnani",
+      "it:title:marco belinelli",
+      "it:title:danilo gallinari",
+      "it:title:pallacanestro olimpia milano",
+      "it:title:virtus pallacanestro bologna",
+      "it:title:pallacanestro varese"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Altri modi di giocare",
+     "level": 1,
+     "article_keys": [
+      "it:title:women's national basketball association",
+      "it:title:pallacanestro 3x3",
+      "it:title:pallacanestro in carrozzina",
+      "it:title:streetball",
+      "it:title:harlem globetrotters",
+      "it:title:sheryl swoopes",
+      "it:title:lisa leslie",
+      "it:title:diana taurasi"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:pallacanestro",
+    "it:title:james naismith",
+    "it:title:storia della pallacanestro",
+    "it:title:campo da pallacanestro",
+    "it:title:pallone da pallacanestro",
+    "it:title:canestro",
+    "it:title:ruoli della pallacanestro",
+    "it:title:playmaker",
+    "it:title:guardia tiratrice",
+    "it:title:ala piccola",
+    "it:title:ala grande",
+    "it:title:centro (pallacanestro)",
+    "it:title:schiacciata",
+    "it:title:tiro da tre punti",
+    "it:title:rimbalzo",
+    "it:title:assist",
+    "it:title:stoppata",
+    "it:title:nba",
+    "it:title:draft nba",
+    "it:title:nba playoffs",
+    "it:title:nba finals",
+    "it:title:nba all-star game",
+    "it:title:nba most valuable player award",
+    "it:title:american basketball association",
+    "it:title:boston celtics",
+    "it:title:los angeles lakers",
+    "it:title:chicago bulls",
+    "it:title:golden state warriors",
+    "it:title:san antonio spurs",
+    "it:title:new york knicks",
+    "it:title:miami heat",
+    "it:title:rivalità celtics-lakers",
+    "it:title:george mikan",
+    "it:title:bill russell",
+    "it:title:wilt chamberlain",
+    "it:title:jerry west",
+    "it:title:oscar robertson",
+    "it:title:kareem abdul-jabbar",
+    "it:title:julius erving",
+    "it:title:magic johnson",
+    "it:title:larry bird",
+    "it:title:michael jordan",
+    "it:title:hakeem olajuwon",
+    "it:title:shaquille o'neal",
+    "it:title:tim duncan",
+    "it:title:kobe bryant",
+    "it:title:lebron james",
+    "it:title:stephen curry",
+    "it:title:kevin durant",
+    "it:title:dirk nowitzki",
+    "it:title:giannīs antetokounmpo",
+    "it:title:nikola jokić",
+    "it:title:pat riley",
+    "it:title:phil jackson",
+    "it:title:red auerbach",
+    "it:title:federazione internazionale pallacanestro",
+    "it:title:campionati mondiali maschili di pallacanestro",
+    "it:title:pallacanestro ai giochi olimpici",
+    "it:title:campionati europei maschili di pallacanestro",
+    "it:title:euroleague basketball",
+    "it:title:eurocup",
+    "it:title:campionato di pallacanestro ncaa division i",
+    "it:title:nazionale maschile di pallacanestro degli stati uniti d'america",
+    "it:title:federazione italiana pallacanestro",
+    "it:title:serie a (pallacanestro maschile)",
+    "it:title:nazionale di pallacanestro dell'italia",
+    "it:title:nazionale femminile di pallacanestro dell'italia",
+    "it:title:dino meneghin",
+    "it:title:pierluigi marzorati",
+    "it:title:antonello riva",
+    "it:title:andrea bargnani",
+    "it:title:marco belinelli",
+    "it:title:danilo gallinari",
+    "it:title:pallacanestro olimpia milano",
+    "it:title:virtus pallacanestro bologna",
+    "it:title:pallacanestro varese",
+    "it:title:women's national basketball association",
+    "it:title:pallacanestro 3x3",
+    "it:title:pallacanestro in carrozzina",
+    "it:title:streetball",
+    "it:title:harlem globetrotters",
+    "it:title:sheryl swoopes",
+    "it:title:lisa leslie",
+    "it:title:diana taurasi"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

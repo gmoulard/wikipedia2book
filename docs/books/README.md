@@ -7,7 +7,7 @@ permalink: /books/
 
 <style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin:1rem 0 2rem}.card{display:flex;flex-direction:column;border:1px solid #d9dfe0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08);background:#fff;color:#1d2927}.card img,.card .nophoto{width:100%;height:130px;flex:none;object-fit:cover;display:block;background:#cfdedb}.card h4{margin:.6rem .7rem .3rem;font-size:.95rem;line-height:1.3;color:#1d2927}.card p{margin:.3rem .7rem .6rem;font-size:.8rem}.card p.sub{margin:0 .7rem .35rem;font-size:.75rem;line-height:1.35;font-style:italic;color:#4a5856}.card p.note{margin:0 .7rem .5rem;font-size:.7rem;line-height:1.4;color:#6b7775}.card p.actions{display:flex;align-items:center;gap:.7rem;margin:auto .7rem .6rem}.card p.actions a{min-width:3.2rem;text-align:center;font-size:.8rem;line-height:1.6;border:1px solid #2b6c62;border-radius:999px;padding:0 .7rem;background:#2b6c62;color:#fff}</style>
 
-**293 books** in total.
+**294 books** in total.
 
 These books are **examples, generated automatically**: check them, complete them and reuse them as you like. They are free to reuse: article texts are under CC BY-SA 4.0 (credit Wikipedia and keep the same licence), and each photo has the licence shown on its file page. To keep a book, save its **YAML** file on your computer: it lists every article, and you can complete it, for example with an AI assistant. To edit the book in Wikipedia2Book, click **Open**, change it, then export the JSON file.
 
@@ -37,7 +37,7 @@ Choose a theme.
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Arts</h4></a><p>7 books</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Music and performing arts</h4></a><p>4 books</p></div>
 <div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Food and drink</h4></a><p>15 books</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports and games</h4></a><p>12 books</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports and games</h4></a><p>13 books</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Leisure and collections</h4></a><p>9 books</p></div>
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventions, crafts and trades</h4></a><p>3 books</p></div>
 <div class="card"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adults (18+): sexuality and erotic literature</h4></a><p>0 books</p></div>
