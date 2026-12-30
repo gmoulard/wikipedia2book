@@ -48,6 +48,13 @@ TEXTS = {
         "soon": "Em breve haverá livros.", "photos": "Fotos:", "books": ("livro", "livros"),
         "stats_generated": "gerados (MCP)", "stats_contributors": "de contribuidores", "total": "",
     },
+    "es": {
+        "portal": "books.es.md", "suffix": ".es", "title": "Los libros de los colaboradores", "generated_title": "Libros generados",
+        "generated": "Generado (MCP)", "wikibooks": "Wikilibros", "wikipedia": "Wikipedia", "articles": ("artículo", "artículos"),
+        "pages": ("página", "páginas"), "source": "Página de origen y autores", "open": "Abrir", "soon": "Pronto habrá libros.",
+        "photos": "Fotos", "books": ("libro", "libros"), "stats_generated": "generados", "stats_contributors": "de colaboradores",
+        "total": " en total",
+    },
     "zh": {
         "portal": "books.zh.md", "suffix": ".zh", "title": "贡献者的图书", "generated_title": "生成的图书",
         "generated": "生成（MCP）", "wikibooks": "维基教科书", "wikipedia": "维基百科", "articles": ("篇条目",), "pages": ("页",),
