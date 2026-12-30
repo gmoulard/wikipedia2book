@@ -255,8 +255,10 @@ def arrange(book, wiki, plan, text=None):
     folder = books.ROOT / "docs" / "books"
     link = f'href="{book.path.relative_to(folder).as_posix()}"' if book.path.is_relative_to(folder) else None
     for page in sorted(folder.glob("*.md")) if link else []:
-        count = books.count_line(page.name.split(".")[1] if page.name.count(".") > 1 else "en", new, len(parts))
         rows = page.read_text(encoding="utf-8").splitlines(keepends=True)
+        if not any(link in row for row in rows):
+            continue
+        count = books.count_line(page.name.split(".")[1] if page.name.count(".") > 1 else "en", new, len(parts))
         changed = [re.sub(r'<p class="note count">.*?</p>', count, row) if link in row else row for row in rows]
         if changed != rows:
             files[page] = "".join(changed)
