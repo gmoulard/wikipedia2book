@@ -1,0 +1,1501 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-guide-de-navigation-a-la-voile",
+   "name": "Guide de navigation à la voile",
+   "book_title": "Guide de navigation à la voile",
+   "book_subtitle": "Voilier, manœuvres, route, météo et sécurité",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Régler une voile, tenir une route, lire le ciel, rentrer au port : la voile demande un peu de tout. Du gréement aux signaux de détresse, de quoi s'y préparer.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit les notions utiles à qui apprend la navigation à la voile. La liste a été établie article par article, et non par une collecte automatique de liens : chaque page porte sur le bateau, une manœuvre, un instrument, le temps, la mer ou la sécurité. Les courses et les navigateurs célèbres sont dans « La voile », un autre livre de la bibliothèque.\n\nHuit chapitres suivent la préparation d'une sortie : les types de voiliers, le bateau lui-même, le gréement et les voiles, les allures et les manœuvres, les nœuds. Viennent ensuite la route, de la carte au GPS, puis la météo et la mer, et enfin les règles de barre, les signaux et le sauvetage.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre une régate à Kiel, la dernière un voilier sous spinnaker. La conclusion est « Barcarolle » de Théophile Gautier, pris sur Wikisource.\n\nLes limites à connaître\nIMPORTANT : ce livre ne remplace ni une formation à la navigation, ni les documents officiels à jour : cartes marines, instructions nautiques, avis aux navigateurs et réglementation. Ne préparez pas une sortie avec ce seul livre. La sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Barcarolle — Gautier\n\nDites, la jeune belle !\nOù voulez-vous aller ?\nLa voile ouvre son aile,\nLa brise va souffler !\n\nL’aviron est d’ivoire,\nLe pavillon de moire,\nLe gouvernail d’or fin ;\nJ’ai pour lest une orange,\nPour voile une aile d’ange,\nPour mousse un séraphin.\n\nDites, la jeune belle !\nOù voulez-vous aller ?\nLa voile ouvre son aile,\nLa brise va souffler !\n\nEst-ce dans la Baltique,\nSur la mer Pacifique,\nDans l’île de Java ?\nOu bien dans la Norwége,\nCueillir la fleur de neige,\nOu la fleur d’Angsoka ?\n\nDites, la jeune belle !\nOù voulez-vous aller ?\nLa voile ouvre son aile,\nLa brise va souffler !\n\n— Menez-moi, dit la belle,\nÀ la rive fidèle\nOù l’on aime toujours.\n— Cette rive, ma chère,\nOn ne la connaît guère\nAu pays des amours.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Barcarolle_%28Gautier%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Navigation à voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_%C3%A0_voile",
+     "selected": true
+    },
+    {
+     "title": "Voilier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voilier",
+     "selected": true
+    },
+    {
+     "title": "Yacht à voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yacht_%C3%A0_voile",
+     "selected": true
+    },
+    {
+     "title": "Yacht",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yacht",
+     "selected": true
+    },
+    {
+     "title": "Quillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quillard",
+     "selected": true
+    },
+    {
+     "title": "Monocoque (voilier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monocoque_%28voilier%29",
+     "selected": true
+    },
+    {
+     "title": "Multicoque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Multicoque",
+     "selected": true
+    },
+    {
+     "title": "Catamaran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catamaran",
+     "selected": true
+    },
+    {
+     "title": "Trimaran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trimaran",
+     "selected": true
+    },
+    {
+     "title": "Optimist",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Optimist",
+     "selected": true
+    },
+    {
+     "title": "Laser (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laser_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Nautisme (voile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nautisme_%28voile%29",
+     "selected": true
+    },
+    {
+     "title": "Dériveur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9riveur",
+     "selected": true
+    },
+    {
+     "title": "Coque (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coque_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Quille (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quille_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Dérive (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9rive_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Aile de dérive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aile_de_d%C3%A9rive",
+     "selected": true
+    },
+    {
+     "title": "Gouvernail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouvernail",
+     "selected": true
+    },
+    {
+     "title": "Pont (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Cockpit (nautisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cockpit_%28nautisme%29",
+     "selected": true
+    },
+    {
+     "title": "Proue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proue",
+     "selected": true
+    },
+    {
+     "title": "Poupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poupe",
+     "selected": true
+    },
+    {
+     "title": "Bâbord et tribord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2bord_et_tribord",
+     "selected": true
+    },
+    {
+     "title": "Tirant d'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tirant_d%27eau",
+     "selected": true
+    },
+    {
+     "title": "Ligne de flottaison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligne_de_flottaison",
+     "selected": true
+    },
+    {
+     "title": "Franc-bord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franc-bord",
+     "selected": true
+    },
+    {
+     "title": "Lest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lest",
+     "selected": true
+    },
+    {
+     "title": "Maître-bau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre-bau",
+     "selected": true
+    },
+    {
+     "title": "Barre (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barre_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Safran (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Safran_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Gréement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A9ement",
+     "selected": true
+    },
+    {
+     "title": "Manœuvre dormante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Man%C5%93uvre_dormante",
+     "selected": true
+    },
+    {
+     "title": "Manœuvre courante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Man%C5%93uvre_courante",
+     "selected": true
+    },
+    {
+     "title": "Gréement bermudien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A9ement_bermudien",
+     "selected": true
+    },
+    {
+     "title": "Corne (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corne_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "Sloop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sloop",
+     "selected": true
+    },
+    {
+     "title": "Cotre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotre",
+     "selected": true
+    },
+    {
+     "title": "Ketch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ketch",
+     "selected": true
+    },
+    {
+     "title": "Yawl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yawl",
+     "selected": true
+    },
+    {
+     "title": "Goélette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go%C3%A9lette",
+     "selected": true
+    },
+    {
+     "title": "Mât",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A2t",
+     "selected": true
+    },
+    {
+     "title": "Bôme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%B4me",
+     "selected": true
+    },
+    {
+     "title": "Tangon de spi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tangon_de_spi",
+     "selected": true
+    },
+    {
+     "title": "Hauban (voilier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hauban_%28voilier%29",
+     "selected": true
+    },
+    {
+     "title": "Étai (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tai_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "Drisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drisse",
+     "selected": true
+    },
+    {
+     "title": "Écoute (cordage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89coute_%28cordage%29",
+     "selected": true
+    },
+    {
+     "title": "Hale-bas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hale-bas",
+     "selected": true
+    },
+    {
+     "title": "Winch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winch",
+     "selected": true
+    },
+    {
+     "title": "Taquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taquet",
+     "selected": true
+    },
+    {
+     "title": "Corde (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corde_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Voile (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voile_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Grand-voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-voile",
+     "selected": true
+    },
+    {
+     "title": "Foc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foc",
+     "selected": true
+    },
+    {
+     "title": "Génois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nois",
+     "selected": true
+    },
+    {
+     "title": "Spinnaker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spinnaker",
+     "selected": true
+    },
+    {
+     "title": "Gennaker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gennaker",
+     "selected": true
+    },
+    {
+     "title": "Suédoise (voile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Su%C3%A9doise_%28voile%29",
+     "selected": true
+    },
+    {
+     "title": "Voile latine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voile_latine",
+     "selected": true
+    },
+    {
+     "title": "Poulie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulie",
+     "selected": true
+    },
+    {
+     "title": "Allure (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allure_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "Effort sur une voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effort_sur_une_voile",
+     "selected": true
+    },
+    {
+     "title": "Vent apparent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent_apparent",
+     "selected": true
+    },
+    {
+     "title": "Virement de bord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virement_de_bord",
+     "selected": true
+    },
+    {
+     "title": "Empannage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empannage",
+     "selected": true
+    },
+    {
+     "title": "Prise de ris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prise_de_ris",
+     "selected": true
+    },
+    {
+     "title": "Cape (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cape_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "Brocher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brocher",
+     "selected": true
+    },
+    {
+     "title": "Chavirage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chavirage",
+     "selected": true
+    },
+    {
+     "title": "Trapèze (nautisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trap%C3%A8ze_%28nautisme%29",
+     "selected": true
+    },
+    {
+     "title": "Rappel (nautisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rappel_%28nautisme%29",
+     "selected": true
+    },
+    {
+     "title": "Dérive (écart)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9rive_%28%C3%A9cart%29",
+     "selected": true
+    },
+    {
+     "title": "Ancre (mouillage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancre_%28mouillage%29",
+     "selected": true
+    },
+    {
+     "title": "Mouillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouillage",
+     "selected": true
+    },
+    {
+     "title": "Port de plaisance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Port_de_plaisance",
+     "selected": true
+    },
+    {
+     "title": "Défense (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fense_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Déjaugeage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9jaugeage",
+     "selected": true
+    },
+    {
+     "title": "Nœud (lien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_%28lien%29",
+     "selected": true
+    },
+    {
+     "title": "Nœud de chaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_chaise",
+     "selected": true
+    },
+    {
+     "title": "Nœud en huit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_en_huit",
+     "selected": true
+    },
+    {
+     "title": "Nœud de cabestan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_cabestan",
+     "selected": true
+    },
+    {
+     "title": "Nœud plat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_plat",
+     "selected": true
+    },
+    {
+     "title": "Nœud d'écoute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_d%27%C3%A9coute",
+     "selected": true
+    },
+    {
+     "title": "Nœud de taquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_taquet",
+     "selected": true
+    },
+    {
+     "title": "Tour mort et deux demi-clefs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tour_mort_et_deux_demi-clefs",
+     "selected": true
+    },
+    {
+     "title": "Navigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation",
+     "selected": true
+    },
+    {
+     "title": "Carte marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_marine",
+     "selected": true
+    },
+    {
+     "title": "Navigation côtière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_c%C3%B4ti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Navigation maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_maritime",
+     "selected": true
+    },
+    {
+     "title": "Navigation à l'estime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_%C3%A0_l%27estime",
+     "selected": true
+    },
+    {
+     "title": "Navigation astronomique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_astronomique",
+     "selected": true
+    },
+    {
+     "title": "Boussole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boussole",
+     "selected": true
+    },
+    {
+     "title": "Déclinaison magnétique terrestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9clinaison_magn%C3%A9tique_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Route (navigation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_%28navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Relèvement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rel%C3%A8vement",
+     "selected": true
+    },
+    {
+     "title": "Latitude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latitude",
+     "selected": true
+    },
+    {
+     "title": "Longitude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longitude",
+     "selected": true
+    },
+    {
+     "title": "Mille marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mille_marin",
+     "selected": true
+    },
+    {
+     "title": "Nœud (unité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_%28unit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Loch (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loch_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Sondage à main",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sondage_%C3%A0_main",
+     "selected": true
+    },
+    {
+     "title": "Sextant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sextant",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Chartplotter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chartplotter",
+     "selected": true
+    },
+    {
+     "title": "Système d'identification automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27identification_automatique",
+     "selected": true
+    },
+    {
+     "title": "Radar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radar",
+     "selected": true
+    },
+    {
+     "title": "Phare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phare",
+     "selected": true
+    },
+    {
+     "title": "Bouée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bou%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Balisage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balisage",
+     "selected": true
+    },
+    {
+     "title": "Feu directionnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_directionnel",
+     "selected": true
+    },
+    {
+     "title": "Feu à secteurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_%C3%A0_secteurs",
+     "selected": true
+    },
+    {
+     "title": "Instructions nautiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instructions_nautiques",
+     "selected": true
+    },
+    {
+     "title": "Groupe d'avis aux navigateurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_d%27avis_aux_navigateurs",
+     "selected": true
+    },
+    {
+     "title": "Compas (navigation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compas_%28navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Livre de bord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Livre_de_bord",
+     "selected": true
+    },
+    {
+     "title": "Prévision météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9vision_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Météorologie maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orologie_maritime",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Beaufort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Beaufort",
+     "selected": true
+    },
+    {
+     "title": "Vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent",
+     "selected": true
+    },
+    {
+     "title": "Régime de brise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_brise",
+     "selected": true
+    },
+    {
+     "title": "Alizé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliz%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Grain (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grain_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Tempête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Brouillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brouillard",
+     "selected": true
+    },
+    {
+     "title": "État de la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Vague",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vague",
+     "selected": true
+    },
+    {
+     "title": "Houle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houle",
+     "selected": true
+    },
+    {
+     "title": "Marée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Calcul de marée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calcul_de_mar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Courant marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courant_marin",
+     "selected": true
+    },
+    {
+     "title": "Baromètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Anémomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Dépression (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9pression_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Front (météorologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Front_%28m%C3%A9t%C3%A9orologie%29",
+     "selected": true
+    },
+    {
+     "title": "Cumulonimbus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cumulonimbus",
+     "selected": true
+    },
+    {
+     "title": "Anticyclone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticyclone",
+     "selected": true
+    },
+    {
+     "title": "Règlement international pour prévenir les abordages en mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_international_pour_pr%C3%A9venir_les_abordages_en_mer",
+     "selected": true
+    },
+    {
+     "title": "Corne de brume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corne_de_brume",
+     "selected": true
+    },
+    {
+     "title": "Signalisation de jour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Signalisation_de_jour",
+     "selected": true
+    },
+    {
+     "title": "Code international des signaux maritimes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_international_des_signaux_maritimes",
+     "selected": true
+    },
+    {
+     "title": "Code international des signaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_international_des_signaux",
+     "selected": true
+    },
+    {
+     "title": "Signal de détresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Signal_de_d%C3%A9tresse",
+     "selected": true
+    },
+    {
+     "title": "Mayday",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayday",
+     "selected": true
+    },
+    {
+     "title": "Bandes marines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bandes_marines",
+     "selected": true
+    },
+    {
+     "title": "Système mondial de détresse et de sécurité en mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_mondial_de_d%C3%A9tresse_et_de_s%C3%A9curit%C3%A9_en_mer",
+     "selected": true
+    },
+    {
+     "title": "Radiobalise de localisation des sinistres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiobalise_de_localisation_des_sinistres",
+     "selected": true
+    },
+    {
+     "title": "Recherche et sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recherche_et_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Gilet de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilet_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Bouée de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bou%C3%A9e_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Embarcation de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embarcation_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Canot de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canot_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Cinétose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9tose",
+     "selected": true
+    },
+    {
+     "title": "Noyade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyade",
+     "selected": true
+    },
+    {
+     "title": "SOLAS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SOLAS",
+     "selected": true
+    },
+    {
+     "title": "Pompe de cale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_de_cale",
+     "selected": true
+    },
+    {
+     "title": "Radeau de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radeau_de_sauvetage",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Voile et voiliers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:navigation à voile",
+      "fr:title:voilier",
+      "fr:title:yacht à voile",
+      "fr:title:yacht",
+      "fr:title:quillard",
+      "fr:title:monocoque (voilier)",
+      "fr:title:multicoque",
+      "fr:title:catamaran",
+      "fr:title:trimaran",
+      "fr:title:optimist",
+      "fr:title:laser (bateau)",
+      "fr:title:nautisme (voile)",
+      "fr:title:dériveur"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le bateau, de la quille au pont",
+     "level": 1,
+     "article_keys": [
+      "fr:title:coque (bateau)",
+      "fr:title:quille (bateau)",
+      "fr:title:dérive (bateau)",
+      "fr:title:aile de dérive",
+      "fr:title:gouvernail",
+      "fr:title:pont (bateau)",
+      "fr:title:cockpit (nautisme)",
+      "fr:title:proue",
+      "fr:title:poupe",
+      "fr:title:bâbord et tribord",
+      "fr:title:tirant d'eau",
+      "fr:title:ligne de flottaison",
+      "fr:title:franc-bord",
+      "fr:title:lest",
+      "fr:title:maître-bau",
+      "fr:title:barre (bateau)",
+      "fr:title:safran (bateau)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Gréement et voiles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gréement",
+      "fr:title:manœuvre dormante",
+      "fr:title:manœuvre courante",
+      "fr:title:gréement bermudien",
+      "fr:title:corne (marine)",
+      "fr:title:sloop",
+      "fr:title:cotre",
+      "fr:title:ketch",
+      "fr:title:yawl",
+      "fr:title:goélette",
+      "fr:title:mât",
+      "fr:title:bôme",
+      "fr:title:tangon de spi",
+      "fr:title:hauban (voilier)",
+      "fr:title:étai (marine)",
+      "fr:title:drisse",
+      "fr:title:écoute (cordage)",
+      "fr:title:hale-bas",
+      "fr:title:winch",
+      "fr:title:taquet",
+      "fr:title:corde (outil)",
+      "fr:title:voile (navire)",
+      "fr:title:grand-voile",
+      "fr:title:foc",
+      "fr:title:génois",
+      "fr:title:spinnaker",
+      "fr:title:gennaker",
+      "fr:title:suédoise (voile)",
+      "fr:title:voile latine",
+      "fr:title:poulie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Allures et manœuvres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:allure (marine)",
+      "fr:title:effort sur une voile",
+      "fr:title:vent apparent",
+      "fr:title:virement de bord",
+      "fr:title:empannage",
+      "fr:title:prise de ris",
+      "fr:title:cape (marine)",
+      "fr:title:brocher",
+      "fr:title:chavirage",
+      "fr:title:trapèze (nautisme)",
+      "fr:title:rappel (nautisme)",
+      "fr:title:dérive (écart)",
+      "fr:title:ancre (mouillage)",
+      "fr:title:mouillage",
+      "fr:title:port de plaisance",
+      "fr:title:défense (bateau)",
+      "fr:title:déjaugeage"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les nœuds",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nœud (lien)",
+      "fr:title:nœud de chaise",
+      "fr:title:nœud en huit",
+      "fr:title:nœud de cabestan",
+      "fr:title:nœud plat",
+      "fr:title:nœud d'écoute",
+      "fr:title:nœud de taquet",
+      "fr:title:tour mort et deux demi-clefs"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Faire sa route",
+     "level": 1,
+     "article_keys": [
+      "fr:title:navigation",
+      "fr:title:carte marine",
+      "fr:title:navigation côtière",
+      "fr:title:navigation maritime",
+      "fr:title:navigation à l'estime",
+      "fr:title:navigation astronomique",
+      "fr:title:boussole",
+      "fr:title:déclinaison magnétique terrestre",
+      "fr:title:route (navigation)",
+      "fr:title:relèvement",
+      "fr:title:latitude",
+      "fr:title:longitude",
+      "fr:title:mille marin",
+      "fr:title:nœud (unité)",
+      "fr:title:loch (bateau)",
+      "fr:title:sondage à main",
+      "fr:title:sextant",
+      "fr:title:global positioning system",
+      "fr:title:chartplotter",
+      "fr:title:système d'identification automatique",
+      "fr:title:radar",
+      "fr:title:phare",
+      "fr:title:bouée",
+      "fr:title:balisage",
+      "fr:title:feu directionnel",
+      "fr:title:feu à secteurs",
+      "fr:title:instructions nautiques",
+      "fr:title:groupe d'avis aux navigateurs",
+      "fr:title:compas (navigation)",
+      "fr:title:livre de bord"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Météo et mer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:prévision météorologique",
+      "fr:title:météorologie maritime",
+      "fr:title:échelle de beaufort",
+      "fr:title:vent",
+      "fr:title:régime de brise",
+      "fr:title:alizé",
+      "fr:title:grain (météorologie)",
+      "fr:title:tempête",
+      "fr:title:brouillard",
+      "fr:title:état de la mer",
+      "fr:title:vague",
+      "fr:title:houle",
+      "fr:title:marée",
+      "fr:title:calcul de marée",
+      "fr:title:courant marin",
+      "fr:title:baromètre",
+      "fr:title:anémomètre",
+      "fr:title:dépression (météorologie)",
+      "fr:title:front (météorologie)",
+      "fr:title:cumulonimbus",
+      "fr:title:anticyclone"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Règles et sécurité",
+     "level": 1,
+     "article_keys": [
+      "fr:title:règlement international pour prévenir les abordages en mer",
+      "fr:title:corne de brume",
+      "fr:title:signalisation de jour",
+      "fr:title:code international des signaux maritimes",
+      "fr:title:code international des signaux",
+      "fr:title:signal de détresse",
+      "fr:title:mayday",
+      "fr:title:bandes marines",
+      "fr:title:système mondial de détresse et de sécurité en mer",
+      "fr:title:radiobalise de localisation des sinistres",
+      "fr:title:recherche et sauvetage",
+      "fr:title:gilet de sauvetage",
+      "fr:title:bouée de sauvetage",
+      "fr:title:embarcation de sauvetage",
+      "fr:title:canot de sauvetage",
+      "fr:title:hypothermie",
+      "fr:title:cinétose",
+      "fr:title:noyade",
+      "fr:title:solas",
+      "fr:title:pompe de cale",
+      "fr:title:radeau de sauvetage"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:navigation à voile",
+    "fr:title:voilier",
+    "fr:title:yacht à voile",
+    "fr:title:yacht",
+    "fr:title:quillard",
+    "fr:title:monocoque (voilier)",
+    "fr:title:multicoque",
+    "fr:title:catamaran",
+    "fr:title:trimaran",
+    "fr:title:optimist",
+    "fr:title:laser (bateau)",
+    "fr:title:nautisme (voile)",
+    "fr:title:dériveur",
+    "fr:title:coque (bateau)",
+    "fr:title:quille (bateau)",
+    "fr:title:dérive (bateau)",
+    "fr:title:aile de dérive",
+    "fr:title:gouvernail",
+    "fr:title:pont (bateau)",
+    "fr:title:cockpit (nautisme)",
+    "fr:title:proue",
+    "fr:title:poupe",
+    "fr:title:bâbord et tribord",
+    "fr:title:tirant d'eau",
+    "fr:title:ligne de flottaison",
+    "fr:title:franc-bord",
+    "fr:title:lest",
+    "fr:title:maître-bau",
+    "fr:title:barre (bateau)",
+    "fr:title:safran (bateau)",
+    "fr:title:gréement",
+    "fr:title:manœuvre dormante",
+    "fr:title:manœuvre courante",
+    "fr:title:gréement bermudien",
+    "fr:title:corne (marine)",
+    "fr:title:sloop",
+    "fr:title:cotre",
+    "fr:title:ketch",
+    "fr:title:yawl",
+    "fr:title:goélette",
+    "fr:title:mât",
+    "fr:title:bôme",
+    "fr:title:tangon de spi",
+    "fr:title:hauban (voilier)",
+    "fr:title:étai (marine)",
+    "fr:title:drisse",
+    "fr:title:écoute (cordage)",
+    "fr:title:hale-bas",
+    "fr:title:winch",
+    "fr:title:taquet",
+    "fr:title:corde (outil)",
+    "fr:title:voile (navire)",
+    "fr:title:grand-voile",
+    "fr:title:foc",
+    "fr:title:génois",
+    "fr:title:spinnaker",
+    "fr:title:gennaker",
+    "fr:title:suédoise (voile)",
+    "fr:title:voile latine",
+    "fr:title:poulie",
+    "fr:title:allure (marine)",
+    "fr:title:effort sur une voile",
+    "fr:title:vent apparent",
+    "fr:title:virement de bord",
+    "fr:title:empannage",
+    "fr:title:prise de ris",
+    "fr:title:cape (marine)",
+    "fr:title:brocher",
+    "fr:title:chavirage",
+    "fr:title:trapèze (nautisme)",
+    "fr:title:rappel (nautisme)",
+    "fr:title:dérive (écart)",
+    "fr:title:ancre (mouillage)",
+    "fr:title:mouillage",
+    "fr:title:port de plaisance",
+    "fr:title:défense (bateau)",
+    "fr:title:déjaugeage",
+    "fr:title:nœud (lien)",
+    "fr:title:nœud de chaise",
+    "fr:title:nœud en huit",
+    "fr:title:nœud de cabestan",
+    "fr:title:nœud plat",
+    "fr:title:nœud d'écoute",
+    "fr:title:nœud de taquet",
+    "fr:title:tour mort et deux demi-clefs",
+    "fr:title:navigation",
+    "fr:title:carte marine",
+    "fr:title:navigation côtière",
+    "fr:title:navigation maritime",
+    "fr:title:navigation à l'estime",
+    "fr:title:navigation astronomique",
+    "fr:title:boussole",
+    "fr:title:déclinaison magnétique terrestre",
+    "fr:title:route (navigation)",
+    "fr:title:relèvement",
+    "fr:title:latitude",
+    "fr:title:longitude",
+    "fr:title:mille marin",
+    "fr:title:nœud (unité)",
+    "fr:title:loch (bateau)",
+    "fr:title:sondage à main",
+    "fr:title:sextant",
+    "fr:title:global positioning system",
+    "fr:title:chartplotter",
+    "fr:title:système d'identification automatique",
+    "fr:title:radar",
+    "fr:title:phare",
+    "fr:title:bouée",
+    "fr:title:balisage",
+    "fr:title:feu directionnel",
+    "fr:title:feu à secteurs",
+    "fr:title:instructions nautiques",
+    "fr:title:groupe d'avis aux navigateurs",
+    "fr:title:compas (navigation)",
+    "fr:title:livre de bord",
+    "fr:title:prévision météorologique",
+    "fr:title:météorologie maritime",
+    "fr:title:échelle de beaufort",
+    "fr:title:vent",
+    "fr:title:régime de brise",
+    "fr:title:alizé",
+    "fr:title:grain (météorologie)",
+    "fr:title:tempête",
+    "fr:title:brouillard",
+    "fr:title:état de la mer",
+    "fr:title:vague",
+    "fr:title:houle",
+    "fr:title:marée",
+    "fr:title:calcul de marée",
+    "fr:title:courant marin",
+    "fr:title:baromètre",
+    "fr:title:anémomètre",
+    "fr:title:dépression (météorologie)",
+    "fr:title:front (météorologie)",
+    "fr:title:cumulonimbus",
+    "fr:title:anticyclone",
+    "fr:title:règlement international pour prévenir les abordages en mer",
+    "fr:title:corne de brume",
+    "fr:title:signalisation de jour",
+    "fr:title:code international des signaux maritimes",
+    "fr:title:code international des signaux",
+    "fr:title:signal de détresse",
+    "fr:title:mayday",
+    "fr:title:bandes marines",
+    "fr:title:système mondial de détresse et de sécurité en mer",
+    "fr:title:radiobalise de localisation des sinistres",
+    "fr:title:recherche et sauvetage",
+    "fr:title:gilet de sauvetage",
+    "fr:title:bouée de sauvetage",
+    "fr:title:embarcation de sauvetage",
+    "fr:title:canot de sauvetage",
+    "fr:title:hypothermie",
+    "fr:title:cinétose",
+    "fr:title:noyade",
+    "fr:title:solas",
+    "fr:title:pompe de cale",
+    "fr:title:radeau de sauvetage"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Regattafeld_vor_Laboe.jpg",
+    "title": "Regattafeld_vor_Laboe.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amante_Choate_48_photo_Don_Ramey_Logan.jpg",
+    "title": "Amante_Choate_48_photo_Don_Ramey_Logan.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1564 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-leitfaden-zum-segeln",
+   "name": "Leitfaden zum Segeln",
+   "book_title": "Leitfaden zum Segeln",
+   "book_subtitle": "Boot, Manöver, Navigation, Wetter und Sicherheit",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "description": "Ein Segel trimmen, Kurs halten, den Himmel lesen, in den Hafen zurückkehren: Segeln verlangt von allem etwas. Vom Rigg bis zum Notsignal, zur Vorbereitung.",
+   "introduction": "Wie die Artikel dieses Buches ausgewählt wurden\nDieses Buch versammelt Grundbegriffe für alle, die das Segeln lernen. Die Liste wurde Artikel für Artikel zusammengestellt und nicht automatisch aus Links gesammelt: Jede Seite behandelt das Boot, ein Manöver, ein Instrument, das Wetter, die See oder die Sicherheit. Regatten und berühmte Segler stehen in »Das Segeln«, einem anderen Buch der Bibliothek.\n\nAcht Kapitel folgen der Vorbereitung eines Törns: die Arten von Segelbooten, das Boot selbst, Takelage und Segel, Kurse und Manöver, die Knoten. Danach kommt die Navigation, von der Seekarte bis zum GPS, dann Wetter und See und zuletzt die Ausweichregeln, die Signale und die Rettung. Jedes Kapitel lässt sich auch für sich allein lesen oder zum Nachschlagen verwenden.\n\nWas jeder Artikel enthält\nJeder Artikel ist das offizielle PDF der Wikipedia, unverändert vom Tag, an dem Sie das Buch erzeugen. Zwei Exemplare von verschiedenen Tagen können sich daher unterscheiden. Das Inhaltsverzeichnis führt zur ersten Seite jedes Artikels, und die Seiten sind nummeriert.\n\nFotos und Gedicht\nDie erste Seite zeigt eine Regatta vor Laboe bei Kiel, die letzte eine Segelyacht unter Spinnaker. Den Schluss bildet »Segelschiffe« von Joachim Ringelnatz aus Wikisource: Das Gedicht bewundert die Ruhe und die Kunst dieser Schiffe.\n\nGrenzen der Auswahl\nWICHTIG: Dieses Buch ersetzt weder eine Ausbildung in Navigation noch die aktuellen amtlichen Unterlagen: Seekarten, Seehandbücher, Nachrichten für Seefahrer und Vorschriften. Bereiten Sie einen Törn nicht allein mit diesem Buch vor. Die Auswahl ist nicht vollständig, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege.\n\nDas Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
+   "conclusion": "Segelschiffe — Ringelnatz\n\nSie haben das mächtige Meer unterm Bauch\nUnd über sich Wolken und Sterne.\nSie lassen sich fahren vom himmlischen Hauch\nMit Herrenblick in die Ferne.\n\nSie schaukeln kokett in des Schicksals Hand\nWie trunkene Schmetterlinge.\nAber sie tragen von Land zu Land\nFürsorglich wertvolle Dinge.\n\nWie das im Winde liegt und sich wiegt,\nTauweb überspannt durch die Wogen,\nDa ist eine Kunst, die friedlich siegt\nUnd ihr Fleiß ist nicht verlogen.\n\nEs rauscht wie Freiheit. Es riecht wie Welt. —\nNatur gewordene Planken\nSind Segelschiffe. — Ihr Anblick erhellt\nUnd weitet unsre Gedanken.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Segelschiffe",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Segeln",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Segeln",
+     "selected": true
+    },
+    {
+     "title": "Segelboot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Segelboot",
+     "selected": true
+    },
+    {
+     "title": "Segelschiff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Segelschiff",
+     "selected": true
+    },
+    {
+     "title": "Yacht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Yacht",
+     "selected": true
+    },
+    {
+     "title": "Jolle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jolle",
+     "selected": true
+    },
+    {
+     "title": "Kielboot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kielboot",
+     "selected": true
+    },
+    {
+     "title": "Mehrrumpfboot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mehrrumpfboot",
+     "selected": true
+    },
+    {
+     "title": "Katamaran",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Katamaran",
+     "selected": true
+    },
+    {
+     "title": "Trimaran",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trimaran",
+     "selected": true
+    },
+    {
+     "title": "Optimist (Bootsklasse)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Optimist_%28Bootsklasse%29",
+     "selected": true
+    },
+    {
+     "title": "ILCA 4, 6 und 7",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/ILCA_4%2C_6_und_7",
+     "selected": true
+    },
+    {
+     "title": "Blauwassersegeln",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Blauwassersegeln",
+     "selected": true
+    },
+    {
+     "title": "Fahrtensegeln",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrtensegeln",
+     "selected": true
+    },
+    {
+     "title": "Schiffsrumpf",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schiffsrumpf",
+     "selected": true
+    },
+    {
+     "title": "Kiel (Schiffbau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kiel_%28Schiffbau%29",
+     "selected": true
+    },
+    {
+     "title": "Schwert (Schiffbau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schwert_%28Schiffbau%29",
+     "selected": true
+    },
+    {
+     "title": "Seitenschwert",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seitenschwert",
+     "selected": true
+    },
+    {
+     "title": "Ruder",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ruder",
+     "selected": true
+    },
+    {
+     "title": "Pinne (Schiffbau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pinne_%28Schiffbau%29",
+     "selected": true
+    },
+    {
+     "title": "Deck (Schiffbau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Deck_%28Schiffbau%29",
+     "selected": true
+    },
+    {
+     "title": "Plicht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Plicht",
+     "selected": true
+    },
+    {
+     "title": "Bug (Schiffbau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bug_%28Schiffbau%29",
+     "selected": true
+    },
+    {
+     "title": "Heck",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Heck",
+     "selected": true
+    },
+    {
+     "title": "Backbord und Steuerbord",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Backbord_und_Steuerbord",
+     "selected": true
+    },
+    {
+     "title": "Tiefgang",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tiefgang",
+     "selected": true
+    },
+    {
+     "title": "Wasserlinie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wasserlinie",
+     "selected": true
+    },
+    {
+     "title": "Ballast",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ballast",
+     "selected": true
+    },
+    {
+     "title": "Takelage",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Takelage",
+     "selected": true
+    },
+    {
+     "title": "Stehendes Gut",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Stehendes_Gut",
+     "selected": true
+    },
+    {
+     "title": "Laufendes Gut",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Laufendes_Gut",
+     "selected": true
+    },
+    {
+     "title": "Hochtakelung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hochtakelung",
+     "selected": true
+    },
+    {
+     "title": "Gaffeltakelung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gaffeltakelung",
+     "selected": true
+    },
+    {
+     "title": "Slup",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Slup",
+     "selected": true
+    },
+    {
+     "title": "Kutter (Bootstyp)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kutter_%28Bootstyp%29",
+     "selected": true
+    },
+    {
+     "title": "Ketsch (Schiffstyp)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ketsch_%28Schiffstyp%29",
+     "selected": true
+    },
+    {
+     "title": "Yawl",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Yawl",
+     "selected": true
+    },
+    {
+     "title": "Schoner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schoner",
+     "selected": true
+    },
+    {
+     "title": "Schiffsmast",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schiffsmast",
+     "selected": true
+    },
+    {
+     "title": "Baum (Segeln)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Baum_%28Segeln%29",
+     "selected": true
+    },
+    {
+     "title": "Spinnakerbaum",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Spinnakerbaum",
+     "selected": true
+    },
+    {
+     "title": "Vorstag",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vorstag",
+     "selected": true
+    },
+    {
+     "title": "Fall (Tau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fall_%28Tau%29",
+     "selected": true
+    },
+    {
+     "title": "Schot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schot",
+     "selected": true
+    },
+    {
+     "title": "Winsch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Winsch",
+     "selected": true
+    },
+    {
+     "title": "Klampe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Klampe",
+     "selected": true
+    },
+    {
+     "title": "Block (Schifffahrt)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Block_%28Schifffahrt%29",
+     "selected": true
+    },
+    {
+     "title": "Seil",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seil",
+     "selected": true
+    },
+    {
+     "title": "Segel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Segel",
+     "selected": true
+    },
+    {
+     "title": "Großsegel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsegel",
+     "selected": true
+    },
+    {
+     "title": "Klüver (Segel)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kl%C3%BCver_%28Segel%29",
+     "selected": true
+    },
+    {
+     "title": "Genua (Segel)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Genua_%28Segel%29",
+     "selected": true
+    },
+    {
+     "title": "Spinnaker",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Spinnaker",
+     "selected": true
+    },
+    {
+     "title": "Gennaker",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gennaker",
+     "selected": true
+    },
+    {
+     "title": "Trysegel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trysegel",
+     "selected": true
+    },
+    {
+     "title": "Segellatte",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Segellatte",
+     "selected": true
+    },
+    {
+     "title": "Lateinersegel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lateinersegel",
+     "selected": true
+    },
+    {
+     "title": "Tauwerk",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tauwerk",
+     "selected": true
+    },
+    {
+     "title": "Fock (Segel)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fock_%28Segel%29",
+     "selected": true
+    },
+    {
+     "title": "Kurse zum Wind",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurse_zum_Wind",
+     "selected": true
+    },
+    {
+     "title": "Physik des Segelns",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Physik_des_Segelns",
+     "selected": true
+    },
+    {
+     "title": "Wahrer und scheinbarer Wind",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wahrer_und_scheinbarer_Wind",
+     "selected": true
+    },
+    {
+     "title": "Luv und Lee",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Luv_und_Lee",
+     "selected": true
+    },
+    {
+     "title": "Wende (Segeln)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wende_%28Segeln%29",
+     "selected": true
+    },
+    {
+     "title": "Halse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Halse",
+     "selected": true
+    },
+    {
+     "title": "Reffen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reffen",
+     "selected": true
+    },
+    {
+     "title": "Beidrehen und Beiliegen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Beidrehen_und_Beiliegen",
+     "selected": true
+    },
+    {
+     "title": "Sonnenschuss",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sonnenschuss",
+     "selected": true
+    },
+    {
+     "title": "Kentern",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kentern",
+     "selected": true
+    },
+    {
+     "title": "Trapez (Segeln)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trapez_%28Segeln%29",
+     "selected": true
+    },
+    {
+     "title": "Ausreiten (Segeln)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ausreiten_%28Segeln%29",
+     "selected": true
+    },
+    {
+     "title": "Abdrift",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abdrift",
+     "selected": true
+    },
+    {
+     "title": "Anker",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Anker",
+     "selected": true
+    },
+    {
+     "title": "Marina (Hafen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marina_%28Hafen%29",
+     "selected": true
+    },
+    {
+     "title": "Fender (Schifffahrt)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fender_%28Schifffahrt%29",
+     "selected": true
+    },
+    {
+     "title": "Mann-über-Bord-Manöver",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mann-%C3%BCber-Bord-Man%C3%B6ver",
+     "selected": true
+    },
+    {
+     "title": "Krängung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kr%C3%A4ngung",
+     "selected": true
+    },
+    {
+     "title": "Festmachen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Festmachen",
+     "selected": true
+    },
+    {
+     "title": "Reede",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reede",
+     "selected": true
+    },
+    {
+     "title": "Knoten (Knüpfen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Knoten_%28Kn%C3%BCpfen%29",
+     "selected": true
+    },
+    {
+     "title": "Palstek",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Palstek",
+     "selected": true
+    },
+    {
+     "title": "Achtknoten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Achtknoten",
+     "selected": true
+    },
+    {
+     "title": "Webeleinenstek",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Webeleinenstek",
+     "selected": true
+    },
+    {
+     "title": "Kreuzknoten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kreuzknoten",
+     "selected": true
+    },
+    {
+     "title": "Schotstek",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schotstek",
+     "selected": true
+    },
+    {
+     "title": "Belegen einer Klampe mit Kopfschlag",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Belegen_einer_Klampe_mit_Kopfschlag",
+     "selected": true
+    },
+    {
+     "title": "Rundtörn mit zwei halben Schlägen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rundt%C3%B6rn_mit_zwei_halben_Schl%C3%A4gen",
+     "selected": true
+    },
+    {
+     "title": "Stopperstek",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Stopperstek",
+     "selected": true
+    },
+    {
+     "title": "Spleiß",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Splei%C3%9F",
+     "selected": true
+    },
+    {
+     "title": "Navigation",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Navigation",
+     "selected": true
+    },
+    {
+     "title": "Seekarte",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seekarte",
+     "selected": true
+    },
+    {
+     "title": "Terrestrische Navigation",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Terrestrische_Navigation",
+     "selected": true
+    },
+    {
+     "title": "Koppelnavigation",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Koppelnavigation",
+     "selected": true
+    },
+    {
+     "title": "Astronomische Navigation",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Astronomische_Navigation",
+     "selected": true
+    },
+    {
+     "title": "Kompass",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kompass",
+     "selected": true
+    },
+    {
+     "title": "Deklination (Geographie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Deklination_%28Geographie%29",
+     "selected": true
+    },
+    {
+     "title": "Deviation (Navigation)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Deviation_%28Navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Kurs (Navigation)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurs_%28Navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Peilung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Peilung",
+     "selected": true
+    },
+    {
+     "title": "Geographische Breite",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Geographische_Breite",
+     "selected": true
+    },
+    {
+     "title": "Geographische Länge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Geographische_L%C3%A4nge",
+     "selected": true
+    },
+    {
+     "title": "Seemeile",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seemeile",
+     "selected": true
+    },
+    {
+     "title": "Knoten (Einheit)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Knoten_%28Einheit%29",
+     "selected": true
+    },
+    {
+     "title": "Log (Messgerät)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Log_%28Messger%C3%A4t%29",
+     "selected": true
+    },
+    {
+     "title": "Echolot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Echolot",
+     "selected": true
+    },
+    {
+     "title": "Sextant",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sextant",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Kartenplotter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kartenplotter",
+     "selected": true
+    },
+    {
+     "title": "Automatic Identification System",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Automatic_Identification_System",
+     "selected": true
+    },
+    {
+     "title": "Radar",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Radar",
+     "selected": true
+    },
+    {
+     "title": "Leuchtturm",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leuchtturm",
+     "selected": true
+    },
+    {
+     "title": "Boje (Schifffahrt)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Boje_%28Schifffahrt%29",
+     "selected": true
+    },
+    {
+     "title": "Schifffahrtszeichen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schifffahrtszeichen",
+     "selected": true
+    },
+    {
+     "title": "Kardinalsystem",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kardinalsystem",
+     "selected": true
+    },
+    {
+     "title": "Lateralsystem",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lateralsystem",
+     "selected": true
+    },
+    {
+     "title": "Richtfeuer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Richtfeuer",
+     "selected": true
+    },
+    {
+     "title": "Leitfeuer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leitfeuer",
+     "selected": true
+    },
+    {
+     "title": "Seehandbuch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seehandbuch",
+     "selected": true
+    },
+    {
+     "title": "Nachrichten für Seefahrer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nachrichten_f%C3%BCr_Seefahrer",
+     "selected": true
+    },
+    {
+     "title": "Logbuch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Logbuch",
+     "selected": true
+    },
+    {
+     "title": "Electronic Chart Display and Information System",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Electronic_Chart_Display_and_Information_System",
+     "selected": true
+    },
+    {
+     "title": "Betonnung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Betonnung",
+     "selected": true
+    },
+    {
+     "title": "Wettervorhersage",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wettervorhersage",
+     "selected": true
+    },
+    {
+     "title": "Beaufortskala",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Beaufortskala",
+     "selected": true
+    },
+    {
+     "title": "Wind",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wind",
+     "selected": true
+    },
+    {
+     "title": "Land-See-Windsystem",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Land-See-Windsystem",
+     "selected": true
+    },
+    {
+     "title": "Passat (Windsystem)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Passat_%28Windsystem%29",
+     "selected": true
+    },
+    {
+     "title": "Starkwind",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Starkwind",
+     "selected": true
+    },
+    {
+     "title": "Sturm",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sturm",
+     "selected": true
+    },
+    {
+     "title": "Nebel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nebel",
+     "selected": true
+    },
+    {
+     "title": "Douglas-Skala",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Douglas-Skala",
+     "selected": true
+    },
+    {
+     "title": "Seegang",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seegang",
+     "selected": true
+    },
+    {
+     "title": "Wasserwelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wasserwelle",
+     "selected": true
+    },
+    {
+     "title": "Dünung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/D%C3%BCnung",
+     "selected": true
+    },
+    {
+     "title": "Gezeiten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gezeiten",
+     "selected": true
+    },
+    {
+     "title": "Gezeitenrechnung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gezeitenrechnung",
+     "selected": true
+    },
+    {
+     "title": "Meeresströmung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Meeresstr%C3%B6mung",
+     "selected": true
+    },
+    {
+     "title": "Barometer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Barometer",
+     "selected": true
+    },
+    {
+     "title": "Anemometer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Anemometer",
+     "selected": true
+    },
+    {
+     "title": "Tiefdruckgebiet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tiefdruckgebiet",
+     "selected": true
+    },
+    {
+     "title": "Front (Meteorologie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Front_%28Meteorologie%29",
+     "selected": true
+    },
+    {
+     "title": "Cumulonimbus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cumulonimbus",
+     "selected": true
+    },
+    {
+     "title": "Hochdruckgebiet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hochdruckgebiet",
+     "selected": true
+    },
+    {
+     "title": "Bö",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/B%C3%B6",
+     "selected": true
+    },
+    {
+     "title": "Kollisionsverhütungsregeln",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kollisionsverh%C3%BCtungsregeln",
+     "selected": true
+    },
+    {
+     "title": "Positionslicht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Positionslicht",
+     "selected": true
+    },
+    {
+     "title": "Nebelhorn",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nebelhorn",
+     "selected": true
+    },
+    {
+     "title": "Flaggenalphabet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Flaggenalphabet",
+     "selected": true
+    },
+    {
+     "title": "Internationales Signalbuch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Internationales_Signalbuch",
+     "selected": true
+    },
+    {
+     "title": "Notsignal",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Notsignal",
+     "selected": true
+    },
+    {
+     "title": "Mayday (Notruf)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mayday_%28Notruf%29",
+     "selected": true
+    },
+    {
+     "title": "Mobiler Seefunkdienst (Ultrakurzwelle)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mobiler_Seefunkdienst_%28Ultrakurzwelle%29",
+     "selected": true
+    },
+    {
+     "title": "Global Maritime Distress and Safety System",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Global_Maritime_Distress_and_Safety_System",
+     "selected": true
+    },
+    {
+     "title": "Notfunkbake",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Notfunkbake",
+     "selected": true
+    },
+    {
+     "title": "Rettungsweste",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rettungsweste",
+     "selected": true
+    },
+    {
+     "title": "Rettungsring",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rettungsring",
+     "selected": true
+    },
+    {
+     "title": "Rettungsboot (Ausrüstung)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rettungsboot_%28Ausr%C3%BCstung%29",
+     "selected": true
+    },
+    {
+     "title": "Rettungsboot (Einsatzmittel)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rettungsboot_%28Einsatzmittel%29",
+     "selected": true
+    },
+    {
+     "title": "Strecktau",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Strecktau",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Reisekrankheit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reisekrankheit",
+     "selected": true
+    },
+    {
+     "title": "Ertrinken",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ertrinken",
+     "selected": true
+    },
+    {
+     "title": "International Convention for the Safety of Life at Sea",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/International_Convention_for_the_Safety_of_Life_at_Sea",
+     "selected": true
+    },
+    {
+     "title": "Rettungsinsel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rettungsinsel",
+     "selected": true
+    },
+    {
+     "title": "Lifebelt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lifebelt",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Segeln und Segelboote",
+     "level": 1,
+     "article_keys": [
+      "de:title:segeln",
+      "de:title:segelboot",
+      "de:title:segelschiff",
+      "de:title:yacht",
+      "de:title:jolle",
+      "de:title:kielboot",
+      "de:title:mehrrumpfboot",
+      "de:title:katamaran",
+      "de:title:trimaran",
+      "de:title:optimist (bootsklasse)",
+      "de:title:ilca 4, 6 und 7",
+      "de:title:blauwassersegeln",
+      "de:title:fahrtensegeln"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Das Boot, vom Kiel bis zum Deck",
+     "level": 1,
+     "article_keys": [
+      "de:title:schiffsrumpf",
+      "de:title:kiel (schiffbau)",
+      "de:title:schwert (schiffbau)",
+      "de:title:seitenschwert",
+      "de:title:ruder",
+      "de:title:pinne (schiffbau)",
+      "de:title:deck (schiffbau)",
+      "de:title:plicht",
+      "de:title:bug (schiffbau)",
+      "de:title:heck",
+      "de:title:backbord und steuerbord",
+      "de:title:tiefgang",
+      "de:title:wasserlinie",
+      "de:title:ballast"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Takelage und Segel",
+     "level": 1,
+     "article_keys": [
+      "de:title:takelage",
+      "de:title:stehendes gut",
+      "de:title:laufendes gut",
+      "de:title:hochtakelung",
+      "de:title:gaffeltakelung",
+      "de:title:slup",
+      "de:title:kutter (bootstyp)",
+      "de:title:ketsch (schiffstyp)",
+      "de:title:yawl",
+      "de:title:schoner",
+      "de:title:schiffsmast",
+      "de:title:baum (segeln)",
+      "de:title:spinnakerbaum",
+      "de:title:vorstag",
+      "de:title:fall (tau)",
+      "de:title:schot",
+      "de:title:winsch",
+      "de:title:klampe",
+      "de:title:block (schifffahrt)",
+      "de:title:seil",
+      "de:title:segel",
+      "de:title:großsegel",
+      "de:title:klüver (segel)",
+      "de:title:genua (segel)",
+      "de:title:spinnaker",
+      "de:title:gennaker",
+      "de:title:trysegel",
+      "de:title:segellatte",
+      "de:title:lateinersegel",
+      "de:title:tauwerk",
+      "de:title:fock (segel)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Kurse und Manöver",
+     "level": 1,
+     "article_keys": [
+      "de:title:kurse zum wind",
+      "de:title:physik des segelns",
+      "de:title:wahrer und scheinbarer wind",
+      "de:title:luv und lee",
+      "de:title:wende (segeln)",
+      "de:title:halse",
+      "de:title:reffen",
+      "de:title:beidrehen und beiliegen",
+      "de:title:sonnenschuss",
+      "de:title:kentern",
+      "de:title:trapez (segeln)",
+      "de:title:ausreiten (segeln)",
+      "de:title:abdrift",
+      "de:title:anker",
+      "de:title:marina (hafen)",
+      "de:title:fender (schifffahrt)",
+      "de:title:mann-über-bord-manöver",
+      "de:title:krängung",
+      "de:title:festmachen",
+      "de:title:reede"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Die Knoten",
+     "level": 1,
+     "article_keys": [
+      "de:title:knoten (knüpfen)",
+      "de:title:palstek",
+      "de:title:achtknoten",
+      "de:title:webeleinenstek",
+      "de:title:kreuzknoten",
+      "de:title:schotstek",
+      "de:title:belegen einer klampe mit kopfschlag",
+      "de:title:rundtörn mit zwei halben schlägen",
+      "de:title:stopperstek",
+      "de:title:spleiß"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Den Weg finden",
+     "level": 1,
+     "article_keys": [
+      "de:title:navigation",
+      "de:title:seekarte",
+      "de:title:terrestrische navigation",
+      "de:title:koppelnavigation",
+      "de:title:astronomische navigation",
+      "de:title:kompass",
+      "de:title:deklination (geographie)",
+      "de:title:deviation (navigation)",
+      "de:title:kurs (navigation)",
+      "de:title:peilung",
+      "de:title:geographische breite",
+      "de:title:geographische länge",
+      "de:title:seemeile",
+      "de:title:knoten (einheit)",
+      "de:title:log (messgerät)",
+      "de:title:echolot",
+      "de:title:sextant",
+      "de:title:global positioning system",
+      "de:title:kartenplotter",
+      "de:title:automatic identification system",
+      "de:title:radar",
+      "de:title:leuchtturm",
+      "de:title:boje (schifffahrt)",
+      "de:title:schifffahrtszeichen",
+      "de:title:kardinalsystem",
+      "de:title:lateralsystem",
+      "de:title:richtfeuer",
+      "de:title:leitfeuer",
+      "de:title:seehandbuch",
+      "de:title:nachrichten für seefahrer",
+      "de:title:logbuch",
+      "de:title:electronic chart display and information system",
+      "de:title:betonnung"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Wetter und See",
+     "level": 1,
+     "article_keys": [
+      "de:title:wettervorhersage",
+      "de:title:beaufortskala",
+      "de:title:wind",
+      "de:title:land-see-windsystem",
+      "de:title:passat (windsystem)",
+      "de:title:starkwind",
+      "de:title:sturm",
+      "de:title:nebel",
+      "de:title:douglas-skala",
+      "de:title:seegang",
+      "de:title:wasserwelle",
+      "de:title:dünung",
+      "de:title:gezeiten",
+      "de:title:gezeitenrechnung",
+      "de:title:meeresströmung",
+      "de:title:barometer",
+      "de:title:anemometer",
+      "de:title:tiefdruckgebiet",
+      "de:title:front (meteorologie)",
+      "de:title:cumulonimbus",
+      "de:title:hochdruckgebiet",
+      "de:title:bö"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Regeln und Sicherheit",
+     "level": 1,
+     "article_keys": [
+      "de:title:kollisionsverhütungsregeln",
+      "de:title:positionslicht",
+      "de:title:nebelhorn",
+      "de:title:flaggenalphabet",
+      "de:title:internationales signalbuch",
+      "de:title:notsignal",
+      "de:title:mayday (notruf)",
+      "de:title:mobiler seefunkdienst (ultrakurzwelle)",
+      "de:title:global maritime distress and safety system",
+      "de:title:notfunkbake",
+      "de:title:rettungsweste",
+      "de:title:rettungsring",
+      "de:title:rettungsboot (ausrüstung)",
+      "de:title:rettungsboot (einsatzmittel)",
+      "de:title:strecktau",
+      "de:title:hypothermie",
+      "de:title:reisekrankheit",
+      "de:title:ertrinken",
+      "de:title:international convention for the safety of life at sea",
+      "de:title:rettungsinsel",
+      "de:title:lifebelt"
+     ]
+    }
+   ],
+   "article_order": [
+    "de:title:segeln",
+    "de:title:segelboot",
+    "de:title:segelschiff",
+    "de:title:yacht",
+    "de:title:jolle",
+    "de:title:kielboot",
+    "de:title:mehrrumpfboot",
+    "de:title:katamaran",
+    "de:title:trimaran",
+    "de:title:optimist (bootsklasse)",
+    "de:title:ilca 4, 6 und 7",
+    "de:title:blauwassersegeln",
+    "de:title:fahrtensegeln",
+    "de:title:schiffsrumpf",
+    "de:title:kiel (schiffbau)",
+    "de:title:schwert (schiffbau)",
+    "de:title:seitenschwert",
+    "de:title:ruder",
+    "de:title:pinne (schiffbau)",
+    "de:title:deck (schiffbau)",
+    "de:title:plicht",
+    "de:title:bug (schiffbau)",
+    "de:title:heck",
+    "de:title:backbord und steuerbord",
+    "de:title:tiefgang",
+    "de:title:wasserlinie",
+    "de:title:ballast",
+    "de:title:takelage",
+    "de:title:stehendes gut",
+    "de:title:laufendes gut",
+    "de:title:hochtakelung",
+    "de:title:gaffeltakelung",
+    "de:title:slup",
+    "de:title:kutter (bootstyp)",
+    "de:title:ketsch (schiffstyp)",
+    "de:title:yawl",
+    "de:title:schoner",
+    "de:title:schiffsmast",
+    "de:title:baum (segeln)",
+    "de:title:spinnakerbaum",
+    "de:title:vorstag",
+    "de:title:fall (tau)",
+    "de:title:schot",
+    "de:title:winsch",
+    "de:title:klampe",
+    "de:title:block (schifffahrt)",
+    "de:title:seil",
+    "de:title:segel",
+    "de:title:großsegel",
+    "de:title:klüver (segel)",
+    "de:title:genua (segel)",
+    "de:title:spinnaker",
+    "de:title:gennaker",
+    "de:title:trysegel",
+    "de:title:segellatte",
+    "de:title:lateinersegel",
+    "de:title:tauwerk",
+    "de:title:fock (segel)",
+    "de:title:kurse zum wind",
+    "de:title:physik des segelns",
+    "de:title:wahrer und scheinbarer wind",
+    "de:title:luv und lee",
+    "de:title:wende (segeln)",
+    "de:title:halse",
+    "de:title:reffen",
+    "de:title:beidrehen und beiliegen",
+    "de:title:sonnenschuss",
+    "de:title:kentern",
+    "de:title:trapez (segeln)",
+    "de:title:ausreiten (segeln)",
+    "de:title:abdrift",
+    "de:title:anker",
+    "de:title:marina (hafen)",
+    "de:title:fender (schifffahrt)",
+    "de:title:mann-über-bord-manöver",
+    "de:title:krängung",
+    "de:title:festmachen",
+    "de:title:reede",
+    "de:title:knoten (knüpfen)",
+    "de:title:palstek",
+    "de:title:achtknoten",
+    "de:title:webeleinenstek",
+    "de:title:kreuzknoten",
+    "de:title:schotstek",
+    "de:title:belegen einer klampe mit kopfschlag",
+    "de:title:rundtörn mit zwei halben schlägen",
+    "de:title:stopperstek",
+    "de:title:spleiß",
+    "de:title:navigation",
+    "de:title:seekarte",
+    "de:title:terrestrische navigation",
+    "de:title:koppelnavigation",
+    "de:title:astronomische navigation",
+    "de:title:kompass",
+    "de:title:deklination (geographie)",
+    "de:title:deviation (navigation)",
+    "de:title:kurs (navigation)",
+    "de:title:peilung",
+    "de:title:geographische breite",
+    "de:title:geographische länge",
+    "de:title:seemeile",
+    "de:title:knoten (einheit)",
+    "de:title:log (messgerät)",
+    "de:title:echolot",
+    "de:title:sextant",
+    "de:title:global positioning system",
+    "de:title:kartenplotter",
+    "de:title:automatic identification system",
+    "de:title:radar",
+    "de:title:leuchtturm",
+    "de:title:boje (schifffahrt)",
+    "de:title:schifffahrtszeichen",
+    "de:title:kardinalsystem",
+    "de:title:lateralsystem",
+    "de:title:richtfeuer",
+    "de:title:leitfeuer",
+    "de:title:seehandbuch",
+    "de:title:nachrichten für seefahrer",
+    "de:title:logbuch",
+    "de:title:electronic chart display and information system",
+    "de:title:betonnung",
+    "de:title:wettervorhersage",
+    "de:title:beaufortskala",
+    "de:title:wind",
+    "de:title:land-see-windsystem",
+    "de:title:passat (windsystem)",
+    "de:title:starkwind",
+    "de:title:sturm",
+    "de:title:nebel",
+    "de:title:douglas-skala",
+    "de:title:seegang",
+    "de:title:wasserwelle",
+    "de:title:dünung",
+    "de:title:gezeiten",
+    "de:title:gezeitenrechnung",
+    "de:title:meeresströmung",
+    "de:title:barometer",
+    "de:title:anemometer",
+    "de:title:tiefdruckgebiet",
+    "de:title:front (meteorologie)",
+    "de:title:cumulonimbus",
+    "de:title:hochdruckgebiet",
+    "de:title:bö",
+    "de:title:kollisionsverhütungsregeln",
+    "de:title:positionslicht",
+    "de:title:nebelhorn",
+    "de:title:flaggenalphabet",
+    "de:title:internationales signalbuch",
+    "de:title:notsignal",
+    "de:title:mayday (notruf)",
+    "de:title:mobiler seefunkdienst (ultrakurzwelle)",
+    "de:title:global maritime distress and safety system",
+    "de:title:notfunkbake",
+    "de:title:rettungsweste",
+    "de:title:rettungsring",
+    "de:title:rettungsboot (ausrüstung)",
+    "de:title:rettungsboot (einsatzmittel)",
+    "de:title:strecktau",
+    "de:title:hypothermie",
+    "de:title:reisekrankheit",
+    "de:title:ertrinken",
+    "de:title:international convention for the safety of life at sea",
+    "de:title:rettungsinsel",
+    "de:title:lifebelt"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Regattafeld_vor_Laboe.jpg",
+    "title": "Regattafeld_vor_Laboe.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amante_Choate_48_photo_Don_Ramey_Logan.jpg",
+    "title": "Amante_Choate_48_photo_Don_Ramey_Logan.jpg"
+   }
+  }
+ ]
+}

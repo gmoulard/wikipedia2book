@@ -43,7 +43,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:14-120](item/TODO-30dec26-00h14-120.md)**: Livre « Mécanique bateau » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:14-882](item/TODO-30dec26-00h14-882.md)**: Livre « Mécanique automobile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:14-750](item/TODO-30dec26-00h14-750.md)**: Livre « Mécanique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:14-796](item/TODO-30dec26-00h14-796.md)**: Livre « Guide de navigation à la voile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:14-796](item/TODO-30dec26-00h14-796.md)**: Livre « Guide de navigation à la voile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-355](item/TODO-30dec26-00h25-355.md)**: Livre « La Préhistoire » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-398](item/TODO-30dec26-00h25-398.md)**: Livre « La Mésopotamie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-828](item/TODO-30dec26-00h25-828.md)**: Livre « Les Celtes et les Gaulois » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.

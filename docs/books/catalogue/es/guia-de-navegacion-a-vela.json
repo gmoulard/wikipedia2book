@@ -1,0 +1,1303 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-guia-de-navegacion-a-vela",
+   "name": "Guía de navegación a vela",
+   "book_title": "Guía de navegación a vela",
+   "book_subtitle": "Velero, maniobras, rumbo, meteorología y seguridad",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Trimar una vela, mantener un rumbo, leer el cielo, volver a puerto: la vela pide un poco de todo. Del aparejo a las señales de socorro, para ir preparándose.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro reúne las nociones útiles para quien aprende a navegar a vela. La lista se ha preparado artículo por artículo, y no mediante una recogida automática de enlaces: cada página trata del barco, una maniobra, un instrumento, el tiempo, la mar o la seguridad. Las regatas y los navegantes célebres están en «La vela», otro libro de la biblioteca.\n\nOcho capítulos siguen la preparación de una salida: los tipos de velero, el barco mismo, el aparejo y las velas, los rumbos y las maniobras, los nudos. Vienen después la ruta, de la carta al GPS, luego el tiempo y la mar, y por último las normas, las señales y el salvamento.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa primera página muestra una regata en Kiel y la última un velero con el spinnaker izado. La conclusión es «Canción del pirata», de José de Espronceda, tomado de Wikisource.\n\nLímites que conviene conocer\nIMPORTANTE: este libro no sustituye ni una formación en navegación ni los documentos oficiales actualizados: cartas náuticas, derroteros, avisos a los navegantes y normativa. No prepare una salida solo con este libro. La selección no es completa y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Canción del pirata — Espronceda\n\nCon diez cañones por banda,\nViento en popa á toda vela\nNo corta el mar, sino vuela\nMi velero bergantin:\nBajel pirata que llaman\nPor su bravura el Temido,\nEn todo mar conocido\nDel uno al otro confin.\n\nLa luna en el mar riela,\nEn la lona gime el viento,\nY alza en blando movimiento\nOlas de plata y azul;\nY ve el capitan pirata,\nCantando alegre en la popa,\nAsia á un lado, al otro Europa,\nY allá á su frente Stambul.\n\n«Navega, velero mio,\nSin temor,\nQue ni enemigo navío,\nNi tormenta, ni bonanza\nTu rumbo á torcer alcanza,\nNi á sujetar tu valor.\n\n»Veinte presas\nHemos hecho\nA despecho\nDel inglés,\nY han rendido\nSus pendones\nCien naciones\nA mis piés.\n\n»Que es mi barco mi tesoro.\nQue es mi Dios la libertad,\nMi ley la fuerza y el viento.\nMi única patria la mar.\n\n»Allá muevan feroz guerra,\nCiegos reyes\nPor un palmo mas de tierra:\nQue yo tengo aquí por mio\nCuanto abarca el mar bravío.\nA quien nadie impuso leyes.\n\n»Y no hay playa,\nSea cualquiera,\nNi bandera\nDe esplendor,\nQue no sienta\nMi derecho,\nY dé pecho\nA mi valor.\n\n»Que es mi barco mi tesoro...\n\n«A la voz de «¡barco viene!»\nEs de ver\nComo vira y se previene\nA todo trapo á escapar:\nQue yo soy el rey del mar,\nY mi furia es de temer.\n\n»En las presas,\nYo divido\nLo cogido\nPor igual:\nSolo quiero\nPor riqueza,\nLa belleza\nSin rival.\n\n»Que es mi barco mi tesoro...\n\n»¡Sentenciado estoy á muerte!\nYo me rio:\nNo me abandone la suerte,\nY al mismo que me condena,\nColgaré de alguna entena,\nQuizá en su propio navío.\n\n»Y si caigo,\n¿Qué es la vida?\nPor perdida\nYa la dí,\nCuando el yugo\nDel esclavo,\nComo un bravo\nSacudí.\n\n»Que es mi barco mi tesoro...\n\n»Son mi música mejor\nAquilones:\nEl estrépito y temblor\nDe los cables sacudidos,\nDel negro mar los bramidos,\nY el rugir de mis cañones.\n\n»Y del trueno\nAl son violento,\nY del viento\nAl rebramar,\nYo me duermo\nSosegado,\nArrullado\nPor el mar.\n\n»Que es mi barco mi tesoro,\nQue es mi Dios la libertad.\nMi ley la fuerza y el viento.\nMi única patria la mar.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Canci%C3%B3n_del_pirata",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Navegación a vela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Navegaci%C3%B3n_a_vela",
+     "selected": true
+    },
+    {
+     "title": "Embarcación de vela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Embarcaci%C3%B3n_de_vela",
+     "selected": true
+    },
+    {
+     "title": "Crucero (yate)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_%28yate%29",
+     "selected": true
+    },
+    {
+     "title": "Yate",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Yate",
+     "selected": true
+    },
+    {
+     "title": "Vela ligera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_ligera",
+     "selected": true
+    },
+    {
+     "title": "Multicasco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Multicasco",
+     "selected": true
+    },
+    {
+     "title": "Catamarán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Catamar%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Trimarán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Trimar%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Optimist",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Optimist",
+     "selected": true
+    },
+    {
+     "title": "Laser (vela)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Laser_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Vela (deporte)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_%28deporte%29",
+     "selected": true
+    },
+    {
+     "title": "Vela de crucero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_de_crucero",
+     "selected": true
+    },
+    {
+     "title": "Casco (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Casco_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Quilla (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Quilla_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Orza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Orza",
+     "selected": true
+    },
+    {
+     "title": "Timón (dispositivo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tim%C3%B3n_%28dispositivo%29",
+     "selected": true
+    },
+    {
+     "title": "Caña del timón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ca%C3%B1a_del_tim%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Cubierta (barco)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cubierta_%28barco%29",
+     "selected": true
+    },
+    {
+     "title": "Proa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Proa",
+     "selected": true
+    },
+    {
+     "title": "Popa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Popa",
+     "selected": true
+    },
+    {
+     "title": "Babor y estribor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Babor_y_estribor",
+     "selected": true
+    },
+    {
+     "title": "Calado (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Calado_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Francobordo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Francobordo",
+     "selected": true
+    },
+    {
+     "title": "Lastre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lastre",
+     "selected": true
+    },
+    {
+     "title": "Manga (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manga_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Aparejo (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aparejo_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Jarcia muerta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jarcia_muerta",
+     "selected": true
+    },
+    {
+     "title": "Jarcia de labor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jarcia_de_labor",
+     "selected": true
+    },
+    {
+     "title": "Vela bermudiana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_bermudiana",
+     "selected": true
+    },
+    {
+     "title": "Vela áurica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_%C3%A1urica",
+     "selected": true
+    },
+    {
+     "title": "Sloop",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sloop",
+     "selected": true
+    },
+    {
+     "title": "Cúter (embarcación)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/C%C3%BAter_%28embarcaci%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Queche",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Queche",
+     "selected": true
+    },
+    {
+     "title": "Yola",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Yola",
+     "selected": true
+    },
+    {
+     "title": "Goleta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Goleta",
+     "selected": true
+    },
+    {
+     "title": "Mástil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/M%C3%A1stil",
+     "selected": true
+    },
+    {
+     "title": "Botavara",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Botavara",
+     "selected": true
+    },
+    {
+     "title": "Tangón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tang%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Obenque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Obenque",
+     "selected": true
+    },
+    {
+     "title": "Estay",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estay",
+     "selected": true
+    },
+    {
+     "title": "Estay de proa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estay_de_proa",
+     "selected": true
+    },
+    {
+     "title": "Driza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Driza",
+     "selected": true
+    },
+    {
+     "title": "Escota (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escota_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Cornamusa (navegación)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cornamusa_%28navegaci%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Cuadernal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cuadernal",
+     "selected": true
+    },
+    {
+     "title": "Cuerda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cuerda",
+     "selected": true
+    },
+    {
+     "title": "Vela (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Vela mayor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_mayor",
+     "selected": true
+    },
+    {
+     "title": "Foque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Foque",
+     "selected": true
+    },
+    {
+     "title": "Génova (vela)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/G%C3%A9nova_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Spinnaker",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Spinnaker",
+     "selected": true
+    },
+    {
+     "title": "Vela latina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vela_latina",
+     "selected": true
+    },
+    {
+     "title": "Ángulos del viento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%81ngulos_del_viento",
+     "selected": true
+    },
+    {
+     "title": "Viento aparente",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Viento_aparente",
+     "selected": true
+    },
+    {
+     "title": "Sotavento y barlovento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sotavento_y_barlovento",
+     "selected": true
+    },
+    {
+     "title": "Bordada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bordada",
+     "selected": true
+    },
+    {
+     "title": "Rizar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rizar",
+     "selected": true
+    },
+    {
+     "title": "Capa (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Capa_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Zozobrar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zozobrar",
+     "selected": true
+    },
+    {
+     "title": "Abatimiento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Abatimiento",
+     "selected": true
+    },
+    {
+     "title": "Ancla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ancla",
+     "selected": true
+    },
+    {
+     "title": "Fondeadero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fondeadero",
+     "selected": true
+    },
+    {
+     "title": "Defensa (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Defensa_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Virada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Virada",
+     "selected": true
+    },
+    {
+     "title": "Amarre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Amarre",
+     "selected": true
+    },
+    {
+     "title": "Nudo (lazo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nudo_%28lazo%29",
+     "selected": true
+    },
+    {
+     "title": "Nudo as de guía",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nudo_as_de_gu%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Nudo de ocho",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nudo_de_ocho",
+     "selected": true
+    },
+    {
+     "title": "Ballestrinque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ballestrinque",
+     "selected": true
+    },
+    {
+     "title": "Nudo de rizo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nudo_de_rizo",
+     "selected": true
+    },
+    {
+     "title": "Vuelta de escota",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vuelta_de_escota",
+     "selected": true
+    },
+    {
+     "title": "Navegación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Navegaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Carta náutica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carta_n%C3%A1utica",
+     "selected": true
+    },
+    {
+     "title": "Navegación marítima",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Navegaci%C3%B3n_mar%C3%ADtima",
+     "selected": true
+    },
+    {
+     "title": "Navegación por estima",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Navegaci%C3%B3n_por_estima",
+     "selected": true
+    },
+    {
+     "title": "Navegación astronómica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Navegaci%C3%B3n_astron%C3%B3mica",
+     "selected": true
+    },
+    {
+     "title": "Brújula",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Br%C3%BAjula",
+     "selected": true
+    },
+    {
+     "title": "Declinación magnética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Declinaci%C3%B3n_magn%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Desvío de aguja",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Desv%C3%ADo_de_aguja",
+     "selected": true
+    },
+    {
+     "title": "Curso (navegación)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Curso_%28navegaci%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Rumbo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rumbo",
+     "selected": true
+    },
+    {
+     "title": "Latitud",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Latitud",
+     "selected": true
+    },
+    {
+     "title": "Longitud (cartografía)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Longitud_%28cartograf%C3%ADa%29",
+     "selected": true
+    },
+    {
+     "title": "Milla náutica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Milla_n%C3%A1utica",
+     "selected": true
+    },
+    {
+     "title": "Nudo (unidad)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nudo_%28unidad%29",
+     "selected": true
+    },
+    {
+     "title": "Corredera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Corredera",
+     "selected": true
+    },
+    {
+     "title": "Sondeo de profundidad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sondeo_de_profundidad",
+     "selected": true
+    },
+    {
+     "title": "Ecosondeo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ecosondeo",
+     "selected": true
+    },
+    {
+     "title": "Sextante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sextante",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "Sistema de Identificación Automática",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_Identificaci%C3%B3n_Autom%C3%A1tica",
+     "selected": true
+    },
+    {
+     "title": "Radar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Radar",
+     "selected": true
+    },
+    {
+     "title": "Faro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Faro",
+     "selected": true
+    },
+    {
+     "title": "Boya",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Boya",
+     "selected": true
+    },
+    {
+     "title": "Aviso a los navegantes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aviso_a_los_navegantes",
+     "selected": true
+    },
+    {
+     "title": "Cuaderno de bitácora",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cuaderno_de_bit%C3%A1cora",
+     "selected": true
+    },
+    {
+     "title": "Derrotero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Derrotero",
+     "selected": true
+    },
+    {
+     "title": "Sonda náutica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sonda_n%C3%A1utica",
+     "selected": true
+    },
+    {
+     "title": "Enfilación (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enfilaci%C3%B3n_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Pronóstico del tiempo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pron%C3%B3stico_del_tiempo",
+     "selected": true
+    },
+    {
+     "title": "Escala de Beaufort",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escala_de_Beaufort",
+     "selected": true
+    },
+    {
+     "title": "Viento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Viento",
+     "selected": true
+    },
+    {
+     "title": "Brisa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Brisa",
+     "selected": true
+    },
+    {
+     "title": "Vientos alisios",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vientos_alisios",
+     "selected": true
+    },
+    {
+     "title": "Turbonada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbonada",
+     "selected": true
+    },
+    {
+     "title": "Temporal (meteorología)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Temporal_%28meteorolog%C3%ADa%29",
+     "selected": true
+    },
+    {
+     "title": "Tormenta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tormenta",
+     "selected": true
+    },
+    {
+     "title": "Niebla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Niebla",
+     "selected": true
+    },
+    {
+     "title": "Escala Douglas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escala_Douglas",
+     "selected": true
+    },
+    {
+     "title": "Ola",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ola",
+     "selected": true
+    },
+    {
+     "title": "Mar de fondo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar_de_fondo",
+     "selected": true
+    },
+    {
+     "title": "Marea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marea",
+     "selected": true
+    },
+    {
+     "title": "Corriente marina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Corriente_marina",
+     "selected": true
+    },
+    {
+     "title": "Barómetro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bar%C3%B3metro",
+     "selected": true
+    },
+    {
+     "title": "Anemómetro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anem%C3%B3metro",
+     "selected": true
+    },
+    {
+     "title": "Baja presión atmosférica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Baja_presi%C3%B3n_atmosf%C3%A9rica",
+     "selected": true
+    },
+    {
+     "title": "Frente (meteorología)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Frente_%28meteorolog%C3%ADa%29",
+     "selected": true
+    },
+    {
+     "title": "Cumulonimbus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cumulonimbus",
+     "selected": true
+    },
+    {
+     "title": "Alta presión atmosférica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alta_presi%C3%B3n_atmosf%C3%A9rica",
+     "selected": true
+    },
+    {
+     "title": "Reglamento Internacional para Prevenir Abordajes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Reglamento_Internacional_para_Prevenir_Abordajes",
+     "selected": true
+    },
+    {
+     "title": "Luz de navegación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Luz_de_navegaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Código internacional de señales",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_internacional_de_se%C3%B1ales",
+     "selected": true
+    },
+    {
+     "title": "Señal de socorro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Se%C3%B1al_de_socorro",
+     "selected": true
+    },
+    {
+     "title": "Mayday",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mayday",
+     "selected": true
+    },
+    {
+     "title": "Sistema mundial de socorro y seguridad marítimos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_mundial_de_socorro_y_seguridad_mar%C3%ADtimos",
+     "selected": true
+    },
+    {
+     "title": "Radiobaliza de emergencia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Radiobaliza_de_emergencia",
+     "selected": true
+    },
+    {
+     "title": "Búsqueda y rescate",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/B%C3%BAsqueda_y_rescate",
+     "selected": true
+    },
+    {
+     "title": "Salvavidas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Salvavidas",
+     "selected": true
+    },
+    {
+     "title": "Bote salvavidas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bote_salvavidas",
+     "selected": true
+    },
+    {
+     "title": "Buque de salvamento y rescate",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buque_de_salvamento_y_rescate",
+     "selected": true
+    },
+    {
+     "title": "Hipotermia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hipotermia",
+     "selected": true
+    },
+    {
+     "title": "Cinetosis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cinetosis",
+     "selected": true
+    },
+    {
+     "title": "Ahogamiento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ahogamiento",
+     "selected": true
+    },
+    {
+     "title": "Convenio Internacional para la Seguridad de la Vida Humana en el Mar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Convenio_Internacional_para_la_Seguridad_de_la_Vida_Humana_en_el_Mar",
+     "selected": true
+    },
+    {
+     "title": "Bomba de sentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_de_sentina",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La vela y los veleros",
+     "level": 1,
+     "article_keys": [
+      "es:title:navegación a vela",
+      "es:title:embarcación de vela",
+      "es:title:crucero (yate)",
+      "es:title:yate",
+      "es:title:vela ligera",
+      "es:title:multicasco",
+      "es:title:catamarán",
+      "es:title:trimarán",
+      "es:title:optimist",
+      "es:title:laser (vela)",
+      "es:title:vela (deporte)",
+      "es:title:vela de crucero"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "El barco, de la quilla a la cubierta",
+     "level": 1,
+     "article_keys": [
+      "es:title:casco (náutica)",
+      "es:title:quilla (náutica)",
+      "es:title:orza",
+      "es:title:timón (dispositivo)",
+      "es:title:caña del timón",
+      "es:title:cubierta (barco)",
+      "es:title:proa",
+      "es:title:popa",
+      "es:title:babor y estribor",
+      "es:title:calado (náutica)",
+      "es:title:francobordo",
+      "es:title:lastre",
+      "es:title:manga (náutica)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Aparejo y velas",
+     "level": 1,
+     "article_keys": [
+      "es:title:aparejo (náutica)",
+      "es:title:jarcia muerta",
+      "es:title:jarcia de labor",
+      "es:title:vela bermudiana",
+      "es:title:vela áurica",
+      "es:title:sloop",
+      "es:title:cúter (embarcación)",
+      "es:title:queche",
+      "es:title:yola",
+      "es:title:goleta",
+      "es:title:mástil",
+      "es:title:botavara",
+      "es:title:tangón",
+      "es:title:obenque",
+      "es:title:estay",
+      "es:title:estay de proa",
+      "es:title:driza",
+      "es:title:escota (náutica)",
+      "es:title:cornamusa (navegación)",
+      "es:title:cuadernal",
+      "es:title:cuerda",
+      "es:title:vela (náutica)",
+      "es:title:vela mayor",
+      "es:title:foque",
+      "es:title:génova (vela)",
+      "es:title:spinnaker",
+      "es:title:vela latina"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Rumbos y maniobras",
+     "level": 1,
+     "article_keys": [
+      "es:title:ángulos del viento",
+      "es:title:viento aparente",
+      "es:title:sotavento y barlovento",
+      "es:title:bordada",
+      "es:title:rizar",
+      "es:title:capa (náutica)",
+      "es:title:zozobrar",
+      "es:title:abatimiento",
+      "es:title:ancla",
+      "es:title:fondeadero",
+      "es:title:defensa (náutica)",
+      "es:title:virada",
+      "es:title:amarre"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Los nudos",
+     "level": 1,
+     "article_keys": [
+      "es:title:nudo (lazo)",
+      "es:title:nudo as de guía",
+      "es:title:nudo de ocho",
+      "es:title:ballestrinque",
+      "es:title:nudo de rizo",
+      "es:title:vuelta de escota"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Trazar la ruta",
+     "level": 1,
+     "article_keys": [
+      "es:title:navegación",
+      "es:title:carta náutica",
+      "es:title:navegación marítima",
+      "es:title:navegación por estima",
+      "es:title:navegación astronómica",
+      "es:title:brújula",
+      "es:title:declinación magnética",
+      "es:title:desvío de aguja",
+      "es:title:curso (navegación)",
+      "es:title:rumbo",
+      "es:title:latitud",
+      "es:title:longitud (cartografía)",
+      "es:title:milla náutica",
+      "es:title:nudo (unidad)",
+      "es:title:corredera",
+      "es:title:sondeo de profundidad",
+      "es:title:ecosondeo",
+      "es:title:sextante",
+      "es:title:gps",
+      "es:title:sistema de identificación automática",
+      "es:title:radar",
+      "es:title:faro",
+      "es:title:boya",
+      "es:title:aviso a los navegantes",
+      "es:title:cuaderno de bitácora",
+      "es:title:derrotero",
+      "es:title:sonda náutica",
+      "es:title:enfilación (náutica)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "El tiempo y la mar",
+     "level": 1,
+     "article_keys": [
+      "es:title:pronóstico del tiempo",
+      "es:title:escala de beaufort",
+      "es:title:viento",
+      "es:title:brisa",
+      "es:title:vientos alisios",
+      "es:title:turbonada",
+      "es:title:temporal (meteorología)",
+      "es:title:tormenta",
+      "es:title:niebla",
+      "es:title:escala douglas",
+      "es:title:ola",
+      "es:title:mar de fondo",
+      "es:title:marea",
+      "es:title:corriente marina",
+      "es:title:barómetro",
+      "es:title:anemómetro",
+      "es:title:baja presión atmosférica",
+      "es:title:frente (meteorología)",
+      "es:title:cumulonimbus",
+      "es:title:alta presión atmosférica"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Normas y seguridad",
+     "level": 1,
+     "article_keys": [
+      "es:title:reglamento internacional para prevenir abordajes",
+      "es:title:luz de navegación",
+      "es:title:código internacional de señales",
+      "es:title:señal de socorro",
+      "es:title:mayday",
+      "es:title:sistema mundial de socorro y seguridad marítimos",
+      "es:title:radiobaliza de emergencia",
+      "es:title:búsqueda y rescate",
+      "es:title:salvavidas",
+      "es:title:bote salvavidas",
+      "es:title:buque de salvamento y rescate",
+      "es:title:hipotermia",
+      "es:title:cinetosis",
+      "es:title:ahogamiento",
+      "es:title:convenio internacional para la seguridad de la vida humana en el mar",
+      "es:title:bomba de sentina"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:navegación a vela",
+    "es:title:embarcación de vela",
+    "es:title:crucero (yate)",
+    "es:title:yate",
+    "es:title:vela ligera",
+    "es:title:multicasco",
+    "es:title:catamarán",
+    "es:title:trimarán",
+    "es:title:optimist",
+    "es:title:laser (vela)",
+    "es:title:vela (deporte)",
+    "es:title:vela de crucero",
+    "es:title:casco (náutica)",
+    "es:title:quilla (náutica)",
+    "es:title:orza",
+    "es:title:timón (dispositivo)",
+    "es:title:caña del timón",
+    "es:title:cubierta (barco)",
+    "es:title:proa",
+    "es:title:popa",
+    "es:title:babor y estribor",
+    "es:title:calado (náutica)",
+    "es:title:francobordo",
+    "es:title:lastre",
+    "es:title:manga (náutica)",
+    "es:title:aparejo (náutica)",
+    "es:title:jarcia muerta",
+    "es:title:jarcia de labor",
+    "es:title:vela bermudiana",
+    "es:title:vela áurica",
+    "es:title:sloop",
+    "es:title:cúter (embarcación)",
+    "es:title:queche",
+    "es:title:yola",
+    "es:title:goleta",
+    "es:title:mástil",
+    "es:title:botavara",
+    "es:title:tangón",
+    "es:title:obenque",
+    "es:title:estay",
+    "es:title:estay de proa",
+    "es:title:driza",
+    "es:title:escota (náutica)",
+    "es:title:cornamusa (navegación)",
+    "es:title:cuadernal",
+    "es:title:cuerda",
+    "es:title:vela (náutica)",
+    "es:title:vela mayor",
+    "es:title:foque",
+    "es:title:génova (vela)",
+    "es:title:spinnaker",
+    "es:title:vela latina",
+    "es:title:ángulos del viento",
+    "es:title:viento aparente",
+    "es:title:sotavento y barlovento",
+    "es:title:bordada",
+    "es:title:rizar",
+    "es:title:capa (náutica)",
+    "es:title:zozobrar",
+    "es:title:abatimiento",
+    "es:title:ancla",
+    "es:title:fondeadero",
+    "es:title:defensa (náutica)",
+    "es:title:virada",
+    "es:title:amarre",
+    "es:title:nudo (lazo)",
+    "es:title:nudo as de guía",
+    "es:title:nudo de ocho",
+    "es:title:ballestrinque",
+    "es:title:nudo de rizo",
+    "es:title:vuelta de escota",
+    "es:title:navegación",
+    "es:title:carta náutica",
+    "es:title:navegación marítima",
+    "es:title:navegación por estima",
+    "es:title:navegación astronómica",
+    "es:title:brújula",
+    "es:title:declinación magnética",
+    "es:title:desvío de aguja",
+    "es:title:curso (navegación)",
+    "es:title:rumbo",
+    "es:title:latitud",
+    "es:title:longitud (cartografía)",
+    "es:title:milla náutica",
+    "es:title:nudo (unidad)",
+    "es:title:corredera",
+    "es:title:sondeo de profundidad",
+    "es:title:ecosondeo",
+    "es:title:sextante",
+    "es:title:gps",
+    "es:title:sistema de identificación automática",
+    "es:title:radar",
+    "es:title:faro",
+    "es:title:boya",
+    "es:title:aviso a los navegantes",
+    "es:title:cuaderno de bitácora",
+    "es:title:derrotero",
+    "es:title:sonda náutica",
+    "es:title:enfilación (náutica)",
+    "es:title:pronóstico del tiempo",
+    "es:title:escala de beaufort",
+    "es:title:viento",
+    "es:title:brisa",
+    "es:title:vientos alisios",
+    "es:title:turbonada",
+    "es:title:temporal (meteorología)",
+    "es:title:tormenta",
+    "es:title:niebla",
+    "es:title:escala douglas",
+    "es:title:ola",
+    "es:title:mar de fondo",
+    "es:title:marea",
+    "es:title:corriente marina",
+    "es:title:barómetro",
+    "es:title:anemómetro",
+    "es:title:baja presión atmosférica",
+    "es:title:frente (meteorología)",
+    "es:title:cumulonimbus",
+    "es:title:alta presión atmosférica",
+    "es:title:reglamento internacional para prevenir abordajes",
+    "es:title:luz de navegación",
+    "es:title:código internacional de señales",
+    "es:title:señal de socorro",
+    "es:title:mayday",
+    "es:title:sistema mundial de socorro y seguridad marítimos",
+    "es:title:radiobaliza de emergencia",
+    "es:title:búsqueda y rescate",
+    "es:title:salvavidas",
+    "es:title:bote salvavidas",
+    "es:title:buque de salvamento y rescate",
+    "es:title:hipotermia",
+    "es:title:cinetosis",
+    "es:title:ahogamiento",
+    "es:title:convenio internacional para la seguridad de la vida humana en el mar",
+    "es:title:bomba de sentina"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Regattafeld_vor_Laboe.jpg",
+    "title": "Regattafeld_vor_Laboe.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amante_Choate_48_photo_Don_Ramey_Logan.jpg",
+    "title": "Amante_Choate_48_photo_Don_Ramey_Logan.jpg"
+   }
+  }
+ ]
+}

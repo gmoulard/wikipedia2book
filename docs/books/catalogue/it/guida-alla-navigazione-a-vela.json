@@ -1,0 +1,1294 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-guida-alla-navigazione-a-vela",
+   "name": "Guida alla navigazione a vela",
+   "book_title": "Guida alla navigazione a vela",
+   "book_subtitle": "Barca, manovre, rotta, meteo e sicurezza",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Regolare una vela, tenere una rotta, leggere il cielo, rientrare in porto: la vela chiede un po' di tutto. Dall'attrezzatura ai segnali di soccorso, per prepararsi.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro riunisce le nozioni utili a chi impara a navigare a vela. L'elenco è stato preparato voce per voce, e non raccogliendo automaticamente i collegamenti: ogni pagina riguarda la barca, una manovra, uno strumento, il tempo, il mare o la sicurezza. Le regate e i navigatori celebri sono in «La vela», un altro libro della biblioteca.\n\nOtto capitoli seguono la preparazione di un'uscita: i tipi di barca a vela, la barca stessa, l'attrezzatura e le vele, le andature e le manovre, i nodi. Vengono poi la rotta, dalla carta al GPS, quindi il tempo e il mare, e infine le regole, i segnali e il soccorso.\n\nChe cosa contiene ogni voce\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è il giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\nLa prima pagina mostra una regata a Kiel, l'ultima una barca a vela con lo spinnaker. La conclusione è «Passa la nave mia colma d'oblio» di Francesco Petrarca, tratta da Wikisource: la nave in tempesta vi è un'immagine dell'amore.\n\nLimiti da conoscere\nIMPORTANTE: questo libro non sostituisce né una formazione alla navigazione né i documenti ufficiali aggiornati: carte nautiche, portolani, avvisi ai naviganti e normativa. Non preparare un'uscita con questo solo libro. La selezione non è completa e le voci non sono state lette per intero. Wikipedia è scritta da volontari: verifica nelle fonti citate le informazioni che ti interessano.\n\nAdattare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare le voci, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi sono distribuiti con licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del file.",
+   "conclusion": "Passa la nave mia colma d’oblio — Petrarca\n\nPassa la nave mia colma d’oblio\nper aspro mare, a mezza notte il verno,\nenfra Scilla et Caribdi; et al governo\nsiede ’l signore, anzi ’l nimico mio.\n\nA ciascun remo un penser pronto et rio\nche la tempesta e ’l fin par ch’abbi a scherno;\nla vela rompe un vento humido eterno\ndi sospir’, di speranze, et di desio.\n\nPioggia di lagrimar, nebbia di sdegni\nbagna et rallenta le già stanche sarte,\nche son d’error con ignorantia attorto.\n\nCelansi i duo mei dolci usati segni;\nmorta fra l’onde è la ragion et l’arte,\ntal ch’incomincio a desperar del porto.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Canzoniere_%28Rerum_vulgarium_fragmenta%29/Passa_la_nave_mia_colma_d'oblio",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Barca a vela",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barca_a_vela",
+     "selected": true
+    },
+    {
+     "title": "Veliero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Veliero",
+     "selected": true
+    },
+    {
+     "title": "Yacht (barca a vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Yacht_%28barca_a_vela%29",
+     "selected": true
+    },
+    {
+     "title": "Panfilo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Panfilo",
+     "selected": true
+    },
+    {
+     "title": "Imbarcazione a deriva mobile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Imbarcazione_a_deriva_mobile",
+     "selected": true
+    },
+    {
+     "title": "Barca a chiglia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barca_a_chiglia",
+     "selected": true
+    },
+    {
+     "title": "Monoscafo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monoscafo",
+     "selected": true
+    },
+    {
+     "title": "Multiscafo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Multiscafo",
+     "selected": true
+    },
+    {
+     "title": "Catamarano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Catamarano",
+     "selected": true
+    },
+    {
+     "title": "Trimarano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trimarano",
+     "selected": true
+    },
+    {
+     "title": "Optimist",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Optimist",
+     "selected": true
+    },
+    {
+     "title": "Laser (natante)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Laser_%28natante%29",
+     "selected": true
+    },
+    {
+     "title": "Vela (sport)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vela_%28sport%29",
+     "selected": true
+    },
+    {
+     "title": "Scafo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scafo",
+     "selected": true
+    },
+    {
+     "title": "Chiglia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiglia",
+     "selected": true
+    },
+    {
+     "title": "Deriva (nautica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Deriva_%28nautica%29",
+     "selected": true
+    },
+    {
+     "title": "Timone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Timone",
+     "selected": true
+    },
+    {
+     "title": "Ponte (nautica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ponte_%28nautica%29",
+     "selected": true
+    },
+    {
+     "title": "Prua",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Prua",
+     "selected": true
+    },
+    {
+     "title": "Poppa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Poppa",
+     "selected": true
+    },
+    {
+     "title": "Pescaggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pescaggio",
+     "selected": true
+    },
+    {
+     "title": "Bordo libero",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bordo_libero",
+     "selected": true
+    },
+    {
+     "title": "Larghezza massima di una nave",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Larghezza_massima_di_una_nave",
+     "selected": true
+    },
+    {
+     "title": "Vela bermudiana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vela_bermudiana",
+     "selected": true
+    },
+    {
+     "title": "Sloop",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sloop",
+     "selected": true
+    },
+    {
+     "title": "Cutter (imbarcazione)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cutter_%28imbarcazione%29",
+     "selected": true
+    },
+    {
+     "title": "Checchia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Checchia",
+     "selected": true
+    },
+    {
+     "title": "Iolla",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Iolla",
+     "selected": true
+    },
+    {
+     "title": "Scuna",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scuna",
+     "selected": true
+    },
+    {
+     "title": "Albero (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Albero_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Boma",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Boma",
+     "selected": true
+    },
+    {
+     "title": "Tangone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tangone",
+     "selected": true
+    },
+    {
+     "title": "Sartia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sartia",
+     "selected": true
+    },
+    {
+     "title": "Strallo (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Strallo_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Drizza",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Drizza",
+     "selected": true
+    },
+    {
+     "title": "Scotta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scotta",
+     "selected": true
+    },
+    {
+     "title": "Vang (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vang_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Verricello",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Verricello",
+     "selected": true
+    },
+    {
+     "title": "Galloccia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galloccia",
+     "selected": true
+    },
+    {
+     "title": "Corda",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corda",
+     "selected": true
+    },
+    {
+     "title": "Vela (sistema di propulsione)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vela_%28sistema_di_propulsione%29",
+     "selected": true
+    },
+    {
+     "title": "Randa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Randa",
+     "selected": true
+    },
+    {
+     "title": "Fiocco (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fiocco_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Genoa (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Genoa_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Spinnaker",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Spinnaker",
+     "selected": true
+    },
+    {
+     "title": "Gennaker",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gennaker",
+     "selected": true
+    },
+    {
+     "title": "Stecca (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Stecca_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Vela latina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vela_latina",
+     "selected": true
+    },
+    {
+     "title": "Armo (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Armo_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Cima (nautica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cima_%28nautica%29",
+     "selected": true
+    },
+    {
+     "title": "Carrucola",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Carrucola",
+     "selected": true
+    },
+    {
+     "title": "Andatura (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andatura_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Vento apparente",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vento_apparente",
+     "selected": true
+    },
+    {
+     "title": "Sopravvento e sottovento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sopravvento_e_sottovento",
+     "selected": true
+    },
+    {
+     "title": "Bordata (navigazione)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bordata_%28navigazione%29",
+     "selected": true
+    },
+    {
+     "title": "Abbattuta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Abbattuta",
+     "selected": true
+    },
+    {
+     "title": "Capovolgimento (nautica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Capovolgimento_%28nautica%29",
+     "selected": true
+    },
+    {
+     "title": "Trapezio (vela)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trapezio_%28vela%29",
+     "selected": true
+    },
+    {
+     "title": "Posizione alle cinghie",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Posizione_alle_cinghie",
+     "selected": true
+    },
+    {
+     "title": "Deriva (cinematica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Deriva_%28cinematica%29",
+     "selected": true
+    },
+    {
+     "title": "Ancora",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ancora",
+     "selected": true
+    },
+    {
+     "title": "Porto turistico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Porto_turistico",
+     "selected": true
+    },
+    {
+     "title": "Parabordo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Parabordo",
+     "selected": true
+    },
+    {
+     "title": "Ormeggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ormeggio",
+     "selected": true
+    },
+    {
+     "title": "Rollio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rollio",
+     "selected": true
+    },
+    {
+     "title": "Nodo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nodo",
+     "selected": true
+    },
+    {
+     "title": "Gassa d'amante",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gassa_d%27amante",
+     "selected": true
+    },
+    {
+     "title": "Nodo Savoia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nodo_Savoia",
+     "selected": true
+    },
+    {
+     "title": "Nodo barcaiolo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nodo_barcaiolo",
+     "selected": true
+    },
+    {
+     "title": "Nodo piano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nodo_piano",
+     "selected": true
+    },
+    {
+     "title": "Nodo bandiera",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nodo_bandiera",
+     "selected": true
+    },
+    {
+     "title": "Impiombatura",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impiombatura",
+     "selected": true
+    },
+    {
+     "title": "Navigazione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Navigazione",
+     "selected": true
+    },
+    {
+     "title": "Cartografia nautica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cartografia_nautica",
+     "selected": true
+    },
+    {
+     "title": "Navigazione costiera",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Navigazione_costiera",
+     "selected": true
+    },
+    {
+     "title": "Navigazione stimata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Navigazione_stimata",
+     "selected": true
+    },
+    {
+     "title": "Navigazione astronomica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Navigazione_astronomica",
+     "selected": true
+    },
+    {
+     "title": "Bussola",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bussola",
+     "selected": true
+    },
+    {
+     "title": "Declinazione magnetica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Declinazione_magnetica",
+     "selected": true
+    },
+    {
+     "title": "Deviazione magnetica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Deviazione_magnetica",
+     "selected": true
+    },
+    {
+     "title": "Rotta navale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rotta_navale",
+     "selected": true
+    },
+    {
+     "title": "Latitudine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Latitudine",
+     "selected": true
+    },
+    {
+     "title": "Longitudine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Longitudine",
+     "selected": true
+    },
+    {
+     "title": "Miglio nautico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Miglio_nautico",
+     "selected": true
+    },
+    {
+     "title": "Nodo (unità di misura)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nodo_%28unit%C3%A0_di_misura%29",
+     "selected": true
+    },
+    {
+     "title": "Solcometro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Solcometro",
+     "selected": true
+    },
+    {
+     "title": "Ecoscandaglio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ecoscandaglio",
+     "selected": true
+    },
+    {
+     "title": "Sestante",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sestante",
+     "selected": true
+    },
+    {
+     "title": "GPS",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/GPS",
+     "selected": true
+    },
+    {
+     "title": "Sistema di identificazione automatica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sistema_di_identificazione_automatica",
+     "selected": true
+    },
+    {
+     "title": "Radar",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Radar",
+     "selected": true
+    },
+    {
+     "title": "Faro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Faro",
+     "selected": true
+    },
+    {
+     "title": "Boa (nautica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Boa_%28nautica%29",
+     "selected": true
+    },
+    {
+     "title": "Portolano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Portolano",
+     "selected": true
+    },
+    {
+     "title": "Avvisi ai naviganti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Avvisi_ai_naviganti",
+     "selected": true
+    },
+    {
+     "title": "Radiofaro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Radiofaro",
+     "selected": true
+    },
+    {
+     "title": "Previsione meteorologica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Previsione_meteorologica",
+     "selected": true
+    },
+    {
+     "title": "Scala di Beaufort",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scala_di_Beaufort",
+     "selected": true
+    },
+    {
+     "title": "Vento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vento",
+     "selected": true
+    },
+    {
+     "title": "Brezza",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brezza",
+     "selected": true
+    },
+    {
+     "title": "Alisei",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alisei",
+     "selected": true
+    },
+    {
+     "title": "Groppo (meteorologia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Groppo_%28meteorologia%29",
+     "selected": true
+    },
+    {
+     "title": "Burrasca",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Burrasca",
+     "selected": true
+    },
+    {
+     "title": "Tempesta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tempesta",
+     "selected": true
+    },
+    {
+     "title": "Nebbia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nebbia",
+     "selected": true
+    },
+    {
+     "title": "Scala Douglas",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scala_Douglas",
+     "selected": true
+    },
+    {
+     "title": "Onda marina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Onda_marina",
+     "selected": true
+    },
+    {
+     "title": "Moto ondoso",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Moto_ondoso",
+     "selected": true
+    },
+    {
+     "title": "Marea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marea",
+     "selected": true
+    },
+    {
+     "title": "Corrente oceanica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corrente_oceanica",
+     "selected": true
+    },
+    {
+     "title": "Barometro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Barometro",
+     "selected": true
+    },
+    {
+     "title": "Anemometro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anemometro",
+     "selected": true
+    },
+    {
+     "title": "Fronte meteorologico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fronte_meteorologico",
+     "selected": true
+    },
+    {
+     "title": "Cumulonembo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cumulonembo",
+     "selected": true
+    },
+    {
+     "title": "Anticiclone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anticiclone",
+     "selected": true
+    },
+    {
+     "title": "Ciclone extratropicale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ciclone_extratropicale",
+     "selected": true
+    },
+    {
+     "title": "Regolamento internazionale per prevenire gli abbordi in mare",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Regolamento_internazionale_per_prevenire_gli_abbordi_in_mare",
+     "selected": true
+    },
+    {
+     "title": "Luce di navigazione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Luce_di_navigazione",
+     "selected": true
+    },
+    {
+     "title": "Codice internazionale nautico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Codice_internazionale_nautico",
+     "selected": true
+    },
+    {
+     "title": "Codice internazionale dei segnali",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Codice_internazionale_dei_segnali",
+     "selected": true
+    },
+    {
+     "title": "Chiamata di emergenza",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiamata_di_emergenza",
+     "selected": true
+    },
+    {
+     "title": "Mayday",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mayday",
+     "selected": true
+    },
+    {
+     "title": "Sistema mondiale di soccorso e sicurezza in mare",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sistema_mondiale_di_soccorso_e_sicurezza_in_mare",
+     "selected": true
+    },
+    {
+     "title": "Trasmettitore di localizzazione d'emergenza",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trasmettitore_di_localizzazione_d%27emergenza",
+     "selected": true
+    },
+    {
+     "title": "Ricerca e soccorso",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ricerca_e_soccorso",
+     "selected": true
+    },
+    {
+     "title": "Giubbotto salvagente",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giubbotto_salvagente",
+     "selected": true
+    },
+    {
+     "title": "Salvagente anulare",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Salvagente_anulare",
+     "selected": true
+    },
+    {
+     "title": "Lancia di salvataggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lancia_di_salvataggio",
+     "selected": true
+    },
+    {
+     "title": "Ipotermia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ipotermia",
+     "selected": true
+    },
+    {
+     "title": "Chinetosi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chinetosi",
+     "selected": true
+    },
+    {
+     "title": "Annegamento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Annegamento",
+     "selected": true
+    },
+    {
+     "title": "Convenzione internazionale per la salvaguardia della vita umana in mare",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Convenzione_internazionale_per_la_salvaguardia_della_vita_umana_in_mare",
+     "selected": true
+    },
+    {
+     "title": "Pompa di sentina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pompa_di_sentina",
+     "selected": true
+    },
+    {
+     "title": "Zattera di salvataggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Zattera_di_salvataggio",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La vela e le barche a vela",
+     "level": 1,
+     "article_keys": [
+      "it:title:barca a vela",
+      "it:title:veliero",
+      "it:title:yacht (barca a vela)",
+      "it:title:panfilo",
+      "it:title:imbarcazione a deriva mobile",
+      "it:title:barca a chiglia",
+      "it:title:monoscafo",
+      "it:title:multiscafo",
+      "it:title:catamarano",
+      "it:title:trimarano",
+      "it:title:optimist",
+      "it:title:laser (natante)",
+      "it:title:vela (sport)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La barca, dalla chiglia al ponte",
+     "level": 1,
+     "article_keys": [
+      "it:title:scafo",
+      "it:title:chiglia",
+      "it:title:deriva (nautica)",
+      "it:title:timone",
+      "it:title:ponte (nautica)",
+      "it:title:prua",
+      "it:title:poppa",
+      "it:title:pescaggio",
+      "it:title:bordo libero",
+      "it:title:larghezza massima di una nave"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Attrezzatura e vele",
+     "level": 1,
+     "article_keys": [
+      "it:title:vela bermudiana",
+      "it:title:sloop",
+      "it:title:cutter (imbarcazione)",
+      "it:title:checchia",
+      "it:title:iolla",
+      "it:title:scuna",
+      "it:title:albero (vela)",
+      "it:title:boma",
+      "it:title:tangone",
+      "it:title:sartia",
+      "it:title:strallo (vela)",
+      "it:title:drizza",
+      "it:title:scotta",
+      "it:title:vang (vela)",
+      "it:title:verricello",
+      "it:title:galloccia",
+      "it:title:corda",
+      "it:title:vela (sistema di propulsione)",
+      "it:title:randa",
+      "it:title:fiocco (vela)",
+      "it:title:genoa (vela)",
+      "it:title:spinnaker",
+      "it:title:gennaker",
+      "it:title:stecca (vela)",
+      "it:title:vela latina",
+      "it:title:armo (vela)",
+      "it:title:cima (nautica)",
+      "it:title:carrucola"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Andature e manovre",
+     "level": 1,
+     "article_keys": [
+      "it:title:andatura (vela)",
+      "it:title:vento apparente",
+      "it:title:sopravvento e sottovento",
+      "it:title:bordata (navigazione)",
+      "it:title:abbattuta",
+      "it:title:capovolgimento (nautica)",
+      "it:title:trapezio (vela)",
+      "it:title:posizione alle cinghie",
+      "it:title:deriva (cinematica)",
+      "it:title:ancora",
+      "it:title:porto turistico",
+      "it:title:parabordo",
+      "it:title:ormeggio",
+      "it:title:rollio"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "I nodi",
+     "level": 1,
+     "article_keys": [
+      "it:title:nodo",
+      "it:title:gassa d'amante",
+      "it:title:nodo savoia",
+      "it:title:nodo barcaiolo",
+      "it:title:nodo piano",
+      "it:title:nodo bandiera",
+      "it:title:impiombatura"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Trovare la rotta",
+     "level": 1,
+     "article_keys": [
+      "it:title:navigazione",
+      "it:title:cartografia nautica",
+      "it:title:navigazione costiera",
+      "it:title:navigazione stimata",
+      "it:title:navigazione astronomica",
+      "it:title:bussola",
+      "it:title:declinazione magnetica",
+      "it:title:deviazione magnetica",
+      "it:title:rotta navale",
+      "it:title:latitudine",
+      "it:title:longitudine",
+      "it:title:miglio nautico",
+      "it:title:nodo (unità di misura)",
+      "it:title:solcometro",
+      "it:title:ecoscandaglio",
+      "it:title:sestante",
+      "it:title:gps",
+      "it:title:sistema di identificazione automatica",
+      "it:title:radar",
+      "it:title:faro",
+      "it:title:boa (nautica)",
+      "it:title:portolano",
+      "it:title:avvisi ai naviganti",
+      "it:title:radiofaro"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Il tempo e il mare",
+     "level": 1,
+     "article_keys": [
+      "it:title:previsione meteorologica",
+      "it:title:scala di beaufort",
+      "it:title:vento",
+      "it:title:brezza",
+      "it:title:alisei",
+      "it:title:groppo (meteorologia)",
+      "it:title:burrasca",
+      "it:title:tempesta",
+      "it:title:nebbia",
+      "it:title:scala douglas",
+      "it:title:onda marina",
+      "it:title:moto ondoso",
+      "it:title:marea",
+      "it:title:corrente oceanica",
+      "it:title:barometro",
+      "it:title:anemometro",
+      "it:title:fronte meteorologico",
+      "it:title:cumulonembo",
+      "it:title:anticiclone",
+      "it:title:ciclone extratropicale"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Regole e sicurezza",
+     "level": 1,
+     "article_keys": [
+      "it:title:regolamento internazionale per prevenire gli abbordi in mare",
+      "it:title:luce di navigazione",
+      "it:title:codice internazionale nautico",
+      "it:title:codice internazionale dei segnali",
+      "it:title:chiamata di emergenza",
+      "it:title:mayday",
+      "it:title:sistema mondiale di soccorso e sicurezza in mare",
+      "it:title:trasmettitore di localizzazione d'emergenza",
+      "it:title:ricerca e soccorso",
+      "it:title:giubbotto salvagente",
+      "it:title:salvagente anulare",
+      "it:title:lancia di salvataggio",
+      "it:title:ipotermia",
+      "it:title:chinetosi",
+      "it:title:annegamento",
+      "it:title:convenzione internazionale per la salvaguardia della vita umana in mare",
+      "it:title:pompa di sentina",
+      "it:title:zattera di salvataggio"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:barca a vela",
+    "it:title:veliero",
+    "it:title:yacht (barca a vela)",
+    "it:title:panfilo",
+    "it:title:imbarcazione a deriva mobile",
+    "it:title:barca a chiglia",
+    "it:title:monoscafo",
+    "it:title:multiscafo",
+    "it:title:catamarano",
+    "it:title:trimarano",
+    "it:title:optimist",
+    "it:title:laser (natante)",
+    "it:title:vela (sport)",
+    "it:title:scafo",
+    "it:title:chiglia",
+    "it:title:deriva (nautica)",
+    "it:title:timone",
+    "it:title:ponte (nautica)",
+    "it:title:prua",
+    "it:title:poppa",
+    "it:title:pescaggio",
+    "it:title:bordo libero",
+    "it:title:larghezza massima di una nave",
+    "it:title:vela bermudiana",
+    "it:title:sloop",
+    "it:title:cutter (imbarcazione)",
+    "it:title:checchia",
+    "it:title:iolla",
+    "it:title:scuna",
+    "it:title:albero (vela)",
+    "it:title:boma",
+    "it:title:tangone",
+    "it:title:sartia",
+    "it:title:strallo (vela)",
+    "it:title:drizza",
+    "it:title:scotta",
+    "it:title:vang (vela)",
+    "it:title:verricello",
+    "it:title:galloccia",
+    "it:title:corda",
+    "it:title:vela (sistema di propulsione)",
+    "it:title:randa",
+    "it:title:fiocco (vela)",
+    "it:title:genoa (vela)",
+    "it:title:spinnaker",
+    "it:title:gennaker",
+    "it:title:stecca (vela)",
+    "it:title:vela latina",
+    "it:title:armo (vela)",
+    "it:title:cima (nautica)",
+    "it:title:carrucola",
+    "it:title:andatura (vela)",
+    "it:title:vento apparente",
+    "it:title:sopravvento e sottovento",
+    "it:title:bordata (navigazione)",
+    "it:title:abbattuta",
+    "it:title:capovolgimento (nautica)",
+    "it:title:trapezio (vela)",
+    "it:title:posizione alle cinghie",
+    "it:title:deriva (cinematica)",
+    "it:title:ancora",
+    "it:title:porto turistico",
+    "it:title:parabordo",
+    "it:title:ormeggio",
+    "it:title:rollio",
+    "it:title:nodo",
+    "it:title:gassa d'amante",
+    "it:title:nodo savoia",
+    "it:title:nodo barcaiolo",
+    "it:title:nodo piano",
+    "it:title:nodo bandiera",
+    "it:title:impiombatura",
+    "it:title:navigazione",
+    "it:title:cartografia nautica",
+    "it:title:navigazione costiera",
+    "it:title:navigazione stimata",
+    "it:title:navigazione astronomica",
+    "it:title:bussola",
+    "it:title:declinazione magnetica",
+    "it:title:deviazione magnetica",
+    "it:title:rotta navale",
+    "it:title:latitudine",
+    "it:title:longitudine",
+    "it:title:miglio nautico",
+    "it:title:nodo (unità di misura)",
+    "it:title:solcometro",
+    "it:title:ecoscandaglio",
+    "it:title:sestante",
+    "it:title:gps",
+    "it:title:sistema di identificazione automatica",
+    "it:title:radar",
+    "it:title:faro",
+    "it:title:boa (nautica)",
+    "it:title:portolano",
+    "it:title:avvisi ai naviganti",
+    "it:title:radiofaro",
+    "it:title:previsione meteorologica",
+    "it:title:scala di beaufort",
+    "it:title:vento",
+    "it:title:brezza",
+    "it:title:alisei",
+    "it:title:groppo (meteorologia)",
+    "it:title:burrasca",
+    "it:title:tempesta",
+    "it:title:nebbia",
+    "it:title:scala douglas",
+    "it:title:onda marina",
+    "it:title:moto ondoso",
+    "it:title:marea",
+    "it:title:corrente oceanica",
+    "it:title:barometro",
+    "it:title:anemometro",
+    "it:title:fronte meteorologico",
+    "it:title:cumulonembo",
+    "it:title:anticiclone",
+    "it:title:ciclone extratropicale",
+    "it:title:regolamento internazionale per prevenire gli abbordi in mare",
+    "it:title:luce di navigazione",
+    "it:title:codice internazionale nautico",
+    "it:title:codice internazionale dei segnali",
+    "it:title:chiamata di emergenza",
+    "it:title:mayday",
+    "it:title:sistema mondiale di soccorso e sicurezza in mare",
+    "it:title:trasmettitore di localizzazione d'emergenza",
+    "it:title:ricerca e soccorso",
+    "it:title:giubbotto salvagente",
+    "it:title:salvagente anulare",
+    "it:title:lancia di salvataggio",
+    "it:title:ipotermia",
+    "it:title:chinetosi",
+    "it:title:annegamento",
+    "it:title:convenzione internazionale per la salvaguardia della vita umana in mare",
+    "it:title:pompa di sentina",
+    "it:title:zattera di salvataggio"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Regattafeld_vor_Laboe.jpg",
+    "title": "Regattafeld_vor_Laboe.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amante_Choate_48_photo_Don_Ramey_Logan.jpg",
+    "title": "Amante_Choate_48_photo_Don_Ramey_Logan.jpg"
+   }
+  }
+ ]
+}
