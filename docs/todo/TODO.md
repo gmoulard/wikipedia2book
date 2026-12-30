@@ -32,6 +32,8 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-20 | Livres : Loisirs et collections | TODO-30dec26-00:25-300, TODO-30dec26-00:25-362, TODO-30dec26-00:25-807, TODO-30dec26-00:25-726, TODO-30dec26-00:25-284, TODO-30dec26-00:25-422, TODO-30dec26-00:25-808, TODO-30dec26-00:25-294, TODO-30dec26-00:25-762, TODO-30dec26-00:25-134, TODO-30dec26-00:25-789, TODO-30dec26-00:25-892, TODO-30dec26-00:25-206, TODO-30dec26-00:25-646, TODO-30dec26-00:25-993 | aucun | [ ] |
 | LOT-21 | Livres : Personnages marquants | TODO-30dec26-00:25-666, TODO-30dec26-00:25-568, TODO-30dec26-00:25-474, TODO-30dec26-00:25-758, TODO-30dec26-00:25-396, TODO-30dec26-00:25-53, TODO-30dec26-00:25-273, TODO-30dec26-00:25-413, TODO-30dec26-00:25-186, TODO-30dec26-00:25-949, TODO-30dec26-00:25-188, TODO-30dec26-00:25-371, TODO-30dec26-00:25-217, TODO-30dec26-00:25-184, TODO-30dec26-00:25-207 | aucun | [ ] |
 | LOT-22 | Livres : Métiers et savoir-faire | TODO-30dec26-00:25-523, TODO-30dec26-00:25-844, TODO-30dec26-00:25-357, TODO-30dec26-00:25-999, TODO-30dec26-00:25-558, TODO-30dec26-00:25-387, TODO-30dec26-00:25-915, TODO-30dec26-00:25-873, TODO-30dec26-00:25-117, TODO-30dec26-00:25-442, TODO-30dec26-00:25-446, TODO-30dec26-00:25-667, TODO-30dec26-00:25-108, TODO-30dec26-00:25-76, TODO-30dec26-00:25-74 | aucun | [ ] |
+| LOT-23 | Livres : Aviation | TODO-30dec26-00:26-988, TODO-30dec26-00:26-858, TODO-30dec26-00:26-64 | aucun | [ ] |
+| LOT-24 | Livres : Sexualité et érotisme (adultes) | TODO-30dec26-00:26-562, TODO-30dec26-00:26-316, TODO-30dec26-00:26-21 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
 
@@ -344,6 +346,12 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-108](item/TODO-30dec26-00h25-108.md)**: Livre « La vannerie et les fibres végétales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-76](item/TODO-30dec26-00h25-76.md)**: Livre « Les métiers de la justice » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-74](item/TODO-30dec26-00h25-74.md)**: Livre « Les métiers du spectacle » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:26-988](item/TODO-30dec26-00h26-988.md)**: Livre « L'aviation légère » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:26-858](item/TODO-30dec26-00h26-858.md)**: Livre « L'histoire de l'aviation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:26-64](item/TODO-30dec26-00h26-64.md)**: Livre « Aviation et littérature » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:26-562](item/TODO-30dec26-00h26-562.md)**: Livre « La sexualité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:26-316](item/TODO-30dec26-00h26-316.md)**: Livre « Le BDSM » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:26-21](item/TODO-30dec26-00h26-21.md)**: Livre « La littérature érotique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 
