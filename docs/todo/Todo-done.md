@@ -35,6 +35,12 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:14-882** Livre « La mécanique automobile » en 5 langues, thème Transports ([fiche](item/TODO-30dec26-00h14-882.md))
 - [x] **TODO-30dec26-00:14-750** Livre « La mécanique » en 5 langues, thème Sciences ([fiche](item/TODO-30dec26-00h14-750.md))
 - [x] **TODO-30dec26-00:14-796** Livre « Guide de navigation à la voile » en 5 langues, thème Mer et eau ([fiche](item/TODO-30dec26-00h14-796.md))
+- [x] **TODO-30dec26-00:25-355** Livre « La Préhistoire » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-355.md))
+- [x] **TODO-30dec26-00:25-398** Livre « La Mésopotamie » en 5 langues, thème Antiquité et mythes ([fiche](item/TODO-30dec26-00h25-398.md))
+- [x] **TODO-30dec26-00:25-828** Livre « Les Celtes et les Gaulois » en 5 langues, thème Antiquité et mythes ([fiche](item/TODO-30dec26-00h25-828.md))
+- [x] **TODO-30dec26-00:25-819** Livre « Byzance » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-819.md))
+- [x] **TODO-30dec26-00:25-546** Livre « Les croisades » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-546.md))
+- [x] **TODO-30dec26-00:25-449** Livre « La guerre de Cent Ans » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-449.md))
 
 ## 2. Améliorations possibles
 
