@@ -13,6 +13,12 @@ nav_exclude: true
 
 **Réservé aux adultes (18 ans et plus) :** sexualité et littérature érotique.
 
-Des livres arrivent bientôt.
+<!-- contributeurs -->
+## Les livres des contributeurs
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FSexologie"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Sexologie</h4><p class="note count">169 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/Sexologie">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FSexologie">Ouvrir</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Photos : Wikimedia Commons et Wikipédia ; auteur et licence sur la page de chaque fichier. Textes des articles : CC BY-SA 4.0.

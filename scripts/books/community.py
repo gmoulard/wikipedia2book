@@ -23,6 +23,7 @@ from urllib.parse import quote
 
 BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
+LIBRARY = Path(__file__).with_name("library.json")
 TITLE = "Les livres des contributeurs"
 GENERATED = '<span class="badge gen">Généré (MCP)</span>'
 STYLE = (
@@ -35,14 +36,20 @@ STYLE = (
 BLOCK = re.compile(r"<!-- contributeurs -->\n.*?<!-- /contributeurs -->\n", re.S)
 
 
-def contributor_books():
+def featured_books():
     return json.loads(DATA.read_text(encoding="utf-8"))
+
+
+def contributor_books():
+    return featured_books() + json.loads(LIBRARY.read_text(encoding="utf-8"))
 
 
 def card(book):
     wikibook = "wikibooks.org" in book["url"]
     badge, site, unit = ("wb", "Wikilivres", "pages") if wikibook else ("wp", "Wikipédia", "articles")
     app = "https://wikipedia2book.toolforge.org/app?source=" + quote(book["url"], safe="")
+    if book["count"] == 1:
+        unit = unit[:-1]
     photo = f"https://fr.wikipedia.org/wiki/Special:FilePath/{book['image']}?width=420"
     return (
         f'<div class="card contrib"><a href="{app}"><img src="{photo}" alt="" loading="lazy"></a>'
@@ -65,11 +72,15 @@ def theme_page(page, books):
     page = re.sub(r'(?m)^(<div class="card">.*?)<h4>', rf"\1{GENERATED}<h4>", page)
     if books:
         block = f"<!-- contributeurs -->\n## {TITLE}\n\n{shelf(books)}\n## Livres générés\n<!-- /contributeurs -->\n"
-        page = page.replace('<div class="grid">\n', block + '<div class="grid">\n', 1)
+        if '<div class="grid">\n' in page:
+            page = page.replace('<div class="grid">\n', block + '<div class="grid">\n', 1)
+        else:
+            block = f"<!-- contributeurs -->\n## {TITLE}\n\n{shelf(books)}\n<!-- /contributeurs -->\n"
+            page = page.replace("Des livres arrivent bientôt.\n\n", "").replace("Photos : ", block + "Photos : ", 1)
     return add_style(page)
 
 
-def portal_page(page, books, counts):
+def portal_page(page, books, featured_shelf, counts):
     page = BLOCK.sub("", page)
     total = re.search(r"\*\*\d+ livres\*\*", page)[0]
     stats = (
@@ -78,12 +89,13 @@ def portal_page(page, books, counts):
     )
     featured = (
         f'<!-- contributeurs -->\n<div class="feat">\n<h2>{TITLE}</h2>\n'
-        "<p>Composés à la main par des utilisateurs de Wikipédia et de Wikilivres.</p>\n"
-        f"{shelf(books)}</div>\n\n## Tous les thèmes\n<!-- /contributeurs -->\n"
+        "<p>Une sélection ; tous les autres sont rangés par thème.</p>\n"
+        f"{shelf(featured_shelf)}</div>\n\n## Tous les thèmes\n<!-- /contributeurs -->\n"
     )
     page = re.sub(r'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ livres\*\* au total\.\n)\n*', lambda found: f"{stats}\n{featured}\n", page, count=1, flags=re.S)
     for theme, count in counts.items():
-        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+( )', rf"\g<1>{count}\g<2>", page)
+        unit = "livre" if count == 1 else "livres"
+        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ livres?', rf"\g<1>{count} {unit}", page)
     return add_style(page)
 
 
@@ -101,7 +113,7 @@ def apply(folder=BOOKS):
     missing = {book["theme"] for book in books} - set(themes)
     if missing:
         raise SystemExit(f"thèmes inconnus : {sorted(missing)}")
-    portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, counts), encoding="utf-8")
+    portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, featured_books(), counts), encoding="utf-8")
 
 
 if __name__ == "__main__":

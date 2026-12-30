@@ -11,6 +11,15 @@ nav_exclude: true
 
 <p><a href="./">← Tous les thèmes</a></p>
 
+<!-- contributeurs -->
+## Les livres des contributeurs
+
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FThe_Legend_of_Zelda"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/ChessSet.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>The Legend of Zelda</h4><p class="note count">22 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/The_Legend_of_Zelda">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FThe_Legend_of_Zelda">Ouvrir</a></p></div>
+</div>
+
+## Livres générés
+<!-- /contributeurs -->
 <div class="grid">
 <div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fle-jardinage-complet.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Généré (MCP)</span><h4>Le jardinage</h4><p class="sub">Sports et loisirs : Jardinage, Jardin potager, Compostage (biologie), …</p><p class="note">Jardiner, c&#x27;est collaborer avec les saisons.</p><p class="note count">355 articles · 2 volumes</p><p class="note wikibook">Wikilivre : <a href="https://fr.wikibooks.org/wiki/Jardinage">Jardinage</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fle-jardinage-complet.json">Ouvrir</a><a class="yaml" href="catalogue/fr/le-jardinage.yaml">YAML</a></p></div>
 <div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fla-photographie.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Winterswijk_%28NL%29%2C_Woold%2C_Boven_Slinge_--_2014_--_3170.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Généré (MCP)</span><h4>La photographie</h4><p class="sub">Arts : Photographie, Nicéphore Niépce, Louis Daguerre, …</p><p class="note">La photographie arrête le temps. Voici ses inventeurs et ses grands regards.</p><p class="note count">234 articles · 1 volume</p><p class="note wikibook">Wikilivre : <a href="https://fr.wikibooks.org/wiki/Photographie">Photographie</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fla-photographie.json">Ouvrir</a><a class="yaml" href="catalogue/fr/la-photographie.yaml">YAML</a></p></div>

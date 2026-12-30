@@ -11,6 +11,14 @@ nav_exclude: true
 
 <p><a href="./">← Tous les thèmes</a></p>
 
-Des livres arrivent bientôt.
+<!-- contributeurs -->
+## Les livres des contributeurs
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FAnthropologue_fran%25C3%25A7ais"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Anthropologue français</h4><p class="note count">200 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/Anthropologue_fran%C3%A7ais">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FAnthropologue_fran%25C3%25A7ais">Ouvrir</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FArjun_Appadurai"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Arjun Appadurai</h4><p class="note count">28 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/Arjun_Appadurai">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FArjun_Appadurai">Ouvrir</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2F%25C3%2589cole_centrale_de_Lille"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>École centrale de Lille</h4><p class="note count">20 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/%C3%89cole_centrale_de_Lille">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2F%25C3%2589cole_centrale_de_Lille">Ouvrir</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Photos : Wikimedia Commons et Wikipédia ; auteur et licence sur la page de chaque fichier. Textes des articles : CC BY-SA 4.0.
