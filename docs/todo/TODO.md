@@ -65,7 +65,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
-- [ ] **[TODO-30dec26-10:03-930](item/TODO-30dec26-10h03-930.md)**: Bibliothèque en français : les livres des contributeurs restants sur Wikilivres, inachevés compris (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-10:03-930](item/TODO-30dec26-10h03-930.md)**: Bibliothèque en français : les livres des contributeurs restants sur Wikilivres, inachevés compris (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-10:03-935](item/TODO-30dec26-10h03-935.md)**: Bibliothèque en français : d'autres livres des pages personnelles de contributeurs (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-10:03-674](item/TODO-30dec26-10h03-674.md)**: Bibliothèque en français : photos manquantes des livres des contributeurs (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-105](item/TODO-30dec26-00h25-105.md)**: Livre « L'Islande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
