@@ -1,0 +1,2167 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-fougeres-et-les-mousses",
+   "name": "Les fougères et les mousses",
+   "book_title": "Les fougères et les mousses",
+   "book_subtitle": "Les végétaux sans fleurs : mousses, sphaignes, hépatiques, prêles et fougères",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Les plantes qui se reproduisent par des spores : leur cycle de vie, les mousses et les sphaignes, les prêles et les lycopodes, les fougères d'Europe et des pays chauds.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les fougères, les mousses et leurs proches, des végétaux sans fleurs ni graines. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nHuit chapitres se suivent. Le premier explique la reproduction par les spores et les deux générations qui alternent. Les trois suivants présentent les mousses, les sphaignes des tourbières, puis les hépatiques et les anthocérotes. Le cinquième réunit les lycopodes, les sélaginelles et les prêles, avec quelques arbres fossiles du Carbonifère. Deux chapitres décrivent les fougères, d'abord celles d'Europe, puis les espèces arborescentes, tropicales et aquatiques. Le dernier évoque les botanistes, les jardins et les légendes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre de jeunes crosses de fougère autruche. La dernière page montre le jardin de mousses du Saihō-ji, à Kyoto. La conclusion est « La Mousse » de Maurice Rollinat, prise sur Wikisource, court portrait d'une plante qui pousse où rien d'autre ne tient.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ces groupes comptent des milliers d'espèces, et beaucoup n'ont pas encore d'article en français. Les algues, les lichens et les champignons, qui n'ont pas de fleurs non plus, sont hors du sujet.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Mousse — Maurice Rollinat\n\nLa mousse aime le caillou dur,\nLa tour que la foudre électrise,\nLe tronc noueux comme un fémur\nEt le roc qui se gargarise\nAu torrent du ravin obscur.\n\nElle est noire sur le vieux mur,\nAux rameaux du chêne elle est grise,\nEt verte au bord du ruisseau pur,\nLa mousse.\n\nLe matin, au temps du blé mûr,\nCe joli végétal qui frise\nSouffle un parfum terreux qui grise :\nIl boit les larmes de l’azur,\nEt le papillon vibre sur\nLa mousse.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_N%C3%A9vroses_(Rollinat)/La_Mousse",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Bryophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryophyte",
+     "selected": true
+    },
+    {
+     "title": "Filicophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filicophyta",
+     "selected": true
+    },
+    {
+     "title": "Pteridophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteridophyta",
+     "selected": true
+    },
+    {
+     "title": "Bryophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryophyta",
+     "selected": true
+    },
+    {
+     "title": "Bryologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryologie",
+     "selected": true
+    },
+    {
+     "title": "Alternance de générations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alternance_de_g%C3%A9n%C3%A9rations",
+     "selected": true
+    },
+    {
+     "title": "Cycle de vie (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_de_vie_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Spore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spore",
+     "selected": true
+    },
+    {
+     "title": "Sporange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sporange",
+     "selected": true
+    },
+    {
+     "title": "Sporophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sporophyte",
+     "selected": true
+    },
+    {
+     "title": "Gamétophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gam%C3%A9tophyte",
+     "selected": true
+    },
+    {
+     "title": "Prothalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prothalle",
+     "selected": true
+    },
+    {
+     "title": "Protonema",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protonema",
+     "selected": true
+    },
+    {
+     "title": "Capsule (sporange)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsule_%28sporange%29",
+     "selected": true
+    },
+    {
+     "title": "Crosse de fougère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crosse_de_foug%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Fronde (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fronde_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Rhizome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhizome",
+     "selected": true
+    },
+    {
+     "title": "Rhizoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhizo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Anthéridie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anth%C3%A9ridie",
+     "selected": true
+    },
+    {
+     "title": "Embryophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embryophyta",
+     "selected": true
+    },
+    {
+     "title": "Tracheophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracheophyta",
+     "selected": true
+    },
+    {
+     "title": "Plante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante",
+     "selected": true
+    },
+    {
+     "title": "Poïkilohydrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Po%C3%AFkilohydrie",
+     "selected": true
+    },
+    {
+     "title": "Épiphyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89piphyte",
+     "selected": true
+    },
+    {
+     "title": "Carbonifère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carbonif%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Houille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houille",
+     "selected": true
+    },
+    {
+     "title": "Bryopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryopsida",
+     "selected": true
+    },
+    {
+     "title": "Bryophytina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryophytina",
+     "selected": true
+    },
+    {
+     "title": "Dicranidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicranidae",
+     "selected": true
+    },
+    {
+     "title": "Polytrichopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polytrichopsida",
+     "selected": true
+    },
+    {
+     "title": "Polytrichum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polytrichum",
+     "selected": true
+    },
+    {
+     "title": "Polytrichum commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polytrichum_commune",
+     "selected": true
+    },
+    {
+     "title": "Polytrichum formosum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polytrichum_formosum",
+     "selected": true
+    },
+    {
+     "title": "Atrichum undulatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atrichum_undulatum",
+     "selected": true
+    },
+    {
+     "title": "Bryum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryum",
+     "selected": true
+    },
+    {
+     "title": "Bryum argenteum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryum_argenteum",
+     "selected": true
+    },
+    {
+     "title": "Funaria hygrometrica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Funaria_hygrometrica",
+     "selected": true
+    },
+    {
+     "title": "Hypnum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnum",
+     "selected": true
+    },
+    {
+     "title": "Hypne cyprès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypne_cypr%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Pleurozium schreberi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleurozium_schreberi",
+     "selected": true
+    },
+    {
+     "title": "Hylocomium splendens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hylocomium_splendens",
+     "selected": true
+    },
+    {
+     "title": "Rhytidiadelphus triquetrus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhytidiadelphus_triquetrus",
+     "selected": true
+    },
+    {
+     "title": "Thuidium tamariscinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thuidium_tamariscinum",
+     "selected": true
+    },
+    {
+     "title": "Dicranum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicranum",
+     "selected": true
+    },
+    {
+     "title": "Dicranum scoparium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicranum_scoparium",
+     "selected": true
+    },
+    {
+     "title": "Leucobryum glaucum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leucobryum_glaucum",
+     "selected": true
+    },
+    {
+     "title": "Grimmia pulvinata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grimmia_pulvinata",
+     "selected": true
+    },
+    {
+     "title": "Tortula muralis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortula_muralis",
+     "selected": true
+    },
+    {
+     "title": "Syntrichia ruralis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syntrichia_ruralis",
+     "selected": true
+    },
+    {
+     "title": "Ceratodon purpureus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratodon_purpureus",
+     "selected": true
+    },
+    {
+     "title": "Physcomitrium patens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Physcomitrium_patens",
+     "selected": true
+    },
+    {
+     "title": "Fontinale commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontinale_commune",
+     "selected": true
+    },
+    {
+     "title": "Plagiomnium undulatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plagiomnium_undulatum",
+     "selected": true
+    },
+    {
+     "title": "Buxbaumia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buxbaumia",
+     "selected": true
+    },
+    {
+     "title": "Buxbaumia viridis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buxbaumia_viridis",
+     "selected": true
+    },
+    {
+     "title": "Schistostega",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schistostega",
+     "selected": true
+    },
+    {
+     "title": "Splachnaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Splachnaceae",
+     "selected": true
+    },
+    {
+     "title": "Taxiphyllum barbieri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taxiphyllum_barbieri",
+     "selected": true
+    },
+    {
+     "title": "Orthotrichum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orthotrichum",
+     "selected": true
+    },
+    {
+     "title": "Racomitrium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Racomitrium",
+     "selected": true
+    },
+    {
+     "title": "Andreaea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andreaea",
+     "selected": true
+    },
+    {
+     "title": "Andreaeaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andreaeaceae",
+     "selected": true
+    },
+    {
+     "title": "Takakia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Takakia",
+     "selected": true
+    },
+    {
+     "title": "Campylopus introflexus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campylopus_introflexus",
+     "selected": true
+    },
+    {
+     "title": "Bryophyte aquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryophyte_aquatique",
+     "selected": true
+    },
+    {
+     "title": "Bryoxiphium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryoxiphium",
+     "selected": true
+    },
+    {
+     "title": "Sphagnopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphagnopsida",
+     "selected": true
+    },
+    {
+     "title": "Sphaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphaigne",
+     "selected": true
+    },
+    {
+     "title": "Sphaigne de Magellan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphaigne_de_Magellan",
+     "selected": true
+    },
+    {
+     "title": "Sphagnum squarrosum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphagnum_squarrosum",
+     "selected": true
+    },
+    {
+     "title": "Sphaigne palustre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphaigne_palustre",
+     "selected": true
+    },
+    {
+     "title": "Sphaigne du Chili",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphaigne_du_Chili",
+     "selected": true
+    },
+    {
+     "title": "Tourbière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourbi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Tourbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourbe",
+     "selected": true
+    },
+    {
+     "title": "Marchantiophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marchantiophyta",
+     "selected": true
+    },
+    {
+     "title": "Marchantia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marchantia",
+     "selected": true
+    },
+    {
+     "title": "Hépatique des fontaines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9patique_des_fontaines",
+     "selected": true
+    },
+    {
+     "title": "Lunulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lunulaire",
+     "selected": true
+    },
+    {
+     "title": "Hépatique à large thalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9patique_%C3%A0_large_thalle",
+     "selected": true
+    },
+    {
+     "title": "Riccia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riccia",
+     "selected": true
+    },
+    {
+     "title": "Riccia fluitans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riccia_fluitans",
+     "selected": true
+    },
+    {
+     "title": "Pellia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pellia",
+     "selected": true
+    },
+    {
+     "title": "Frullania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frullania",
+     "selected": true
+    },
+    {
+     "title": "Plagiochila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plagiochila",
+     "selected": true
+    },
+    {
+     "title": "Jungermanniales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jungermanniales",
+     "selected": true
+    },
+    {
+     "title": "Jungermanniopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jungermanniopsida",
+     "selected": true
+    },
+    {
+     "title": "Marchantiopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marchantiopsida",
+     "selected": true
+    },
+    {
+     "title": "Anthocerotophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anthocerotophyta",
+     "selected": true
+    },
+    {
+     "title": "Anthoceros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anthoceros",
+     "selected": true
+    },
+    {
+     "title": "Lycopodiopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycopodiopsida",
+     "selected": true
+    },
+    {
+     "title": "Lycopodiales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycopodiales",
+     "selected": true
+    },
+    {
+     "title": "Lycopodium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycopodium",
+     "selected": true
+    },
+    {
+     "title": "Lycopodium clavatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycopodium_clavatum",
+     "selected": true
+    },
+    {
+     "title": "Huperzia selago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huperzia_selago",
+     "selected": true
+    },
+    {
+     "title": "Spinulum annotinum subsp. annotinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spinulum_annotinum_subsp._annotinum",
+     "selected": true
+    },
+    {
+     "title": "Diphasiastrum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diphasiastrum",
+     "selected": true
+    },
+    {
+     "title": "Selaginella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selaginella",
+     "selected": true
+    },
+    {
+     "title": "Selaginella lepidophylla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selaginella_lepidophylla",
+     "selected": true
+    },
+    {
+     "title": "Isoetes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isoetes",
+     "selected": true
+    },
+    {
+     "title": "Isoetes lacustris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isoetes_lacustris",
+     "selected": true
+    },
+    {
+     "title": "Lepidodendron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepidodendron",
+     "selected": true
+    },
+    {
+     "title": "Sigillaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sigillaria",
+     "selected": true
+    },
+    {
+     "title": "Equisetum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum",
+     "selected": true
+    },
+    {
+     "title": "Prêle des champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%AAle_des_champs",
+     "selected": true
+    },
+    {
+     "title": "Prêle d'hiver",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%AAle_d%27hiver",
+     "selected": true
+    },
+    {
+     "title": "Prêle des marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%AAle_des_marais",
+     "selected": true
+    },
+    {
+     "title": "Equisetum fluviatile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_fluviatile",
+     "selected": true
+    },
+    {
+     "title": "Equisetum telmateia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_telmateia",
+     "selected": true
+    },
+    {
+     "title": "Equisetum sylvaticum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_sylvaticum",
+     "selected": true
+    },
+    {
+     "title": "Equisetum pratense",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_pratense",
+     "selected": true
+    },
+    {
+     "title": "Equisetum ramosissimum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_ramosissimum",
+     "selected": true
+    },
+    {
+     "title": "Equisetum scirpoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_scirpoides",
+     "selected": true
+    },
+    {
+     "title": "Equisetum variegatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_variegatum",
+     "selected": true
+    },
+    {
+     "title": "Equisetum giganteum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equisetum_giganteum",
+     "selected": true
+    },
+    {
+     "title": "Calamites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calamites",
+     "selected": true
+    },
+    {
+     "title": "Psilotum nudum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psilotum_nudum",
+     "selected": true
+    },
+    {
+     "title": "Psilotum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psilotum",
+     "selected": true
+    },
+    {
+     "title": "Cooksonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cooksonia",
+     "selected": true
+    },
+    {
+     "title": "Monilophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monilophyta",
+     "selected": true
+    },
+    {
+     "title": "Polypodiales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypodiales",
+     "selected": true
+    },
+    {
+     "title": "Dryopteris filix-mas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dryopteris_filix-mas",
+     "selected": true
+    },
+    {
+     "title": "Dryopteris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dryopteris",
+     "selected": true
+    },
+    {
+     "title": "Dryopteris affinis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dryopteris_affinis",
+     "selected": true
+    },
+    {
+     "title": "Dryopteris carthusiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dryopteris_carthusiana",
+     "selected": true
+    },
+    {
+     "title": "Dryoptéris à crêtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dryopt%C3%A9ris_%C3%A0_cr%C3%AAtes",
+     "selected": true
+    },
+    {
+     "title": "Athyrium filix-femina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Athyrium_filix-femina",
+     "selected": true
+    },
+    {
+     "title": "Pteridium aquilinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteridium_aquilinum",
+     "selected": true
+    },
+    {
+     "title": "Pteridium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteridium",
+     "selected": true
+    },
+    {
+     "title": "Polypode commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypode_commun",
+     "selected": true
+    },
+    {
+     "title": "Polypodium cambricum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypodium_cambricum",
+     "selected": true
+    },
+    {
+     "title": "Polypodium interjectum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypodium_interjectum",
+     "selected": true
+    },
+    {
+     "title": "Polystichum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polystichum",
+     "selected": true
+    },
+    {
+     "title": "Polystichum setiferum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polystichum_setiferum",
+     "selected": true
+    },
+    {
+     "title": "Polystichum aculeatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polystichum_aculeatum",
+     "selected": true
+    },
+    {
+     "title": "Polystichum lonchitis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polystichum_lonchitis",
+     "selected": true
+    },
+    {
+     "title": "Struthiopteris spicant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Struthiopteris_spicant",
+     "selected": true
+    },
+    {
+     "title": "Scolopendre (fougère)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scolopendre_%28foug%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Asplenium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asplenium",
+     "selected": true
+    },
+    {
+     "title": "Asplenium trichomanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asplenium_trichomanes",
+     "selected": true
+    },
+    {
+     "title": "Asplenium ruta-muraria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asplenium_ruta-muraria",
+     "selected": true
+    },
+    {
+     "title": "Asplenium adiantum-nigrum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asplenium_adiantum-nigrum",
+     "selected": true
+    },
+    {
+     "title": "Doradille du nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doradille_du_nord",
+     "selected": true
+    },
+    {
+     "title": "Capillaire vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capillaire_vert",
+     "selected": true
+    },
+    {
+     "title": "Cétérach officinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9t%C3%A9rach_officinal",
+     "selected": true
+    },
+    {
+     "title": "Capillaire de Montpellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capillaire_de_Montpellier",
+     "selected": true
+    },
+    {
+     "title": "Osmonde royale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osmonde_royale",
+     "selected": true
+    },
+    {
+     "title": "Matteuccia struthiopteris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matteuccia_struthiopteris",
+     "selected": true
+    },
+    {
+     "title": "Onoclée sensible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onocl%C3%A9e_sensible",
+     "selected": true
+    },
+    {
+     "title": "Gymnocarpium dryopteris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnocarpium_dryopteris",
+     "selected": true
+    },
+    {
+     "title": "Gymnocarpe de Robert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnocarpe_de_Robert",
+     "selected": true
+    },
+    {
+     "title": "Phegopteris connectilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phegopteris_connectilis",
+     "selected": true
+    },
+    {
+     "title": "Thelypteris palustris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thelypteris_palustris",
+     "selected": true
+    },
+    {
+     "title": "Oreopteris limbosperma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oreopteris_limbosperma",
+     "selected": true
+    },
+    {
+     "title": "Cystopteris fragilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cystopteris_fragilis",
+     "selected": true
+    },
+    {
+     "title": "Woodsia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Woodsia",
+     "selected": true
+    },
+    {
+     "title": "Cryptogramma crispa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptogramma_crispa",
+     "selected": true
+    },
+    {
+     "title": "Botrychium lunaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botrychium_lunaria",
+     "selected": true
+    },
+    {
+     "title": "Botrychium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botrychium",
+     "selected": true
+    },
+    {
+     "title": "Ophioglossum vulgatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophioglossum_vulgatum",
+     "selected": true
+    },
+    {
+     "title": "Ophioglossum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophioglossum",
+     "selected": true
+    },
+    {
+     "title": "Vandenboschia speciosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vandenboschia_speciosa",
+     "selected": true
+    },
+    {
+     "title": "Hymenophyllum tunbrigense",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hymenophyllum_tunbrigense",
+     "selected": true
+    },
+    {
+     "title": "Pilularia globulifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilularia_globulifera",
+     "selected": true
+    },
+    {
+     "title": "Marsilea quadrifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marsilea_quadrifolia",
+     "selected": true
+    },
+    {
+     "title": "Paragymnopteris marantae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paragymnopteris_marantae",
+     "selected": true
+    },
+    {
+     "title": "Athyrie fausse-thélyptère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Athyrie_fausse-th%C3%A9lypt%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Cyathea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyathea",
+     "selected": true
+    },
+    {
+     "title": "Cyathea arborea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyathea_arborea",
+     "selected": true
+    },
+    {
+     "title": "Cyatheaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyatheaceae",
+     "selected": true
+    },
+    {
+     "title": "Cyathea dealbata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyathea_dealbata",
+     "selected": true
+    },
+    {
+     "title": "Dicksonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicksonia",
+     "selected": true
+    },
+    {
+     "title": "Dicksonia antarctica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicksonia_antarctica",
+     "selected": true
+    },
+    {
+     "title": "Dicksonia squarrosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicksonia_squarrosa",
+     "selected": true
+    },
+    {
+     "title": "Cibotium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cibotium",
+     "selected": true
+    },
+    {
+     "title": "Cibotium barometz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cibotium_barometz",
+     "selected": true
+    },
+    {
+     "title": "Marattiaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marattiaceae",
+     "selected": true
+    },
+    {
+     "title": "Platycerium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platycerium",
+     "selected": true
+    },
+    {
+     "title": "Platycerium bifurcatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platycerium_bifurcatum",
+     "selected": true
+    },
+    {
+     "title": "Platycerium superbum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platycerium_superbum",
+     "selected": true
+    },
+    {
+     "title": "Asplenium nidus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asplenium_nidus",
+     "selected": true
+    },
+    {
+     "title": "Nephrolepis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nephrolepis",
+     "selected": true
+    },
+    {
+     "title": "Nephrolepis exaltata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nephrolepis_exaltata",
+     "selected": true
+    },
+    {
+     "title": "Nephrolepis cordifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nephrolepis_cordifolia",
+     "selected": true
+    },
+    {
+     "title": "Davallia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Davallia",
+     "selected": true
+    },
+    {
+     "title": "Davallia fejeensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Davallia_fejeensis",
+     "selected": true
+    },
+    {
+     "title": "Adiantum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adiantum",
+     "selected": true
+    },
+    {
+     "title": "Adiantum raddianum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adiantum_raddianum",
+     "selected": true
+    },
+    {
+     "title": "Pteris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteris",
+     "selected": true
+    },
+    {
+     "title": "Pteris vittata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteris_vittata",
+     "selected": true
+    },
+    {
+     "title": "Ptéris de Crète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pt%C3%A9ris_de_Cr%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Cyrtomium falcatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyrtomium_falcatum",
+     "selected": true
+    },
+    {
+     "title": "Phymatosorus scolopendria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phymatosorus_scolopendria",
+     "selected": true
+    },
+    {
+     "title": "Microsorium pteropus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microsorium_pteropus",
+     "selected": true
+    },
+    {
+     "title": "Ceratopteris thalictroides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratopteris_thalictroides",
+     "selected": true
+    },
+    {
+     "title": "Ceratopteris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratopteris",
+     "selected": true
+    },
+    {
+     "title": "Drynaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drynaria",
+     "selected": true
+    },
+    {
+     "title": "Pyrrosia lingua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrrosia_lingua",
+     "selected": true
+    },
+    {
+     "title": "Pteridium esculentum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteridium_esculentum",
+     "selected": true
+    },
+    {
+     "title": "Lygodium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lygodium",
+     "selected": true
+    },
+    {
+     "title": "Lygodium microphyllum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lygodium_microphyllum",
+     "selected": true
+    },
+    {
+     "title": "Lygodium japonicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lygodium_japonicum",
+     "selected": true
+    },
+    {
+     "title": "Gleichenia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gleichenia",
+     "selected": true
+    },
+    {
+     "title": "Acrostichum aureum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acrostichum_aureum",
+     "selected": true
+    },
+    {
+     "title": "Hymenophyllaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hymenophyllaceae",
+     "selected": true
+    },
+    {
+     "title": "Azolla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azolla",
+     "selected": true
+    },
+    {
+     "title": "Azolla filiculoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azolla_filiculoides",
+     "selected": true
+    },
+    {
+     "title": "Salvinia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvinia",
+     "selected": true
+    },
+    {
+     "title": "Salvinia molesta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvinia_molesta",
+     "selected": true
+    },
+    {
+     "title": "Salvinia natans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvinia_natans",
+     "selected": true
+    },
+    {
+     "title": "Marsilea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marsilea",
+     "selected": true
+    },
+    {
+     "title": "Johannes Hedwig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Hedwig",
+     "selected": true
+    },
+    {
+     "title": "Christiaan Hendrik Persoon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christiaan_Hendrik_Persoon",
+     "selected": true
+    },
+    {
+     "title": "Philipp Bruch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philipp_Bruch",
+     "selected": true
+    },
+    {
+     "title": "Samuel Elisée Bridel-Brideri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_Elis%C3%A9e_Bridel-Brideri",
+     "selected": true
+    },
+    {
+     "title": "Pierre Tranquille Husnot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Tranquille_Husnot",
+     "selected": true
+    },
+    {
+     "title": "William Jackson Hooker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Jackson_Hooker",
+     "selected": true
+    },
+    {
+     "title": "John Smith (botaniste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Smith_%28botaniste%29",
+     "selected": true
+    },
+    {
+     "title": "Antoine Laurent Apollinaire Fée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Laurent_Apollinaire_F%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Johann Jacob Dillenius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johann_Jacob_Dillenius",
+     "selected": true
+    },
+    {
+     "title": "Elizabeth Britton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elizabeth_Britton",
+     "selected": true
+    },
+    {
+     "title": "Rodolfo Emilio Giuseppe Pichi-Sermolli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rodolfo_Emilio_Giuseppe_Pichi-Sermolli",
+     "selected": true
+    },
+    {
+     "title": "Bernard de Jussieu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_de_Jussieu",
+     "selected": true
+    },
+    {
+     "title": "Caisse de Ward",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caisse_de_Ward",
+     "selected": true
+    },
+    {
+     "title": "Fougeraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fougeraie",
+     "selected": true
+    },
+    {
+     "title": "Saihō-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saih%C5%8D-ji",
+     "selected": true
+    },
+    {
+     "title": "Kokedama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kokedama",
+     "selected": true
+    },
+    {
+     "title": "Toiture végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toiture_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Terrarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terrarium",
+     "selected": true
+    },
+    {
+     "title": "Koru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koru",
+     "selected": true
+    },
+    {
+     "title": "Fleur de fougère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleur_de_foug%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Phytoremédiation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytorem%C3%A9diation",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Vivre sans fleurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bryophyte",
+      "fr:title:filicophyta",
+      "fr:title:pteridophyta",
+      "fr:title:bryophyta",
+      "fr:title:bryologie",
+      "fr:title:alternance de générations",
+      "fr:title:cycle de vie (biologie)",
+      "fr:title:spore",
+      "fr:title:sporange",
+      "fr:title:sporophyte",
+      "fr:title:gamétophyte",
+      "fr:title:prothalle",
+      "fr:title:protonema",
+      "fr:title:capsule (sporange)",
+      "fr:title:crosse de fougère",
+      "fr:title:fronde (botanique)",
+      "fr:title:rhizome",
+      "fr:title:rhizoïde",
+      "fr:title:anthéridie",
+      "fr:title:embryophyta",
+      "fr:title:tracheophyta",
+      "fr:title:plante",
+      "fr:title:poïkilohydrie",
+      "fr:title:épiphyte",
+      "fr:title:carbonifère",
+      "fr:title:houille"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les mousses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bryopsida",
+      "fr:title:bryophytina",
+      "fr:title:dicranidae",
+      "fr:title:polytrichopsida",
+      "fr:title:polytrichum",
+      "fr:title:polytrichum commune",
+      "fr:title:polytrichum formosum",
+      "fr:title:atrichum undulatum",
+      "fr:title:bryum",
+      "fr:title:bryum argenteum",
+      "fr:title:funaria hygrometrica",
+      "fr:title:hypnum",
+      "fr:title:hypne cyprès",
+      "fr:title:pleurozium schreberi",
+      "fr:title:hylocomium splendens",
+      "fr:title:rhytidiadelphus triquetrus",
+      "fr:title:thuidium tamariscinum",
+      "fr:title:dicranum",
+      "fr:title:dicranum scoparium",
+      "fr:title:leucobryum glaucum",
+      "fr:title:grimmia pulvinata",
+      "fr:title:tortula muralis",
+      "fr:title:syntrichia ruralis",
+      "fr:title:ceratodon purpureus",
+      "fr:title:physcomitrium patens",
+      "fr:title:fontinale commune",
+      "fr:title:plagiomnium undulatum",
+      "fr:title:buxbaumia",
+      "fr:title:buxbaumia viridis",
+      "fr:title:schistostega",
+      "fr:title:splachnaceae",
+      "fr:title:taxiphyllum barbieri",
+      "fr:title:orthotrichum",
+      "fr:title:racomitrium",
+      "fr:title:andreaea",
+      "fr:title:andreaeaceae",
+      "fr:title:takakia",
+      "fr:title:campylopus introflexus",
+      "fr:title:bryophyte aquatique",
+      "fr:title:bryoxiphium"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Sphaignes et tourbières",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sphagnopsida",
+      "fr:title:sphaigne",
+      "fr:title:sphaigne de magellan",
+      "fr:title:sphagnum squarrosum",
+      "fr:title:sphaigne palustre",
+      "fr:title:sphaigne du chili",
+      "fr:title:tourbière",
+      "fr:title:tourbe"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Hépatiques et anthocérotes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marchantiophyta",
+      "fr:title:marchantia",
+      "fr:title:hépatique des fontaines",
+      "fr:title:lunulaire",
+      "fr:title:hépatique à large thalle",
+      "fr:title:riccia",
+      "fr:title:riccia fluitans",
+      "fr:title:pellia",
+      "fr:title:frullania",
+      "fr:title:plagiochila",
+      "fr:title:jungermanniales",
+      "fr:title:jungermanniopsida",
+      "fr:title:marchantiopsida",
+      "fr:title:anthocerotophyta",
+      "fr:title:anthoceros"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Lycopodes, sélaginelles et prêles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lycopodiopsida",
+      "fr:title:lycopodiales",
+      "fr:title:lycopodium",
+      "fr:title:lycopodium clavatum",
+      "fr:title:huperzia selago",
+      "fr:title:spinulum annotinum subsp. annotinum",
+      "fr:title:diphasiastrum",
+      "fr:title:selaginella",
+      "fr:title:selaginella lepidophylla",
+      "fr:title:isoetes",
+      "fr:title:isoetes lacustris",
+      "fr:title:lepidodendron",
+      "fr:title:sigillaria",
+      "fr:title:equisetum",
+      "fr:title:prêle des champs",
+      "fr:title:prêle d'hiver",
+      "fr:title:prêle des marais",
+      "fr:title:equisetum fluviatile",
+      "fr:title:equisetum telmateia",
+      "fr:title:equisetum sylvaticum",
+      "fr:title:equisetum pratense",
+      "fr:title:equisetum ramosissimum",
+      "fr:title:equisetum scirpoides",
+      "fr:title:equisetum variegatum",
+      "fr:title:equisetum giganteum",
+      "fr:title:calamites",
+      "fr:title:psilotum nudum",
+      "fr:title:psilotum",
+      "fr:title:cooksonia"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les fougères d'Europe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:monilophyta",
+      "fr:title:polypodiales",
+      "fr:title:dryopteris filix-mas",
+      "fr:title:dryopteris",
+      "fr:title:dryopteris affinis",
+      "fr:title:dryopteris carthusiana",
+      "fr:title:dryoptéris à crêtes",
+      "fr:title:athyrium filix-femina",
+      "fr:title:pteridium aquilinum",
+      "fr:title:pteridium",
+      "fr:title:polypode commun",
+      "fr:title:polypodium cambricum",
+      "fr:title:polypodium interjectum",
+      "fr:title:polystichum",
+      "fr:title:polystichum setiferum",
+      "fr:title:polystichum aculeatum",
+      "fr:title:polystichum lonchitis",
+      "fr:title:struthiopteris spicant",
+      "fr:title:scolopendre (fougère)",
+      "fr:title:asplenium",
+      "fr:title:asplenium trichomanes",
+      "fr:title:asplenium ruta-muraria",
+      "fr:title:asplenium adiantum-nigrum",
+      "fr:title:doradille du nord",
+      "fr:title:capillaire vert",
+      "fr:title:cétérach officinal",
+      "fr:title:capillaire de montpellier",
+      "fr:title:osmonde royale",
+      "fr:title:matteuccia struthiopteris",
+      "fr:title:onoclée sensible",
+      "fr:title:gymnocarpium dryopteris",
+      "fr:title:gymnocarpe de robert",
+      "fr:title:phegopteris connectilis",
+      "fr:title:thelypteris palustris",
+      "fr:title:oreopteris limbosperma",
+      "fr:title:cystopteris fragilis",
+      "fr:title:woodsia",
+      "fr:title:cryptogramma crispa",
+      "fr:title:botrychium lunaria",
+      "fr:title:botrychium",
+      "fr:title:ophioglossum vulgatum",
+      "fr:title:ophioglossum",
+      "fr:title:vandenboschia speciosa",
+      "fr:title:hymenophyllum tunbrigense",
+      "fr:title:pilularia globulifera",
+      "fr:title:marsilea quadrifolia",
+      "fr:title:paragymnopteris marantae",
+      "fr:title:athyrie fausse-thélyptère"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Fougères arborescentes, tropicales et aquatiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cyathea",
+      "fr:title:cyathea arborea",
+      "fr:title:cyatheaceae",
+      "fr:title:cyathea dealbata",
+      "fr:title:dicksonia",
+      "fr:title:dicksonia antarctica",
+      "fr:title:dicksonia squarrosa",
+      "fr:title:cibotium",
+      "fr:title:cibotium barometz",
+      "fr:title:marattiaceae",
+      "fr:title:platycerium",
+      "fr:title:platycerium bifurcatum",
+      "fr:title:platycerium superbum",
+      "fr:title:asplenium nidus",
+      "fr:title:nephrolepis",
+      "fr:title:nephrolepis exaltata",
+      "fr:title:nephrolepis cordifolia",
+      "fr:title:davallia",
+      "fr:title:davallia fejeensis",
+      "fr:title:adiantum",
+      "fr:title:adiantum raddianum",
+      "fr:title:pteris",
+      "fr:title:pteris vittata",
+      "fr:title:ptéris de crète",
+      "fr:title:cyrtomium falcatum",
+      "fr:title:phymatosorus scolopendria",
+      "fr:title:microsorium pteropus",
+      "fr:title:ceratopteris thalictroides",
+      "fr:title:ceratopteris",
+      "fr:title:drynaria",
+      "fr:title:pyrrosia lingua",
+      "fr:title:pteridium esculentum",
+      "fr:title:lygodium",
+      "fr:title:lygodium microphyllum",
+      "fr:title:lygodium japonicum",
+      "fr:title:gleichenia",
+      "fr:title:acrostichum aureum",
+      "fr:title:hymenophyllaceae",
+      "fr:title:azolla",
+      "fr:title:azolla filiculoides",
+      "fr:title:salvinia",
+      "fr:title:salvinia molesta",
+      "fr:title:salvinia natans",
+      "fr:title:marsilea"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Botanistes, jardins et symboles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:johannes hedwig",
+      "fr:title:christiaan hendrik persoon",
+      "fr:title:philipp bruch",
+      "fr:title:samuel elisée bridel-brideri",
+      "fr:title:pierre tranquille husnot",
+      "fr:title:william jackson hooker",
+      "fr:title:john smith (botaniste)",
+      "fr:title:antoine laurent apollinaire fée",
+      "fr:title:johann jacob dillenius",
+      "fr:title:elizabeth britton",
+      "fr:title:rodolfo emilio giuseppe pichi-sermolli",
+      "fr:title:bernard de jussieu",
+      "fr:title:caisse de ward",
+      "fr:title:fougeraie",
+      "fr:title:saihō-ji",
+      "fr:title:kokedama",
+      "fr:title:toiture végétale",
+      "fr:title:terrarium",
+      "fr:title:koru",
+      "fr:title:fleur de fougère",
+      "fr:title:phytoremédiation"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:bryophyte",
+    "fr:title:filicophyta",
+    "fr:title:pteridophyta",
+    "fr:title:bryophyta",
+    "fr:title:bryologie",
+    "fr:title:alternance de générations",
+    "fr:title:cycle de vie (biologie)",
+    "fr:title:spore",
+    "fr:title:sporange",
+    "fr:title:sporophyte",
+    "fr:title:gamétophyte",
+    "fr:title:prothalle",
+    "fr:title:protonema",
+    "fr:title:capsule (sporange)",
+    "fr:title:crosse de fougère",
+    "fr:title:fronde (botanique)",
+    "fr:title:rhizome",
+    "fr:title:rhizoïde",
+    "fr:title:anthéridie",
+    "fr:title:embryophyta",
+    "fr:title:tracheophyta",
+    "fr:title:plante",
+    "fr:title:poïkilohydrie",
+    "fr:title:épiphyte",
+    "fr:title:carbonifère",
+    "fr:title:houille",
+    "fr:title:bryopsida",
+    "fr:title:bryophytina",
+    "fr:title:dicranidae",
+    "fr:title:polytrichopsida",
+    "fr:title:polytrichum",
+    "fr:title:polytrichum commune",
+    "fr:title:polytrichum formosum",
+    "fr:title:atrichum undulatum",
+    "fr:title:bryum",
+    "fr:title:bryum argenteum",
+    "fr:title:funaria hygrometrica",
+    "fr:title:hypnum",
+    "fr:title:hypne cyprès",
+    "fr:title:pleurozium schreberi",
+    "fr:title:hylocomium splendens",
+    "fr:title:rhytidiadelphus triquetrus",
+    "fr:title:thuidium tamariscinum",
+    "fr:title:dicranum",
+    "fr:title:dicranum scoparium",
+    "fr:title:leucobryum glaucum",
+    "fr:title:grimmia pulvinata",
+    "fr:title:tortula muralis",
+    "fr:title:syntrichia ruralis",
+    "fr:title:ceratodon purpureus",
+    "fr:title:physcomitrium patens",
+    "fr:title:fontinale commune",
+    "fr:title:plagiomnium undulatum",
+    "fr:title:buxbaumia",
+    "fr:title:buxbaumia viridis",
+    "fr:title:schistostega",
+    "fr:title:splachnaceae",
+    "fr:title:taxiphyllum barbieri",
+    "fr:title:orthotrichum",
+    "fr:title:racomitrium",
+    "fr:title:andreaea",
+    "fr:title:andreaeaceae",
+    "fr:title:takakia",
+    "fr:title:campylopus introflexus",
+    "fr:title:bryophyte aquatique",
+    "fr:title:bryoxiphium",
+    "fr:title:sphagnopsida",
+    "fr:title:sphaigne",
+    "fr:title:sphaigne de magellan",
+    "fr:title:sphagnum squarrosum",
+    "fr:title:sphaigne palustre",
+    "fr:title:sphaigne du chili",
+    "fr:title:tourbière",
+    "fr:title:tourbe",
+    "fr:title:marchantiophyta",
+    "fr:title:marchantia",
+    "fr:title:hépatique des fontaines",
+    "fr:title:lunulaire",
+    "fr:title:hépatique à large thalle",
+    "fr:title:riccia",
+    "fr:title:riccia fluitans",
+    "fr:title:pellia",
+    "fr:title:frullania",
+    "fr:title:plagiochila",
+    "fr:title:jungermanniales",
+    "fr:title:jungermanniopsida",
+    "fr:title:marchantiopsida",
+    "fr:title:anthocerotophyta",
+    "fr:title:anthoceros",
+    "fr:title:lycopodiopsida",
+    "fr:title:lycopodiales",
+    "fr:title:lycopodium",
+    "fr:title:lycopodium clavatum",
+    "fr:title:huperzia selago",
+    "fr:title:spinulum annotinum subsp. annotinum",
+    "fr:title:diphasiastrum",
+    "fr:title:selaginella",
+    "fr:title:selaginella lepidophylla",
+    "fr:title:isoetes",
+    "fr:title:isoetes lacustris",
+    "fr:title:lepidodendron",
+    "fr:title:sigillaria",
+    "fr:title:equisetum",
+    "fr:title:prêle des champs",
+    "fr:title:prêle d'hiver",
+    "fr:title:prêle des marais",
+    "fr:title:equisetum fluviatile",
+    "fr:title:equisetum telmateia",
+    "fr:title:equisetum sylvaticum",
+    "fr:title:equisetum pratense",
+    "fr:title:equisetum ramosissimum",
+    "fr:title:equisetum scirpoides",
+    "fr:title:equisetum variegatum",
+    "fr:title:equisetum giganteum",
+    "fr:title:calamites",
+    "fr:title:psilotum nudum",
+    "fr:title:psilotum",
+    "fr:title:cooksonia",
+    "fr:title:monilophyta",
+    "fr:title:polypodiales",
+    "fr:title:dryopteris filix-mas",
+    "fr:title:dryopteris",
+    "fr:title:dryopteris affinis",
+    "fr:title:dryopteris carthusiana",
+    "fr:title:dryoptéris à crêtes",
+    "fr:title:athyrium filix-femina",
+    "fr:title:pteridium aquilinum",
+    "fr:title:pteridium",
+    "fr:title:polypode commun",
+    "fr:title:polypodium cambricum",
+    "fr:title:polypodium interjectum",
+    "fr:title:polystichum",
+    "fr:title:polystichum setiferum",
+    "fr:title:polystichum aculeatum",
+    "fr:title:polystichum lonchitis",
+    "fr:title:struthiopteris spicant",
+    "fr:title:scolopendre (fougère)",
+    "fr:title:asplenium",
+    "fr:title:asplenium trichomanes",
+    "fr:title:asplenium ruta-muraria",
+    "fr:title:asplenium adiantum-nigrum",
+    "fr:title:doradille du nord",
+    "fr:title:capillaire vert",
+    "fr:title:cétérach officinal",
+    "fr:title:capillaire de montpellier",
+    "fr:title:osmonde royale",
+    "fr:title:matteuccia struthiopteris",
+    "fr:title:onoclée sensible",
+    "fr:title:gymnocarpium dryopteris",
+    "fr:title:gymnocarpe de robert",
+    "fr:title:phegopteris connectilis",
+    "fr:title:thelypteris palustris",
+    "fr:title:oreopteris limbosperma",
+    "fr:title:cystopteris fragilis",
+    "fr:title:woodsia",
+    "fr:title:cryptogramma crispa",
+    "fr:title:botrychium lunaria",
+    "fr:title:botrychium",
+    "fr:title:ophioglossum vulgatum",
+    "fr:title:ophioglossum",
+    "fr:title:vandenboschia speciosa",
+    "fr:title:hymenophyllum tunbrigense",
+    "fr:title:pilularia globulifera",
+    "fr:title:marsilea quadrifolia",
+    "fr:title:paragymnopteris marantae",
+    "fr:title:athyrie fausse-thélyptère",
+    "fr:title:cyathea",
+    "fr:title:cyathea arborea",
+    "fr:title:cyatheaceae",
+    "fr:title:cyathea dealbata",
+    "fr:title:dicksonia",
+    "fr:title:dicksonia antarctica",
+    "fr:title:dicksonia squarrosa",
+    "fr:title:cibotium",
+    "fr:title:cibotium barometz",
+    "fr:title:marattiaceae",
+    "fr:title:platycerium",
+    "fr:title:platycerium bifurcatum",
+    "fr:title:platycerium superbum",
+    "fr:title:asplenium nidus",
+    "fr:title:nephrolepis",
+    "fr:title:nephrolepis exaltata",
+    "fr:title:nephrolepis cordifolia",
+    "fr:title:davallia",
+    "fr:title:davallia fejeensis",
+    "fr:title:adiantum",
+    "fr:title:adiantum raddianum",
+    "fr:title:pteris",
+    "fr:title:pteris vittata",
+    "fr:title:ptéris de crète",
+    "fr:title:cyrtomium falcatum",
+    "fr:title:phymatosorus scolopendria",
+    "fr:title:microsorium pteropus",
+    "fr:title:ceratopteris thalictroides",
+    "fr:title:ceratopteris",
+    "fr:title:drynaria",
+    "fr:title:pyrrosia lingua",
+    "fr:title:pteridium esculentum",
+    "fr:title:lygodium",
+    "fr:title:lygodium microphyllum",
+    "fr:title:lygodium japonicum",
+    "fr:title:gleichenia",
+    "fr:title:acrostichum aureum",
+    "fr:title:hymenophyllaceae",
+    "fr:title:azolla",
+    "fr:title:azolla filiculoides",
+    "fr:title:salvinia",
+    "fr:title:salvinia molesta",
+    "fr:title:salvinia natans",
+    "fr:title:marsilea",
+    "fr:title:johannes hedwig",
+    "fr:title:christiaan hendrik persoon",
+    "fr:title:philipp bruch",
+    "fr:title:samuel elisée bridel-brideri",
+    "fr:title:pierre tranquille husnot",
+    "fr:title:william jackson hooker",
+    "fr:title:john smith (botaniste)",
+    "fr:title:antoine laurent apollinaire fée",
+    "fr:title:johann jacob dillenius",
+    "fr:title:elizabeth britton",
+    "fr:title:rodolfo emilio giuseppe pichi-sermolli",
+    "fr:title:bernard de jussieu",
+    "fr:title:caisse de ward",
+    "fr:title:fougeraie",
+    "fr:title:saihō-ji",
+    "fr:title:kokedama",
+    "fr:title:toiture végétale",
+    "fr:title:terrarium",
+    "fr:title:koru",
+    "fr:title:fleur de fougère",
+    "fr:title:phytoremédiation"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Matteuccia_struthiopteris_fiddleheads.jpg",
+    "title": "Matteuccia_struthiopteris_fiddleheads.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Saihouji-kokedera02.jpg",
+    "title": "Saihouji-kokedera02.jpg"
+   }
+  }
+ ]
+}
