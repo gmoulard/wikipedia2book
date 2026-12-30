@@ -65,6 +65,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:25-337** Livre « L'Alsace » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-337.md))
 - [x] **TODO-30dec26-00:25-163** Livre « Le Pays basque » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-163.md))
 - [x] **TODO-30dec26-00:25-159** Livre « La Savoie et le Mont-Blanc » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-159.md))
+- [x] **[TODO-30dec26-10:03-930](item/TODO-30dec26-10h03-930.md)**: Bibliothèque en français : les livres des contributeurs restants sur Wikilivres, inachevés compris (demande du 30/12/2026). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 
