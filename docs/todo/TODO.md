@@ -151,7 +151,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-22](item/TODO-30dec26-00h25-22.md)**: Livre « Le littoral » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-882](item/TODO-30dec26-00h25-882.md)**: Livre « Les parcs nationaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-972](item/TODO-30dec26-00h25-972.md)**: Livre « La biodiversité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-39](item/TODO-30dec26-00h25-39.md)**: Livre « Les chevaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [!] **[TODO-30dec26-00:25-39](item/TODO-30dec26-00h25-39.md)**: Livre « Les chevaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Bloqué par : livres non français bloqués à la demande de l'utilisateur (français fait).
 - [ ] **[TODO-30dec26-00:25-969](item/TODO-30dec26-00h25-969.md)**: Livre « Les insectes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-40](item/TODO-30dec26-00h25-40.md)**: Livre « Les araignées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-15](item/TODO-30dec26-00h25-15.md)**: Livre « Les serpents » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
