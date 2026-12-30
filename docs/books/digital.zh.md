@@ -45,5 +45,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E5%2580%2589%25E9%25A0%25A1%25E8%25BC%25B8%25E5%2585%25A5%25E6%25B3%2595"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Cangjie2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>倉頡輸入法</h4><p class="sub">字母、键位与取码原则</p><p class="note">介绍朱邦复 1976 年发明的仓颉输入法：键位、辅助字形、汉字分割与例外字。</p><p class="note count">10 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E5%2580%2589%25E9%25A0%25A1%25E8%25BC%25B8%25E5%2585%25A5%25E6%25B3%2595">打开</a></p></div>
 </div>
 
+## 生成的图书
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdianzixue.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>电子学</h4><p class="sub">数字技术：晶体管、二极管、集成电路……</p><p class="note">电子学控制电子的流动，用来放大信号、计算和通信。从晶体管到芯片，它几乎存在于我们身边的每一件电器里。</p><p class="note count">226 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdianzixue.json">打开</a><a class="yaml" href="catalogue/zh/dianzixue.yaml">YAML</a></p></div>
+</div>
+
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
