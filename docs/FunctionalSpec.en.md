@@ -585,7 +585,7 @@ The logo in the top bar grows to 5 cm square when the mouse hovers over it, then
 
 The footer of the application and of the home page shows the logo, the API connection status, a link to the project's Git repository (https://github.com/gmoulard/wikipedia2book, opened in a new tab), then the version number, the commit, the date and the author of the deployment.
 
-A top bar lets the user, at any time, open a saved book ("Open" button, JSON import), save the book on their computer ("Save" button, JSON export) and start PDF generation. It also shows whether the current book has been saved. On smartphones, the "Open" and "Save" buttons show only their icon and the application name is hidden, so that the bar fits the width of the screen.
+A top bar lets the user, at any time, open a saved book ("Open" button, JSON import), save the book on their computer ("Save" button, JSON export) and start PDF generation. It also shows whether the current book has been saved. On tablets and in narrow windows (960 px at most), the "Open" and "Save" buttons show only their icon; on smartphones, the application name is hidden too, so that the bar fits the width of the screen.
 
 The interface can be used on desktop, tablet and smartphone, and follows the system's light/dark theme.
 

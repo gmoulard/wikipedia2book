@@ -585,7 +585,7 @@ Le logo de la barre supérieure s'agrandit à 5 cm de côté au survol de la sou
 
 Le pied de page de l'application et de la page d'accueil affiche le logo, l'état de connexion à l'API, un lien vers le dépôt Git du projet (https://github.com/gmoulard/wikipedia2book, ouvert dans un nouvel onglet) puis le numéro de version, le commit, la date et l'auteur du déploiement.
 
-Une barre supérieure permet à tout moment d'ouvrir un livre enregistré (bouton « Ouvrir », import JSON), d'enregistrer le livre sur son ordinateur (bouton « Enregistrer », export JSON) et de lancer la génération du PDF. Elle indique aussi si le livre en cours a été enregistré. Sur smartphone, les boutons « Ouvrir » et « Enregistrer » ne montrent que leur icône et le nom de l'application est masqué, pour que la barre tienne dans la largeur de l'écran.
+Une barre supérieure permet à tout moment d'ouvrir un livre enregistré (bouton « Ouvrir », import JSON), d'enregistrer le livre sur son ordinateur (bouton « Enregistrer », export JSON) et de lancer la génération du PDF. Elle indique aussi si le livre en cours a été enregistré. Sur tablette et dans une fenêtre étroite (960 px au plus), les boutons « Ouvrir » et « Enregistrer » ne montrent que leur icône ; sur smartphone, le nom de l'application est aussi masqué, pour que la barre tienne dans la largeur de l'écran.
 
 L'interface est utilisable sur ordinateur, tablette et smartphone, et respecte le thème clair/sombre du système.
 

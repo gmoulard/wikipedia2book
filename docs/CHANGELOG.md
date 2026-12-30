@@ -138,5 +138,6 @@ Application version number (`app/version.py`, used by `app/main.py` and by the U
 | 1.28.0  | 2026-12-30 | GMoulard  | New look for a cover with a background photo: the title, subtitle, author and cover note are white at the bottom of the page, on a soft dark gradient, so they stay readable on any photo. |
 | 1.29.0  | 2026-12-30 | GMoulard  | Home page: new "Library" button (example books) next to the MCP button; "Example" and "FAQ" buttons side by side replace the two links; the top button is now "Open" and the top "FAQ" link is gone; the page has the same footer as the application (API status, GitHub, version). |
 | 1.30.0  | 2026-12-30 | GMoulard  | Editing step: the "Simple / Extended" switch is next to the "Prepare the book" title, on the same line, phones included. "Extended" shows all the settings at once, with no collapsed block; settings that have no effect with the current choices stay displayed, greyed out (TODO-22dec26-04:40-940). |
+| 1.30.1  | 2026-12-30 | GMoulard  | Top bar: it no longer overflows nor grows taller on tablets and narrow windows; up to 960 px wide, "Open" and "Save" show only their icon. |
 
 End of the document
