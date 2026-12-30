@@ -1,0 +1,2579 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-vaccins",
+   "name": "Les vaccins",
+   "book_title": "Les vaccins",
+   "book_subtitle": "De la variole à l'ARN messager",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Le principe de l'immunité, Jenner et la variole, Pasteur et la rage, les vaccins courants et les maladies visées, l'ARN messager, la surveillance des effets indésirables et l'histoire des controverses.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les vaccins, leur principe et leur histoire. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un mécanisme, un vaccin, une maladie, une personne, une organisation ou un débat.\n\nNeuf chapitres se suivent. Les deux premiers expliquent l'immunité, puis les sortes de vaccins. Le troisième va de la variolisation à Jenner, le quatrième de Pasteur aux chercheurs d'aujourd'hui. Les deux suivants présentent les vaccins courants et les maladies visées. Le septième est consacré à la Covid-19, le huitième aux essais, à la fabrication et à la santé publique. Le dernier traite des effets indésirables, de la défiance et des controverses.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un flacon de vaccin contre la variole, son diluant et une aiguille à deux pointes. La dernière page montre Louis Pasteur. La conclusion est le début d'une tragédie parodique de Gustave Flaubert, « La Découverte de la vaccine », prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre informe et ne remplace pas l'avis d'un médecin. Le dernier chapitre décrit des controverses et de fausses affirmations comme telles : les études n'ont trouvé aucun lien entre vaccins et autisme.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Découverte de la vaccine (extrait) — Gustave Flaubert\n\nDévoré de soucis, j’abandonne ces lieux\nOù l’illustre Gonnor, fils d’illustres aïeux,\nÉtendu sur sa couche, à la douleur en proie,\nEnlève de ces bords et l’espoir et la joie.\nQuoi ! vingt ans incliné sur d’arides travaux,\nJ’ai de la race humaine étudié les maux ;\nDes produits bienfaisants qu’engendre la nature\nVingt ans j’ai contemplé la forme et la structure ;\nSur les coteaux fleuris, dans les sombres forêts,\nRavissant de ma main la plante des guérets,\nPlongeant un œil hardi dans les flancs de Cybèle,\nSondant de toutes parts la nature rebelle,\nEt, poussé jusqu’au bout par un sublime effort,\nPour connaître la vie interrogeant la mort,\nJ’aurai donc vainement, depuis ma tendre enfance,\nDes siècles disparus épuisé la science,\nPour ne pouvoir, hélas ! inutile instrument,\nD’un prince malheureux soulager le tourment !\nCe funeste fléau qui désole nos rives\nEt peuple les enfers de victimes plaintives,\nFaisant de ce palais un funèbre tombeau,\nOffre de ses rigueurs un exemple nouveau.\nAh ! les cœurs les plus purs et les plus nobles têtes\nNe sont point à l’abri du souffle des tempêtes !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C5%92uvres_de_jeunesse_(Flaubert)/La_D%C3%A9couverte_de_la_vaccine",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Vaccin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin",
+     "selected": true
+    },
+    {
+     "title": "Vaccination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccination",
+     "selected": true
+    },
+    {
+     "title": "Immunité (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Système immunitaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire",
+     "selected": true
+    },
+    {
+     "title": "Système immunitaire adaptatif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire_adaptatif",
+     "selected": true
+    },
+    {
+     "title": "Système immunitaire inné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_immunitaire_inn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Immunité grégaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_gr%C3%A9gaire",
+     "selected": true
+    },
+    {
+     "title": "Immunité croisée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunit%C3%A9_crois%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Lymphocyte B",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lymphocyte_B",
+     "selected": true
+    },
+    {
+     "title": "Lymphocyte T",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lymphocyte_T",
+     "selected": true
+    },
+    {
+     "title": "Lymphocyte T auxiliaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lymphocyte_T_auxiliaire",
+     "selected": true
+    },
+    {
+     "title": "Lymphocyte T cytotoxique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lymphocyte_T_cytotoxique",
+     "selected": true
+    },
+    {
+     "title": "Lymphocyte T à mémoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lymphocyte_T_%C3%A0_m%C3%A9moire",
+     "selected": true
+    },
+    {
+     "title": "Anticorps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticorps",
+     "selected": true
+    },
+    {
+     "title": "Anticorps neutralisant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticorps_neutralisant",
+     "selected": true
+    },
+    {
+     "title": "Immunoglobuline G",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunoglobuline_G",
+     "selected": true
+    },
+    {
+     "title": "Antigène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antig%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Épitope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pitope",
+     "selected": true
+    },
+    {
+     "title": "Cellule dendritique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_dendritique",
+     "selected": true
+    },
+    {
+     "title": "Cellule présentatrice d'antigène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_pr%C3%A9sentatrice_d%27antig%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Macrophage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrophage",
+     "selected": true
+    },
+    {
+     "title": "Séroconversion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9roconversion",
+     "selected": true
+    },
+    {
+     "title": "Immunologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunologie",
+     "selected": true
+    },
+    {
+     "title": "Sérothérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9roth%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Plasmocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plasmocyte",
+     "selected": true
+    },
+    {
+     "title": "Péplomère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9plom%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Anatoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anatoxine",
+     "selected": true
+    },
+    {
+     "title": "Efficacité vaccinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Efficacit%C3%A9_vaccinale",
+     "selected": true
+    },
+    {
+     "title": "Immunosénescence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunos%C3%A9nescence",
+     "selected": true
+    },
+    {
+     "title": "Péché originel antigénique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ch%C3%A9_originel_antig%C3%A9nique",
+     "selected": true
+    },
+    {
+     "title": "Facilitation de l'infection par des anticorps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facilitation_de_l%27infection_par_des_anticorps",
+     "selected": true
+    },
+    {
+     "title": "Vaccin à ARN",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_%C3%A0_ARN",
+     "selected": true
+    },
+    {
+     "title": "Vaccin à ADN",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_%C3%A0_ADN",
+     "selected": true
+    },
+    {
+     "title": "Vaccin génétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_g%C3%A9n%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Particule pseudovirale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Particule_pseudovirale",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre le cancer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_le_cancer",
+     "selected": true
+    },
+    {
+     "title": "Adjuvant immunologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adjuvant_immunologique",
+     "selected": true
+    },
+    {
+     "title": "Squalène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squal%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Hydroxyde d'aluminium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroxyde_d%27aluminium",
+     "selected": true
+    },
+    {
+     "title": "Thiomersal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thiomersal",
+     "selected": true
+    },
+    {
+     "title": "Excipient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Excipient",
+     "selected": true
+    },
+    {
+     "title": "Acide ribonucléique messager",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_ribonucl%C3%A9ique_messager",
+     "selected": true
+    },
+    {
+     "title": "Vecteur viral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vecteur_viral",
+     "selected": true
+    },
+    {
+     "title": "Culture cellulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_cellulaire",
+     "selected": true
+    },
+    {
+     "title": "Réassortiment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9assortiment",
+     "selected": true
+    },
+    {
+     "title": "Sérovar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rovar",
+     "selected": true
+    },
+    {
+     "title": "Immunocontraception",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immunocontraception",
+     "selected": true
+    },
+    {
+     "title": "Variole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variole",
+     "selected": true
+    },
+    {
+     "title": "Variolisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variolisation",
+     "selected": true
+    },
+    {
+     "title": "Inoculation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inoculation",
+     "selected": true
+    },
+    {
+     "title": "Vaccine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccine",
+     "selected": true
+    },
+    {
+     "title": "Edward Jenner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Jenner",
+     "selected": true
+    },
+    {
+     "title": "Benjamin Jesty",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benjamin_Jesty",
+     "selected": true
+    },
+    {
+     "title": "Mary Wortley Montagu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Wortley_Montagu",
+     "selected": true
+    },
+    {
+     "title": "Expédition Balmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Balmis",
+     "selected": true
+    },
+    {
+     "title": "Francisco Javier Balmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francisco_Javier_Balmis",
+     "selected": true
+    },
+    {
+     "title": "Isabel Zendal Gómez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isabel_Zendal_G%C3%B3mez",
+     "selected": true
+    },
+    {
+     "title": "Onesimus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onesimus",
+     "selected": true
+    },
+    {
+     "title": "Cotton Mather",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotton_Mather",
+     "selected": true
+    },
+    {
+     "title": "Théodore Tronchin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_Tronchin",
+     "selected": true
+    },
+    {
+     "title": "Emmanuel Timoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emmanuel_Timoni",
+     "selected": true
+    },
+    {
+     "title": "Charles Marie de La Condamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Marie_de_La_Condamine",
+     "selected": true
+    },
+    {
+     "title": "François XII de La Rochefoucauld",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_XII_de_La_Rochefoucauld",
+     "selected": true
+    },
+    {
+     "title": "Académie nationale de médecine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_nationale_de_m%C3%A9decine",
+     "selected": true
+    },
+    {
+     "title": "Joseph-Ignace Guillotin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph-Ignace_Guillotin",
+     "selected": true
+    },
+    {
+     "title": "Jean-Louis Alibert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Louis_Alibert",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la variole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_variole",
+     "selected": true
+    },
+    {
+     "title": "Viktor Jdanov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viktor_Jdanov",
+     "selected": true
+    },
+    {
+     "title": "Épidémie de variole de 1972 en Yougoslavie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_de_variole_de_1972_en_Yougoslavie",
+     "selected": true
+    },
+    {
+     "title": "Variole simienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variole_simienne",
+     "selected": true
+    },
+    {
+     "title": "Lettres philosophiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lettres_philosophiques",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Émile Roux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Roux",
+     "selected": true
+    },
+    {
+     "title": "Joseph Meister",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Meister",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Jupille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Jupille",
+     "selected": true
+    },
+    {
+     "title": "Institut Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Vaccin antirabique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_antirabique",
+     "selected": true
+    },
+    {
+     "title": "Rage (maladie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rage_%28maladie%29",
+     "selected": true
+    },
+    {
+     "title": "Maladie du charbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_du_charbon",
+     "selected": true
+    },
+    {
+     "title": "Choléra des poules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chol%C3%A9ra_des_poules",
+     "selected": true
+    },
+    {
+     "title": "Pouilly-le-Fort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouilly-le-Fort",
+     "selected": true
+    },
+    {
+     "title": "Charles Chamberland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Chamberland",
+     "selected": true
+    },
+    {
+     "title": "Pierre Victor Galtier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Victor_Galtier",
+     "selected": true
+    },
+    {
+     "title": "Robert Koch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Koch",
+     "selected": true
+    },
+    {
+     "title": "Emil Adolf von Behring",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emil_Adolf_von_Behring",
+     "selected": true
+    },
+    {
+     "title": "Paul Ehrlich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Ehrlich",
+     "selected": true
+    },
+    {
+     "title": "Kitasato Shibasaburō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kitasato_Shibasabur%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Ilya Ilitch Metchnikov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ilya_Ilitch_Metchnikov",
+     "selected": true
+    },
+    {
+     "title": "Waldemar Haffkine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waldemar_Haffkine",
+     "selected": true
+    },
+    {
+     "title": "Almroth Wright",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Almroth_Wright",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Yersin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Yersin",
+     "selected": true
+    },
+    {
+     "title": "Albert Calmette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Calmette",
+     "selected": true
+    },
+    {
+     "title": "Camille Guérin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camille_Gu%C3%A9rin",
+     "selected": true
+    },
+    {
+     "title": "Gaston Ramon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_Ramon",
+     "selected": true
+    },
+    {
+     "title": "Charles Nicolle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Nicolle",
+     "selected": true
+    },
+    {
+     "title": "Hyacinthe Vincent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyacinthe_Vincent",
+     "selected": true
+    },
+    {
+     "title": "Jaume Ferran i Clua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaume_Ferran_i_Clua",
+     "selected": true
+    },
+    {
+     "title": "Max Theiler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Max_Theiler",
+     "selected": true
+    },
+    {
+     "title": "Ernest William Goodpasture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernest_William_Goodpasture",
+     "selected": true
+    },
+    {
+     "title": "Jonas Salk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jonas_Salk",
+     "selected": true
+    },
+    {
+     "title": "Albert Sabin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Sabin",
+     "selected": true
+    },
+    {
+     "title": "Hilary Koprowski",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hilary_Koprowski",
+     "selected": true
+    },
+    {
+     "title": "Pierre Lépine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_L%C3%A9pine",
+     "selected": true
+    },
+    {
+     "title": "John Enders",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Enders",
+     "selected": true
+    },
+    {
+     "title": "Thomas Weller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Weller",
+     "selected": true
+    },
+    {
+     "title": "Frederick Robbins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Robbins",
+     "selected": true
+    },
+    {
+     "title": "Maurice Hilleman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Hilleman",
+     "selected": true
+    },
+    {
+     "title": "Pearl Kendrick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pearl_Kendrick",
+     "selected": true
+    },
+    {
+     "title": "Grace Eldering",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grace_Eldering",
+     "selected": true
+    },
+    {
+     "title": "Charles Mérieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_M%C3%A9rieux",
+     "selected": true
+    },
+    {
+     "title": "Institut Mérieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_M%C3%A9rieux",
+     "selected": true
+    },
+    {
+     "title": "Stanley Plotkin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stanley_Plotkin",
+     "selected": true
+    },
+    {
+     "title": "Baruch Samuel Blumberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baruch_Samuel_Blumberg",
+     "selected": true
+    },
+    {
+     "title": "Philippe Maupas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Maupas",
+     "selected": true
+    },
+    {
+     "title": "Pierre Tiollais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Tiollais",
+     "selected": true
+    },
+    {
+     "title": "Harald zur Hausen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harald_zur_Hausen",
+     "selected": true
+    },
+    {
+     "title": "Katalin Karikó",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katalin_Karik%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Drew Weissman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drew_Weissman",
+     "selected": true
+    },
+    {
+     "title": "Sarah Gilbert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarah_Gilbert",
+     "selected": true
+    },
+    {
+     "title": "Özlem Türeci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%96zlem_T%C3%BCreci",
+     "selected": true
+    },
+    {
+     "title": "Uğur Şahin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/U%C4%9Fur_%C5%9Eahin",
+     "selected": true
+    },
+    {
+     "title": "Kizzmekia Corbett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kizzmekia_Corbett",
+     "selected": true
+    },
+    {
+     "title": "Philippe Kourilsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Kourilsky",
+     "selected": true
+    },
+    {
+     "title": "Philippe Sansonetti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Sansonetti",
+     "selected": true
+    },
+    {
+     "title": "Edmond Nocard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmond_Nocard",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Weigl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rudolf_Weigl",
+     "selected": true
+    },
+    {
+     "title": "Anna Wessels Williams",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anna_Wessels_Williams",
+     "selected": true
+    },
+    {
+     "title": "Leila Denmark",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leila_Denmark",
+     "selected": true
+    },
+    {
+     "title": "Margaret Pittman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Margaret_Pittman",
+     "selected": true
+    },
+    {
+     "title": "Vaccin bilié de Calmette et Guérin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_bili%C3%A9_de_Calmette_et_Gu%C3%A9rin",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la diphtérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_dipht%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre le tétanos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_le_t%C3%A9tanos",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la coqueluche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_coqueluche",
+     "selected": true
+    },
+    {
+     "title": "Vaccin diphtérique, tétanique et poliomyélitique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_dipht%C3%A9rique%2C_t%C3%A9tanique_et_poliomy%C3%A9litique",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la poliomyélite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_poliomy%C3%A9lite",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la rougeole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_rougeole",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre les oreillons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_les_oreillons",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la rubéole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_rub%C3%A9ole",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la rougeole, la rubéole et les oreillons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_rougeole%2C_la_rub%C3%A9ole_et_les_oreillons",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la varicelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_varicelle",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre le zona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_le_zona",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre l'hépatite A",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_l%27h%C3%A9patite_A",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre l'hépatite B",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_l%27h%C3%A9patite_B",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la grippe saisonnière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_grippe_saisonni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre les infections invasives à pneumocoque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_les_infections_invasives_%C3%A0_pneumocoque",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre les infections à papillomavirus humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_les_infections_%C3%A0_papillomavirus_humain",
+     "selected": true
+    },
+    {
+     "title": "Gardasil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gardasil",
+     "selected": true
+    },
+    {
+     "title": "Cervarix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cervarix",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la fièvre jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_fi%C3%A8vre_jaune",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre le choléra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_le_chol%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre l'encéphalite japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_l%27enc%C3%A9phalite_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre l'encéphalite à tiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_l%27enc%C3%A9phalite_%C3%A0_tiques",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la dengue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_dengue",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre le paludisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_le_paludisme",
+     "selected": true
+    },
+    {
+     "title": "RTS,S",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RTS%2CS",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre le virus Ebola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_le_virus_Ebola",
+     "selected": true
+    },
+    {
+     "title": "Diphtérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dipht%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Tétanos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9tanos",
+     "selected": true
+    },
+    {
+     "title": "Coqueluche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coqueluche",
+     "selected": true
+    },
+    {
+     "title": "Poliomyélite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poliomy%C3%A9lite",
+     "selected": true
+    },
+    {
+     "title": "Rougeole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rougeole",
+     "selected": true
+    },
+    {
+     "title": "Oreillons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oreillons",
+     "selected": true
+    },
+    {
+     "title": "Rubéole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rub%C3%A9ole",
+     "selected": true
+    },
+    {
+     "title": "Varicelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varicelle",
+     "selected": true
+    },
+    {
+     "title": "Zona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zona",
+     "selected": true
+    },
+    {
+     "title": "Tuberculose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tuberculose",
+     "selected": true
+    },
+    {
+     "title": "Grippe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grippe",
+     "selected": true
+    },
+    {
+     "title": "Hépatite A",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9patite_A",
+     "selected": true
+    },
+    {
+     "title": "Hépatite B",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9patite_B",
+     "selected": true
+    },
+    {
+     "title": "Méningite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ningite",
+     "selected": true
+    },
+    {
+     "title": "Neisseria meningitidis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neisseria_meningitidis",
+     "selected": true
+    },
+    {
+     "title": "Streptococcus pneumoniae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Streptococcus_pneumoniae",
+     "selected": true
+    },
+    {
+     "title": "Haemophilus influenzae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haemophilus_influenzae",
+     "selected": true
+    },
+    {
+     "title": "Papillomavirus humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papillomavirus_humain",
+     "selected": true
+    },
+    {
+     "title": "Cancer du col utérin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cancer_du_col_ut%C3%A9rin",
+     "selected": true
+    },
+    {
+     "title": "Rotavirus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotavirus",
+     "selected": true
+    },
+    {
+     "title": "Fièvre jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_jaune",
+     "selected": true
+    },
+    {
+     "title": "Fièvre typhoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_typho%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Choléra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chol%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Encéphalite japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalite_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Encéphalite à tiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalite_%C3%A0_tiques",
+     "selected": true
+    },
+    {
+     "title": "Dengue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dengue",
+     "selected": true
+    },
+    {
+     "title": "Maladie à virus Ebola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_%C3%A0_virus_Ebola",
+     "selected": true
+    },
+    {
+     "title": "Covid-19",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Covid-19",
+     "selected": true
+    },
+    {
+     "title": "Panencéphalite sclérosante subaiguë",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panenc%C3%A9phalite_scl%C3%A9rosante_subaigu%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Bronchiolite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bronchiolite",
+     "selected": true
+    },
+    {
+     "title": "Virus respiratoire syncytial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virus_respiratoire_syncytial",
+     "selected": true
+    },
+    {
+     "title": "Maladie infectieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_infectieuse",
+     "selected": true
+    },
+    {
+     "title": "Poumon d'acier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poumon_d%27acier",
+     "selected": true
+    },
+    {
+     "title": "Vaccin contre la Covid-19",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_contre_la_Covid-19",
+     "selected": true
+    },
+    {
+     "title": "Pandémie de Covid-19",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_Covid-19",
+     "selected": true
+    },
+    {
+     "title": "SARS-CoV-2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SARS-CoV-2",
+     "selected": true
+    },
+    {
+     "title": "Tozinaméran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tozinam%C3%A9ran",
+     "selected": true
+    },
+    {
+     "title": "MRNA-1273",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MRNA-1273",
+     "selected": true
+    },
+    {
+     "title": "Vaccin d'AstraZeneca-Oxford contre la Covid-19",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccin_d%27AstraZeneca-Oxford_contre_la_Covid-19",
+     "selected": true
+    },
+    {
+     "title": "Ad26.COV2.S",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ad26.COV2.S",
+     "selected": true
+    },
+    {
+     "title": "Spoutnik V",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spoutnik_V",
+     "selected": true
+    },
+    {
+     "title": "CoronaVac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CoronaVac",
+     "selected": true
+    },
+    {
+     "title": "BBIBP-CorV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/BBIBP-CorV",
+     "selected": true
+    },
+    {
+     "title": "BBV152",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/BBV152",
+     "selected": true
+    },
+    {
+     "title": "NVX-CoV2373",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/NVX-CoV2373",
+     "selected": true
+    },
+    {
+     "title": "Soberana 02",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soberana_02",
+     "selected": true
+    },
+    {
+     "title": "BioNTech",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/BioNTech",
+     "selected": true
+    },
+    {
+     "title": "Moderna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moderna",
+     "selected": true
+    },
+    {
+     "title": "Pfizer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pfizer",
+     "selected": true
+    },
+    {
+     "title": "AstraZeneca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/AstraZeneca",
+     "selected": true
+    },
+    {
+     "title": "Sanofi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanofi",
+     "selected": true
+    },
+    {
+     "title": "Valneva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valneva",
+     "selected": true
+    },
+    {
+     "title": "CureVac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CureVac",
+     "selected": true
+    },
+    {
+     "title": "COVAX",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/COVAX",
+     "selected": true
+    },
+    {
+     "title": "Opération Warp Speed",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Warp_Speed",
+     "selected": true
+    },
+    {
+     "title": "Passeport sanitaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passeport_sanitaire",
+     "selected": true
+    },
+    {
+     "title": "Passe sanitaire français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passe_sanitaire_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Campagne de vaccination contre la Covid-19 en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_vaccination_contre_la_Covid-19_en_France",
+     "selected": true
+    },
+    {
+     "title": "Campagne de vaccination contre la Covid-19 en Belgique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_vaccination_contre_la_Covid-19_en_Belgique",
+     "selected": true
+    },
+    {
+     "title": "Campagne de vaccination contre la Covid-19 au Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_vaccination_contre_la_Covid-19_au_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Variants du SARS-CoV-2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variants_du_SARS-CoV-2",
+     "selected": true
+    },
+    {
+     "title": "Variant Omicron du SARS-CoV-2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variant_Omicron_du_SARS-CoV-2",
+     "selected": true
+    },
+    {
+     "title": "Variants Kappa et Delta du SARS-CoV-2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variants_Kappa_et_Delta_du_SARS-CoV-2",
+     "selected": true
+    },
+    {
+     "title": "Alain Fischer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Fischer",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Rozier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Rozier",
+     "selected": true
+    },
+    {
+     "title": "Essai clinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essai_clinique",
+     "selected": true
+    },
+    {
+     "title": "Essai randomisé contrôlé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essai_randomis%C3%A9_contr%C3%B4l%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Étude randomisée en double aveugle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tude_randomis%C3%A9e_en_double_aveugle",
+     "selected": true
+    },
+    {
+     "title": "Autorisation de mise sur le marché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autorisation_de_mise_sur_le_march%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pharmacovigilance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharmacovigilance",
+     "selected": true
+    },
+    {
+     "title": "Agence européenne des médicaments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_europ%C3%A9enne_des_m%C3%A9dicaments",
+     "selected": true
+    },
+    {
+     "title": "Agence nationale de sécurité du médicament et des produits de santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_nationale_de_s%C3%A9curit%C3%A9_du_m%C3%A9dicament_et_des_produits_de_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Food and Drug Administration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Food_and_Drug_Administration",
+     "selected": true
+    },
+    {
+     "title": "Haute Autorité de santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haute_Autorit%C3%A9_de_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Haut Conseil de la santé publique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haut_Conseil_de_la_sant%C3%A9_publique",
+     "selected": true
+    },
+    {
+     "title": "Agence nationale de santé publique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_nationale_de_sant%C3%A9_publique",
+     "selected": true
+    },
+    {
+     "title": "Centres pour le contrôle et la prévention des maladies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centres_pour_le_contr%C3%B4le_et_la_pr%C3%A9vention_des_maladies",
+     "selected": true
+    },
+    {
+     "title": "Organisation mondiale de la santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_mondiale_de_la_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Programme élargi de vaccination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Programme_%C3%A9largi_de_vaccination",
+     "selected": true
+    },
+    {
+     "title": "Alliance mondiale pour les vaccins et l'immunisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliance_mondiale_pour_les_vaccins_et_l%27immunisation",
+     "selected": true
+    },
+    {
+     "title": "Fonds des Nations unies pour l'enfance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonds_des_Nations_unies_pour_l%27enfance",
+     "selected": true
+    },
+    {
+     "title": "Coalition pour les innovations en matière de préparation aux épidémies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coalition_pour_les_innovations_en_mati%C3%A8re_de_pr%C3%A9paration_aux_%C3%A9pid%C3%A9mies",
+     "selected": true
+    },
+    {
+     "title": "Éradication de la poliomyélite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89radication_de_la_poliomy%C3%A9lite",
+     "selected": true
+    },
+    {
+     "title": "Carnet de santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnet_de_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Politique vaccinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_vaccinale",
+     "selected": true
+    },
+    {
+     "title": "Chaîne du froid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_du_froid",
+     "selected": true
+    },
+    {
+     "title": "Seringue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seringue",
+     "selected": true
+    },
+    {
+     "title": "Injection intramusculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Injection_intramusculaire",
+     "selected": true
+    },
+    {
+     "title": "Médecine préventive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_pr%C3%A9ventive",
+     "selected": true
+    },
+    {
+     "title": "Santé publique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sant%C3%A9_publique",
+     "selected": true
+    },
+    {
+     "title": "Sanofi R&D Vaccins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanofi_R%26D_Vaccins",
+     "selected": true
+    },
+    {
+     "title": "Serum Institute of India",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serum_Institute_of_India",
+     "selected": true
+    },
+    {
+     "title": "GlaxoSmithKline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GlaxoSmithKline",
+     "selected": true
+    },
+    {
+     "title": "Fondation Oswaldo-Cruz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondation_Oswaldo-Cruz",
+     "selected": true
+    },
+    {
+     "title": "Institut Butantan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_Butantan",
+     "selected": true
+    },
+    {
+     "title": "Musée Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Semaine européenne de la vaccination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semaine_europ%C3%A9enne_de_la_vaccination",
+     "selected": true
+    },
+    {
+     "title": "Semaine mondiale de la vaccination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semaine_mondiale_de_la_vaccination",
+     "selected": true
+    },
+    {
+     "title": "Balance bénéfice-risque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balance_b%C3%A9n%C3%A9fice-risque",
+     "selected": true
+    },
+    {
+     "title": "Effet indésirable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_ind%C3%A9sirable",
+     "selected": true
+    },
+    {
+     "title": "Anaphylaxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anaphylaxie",
+     "selected": true
+    },
+    {
+     "title": "Bécégite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9c%C3%A9gite",
+     "selected": true
+    },
+    {
+     "title": "Office national d'indemnisation des accidents médicaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_national_d%27indemnisation_des_accidents_m%C3%A9dicaux",
+     "selected": true
+    },
+    {
+     "title": "Controverse sur la vaccination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Controverse_sur_la_vaccination",
+     "selected": true
+    },
+    {
+     "title": "Andrew Wakefield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrew_Wakefield",
+     "selected": true
+    },
+    {
+     "title": "Fraude scientifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fraude_scientifique",
+     "selected": true
+    },
+    {
+     "title": "Controverse sur le rôle de la vaccination dans l'autisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Controverse_sur_le_r%C3%B4le_de_la_vaccination_dans_l%27autisme",
+     "selected": true
+    },
+    {
+     "title": "Révolte du vaccin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_du_vaccin",
+     "selected": true
+    },
+    {
+     "title": "Vaxxed",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaxxed",
+     "selected": true
+    },
+    {
+     "title": "Brian Deer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brian_Deer",
+     "selected": true
+    },
+    {
+     "title": "Désinformation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sinformation",
+     "selected": true
+    },
+    {
+     "title": "Infodémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infod%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Robert Francis Kennedy Jr.",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Francis_Kennedy_Jr.",
+     "selected": true
+    },
+    {
+     "title": "Children's Health Defense",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Children%27s_Health_Defense",
+     "selected": true
+    },
+    {
+     "title": "Ligue nationale pour la liberté des vaccinations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_nationale_pour_la_libert%C3%A9_des_vaccinations",
+     "selected": true
+    },
+    {
+     "title": "Myofasciite à macrophages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myofasciite_%C3%A0_macrophages",
+     "selected": true
+    },
+    {
+     "title": "Narcolepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Narcolepsie",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Guillain-Barré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Guillain-Barr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Consentement libre et éclairé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consentement_libre_et_%C3%A9clair%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Shakil Afridi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shakil_Afridi",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Comment agit un vaccin",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vaccin",
+      "fr:title:vaccination",
+      "fr:title:immunité (médecine)",
+      "fr:title:système immunitaire",
+      "fr:title:système immunitaire adaptatif",
+      "fr:title:système immunitaire inné",
+      "fr:title:immunité grégaire",
+      "fr:title:immunité croisée",
+      "fr:title:lymphocyte b",
+      "fr:title:lymphocyte t",
+      "fr:title:lymphocyte t auxiliaire",
+      "fr:title:lymphocyte t cytotoxique",
+      "fr:title:lymphocyte t à mémoire",
+      "fr:title:anticorps",
+      "fr:title:anticorps neutralisant",
+      "fr:title:immunoglobuline g",
+      "fr:title:antigène",
+      "fr:title:épitope",
+      "fr:title:cellule dendritique",
+      "fr:title:cellule présentatrice d'antigène",
+      "fr:title:macrophage",
+      "fr:title:séroconversion",
+      "fr:title:immunologie",
+      "fr:title:sérothérapie",
+      "fr:title:plasmocyte",
+      "fr:title:péplomère",
+      "fr:title:anatoxine",
+      "fr:title:efficacité vaccinale",
+      "fr:title:immunosénescence",
+      "fr:title:péché originel antigénique",
+      "fr:title:facilitation de l'infection par des anticorps"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les sortes de vaccins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vaccin à arn",
+      "fr:title:vaccin à adn",
+      "fr:title:vaccin génétique",
+      "fr:title:particule pseudovirale",
+      "fr:title:vaccin contre le cancer",
+      "fr:title:adjuvant immunologique",
+      "fr:title:squalène",
+      "fr:title:hydroxyde d'aluminium",
+      "fr:title:thiomersal",
+      "fr:title:excipient",
+      "fr:title:acide ribonucléique messager",
+      "fr:title:vecteur viral",
+      "fr:title:culture cellulaire",
+      "fr:title:réassortiment",
+      "fr:title:sérovar",
+      "fr:title:immunocontraception"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "De la variole au premier vaccin",
+     "level": 1,
+     "article_keys": [
+      "fr:title:variole",
+      "fr:title:variolisation",
+      "fr:title:inoculation",
+      "fr:title:vaccine",
+      "fr:title:edward jenner",
+      "fr:title:benjamin jesty",
+      "fr:title:mary wortley montagu",
+      "fr:title:expédition balmis",
+      "fr:title:francisco javier balmis",
+      "fr:title:isabel zendal gómez",
+      "fr:title:onesimus",
+      "fr:title:cotton mather",
+      "fr:title:théodore tronchin",
+      "fr:title:emmanuel timoni",
+      "fr:title:charles marie de la condamine",
+      "fr:title:françois xii de la rochefoucauld",
+      "fr:title:académie nationale de médecine",
+      "fr:title:joseph-ignace guillotin",
+      "fr:title:jean-louis alibert",
+      "fr:title:vaccin contre la variole",
+      "fr:title:viktor jdanov",
+      "fr:title:épidémie de variole de 1972 en yougoslavie",
+      "fr:title:variole simienne",
+      "fr:title:lettres philosophiques"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pasteur et ses successeurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:louis pasteur",
+      "fr:title:émile roux",
+      "fr:title:joseph meister",
+      "fr:title:jean-baptiste jupille",
+      "fr:title:institut pasteur",
+      "fr:title:vaccin antirabique",
+      "fr:title:rage (maladie)",
+      "fr:title:maladie du charbon",
+      "fr:title:choléra des poules",
+      "fr:title:pouilly-le-fort",
+      "fr:title:charles chamberland",
+      "fr:title:pierre victor galtier",
+      "fr:title:robert koch",
+      "fr:title:emil adolf von behring",
+      "fr:title:paul ehrlich",
+      "fr:title:kitasato shibasaburō",
+      "fr:title:ilya ilitch metchnikov",
+      "fr:title:waldemar haffkine",
+      "fr:title:almroth wright",
+      "fr:title:alexandre yersin",
+      "fr:title:albert calmette",
+      "fr:title:camille guérin",
+      "fr:title:gaston ramon",
+      "fr:title:charles nicolle",
+      "fr:title:hyacinthe vincent",
+      "fr:title:jaume ferran i clua",
+      "fr:title:max theiler",
+      "fr:title:ernest william goodpasture",
+      "fr:title:jonas salk",
+      "fr:title:albert sabin",
+      "fr:title:hilary koprowski",
+      "fr:title:pierre lépine",
+      "fr:title:john enders",
+      "fr:title:thomas weller",
+      "fr:title:frederick robbins",
+      "fr:title:maurice hilleman",
+      "fr:title:pearl kendrick",
+      "fr:title:grace eldering",
+      "fr:title:charles mérieux",
+      "fr:title:institut mérieux",
+      "fr:title:stanley plotkin",
+      "fr:title:baruch samuel blumberg",
+      "fr:title:philippe maupas",
+      "fr:title:pierre tiollais",
+      "fr:title:harald zur hausen",
+      "fr:title:katalin karikó",
+      "fr:title:drew weissman",
+      "fr:title:sarah gilbert",
+      "fr:title:özlem türeci",
+      "fr:title:uğur şahin",
+      "fr:title:kizzmekia corbett",
+      "fr:title:philippe kourilsky",
+      "fr:title:philippe sansonetti",
+      "fr:title:edmond nocard",
+      "fr:title:rudolf weigl",
+      "fr:title:anna wessels williams",
+      "fr:title:leila denmark",
+      "fr:title:margaret pittman"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les vaccins courants",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vaccin bilié de calmette et guérin",
+      "fr:title:vaccin contre la diphtérie",
+      "fr:title:vaccin contre le tétanos",
+      "fr:title:vaccin contre la coqueluche",
+      "fr:title:vaccin diphtérique, tétanique et poliomyélitique",
+      "fr:title:vaccin contre la poliomyélite",
+      "fr:title:vaccin contre la rougeole",
+      "fr:title:vaccin contre les oreillons",
+      "fr:title:vaccin contre la rubéole",
+      "fr:title:vaccin contre la rougeole, la rubéole et les oreillons",
+      "fr:title:vaccin contre la varicelle",
+      "fr:title:vaccin contre le zona",
+      "fr:title:vaccin contre l'hépatite a",
+      "fr:title:vaccin contre l'hépatite b",
+      "fr:title:vaccin contre la grippe saisonnière",
+      "fr:title:vaccin contre les infections invasives à pneumocoque",
+      "fr:title:vaccin contre les infections à papillomavirus humain",
+      "fr:title:gardasil",
+      "fr:title:cervarix",
+      "fr:title:vaccin contre la fièvre jaune",
+      "fr:title:vaccin contre le choléra",
+      "fr:title:vaccin contre l'encéphalite japonaise",
+      "fr:title:vaccin contre l'encéphalite à tiques",
+      "fr:title:vaccin contre la dengue",
+      "fr:title:vaccin contre le paludisme",
+      "fr:title:rts,s",
+      "fr:title:vaccin contre le virus ebola"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les maladies que l'on prévient",
+     "level": 1,
+     "article_keys": [
+      "fr:title:diphtérie",
+      "fr:title:tétanos",
+      "fr:title:coqueluche",
+      "fr:title:poliomyélite",
+      "fr:title:rougeole",
+      "fr:title:oreillons",
+      "fr:title:rubéole",
+      "fr:title:varicelle",
+      "fr:title:zona",
+      "fr:title:tuberculose",
+      "fr:title:grippe",
+      "fr:title:hépatite a",
+      "fr:title:hépatite b",
+      "fr:title:méningite",
+      "fr:title:neisseria meningitidis",
+      "fr:title:streptococcus pneumoniae",
+      "fr:title:haemophilus influenzae",
+      "fr:title:papillomavirus humain",
+      "fr:title:cancer du col utérin",
+      "fr:title:rotavirus",
+      "fr:title:fièvre jaune",
+      "fr:title:fièvre typhoïde",
+      "fr:title:choléra",
+      "fr:title:encéphalite japonaise",
+      "fr:title:encéphalite à tiques",
+      "fr:title:dengue",
+      "fr:title:maladie à virus ebola",
+      "fr:title:covid-19",
+      "fr:title:panencéphalite sclérosante subaiguë",
+      "fr:title:bronchiolite",
+      "fr:title:virus respiratoire syncytial",
+      "fr:title:maladie infectieuse",
+      "fr:title:poumon d'acier"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les vaccins contre la Covid-19",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vaccin contre la covid-19",
+      "fr:title:pandémie de covid-19",
+      "fr:title:sars-cov-2",
+      "fr:title:tozinaméran",
+      "fr:title:mrna-1273",
+      "fr:title:vaccin d'astrazeneca-oxford contre la covid-19",
+      "fr:title:ad26.cov2.s",
+      "fr:title:spoutnik v",
+      "fr:title:coronavac",
+      "fr:title:bbibp-corv",
+      "fr:title:bbv152",
+      "fr:title:nvx-cov2373",
+      "fr:title:soberana 02",
+      "fr:title:biontech",
+      "fr:title:moderna",
+      "fr:title:pfizer",
+      "fr:title:astrazeneca",
+      "fr:title:sanofi",
+      "fr:title:valneva",
+      "fr:title:curevac",
+      "fr:title:covax",
+      "fr:title:opération warp speed",
+      "fr:title:passeport sanitaire",
+      "fr:title:passe sanitaire français",
+      "fr:title:campagne de vaccination contre la covid-19 en france",
+      "fr:title:campagne de vaccination contre la covid-19 en belgique",
+      "fr:title:campagne de vaccination contre la covid-19 au québec",
+      "fr:title:variants du sars-cov-2",
+      "fr:title:variant omicron du sars-cov-2",
+      "fr:title:variants kappa et delta du sars-cov-2",
+      "fr:title:alain fischer",
+      "fr:title:guillaume rozier"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Fabriquer, contrôler et organiser",
+     "level": 1,
+     "article_keys": [
+      "fr:title:essai clinique",
+      "fr:title:essai randomisé contrôlé",
+      "fr:title:étude randomisée en double aveugle",
+      "fr:title:autorisation de mise sur le marché",
+      "fr:title:pharmacovigilance",
+      "fr:title:agence européenne des médicaments",
+      "fr:title:agence nationale de sécurité du médicament et des produits de santé",
+      "fr:title:food and drug administration",
+      "fr:title:haute autorité de santé",
+      "fr:title:haut conseil de la santé publique",
+      "fr:title:agence nationale de santé publique",
+      "fr:title:centres pour le contrôle et la prévention des maladies",
+      "fr:title:organisation mondiale de la santé",
+      "fr:title:programme élargi de vaccination",
+      "fr:title:alliance mondiale pour les vaccins et l'immunisation",
+      "fr:title:fonds des nations unies pour l'enfance",
+      "fr:title:coalition pour les innovations en matière de préparation aux épidémies",
+      "fr:title:éradication de la poliomyélite",
+      "fr:title:carnet de santé",
+      "fr:title:politique vaccinale",
+      "fr:title:chaîne du froid",
+      "fr:title:seringue",
+      "fr:title:injection intramusculaire",
+      "fr:title:médecine préventive",
+      "fr:title:santé publique",
+      "fr:title:sanofi r&d vaccins",
+      "fr:title:serum institute of india",
+      "fr:title:glaxosmithkline",
+      "fr:title:fondation oswaldo-cruz",
+      "fr:title:institut butantan",
+      "fr:title:musée pasteur",
+      "fr:title:semaine européenne de la vaccination",
+      "fr:title:semaine mondiale de la vaccination",
+      "fr:title:balance bénéfice-risque"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Effets indésirables, défiance et controverses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:effet indésirable",
+      "fr:title:anaphylaxie",
+      "fr:title:bécégite",
+      "fr:title:office national d'indemnisation des accidents médicaux",
+      "fr:title:controverse sur la vaccination",
+      "fr:title:andrew wakefield",
+      "fr:title:fraude scientifique",
+      "fr:title:controverse sur le rôle de la vaccination dans l'autisme",
+      "fr:title:révolte du vaccin",
+      "fr:title:vaxxed",
+      "fr:title:brian deer",
+      "fr:title:désinformation",
+      "fr:title:infodémie",
+      "fr:title:robert francis kennedy jr.",
+      "fr:title:children's health defense",
+      "fr:title:ligue nationale pour la liberté des vaccinations",
+      "fr:title:myofasciite à macrophages",
+      "fr:title:narcolepsie",
+      "fr:title:syndrome de guillain-barré",
+      "fr:title:consentement libre et éclairé",
+      "fr:title:shakil afridi"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:vaccin",
+    "fr:title:vaccination",
+    "fr:title:immunité (médecine)",
+    "fr:title:système immunitaire",
+    "fr:title:système immunitaire adaptatif",
+    "fr:title:système immunitaire inné",
+    "fr:title:immunité grégaire",
+    "fr:title:immunité croisée",
+    "fr:title:lymphocyte b",
+    "fr:title:lymphocyte t",
+    "fr:title:lymphocyte t auxiliaire",
+    "fr:title:lymphocyte t cytotoxique",
+    "fr:title:lymphocyte t à mémoire",
+    "fr:title:anticorps",
+    "fr:title:anticorps neutralisant",
+    "fr:title:immunoglobuline g",
+    "fr:title:antigène",
+    "fr:title:épitope",
+    "fr:title:cellule dendritique",
+    "fr:title:cellule présentatrice d'antigène",
+    "fr:title:macrophage",
+    "fr:title:séroconversion",
+    "fr:title:immunologie",
+    "fr:title:sérothérapie",
+    "fr:title:plasmocyte",
+    "fr:title:péplomère",
+    "fr:title:anatoxine",
+    "fr:title:efficacité vaccinale",
+    "fr:title:immunosénescence",
+    "fr:title:péché originel antigénique",
+    "fr:title:facilitation de l'infection par des anticorps",
+    "fr:title:vaccin à arn",
+    "fr:title:vaccin à adn",
+    "fr:title:vaccin génétique",
+    "fr:title:particule pseudovirale",
+    "fr:title:vaccin contre le cancer",
+    "fr:title:adjuvant immunologique",
+    "fr:title:squalène",
+    "fr:title:hydroxyde d'aluminium",
+    "fr:title:thiomersal",
+    "fr:title:excipient",
+    "fr:title:acide ribonucléique messager",
+    "fr:title:vecteur viral",
+    "fr:title:culture cellulaire",
+    "fr:title:réassortiment",
+    "fr:title:sérovar",
+    "fr:title:immunocontraception",
+    "fr:title:variole",
+    "fr:title:variolisation",
+    "fr:title:inoculation",
+    "fr:title:vaccine",
+    "fr:title:edward jenner",
+    "fr:title:benjamin jesty",
+    "fr:title:mary wortley montagu",
+    "fr:title:expédition balmis",
+    "fr:title:francisco javier balmis",
+    "fr:title:isabel zendal gómez",
+    "fr:title:onesimus",
+    "fr:title:cotton mather",
+    "fr:title:théodore tronchin",
+    "fr:title:emmanuel timoni",
+    "fr:title:charles marie de la condamine",
+    "fr:title:françois xii de la rochefoucauld",
+    "fr:title:académie nationale de médecine",
+    "fr:title:joseph-ignace guillotin",
+    "fr:title:jean-louis alibert",
+    "fr:title:vaccin contre la variole",
+    "fr:title:viktor jdanov",
+    "fr:title:épidémie de variole de 1972 en yougoslavie",
+    "fr:title:variole simienne",
+    "fr:title:lettres philosophiques",
+    "fr:title:louis pasteur",
+    "fr:title:émile roux",
+    "fr:title:joseph meister",
+    "fr:title:jean-baptiste jupille",
+    "fr:title:institut pasteur",
+    "fr:title:vaccin antirabique",
+    "fr:title:rage (maladie)",
+    "fr:title:maladie du charbon",
+    "fr:title:choléra des poules",
+    "fr:title:pouilly-le-fort",
+    "fr:title:charles chamberland",
+    "fr:title:pierre victor galtier",
+    "fr:title:robert koch",
+    "fr:title:emil adolf von behring",
+    "fr:title:paul ehrlich",
+    "fr:title:kitasato shibasaburō",
+    "fr:title:ilya ilitch metchnikov",
+    "fr:title:waldemar haffkine",
+    "fr:title:almroth wright",
+    "fr:title:alexandre yersin",
+    "fr:title:albert calmette",
+    "fr:title:camille guérin",
+    "fr:title:gaston ramon",
+    "fr:title:charles nicolle",
+    "fr:title:hyacinthe vincent",
+    "fr:title:jaume ferran i clua",
+    "fr:title:max theiler",
+    "fr:title:ernest william goodpasture",
+    "fr:title:jonas salk",
+    "fr:title:albert sabin",
+    "fr:title:hilary koprowski",
+    "fr:title:pierre lépine",
+    "fr:title:john enders",
+    "fr:title:thomas weller",
+    "fr:title:frederick robbins",
+    "fr:title:maurice hilleman",
+    "fr:title:pearl kendrick",
+    "fr:title:grace eldering",
+    "fr:title:charles mérieux",
+    "fr:title:institut mérieux",
+    "fr:title:stanley plotkin",
+    "fr:title:baruch samuel blumberg",
+    "fr:title:philippe maupas",
+    "fr:title:pierre tiollais",
+    "fr:title:harald zur hausen",
+    "fr:title:katalin karikó",
+    "fr:title:drew weissman",
+    "fr:title:sarah gilbert",
+    "fr:title:özlem türeci",
+    "fr:title:uğur şahin",
+    "fr:title:kizzmekia corbett",
+    "fr:title:philippe kourilsky",
+    "fr:title:philippe sansonetti",
+    "fr:title:edmond nocard",
+    "fr:title:rudolf weigl",
+    "fr:title:anna wessels williams",
+    "fr:title:leila denmark",
+    "fr:title:margaret pittman",
+    "fr:title:vaccin bilié de calmette et guérin",
+    "fr:title:vaccin contre la diphtérie",
+    "fr:title:vaccin contre le tétanos",
+    "fr:title:vaccin contre la coqueluche",
+    "fr:title:vaccin diphtérique, tétanique et poliomyélitique",
+    "fr:title:vaccin contre la poliomyélite",
+    "fr:title:vaccin contre la rougeole",
+    "fr:title:vaccin contre les oreillons",
+    "fr:title:vaccin contre la rubéole",
+    "fr:title:vaccin contre la rougeole, la rubéole et les oreillons",
+    "fr:title:vaccin contre la varicelle",
+    "fr:title:vaccin contre le zona",
+    "fr:title:vaccin contre l'hépatite a",
+    "fr:title:vaccin contre l'hépatite b",
+    "fr:title:vaccin contre la grippe saisonnière",
+    "fr:title:vaccin contre les infections invasives à pneumocoque",
+    "fr:title:vaccin contre les infections à papillomavirus humain",
+    "fr:title:gardasil",
+    "fr:title:cervarix",
+    "fr:title:vaccin contre la fièvre jaune",
+    "fr:title:vaccin contre le choléra",
+    "fr:title:vaccin contre l'encéphalite japonaise",
+    "fr:title:vaccin contre l'encéphalite à tiques",
+    "fr:title:vaccin contre la dengue",
+    "fr:title:vaccin contre le paludisme",
+    "fr:title:rts,s",
+    "fr:title:vaccin contre le virus ebola",
+    "fr:title:diphtérie",
+    "fr:title:tétanos",
+    "fr:title:coqueluche",
+    "fr:title:poliomyélite",
+    "fr:title:rougeole",
+    "fr:title:oreillons",
+    "fr:title:rubéole",
+    "fr:title:varicelle",
+    "fr:title:zona",
+    "fr:title:tuberculose",
+    "fr:title:grippe",
+    "fr:title:hépatite a",
+    "fr:title:hépatite b",
+    "fr:title:méningite",
+    "fr:title:neisseria meningitidis",
+    "fr:title:streptococcus pneumoniae",
+    "fr:title:haemophilus influenzae",
+    "fr:title:papillomavirus humain",
+    "fr:title:cancer du col utérin",
+    "fr:title:rotavirus",
+    "fr:title:fièvre jaune",
+    "fr:title:fièvre typhoïde",
+    "fr:title:choléra",
+    "fr:title:encéphalite japonaise",
+    "fr:title:encéphalite à tiques",
+    "fr:title:dengue",
+    "fr:title:maladie à virus ebola",
+    "fr:title:covid-19",
+    "fr:title:panencéphalite sclérosante subaiguë",
+    "fr:title:bronchiolite",
+    "fr:title:virus respiratoire syncytial",
+    "fr:title:maladie infectieuse",
+    "fr:title:poumon d'acier",
+    "fr:title:vaccin contre la covid-19",
+    "fr:title:pandémie de covid-19",
+    "fr:title:sars-cov-2",
+    "fr:title:tozinaméran",
+    "fr:title:mrna-1273",
+    "fr:title:vaccin d'astrazeneca-oxford contre la covid-19",
+    "fr:title:ad26.cov2.s",
+    "fr:title:spoutnik v",
+    "fr:title:coronavac",
+    "fr:title:bbibp-corv",
+    "fr:title:bbv152",
+    "fr:title:nvx-cov2373",
+    "fr:title:soberana 02",
+    "fr:title:biontech",
+    "fr:title:moderna",
+    "fr:title:pfizer",
+    "fr:title:astrazeneca",
+    "fr:title:sanofi",
+    "fr:title:valneva",
+    "fr:title:curevac",
+    "fr:title:covax",
+    "fr:title:opération warp speed",
+    "fr:title:passeport sanitaire",
+    "fr:title:passe sanitaire français",
+    "fr:title:campagne de vaccination contre la covid-19 en france",
+    "fr:title:campagne de vaccination contre la covid-19 en belgique",
+    "fr:title:campagne de vaccination contre la covid-19 au québec",
+    "fr:title:variants du sars-cov-2",
+    "fr:title:variant omicron du sars-cov-2",
+    "fr:title:variants kappa et delta du sars-cov-2",
+    "fr:title:alain fischer",
+    "fr:title:guillaume rozier",
+    "fr:title:essai clinique",
+    "fr:title:essai randomisé contrôlé",
+    "fr:title:étude randomisée en double aveugle",
+    "fr:title:autorisation de mise sur le marché",
+    "fr:title:pharmacovigilance",
+    "fr:title:agence européenne des médicaments",
+    "fr:title:agence nationale de sécurité du médicament et des produits de santé",
+    "fr:title:food and drug administration",
+    "fr:title:haute autorité de santé",
+    "fr:title:haut conseil de la santé publique",
+    "fr:title:agence nationale de santé publique",
+    "fr:title:centres pour le contrôle et la prévention des maladies",
+    "fr:title:organisation mondiale de la santé",
+    "fr:title:programme élargi de vaccination",
+    "fr:title:alliance mondiale pour les vaccins et l'immunisation",
+    "fr:title:fonds des nations unies pour l'enfance",
+    "fr:title:coalition pour les innovations en matière de préparation aux épidémies",
+    "fr:title:éradication de la poliomyélite",
+    "fr:title:carnet de santé",
+    "fr:title:politique vaccinale",
+    "fr:title:chaîne du froid",
+    "fr:title:seringue",
+    "fr:title:injection intramusculaire",
+    "fr:title:médecine préventive",
+    "fr:title:santé publique",
+    "fr:title:sanofi r&d vaccins",
+    "fr:title:serum institute of india",
+    "fr:title:glaxosmithkline",
+    "fr:title:fondation oswaldo-cruz",
+    "fr:title:institut butantan",
+    "fr:title:musée pasteur",
+    "fr:title:semaine européenne de la vaccination",
+    "fr:title:semaine mondiale de la vaccination",
+    "fr:title:balance bénéfice-risque",
+    "fr:title:effet indésirable",
+    "fr:title:anaphylaxie",
+    "fr:title:bécégite",
+    "fr:title:office national d'indemnisation des accidents médicaux",
+    "fr:title:controverse sur la vaccination",
+    "fr:title:andrew wakefield",
+    "fr:title:fraude scientifique",
+    "fr:title:controverse sur le rôle de la vaccination dans l'autisme",
+    "fr:title:révolte du vaccin",
+    "fr:title:vaxxed",
+    "fr:title:brian deer",
+    "fr:title:désinformation",
+    "fr:title:infodémie",
+    "fr:title:robert francis kennedy jr.",
+    "fr:title:children's health defense",
+    "fr:title:ligue nationale pour la liberté des vaccinations",
+    "fr:title:myofasciite à macrophages",
+    "fr:title:narcolepsie",
+    "fr:title:syndrome de guillain-barré",
+    "fr:title:consentement libre et éclairé",
+    "fr:title:shakil afridi"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Smallpox_vaccine.jpg",
+    "title": "Smallpox_vaccine.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Louis_Pasteur_(1822_-_1895)%2C_microbiologist_and_chemist_Wellcome_V0026980.jpg",
+    "title": "Louis_Pasteur_(1822_-_1895),_microbiologist_and_chemist_Wellcome_V0026980.jpg"
+   }
+  }
+ ]
+}
