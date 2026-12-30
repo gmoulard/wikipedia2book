@@ -1,0 +1,585 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-los-transatlanticos",
+   "name": "Los transatlánticos",
+   "book_title": "Los transatlánticos",
+   "book_subtitle": "Del Great Western al Titanic y los cruceros",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Llevaron a millones de viajeros y emigrantes antes de que el avión ocupara su lugar. De los primeros vapores al Titanic y a los cruceros.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro cuenta la historia de los transatlánticos, barcos construidos para llevar pasajeros a largas distancias. La lista se ha preparado artículo por artículo en torno a ese tema, y no mediante una recogida automática de enlaces: cada página trata de un barco, una naviera, un astillero, un ingeniero o un acontecimiento de esa historia.\n\nSiete capítulos siguen el paso del tiempo. El primero presenta el transatlántico y sus pioneros, desde el vapor hasta el Great Eastern. El segundo reúne navieras, entre ellas dos españolas, y un astillero célebre. Vienen después los gigantes anteriores a 1914, y luego el Titanic, su hundimiento y las normas de seguridad en el mar. El quinto capítulo abarca el periodo de entreguerras y la Segunda Guerra Mundial, el sexto los últimos grandes transatlánticos y el séptimo los cruceros de hoy.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa primera página muestra el Queen Mary, amarrado en Long Beach, y la última el Titanic. La conclusión es el poema «A la nave», tomado de Wikisource: es una oda imitada de Horacio que se dirige a un barco, no a un transatlántico.\n\nLímites que conviene conocer\nLa selección no es completa: faltan muchos barcos célebres y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "A la nave\n\nOda imitada de la de Horacio o Navis, Referent.\n\n¿Qué nuevas esperanzas\nal mar te llevan? Torna,\ntorna, atrevida nave,\na la nativa costa.\n\nAún ves de la pasada\ntormenta mil memorias,\n¿y ya a correr fortuna\nsegunda vez te arrojas?\n\nSembrada está de sirtes\naleves tu derrota,\ndo tarde los peligros\navisará la sonda.\n\n¡Ah! Vuelve, que aún es tiempo,\nmientras el mar las conchas\nde la ribera halaga\ncon apacibles olas.\n\nPresto erizando cerros\nvendrá a batir las rocas,\ny náufragas reliquias\nhará a Neptuno alfombra.\n\nDe flámulas de seda\nla presumida pompa\nno arredra los insultos\nde tempestad sonora.\n\n¿Qué valen contra el Euro,\ntirano de las ondas,\nlas barras y leones\nde tu dorada popa?\n¿Qué tu nombre, famoso\nen reinos de la aurora,\ny donde al sol recibe\nsu cristalina alcoba?\n\nAyer por estas aguas,\nsegura de sí propia,\ndesafiaba al viento\notra arrogante proa;\n\nY ya, padrón infausto\nque al navegante asombra,\nen un desnudo escollo\nestá cubierta de ovas.\n\n¡Qué! ¿No me oyes? ¿El rumbo\nno tuerces? ¿Orgullosa\ndescoges nuevas velas,\ny sin pavor te engolfas?\n\n¿No ves, ¡oh malhadada!\nque ya el cielo se entolda,\ny las nubes bramando\nrelámpagos abortan?\n\n¿No ves la espuma cana,\nque hinchada se alborota,\nni el vendaval te asusta,\nque silba en las maromas?\n\n¡Vuelve, objeto querido\nde mi inquietud ansiosa;\nvuelve a la amiga playa,\nantes que el sol se esconda!\n\nSource : Wikisource, https://es.wikisource.org/wiki/A_la_nave",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Transatlántico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Transatl%C3%A1ntico",
+     "selected": true
+    },
+    {
+     "title": "Barco de vapor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco_de_vapor",
+     "selected": true
+    },
+    {
+     "title": "Robert Fulton",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Robert_Fulton",
+     "selected": true
+    },
+    {
+     "title": "Great Western",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Great_Western",
+     "selected": true
+    },
+    {
+     "title": "SS Great Britain",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_Great_Britain",
+     "selected": true
+    },
+    {
+     "title": "Great Eastern",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Great_Eastern",
+     "selected": true
+    },
+    {
+     "title": "Isambard Kingdom Brunel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Banda Azul",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Banda_Azul",
+     "selected": true
+    },
+    {
+     "title": "Cunard Line",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cunard_Line",
+     "selected": true
+    },
+    {
+     "title": "Samuel Cunard",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Samuel_Cunard",
+     "selected": true
+    },
+    {
+     "title": "White Star Line",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/White_Star_Line",
+     "selected": true
+    },
+    {
+     "title": "Compagnie Générale Transatlantique",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Compagnie_G%C3%A9n%C3%A9rale_Transatlantique",
+     "selected": true
+    },
+    {
+     "title": "Hamburg America Line",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hamburg_America_Line",
+     "selected": true
+    },
+    {
+     "title": "Norddeutscher Lloyd",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Norddeutscher_Lloyd",
+     "selected": true
+    },
+    {
+     "title": "Compañía Trasatlántica Española",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_Trasatl%C3%A1ntica_Espa%C3%B1ola",
+     "selected": true
+    },
+    {
+     "title": "Ybarra y Compañía",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ybarra_y_Compa%C3%B1%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Harland and Wolff",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Harland_and_Wolff",
+     "selected": true
+    },
+    {
+     "title": "SS Kaiser Wilhelm der Grosse",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_Kaiser_Wilhelm_der_Grosse",
+     "selected": true
+    },
+    {
+     "title": "RMS Mauretania (1906)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Mauretania_%281906%29",
+     "selected": true
+    },
+    {
+     "title": "RMS Lusitania",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Lusitania",
+     "selected": true
+    },
+    {
+     "title": "Clase Olympic",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Clase_Olympic",
+     "selected": true
+    },
+    {
+     "title": "RMS Olympic",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Olympic",
+     "selected": true
+    },
+    {
+     "title": "RMS Berengaria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Berengaria",
+     "selected": true
+    },
+    {
+     "title": "SS Leviathan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_Leviathan",
+     "selected": true
+    },
+    {
+     "title": "RMS Aquitania",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Aquitania",
+     "selected": true
+    },
+    {
+     "title": "Príncipe de Asturias (1914)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pr%C3%ADncipe_de_Asturias_%281914%29",
+     "selected": true
+    },
+    {
+     "title": "Valbanera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Valbanera",
+     "selected": true
+    },
+    {
+     "title": "RMS Titanic",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Titanic",
+     "selected": true
+    },
+    {
+     "title": "Hundimiento del RMS Titanic",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hundimiento_del_RMS_Titanic",
+     "selected": true
+    },
+    {
+     "title": "HMHS Britannic",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/HMHS_Britannic",
+     "selected": true
+    },
+    {
+     "title": "Convenio Internacional para la Seguridad de la Vida Humana en el Mar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Convenio_Internacional_para_la_Seguridad_de_la_Vida_Humana_en_el_Mar",
+     "selected": true
+    },
+    {
+     "title": "SS Île de France",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_%C3%8Ele_de_France",
+     "selected": true
+    },
+    {
+     "title": "SS Bremen (1929)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_Bremen_%281929%29",
+     "selected": true
+    },
+    {
+     "title": "Rex (1932)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rex_%281932%29",
+     "selected": true
+    },
+    {
+     "title": "SS Normandie",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_Normandie",
+     "selected": true
+    },
+    {
+     "title": "RMS Queen Mary",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Queen_Mary",
+     "selected": true
+    },
+    {
+     "title": "RMS Queen Elizabeth",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Queen_Elizabeth",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Gustloff (1938)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Wilhelm_Gustloff_%281938%29",
+     "selected": true
+    },
+    {
+     "title": "Cap Arcona",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cap_Arcona",
+     "selected": true
+    },
+    {
+     "title": "RMS Lancastria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Lancastria",
+     "selected": true
+    },
+    {
+     "title": "SS United States",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_United_States",
+     "selected": true
+    },
+    {
+     "title": "Andrea Doria (1953)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andrea_Doria_%281953%29",
+     "selected": true
+    },
+    {
+     "title": "SS France (1961)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_France_%281961%29",
+     "selected": true
+    },
+    {
+     "title": "RMS Queen Elizabeth 2",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Queen_Elizabeth_2",
+     "selected": true
+    },
+    {
+     "title": "RMS Queen Mary 2",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RMS_Queen_Mary_2",
+     "selected": true
+    },
+    {
+     "title": "SS Canberra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SS_Canberra",
+     "selected": true
+    },
+    {
+     "title": "Crucero (buque de pasajeros)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crucero_%28buque_de_pasajeros%29",
+     "selected": true
+    },
+    {
+     "title": "Carnival Corporation & plc",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carnival_Corporation_%26_plc",
+     "selected": true
+    },
+    {
+     "title": "Royal Caribbean International",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Royal_Caribbean_International",
+     "selected": true
+    },
+    {
+     "title": "MSC Cruceros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/MSC_Cruceros",
+     "selected": true
+    },
+    {
+     "title": "Costa Cruceros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Costa_Cruceros",
+     "selected": true
+    },
+    {
+     "title": "Pullmantur Cruceros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pullmantur_Cruceros",
+     "selected": true
+    },
+    {
+     "title": "Costa Concordia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Accidente del Costa Concordia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Accidente_del_Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Icon of the Seas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Icon_of_the_Seas",
+     "selected": true
+    },
+    {
+     "title": "Meyer Werft",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Meyer_Werft",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "El transatlántico y sus orígenes",
+     "level": 1,
+     "article_keys": [
+      "es:title:transatlántico",
+      "es:title:barco de vapor",
+      "es:title:robert fulton",
+      "es:title:great western",
+      "es:title:ss great britain",
+      "es:title:great eastern",
+      "es:title:isambard kingdom brunel",
+      "es:title:banda azul"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Las grandes navieras",
+     "level": 1,
+     "article_keys": [
+      "es:title:cunard line",
+      "es:title:samuel cunard",
+      "es:title:white star line",
+      "es:title:compagnie générale transatlantique",
+      "es:title:hamburg america line",
+      "es:title:norddeutscher lloyd",
+      "es:title:compañía trasatlántica española",
+      "es:title:ybarra y compañía",
+      "es:title:harland and wolff"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Los gigantes de principios del siglo XX",
+     "level": 1,
+     "article_keys": [
+      "es:title:ss kaiser wilhelm der grosse",
+      "es:title:rms mauretania (1906)",
+      "es:title:rms lusitania",
+      "es:title:clase olympic",
+      "es:title:rms olympic",
+      "es:title:rms berengaria",
+      "es:title:ss leviathan",
+      "es:title:rms aquitania",
+      "es:title:príncipe de asturias (1914)",
+      "es:title:valbanera"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "El Titanic",
+     "level": 1,
+     "article_keys": [
+      "es:title:rms titanic",
+      "es:title:hundimiento del rms titanic",
+      "es:title:hmhs britannic",
+      "es:title:convenio internacional para la seguridad de la vida humana en el mar"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Entre dos guerras",
+     "level": 1,
+     "article_keys": [
+      "es:title:ss île de france",
+      "es:title:ss bremen (1929)",
+      "es:title:rex (1932)",
+      "es:title:ss normandie",
+      "es:title:rms queen mary",
+      "es:title:rms queen elizabeth",
+      "es:title:wilhelm gustloff (1938)",
+      "es:title:cap arcona",
+      "es:title:rms lancastria"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Después de 1945",
+     "level": 1,
+     "article_keys": [
+      "es:title:ss united states",
+      "es:title:andrea doria (1953)",
+      "es:title:ss france (1961)",
+      "es:title:rms queen elizabeth 2",
+      "es:title:rms queen mary 2",
+      "es:title:ss canberra"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La era de los cruceros",
+     "level": 1,
+     "article_keys": [
+      "es:title:crucero (buque de pasajeros)",
+      "es:title:carnival corporation & plc",
+      "es:title:royal caribbean international",
+      "es:title:msc cruceros",
+      "es:title:costa cruceros",
+      "es:title:pullmantur cruceros",
+      "es:title:costa concordia",
+      "es:title:accidente del costa concordia",
+      "es:title:icon of the seas",
+      "es:title:meyer werft"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:transatlántico",
+    "es:title:barco de vapor",
+    "es:title:robert fulton",
+    "es:title:great western",
+    "es:title:ss great britain",
+    "es:title:great eastern",
+    "es:title:isambard kingdom brunel",
+    "es:title:banda azul",
+    "es:title:cunard line",
+    "es:title:samuel cunard",
+    "es:title:white star line",
+    "es:title:compagnie générale transatlantique",
+    "es:title:hamburg america line",
+    "es:title:norddeutscher lloyd",
+    "es:title:compañía trasatlántica española",
+    "es:title:ybarra y compañía",
+    "es:title:harland and wolff",
+    "es:title:ss kaiser wilhelm der grosse",
+    "es:title:rms mauretania (1906)",
+    "es:title:rms lusitania",
+    "es:title:clase olympic",
+    "es:title:rms olympic",
+    "es:title:rms berengaria",
+    "es:title:ss leviathan",
+    "es:title:rms aquitania",
+    "es:title:príncipe de asturias (1914)",
+    "es:title:valbanera",
+    "es:title:rms titanic",
+    "es:title:hundimiento del rms titanic",
+    "es:title:hmhs britannic",
+    "es:title:convenio internacional para la seguridad de la vida humana en el mar",
+    "es:title:ss île de france",
+    "es:title:ss bremen (1929)",
+    "es:title:rex (1932)",
+    "es:title:ss normandie",
+    "es:title:rms queen mary",
+    "es:title:rms queen elizabeth",
+    "es:title:wilhelm gustloff (1938)",
+    "es:title:cap arcona",
+    "es:title:rms lancastria",
+    "es:title:ss united states",
+    "es:title:andrea doria (1953)",
+    "es:title:ss france (1961)",
+    "es:title:rms queen elizabeth 2",
+    "es:title:rms queen mary 2",
+    "es:title:ss canberra",
+    "es:title:crucero (buque de pasajeros)",
+    "es:title:carnival corporation & plc",
+    "es:title:royal caribbean international",
+    "es:title:msc cruceros",
+    "es:title:costa cruceros",
+    "es:title:pullmantur cruceros",
+    "es:title:costa concordia",
+    "es:title:accidente del costa concordia",
+    "es:title:icon of the seas",
+    "es:title:meyer werft"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg",
+    "title": "RMS_Queen_Mary_Long_Beach_January_2011_view.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:RMS_Titanic_3.jpg",
+    "title": "RMS_Titanic_3.jpg"
+   }
+  }
+ ]
+}

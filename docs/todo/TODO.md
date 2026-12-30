@@ -98,7 +98,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-634](item/TODO-30dec26-00h25-634.md)**: Livre « Les ports de France » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-569](item/TODO-30dec26-00h25-569.md)**: Livre « La course au large » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-519](item/TODO-30dec26-00h25-519.md)**: Livre « La marine marchande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-738](item/TODO-30dec26-00h25-738.md)**: Livre « Les paquebots » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-738](item/TODO-30dec26-00h25-738.md)**: Livre « Les paquebots » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-216](item/TODO-30dec26-00h25-216.md)**: Livre « La construction navale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-652](item/TODO-30dec26-00h25-652.md)**: Livre « Les vieux gréements » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-103](item/TODO-30dec26-00h25-103.md)**: Livre « Les canaux et la navigation fluviale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.

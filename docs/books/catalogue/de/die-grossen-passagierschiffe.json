@@ -1,0 +1,585 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-die-grossen-passagierschiffe",
+   "name": "Die großen Passagierschiffe",
+   "book_title": "Die großen Passagierschiffe",
+   "book_subtitle": "Von der Great Western über die Titanic zur Kreuzfahrt",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "description": "Sie beförderten Millionen Reisende und Auswanderer, bevor das Flugzeug sie ablöste. Von den ersten Dampfern über die Titanic bis zum Kreuzfahrtschiff.",
+   "introduction": "Wie die Artikel dieses Buches ausgewählt wurden\nDieses Buch erzählt die Geschichte der großen Passagierschiffe, die Reisende über weite Strecken befördern. Die Liste wurde Artikel für Artikel rund um dieses Thema zusammengestellt und nicht automatisch aus Links gesammelt: Jede Seite behandelt ein Schiff, eine Reederei, eine Werft, eine Person oder ein Ereignis dieser Geschichte.\n\nSieben Kapitel folgen dem Lauf der Zeit, sodass man das Buch wie eine Chronik lesen kann. Das erste stellt das Passagierschiff und seine Vorläufer vor, vom Dampfschiff bis zur Great Eastern. Das zweite versammelt Reedereien und Werften sowie Albert Ballin. Danach folgen die Riesen aus der Zeit vor 1914, dann die Titanic und die Regeln für die Sicherheit auf See. Das fünfte Kapitel behandelt die Zwischenkriegszeit und den Zweiten Weltkrieg, das sechste die letzten großen Linienschiffe und das siebte die Kreuzfahrt von heute.\n\nWas jeder Artikel enthält\nJeder Artikel ist das offizielle PDF der Wikipedia, unverändert vom Tag, an dem Sie das Buch erzeugen. Zwei Exemplare von verschiedenen Tagen können sich daher unterscheiden. Das Inhaltsverzeichnis führt zur ersten Seite jedes Artikels, und die Seiten sind nummeriert.\n\nFotos und Gedicht\nDie erste Seite zeigt die Queen Mary an ihrem Liegeplatz in Long Beach, die letzte die Titanic. Den Schluss bildet Goethes »Meeresstille – Glückliche Fahrt« aus Wikisource. Das Gedicht handelt von Windstille und Fahrt auf See, nicht von Passagierschiffen.\n\nGrenzen der Auswahl\nDie Auswahl ist nicht vollständig: Viele berühmte Schiffe fehlen, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege.\n\nDas Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
+   "conclusion": "Meeresstille – Glückliche Fahrt\n\nMeeresstille.\n\nTiefe Stille herrscht im Wasser,\nOhne Regung ruht das Meer,\nUnd bekümmert sieht der Schiffer\nGlatte Fläche rings umher.\nKeine Luft von keiner Seite,\nTodes - Stille fürchterlich.\nIn der Ungeheuern Weite\nReget keine Welle sich.\n\nGlückliche Fahrt.\n\nDie Nebel zerreissen,\nAuf einmal wirds helle,\nUnd Aeolus löset\nDas ängstliche Band.\nEs säuseln die Winde,\nEs rührt sich der Schiffer,\nGeschwinde! Geschwinde!\nEs theilt sich die Welle,\nEs naht sich die Ferne,\nSchon seh’ ich das Land.\nGÖTHE.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Meeresstille_%E2%80%93_Gl%C3%BCckliche_Fahrt",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Passagierschiff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Passagierschiff",
+     "selected": true
+    },
+    {
+     "title": "Linienschiff (Handelsmarine)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Linienschiff_%28Handelsmarine%29",
+     "selected": true
+    },
+    {
+     "title": "Dampfschiff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dampfschiff",
+     "selected": true
+    },
+    {
+     "title": "Robert Fulton (Ingenieur)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Robert_Fulton_%28Ingenieur%29",
+     "selected": true
+    },
+    {
+     "title": "Savannah (Schiff, 1819)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Savannah_%28Schiff%2C_1819%29",
+     "selected": true
+    },
+    {
+     "title": "Great Western (Schiff)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Great_Western_%28Schiff%29",
+     "selected": true
+    },
+    {
+     "title": "Great Britain",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Great_Britain",
+     "selected": true
+    },
+    {
+     "title": "Great Eastern",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Great_Eastern",
+     "selected": true
+    },
+    {
+     "title": "Isambard Kingdom Brunel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Blaues Band",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Blaues_Band",
+     "selected": true
+    },
+    {
+     "title": "Cunard Line",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cunard_Line",
+     "selected": true
+    },
+    {
+     "title": "Samuel Cunard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Samuel_Cunard",
+     "selected": true
+    },
+    {
+     "title": "White Star Line",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/White_Star_Line",
+     "selected": true
+    },
+    {
+     "title": "Hamburg-Amerikanische Packetfahrt-Actien-Gesellschaft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hamburg-Amerikanische_Packetfahrt-Actien-Gesellschaft",
+     "selected": true
+    },
+    {
+     "title": "Norddeutscher Lloyd",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Norddeutscher_Lloyd",
+     "selected": true
+    },
+    {
+     "title": "Compagnie Générale Transatlantique",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Compagnie_G%C3%A9n%C3%A9rale_Transatlantique",
+     "selected": true
+    },
+    {
+     "title": "Albert Ballin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Albert_Ballin",
+     "selected": true
+    },
+    {
+     "title": "Harland & Wolff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Harland_%26_Wolff",
+     "selected": true
+    },
+    {
+     "title": "AG Vulcan Stettin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/AG_Vulcan_Stettin",
+     "selected": true
+    },
+    {
+     "title": "Blohm + Voss",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Blohm_%2B_Voss",
+     "selected": true
+    },
+    {
+     "title": "Kaiser Wilhelm der Große (Schiff, 1897)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kaiser_Wilhelm_der_Gro%C3%9Fe_%28Schiff%2C_1897%29",
+     "selected": true
+    },
+    {
+     "title": "Deutschland (Schiff, 1900)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Deutschland_%28Schiff%2C_1900%29",
+     "selected": true
+    },
+    {
+     "title": "Mauretania (Schiff, 1907)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mauretania_%28Schiff%2C_1907%29",
+     "selected": true
+    },
+    {
+     "title": "Lusitania (Schiff, 1907)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lusitania_%28Schiff%2C_1907%29",
+     "selected": true
+    },
+    {
+     "title": "Olympic-Klasse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Olympic-Klasse",
+     "selected": true
+    },
+    {
+     "title": "Olympic (Schiff, 1911–1935)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Olympic_%28Schiff%2C_1911%E2%80%931935%29",
+     "selected": true
+    },
+    {
+     "title": "Imperator (Schiff, 1913)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Imperator_%28Schiff%2C_1913%29",
+     "selected": true
+    },
+    {
+     "title": "Vaterland (Schiff, 1914)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vaterland_%28Schiff%2C_1914%29",
+     "selected": true
+    },
+    {
+     "title": "Aquitania (Schiff)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aquitania_%28Schiff%29",
+     "selected": true
+    },
+    {
+     "title": "Titanic (Schiff)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Titanic_%28Schiff%29",
+     "selected": true
+    },
+    {
+     "title": "Britannic (Schiff, 1915)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Britannic_%28Schiff%2C_1915%29",
+     "selected": true
+    },
+    {
+     "title": "International Convention for the Safety of Life at Sea",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/International_Convention_for_the_Safety_of_Life_at_Sea",
+     "selected": true
+    },
+    {
+     "title": "Bremen (Schiff, 1929)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bremen_%28Schiff%2C_1929%29",
+     "selected": true
+    },
+    {
+     "title": "Europa (Schiff, 1930)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Europa_%28Schiff%2C_1930%29",
+     "selected": true
+    },
+    {
+     "title": "Île de France (Schiff)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%8Ele_de_France_%28Schiff%29",
+     "selected": true
+    },
+    {
+     "title": "Rex (Schiff, 1932)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rex_%28Schiff%2C_1932%29",
+     "selected": true
+    },
+    {
+     "title": "Normandie (Schiff, 1935)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Normandie_%28Schiff%2C_1935%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Mary (Schiff, 1936)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Queen_Mary_%28Schiff%2C_1936%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Elizabeth (Schiff, 1940)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Queen_Elizabeth_%28Schiff%2C_1940%29",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Gustloff (Schiff)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wilhelm_Gustloff_%28Schiff%29",
+     "selected": true
+    },
+    {
+     "title": "Cap Arcona (Schiff, 1927)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cap_Arcona_%28Schiff%2C_1927%29",
+     "selected": true
+    },
+    {
+     "title": "United States (Schiff, 1952)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/United_States_%28Schiff%2C_1952%29",
+     "selected": true
+    },
+    {
+     "title": "Andrea Doria (Schiff, 1953)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andrea_Doria_%28Schiff%2C_1953%29",
+     "selected": true
+    },
+    {
+     "title": "Norway (Schiff)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Norway_%28Schiff%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Elizabeth 2",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Queen_Elizabeth_2",
+     "selected": true
+    },
+    {
+     "title": "Queen Mary 2",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Queen_Mary_2",
+     "selected": true
+    },
+    {
+     "title": "Kreuzfahrtschiff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kreuzfahrtschiff",
+     "selected": true
+    },
+    {
+     "title": "Kreuzfahrt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kreuzfahrt",
+     "selected": true
+    },
+    {
+     "title": "AIDA Cruises",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/AIDA_Cruises",
+     "selected": true
+    },
+    {
+     "title": "Carnival Corporation & plc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Carnival_Corporation_%26_plc",
+     "selected": true
+    },
+    {
+     "title": "Royal Caribbean International",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Royal_Caribbean_International",
+     "selected": true
+    },
+    {
+     "title": "MSC Cruises",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/MSC_Cruises",
+     "selected": true
+    },
+    {
+     "title": "Costa Crociere",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Costa_Crociere",
+     "selected": true
+    },
+    {
+     "title": "Meyer Werft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Meyer_Werft",
+     "selected": true
+    },
+    {
+     "title": "Costa Concordia",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Icon of the Seas",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Icon_of_the_Seas",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Vom Dampfschiff zum Ozeanliner",
+     "level": 1,
+     "article_keys": [
+      "de:title:passagierschiff",
+      "de:title:linienschiff (handelsmarine)",
+      "de:title:dampfschiff",
+      "de:title:robert fulton (ingenieur)",
+      "de:title:savannah (schiff, 1819)",
+      "de:title:great western (schiff)",
+      "de:title:great britain",
+      "de:title:great eastern",
+      "de:title:isambard kingdom brunel",
+      "de:title:blaues band"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Die großen Reedereien",
+     "level": 1,
+     "article_keys": [
+      "de:title:cunard line",
+      "de:title:samuel cunard",
+      "de:title:white star line",
+      "de:title:hamburg-amerikanische packetfahrt-actien-gesellschaft",
+      "de:title:norddeutscher lloyd",
+      "de:title:compagnie générale transatlantique",
+      "de:title:albert ballin",
+      "de:title:harland & wolff",
+      "de:title:ag vulcan stettin",
+      "de:title:blohm + voss"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Die Riesen vor dem Ersten Weltkrieg",
+     "level": 1,
+     "article_keys": [
+      "de:title:kaiser wilhelm der große (schiff, 1897)",
+      "de:title:deutschland (schiff, 1900)",
+      "de:title:mauretania (schiff, 1907)",
+      "de:title:lusitania (schiff, 1907)",
+      "de:title:olympic-klasse",
+      "de:title:olympic (schiff, 1911–1935)",
+      "de:title:imperator (schiff, 1913)",
+      "de:title:vaterland (schiff, 1914)",
+      "de:title:aquitania (schiff)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Die Titanic",
+     "level": 1,
+     "article_keys": [
+      "de:title:titanic (schiff)",
+      "de:title:britannic (schiff, 1915)",
+      "de:title:international convention for the safety of life at sea"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Zwischen den Kriegen",
+     "level": 1,
+     "article_keys": [
+      "de:title:bremen (schiff, 1929)",
+      "de:title:europa (schiff, 1930)",
+      "de:title:île de france (schiff)",
+      "de:title:rex (schiff, 1932)",
+      "de:title:normandie (schiff, 1935)",
+      "de:title:queen mary (schiff, 1936)",
+      "de:title:queen elizabeth (schiff, 1940)",
+      "de:title:wilhelm gustloff (schiff)",
+      "de:title:cap arcona (schiff, 1927)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Nach 1945",
+     "level": 1,
+     "article_keys": [
+      "de:title:united states (schiff, 1952)",
+      "de:title:andrea doria (schiff, 1953)",
+      "de:title:norway (schiff)",
+      "de:title:queen elizabeth 2",
+      "de:title:queen mary 2"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Das Zeitalter der Kreuzfahrten",
+     "level": 1,
+     "article_keys": [
+      "de:title:kreuzfahrtschiff",
+      "de:title:kreuzfahrt",
+      "de:title:aida cruises",
+      "de:title:carnival corporation & plc",
+      "de:title:royal caribbean international",
+      "de:title:msc cruises",
+      "de:title:costa crociere",
+      "de:title:meyer werft",
+      "de:title:costa concordia",
+      "de:title:icon of the seas"
+     ]
+    }
+   ],
+   "article_order": [
+    "de:title:passagierschiff",
+    "de:title:linienschiff (handelsmarine)",
+    "de:title:dampfschiff",
+    "de:title:robert fulton (ingenieur)",
+    "de:title:savannah (schiff, 1819)",
+    "de:title:great western (schiff)",
+    "de:title:great britain",
+    "de:title:great eastern",
+    "de:title:isambard kingdom brunel",
+    "de:title:blaues band",
+    "de:title:cunard line",
+    "de:title:samuel cunard",
+    "de:title:white star line",
+    "de:title:hamburg-amerikanische packetfahrt-actien-gesellschaft",
+    "de:title:norddeutscher lloyd",
+    "de:title:compagnie générale transatlantique",
+    "de:title:albert ballin",
+    "de:title:harland & wolff",
+    "de:title:ag vulcan stettin",
+    "de:title:blohm + voss",
+    "de:title:kaiser wilhelm der große (schiff, 1897)",
+    "de:title:deutschland (schiff, 1900)",
+    "de:title:mauretania (schiff, 1907)",
+    "de:title:lusitania (schiff, 1907)",
+    "de:title:olympic-klasse",
+    "de:title:olympic (schiff, 1911–1935)",
+    "de:title:imperator (schiff, 1913)",
+    "de:title:vaterland (schiff, 1914)",
+    "de:title:aquitania (schiff)",
+    "de:title:titanic (schiff)",
+    "de:title:britannic (schiff, 1915)",
+    "de:title:international convention for the safety of life at sea",
+    "de:title:bremen (schiff, 1929)",
+    "de:title:europa (schiff, 1930)",
+    "de:title:île de france (schiff)",
+    "de:title:rex (schiff, 1932)",
+    "de:title:normandie (schiff, 1935)",
+    "de:title:queen mary (schiff, 1936)",
+    "de:title:queen elizabeth (schiff, 1940)",
+    "de:title:wilhelm gustloff (schiff)",
+    "de:title:cap arcona (schiff, 1927)",
+    "de:title:united states (schiff, 1952)",
+    "de:title:andrea doria (schiff, 1953)",
+    "de:title:norway (schiff)",
+    "de:title:queen elizabeth 2",
+    "de:title:queen mary 2",
+    "de:title:kreuzfahrtschiff",
+    "de:title:kreuzfahrt",
+    "de:title:aida cruises",
+    "de:title:carnival corporation & plc",
+    "de:title:royal caribbean international",
+    "de:title:msc cruises",
+    "de:title:costa crociere",
+    "de:title:meyer werft",
+    "de:title:costa concordia",
+    "de:title:icon of the seas"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg",
+    "title": "RMS_Queen_Mary_Long_Beach_January_2011_view.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:RMS_Titanic_3.jpg",
+    "title": "RMS_Titanic_3.jpg"
+   }
+  }
+ ]
+}

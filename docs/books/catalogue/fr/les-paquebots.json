@@ -1,0 +1,639 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-paquebots",
+   "name": "Les paquebots",
+   "book_title": "Les paquebots",
+   "book_subtitle": "Du Great Western au Titanic et aux croisières",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Ils ont porté des millions de voyageurs et d'émigrants avant de céder la mer à l'avion. Des premiers vapeurs au Titanic, puis aux navires de croisière.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte l'histoire des paquebots, ces navires construits pour transporter des passagers au long cours. La liste a été établie article par article autour de ce sujet, et non par une collecte automatique de liens : chaque page retenue porte sur un navire, une compagnie, un chantier, un ingénieur ou un événement de cette histoire.\n\nSept chapitres suivent le temps. Le premier présente le paquebot et ses pionniers, de la machine à vapeur au Great Eastern. Le deuxième réunit des compagnies et des chantiers. Viennent ensuite les géants d'avant 1914, puis le Titanic, son naufrage, son équipage et les règles de sécurité en mer. Le cinquième chapitre couvre l'entre-deux-guerres et la Seconde Guerre mondiale, le sixième les derniers grands navires de ligne, et le septième les croisières d'aujourd'hui.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre le Queen Mary, amarré à Long Beach, la dernière le Titanic. La conclusion est le poème « Oceano nox » de Victor Hugo, pris sur Wikisource : il évoque les marins disparus en mer, et non les paquebots eux-mêmes.\n\nLes limites à connaître\nLa sélection n'est pas complète : de nombreux navires célèbres n'y figurent pas, et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Oceano nox — Hugo\n\nOh ! combien de marins, combien de capitaines\nQui sont partis joyeux pour des courses lointaines,\nDans ce morne horizon se sont évanouis !\nCombien ont disparu, dure et triste fortune !\nDans une mer sans fond, par une nuit sans lune,\nSous l’aveugle océan à jamais enfouis !\n\nCombien de patrons morts avec leurs équipages !\nL’ouragan de leur vie a pris toutes les pages\nEt d’un souffle il a tout dispersé sur les flots !\nNul ne saura leur fin dans l’abîme plongée.\nChaque vague en passant d’un butin s’est chargée ;\nL’une a saisi l’esquif, l’autre les matelots !\n\nNul ne sait votre sort, pauvres têtes perdues !\nVous roulez à travers les sombres étendues,\nHeurtant de vos fronts morts des écueils inconnus.\nOh ! que de vieux parents, qui n’avaient plus qu’un rêve,\nSont morts en attendant tous les jours sur la grève\nCeux qui ne sont pas revenus !\n\nOn s’entretient de vous parfois dans les veillées.\nMaint joyeux cercle, assis sur des ancres rouillées,\nMêle encor quelque temps vos noms d’ombre couverts\nAux rires, aux refrains, aux récits d’aventures,\nAux baisers qu’on dérobe à vos belles futures,\nTandis que vous dormez dans les goëmons verts !\n\nOn demande : — Où sont-ils ? sont-ils rois dans quelque île ?\nNous ont-ils délaissés pour un bord plus fertile ? —\nPuis votre souvenir même est enseveli.\nLe corps se perd dans l’eau, le nom dans la mémoire.\nLe temps, qui sur toute ombre en verse une plus noire,\nSur le sombre océan jette le sombre oubli.\n\nBientôt des yeux de tous votre ombre est disparue.\nL’un n’a-t-il pas sa barque et l’autre sa charrue ?\nSeules, durant ces nuits où l’orage est vainqueur,\nVos veuves aux fronts blancs, lasses de vous attendre,\nParlent encor de vous en remuant la cendre\nDe leur foyer et de leur cœur !\n\nEt quand la tombe enfin a fermé leur paupière,\nRien ne sait plus vos noms, pas même une humble pierre\nDans l’étroit cimetière où l’écho nous répond,\nPas même un saule vert qui s’effeuille à l’automne,\nPas même la chanson naïve et monotone\nQue chante un mendiant à l’angle d’un vieux pont !\n\nOù sont-ils, les marins sombrés dans les nuits noires ?\nÔ flots, que vous savez de lugubres histoires !\nFlots profonds redoutés des mères à genoux !\nVous vous les racontez en montant les marées,\nEt c’est ce qui vous fait ces voix désespérées\nQue vous avez le soir quand vous venez vers nous !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Rayons_et_les_Ombres/Oceano_nox",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Paquebot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paquebot",
+     "selected": true
+    },
+    {
+     "title": "Paquebot transatlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paquebot_transatlantique",
+     "selected": true
+    },
+    {
+     "title": "Navire à passagers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navire_%C3%A0_passagers",
+     "selected": true
+    },
+    {
+     "title": "Robert Fulton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Fulton",
+     "selected": true
+    },
+    {
+     "title": "Savannah (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Savannah_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Sirius (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirius_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Great Western",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Great_Western",
+     "selected": true
+    },
+    {
+     "title": "Great Britain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Great_Britain",
+     "selected": true
+    },
+    {
+     "title": "SS Great Eastern",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SS_Great_Eastern",
+     "selected": true
+    },
+    {
+     "title": "Isambard Kingdom Brunel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isambard_Kingdom_Brunel",
+     "selected": true
+    },
+    {
+     "title": "Ruban bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruban_bleu",
+     "selected": true
+    },
+    {
+     "title": "Cunard Line",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cunard_Line",
+     "selected": true
+    },
+    {
+     "title": "Samuel Cunard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_Cunard",
+     "selected": true
+    },
+    {
+     "title": "White Star Line",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/White_Star_Line",
+     "selected": true
+    },
+    {
+     "title": "Compagnie générale transatlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_g%C3%A9n%C3%A9rale_transatlantique",
+     "selected": true
+    },
+    {
+     "title": "Hamburg America Line",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamburg_America_Line",
+     "selected": true
+    },
+    {
+     "title": "Norddeutscher Lloyd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norddeutscher_Lloyd",
+     "selected": true
+    },
+    {
+     "title": "Messageries maritimes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messageries_maritimes",
+     "selected": true
+    },
+    {
+     "title": "Peninsular and Oriental Steam Navigation Company",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peninsular_and_Oriental_Steam_Navigation_Company",
+     "selected": true
+    },
+    {
+     "title": "Harland and Wolff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harland_and_Wolff",
+     "selected": true
+    },
+    {
+     "title": "Chantiers de Penhoët",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantiers_de_Penho%C3%ABt",
+     "selected": true
+    },
+    {
+     "title": "Kaiser Wilhelm der Grosse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaiser_Wilhelm_der_Grosse",
+     "selected": true
+    },
+    {
+     "title": "Mauretania (1906)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mauretania_%281906%29",
+     "selected": true
+    },
+    {
+     "title": "RMS Lusitania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RMS_Lusitania",
+     "selected": true
+    },
+    {
+     "title": "Classe Olympic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classe_Olympic",
+     "selected": true
+    },
+    {
+     "title": "Olympic (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olympic_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "France (paquebot de 1912)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/France_%28paquebot_de_1912%29",
+     "selected": true
+    },
+    {
+     "title": "Imperator (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imperator_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "SS Leviathan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SS_Leviathan",
+     "selected": true
+    },
+    {
+     "title": "RMS Aquitania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RMS_Aquitania",
+     "selected": true
+    },
+    {
+     "title": "Titanic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titanic",
+     "selected": true
+    },
+    {
+     "title": "Naufrage du Titanic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naufrage_du_Titanic",
+     "selected": true
+    },
+    {
+     "title": "Équipage du Titanic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipage_du_Titanic",
+     "selected": true
+    },
+    {
+     "title": "Britannic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Britannic",
+     "selected": true
+    },
+    {
+     "title": "SOLAS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SOLAS",
+     "selected": true
+    },
+    {
+     "title": "Paris (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paris_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Île-de-France (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele-de-France_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Bremen (paquebot de 1928)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bremen_%28paquebot_de_1928%29",
+     "selected": true
+    },
+    {
+     "title": "Rex (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rex_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Normandie (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normandie_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Mary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queen_Mary",
+     "selected": true
+    },
+    {
+     "title": "RMS Queen Elizabeth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RMS_Queen_Elizabeth",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Gustloff (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilhelm_Gustloff_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Cap Arcona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cap_Arcona",
+     "selected": true
+    },
+    {
+     "title": "RMS Lancastria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RMS_Lancastria",
+     "selected": true
+    },
+    {
+     "title": "United States (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/United_States_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Andrea Doria (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrea_Doria_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "France (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/France_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Elizabeth 2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queen_Elizabeth_2",
+     "selected": true
+    },
+    {
+     "title": "SS Rotterdam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SS_Rotterdam",
+     "selected": true
+    },
+    {
+     "title": "Queen Mary 2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queen_Mary_2",
+     "selected": true
+    },
+    {
+     "title": "Navire de croisière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navire_de_croisi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Croisière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Groupe Carnival",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_Carnival",
+     "selected": true
+    },
+    {
+     "title": "Royal Caribbean International",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royal_Caribbean_International",
+     "selected": true
+    },
+    {
+     "title": "MSC Croisières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MSC_Croisi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Costa Croisières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Costa_Croisi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Freedom of the Seas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freedom_of_the_Seas",
+     "selected": true
+    },
+    {
+     "title": "Wonder of the Seas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wonder_of_the_Seas",
+     "selected": true
+    },
+    {
+     "title": "Costa Concordia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Naufrage du Costa Concordia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naufrage_du_Costa_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Meyer Werft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meyer_Werft",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le paquebot, naissance d'un navire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:paquebot",
+      "fr:title:paquebot transatlantique",
+      "fr:title:navire à passagers",
+      "fr:title:robert fulton",
+      "fr:title:savannah (bateau)",
+      "fr:title:sirius (navire)",
+      "fr:title:great western",
+      "fr:title:great britain",
+      "fr:title:ss great eastern",
+      "fr:title:isambard kingdom brunel",
+      "fr:title:ruban bleu"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les grandes compagnies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cunard line",
+      "fr:title:samuel cunard",
+      "fr:title:white star line",
+      "fr:title:compagnie générale transatlantique",
+      "fr:title:hamburg america line",
+      "fr:title:norddeutscher lloyd",
+      "fr:title:messageries maritimes",
+      "fr:title:peninsular and oriental steam navigation company",
+      "fr:title:harland and wolff",
+      "fr:title:chantiers de penhoët"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les géants de la Belle Époque",
+     "level": 1,
+     "article_keys": [
+      "fr:title:kaiser wilhelm der grosse",
+      "fr:title:mauretania (1906)",
+      "fr:title:rms lusitania",
+      "fr:title:classe olympic",
+      "fr:title:olympic (paquebot)",
+      "fr:title:france (paquebot de 1912)",
+      "fr:title:imperator (paquebot)",
+      "fr:title:ss leviathan",
+      "fr:title:rms aquitania"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le Titanic",
+     "level": 1,
+     "article_keys": [
+      "fr:title:titanic",
+      "fr:title:naufrage du titanic",
+      "fr:title:équipage du titanic",
+      "fr:title:britannic",
+      "fr:title:solas"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "L'âge d'or de l'entre-deux-guerres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:paris (paquebot)",
+      "fr:title:île-de-france (paquebot)",
+      "fr:title:bremen (paquebot de 1928)",
+      "fr:title:rex (paquebot)",
+      "fr:title:normandie (paquebot)",
+      "fr:title:queen mary",
+      "fr:title:rms queen elizabeth",
+      "fr:title:wilhelm gustloff (paquebot)",
+      "fr:title:cap arcona",
+      "fr:title:rms lancastria"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Après-guerre et déclin de la ligne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:united states (paquebot)",
+      "fr:title:andrea doria (paquebot)",
+      "fr:title:france (paquebot)",
+      "fr:title:queen elizabeth 2",
+      "fr:title:ss rotterdam",
+      "fr:title:queen mary 2"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Le temps des croisières",
+     "level": 1,
+     "article_keys": [
+      "fr:title:navire de croisière",
+      "fr:title:croisière",
+      "fr:title:groupe carnival",
+      "fr:title:royal caribbean international",
+      "fr:title:msc croisières",
+      "fr:title:costa croisières",
+      "fr:title:freedom of the seas",
+      "fr:title:wonder of the seas",
+      "fr:title:costa concordia",
+      "fr:title:naufrage du costa concordia",
+      "fr:title:meyer werft"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:paquebot",
+    "fr:title:paquebot transatlantique",
+    "fr:title:navire à passagers",
+    "fr:title:robert fulton",
+    "fr:title:savannah (bateau)",
+    "fr:title:sirius (navire)",
+    "fr:title:great western",
+    "fr:title:great britain",
+    "fr:title:ss great eastern",
+    "fr:title:isambard kingdom brunel",
+    "fr:title:ruban bleu",
+    "fr:title:cunard line",
+    "fr:title:samuel cunard",
+    "fr:title:white star line",
+    "fr:title:compagnie générale transatlantique",
+    "fr:title:hamburg america line",
+    "fr:title:norddeutscher lloyd",
+    "fr:title:messageries maritimes",
+    "fr:title:peninsular and oriental steam navigation company",
+    "fr:title:harland and wolff",
+    "fr:title:chantiers de penhoët",
+    "fr:title:kaiser wilhelm der grosse",
+    "fr:title:mauretania (1906)",
+    "fr:title:rms lusitania",
+    "fr:title:classe olympic",
+    "fr:title:olympic (paquebot)",
+    "fr:title:france (paquebot de 1912)",
+    "fr:title:imperator (paquebot)",
+    "fr:title:ss leviathan",
+    "fr:title:rms aquitania",
+    "fr:title:titanic",
+    "fr:title:naufrage du titanic",
+    "fr:title:équipage du titanic",
+    "fr:title:britannic",
+    "fr:title:solas",
+    "fr:title:paris (paquebot)",
+    "fr:title:île-de-france (paquebot)",
+    "fr:title:bremen (paquebot de 1928)",
+    "fr:title:rex (paquebot)",
+    "fr:title:normandie (paquebot)",
+    "fr:title:queen mary",
+    "fr:title:rms queen elizabeth",
+    "fr:title:wilhelm gustloff (paquebot)",
+    "fr:title:cap arcona",
+    "fr:title:rms lancastria",
+    "fr:title:united states (paquebot)",
+    "fr:title:andrea doria (paquebot)",
+    "fr:title:france (paquebot)",
+    "fr:title:queen elizabeth 2",
+    "fr:title:ss rotterdam",
+    "fr:title:queen mary 2",
+    "fr:title:navire de croisière",
+    "fr:title:croisière",
+    "fr:title:groupe carnival",
+    "fr:title:royal caribbean international",
+    "fr:title:msc croisières",
+    "fr:title:costa croisières",
+    "fr:title:freedom of the seas",
+    "fr:title:wonder of the seas",
+    "fr:title:costa concordia",
+    "fr:title:naufrage du costa concordia",
+    "fr:title:meyer werft"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg",
+    "title": "RMS_Queen_Mary_Long_Beach_January_2011_view.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:RMS_Titanic_3.jpg",
+    "title": "RMS_Titanic_3.jpg"
+   }
+  }
+ ]
+}
