@@ -18,6 +18,7 @@ import base64
 import binascii
 import io
 import math
+import unicodedata
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -184,19 +185,22 @@ def build_cover_html(project: Project, language: str = "fr") -> str:
     book_title = escape(project.book_title or project.name)
     subtitle = f'<p class="subtitle">{escape(project.book_subtitle)}</p>' if project.book_subtitle else ""
     author = f'<p class="author">{escape(project.book_author)}</p>' if project.book_author else ""
-    volume = (
-        f'<p class="volume">{escape(pdf_label(language, "volume", index=str(project.volume_index), count=str(project.volume_count)))}</p>'
+    volume_text = (
+        pdf_label(language, "volume", index=str(project.volume_index), count=str(project.volume_count))
         if project.volume_index and project.volume_count else ""
     )
+    volume = f'<p class="volume">{escape(volume_text)}</p>' if volume_text else ""
     introduction_text = escape(project.introduction).replace("\n", "<br>")
     introduction = (
         f'<section class="opening"><h2>{pdf_label(language, "introduction")}</h2><p>{introduction_text}</p></section>'
         if project.introduction else ""
     )
     description = escape(project.description)
-    text_area = (outer, margin_top, page_width - inner, margin_top + (page_height - margin_top - margin_bottom) * 0.65)
-    if project.cover_image:
-        text_css = COVER_TEXT_CSS[cover_text_style(project.cover_image, page_width, page_height, text_area)]
+    if project.cover_image and project.cover_page:
+        text_css = _image_cover_css(project, [
+            (project.book_title or project.name, 36, 17), (project.book_subtitle, 11, 0), (volume_text, 14, 12),
+            (project.book_author, 10, 12), (project.description, 11.5, 14),
+        ])
     else:
         text_css = COVER_TEXT_CSS[color_text_style(project.cover_color)] if project.cover_color else ""
     cover_logo = _logos_html("cover-logo", project.cover_logo)
@@ -459,49 +463,64 @@ def fit_background(image: BookImage, width_mm: float, height_mm: float) -> BookI
     return BookImage(title=image.title, mime_type=mime_type, data_base64=base64.b64encode(buffer.getvalue()).decode("ascii"))
 
 
-BLACK_TEXT_MIN_LUMINANCE = 0.175
-WHITE_TEXT_MAX_LUMINANCE = 0.183
-READABLE_SHARE = 0.95
-_LINEAR = [((v / 255) / 12.92) if v <= 10 else (((v / 255) + 0.055) / 1.055) ** 2.4 for v in range(256)]
+def _line_count(text: str, width_em: float) -> int:
+    lines, used = 1, 0.0
+    for word in text.split():
+        size = sum(1 if unicodedata.east_asian_width(char) in "WF" else 0.8 if char.isupper() else 0.62 for char in word)
+        if used and used + 0.35 + size > width_em:
+            lines, used = lines + 1, size
+        else:
+            used += size + (0.35 if used else 0)
+        while used > width_em:
+            lines, used = lines + 1, used - width_em
+    return lines
 
 
-def _cover_luminances(image: BookImage, width: float, height: float, area: tuple[float, float, float, float]) -> list[float]:
-    picture = Image.open(io.BytesIO(base64.b64decode(image.data_base64)), formats=SAFE_IMAGE_FORMATS)
-    picture.draft("RGB", (512, 512))
-    picture = ImageOps.exif_transpose(picture).convert("RGBA")
-    flat = Image.new("RGBA", picture.size, "white")
-    flat.alpha_composite(picture)
-    scale = max(width / flat.width, height / flat.height)
-    left, top, right, bottom = area
-    box = tuple(round(v) for v in (
-        flat.width / 2 + (left - width / 2) / scale, flat.height / 2 + (top - height / 2) / scale,
-        flat.width / 2 + (right - width / 2) / scale, flat.height / 2 + (bottom - height / 2) / scale,
-    ))
-    region = flat.crop(box).convert("RGB")
-    region.thumbnail((96, 96))
-    return [0.2126 * _LINEAR[r] + 0.7152 * _LINEAR[g] + 0.0722 * _LINEAR[b] for r, g, b in region.getdata()]
+def _image_cover_css(project: Project, texts: list[tuple[str, float, float]]) -> str:
+    page_width, page_height, margin_top, margin_bottom, inner, outer = _page_layout(project)
+    fade = page_height * COVER_FADE_SHARE
+    left = min(max(outer, COVER_MIN_PADDING_MM), page_width * COVER_MAX_PADDING_SHARE)
+    right = min(max(inner, COVER_MIN_PADDING_MM), page_width * COVER_MAX_PADDING_SHARE)
+    bottom = min(max(margin_bottom, COVER_MIN_PADDING_MM), page_height * COVER_MAX_PADDING_SHARE)
+    logo_width = min(25.0, page_width / 4)
+    padding_bottom = bottom + (logo_width + 3 if project.cover_logo else 0)
+    width = (page_width - left - right) * PT_PER_MM
+    available = (page_height - padding_bottom - COVER_MIN_PADDING_MM) * PT_PER_MM
+
+    def height(scale: float) -> float:
+        return sum(
+            space * scale + _line_count(text, width / (size * scale)) * size * scale * 1.5
+            for text, size, space in texts if text
+        )
+
+    scale = 1.0
+    while scale > COVER_MIN_SCALE and height(scale) > available:
+        scale -= 0.02
+    title, subtitle, volume, author, note = (size * scale for _, size, _ in texts)
+    shade = "255, 255, 255" if project.cover_text_color and color_text_style(project.cover_text_color) == "light" else "0, 0, 0"
+    note_width = "80%" if scale == 1 else "100%"
+    # NE PAS donner de hauteur au bloc de texte : ancré en bas, il grandit avec le texte et le dégradé le couvre toujours en entier.
+    return f"""@page :first {{ margin-left: {outer:g}mm; margin-right: {inner:g}mm; }}
+.cover {{ display: block; }}
+.cover-text {{ position: absolute; left: {-outer:g}mm; right: {-inner:g}mm; bottom: {-margin_bottom:g}mm; padding: {fade:g}mm {right:g}mm {padding_bottom:g}mm {left:g}mm; background: linear-gradient(to bottom, rgba({shade}, 0), rgba({shade}, 0.75) {fade:g}mm, rgba({shade}, 0.9)); overflow-wrap: anywhere; }}
+{COVER_TEXT_CSS["light"]}
+.cover h1 {{ margin: 0 0 {10 * scale:g}pt; padding-bottom: {6 * scale:g}pt; font-size: {title:g}pt; line-height: 1.2; }}
+.cover .subtitle {{ font-size: {subtitle:g}pt; }}
+.cover .volume {{ margin: {12 * scale:g}pt 0 0; font-size: {volume:g}pt; }}
+.cover .author {{ margin: {12 * scale:g}pt 0 0; font-size: {author:g}pt; font-weight: normal; }}
+.cover .cover-note {{ max-width: {note_width}; margin: {14 * scale:g}pt 0 0; font-size: {note:g}pt; }}
+.cover-logo {{ right: {right:g}mm; bottom: {bottom:g}mm; }}
+.cover-logo img {{ width: {logo_width:g}mm; }}"""
 
 
-def cover_text_style(image: BookImage, width: float, height: float, area: tuple[float, float, float, float]) -> str:
-    try:
-        luminances = sorted(_cover_luminances(image, width, height, area))
-    except (OSError, ValueError, binascii.Error, Image.DecompressionBombError):
-        return "mixed"
-    if not luminances:
-        return "mixed"
-    margin = int(len(luminances) * (1 - READABLE_SHARE))
-    if luminances[margin] >= BLACK_TEXT_MIN_LUMINANCE:
-        return "dark"
-    if luminances[len(luminances) - 1 - margin] <= WHITE_TEXT_MAX_LUMINANCE:
-        return "light"
-    return "mixed"
-
-
+PT_PER_MM = 72 / 25.4
+COVER_FADE_SHARE = 0.17
+COVER_MAX_PADDING_SHARE = 0.12
+COVER_MIN_PADDING_MM = 4
+COVER_MIN_SCALE = 0.1
 COVER_TEXT_CSS = {
     "dark": "",
     "light": ".cover, .cover .author, .cover .volume, .cover .cover-note { color: #fff; }",
-    # NE PAS remettre de bandeau blanc derrière le texte de couverture : retiré à la demande de l'utilisateur, le texte garde sa couleur sur une image contrastée.
-    "mixed": "",
 }
 
 

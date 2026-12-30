@@ -948,7 +948,9 @@ function renderCoverPreview(project) {
     preview.style.backgroundImage = source ? `url(${JSON.stringify(source)})` : '';
   }
   preview.style.backgroundColor = project.cover_color || '#fff';
-  preview.style.color = project.cover_text_color || (isDarkColor(project.cover_color) && !image ? '#fff' : '#202122');
+  preview.classList.toggle('has-image', Boolean(image));
+  preview.classList.toggle('dark-text', Boolean(image && isDarkColor(project.cover_text_color)));
+  preview.style.color = project.cover_text_color || (image || isDarkColor(project.cover_color) ? '#fff' : '#202122');
   preview.style.fontFamily = project.cover_font === 'sans-serif' ? 'var(--sans)' : project.cover_font === 'monospace' ? 'monospace' : 'var(--serif)';
   $('#previewTitle').textContent = project.book_title?.trim() || defaultBookTitle() || t('heading.namePlaceholder');
   $('#previewSubtitle').textContent = project.book_subtitle || '';
