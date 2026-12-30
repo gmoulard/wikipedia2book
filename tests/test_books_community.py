@@ -53,8 +53,16 @@ class ContributorBooksTest(unittest.TestCase):
         self.assertIn('<p class="sub">&lt;b&gt;&#123;&#123; a }}</p><p class="note">&#123;% b %}</p>', card)
 
     def test_no_source_page_is_listed_twice(self):
-        addresses = [book["url"] for book in community.contributor_books()]
+        addresses = [unquote(book["url"]).replace("_", " ").casefold() for book in community.contributor_books()]
         self.assertEqual(len(set(addresses)), len(addresses))
+
+    def test_source_pages_are_on_french_wikipedia_or_wikibooks(self):
+        for book in community.contributor_books():
+            self.assertRegex(book["url"], r"^https://fr\.(wikipedia|wikibooks)\.org/wiki/.", book["title"])
+
+    def test_only_the_first_books_have_fewer_than_15_pages(self):
+        short = [book["title"] for book in community.contributor_books() if book["count"] < 15]
+        self.assertLessEqual(len(short), 17, short)
 
     def test_contributor_cards_only_open_and_credit_the_source_page(self):
         for book in community.contributor_books():
