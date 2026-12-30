@@ -25,7 +25,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -67,6 +67,13 @@ TEXTS = {
         "generated": "自動生成（MCP）", "wikibooks": "ウィキブックス", "wikipedia": "ウィキペディア", "articles": ("記事",),
         "pages": ("ページ",), "source": "元のページと作者", "open": "開く", "soon": "本は近日公開予定です。", "photos": "写真",
         "books": ("冊",), "stats_generated": "自動生成", "stats_contributors": "投稿者による本", "total": "",
+    },
+    "tr": {
+        "portal": "books.tr.md", "suffix": ".tr", "title": "Katkıcıların kitapları", "generated_title": "Üretilen kitaplar",
+        "generated": "Üretildi (MCP)", "wikibooks": "Vikikitap", "wikipedia": "Vikipedi", "articles": ("madde",),
+        "pages": ("sayfa",), "source": "Özgün sayfa ve yazarlar", "open": "Aç", "soon": "Kitaplar yakında eklenecek.",
+        "photos": "Fotoğraflar", "books": ("kitap",), "stats_generated": "MCP ile üretilen",
+        "stats_contributors": "katkıcılardan", "total": "",
     },
 }
 PLURALS = {
