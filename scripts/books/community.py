@@ -29,18 +29,22 @@ PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for lan
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
-        "generated": "Généré (MCP)", "wikibooks": "Wikilivres", "wikipedia": "Wikipédia", "articles": "articles",
-        "pages": "pages", "source": "Page d’origine et auteurs", "open": "Ouvrir", "soon": "Des livres arrivent bientôt.",
-        "book": "livre", "books": "livres", "stats_generated": "générés", "stats_contributors": "de contributeurs",
-        "total": " au total",
+        "generated": "Généré (MCP)", "wikibooks": "Wikilivres", "wikipedia": "Wikipédia", "articles": ("article", "articles"),
+        "pages": ("page", "pages"), "source": "Page d’origine et auteurs", "open": "Ouvrir",
+        "soon": "Des livres arrivent bientôt.", "photos": "Photos", "books": ("livre", "livres"),
+        "stats_generated": "générés", "stats_contributors": "de contributeurs", "total": " au total",
     },
     "en": {
         "portal": "README.md", "suffix": "", "title": "Books by contributors", "generated_title": "Generated books",
-        "generated": "Generated (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": "articles",
-        "pages": "pages", "source": "Original page and authors", "open": "Open", "soon": "Books are coming soon.",
-        "book": "book", "books": "books", "stats_generated": "generated", "stats_contributors": "by contributors",
+        "generated": "Generated (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("article", "articles"),
+        "pages": ("page", "pages"), "source": "Original page and authors", "open": "Open", "soon": "Books are coming soon.",
+        "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
     },
+}
+PLURALS = {
+    "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
+    "cs": lambda count: 0 if count == 1 else 1 if count in (2, 3, 4) else 2,
 }
 STYLE = (
     '<style class="community">.card .badge{align-self:flex-start;margin:.6rem .7rem 0;font-size:.68rem;font-weight:600;'
@@ -68,6 +72,12 @@ def text(value):
     return html.escape(value).replace("{", "&#123;")
 
 
+def counted(language, kind, number):
+    forms = TEXTS[language][kind]
+    form = PLURALS.get(language, lambda count: count != 1)(number)
+    return f"{number} {forms[min(form, len(forms) - 1)]}"
+
+
 def generated_badge(language):
     return f'<span class="badge gen">{TEXTS[language]["generated"]}</span>'
 
@@ -76,7 +86,6 @@ def card(book, language="fr"):
     words = TEXTS[language]
     badge, site, unit = ("wb", "wikibooks", "pages") if "wikibooks.org" in book["url"] else ("wp", "wikipedia", "articles")
     app = "https://wikipedia2book.toolforge.org/app?source=" + quote(book["url"], safe="")
-    unit = words[unit][:-1] if book["count"] == 1 else words[unit]
     photo = ""
     if book.get("image"):
         position = f' style="object-position:{book["position"]}"' if "position" in book else ""
@@ -88,7 +97,8 @@ def card(book, language="fr"):
         f'<div class="card contrib"><a href="{app}">{photo}</a>'
         f'<span class="badge {badge}">{words[site]}</span><h4>{text(book["title"])}</h4>'
         f'<p class="sub">{text(book["subtitle"])}</p><p class="note">{text(book["note"])}</p>'
-        f'<p class="note count">{book["count"]} {unit}</p><p class="note"><a href="{book["url"]}">{words["source"]} ↗</a></p>'
+        f'<p class="note count">{counted(language, unit, book["count"])}</p>'
+        f'<p class="note"><a href="{book["url"]}">{words["source"]} ↗</a></p>'
         f'<p class="actions"><a class="open" href="{app}">{words["open"]}</a></p></div>\n'
     )
 
@@ -113,22 +123,21 @@ def theme_page(page, books, language="fr"):
             page = page.replace('<div class="grid">\n', block + '<div class="grid">\n', 1)
         else:
             block = f"{head}\n<!-- /contributeurs -->\n"
-            page = page.replace(f"{words['soon']}\n\n", "").replace("Photos", block + "Photos", 1)
+            page = page.replace(f"{words['soon']}\n\n", "").replace(words["photos"], block + words["photos"], 1)
     return add_style(page)
 
 
 def portal_page(page, books, counts, language="fr"):
     words = TEXTS[language]
-    total = re.search(rf"\*\*\d+ {words['books']}\*\*", page)[0]
+    generated = int(re.search(r"\*\*(\d+) [^*]+\*\*", page)[1])
     stats = (
-        f'<div class="stats">\n<div markdown="span">{total} {words["stats_generated"]}</div>\n'
-        f'<div markdown="span">**{len(books)} {words["books"]}** {words["stats_contributors"]}</div>\n</div>\n'
+        f'<div class="stats">\n<div markdown="span">**{counted(language, "books", generated)}** {words["stats_generated"]}</div>\n'
+        f'<div markdown="span">**{counted(language, "books", len(books))}** {words["stats_contributors"]}</div>\n</div>\n'
     )
-    pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ {words["books"]}\*\*{words["total"]}\.\n)\n*'
+    pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ [^*]+\*\*{words["total"]}\.\n)\n*'
     page = re.sub(pattern, lambda found: f"{stats}\n", page, count=1, flags=re.S)
     for theme, count in counts.items():
-        unit = words["book"] if count == 1 else words["books"]
-        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ {words["book"]}s?', rf"\g<1>{count} {unit}", page)
+        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ [^<]+', rf"\g<1>{counted(language, 'books', count)}", page)
     return add_style(page)
 
 
