@@ -60,6 +60,10 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **[TODO-30dec26-06:16-203](item/TODO-30dec26-06h16-203.md)**: Livre « Le ski » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [x] **[TODO-30dec26-06:16-686](item/TODO-30dec26-06h16-686.md)**: Livre « Le kayak » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [x] **[TODO-30dec26-00:25-738](item/TODO-30dec26-00h25-738.md)**: Livre « Les paquebots » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **TODO-30dec26-00:25-511** Livre « La Corse » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-511.md))
+- [x] **TODO-30dec26-00:25-450** Livre « La Normandie » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-450.md))
+- [x] **TODO-30dec26-00:25-337** Livre « L'Alsace » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-337.md))
+- [x] **TODO-30dec26-00:25-163** Livre « Le Pays basque » en 5 langues, thème Régions de France ([fiche](item/TODO-30dec26-00h25-163.md))
 
 ## 2. Améliorations possibles
 
