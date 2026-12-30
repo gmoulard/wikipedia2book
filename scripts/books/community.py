@@ -51,8 +51,9 @@ def card(book):
     if book["count"] == 1:
         unit = unit[:-1]
     photo = f"https://fr.wikipedia.org/wiki/Special:FilePath/{book['image']}?width=420"
+    position = f' style="object-position:{book["position"]}"' if "position" in book else ""
     return (
-        f'<div class="card contrib"><a href="{app}"><img src="{photo}" alt="" loading="lazy"></a>'
+        f'<div class="card contrib"><a href="{app}"><img src="{photo}" alt="" loading="lazy"{position}></a>'
         f'<span class="badge {badge}">{site}</span><h4>{html.escape(book["title"])}</h4>'
         f'<p class="note count">{book["count"]} {unit}</p><p class="note"><a href="{book["url"]}">Page d’origine et auteurs ↗</a></p>'
         f'<p class="actions"><a class="open" href="{app}">Ouvrir</a></p></div>\n'
