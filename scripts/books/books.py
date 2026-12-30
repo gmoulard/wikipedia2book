@@ -116,7 +116,7 @@ class Book:
     def language(self, language):
         return self.data["languages"][language]
 
-    def extra(self, language):
+    def extra_titles(self, language):
         return {int(n): split(titles) for n, titles in self.data.get("extra", {}).get(language, {}).items()}
 
     def dropped(self, language):
@@ -144,7 +144,7 @@ class Wiki:
 
     def get(self, host, **parameters):
         query = urllib.parse.urlencode({**parameters, "format": "json", "formatversion": 2, "maxlag": 5})
-        path = self.cache / (sha1((host + query).encode()).hexdigest() + ".json")
+        path = self.cache / (sha1((host + query).encode(), usedforsecurity=False).hexdigest() + ".json")
         if path.exists():
             return json.loads(path.read_text(encoding="utf-8"))
         for _ in range(12):
@@ -228,14 +228,14 @@ def resolve(book):
     names = {title: links.get(row["item"], {}) for title, row in english.items()}
 
     def one(language):
-        extra = {title for titles in book.extra(language).values() for title in titles}
+        extra = {title for titles in book.extra_titles(language).values() for title in titles}
         wanted = extra | {name[language] for name in names.values() if language in name}
         return wiki.articles(language, wanted) if wanted else {}
 
     others = [language for language in LANGUAGES if language != "en"]
     with ThreadPoolExecutor(len(others)) as pool:
         articles = dict(zip(others, pool.map(one, others)))
-    articles["en"] = {**english, **one("en")} if book.extra("en") else english
+    articles["en"] = {**english, **one("en")} if book.extra_titles("en") else english
     book.resolved_path.write_text(
         json.dumps({"names": names, "articles": articles}, ensure_ascii=False, indent=1), encoding="utf-8"
     )
@@ -261,7 +261,7 @@ def refusal(row):
 def select(book, language):
     resolved = book.resolved()
     articles, names = resolved["articles"][language], resolved["names"]
-    extra, dropped = book.extra(language), book.dropped(language)
+    extra, dropped = book.extra_titles(language), book.dropped(language)
     seen, chapters, refused = set(), [], []
     for number, titles in enumerate(book.chapters, 1):
         chapter = []
