@@ -54,7 +54,7 @@ class ExistingBook:
         import yaml
 
         self.path = Path(path).resolve()
-        self.summary = yaml.load(self.path.read_text(encoding="utf-8"), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        self.summary = getattr(yaml, "CSafeLoader", yaml.SafeLoader)(self.path.read_text(encoding="utf-8")).get_single_data()
         self.language = self.summary["language"]
         self.volumes = self.summary["volumes"]
         self.complete = self.path.with_name(self.path.stem + "-complet.json")
