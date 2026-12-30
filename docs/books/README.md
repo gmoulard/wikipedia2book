@@ -11,7 +11,7 @@ permalink: /books/
 
 <div class="stats">
 <div markdown="span">**301 books** generated</div>
-<div markdown="span">**114 books** by contributors</div>
+<div markdown="span">**203 books** by contributors</div>
 </div>
 
 The library brings together two kinds of books.
@@ -27,28 +27,28 @@ Article texts are under CC BY-SA 4.0 (credit the source and keep the same licenc
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Plants and gardens</h4></a><p>23 books</p></div>
 <div class="card"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Sea and water</h4></a><p>64 books</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Earth and environment</h4></a><p>14 books</p></div>
-<div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Space</h4></a><p>16 books</p></div>
+<div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Space</h4></a><p>19 books</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Science</h4></a><p>13 books</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Health and the body</h4></a><p>14 books</p></div>
 <div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Computing and electronics</h4></a><p>16 books</p></div>
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Engineering and techniques</h4></a><p>17 books</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Transport</h4></a><p>15 books</p></div>
 <div class="card"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Navy</h4></a><p>10 books</p></div>
-<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Antiquity and myths</h4></a><p>12 books</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>History</h4></a><p>29 books</p></div>
-<div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Notable people</h4></a><p>1 book</p></div>
+<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Antiquity and myths</h4></a><p>19 books</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>History</h4></a><p>37 books</p></div>
+<div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Notable people</h4></a><p>4 books</p></div>
 <div class="card"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Regions of France</h4></a><p>114 books</p></div>
-<div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>World and peoples</h4></a><p>9 books</p></div>
-<div class="card"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>Exploration and adventure</h4></a><p>9 books</p></div>
-<div class="card"><a href="society.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"><h4>Politics and society</h4></a><p>10 books</p></div>
-<div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>Ideas and beliefs</h4></a><p>3 books</p></div>
-<div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Literature and languages</h4></a><p>6 books</p></div>
-<div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Arts</h4></a><p>7 books</p></div>
-<div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Music and performing arts</h4></a><p>4 books</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Food and drink</h4></a><p>15 books</p></div>
-<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports and games</h4></a><p>14 books</p></div>
-<div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Leisure and collections</h4></a><p>9 books</p></div>
-<div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventions, crafts and trades</h4></a><p>3 books</p></div>
+<div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>World and peoples</h4></a><p>15 books</p></div>
+<div class="card"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>Exploration and adventure</h4></a><p>15 books</p></div>
+<div class="card"><a href="society.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"><h4>Politics and society</h4></a><p>15 books</p></div>
+<div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>Ideas and beliefs</h4></a><p>7 books</p></div>
+<div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Literature and languages</h4></a><p>13 books</p></div>
+<div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Arts</h4></a><p>12 books</p></div>
+<div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Music and performing arts</h4></a><p>14 books</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Food and drink</h4></a><p>22 books</p></div>
+<div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports and games</h4></a><p>23 books</p></div>
+<div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Leisure and collections</h4></a><p>13 books</p></div>
+<div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventions, crafts and trades</h4></a><p>8 books</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adults (18+): sexuality and erotic literature</h4></a><p>0 books</p></div>
 </div>
 
