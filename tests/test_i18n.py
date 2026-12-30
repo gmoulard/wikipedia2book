@@ -106,7 +106,7 @@ class HelpPagesTest(unittest.TestCase):
 
     def test_home_page_button_opens_the_mcp_guide(self):
         html = (I18N_PATH.parent / "home.html").read_text(encoding="utf-8")
-        self.assertRegex(html, r'<a class="button home-mcp" href="https://gmoulard\.github\.io/wikipedia2book/mcp\.html"[^>]* data-i18n="home\.mcp">')
+        self.assertRegex(html, r'<a class="button home-link" href="https://gmoulard\.github\.io/wikipedia2book/mcp\.html"[^>]* data-i18n="home\.mcp">')
         self.assertTrue((I18N_PATH.parents[2] / "docs" / "mcp.en.md").is_file())
 
     def test_home_and_faq_pages_only_use_defined_keys(self):

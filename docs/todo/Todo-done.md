@@ -22,6 +22,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] Accepter les compilations de Wikilivres (`Wikilivres:Compilations/…`) et lire comme un livre toute page faite de lignes `: [[…]]` (1.13.0).
 - [x] Logo de la licence à fond transparent (fichiers d'origine gardés), dernière page sans numéro, logo Wikipédia en bas à droite (1.13.0) ; le logo Wikipedia2Book sur la couverture et la dernière page, ajouté en 1.13.0, est retiré à la demande.
 - [x] **Étape Édition en deux modes, « Simple » et « Étendu »** — 1.24.0 (17/12/2026), d'après la maquette du 17/12/2026 « Wikipedia2Book – étape Édition simplifiée » : sélecteur de mode, encadré « Le reste est déjà réglé » avec le nombre de réglages étendus modifiés et « Revenir aux valeurs par défaut », quatre blocs repliables avec leur résumé, aperçu de la couverture ; libellés dans les 20 langues ; modèle `Project`, JSON et API inchangés ; décrit aux sections 11.1 et 12 des spécifications et en 8.11 à 8.14 des tests manuels. Choix de l'utilisateur : l'étape s'ouvre toujours en mode « Simple » (rien n'est gardé dans le navigateur). Vérifié dans Chromium (clair, sombre, arabe, téléphone) ; pas encore en production.
+- [x] **TODO-30dec26-00:51-217** Page d'accueil : boutons Bibliothèque, Exemple, FAQ, Ouvrir et pied de page — 1.29.0 ([fiche](item/TODO-30dec26-00h51-217.md))
 
 ## 2. Améliorations possibles
 

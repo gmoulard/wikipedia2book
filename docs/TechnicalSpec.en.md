@@ -1118,6 +1118,7 @@ Wikipedia2Book/
 │   └── static/
 │       ├── index.html   (application, served at /app)
 │       ├── home.html, faq.html, home.css, home.js   (home page at / and FAQ at /faq)
+│       ├── footer.js   (footer of the application and of the home page)
 │       ├── manifest.webmanifest, sw.js, icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png   (installable application; sw.js served at /sw.js, no cache)
 │       ├── styles.css
 │       ├── app.js

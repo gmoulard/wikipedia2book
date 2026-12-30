@@ -1017,23 +1017,9 @@ function queueSave(patch) {
 async function loadProjects() {
   $('#languageSelect').value = lang();
   applyTranslations();
-  try {
-    await getJson('/health');
-    $('#connectionDot').classList.add('online');
-    $('#connectionStatus').textContent = t('footer.apiConnected');
-  } catch (error) {
-    $('#connectionDot').classList.add('offline');
-    $('#connectionStatus').textContent = t('footer.apiUnavailable');
-    showToast(t('footer.apiUnavailableToast', { error: error.message }), true);
-  }
-  try {
-    const v = await getJson('/api/version');
-    const date = v.date ? v.date.slice(0, 10) : '';
-    const parts = [v.version, v.short, date, v.author].filter(Boolean);
-    $('#appVersion').textContent = `v\u00a0${parts.join('\u00a0\u00b7\u00a0')}`;
-    $('#appVersion').title = v.commit;
-    state.articleLimit = v.article_limit ?? null;
-  } catch { /* version non critique */ }
+  const { healthError, articleLimit } = await fillFooter(getJson);
+  if (healthError) showToast(t('footer.apiUnavailableToast', { error: healthError.message }), true);
+  state.articleLimit = articleLimit;
   const now = new Date().toISOString();
   state.project = normalizeProject({ id: crypto.randomUUID(), name: t('heading.defaultName'), created_at: now, updated_at: now });
   renderWorkspace();

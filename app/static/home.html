@@ -29,6 +29,7 @@
   <link rel="stylesheet" href="/static/styles.css">
   <link rel="stylesheet" href="/static/home.css">
   <script src="/static/i18n.js" defer></script>
+  <script src="/static/footer.js" defer></script>
   <script src="/static/home.js" defer></script>
 </head>
 <body class="home-page">
@@ -38,8 +39,7 @@
       <span>Wikipedia<span class="brand-light">2Book</span></span>
     </a>
     <nav class="home-nav">
-      <a href="/faq" data-i18n="home.faqNav">FAQ</a>
-      <a class="button button-dark" href="/app" data-i18n="home.openApp">Ouvrir le générateur</a>
+      <a class="button button-dark" href="/app" data-i18n="topbar.open">Ouvrir</a>
     </nav>
   </header>
   <main class="home-main">
@@ -92,12 +92,27 @@
     </ol>
     <section class="home-actions">
       <a class="button button-dark home-cta" href="/app" data-i18n="home.cta">Créer gratuitement votre PDF</a>
-      <a class="home-example" href="https://gmoulard.github.io/wikipedia2book/static/Wrecks-of-Saint-Pierre-harbor.pdf" target="_blank" rel="noopener" data-i18n="home.example">Voir un exemple de livre</a>
-      <a class="home-faq-link" href="/faq" data-i18n="home.faqLink">Des questions ? Consultez la FAQ</a>
-      <a class="button home-mcp" href="https://gmoulard.github.io/wikipedia2book/mcp.html" target="_blank" rel="noopener" data-i18n="home.mcp">Utiliser avec un assistant IA (MCP)</a>
+      <div class="home-row">
+        <a class="button home-link" href="https://gmoulard.github.io/wikipedia2book/static/Wrecks-of-Saint-Pierre-harbor.pdf" target="_blank" rel="noopener" data-i18n="home.example">Exemple</a>
+        <a class="button home-link" href="/faq" data-i18n="home.faqNav">FAQ</a>
+      </div>
+      <div class="home-row home-row-more">
+        <a class="button home-link" href="https://gmoulard.github.io/wikipedia2book/mcp.html" target="_blank" rel="noopener" data-i18n="home.mcp">Utiliser avec un assistant IA (MCP)</a>
+        <a class="button home-link" href="https://gmoulard.github.io/wikipedia2book/books/" target="_blank" rel="noopener" data-i18n="home.library">Bibliothèque</a>
+      </div>
       <button class="text-button home-install" id="installButton" type="button" data-i18n="home.install" hidden>Wikipedia2Book sur mobile</button>
       <p class="home-install-hint" id="installHint" role="status" hidden></p>
     </section>
   </main>
+  <footer class="app-footer">
+    <img class="footer-logo" src="/static/Wikipedia2bookLogo.png" alt="Wikipedia2Book">
+    <span class="footer-sep">·</span>
+    <span class="connection-dot" id="connectionDot"></span>
+    <span id="connectionStatus" data-i18n="footer.connecting">Connexion à l'API…</span>
+    <span class="footer-sep footer-push">·</span>
+    <a class="footer-repo" href="https://github.com/gmoulard/wikipedia2book" target="_blank" rel="noopener">github.com/gmoulard/wikipedia2book</a>
+    <span class="footer-sep">·</span>
+    <span id="appVersion" class="footer-version">v…</span>
+  </footer>
 </body>
 </html>

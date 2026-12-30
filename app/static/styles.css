@@ -124,7 +124,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 .app-footer { display: flex; align-items: center; gap: 10px; padding: 12px 32px; border-top: 1px solid var(--line); background: var(--subtle); color: var(--ink-soft); font-size: 12px; }
 .footer-logo { width: 20px; height: 20px; object-fit: contain; }
 .footer-sep { color: var(--line-strong); }
-.footer-push { margin-left: auto; }
+.footer-push { margin-inline-start: auto; }
 .footer-version { color: var(--muted); cursor: default; }
 .footer-repo { color: var(--ink-soft); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
 .footer-repo:hover { text-decoration: underline; }

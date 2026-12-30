@@ -49,9 +49,10 @@
 .art-knob { fill: var(--accent); stroke: var(--paper); stroke-width: 2; }
 .home-actions { display: flex; flex-direction: column; align-items: center; gap: 14px; margin-top: 56px; }
 .home-cta { min-height: 56px; padding: 0 32px; font-size: 20px; font-weight: 700; text-decoration: none; }
-.home-example { font-size: 16px; font-weight: 700; }
-.home-faq-link { margin-top: 12px; font-size: 15px; }
-.home-mcp { margin-top: 20px; text-decoration: none; }
+.home-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+.home-row-more { margin-top: 20px; }
+.home-link { text-decoration: none; }
+.home-page .app-footer { flex-wrap: wrap; margin-top: auto; }
 .home-install { font-size: 14px; font-weight: 400; }
 .home-install-hint { max-width: 420px; margin: 0; color: var(--ink-soft); font-size: 14px; text-align: center; }
 .faq-main { max-width: 820px; }
@@ -69,4 +70,7 @@
   .home-step + .home-step::before { top: -32px; inset-inline-start: calc(50% - 8px); content: '\2193'; }
   [dir="rtl"] .home-step + .home-step::before { content: '\2193'; }
   .home-cta { min-height: 48px; padding: 0 20px; font-size: 17px; text-align: center; }
+  .home-page .app-footer { justify-content: center; }
+  .home-page .footer-push { margin: 0; }
+  .home-page .footer-sep ~ .footer-sep { display: none; }
 }
