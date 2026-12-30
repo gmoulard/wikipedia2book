@@ -1,0 +1,2628 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-tortues-lezards-et-grenouilles",
+   "name": "Les tortues, lézards et grenouilles",
+   "book_title": "Les tortues, lézards et grenouilles",
+   "book_subtitle": "Reptiles et amphibiens, sans les serpents ni les crocodiles",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Tortues terrestres et marines, lézards, caméléons, grenouilles, crapauds et salamandres : leur vie, leurs espèces, leur déclin et leur place dans les fables.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les reptiles et les amphibiens autour des tortues, des lézards et des grenouilles. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur vie, une famille, une espèce, un savant, un mythe ou une œuvre.\n\nSept chapitres se suivent. Le premier explique la vie de ces animaux, leurs origines et les menaces qui pèsent sur eux. Le deuxième présente les tortues terrestres et d'eau douce, le troisième les tortues marines. Le quatrième va des lézards des murailles aux geckos, aux caméléons, aux iguanes et aux varans. Le cinquième est consacré aux grenouilles, le sixième aux crapauds, aux salamandres et aux cécilies. Le dernier réunit les symboles, les fables et les usages.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une tortue d'Hermann, à Majorque. La dernière page montre une rainette verte. La conclusion est « La Tortue et les deux Canards », fable de La Fontaine prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup d'espèces manquent. Les serpents ont leur propre livre dans la bibliothèque, et les crocodiles ne sont pas traités.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Tortue et les deux Canards — Jean de La Fontaine\n\nUne tortue était, à la tête légère,\nQui, lasse de son trou, voulut voir le pays.\nVolontiers on fait cas d’une terre étrangère ;\nVolontiers gens boiteux haïssent le logis.\nDeux canards, à qui la commère\nCommuniqua ce beau dessein,\nLui dirent qu’ils avaient de quoi la satisfaire\nVoyez-vous ce large chemin ?\nNous vous voiturerons, par l’air en Amérique :\nVous verrez mainte république,\nMaint royaume, maint peuple ; et vous profiterez\nDes différentes mœurs que vous remarquerez.\nUlysse en fit autant. On ne s’attendait guère\nDe voir Ulysse en cette affaire.\nLa tortue écouta la proposition.\nMarché fait, les oiseaux forgent une machine\nPour transporter la pèlerine.\nDans la gueule, en travers, on lui passe un bâton.\nSerrez bien, dirent-ils ; gardez de lâcher prise.\nPuis chaque canard prend ce bâton par un bout.\nLa tortue enlevée, on s’étonne partout\nDe voir aller en cette guise\nL’animal lent et sa maison,\nJustement au milieu de l’un et de l’autre oison.\nMiracle ! criait-on : venez voir dans les nues\nPasser la reine des tortues.\nLa reine ! vraiment oui : je la suis en effet ;\nNe vous moquez point. Elle eût beaucoup mieux fait\nDe passer son chemin sans dire aucune chose ;\nCar, lâchant le bâton en desserrant les dents,\nElle tombe, elle crève aux pieds des regardants.\nSon indiscrétion de sa perte fut cause.\n\nImprudence, babil, et sotte vanité,\nEt vaine curiosité,\nOnt ensemble étroit parentage :\nCe sont enfants tous d’un lignage.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/La_Tortue_et_les_deux_Canards",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Reptiles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reptiles",
+     "selected": true
+    },
+    {
+     "title": "Sauropsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauropsida",
+     "selected": true
+    },
+    {
+     "title": "Squamata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squamata",
+     "selected": true
+    },
+    {
+     "title": "Lepidosauria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepidosauria",
+     "selected": true
+    },
+    {
+     "title": "Amphibia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amphibia",
+     "selected": true
+    },
+    {
+     "title": "Lissamphibia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lissamphibia",
+     "selected": true
+    },
+    {
+     "title": "Herpétologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herp%C3%A9tologie",
+     "selected": true
+    },
+    {
+     "title": "Autotomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autotomie",
+     "selected": true
+    },
+    {
+     "title": "Hibernation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibernation",
+     "selected": true
+    },
+    {
+     "title": "Estivation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estivation",
+     "selected": true
+    },
+    {
+     "title": "Ectotherme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ectotherme",
+     "selected": true
+    },
+    {
+     "title": "Têtard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAtard",
+     "selected": true
+    },
+    {
+     "title": "Métamorphose (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tamorphose_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Troisième œil (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_%C5%93il_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Sphenodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphenodon",
+     "selected": true
+    },
+    {
+     "title": "Rhynchocephalia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhynchocephalia",
+     "selected": true
+    },
+    {
+     "title": "Ichthyostega",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ichthyostega",
+     "selected": true
+    },
+    {
+     "title": "Tiktaalik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiktaalik",
+     "selected": true
+    },
+    {
+     "title": "Temnospondyli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temnospondyli",
+     "selected": true
+    },
+    {
+     "title": "Triadobatrachus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triadobatrachus",
+     "selected": true
+    },
+    {
+     "title": "Beelzebufo ampinga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beelzebufo_ampinga",
+     "selected": true
+    },
+    {
+     "title": "Mosasauridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mosasauridae",
+     "selected": true
+    },
+    {
+     "title": "Chytridiomycose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chytridiomycose",
+     "selected": true
+    },
+    {
+     "title": "Batrachochytrium dendrobatidis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batrachochytrium_dendrobatidis",
+     "selected": true
+    },
+    {
+     "title": "Déclin des populations d'amphibiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9clin_des_populations_d%27amphibiens",
+     "selected": true
+    },
+    {
+     "title": "Terrarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terrarium",
+     "selected": true
+    },
+    {
+     "title": "André Marie Constant Duméril",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Marie_Constant_Dum%C3%A9ril",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Bibron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Bibron",
+     "selected": true
+    },
+    {
+     "title": "George Albert Boulenger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Albert_Boulenger",
+     "selected": true
+    },
+    {
+     "title": "Tortue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue",
+     "selected": true
+    },
+    {
+     "title": "Carapace de tortue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carapace_de_tortue",
+     "selected": true
+    },
+    {
+     "title": "Cryptodira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptodira",
+     "selected": true
+    },
+    {
+     "title": "Pleurodira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleurodira",
+     "selected": true
+    },
+    {
+     "title": "Proganochelys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proganochelys",
+     "selected": true
+    },
+    {
+     "title": "Odontochelys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odontochelys",
+     "selected": true
+    },
+    {
+     "title": "Archelon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archelon",
+     "selected": true
+    },
+    {
+     "title": "Stupendemys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stupendemys",
+     "selected": true
+    },
+    {
+     "title": "Meiolania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meiolania",
+     "selected": true
+    },
+    {
+     "title": "Tortues terrestres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortues_terrestres",
+     "selected": true
+    },
+    {
+     "title": "Tortue géante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_g%C3%A9ante",
+     "selected": true
+    },
+    {
+     "title": "Tortue géante des Galápagos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_g%C3%A9ante_des_Gal%C3%A1pagos",
+     "selected": true
+    },
+    {
+     "title": "Georges le solitaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_le_solitaire",
+     "selected": true
+    },
+    {
+     "title": "Harriet (tortue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harriet_%28tortue%29",
+     "selected": true
+    },
+    {
+     "title": "Jonathan (tortue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jonathan_%28tortue%29",
+     "selected": true
+    },
+    {
+     "title": "Tortue géante des Seychelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_g%C3%A9ante_des_Seychelles",
+     "selected": true
+    },
+    {
+     "title": "Tortue d'Hermann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_d%27Hermann",
+     "selected": true
+    },
+    {
+     "title": "Testudo graeca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Testudo_graeca",
+     "selected": true
+    },
+    {
+     "title": "Tortue de Horsfield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_de_Horsfield",
+     "selected": true
+    },
+    {
+     "title": "Testudo marginata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Testudo_marginata",
+     "selected": true
+    },
+    {
+     "title": "Tortue sillonnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_sillonn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Tortue léopard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_l%C3%A9opard",
+     "selected": true
+    },
+    {
+     "title": "Astrochelys radiata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astrochelys_radiata",
+     "selected": true
+    },
+    {
+     "title": "Astrochelys yniphora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astrochelys_yniphora",
+     "selected": true
+    },
+    {
+     "title": "Tortue du désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_du_d%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Gophère polyphème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goph%C3%A8re_polyph%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Cistude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cistude",
+     "selected": true
+    },
+    {
+     "title": "Tortue de Floride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_de_Floride",
+     "selected": true
+    },
+    {
+     "title": "Trachemys scripta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trachemys_scripta",
+     "selected": true
+    },
+    {
+     "title": "Tortue peinte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_peinte",
+     "selected": true
+    },
+    {
+     "title": "Terrapene carolina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terrapene_carolina",
+     "selected": true
+    },
+    {
+     "title": "Malaclemys terrapin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malaclemys_terrapin",
+     "selected": true
+    },
+    {
+     "title": "Mauremys leprosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mauremys_leprosa",
+     "selected": true
+    },
+    {
+     "title": "Geoemydidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geoemydidae",
+     "selected": true
+    },
+    {
+     "title": "Trionychidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trionychidae",
+     "selected": true
+    },
+    {
+     "title": "Rafetus swinhoei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rafetus_swinhoei",
+     "selected": true
+    },
+    {
+     "title": "Trionyx de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trionyx_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Tortue serpentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_serpentine",
+     "selected": true
+    },
+    {
+     "title": "Macrochelys temminckii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrochelys_temminckii",
+     "selected": true
+    },
+    {
+     "title": "Tortue à nez de cochon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_%C3%A0_nez_de_cochon",
+     "selected": true
+    },
+    {
+     "title": "Platysternon megacephalum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platysternon_megacephalum",
+     "selected": true
+    },
+    {
+     "title": "Chelidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chelidae",
+     "selected": true
+    },
+    {
+     "title": "Matamata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matamata",
+     "selected": true
+    },
+    {
+     "title": "Chelodina longicollis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chelodina_longicollis",
+     "selected": true
+    },
+    {
+     "title": "Elusor macrurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elusor_macrurus",
+     "selected": true
+    },
+    {
+     "title": "Podocnemis expansa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Podocnemis_expansa",
+     "selected": true
+    },
+    {
+     "title": "Tortue marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_marine",
+     "selected": true
+    },
+    {
+     "title": "Cheloniidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheloniidae",
+     "selected": true
+    },
+    {
+     "title": "Tortue luth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_luth",
+     "selected": true
+    },
+    {
+     "title": "Tortue verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_verte",
+     "selected": true
+    },
+    {
+     "title": "Caretta caretta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caretta_caretta",
+     "selected": true
+    },
+    {
+     "title": "Tortue imbriquée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_imbriqu%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Tortue olivâtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_oliv%C3%A2tre",
+     "selected": true
+    },
+    {
+     "title": "Tortue de Kemp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_de_Kemp",
+     "selected": true
+    },
+    {
+     "title": "Natator depressus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natator_depressus",
+     "selected": true
+    },
+    {
+     "title": "Kélonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%A9lonia",
+     "selected": true
+    },
+    {
+     "title": "Archie Carr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archie_Carr",
+     "selected": true
+    },
+    {
+     "title": "Lézard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard",
+     "selected": true
+    },
+    {
+     "title": "Lacertilia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lacertilia",
+     "selected": true
+    },
+    {
+     "title": "Lacertidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lacertidae",
+     "selected": true
+    },
+    {
+     "title": "Lézard des murailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard_des_murailles",
+     "selected": true
+    },
+    {
+     "title": "Lézard des souches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard_des_souches",
+     "selected": true
+    },
+    {
+     "title": "Lacerta bilineata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lacerta_bilineata",
+     "selected": true
+    },
+    {
+     "title": "Lézard vivipare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard_vivipare",
+     "selected": true
+    },
+    {
+     "title": "Lézard ocellé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard_ocell%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Podarcis siculus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Podarcis_siculus",
+     "selected": true
+    },
+    {
+     "title": "Podarcis tiliguerta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Podarcis_tiliguerta",
+     "selected": true
+    },
+    {
+     "title": "Iberolacerta aranica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iberolacerta_aranica",
+     "selected": true
+    },
+    {
+     "title": "Psammodromus algirus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psammodromus_algirus",
+     "selected": true
+    },
+    {
+     "title": "Gallotia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gallotia",
+     "selected": true
+    },
+    {
+     "title": "Anguis fragilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguis_fragilis",
+     "selected": true
+    },
+    {
+     "title": "Pseudopus apodus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudopus_apodus",
+     "selected": true
+    },
+    {
+     "title": "Scincidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scincidae",
+     "selected": true
+    },
+    {
+     "title": "Scinque rugueux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scinque_rugueux",
+     "selected": true
+    },
+    {
+     "title": "Chalcides striatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chalcides_striatus",
+     "selected": true
+    },
+    {
+     "title": "Poisson de sable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_de_sable",
+     "selected": true
+    },
+    {
+     "title": "Corucia zebrata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corucia_zebrata",
+     "selected": true
+    },
+    {
+     "title": "Gekkota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gekkota",
+     "selected": true
+    },
+    {
+     "title": "Gekkonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gekkonidae",
+     "selected": true
+    },
+    {
+     "title": "Tarente de Maurétanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarente_de_Maur%C3%A9tanie",
+     "selected": true
+    },
+    {
+     "title": "Hemidactylus turcicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hemidactylus_turcicus",
+     "selected": true
+    },
+    {
+     "title": "Euleptes europaea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euleptes_europaea",
+     "selected": true
+    },
+    {
+     "title": "Gekko gecko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gekko_gecko",
+     "selected": true
+    },
+    {
+     "title": "Phelsuma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phelsuma",
+     "selected": true
+    },
+    {
+     "title": "Phelsuma madagascariensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phelsuma_madagascariensis",
+     "selected": true
+    },
+    {
+     "title": "Uroplatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uroplatus",
+     "selected": true
+    },
+    {
+     "title": "Uroplatus phantasticus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uroplatus_phantasticus",
+     "selected": true
+    },
+    {
+     "title": "Uroplatus fimbriatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uroplatus_fimbriatus",
+     "selected": true
+    },
+    {
+     "title": "Gecko léopard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gecko_l%C3%A9opard",
+     "selected": true
+    },
+    {
+     "title": "Correlophus ciliatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Correlophus_ciliatus",
+     "selected": true
+    },
+    {
+     "title": "Rhacodactylus leachianus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhacodactylus_leachianus",
+     "selected": true
+    },
+    {
+     "title": "Chamaeleonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamaeleonidae",
+     "selected": true
+    },
+    {
+     "title": "Caméléon commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cam%C3%A9l%C3%A9on_commun",
+     "selected": true
+    },
+    {
+     "title": "Caméléon casqué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cam%C3%A9l%C3%A9on_casqu%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Furcifer pardalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Furcifer_pardalis",
+     "selected": true
+    },
+    {
+     "title": "Calumma parsonii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calumma_parsonii",
+     "selected": true
+    },
+    {
+     "title": "Brookesia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brookesia",
+     "selected": true
+    },
+    {
+     "title": "Brookesia micra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brookesia_micra",
+     "selected": true
+    },
+    {
+     "title": "Brookesia nana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brookesia_nana",
+     "selected": true
+    },
+    {
+     "title": "Trioceros jacksonii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trioceros_jacksonii",
+     "selected": true
+    },
+    {
+     "title": "Iguanidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iguanidae",
+     "selected": true
+    },
+    {
+     "title": "Iguana iguana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iguana_iguana",
+     "selected": true
+    },
+    {
+     "title": "Iguana delicatissima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iguana_delicatissima",
+     "selected": true
+    },
+    {
+     "title": "Iguane marin des Galapagos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iguane_marin_des_Galapagos",
+     "selected": true
+    },
+    {
+     "title": "Conolophus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conolophus",
+     "selected": true
+    },
+    {
+     "title": "Conolophus subcristatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conolophus_subcristatus",
+     "selected": true
+    },
+    {
+     "title": "Cyclura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclura",
+     "selected": true
+    },
+    {
+     "title": "Iguane bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iguane_bleu",
+     "selected": true
+    },
+    {
+     "title": "Anolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anolis",
+     "selected": true
+    },
+    {
+     "title": "Anolis carolinensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anolis_carolinensis",
+     "selected": true
+    },
+    {
+     "title": "Basiliscus basiliscus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basiliscus_basiliscus",
+     "selected": true
+    },
+    {
+     "title": "Crotaphytus collaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotaphytus_collaris",
+     "selected": true
+    },
+    {
+     "title": "Agamidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agamidae",
+     "selected": true
+    },
+    {
+     "title": "Agama agama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agama_agama",
+     "selected": true
+    },
+    {
+     "title": "Pogona vitticeps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pogona_vitticeps",
+     "selected": true
+    },
+    {
+     "title": "Pogona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pogona",
+     "selected": true
+    },
+    {
+     "title": "Lézard à collerette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard_%C3%A0_collerette",
+     "selected": true
+    },
+    {
+     "title": "Moloch horridus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moloch_horridus",
+     "selected": true
+    },
+    {
+     "title": "Physignathus cocincinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Physignathus_cocincinus",
+     "selected": true
+    },
+    {
+     "title": "Uromastyx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uromastyx",
+     "selected": true
+    },
+    {
+     "title": "Calotes versicolor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calotes_versicolor",
+     "selected": true
+    },
+    {
+     "title": "Varanidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varanidae",
+     "selected": true
+    },
+    {
+     "title": "Varanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varanus",
+     "selected": true
+    },
+    {
+     "title": "Dragon de Komodo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dragon_de_Komodo",
+     "selected": true
+    },
+    {
+     "title": "Varan du Nil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varan_du_Nil",
+     "selected": true
+    },
+    {
+     "title": "Varan malais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varan_malais",
+     "selected": true
+    },
+    {
+     "title": "Varan Perenti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varan_Perenti",
+     "selected": true
+    },
+    {
+     "title": "Lanthanotus borneensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lanthanotus_borneensis",
+     "selected": true
+    },
+    {
+     "title": "Monstre de Gila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monstre_de_Gila",
+     "selected": true
+    },
+    {
+     "title": "Lézard perlé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9zard_perl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Teiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teiidae",
+     "selected": true
+    },
+    {
+     "title": "Tégu noir et blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9gu_noir_et_blanc",
+     "selected": true
+    },
+    {
+     "title": "Ameiva ameiva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ameiva_ameiva",
+     "selected": true
+    },
+    {
+     "title": "Ouroborus cataphractus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouroborus_cataphractus",
+     "selected": true
+    },
+    {
+     "title": "Amphisbaenia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amphisbaenia",
+     "selected": true
+    },
+    {
+     "title": "Blanus cinereus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanus_cinereus",
+     "selected": true
+    },
+    {
+     "title": "Grenouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenouille",
+     "selected": true
+    },
+    {
+     "title": "Anoures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anoures",
+     "selected": true
+    },
+    {
+     "title": "Ranidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ranidae",
+     "selected": true
+    },
+    {
+     "title": "Grenouille rousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenouille_rousse",
+     "selected": true
+    },
+    {
+     "title": "Rana dalmatina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rana_dalmatina",
+     "selected": true
+    },
+    {
+     "title": "Rana arvalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rana_arvalis",
+     "selected": true
+    },
+    {
+     "title": "Pelophylax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelophylax",
+     "selected": true
+    },
+    {
+     "title": "Grenouille rieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenouille_rieuse",
+     "selected": true
+    },
+    {
+     "title": "Petite grenouille verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petite_grenouille_verte",
+     "selected": true
+    },
+    {
+     "title": "Pelophylax kl. esculentus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelophylax_kl._esculentus",
+     "selected": true
+    },
+    {
+     "title": "Grenouille de Pérez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenouille_de_P%C3%A9rez",
+     "selected": true
+    },
+    {
+     "title": "Ouaouaron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouaouaron",
+     "selected": true
+    },
+    {
+     "title": "Grenouille des bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenouille_des_bois",
+     "selected": true
+    },
+    {
+     "title": "Lithobates clamitans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithobates_clamitans",
+     "selected": true
+    },
+    {
+     "title": "Hylidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hylidae",
+     "selected": true
+    },
+    {
+     "title": "Rainette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rainette",
+     "selected": true
+    },
+    {
+     "title": "Rainette verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rainette_verte",
+     "selected": true
+    },
+    {
+     "title": "Hyla meridionalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyla_meridionalis",
+     "selected": true
+    },
+    {
+     "title": "Rainette aux yeux rouges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rainette_aux_yeux_rouges",
+     "selected": true
+    },
+    {
+     "title": "Rainette de White",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rainette_de_White",
+     "selected": true
+    },
+    {
+     "title": "Osteopilus septentrionalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osteopilus_septentrionalis",
+     "selected": true
+    },
+    {
+     "title": "Pseudacris crucifer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudacris_crucifer",
+     "selected": true
+    },
+    {
+     "title": "Dendrobatidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendrobatidae",
+     "selected": true
+    },
+    {
+     "title": "Dendrobate à tapirer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendrobate_%C3%A0_tapirer",
+     "selected": true
+    },
+    {
+     "title": "Dendrobates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendrobates",
+     "selected": true
+    },
+    {
+     "title": "Phyllobates terribilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyllobates_terribilis",
+     "selected": true
+    },
+    {
+     "title": "Phyllobates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyllobates",
+     "selected": true
+    },
+    {
+     "title": "Oophaga pumilio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oophaga_pumilio",
+     "selected": true
+    },
+    {
+     "title": "Ranitomeya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ranitomeya",
+     "selected": true
+    },
+    {
+     "title": "Mantella aurantiaca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mantella_aurantiaca",
+     "selected": true
+    },
+    {
+     "title": "Centrolenidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centrolenidae",
+     "selected": true
+    },
+    {
+     "title": "Rhacophoridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhacophoridae",
+     "selected": true
+    },
+    {
+     "title": "Rhacophorus nigropalmatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhacophorus_nigropalmatus",
+     "selected": true
+    },
+    {
+     "title": "Conraua goliath",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conraua_goliath",
+     "selected": true
+    },
+    {
+     "title": "Paedophryne amauensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paedophryne_amauensis",
+     "selected": true
+    },
+    {
+     "title": "Xenopus laevis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xenopus_laevis",
+     "selected": true
+    },
+    {
+     "title": "Pipa pipa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pipa_pipa",
+     "selected": true
+    },
+    {
+     "title": "Rhinoderma darwinii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhinoderma_darwinii",
+     "selected": true
+    },
+    {
+     "title": "Ceratophrys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratophrys",
+     "selected": true
+    },
+    {
+     "title": "Ceratophrys ornata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratophrys_ornata",
+     "selected": true
+    },
+    {
+     "title": "Pyxicephalus adspersus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyxicephalus_adspersus",
+     "selected": true
+    },
+    {
+     "title": "Trichobatrachus robustus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichobatrachus_robustus",
+     "selected": true
+    },
+    {
+     "title": "Nasikabatrachus sahyadrensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nasikabatrachus_sahyadrensis",
+     "selected": true
+    },
+    {
+     "title": "Telmatobius culeus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Telmatobius_culeus",
+     "selected": true
+    },
+    {
+     "title": "Eleutherodactylus coqui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eleutherodactylus_coqui",
+     "selected": true
+    },
+    {
+     "title": "Atelopus zeteki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atelopus_zeteki",
+     "selected": true
+    },
+    {
+     "title": "Atelopus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atelopus",
+     "selected": true
+    },
+    {
+     "title": "Crapaud rouge de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapaud_rouge_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Theloderma corticale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theloderma_corticale",
+     "selected": true
+    },
+    {
+     "title": "Breviceps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Breviceps",
+     "selected": true
+    },
+    {
+     "title": "Barbourula kalimantanensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbourula_kalimantanensis",
+     "selected": true
+    },
+    {
+     "title": "Crapaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapaud",
+     "selected": true
+    },
+    {
+     "title": "Bufonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bufonidae",
+     "selected": true
+    },
+    {
+     "title": "Crapaud commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapaud_commun",
+     "selected": true
+    },
+    {
+     "title": "Bufo spinosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bufo_spinosus",
+     "selected": true
+    },
+    {
+     "title": "Crapaud calamite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapaud_calamite",
+     "selected": true
+    },
+    {
+     "title": "Crapaud vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapaud_vert",
+     "selected": true
+    },
+    {
+     "title": "Rhinella marina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhinella_marina",
+     "selected": true
+    },
+    {
+     "title": "Incilius alvarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incilius_alvarius",
+     "selected": true
+    },
+    {
+     "title": "Incilius periglenes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incilius_periglenes",
+     "selected": true
+    },
+    {
+     "title": "Alyte accoucheur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alyte_accoucheur",
+     "selected": true
+    },
+    {
+     "title": "Alytes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alytes",
+     "selected": true
+    },
+    {
+     "title": "Sonneur à ventre jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sonneur_%C3%A0_ventre_jaune",
+     "selected": true
+    },
+    {
+     "title": "Sonneur à ventre de feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sonneur_%C3%A0_ventre_de_feu",
+     "selected": true
+    },
+    {
+     "title": "Bombina orientalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombina_orientalis",
+     "selected": true
+    },
+    {
+     "title": "Discoglossus sardus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discoglossus_sardus",
+     "selected": true
+    },
+    {
+     "title": "Pélobate brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9lobate_brun",
+     "selected": true
+    },
+    {
+     "title": "Pélobate cultripède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9lobate_cultrip%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Pelodytes punctatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelodytes_punctatus",
+     "selected": true
+    },
+    {
+     "title": "Caudata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caudata",
+     "selected": true
+    },
+    {
+     "title": "Salamandridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salamandridae",
+     "selected": true
+    },
+    {
+     "title": "Salamandra salamandra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salamandra_salamandra",
+     "selected": true
+    },
+    {
+     "title": "Salamandre noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salamandre_noire",
+     "selected": true
+    },
+    {
+     "title": "Salamandre de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salamandre_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Triton (amphibien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triton_%28amphibien%29",
+     "selected": true
+    },
+    {
+     "title": "Triton crêté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triton_cr%C3%AAt%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Triton marbré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triton_marbr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Triton alpestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triton_alpestre",
+     "selected": true
+    },
+    {
+     "title": "Triton palmé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triton_palm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lissotriton vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lissotriton_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Calotriton asper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calotriton_asper",
+     "selected": true
+    },
+    {
+     "title": "Pleurodèle de Waltl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleurod%C3%A8le_de_Waltl",
+     "selected": true
+    },
+    {
+     "title": "Tylototriton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tylototriton",
+     "selected": true
+    },
+    {
+     "title": "Axolotl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Axolotl",
+     "selected": true
+    },
+    {
+     "title": "Ambystoma tigrinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambystoma_tigrinum",
+     "selected": true
+    },
+    {
+     "title": "Protée anguillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9e_anguillard",
+     "selected": true
+    },
+    {
+     "title": "Necture tacheté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Necture_tachet%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Andrias",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrias",
+     "selected": true
+    },
+    {
+     "title": "Andrias japonicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrias_japonicus",
+     "selected": true
+    },
+    {
+     "title": "Salamandre géante de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salamandre_g%C3%A9ante_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Ménopome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9nopome",
+     "selected": true
+    },
+    {
+     "title": "Plethodontidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plethodontidae",
+     "selected": true
+    },
+    {
+     "title": "Speleomantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Speleomantes",
+     "selected": true
+    },
+    {
+     "title": "Bolitoglossa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bolitoglossa",
+     "selected": true
+    },
+    {
+     "title": "Gymnophiona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnophiona",
+     "selected": true
+    },
+    {
+     "title": "Ichthyophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ichthyophis",
+     "selected": true
+    },
+    {
+     "title": "Atretochoana eiselti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atretochoana_eiselti",
+     "selected": true
+    },
+    {
+     "title": "Tortue dans la culture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_dans_la_culture",
+     "selected": true
+    },
+    {
+     "title": "Tortue noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortue_noire",
+     "selected": true
+    },
+    {
+     "title": "Kûrma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%BBrma",
+     "selected": true
+    },
+    {
+     "title": "Kappa (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kappa_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Minogame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minogame",
+     "selected": true
+    },
+    {
+     "title": "La Tortue et les Deux Canards",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Tortue_et_les_Deux_Canards",
+     "selected": true
+    },
+    {
+     "title": "Tortues Ninja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortues_Ninja",
+     "selected": true
+    },
+    {
+     "title": "Héqet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9qet",
+     "selected": true
+    },
+    {
+     "title": "La Grenouille qui se veut faire aussi grosse que le bœuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Grenouille_qui_se_veut_faire_aussi_grosse_que_le_b%C5%93uf",
+     "selected": true
+    },
+    {
+     "title": "Les Grenouilles qui demandent un Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Grenouilles_qui_demandent_un_Roi",
+     "selected": true
+    },
+    {
+     "title": "Les Grenouilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Grenouilles",
+     "selected": true
+    },
+    {
+     "title": "La Princesse-Grenouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Princesse-Grenouille",
+     "selected": true
+    },
+    {
+     "title": "Kermit la grenouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kermit_la_grenouille",
+     "selected": true
+    },
+    {
+     "title": "Cuisses de grenouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisses_de_grenouille",
+     "selected": true
+    },
+    {
+     "title": "Soupe de tortue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_de_tortue",
+     "selected": true
+    },
+    {
+     "title": "Batrachotoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batrachotoxine",
+     "selected": true
+    },
+    {
+     "title": "Bufoténine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bufot%C3%A9nine",
+     "selected": true
+    },
+    {
+     "title": "Salamandre (animal légendaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salamandre_%28animal_l%C3%A9gendaire%29",
+     "selected": true
+    },
+    {
+     "title": "Fable de la grenouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fable_de_la_grenouille",
+     "selected": true
+    },
+    {
+     "title": "La Célèbre Grenouille sauteuse du comté de Calaveras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_C%C3%A9l%C3%A8bre_Grenouille_sauteuse_du_comt%C3%A9_de_Calaveras",
+     "selected": true
+    },
+    {
+     "title": "Le Lièvre et la Tortue (La Fontaine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Li%C3%A8vre_et_la_Tortue_%28La_Fontaine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Reptiles et amphibiens : la vie et les origines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:reptiles",
+      "fr:title:sauropsida",
+      "fr:title:squamata",
+      "fr:title:lepidosauria",
+      "fr:title:amphibia",
+      "fr:title:lissamphibia",
+      "fr:title:herpétologie",
+      "fr:title:autotomie",
+      "fr:title:hibernation",
+      "fr:title:estivation",
+      "fr:title:ectotherme",
+      "fr:title:têtard",
+      "fr:title:métamorphose (biologie)",
+      "fr:title:troisième œil (biologie)",
+      "fr:title:sphenodon",
+      "fr:title:rhynchocephalia",
+      "fr:title:ichthyostega",
+      "fr:title:tiktaalik",
+      "fr:title:temnospondyli",
+      "fr:title:triadobatrachus",
+      "fr:title:beelzebufo ampinga",
+      "fr:title:mosasauridae",
+      "fr:title:chytridiomycose",
+      "fr:title:batrachochytrium dendrobatidis",
+      "fr:title:déclin des populations d'amphibiens",
+      "fr:title:terrarium",
+      "fr:title:andré marie constant duméril",
+      "fr:title:gabriel bibron",
+      "fr:title:george albert boulenger"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les tortues terrestres et d'eau douce",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tortue",
+      "fr:title:carapace de tortue",
+      "fr:title:cryptodira",
+      "fr:title:pleurodira",
+      "fr:title:proganochelys",
+      "fr:title:odontochelys",
+      "fr:title:archelon",
+      "fr:title:stupendemys",
+      "fr:title:meiolania",
+      "fr:title:tortues terrestres",
+      "fr:title:tortue géante",
+      "fr:title:tortue géante des galápagos",
+      "fr:title:georges le solitaire",
+      "fr:title:harriet (tortue)",
+      "fr:title:jonathan (tortue)",
+      "fr:title:tortue géante des seychelles",
+      "fr:title:tortue d'hermann",
+      "fr:title:testudo graeca",
+      "fr:title:tortue de horsfield",
+      "fr:title:testudo marginata",
+      "fr:title:tortue sillonnée",
+      "fr:title:tortue léopard",
+      "fr:title:astrochelys radiata",
+      "fr:title:astrochelys yniphora",
+      "fr:title:tortue du désert",
+      "fr:title:gophère polyphème",
+      "fr:title:cistude",
+      "fr:title:tortue de floride",
+      "fr:title:trachemys scripta",
+      "fr:title:tortue peinte",
+      "fr:title:terrapene carolina",
+      "fr:title:malaclemys terrapin",
+      "fr:title:mauremys leprosa",
+      "fr:title:geoemydidae",
+      "fr:title:trionychidae",
+      "fr:title:rafetus swinhoei",
+      "fr:title:trionyx de chine",
+      "fr:title:tortue serpentine",
+      "fr:title:macrochelys temminckii",
+      "fr:title:tortue à nez de cochon",
+      "fr:title:platysternon megacephalum",
+      "fr:title:chelidae",
+      "fr:title:matamata",
+      "fr:title:chelodina longicollis",
+      "fr:title:elusor macrurus",
+      "fr:title:podocnemis expansa"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les tortues marines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tortue marine",
+      "fr:title:cheloniidae",
+      "fr:title:tortue luth",
+      "fr:title:tortue verte",
+      "fr:title:caretta caretta",
+      "fr:title:tortue imbriquée",
+      "fr:title:tortue olivâtre",
+      "fr:title:tortue de kemp",
+      "fr:title:natator depressus",
+      "fr:title:kélonia",
+      "fr:title:archie carr"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les lézards",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lézard",
+      "fr:title:lacertilia",
+      "fr:title:lacertidae",
+      "fr:title:lézard des murailles",
+      "fr:title:lézard des souches",
+      "fr:title:lacerta bilineata",
+      "fr:title:lézard vivipare",
+      "fr:title:lézard ocellé",
+      "fr:title:podarcis siculus",
+      "fr:title:podarcis tiliguerta",
+      "fr:title:iberolacerta aranica",
+      "fr:title:psammodromus algirus",
+      "fr:title:gallotia",
+      "fr:title:anguis fragilis",
+      "fr:title:pseudopus apodus",
+      "fr:title:scincidae",
+      "fr:title:scinque rugueux",
+      "fr:title:chalcides striatus",
+      "fr:title:poisson de sable",
+      "fr:title:corucia zebrata",
+      "fr:title:gekkota",
+      "fr:title:gekkonidae",
+      "fr:title:tarente de maurétanie",
+      "fr:title:hemidactylus turcicus",
+      "fr:title:euleptes europaea",
+      "fr:title:gekko gecko",
+      "fr:title:phelsuma",
+      "fr:title:phelsuma madagascariensis",
+      "fr:title:uroplatus",
+      "fr:title:uroplatus phantasticus",
+      "fr:title:uroplatus fimbriatus",
+      "fr:title:gecko léopard",
+      "fr:title:correlophus ciliatus",
+      "fr:title:rhacodactylus leachianus",
+      "fr:title:chamaeleonidae",
+      "fr:title:caméléon commun",
+      "fr:title:caméléon casqué",
+      "fr:title:furcifer pardalis",
+      "fr:title:calumma parsonii",
+      "fr:title:brookesia",
+      "fr:title:brookesia micra",
+      "fr:title:brookesia nana",
+      "fr:title:trioceros jacksonii",
+      "fr:title:iguanidae",
+      "fr:title:iguana iguana",
+      "fr:title:iguana delicatissima",
+      "fr:title:iguane marin des galapagos",
+      "fr:title:conolophus",
+      "fr:title:conolophus subcristatus",
+      "fr:title:cyclura",
+      "fr:title:iguane bleu",
+      "fr:title:anolis",
+      "fr:title:anolis carolinensis",
+      "fr:title:basiliscus basiliscus",
+      "fr:title:crotaphytus collaris",
+      "fr:title:agamidae",
+      "fr:title:agama agama",
+      "fr:title:pogona vitticeps",
+      "fr:title:pogona",
+      "fr:title:lézard à collerette",
+      "fr:title:moloch horridus",
+      "fr:title:physignathus cocincinus",
+      "fr:title:uromastyx",
+      "fr:title:calotes versicolor",
+      "fr:title:varanidae",
+      "fr:title:varanus",
+      "fr:title:dragon de komodo",
+      "fr:title:varan du nil",
+      "fr:title:varan malais",
+      "fr:title:varan perenti",
+      "fr:title:lanthanotus borneensis",
+      "fr:title:monstre de gila",
+      "fr:title:lézard perlé",
+      "fr:title:teiidae",
+      "fr:title:tégu noir et blanc",
+      "fr:title:ameiva ameiva",
+      "fr:title:ouroborus cataphractus",
+      "fr:title:amphisbaenia",
+      "fr:title:blanus cinereus"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les grenouilles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grenouille",
+      "fr:title:anoures",
+      "fr:title:ranidae",
+      "fr:title:grenouille rousse",
+      "fr:title:rana dalmatina",
+      "fr:title:rana arvalis",
+      "fr:title:pelophylax",
+      "fr:title:grenouille rieuse",
+      "fr:title:petite grenouille verte",
+      "fr:title:pelophylax kl. esculentus",
+      "fr:title:grenouille de pérez",
+      "fr:title:ouaouaron",
+      "fr:title:grenouille des bois",
+      "fr:title:lithobates clamitans",
+      "fr:title:hylidae",
+      "fr:title:rainette",
+      "fr:title:rainette verte",
+      "fr:title:hyla meridionalis",
+      "fr:title:rainette aux yeux rouges",
+      "fr:title:rainette de white",
+      "fr:title:osteopilus septentrionalis",
+      "fr:title:pseudacris crucifer",
+      "fr:title:dendrobatidae",
+      "fr:title:dendrobate à tapirer",
+      "fr:title:dendrobates",
+      "fr:title:phyllobates terribilis",
+      "fr:title:phyllobates",
+      "fr:title:oophaga pumilio",
+      "fr:title:ranitomeya",
+      "fr:title:mantella aurantiaca",
+      "fr:title:centrolenidae",
+      "fr:title:rhacophoridae",
+      "fr:title:rhacophorus nigropalmatus",
+      "fr:title:conraua goliath",
+      "fr:title:paedophryne amauensis",
+      "fr:title:xenopus laevis",
+      "fr:title:pipa pipa",
+      "fr:title:rhinoderma darwinii",
+      "fr:title:ceratophrys",
+      "fr:title:ceratophrys ornata",
+      "fr:title:pyxicephalus adspersus",
+      "fr:title:trichobatrachus robustus",
+      "fr:title:nasikabatrachus sahyadrensis",
+      "fr:title:telmatobius culeus",
+      "fr:title:eleutherodactylus coqui",
+      "fr:title:atelopus zeteki",
+      "fr:title:atelopus",
+      "fr:title:crapaud rouge de madagascar",
+      "fr:title:theloderma corticale",
+      "fr:title:breviceps",
+      "fr:title:barbourula kalimantanensis"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les crapauds, les salamandres et les cécilies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:crapaud",
+      "fr:title:bufonidae",
+      "fr:title:crapaud commun",
+      "fr:title:bufo spinosus",
+      "fr:title:crapaud calamite",
+      "fr:title:crapaud vert",
+      "fr:title:rhinella marina",
+      "fr:title:incilius alvarius",
+      "fr:title:incilius periglenes",
+      "fr:title:alyte accoucheur",
+      "fr:title:alytes",
+      "fr:title:sonneur à ventre jaune",
+      "fr:title:sonneur à ventre de feu",
+      "fr:title:bombina orientalis",
+      "fr:title:discoglossus sardus",
+      "fr:title:pélobate brun",
+      "fr:title:pélobate cultripède",
+      "fr:title:pelodytes punctatus",
+      "fr:title:caudata",
+      "fr:title:salamandridae",
+      "fr:title:salamandra salamandra",
+      "fr:title:salamandre noire",
+      "fr:title:salamandre de corse",
+      "fr:title:triton (amphibien)",
+      "fr:title:triton crêté",
+      "fr:title:triton marbré",
+      "fr:title:triton alpestre",
+      "fr:title:triton palmé",
+      "fr:title:lissotriton vulgaris",
+      "fr:title:calotriton asper",
+      "fr:title:pleurodèle de waltl",
+      "fr:title:tylototriton",
+      "fr:title:axolotl",
+      "fr:title:ambystoma tigrinum",
+      "fr:title:protée anguillard",
+      "fr:title:necture tacheté",
+      "fr:title:andrias",
+      "fr:title:andrias japonicus",
+      "fr:title:salamandre géante de chine",
+      "fr:title:ménopome",
+      "fr:title:plethodontidae",
+      "fr:title:speleomantes",
+      "fr:title:bolitoglossa",
+      "fr:title:gymnophiona",
+      "fr:title:ichthyophis",
+      "fr:title:atretochoana eiselti"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Symboles, contes et usages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tortue dans la culture",
+      "fr:title:tortue noire",
+      "fr:title:kûrma",
+      "fr:title:kappa (mythologie)",
+      "fr:title:minogame",
+      "fr:title:la tortue et les deux canards",
+      "fr:title:tortues ninja",
+      "fr:title:héqet",
+      "fr:title:la grenouille qui se veut faire aussi grosse que le bœuf",
+      "fr:title:les grenouilles qui demandent un roi",
+      "fr:title:les grenouilles",
+      "fr:title:la princesse-grenouille",
+      "fr:title:kermit la grenouille",
+      "fr:title:cuisses de grenouille",
+      "fr:title:soupe de tortue",
+      "fr:title:batrachotoxine",
+      "fr:title:bufoténine",
+      "fr:title:salamandre (animal légendaire)",
+      "fr:title:fable de la grenouille",
+      "fr:title:la célèbre grenouille sauteuse du comté de calaveras",
+      "fr:title:le lièvre et la tortue (la fontaine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:reptiles",
+    "fr:title:sauropsida",
+    "fr:title:squamata",
+    "fr:title:lepidosauria",
+    "fr:title:amphibia",
+    "fr:title:lissamphibia",
+    "fr:title:herpétologie",
+    "fr:title:autotomie",
+    "fr:title:hibernation",
+    "fr:title:estivation",
+    "fr:title:ectotherme",
+    "fr:title:têtard",
+    "fr:title:métamorphose (biologie)",
+    "fr:title:troisième œil (biologie)",
+    "fr:title:sphenodon",
+    "fr:title:rhynchocephalia",
+    "fr:title:ichthyostega",
+    "fr:title:tiktaalik",
+    "fr:title:temnospondyli",
+    "fr:title:triadobatrachus",
+    "fr:title:beelzebufo ampinga",
+    "fr:title:mosasauridae",
+    "fr:title:chytridiomycose",
+    "fr:title:batrachochytrium dendrobatidis",
+    "fr:title:déclin des populations d'amphibiens",
+    "fr:title:terrarium",
+    "fr:title:andré marie constant duméril",
+    "fr:title:gabriel bibron",
+    "fr:title:george albert boulenger",
+    "fr:title:tortue",
+    "fr:title:carapace de tortue",
+    "fr:title:cryptodira",
+    "fr:title:pleurodira",
+    "fr:title:proganochelys",
+    "fr:title:odontochelys",
+    "fr:title:archelon",
+    "fr:title:stupendemys",
+    "fr:title:meiolania",
+    "fr:title:tortues terrestres",
+    "fr:title:tortue géante",
+    "fr:title:tortue géante des galápagos",
+    "fr:title:georges le solitaire",
+    "fr:title:harriet (tortue)",
+    "fr:title:jonathan (tortue)",
+    "fr:title:tortue géante des seychelles",
+    "fr:title:tortue d'hermann",
+    "fr:title:testudo graeca",
+    "fr:title:tortue de horsfield",
+    "fr:title:testudo marginata",
+    "fr:title:tortue sillonnée",
+    "fr:title:tortue léopard",
+    "fr:title:astrochelys radiata",
+    "fr:title:astrochelys yniphora",
+    "fr:title:tortue du désert",
+    "fr:title:gophère polyphème",
+    "fr:title:cistude",
+    "fr:title:tortue de floride",
+    "fr:title:trachemys scripta",
+    "fr:title:tortue peinte",
+    "fr:title:terrapene carolina",
+    "fr:title:malaclemys terrapin",
+    "fr:title:mauremys leprosa",
+    "fr:title:geoemydidae",
+    "fr:title:trionychidae",
+    "fr:title:rafetus swinhoei",
+    "fr:title:trionyx de chine",
+    "fr:title:tortue serpentine",
+    "fr:title:macrochelys temminckii",
+    "fr:title:tortue à nez de cochon",
+    "fr:title:platysternon megacephalum",
+    "fr:title:chelidae",
+    "fr:title:matamata",
+    "fr:title:chelodina longicollis",
+    "fr:title:elusor macrurus",
+    "fr:title:podocnemis expansa",
+    "fr:title:tortue marine",
+    "fr:title:cheloniidae",
+    "fr:title:tortue luth",
+    "fr:title:tortue verte",
+    "fr:title:caretta caretta",
+    "fr:title:tortue imbriquée",
+    "fr:title:tortue olivâtre",
+    "fr:title:tortue de kemp",
+    "fr:title:natator depressus",
+    "fr:title:kélonia",
+    "fr:title:archie carr",
+    "fr:title:lézard",
+    "fr:title:lacertilia",
+    "fr:title:lacertidae",
+    "fr:title:lézard des murailles",
+    "fr:title:lézard des souches",
+    "fr:title:lacerta bilineata",
+    "fr:title:lézard vivipare",
+    "fr:title:lézard ocellé",
+    "fr:title:podarcis siculus",
+    "fr:title:podarcis tiliguerta",
+    "fr:title:iberolacerta aranica",
+    "fr:title:psammodromus algirus",
+    "fr:title:gallotia",
+    "fr:title:anguis fragilis",
+    "fr:title:pseudopus apodus",
+    "fr:title:scincidae",
+    "fr:title:scinque rugueux",
+    "fr:title:chalcides striatus",
+    "fr:title:poisson de sable",
+    "fr:title:corucia zebrata",
+    "fr:title:gekkota",
+    "fr:title:gekkonidae",
+    "fr:title:tarente de maurétanie",
+    "fr:title:hemidactylus turcicus",
+    "fr:title:euleptes europaea",
+    "fr:title:gekko gecko",
+    "fr:title:phelsuma",
+    "fr:title:phelsuma madagascariensis",
+    "fr:title:uroplatus",
+    "fr:title:uroplatus phantasticus",
+    "fr:title:uroplatus fimbriatus",
+    "fr:title:gecko léopard",
+    "fr:title:correlophus ciliatus",
+    "fr:title:rhacodactylus leachianus",
+    "fr:title:chamaeleonidae",
+    "fr:title:caméléon commun",
+    "fr:title:caméléon casqué",
+    "fr:title:furcifer pardalis",
+    "fr:title:calumma parsonii",
+    "fr:title:brookesia",
+    "fr:title:brookesia micra",
+    "fr:title:brookesia nana",
+    "fr:title:trioceros jacksonii",
+    "fr:title:iguanidae",
+    "fr:title:iguana iguana",
+    "fr:title:iguana delicatissima",
+    "fr:title:iguane marin des galapagos",
+    "fr:title:conolophus",
+    "fr:title:conolophus subcristatus",
+    "fr:title:cyclura",
+    "fr:title:iguane bleu",
+    "fr:title:anolis",
+    "fr:title:anolis carolinensis",
+    "fr:title:basiliscus basiliscus",
+    "fr:title:crotaphytus collaris",
+    "fr:title:agamidae",
+    "fr:title:agama agama",
+    "fr:title:pogona vitticeps",
+    "fr:title:pogona",
+    "fr:title:lézard à collerette",
+    "fr:title:moloch horridus",
+    "fr:title:physignathus cocincinus",
+    "fr:title:uromastyx",
+    "fr:title:calotes versicolor",
+    "fr:title:varanidae",
+    "fr:title:varanus",
+    "fr:title:dragon de komodo",
+    "fr:title:varan du nil",
+    "fr:title:varan malais",
+    "fr:title:varan perenti",
+    "fr:title:lanthanotus borneensis",
+    "fr:title:monstre de gila",
+    "fr:title:lézard perlé",
+    "fr:title:teiidae",
+    "fr:title:tégu noir et blanc",
+    "fr:title:ameiva ameiva",
+    "fr:title:ouroborus cataphractus",
+    "fr:title:amphisbaenia",
+    "fr:title:blanus cinereus",
+    "fr:title:grenouille",
+    "fr:title:anoures",
+    "fr:title:ranidae",
+    "fr:title:grenouille rousse",
+    "fr:title:rana dalmatina",
+    "fr:title:rana arvalis",
+    "fr:title:pelophylax",
+    "fr:title:grenouille rieuse",
+    "fr:title:petite grenouille verte",
+    "fr:title:pelophylax kl. esculentus",
+    "fr:title:grenouille de pérez",
+    "fr:title:ouaouaron",
+    "fr:title:grenouille des bois",
+    "fr:title:lithobates clamitans",
+    "fr:title:hylidae",
+    "fr:title:rainette",
+    "fr:title:rainette verte",
+    "fr:title:hyla meridionalis",
+    "fr:title:rainette aux yeux rouges",
+    "fr:title:rainette de white",
+    "fr:title:osteopilus septentrionalis",
+    "fr:title:pseudacris crucifer",
+    "fr:title:dendrobatidae",
+    "fr:title:dendrobate à tapirer",
+    "fr:title:dendrobates",
+    "fr:title:phyllobates terribilis",
+    "fr:title:phyllobates",
+    "fr:title:oophaga pumilio",
+    "fr:title:ranitomeya",
+    "fr:title:mantella aurantiaca",
+    "fr:title:centrolenidae",
+    "fr:title:rhacophoridae",
+    "fr:title:rhacophorus nigropalmatus",
+    "fr:title:conraua goliath",
+    "fr:title:paedophryne amauensis",
+    "fr:title:xenopus laevis",
+    "fr:title:pipa pipa",
+    "fr:title:rhinoderma darwinii",
+    "fr:title:ceratophrys",
+    "fr:title:ceratophrys ornata",
+    "fr:title:pyxicephalus adspersus",
+    "fr:title:trichobatrachus robustus",
+    "fr:title:nasikabatrachus sahyadrensis",
+    "fr:title:telmatobius culeus",
+    "fr:title:eleutherodactylus coqui",
+    "fr:title:atelopus zeteki",
+    "fr:title:atelopus",
+    "fr:title:crapaud rouge de madagascar",
+    "fr:title:theloderma corticale",
+    "fr:title:breviceps",
+    "fr:title:barbourula kalimantanensis",
+    "fr:title:crapaud",
+    "fr:title:bufonidae",
+    "fr:title:crapaud commun",
+    "fr:title:bufo spinosus",
+    "fr:title:crapaud calamite",
+    "fr:title:crapaud vert",
+    "fr:title:rhinella marina",
+    "fr:title:incilius alvarius",
+    "fr:title:incilius periglenes",
+    "fr:title:alyte accoucheur",
+    "fr:title:alytes",
+    "fr:title:sonneur à ventre jaune",
+    "fr:title:sonneur à ventre de feu",
+    "fr:title:bombina orientalis",
+    "fr:title:discoglossus sardus",
+    "fr:title:pélobate brun",
+    "fr:title:pélobate cultripède",
+    "fr:title:pelodytes punctatus",
+    "fr:title:caudata",
+    "fr:title:salamandridae",
+    "fr:title:salamandra salamandra",
+    "fr:title:salamandre noire",
+    "fr:title:salamandre de corse",
+    "fr:title:triton (amphibien)",
+    "fr:title:triton crêté",
+    "fr:title:triton marbré",
+    "fr:title:triton alpestre",
+    "fr:title:triton palmé",
+    "fr:title:lissotriton vulgaris",
+    "fr:title:calotriton asper",
+    "fr:title:pleurodèle de waltl",
+    "fr:title:tylototriton",
+    "fr:title:axolotl",
+    "fr:title:ambystoma tigrinum",
+    "fr:title:protée anguillard",
+    "fr:title:necture tacheté",
+    "fr:title:andrias",
+    "fr:title:andrias japonicus",
+    "fr:title:salamandre géante de chine",
+    "fr:title:ménopome",
+    "fr:title:plethodontidae",
+    "fr:title:speleomantes",
+    "fr:title:bolitoglossa",
+    "fr:title:gymnophiona",
+    "fr:title:ichthyophis",
+    "fr:title:atretochoana eiselti",
+    "fr:title:tortue dans la culture",
+    "fr:title:tortue noire",
+    "fr:title:kûrma",
+    "fr:title:kappa (mythologie)",
+    "fr:title:minogame",
+    "fr:title:la tortue et les deux canards",
+    "fr:title:tortues ninja",
+    "fr:title:héqet",
+    "fr:title:la grenouille qui se veut faire aussi grosse que le bœuf",
+    "fr:title:les grenouilles qui demandent un roi",
+    "fr:title:les grenouilles",
+    "fr:title:la princesse-grenouille",
+    "fr:title:kermit la grenouille",
+    "fr:title:cuisses de grenouille",
+    "fr:title:soupe de tortue",
+    "fr:title:batrachotoxine",
+    "fr:title:bufoténine",
+    "fr:title:salamandre (animal légendaire)",
+    "fr:title:fable de la grenouille",
+    "fr:title:la célèbre grenouille sauteuse du comté de calaveras",
+    "fr:title:le lièvre et la tortue (la fontaine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Testudo_hermanni_hermanni_Mallorca_02.jpg",
+    "title": "Testudo_hermanni_hermanni_Mallorca_02.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Laubfrosch_Macro.jpg",
+    "title": "Laubfrosch_Macro.jpg"
+   }
+  }
+ ]
+}
