@@ -409,13 +409,27 @@ def render(language, slug, details, chapters, cover, back):
     return json.dumps(workspace, ensure_ascii=False, indent=1) + "\n", "\n".join(lines) + "\n"
 
 
-def card(language, slug, details, cover, open_label):
+COUNT_WORDS = {
+    "fr": (("article", "articles"), ("volume", "volumes")),
+    "en": (("article", "articles"), ("volume", "volumes")),
+    "es": (("artículo", "artículos"), ("volumen", "volúmenes")),
+    "it": (("articolo", "articoli"), ("volume", "volumi")),
+    "de": (("Artikel", "Artikel"), ("Band", "Bände")),
+}
+
+
+def count_line(language, articles, volumes):
+    text = " · ".join(f"{number} {forms[number > 1]}" for number, forms in zip((articles, volumes), COUNT_WORDS[language]))
+    return f'<p class="note count">{text}</p>'
+
+
+def card(language, slug, details, cover, open_label, articles):
     app = f"https://wikipedia2book.toolforge.org/app?json={PUBLISHED}{language}%2F{slug}.json"
     photo = "https://fr.wikipedia.org/wiki/Special:FilePath/" + quote(cover.replace(" ", "_"), safe="") + "?width=420"
     title, subtitle, note = (html.escape(details[key]) for key in ("title", "subtitle", "note"))
     return (
         f'<div class="card"><a href="{app}"><img src="{photo}" alt="" loading="lazy"></a><h4>{title}</h4>'
-        f'<p class="sub">{subtitle}</p><p class="note">{note}</p><p class="actions"><a class="open" href="{app}">{open_label}</a>'
+        f'<p class="sub">{subtitle}</p><p class="note">{note}</p>{count_line(language, articles, 1)}<p class="actions"><a class="open" href="{app}">{open_label}</a>'
         f'<a class="yaml" href="catalogue/{language}/{slug}.yaml">YAML</a></p></div>\n'
     )
 
@@ -456,7 +470,7 @@ def build(book):
         json_path.write_text(workspace, encoding="utf-8")
         yaml_path.write_text(summary, encoding="utf-8")
         label = re.search(r'class="open" href="[^"]*">([^<]*)<', page)[1]
-        new_card = card(language, text["slug"], details, cover, label)
+        new_card = card(language, text["slug"], details, cover, label, sum(map(len, chapters)))
         rows = page.splitlines(keepends=True)
         mine = [n for n, row in enumerate(rows) if f"{PUBLISHED}{language}%2F{text['slug']}.json" in row]
         if mine:
