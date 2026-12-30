@@ -41,6 +41,11 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:25-819** Livre « Byzance » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-819.md))
 - [x] **TODO-30dec26-00:25-546** Livre « Les croisades » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-546.md))
 - [x] **TODO-30dec26-00:25-449** Livre « La guerre de Cent Ans » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-449.md))
+- [x] **TODO-30dec26-00:25-172** Livre « Louis XIV et le Grand Siècle » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-172.md))
+- [x] **TODO-30dec26-00:25-526** Livre « Napoléon et l'Empire » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-526.md))
+- [x] **TODO-30dec26-00:25-642** Livre « La guerre froide » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-642.md))
+- [x] **TODO-30dec26-00:25-378** Livre « La décolonisation » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-378.md))
+- [x] **TODO-30dec26-00:25-478** Livre « La guerre de Sécession » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-478.md))
 
 ## 2. Améliorations possibles
 
