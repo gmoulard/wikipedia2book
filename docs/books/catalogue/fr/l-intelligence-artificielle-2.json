@@ -6,579 +6,19 @@
    "id": "catalogue-fr-l-intelligence-artificielle-2",
    "name": "L'intelligence artificielle (tome 2/2)",
    "book_title": "L'intelligence artificielle (tome 2/2)",
-   "book_subtitle": "Sciences et espace : Joseph Weizenbaum, K-moyennes, Kate Crawford, …",
+   "book_subtitle": "Sciences et espace : Réseau de neurones artificiels, Neurone formel, Perceptron, …",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "description": "L'intelligence artificielle transforme le travail, le savoir et la création. Voici ses origines et ses enjeux.",
-   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre a été composé automatiquement à partir de Wikipédia. Le point de départ est un petit groupe d'articles principaux sur « L'intelligence artificielle » : Intelligence artificielle, Apprentissage automatique, Réseau de neurones artificiels, Alan Turing, Test de Turing, Apprentissage profond, Grand modèle de langage, Éthique de l'intelligence artificielle.\n\nLes autres articles viennent des liens de ces pages. Un lien est gardé quand son titre reprend un mot du sujet ou quand plusieurs articles principaux le citent. Des règles automatiques écartent la plupart des dates, des pays, des listes et des pages d'homonymie ou d'identifiants, sans toutes les repérer.\n\nAu total, 528 articles sont réunis, en 2 tomes. Les articles principaux viennent en premier, puis les autres par ordre alphabétique ; dans les livres assez longs, des chapitres marquent « L'essentiel » et les tranches de l'alphabet.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel : texte, images, tableaux et références sont ceux de l'encyclopédie au moment où vous générez le livre.\n\nLa photo et le poème\nLa première et la dernière page portent deux photos différentes, tirées de Wikipédia ou de Wikimedia Commons. La conclusion reproduit un poème existant, pris sur Wikisource, avec l'adresse de sa source. Il a été choisi de façon largement automatique : son lien avec le sujet peut être lointain, et vous pouvez le remplacer.\n\nLes limites à connaître\nCette sélection n'a pas été relue article par article. Elle peut contenir des pages hors sujet, des doublons de sens, des pages très courtes ou des listes, et elle peut en oublier d'importantes.\n\nRéutiliser et compléter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, changer le titre, les chapitres, les photos ou le texte, puis générez votre PDF et exportez le fichier JSON pour le conserver. Les textes des articles sont sous licence CC BY-SA 4.0 : vous pouvez les partager et les modifier en citant Wikipédia et en gardant la même licence. Chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre a été composé automatiquement à partir de Wikipédia. Le point de départ est un petit groupe d'articles principaux sur « L'intelligence artificielle » : Intelligence artificielle, Apprentissage automatique, Réseau de neurones artificiels, Alan Turing, Test de Turing, Apprentissage profond, Grand modèle de langage, Éthique de l'intelligence artificielle.\n\nLes autres articles viennent des liens de ces pages. Un lien est gardé quand son titre reprend un mot du sujet ou quand plusieurs articles principaux le citent. Des règles automatiques écartent la plupart des dates, des pays, des listes et des pages d'homonymie ou d'identifiants, sans toutes les repérer.\n\nAu total, 503 articles sont réunis, en 2 tomes. Ils sont rangés en chapitres selon un plan de lecture, du plus général au plus particulier, établi d'après les titres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel : texte, images, tableaux et références sont ceux de l'encyclopédie au moment où vous générez le livre.\n\nLa photo et le poème\nLa première et la dernière page portent deux photos différentes, tirées de Wikipédia ou de Wikimedia Commons. La conclusion reproduit un poème existant, pris sur Wikisource, avec l'adresse de sa source. Il a été choisi de façon largement automatique : son lien avec le sujet peut être lointain, et vous pouvez le remplacer.\n\nLes limites à connaître\nCette sélection n'a pas été relue article par article. Elle peut contenir des pages hors sujet, des doublons de sens, des pages très courtes ou des listes, et elle peut en oublier d'importantes.\n\nRéutiliser et compléter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, changer le titre, les chapitres, les photos ou le texte, puis générez votre PDF et exportez le fichier JSON pour le conserver. Les textes des articles sont sous licence CC BY-SA 4.0 : vous pouvez les partager et les modifier en citant Wikipédia et en gardant la même licence. Chaque photo a sa propre licence, indiquée sur la page de son fichier.",
    "conclusion": "La Lutte — Sully Prudhomme\n\nChaque nuit, tourmenté par un doute nouveau,\n\nJe provoque le sphinx, et j’affirme et je nie…\nPlus terrible se dresse aux heures d’insomnie\nL’inconnu monstrueux qui hante mon cerveau.\n\nEn silence, les yeux grands ouverts, sans flambeau,\nSur le géant je tente une étreinte infinie,\nEt dans mon lit étroit, d’où la joie est bannie,\nJe lutte sans bouger comme dans un tombeau.\n\nParfois ma mère vient, lève sur moi sa lampe\nEt me dit, en voyant la sueur qui me trempe :\n« Souffres-tu, mon enfant ? Pourquoi ne dors-tu pas ? »\n\nJe lui réponds, ému de sa bonté chagrine,\nUne main sur mon front, l’autre sur ma poitrine :\n« Avec Dieu cette nuit, mère, j’ai des combats. »\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Lutte_%28Prudhomme%29",
    "page_format": "A4",
    "unassigned_first": true,
    "main_articles": [
     {
-     "title": "Joseph Weizenbaum",
+     "title": "Réseau de neurones artificiels",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Joseph_Weizenbaum",
-     "selected": true
-    },
-    {
-     "title": "K-moyennes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/K-moyennes",
-     "selected": true
-    },
-    {
-     "title": "Kate Crawford",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Kate_Crawford",
-     "selected": true
-    },
-    {
-     "title": "Keras",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Keras",
-     "selected": true
-    },
-    {
-     "title": "La Machine de Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/La_Machine_de_Turing",
-     "selected": true
-    },
-    {
-     "title": "Lambda-calcul",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Lambda-calcul",
-     "selected": true
-    },
-    {
-     "title": "Lanceur d'alerte",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Lanceur_d%27alerte",
-     "selected": true
-    },
-    {
-     "title": "Langage",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage",
-     "selected": true
-    },
-    {
-     "title": "Langage de modélisation",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage_de_mod%C3%A9lisation",
-     "selected": true
-    },
-    {
-     "title": "Langage de programmation",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage_de_programmation",
-     "selected": true
-    },
-    {
-     "title": "Langage dédié",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage_d%C3%A9di%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Langage formel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage_formel",
-     "selected": true
-    },
-    {
-     "title": "Langage naturel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage_naturel",
-     "selected": true
-    },
-    {
-     "title": "Langage rationnel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Langage_rationnel",
-     "selected": true
-    },
-    {
-     "title": "Laurent Alexandre",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Laurent_Alexandre",
-     "selected": true
-    },
-    {
-     "title": "Le Cas Alan Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Cas_Alan_Turing",
-     "selected": true
-    },
-    {
-     "title": "Le Journal du Net",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Journal_du_Net",
-     "selected": true
-    },
-    {
-     "title": "Le Monde informatique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Le_Monde_informatique",
-     "selected": true
-    },
-    {
-     "title": "Lee Sedol",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Lee_Sedol",
-     "selected": true
-    },
-    {
-     "title": "Législation sur l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gislation_sur_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Léon XIV",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_XIV",
-     "selected": true
-    },
-    {
-     "title": "Lettre ouverte sur l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Lettre_ouverte_sur_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "LLaMA",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/LLaMA",
-     "selected": true
-    },
-    {
-     "title": "Logic Theorist",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Logic_Theorist",
-     "selected": true
-    },
-    {
-     "title": "Logiciel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Logiciel",
-     "selected": true
-    },
-    {
-     "title": "Logique formelle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Logique_formelle",
-     "selected": true
-    },
-    {
-     "title": "Logistique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Logistique",
-     "selected": true
-    },
-    {
-     "title": "Loi Alan Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Loi_Alan_Turing",
-     "selected": true
-    },
-    {
-     "title": "Loi de probabilité",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Loi_de_probabilit%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Machine à vecteurs de support",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vecteurs_de_support",
-     "selected": true
-    },
-    {
-     "title": "Machine d'apprentissage logique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Machine_d%27apprentissage_logique",
-     "selected": true
-    },
-    {
-     "title": "Machine de Boltzmann restreinte",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Machine_de_Boltzmann_restreinte",
-     "selected": true
-    },
-    {
-     "title": "Machine de Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Machine_de_Turing",
-     "selected": true
-    },
-    {
-     "title": "Machine de Turing universelle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Machine_de_Turing_universelle",
-     "selected": true
-    },
-    {
-     "title": "Machine Intelligence Research Institute",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Machine_Intelligence_Research_Institute",
-     "selected": true
-    },
-    {
-     "title": "Magnifica humanitas",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Magnifica_humanitas",
-     "selected": true
-    },
-    {
-     "title": "Marvin Minsky",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Marvin_Minsky",
-     "selected": true
-    },
-    {
-     "title": "Match AlphaGo - Lee Sedol",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Match_AlphaGo_-_Lee_Sedol",
-     "selected": true
-    },
-    {
-     "title": "Matchs Deep Blue contre Kasparov",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Matchs_Deep_Blue_contre_Kasparov",
-     "selected": true
-    },
-    {
-     "title": "Mathématiques discrètes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Math%C3%A9matiques_discr%C3%A8tes",
-     "selected": true
-    },
-    {
-     "title": "Max Tegmark",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Max_Tegmark",
-     "selected": true
-    },
-    {
-     "title": "Mémoire (informatique)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%28informatique%29",
-     "selected": true
-    },
-    {
-     "title": "Mémorial Alan Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_Alan_Turing",
-     "selected": true
-    },
-    {
-     "title": "Messagerie instantanée",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Messagerie_instantan%C3%A9e",
-     "selected": true
-    },
-    {
-     "title": "Meta (entreprise)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Meta_%28entreprise%29",
-     "selected": true
-    },
-    {
-     "title": "Méta-éthique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ta-%C3%A9thique",
-     "selected": true
-    },
-    {
-     "title": "Métaheuristique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9taheuristique",
-     "selected": true
-    },
-    {
-     "title": "Méthode de Monte-Carlo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Monte-Carlo",
-     "selected": true
-    },
-    {
-     "title": "Méthode des k plus proches voisins",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_k_plus_proches_voisins",
-     "selected": true
-    },
-    {
-     "title": "Méthode des moindres carrés",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_des_moindres_carr%C3%A9s",
-     "selected": true
-    },
-    {
-     "title": "Méthode formelle (informatique)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_formelle_%28informatique%29",
-     "selected": true
-    },
-    {
-     "title": "Méthodes à noyaux",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thodes_%C3%A0_noyaux",
-     "selected": true
-    },
-    {
-     "title": "Microsoft Cognitive Toolkit",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Microsoft_Cognitive_Toolkit",
-     "selected": true
-    },
-    {
-     "title": "Midjourney",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Midjourney",
-     "selected": true
-    },
-    {
-     "title": "Mind (journal)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mind_%28journal%29",
-     "selected": true
-    },
-    {
-     "title": "Mistral AI",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mistral_AI",
-     "selected": true
-    },
-    {
-     "title": "MIT Computer Science and Artificial Intelligence Laboratory",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/MIT_Computer_Science_and_Artificial_Intelligence_Laboratory",
-     "selected": true
-    },
-    {
-     "title": "Modèle de calcul",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_calcul",
-     "selected": true
-    },
-    {
-     "title": "Modèle de fondation",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_fondation",
-     "selected": true
-    },
-    {
-     "title": "Modèle de langage",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_langage",
-     "selected": true
-    },
-    {
-     "title": "Modèle de langage de raisonnement",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_langage_de_raisonnement",
-     "selected": true
-    },
-    {
-     "title": "Modèle de Markov caché",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_Markov_cach%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Modèle de mixture gaussienne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_mixture_gaussienne",
-     "selected": true
-    },
-    {
-     "title": "Modèle des croyances transférables",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_des_croyances_transf%C3%A9rables",
-     "selected": true
-    },
-    {
-     "title": "Modèle discriminatif",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_discriminatif",
-     "selected": true
-    },
-    {
-     "title": "Modèle du monde (intelligence artificielle)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_du_monde_%28intelligence_artificielle%29",
-     "selected": true
-    },
-    {
-     "title": "Modèle génératif",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_g%C3%A9n%C3%A9ratif",
-     "selected": true
-    },
-    {
-     "title": "Modèle graphique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_graphique",
-     "selected": true
-    },
-    {
-     "title": "Modèle linéaire généralisé",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_lin%C3%A9aire_g%C3%A9n%C3%A9ralis%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Modèle probit",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_probit",
-     "selected": true
-    },
-    {
-     "title": "Modèle statistique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_statistique",
-     "selected": true
-    },
-    {
-     "title": "Modèle texte-image",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_texte-image",
-     "selected": true
-    },
-    {
-     "title": "Modèle texte-vidéo",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_texte-vid%C3%A9o",
-     "selected": true
-    },
-    {
-     "title": "Modèles de Markov cachés",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8les_de_Markov_cach%C3%A9s",
-     "selected": true
-    },
-    {
-     "title": "Moteur de recherche",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Moteur_de_recherche",
-     "selected": true
-    },
-    {
-     "title": "Multimodalité (IA)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Multimodalit%C3%A9_%28IA%29",
-     "selected": true
-    },
-    {
-     "title": "Multiprocesseur",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Multiprocesseur",
-     "selected": true
-    },
-    {
-     "title": "Multithreading",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Multithreading",
-     "selected": true
-    },
-    {
-     "title": "Musique assistée par ordinateur",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Musique_assist%C3%A9e_par_ordinateur",
-     "selected": true
-    },
-    {
-     "title": "Nanotechnologies, biotechnologies, informatique et sciences cognitives",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Nanotechnologies%2C_biotechnologies%2C_informatique_et_sciences_cognitives",
-     "selected": true
-    },
-    {
-     "title": "Neurone",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Neurone",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
      "selected": true
     },
     {
@@ -586,160 +26,6 @@
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Neurone_formel",
-     "selected": true
-    },
-    {
-     "title": "Neurophysiologie",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Neurophysiologie",
-     "selected": true
-    },
-    {
-     "title": "Nick Bostrom",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Nick_Bostrom",
-     "selected": true
-    },
-    {
-     "title": "Non-linéarité",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Non-lin%C3%A9arit%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Nouvelles technologies",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Nouvelles_technologies",
-     "selected": true
-    },
-    {
-     "title": "Noyau polynomial",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Noyau_polynomial",
-     "selected": true
-    },
-    {
-     "title": "Office québécois de la langue française",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Office_qu%C3%A9b%C3%A9cois_de_la_langue_fran%C3%A7aise",
-     "selected": true
-    },
-    {
-     "title": "Open source",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Open_source",
-     "selected": true
-    },
-    {
-     "title": "OpenAI",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/OpenAI",
-     "selected": true
-    },
-    {
-     "title": "OPTICS",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/OPTICS",
-     "selected": true
-    },
-    {
-     "title": "Optimisation en ligne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Optimisation_en_ligne",
-     "selected": true
-    },
-    {
-     "title": "Optimisation (mathématiques)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Optimisation_%28math%C3%A9matiques%29",
-     "selected": true
-    },
-    {
-     "title": "Optimisation par essaims particulaires",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Optimisation_par_essaims_particulaires",
-     "selected": true
-    },
-    {
-     "title": "Ordinateur quantique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Ordinateur_quantique",
-     "selected": true
-    },
-    {
-     "title": "Paradigme (programmation)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Paradigme_%28programmation%29",
-     "selected": true
-    },
-    {
-     "title": "Parallélisme (informatique)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Parall%C3%A9lisme_%28informatique%29",
-     "selected": true
-    },
-    {
-     "title": "Paramètre d'un modèle de langage",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Param%C3%A8tre_d%27un_mod%C3%A8le_de_langage",
-     "selected": true
-    },
-    {
-     "title": "Partenariat mondial sur l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Partenariat_mondial_sur_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Partenariat sur l'IA",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Partenariat_sur_l%27IA",
-     "selected": true
-    },
-    {
-     "title": "Partitionnement de données",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Partitionnement_de_donn%C3%A9es",
-     "selected": true
-    },
-    {
-     "title": "Parvis Alan-Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Parvis_Alan-Turing",
-     "selected": true
-    },
-    {
-     "title": "Perception",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Perception",
-     "selected": true
-    },
-    {
-     "title": "Perception artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Perception_artificielle",
      "selected": true
     },
     {
@@ -757,52 +43,10 @@
      "selected": true
     },
     {
-     "title": "Peter Norvig",
+     "title": "Réseau de neurones à action directe",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Peter_Norvig",
-     "selected": true
-    },
-    {
-     "title": "Petit modèle de langage",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Petit_mod%C3%A8le_de_langage",
-     "selected": true
-    },
-    {
-     "title": "Philosophie de l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Philosophie_de_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Physique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Physique",
-     "selected": true
-    },
-    {
-     "title": "Pilote automatique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pilote_automatique",
-     "selected": true
-    },
-    {
-     "title": "Planification (intelligence artificielle)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Planification_%28intelligence_artificielle%29",
-     "selected": true
-    },
-    {
-     "title": "Point de vue d'Hubert Dreyfus sur l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Point_de_vue_d%27Hubert_Dreyfus_sur_l%27intelligence_artificielle",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_%C3%A0_action_directe",
      "selected": true
     },
     {
@@ -813,220 +57,24 @@
      "selected": true
     },
     {
-     "title": "Power and Progress",
+     "title": "Fonction d'activation",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Power_and_Progress",
+     "url": "https://fr.wikipedia.org/wiki/Fonction_d%27activation",
      "selected": true
     },
     {
-     "title": "Preuve de concept",
+     "title": "Sigmoïde (mathématiques)",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Preuve_de_concept",
+     "url": "https://fr.wikipedia.org/wiki/Sigmo%C3%AFde_%28math%C3%A9matiques%29",
      "selected": true
     },
     {
-     "title": "Principaux projets et réalisations en intelligence artificielle",
+     "title": "Fonction softmax",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Principaux_projets_et_r%C3%A9alisations_en_intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Principe de Church-Turing-Deutsch",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Principe_de_Church-Turing-Deutsch",
-     "selected": true
-    },
-    {
-     "title": "Prix Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Prix_Turing",
-     "selected": true
-    },
-    {
-     "title": "Problème de l'arrêt",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_de_l%27arr%C3%AAt",
-     "selected": true
-    },
-    {
-     "title": "Processeur",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Processeur",
-     "selected": true
-    },
-    {
-     "title": "Processeur graphique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Processeur_graphique",
-     "selected": true
-    },
-    {
-     "title": "Processus gaussien",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Processus_gaussien",
-     "selected": true
-    },
-    {
-     "title": "Programmation concurrente",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Programmation_concurrente",
-     "selected": true
-    },
-    {
-     "title": "Programmation génétique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Programmation_g%C3%A9n%C3%A9tique",
-     "selected": true
-    },
-    {
-     "title": "Programmation informatique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Programmation_informatique",
-     "selected": true
-    },
-    {
-     "title": "Programme d'échecs",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Programme_d%27%C3%A9checs",
-     "selected": true
-    },
-    {
-     "title": "Programme informatique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Programme_informatique",
-     "selected": true
-    },
-    {
-     "title": "Prolog",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Prolog",
-     "selected": true
-    },
-    {
-     "title": "Puce d'accélération de réseaux de neurones",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Puce_d%27acc%C3%A9l%C3%A9ration_de_r%C3%A9seaux_de_neurones",
-     "selected": true
-    },
-    {
-     "title": "Puissance de calcul",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Puissance_de_calcul",
-     "selected": true
-    },
-    {
-     "title": "Pulvérisation (mathématiques)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Pulv%C3%A9risation_%28math%C3%A9matiques%29",
-     "selected": true
-    },
-    {
-     "title": "PyTorch",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/PyTorch",
-     "selected": true
-    },
-    {
-     "title": "Radio Canada",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Radio_Canada",
-     "selected": true
-    },
-    {
-     "title": "Radiographie",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Radiographie",
-     "selected": true
-    },
-    {
-     "title": "Raisonnement",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Raisonnement",
-     "selected": true
-    },
-    {
-     "title": "Raymond Kurzweil",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Raymond_Kurzweil",
-     "selected": true
-    },
-    {
-     "title": "Réalité virtuelle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9alit%C3%A9_virtuelle",
-     "selected": true
-    },
-    {
-     "title": "Recherche automatique d'architecture neuronale",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Recherche_automatique_d%27architecture_neuronale",
-     "selected": true
-    },
-    {
-     "title": "Recherche opérationnelle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Recherche_op%C3%A9rationnelle",
-     "selected": true
-    },
-    {
-     "title": "Reconnaissance automatique de la parole",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_automatique_de_la_parole",
-     "selected": true
-    },
-    {
-     "title": "Reconnaissance d'image",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_d%27image",
-     "selected": true
-    },
-    {
-     "title": "Reconnaissance de formes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_de_formes",
-     "selected": true
-    },
-    {
-     "title": "Reconnaissance optique de caractères",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res",
-     "selected": true
-    },
-    {
-     "title": "Reddit",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Reddit",
+     "url": "https://fr.wikipedia.org/wiki/Fonction_softmax",
      "selected": true
     },
     {
@@ -1037,94 +85,17 @@
      "selected": true
     },
     {
-     "title": "Réduction de la dimensionnalité",
+     "title": "Rétropropagation du gradient",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9duction_de_la_dimensionnalit%C3%A9",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9tropropagation_du_gradient",
      "selected": true
     },
     {
-     "title": "Réglage fin",
+     "title": "Rétropropagation à travers le temps",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin",
-     "selected": true
-    },
-    {
-     "title": "Règle d'association",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A8gle_d%27association",
-     "selected": true
-    },
-    {
-     "title": "Règlement sur l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Règlement sur l'intelligence artificielle (Union européenne)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_l%27intelligence_artificielle_%28Union_europ%C3%A9enne%29",
-     "selected": true
-    },
-    {
-     "title": "Réglementation de l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9glementation_de_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Régression de Poisson",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_de_Poisson",
-     "selected": true
-    },
-    {
-     "title": "Régression linéaire",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_lin%C3%A9aire",
-     "selected": true
-    },
-    {
-     "title": "Régression logistique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_logistique",
-     "selected": true
-    },
-    {
-     "title": "Régression (statistiques)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gression_%28statistiques%29",
-     "selected": true
-    },
-    {
-     "title": "Regroupement hiérarchique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Regroupement_hi%C3%A9rarchique",
-     "selected": true
-    },
-    {
-     "title": "Représentation des connaissances",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Repr%C3%A9sentation_des_connaissances",
-     "selected": true
-    },
-    {
-     "title": "Réseau bayésien",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_bay%C3%A9sien",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9tropropagation_%C3%A0_travers_le_temps",
      "selected": true
     },
     {
@@ -1135,10 +106,10 @@
      "selected": true
     },
     {
-     "title": "Réseau de neurones à action directe",
+     "title": "Machine de Boltzmann restreinte",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_%C3%A0_action_directe",
+     "url": "https://fr.wikipedia.org/wiki/Machine_de_Boltzmann_restreinte",
      "selected": true
     },
     {
@@ -1149,24 +120,24 @@
      "selected": true
     },
     {
-     "title": "Réseau de neurones à propagation avant",
+     "title": "Calcul par réservoir",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_%C3%A0_propagation_avant",
+     "url": "https://fr.wikipedia.org/wiki/Calcul_par_r%C3%A9servoir",
      "selected": true
     },
     {
-     "title": "Réseau de neurones (biologie)",
+     "title": "Apprentissage profond",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_%28biologie%29",
+     "url": "https://fr.wikipedia.org/wiki/Apprentissage_profond",
      "selected": true
     },
     {
-     "title": "Réseau de neurones de Hopfield",
+     "title": "Réseau neuronal convolutif",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_de_Hopfield",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif",
      "selected": true
     },
     {
@@ -1177,10 +148,17 @@
      "selected": true
     },
     {
-     "title": "Réseau neuronal convolutif",
+     "title": "Auto-encodeur",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_convolutif",
+     "url": "https://fr.wikipedia.org/wiki/Auto-encodeur",
+     "selected": true
+    },
+    {
+     "title": "Auto-encodeur variationnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auto-encodeur_variationnel",
      "selected": true
     },
     {
@@ -1198,59 +176,619 @@
      "selected": true
     },
     {
-     "title": "Réseaux de neurones",
+     "title": "Attention (apprentissage automatique)",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seaux_de_neurones",
+     "url": "https://fr.wikipedia.org/wiki/Attention_%28apprentissage_automatique%29",
      "selected": true
     },
     {
-     "title": "Réseaux de neurones artificiels",
+     "title": "Transformeur",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seaux_de_neurones_artificiels",
+     "url": "https://fr.wikipedia.org/wiki/Transformeur",
      "selected": true
     },
     {
-     "title": "Réseaux de neurones récurrents",
+     "title": "Recherche automatique d'architecture neuronale",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seaux_de_neurones_r%C3%A9currents",
+     "url": "https://fr.wikipedia.org/wiki/Recherche_automatique_d%27architecture_neuronale",
      "selected": true
     },
     {
-     "title": "Rétropropagation à travers le temps",
+     "title": "AlexNet",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9tropropagation_%C3%A0_travers_le_temps",
+     "url": "https://fr.wikipedia.org/wiki/AlexNet",
      "selected": true
     },
     {
-     "title": "Rétropropagation du gradient",
+     "title": "ImageNet",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/R%C3%A9tropropagation_du_gradient",
+     "url": "https://fr.wikipedia.org/wiki/ImageNet",
      "selected": true
     },
     {
-     "title": "Ridley Scott",
+     "title": "Comparaison de logiciels d'apprentissage profond",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Ridley_Scott",
+     "url": "https://fr.wikipedia.org/wiki/Comparaison_de_logiciels_d%27apprentissage_profond",
      "selected": true
     },
     {
-     "title": "Risque existentiel lié à l'intelligence artificielle générale",
+     "title": "TensorFlow",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Risque_existentiel_li%C3%A9_%C3%A0_l%27intelligence_artificielle_g%C3%A9n%C3%A9rale",
+     "url": "https://fr.wikipedia.org/wiki/TensorFlow",
      "selected": true
     },
     {
-     "title": "Risque existentiel posé par l'intelligence artificielle",
+     "title": "Keras",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Risque_existentiel_pos%C3%A9_par_l%27intelligence_artificielle",
+     "url": "https://fr.wikipedia.org/wiki/Keras",
+     "selected": true
+    },
+    {
+     "title": "PyTorch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/PyTorch",
+     "selected": true
+    },
+    {
+     "title": "Theano (logiciel)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theano_%28logiciel%29",
+     "selected": true
+    },
+    {
+     "title": "Microsoft Cognitive Toolkit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microsoft_Cognitive_Toolkit",
+     "selected": true
+    },
+    {
+     "title": "Processeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Processeur",
+     "selected": true
+    },
+    {
+     "title": "Carte graphique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_graphique",
+     "selected": true
+    },
+    {
+     "title": "Processeur graphique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Processeur_graphique",
+     "selected": true
+    },
+    {
+     "title": "General-purpose processing on graphics processing units",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/General-purpose_processing_on_graphics_processing_units",
+     "selected": true
+    },
+    {
+     "title": "Puce d'accélération de réseaux de neurones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puce_d%27acc%C3%A9l%C3%A9ration_de_r%C3%A9seaux_de_neurones",
+     "selected": true
+    },
+    {
+     "title": "Tensor Processing Unit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tensor_Processing_Unit",
+     "selected": true
+    },
+    {
+     "title": "FLOPS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FLOPS",
+     "selected": true
+    },
+    {
+     "title": "Centre de données",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_de_donn%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Cloudera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cloudera",
+     "selected": true
+    },
+    {
+     "title": "Ordinateur quantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordinateur_quantique",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle quantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_quantique",
+     "selected": true
+    },
+    {
+     "title": "Langage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langage",
+     "selected": true
+    },
+    {
+     "title": "Langage naturel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langage_naturel",
+     "selected": true
+    },
+    {
+     "title": "Traitement automatique des langues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
+     "selected": true
+    },
+    {
+     "title": "Compréhension du langage naturel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compr%C3%A9hension_du_langage_naturel",
+     "selected": true
+    },
+    {
+     "title": "Analyse lexicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Analyse_lexicale",
+     "selected": true
+    },
+    {
+     "title": "Reconnaissance automatique de la parole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_automatique_de_la_parole",
+     "selected": true
+    },
+    {
+     "title": "Synthèse vocale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synth%C3%A8se_vocale",
+     "selected": true
+    },
+    {
+     "title": "Reconnaissance optique de caractères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Traduction automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traduction_automatique",
+     "selected": true
+    },
+    {
+     "title": "DeepL",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DeepL",
+     "selected": true
+    },
+    {
+     "title": "Moteur de recherche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_de_recherche",
+     "selected": true
+    },
+    {
+     "title": "Bot informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bot_informatique",
+     "selected": true
+    },
+    {
+     "title": "Messagerie instantanée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messagerie_instantan%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Assistant personnel intelligent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assistant_personnel_intelligent",
+     "selected": true
+    },
+    {
+     "title": "Modèle de langage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_langage",
+     "selected": true
+    },
+    {
+     "title": "Grand modèle de langage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage",
+     "selected": true
+    },
+    {
+     "title": "Petit modèle de langage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_mod%C3%A8le_de_langage",
+     "selected": true
+    },
+    {
+     "title": "Transformeur génératif préentraîné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transformeur_g%C3%A9n%C3%A9ratif_pr%C3%A9entra%C3%AEn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "BERT (modèle de langage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/BERT_%28mod%C3%A8le_de_langage%29",
+     "selected": true
+    },
+    {
+     "title": "Token (intelligence artificielle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Token_%28intelligence_artificielle%29",
+     "selected": true
+    },
+    {
+     "title": "Paramètre d'un modèle de langage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Param%C3%A8tre_d%27un_mod%C3%A8le_de_langage",
+     "selected": true
+    },
+    {
+     "title": "Modèle de fondation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_fondation",
+     "selected": true
+    },
+    {
+     "title": "Modèle de langage de raisonnement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_langage_de_raisonnement",
+     "selected": true
+    },
+    {
+     "title": "Réglage fin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin",
+     "selected": true
+    },
+    {
+     "title": "Génération à enrichissement contextuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_%C3%A0_enrichissement_contextuel",
+     "selected": true
+    },
+    {
+     "title": "Ingénierie de prompt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_de_prompt",
+     "selected": true
+    },
+    {
+     "title": "Hallucination (intelligence artificielle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hallucination_%28intelligence_artificielle%29",
+     "selected": true
+    },
+    {
+     "title": "Multimodalité (IA)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Multimodalit%C3%A9_%28IA%29",
+     "selected": true
+    },
+    {
+     "title": "Modèle du monde (intelligence artificielle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_du_monde_%28intelligence_artificielle%29",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle agentique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_agentique",
+     "selected": true
+    },
+    {
+     "title": "ChatGPT",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/ChatGPT",
+     "selected": true
+    },
+    {
+     "title": "GPT-3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/GPT-3",
+     "selected": true
+    },
+    {
+     "title": "Claude (modèle de langage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_%28mod%C3%A8le_de_langage%29",
+     "selected": true
+    },
+    {
+     "title": "LLaMA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LLaMA",
+     "selected": true
+    },
+    {
+     "title": "Watson (intelligence artificielle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Watson_%28intelligence_artificielle%29",
+     "selected": true
+    },
+    {
+     "title": "Génération automatique de texte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ration_automatique_de_texte",
+     "selected": true
+    },
+    {
+     "title": "Écriture assistée par intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89criture_assist%C3%A9e_par_intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Art créé par intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_cr%C3%A9%C3%A9_par_intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Modèle texte-image",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_texte-image",
+     "selected": true
+    },
+    {
+     "title": "Modèle texte-vidéo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_texte-vid%C3%A9o",
+     "selected": true
+    },
+    {
+     "title": "DALL-E",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DALL-E",
+     "selected": true
+    },
+    {
+     "title": "Midjourney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Midjourney",
+     "selected": true
+    },
+    {
+     "title": "Stable Diffusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stable_Diffusion",
+     "selected": true
+    },
+    {
+     "title": "Musique assistée par ordinateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_assist%C3%A9e_par_ordinateur",
+     "selected": true
+    },
+    {
+     "title": "Deepfake",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deepfake",
+     "selected": true
+    },
+    {
+     "title": "Détection de contenu généré par intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9tection_de_contenu_g%C3%A9n%C3%A9r%C3%A9_par_intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Perception artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perception_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Vision par ordinateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vision_par_ordinateur",
+     "selected": true
+    },
+    {
+     "title": "Traitement d'images",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_d%27images",
+     "selected": true
+    },
+    {
+     "title": "Segmentation d'image",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Segmentation_d%27image",
+     "selected": true
+    },
+    {
+     "title": "Reconnaissance de formes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reconnaissance_de_formes",
+     "selected": true
+    },
+    {
+     "title": "Système de reconnaissance faciale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_reconnaissance_faciale",
+     "selected": true
+    },
+    {
+     "title": "Radiographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiographie",
+     "selected": true
+    },
+    {
+     "title": "Réalité virtuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9alit%C3%A9_virtuelle",
+     "selected": true
+    },
+    {
+     "title": "Jeu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle dans le jeu vidéo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_dans_le_jeu_vid%C3%A9o",
+     "selected": true
+    },
+    {
+     "title": "Go (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "AlphaGo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/AlphaGo",
+     "selected": true
+    },
+    {
+     "title": "Match AlphaGo - Lee Sedol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Match_AlphaGo_-_Lee_Sedol",
+     "selected": true
+    },
+    {
+     "title": "Lee Sedol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lee_Sedol",
+     "selected": true
+    },
+    {
+     "title": "Fan Hui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fan_Hui",
+     "selected": true
+    },
+    {
+     "title": "Programme d'échecs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Programme_d%27%C3%A9checs",
+     "selected": true
+    },
+    {
+     "title": "Deep Blue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deep_Blue",
+     "selected": true
+    },
+    {
+     "title": "Matchs Deep Blue contre Kasparov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matchs_Deep_Blue_contre_Kasparov",
+     "selected": true
+    },
+    {
+     "title": "Garry Kasparov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garry_Kasparov",
+     "selected": true
+    },
+    {
+     "title": "Jeopardy!",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeopardy%21",
      "selected": true
     },
     {
@@ -1268,465 +806,24 @@
      "selected": true
     },
     {
-     "title": "Roger Penrose",
+     "title": "Automatique",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Roger_Penrose",
+     "url": "https://fr.wikipedia.org/wiki/Automatique",
      "selected": true
     },
     {
-     "title": "Ronald J. Williams",
+     "title": "Automatisation industrielle",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Ronald_J._Williams",
+     "url": "https://fr.wikipedia.org/wiki/Automatisation_industrielle",
      "selected": true
     },
     {
-     "title": "Sam Altman",
+     "title": "Pilote automatique",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Sam_Altman",
-     "selected": true
-    },
-    {
-     "title": "Saut de Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Saut_de_Turing",
-     "selected": true
-    },
-    {
-     "title": "Scale AI",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Scale_AI",
-     "selected": true
-    },
-    {
-     "title": "Science des données",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Science_des_donn%C3%A9es",
-     "selected": true
-    },
-    {
-     "title": "Sciences cognitives",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Sciences_cognitives",
-     "selected": true
-    },
-    {
-     "title": "Scikit-learn",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Scikit-learn",
-     "selected": true
-    },
-    {
-     "title": "Segmentation d'image",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Segmentation_d%27image",
-     "selected": true
-    },
-    {
-     "title": "Sélection de caractéristique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/S%C3%A9lection_de_caract%C3%A9ristique",
-     "selected": true
-    },
-    {
-     "title": "Sémantique des langages de programmation",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/S%C3%A9mantique_des_langages_de_programmation",
-     "selected": true
-    },
-    {
-     "title": "Série temporelle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rie_temporelle",
-     "selected": true
-    },
-    {
-     "title": "Seymour Papert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Seymour_Papert",
-     "selected": true
-    },
-    {
-     "title": "Sigmoïde (mathématiques)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Sigmo%C3%AFde_%28math%C3%A9matiques%29",
-     "selected": true
-    },
-    {
-     "title": "Singularitarisme",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Singularitarisme",
-     "selected": true
-    },
-    {
-     "title": "Singularité technologique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Singularit%C3%A9_technologique",
-     "selected": true
-    },
-    {
-     "title": "Sommet pour l'action sur l'intelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Sommet_pour_l%27action_sur_l%27intelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Stable Diffusion",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Stable_Diffusion",
-     "selected": true
-    },
-    {
-     "title": "Statistique multivariée",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Statistique_multivari%C3%A9e",
-     "selected": true
-    },
-    {
-     "title": "Stephen Hawking",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Stephen_Hawking",
-     "selected": true
-    },
-    {
-     "title": "Stéréotype",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/St%C3%A9r%C3%A9otype",
-     "selected": true
-    },
-    {
-     "title": "Stratégie d'évolution",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Strat%C3%A9gie_d%27%C3%A9volution",
-     "selected": true
-    },
-    {
-     "title": "Structure de données",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Structure_de_donn%C3%A9es",
-     "selected": true
-    },
-    {
-     "title": "Stuart Russell",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Stuart_Russell",
-     "selected": true
-    },
-    {
-     "title": "Superintelligence",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Superintelligence",
-     "selected": true
-    },
-    {
-     "title": "Superintelligence artificielle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Superintelligence_artificielle",
-     "selected": true
-    },
-    {
-     "title": "Surapprentissage",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Surapprentissage",
-     "selected": true
-    },
-    {
-     "title": "Sûreté des intelligences artificielles",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/S%C3%BBret%C3%A9_des_intelligences_artificielles",
-     "selected": true
-    },
-    {
-     "title": "Synthèse vocale",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Synth%C3%A8se_vocale",
-     "selected": true
-    },
-    {
-     "title": "Système d'armes létales autonome",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27armes_l%C3%A9tales_autonome",
-     "selected": true
-    },
-    {
-     "title": "Système de crédit social",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_cr%C3%A9dit_social",
-     "selected": true
-    },
-    {
-     "title": "Système de reconnaissance faciale",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_reconnaissance_faciale",
-     "selected": true
-    },
-    {
-     "title": "Système expert",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_expert",
-     "selected": true
-    },
-    {
-     "title": "Tensor Processing Unit",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Tensor_Processing_Unit",
-     "selected": true
-    },
-    {
-     "title": "TensorFlow",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/TensorFlow",
-     "selected": true
-    },
-    {
-     "title": "Test de primalité",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Test_de_primalit%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Test de Voight-Kampff",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Test_de_Voight-Kampff",
-     "selected": true
-    },
-    {
-     "title": "Test du χ²",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Test_du_%CF%87%C2%B2",
-     "selected": true
-    },
-    {
-     "title": "Theano (logiciel)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Theano_%28logiciel%29",
-     "selected": true
-    },
-    {
-     "title": "Théorème d'approximation universelle",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_d%27approximation_universelle",
-     "selected": true
-    },
-    {
-     "title": "Théorème de Cover",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Cover",
-     "selected": true
-    },
-    {
-     "title": "Théorème de Cox-Jaynes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Cox-Jaynes",
-     "selected": true
-    },
-    {
-     "title": "Théorème de Mercer",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_de_Mercer",
-     "selected": true
-    },
-    {
-     "title": "Théorie de l'apprentissage statistique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27apprentissage_statistique",
-     "selected": true
-    },
-    {
-     "title": "Théorie de l'information",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27information",
-     "selected": true
-    },
-    {
-     "title": "Théorie de la complexité (informatique théorique)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_complexit%C3%A9_%28informatique_th%C3%A9orique%29",
-     "selected": true
-    },
-    {
-     "title": "Théorie de la décision",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_d%C3%A9cision",
-     "selected": true
-    },
-    {
-     "title": "Théorie de Vapnik-Chervonenkis",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_Vapnik-Chervonenkis",
-     "selected": true
-    },
-    {
-     "title": "Théorie des automates",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_automates",
-     "selected": true
-    },
-    {
-     "title": "Théorie des graphes",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_graphes",
-     "selected": true
-    },
-    {
-     "title": "Théorie des jeux",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_jeux",
-     "selected": true
-    },
-    {
-     "title": "Théorie des langages de programmation",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_langages_de_programmation",
-     "selected": true
-    },
-    {
-     "title": "Thèse de Church",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Th%C3%A8se_de_Church",
-     "selected": true
-    },
-    {
-     "title": "Token (intelligence artificielle)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Token_%28intelligence_artificielle%29",
-     "selected": true
-    },
-    {
-     "title": "Traduction automatique",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Traduction_automatique",
-     "selected": true
-    },
-    {
-     "title": "Traitement automatique de la langue",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_de_la_langue",
-     "selected": true
-    },
-    {
-     "title": "Traitement automatique des langues",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_des_langues",
-     "selected": true
-    },
-    {
-     "title": "Traitement automatique du langage naturel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Traitement_automatique_du_langage_naturel",
-     "selected": true
-    },
-    {
-     "title": "Traitement d'images",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Traitement_d%27images",
-     "selected": true
-    },
-    {
-     "title": "Traitement du langage naturel",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Traitement_du_langage_naturel",
-     "selected": true
-    },
-    {
-     "title": "Transformeur",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Transformeur",
-     "selected": true
-    },
-    {
-     "title": "Transformeur génératif préentraîné",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Transformeur_g%C3%A9n%C3%A9ratif_pr%C3%A9entra%C3%AEn%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Transhumanisme",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Transhumanisme",
-     "selected": true
-    },
-    {
-     "title": "Turing",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Turing",
-     "selected": true
-    },
-    {
-     "title": "U-matrix",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/U-matrix",
-     "selected": true
-    },
-    {
-     "title": "Vecteur",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vecteur",
+     "url": "https://fr.wikipedia.org/wiki/Pilote_automatique",
      "selected": true
     },
     {
@@ -1737,59 +834,220 @@
      "selected": true
     },
     {
-     "title": "Vérification de modèles",
+     "title": "Intelligence ambiante",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/V%C3%A9rification_de_mod%C3%A8les",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_ambiante",
      "selected": true
     },
     {
-     "title": "Vernor Vinge",
+     "title": "Informatique ubiquitaire",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vernor_Vinge",
+     "url": "https://fr.wikipedia.org/wiki/Informatique_ubiquitaire",
      "selected": true
     },
     {
-     "title": "Vie artificielle",
+     "title": "Interactions humain-machine",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vie_artificielle",
+     "url": "https://fr.wikipedia.org/wiki/Interactions_humain-machine",
      "selected": true
     },
     {
-     "title": "Vision artificielle",
+     "title": "Interface neuronale directe",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vision_artificielle",
+     "url": "https://fr.wikipedia.org/wiki/Interface_neuronale_directe",
      "selected": true
     },
     {
-     "title": "Vision par ordinateur",
+     "title": "Intelligence artificielle distribuée",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vision_par_ordinateur",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_distribu%C3%A9e",
      "selected": true
     },
     {
-     "title": "Visualisation de données",
+     "title": "Intelligence artificielle dans la santé",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Visualisation_de_donn%C3%A9es",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_dans_la_sant%C3%A9",
      "selected": true
     },
     {
-     "title": "Vladimir Vapnik",
+     "title": "Intelligence artificielle dans la santé mentale",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vladimir_Vapnik",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_dans_la_sant%C3%A9_mentale",
      "selected": true
     },
     {
-     "title": "Vulnérabilité (informatique)",
+     "title": "AlphaFold",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_%28informatique%29",
+     "url": "https://fr.wikipedia.org/wiki/AlphaFold",
+     "selected": true
+    },
+    {
+     "title": "Bio-informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bio-informatique",
+     "selected": true
+    },
+    {
+     "title": "Logistique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logistique",
+     "selected": true
+    },
+    {
+     "title": "OpenAI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/OpenAI",
+     "selected": true
+    },
+    {
+     "title": "Google DeepMind",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Google_DeepMind",
+     "selected": true
+    },
+    {
+     "title": "Anthropic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anthropic",
+     "selected": true
+    },
+    {
+     "title": "Mistral AI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mistral_AI",
+     "selected": true
+    },
+    {
+     "title": "Hugging Face",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugging_Face",
+     "selected": true
+    },
+    {
+     "title": "Scale AI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scale_AI",
+     "selected": true
+    },
+    {
+     "title": "Google",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Google",
+     "selected": true
+    },
+    {
+     "title": "Apple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apple",
+     "selected": true
+    },
+    {
+     "title": "Apple Intelligence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apple_Intelligence",
+     "selected": true
+    },
+    {
+     "title": "Meta (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meta_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Association for the Advancement of Artificial Intelligence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_for_the_Advancement_of_Artificial_Intelligence",
+     "selected": true
+    },
+    {
+     "title": "Association for Computing Machinery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_for_Computing_Machinery",
+     "selected": true
+    },
+    {
+     "title": "MIT Computer Science and Artificial Intelligence Laboratory",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MIT_Computer_Science_and_Artificial_Intelligence_Laboratory",
+     "selected": true
+    },
+    {
+     "title": "Institut national de recherche en informatique et en automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_national_de_recherche_en_informatique_et_en_automatique",
+     "selected": true
+    },
+    {
+     "title": "Agence francophone pour l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_francophone_pour_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Ingénieur en intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ing%C3%A9nieur_en_intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "John McCarthy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_McCarthy",
+     "selected": true
+    },
+    {
+     "title": "Marvin Minsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marvin_Minsky",
+     "selected": true
+    },
+    {
+     "title": "Herbert Simon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbert_Simon",
+     "selected": true
+    },
+    {
+     "title": "Seymour Papert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seymour_Papert",
+     "selected": true
+    },
+    {
+     "title": "Joseph Weizenbaum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Weizenbaum",
      "selected": true
     },
     {
@@ -1807,38 +1065,31 @@
      "selected": true
     },
     {
-     "title": "Watson (intelligence artificielle)",
+     "title": "John Joseph Hopfield",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Watson_%28intelligence_artificielle%29",
+     "url": "https://fr.wikipedia.org/wiki/John_Joseph_Hopfield",
      "selected": true
     },
     {
-     "title": "Weka (informatique)",
+     "title": "Jack Copeland",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Weka_%28informatique%29",
+     "url": "https://fr.wikipedia.org/wiki/Jack_Copeland",
      "selected": true
     },
     {
-     "title": "Westworld (série télévisée)",
+     "title": "Prix Turing",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Westworld_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "url": "https://fr.wikipedia.org/wiki/Prix_Turing",
      "selected": true
     },
     {
-     "title": "Wikipédia",
+     "title": "Geoffrey Hinton",
      "language": "fr",
      "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia",
-     "selected": true
-    },
-    {
-     "title": "Wired (magazine)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Wired_%28magazine%29",
+     "url": "https://fr.wikipedia.org/wiki/Geoffrey_Hinton",
      "selected": true
     },
     {
@@ -1849,586 +1100,1382 @@
      "selected": true
     },
     {
-     "title": "Yann LeCun",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Yann_LeCun",
-     "selected": true
-    },
-    {
      "title": "Yoshua Bengio",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Yoshua_Bengio",
+     "selected": true
+    },
+    {
+     "title": "David Rumelhart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Rumelhart",
+     "selected": true
+    },
+    {
+     "title": "Ronald J. Williams",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ronald_J._Williams",
+     "selected": true
+    },
+    {
+     "title": "Ian Goodfellow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ian_Goodfellow",
+     "selected": true
+    },
+    {
+     "title": "Ilya Sutskever",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ilya_Sutskever",
+     "selected": true
+    },
+    {
+     "title": "Vladimir Vapnik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vladimir_Vapnik",
+     "selected": true
+    },
+    {
+     "title": "Peter Norvig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Norvig",
+     "selected": true
+    },
+    {
+     "title": "Stuart Russell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stuart_Russell",
+     "selected": true
+    },
+    {
+     "title": "Ben Goertzel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ben_Goertzel",
+     "selected": true
+    },
+    {
+     "title": "Emily Bender",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emily_Bender",
+     "selected": true
+    },
+    {
+     "title": "Kate Crawford",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kate_Crawford",
+     "selected": true
+    },
+    {
+     "title": "Sam Altman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sam_Altman",
+     "selected": true
+    },
+    {
+     "title": "Elon Musk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elon_Musk",
+     "selected": true
+    },
+    {
+     "title": "Jean-Gabriel Ganascia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Gabriel_Ganascia",
+     "selected": true
+    },
+    {
+     "title": "Jean-Paul Delahaye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Delahaye",
+     "selected": true
+    },
+    {
+     "title": "Jean-Paul Haton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Paul_Haton",
+     "selected": true
+    },
+    {
+     "title": "Jean-Yves Girard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Yves_Girard",
+     "selected": true
+    },
+    {
+     "title": "David Louapre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Louapre",
+     "selected": true
+    },
+    {
+     "title": "Laurent Alexandre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Alexandre",
+     "selected": true
+    },
+    {
+     "title": "Stephen Hawking",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stephen_Hawking",
+     "selected": true
+    },
+    {
+     "title": "Éthique de l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Éthique de l'informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_l%27informatique",
+     "selected": true
+    },
+    {
+     "title": "Biais algorithmique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biais_algorithmique",
+     "selected": true
+    },
+    {
+     "title": "Discrimination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discrimination",
+     "selected": true
+    },
+    {
+     "title": "Stéréotype",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9r%C3%A9otype",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle digne de confiance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_digne_de_confiance",
+     "selected": true
+    },
+    {
+     "title": "Déclaration de Montréal pour un développement responsable de l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_de_Montr%C3%A9al_pour_un_d%C3%A9veloppement_responsable_de_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Conférence d'Asilomar sur l'IA bénéfique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_d%27Asilomar_sur_l%27IA_b%C3%A9n%C3%A9fique",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle de remédiation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_de_rem%C3%A9diation",
+     "selected": true
+    },
+    {
+     "title": "Impacts environnementaux de l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impacts_environnementaux_de_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Lanceur d'alerte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lanceur_d%27alerte",
+     "selected": true
+    },
+    {
+     "title": "Éthique appliquée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_appliqu%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Éthique normative",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_normative",
+     "selected": true
+    },
+    {
+     "title": "Méta-éthique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ta-%C3%A9thique",
+     "selected": true
+    },
+    {
+     "title": "Éthique déontologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_d%C3%A9ontologique",
+     "selected": true
+    },
+    {
+     "title": "Conséquentialisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cons%C3%A9quentialisme",
+     "selected": true
+    },
+    {
+     "title": "Éthique de la vertu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_la_vertu",
+     "selected": true
+    },
+    {
+     "title": "Éthique du care",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_du_care",
+     "selected": true
+    },
+    {
+     "title": "Éthique de la discussion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_la_discussion",
+     "selected": true
+    },
+    {
+     "title": "Éthique de l'ingénierie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_l%27ing%C3%A9nierie",
+     "selected": true
+    },
+    {
+     "title": "Éthique des affaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_des_affaires",
+     "selected": true
+    },
+    {
+     "title": "Éthique de l'environnement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_de_l%27environnement",
+     "selected": true
+    },
+    {
+     "title": "Éthique animale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_animale",
+     "selected": true
+    },
+    {
+     "title": "Éthique minimale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89thique_minimale",
+     "selected": true
+    },
+    {
+     "title": "Réglementation de l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9glementation_de_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Règlement sur l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_sur_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Partenariat mondial sur l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Partenariat_mondial_sur_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Partenariat sur l'IA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Partenariat_sur_l%27IA",
+     "selected": true
+    },
+    {
+     "title": "Sommet pour l'action sur l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommet_pour_l%27action_sur_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Lettre ouverte sur l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lettre_ouverte_sur_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Magnifica humanitas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magnifica_humanitas",
+     "selected": true
+    },
+    {
+     "title": "Léon XIV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_XIV",
+     "selected": true
+    },
+    {
+     "title": "Conséquences économiques de l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cons%C3%A9quences_%C3%A9conomiques_de_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Chômage technologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%B4mage_technologique",
+     "selected": true
+    },
+    {
+     "title": "Power and Progress",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Power_and_Progress",
+     "selected": true
+    },
+    {
+     "title": "Système de crédit social",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_cr%C3%A9dit_social",
+     "selected": true
+    },
+    {
+     "title": "Désinformation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sinformation",
+     "selected": true
+    },
+    {
+     "title": "Abus de langage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abus_de_langage",
+     "selected": true
+    },
+    {
+     "title": "Système d'armes létales autonome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27armes_l%C3%A9tales_autonome",
+     "selected": true
+    },
+    {
+     "title": "Drone de combat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drone_de_combat",
+     "selected": true
+    },
+    {
+     "title": "Cyberattaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyberattaque",
+     "selected": true
+    },
+    {
+     "title": "Cyberguerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyberguerre",
+     "selected": true
+    },
+    {
+     "title": "Course aux armements",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Course_aux_armements",
+     "selected": true
+    },
+    {
+     "title": "Superintelligence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Superintelligence",
+     "selected": true
+    },
+    {
+     "title": "Superintelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Superintelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Explosion d'intelligence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Explosion_d%27intelligence",
+     "selected": true
+    },
+    {
+     "title": "Singularité technologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Singularit%C3%A9_technologique",
+     "selected": true
+    },
+    {
+     "title": "Singularitarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Singularitarisme",
+     "selected": true
+    },
+    {
+     "title": "Transhumanisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transhumanisme",
+     "selected": true
+    },
+    {
+     "title": "Raymond Kurzweil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raymond_Kurzweil",
+     "selected": true
+    },
+    {
+     "title": "Vernor Vinge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernor_Vinge",
+     "selected": true
+    },
+    {
+     "title": "Risque existentiel posé par l'intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risque_existentiel_pos%C3%A9_par_l%27intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Sûreté des intelligences artificielles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%BBret%C3%A9_des_intelligences_artificielles",
+     "selected": true
+    },
+    {
+     "title": "Contrôle des capacités de l'IA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contr%C3%B4le_des_capacit%C3%A9s_de_l%27IA",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle amicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_amicale",
+     "selected": true
+    },
+    {
+     "title": "Intelligence synthétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_synth%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Eliezer Yudkowsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eliezer_Yudkowsky",
+     "selected": true
+    },
+    {
+     "title": "Nick Bostrom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nick_Bostrom",
+     "selected": true
+    },
+    {
+     "title": "Max Tegmark",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Max_Tegmark",
+     "selected": true
+    },
+    {
+     "title": "Center for AI Safety",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Center_for_AI_Safety",
+     "selected": true
+    },
+    {
+     "title": "Future of Humanity Institute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Future_of_Humanity_Institute",
+     "selected": true
+    },
+    {
+     "title": "Future of Life Institute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Future_of_Life_Institute",
+     "selected": true
+    },
+    {
+     "title": "Machine Intelligence Research Institute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_Intelligence_Research_Institute",
+     "selected": true
+    },
+    {
+     "title": "Intelligence artificielle dans la fiction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_dans_la_fiction",
+     "selected": true
+    },
+    {
+     "title": "A.I. Intelligence artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A.I._Intelligence_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Blade Runner (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blade_Runner_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Ridley Scott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ridley_Scott",
+     "selected": true
+    },
+    {
+     "title": "Voight-Kampff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voight-Kampff",
+     "selected": true
+    },
+    {
+     "title": "I, Robot (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/I%2C_Robot_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Westworld (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Westworld_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "I.A. La Plus Grande Mutation de l'Histoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/I.A._La_Plus_Grande_Mutation_de_l%27Histoire",
+     "selected": true
+    },
+    {
+     "title": "Le Journal du Net",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Journal_du_Net",
+     "selected": true
+    },
+    {
+     "title": "Le Monde informatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Monde_informatique",
+     "selected": true
+    },
+    {
+     "title": "Société Radio-Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_Radio-Canada",
+     "selected": true
+    },
+    {
+     "title": "Wired (magazine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wired_%28magazine%29",
+     "selected": true
+    },
+    {
+     "title": "Reddit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reddit",
+     "selected": true
+    },
+    {
+     "title": "Wikipédia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Soljenitsyne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Soljenitsyne",
+     "selected": true
+    },
+    {
+     "title": "Astrophysique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astrophysique",
+     "selected": true
+    },
+    {
+     "title": "Physique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Physique",
+     "selected": true
+    },
+    {
+     "title": "Preuve de concept",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Preuve_de_concept",
      "selected": true
     }
    ],
    "chapters": [
     {
      "id": "c1",
-     "title": "Pour aller plus loin : J – M",
+     "title": "Les réseaux de neurones",
      "level": 1,
      "article_keys": [
-      "fr:title:joseph weizenbaum",
-      "fr:title:k-moyennes",
-      "fr:title:kate crawford",
-      "fr:title:keras",
-      "fr:title:la machine de turing",
-      "fr:title:lambda-calcul",
-      "fr:title:lanceur d'alerte",
-      "fr:title:langage",
-      "fr:title:langage de modélisation",
-      "fr:title:langage de programmation",
-      "fr:title:langage dédié",
-      "fr:title:langage formel",
-      "fr:title:langage naturel",
-      "fr:title:langage rationnel",
-      "fr:title:laurent alexandre",
-      "fr:title:le cas alan turing",
-      "fr:title:le journal du net",
-      "fr:title:le monde informatique",
-      "fr:title:lee sedol",
-      "fr:title:législation sur l'intelligence artificielle",
-      "fr:title:léon xiv",
-      "fr:title:lettre ouverte sur l'intelligence artificielle",
-      "fr:title:llama",
-      "fr:title:logic theorist",
-      "fr:title:logiciel",
-      "fr:title:logique formelle",
-      "fr:title:logistique",
-      "fr:title:loi alan turing",
-      "fr:title:loi de probabilité",
-      "fr:title:machine à vecteurs de support",
-      "fr:title:machine d'apprentissage logique",
+      "fr:title:réseau de neurones artificiels",
+      "fr:title:neurone formel",
+      "fr:title:perceptron",
+      "fr:title:perceptron multicouche",
+      "fr:title:réseau de neurones à action directe",
+      "fr:title:porte logique",
+      "fr:title:fonction d'activation",
+      "fr:title:sigmoïde (mathématiques)",
+      "fr:title:fonction softmax",
+      "fr:title:redresseur (réseaux neuronaux)",
+      "fr:title:rétropropagation du gradient",
+      "fr:title:rétropropagation à travers le temps",
+      "fr:title:réseau de hopfield",
       "fr:title:machine de boltzmann restreinte",
-      "fr:title:machine de turing",
-      "fr:title:machine de turing universelle",
-      "fr:title:machine intelligence research institute",
-      "fr:title:magnifica humanitas",
-      "fr:title:marvin minsky",
-      "fr:title:match alphago - lee sedol",
-      "fr:title:matchs deep blue contre kasparov",
-      "fr:title:mathématiques discrètes",
-      "fr:title:max tegmark",
-      "fr:title:mémoire (informatique)",
-      "fr:title:mémorial alan turing",
-      "fr:title:messagerie instantanée",
-      "fr:title:meta (entreprise)",
-      "fr:title:méta-éthique",
-      "fr:title:métaheuristique",
-      "fr:title:méthode de monte-carlo",
-      "fr:title:méthode des k plus proches voisins",
-      "fr:title:méthode des moindres carrés",
-      "fr:title:méthode formelle (informatique)",
-      "fr:title:méthodes à noyaux",
-      "fr:title:microsoft cognitive toolkit",
-      "fr:title:midjourney",
-      "fr:title:mind (journal)",
-      "fr:title:mistral ai",
-      "fr:title:mit computer science and artificial intelligence laboratory",
-      "fr:title:modèle de calcul",
-      "fr:title:modèle de fondation",
-      "fr:title:modèle de langage",
-      "fr:title:modèle de langage de raisonnement",
-      "fr:title:modèle de markov caché",
-      "fr:title:modèle de mixture gaussienne",
-      "fr:title:modèle des croyances transférables",
-      "fr:title:modèle discriminatif",
-      "fr:title:modèle du monde (intelligence artificielle)",
-      "fr:title:modèle génératif",
-      "fr:title:modèle graphique",
-      "fr:title:modèle linéaire généralisé",
-      "fr:title:modèle probit",
-      "fr:title:modèle statistique",
-      "fr:title:modèle texte-image",
-      "fr:title:modèle texte-vidéo",
-      "fr:title:modèles de markov cachés",
-      "fr:title:moteur de recherche",
-      "fr:title:multimodalité (ia)",
-      "fr:title:multiprocesseur",
-      "fr:title:multithreading",
-      "fr:title:musique assistée par ordinateur"
+      "fr:title:réseau de neurones à impulsions",
+      "fr:title:calcul par réservoir"
      ]
     },
     {
      "id": "c2",
-     "title": "Pour aller plus loin : N – P",
+     "title": "L'apprentissage profond",
      "level": 1,
      "article_keys": [
-      "fr:title:nanotechnologies, biotechnologies, informatique et sciences cognitives",
-      "fr:title:neurone",
-      "fr:title:neurone formel",
-      "fr:title:neurophysiologie",
-      "fr:title:nick bostrom",
-      "fr:title:non-linéarité",
-      "fr:title:nouvelles technologies",
-      "fr:title:noyau polynomial",
-      "fr:title:office québécois de la langue française",
-      "fr:title:open source",
-      "fr:title:openai",
-      "fr:title:optics",
-      "fr:title:optimisation en ligne",
-      "fr:title:optimisation (mathématiques)",
-      "fr:title:optimisation par essaims particulaires",
-      "fr:title:ordinateur quantique",
-      "fr:title:paradigme (programmation)",
-      "fr:title:parallélisme (informatique)",
-      "fr:title:paramètre d'un modèle de langage",
-      "fr:title:partenariat mondial sur l'intelligence artificielle",
-      "fr:title:partenariat sur l'ia",
-      "fr:title:partitionnement de données",
-      "fr:title:parvis alan-turing",
-      "fr:title:perception",
-      "fr:title:perception artificielle",
-      "fr:title:perceptron",
-      "fr:title:perceptron multicouche",
-      "fr:title:peter norvig",
-      "fr:title:petit modèle de langage",
-      "fr:title:philosophie de l'intelligence artificielle",
-      "fr:title:physique",
-      "fr:title:pilote automatique",
-      "fr:title:planification (intelligence artificielle)",
-      "fr:title:point de vue d'hubert dreyfus sur l'intelligence artificielle",
-      "fr:title:porte logique",
-      "fr:title:power and progress",
-      "fr:title:preuve de concept",
-      "fr:title:principaux projets et réalisations en intelligence artificielle",
-      "fr:title:principe de church-turing-deutsch",
-      "fr:title:prix turing",
-      "fr:title:problème de l'arrêt",
-      "fr:title:processeur",
-      "fr:title:processeur graphique",
-      "fr:title:processus gaussien",
-      "fr:title:programmation concurrente",
-      "fr:title:programmation génétique",
-      "fr:title:programmation informatique",
-      "fr:title:programme d'échecs",
-      "fr:title:programme informatique",
-      "fr:title:prolog",
-      "fr:title:puce d'accélération de réseaux de neurones",
-      "fr:title:puissance de calcul",
-      "fr:title:pulvérisation (mathématiques)",
-      "fr:title:pytorch"
+      "fr:title:apprentissage profond",
+      "fr:title:réseau neuronal convolutif",
+      "fr:title:réseau de neurones récurrents",
+      "fr:title:auto-encodeur",
+      "fr:title:auto-encodeur variationnel",
+      "fr:title:réseaux antagonistes génératifs",
+      "fr:title:réseaux antagonistes génératifs de wasserstein",
+      "fr:title:attention (apprentissage automatique)",
+      "fr:title:transformeur",
+      "fr:title:recherche automatique d'architecture neuronale",
+      "fr:title:alexnet",
+      "fr:title:imagenet"
      ]
     },
     {
      "id": "c3",
-     "title": "Pour aller plus loin : R",
+     "title": "Outils et matériel de calcul",
      "level": 1,
      "article_keys": [
-      "fr:title:radio canada",
-      "fr:title:radiographie",
-      "fr:title:raisonnement",
-      "fr:title:raymond kurzweil",
-      "fr:title:réalité virtuelle",
-      "fr:title:recherche automatique d'architecture neuronale",
-      "fr:title:recherche opérationnelle",
-      "fr:title:reconnaissance automatique de la parole",
-      "fr:title:reconnaissance d'image",
-      "fr:title:reconnaissance de formes",
-      "fr:title:reconnaissance optique de caractères",
-      "fr:title:reddit",
-      "fr:title:redresseur (réseaux neuronaux)",
-      "fr:title:réduction de la dimensionnalité",
-      "fr:title:réglage fin",
-      "fr:title:règle d'association",
-      "fr:title:règlement sur l'intelligence artificielle",
-      "fr:title:règlement sur l'intelligence artificielle (union européenne)",
-      "fr:title:réglementation de l'intelligence artificielle",
-      "fr:title:régression de poisson",
-      "fr:title:régression linéaire",
-      "fr:title:régression logistique",
-      "fr:title:régression (statistiques)",
-      "fr:title:regroupement hiérarchique",
-      "fr:title:représentation des connaissances",
-      "fr:title:réseau bayésien",
-      "fr:title:réseau de hopfield",
-      "fr:title:réseau de neurones à action directe",
-      "fr:title:réseau de neurones à impulsions",
-      "fr:title:réseau de neurones à propagation avant",
-      "fr:title:réseau de neurones (biologie)",
-      "fr:title:réseau de neurones de hopfield",
-      "fr:title:réseau de neurones récurrents",
-      "fr:title:réseau neuronal convolutif",
-      "fr:title:réseaux antagonistes génératifs",
-      "fr:title:réseaux antagonistes génératifs de wasserstein",
-      "fr:title:réseaux de neurones",
-      "fr:title:réseaux de neurones artificiels",
-      "fr:title:réseaux de neurones récurrents",
-      "fr:title:rétropropagation à travers le temps",
-      "fr:title:rétropropagation du gradient",
-      "fr:title:ridley scott",
-      "fr:title:risque existentiel lié à l'intelligence artificielle générale",
-      "fr:title:risque existentiel posé par l'intelligence artificielle",
-      "fr:title:robot",
-      "fr:title:robotique",
-      "fr:title:roger penrose",
-      "fr:title:ronald j. williams"
+      "fr:title:comparaison de logiciels d'apprentissage profond",
+      "fr:title:tensorflow",
+      "fr:title:keras",
+      "fr:title:pytorch",
+      "fr:title:theano (logiciel)",
+      "fr:title:microsoft cognitive toolkit",
+      "fr:title:processeur",
+      "fr:title:carte graphique",
+      "fr:title:processeur graphique",
+      "fr:title:general-purpose processing on graphics processing units",
+      "fr:title:puce d'accélération de réseaux de neurones",
+      "fr:title:tensor processing unit",
+      "fr:title:flops",
+      "fr:title:centre de données",
+      "fr:title:cloudera",
+      "fr:title:ordinateur quantique",
+      "fr:title:intelligence artificielle quantique"
      ]
     },
     {
      "id": "c4",
-     "title": "Pour aller plus loin : S – T",
+     "title": "Le langage",
      "level": 1,
      "article_keys": [
-      "fr:title:sam altman",
-      "fr:title:saut de turing",
-      "fr:title:scale ai",
-      "fr:title:science des données",
-      "fr:title:sciences cognitives",
-      "fr:title:scikit-learn",
-      "fr:title:segmentation d'image",
-      "fr:title:sélection de caractéristique",
-      "fr:title:sémantique des langages de programmation",
-      "fr:title:série temporelle",
-      "fr:title:seymour papert",
-      "fr:title:sigmoïde (mathématiques)",
-      "fr:title:singularitarisme",
-      "fr:title:singularité technologique",
-      "fr:title:sommet pour l'action sur l'intelligence artificielle",
-      "fr:title:stable diffusion",
-      "fr:title:statistique multivariée",
-      "fr:title:stephen hawking",
-      "fr:title:stéréotype",
-      "fr:title:stratégie d'évolution",
-      "fr:title:structure de données",
-      "fr:title:stuart russell",
-      "fr:title:superintelligence",
-      "fr:title:superintelligence artificielle",
-      "fr:title:surapprentissage",
-      "fr:title:sûreté des intelligences artificielles",
-      "fr:title:synthèse vocale",
-      "fr:title:système d'armes létales autonome",
-      "fr:title:système de crédit social",
-      "fr:title:système de reconnaissance faciale",
-      "fr:title:système expert",
-      "fr:title:tensor processing unit",
-      "fr:title:tensorflow",
-      "fr:title:test de primalité",
-      "fr:title:test de voight-kampff",
-      "fr:title:test du χ²",
-      "fr:title:theano (logiciel)",
-      "fr:title:théorème d'approximation universelle",
-      "fr:title:théorème de cover",
-      "fr:title:théorème de cox-jaynes",
-      "fr:title:théorème de mercer",
-      "fr:title:théorie de l'apprentissage statistique",
-      "fr:title:théorie de l'information",
-      "fr:title:théorie de la complexité (informatique théorique)",
-      "fr:title:théorie de la décision",
-      "fr:title:théorie de vapnik-chervonenkis",
-      "fr:title:théorie des automates",
-      "fr:title:théorie des graphes",
-      "fr:title:théorie des jeux",
-      "fr:title:théorie des langages de programmation",
-      "fr:title:thèse de church",
-      "fr:title:token (intelligence artificielle)",
-      "fr:title:traduction automatique",
-      "fr:title:traitement automatique de la langue",
+      "fr:title:langage",
+      "fr:title:langage naturel",
       "fr:title:traitement automatique des langues",
-      "fr:title:traitement automatique du langage naturel",
-      "fr:title:traitement d'images",
-      "fr:title:traitement du langage naturel",
-      "fr:title:transformeur",
-      "fr:title:transformeur génératif préentraîné",
-      "fr:title:transhumanisme",
-      "fr:title:turing"
+      "fr:title:compréhension du langage naturel",
+      "fr:title:analyse lexicale",
+      "fr:title:reconnaissance automatique de la parole",
+      "fr:title:synthèse vocale",
+      "fr:title:reconnaissance optique de caractères",
+      "fr:title:traduction automatique",
+      "fr:title:deepl",
+      "fr:title:moteur de recherche",
+      "fr:title:bot informatique",
+      "fr:title:messagerie instantanée",
+      "fr:title:assistant personnel intelligent"
      ]
     },
     {
      "id": "c5",
-     "title": "Pour aller plus loin : U – Y",
+     "title": "Les grands modèles de langage",
      "level": 1,
      "article_keys": [
-      "fr:title:u-matrix",
-      "fr:title:vecteur",
-      "fr:title:véhicule autonome",
-      "fr:title:vérification de modèles",
-      "fr:title:vernor vinge",
-      "fr:title:vie artificielle",
-      "fr:title:vision artificielle",
+      "fr:title:modèle de langage",
+      "fr:title:grand modèle de langage",
+      "fr:title:petit modèle de langage",
+      "fr:title:transformeur génératif préentraîné",
+      "fr:title:bert (modèle de langage)",
+      "fr:title:token (intelligence artificielle)",
+      "fr:title:paramètre d'un modèle de langage",
+      "fr:title:modèle de fondation",
+      "fr:title:modèle de langage de raisonnement",
+      "fr:title:réglage fin",
+      "fr:title:génération à enrichissement contextuel",
+      "fr:title:ingénierie de prompt",
+      "fr:title:hallucination (intelligence artificielle)",
+      "fr:title:multimodalité (ia)",
+      "fr:title:modèle du monde (intelligence artificielle)",
+      "fr:title:intelligence artificielle agentique"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Agents conversationnels et modèles célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chatgpt",
+      "fr:title:gpt-3",
+      "fr:title:claude (modèle de langage)",
+      "fr:title:llama",
+      "fr:title:watson (intelligence artificielle)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Créer avec l'intelligence artificielle",
+     "level": 1,
+     "article_keys": [
+      "fr:title:génération automatique de texte",
+      "fr:title:écriture assistée par intelligence artificielle",
+      "fr:title:art créé par intelligence artificielle",
+      "fr:title:modèle texte-image",
+      "fr:title:modèle texte-vidéo",
+      "fr:title:dall-e",
+      "fr:title:midjourney",
+      "fr:title:stable diffusion",
+      "fr:title:musique assistée par ordinateur",
+      "fr:title:deepfake",
+      "fr:title:détection de contenu généré par intelligence artificielle"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Image et perception",
+     "level": 1,
+     "article_keys": [
+      "fr:title:perception artificielle",
       "fr:title:vision par ordinateur",
-      "fr:title:visualisation de données",
-      "fr:title:vladimir vapnik",
-      "fr:title:vulnérabilité (informatique)",
+      "fr:title:traitement d'images",
+      "fr:title:segmentation d'image",
+      "fr:title:reconnaissance de formes",
+      "fr:title:système de reconnaissance faciale",
+      "fr:title:radiographie",
+      "fr:title:réalité virtuelle"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Jeux et tournois",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jeu",
+      "fr:title:intelligence artificielle dans le jeu vidéo",
+      "fr:title:go (jeu)",
+      "fr:title:alphago",
+      "fr:title:match alphago - lee sedol",
+      "fr:title:lee sedol",
+      "fr:title:fan hui",
+      "fr:title:programme d'échecs",
+      "fr:title:deep blue",
+      "fr:title:matchs deep blue contre kasparov",
+      "fr:title:garry kasparov",
+      "fr:title:jeopardy!"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Robots, objets et santé",
+     "level": 1,
+     "article_keys": [
+      "fr:title:robot",
+      "fr:title:robotique",
+      "fr:title:automatique",
+      "fr:title:automatisation industrielle",
+      "fr:title:pilote automatique",
+      "fr:title:véhicule autonome",
+      "fr:title:intelligence ambiante",
+      "fr:title:informatique ubiquitaire",
+      "fr:title:interactions humain-machine",
+      "fr:title:interface neuronale directe",
+      "fr:title:intelligence artificielle distribuée",
+      "fr:title:intelligence artificielle dans la santé",
+      "fr:title:intelligence artificielle dans la santé mentale",
+      "fr:title:alphafold",
+      "fr:title:bio-informatique",
+      "fr:title:logistique"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Entreprises et organismes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:openai",
+      "fr:title:google deepmind",
+      "fr:title:anthropic",
+      "fr:title:mistral ai",
+      "fr:title:hugging face",
+      "fr:title:scale ai",
+      "fr:title:google",
+      "fr:title:apple",
+      "fr:title:apple intelligence",
+      "fr:title:meta (entreprise)",
+      "fr:title:association for the advancement of artificial intelligence",
+      "fr:title:association for computing machinery",
+      "fr:title:mit computer science and artificial intelligence laboratory",
+      "fr:title:institut national de recherche en informatique et en automatique",
+      "fr:title:agence francophone pour l'intelligence artificielle",
+      "fr:title:ingénieur en intelligence artificielle"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "Les fondateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:john mccarthy",
+      "fr:title:marvin minsky",
+      "fr:title:herbert simon",
+      "fr:title:seymour papert",
+      "fr:title:joseph weizenbaum",
       "fr:title:walter pitts",
       "fr:title:warren mcculloch",
-      "fr:title:watson (intelligence artificielle)",
-      "fr:title:weka (informatique)",
-      "fr:title:westworld (série télévisée)",
-      "fr:title:wikipédia",
-      "fr:title:wired (magazine)",
+      "fr:title:john joseph hopfield",
+      "fr:title:jack copeland",
+      "fr:title:prix turing"
+     ]
+    },
+    {
+     "id": "c13",
+     "title": "Les chercheurs d'aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:geoffrey hinton",
       "fr:title:yann le cun",
-      "fr:title:yann lecun",
-      "fr:title:yoshua bengio"
+      "fr:title:yoshua bengio",
+      "fr:title:david rumelhart",
+      "fr:title:ronald j. williams",
+      "fr:title:ian goodfellow",
+      "fr:title:ilya sutskever",
+      "fr:title:vladimir vapnik",
+      "fr:title:peter norvig",
+      "fr:title:stuart russell",
+      "fr:title:ben goertzel",
+      "fr:title:emily bender",
+      "fr:title:kate crawford"
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "Dirigeants, penseurs et vulgarisateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sam altman",
+      "fr:title:elon musk",
+      "fr:title:jean-gabriel ganascia",
+      "fr:title:jean-paul delahaye",
+      "fr:title:jean-paul haton",
+      "fr:title:jean-yves girard",
+      "fr:title:david louapre",
+      "fr:title:laurent alexandre",
+      "fr:title:stephen hawking"
+     ]
+    },
+    {
+     "id": "c15",
+     "title": "Éthique de l'intelligence artificielle",
+     "level": 1,
+     "article_keys": [
+      "fr:title:éthique de l'intelligence artificielle",
+      "fr:title:éthique de l'informatique",
+      "fr:title:biais algorithmique",
+      "fr:title:discrimination",
+      "fr:title:stéréotype",
+      "fr:title:intelligence artificielle digne de confiance",
+      "fr:title:déclaration de montréal pour un développement responsable de l'intelligence artificielle",
+      "fr:title:conférence d'asilomar sur l'ia bénéfique",
+      "fr:title:intelligence artificielle de remédiation",
+      "fr:title:impacts environnementaux de l'intelligence artificielle",
+      "fr:title:lanceur d'alerte"
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "L'éthique en général",
+     "level": 1,
+     "article_keys": [
+      "fr:title:éthique appliquée",
+      "fr:title:éthique normative",
+      "fr:title:méta-éthique",
+      "fr:title:éthique déontologique",
+      "fr:title:conséquentialisme",
+      "fr:title:éthique de la vertu",
+      "fr:title:éthique du care",
+      "fr:title:éthique de la discussion",
+      "fr:title:éthique de l'ingénierie",
+      "fr:title:éthique des affaires",
+      "fr:title:éthique de l'environnement",
+      "fr:title:éthique animale",
+      "fr:title:éthique minimale"
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "Règles et politique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:réglementation de l'intelligence artificielle",
+      "fr:title:règlement sur l'intelligence artificielle",
+      "fr:title:partenariat mondial sur l'intelligence artificielle",
+      "fr:title:partenariat sur l'ia",
+      "fr:title:sommet pour l'action sur l'intelligence artificielle",
+      "fr:title:lettre ouverte sur l'intelligence artificielle",
+      "fr:title:magnifica humanitas",
+      "fr:title:léon xiv"
+     ]
+    },
+    {
+     "id": "c18",
+     "title": "Économie et société",
+     "level": 1,
+     "article_keys": [
+      "fr:title:conséquences économiques de l'intelligence artificielle",
+      "fr:title:chômage technologique",
+      "fr:title:power and progress",
+      "fr:title:système de crédit social",
+      "fr:title:désinformation",
+      "fr:title:abus de langage"
+     ]
+    },
+    {
+     "id": "c19",
+     "title": "Armes et conflits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:système d'armes létales autonome",
+      "fr:title:drone de combat",
+      "fr:title:cyberattaque",
+      "fr:title:cyberguerre",
+      "fr:title:course aux armements"
+     ]
+    },
+    {
+     "id": "c20",
+     "title": "Superintelligence et risques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:superintelligence",
+      "fr:title:superintelligence artificielle",
+      "fr:title:explosion d'intelligence",
+      "fr:title:singularité technologique",
+      "fr:title:singularitarisme",
+      "fr:title:transhumanisme",
+      "fr:title:raymond kurzweil",
+      "fr:title:vernor vinge",
+      "fr:title:risque existentiel posé par l'intelligence artificielle",
+      "fr:title:sûreté des intelligences artificielles",
+      "fr:title:contrôle des capacités de l'ia",
+      "fr:title:intelligence artificielle amicale",
+      "fr:title:intelligence synthétique",
+      "fr:title:eliezer yudkowsky",
+      "fr:title:nick bostrom",
+      "fr:title:max tegmark",
+      "fr:title:center for ai safety",
+      "fr:title:future of humanity institute",
+      "fr:title:future of life institute",
+      "fr:title:machine intelligence research institute"
+     ]
+    },
+    {
+     "id": "c21",
+     "title": "Fictions et livres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:intelligence artificielle dans la fiction",
+      "fr:title:a.i. intelligence artificielle",
+      "fr:title:blade runner (film)",
+      "fr:title:ridley scott",
+      "fr:title:voight-kampff",
+      "fr:title:i, robot (film)",
+      "fr:title:westworld (série télévisée)",
+      "fr:title:i.a. la plus grande mutation de l'histoire"
+     ]
+    },
+    {
+     "id": "c22",
+     "title": "Médias, sciences et autres sujets",
+     "level": 1,
+     "article_keys": [
+      "fr:title:le journal du net",
+      "fr:title:le monde informatique",
+      "fr:title:société radio-canada",
+      "fr:title:wired (magazine)",
+      "fr:title:reddit",
+      "fr:title:wikipédia",
+      "fr:title:alexandre soljenitsyne",
+      "fr:title:astrophysique",
+      "fr:title:physique",
+      "fr:title:preuve de concept"
      ]
     }
    ],
    "article_order": [
-    "fr:title:joseph weizenbaum",
-    "fr:title:k-moyennes",
-    "fr:title:kate crawford",
-    "fr:title:keras",
-    "fr:title:la machine de turing",
-    "fr:title:lambda-calcul",
-    "fr:title:lanceur d'alerte",
-    "fr:title:langage",
-    "fr:title:langage de modélisation",
-    "fr:title:langage de programmation",
-    "fr:title:langage dédié",
-    "fr:title:langage formel",
-    "fr:title:langage naturel",
-    "fr:title:langage rationnel",
-    "fr:title:laurent alexandre",
-    "fr:title:le cas alan turing",
-    "fr:title:le journal du net",
-    "fr:title:le monde informatique",
-    "fr:title:lee sedol",
-    "fr:title:législation sur l'intelligence artificielle",
-    "fr:title:léon xiv",
-    "fr:title:lettre ouverte sur l'intelligence artificielle",
-    "fr:title:llama",
-    "fr:title:logic theorist",
-    "fr:title:logiciel",
-    "fr:title:logique formelle",
-    "fr:title:logistique",
-    "fr:title:loi alan turing",
-    "fr:title:loi de probabilité",
-    "fr:title:machine à vecteurs de support",
-    "fr:title:machine d'apprentissage logique",
-    "fr:title:machine de boltzmann restreinte",
-    "fr:title:machine de turing",
-    "fr:title:machine de turing universelle",
-    "fr:title:machine intelligence research institute",
-    "fr:title:magnifica humanitas",
-    "fr:title:marvin minsky",
-    "fr:title:match alphago - lee sedol",
-    "fr:title:matchs deep blue contre kasparov",
-    "fr:title:mathématiques discrètes",
-    "fr:title:max tegmark",
-    "fr:title:mémoire (informatique)",
-    "fr:title:mémorial alan turing",
-    "fr:title:messagerie instantanée",
-    "fr:title:meta (entreprise)",
-    "fr:title:méta-éthique",
-    "fr:title:métaheuristique",
-    "fr:title:méthode de monte-carlo",
-    "fr:title:méthode des k plus proches voisins",
-    "fr:title:méthode des moindres carrés",
-    "fr:title:méthode formelle (informatique)",
-    "fr:title:méthodes à noyaux",
-    "fr:title:microsoft cognitive toolkit",
-    "fr:title:midjourney",
-    "fr:title:mind (journal)",
-    "fr:title:mistral ai",
-    "fr:title:mit computer science and artificial intelligence laboratory",
-    "fr:title:modèle de calcul",
-    "fr:title:modèle de fondation",
-    "fr:title:modèle de langage",
-    "fr:title:modèle de langage de raisonnement",
-    "fr:title:modèle de markov caché",
-    "fr:title:modèle de mixture gaussienne",
-    "fr:title:modèle des croyances transférables",
-    "fr:title:modèle discriminatif",
-    "fr:title:modèle du monde (intelligence artificielle)",
-    "fr:title:modèle génératif",
-    "fr:title:modèle graphique",
-    "fr:title:modèle linéaire généralisé",
-    "fr:title:modèle probit",
-    "fr:title:modèle statistique",
-    "fr:title:modèle texte-image",
-    "fr:title:modèle texte-vidéo",
-    "fr:title:modèles de markov cachés",
-    "fr:title:moteur de recherche",
-    "fr:title:multimodalité (ia)",
-    "fr:title:multiprocesseur",
-    "fr:title:multithreading",
-    "fr:title:musique assistée par ordinateur",
-    "fr:title:nanotechnologies, biotechnologies, informatique et sciences cognitives",
-    "fr:title:neurone",
+    "fr:title:réseau de neurones artificiels",
     "fr:title:neurone formel",
-    "fr:title:neurophysiologie",
-    "fr:title:nick bostrom",
-    "fr:title:non-linéarité",
-    "fr:title:nouvelles technologies",
-    "fr:title:noyau polynomial",
-    "fr:title:office québécois de la langue française",
-    "fr:title:open source",
-    "fr:title:openai",
-    "fr:title:optics",
-    "fr:title:optimisation en ligne",
-    "fr:title:optimisation (mathématiques)",
-    "fr:title:optimisation par essaims particulaires",
-    "fr:title:ordinateur quantique",
-    "fr:title:paradigme (programmation)",
-    "fr:title:parallélisme (informatique)",
-    "fr:title:paramètre d'un modèle de langage",
-    "fr:title:partenariat mondial sur l'intelligence artificielle",
-    "fr:title:partenariat sur l'ia",
-    "fr:title:partitionnement de données",
-    "fr:title:parvis alan-turing",
-    "fr:title:perception",
-    "fr:title:perception artificielle",
     "fr:title:perceptron",
     "fr:title:perceptron multicouche",
-    "fr:title:peter norvig",
-    "fr:title:petit modèle de langage",
-    "fr:title:philosophie de l'intelligence artificielle",
-    "fr:title:physique",
-    "fr:title:pilote automatique",
-    "fr:title:planification (intelligence artificielle)",
-    "fr:title:point de vue d'hubert dreyfus sur l'intelligence artificielle",
-    "fr:title:porte logique",
-    "fr:title:power and progress",
-    "fr:title:preuve de concept",
-    "fr:title:principaux projets et réalisations en intelligence artificielle",
-    "fr:title:principe de church-turing-deutsch",
-    "fr:title:prix turing",
-    "fr:title:problème de l'arrêt",
-    "fr:title:processeur",
-    "fr:title:processeur graphique",
-    "fr:title:processus gaussien",
-    "fr:title:programmation concurrente",
-    "fr:title:programmation génétique",
-    "fr:title:programmation informatique",
-    "fr:title:programme d'échecs",
-    "fr:title:programme informatique",
-    "fr:title:prolog",
-    "fr:title:puce d'accélération de réseaux de neurones",
-    "fr:title:puissance de calcul",
-    "fr:title:pulvérisation (mathématiques)",
-    "fr:title:pytorch",
-    "fr:title:radio canada",
-    "fr:title:radiographie",
-    "fr:title:raisonnement",
-    "fr:title:raymond kurzweil",
-    "fr:title:réalité virtuelle",
-    "fr:title:recherche automatique d'architecture neuronale",
-    "fr:title:recherche opérationnelle",
-    "fr:title:reconnaissance automatique de la parole",
-    "fr:title:reconnaissance d'image",
-    "fr:title:reconnaissance de formes",
-    "fr:title:reconnaissance optique de caractères",
-    "fr:title:reddit",
-    "fr:title:redresseur (réseaux neuronaux)",
-    "fr:title:réduction de la dimensionnalité",
-    "fr:title:réglage fin",
-    "fr:title:règle d'association",
-    "fr:title:règlement sur l'intelligence artificielle",
-    "fr:title:règlement sur l'intelligence artificielle (union européenne)",
-    "fr:title:réglementation de l'intelligence artificielle",
-    "fr:title:régression de poisson",
-    "fr:title:régression linéaire",
-    "fr:title:régression logistique",
-    "fr:title:régression (statistiques)",
-    "fr:title:regroupement hiérarchique",
-    "fr:title:représentation des connaissances",
-    "fr:title:réseau bayésien",
-    "fr:title:réseau de hopfield",
     "fr:title:réseau de neurones à action directe",
+    "fr:title:porte logique",
+    "fr:title:fonction d'activation",
+    "fr:title:sigmoïde (mathématiques)",
+    "fr:title:fonction softmax",
+    "fr:title:redresseur (réseaux neuronaux)",
+    "fr:title:rétropropagation du gradient",
+    "fr:title:rétropropagation à travers le temps",
+    "fr:title:réseau de hopfield",
+    "fr:title:machine de boltzmann restreinte",
     "fr:title:réseau de neurones à impulsions",
-    "fr:title:réseau de neurones à propagation avant",
-    "fr:title:réseau de neurones (biologie)",
-    "fr:title:réseau de neurones de hopfield",
-    "fr:title:réseau de neurones récurrents",
+    "fr:title:calcul par réservoir",
+    "fr:title:apprentissage profond",
     "fr:title:réseau neuronal convolutif",
+    "fr:title:réseau de neurones récurrents",
+    "fr:title:auto-encodeur",
+    "fr:title:auto-encodeur variationnel",
     "fr:title:réseaux antagonistes génératifs",
     "fr:title:réseaux antagonistes génératifs de wasserstein",
-    "fr:title:réseaux de neurones",
-    "fr:title:réseaux de neurones artificiels",
-    "fr:title:réseaux de neurones récurrents",
-    "fr:title:rétropropagation à travers le temps",
-    "fr:title:rétropropagation du gradient",
-    "fr:title:ridley scott",
-    "fr:title:risque existentiel lié à l'intelligence artificielle générale",
-    "fr:title:risque existentiel posé par l'intelligence artificielle",
+    "fr:title:attention (apprentissage automatique)",
+    "fr:title:transformeur",
+    "fr:title:recherche automatique d'architecture neuronale",
+    "fr:title:alexnet",
+    "fr:title:imagenet",
+    "fr:title:comparaison de logiciels d'apprentissage profond",
+    "fr:title:tensorflow",
+    "fr:title:keras",
+    "fr:title:pytorch",
+    "fr:title:theano (logiciel)",
+    "fr:title:microsoft cognitive toolkit",
+    "fr:title:processeur",
+    "fr:title:carte graphique",
+    "fr:title:processeur graphique",
+    "fr:title:general-purpose processing on graphics processing units",
+    "fr:title:puce d'accélération de réseaux de neurones",
+    "fr:title:tensor processing unit",
+    "fr:title:flops",
+    "fr:title:centre de données",
+    "fr:title:cloudera",
+    "fr:title:ordinateur quantique",
+    "fr:title:intelligence artificielle quantique",
+    "fr:title:langage",
+    "fr:title:langage naturel",
+    "fr:title:traitement automatique des langues",
+    "fr:title:compréhension du langage naturel",
+    "fr:title:analyse lexicale",
+    "fr:title:reconnaissance automatique de la parole",
+    "fr:title:synthèse vocale",
+    "fr:title:reconnaissance optique de caractères",
+    "fr:title:traduction automatique",
+    "fr:title:deepl",
+    "fr:title:moteur de recherche",
+    "fr:title:bot informatique",
+    "fr:title:messagerie instantanée",
+    "fr:title:assistant personnel intelligent",
+    "fr:title:modèle de langage",
+    "fr:title:grand modèle de langage",
+    "fr:title:petit modèle de langage",
+    "fr:title:transformeur génératif préentraîné",
+    "fr:title:bert (modèle de langage)",
+    "fr:title:token (intelligence artificielle)",
+    "fr:title:paramètre d'un modèle de langage",
+    "fr:title:modèle de fondation",
+    "fr:title:modèle de langage de raisonnement",
+    "fr:title:réglage fin",
+    "fr:title:génération à enrichissement contextuel",
+    "fr:title:ingénierie de prompt",
+    "fr:title:hallucination (intelligence artificielle)",
+    "fr:title:multimodalité (ia)",
+    "fr:title:modèle du monde (intelligence artificielle)",
+    "fr:title:intelligence artificielle agentique",
+    "fr:title:chatgpt",
+    "fr:title:gpt-3",
+    "fr:title:claude (modèle de langage)",
+    "fr:title:llama",
+    "fr:title:watson (intelligence artificielle)",
+    "fr:title:génération automatique de texte",
+    "fr:title:écriture assistée par intelligence artificielle",
+    "fr:title:art créé par intelligence artificielle",
+    "fr:title:modèle texte-image",
+    "fr:title:modèle texte-vidéo",
+    "fr:title:dall-e",
+    "fr:title:midjourney",
+    "fr:title:stable diffusion",
+    "fr:title:musique assistée par ordinateur",
+    "fr:title:deepfake",
+    "fr:title:détection de contenu généré par intelligence artificielle",
+    "fr:title:perception artificielle",
+    "fr:title:vision par ordinateur",
+    "fr:title:traitement d'images",
+    "fr:title:segmentation d'image",
+    "fr:title:reconnaissance de formes",
+    "fr:title:système de reconnaissance faciale",
+    "fr:title:radiographie",
+    "fr:title:réalité virtuelle",
+    "fr:title:jeu",
+    "fr:title:intelligence artificielle dans le jeu vidéo",
+    "fr:title:go (jeu)",
+    "fr:title:alphago",
+    "fr:title:match alphago - lee sedol",
+    "fr:title:lee sedol",
+    "fr:title:fan hui",
+    "fr:title:programme d'échecs",
+    "fr:title:deep blue",
+    "fr:title:matchs deep blue contre kasparov",
+    "fr:title:garry kasparov",
+    "fr:title:jeopardy!",
     "fr:title:robot",
     "fr:title:robotique",
-    "fr:title:roger penrose",
-    "fr:title:ronald j. williams",
-    "fr:title:sam altman",
-    "fr:title:saut de turing",
-    "fr:title:scale ai",
-    "fr:title:science des données",
-    "fr:title:sciences cognitives",
-    "fr:title:scikit-learn",
-    "fr:title:segmentation d'image",
-    "fr:title:sélection de caractéristique",
-    "fr:title:sémantique des langages de programmation",
-    "fr:title:série temporelle",
-    "fr:title:seymour papert",
-    "fr:title:sigmoïde (mathématiques)",
-    "fr:title:singularitarisme",
-    "fr:title:singularité technologique",
-    "fr:title:sommet pour l'action sur l'intelligence artificielle",
-    "fr:title:stable diffusion",
-    "fr:title:statistique multivariée",
-    "fr:title:stephen hawking",
-    "fr:title:stéréotype",
-    "fr:title:stratégie d'évolution",
-    "fr:title:structure de données",
-    "fr:title:stuart russell",
-    "fr:title:superintelligence",
-    "fr:title:superintelligence artificielle",
-    "fr:title:surapprentissage",
-    "fr:title:sûreté des intelligences artificielles",
-    "fr:title:synthèse vocale",
-    "fr:title:système d'armes létales autonome",
-    "fr:title:système de crédit social",
-    "fr:title:système de reconnaissance faciale",
-    "fr:title:système expert",
-    "fr:title:tensor processing unit",
-    "fr:title:tensorflow",
-    "fr:title:test de primalité",
-    "fr:title:test de voight-kampff",
-    "fr:title:test du χ²",
-    "fr:title:theano (logiciel)",
-    "fr:title:théorème d'approximation universelle",
-    "fr:title:théorème de cover",
-    "fr:title:théorème de cox-jaynes",
-    "fr:title:théorème de mercer",
-    "fr:title:théorie de l'apprentissage statistique",
-    "fr:title:théorie de l'information",
-    "fr:title:théorie de la complexité (informatique théorique)",
-    "fr:title:théorie de la décision",
-    "fr:title:théorie de vapnik-chervonenkis",
-    "fr:title:théorie des automates",
-    "fr:title:théorie des graphes",
-    "fr:title:théorie des jeux",
-    "fr:title:théorie des langages de programmation",
-    "fr:title:thèse de church",
-    "fr:title:token (intelligence artificielle)",
-    "fr:title:traduction automatique",
-    "fr:title:traitement automatique de la langue",
-    "fr:title:traitement automatique des langues",
-    "fr:title:traitement automatique du langage naturel",
-    "fr:title:traitement d'images",
-    "fr:title:traitement du langage naturel",
-    "fr:title:transformeur",
-    "fr:title:transformeur génératif préentraîné",
-    "fr:title:transhumanisme",
-    "fr:title:turing",
-    "fr:title:u-matrix",
-    "fr:title:vecteur",
+    "fr:title:automatique",
+    "fr:title:automatisation industrielle",
+    "fr:title:pilote automatique",
     "fr:title:véhicule autonome",
-    "fr:title:vérification de modèles",
-    "fr:title:vernor vinge",
-    "fr:title:vie artificielle",
-    "fr:title:vision artificielle",
-    "fr:title:vision par ordinateur",
-    "fr:title:visualisation de données",
-    "fr:title:vladimir vapnik",
-    "fr:title:vulnérabilité (informatique)",
+    "fr:title:intelligence ambiante",
+    "fr:title:informatique ubiquitaire",
+    "fr:title:interactions humain-machine",
+    "fr:title:interface neuronale directe",
+    "fr:title:intelligence artificielle distribuée",
+    "fr:title:intelligence artificielle dans la santé",
+    "fr:title:intelligence artificielle dans la santé mentale",
+    "fr:title:alphafold",
+    "fr:title:bio-informatique",
+    "fr:title:logistique",
+    "fr:title:openai",
+    "fr:title:google deepmind",
+    "fr:title:anthropic",
+    "fr:title:mistral ai",
+    "fr:title:hugging face",
+    "fr:title:scale ai",
+    "fr:title:google",
+    "fr:title:apple",
+    "fr:title:apple intelligence",
+    "fr:title:meta (entreprise)",
+    "fr:title:association for the advancement of artificial intelligence",
+    "fr:title:association for computing machinery",
+    "fr:title:mit computer science and artificial intelligence laboratory",
+    "fr:title:institut national de recherche en informatique et en automatique",
+    "fr:title:agence francophone pour l'intelligence artificielle",
+    "fr:title:ingénieur en intelligence artificielle",
+    "fr:title:john mccarthy",
+    "fr:title:marvin minsky",
+    "fr:title:herbert simon",
+    "fr:title:seymour papert",
+    "fr:title:joseph weizenbaum",
     "fr:title:walter pitts",
     "fr:title:warren mcculloch",
-    "fr:title:watson (intelligence artificielle)",
-    "fr:title:weka (informatique)",
-    "fr:title:westworld (série télévisée)",
-    "fr:title:wikipédia",
-    "fr:title:wired (magazine)",
+    "fr:title:john joseph hopfield",
+    "fr:title:jack copeland",
+    "fr:title:prix turing",
+    "fr:title:geoffrey hinton",
     "fr:title:yann le cun",
-    "fr:title:yann lecun",
-    "fr:title:yoshua bengio"
+    "fr:title:yoshua bengio",
+    "fr:title:david rumelhart",
+    "fr:title:ronald j. williams",
+    "fr:title:ian goodfellow",
+    "fr:title:ilya sutskever",
+    "fr:title:vladimir vapnik",
+    "fr:title:peter norvig",
+    "fr:title:stuart russell",
+    "fr:title:ben goertzel",
+    "fr:title:emily bender",
+    "fr:title:kate crawford",
+    "fr:title:sam altman",
+    "fr:title:elon musk",
+    "fr:title:jean-gabriel ganascia",
+    "fr:title:jean-paul delahaye",
+    "fr:title:jean-paul haton",
+    "fr:title:jean-yves girard",
+    "fr:title:david louapre",
+    "fr:title:laurent alexandre",
+    "fr:title:stephen hawking",
+    "fr:title:éthique de l'intelligence artificielle",
+    "fr:title:éthique de l'informatique",
+    "fr:title:biais algorithmique",
+    "fr:title:discrimination",
+    "fr:title:stéréotype",
+    "fr:title:intelligence artificielle digne de confiance",
+    "fr:title:déclaration de montréal pour un développement responsable de l'intelligence artificielle",
+    "fr:title:conférence d'asilomar sur l'ia bénéfique",
+    "fr:title:intelligence artificielle de remédiation",
+    "fr:title:impacts environnementaux de l'intelligence artificielle",
+    "fr:title:lanceur d'alerte",
+    "fr:title:éthique appliquée",
+    "fr:title:éthique normative",
+    "fr:title:méta-éthique",
+    "fr:title:éthique déontologique",
+    "fr:title:conséquentialisme",
+    "fr:title:éthique de la vertu",
+    "fr:title:éthique du care",
+    "fr:title:éthique de la discussion",
+    "fr:title:éthique de l'ingénierie",
+    "fr:title:éthique des affaires",
+    "fr:title:éthique de l'environnement",
+    "fr:title:éthique animale",
+    "fr:title:éthique minimale",
+    "fr:title:réglementation de l'intelligence artificielle",
+    "fr:title:règlement sur l'intelligence artificielle",
+    "fr:title:partenariat mondial sur l'intelligence artificielle",
+    "fr:title:partenariat sur l'ia",
+    "fr:title:sommet pour l'action sur l'intelligence artificielle",
+    "fr:title:lettre ouverte sur l'intelligence artificielle",
+    "fr:title:magnifica humanitas",
+    "fr:title:léon xiv",
+    "fr:title:conséquences économiques de l'intelligence artificielle",
+    "fr:title:chômage technologique",
+    "fr:title:power and progress",
+    "fr:title:système de crédit social",
+    "fr:title:désinformation",
+    "fr:title:abus de langage",
+    "fr:title:système d'armes létales autonome",
+    "fr:title:drone de combat",
+    "fr:title:cyberattaque",
+    "fr:title:cyberguerre",
+    "fr:title:course aux armements",
+    "fr:title:superintelligence",
+    "fr:title:superintelligence artificielle",
+    "fr:title:explosion d'intelligence",
+    "fr:title:singularité technologique",
+    "fr:title:singularitarisme",
+    "fr:title:transhumanisme",
+    "fr:title:raymond kurzweil",
+    "fr:title:vernor vinge",
+    "fr:title:risque existentiel posé par l'intelligence artificielle",
+    "fr:title:sûreté des intelligences artificielles",
+    "fr:title:contrôle des capacités de l'ia",
+    "fr:title:intelligence artificielle amicale",
+    "fr:title:intelligence synthétique",
+    "fr:title:eliezer yudkowsky",
+    "fr:title:nick bostrom",
+    "fr:title:max tegmark",
+    "fr:title:center for ai safety",
+    "fr:title:future of humanity institute",
+    "fr:title:future of life institute",
+    "fr:title:machine intelligence research institute",
+    "fr:title:intelligence artificielle dans la fiction",
+    "fr:title:a.i. intelligence artificielle",
+    "fr:title:blade runner (film)",
+    "fr:title:ridley scott",
+    "fr:title:voight-kampff",
+    "fr:title:i, robot (film)",
+    "fr:title:westworld (série télévisée)",
+    "fr:title:i.a. la plus grande mutation de l'histoire",
+    "fr:title:le journal du net",
+    "fr:title:le monde informatique",
+    "fr:title:société radio-canada",
+    "fr:title:wired (magazine)",
+    "fr:title:reddit",
+    "fr:title:wikipédia",
+    "fr:title:alexandre soljenitsyne",
+    "fr:title:astrophysique",
+    "fr:title:physique",
+    "fr:title:preuve de concept"
    ],
    "cover_image": {
     "url": "https://fr.wikipedia.org/wiki/Fichier:Digesting_Duck.jpg",

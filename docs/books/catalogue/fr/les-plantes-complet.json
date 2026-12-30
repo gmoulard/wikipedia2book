@@ -1,1 +1,3520 @@
-{"format":"wikipedia2book-workspace","version":1,"projects":[{"id":"catalogue-fr-les-plantes","name":"Les plantes","book_title":"Les plantes","book_subtitle":"Plantes et papillons : Plante, Botanique, Photosynthèse, …","book_author":"Généré par Wikipedia2Book - MCP","description":"Les plantes captent la lumière du soleil pour fabriquer leur matière et fournissent l'oxygène que nous respirons. Les découvrir, c'est comprendre la base de presque toute la vie sur Terre.","introduction":"Comment les articles de ce livre ont été choisis\nCe livre a été composé automatiquement à partir de Wikipédia. Le point de départ est un petit groupe d'articles principaux sur « Les plantes » : Plante, Botanique, Photosynthèse, Racine (botanique), Feuille, Graine, Angiosperme, Germination.\n\nLes autres articles viennent des liens de ces pages. Un lien est gardé quand son titre reprend un mot du sujet ou quand plusieurs articles principaux le citent. Des règles automatiques écartent la plupart des dates, des pays, des listes et des pages d'homonymie ou d'identifiants, sans toutes les repérer.\n\nAu total, 383 articles sont réunis, en 2 tomes. Les articles principaux viennent en premier, puis les autres par ordre alphabétique ; dans les livres assez longs, des chapitres marquent « L'essentiel » et les tranches de l'alphabet.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel : texte, images, tableaux et références sont ceux de l'encyclopédie au moment où vous générez le livre. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLa photo et le poème\nLa première et la dernière page portent deux photos différentes, tirées de Wikipédia ou de Wikimedia Commons. La conclusion reproduit un poème existant, pris sur Wikisource, avec l'adresse de sa source. Il a été choisi de façon largement automatique : son lien avec le sujet peut être lointain, et vous pouvez le remplacer.\n\nLes limites à connaître\nCette sélection n'a pas été relue article par article. Elle peut contenir des pages hors sujet, des doublons de sens, des pages très courtes ou des listes, et elle peut en oublier d'importantes.\n\nRéutiliser et compléter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, changer le titre, les chapitres, les photos ou le texte, puis générez votre PDF et exportez le fichier JSON pour le conserver. Les textes des articles sont sous licence CC BY-SA 4.0 : vous pouvez les partager et les modifier en citant Wikipédia et en gardant la même licence. Chaque photo a sa propre licence, indiquée sur la page de son fichier.","conclusion":"Le Brin d’herbe\n\nGustave Le Vavasseur\n\nÀ quoi sert un brin d’herbe ? — À rien,\nDit l’aigle à la serre puissante.\n— Moi, répond la taupe innocente,\nPar dessous je ne vois pas bien.\n\n— C’est notre pain quotidien,\nDit la brebis reconnaissante.\n— C’est l’œuvre toujours renaissante\nDu créateur, dit le chrétien.\n\nEt le poëte solitaire\nQue, jusqu’au trépas, le mystère\nDe la nature fait rêver,\n\nEn lui-même songe avec joie :\nLe brin d’herbe est fait pour sauver\nLa fourmi quand elle se noie.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Brin_d%E2%80%99herbe_%28Le_Vavasseur%29","page_format":"A4","unassigned_first":true,"main_articles":[{"title":"Plante","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante","selected":true},{"title":"Botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Botanique","selected":true},{"title":"Photosynthèse","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Photosynth%C3%A8se","selected":true},{"title":"Racine (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Racine_%28botanique%29","selected":true},{"title":"Feuille","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Feuille","selected":true},{"title":"Graine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Graine","selected":true},{"title":"Angiosperme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Angiosperme","selected":true},{"title":"Germination","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Germination","selected":true},{"title":"Abscission","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Abscission","selected":true},{"title":"Acide aminé","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Acide_amin%C3%A9","selected":true},{"title":"Actes Sud","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Actes_Sud","selected":true},{"title":"Adansonia","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Adansonia","selected":true},{"title":"Adventice","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Adventice","selected":true},{"title":"Agriculture","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Agriculture","selected":true},{"title":"Albumen","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Albumen","selected":true},{"title":"Algue","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Algue","selected":true},{"title":"Algue verte","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Algue_verte","selected":true},{"title":"Alimentation humaine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Alimentation_humaine","selected":true},{"title":"Aline Raynal-Roques","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Aline_Raynal-Roques","selected":true},{"title":"Allocation des ressources","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Allocation_des_ressources","selected":true},{"title":"Amélanchier à feuilles d'aulne","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Am%C3%A9lanchier_%C3%A0_feuilles_d%27aulne","selected":true},{"title":"American Journal of Botany","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/American_Journal_of_Botany","selected":true},{"title":"Amidon","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Amidon","selected":true},{"title":"Ananas","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ananas","selected":true},{"title":"Anatomie végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Anatomie_v%C3%A9g%C3%A9tale","selected":true},{"title":"Angiosperm Phylogeny Group","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Angiosperm_Phylogeny_Group","selected":true},{"title":"Angiospermes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Angiospermes","selected":true},{"title":"Angiospermes basales","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Angiospermes_basales","selected":true},{"title":"Animal","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Animal","selected":true},{"title":"Anthocerotophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Anthocerotophyta","selected":true},{"title":"Arboretum","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Arboretum","selected":true},{"title":"Arbre","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Arbre","selected":true},{"title":"Arbre phylogénétique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Arbre_phylog%C3%A9n%C3%A9tique","selected":true},{"title":"Archéen","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Arch%C3%A9en","selected":true},{"title":"Arecaceae","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Arecaceae","selected":true},{"title":"Aristote","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Aristote","selected":true},{"title":"Autotrophe","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Autotrophe","selected":true},{"title":"Azote","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Azote","selected":true},{"title":"Bactérie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bact%C3%A9rie","selected":true},{"title":"Bambouseraie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bambouseraie","selected":true},{"title":"Bande d'absorption","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bande_d%27absorption","selected":true},{"title":"Banque de graines","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Banque_de_graines","selected":true},{"title":"Base de données mondiale de l'OEPP","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_mondiale_de_l%27OEPP","selected":true},{"title":"Belin éditeur","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Belin_%C3%A9diteur","selected":true},{"title":"Betterave","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Betterave","selected":true},{"title":"Bilan énergétique d'une feuille","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bilan_%C3%A9nerg%C3%A9tique_d%27une_feuille","selected":true},{"title":"Biologie du développement","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Biologie_du_d%C3%A9veloppement","selected":true},{"title":"Biomasse (écologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Biomasse_%28%C3%A9cologie%29","selected":true},{"title":"Biotope","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Biotope","selected":true},{"title":"Blé","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bl%C3%A9","selected":true},{"title":"Bois","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bois","selected":true},{"title":"Botanique horticole","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Botanique_horticole","selected":true},{"title":"Botaniste","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Botaniste","selected":true},{"title":"Boulette de graines","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Boulette_de_graines","selected":true},{"title":"Bourgeon (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bourgeon_%28botanique%29","selected":true},{"title":"Branche (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Branche_%28botanique%29","selected":true},{"title":"Bryologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bryologie","selected":true},{"title":"Bryophyte","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bryophyte","selected":true},{"title":"Bulbe","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bulbe","selected":true},{"title":"Bulbille","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Bulbille","selected":true},{"title":"Cactarium","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cactarium","selected":true},{"title":"Caféier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Caf%C3%A9ier","selected":true},{"title":"Calcium","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Calcium","selected":true},{"title":"Canne à sucre","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Canne_%C3%A0_sucre","selected":true},{"title":"Carbone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Carbone","selected":true},{"title":"Caroténoïde","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Carot%C3%A9no%C3%AFde","selected":true},{"title":"Carpelle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Carpelle","selected":true},{"title":"Catalogue of Life","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Catalogue_of_Life","selected":true},{"title":"Cataphylle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cataphylle","selected":true},{"title":"Cécité botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/C%C3%A9cit%C3%A9_botanique","selected":true},{"title":"Cellule (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cellule_%28biologie%29","selected":true},{"title":"Cellule végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cellule_v%C3%A9g%C3%A9tale","selected":true},{"title":"Cellulose","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cellulose","selected":true},{"title":"Champignon","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Champignon","selected":true},{"title":"Charles Darwin","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Charles_Darwin","selected":true},{"title":"Chêne","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ch%C3%AAne","selected":true},{"title":"Chenopodiaceae","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Chenopodiaceae","selected":true},{"title":"Chlorophylle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Chlorophylle","selected":true},{"title":"Chloroplaste","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Chloroplaste","selected":true},{"title":"Cinétique enzymatique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cin%C3%A9tique_enzymatique","selected":true},{"title":"Clade","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Clade","selected":true},{"title":"Classe (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classe_%28biologie%29","selected":true},{"title":"Classification APG","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_APG","selected":true},{"title":"Classification d'Engler","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_d%27Engler","selected":true},{"title":"Classification de Candolle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_de_Candolle","selected":true},{"title":"Classification de Cronquist","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_de_Cronquist","selected":true},{"title":"Classification de Dahlgren","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_de_Dahlgren","selected":true},{"title":"Classification de Takhtajan","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_de_Takhtajan","selected":true},{"title":"Classification de Thorne","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_de_Thorne","selected":true},{"title":"Classification scientifique des espèces","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Classification_scientifique_des_esp%C3%A8ces","selected":true},{"title":"Clématite","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cl%C3%A9matite","selected":true},{"title":"Code international de nomenclature pour les algues, les champignons et les plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Code_international_de_nomenclature_pour_les_algues%2C_les_champignons_et_les_plantes","selected":true},{"title":"Colonisation (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Colonisation_%28biologie%29","selected":true},{"title":"Columbia University Press","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Columbia_University_Press","selected":true},{"title":"Colza","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Colza","selected":true},{"title":"Communication chez les plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Communication_chez_les_plantes","selected":true},{"title":"Cône (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/C%C3%B4ne_%28botanique%29","selected":true},{"title":"Congrès international de botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Congr%C3%A8s_international_de_botanique","selected":true},{"title":"Conifère","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Conif%C3%A8re","selected":true},{"title":"Conservatoire botanique national","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Conservatoire_botanique_national","selected":true},{"title":"Convergence évolutive","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Convergence_%C3%A9volutive","selected":true},{"title":"Corme (bulbe)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Corme_%28bulbe%29","selected":true},{"title":"Coton","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Coton","selected":true},{"title":"Cotylédon","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cotyl%C3%A9don","selected":true},{"title":"Croissance primaire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Croissance_primaire","selected":true},{"title":"Croissance secondaire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Croissance_secondaire","selected":true},{"title":"Culture sélective des plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Culture_s%C3%A9lective_des_plantes","selected":true},{"title":"Cuticule","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cuticule","selected":true},{"title":"Cyanobactérie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cyanobact%C3%A9rie","selected":true},{"title":"Cycle de vie (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Cycle_de_vie_%28biologie%29","selected":true},{"title":"Défense des plantes contre les herbivores","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/D%C3%A9fense_des_plantes_contre_les_herbivores","selected":true},{"title":"Dendrologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Dendrologie","selected":true},{"title":"Désert","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/D%C3%A9sert","selected":true},{"title":"Dévonien","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/D%C3%A9vonien","selected":true},{"title":"Dicotylédone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Dicotyl%C3%A9done","selected":true},{"title":"Dioxyde de carbone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Dioxyde_de_carbone","selected":true},{"title":"Dioxygène","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Dioxyg%C3%A8ne","selected":true},{"title":"Dissémination des graines","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Diss%C3%A9mination_des_graines","selected":true},{"title":"Domatie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Domatie","selected":true},{"title":"Domestication des plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Domestication_des_plantes","selected":true},{"title":"Dormance","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Dormance","selected":true},{"title":"Drageon","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Drageon","selected":true},{"title":"Droits des plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Droits_des_plantes","selected":true},{"title":"Eau","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Eau","selected":true},{"title":"Écaille (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89caille_%28botanique%29","selected":true},{"title":"Écologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89cologie","selected":true},{"title":"Écologie végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89cologie_v%C3%A9g%C3%A9tale","selected":true},{"title":"Écorce","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89corce","selected":true},{"title":"Écosystème","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me","selected":true},{"title":"Éditions Dunod","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89ditions_Dunod","selected":true},{"title":"Éditions Quæ","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89ditions_Qu%C3%A6","selected":true},{"title":"Embryon","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Embryon","selected":true},{"title":"Embryophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Embryophyta","selected":true},{"title":"Endoderme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Endoderme","selected":true},{"title":"Endosperme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Endosperme","selected":true},{"title":"Endosymbiose","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Endosymbiose","selected":true},{"title":"Énergie solaire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89nergie_solaire","selected":true},{"title":"Enzyme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Enzyme","selected":true},{"title":"Épicotyle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89picotyle","selected":true},{"title":"Épiderme (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89piderme_%28botanique%29","selected":true},{"title":"Épine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89pine","selected":true},{"title":"Épiphyte","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89piphyte","selected":true},{"title":"Érable","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89rable","selected":true},{"title":"Espèce","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Esp%C3%A8ce","selected":true},{"title":"Espèce pionnière","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Esp%C3%A8ce_pionni%C3%A8re","selected":true},{"title":"Étamine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89tamine","selected":true},{"title":"Ethnobotanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ethnobotanique","selected":true},{"title":"Eucalyptus","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Eucalyptus","selected":true},{"title":"Eukaryota","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Eukaryota","selected":true},{"title":"Évapotranspiration","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89vapotranspiration","selected":true},{"title":"Évolution (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89volution_%28biologie%29","selected":true},{"title":"Évolution des stratégies de dispersion chez les plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/%C3%89volution_des_strat%C3%A9gies_de_dispersion_chez_les_plantes","selected":true},{"title":"Famille (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Famille_%28biologie%29","selected":true},{"title":"Faux-fruit","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Faux-fruit","selected":true},{"title":"Fécondation","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/F%C3%A9condation","selected":true},{"title":"Feuille de palmier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Feuille_de_palmier","selected":true},{"title":"Feuille de papier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Feuille_de_papier","selected":true},{"title":"Feuille de vigne","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Feuille_de_vigne","selected":true},{"title":"Filicophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Filicophyta","selected":true},{"title":"Fleur","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Fleur","selected":true},{"title":"Foliole","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Foliole","selected":true},{"title":"Forêt","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/For%C3%AAt","selected":true},{"title":"Forêt tropicale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/For%C3%AAt_tropicale","selected":true},{"title":"Fourrage","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Fourrage","selected":true},{"title":"Francis Hallé","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Francis_Hall%C3%A9","selected":true},{"title":"Fruit (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Fruit_%28botanique%29","selected":true},{"title":"Fruticetum","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Fruticetum","selected":true},{"title":"Fungi","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Fungi","selected":true},{"title":"Galerie de Botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Galerie_de_Botanique","selected":true},{"title":"Gamétophyte","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Gam%C3%A9tophyte","selected":true},{"title":"Gemmule (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Gemmule_%28botanique%29","selected":true},{"title":"Gène","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/G%C3%A8ne","selected":true},{"title":"Genre (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Genre_%28biologie%29","selected":true},{"title":"Germination épigée","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Germination_%C3%A9pig%C3%A9e","selected":true},{"title":"Germination hypogée","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Germination_hypog%C3%A9e","selected":true},{"title":"Global Biodiversity Information Facility","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Global_Biodiversity_Information_Facility","selected":true},{"title":"Glucide","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Glucide","selected":true},{"title":"Graine germée","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Graine_germ%C3%A9e","selected":true},{"title":"Gui (plante)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Gui_%28plante%29","selected":true},{"title":"Gymnosperme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Gymnosperme","selected":true},{"title":"Habitat (écologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Habitat_%28%C3%A9cologie%29","selected":true},{"title":"Haricot","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Haricot","selected":true},{"title":"Herbier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Herbier","selected":true},{"title":"Herbivore","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Herbivore","selected":true},{"title":"Histoire de la botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Histoire_de_la_botanique","selected":true},{"title":"Histoire évolutive des végétaux","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Histoire_%C3%A9volutive_des_v%C3%A9g%C3%A9taux","selected":true},{"title":"Histologie végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Histologie_v%C3%A9g%C3%A9tale","selected":true},{"title":"Historia plantarum (Théophraste)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Historia_plantarum_%28Th%C3%A9ophraste%29","selected":true},{"title":"Houppier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Houppier","selected":true},{"title":"Humus","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Humus","selected":true},{"title":"Hypocotyle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Hypocotyle","selected":true},{"title":"Illustrateur botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Illustrateur_botanique","selected":true},{"title":"Illustration botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Illustration_botanique","selected":true},{"title":"Induvie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Induvie","selected":true},{"title":"Inflorescence","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Inflorescence","selected":true},{"title":"Infrutescence","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Infrutescence","selected":true},{"title":"Insecte","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Insecte","selected":true},{"title":"Institut de botanique Komarov","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Institut_de_botanique_Komarov","selected":true},{"title":"Interactions plantes-insectes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Interactions_plantes-insectes","selected":true},{"title":"Interim Register of Marine and Nonmarine Genera","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Interim_Register_of_Marine_and_Nonmarine_Genera","selected":true},{"title":"Inventaire national du patrimoine naturel","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Inventaire_national_du_patrimoine_naturel","selected":true},{"title":"Jardin alpin","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Jardin_alpin","selected":true},{"title":"Jardin botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Jardin_botanique","selected":true},{"title":"Jardin écologique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Jardin_%C3%A9cologique","selected":true},{"title":"Jardin ethnobotanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Jardin_ethnobotanique","selected":true},{"title":"Jardin médicinal","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Jardin_m%C3%A9dicinal","selected":true},{"title":"Jardin potager","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Jardin_potager","selected":true},{"title":"John Ray","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/John_Ray","selected":true},{"title":"Légume","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/L%C3%A9gume","selected":true},{"title":"Légume-racine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/L%C3%A9gume-racine","selected":true},{"title":"Lierre grimpant","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Lierre_grimpant","selected":true},{"title":"Lignine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Lignine","selected":true},{"title":"Limbe foliaire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Limbe_foliaire","selected":true},{"title":"Lin cultivé","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Lin_cultiv%C3%A9","selected":true},{"title":"Lipide","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Lipide","selected":true},{"title":"Longueur d'onde","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Longueur_d%27onde","selected":true},{"title":"Lycopode","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Lycopode","selected":true},{"title":"Magnésium","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Magn%C3%A9sium","selected":true},{"title":"Magnoliopsida","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Magnoliopsida","selected":true},{"title":"Maïs","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ma%C3%AFs","selected":true},{"title":"Maladies des plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Maladies_des_plantes","selected":true},{"title":"Marc-André Selosse","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Marc-Andr%C3%A9_Selosse","selected":true},{"title":"Matière organique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Mati%C3%A8re_organique","selected":true},{"title":"Méristème","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/M%C3%A9rist%C3%A8me","selected":true},{"title":"Mésophylle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/M%C3%A9sophylle","selected":true},{"title":"Métabolisme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/M%C3%A9tabolisme","selected":true},{"title":"Micro-organisme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Micro-organisme","selected":true},{"title":"Microbiote des plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Microbiote_des_plantes","selected":true},{"title":"Modèle ABC","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Mod%C3%A8le_ABC","selected":true},{"title":"Monocotylédone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Monocotyl%C3%A9done","selected":true},{"title":"Monophylie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Monophylie","selected":true},{"title":"Morphologie végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Morphologie_v%C3%A9g%C3%A9tale","selected":true},{"title":"Mûrier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/M%C3%BBrier","selected":true},{"title":"Mycorhize","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Mycorhize","selected":true},{"title":"Navet","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Navet","selected":true},{"title":"Nervure (feuille)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Nervure_%28feuille%29","selected":true},{"title":"Nom botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Nom_botanique","selected":true},{"title":"Nomenclature botanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Nomenclature_botanique","selected":true},{"title":"Nourriture","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Nourriture","selected":true},{"title":"Nucelle (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Nucelle_%28botanique%29","selected":true},{"title":"Nutrition végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Nutrition_v%C3%A9g%C3%A9tale","selected":true},{"title":"Orangerie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Orangerie","selected":true},{"title":"Orchidaceae","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Orchidaceae","selected":true},{"title":"Organe","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Organe","selected":true},{"title":"Organisme (physiologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Organisme_%28physiologie%29","selected":true},{"title":"Organite","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Organite","selected":true},{"title":"Orge commune","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Orge_commune","selected":true},{"title":"Ovaire (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ovaire_%28botanique%29","selected":true},{"title":"Ovule (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ovule_%28botanique%29","selected":true},{"title":"Oxygène","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Oxyg%C3%A8ne","selected":true},{"title":"Ozone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ozone","selected":true},{"title":"Paleobiology Database","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Paleobiology_Database","selected":true},{"title":"Paléobotanique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pal%C3%A9obotanique","selected":true},{"title":"Paléozoïque","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pal%C3%A9ozo%C3%AFque","selected":true},{"title":"Palétuvier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pal%C3%A9tuvier","selected":true},{"title":"Palynologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Palynologie","selected":true},{"title":"Parenchyme","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Parenchyme","selected":true},{"title":"Paroi pectocellulosique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Paroi_pectocellulosique","selected":true},{"title":"Pathologie végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pathologie_v%C3%A9g%C3%A9tale","selected":true},{"title":"Pépiniériste","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/P%C3%A9pini%C3%A9riste","selected":true},{"title":"Perception par les plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Perception_par_les_plantes","selected":true},{"title":"Peuplier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Peuplier","selected":true},{"title":"Phénologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Ph%C3%A9nologie","selected":true},{"title":"Phloème","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phlo%C3%A8me","selected":true},{"title":"Phoenix dactylifera","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phoenix_dactylifera","selected":true},{"title":"Photosynthèse artificielle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Photosynth%C3%A8se_artificielle","selected":true},{"title":"Photosystème","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Photosyst%C3%A8me","selected":true},{"title":"Phycologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phycologie","selected":true},{"title":"Phylogénie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phylog%C3%A9nie","selected":true},{"title":"Phylum","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phylum","selected":true},{"title":"Physiologie végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Physiologie_v%C3%A9g%C3%A9tale","selected":true},{"title":"Phytogéographie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phytog%C3%A9ographie","selected":true},{"title":"Phytohormone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phytohormone","selected":true},{"title":"Phytosociologie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phytosociologie","selected":true},{"title":"Phytotron","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Phytotron","selected":true},{"title":"Pièce florale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pi%C3%A8ce_florale","selected":true},{"title":"Pigment photosynthétique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pigment_photosynth%C3%A9tique","selected":true},{"title":"Pinophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pinophyta","selected":true},{"title":"Plante annuelle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_annuelle","selected":true},{"title":"Plante aquatique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_aquatique","selected":true},{"title":"Plante artificielle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_artificielle","selected":true},{"title":"Plante carnivore","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_carnivore","selected":true},{"title":"Plante décidue","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_d%C3%A9cidue","selected":true},{"title":"Plante dépolluante","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_d%C3%A9polluante","selected":true},{"title":"Plante herbacée","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_herbac%C3%A9e","selected":true},{"title":"Plante ligneuse","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_ligneuse","selected":true},{"title":"Plante médicinale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_m%C3%A9dicinale","selected":true},{"title":"Plante succulente","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_succulente","selected":true},{"title":"Plante utile","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_utile","selected":true},{"title":"Plante vasculaire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plante_vasculaire","selected":true},{"title":"Plantes à fleurs","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_%C3%A0_fleurs","selected":true},{"title":"Plantes à graines","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_%C3%A0_graines","selected":true},{"title":"Plantes aquatiques","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_aquatiques","selected":true},{"title":"Plantes par nom scientifique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_par_nom_scientifique","selected":true},{"title":"Plantes terrestres","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_terrestres","selected":true},{"title":"Plantes vasculaires","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_vasculaires","selected":true},{"title":"Plantes vertes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plantes_vertes","selected":true},{"title":"Plaste","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plaste","selected":true},{"title":"Ploïdie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Plo%C3%AFdie","selected":true},{"title":"Poaceae","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Poaceae","selected":true},{"title":"Poil racinaire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Poil_racinaire","selected":true},{"title":"Pollen","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pollen","selected":true},{"title":"Pollinisation","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pollinisation","selected":true},{"title":"Pont de racines vivant","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pont_de_racines_vivant","selected":true},{"title":"Pour la science","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pour_la_science","selected":true},{"title":"Proceedings of the National Academy of Sciences","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Proceedings_of_the_National_Academy_of_Sciences","selected":true},{"title":"Protéine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Prot%C3%A9ine","selected":true},{"title":"Pteridophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Pteridophyta","selected":true},{"title":"Puits de carbone","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Puits_de_carbone","selected":true},{"title":"Racine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Racine","selected":true},{"title":"Racine aérienne","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Racine_a%C3%A9rienne","selected":true},{"title":"Racine pivotante","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Racine_pivotante","selected":true},{"title":"Radicelle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Radicelle","selected":true},{"title":"Radicule","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Radicule","selected":true},{"title":"Réflectance","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/R%C3%A9flectance","selected":true},{"title":"Règne (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/R%C3%A8gne_%28biologie%29","selected":true},{"title":"Reproduction (biologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Reproduction_%28biologie%29","selected":true},{"title":"Réseau trophique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/R%C3%A9seau_trophique","selected":true},{"title":"Résistance des plantes aux maladies","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/R%C3%A9sistance_des_plantes_aux_maladies","selected":true},{"title":"Rhizome","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Rhizome","selected":true},{"title":"Rhodophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Rhodophyta","selected":true},{"title":"Riz","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Riz","selected":true},{"title":"Roseraie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Roseraie","selected":true},{"title":"Sagittaire à feuilles en flèche","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Sagittaire_%C3%A0_feuilles_en_fl%C3%A8che","selected":true},{"title":"Saule","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Saule","selected":true},{"title":"Savane","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Savane","selected":true},{"title":"Science (revue)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Science_%28revue%29","selected":true},{"title":"Sels minéraux","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Sels_min%C3%A9raux","selected":true},{"title":"Semence (agriculture)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Semence_%28agriculture%29","selected":true},{"title":"Semencier","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Semencier","selected":true},{"title":"Sensibilité des plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Sensibilit%C3%A9_des_plantes","selected":true},{"title":"Serre","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Serre","selected":true},{"title":"Sève","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/S%C3%A8ve","selected":true},{"title":"Sol (pédologie)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Sol_%28p%C3%A9dologie%29","selected":true},{"title":"Souffleur de feuilles","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Souffleur_de_feuilles","selected":true},{"title":"Soufre","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Soufre","selected":true},{"title":"Species plantarum","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Species_plantarum","selected":true},{"title":"Spectre lumineux","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Spectre_lumineux","selected":true},{"title":"Spermatophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Spermatophyta","selected":true},{"title":"Spermatophytina","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Spermatophytina","selected":true},{"title":"Spore","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Spore","selected":true},{"title":"Sporophyte","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Sporophyte","selected":true},{"title":"Stipe (faux-tronc)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Stipe_%28faux-tronc%29","selected":true},{"title":"Stolon (organe)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Stolon_%28organe%29","selected":true},{"title":"Stomate","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Stomate","selected":true},{"title":"Stratégie écologique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Strat%C3%A9gie_%C3%A9cologique","selected":true},{"title":"Streptophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Streptophyta","selected":true},{"title":"Sylviculture","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Sylviculture","selected":true},{"title":"Symbiose","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Symbiose","selected":true},{"title":"Systématique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Syst%C3%A9matique","selected":true},{"title":"Système d'information taxonomique intégré","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_taxonomique_int%C3%A9gr%C3%A9","selected":true},{"title":"Taxon","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Taxon","selected":true},{"title":"Tégument (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/T%C3%A9gument_%28botanique%29","selected":true},{"title":"Tela Botanica","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tela_Botanica","selected":true},{"title":"Terre","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Terre","selected":true},{"title":"Thalle","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Thalle","selected":true},{"title":"Théophraste","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Th%C3%A9ophraste","selected":true},{"title":"Thomas Cavalier-Smith","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Thomas_Cavalier-Smith","selected":true},{"title":"Tige","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tige","selected":true},{"title":"Tissu biologique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tissu_biologique","selected":true},{"title":"Tissu végétal","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tissu_v%C3%A9g%C3%A9tal","selected":true},{"title":"Tournesol","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tournesol","selected":true},{"title":"Tracheophyta","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tracheophyta","selected":true},{"title":"Transpiration végétale","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Transpiration_v%C3%A9g%C3%A9tale","selected":true},{"title":"Transport de l'eau dans les plantes","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Transport_de_l%27eau_dans_les_plantes","selected":true},{"title":"Tronc (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tronc_%28botanique%29","selected":true},{"title":"Tube pollinique","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tube_pollinique","selected":true},{"title":"Tubercule","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Tubercule","selected":true},{"title":"Turion","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Turion","selected":true},{"title":"Vacuole","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Vacuole","selected":true},{"title":"Végétal","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tal","selected":true},{"title":"Végétation","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tation","selected":true},{"title":"Verger à graine","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Verger_%C3%A0_graine","selected":true},{"title":"Verger conservatoire","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Verger_conservatoire","selected":true},{"title":"Verticille","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Verticille","selected":true},{"title":"Vie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Vie","selected":true},{"title":"Viridiplantae","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Viridiplantae","selected":true},{"title":"Virus","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Virus","selected":true},{"title":"Viviparité","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Viviparit%C3%A9","selected":true},{"title":"Vrille (botanique)","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Vrille_%28botanique%29","selected":true},{"title":"World Register of Marine Species","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/World_Register_of_Marine_Species","selected":true},{"title":"Xylème","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Xyl%C3%A8me","selected":true},{"title":"Zoochorie","language":"fr","site":"wikipedia","url":"https://fr.wikipedia.org/wiki/Zoochorie","selected":true}],"chapters":[{"id":"c1","title":"L'essentiel","level":1,"article_keys":["fr:title:plante","fr:title:botanique","fr:title:photosynthèse","fr:title:racine (botanique)","fr:title:feuille","fr:title:graine","fr:title:angiosperme","fr:title:germination"]},{"id":"c2","title":"Pour aller plus loin : A – B","level":1,"article_keys":["fr:title:abscission","fr:title:acide aminé","fr:title:actes sud","fr:title:adansonia","fr:title:adventice","fr:title:agriculture","fr:title:albumen","fr:title:algue","fr:title:algue verte","fr:title:alimentation humaine","fr:title:aline raynal-roques","fr:title:allocation des ressources","fr:title:amélanchier à feuilles d'aulne","fr:title:american journal of botany","fr:title:amidon","fr:title:ananas","fr:title:anatomie végétale","fr:title:angiosperm phylogeny group","fr:title:angiospermes","fr:title:angiospermes basales","fr:title:animal","fr:title:anthocerotophyta","fr:title:arboretum","fr:title:arbre","fr:title:arbre phylogénétique","fr:title:archéen","fr:title:arecaceae","fr:title:aristote","fr:title:autotrophe","fr:title:azote","fr:title:bactérie","fr:title:bambouseraie","fr:title:bande d'absorption","fr:title:banque de graines","fr:title:base de données mondiale de l'oepp","fr:title:belin éditeur","fr:title:betterave","fr:title:bilan énergétique d'une feuille","fr:title:biologie du développement","fr:title:biomasse (écologie)","fr:title:biotope","fr:title:blé","fr:title:bois","fr:title:botanique horticole","fr:title:botaniste","fr:title:boulette de graines","fr:title:bourgeon (botanique)","fr:title:branche (botanique)","fr:title:bryologie","fr:title:bryophyte","fr:title:bulbe","fr:title:bulbille"]},{"id":"c3","title":"Pour aller plus loin : C","level":1,"article_keys":["fr:title:cactarium","fr:title:caféier","fr:title:calcium","fr:title:canne à sucre","fr:title:carbone","fr:title:caroténoïde","fr:title:carpelle","fr:title:catalogue of life","fr:title:cataphylle","fr:title:cécité botanique","fr:title:cellule (biologie)","fr:title:cellule végétale","fr:title:cellulose","fr:title:champignon","fr:title:charles darwin","fr:title:chêne","fr:title:chenopodiaceae","fr:title:chlorophylle","fr:title:chloroplaste","fr:title:cinétique enzymatique","fr:title:clade","fr:title:classe (biologie)","fr:title:classification apg","fr:title:classification d'engler","fr:title:classification de candolle","fr:title:classification de cronquist","fr:title:classification de dahlgren","fr:title:classification de takhtajan","fr:title:classification de thorne","fr:title:classification scientifique des espèces","fr:title:clématite","fr:title:code international de nomenclature pour les algues, les champignons et les plantes","fr:title:colonisation (biologie)","fr:title:columbia university press","fr:title:colza","fr:title:communication chez les plantes","fr:title:cône (botanique)","fr:title:congrès international de botanique","fr:title:conifère","fr:title:conservatoire botanique national","fr:title:convergence évolutive","fr:title:corme (bulbe)","fr:title:coton","fr:title:cotylédon","fr:title:croissance primaire","fr:title:croissance secondaire","fr:title:culture sélective des plantes","fr:title:cuticule","fr:title:cyanobactérie","fr:title:cycle de vie (biologie)"]},{"id":"c4","title":"Pour aller plus loin : D – E","level":1,"article_keys":["fr:title:défense des plantes contre les herbivores","fr:title:dendrologie","fr:title:désert","fr:title:dévonien","fr:title:dicotylédone","fr:title:dioxyde de carbone","fr:title:dioxygène","fr:title:dissémination des graines","fr:title:domatie","fr:title:domestication des plantes","fr:title:dormance","fr:title:drageon","fr:title:droits des plantes","fr:title:eau","fr:title:écaille (botanique)","fr:title:écologie","fr:title:écologie végétale","fr:title:écorce","fr:title:écosystème","fr:title:éditions dunod","fr:title:éditions quæ","fr:title:embryon","fr:title:embryophyta","fr:title:endoderme","fr:title:endosperme","fr:title:endosymbiose","fr:title:énergie solaire","fr:title:enzyme","fr:title:épicotyle","fr:title:épiderme (botanique)","fr:title:épine","fr:title:épiphyte","fr:title:érable","fr:title:espèce","fr:title:espèce pionnière","fr:title:étamine","fr:title:ethnobotanique","fr:title:eucalyptus","fr:title:eukaryota","fr:title:évapotranspiration","fr:title:évolution (biologie)","fr:title:évolution des stratégies de dispersion chez les plantes"]},{"id":"c5","title":"Pour aller plus loin : F – H","level":1,"article_keys":["fr:title:famille (biologie)","fr:title:faux-fruit","fr:title:fécondation","fr:title:feuille de palmier","fr:title:feuille de papier","fr:title:feuille de vigne","fr:title:filicophyta","fr:title:fleur","fr:title:foliole","fr:title:forêt","fr:title:forêt tropicale","fr:title:fourrage","fr:title:francis hallé","fr:title:fruit (botanique)","fr:title:fruticetum","fr:title:fungi","fr:title:galerie de botanique","fr:title:gamétophyte","fr:title:gemmule (botanique)","fr:title:gène","fr:title:genre (biologie)","fr:title:germination épigée","fr:title:germination hypogée","fr:title:global biodiversity information facility","fr:title:glucide","fr:title:graine germée","fr:title:gui (plante)","fr:title:gymnosperme","fr:title:habitat (écologie)","fr:title:haricot","fr:title:herbier","fr:title:herbivore","fr:title:histoire de la botanique","fr:title:histoire évolutive des végétaux","fr:title:histologie végétale","fr:title:historia plantarum (théophraste)","fr:title:houppier","fr:title:humus","fr:title:hypocotyle"]},{"id":"c6","title":"Pour aller plus loin : I – M","level":1,"article_keys":["fr:title:illustrateur botanique","fr:title:illustration botanique","fr:title:induvie","fr:title:inflorescence","fr:title:infrutescence","fr:title:insecte","fr:title:institut de botanique komarov","fr:title:interactions plantes-insectes","fr:title:interim register of marine and nonmarine genera","fr:title:inventaire national du patrimoine naturel","fr:title:jardin alpin","fr:title:jardin botanique","fr:title:jardin écologique","fr:title:jardin ethnobotanique","fr:title:jardin médicinal","fr:title:jardin potager","fr:title:john ray","fr:title:légume","fr:title:légume-racine","fr:title:lierre grimpant","fr:title:lignine","fr:title:limbe foliaire","fr:title:lin cultivé","fr:title:lipide","fr:title:longueur d'onde","fr:title:lycopode","fr:title:magnésium","fr:title:magnoliopsida","fr:title:maïs","fr:title:maladies des plantes","fr:title:marc-andré selosse","fr:title:matière organique","fr:title:méristème","fr:title:mésophylle","fr:title:métabolisme","fr:title:micro-organisme","fr:title:microbiote des plantes","fr:title:modèle abc","fr:title:monocotylédone","fr:title:monophylie","fr:title:morphologie végétale","fr:title:mûrier","fr:title:mycorhize"]},{"id":"c7","title":"Pour aller plus loin : N – P","level":1,"article_keys":["fr:title:navet","fr:title:nervure (feuille)","fr:title:nom botanique","fr:title:nomenclature botanique","fr:title:nourriture","fr:title:nucelle (botanique)","fr:title:nutrition végétale","fr:title:orangerie","fr:title:orchidaceae","fr:title:organe","fr:title:organisme (physiologie)","fr:title:organite","fr:title:orge commune","fr:title:ovaire (botanique)","fr:title:ovule (botanique)","fr:title:oxygène","fr:title:ozone","fr:title:paleobiology database","fr:title:paléobotanique","fr:title:paléozoïque","fr:title:palétuvier","fr:title:palynologie","fr:title:parenchyme","fr:title:paroi pectocellulosique","fr:title:pathologie végétale","fr:title:pépiniériste","fr:title:perception par les plantes","fr:title:peuplier","fr:title:phénologie","fr:title:phloème","fr:title:phoenix dactylifera","fr:title:photosynthèse artificielle","fr:title:photosystème","fr:title:phycologie","fr:title:phylogénie","fr:title:phylum","fr:title:physiologie végétale","fr:title:phytogéographie","fr:title:phytohormone","fr:title:phytosociologie","fr:title:phytotron","fr:title:pièce florale","fr:title:pigment photosynthétique","fr:title:pinophyta","fr:title:plante annuelle","fr:title:plante aquatique","fr:title:plante artificielle","fr:title:plante carnivore","fr:title:plante décidue","fr:title:plante dépolluante","fr:title:plante herbacée","fr:title:plante ligneuse","fr:title:plante médicinale","fr:title:plante succulente","fr:title:plante utile","fr:title:plante vasculaire","fr:title:plantes à fleurs","fr:title:plantes à graines","fr:title:plantes aquatiques","fr:title:plantes par nom scientifique","fr:title:plantes terrestres","fr:title:plantes vasculaires","fr:title:plantes vertes","fr:title:plaste","fr:title:ploïdie","fr:title:poaceae","fr:title:poil racinaire","fr:title:pollen","fr:title:pollinisation","fr:title:pont de racines vivant","fr:title:pour la science","fr:title:proceedings of the national academy of sciences","fr:title:protéine","fr:title:pteridophyta","fr:title:puits de carbone"]},{"id":"c8","title":"Pour aller plus loin : R – S","level":1,"article_keys":["fr:title:racine","fr:title:racine aérienne","fr:title:racine pivotante","fr:title:radicelle","fr:title:radicule","fr:title:réflectance","fr:title:règne (biologie)","fr:title:reproduction (biologie)","fr:title:réseau trophique","fr:title:résistance des plantes aux maladies","fr:title:rhizome","fr:title:rhodophyta","fr:title:riz","fr:title:roseraie","fr:title:sagittaire à feuilles en flèche","fr:title:saule","fr:title:savane","fr:title:science (revue)","fr:title:sels minéraux","fr:title:semence (agriculture)","fr:title:semencier","fr:title:sensibilité des plantes","fr:title:serre","fr:title:sève","fr:title:sol (pédologie)","fr:title:souffleur de feuilles","fr:title:soufre","fr:title:species plantarum","fr:title:spectre lumineux","fr:title:spermatophyta","fr:title:spermatophytina","fr:title:spore","fr:title:sporophyte","fr:title:stipe (faux-tronc)","fr:title:stolon (organe)","fr:title:stomate","fr:title:stratégie écologique","fr:title:streptophyta","fr:title:sylviculture","fr:title:symbiose","fr:title:systématique","fr:title:système d'information taxonomique intégré"]},{"id":"c9","title":"Pour aller plus loin : T – Z","level":1,"article_keys":["fr:title:taxon","fr:title:tégument (botanique)","fr:title:tela botanica","fr:title:terre","fr:title:thalle","fr:title:théophraste","fr:title:thomas cavalier-smith","fr:title:tige","fr:title:tissu biologique","fr:title:tissu végétal","fr:title:tournesol","fr:title:tracheophyta","fr:title:transpiration végétale","fr:title:transport de l'eau dans les plantes","fr:title:tronc (botanique)","fr:title:tube pollinique","fr:title:tubercule","fr:title:turion","fr:title:vacuole","fr:title:végétal","fr:title:végétation","fr:title:verger à graine","fr:title:verger conservatoire","fr:title:verticille","fr:title:vie","fr:title:viridiplantae","fr:title:virus","fr:title:viviparité","fr:title:vrille (botanique)","fr:title:world register of marine species","fr:title:xylème","fr:title:zoochorie"]}],"article_order":["fr:title:plante","fr:title:botanique","fr:title:photosynthèse","fr:title:racine (botanique)","fr:title:feuille","fr:title:graine","fr:title:angiosperme","fr:title:germination","fr:title:abscission","fr:title:acide aminé","fr:title:actes sud","fr:title:adansonia","fr:title:adventice","fr:title:agriculture","fr:title:albumen","fr:title:algue","fr:title:algue verte","fr:title:alimentation humaine","fr:title:aline raynal-roques","fr:title:allocation des ressources","fr:title:amélanchier à feuilles d'aulne","fr:title:american journal of botany","fr:title:amidon","fr:title:ananas","fr:title:anatomie végétale","fr:title:angiosperm phylogeny group","fr:title:angiospermes","fr:title:angiospermes basales","fr:title:animal","fr:title:anthocerotophyta","fr:title:arboretum","fr:title:arbre","fr:title:arbre phylogénétique","fr:title:archéen","fr:title:arecaceae","fr:title:aristote","fr:title:autotrophe","fr:title:azote","fr:title:bactérie","fr:title:bambouseraie","fr:title:bande d'absorption","fr:title:banque de graines","fr:title:base de données mondiale de l'oepp","fr:title:belin éditeur","fr:title:betterave","fr:title:bilan énergétique d'une feuille","fr:title:biologie du développement","fr:title:biomasse (écologie)","fr:title:biotope","fr:title:blé","fr:title:bois","fr:title:botanique horticole","fr:title:botaniste","fr:title:boulette de graines","fr:title:bourgeon (botanique)","fr:title:branche (botanique)","fr:title:bryologie","fr:title:bryophyte","fr:title:bulbe","fr:title:bulbille","fr:title:cactarium","fr:title:caféier","fr:title:calcium","fr:title:canne à sucre","fr:title:carbone","fr:title:caroténoïde","fr:title:carpelle","fr:title:catalogue of life","fr:title:cataphylle","fr:title:cécité botanique","fr:title:cellule (biologie)","fr:title:cellule végétale","fr:title:cellulose","fr:title:champignon","fr:title:charles darwin","fr:title:chêne","fr:title:chenopodiaceae","fr:title:chlorophylle","fr:title:chloroplaste","fr:title:cinétique enzymatique","fr:title:clade","fr:title:classe (biologie)","fr:title:classification apg","fr:title:classification d'engler","fr:title:classification de candolle","fr:title:classification de cronquist","fr:title:classification de dahlgren","fr:title:classification de takhtajan","fr:title:classification de thorne","fr:title:classification scientifique des espèces","fr:title:clématite","fr:title:code international de nomenclature pour les algues, les champignons et les plantes","fr:title:colonisation (biologie)","fr:title:columbia university press","fr:title:colza","fr:title:communication chez les plantes","fr:title:cône (botanique)","fr:title:congrès international de botanique","fr:title:conifère","fr:title:conservatoire botanique national","fr:title:convergence évolutive","fr:title:corme (bulbe)","fr:title:coton","fr:title:cotylédon","fr:title:croissance primaire","fr:title:croissance secondaire","fr:title:culture sélective des plantes","fr:title:cuticule","fr:title:cyanobactérie","fr:title:cycle de vie (biologie)","fr:title:défense des plantes contre les herbivores","fr:title:dendrologie","fr:title:désert","fr:title:dévonien","fr:title:dicotylédone","fr:title:dioxyde de carbone","fr:title:dioxygène","fr:title:dissémination des graines","fr:title:domatie","fr:title:domestication des plantes","fr:title:dormance","fr:title:drageon","fr:title:droits des plantes","fr:title:eau","fr:title:écaille (botanique)","fr:title:écologie","fr:title:écologie végétale","fr:title:écorce","fr:title:écosystème","fr:title:éditions dunod","fr:title:éditions quæ","fr:title:embryon","fr:title:embryophyta","fr:title:endoderme","fr:title:endosperme","fr:title:endosymbiose","fr:title:énergie solaire","fr:title:enzyme","fr:title:épicotyle","fr:title:épiderme (botanique)","fr:title:épine","fr:title:épiphyte","fr:title:érable","fr:title:espèce","fr:title:espèce pionnière","fr:title:étamine","fr:title:ethnobotanique","fr:title:eucalyptus","fr:title:eukaryota","fr:title:évapotranspiration","fr:title:évolution (biologie)","fr:title:évolution des stratégies de dispersion chez les plantes","fr:title:famille (biologie)","fr:title:faux-fruit","fr:title:fécondation","fr:title:feuille de palmier","fr:title:feuille de papier","fr:title:feuille de vigne","fr:title:filicophyta","fr:title:fleur","fr:title:foliole","fr:title:forêt","fr:title:forêt tropicale","fr:title:fourrage","fr:title:francis hallé","fr:title:fruit (botanique)","fr:title:fruticetum","fr:title:fungi","fr:title:galerie de botanique","fr:title:gamétophyte","fr:title:gemmule (botanique)","fr:title:gène","fr:title:genre (biologie)","fr:title:germination épigée","fr:title:germination hypogée","fr:title:global biodiversity information facility","fr:title:glucide","fr:title:graine germée","fr:title:gui (plante)","fr:title:gymnosperme","fr:title:habitat (écologie)","fr:title:haricot","fr:title:herbier","fr:title:herbivore","fr:title:histoire de la botanique","fr:title:histoire évolutive des végétaux","fr:title:histologie végétale","fr:title:historia plantarum (théophraste)","fr:title:houppier","fr:title:humus","fr:title:hypocotyle","fr:title:illustrateur botanique","fr:title:illustration botanique","fr:title:induvie","fr:title:inflorescence","fr:title:infrutescence","fr:title:insecte","fr:title:institut de botanique komarov","fr:title:interactions plantes-insectes","fr:title:interim register of marine and nonmarine genera","fr:title:inventaire national du patrimoine naturel","fr:title:jardin alpin","fr:title:jardin botanique","fr:title:jardin écologique","fr:title:jardin ethnobotanique","fr:title:jardin médicinal","fr:title:jardin potager","fr:title:john ray","fr:title:légume","fr:title:légume-racine","fr:title:lierre grimpant","fr:title:lignine","fr:title:limbe foliaire","fr:title:lin cultivé","fr:title:lipide","fr:title:longueur d'onde","fr:title:lycopode","fr:title:magnésium","fr:title:magnoliopsida","fr:title:maïs","fr:title:maladies des plantes","fr:title:marc-andré selosse","fr:title:matière organique","fr:title:méristème","fr:title:mésophylle","fr:title:métabolisme","fr:title:micro-organisme","fr:title:microbiote des plantes","fr:title:modèle abc","fr:title:monocotylédone","fr:title:monophylie","fr:title:morphologie végétale","fr:title:mûrier","fr:title:mycorhize","fr:title:navet","fr:title:nervure (feuille)","fr:title:nom botanique","fr:title:nomenclature botanique","fr:title:nourriture","fr:title:nucelle (botanique)","fr:title:nutrition végétale","fr:title:orangerie","fr:title:orchidaceae","fr:title:organe","fr:title:organisme (physiologie)","fr:title:organite","fr:title:orge commune","fr:title:ovaire (botanique)","fr:title:ovule (botanique)","fr:title:oxygène","fr:title:ozone","fr:title:paleobiology database","fr:title:paléobotanique","fr:title:paléozoïque","fr:title:palétuvier","fr:title:palynologie","fr:title:parenchyme","fr:title:paroi pectocellulosique","fr:title:pathologie végétale","fr:title:pépiniériste","fr:title:perception par les plantes","fr:title:peuplier","fr:title:phénologie","fr:title:phloème","fr:title:phoenix dactylifera","fr:title:photosynthèse artificielle","fr:title:photosystème","fr:title:phycologie","fr:title:phylogénie","fr:title:phylum","fr:title:physiologie végétale","fr:title:phytogéographie","fr:title:phytohormone","fr:title:phytosociologie","fr:title:phytotron","fr:title:pièce florale","fr:title:pigment photosynthétique","fr:title:pinophyta","fr:title:plante annuelle","fr:title:plante aquatique","fr:title:plante artificielle","fr:title:plante carnivore","fr:title:plante décidue","fr:title:plante dépolluante","fr:title:plante herbacée","fr:title:plante ligneuse","fr:title:plante médicinale","fr:title:plante succulente","fr:title:plante utile","fr:title:plante vasculaire","fr:title:plantes à fleurs","fr:title:plantes à graines","fr:title:plantes aquatiques","fr:title:plantes par nom scientifique","fr:title:plantes terrestres","fr:title:plantes vasculaires","fr:title:plantes vertes","fr:title:plaste","fr:title:ploïdie","fr:title:poaceae","fr:title:poil racinaire","fr:title:pollen","fr:title:pollinisation","fr:title:pont de racines vivant","fr:title:pour la science","fr:title:proceedings of the national academy of sciences","fr:title:protéine","fr:title:pteridophyta","fr:title:puits de carbone","fr:title:racine","fr:title:racine aérienne","fr:title:racine pivotante","fr:title:radicelle","fr:title:radicule","fr:title:réflectance","fr:title:règne (biologie)","fr:title:reproduction (biologie)","fr:title:réseau trophique","fr:title:résistance des plantes aux maladies","fr:title:rhizome","fr:title:rhodophyta","fr:title:riz","fr:title:roseraie","fr:title:sagittaire à feuilles en flèche","fr:title:saule","fr:title:savane","fr:title:science (revue)","fr:title:sels minéraux","fr:title:semence (agriculture)","fr:title:semencier","fr:title:sensibilité des plantes","fr:title:serre","fr:title:sève","fr:title:sol (pédologie)","fr:title:souffleur de feuilles","fr:title:soufre","fr:title:species plantarum","fr:title:spectre lumineux","fr:title:spermatophyta","fr:title:spermatophytina","fr:title:spore","fr:title:sporophyte","fr:title:stipe (faux-tronc)","fr:title:stolon (organe)","fr:title:stomate","fr:title:stratégie écologique","fr:title:streptophyta","fr:title:sylviculture","fr:title:symbiose","fr:title:systématique","fr:title:système d'information taxonomique intégré","fr:title:taxon","fr:title:tégument (botanique)","fr:title:tela botanica","fr:title:terre","fr:title:thalle","fr:title:théophraste","fr:title:thomas cavalier-smith","fr:title:tige","fr:title:tissu biologique","fr:title:tissu végétal","fr:title:tournesol","fr:title:tracheophyta","fr:title:transpiration végétale","fr:title:transport de l'eau dans les plantes","fr:title:tronc (botanique)","fr:title:tube pollinique","fr:title:tubercule","fr:title:turion","fr:title:vacuole","fr:title:végétal","fr:title:végétation","fr:title:verger à graine","fr:title:verger conservatoire","fr:title:verticille","fr:title:vie","fr:title:viridiplantae","fr:title:virus","fr:title:viviparité","fr:title:vrille (botanique)","fr:title:world register of marine species","fr:title:xylème","fr:title:zoochorie"],"cover_image":{"url":"https://fr.wikipedia.org/wiki/Fichier:Contre-jour-feuille.jpg","title":"Contre-jour-feuille.jpg"},"back_image":{"url":"https://fr.wikipedia.org/wiki/Fichier:Botany.jpg","title":"Botany.jpg"}}]}
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-plantes",
+   "name": "Les plantes",
+   "book_title": "Les plantes",
+   "book_subtitle": "Plantes et papillons : Plante, Botanique, Photosynthèse, …",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Les plantes captent la lumière du soleil pour fabriquer leur matière et fournissent l'oxygène que nous respirons. Les découvrir, c'est comprendre la base de presque toute la vie sur Terre.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre a été composé automatiquement à partir de Wikipédia. Le point de départ est un petit groupe d'articles principaux sur « Les plantes » : Plante, Botanique, Photosynthèse, Racine (botanique), Feuille, Graine, Angiosperme, Germination.\n\nLes autres articles viennent des liens de ces pages. Un lien est gardé quand son titre reprend un mot du sujet ou quand plusieurs articles principaux le citent. Des règles automatiques écartent la plupart des dates, des pays, des listes et des pages d'homonymie ou d'identifiants, sans toutes les repérer.\n\nAu total, 372 articles sont réunis, en 2 tomes. Ils sont rangés en chapitres selon un plan de lecture, du plus général au plus particulier, établi d'après les titres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel : texte, images, tableaux et références sont ceux de l'encyclopédie au moment où vous générez le livre. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLa photo et le poème\nLa première et la dernière page portent deux photos différentes, tirées de Wikipédia ou de Wikimedia Commons. La conclusion reproduit un poème existant, pris sur Wikisource, avec l'adresse de sa source. Il a été choisi de façon largement automatique : son lien avec le sujet peut être lointain, et vous pouvez le remplacer.\n\nLes limites à connaître\nCette sélection n'a pas été relue article par article. Elle peut contenir des pages hors sujet, des doublons de sens, des pages très courtes ou des listes, et elle peut en oublier d'importantes.\n\nRéutiliser et compléter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, changer le titre, les chapitres, les photos ou le texte, puis générez votre PDF et exportez le fichier JSON pour le conserver. Les textes des articles sont sous licence CC BY-SA 4.0 : vous pouvez les partager et les modifier en citant Wikipédia et en gardant la même licence. Chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Brin d’herbe\n\nGustave Le Vavasseur\n\nÀ quoi sert un brin d’herbe ? — À rien,\nDit l’aigle à la serre puissante.\n— Moi, répond la taupe innocente,\nPar dessous je ne vois pas bien.\n\n— C’est notre pain quotidien,\nDit la brebis reconnaissante.\n— C’est l’œuvre toujours renaissante\nDu créateur, dit le chrétien.\n\nEt le poëte solitaire\nQue, jusqu’au trépas, le mystère\nDe la nature fait rêver,\n\nEn lui-même songe avec joie :\nLe brin d’herbe est fait pour sauver\nLa fourmi quand elle se noie.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Brin_d%E2%80%99herbe_%28Le_Vavasseur%29",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Plante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante",
+     "selected": true
+    },
+    {
+     "title": "Botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botanique",
+     "selected": true
+    },
+    {
+     "title": "Organisme (physiologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_%28physiologie%29",
+     "selected": true
+    },
+    {
+     "title": "Eukaryota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eukaryota",
+     "selected": true
+    },
+    {
+     "title": "Charles Darwin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Darwin",
+     "selected": true
+    },
+    {
+     "title": "Évolution (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89volution_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Plante herbacée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_herbac%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vie",
+     "selected": true
+    },
+    {
+     "title": "Animal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Animal",
+     "selected": true
+    },
+    {
+     "title": "Arbre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre",
+     "selected": true
+    },
+    {
+     "title": "Plante annuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_annuelle",
+     "selected": true
+    },
+    {
+     "title": "Plante décidue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_d%C3%A9cidue",
+     "selected": true
+    },
+    {
+     "title": "Plante ligneuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_ligneuse",
+     "selected": true
+    },
+    {
+     "title": "Épiphyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89piphyte",
+     "selected": true
+    },
+    {
+     "title": "Plante aquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_aquatique",
+     "selected": true
+    },
+    {
+     "title": "Plante succulente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_succulente",
+     "selected": true
+    },
+    {
+     "title": "Cécité botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9cit%C3%A9_botanique",
+     "selected": true
+    },
+    {
+     "title": "Botaniste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botaniste",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_botanique",
+     "selected": true
+    },
+    {
+     "title": "Photosynthèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Chlorophylle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorophylle",
+     "selected": true
+    },
+    {
+     "title": "Chloroplaste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chloroplaste",
+     "selected": true
+    },
+    {
+     "title": "Dioxyde de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioxyde_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Glucide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glucide",
+     "selected": true
+    },
+    {
+     "title": "Amidon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidon",
+     "selected": true
+    },
+    {
+     "title": "Autotrophie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autotrophie",
+     "selected": true
+    },
+    {
+     "title": "Oxygène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyg%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Ozone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ozone",
+     "selected": true
+    },
+    {
+     "title": "Photosynthèse artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Pigment photosynthétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pigment_photosynth%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Photosystème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photosyst%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Caroténoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carot%C3%A9no%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Plaste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaste",
+     "selected": true
+    },
+    {
+     "title": "Bande d'absorption",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bande_d%27absorption",
+     "selected": true
+    },
+    {
+     "title": "Longueur d'onde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longueur_d%27onde",
+     "selected": true
+    },
+    {
+     "title": "Spectre visible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spectre_visible",
+     "selected": true
+    },
+    {
+     "title": "Réflectance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9flectance",
+     "selected": true
+    },
+    {
+     "title": "Énergie solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_solaire",
+     "selected": true
+    },
+    {
+     "title": "Bilan énergétique d'une feuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bilan_%C3%A9nerg%C3%A9tique_d%27une_feuille",
+     "selected": true
+    },
+    {
+     "title": "Carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carbone",
+     "selected": true
+    },
+    {
+     "title": "Dioxygène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioxyg%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Puits de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puits_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Physiologie végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Physiologie_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Métabolisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolisme",
+     "selected": true
+    },
+    {
+     "title": "Azote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azote",
+     "selected": true
+    },
+    {
+     "title": "Lipide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lipide",
+     "selected": true
+    },
+    {
+     "title": "Protéine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Cellulose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellulose",
+     "selected": true
+    },
+    {
+     "title": "Endosymbiose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endosymbiose",
+     "selected": true
+    },
+    {
+     "title": "Mycorhize",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mycorhize",
+     "selected": true
+    },
+    {
+     "title": "Pathologie végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pathologie_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Enzyme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enzyme",
+     "selected": true
+    },
+    {
+     "title": "Calcium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calcium",
+     "selected": true
+    },
+    {
+     "title": "Transport de l'eau dans les plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transport_de_l%27eau_dans_les_plantes",
+     "selected": true
+    },
+    {
+     "title": "Nutrition végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutrition_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Nutriments minéraux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nutriments_min%C3%A9raux",
+     "selected": true
+    },
+    {
+     "title": "Magnésium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magn%C3%A9sium",
+     "selected": true
+    },
+    {
+     "title": "Soufre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soufre",
+     "selected": true
+    },
+    {
+     "title": "Eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau",
+     "selected": true
+    },
+    {
+     "title": "Sève",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A8ve",
+     "selected": true
+    },
+    {
+     "title": "Transpiration végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transpiration_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Évapotranspiration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89vapotranspiration",
+     "selected": true
+    },
+    {
+     "title": "Phytohormone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytohormone",
+     "selected": true
+    },
+    {
+     "title": "Allocation des ressources",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allocation_des_ressources",
+     "selected": true
+    },
+    {
+     "title": "Biologie du développement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biologie_du_d%C3%A9veloppement",
+     "selected": true
+    },
+    {
+     "title": "Croissance primaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissance_primaire",
+     "selected": true
+    },
+    {
+     "title": "Croissance secondaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissance_secondaire",
+     "selected": true
+    },
+    {
+     "title": "Sensibilité des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sensibilit%C3%A9_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Perception par les plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perception_par_les_plantes",
+     "selected": true
+    },
+    {
+     "title": "Communication chez les plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Communication_chez_les_plantes",
+     "selected": true
+    },
+    {
+     "title": "Résistance des plantes aux maladies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_des_plantes_aux_maladies",
+     "selected": true
+    },
+    {
+     "title": "Maladies des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Virus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virus",
+     "selected": true
+    },
+    {
+     "title": "Acide aminé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_amin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Matière organique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mati%C3%A8re_organique",
+     "selected": true
+    },
+    {
+     "title": "Tissu végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tissu_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Parenchyme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parenchyme",
+     "selected": true
+    },
+    {
+     "title": "Stomate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stomate",
+     "selected": true
+    },
+    {
+     "title": "Xylème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xyl%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Phloème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phlo%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Écorce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89corce",
+     "selected": true
+    },
+    {
+     "title": "Cellule (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Vacuole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vacuole",
+     "selected": true
+    },
+    {
+     "title": "Méristème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9rist%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Organe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organe",
+     "selected": true
+    },
+    {
+     "title": "Anatomie végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anatomie_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Histologie végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histologie_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Cellule végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Organite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organite",
+     "selected": true
+    },
+    {
+     "title": "Paroi pectocellulosique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paroi_pectocellulosique",
+     "selected": true
+    },
+    {
+     "title": "Lignine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lignine",
+     "selected": true
+    },
+    {
+     "title": "Tissu biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tissu_biologique",
+     "selected": true
+    },
+    {
+     "title": "Épiderme (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89piderme_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Cuticule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuticule",
+     "selected": true
+    },
+    {
+     "title": "Endoderme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endoderme",
+     "selected": true
+    },
+    {
+     "title": "Mésophylle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9sophylle",
+     "selected": true
+    },
+    {
+     "title": "Gène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Ploïdie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plo%C3%AFdie",
+     "selected": true
+    },
+    {
+     "title": "Cinétique enzymatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9tique_enzymatique",
+     "selected": true
+    },
+    {
+     "title": "Racine (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Racine_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Racine pivotante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Racine_pivotante",
+     "selected": true
+    },
+    {
+     "title": "Racine aérienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Racine_a%C3%A9rienne",
+     "selected": true
+    },
+    {
+     "title": "Racine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Racine",
+     "selected": true
+    },
+    {
+     "title": "Radicelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radicelle",
+     "selected": true
+    },
+    {
+     "title": "Radicule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radicule",
+     "selected": true
+    },
+    {
+     "title": "Poil racinaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poil_racinaire",
+     "selected": true
+    },
+    {
+     "title": "Tige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tige",
+     "selected": true
+    },
+    {
+     "title": "Corme (bulbe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corme_%28bulbe%29",
+     "selected": true
+    },
+    {
+     "title": "Bourgeon (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourgeon_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Drageon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drageon",
+     "selected": true
+    },
+    {
+     "title": "Stolon (organe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stolon_%28organe%29",
+     "selected": true
+    },
+    {
+     "title": "Rhizome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhizome",
+     "selected": true
+    },
+    {
+     "title": "Tubercule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tubercule",
+     "selected": true
+    },
+    {
+     "title": "Bulbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulbe",
+     "selected": true
+    },
+    {
+     "title": "Épine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pine",
+     "selected": true
+    },
+    {
+     "title": "Hypocotyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypocotyle",
+     "selected": true
+    },
+    {
+     "title": "Branche (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Branche_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Tronc (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tronc_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Houppier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houppier",
+     "selected": true
+    },
+    {
+     "title": "Stipe (faux-tronc)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stipe_%28faux-tronc%29",
+     "selected": true
+    },
+    {
+     "title": "Bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois",
+     "selected": true
+    },
+    {
+     "title": "Épicotyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89picotyle",
+     "selected": true
+    },
+    {
+     "title": "Bulbille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulbille",
+     "selected": true
+    },
+    {
+     "title": "Turion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turion",
+     "selected": true
+    },
+    {
+     "title": "Gemmule (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gemmule_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Vrille (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vrille_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Écaille (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89caille_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Feuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille",
+     "selected": true
+    },
+    {
+     "title": "Verticille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verticille",
+     "selected": true
+    },
+    {
+     "title": "Nervure (feuille)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nervure_%28feuille%29",
+     "selected": true
+    },
+    {
+     "title": "Foliole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foliole",
+     "selected": true
+    },
+    {
+     "title": "Limbe foliaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limbe_foliaire",
+     "selected": true
+    },
+    {
+     "title": "Abscission",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abscission",
+     "selected": true
+    },
+    {
+     "title": "Cataphylle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataphylle",
+     "selected": true
+    },
+    {
+     "title": "Feuille de palmier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_de_palmier",
+     "selected": true
+    },
+    {
+     "title": "Domatie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domatie",
+     "selected": true
+    },
+    {
+     "title": "Fleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleur",
+     "selected": true
+    },
+    {
+     "title": "Étamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tamine",
+     "selected": true
+    },
+    {
+     "title": "Pollen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollen",
+     "selected": true
+    },
+    {
+     "title": "Carpelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpelle",
+     "selected": true
+    },
+    {
+     "title": "Ovaire (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ovaire_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Ovule (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ovule_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Inflorescence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inflorescence",
+     "selected": true
+    },
+    {
+     "title": "Pièce florale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%A8ce_florale",
+     "selected": true
+    },
+    {
+     "title": "Modèle ABC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_ABC",
+     "selected": true
+    },
+    {
+     "title": "Reproduction (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reproduction_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Gamétophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gam%C3%A9tophyte",
+     "selected": true
+    },
+    {
+     "title": "Sporophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sporophyte",
+     "selected": true
+    },
+    {
+     "title": "Spore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spore",
+     "selected": true
+    },
+    {
+     "title": "Pollinisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollinisation",
+     "selected": true
+    },
+    {
+     "title": "Embryon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embryon",
+     "selected": true
+    },
+    {
+     "title": "Endosperme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endosperme",
+     "selected": true
+    },
+    {
+     "title": "Cycle de vie (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_de_vie_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Fécondation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9condation",
+     "selected": true
+    },
+    {
+     "title": "Tube pollinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tube_pollinique",
+     "selected": true
+    },
+    {
+     "title": "Nucelle (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nucelle_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Viviparité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viviparit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Graine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine",
+     "selected": true
+    },
+    {
+     "title": "Cotylédon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotyl%C3%A9don",
+     "selected": true
+    },
+    {
+     "title": "Germination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germination",
+     "selected": true
+    },
+    {
+     "title": "Dispersion des graines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dispersion_des_graines",
+     "selected": true
+    },
+    {
+     "title": "Fruit (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Infrutescence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infrutescence",
+     "selected": true
+    },
+    {
+     "title": "Cône (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4ne_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Semence (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semence_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Dormance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dormance",
+     "selected": true
+    },
+    {
+     "title": "Albumen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albumen",
+     "selected": true
+    },
+    {
+     "title": "Tégument (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9gument_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Germination épigée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germination_%C3%A9pig%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Germination hypogée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germination_hypog%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Graine germée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine_germ%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Zoochorie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zoochorie",
+     "selected": true
+    },
+    {
+     "title": "Faux-fruit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faux-fruit",
+     "selected": true
+    },
+    {
+     "title": "Induvie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Induvie",
+     "selected": true
+    },
+    {
+     "title": "Banque de graines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banque_de_graines",
+     "selected": true
+    },
+    {
+     "title": "Boulette de graines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulette_de_graines",
+     "selected": true
+    },
+    {
+     "title": "Embryophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embryophyta",
+     "selected": true
+    },
+    {
+     "title": "Chlorobionta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorobionta",
+     "selected": true
+    },
+    {
+     "title": "Thalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thalle",
+     "selected": true
+    },
+    {
+     "title": "Pteridophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteridophyta",
+     "selected": true
+    },
+    {
+     "title": "Spermatophytina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spermatophytina",
+     "selected": true
+    },
+    {
+     "title": "Gymnosperme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnosperme",
+     "selected": true
+    },
+    {
+     "title": "Pinophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinophyta",
+     "selected": true
+    },
+    {
+     "title": "Angiosperme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angiosperme",
+     "selected": true
+    },
+    {
+     "title": "Angiospermes basales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angiospermes_basales",
+     "selected": true
+    },
+    {
+     "title": "Monocotylédone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monocotyl%C3%A9done",
+     "selected": true
+    },
+    {
+     "title": "Magnoliopsida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magnoliopsida",
+     "selected": true
+    },
+    {
+     "title": "Tracheophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracheophyta",
+     "selected": true
+    },
+    {
+     "title": "Bryophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryophyte",
+     "selected": true
+    },
+    {
+     "title": "Filicophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filicophyta",
+     "selected": true
+    },
+    {
+     "title": "Streptophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Streptophyta",
+     "selected": true
+    },
+    {
+     "title": "Anthocerotophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anthocerotophyta",
+     "selected": true
+    },
+    {
+     "title": "Lycopodiales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycopodiales",
+     "selected": true
+    },
+    {
+     "title": "Dicotylédone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicotyl%C3%A9done",
+     "selected": true
+    },
+    {
+     "title": "Algue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue",
+     "selected": true
+    },
+    {
+     "title": "Cyanobacteriota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanobacteriota",
+     "selected": true
+    },
+    {
+     "title": "Fungi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fungi",
+     "selected": true
+    },
+    {
+     "title": "Algue verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_verte",
+     "selected": true
+    },
+    {
+     "title": "Rhodophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhodophyta",
+     "selected": true
+    },
+    {
+     "title": "Bactérie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bact%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Champignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champignon",
+     "selected": true
+    },
+    {
+     "title": "Micro-organisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micro-organisme",
+     "selected": true
+    },
+    {
+     "title": "Poaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poaceae",
+     "selected": true
+    },
+    {
+     "title": "Plante carnivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_carnivore",
+     "selected": true
+    },
+    {
+     "title": "Plante utile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_utile",
+     "selected": true
+    },
+    {
+     "title": "Maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Colza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colza",
+     "selected": true
+    },
+    {
+     "title": "Lierre grimpant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lierre_grimpant",
+     "selected": true
+    },
+    {
+     "title": "Arecaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arecaceae",
+     "selected": true
+    },
+    {
+     "title": "Orchidaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orchidaceae",
+     "selected": true
+    },
+    {
+     "title": "Chenopodiaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chenopodiaceae",
+     "selected": true
+    },
+    {
+     "title": "Chêne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne",
+     "selected": true
+    },
+    {
+     "title": "Érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable",
+     "selected": true
+    },
+    {
+     "title": "Saule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saule",
+     "selected": true
+    },
+    {
+     "title": "Peuplier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peuplier",
+     "selected": true
+    },
+    {
+     "title": "Adansonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adansonia",
+     "selected": true
+    },
+    {
+     "title": "Eucalyptus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eucalyptus",
+     "selected": true
+    },
+    {
+     "title": "Amélanchier à feuilles d'aulne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lanchier_%C3%A0_feuilles_d%27aulne",
+     "selected": true
+    },
+    {
+     "title": "Mûrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBrier",
+     "selected": true
+    },
+    {
+     "title": "Clématite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9matite",
+     "selected": true
+    },
+    {
+     "title": "Gui (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gui_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Tournesol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tournesol",
+     "selected": true
+    },
+    {
+     "title": "Palétuvier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pal%C3%A9tuvier",
+     "selected": true
+    },
+    {
+     "title": "Sagittaire à feuilles en flèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sagittaire_%C3%A0_feuilles_en_fl%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Phoenix dactylifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoenix_dactylifera",
+     "selected": true
+    },
+    {
+     "title": "Haricot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot",
+     "selected": true
+    },
+    {
+     "title": "Légume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume",
+     "selected": true
+    },
+    {
+     "title": "Légume-racine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume-racine",
+     "selected": true
+    },
+    {
+     "title": "Navet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navet",
+     "selected": true
+    },
+    {
+     "title": "Betterave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betterave",
+     "selected": true
+    },
+    {
+     "title": "Canne à sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canne_%C3%A0_sucre",
+     "selected": true
+    },
+    {
+     "title": "Caféier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ier",
+     "selected": true
+    },
+    {
+     "title": "Ananas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ananas",
+     "selected": true
+    },
+    {
+     "title": "Orge commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orge_commune",
+     "selected": true
+    },
+    {
+     "title": "Fourrage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourrage",
+     "selected": true
+    },
+    {
+     "title": "Lin cultivé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lin_cultiv%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Coton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coton",
+     "selected": true
+    },
+    {
+     "title": "Nourriture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nourriture",
+     "selected": true
+    },
+    {
+     "title": "Alimentation humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_humaine",
+     "selected": true
+    },
+    {
+     "title": "Systématique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A9matique",
+     "selected": true
+    },
+    {
+     "title": "Règne (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8gne_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Phylum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phylum",
+     "selected": true
+    },
+    {
+     "title": "Espèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Clade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clade",
+     "selected": true
+    },
+    {
+     "title": "Code international de nomenclature pour les algues, les champignons et les plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_international_de_nomenclature_pour_les_algues%2C_les_champignons_et_les_plantes",
+     "selected": true
+    },
+    {
+     "title": "Phylogénie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phylog%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Classe (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classe_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Classification scientifique des espèces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_scientifique_des_esp%C3%A8ces",
+     "selected": true
+    },
+    {
+     "title": "Classification APG",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_APG",
+     "selected": true
+    },
+    {
+     "title": "Angiosperm Phylogeny Group",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angiosperm_Phylogeny_Group",
+     "selected": true
+    },
+    {
+     "title": "Classification d'Engler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_d%27Engler",
+     "selected": true
+    },
+    {
+     "title": "Classification de Candolle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_de_Candolle",
+     "selected": true
+    },
+    {
+     "title": "Classification de Cronquist",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_de_Cronquist",
+     "selected": true
+    },
+    {
+     "title": "Classification de Dahlgren",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_de_Dahlgren",
+     "selected": true
+    },
+    {
+     "title": "Classification de Takhtajan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_de_Takhtajan",
+     "selected": true
+    },
+    {
+     "title": "Classification de Thorne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_de_Thorne",
+     "selected": true
+    },
+    {
+     "title": "Famille (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famille_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Genre (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Genre_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Taxon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taxon",
+     "selected": true
+    },
+    {
+     "title": "Monophylie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monophylie",
+     "selected": true
+    },
+    {
+     "title": "Arbre phylogénétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_phylog%C3%A9n%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Nom botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nom_botanique",
+     "selected": true
+    },
+    {
+     "title": "Nomenclature botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nomenclature_botanique",
+     "selected": true
+    },
+    {
+     "title": "Plantes par nom scientifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantes_par_nom_scientifique",
+     "selected": true
+    },
+    {
+     "title": "Congrès international de botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Congr%C3%A8s_international_de_botanique",
+     "selected": true
+    },
+    {
+     "title": "Species plantarum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Species_plantarum",
+     "selected": true
+    },
+    {
+     "title": "Thomas Cavalier-Smith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Cavalier-Smith",
+     "selected": true
+    },
+    {
+     "title": "Paléobotanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pal%C3%A9obotanique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture",
+     "selected": true
+    },
+    {
+     "title": "Ethnobotanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ethnobotanique",
+     "selected": true
+    },
+    {
+     "title": "Dévonien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9vonien",
+     "selected": true
+    },
+    {
+     "title": "Théophraste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ophraste",
+     "selected": true
+    },
+    {
+     "title": "Histoire évolutive des végétaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_%C3%A9volutive_des_v%C3%A9g%C3%A9taux",
+     "selected": true
+    },
+    {
+     "title": "Paléozoïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pal%C3%A9ozo%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Archéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Espèce pionnière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_pionni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Domestication des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domestication_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Culture sélective des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_s%C3%A9lective_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Plante médicinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_m%C3%A9dicinale",
+     "selected": true
+    },
+    {
+     "title": "Plante dépolluante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_d%C3%A9polluante",
+     "selected": true
+    },
+    {
+     "title": "Plante artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Droits des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droits_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Pont vivant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_vivant",
+     "selected": true
+    },
+    {
+     "title": "Feuille de papier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_de_papier",
+     "selected": true
+    },
+    {
+     "title": "Feuille de vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_de_vigne",
+     "selected": true
+    },
+    {
+     "title": "Souffleur de feuilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souffleur_de_feuilles",
+     "selected": true
+    },
+    {
+     "title": "Écologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cologie",
+     "selected": true
+    },
+    {
+     "title": "Écologie végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cologie_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Écosystème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Biotope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biotope",
+     "selected": true
+    },
+    {
+     "title": "Habitat (écologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Habitat_%28%C3%A9cologie%29",
+     "selected": true
+    },
+    {
+     "title": "Végétation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tation",
+     "selected": true
+    },
+    {
+     "title": "Forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Forêt tropicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_tropicale",
+     "selected": true
+    },
+    {
+     "title": "Savane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Savane",
+     "selected": true
+    },
+    {
+     "title": "Désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre",
+     "selected": true
+    },
+    {
+     "title": "Sol (pédologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sol_%28p%C3%A9dologie%29",
+     "selected": true
+    },
+    {
+     "title": "Humus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humus",
+     "selected": true
+    },
+    {
+     "title": "Biomasse (écologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biomasse_%28%C3%A9cologie%29",
+     "selected": true
+    },
+    {
+     "title": "Réseau trophique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_trophique",
+     "selected": true
+    },
+    {
+     "title": "Herbivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbivore",
+     "selected": true
+    },
+    {
+     "title": "Insecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte",
+     "selected": true
+    },
+    {
+     "title": "Interactions plantes-insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interactions_plantes-insectes",
+     "selected": true
+    },
+    {
+     "title": "Défense des plantes contre les herbivores",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fense_des_plantes_contre_les_herbivores",
+     "selected": true
+    },
+    {
+     "title": "Symbiose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symbiose",
+     "selected": true
+    },
+    {
+     "title": "Microbiote des plantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microbiote_des_plantes",
+     "selected": true
+    },
+    {
+     "title": "Colonisation (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Convergence évolutive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convergence_%C3%A9volutive",
+     "selected": true
+    },
+    {
+     "title": "Stratégie écologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strat%C3%A9gie_%C3%A9cologique",
+     "selected": true
+    },
+    {
+     "title": "Adventice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adventice",
+     "selected": true
+    },
+    {
+     "title": "Morphologie végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morphologie_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Bryologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryologie",
+     "selected": true
+    },
+    {
+     "title": "Dendrologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendrologie",
+     "selected": true
+    },
+    {
+     "title": "Palynologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palynologie",
+     "selected": true
+    },
+    {
+     "title": "Phénologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nologie",
+     "selected": true
+    },
+    {
+     "title": "Phycologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phycologie",
+     "selected": true
+    },
+    {
+     "title": "Phytogéographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytog%C3%A9ographie",
+     "selected": true
+    },
+    {
+     "title": "Phytosociologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytosociologie",
+     "selected": true
+    },
+    {
+     "title": "Illustration botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Illustration_botanique",
+     "selected": true
+    },
+    {
+     "title": "Illustrateur botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Illustrateur_botanique",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique",
+     "selected": true
+    },
+    {
+     "title": "Jardin alpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_alpin",
+     "selected": true
+    },
+    {
+     "title": "Jardin écologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_%C3%A9cologique",
+     "selected": true
+    },
+    {
+     "title": "Jardin ethnobotanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_ethnobotanique",
+     "selected": true
+    },
+    {
+     "title": "Jardin médicinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_m%C3%A9dicinal",
+     "selected": true
+    },
+    {
+     "title": "Jardin potager",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_potager",
+     "selected": true
+    },
+    {
+     "title": "Roseraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie",
+     "selected": true
+    },
+    {
+     "title": "Cactarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cactarium",
+     "selected": true
+    },
+    {
+     "title": "Bambouseraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bambouseraie",
+     "selected": true
+    },
+    {
+     "title": "Arboretum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboretum",
+     "selected": true
+    },
+    {
+     "title": "Fruticetum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruticetum",
+     "selected": true
+    },
+    {
+     "title": "Orangerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orangerie",
+     "selected": true
+    },
+    {
+     "title": "Serre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serre",
+     "selected": true
+    },
+    {
+     "title": "Galerie de Botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galerie_de_Botanique",
+     "selected": true
+    },
+    {
+     "title": "Herbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbier",
+     "selected": true
+    },
+    {
+     "title": "Conservatoire botanique national",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conservatoire_botanique_national",
+     "selected": true
+    },
+    {
+     "title": "Pépiniériste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9pini%C3%A9riste",
+     "selected": true
+    },
+    {
+     "title": "Semencier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semencier",
+     "selected": true
+    },
+    {
+     "title": "Verger à graine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verger_%C3%A0_graine",
+     "selected": true
+    },
+    {
+     "title": "Verger conservatoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verger_conservatoire",
+     "selected": true
+    },
+    {
+     "title": "Botanique horticole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botanique_horticole",
+     "selected": true
+    },
+    {
+     "title": "Sylviculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylviculture",
+     "selected": true
+    },
+    {
+     "title": "Phytotron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytotron",
+     "selected": true
+    },
+    {
+     "title": "Institut de botanique Komarov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_de_botanique_Komarov",
+     "selected": true
+    },
+    {
+     "title": "Aristote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristote",
+     "selected": true
+    },
+    {
+     "title": "Historia plantarum (Théophraste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Historia_plantarum_%28Th%C3%A9ophraste%29",
+     "selected": true
+    },
+    {
+     "title": "John Ray",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Ray",
+     "selected": true
+    },
+    {
+     "title": "Francis Hallé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Hall%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Marc-André Selosse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc-Andr%C3%A9_Selosse",
+     "selected": true
+    },
+    {
+     "title": "Aline Raynal-Roques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aline_Raynal-Roques",
+     "selected": true
+    },
+    {
+     "title": "Global Biodiversity Information Facility",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Global_Biodiversity_Information_Facility",
+     "selected": true
+    },
+    {
+     "title": "Catalogue of Life",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catalogue_of_Life",
+     "selected": true
+    },
+    {
+     "title": "Interim Register of Marine and Nonmarine Genera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interim_Register_of_Marine_and_Nonmarine_Genera",
+     "selected": true
+    },
+    {
+     "title": "Système d'information taxonomique intégré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27information_taxonomique_int%C3%A9gr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Tela Botanica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tela_Botanica",
+     "selected": true
+    },
+    {
+     "title": "Inventaire national du patrimoine naturel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inventaire_national_du_patrimoine_naturel",
+     "selected": true
+    },
+    {
+     "title": "Base de données mondiale de l'OEPP",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es_mondiale_de_l%27OEPP",
+     "selected": true
+    },
+    {
+     "title": "Paleobiology Database",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paleobiology_Database",
+     "selected": true
+    },
+    {
+     "title": "World Register of Marine Species",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/World_Register_of_Marine_Species",
+     "selected": true
+    },
+    {
+     "title": "American Journal of Botany",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/American_Journal_of_Botany",
+     "selected": true
+    },
+    {
+     "title": "Proceedings of the National Academy of Sciences",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proceedings_of_the_National_Academy_of_Sciences",
+     "selected": true
+    },
+    {
+     "title": "Science (revue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Science_%28revue%29",
+     "selected": true
+    },
+    {
+     "title": "Pour la science",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pour_la_science",
+     "selected": true
+    },
+    {
+     "title": "Actes Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Actes_Sud",
+     "selected": true
+    },
+    {
+     "title": "Belin éditeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belin_%C3%A9diteur",
+     "selected": true
+    },
+    {
+     "title": "Columbia University Press",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Columbia_University_Press",
+     "selected": true
+    },
+    {
+     "title": "Éditions Dunod",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ditions_Dunod",
+     "selected": true
+    },
+    {
+     "title": "Éditions Quæ",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ditions_Qu%C3%A6",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Découvrir les plantes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:plante",
+      "fr:title:botanique",
+      "fr:title:organisme (physiologie)",
+      "fr:title:eukaryota",
+      "fr:title:charles darwin",
+      "fr:title:évolution (biologie)",
+      "fr:title:plante herbacée",
+      "fr:title:végétal",
+      "fr:title:vie",
+      "fr:title:animal",
+      "fr:title:arbre",
+      "fr:title:plante annuelle",
+      "fr:title:plante décidue",
+      "fr:title:plante ligneuse",
+      "fr:title:épiphyte",
+      "fr:title:plante aquatique",
+      "fr:title:plante succulente",
+      "fr:title:cécité botanique",
+      "fr:title:botaniste",
+      "fr:title:histoire de la botanique"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La photosynthèse et l'énergie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:photosynthèse",
+      "fr:title:chlorophylle",
+      "fr:title:chloroplaste",
+      "fr:title:dioxyde de carbone",
+      "fr:title:glucide",
+      "fr:title:amidon",
+      "fr:title:autotrophie",
+      "fr:title:oxygène",
+      "fr:title:ozone",
+      "fr:title:photosynthèse artificielle",
+      "fr:title:pigment photosynthétique",
+      "fr:title:photosystème",
+      "fr:title:caroténoïde",
+      "fr:title:plaste",
+      "fr:title:bande d'absorption",
+      "fr:title:longueur d'onde",
+      "fr:title:spectre visible",
+      "fr:title:réflectance",
+      "fr:title:énergie solaire",
+      "fr:title:bilan énergétique d'une feuille",
+      "fr:title:carbone",
+      "fr:title:dioxygène",
+      "fr:title:puits de carbone"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La vie et la nutrition de la plante",
+     "level": 1,
+     "article_keys": [
+      "fr:title:physiologie végétale",
+      "fr:title:métabolisme",
+      "fr:title:azote",
+      "fr:title:lipide",
+      "fr:title:protéine",
+      "fr:title:cellulose",
+      "fr:title:endosymbiose",
+      "fr:title:mycorhize",
+      "fr:title:pathologie végétale",
+      "fr:title:enzyme",
+      "fr:title:calcium",
+      "fr:title:transport de l'eau dans les plantes",
+      "fr:title:nutrition végétale",
+      "fr:title:nutriments minéraux",
+      "fr:title:magnésium",
+      "fr:title:soufre",
+      "fr:title:eau",
+      "fr:title:sève",
+      "fr:title:transpiration végétale",
+      "fr:title:évapotranspiration",
+      "fr:title:phytohormone",
+      "fr:title:allocation des ressources",
+      "fr:title:biologie du développement",
+      "fr:title:croissance primaire",
+      "fr:title:croissance secondaire",
+      "fr:title:sensibilité des plantes",
+      "fr:title:perception par les plantes",
+      "fr:title:communication chez les plantes",
+      "fr:title:résistance des plantes aux maladies",
+      "fr:title:maladies des plantes",
+      "fr:title:virus",
+      "fr:title:acide aminé",
+      "fr:title:matière organique"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les cellules et les tissus",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tissu végétal",
+      "fr:title:parenchyme",
+      "fr:title:stomate",
+      "fr:title:xylème",
+      "fr:title:phloème",
+      "fr:title:écorce",
+      "fr:title:cellule (biologie)",
+      "fr:title:vacuole",
+      "fr:title:méristème",
+      "fr:title:organe",
+      "fr:title:anatomie végétale",
+      "fr:title:histologie végétale",
+      "fr:title:cellule végétale",
+      "fr:title:organite",
+      "fr:title:paroi pectocellulosique",
+      "fr:title:lignine",
+      "fr:title:tissu biologique",
+      "fr:title:épiderme (botanique)",
+      "fr:title:cuticule",
+      "fr:title:endoderme",
+      "fr:title:mésophylle",
+      "fr:title:gène",
+      "fr:title:ploïdie",
+      "fr:title:cinétique enzymatique"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La racine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:racine (botanique)",
+      "fr:title:racine pivotante",
+      "fr:title:racine aérienne",
+      "fr:title:racine",
+      "fr:title:radicelle",
+      "fr:title:radicule",
+      "fr:title:poil racinaire"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "La tige et les pousses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tige",
+      "fr:title:corme (bulbe)",
+      "fr:title:bourgeon (botanique)",
+      "fr:title:drageon",
+      "fr:title:stolon (organe)",
+      "fr:title:rhizome",
+      "fr:title:tubercule",
+      "fr:title:bulbe",
+      "fr:title:épine",
+      "fr:title:hypocotyle",
+      "fr:title:branche (botanique)",
+      "fr:title:tronc (botanique)",
+      "fr:title:houppier",
+      "fr:title:stipe (faux-tronc)",
+      "fr:title:bois",
+      "fr:title:épicotyle",
+      "fr:title:bulbille",
+      "fr:title:turion",
+      "fr:title:gemmule (botanique)",
+      "fr:title:vrille (botanique)",
+      "fr:title:écaille (botanique)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La feuille",
+     "level": 1,
+     "article_keys": [
+      "fr:title:feuille",
+      "fr:title:verticille",
+      "fr:title:nervure (feuille)",
+      "fr:title:foliole",
+      "fr:title:limbe foliaire",
+      "fr:title:abscission",
+      "fr:title:cataphylle",
+      "fr:title:feuille de palmier",
+      "fr:title:domatie"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "La fleur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fleur",
+      "fr:title:étamine",
+      "fr:title:pollen",
+      "fr:title:carpelle",
+      "fr:title:ovaire (botanique)",
+      "fr:title:ovule (botanique)",
+      "fr:title:inflorescence",
+      "fr:title:pièce florale",
+      "fr:title:modèle abc"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "La reproduction",
+     "level": 1,
+     "article_keys": [
+      "fr:title:reproduction (biologie)",
+      "fr:title:gamétophyte",
+      "fr:title:sporophyte",
+      "fr:title:spore",
+      "fr:title:pollinisation",
+      "fr:title:embryon",
+      "fr:title:endosperme",
+      "fr:title:cycle de vie (biologie)",
+      "fr:title:fécondation",
+      "fr:title:tube pollinique",
+      "fr:title:nucelle (botanique)",
+      "fr:title:viviparité"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "La graine, la germination et le fruit",
+     "level": 1,
+     "article_keys": [
+      "fr:title:graine",
+      "fr:title:cotylédon",
+      "fr:title:germination",
+      "fr:title:dispersion des graines",
+      "fr:title:fruit (botanique)",
+      "fr:title:infrutescence",
+      "fr:title:cône (botanique)",
+      "fr:title:semence (agriculture)",
+      "fr:title:dormance",
+      "fr:title:albumen",
+      "fr:title:tégument (botanique)",
+      "fr:title:germination épigée",
+      "fr:title:germination hypogée",
+      "fr:title:graine germée",
+      "fr:title:zoochorie",
+      "fr:title:faux-fruit",
+      "fr:title:induvie",
+      "fr:title:banque de graines",
+      "fr:title:boulette de graines"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Les grands groupes de plantes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:embryophyta",
+      "fr:title:chlorobionta",
+      "fr:title:thalle",
+      "fr:title:pteridophyta",
+      "fr:title:spermatophytina",
+      "fr:title:gymnosperme",
+      "fr:title:pinophyta",
+      "fr:title:angiosperme",
+      "fr:title:angiospermes basales",
+      "fr:title:monocotylédone",
+      "fr:title:magnoliopsida",
+      "fr:title:tracheophyta",
+      "fr:title:bryophyte",
+      "fr:title:filicophyta",
+      "fr:title:streptophyta",
+      "fr:title:anthocerotophyta",
+      "fr:title:lycopodiales",
+      "fr:title:dicotylédone"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "Algues, champignons et autres organismes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:algue",
+      "fr:title:cyanobacteriota",
+      "fr:title:fungi",
+      "fr:title:algue verte",
+      "fr:title:rhodophyta",
+      "fr:title:bactérie",
+      "fr:title:champignon",
+      "fr:title:micro-organisme"
+     ]
+    },
+    {
+     "id": "c13",
+     "title": "Familles et espèces",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poaceae",
+      "fr:title:plante carnivore",
+      "fr:title:plante utile",
+      "fr:title:maïs",
+      "fr:title:riz",
+      "fr:title:blé",
+      "fr:title:colza",
+      "fr:title:lierre grimpant",
+      "fr:title:arecaceae",
+      "fr:title:orchidaceae",
+      "fr:title:chenopodiaceae",
+      "fr:title:chêne",
+      "fr:title:érable",
+      "fr:title:saule",
+      "fr:title:peuplier",
+      "fr:title:adansonia",
+      "fr:title:eucalyptus",
+      "fr:title:amélanchier à feuilles d'aulne",
+      "fr:title:mûrier",
+      "fr:title:clématite",
+      "fr:title:gui (plante)",
+      "fr:title:tournesol",
+      "fr:title:palétuvier",
+      "fr:title:sagittaire à feuilles en flèche",
+      "fr:title:phoenix dactylifera"
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "Plantes alimentaires et textiles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:haricot",
+      "fr:title:légume",
+      "fr:title:légume-racine",
+      "fr:title:navet",
+      "fr:title:betterave",
+      "fr:title:canne à sucre",
+      "fr:title:caféier",
+      "fr:title:ananas",
+      "fr:title:orge commune",
+      "fr:title:fourrage",
+      "fr:title:lin cultivé",
+      "fr:title:coton",
+      "fr:title:nourriture",
+      "fr:title:alimentation humaine"
+     ]
+    },
+    {
+     "id": "c15",
+     "title": "La classification et les noms",
+     "level": 1,
+     "article_keys": [
+      "fr:title:systématique",
+      "fr:title:règne (biologie)",
+      "fr:title:phylum",
+      "fr:title:espèce",
+      "fr:title:clade",
+      "fr:title:code international de nomenclature pour les algues, les champignons et les plantes",
+      "fr:title:phylogénie",
+      "fr:title:classe (biologie)",
+      "fr:title:classification scientifique des espèces",
+      "fr:title:classification apg",
+      "fr:title:angiosperm phylogeny group",
+      "fr:title:classification d'engler",
+      "fr:title:classification de candolle",
+      "fr:title:classification de cronquist",
+      "fr:title:classification de dahlgren",
+      "fr:title:classification de takhtajan",
+      "fr:title:classification de thorne",
+      "fr:title:famille (biologie)",
+      "fr:title:genre (biologie)",
+      "fr:title:taxon",
+      "fr:title:monophylie",
+      "fr:title:arbre phylogénétique",
+      "fr:title:nom botanique",
+      "fr:title:nomenclature botanique",
+      "fr:title:plantes par nom scientifique",
+      "fr:title:congrès international de botanique",
+      "fr:title:species plantarum",
+      "fr:title:thomas cavalier-smith"
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "Histoire, milieux et usages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:paléobotanique",
+      "fr:title:agriculture",
+      "fr:title:ethnobotanique",
+      "fr:title:dévonien",
+      "fr:title:théophraste",
+      "fr:title:histoire évolutive des végétaux",
+      "fr:title:paléozoïque",
+      "fr:title:archéen",
+      "fr:title:espèce pionnière",
+      "fr:title:domestication des plantes",
+      "fr:title:culture sélective des plantes",
+      "fr:title:plante médicinale",
+      "fr:title:plante dépolluante",
+      "fr:title:plante artificielle",
+      "fr:title:droits des plantes",
+      "fr:title:pont vivant",
+      "fr:title:feuille de papier",
+      "fr:title:feuille de vigne",
+      "fr:title:souffleur de feuilles"
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "L'écologie des plantes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:écologie",
+      "fr:title:écologie végétale",
+      "fr:title:écosystème",
+      "fr:title:biotope",
+      "fr:title:habitat (écologie)",
+      "fr:title:végétation",
+      "fr:title:forêt",
+      "fr:title:forêt tropicale",
+      "fr:title:savane",
+      "fr:title:désert",
+      "fr:title:terre",
+      "fr:title:sol (pédologie)",
+      "fr:title:humus",
+      "fr:title:biomasse (écologie)",
+      "fr:title:réseau trophique",
+      "fr:title:herbivore",
+      "fr:title:insecte",
+      "fr:title:interactions plantes-insectes",
+      "fr:title:défense des plantes contre les herbivores",
+      "fr:title:symbiose",
+      "fr:title:microbiote des plantes",
+      "fr:title:colonisation (biologie)",
+      "fr:title:convergence évolutive",
+      "fr:title:stratégie écologique",
+      "fr:title:adventice"
+     ]
+    },
+    {
+     "id": "c18",
+     "title": "Les sciences des plantes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:morphologie végétale",
+      "fr:title:bryologie",
+      "fr:title:dendrologie",
+      "fr:title:palynologie",
+      "fr:title:phénologie",
+      "fr:title:phycologie",
+      "fr:title:phytogéographie",
+      "fr:title:phytosociologie",
+      "fr:title:illustration botanique",
+      "fr:title:illustrateur botanique"
+     ]
+    },
+    {
+     "id": "c19",
+     "title": "Jardins, collections et cultures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin botanique",
+      "fr:title:jardin alpin",
+      "fr:title:jardin écologique",
+      "fr:title:jardin ethnobotanique",
+      "fr:title:jardin médicinal",
+      "fr:title:jardin potager",
+      "fr:title:roseraie",
+      "fr:title:cactarium",
+      "fr:title:bambouseraie",
+      "fr:title:arboretum",
+      "fr:title:fruticetum",
+      "fr:title:orangerie",
+      "fr:title:serre",
+      "fr:title:galerie de botanique",
+      "fr:title:herbier",
+      "fr:title:conservatoire botanique national",
+      "fr:title:pépiniériste",
+      "fr:title:semencier",
+      "fr:title:verger à graine",
+      "fr:title:verger conservatoire",
+      "fr:title:botanique horticole",
+      "fr:title:sylviculture",
+      "fr:title:phytotron",
+      "fr:title:institut de botanique komarov"
+     ]
+    },
+    {
+     "id": "c20",
+     "title": "Botanistes, bases de données et éditeurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aristote",
+      "fr:title:historia plantarum (théophraste)",
+      "fr:title:john ray",
+      "fr:title:francis hallé",
+      "fr:title:marc-andré selosse",
+      "fr:title:aline raynal-roques",
+      "fr:title:global biodiversity information facility",
+      "fr:title:catalogue of life",
+      "fr:title:interim register of marine and nonmarine genera",
+      "fr:title:système d'information taxonomique intégré",
+      "fr:title:tela botanica",
+      "fr:title:inventaire national du patrimoine naturel",
+      "fr:title:base de données mondiale de l'oepp",
+      "fr:title:paleobiology database",
+      "fr:title:world register of marine species",
+      "fr:title:american journal of botany",
+      "fr:title:proceedings of the national academy of sciences",
+      "fr:title:science (revue)",
+      "fr:title:pour la science",
+      "fr:title:actes sud",
+      "fr:title:belin éditeur",
+      "fr:title:columbia university press",
+      "fr:title:éditions dunod",
+      "fr:title:éditions quæ"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:plante",
+    "fr:title:botanique",
+    "fr:title:organisme (physiologie)",
+    "fr:title:eukaryota",
+    "fr:title:charles darwin",
+    "fr:title:évolution (biologie)",
+    "fr:title:plante herbacée",
+    "fr:title:végétal",
+    "fr:title:vie",
+    "fr:title:animal",
+    "fr:title:arbre",
+    "fr:title:plante annuelle",
+    "fr:title:plante décidue",
+    "fr:title:plante ligneuse",
+    "fr:title:épiphyte",
+    "fr:title:plante aquatique",
+    "fr:title:plante succulente",
+    "fr:title:cécité botanique",
+    "fr:title:botaniste",
+    "fr:title:histoire de la botanique",
+    "fr:title:photosynthèse",
+    "fr:title:chlorophylle",
+    "fr:title:chloroplaste",
+    "fr:title:dioxyde de carbone",
+    "fr:title:glucide",
+    "fr:title:amidon",
+    "fr:title:autotrophie",
+    "fr:title:oxygène",
+    "fr:title:ozone",
+    "fr:title:photosynthèse artificielle",
+    "fr:title:pigment photosynthétique",
+    "fr:title:photosystème",
+    "fr:title:caroténoïde",
+    "fr:title:plaste",
+    "fr:title:bande d'absorption",
+    "fr:title:longueur d'onde",
+    "fr:title:spectre visible",
+    "fr:title:réflectance",
+    "fr:title:énergie solaire",
+    "fr:title:bilan énergétique d'une feuille",
+    "fr:title:carbone",
+    "fr:title:dioxygène",
+    "fr:title:puits de carbone",
+    "fr:title:physiologie végétale",
+    "fr:title:métabolisme",
+    "fr:title:azote",
+    "fr:title:lipide",
+    "fr:title:protéine",
+    "fr:title:cellulose",
+    "fr:title:endosymbiose",
+    "fr:title:mycorhize",
+    "fr:title:pathologie végétale",
+    "fr:title:enzyme",
+    "fr:title:calcium",
+    "fr:title:transport de l'eau dans les plantes",
+    "fr:title:nutrition végétale",
+    "fr:title:nutriments minéraux",
+    "fr:title:magnésium",
+    "fr:title:soufre",
+    "fr:title:eau",
+    "fr:title:sève",
+    "fr:title:transpiration végétale",
+    "fr:title:évapotranspiration",
+    "fr:title:phytohormone",
+    "fr:title:allocation des ressources",
+    "fr:title:biologie du développement",
+    "fr:title:croissance primaire",
+    "fr:title:croissance secondaire",
+    "fr:title:sensibilité des plantes",
+    "fr:title:perception par les plantes",
+    "fr:title:communication chez les plantes",
+    "fr:title:résistance des plantes aux maladies",
+    "fr:title:maladies des plantes",
+    "fr:title:virus",
+    "fr:title:acide aminé",
+    "fr:title:matière organique",
+    "fr:title:tissu végétal",
+    "fr:title:parenchyme",
+    "fr:title:stomate",
+    "fr:title:xylème",
+    "fr:title:phloème",
+    "fr:title:écorce",
+    "fr:title:cellule (biologie)",
+    "fr:title:vacuole",
+    "fr:title:méristème",
+    "fr:title:organe",
+    "fr:title:anatomie végétale",
+    "fr:title:histologie végétale",
+    "fr:title:cellule végétale",
+    "fr:title:organite",
+    "fr:title:paroi pectocellulosique",
+    "fr:title:lignine",
+    "fr:title:tissu biologique",
+    "fr:title:épiderme (botanique)",
+    "fr:title:cuticule",
+    "fr:title:endoderme",
+    "fr:title:mésophylle",
+    "fr:title:gène",
+    "fr:title:ploïdie",
+    "fr:title:cinétique enzymatique",
+    "fr:title:racine (botanique)",
+    "fr:title:racine pivotante",
+    "fr:title:racine aérienne",
+    "fr:title:racine",
+    "fr:title:radicelle",
+    "fr:title:radicule",
+    "fr:title:poil racinaire",
+    "fr:title:tige",
+    "fr:title:corme (bulbe)",
+    "fr:title:bourgeon (botanique)",
+    "fr:title:drageon",
+    "fr:title:stolon (organe)",
+    "fr:title:rhizome",
+    "fr:title:tubercule",
+    "fr:title:bulbe",
+    "fr:title:épine",
+    "fr:title:hypocotyle",
+    "fr:title:branche (botanique)",
+    "fr:title:tronc (botanique)",
+    "fr:title:houppier",
+    "fr:title:stipe (faux-tronc)",
+    "fr:title:bois",
+    "fr:title:épicotyle",
+    "fr:title:bulbille",
+    "fr:title:turion",
+    "fr:title:gemmule (botanique)",
+    "fr:title:vrille (botanique)",
+    "fr:title:écaille (botanique)",
+    "fr:title:feuille",
+    "fr:title:verticille",
+    "fr:title:nervure (feuille)",
+    "fr:title:foliole",
+    "fr:title:limbe foliaire",
+    "fr:title:abscission",
+    "fr:title:cataphylle",
+    "fr:title:feuille de palmier",
+    "fr:title:domatie",
+    "fr:title:fleur",
+    "fr:title:étamine",
+    "fr:title:pollen",
+    "fr:title:carpelle",
+    "fr:title:ovaire (botanique)",
+    "fr:title:ovule (botanique)",
+    "fr:title:inflorescence",
+    "fr:title:pièce florale",
+    "fr:title:modèle abc",
+    "fr:title:reproduction (biologie)",
+    "fr:title:gamétophyte",
+    "fr:title:sporophyte",
+    "fr:title:spore",
+    "fr:title:pollinisation",
+    "fr:title:embryon",
+    "fr:title:endosperme",
+    "fr:title:cycle de vie (biologie)",
+    "fr:title:fécondation",
+    "fr:title:tube pollinique",
+    "fr:title:nucelle (botanique)",
+    "fr:title:viviparité",
+    "fr:title:graine",
+    "fr:title:cotylédon",
+    "fr:title:germination",
+    "fr:title:dispersion des graines",
+    "fr:title:fruit (botanique)",
+    "fr:title:infrutescence",
+    "fr:title:cône (botanique)",
+    "fr:title:semence (agriculture)",
+    "fr:title:dormance",
+    "fr:title:albumen",
+    "fr:title:tégument (botanique)",
+    "fr:title:germination épigée",
+    "fr:title:germination hypogée",
+    "fr:title:graine germée",
+    "fr:title:zoochorie",
+    "fr:title:faux-fruit",
+    "fr:title:induvie",
+    "fr:title:banque de graines",
+    "fr:title:boulette de graines",
+    "fr:title:embryophyta",
+    "fr:title:chlorobionta",
+    "fr:title:thalle",
+    "fr:title:pteridophyta",
+    "fr:title:spermatophytina",
+    "fr:title:gymnosperme",
+    "fr:title:pinophyta",
+    "fr:title:angiosperme",
+    "fr:title:angiospermes basales",
+    "fr:title:monocotylédone",
+    "fr:title:magnoliopsida",
+    "fr:title:tracheophyta",
+    "fr:title:bryophyte",
+    "fr:title:filicophyta",
+    "fr:title:streptophyta",
+    "fr:title:anthocerotophyta",
+    "fr:title:lycopodiales",
+    "fr:title:dicotylédone",
+    "fr:title:algue",
+    "fr:title:cyanobacteriota",
+    "fr:title:fungi",
+    "fr:title:algue verte",
+    "fr:title:rhodophyta",
+    "fr:title:bactérie",
+    "fr:title:champignon",
+    "fr:title:micro-organisme",
+    "fr:title:poaceae",
+    "fr:title:plante carnivore",
+    "fr:title:plante utile",
+    "fr:title:maïs",
+    "fr:title:riz",
+    "fr:title:blé",
+    "fr:title:colza",
+    "fr:title:lierre grimpant",
+    "fr:title:arecaceae",
+    "fr:title:orchidaceae",
+    "fr:title:chenopodiaceae",
+    "fr:title:chêne",
+    "fr:title:érable",
+    "fr:title:saule",
+    "fr:title:peuplier",
+    "fr:title:adansonia",
+    "fr:title:eucalyptus",
+    "fr:title:amélanchier à feuilles d'aulne",
+    "fr:title:mûrier",
+    "fr:title:clématite",
+    "fr:title:gui (plante)",
+    "fr:title:tournesol",
+    "fr:title:palétuvier",
+    "fr:title:sagittaire à feuilles en flèche",
+    "fr:title:phoenix dactylifera",
+    "fr:title:haricot",
+    "fr:title:légume",
+    "fr:title:légume-racine",
+    "fr:title:navet",
+    "fr:title:betterave",
+    "fr:title:canne à sucre",
+    "fr:title:caféier",
+    "fr:title:ananas",
+    "fr:title:orge commune",
+    "fr:title:fourrage",
+    "fr:title:lin cultivé",
+    "fr:title:coton",
+    "fr:title:nourriture",
+    "fr:title:alimentation humaine",
+    "fr:title:systématique",
+    "fr:title:règne (biologie)",
+    "fr:title:phylum",
+    "fr:title:espèce",
+    "fr:title:clade",
+    "fr:title:code international de nomenclature pour les algues, les champignons et les plantes",
+    "fr:title:phylogénie",
+    "fr:title:classe (biologie)",
+    "fr:title:classification scientifique des espèces",
+    "fr:title:classification apg",
+    "fr:title:angiosperm phylogeny group",
+    "fr:title:classification d'engler",
+    "fr:title:classification de candolle",
+    "fr:title:classification de cronquist",
+    "fr:title:classification de dahlgren",
+    "fr:title:classification de takhtajan",
+    "fr:title:classification de thorne",
+    "fr:title:famille (biologie)",
+    "fr:title:genre (biologie)",
+    "fr:title:taxon",
+    "fr:title:monophylie",
+    "fr:title:arbre phylogénétique",
+    "fr:title:nom botanique",
+    "fr:title:nomenclature botanique",
+    "fr:title:plantes par nom scientifique",
+    "fr:title:congrès international de botanique",
+    "fr:title:species plantarum",
+    "fr:title:thomas cavalier-smith",
+    "fr:title:paléobotanique",
+    "fr:title:agriculture",
+    "fr:title:ethnobotanique",
+    "fr:title:dévonien",
+    "fr:title:théophraste",
+    "fr:title:histoire évolutive des végétaux",
+    "fr:title:paléozoïque",
+    "fr:title:archéen",
+    "fr:title:espèce pionnière",
+    "fr:title:domestication des plantes",
+    "fr:title:culture sélective des plantes",
+    "fr:title:plante médicinale",
+    "fr:title:plante dépolluante",
+    "fr:title:plante artificielle",
+    "fr:title:droits des plantes",
+    "fr:title:pont vivant",
+    "fr:title:feuille de papier",
+    "fr:title:feuille de vigne",
+    "fr:title:souffleur de feuilles",
+    "fr:title:écologie",
+    "fr:title:écologie végétale",
+    "fr:title:écosystème",
+    "fr:title:biotope",
+    "fr:title:habitat (écologie)",
+    "fr:title:végétation",
+    "fr:title:forêt",
+    "fr:title:forêt tropicale",
+    "fr:title:savane",
+    "fr:title:désert",
+    "fr:title:terre",
+    "fr:title:sol (pédologie)",
+    "fr:title:humus",
+    "fr:title:biomasse (écologie)",
+    "fr:title:réseau trophique",
+    "fr:title:herbivore",
+    "fr:title:insecte",
+    "fr:title:interactions plantes-insectes",
+    "fr:title:défense des plantes contre les herbivores",
+    "fr:title:symbiose",
+    "fr:title:microbiote des plantes",
+    "fr:title:colonisation (biologie)",
+    "fr:title:convergence évolutive",
+    "fr:title:stratégie écologique",
+    "fr:title:adventice",
+    "fr:title:morphologie végétale",
+    "fr:title:bryologie",
+    "fr:title:dendrologie",
+    "fr:title:palynologie",
+    "fr:title:phénologie",
+    "fr:title:phycologie",
+    "fr:title:phytogéographie",
+    "fr:title:phytosociologie",
+    "fr:title:illustration botanique",
+    "fr:title:illustrateur botanique",
+    "fr:title:jardin botanique",
+    "fr:title:jardin alpin",
+    "fr:title:jardin écologique",
+    "fr:title:jardin ethnobotanique",
+    "fr:title:jardin médicinal",
+    "fr:title:jardin potager",
+    "fr:title:roseraie",
+    "fr:title:cactarium",
+    "fr:title:bambouseraie",
+    "fr:title:arboretum",
+    "fr:title:fruticetum",
+    "fr:title:orangerie",
+    "fr:title:serre",
+    "fr:title:galerie de botanique",
+    "fr:title:herbier",
+    "fr:title:conservatoire botanique national",
+    "fr:title:pépiniériste",
+    "fr:title:semencier",
+    "fr:title:verger à graine",
+    "fr:title:verger conservatoire",
+    "fr:title:botanique horticole",
+    "fr:title:sylviculture",
+    "fr:title:phytotron",
+    "fr:title:institut de botanique komarov",
+    "fr:title:aristote",
+    "fr:title:historia plantarum (théophraste)",
+    "fr:title:john ray",
+    "fr:title:francis hallé",
+    "fr:title:marc-andré selosse",
+    "fr:title:aline raynal-roques",
+    "fr:title:global biodiversity information facility",
+    "fr:title:catalogue of life",
+    "fr:title:interim register of marine and nonmarine genera",
+    "fr:title:système d'information taxonomique intégré",
+    "fr:title:tela botanica",
+    "fr:title:inventaire national du patrimoine naturel",
+    "fr:title:base de données mondiale de l'oepp",
+    "fr:title:paleobiology database",
+    "fr:title:world register of marine species",
+    "fr:title:american journal of botany",
+    "fr:title:proceedings of the national academy of sciences",
+    "fr:title:science (revue)",
+    "fr:title:pour la science",
+    "fr:title:actes sud",
+    "fr:title:belin éditeur",
+    "fr:title:columbia university press",
+    "fr:title:éditions dunod",
+    "fr:title:éditions quæ"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Contre-jour-feuille.jpg",
+    "title": "Contre-jour-feuille.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Botany.jpg",
+    "title": "Botany.jpg"
+   }
+  }
+ ]
+}
