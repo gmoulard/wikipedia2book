@@ -81,19 +81,13 @@ def theme_page(page, books):
     return add_style(page)
 
 
-def portal_page(page, books, featured_shelf, counts):
-    page = BLOCK.sub("", page)
+def portal_page(page, books, counts):
     total = re.search(r"\*\*\d+ livres\*\*", page)[0]
     stats = (
         f'<div class="stats">\n<div markdown="span">{total} générés</div>\n'
         f'<div markdown="span">**{len(books)} livres** de contributeurs</div>\n</div>\n'
     )
-    featured = (
-        f'<!-- contributeurs -->\n<div class="feat">\n<h2>{TITLE}</h2>\n'
-        "<p>Une sélection ; tous les autres sont rangés par thème.</p>\n"
-        f"{shelf(featured_shelf)}</div>\n\n## Tous les thèmes\n<!-- /contributeurs -->\n"
-    )
-    page = re.sub(r'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ livres\*\* au total\.\n)\n*', lambda found: f"{stats}\n{featured}\n", page, count=1, flags=re.S)
+    page = re.sub(r'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ livres\*\* au total\.\n)\n*', lambda found: f"{stats}\n", page, count=1, flags=re.S)
     for theme, count in counts.items():
         unit = "livre" if count == 1 else "livres"
         page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ livres?', rf"\g<1>{count} {unit}", page)
@@ -114,7 +108,7 @@ def apply(folder=BOOKS):
     missing = {book["theme"] for book in books} - set(themes)
     if missing:
         raise SystemExit(f"thèmes inconnus : {sorted(missing)}")
-    portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, featured_books(), counts), encoding="utf-8")
+    portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, counts), encoding="utf-8")
 
 
 if __name__ == "__main__":
