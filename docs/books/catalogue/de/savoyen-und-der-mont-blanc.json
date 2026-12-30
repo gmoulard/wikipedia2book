@@ -1,0 +1,2689 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-savoyen-und-der-mont-blanc",
+   "name": "Savoyen und der Mont Blanc",
+   "book_title": "Savoyen und der Mont Blanc",
+   "book_subtitle": "Seen, Gipfel und Täler der Alpen",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "description": "Vom Lac du Bourget zum Dach der Alpen. Annecy, Chambéry, die Eroberung des Mont Blanc, das Haus Savoyen, Tunnel und Skiorte, Rousseau, Turner und der Reblochon.",
+   "introduction": "Wie die Artikel dieses Buches ausgewählt wurden\nDieses Buch stellt Savoyen und die Mont-Blanc-Gruppe vor: ihre Berge, ihre Geschichte und ihr Leben. Die Artikel wurden einzeln zu diesem Thema ausgewählt und nicht automatisch aus Links gesammelt: Jeder behandelt einen Ort, einen Gipfel, einen Bergsteiger, einen Fürsten, eine Stadt, ein Werk, ein Tier oder ein Erzeugnis, das mit der Region verbunden ist.\n\nDas Buch hat acht Kapitel. Das erste führt vom Genfersee und vom Lac d’Annecy in die Maurienne. Die beiden nächsten steigen auf den Mont Blanc und erzählen vom Bergsteigen, von Balmat und Paccard bis zu Gaston Rébuffat. Das vierte folgt dem Haus Savoyen bis zu Cavour. Das fünfte besucht Städte und Burgen. Das sechste überquert Pässe und Tunnel und führt zu den Skiorten und Olympischen Spielen. Die beiden letzten handeln von Steinböcken, Käse und Wein, dann von Rousseau, Lamartine, den Shelleys, Ruskin und Turner.\n\nWas jeder Artikel enthält\nJeder Artikel ist das offizielle PDF der Wikipedia, unverändert vom Tag, an dem Sie das Buch erzeugen. Zwei Exemplare von verschiedenen Tagen können sich daher unterscheiden. Das Inhaltsverzeichnis führt zur ersten Seite jedes Artikels, und die Seiten sind nummeriert.\n\nFotos und Gedicht\nDas Titelbild zeigt den Mont Blanc von Les Saisies aus, die letzte Seite den Lac d’Annecy. Den Schluss bildet Friederike Bruns Gedicht »Chamounix beym Sonnenaufgange« von 1791 aus Wikisource.\n\nGrenzen der Auswahl\nDie Auswahl ist nicht vollständig, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege. Viele Gipfel und Orte fehlen.\n\nDas Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
+   "conclusion": "Chamounix beym Sonnenaufgange — Friederike Brun\n\nAus tiefem Schatten des schweigenden Tannenhains\nErblick’ ich bebend dich, Scheitel der Ewigkeit,\nBlendender Gipfel, von dessen Höhe\nAhndend mein Geist ins Unendliche schwebet!\n\nWer senkte den Pfeiler tief in der Erde Schooß,\nDer, seit Jahrtausenden, fest deine Masse stützt?\nWer thürmte hoch in des Aethers Wölbung\nMächtig und kühn dein umstrahltes Antlitz?\n\nWer goß euch hoch aus des ewigen Winters Reich,\nO Zackenströme, mit Donnergetös’ herab?\nUnd wer gebietet laut mit der Allmacht Stimme:\n“Hier sollen ruhen die starrenden Wogen!“\n\nWer zeichnet dort dem Morgensterne die Bahn,\nWer kränzt mit Blüthen des ewigen Frostes Saum?\nWem tönt in schrecklichen Harmonieen,\nWilder Arveiron, dein Wogengetümmel?\n\nJehovah! Jehovah! kracht’s im berstenden Eis;\nLavinendonner rollen’s die Kluft hinab;\nJehovah! rauscht’s in den hellen Wipfeln,\nFlüstert’s an rieselnden Silberbächen.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Chamounix_beym_Sonnenaufgange",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Savoyen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Savoyen",
+     "selected": true
+    },
+    {
+     "title": "Département Savoie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/D%C3%A9partement_Savoie",
+     "selected": true
+    },
+    {
+     "title": "Département Haute-Savoie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/D%C3%A9partement_Haute-Savoie",
+     "selected": true
+    },
+    {
+     "title": "Alpen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alpen",
+     "selected": true
+    },
+    {
+     "title": "Französische Alpen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Alpen",
+     "selected": true
+    },
+    {
+     "title": "Mont-Blanc-Gruppe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont-Blanc-Gruppe",
+     "selected": true
+    },
+    {
+     "title": "Chablais",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chablais",
+     "selected": true
+    },
+    {
+     "title": "Faucigny (Haute-Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Faucigny_%28Haute-Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "Tarentaise",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tarentaise",
+     "selected": true
+    },
+    {
+     "title": "Maurienne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maurienne",
+     "selected": true
+    },
+    {
+     "title": "Bauges",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bauges",
+     "selected": true
+    },
+    {
+     "title": "Vanoise-Massiv",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vanoise-Massiv",
+     "selected": true
+    },
+    {
+     "title": "Chartreuse (Gebirge)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chartreuse_%28Gebirge%29",
+     "selected": true
+    },
+    {
+     "title": "Savoyer Voralpen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Savoyer_Voralpen",
+     "selected": true
+    },
+    {
+     "title": "Belledonne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Belledonne",
+     "selected": true
+    },
+    {
+     "title": "Arve (Fluss)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Arve_%28Fluss%29",
+     "selected": true
+    },
+    {
+     "title": "Isère",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Is%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Rhone",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rhone",
+     "selected": true
+    },
+    {
+     "title": "Dranse (Haute-Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dranse_%28Haute-Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "Genfersee",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Genfersee",
+     "selected": true
+    },
+    {
+     "title": "Lac du Bourget",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lac_du_Bourget",
+     "selected": true
+    },
+    {
+     "title": "Lac d’Annecy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lac_d%E2%80%99Annecy",
+     "selected": true
+    },
+    {
+     "title": "Lac d’Aiguebelette",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lac_d%E2%80%99Aiguebelette",
+     "selected": true
+    },
+    {
+     "title": "Roselend-Talsperre",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Roselend-Talsperre",
+     "selected": true
+    },
+    {
+     "title": "Salève",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sal%C3%A8ve",
+     "selected": true
+    },
+    {
+     "title": "Semnoz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Semnoz",
+     "selected": true
+    },
+    {
+     "title": "Le Môle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Le_M%C3%B4le",
+     "selected": true
+    },
+    {
+     "title": "Dent d’Oche",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dent_d%E2%80%99Oche",
+     "selected": true
+    },
+    {
+     "title": "Nationalpark Vanoise",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nationalpark_Vanoise",
+     "selected": true
+    },
+    {
+     "title": "Savoyer Alpen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Savoyer_Alpen",
+     "selected": true
+    },
+    {
+     "title": "Mont Blanc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Blanc",
+     "selected": true
+    },
+    {
+     "title": "Mont Blanc de Courmayeur",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Blanc_de_Courmayeur",
+     "selected": true
+    },
+    {
+     "title": "Mont Blanc du Tacul",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Blanc_du_Tacul",
+     "selected": true
+    },
+    {
+     "title": "Mont Maudit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Maudit",
+     "selected": true
+    },
+    {
+     "title": "Aiguille du Midi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_du_Midi",
+     "selected": true
+    },
+    {
+     "title": "Aiguille Verte",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_Verte",
+     "selected": true
+    },
+    {
+     "title": "Aiguille du Dru",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_du_Dru",
+     "selected": true
+    },
+    {
+     "title": "Grandes Jorasses",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grandes_Jorasses",
+     "selected": true
+    },
+    {
+     "title": "Dent du Géant",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dent_du_G%C3%A9ant",
+     "selected": true
+    },
+    {
+     "title": "Dôme du Goûter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/D%C3%B4me_du_Go%C3%BBter",
+     "selected": true
+    },
+    {
+     "title": "Aiguille de Bionnassay",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_de_Bionnassay",
+     "selected": true
+    },
+    {
+     "title": "Mont Dolent",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Dolent",
+     "selected": true
+    },
+    {
+     "title": "Aiguille du Chardonnet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_du_Chardonnet",
+     "selected": true
+    },
+    {
+     "title": "Les Droites",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Les_Droites",
+     "selected": true
+    },
+    {
+     "title": "Aiguille Blanche de Peuterey",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+     "selected": true
+    },
+    {
+     "title": "Aiguille Noire de Peuterey",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey",
+     "selected": true
+    },
+    {
+     "title": "Aiguille du Grépon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguille_du_Gr%C3%A9pon",
+     "selected": true
+    },
+    {
+     "title": "Tour Ronde",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tour_Ronde",
+     "selected": true
+    },
+    {
+     "title": "Grand Capucin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grand_Capucin",
+     "selected": true
+    },
+    {
+     "title": "Brévent",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Br%C3%A9vent",
+     "selected": true
+    },
+    {
+     "title": "Aiguilles Rouges",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguilles_Rouges",
+     "selected": true
+    },
+    {
+     "title": "Mer de Glace",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mer_de_Glace",
+     "selected": true
+    },
+    {
+     "title": "Glacier des Bossons",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Glacier_des_Bossons",
+     "selected": true
+    },
+    {
+     "title": "Glacier d’Argentière",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Glacier_d%E2%80%99Argenti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Kleinkabinenbahn Vallée Blanche",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kleinkabinenbahn_Vall%C3%A9e_Blanche",
+     "selected": true
+    },
+    {
+     "title": "Col de Balme",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Col_de_Balme",
+     "selected": true
+    },
+    {
+     "title": "Grande Casse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grande_Casse",
+     "selected": true
+    },
+    {
+     "title": "Mont Pourri",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Pourri",
+     "selected": true
+    },
+    {
+     "title": "Aiguilles d’Arves",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aiguilles_d%E2%80%99Arves",
+     "selected": true
+    },
+    {
+     "title": "Rocciamelone",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rocciamelone",
+     "selected": true
+    },
+    {
+     "title": "Gletscher",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gletscher",
+     "selected": true
+    },
+    {
+     "title": "Horace Bénédict de Saussure",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Horace_B%C3%A9n%C3%A9dict_de_Saussure",
+     "selected": true
+    },
+    {
+     "title": "Jacques Balmat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacques_Balmat",
+     "selected": true
+    },
+    {
+     "title": "Michel-Gabriel Paccard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Michel-Gabriel_Paccard",
+     "selected": true
+    },
+    {
+     "title": "Marc-Théodore Bourrit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marc-Th%C3%A9odore_Bourrit",
+     "selected": true
+    },
+    {
+     "title": "Marie Paradis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marie_Paradis",
+     "selected": true
+    },
+    {
+     "title": "Henriette d’Angeville",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Henriette_d%E2%80%99Angeville",
+     "selected": true
+    },
+    {
+     "title": "Richard Pococke",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Richard_Pococke",
+     "selected": true
+    },
+    {
+     "title": "Albert Richard Smith",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Albert_Richard_Smith",
+     "selected": true
+    },
+    {
+     "title": "Bergsteigen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bergsteigen",
+     "selected": true
+    },
+    {
+     "title": "Goldenes Zeitalter des Alpinismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Goldenes_Zeitalter_des_Alpinismus",
+     "selected": true
+    },
+    {
+     "title": "Alpine Club",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alpine_Club",
+     "selected": true
+    },
+    {
+     "title": "Club Alpin Français",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Club_Alpin_Fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Edward Whymper",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Edward_Whymper",
+     "selected": true
+    },
+    {
+     "title": "Michel Croz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Michel_Croz",
+     "selected": true
+    },
+    {
+     "title": "John Tyndall",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/John_Tyndall",
+     "selected": true
+    },
+    {
+     "title": "Joseph Vallot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Joseph_Vallot",
+     "selected": true
+    },
+    {
+     "title": "Jules Janssen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jules_Janssen",
+     "selected": true
+    },
+    {
+     "title": "Bergführer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bergf%C3%BChrer",
+     "selected": true
+    },
+    {
+     "title": "Roger Frison-Roche",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Roger_Frison-Roche",
+     "selected": true
+    },
+    {
+     "title": "Gaston Rébuffat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gaston_R%C3%A9buffat",
+     "selected": true
+    },
+    {
+     "title": "Lionel Terray",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lionel_Terray",
+     "selected": true
+    },
+    {
+     "title": "Louis Lachenal",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Louis_Lachenal",
+     "selected": true
+    },
+    {
+     "title": "Maurice Herzog",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maurice_Herzog",
+     "selected": true
+    },
+    {
+     "title": "Walter Bonatti",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Walter_Bonatti",
+     "selected": true
+    },
+    {
+     "title": "Riccardo Cassin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Riccardo_Cassin",
+     "selected": true
+    },
+    {
+     "title": "René Desmaison",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Desmaison",
+     "selected": true
+    },
+    {
+     "title": "Catherine Destivelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Catherine_Destivelle",
+     "selected": true
+    },
+    {
+     "title": "Patrick Berhault",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Patrick_Berhault",
+     "selected": true
+    },
+    {
+     "title": "Chantal Mauduit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chantal_Mauduit",
+     "selected": true
+    },
+    {
+     "title": "Refuge du Goûter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Refuge_du_Go%C3%BBter",
+     "selected": true
+    },
+    {
+     "title": "Refuge du Couvercle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Refuge_du_Couvercle",
+     "selected": true
+    },
+    {
+     "title": "Refuge des Cosmiques",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Refuge_des_Cosmiques",
+     "selected": true
+    },
+    {
+     "title": "Air-India-Flug 101",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Air-India-Flug_101",
+     "selected": true
+    },
+    {
+     "title": "Tour du Mont-Blanc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tour_du_Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Haute Route",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Haute_Route",
+     "selected": true
+    },
+    {
+     "title": "Ultra-Trail du Mont-Blanc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ultra-Trail_du_Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Grande Traversée des Alpes",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Grande_Travers%C3%A9e_des_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Anderl Heckmair",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Anderl_Heckmair",
+     "selected": true
+    },
+    {
+     "title": "Allobroger",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Allobroger",
+     "selected": true
+    },
+    {
+     "title": "Graioceler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Graioceler",
+     "selected": true
+    },
+    {
+     "title": "Hannibals Alpenüberquerung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hannibals_Alpen%C3%BCberquerung",
+     "selected": true
+    },
+    {
+     "title": "Sapaudia",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sapaudia",
+     "selected": true
+    },
+    {
+     "title": "Herzogtum Savoyen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Herzogtum_Savoyen",
+     "selected": true
+    },
+    {
+     "title": "Haus Savoyen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Haus_Savoyen",
+     "selected": true
+    },
+    {
+     "title": "Humbert I. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Humbert_I._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Peter II. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Peter_II._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Thomas I. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Thomas_I._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Amadeus V. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Amadeus_V._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Amadeus VI. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Amadeus_VI._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Amadeus VII. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Amadeus_VII._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Amadeus VIII.",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Amadeus_VIII.",
+     "selected": true
+    },
+    {
+     "title": "Luise von Savoyen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Luise_von_Savoyen",
+     "selected": true
+    },
+    {
+     "title": "Karl III. (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Karl_III._%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Emanuel Philibert (Savoyen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Emanuel_Philibert_%28Savoyen%29",
+     "selected": true
+    },
+    {
+     "title": "Karl Emanuel I.",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Karl_Emanuel_I.",
+     "selected": true
+    },
+    {
+     "title": "Escalade de Genève",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Escalade_de_Gen%C3%A8ve",
+     "selected": true
+    },
+    {
+     "title": "Vertrag von Lyon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vertrag_von_Lyon",
+     "selected": true
+    },
+    {
+     "title": "Viktor Amadeus II.",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Viktor_Amadeus_II.",
+     "selected": true
+    },
+    {
+     "title": "Eugen von Savoyen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eugen_von_Savoyen",
+     "selected": true
+    },
+    {
+     "title": "Königreich Sardinien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%B6nigreich_Sardinien",
+     "selected": true
+    },
+    {
+     "title": "Dauphiné",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dauphin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Turiner Grabtuch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Turiner_Grabtuch",
+     "selected": true
+    },
+    {
+     "title": "Franz von Sales",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Franz_von_Sales",
+     "selected": true
+    },
+    {
+     "title": "Johanna Franziska von Chantal",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Johanna_Franziska_von_Chantal",
+     "selected": true
+    },
+    {
+     "title": "Vertrag von Turin (1860)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vertrag_von_Turin_%281860%29",
+     "selected": true
+    },
+    {
+     "title": "Camillo Benso von Cavour",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Camillo_Benso_von_Cavour",
+     "selected": true
+    },
+    {
+     "title": "Napoleon III.",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Napoleon_III.",
+     "selected": true
+    },
+    {
+     "title": "Joseph de Maistre",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Joseph_de_Maistre",
+     "selected": true
+    },
+    {
+     "title": "Xavier de Maistre (Schriftsteller)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Xavier_de_Maistre_%28Schriftsteller%29",
+     "selected": true
+    },
+    {
+     "title": "Schlacht in den Westalpen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schlacht_in_den_Westalpen",
+     "selected": true
+    },
+    {
+     "title": "Verträge von Évian",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vertr%C3%A4ge_von_%C3%89vian",
+     "selected": true
+    },
+    {
+     "title": "Konferenz von Évian",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Konferenz_von_%C3%89vian",
+     "selected": true
+    },
+    {
+     "title": "Chambéry",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chamb%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Annecy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Annecy",
+     "selected": true
+    },
+    {
+     "title": "Chamonix-Mont-Blanc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chamonix-Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Aix-les-Bains",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aix-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Albertville",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Albertville",
+     "selected": true
+    },
+    {
+     "title": "Thonon-les-Bains",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Thonon-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Évian-les-Bains",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%89vian-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Sallanches",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sallanches",
+     "selected": true
+    },
+    {
+     "title": "Bonneville (Haute-Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bonneville_%28Haute-Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "Saint-Gervais-les-Bains",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Saint-Gervais-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Megève",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Meg%C3%A8ve",
+     "selected": true
+    },
+    {
+     "title": "Saint-Julien-en-Genevois",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Saint-Julien-en-Genevois",
+     "selected": true
+    },
+    {
+     "title": "Yvoire",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Yvoire",
+     "selected": true
+    },
+    {
+     "title": "Moûtiers",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mo%C3%BBtiers",
+     "selected": true
+    },
+    {
+     "title": "Saint-Jean-de-Maurienne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Saint-Jean-de-Maurienne",
+     "selected": true
+    },
+    {
+     "title": "Modane",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Modane",
+     "selected": true
+    },
+    {
+     "title": "Bourg-Saint-Maurice",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bourg-Saint-Maurice",
+     "selected": true
+    },
+    {
+     "title": "Bessans",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bessans",
+     "selected": true
+    },
+    {
+     "title": "Bonneval-sur-Arc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bonneval-sur-Arc",
+     "selected": true
+    },
+    {
+     "title": "Lanslebourg-Mont-Cenis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lanslebourg-Mont-Cenis",
+     "selected": true
+    },
+    {
+     "title": "Beaufort (Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Beaufort_%28Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "La Clusaz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/La_Clusaz",
+     "selected": true
+    },
+    {
+     "title": "Le Grand-Bornand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Le_Grand-Bornand",
+     "selected": true
+    },
+    {
+     "title": "Samoëns",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Samo%C3%ABns",
+     "selected": true
+    },
+    {
+     "title": "Morzine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Morzine",
+     "selected": true
+    },
+    {
+     "title": "Talloires",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Talloires",
+     "selected": true
+    },
+    {
+     "title": "Menthon-Saint-Bernard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Menthon-Saint-Bernard",
+     "selected": true
+    },
+    {
+     "title": "Thônes",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Th%C3%B4nes",
+     "selected": true
+    },
+    {
+     "title": "Sixt-Fer-à-Cheval",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sixt-Fer-%C3%A0-Cheval",
+     "selected": true
+    },
+    {
+     "title": "Abondance (Haute-Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abondance_%28Haute-Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "Les Houches",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Les_Houches",
+     "selected": true
+    },
+    {
+     "title": "Vallorcine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vallorcine",
+     "selected": true
+    },
+    {
+     "title": "Passy (Haute-Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Passy_%28Haute-Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "Courmayeur",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Courmayeur",
+     "selected": true
+    },
+    {
+     "title": "Hautecombe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hautecombe",
+     "selected": true
+    },
+    {
+     "title": "Schloss Chambéry",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schloss_Chamb%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Kathedrale von Chambéry",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Chamb%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Burg Annecy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Burg_Annecy",
+     "selected": true
+    },
+    {
+     "title": "Kathedrale von Annecy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Annecy",
+     "selected": true
+    },
+    {
+     "title": "Burg Menthon-Saint-Bernard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Burg_Menthon-Saint-Bernard",
+     "selected": true
+    },
+    {
+     "title": "Kloster Tamié",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kloster_Tami%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Kathedrale von Moûtiers",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Mo%C3%BBtiers",
+     "selected": true
+    },
+    {
+     "title": "Notre-Dame de Toute Grâce du Plateau d’Assy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Notre-Dame_de_Toute_Gr%C3%A2ce_du_Plateau_d%E2%80%99Assy",
+     "selected": true
+    },
+    {
+     "title": "Campanus-Bogen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Campanus-Bogen",
+     "selected": true
+    },
+    {
+     "title": "Prähistorische Pfahlbauten um die Alpen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pr%C3%A4historische_Pfahlbauten_um_die_Alpen",
+     "selected": true
+    },
+    {
+     "title": "Pont de la Caille",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pont_de_la_Caille",
+     "selected": true
+    },
+    {
+     "title": "Mont Cenis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont_Cenis",
+     "selected": true
+    },
+    {
+     "title": "Kleiner Sankt Bernhard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kleiner_Sankt_Bernhard",
+     "selected": true
+    },
+    {
+     "title": "Col de l’Iseran",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Col_de_l%E2%80%99Iseran",
+     "selected": true
+    },
+    {
+     "title": "Col de la Madeleine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Col_de_la_Madeleine",
+     "selected": true
+    },
+    {
+     "title": "Col du Galibier",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Col_du_Galibier",
+     "selected": true
+    },
+    {
+     "title": "Col de la Croix de Fer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Col_de_la_Croix_de_Fer",
+     "selected": true
+    },
+    {
+     "title": "Cormet de Roselend",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cormet_de_Roselend",
+     "selected": true
+    },
+    {
+     "title": "Route des Grandes Alpes",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Route_des_Grandes_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Mont-Blanc-Tunnel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont-Blanc-Tunnel",
+     "selected": true
+    },
+    {
+     "title": "Mont-Cenis-Eisenbahntunnel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont-Cenis-Eisenbahntunnel",
+     "selected": true
+    },
+    {
+     "title": "Fréjus-Straßentunnel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fr%C3%A9jus-Stra%C3%9Fentunnel",
+     "selected": true
+    },
+    {
+     "title": "Mont-Cenis-Bahn",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont-Cenis-Bahn",
+     "selected": true
+    },
+    {
+     "title": "Mont-Cenis-Basistunnel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mont-Cenis-Basistunnel",
+     "selected": true
+    },
+    {
+     "title": "Eisenbahnprojekt Turin–Lyon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eisenbahnprojekt_Turin%E2%80%93Lyon",
+     "selected": true
+    },
+    {
+     "title": "Chemin de fer du Montenvers",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chemin_de_fer_du_Montenvers",
+     "selected": true
+    },
+    {
+     "title": "Tramway du Mont-Blanc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tramway_du_Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Bahnstrecke Saint-Gervais–Vallorcine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bahnstrecke_Saint-Gervais%E2%80%93Vallorcine",
+     "selected": true
+    },
+    {
+     "title": "Bahnstrecke Culoz–Modane",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bahnstrecke_Culoz%E2%80%93Modane",
+     "selected": true
+    },
+    {
+     "title": "Eisenbahnunfall von Saint-Michel-de-Maurienne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eisenbahnunfall_von_Saint-Michel-de-Maurienne",
+     "selected": true
+    },
+    {
+     "title": "Tignes-Talsperre",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tignes-Talsperre",
+     "selected": true
+    },
+    {
+     "title": "Olympische Winterspiele 1924",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Olympische_Winterspiele_1924",
+     "selected": true
+    },
+    {
+     "title": "Olympische Winterspiele 1992",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Olympische_Winterspiele_1992",
+     "selected": true
+    },
+    {
+     "title": "Trois Vallées",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trois_Vall%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Courchevel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Courchevel",
+     "selected": true
+    },
+    {
+     "title": "Méribel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/M%C3%A9ribel",
+     "selected": true
+    },
+    {
+     "title": "Val Thorens",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Val_Thorens",
+     "selected": true
+    },
+    {
+     "title": "Val-d’Isère",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Val-d%E2%80%99Is%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Tignes",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tignes",
+     "selected": true
+    },
+    {
+     "title": "Les Arcs (Savoie)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Les_Arcs_%28Savoie%29",
+     "selected": true
+    },
+    {
+     "title": "La Plagne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/La_Plagne",
+     "selected": true
+    },
+    {
+     "title": "Avoriaz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Avoriaz",
+     "selected": true
+    },
+    {
+     "title": "Portes du Soleil",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Portes_du_Soleil",
+     "selected": true
+    },
+    {
+     "title": "Flaine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Flaine",
+     "selected": true
+    },
+    {
+     "title": "Valloire",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Valloire",
+     "selected": true
+    },
+    {
+     "title": "Les Contamines-Montjoie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Les_Contamines-Montjoie",
+     "selected": true
+    },
+    {
+     "title": "Jean-Claude Killy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean-Claude_Killy",
+     "selected": true
+    },
+    {
+     "title": "Émile Allais",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%89mile_Allais",
+     "selected": true
+    },
+    {
+     "title": "Marielle Goitschel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marielle_Goitschel",
+     "selected": true
+    },
+    {
+     "title": "Charlotte Perriand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Charlotte_Perriand",
+     "selected": true
+    },
+    {
+     "title": "Marcel Breuer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marcel_Breuer",
+     "selected": true
+    },
+    {
+     "title": "Alpensteinbock",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alpensteinbock",
+     "selected": true
+    },
+    {
+     "title": "Gämse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/G%C3%A4mse",
+     "selected": true
+    },
+    {
+     "title": "Alpenmurmeltier",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alpenmurmeltier",
+     "selected": true
+    },
+    {
+     "title": "Bartgeier",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bartgeier",
+     "selected": true
+    },
+    {
+     "title": "Steinadler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Steinadler",
+     "selected": true
+    },
+    {
+     "title": "Birkhuhn",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Birkhuhn",
+     "selected": true
+    },
+    {
+     "title": "Alpen-Edelweiß",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alpen-Edelwei%C3%9F",
+     "selected": true
+    },
+    {
+     "title": "Gelber Enzian",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gelber_Enzian",
+     "selected": true
+    },
+    {
+     "title": "Alpen-Mannstreu",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alpen-Mannstreu",
+     "selected": true
+    },
+    {
+     "title": "Zirbelkiefer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zirbelkiefer",
+     "selected": true
+    },
+    {
+     "title": "Rostblättrige Alpenrose",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rostbl%C3%A4ttrige_Alpenrose",
+     "selected": true
+    },
+    {
+     "title": "Transhumanz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Transhumanz",
+     "selected": true
+    },
+    {
+     "title": "Dreistufenwirtschaft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dreistufenwirtschaft",
+     "selected": true
+    },
+    {
+     "title": "Tarenteser Rind",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tarenteser_Rind",
+     "selected": true
+    },
+    {
+     "title": "Abondance (Rind)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abondance_%28Rind%29",
+     "selected": true
+    },
+    {
+     "title": "Gemsfarbige Gebirgsziege",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gemsfarbige_Gebirgsziege",
+     "selected": true
+    },
+    {
+     "title": "Reblochon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reblochon",
+     "selected": true
+    },
+    {
+     "title": "Beaufort (Käse)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Beaufort_%28K%C3%A4se%29",
+     "selected": true
+    },
+    {
+     "title": "Tome des Bauges",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tome_des_Bauges",
+     "selected": true
+    },
+    {
+     "title": "Abondance (Käse)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abondance_%28K%C3%A4se%29",
+     "selected": true
+    },
+    {
+     "title": "Chevrotin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chevrotin",
+     "selected": true
+    },
+    {
+     "title": "Raclette",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Raclette",
+     "selected": true
+    },
+    {
+     "title": "Fondue",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fondue",
+     "selected": true
+    },
+    {
+     "title": "Tartiflette",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tartiflette",
+     "selected": true
+    },
+    {
+     "title": "Crozets",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Crozets",
+     "selected": true
+    },
+    {
+     "title": "Vin de Savoie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vin_de_Savoie",
+     "selected": true
+    },
+    {
+     "title": "Savoie (Weinbaugebiet)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Savoie_%28Weinbaugebiet%29",
+     "selected": true
+    },
+    {
+     "title": "Jacquère",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacqu%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Altesse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Altesse",
+     "selected": true
+    },
+    {
+     "title": "Mondeuse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mondeuse",
+     "selected": true
+    },
+    {
+     "title": "Roussette de Savoie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Roussette_de_Savoie",
+     "selected": true
+    },
+    {
+     "title": "Seyssel (Weinbaugebiet)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Seyssel_%28Weinbaugebiet%29",
+     "selected": true
+    },
+    {
+     "title": "Wermut (Getränk)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wermut_%28Getr%C3%A4nk%29",
+     "selected": true
+    },
+    {
+     "title": "Evian (Mineralwasser)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Evian_%28Mineralwasser%29",
+     "selected": true
+    },
+    {
+     "title": "Opinel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Opinel",
+     "selected": true
+    },
+    {
+     "title": "Glockengießerei Paccard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Glockengie%C3%9Ferei_Paccard",
+     "selected": true
+    },
+    {
+     "title": "Schornsteinfeger",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schornsteinfeger",
+     "selected": true
+    },
+    {
+     "title": "Frankoprovenzalische Sprache",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Frankoprovenzalische_Sprache",
+     "selected": true
+    },
+    {
+     "title": "Trüffel (Pralinen)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tr%C3%BCffel_%28Pralinen%29",
+     "selected": true
+    },
+    {
+     "title": "Käsefondue",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%A4sefondue",
+     "selected": true
+    },
+    {
+     "title": "Schwabenkinder",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schwabenkinder",
+     "selected": true
+    },
+    {
+     "title": "Jean-Jacques Rousseau",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+     "selected": true
+    },
+    {
+     "title": "Françoise-Louise de Warens",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fran%C3%A7oise-Louise_de_Warens",
+     "selected": true
+    },
+    {
+     "title": "Die Bekenntnisse (Rousseau)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Die_Bekenntnisse_%28Rousseau%29",
+     "selected": true
+    },
+    {
+     "title": "Alphonse de Lamartine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alphonse_de_Lamartine",
+     "selected": true
+    },
+    {
+     "title": "Percy Bysshe Shelley",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Percy_Bysshe_Shelley",
+     "selected": true
+    },
+    {
+     "title": "Mary Shelley",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mary_Shelley",
+     "selected": true
+    },
+    {
+     "title": "Frankenstein (Roman)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Frankenstein_%28Roman%29",
+     "selected": true
+    },
+    {
+     "title": "George Gordon Byron",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/George_Gordon_Byron",
+     "selected": true
+    },
+    {
+     "title": "Samuel Taylor Coleridge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Samuel_Taylor_Coleridge",
+     "selected": true
+    },
+    {
+     "title": "John Ruskin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/John_Ruskin",
+     "selected": true
+    },
+    {
+     "title": "William Turner",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/William_Turner",
+     "selected": true
+    },
+    {
+     "title": "Francis Towne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Francis_Towne",
+     "selected": true
+    },
+    {
+     "title": "Caspar Wolf",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Caspar_Wolf",
+     "selected": true
+    },
+    {
+     "title": "Paul Cézanne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+     "selected": true
+    },
+    {
+     "title": "Auguste-Rosalie Bisson",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Auguste-Rosalie_Bisson",
+     "selected": true
+    },
+    {
+     "title": "Claude Favre de Vaugelas",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Claude_Favre_de_Vaugelas",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Fichet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Guillaume_Fichet",
+     "selected": true
+    },
+    {
+     "title": "Peter Faber",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Peter_Faber",
+     "selected": true
+    },
+    {
+     "title": "Claude-Louis Berthollet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Claude-Louis_Berthollet",
+     "selected": true
+    },
+    {
+     "title": "Amélie Gex",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Am%C3%A9lie_Gex",
+     "selected": true
+    },
+    {
+     "title": "Eugène Sue",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eug%C3%A8ne_Sue",
+     "selected": true
+    },
+    {
+     "title": "Henry Bordeaux",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Henry_Bordeaux",
+     "selected": true
+    },
+    {
+     "title": "John Berger (Schriftsteller)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/John_Berger_%28Schriftsteller%29",
+     "selected": true
+    },
+    {
+     "title": "Festival d’Animation Annecy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Festival_d%E2%80%99Animation_Annecy",
+     "selected": true
+    },
+    {
+     "title": "Eugène Viollet-le-Duc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eug%C3%A8ne_Viollet-le-Duc",
+     "selected": true
+    },
+    {
+     "title": "Der Berg der Versuchung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Der_Berg_der_Versuchung",
+     "selected": true
+    },
+    {
+     "title": "Stürme über dem Mont Blanc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/St%C3%BCrme_%C3%BCber_dem_Mont_Blanc",
+     "selected": true
+    },
+    {
+     "title": "Friederike Brun",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Friederike_Brun",
+     "selected": true
+    },
+    {
+     "title": "Arnold Fanck",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Arnold_Fanck",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Seen, Täler und Gebirge",
+     "level": 1,
+     "article_keys": [
+      "de:title:savoyen",
+      "de:title:département savoie",
+      "de:title:département haute-savoie",
+      "de:title:alpen",
+      "de:title:französische alpen",
+      "de:title:mont-blanc-gruppe",
+      "de:title:chablais",
+      "de:title:faucigny (haute-savoie)",
+      "de:title:tarentaise",
+      "de:title:maurienne",
+      "de:title:bauges",
+      "de:title:vanoise-massiv",
+      "de:title:chartreuse (gebirge)",
+      "de:title:savoyer voralpen",
+      "de:title:belledonne",
+      "de:title:arve (fluss)",
+      "de:title:isère",
+      "de:title:rhone",
+      "de:title:dranse (haute-savoie)",
+      "de:title:genfersee",
+      "de:title:lac du bourget",
+      "de:title:lac d’annecy",
+      "de:title:lac d’aiguebelette",
+      "de:title:roselend-talsperre",
+      "de:title:salève",
+      "de:title:semnoz",
+      "de:title:le môle",
+      "de:title:dent d’oche",
+      "de:title:nationalpark vanoise",
+      "de:title:savoyer alpen"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Der Mont Blanc und die Gipfel",
+     "level": 1,
+     "article_keys": [
+      "de:title:mont blanc",
+      "de:title:mont blanc de courmayeur",
+      "de:title:mont blanc du tacul",
+      "de:title:mont maudit",
+      "de:title:aiguille du midi",
+      "de:title:aiguille verte",
+      "de:title:aiguille du dru",
+      "de:title:grandes jorasses",
+      "de:title:dent du géant",
+      "de:title:dôme du goûter",
+      "de:title:aiguille de bionnassay",
+      "de:title:mont dolent",
+      "de:title:aiguille du chardonnet",
+      "de:title:les droites",
+      "de:title:aiguille blanche de peuterey",
+      "de:title:aiguille noire de peuterey",
+      "de:title:aiguille du grépon",
+      "de:title:tour ronde",
+      "de:title:grand capucin",
+      "de:title:brévent",
+      "de:title:aiguilles rouges",
+      "de:title:mer de glace",
+      "de:title:glacier des bossons",
+      "de:title:glacier d’argentière",
+      "de:title:kleinkabinenbahn vallée blanche",
+      "de:title:col de balme",
+      "de:title:grande casse",
+      "de:title:mont pourri",
+      "de:title:aiguilles d’arves",
+      "de:title:rocciamelone",
+      "de:title:gletscher"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Das Bergsteigen",
+     "level": 1,
+     "article_keys": [
+      "de:title:horace bénédict de saussure",
+      "de:title:jacques balmat",
+      "de:title:michel-gabriel paccard",
+      "de:title:marc-théodore bourrit",
+      "de:title:marie paradis",
+      "de:title:henriette d’angeville",
+      "de:title:richard pococke",
+      "de:title:albert richard smith",
+      "de:title:bergsteigen",
+      "de:title:goldenes zeitalter des alpinismus",
+      "de:title:alpine club",
+      "de:title:club alpin français",
+      "de:title:edward whymper",
+      "de:title:michel croz",
+      "de:title:john tyndall",
+      "de:title:joseph vallot",
+      "de:title:jules janssen",
+      "de:title:bergführer",
+      "de:title:roger frison-roche",
+      "de:title:gaston rébuffat",
+      "de:title:lionel terray",
+      "de:title:louis lachenal",
+      "de:title:maurice herzog",
+      "de:title:walter bonatti",
+      "de:title:riccardo cassin",
+      "de:title:rené desmaison",
+      "de:title:catherine destivelle",
+      "de:title:patrick berhault",
+      "de:title:chantal mauduit",
+      "de:title:refuge du goûter",
+      "de:title:refuge du couvercle",
+      "de:title:refuge des cosmiques",
+      "de:title:air-india-flug 101",
+      "de:title:tour du mont-blanc",
+      "de:title:haute route",
+      "de:title:ultra-trail du mont-blanc",
+      "de:title:grande traversée des alpes",
+      "de:title:anderl heckmair"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Das Haus Savoyen",
+     "level": 1,
+     "article_keys": [
+      "de:title:allobroger",
+      "de:title:graioceler",
+      "de:title:hannibals alpenüberquerung",
+      "de:title:sapaudia",
+      "de:title:herzogtum savoyen",
+      "de:title:haus savoyen",
+      "de:title:humbert i. (savoyen)",
+      "de:title:peter ii. (savoyen)",
+      "de:title:thomas i. (savoyen)",
+      "de:title:amadeus v. (savoyen)",
+      "de:title:amadeus vi. (savoyen)",
+      "de:title:amadeus vii. (savoyen)",
+      "de:title:amadeus viii.",
+      "de:title:luise von savoyen",
+      "de:title:karl iii. (savoyen)",
+      "de:title:emanuel philibert (savoyen)",
+      "de:title:karl emanuel i.",
+      "de:title:escalade de genève",
+      "de:title:vertrag von lyon",
+      "de:title:viktor amadeus ii.",
+      "de:title:eugen von savoyen",
+      "de:title:königreich sardinien",
+      "de:title:dauphiné",
+      "de:title:turiner grabtuch",
+      "de:title:franz von sales",
+      "de:title:johanna franziska von chantal",
+      "de:title:vertrag von turin (1860)",
+      "de:title:camillo benso von cavour",
+      "de:title:napoleon iii.",
+      "de:title:joseph de maistre",
+      "de:title:xavier de maistre (schriftsteller)",
+      "de:title:schlacht in den westalpen",
+      "de:title:verträge von évian",
+      "de:title:konferenz von évian"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Städte, Dörfer und Burgen",
+     "level": 1,
+     "article_keys": [
+      "de:title:chambéry",
+      "de:title:annecy",
+      "de:title:chamonix-mont-blanc",
+      "de:title:aix-les-bains",
+      "de:title:albertville",
+      "de:title:thonon-les-bains",
+      "de:title:évian-les-bains",
+      "de:title:sallanches",
+      "de:title:bonneville (haute-savoie)",
+      "de:title:saint-gervais-les-bains",
+      "de:title:megève",
+      "de:title:saint-julien-en-genevois",
+      "de:title:yvoire",
+      "de:title:moûtiers",
+      "de:title:saint-jean-de-maurienne",
+      "de:title:modane",
+      "de:title:bourg-saint-maurice",
+      "de:title:bessans",
+      "de:title:bonneval-sur-arc",
+      "de:title:lanslebourg-mont-cenis",
+      "de:title:beaufort (savoie)",
+      "de:title:la clusaz",
+      "de:title:le grand-bornand",
+      "de:title:samoëns",
+      "de:title:morzine",
+      "de:title:talloires",
+      "de:title:menthon-saint-bernard",
+      "de:title:thônes",
+      "de:title:sixt-fer-à-cheval",
+      "de:title:abondance (haute-savoie)",
+      "de:title:les houches",
+      "de:title:vallorcine",
+      "de:title:passy (haute-savoie)",
+      "de:title:courmayeur",
+      "de:title:hautecombe",
+      "de:title:schloss chambéry",
+      "de:title:kathedrale von chambéry",
+      "de:title:burg annecy",
+      "de:title:kathedrale von annecy",
+      "de:title:burg menthon-saint-bernard",
+      "de:title:kloster tamié",
+      "de:title:kathedrale von moûtiers",
+      "de:title:notre-dame de toute grâce du plateau d’assy",
+      "de:title:campanus-bogen",
+      "de:title:prähistorische pfahlbauten um die alpen",
+      "de:title:pont de la caille"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Pässe, Tunnel und Skiorte",
+     "level": 1,
+     "article_keys": [
+      "de:title:mont cenis",
+      "de:title:kleiner sankt bernhard",
+      "de:title:col de l’iseran",
+      "de:title:col de la madeleine",
+      "de:title:col du galibier",
+      "de:title:col de la croix de fer",
+      "de:title:cormet de roselend",
+      "de:title:route des grandes alpes",
+      "de:title:mont-blanc-tunnel",
+      "de:title:mont-cenis-eisenbahntunnel",
+      "de:title:fréjus-straßentunnel",
+      "de:title:mont-cenis-bahn",
+      "de:title:mont-cenis-basistunnel",
+      "de:title:eisenbahnprojekt turin–lyon",
+      "de:title:chemin de fer du montenvers",
+      "de:title:tramway du mont-blanc",
+      "de:title:bahnstrecke saint-gervais–vallorcine",
+      "de:title:bahnstrecke culoz–modane",
+      "de:title:eisenbahnunfall von saint-michel-de-maurienne",
+      "de:title:tignes-talsperre",
+      "de:title:olympische winterspiele 1924",
+      "de:title:olympische winterspiele 1992",
+      "de:title:trois vallées",
+      "de:title:courchevel",
+      "de:title:méribel",
+      "de:title:val thorens",
+      "de:title:val-d’isère",
+      "de:title:tignes",
+      "de:title:les arcs (savoie)",
+      "de:title:la plagne",
+      "de:title:avoriaz",
+      "de:title:portes du soleil",
+      "de:title:flaine",
+      "de:title:valloire",
+      "de:title:les contamines-montjoie",
+      "de:title:jean-claude killy",
+      "de:title:émile allais",
+      "de:title:marielle goitschel",
+      "de:title:charlotte perriand",
+      "de:title:marcel breuer"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Tiere, Almen und Küche",
+     "level": 1,
+     "article_keys": [
+      "de:title:alpensteinbock",
+      "de:title:gämse",
+      "de:title:alpenmurmeltier",
+      "de:title:bartgeier",
+      "de:title:steinadler",
+      "de:title:birkhuhn",
+      "de:title:alpen-edelweiß",
+      "de:title:gelber enzian",
+      "de:title:alpen-mannstreu",
+      "de:title:zirbelkiefer",
+      "de:title:rostblättrige alpenrose",
+      "de:title:transhumanz",
+      "de:title:dreistufenwirtschaft",
+      "de:title:tarenteser rind",
+      "de:title:abondance (rind)",
+      "de:title:gemsfarbige gebirgsziege",
+      "de:title:reblochon",
+      "de:title:beaufort (käse)",
+      "de:title:tome des bauges",
+      "de:title:abondance (käse)",
+      "de:title:chevrotin",
+      "de:title:raclette",
+      "de:title:fondue",
+      "de:title:tartiflette",
+      "de:title:crozets",
+      "de:title:vin de savoie",
+      "de:title:savoie (weinbaugebiet)",
+      "de:title:jacquère",
+      "de:title:altesse",
+      "de:title:mondeuse",
+      "de:title:roussette de savoie",
+      "de:title:seyssel (weinbaugebiet)",
+      "de:title:wermut (getränk)",
+      "de:title:evian (mineralwasser)",
+      "de:title:opinel",
+      "de:title:glockengießerei paccard",
+      "de:title:schornsteinfeger",
+      "de:title:frankoprovenzalische sprache",
+      "de:title:trüffel (pralinen)",
+      "de:title:käsefondue",
+      "de:title:schwabenkinder"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Dichter, Maler und Gelehrte",
+     "level": 1,
+     "article_keys": [
+      "de:title:jean-jacques rousseau",
+      "de:title:françoise-louise de warens",
+      "de:title:die bekenntnisse (rousseau)",
+      "de:title:alphonse de lamartine",
+      "de:title:percy bysshe shelley",
+      "de:title:mary shelley",
+      "de:title:frankenstein (roman)",
+      "de:title:george gordon byron",
+      "de:title:samuel taylor coleridge",
+      "de:title:john ruskin",
+      "de:title:william turner",
+      "de:title:francis towne",
+      "de:title:caspar wolf",
+      "de:title:paul cézanne",
+      "de:title:auguste-rosalie bisson",
+      "de:title:claude favre de vaugelas",
+      "de:title:guillaume fichet",
+      "de:title:peter faber",
+      "de:title:claude-louis berthollet",
+      "de:title:amélie gex",
+      "de:title:eugène sue",
+      "de:title:henry bordeaux",
+      "de:title:john berger (schriftsteller)",
+      "de:title:festival d’animation annecy",
+      "de:title:eugène viollet-le-duc",
+      "de:title:der berg der versuchung",
+      "de:title:stürme über dem mont blanc",
+      "de:title:friederike brun",
+      "de:title:arnold fanck"
+     ]
+    }
+   ],
+   "article_order": [
+    "de:title:savoyen",
+    "de:title:département savoie",
+    "de:title:département haute-savoie",
+    "de:title:alpen",
+    "de:title:französische alpen",
+    "de:title:mont-blanc-gruppe",
+    "de:title:chablais",
+    "de:title:faucigny (haute-savoie)",
+    "de:title:tarentaise",
+    "de:title:maurienne",
+    "de:title:bauges",
+    "de:title:vanoise-massiv",
+    "de:title:chartreuse (gebirge)",
+    "de:title:savoyer voralpen",
+    "de:title:belledonne",
+    "de:title:arve (fluss)",
+    "de:title:isère",
+    "de:title:rhone",
+    "de:title:dranse (haute-savoie)",
+    "de:title:genfersee",
+    "de:title:lac du bourget",
+    "de:title:lac d’annecy",
+    "de:title:lac d’aiguebelette",
+    "de:title:roselend-talsperre",
+    "de:title:salève",
+    "de:title:semnoz",
+    "de:title:le môle",
+    "de:title:dent d’oche",
+    "de:title:nationalpark vanoise",
+    "de:title:savoyer alpen",
+    "de:title:mont blanc",
+    "de:title:mont blanc de courmayeur",
+    "de:title:mont blanc du tacul",
+    "de:title:mont maudit",
+    "de:title:aiguille du midi",
+    "de:title:aiguille verte",
+    "de:title:aiguille du dru",
+    "de:title:grandes jorasses",
+    "de:title:dent du géant",
+    "de:title:dôme du goûter",
+    "de:title:aiguille de bionnassay",
+    "de:title:mont dolent",
+    "de:title:aiguille du chardonnet",
+    "de:title:les droites",
+    "de:title:aiguille blanche de peuterey",
+    "de:title:aiguille noire de peuterey",
+    "de:title:aiguille du grépon",
+    "de:title:tour ronde",
+    "de:title:grand capucin",
+    "de:title:brévent",
+    "de:title:aiguilles rouges",
+    "de:title:mer de glace",
+    "de:title:glacier des bossons",
+    "de:title:glacier d’argentière",
+    "de:title:kleinkabinenbahn vallée blanche",
+    "de:title:col de balme",
+    "de:title:grande casse",
+    "de:title:mont pourri",
+    "de:title:aiguilles d’arves",
+    "de:title:rocciamelone",
+    "de:title:gletscher",
+    "de:title:horace bénédict de saussure",
+    "de:title:jacques balmat",
+    "de:title:michel-gabriel paccard",
+    "de:title:marc-théodore bourrit",
+    "de:title:marie paradis",
+    "de:title:henriette d’angeville",
+    "de:title:richard pococke",
+    "de:title:albert richard smith",
+    "de:title:bergsteigen",
+    "de:title:goldenes zeitalter des alpinismus",
+    "de:title:alpine club",
+    "de:title:club alpin français",
+    "de:title:edward whymper",
+    "de:title:michel croz",
+    "de:title:john tyndall",
+    "de:title:joseph vallot",
+    "de:title:jules janssen",
+    "de:title:bergführer",
+    "de:title:roger frison-roche",
+    "de:title:gaston rébuffat",
+    "de:title:lionel terray",
+    "de:title:louis lachenal",
+    "de:title:maurice herzog",
+    "de:title:walter bonatti",
+    "de:title:riccardo cassin",
+    "de:title:rené desmaison",
+    "de:title:catherine destivelle",
+    "de:title:patrick berhault",
+    "de:title:chantal mauduit",
+    "de:title:refuge du goûter",
+    "de:title:refuge du couvercle",
+    "de:title:refuge des cosmiques",
+    "de:title:air-india-flug 101",
+    "de:title:tour du mont-blanc",
+    "de:title:haute route",
+    "de:title:ultra-trail du mont-blanc",
+    "de:title:grande traversée des alpes",
+    "de:title:anderl heckmair",
+    "de:title:allobroger",
+    "de:title:graioceler",
+    "de:title:hannibals alpenüberquerung",
+    "de:title:sapaudia",
+    "de:title:herzogtum savoyen",
+    "de:title:haus savoyen",
+    "de:title:humbert i. (savoyen)",
+    "de:title:peter ii. (savoyen)",
+    "de:title:thomas i. (savoyen)",
+    "de:title:amadeus v. (savoyen)",
+    "de:title:amadeus vi. (savoyen)",
+    "de:title:amadeus vii. (savoyen)",
+    "de:title:amadeus viii.",
+    "de:title:luise von savoyen",
+    "de:title:karl iii. (savoyen)",
+    "de:title:emanuel philibert (savoyen)",
+    "de:title:karl emanuel i.",
+    "de:title:escalade de genève",
+    "de:title:vertrag von lyon",
+    "de:title:viktor amadeus ii.",
+    "de:title:eugen von savoyen",
+    "de:title:königreich sardinien",
+    "de:title:dauphiné",
+    "de:title:turiner grabtuch",
+    "de:title:franz von sales",
+    "de:title:johanna franziska von chantal",
+    "de:title:vertrag von turin (1860)",
+    "de:title:camillo benso von cavour",
+    "de:title:napoleon iii.",
+    "de:title:joseph de maistre",
+    "de:title:xavier de maistre (schriftsteller)",
+    "de:title:schlacht in den westalpen",
+    "de:title:verträge von évian",
+    "de:title:konferenz von évian",
+    "de:title:chambéry",
+    "de:title:annecy",
+    "de:title:chamonix-mont-blanc",
+    "de:title:aix-les-bains",
+    "de:title:albertville",
+    "de:title:thonon-les-bains",
+    "de:title:évian-les-bains",
+    "de:title:sallanches",
+    "de:title:bonneville (haute-savoie)",
+    "de:title:saint-gervais-les-bains",
+    "de:title:megève",
+    "de:title:saint-julien-en-genevois",
+    "de:title:yvoire",
+    "de:title:moûtiers",
+    "de:title:saint-jean-de-maurienne",
+    "de:title:modane",
+    "de:title:bourg-saint-maurice",
+    "de:title:bessans",
+    "de:title:bonneval-sur-arc",
+    "de:title:lanslebourg-mont-cenis",
+    "de:title:beaufort (savoie)",
+    "de:title:la clusaz",
+    "de:title:le grand-bornand",
+    "de:title:samoëns",
+    "de:title:morzine",
+    "de:title:talloires",
+    "de:title:menthon-saint-bernard",
+    "de:title:thônes",
+    "de:title:sixt-fer-à-cheval",
+    "de:title:abondance (haute-savoie)",
+    "de:title:les houches",
+    "de:title:vallorcine",
+    "de:title:passy (haute-savoie)",
+    "de:title:courmayeur",
+    "de:title:hautecombe",
+    "de:title:schloss chambéry",
+    "de:title:kathedrale von chambéry",
+    "de:title:burg annecy",
+    "de:title:kathedrale von annecy",
+    "de:title:burg menthon-saint-bernard",
+    "de:title:kloster tamié",
+    "de:title:kathedrale von moûtiers",
+    "de:title:notre-dame de toute grâce du plateau d’assy",
+    "de:title:campanus-bogen",
+    "de:title:prähistorische pfahlbauten um die alpen",
+    "de:title:pont de la caille",
+    "de:title:mont cenis",
+    "de:title:kleiner sankt bernhard",
+    "de:title:col de l’iseran",
+    "de:title:col de la madeleine",
+    "de:title:col du galibier",
+    "de:title:col de la croix de fer",
+    "de:title:cormet de roselend",
+    "de:title:route des grandes alpes",
+    "de:title:mont-blanc-tunnel",
+    "de:title:mont-cenis-eisenbahntunnel",
+    "de:title:fréjus-straßentunnel",
+    "de:title:mont-cenis-bahn",
+    "de:title:mont-cenis-basistunnel",
+    "de:title:eisenbahnprojekt turin–lyon",
+    "de:title:chemin de fer du montenvers",
+    "de:title:tramway du mont-blanc",
+    "de:title:bahnstrecke saint-gervais–vallorcine",
+    "de:title:bahnstrecke culoz–modane",
+    "de:title:eisenbahnunfall von saint-michel-de-maurienne",
+    "de:title:tignes-talsperre",
+    "de:title:olympische winterspiele 1924",
+    "de:title:olympische winterspiele 1992",
+    "de:title:trois vallées",
+    "de:title:courchevel",
+    "de:title:méribel",
+    "de:title:val thorens",
+    "de:title:val-d’isère",
+    "de:title:tignes",
+    "de:title:les arcs (savoie)",
+    "de:title:la plagne",
+    "de:title:avoriaz",
+    "de:title:portes du soleil",
+    "de:title:flaine",
+    "de:title:valloire",
+    "de:title:les contamines-montjoie",
+    "de:title:jean-claude killy",
+    "de:title:émile allais",
+    "de:title:marielle goitschel",
+    "de:title:charlotte perriand",
+    "de:title:marcel breuer",
+    "de:title:alpensteinbock",
+    "de:title:gämse",
+    "de:title:alpenmurmeltier",
+    "de:title:bartgeier",
+    "de:title:steinadler",
+    "de:title:birkhuhn",
+    "de:title:alpen-edelweiß",
+    "de:title:gelber enzian",
+    "de:title:alpen-mannstreu",
+    "de:title:zirbelkiefer",
+    "de:title:rostblättrige alpenrose",
+    "de:title:transhumanz",
+    "de:title:dreistufenwirtschaft",
+    "de:title:tarenteser rind",
+    "de:title:abondance (rind)",
+    "de:title:gemsfarbige gebirgsziege",
+    "de:title:reblochon",
+    "de:title:beaufort (käse)",
+    "de:title:tome des bauges",
+    "de:title:abondance (käse)",
+    "de:title:chevrotin",
+    "de:title:raclette",
+    "de:title:fondue",
+    "de:title:tartiflette",
+    "de:title:crozets",
+    "de:title:vin de savoie",
+    "de:title:savoie (weinbaugebiet)",
+    "de:title:jacquère",
+    "de:title:altesse",
+    "de:title:mondeuse",
+    "de:title:roussette de savoie",
+    "de:title:seyssel (weinbaugebiet)",
+    "de:title:wermut (getränk)",
+    "de:title:evian (mineralwasser)",
+    "de:title:opinel",
+    "de:title:glockengießerei paccard",
+    "de:title:schornsteinfeger",
+    "de:title:frankoprovenzalische sprache",
+    "de:title:trüffel (pralinen)",
+    "de:title:käsefondue",
+    "de:title:schwabenkinder",
+    "de:title:jean-jacques rousseau",
+    "de:title:françoise-louise de warens",
+    "de:title:die bekenntnisse (rousseau)",
+    "de:title:alphonse de lamartine",
+    "de:title:percy bysshe shelley",
+    "de:title:mary shelley",
+    "de:title:frankenstein (roman)",
+    "de:title:george gordon byron",
+    "de:title:samuel taylor coleridge",
+    "de:title:john ruskin",
+    "de:title:william turner",
+    "de:title:francis towne",
+    "de:title:caspar wolf",
+    "de:title:paul cézanne",
+    "de:title:auguste-rosalie bisson",
+    "de:title:claude favre de vaugelas",
+    "de:title:guillaume fichet",
+    "de:title:peter faber",
+    "de:title:claude-louis berthollet",
+    "de:title:amélie gex",
+    "de:title:eugène sue",
+    "de:title:henry bordeaux",
+    "de:title:john berger (schriftsteller)",
+    "de:title:festival d’animation annecy",
+    "de:title:eugène viollet-le-duc",
+    "de:title:der berg der versuchung",
+    "de:title:stürme über dem mont blanc",
+    "de:title:friederike brun",
+    "de:title:arnold fanck"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mont_Blanc_(from_Les_Saisies).jpg",
+    "title": "Mont_Blanc_(from_Les_Saisies).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Aerial_image_of_Lake_Annecy_(view_from_the_south).jpg",
+    "title": "Aerial_image_of_Lake_Annecy_(view_from_the_south).jpg"
+   }
+  }
+ ]
+}
