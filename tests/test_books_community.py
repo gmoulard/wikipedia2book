@@ -31,7 +31,7 @@ class ContributorBooksTest(unittest.TestCase):
     def test_portal_and_theme_pages_show_every_contributor_book(self):
         books = community.contributor_books()
         portal = (FRENCH / "books.fr.md").read_text(encoding="utf-8")
-        self.assertIn(f"et {community.french_number(len(books))} de contributeurs</small>", portal)
+        self.assertIn(f"</i>Français</th><td>{community.french_number(len(books))}</td>", portal)
         for book in books:
             card = community.card(book)
             page = (FRENCH / f"{book['theme']}.fr.md").read_text(encoding="utf-8")
