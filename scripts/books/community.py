@@ -108,11 +108,15 @@ DONUT_LANGUAGES = (
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
-    ".donut svg{width:15rem;max-width:100%;height:auto;margin:0 auto}.donut svg text{fill:currentColor;text-anchor:middle}"
-    ".main-content .donut ul{list-style:none;margin:0;padding:0;flex:1 1 16rem;max-width:24rem}"
-    ".main-content .donut ul>li{display:grid;grid-template-columns:.8rem 1fr auto 3rem;gap:0 .6rem;align-items:center;margin:.35rem 0}"
-    ".main-content .donut ul>li::before{content:none}.donut i{width:.8rem;height:.8rem;border-radius:3px}"
-    ".donut b,.donut .part{text-align:right;font-variant-numeric:tabular-nums}.donut small{grid-column:2/-1;opacity:.8}</style>"
+    ".donut figure{flex:0 1 20rem;margin:0 auto;text-align:center}.donut svg{width:100%;height:auto}"
+    ".donut svg text{fill:currentColor;text-anchor:middle}.donut figcaption{font-size:.8rem}"
+    ".donut i{display:inline-block;width:.75rem;height:.75rem;border-radius:3px;margin-right:.4rem}"
+    ".donut .key{display:inline-block;margin:0 .5rem}"
+    ".main-content .donut table{display:table;flex:1 1 18rem;width:auto;max-width:32rem;margin:0 auto;border-collapse:collapse}"
+    ".main-content .donut th,.main-content .donut td{min-width:0;border:0;border-bottom:1px solid #d9dfe0;"
+    "padding:.35rem .4rem;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}"
+    ".main-content .donut th:first-child{text-align:left}.main-content .donut tbody th{font-weight:400}"
+    "@media (max-width:30rem){.main-content .donut th,.main-content .donut td{font-size:.75rem;padding:.3rem .15rem}}</style>"
 )
 DONUT = re.compile(r'<!-- anneau -->\n.*?<!-- /anneau -->\n|<div class="stats">\n.*?\n</div>\n', re.S)
 BLOCK = re.compile(r"<!-- contributeurs -->\n.*?<!-- /contributeurs -->\n", re.S)
@@ -227,43 +231,69 @@ def french_number(number):
     return f"{number:,}".replace(",", "\u202f")
 
 
-def donut(found):
-    total = sum(map(len, found.values()))
-    generated = sum("json=" in link for link in found["fr"])
-    ring = 2 * math.pi * 80
-    slices, rows, start = [], [], 0.0
-    for language, name, colour in sorted(DONUT_LANGUAGES, key=lambda entry: -len(found.get(entry[0], ()))):
-        count = len(found.get(language, ()))
+def ring(radius, width, segments, total):
+    length_of_ring = 2 * math.pi * radius
+    circles, start = [], 0.0
+    for count, colour, label in segments:
         if not count:
             continue
-        length = ring * count / total
-        slices.append(
-            f'<circle r="80" cx="100" cy="100" fill="none" stroke="{colour}" stroke-width="35" '
-            f'stroke-dasharray="{max(length - 1.5, 0.5):.2f} {ring:.2f}" stroke-dashoffset="{-start:.2f}" '
-            f'transform="rotate(-90 100 100)"><title>{name} : {french_number(count)} livres</title></circle>'
-        )
-        detail = (
-            f"<small>dont {french_number(generated)} générés et {french_number(count - generated)} de contributeurs</small>"
-            if language == "fr" else ""
-        )
-        rows.append(
-            f'<li><i style="background:{colour}" aria-hidden="true"></i><span>{name}</span><b>{french_number(count)}</b>'
-            f'<span class="part">{round(100 * count / total)}\u00a0%</span>{detail}</li>'
+        length = length_of_ring * count / total
+        circles.append(
+            f'<circle r="{radius}" cx="100" cy="100" fill="none" stroke="{colour}" stroke-width="{width}" '
+            f'stroke-dasharray="{max(length - 1, 0.5):.2f} {length_of_ring:.2f}" stroke-dashoffset="{-start:.2f}" '
+            f'transform="rotate(-90 100 100)"><title>{label} : {french_number(count)}</title></circle>'
         )
         start += length
+    return circles
+
+
+def lighter(colour):
+    return "#" + "".join(f"{round(int(colour[i:i + 2], 16) * 0.45 + 255 * 0.55):02x}" for i in (1, 3, 5))
+
+
+def table_row(head, contributors, generated):
+    return (
+        f'<tr><th scope="row">{head}</th><td>{french_number(contributors)}</td><td>{french_number(generated)}</td>'
+        f"<td><strong>{french_number(contributors + generated)}</strong></td></tr>"
+    )
+
+
+def donut(found):
+    total = sum(map(len, found.values()))
+    inner, outer, rows, sums = [], [], [], [0, 0]
+    for language, name, colour in sorted(DONUT_LANGUAGES, key=lambda entry: -len(found.get(entry[0], ()))):
+        links = found.get(language)
+        if not links:
+            continue
+        generated = sum("json=" in link for link in links)
+        contributors = len(links) - generated
+        sums = [sums[0] + contributors, sums[1] + generated]
+        inner.append((len(links), colour, name))
+        outer.append((contributors, colour, f"{name}, contributeurs"))
+        outer.append((generated, lighter(colour), f"{name}, générés"))
+        rows.append(table_row(f'<i style="background:{colour}" aria-hidden="true"></i>{name}', contributors, generated))
     return "\n".join((
         "<!-- anneau -->",
         DONUT_STYLE,
         '<div class="donut">',
-        f'<svg viewBox="0 0 200 200" role="img" aria-label="{french_number(total)} livres au total, toutes langues ; détail par langue dans la liste">',
-        *slices,
-        f'<text x="100" y="100" font-size="30" font-weight="700">{french_number(total)}</text>',
-        '<text x="100" y="118" font-size="12">livres au total</text>',
-        '<text x="100" y="132" font-size="10">toutes langues</text>',
+        "<figure>",
+        f'<svg viewBox="0 0 200 200" role="img" aria-label="{french_number(total)} livres au total, toutes langues ; détail dans le tableau">',
+        *ring(59.5, 27, inner, total),
+        *ring(88, 24, outer, total),
+        f'<text x="100" y="101" font-size="24" font-weight="700">{french_number(total)}</text>',
+        '<text x="100" y="115" font-size="8.5">livres au total</text>',
         "</svg>",
-        '<ul aria-label="Nombre de livres par langue">',
+        "<figcaption>Couronne intérieure : langue<br>Couronne extérieure :<br>"
+        '<span class="key"><i style="background:#55545a" aria-hidden="true"></i>contributeurs (foncé)</span>'
+        '<span class="key"><i style="background:#c5c4ca" aria-hidden="true"></i>générés (clair)</span></figcaption>',
+        "</figure>",
+        '<table aria-label="Nombre de livres par langue">',
+        '<thead><tr><th scope="col">Langue</th><th scope="col">Contributeurs</th><th scope="col">Générés</th><th scope="col">Total</th></tr></thead>',
+        "<tbody>",
         *rows,
-        "</ul>",
+        "</tbody>",
+        f"<tfoot>{table_row('<strong>Toutes</strong>', *sums)}</tfoot>",
+        "</table>",
         "</div>",
         "<!-- /anneau -->",
     )) + "\n"

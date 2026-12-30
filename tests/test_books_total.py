@@ -52,6 +52,9 @@ class BooksTotalTest(unittest.TestCase):
         everything = set().union(*found.values())
         self.assertEqual(sum(map(len, found.values())), len(everything))
         self.assertNotIn('class="stats"', page)
+        generated = sum("json=" in link for link in everything)
+        row = community.table_row("<strong>Toutes</strong>", len(everything) - generated, generated)
+        self.assertIn(row, page)
 
 
 if __name__ == "__main__":
