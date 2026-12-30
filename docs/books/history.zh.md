@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← 所有主题</a></p>
 
-图书即将推出。
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshiqian-shidai.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>史前时代</h4><p class="sub">历史：人类演化、石洞壁画、巨石阵……</p><p class="note">在没有文字的漫长岁月里，人类打制石器、用火、在洞穴里作画，还竖起巨石。本书讲述文字出现以前的故事。</p><p class="note count">145 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshiqian-shidai.json">打开</a><a class="yaml" href="catalogue/zh/shiqian-shidai.yaml">YAML</a></p></div>
+</div>
 
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
