@@ -1,0 +1,2243 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-cuisine-chinoise",
+   "name": "La cuisine chinoise",
+   "book_title": "La cuisine chinoise",
+   "book_subtitle": "Les grandes traditions, du wok à la théière",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "l'histoire et les gestes, les cuisines des provinces, les raviolis et les nouilles, les plats, les sauces, les desserts, le thé et les alcools",
+   "introduction": "Comment les articles de ce livre ont été choisis\nDu blé du Nord au riz du Sud, du piment du Sichuan à la vapeur de Canton, la Chine a plusieurs grandes cuisines, qui ont en commun les baguettes, le wok et le goût du repas partagé. Ce livre les présente une à une, avec leurs plats, leurs produits et leur histoire.\n\nLe premier chapitre raconte l'histoire de cette cuisine, ses ustensiles, ses lettrés gourmands et ses fêtes. Le deuxième fait le tour des provinces, de Pékin au Yunnan, sans oublier Hong Kong et Taïwan. Viennent les raviolis, les brioches et les nouilles, puis le riz, les viandes et les soupes. Le cinquième chapitre réunit les sauces, le soja et les légumes ; le dernier, les gâteaux, les thés, de la feuille à la tasse, et les alcools de riz et de sorgho.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un repas de dim sum dans un restaurant de Hong Kong ; en dernière page, des canards laqués qui rôtissent au feu de bois.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Wikipédia en français reste brève sur plusieurs provinces, et des plats célèbres n'y ont pas encore d'article. Quelques articles portent sur des plats connus surtout hors de Chine, dans les restaurants chinois des États-Unis, comme le chop suey ou le biscuit chinois.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "À huit grands poëtes qui buvaient ensemble — Judith Gautier\n\nÀ Tchi-Tchan.\n\nTchi-Tchan, ton cheval est parti plus vite qu’un navire sous un bon vent, et ses mouvements onduleux imitaient le balancement des vagues.\n\nQuand ton regard tombait à terre, tu reconnaissais à peine les objets, comme si tu avais ouvert les yeux au fond de l’eau ;\n\nEt tu es arrivé promptement pour boire avec tes amis.\n\nÀ Ouan-Tié.\n\nOuan-Tié, je te conseille de rester toujours dans la ville de Ju-Ian ;\n\nC’est là que se trouve le meilleur vin en si grande abondance qu’on croirait qu’il y en a un lac naturel ;\n\nEt c’est là seulement que tu trouves assez de vin pour apaiser ta grande soif.\n\nÀ Tso-Sian.\n\nTso-Sian, le vin tombe toujours de ta tasse dans ta bouche comme un torrent dans un lac.\n\nTon gosier est pareil au lit d’un fleuve qui coulerait entre deux montagnes, et ton ventre est l’océan où se jette le fleuve.\n\nTu bois le vin comme les poissons respirent l’eau : jamais les poissons n’ont trop d’eau, et ton grand esprit n’a jamais trop de vin.\n\nÀ Tsoui-Tchou-Tchi.\n\nTsoui-Tchou-Tchi, ta tasse est beaucoup plus grande que celle des autres.\n\nLorsque tu renverses la tête pour boire en montrant le blanc de tes yeux, tu as le temps de voir s’il y a des nuages sur le ciel.\n\nTon visage est blanc comme la mousse des vagues, et tu as l’air d’un arbre de jade que le vent traverse,\n\nQuand le vin parfumé passe entre tes lèvres.\n\nÀ Li-Taï-Pé.\n\nLi-Taï-Pé, tu soulèves ta tasse, et avant de la reposer sur la table tu as fait cent poëmes.\n\nTu demandes d’autre vin, mais le marchand est couché, et il n’y a plus de vin chez lui.\n\nLe Fils du Ciel, qui passe dans son navire, te prie de venir près de lui ; mais toi : « Je n’aime pas les nobles, et nous sommes là huit amis. »\n\nJe sais que tu trouves dans le vin la félicité des Sages immortels ; mais je ne le dirai pas.\n\nÀ Tsou-Tié.\n\nTsou-Tié, tu loges dans la grande pagode ; jamais tu ne manges de viande, et tu ne bois de vin qu’avec modération ;\n\nMais tu aimes la société des poëtes, quoique tu ne fasses pas de vers, et chacune de tes paroles est une poésie.\n\nÀ Tan-Jo-Su.\n\nTan-Jo-Su, après que tu as bu trois tasses tu commences à méditer ;\n\nContre les rites, tu retires ton chapeau et tu te mets à écrire ;\n\nEt les caractères apparaissent si rapidement sur le papier que l’on dirait voir de la fumée s’échapper de ton pinceau.\n\nÀ Tio-Soui.\n\nTio-Soui, déjà tu as bu cinq tasses, et tu n’écris pas de vers.\n\nTes paroles bruyantes réveillent tes amis de leur rêverie comme le vent écarte un nuage.\n\nDéjà ils se lèvent de leurs siéges. Cesse de boire, toi qui bois depuis si longtemps ; car il faut décidément partir d’ici.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Livre_de_jade_(1867)/Le_Vin/%C3%80_huit_grands_po%C3%ABtes_qui_buvaient_ensemble",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cuisine chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la cuisine chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_cuisine_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Baguettes (couverts asiatiques)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baguettes_%28couverts_asiatiques%29",
+     "selected": true
+    },
+    {
+     "title": "Wok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wok",
+     "selected": true
+    },
+    {
+     "title": "Cuiseur de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuiseur_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Cuisson à la vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisson_%C3%A0_la_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme bouddhique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme_bouddhique",
+     "selected": true
+    },
+    {
+     "title": "Cuisine bouddhique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_bouddhique",
+     "selected": true
+    },
+    {
+     "title": "Yuan Mei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yuan_Mei",
+     "selected": true
+    },
+    {
+     "title": "Su Shi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Su_Shi",
+     "selected": true
+    },
+    {
+     "title": "Ni Zan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ni_Zan",
+     "selected": true
+    },
+    {
+     "title": "Quartier chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quartier_chinois",
+     "selected": true
+    },
+    {
+     "title": "Glutamate monosodique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glutamate_monosodique",
+     "selected": true
+    },
+    {
+     "title": "Nouvel An chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvel_An_chinois",
+     "selected": true
+    },
+    {
+     "title": "Fête de la mi-automne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_de_la_mi-automne",
+     "selected": true
+    },
+    {
+     "title": "Festival des bateaux-dragons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_des_bateaux-dragons",
+     "selected": true
+    },
+    {
+     "title": "Dongjing Meng Hua Lu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dongjing_Meng_Hua_Lu",
+     "selected": true
+    },
+    {
+     "title": "L'Origine des saveurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Origine_des_saveurs",
+     "selected": true
+    },
+    {
+     "title": "Rôle du sel dans l'histoire de la Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%B4le_du_sel_dans_l%27histoire_de_la_Chine",
+     "selected": true
+    },
+    {
+     "title": "Repose-baguettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Repose-baguettes",
+     "selected": true
+    },
+    {
+     "title": "Yewei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yewei",
+     "selected": true
+    },
+    {
+     "title": "Liu An",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liu_An",
+     "selected": true
+    },
+    {
+     "title": "Cuisine cantonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_cantonaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine sichuanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_sichuanaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Hunan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Hunan",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Shandong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Shandong",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Jiangsu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Jiangsu",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Zhejiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Zhejiang",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Fujian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Fujian",
+     "selected": true
+    },
+    {
+     "title": "Cuisine de l'Anhui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_de_l%27Anhui",
+     "selected": true
+    },
+    {
+     "title": "Cuisine de Pékin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_de_P%C3%A9kin",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Dongbei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Dongbei",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Yunnan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Yunnan",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Guangxi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Guangxi",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Hubei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Hubei",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Shaanxi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Shaanxi",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Xinjiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Xinjiang",
+     "selected": true
+    },
+    {
+     "title": "Cuisine des Ouïghours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Ou%C3%AFghours",
+     "selected": true
+    },
+    {
+     "title": "Cuisine tibétaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_tib%C3%A9taine",
+     "selected": true
+    },
+    {
+     "title": "Cuisine hongkongaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_hongkongaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine de Taïwan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Ta%C3%AFwan",
+     "selected": true
+    },
+    {
+     "title": "Cuisine de Chaozhou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Chaozhou",
+     "selected": true
+    },
+    {
+     "title": "Cuisine hainanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_hainanaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine régionale chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_r%C3%A9gionale_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine shanghaienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_shanghaienne",
+     "selected": true
+    },
+    {
+     "title": "Cuisine des Hakkas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Hakkas",
+     "selected": true
+    },
+    {
+     "title": "Cuisine des Hui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_des_Hui",
+     "selected": true
+    },
+    {
+     "title": "Cuisine qiang (Qiangs)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_qiang_%28Qiangs%29",
+     "selected": true
+    },
+    {
+     "title": "Dimsum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dimsum",
+     "selected": true
+    },
+    {
+     "title": "Yum cha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yum_cha",
+     "selected": true
+    },
+    {
+     "title": "Jiaozi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jiaozi",
+     "selected": true
+    },
+    {
+     "title": "Wonton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wonton",
+     "selected": true
+    },
+    {
+     "title": "Baozi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baozi",
+     "selected": true
+    },
+    {
+     "title": "Xiaolongbao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xiaolongbao",
+     "selected": true
+    },
+    {
+     "title": "Mantou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mantou",
+     "selected": true
+    },
+    {
+     "title": "Shaomai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shaomai",
+     "selected": true
+    },
+    {
+     "title": "Har gow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Har_gow",
+     "selected": true
+    },
+    {
+     "title": "Cha siu bao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha_siu_bao",
+     "selected": true
+    },
+    {
+     "title": "Rouleau de printemps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouleau_de_printemps",
+     "selected": true
+    },
+    {
+     "title": "Zongzi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zongzi",
+     "selected": true
+    },
+    {
+     "title": "You tiao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/You_tiao",
+     "selected": true
+    },
+    {
+     "title": "Cong you bing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cong_you_bing",
+     "selected": true
+    },
+    {
+     "title": "Rou jia mo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rou_jia_mo",
+     "selected": true
+    },
+    {
+     "title": "Shengjian mantou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shengjian_mantou",
+     "selected": true
+    },
+    {
+     "title": "Gâteau de radis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_de_radis",
+     "selected": true
+    },
+    {
+     "title": "Lo mai gai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lo_mai_gai",
+     "selected": true
+    },
+    {
+     "title": "Zhaliang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhaliang",
+     "selected": true
+    },
+    {
+     "title": "Nouilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouilles",
+     "selected": true
+    },
+    {
+     "title": "Lamian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamian",
+     "selected": true
+    },
+    {
+     "title": "Chow mein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chow_mein",
+     "selected": true
+    },
+    {
+     "title": "Zhajiang mian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhajiang_mian",
+     "selected": true
+    },
+    {
+     "title": "Dandan mian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dandan_mian",
+     "selected": true
+    },
+    {
+     "title": "Nouilles de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouilles_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Shahe fen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shahe_fen",
+     "selected": true
+    },
+    {
+     "title": "Nouilles qui traversent le pont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouilles_qui_traversent_le_pont",
+     "selected": true
+    },
+    {
+     "title": "Vermicelle de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vermicelle_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Vermicelle de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vermicelle_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Soupe de nouilles au bœuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_de_nouilles_au_b%C5%93uf",
+     "selected": true
+    },
+    {
+     "title": "Yi mein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yi_mein",
+     "selected": true
+    },
+    {
+     "title": "Nouilles instantanées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouilles_instantan%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Nouilles de riz laoyou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouilles_de_riz_laoyou",
+     "selected": true
+    },
+    {
+     "title": "Bing (pain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bing_%28pain%29",
+     "selected": true
+    },
+    {
+     "title": "Laobing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laobing",
+     "selected": true
+    },
+    {
+     "title": "Spring pancake",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spring_pancake",
+     "selected": true
+    },
+    {
+     "title": "Tang bao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tang_bao",
+     "selected": true
+    },
+    {
+     "title": "Tong zi dan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tong_zi_dan",
+     "selected": true
+    },
+    {
+     "title": "Rouleau de nouille de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouleau_de_nouille_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Beef chow fun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beef_chow_fun",
+     "selected": true
+    },
+    {
+     "title": "Re gan mian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Re_gan_mian",
+     "selected": true
+    },
+    {
+     "title": "Laghman (plat)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laghman_%28plat%29",
+     "selected": true
+    },
+    {
+     "title": "Banmian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banmian",
+     "selected": true
+    },
+    {
+     "title": "Quenelle de taro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quenelle_de_taro",
+     "selected": true
+    },
+    {
+     "title": "Gâteau de taro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_de_taro",
+     "selected": true
+    },
+    {
+     "title": "Jau gok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jau_gok",
+     "selected": true
+    },
+    {
+     "title": "Suanla chaoshou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suanla_chaoshou",
+     "selected": true
+    },
+    {
+     "title": "Sandwich à l'âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sandwich_%C3%A0_l%27%C3%A2ne",
+     "selected": true
+    },
+    {
+     "title": "Nouilles Changwang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouilles_Changwang",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Riz cantonais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_cantonais",
+     "selected": true
+    },
+    {
+     "title": "Congee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Congee",
+     "selected": true
+    },
+    {
+     "title": "Riz gluant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_gluant",
+     "selected": true
+    },
+    {
+     "title": "Canard laqué de Pékin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_laqu%C3%A9_de_P%C3%A9kin",
+     "selected": true
+    },
+    {
+     "title": "Canard laqué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_laqu%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Char siu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Char_siu",
+     "selected": true
+    },
+    {
+     "title": "Porc aigre-doux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_aigre-doux",
+     "selected": true
+    },
+    {
+     "title": "Sauce aigre-douce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_aigre-douce",
+     "selected": true
+    },
+    {
+     "title": "Porc Dongpo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc_Dongpo",
+     "selected": true
+    },
+    {
+     "title": "Mapo doufu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mapo_doufu",
+     "selected": true
+    },
+    {
+     "title": "Riz au poulet hainanais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_au_poulet_hainanais",
+     "selected": true
+    },
+    {
+     "title": "Fondue chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondue_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Chop suey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chop_suey",
+     "selected": true
+    },
+    {
+     "title": "Fu yung hai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fu_yung_hai",
+     "selected": true
+    },
+    {
+     "title": "Œuf de cent ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_de_cent_ans",
+     "selected": true
+    },
+    {
+     "title": "Soupe suanla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_suanla",
+     "selected": true
+    },
+    {
+     "title": "Nid d'hirondelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nid_d%27hirondelle",
+     "selected": true
+    },
+    {
+     "title": "Bouddha saute par-dessus le mur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddha_saute_par-dessus_le_mur",
+     "selected": true
+    },
+    {
+     "title": "Crabe chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crabe_chinois",
+     "selected": true
+    },
+    {
+     "title": "Tofu puant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tofu_puant",
+     "selected": true
+    },
+    {
+     "title": "Riz frit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_frit",
+     "selected": true
+    },
+    {
+     "title": "Zhutongfan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhutongfan",
+     "selected": true
+    },
+    {
+     "title": "Canard Zhangcha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_Zhangcha",
+     "selected": true
+    },
+    {
+     "title": "Canard aux huit trésors",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_aux_huit_tr%C3%A9sors",
+     "selected": true
+    },
+    {
+     "title": "Hongshao rou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hongshao_rou",
+     "selected": true
+    },
+    {
+     "title": "Fenzheng rou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenzheng_rou",
+     "selected": true
+    },
+    {
+     "title": "Fourmis grimpant à un arbre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmis_grimpant_%C3%A0_un_arbre",
+     "selected": true
+    },
+    {
+     "title": "Poulet du général Tao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_du_g%C3%A9n%C3%A9ral_Tao",
+     "selected": true
+    },
+    {
+     "title": "Poulet impérial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_imp%C3%A9rial",
+     "selected": true
+    },
+    {
+     "title": "Poulet à la sauce soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_%C3%A0_la_sauce_soja",
+     "selected": true
+    },
+    {
+     "title": "Lou mei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lou_mei",
+     "selected": true
+    },
+    {
+     "title": "Bakkwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bakkwa",
+     "selected": true
+    },
+    {
+     "title": "Rousong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rousong",
+     "selected": true
+    },
+    {
+     "title": "Œufs au thé noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92ufs_au_th%C3%A9_noir",
+     "selected": true
+    },
+    {
+     "title": "Œufs chinois cuits à la vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92ufs_chinois_cuits_%C3%A0_la_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Rouleau de tofu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouleau_de_tofu",
+     "selected": true
+    },
+    {
+     "title": "Yusheng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yusheng",
+     "selected": true
+    },
+    {
+     "title": "Yuxiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yuxiang",
+     "selected": true
+    },
+    {
+     "title": "Soupe d'ailerons de requin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_d%27ailerons_de_requin",
+     "selected": true
+    },
+    {
+     "title": "Soupe de serpent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_de_serpent",
+     "selected": true
+    },
+    {
+     "title": "Dragon tigre phénix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dragon_tigre_ph%C3%A9nix",
+     "selected": true
+    },
+    {
+     "title": "Hulatang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hulatang",
+     "selected": true
+    },
+    {
+     "title": "Soupe patriotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_patriotique",
+     "selected": true
+    },
+    {
+     "title": "Banquet d'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banquet_d%27eau",
+     "selected": true
+    },
+    {
+     "title": "Sauce de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Sauce d'huître",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_d%27hu%C3%AEtre",
+     "selected": true
+    },
+    {
+     "title": "Sauce hoisin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_hoisin",
+     "selected": true
+    },
+    {
+     "title": "Doubanjiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doubanjiang",
+     "selected": true
+    },
+    {
+     "title": "Soja noir salé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soja_noir_sal%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sauce aux prunes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_aux_prunes",
+     "selected": true
+    },
+    {
+     "title": "Sauce XO",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_XO",
+     "selected": true
+    },
+    {
+     "title": "Lao Gan Ma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lao_Gan_Ma",
+     "selected": true
+    },
+    {
+     "title": "Huile pimentée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_piment%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Huile de sésame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_de_s%C3%A9same",
+     "selected": true
+    },
+    {
+     "title": "Vinaigre de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinaigre_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Vin de riz de Shaoxing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_riz_de_Shaoxing",
+     "selected": true
+    },
+    {
+     "title": "Poivre de Sichuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poivre_de_Sichuan",
+     "selected": true
+    },
+    {
+     "title": "Zanthoxylum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zanthoxylum",
+     "selected": true
+    },
+    {
+     "title": "Badiane chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Badiane_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Gingembre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gingembre",
+     "selected": true
+    },
+    {
+     "title": "Ciboule de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciboule_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Piment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment",
+     "selected": true
+    },
+    {
+     "title": "Chenpi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chenpi",
+     "selected": true
+    },
+    {
+     "title": "Tofu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tofu",
+     "selected": true
+    },
+    {
+     "title": "Lait de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Peau de tofu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peau_de_tofu",
+     "selected": true
+    },
+    {
+     "title": "Tofu fermenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tofu_ferment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pousse de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pousse_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soja",
+     "selected": true
+    },
+    {
+     "title": "Haricot mungo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_mungo",
+     "selected": true
+    },
+    {
+     "title": "Haricot azuki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_azuki",
+     "selected": true
+    },
+    {
+     "title": "Pousse de bambou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pousse_de_bambou",
+     "selected": true
+    },
+    {
+     "title": "Châtaigne d'eau chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2taigne_d%27eau_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Nelumbo nucifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nelumbo_nucifera",
+     "selected": true
+    },
+    {
+     "title": "Champignon noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champignon_noir",
+     "selected": true
+    },
+    {
+     "title": "Lentinula edodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentinula_edodes",
+     "selected": true
+    },
+    {
+     "title": "Trémelle fucus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%A9melle_fucus",
+     "selected": true
+    },
+    {
+     "title": "Volvariella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volvariella",
+     "selected": true
+    },
+    {
+     "title": "Pakchoï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pakcho%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Brocoli chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brocoli_chinois",
+     "selected": true
+    },
+    {
+     "title": "Radis blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radis_blanc",
+     "selected": true
+    },
+    {
+     "title": "Saucisse chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saucisse_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Lap cheong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lap_cheong",
+     "selected": true
+    },
+    {
+     "title": "Lycium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycium",
+     "selected": true
+    },
+    {
+     "title": "Baie de goji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baie_de_goji",
+     "selected": true
+    },
+    {
+     "title": "Jujubier commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jujubier_commun",
+     "selected": true
+    },
+    {
+     "title": "Litchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litchi",
+     "selected": true
+    },
+    {
+     "title": "Longane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longane",
+     "selected": true
+    },
+    {
+     "title": "Kumquat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kumquat",
+     "selected": true
+    },
+    {
+     "title": "Cinq épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cinq_%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Conpoy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conpoy",
+     "selected": true
+    },
+    {
+     "title": "Sauce shacha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_shacha",
+     "selected": true
+    },
+    {
+     "title": "Sauce tianmianjiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_tianmianjiang",
+     "selected": true
+    },
+    {
+     "title": "Pâte de haricots",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_de_haricots",
+     "selected": true
+    },
+    {
+     "title": "Fruit du moine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_du_moine",
+     "selected": true
+    },
+    {
+     "title": "Gâteau de lune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_de_lune",
+     "selected": true
+    },
+    {
+     "title": "Nian gao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nian_gao",
+     "selected": true
+    },
+    {
+     "title": "Tanghulu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanghulu",
+     "selected": true
+    },
+    {
+     "title": "Tarte aux œufs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_aux_%C5%93ufs",
+     "selected": true
+    },
+    {
+     "title": "Fleur de tofu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleur_de_tofu",
+     "selected": true
+    },
+    {
+     "title": "Jian dui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jian_dui",
+     "selected": true
+    },
+    {
+     "title": "Biscuit chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biscuit_chinois",
+     "selected": true
+    },
+    {
+     "title": "Nougat chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat_chinois",
+     "selected": true
+    },
+    {
+     "title": "Barbe de dragon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbe_de_dragon",
+     "selected": true
+    },
+    {
+     "title": "Anko (pâte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anko_%28p%C3%A2te%29",
+     "selected": true
+    },
+    {
+     "title": "Gelée d'herbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_d%27herbe",
+     "selected": true
+    },
+    {
+     "title": "Thé aux perles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_aux_perles",
+     "selected": true
+    },
+    {
+     "title": "Thé en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Thé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gong fu cha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gong_fu_cha",
+     "selected": true
+    },
+    {
+     "title": "Thé vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_vert",
+     "selected": true
+    },
+    {
+     "title": "Thé Oolong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_Oolong",
+     "selected": true
+    },
+    {
+     "title": "Thé noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_noir",
+     "selected": true
+    },
+    {
+     "title": "Thé blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_blanc",
+     "selected": true
+    },
+    {
+     "title": "Thé jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_jaune",
+     "selected": true
+    },
+    {
+     "title": "Pu-erh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pu-erh",
+     "selected": true
+    },
+    {
+     "title": "Tieguanyin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tieguanyin",
+     "selected": true
+    },
+    {
+     "title": "Da hong pao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Da_hong_pao",
+     "selected": true
+    },
+    {
+     "title": "Lapsang souchong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lapsang_souchong",
+     "selected": true
+    },
+    {
+     "title": "Thé au jasmin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_au_jasmin",
+     "selected": true
+    },
+    {
+     "title": "Biluochun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biluochun",
+     "selected": true
+    },
+    {
+     "title": "Lu Yu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lu_Yu",
+     "selected": true
+    },
+    {
+     "title": "Le Classique du thé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Classique_du_th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gaiwan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaiwan",
+     "selected": true
+    },
+    {
+     "title": "Baijiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baijiu",
+     "selected": true
+    },
+    {
+     "title": "Maotai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maotai",
+     "selected": true
+    },
+    {
+     "title": "Huangjiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huangjiu",
+     "selected": true
+    },
+    {
+     "title": "Alcool de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcool_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Tsingtao (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsingtao_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Pâtisserie chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tisserie_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Gâteau de lune en peau de neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_de_lune_en_peau_de_neige",
+     "selected": true
+    },
+    {
+     "title": "Tangyuan (nourriture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tangyuan_%28nourriture%29",
+     "selected": true
+    },
+    {
+     "title": "Soupe de patates douces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_de_patates_douces",
+     "selected": true
+    },
+    {
+     "title": "Gâteau malais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_malais",
+     "selected": true
+    },
+    {
+     "title": "Bái táng gāo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A1i_t%C3%A1ng_g%C4%81o",
+     "selected": true
+    },
+    {
+     "title": "Qingtuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qingtuan",
+     "selected": true
+    },
+    {
+     "title": "Brioche-ananas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brioche-ananas",
+     "selected": true
+    },
+    {
+     "title": "Thé de chrysanthème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_de_chrysanth%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Erguotou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erguotou",
+     "selected": true
+    },
+    {
+     "title": "Kaoliang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaoliang",
+     "selected": true
+    },
+    {
+     "title": "Gujing Gongjiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gujing_Gongjiu",
+     "selected": true
+    },
+    {
+     "title": "Meiguilujiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meiguilujiu",
+     "selected": true
+    },
+    {
+     "title": "Choujiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choujiu",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Histoire, ustensiles et fêtes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine chinoise",
+      "fr:title:histoire de la cuisine chinoise",
+      "fr:title:baguettes (couverts asiatiques)",
+      "fr:title:wok",
+      "fr:title:cuiseur de riz",
+      "fr:title:cuisson à la vapeur",
+      "fr:title:végétarisme bouddhique",
+      "fr:title:cuisine bouddhique",
+      "fr:title:yuan mei",
+      "fr:title:su shi",
+      "fr:title:ni zan",
+      "fr:title:quartier chinois",
+      "fr:title:glutamate monosodique",
+      "fr:title:nouvel an chinois",
+      "fr:title:fête de la mi-automne",
+      "fr:title:festival des bateaux-dragons",
+      "fr:title:dongjing meng hua lu",
+      "fr:title:l'origine des saveurs",
+      "fr:title:rôle du sel dans l'histoire de la chine",
+      "fr:title:repose-baguettes",
+      "fr:title:yewei",
+      "fr:title:liu an"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les cuisines des provinces",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine cantonaise",
+      "fr:title:cuisine sichuanaise",
+      "fr:title:cuisine du hunan",
+      "fr:title:cuisine du shandong",
+      "fr:title:cuisine du jiangsu",
+      "fr:title:cuisine du zhejiang",
+      "fr:title:cuisine du fujian",
+      "fr:title:cuisine de l'anhui",
+      "fr:title:cuisine de pékin",
+      "fr:title:cuisine du dongbei",
+      "fr:title:cuisine du yunnan",
+      "fr:title:cuisine du guangxi",
+      "fr:title:cuisine du hubei",
+      "fr:title:cuisine du shaanxi",
+      "fr:title:cuisine du xinjiang",
+      "fr:title:cuisine des ouïghours",
+      "fr:title:cuisine tibétaine",
+      "fr:title:cuisine hongkongaise",
+      "fr:title:cuisine de taïwan",
+      "fr:title:cuisine de chaozhou",
+      "fr:title:cuisine hainanaise",
+      "fr:title:cuisine régionale chinoise",
+      "fr:title:cuisine shanghaienne",
+      "fr:title:cuisine des hakkas",
+      "fr:title:cuisine des hui",
+      "fr:title:cuisine qiang (qiangs)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Raviolis, pains vapeur et nouilles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dimsum",
+      "fr:title:yum cha",
+      "fr:title:jiaozi",
+      "fr:title:wonton",
+      "fr:title:baozi",
+      "fr:title:xiaolongbao",
+      "fr:title:mantou",
+      "fr:title:shaomai",
+      "fr:title:har gow",
+      "fr:title:cha siu bao",
+      "fr:title:rouleau de printemps",
+      "fr:title:zongzi",
+      "fr:title:you tiao",
+      "fr:title:cong you bing",
+      "fr:title:rou jia mo",
+      "fr:title:shengjian mantou",
+      "fr:title:gâteau de radis",
+      "fr:title:lo mai gai",
+      "fr:title:zhaliang",
+      "fr:title:nouilles",
+      "fr:title:lamian",
+      "fr:title:chow mein",
+      "fr:title:zhajiang mian",
+      "fr:title:dandan mian",
+      "fr:title:nouilles de riz",
+      "fr:title:shahe fen",
+      "fr:title:nouilles qui traversent le pont",
+      "fr:title:vermicelle de riz",
+      "fr:title:vermicelle de soja",
+      "fr:title:soupe de nouilles au bœuf",
+      "fr:title:yi mein",
+      "fr:title:nouilles instantanées",
+      "fr:title:nouilles de riz laoyou",
+      "fr:title:bing (pain)",
+      "fr:title:laobing",
+      "fr:title:spring pancake",
+      "fr:title:tang bao",
+      "fr:title:tong zi dan",
+      "fr:title:rouleau de nouille de riz",
+      "fr:title:beef chow fun",
+      "fr:title:re gan mian",
+      "fr:title:laghman (plat)",
+      "fr:title:banmian",
+      "fr:title:quenelle de taro",
+      "fr:title:gâteau de taro",
+      "fr:title:jau gok",
+      "fr:title:suanla chaoshou",
+      "fr:title:sandwich à l'âne",
+      "fr:title:nouilles changwang"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Riz, viandes, soupes et grands plats",
+     "level": 1,
+     "article_keys": [
+      "fr:title:riz",
+      "fr:title:riz cantonais",
+      "fr:title:congee",
+      "fr:title:riz gluant",
+      "fr:title:canard laqué de pékin",
+      "fr:title:canard laqué",
+      "fr:title:char siu",
+      "fr:title:porc aigre-doux",
+      "fr:title:sauce aigre-douce",
+      "fr:title:porc dongpo",
+      "fr:title:mapo doufu",
+      "fr:title:riz au poulet hainanais",
+      "fr:title:fondue chinoise",
+      "fr:title:chop suey",
+      "fr:title:fu yung hai",
+      "fr:title:œuf de cent ans",
+      "fr:title:soupe suanla",
+      "fr:title:nid d'hirondelle",
+      "fr:title:bouddha saute par-dessus le mur",
+      "fr:title:crabe chinois",
+      "fr:title:tofu puant",
+      "fr:title:riz frit",
+      "fr:title:zhutongfan",
+      "fr:title:canard zhangcha",
+      "fr:title:canard aux huit trésors",
+      "fr:title:hongshao rou",
+      "fr:title:fenzheng rou",
+      "fr:title:fourmis grimpant à un arbre",
+      "fr:title:poulet du général tao",
+      "fr:title:poulet impérial",
+      "fr:title:poulet à la sauce soja",
+      "fr:title:lou mei",
+      "fr:title:bakkwa",
+      "fr:title:rousong",
+      "fr:title:œufs au thé noir",
+      "fr:title:œufs chinois cuits à la vapeur",
+      "fr:title:rouleau de tofu",
+      "fr:title:yusheng",
+      "fr:title:yuxiang",
+      "fr:title:soupe d'ailerons de requin",
+      "fr:title:soupe de serpent",
+      "fr:title:dragon tigre phénix",
+      "fr:title:hulatang",
+      "fr:title:soupe patriotique",
+      "fr:title:banquet d'eau"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Sauces, soja et ingrédients",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sauce de soja",
+      "fr:title:sauce d'huître",
+      "fr:title:sauce hoisin",
+      "fr:title:doubanjiang",
+      "fr:title:soja noir salé",
+      "fr:title:sauce aux prunes",
+      "fr:title:sauce xo",
+      "fr:title:lao gan ma",
+      "fr:title:huile pimentée",
+      "fr:title:huile de sésame",
+      "fr:title:vinaigre de riz",
+      "fr:title:vin de riz de shaoxing",
+      "fr:title:poivre de sichuan",
+      "fr:title:zanthoxylum",
+      "fr:title:badiane chinoise",
+      "fr:title:gingembre",
+      "fr:title:ciboule de chine",
+      "fr:title:piment",
+      "fr:title:chenpi",
+      "fr:title:tofu",
+      "fr:title:lait de soja",
+      "fr:title:peau de tofu",
+      "fr:title:tofu fermenté",
+      "fr:title:pousse de soja",
+      "fr:title:soja",
+      "fr:title:haricot mungo",
+      "fr:title:haricot azuki",
+      "fr:title:pousse de bambou",
+      "fr:title:châtaigne d'eau chinoise",
+      "fr:title:nelumbo nucifera",
+      "fr:title:champignon noir",
+      "fr:title:lentinula edodes",
+      "fr:title:trémelle fucus",
+      "fr:title:volvariella",
+      "fr:title:pakchoï",
+      "fr:title:brocoli chinois",
+      "fr:title:radis blanc",
+      "fr:title:saucisse chinoise",
+      "fr:title:lap cheong",
+      "fr:title:lycium",
+      "fr:title:baie de goji",
+      "fr:title:jujubier commun",
+      "fr:title:litchi",
+      "fr:title:longane",
+      "fr:title:kumquat",
+      "fr:title:cinq épices",
+      "fr:title:conpoy",
+      "fr:title:sauce shacha",
+      "fr:title:sauce tianmianjiang",
+      "fr:title:pâte de haricots",
+      "fr:title:fruit du moine"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Desserts, thés et alcools",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gâteau de lune",
+      "fr:title:nian gao",
+      "fr:title:tanghulu",
+      "fr:title:tarte aux œufs",
+      "fr:title:fleur de tofu",
+      "fr:title:jian dui",
+      "fr:title:biscuit chinois",
+      "fr:title:nougat chinois",
+      "fr:title:barbe de dragon",
+      "fr:title:anko (pâte)",
+      "fr:title:gelée d'herbe",
+      "fr:title:thé aux perles",
+      "fr:title:thé en chine",
+      "fr:title:thé",
+      "fr:title:gong fu cha",
+      "fr:title:thé vert",
+      "fr:title:thé oolong",
+      "fr:title:thé noir",
+      "fr:title:thé blanc",
+      "fr:title:thé jaune",
+      "fr:title:pu-erh",
+      "fr:title:tieguanyin",
+      "fr:title:da hong pao",
+      "fr:title:lapsang souchong",
+      "fr:title:thé au jasmin",
+      "fr:title:biluochun",
+      "fr:title:lu yu",
+      "fr:title:le classique du thé",
+      "fr:title:gaiwan",
+      "fr:title:baijiu",
+      "fr:title:maotai",
+      "fr:title:huangjiu",
+      "fr:title:alcool de riz",
+      "fr:title:tsingtao (entreprise)",
+      "fr:title:pâtisserie chinoise",
+      "fr:title:gâteau de lune en peau de neige",
+      "fr:title:tangyuan (nourriture)",
+      "fr:title:soupe de patates douces",
+      "fr:title:gâteau malais",
+      "fr:title:bái táng gāo",
+      "fr:title:qingtuan",
+      "fr:title:brioche-ananas",
+      "fr:title:thé de chrysanthème",
+      "fr:title:erguotou",
+      "fr:title:kaoliang",
+      "fr:title:gujing gongjiu",
+      "fr:title:meiguilujiu",
+      "fr:title:choujiu"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cuisine chinoise",
+    "fr:title:histoire de la cuisine chinoise",
+    "fr:title:baguettes (couverts asiatiques)",
+    "fr:title:wok",
+    "fr:title:cuiseur de riz",
+    "fr:title:cuisson à la vapeur",
+    "fr:title:végétarisme bouddhique",
+    "fr:title:cuisine bouddhique",
+    "fr:title:yuan mei",
+    "fr:title:su shi",
+    "fr:title:ni zan",
+    "fr:title:quartier chinois",
+    "fr:title:glutamate monosodique",
+    "fr:title:nouvel an chinois",
+    "fr:title:fête de la mi-automne",
+    "fr:title:festival des bateaux-dragons",
+    "fr:title:dongjing meng hua lu",
+    "fr:title:l'origine des saveurs",
+    "fr:title:rôle du sel dans l'histoire de la chine",
+    "fr:title:repose-baguettes",
+    "fr:title:yewei",
+    "fr:title:liu an",
+    "fr:title:cuisine cantonaise",
+    "fr:title:cuisine sichuanaise",
+    "fr:title:cuisine du hunan",
+    "fr:title:cuisine du shandong",
+    "fr:title:cuisine du jiangsu",
+    "fr:title:cuisine du zhejiang",
+    "fr:title:cuisine du fujian",
+    "fr:title:cuisine de l'anhui",
+    "fr:title:cuisine de pékin",
+    "fr:title:cuisine du dongbei",
+    "fr:title:cuisine du yunnan",
+    "fr:title:cuisine du guangxi",
+    "fr:title:cuisine du hubei",
+    "fr:title:cuisine du shaanxi",
+    "fr:title:cuisine du xinjiang",
+    "fr:title:cuisine des ouïghours",
+    "fr:title:cuisine tibétaine",
+    "fr:title:cuisine hongkongaise",
+    "fr:title:cuisine de taïwan",
+    "fr:title:cuisine de chaozhou",
+    "fr:title:cuisine hainanaise",
+    "fr:title:cuisine régionale chinoise",
+    "fr:title:cuisine shanghaienne",
+    "fr:title:cuisine des hakkas",
+    "fr:title:cuisine des hui",
+    "fr:title:cuisine qiang (qiangs)",
+    "fr:title:dimsum",
+    "fr:title:yum cha",
+    "fr:title:jiaozi",
+    "fr:title:wonton",
+    "fr:title:baozi",
+    "fr:title:xiaolongbao",
+    "fr:title:mantou",
+    "fr:title:shaomai",
+    "fr:title:har gow",
+    "fr:title:cha siu bao",
+    "fr:title:rouleau de printemps",
+    "fr:title:zongzi",
+    "fr:title:you tiao",
+    "fr:title:cong you bing",
+    "fr:title:rou jia mo",
+    "fr:title:shengjian mantou",
+    "fr:title:gâteau de radis",
+    "fr:title:lo mai gai",
+    "fr:title:zhaliang",
+    "fr:title:nouilles",
+    "fr:title:lamian",
+    "fr:title:chow mein",
+    "fr:title:zhajiang mian",
+    "fr:title:dandan mian",
+    "fr:title:nouilles de riz",
+    "fr:title:shahe fen",
+    "fr:title:nouilles qui traversent le pont",
+    "fr:title:vermicelle de riz",
+    "fr:title:vermicelle de soja",
+    "fr:title:soupe de nouilles au bœuf",
+    "fr:title:yi mein",
+    "fr:title:nouilles instantanées",
+    "fr:title:nouilles de riz laoyou",
+    "fr:title:bing (pain)",
+    "fr:title:laobing",
+    "fr:title:spring pancake",
+    "fr:title:tang bao",
+    "fr:title:tong zi dan",
+    "fr:title:rouleau de nouille de riz",
+    "fr:title:beef chow fun",
+    "fr:title:re gan mian",
+    "fr:title:laghman (plat)",
+    "fr:title:banmian",
+    "fr:title:quenelle de taro",
+    "fr:title:gâteau de taro",
+    "fr:title:jau gok",
+    "fr:title:suanla chaoshou",
+    "fr:title:sandwich à l'âne",
+    "fr:title:nouilles changwang",
+    "fr:title:riz",
+    "fr:title:riz cantonais",
+    "fr:title:congee",
+    "fr:title:riz gluant",
+    "fr:title:canard laqué de pékin",
+    "fr:title:canard laqué",
+    "fr:title:char siu",
+    "fr:title:porc aigre-doux",
+    "fr:title:sauce aigre-douce",
+    "fr:title:porc dongpo",
+    "fr:title:mapo doufu",
+    "fr:title:riz au poulet hainanais",
+    "fr:title:fondue chinoise",
+    "fr:title:chop suey",
+    "fr:title:fu yung hai",
+    "fr:title:œuf de cent ans",
+    "fr:title:soupe suanla",
+    "fr:title:nid d'hirondelle",
+    "fr:title:bouddha saute par-dessus le mur",
+    "fr:title:crabe chinois",
+    "fr:title:tofu puant",
+    "fr:title:riz frit",
+    "fr:title:zhutongfan",
+    "fr:title:canard zhangcha",
+    "fr:title:canard aux huit trésors",
+    "fr:title:hongshao rou",
+    "fr:title:fenzheng rou",
+    "fr:title:fourmis grimpant à un arbre",
+    "fr:title:poulet du général tao",
+    "fr:title:poulet impérial",
+    "fr:title:poulet à la sauce soja",
+    "fr:title:lou mei",
+    "fr:title:bakkwa",
+    "fr:title:rousong",
+    "fr:title:œufs au thé noir",
+    "fr:title:œufs chinois cuits à la vapeur",
+    "fr:title:rouleau de tofu",
+    "fr:title:yusheng",
+    "fr:title:yuxiang",
+    "fr:title:soupe d'ailerons de requin",
+    "fr:title:soupe de serpent",
+    "fr:title:dragon tigre phénix",
+    "fr:title:hulatang",
+    "fr:title:soupe patriotique",
+    "fr:title:banquet d'eau",
+    "fr:title:sauce de soja",
+    "fr:title:sauce d'huître",
+    "fr:title:sauce hoisin",
+    "fr:title:doubanjiang",
+    "fr:title:soja noir salé",
+    "fr:title:sauce aux prunes",
+    "fr:title:sauce xo",
+    "fr:title:lao gan ma",
+    "fr:title:huile pimentée",
+    "fr:title:huile de sésame",
+    "fr:title:vinaigre de riz",
+    "fr:title:vin de riz de shaoxing",
+    "fr:title:poivre de sichuan",
+    "fr:title:zanthoxylum",
+    "fr:title:badiane chinoise",
+    "fr:title:gingembre",
+    "fr:title:ciboule de chine",
+    "fr:title:piment",
+    "fr:title:chenpi",
+    "fr:title:tofu",
+    "fr:title:lait de soja",
+    "fr:title:peau de tofu",
+    "fr:title:tofu fermenté",
+    "fr:title:pousse de soja",
+    "fr:title:soja",
+    "fr:title:haricot mungo",
+    "fr:title:haricot azuki",
+    "fr:title:pousse de bambou",
+    "fr:title:châtaigne d'eau chinoise",
+    "fr:title:nelumbo nucifera",
+    "fr:title:champignon noir",
+    "fr:title:lentinula edodes",
+    "fr:title:trémelle fucus",
+    "fr:title:volvariella",
+    "fr:title:pakchoï",
+    "fr:title:brocoli chinois",
+    "fr:title:radis blanc",
+    "fr:title:saucisse chinoise",
+    "fr:title:lap cheong",
+    "fr:title:lycium",
+    "fr:title:baie de goji",
+    "fr:title:jujubier commun",
+    "fr:title:litchi",
+    "fr:title:longane",
+    "fr:title:kumquat",
+    "fr:title:cinq épices",
+    "fr:title:conpoy",
+    "fr:title:sauce shacha",
+    "fr:title:sauce tianmianjiang",
+    "fr:title:pâte de haricots",
+    "fr:title:fruit du moine",
+    "fr:title:gâteau de lune",
+    "fr:title:nian gao",
+    "fr:title:tanghulu",
+    "fr:title:tarte aux œufs",
+    "fr:title:fleur de tofu",
+    "fr:title:jian dui",
+    "fr:title:biscuit chinois",
+    "fr:title:nougat chinois",
+    "fr:title:barbe de dragon",
+    "fr:title:anko (pâte)",
+    "fr:title:gelée d'herbe",
+    "fr:title:thé aux perles",
+    "fr:title:thé en chine",
+    "fr:title:thé",
+    "fr:title:gong fu cha",
+    "fr:title:thé vert",
+    "fr:title:thé oolong",
+    "fr:title:thé noir",
+    "fr:title:thé blanc",
+    "fr:title:thé jaune",
+    "fr:title:pu-erh",
+    "fr:title:tieguanyin",
+    "fr:title:da hong pao",
+    "fr:title:lapsang souchong",
+    "fr:title:thé au jasmin",
+    "fr:title:biluochun",
+    "fr:title:lu yu",
+    "fr:title:le classique du thé",
+    "fr:title:gaiwan",
+    "fr:title:baijiu",
+    "fr:title:maotai",
+    "fr:title:huangjiu",
+    "fr:title:alcool de riz",
+    "fr:title:tsingtao (entreprise)",
+    "fr:title:pâtisserie chinoise",
+    "fr:title:gâteau de lune en peau de neige",
+    "fr:title:tangyuan (nourriture)",
+    "fr:title:soupe de patates douces",
+    "fr:title:gâteau malais",
+    "fr:title:bái táng gāo",
+    "fr:title:qingtuan",
+    "fr:title:brioche-ananas",
+    "fr:title:thé de chrysanthème",
+    "fr:title:erguotou",
+    "fr:title:kaoliang",
+    "fr:title:gujing gongjiu",
+    "fr:title:meiguilujiu",
+    "fr:title:choujiu"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dim-sum-HK.JPG",
+    "title": "Dim-sum-HK.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Beijing_Roast_Duck_in_oven.jpeg",
+    "title": "Beijing_Roast_Duck_in_oven.jpeg"
+   }
+  }
+ ]
+}

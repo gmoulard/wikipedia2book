@@ -1,0 +1,2703 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-chevaux",
+   "name": "Les chevaux",
+   "book_title": "Les chevaux",
+   "book_subtitle": "De la domestication aux races du monde entier",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Un animal domestiqué dans les steppes il y a plusieurs millénaires, devenu monture, bête de trait et symbole. Ses origines, son corps, ses soins, ses races et son histoire avec les hommes.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le cheval, de ses ancêtres aux races actuelles. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur l'animal, un proche parent, une race, un soin, un usage ou une œuvre qui lui est consacrée.\n\nDix chapitres se suivent. Le premier va des équidés fossiles à la domestication. Les deux suivants décrivent le corps, la robe et les allures, puis le comportement, les soins et l'élevage. Cinq chapitres présentent les races : chevaux de selle et de sport, races et haras de France, chevaux de trait, poneys, puis races des autres continents. Les deux derniers racontent la vie commune du cheval et des hommes, puis ses symboles et quelques chevaux célèbres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des chevaux de Camargue lancés dans l'eau, près des Saintes-Maries-de-la-Mer. La dernière page montre une jument finlandaise et son poulain. La conclusion est « Le Poulain » de Maurice Rollinat, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup de races et de chevaux célèbres manquent, et les sports équestres ne sont qu'évoqués.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Poulain — Maurice Rollinat\n\nTout seul dans ces prés frais et creux comme des caves,\nLe poulain a si soif de sa mère jument\nQue dans l’effort brutal et fou de son tourment\nIl a rompu l’anneau de ses lourdes entraves.\n\nLa nuit s’approche, — ainsi que d’informes épaves\nGlissant au fil de l’eau silencieusement,\nDes nuages laineux rampent au firmament,\nEt les arbres déjà prennent des airs plus graves.\n\nLe poulain scrute un coin du morne horizon clos :\nMufle et crinière au vent, immobile, il écoute.\nSoudain, il a bondi vers un bruit de grelots,\n\nEt, vite, il a rejoint, comme la lune a lui,\nSa mère qui, non moins inquiète de lui,\nHalte court, et le fait téter là sur la route.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Nature_(Rollinat)/Le_Poulain",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval",
+     "selected": true
+    },
+    {
+     "title": "Equidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equidae",
+     "selected": true
+    },
+    {
+     "title": "Equus (genre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equus_%28genre%29",
+     "selected": true
+    },
+    {
+     "title": "Equus ferus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Equus_ferus",
+     "selected": true
+    },
+    {
+     "title": "Cheval sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Przewalski",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_Przewalski",
+     "selected": true
+    },
+    {
+     "title": "Tarpan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarpan",
+     "selected": true
+    },
+    {
+     "title": "Histoire évolutive des Équidés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_%C3%A9volutive_des_%C3%89quid%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Hyracotherium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyracotherium",
+     "selected": true
+    },
+    {
+     "title": "Mesohippus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mesohippus",
+     "selected": true
+    },
+    {
+     "title": "Merychippus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merychippus",
+     "selected": true
+    },
+    {
+     "title": "Pliohippus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pliohippus",
+     "selected": true
+    },
+    {
+     "title": "Hipparion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hipparion",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Mosbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_Mosbach",
+     "selected": true
+    },
+    {
+     "title": "Culture de Botaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_de_Bota%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "DOM2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DOM2",
+     "selected": true
+    },
+    {
+     "title": "Domestication du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domestication_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Mustang (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mustang_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Brumby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brumby",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Heck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_Heck",
+     "selected": true
+    },
+    {
+     "title": "Âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne",
+     "selected": true
+    },
+    {
+     "title": "Mulet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mulet",
+     "selected": true
+    },
+    {
+     "title": "Bardot (équidé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bardot_%28%C3%A9quid%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Zébrule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9brule",
+     "selected": true
+    },
+    {
+     "title": "Morphologie du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morphologie_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Squelette du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squelette_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Pied (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pied_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Dents du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dents_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Crinière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Aplombs du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aplombs_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Reproduction du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reproduction_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Étalon (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89talon_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Jument",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jument",
+     "selected": true
+    },
+    {
+     "title": "Poulain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulain",
+     "selected": true
+    },
+    {
+     "title": "Yearling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yearling",
+     "selected": true
+    },
+    {
+     "title": "Hongre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hongre",
+     "selected": true
+    },
+    {
+     "title": "Vieillesse du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vieillesse_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Robe du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robe_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Alezan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alezan",
+     "selected": true
+    },
+    {
+     "title": "Bai (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bai_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Robe noire du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robe_noire_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Robe grise du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robe_grise_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Robe blanche du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robe_blanche_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Isabelle (robe du cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isabelle_%28robe_du_cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Palomino (robe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palomino_%28robe%29",
+     "selected": true
+    },
+    {
+     "title": "Pie (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pie_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Tobiano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tobiano",
+     "selected": true
+    },
+    {
+     "title": "Complexe léopard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Complexe_l%C3%A9opard",
+     "selected": true
+    },
+    {
+     "title": "Gène Dun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A8ne_Dun",
+     "selected": true
+    },
+    {
+     "title": "Marques du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marques_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Allure (équitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allure_%28%C3%A9quitation%29",
+     "selected": true
+    },
+    {
+     "title": "Pas (équitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pas_%28%C3%A9quitation%29",
+     "selected": true
+    },
+    {
+     "title": "Trot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trot",
+     "selected": true
+    },
+    {
+     "title": "Galop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galop",
+     "selected": true
+    },
+    {
+     "title": "Amble",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amble",
+     "selected": true
+    },
+    {
+     "title": "Comportement du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comportement_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Intelligence du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Hans le Malin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_le_Malin",
+     "selected": true
+    },
+    {
+     "title": "Hennissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hennissement",
+     "selected": true
+    },
+    {
+     "title": "Flehmen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flehmen",
+     "selected": true
+    },
+    {
+     "title": "Vices d'écurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vices_d%27%C3%A9curie",
+     "selected": true
+    },
+    {
+     "title": "Stress chez le cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stress_chez_le_cheval",
+     "selected": true
+    },
+    {
+     "title": "Alimentation des équidés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alimentation_des_%C3%A9quid%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Soins des équidés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soins_des_%C3%A9quid%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Pansage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pansage",
+     "selected": true
+    },
+    {
+     "title": "Parage (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parage_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Ferrage (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferrage_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Maréchal-ferrant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9chal-ferrant",
+     "selected": true
+    },
+    {
+     "title": "Fer à cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fer_%C3%A0_cheval",
+     "selected": true
+    },
+    {
+     "title": "Écurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89curie",
+     "selected": true
+    },
+    {
+     "title": "Palefrenier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palefrenier",
+     "selected": true
+    },
+    {
+     "title": "Haras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haras",
+     "selected": true
+    },
+    {
+     "title": "Élevage équin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_%C3%A9quin",
+     "selected": true
+    },
+    {
+     "title": "Médecine équine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_%C3%A9quine",
+     "selected": true
+    },
+    {
+     "title": "Hippiatrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippiatrie",
+     "selected": true
+    },
+    {
+     "title": "Hippologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippologie",
+     "selected": true
+    },
+    {
+     "title": "Fourbure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourbure",
+     "selected": true
+    },
+    {
+     "title": "Gourme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gourme",
+     "selected": true
+    },
+    {
+     "title": "Peste équine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_%C3%A9quine",
+     "selected": true
+    },
+    {
+     "title": "Anémie infectieuse équine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mie_infectieuse_%C3%A9quine",
+     "selected": true
+    },
+    {
+     "title": "Plantes toxiques pour les équidés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantes_toxiques_pour_les_%C3%A9quid%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Hippophagie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippophagie",
+     "selected": true
+    },
+    {
+     "title": "Race de chevaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Race_de_chevaux",
+     "selected": true
+    },
+    {
+     "title": "Cheval à sang chaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_%C3%A0_sang_chaud",
+     "selected": true
+    },
+    {
+     "title": "Cheval à sang froid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_%C3%A0_sang_froid",
+     "selected": true
+    },
+    {
+     "title": "Cheval de selle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_selle",
+     "selected": true
+    },
+    {
+     "title": "Cheval de sport",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_sport",
+     "selected": true
+    },
+    {
+     "title": "Arabe (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arabe_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Barbe (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbe_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Arabe-Barbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arabe-Barbe",
+     "selected": true
+    },
+    {
+     "title": "Pur-sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pur-sang",
+     "selected": true
+    },
+    {
+     "title": "Akhal-Teké",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Akhal-Tek%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Turkoman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turkoman",
+     "selected": true
+    },
+    {
+     "title": "Shagya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shagya",
+     "selected": true
+    },
+    {
+     "title": "Anglo-arabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anglo-arabe",
+     "selected": true
+    },
+    {
+     "title": "Demi-sang arabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demi-sang_arabe",
+     "selected": true
+    },
+    {
+     "title": "Pure race espagnole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pure_race_espagnole",
+     "selected": true
+    },
+    {
+     "title": "Lusitanien (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lusitanien_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Cheval ibérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_ib%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Genet d'Espagne (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Genet_d%27Espagne_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Napolitain (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Napolitain_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Lipizzan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lipizzan",
+     "selected": true
+    },
+    {
+     "title": "Kladruber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kladruber",
+     "selected": true
+    },
+    {
+     "title": "Frison (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frison_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Knabstrup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knabstrup",
+     "selected": true
+    },
+    {
+     "title": "Trakehner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trakehner",
+     "selected": true
+    },
+    {
+     "title": "Hanovrien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanovrien",
+     "selected": true
+    },
+    {
+     "title": "Holsteiner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Holsteiner",
+     "selected": true
+    },
+    {
+     "title": "Oldenbourg (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oldenbourg_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Westphalien (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Westphalien_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "KWPN",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/KWPN",
+     "selected": true
+    },
+    {
+     "title": "Selle suédois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selle_su%C3%A9dois",
+     "selected": true
+    },
+    {
+     "title": "Danois sang-chaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Danois_sang-chaud",
+     "selected": true
+    },
+    {
+     "title": "Irish Sport Horse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irish_Sport_Horse",
+     "selected": true
+    },
+    {
+     "title": "Cleveland Bay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cleveland_Bay",
+     "selected": true
+    },
+    {
+     "title": "Hackney (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hackney_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Standardbred",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Standardbred",
+     "selected": true
+    },
+    {
+     "title": "Trotteur d'Orlov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trotteur_d%27Orlov",
+     "selected": true
+    },
+    {
+     "title": "Kabardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kabardin",
+     "selected": true
+    },
+    {
+     "title": "Karabakh (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karabakh_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Don (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Don_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Boudienny (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudienny_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Tersk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tersk",
+     "selected": true
+    },
+    {
+     "title": "Maremmien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maremmien",
+     "selected": true
+    },
+    {
+     "title": "Selle français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selle_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Anglo-arabe français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anglo-arabe_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Trotteur français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trotteur_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Autre que Pur-sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autre_que_Pur-sang",
+     "selected": true
+    },
+    {
+     "title": "Cob normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cob_normand",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Corlay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_Corlay",
+     "selected": true
+    },
+    {
+     "title": "Camargue (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camargue_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Mérens (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9rens_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Castillonnais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castillonnais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Cheval corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_corse",
+     "selected": true
+    },
+    {
+     "title": "Cheval d'Auvergne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_d%27Auvergne",
+     "selected": true
+    },
+    {
+     "title": "Cheval du Vercors de Barraquand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_du_Vercors_de_Barraquand",
+     "selected": true
+    },
+    {
+     "title": "Henson (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henson_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Poney français de selle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poney_fran%C3%A7ais_de_selle",
+     "selected": true
+    },
+    {
+     "title": "Pottok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pottok",
+     "selected": true
+    },
+    {
+     "title": "Landais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Landais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Bidet breton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bidet_breton",
+     "selected": true
+    },
+    {
+     "title": "Breton (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Breton_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Percheron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Percheron",
+     "selected": true
+    },
+    {
+     "title": "Boulonnais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulonnais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Ardennais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ardennais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Comtois (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comtois_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Auxois (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auxois_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Trait du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Nivernais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nivernais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Poitevin mulassier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poitevin_mulassier",
+     "selected": true
+    },
+    {
+     "title": "Haras nationaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haras_nationaux",
+     "selected": true
+    },
+    {
+     "title": "Haras national du Pin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haras_national_du_Pin",
+     "selected": true
+    },
+    {
+     "title": "Haras national de Saint-Lô",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haras_national_de_Saint-L%C3%B4",
+     "selected": true
+    },
+    {
+     "title": "Haras national d'Hennebont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haras_national_d%27Hennebont",
+     "selected": true
+    },
+    {
+     "title": "Cheval de trait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_trait",
+     "selected": true
+    },
+    {
+     "title": "Trait belge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_belge",
+     "selected": true
+    },
+    {
+     "title": "Trait néerlandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_n%C3%A9erlandais",
+     "selected": true
+    },
+    {
+     "title": "Shire (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shire_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Clydesdale (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clydesdale_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Suffolk Punch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suffolk_Punch",
+     "selected": true
+    },
+    {
+     "title": "Cob Gypsy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cob_Gypsy",
+     "selected": true
+    },
+    {
+     "title": "Trait de la Forêt-Noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_de_la_For%C3%AAt-Noire",
+     "selected": true
+    },
+    {
+     "title": "Noriker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noriker",
+     "selected": true
+    },
+    {
+     "title": "Trait italien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_italien",
+     "selected": true
+    },
+    {
+     "title": "Jutland (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jutland_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Døle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%B8le",
+     "selected": true
+    },
+    {
+     "title": "Trait russe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_russe",
+     "selected": true
+    },
+    {
+     "title": "Trait soviétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait_sovi%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Franches-Montagnes (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franches-Montagnes_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Finlandais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finlandais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Poney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poney",
+     "selected": true
+    },
+    {
+     "title": "Poneys des montagnes et des landes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poneys_des_montagnes_et_des_landes",
+     "selected": true
+    },
+    {
+     "title": "Shetland (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shetland_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Welsh (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Welsh_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Connemara (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Connemara_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Dartmoor (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dartmoor_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Exmoor (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exmoor_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "New Forest (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/New_Forest_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Fell (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fell_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Highland (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Highland_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Eriskay (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eriskay_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Islandais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islandais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Féroé (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9ro%C3%A9_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Fjord (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fjord_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Gotland (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gotland_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Haflinger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haflinger",
+     "selected": true
+    },
+    {
+     "title": "Konik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Konik",
+     "selected": true
+    },
+    {
+     "title": "Huçul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hu%C3%A7ul",
+     "selected": true
+    },
+    {
+     "title": "Garrano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garrano",
+     "selected": true
+    },
+    {
+     "title": "Asturcón",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asturc%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Sorraia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorraia",
+     "selected": true
+    },
+    {
+     "title": "Cheval miniature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_miniature",
+     "selected": true
+    },
+    {
+     "title": "Falabella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falabella",
+     "selected": true
+    },
+    {
+     "title": "Mongol (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mongol_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Iakoute (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iakoute_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Bachkir (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bachkir_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Kazakh (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kazakh_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Kirghiz (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirghiz_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Kiso (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiso_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Hokkaïdo washu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hokka%C3%AFdo_washu",
+     "selected": true
+    },
+    {
+     "title": "Misaki (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Misaki_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Cheju (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheju_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Ferghana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_Ferghana",
+     "selected": true
+    },
+    {
+     "title": "Nisaen (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nisaen_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Caspien (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caspien_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Marwari (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marwari_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Kathiawari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kathiawari",
+     "selected": true
+    },
+    {
+     "title": "Manipuri (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manipuri_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Sandalwood (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sandalwood_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "M'Par",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%27Par",
+     "selected": true
+    },
+    {
+     "title": "Basuto (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basuto_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Boer sud-africain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boer_sud-africain",
+     "selected": true
+    },
+    {
+     "title": "Cheval du Namib",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_du_Namib",
+     "selected": true
+    },
+    {
+     "title": "Quarter Horse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quarter_Horse",
+     "selected": true
+    },
+    {
+     "title": "Appaloosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appaloosa",
+     "selected": true
+    },
+    {
+     "title": "Paint Horse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paint_Horse",
+     "selected": true
+    },
+    {
+     "title": "Saddlebred",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saddlebred",
+     "selected": true
+    },
+    {
+     "title": "Morgan (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morgan_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Tennessee Walker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tennessee_Walker",
+     "selected": true
+    },
+    {
+     "title": "Fox-trotter du Missouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fox-trotter_du_Missouri",
+     "selected": true
+    },
+    {
+     "title": "Chincoteague",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chincoteague",
+     "selected": true
+    },
+    {
+     "title": "Cheval de l'île de Sable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_l%27%C3%AEle_de_Sable",
+     "selected": true
+    },
+    {
+     "title": "Canadien (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canadien_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Criollo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criollo",
+     "selected": true
+    },
+    {
+     "title": "Paso Fino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paso_Fino",
+     "selected": true
+    },
+    {
+     "title": "Paso péruvien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paso_p%C3%A9ruvien",
+     "selected": true
+    },
+    {
+     "title": "Mangalarga marchador",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mangalarga_marchador",
+     "selected": true
+    },
+    {
+     "title": "Waler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waler",
+     "selected": true
+    },
+    {
+     "title": "Stock Horse australien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stock_Horse_australien",
+     "selected": true
+    },
+    {
+     "title": "Équitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quitation",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'équitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27%C3%A9quitation",
+     "selected": true
+    },
+    {
+     "title": "Cheval dans l'Antiquité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_dans_l%27Antiquit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Course de chars",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Course_de_chars",
+     "selected": true
+    },
+    {
+     "title": "De l'équitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_l%27%C3%A9quitation",
+     "selected": true
+    },
+    {
+     "title": "Selle (équitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selle_%28%C3%A9quitation%29",
+     "selected": true
+    },
+    {
+     "title": "Étrier (équitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89trier_%28%C3%A9quitation%29",
+     "selected": true
+    },
+    {
+     "title": "Mors (équitation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mors_%28%C3%A9quitation%29",
+     "selected": true
+    },
+    {
+     "title": "Tombes de Pazyryk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombes_de_Pazyryk",
+     "selected": true
+    },
+    {
+     "title": "Cheval au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Destrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Destrier",
+     "selected": true
+    },
+    {
+     "title": "Palefroi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palefroi",
+     "selected": true
+    },
+    {
+     "title": "Roncin (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roncin_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Cheval à la Renaissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_%C3%A0_la_Renaissance",
+     "selected": true
+    },
+    {
+     "title": "Cheval chez les peuples amérindiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_chez_les_peuples_am%C3%A9rindiens",
+     "selected": true
+    },
+    {
+     "title": "Rôle du cheval dans la guerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%B4le_du_cheval_dans_la_guerre",
+     "selected": true
+    },
+    {
+     "title": "Cavalerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavalerie",
+     "selected": true
+    },
+    {
+     "title": "Cheval d'artillerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_d%27artillerie",
+     "selected": true
+    },
+    {
+     "title": "Cheval durant les guerres napoléoniennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_durant_les_guerres_napol%C3%A9oniennes",
+     "selected": true
+    },
+    {
+     "title": "Cheval durant la Première Guerre mondiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_durant_la_Premi%C3%A8re_Guerre_mondiale",
+     "selected": true
+    },
+    {
+     "title": "Cheval durant la Seconde Guerre mondiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_durant_la_Seconde_Guerre_mondiale",
+     "selected": true
+    },
+    {
+     "title": "Traction hippomobile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traction_hippomobile",
+     "selected": true
+    },
+    {
+     "title": "Cheval au XIXe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_au_XIXe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Cheval au XXe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_au_XXe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Cheval de bât",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_b%C3%A2t",
+     "selected": true
+    },
+    {
+     "title": "Cheval dans les mines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_dans_les_mines",
+     "selected": true
+    },
+    {
+     "title": "Relais de poste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relais_de_poste",
+     "selected": true
+    },
+    {
+     "title": "Pony Express",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pony_Express",
+     "selected": true
+    },
+    {
+     "title": "Diligence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diligence",
+     "selected": true
+    },
+    {
+     "title": "Cow-boy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cow-boy",
+     "selected": true
+    },
+    {
+     "title": "Gaucho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaucho",
+     "selected": true
+    },
+    {
+     "title": "Gardian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gardian",
+     "selected": true
+    },
+    {
+     "title": "Police montée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Police_mont%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Cheval dans la culture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_dans_la_culture",
+     "selected": true
+    },
+    {
+     "title": "Symbolique du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symbolique_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Culte du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culte_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Sacrifice du cheval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacrifice_du_cheval",
+     "selected": true
+    },
+    {
+     "title": "Cheval blanc dans la culture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_blanc_dans_la_culture",
+     "selected": true
+    },
+    {
+     "title": "Cheval (héraldique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_%28h%C3%A9raldique%29",
+     "selected": true
+    },
+    {
+     "title": "Cheval dans l'art",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_dans_l%27art",
+     "selected": true
+    },
+    {
+     "title": "Statue équestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_%C3%A9questre",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Troie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_Troie",
+     "selected": true
+    },
+    {
+     "title": "Pégase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9gase",
+     "selected": true
+    },
+    {
+     "title": "Sleipnir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sleipnir",
+     "selected": true
+    },
+    {
+     "title": "Bayard (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bayard_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Épona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pona",
+     "selected": true
+    },
+    {
+     "title": "Bucéphale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buc%C3%A9phale",
+     "selected": true
+    },
+    {
+     "title": "Incitatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incitatus",
+     "selected": true
+    },
+    {
+     "title": "Marengo (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marengo_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Copenhagen (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Copenhagen_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Jappeloup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jappeloup",
+     "selected": true
+    },
+    {
+     "title": "Ourasi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ourasi",
+     "selected": true
+    },
+    {
+     "title": "Seabiscuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seabiscuit",
+     "selected": true
+    },
+    {
+     "title": "Secretariat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secretariat",
+     "selected": true
+    },
+    {
+     "title": "Cheval blanc d'Uffington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_blanc_d%27Uffington",
+     "selected": true
+    },
+    {
+     "title": "Chevaux de Marly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevaux_de_Marly",
+     "selected": true
+    },
+    {
+     "title": "Cheval de Léonard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_de_L%C3%A9onard",
+     "selected": true
+    },
+    {
+     "title": "Black Beauty",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_Beauty",
+     "selected": true
+    },
+    {
+     "title": "Le Marché aux chevaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_March%C3%A9_aux_chevaux",
+     "selected": true
+    },
+    {
+     "title": "Cheval à bascule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheval_%C3%A0_bascule",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les origines et la domestication",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cheval",
+      "fr:title:equidae",
+      "fr:title:equus (genre)",
+      "fr:title:equus ferus",
+      "fr:title:cheval sauvage",
+      "fr:title:cheval de przewalski",
+      "fr:title:tarpan",
+      "fr:title:histoire évolutive des équidés",
+      "fr:title:hyracotherium",
+      "fr:title:mesohippus",
+      "fr:title:merychippus",
+      "fr:title:pliohippus",
+      "fr:title:hipparion",
+      "fr:title:cheval de mosbach",
+      "fr:title:culture de botaï",
+      "fr:title:dom2",
+      "fr:title:domestication du cheval",
+      "fr:title:mustang (cheval)",
+      "fr:title:brumby",
+      "fr:title:cheval de heck",
+      "fr:title:âne",
+      "fr:title:mulet",
+      "fr:title:bardot (équidé)",
+      "fr:title:zébrule"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le corps, la robe et les allures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:morphologie du cheval",
+      "fr:title:squelette du cheval",
+      "fr:title:pied (cheval)",
+      "fr:title:dents du cheval",
+      "fr:title:crinière",
+      "fr:title:aplombs du cheval",
+      "fr:title:reproduction du cheval",
+      "fr:title:étalon (cheval)",
+      "fr:title:jument",
+      "fr:title:poulain",
+      "fr:title:yearling",
+      "fr:title:hongre",
+      "fr:title:vieillesse du cheval",
+      "fr:title:robe du cheval",
+      "fr:title:alezan",
+      "fr:title:bai (cheval)",
+      "fr:title:robe noire du cheval",
+      "fr:title:robe grise du cheval",
+      "fr:title:robe blanche du cheval",
+      "fr:title:isabelle (robe du cheval)",
+      "fr:title:palomino (robe)",
+      "fr:title:pie (cheval)",
+      "fr:title:tobiano",
+      "fr:title:complexe léopard",
+      "fr:title:gène dun",
+      "fr:title:marques du cheval",
+      "fr:title:allure (équitation)",
+      "fr:title:pas (équitation)",
+      "fr:title:trot",
+      "fr:title:galop",
+      "fr:title:amble"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le comportement, les soins et l'élevage",
+     "level": 1,
+     "article_keys": [
+      "fr:title:comportement du cheval",
+      "fr:title:intelligence du cheval",
+      "fr:title:hans le malin",
+      "fr:title:hennissement",
+      "fr:title:flehmen",
+      "fr:title:vices d'écurie",
+      "fr:title:stress chez le cheval",
+      "fr:title:alimentation des équidés",
+      "fr:title:soins des équidés",
+      "fr:title:pansage",
+      "fr:title:parage (cheval)",
+      "fr:title:ferrage (cheval)",
+      "fr:title:maréchal-ferrant",
+      "fr:title:fer à cheval",
+      "fr:title:écurie",
+      "fr:title:palefrenier",
+      "fr:title:haras",
+      "fr:title:élevage équin",
+      "fr:title:médecine équine",
+      "fr:title:hippiatrie",
+      "fr:title:hippologie",
+      "fr:title:fourbure",
+      "fr:title:gourme",
+      "fr:title:peste équine",
+      "fr:title:anémie infectieuse équine",
+      "fr:title:plantes toxiques pour les équidés",
+      "fr:title:hippophagie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les chevaux de selle, de sport et de course",
+     "level": 1,
+     "article_keys": [
+      "fr:title:race de chevaux",
+      "fr:title:cheval à sang chaud",
+      "fr:title:cheval à sang froid",
+      "fr:title:cheval de selle",
+      "fr:title:cheval de sport",
+      "fr:title:arabe (cheval)",
+      "fr:title:barbe (cheval)",
+      "fr:title:arabe-barbe",
+      "fr:title:pur-sang",
+      "fr:title:akhal-teké",
+      "fr:title:turkoman",
+      "fr:title:shagya",
+      "fr:title:anglo-arabe",
+      "fr:title:demi-sang arabe",
+      "fr:title:pure race espagnole",
+      "fr:title:lusitanien (cheval)",
+      "fr:title:cheval ibérique",
+      "fr:title:genet d'espagne (cheval)",
+      "fr:title:napolitain (cheval)",
+      "fr:title:lipizzan",
+      "fr:title:kladruber",
+      "fr:title:frison (cheval)",
+      "fr:title:knabstrup",
+      "fr:title:trakehner",
+      "fr:title:hanovrien",
+      "fr:title:holsteiner",
+      "fr:title:oldenbourg (cheval)",
+      "fr:title:westphalien (cheval)",
+      "fr:title:kwpn",
+      "fr:title:selle suédois",
+      "fr:title:danois sang-chaud",
+      "fr:title:irish sport horse",
+      "fr:title:cleveland bay",
+      "fr:title:hackney (cheval)",
+      "fr:title:standardbred",
+      "fr:title:trotteur d'orlov",
+      "fr:title:kabardin",
+      "fr:title:karabakh (cheval)",
+      "fr:title:don (cheval)",
+      "fr:title:boudienny (cheval)",
+      "fr:title:tersk",
+      "fr:title:maremmien"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les races et les haras de France",
+     "level": 1,
+     "article_keys": [
+      "fr:title:selle français",
+      "fr:title:anglo-arabe français",
+      "fr:title:trotteur français",
+      "fr:title:autre que pur-sang",
+      "fr:title:cob normand",
+      "fr:title:cheval de corlay",
+      "fr:title:camargue (cheval)",
+      "fr:title:mérens (cheval)",
+      "fr:title:castillonnais (cheval)",
+      "fr:title:cheval corse",
+      "fr:title:cheval d'auvergne",
+      "fr:title:cheval du vercors de barraquand",
+      "fr:title:henson (cheval)",
+      "fr:title:poney français de selle",
+      "fr:title:pottok",
+      "fr:title:landais (cheval)",
+      "fr:title:bidet breton",
+      "fr:title:breton (cheval)",
+      "fr:title:percheron",
+      "fr:title:boulonnais (cheval)",
+      "fr:title:ardennais (cheval)",
+      "fr:title:comtois (cheval)",
+      "fr:title:auxois (cheval)",
+      "fr:title:trait du nord",
+      "fr:title:nivernais (cheval)",
+      "fr:title:poitevin mulassier",
+      "fr:title:haras nationaux",
+      "fr:title:haras national du pin",
+      "fr:title:haras national de saint-lô",
+      "fr:title:haras national d'hennebont"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les chevaux de trait",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cheval de trait",
+      "fr:title:trait belge",
+      "fr:title:trait néerlandais",
+      "fr:title:shire (cheval)",
+      "fr:title:clydesdale (cheval)",
+      "fr:title:suffolk punch",
+      "fr:title:cob gypsy",
+      "fr:title:trait de la forêt-noire",
+      "fr:title:noriker",
+      "fr:title:trait italien",
+      "fr:title:jutland (cheval)",
+      "fr:title:døle",
+      "fr:title:trait russe",
+      "fr:title:trait soviétique",
+      "fr:title:franches-montagnes (cheval)",
+      "fr:title:finlandais (cheval)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les poneys et les petits chevaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poney",
+      "fr:title:poneys des montagnes et des landes",
+      "fr:title:shetland (cheval)",
+      "fr:title:welsh (cheval)",
+      "fr:title:connemara (cheval)",
+      "fr:title:dartmoor (cheval)",
+      "fr:title:exmoor (cheval)",
+      "fr:title:new forest (cheval)",
+      "fr:title:fell (cheval)",
+      "fr:title:highland (cheval)",
+      "fr:title:eriskay (cheval)",
+      "fr:title:islandais (cheval)",
+      "fr:title:féroé (cheval)",
+      "fr:title:fjord (cheval)",
+      "fr:title:gotland (cheval)",
+      "fr:title:haflinger",
+      "fr:title:konik",
+      "fr:title:huçul",
+      "fr:title:garrano",
+      "fr:title:asturcón",
+      "fr:title:sorraia",
+      "fr:title:cheval miniature",
+      "fr:title:falabella"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les races d'Asie, d'Afrique, d'Amérique et d'Océanie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mongol (cheval)",
+      "fr:title:iakoute (cheval)",
+      "fr:title:bachkir (cheval)",
+      "fr:title:kazakh (cheval)",
+      "fr:title:kirghiz (cheval)",
+      "fr:title:kiso (cheval)",
+      "fr:title:hokkaïdo washu",
+      "fr:title:misaki (cheval)",
+      "fr:title:cheju (cheval)",
+      "fr:title:cheval de ferghana",
+      "fr:title:nisaen (cheval)",
+      "fr:title:caspien (cheval)",
+      "fr:title:marwari (cheval)",
+      "fr:title:kathiawari",
+      "fr:title:manipuri (cheval)",
+      "fr:title:sandalwood (cheval)",
+      "fr:title:m'par",
+      "fr:title:basuto (cheval)",
+      "fr:title:boer sud-africain",
+      "fr:title:cheval du namib",
+      "fr:title:quarter horse",
+      "fr:title:appaloosa",
+      "fr:title:paint horse",
+      "fr:title:saddlebred",
+      "fr:title:morgan (cheval)",
+      "fr:title:tennessee walker",
+      "fr:title:fox-trotter du missouri",
+      "fr:title:chincoteague",
+      "fr:title:cheval de l'île de sable",
+      "fr:title:canadien (cheval)",
+      "fr:title:criollo",
+      "fr:title:paso fino",
+      "fr:title:paso péruvien",
+      "fr:title:mangalarga marchador",
+      "fr:title:waler",
+      "fr:title:stock horse australien"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Le cheval et les hommes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:équitation",
+      "fr:title:histoire de l'équitation",
+      "fr:title:cheval dans l'antiquité",
+      "fr:title:course de chars",
+      "fr:title:de l'équitation",
+      "fr:title:selle (équitation)",
+      "fr:title:étrier (équitation)",
+      "fr:title:mors (équitation)",
+      "fr:title:tombes de pazyryk",
+      "fr:title:cheval au moyen âge",
+      "fr:title:destrier",
+      "fr:title:palefroi",
+      "fr:title:roncin (cheval)",
+      "fr:title:cheval à la renaissance",
+      "fr:title:cheval chez les peuples amérindiens",
+      "fr:title:rôle du cheval dans la guerre",
+      "fr:title:cavalerie",
+      "fr:title:cheval d'artillerie",
+      "fr:title:cheval durant les guerres napoléoniennes",
+      "fr:title:cheval durant la première guerre mondiale",
+      "fr:title:cheval durant la seconde guerre mondiale",
+      "fr:title:traction hippomobile",
+      "fr:title:cheval au xixe siècle",
+      "fr:title:cheval au xxe siècle",
+      "fr:title:cheval de bât",
+      "fr:title:cheval dans les mines",
+      "fr:title:relais de poste",
+      "fr:title:pony express",
+      "fr:title:diligence",
+      "fr:title:cow-boy",
+      "fr:title:gaucho",
+      "fr:title:gardian",
+      "fr:title:police montée"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Symboles, œuvres et chevaux célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cheval dans la culture",
+      "fr:title:symbolique du cheval",
+      "fr:title:culte du cheval",
+      "fr:title:sacrifice du cheval",
+      "fr:title:cheval blanc dans la culture",
+      "fr:title:cheval (héraldique)",
+      "fr:title:cheval dans l'art",
+      "fr:title:statue équestre",
+      "fr:title:cheval de troie",
+      "fr:title:pégase",
+      "fr:title:sleipnir",
+      "fr:title:bayard (cheval)",
+      "fr:title:épona",
+      "fr:title:bucéphale",
+      "fr:title:incitatus",
+      "fr:title:marengo (cheval)",
+      "fr:title:copenhagen (cheval)",
+      "fr:title:jappeloup",
+      "fr:title:ourasi",
+      "fr:title:seabiscuit",
+      "fr:title:secretariat",
+      "fr:title:cheval blanc d'uffington",
+      "fr:title:chevaux de marly",
+      "fr:title:cheval de léonard",
+      "fr:title:black beauty",
+      "fr:title:le marché aux chevaux",
+      "fr:title:cheval à bascule"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cheval",
+    "fr:title:equidae",
+    "fr:title:equus (genre)",
+    "fr:title:equus ferus",
+    "fr:title:cheval sauvage",
+    "fr:title:cheval de przewalski",
+    "fr:title:tarpan",
+    "fr:title:histoire évolutive des équidés",
+    "fr:title:hyracotherium",
+    "fr:title:mesohippus",
+    "fr:title:merychippus",
+    "fr:title:pliohippus",
+    "fr:title:hipparion",
+    "fr:title:cheval de mosbach",
+    "fr:title:culture de botaï",
+    "fr:title:dom2",
+    "fr:title:domestication du cheval",
+    "fr:title:mustang (cheval)",
+    "fr:title:brumby",
+    "fr:title:cheval de heck",
+    "fr:title:âne",
+    "fr:title:mulet",
+    "fr:title:bardot (équidé)",
+    "fr:title:zébrule",
+    "fr:title:morphologie du cheval",
+    "fr:title:squelette du cheval",
+    "fr:title:pied (cheval)",
+    "fr:title:dents du cheval",
+    "fr:title:crinière",
+    "fr:title:aplombs du cheval",
+    "fr:title:reproduction du cheval",
+    "fr:title:étalon (cheval)",
+    "fr:title:jument",
+    "fr:title:poulain",
+    "fr:title:yearling",
+    "fr:title:hongre",
+    "fr:title:vieillesse du cheval",
+    "fr:title:robe du cheval",
+    "fr:title:alezan",
+    "fr:title:bai (cheval)",
+    "fr:title:robe noire du cheval",
+    "fr:title:robe grise du cheval",
+    "fr:title:robe blanche du cheval",
+    "fr:title:isabelle (robe du cheval)",
+    "fr:title:palomino (robe)",
+    "fr:title:pie (cheval)",
+    "fr:title:tobiano",
+    "fr:title:complexe léopard",
+    "fr:title:gène dun",
+    "fr:title:marques du cheval",
+    "fr:title:allure (équitation)",
+    "fr:title:pas (équitation)",
+    "fr:title:trot",
+    "fr:title:galop",
+    "fr:title:amble",
+    "fr:title:comportement du cheval",
+    "fr:title:intelligence du cheval",
+    "fr:title:hans le malin",
+    "fr:title:hennissement",
+    "fr:title:flehmen",
+    "fr:title:vices d'écurie",
+    "fr:title:stress chez le cheval",
+    "fr:title:alimentation des équidés",
+    "fr:title:soins des équidés",
+    "fr:title:pansage",
+    "fr:title:parage (cheval)",
+    "fr:title:ferrage (cheval)",
+    "fr:title:maréchal-ferrant",
+    "fr:title:fer à cheval",
+    "fr:title:écurie",
+    "fr:title:palefrenier",
+    "fr:title:haras",
+    "fr:title:élevage équin",
+    "fr:title:médecine équine",
+    "fr:title:hippiatrie",
+    "fr:title:hippologie",
+    "fr:title:fourbure",
+    "fr:title:gourme",
+    "fr:title:peste équine",
+    "fr:title:anémie infectieuse équine",
+    "fr:title:plantes toxiques pour les équidés",
+    "fr:title:hippophagie",
+    "fr:title:race de chevaux",
+    "fr:title:cheval à sang chaud",
+    "fr:title:cheval à sang froid",
+    "fr:title:cheval de selle",
+    "fr:title:cheval de sport",
+    "fr:title:arabe (cheval)",
+    "fr:title:barbe (cheval)",
+    "fr:title:arabe-barbe",
+    "fr:title:pur-sang",
+    "fr:title:akhal-teké",
+    "fr:title:turkoman",
+    "fr:title:shagya",
+    "fr:title:anglo-arabe",
+    "fr:title:demi-sang arabe",
+    "fr:title:pure race espagnole",
+    "fr:title:lusitanien (cheval)",
+    "fr:title:cheval ibérique",
+    "fr:title:genet d'espagne (cheval)",
+    "fr:title:napolitain (cheval)",
+    "fr:title:lipizzan",
+    "fr:title:kladruber",
+    "fr:title:frison (cheval)",
+    "fr:title:knabstrup",
+    "fr:title:trakehner",
+    "fr:title:hanovrien",
+    "fr:title:holsteiner",
+    "fr:title:oldenbourg (cheval)",
+    "fr:title:westphalien (cheval)",
+    "fr:title:kwpn",
+    "fr:title:selle suédois",
+    "fr:title:danois sang-chaud",
+    "fr:title:irish sport horse",
+    "fr:title:cleveland bay",
+    "fr:title:hackney (cheval)",
+    "fr:title:standardbred",
+    "fr:title:trotteur d'orlov",
+    "fr:title:kabardin",
+    "fr:title:karabakh (cheval)",
+    "fr:title:don (cheval)",
+    "fr:title:boudienny (cheval)",
+    "fr:title:tersk",
+    "fr:title:maremmien",
+    "fr:title:selle français",
+    "fr:title:anglo-arabe français",
+    "fr:title:trotteur français",
+    "fr:title:autre que pur-sang",
+    "fr:title:cob normand",
+    "fr:title:cheval de corlay",
+    "fr:title:camargue (cheval)",
+    "fr:title:mérens (cheval)",
+    "fr:title:castillonnais (cheval)",
+    "fr:title:cheval corse",
+    "fr:title:cheval d'auvergne",
+    "fr:title:cheval du vercors de barraquand",
+    "fr:title:henson (cheval)",
+    "fr:title:poney français de selle",
+    "fr:title:pottok",
+    "fr:title:landais (cheval)",
+    "fr:title:bidet breton",
+    "fr:title:breton (cheval)",
+    "fr:title:percheron",
+    "fr:title:boulonnais (cheval)",
+    "fr:title:ardennais (cheval)",
+    "fr:title:comtois (cheval)",
+    "fr:title:auxois (cheval)",
+    "fr:title:trait du nord",
+    "fr:title:nivernais (cheval)",
+    "fr:title:poitevin mulassier",
+    "fr:title:haras nationaux",
+    "fr:title:haras national du pin",
+    "fr:title:haras national de saint-lô",
+    "fr:title:haras national d'hennebont",
+    "fr:title:cheval de trait",
+    "fr:title:trait belge",
+    "fr:title:trait néerlandais",
+    "fr:title:shire (cheval)",
+    "fr:title:clydesdale (cheval)",
+    "fr:title:suffolk punch",
+    "fr:title:cob gypsy",
+    "fr:title:trait de la forêt-noire",
+    "fr:title:noriker",
+    "fr:title:trait italien",
+    "fr:title:jutland (cheval)",
+    "fr:title:døle",
+    "fr:title:trait russe",
+    "fr:title:trait soviétique",
+    "fr:title:franches-montagnes (cheval)",
+    "fr:title:finlandais (cheval)",
+    "fr:title:poney",
+    "fr:title:poneys des montagnes et des landes",
+    "fr:title:shetland (cheval)",
+    "fr:title:welsh (cheval)",
+    "fr:title:connemara (cheval)",
+    "fr:title:dartmoor (cheval)",
+    "fr:title:exmoor (cheval)",
+    "fr:title:new forest (cheval)",
+    "fr:title:fell (cheval)",
+    "fr:title:highland (cheval)",
+    "fr:title:eriskay (cheval)",
+    "fr:title:islandais (cheval)",
+    "fr:title:féroé (cheval)",
+    "fr:title:fjord (cheval)",
+    "fr:title:gotland (cheval)",
+    "fr:title:haflinger",
+    "fr:title:konik",
+    "fr:title:huçul",
+    "fr:title:garrano",
+    "fr:title:asturcón",
+    "fr:title:sorraia",
+    "fr:title:cheval miniature",
+    "fr:title:falabella",
+    "fr:title:mongol (cheval)",
+    "fr:title:iakoute (cheval)",
+    "fr:title:bachkir (cheval)",
+    "fr:title:kazakh (cheval)",
+    "fr:title:kirghiz (cheval)",
+    "fr:title:kiso (cheval)",
+    "fr:title:hokkaïdo washu",
+    "fr:title:misaki (cheval)",
+    "fr:title:cheju (cheval)",
+    "fr:title:cheval de ferghana",
+    "fr:title:nisaen (cheval)",
+    "fr:title:caspien (cheval)",
+    "fr:title:marwari (cheval)",
+    "fr:title:kathiawari",
+    "fr:title:manipuri (cheval)",
+    "fr:title:sandalwood (cheval)",
+    "fr:title:m'par",
+    "fr:title:basuto (cheval)",
+    "fr:title:boer sud-africain",
+    "fr:title:cheval du namib",
+    "fr:title:quarter horse",
+    "fr:title:appaloosa",
+    "fr:title:paint horse",
+    "fr:title:saddlebred",
+    "fr:title:morgan (cheval)",
+    "fr:title:tennessee walker",
+    "fr:title:fox-trotter du missouri",
+    "fr:title:chincoteague",
+    "fr:title:cheval de l'île de sable",
+    "fr:title:canadien (cheval)",
+    "fr:title:criollo",
+    "fr:title:paso fino",
+    "fr:title:paso péruvien",
+    "fr:title:mangalarga marchador",
+    "fr:title:waler",
+    "fr:title:stock horse australien",
+    "fr:title:équitation",
+    "fr:title:histoire de l'équitation",
+    "fr:title:cheval dans l'antiquité",
+    "fr:title:course de chars",
+    "fr:title:de l'équitation",
+    "fr:title:selle (équitation)",
+    "fr:title:étrier (équitation)",
+    "fr:title:mors (équitation)",
+    "fr:title:tombes de pazyryk",
+    "fr:title:cheval au moyen âge",
+    "fr:title:destrier",
+    "fr:title:palefroi",
+    "fr:title:roncin (cheval)",
+    "fr:title:cheval à la renaissance",
+    "fr:title:cheval chez les peuples amérindiens",
+    "fr:title:rôle du cheval dans la guerre",
+    "fr:title:cavalerie",
+    "fr:title:cheval d'artillerie",
+    "fr:title:cheval durant les guerres napoléoniennes",
+    "fr:title:cheval durant la première guerre mondiale",
+    "fr:title:cheval durant la seconde guerre mondiale",
+    "fr:title:traction hippomobile",
+    "fr:title:cheval au xixe siècle",
+    "fr:title:cheval au xxe siècle",
+    "fr:title:cheval de bât",
+    "fr:title:cheval dans les mines",
+    "fr:title:relais de poste",
+    "fr:title:pony express",
+    "fr:title:diligence",
+    "fr:title:cow-boy",
+    "fr:title:gaucho",
+    "fr:title:gardian",
+    "fr:title:police montée",
+    "fr:title:cheval dans la culture",
+    "fr:title:symbolique du cheval",
+    "fr:title:culte du cheval",
+    "fr:title:sacrifice du cheval",
+    "fr:title:cheval blanc dans la culture",
+    "fr:title:cheval (héraldique)",
+    "fr:title:cheval dans l'art",
+    "fr:title:statue équestre",
+    "fr:title:cheval de troie",
+    "fr:title:pégase",
+    "fr:title:sleipnir",
+    "fr:title:bayard (cheval)",
+    "fr:title:épona",
+    "fr:title:bucéphale",
+    "fr:title:incitatus",
+    "fr:title:marengo (cheval)",
+    "fr:title:copenhagen (cheval)",
+    "fr:title:jappeloup",
+    "fr:title:ourasi",
+    "fr:title:seabiscuit",
+    "fr:title:secretariat",
+    "fr:title:cheval blanc d'uffington",
+    "fr:title:chevaux de marly",
+    "fr:title:cheval de léonard",
+    "fr:title:black beauty",
+    "fr:title:le marché aux chevaux",
+    "fr:title:cheval à bascule"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:BH5U1074_chevaux_de_Camargue_dans_les_marais_pr%C3%A8s_des_Saintes_Maries_de_la_Mer.jpg",
+    "title": "BH5U1074_chevaux_de_Camargue_dans_les_marais_près_des_Saintes_Maries_de_la_Mer.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Finnhorse_mare_with_foal.jpg",
+    "title": "Finnhorse_mare_with_foal.jpg"
+   }
+  }
+ ]
+}

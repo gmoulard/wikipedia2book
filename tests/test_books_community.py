@@ -53,8 +53,16 @@ class ContributorBooksTest(unittest.TestCase):
         self.assertIn('<p class="sub">&lt;b&gt;&#123;&#123; a }}</p><p class="note">&#123;% b %}</p>', card)
 
     def test_no_source_page_is_listed_twice(self):
-        addresses = [book["url"] for book in community.contributor_books()]
+        addresses = [unquote(book["url"]).replace("_", " ").casefold() for book in community.contributor_books()]
         self.assertEqual(len(set(addresses)), len(addresses))
+
+    def test_source_pages_are_on_french_wikipedia_or_wikibooks(self):
+        for book in community.contributor_books():
+            self.assertRegex(book["url"], r"^https://fr\.(wikipedia|wikibooks)\.org/wiki/.", book["title"])
+
+    def test_only_the_first_books_have_fewer_than_15_pages(self):
+        short = [book["title"] for book in community.contributor_books() if book["count"] < 15]
+        self.assertLessEqual(len(short), 17, short)
 
     def test_contributor_cards_only_open_and_credit_the_source_page(self):
         for book in community.contributor_books():
@@ -94,6 +102,30 @@ class ContributorBooksTest(unittest.TestCase):
             page = path.read_text(encoding="utf-8")
             mine = [book for book in community.contributor_books() if f"{book['theme']}.fr.md" == path.name]
             self.assertEqual(community.theme_page(page, mine), page, path.name)
+
+
+    def test_pages_of_every_other_language_are_up_to_date(self):
+        for language, words in community.TEXTS.items():
+            books = community.contributor_books(language)
+            if language == "fr" or not books:
+                continue
+            portal = (FRENCH / words["portal"]).read_text(encoding="utf-8")
+            self.assertEqual(community.portal_page(portal, books, {}, language), portal, language)
+            self.assertIn(f"**{len(books)} {words['books']}** {words['stats_contributors']}", portal)
+            self.assertEqual(len({book["url"] for book in books}), len(books), language)
+            for theme in {book["theme"] for book in books}:
+                page = (FRENCH / f"{theme}{words['suffix']}.md").read_text(encoding="utf-8")
+                mine = [book for book in books if book["theme"] == theme]
+                self.assertIn(community.shelf(mine, language), page, f"{language}: {theme}")
+                self.assertEqual(community.theme_page(page, mine, language), page, f"{language}: {theme}")
+
+    def test_a_card_of_another_language_opens_and_credits_the_source_page(self):
+        book = {"title": "A & B", "url": "https://en.wikibooks.org/wiki/A", "count": 1, "subtitle": "s", "note": "n"}
+        card = community.card(book, "en")
+        self.assertIn('<span class="badge wb">Wikibooks</span><h4>A &amp; B</h4>', card)
+        self.assertIn('<div class="nophoto"></div>', card)
+        self.assertIn('<p class="note count">1 page</p>', card)
+        self.assertEqual(len(re.findall(r'href="([^"]*)"', card)), 3)
 
 
 if __name__ == "__main__":

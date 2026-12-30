@@ -1,0 +1,2329 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-poissons-d-eau-douce",
+   "name": "Les poissons d'eau douce",
+   "book_title": "Les poissons d'eau douce",
+   "book_subtitle": "Espèces des rivières, des lacs et des étangs",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Truites, carpes, brochets, silures, anguilles et esturgeons : les poissons des rivières, des lacs et des étangs, leur milieu, leurs voyages, la pêche et la pisciculture.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les poissons d'eau douce, en Europe d'abord, puis ailleurs. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur corps, leur milieu, une famille, une espèce, une façon de pêcher ou une œuvre.\n\nHuit chapitres se suivent. Le premier décrit le corps et la vie du poisson, le deuxième les eaux où il vit. Trois chapitres présentent ensuite les truites et les saumons, les carpes et leurs parents, puis les brochets, les perches et les silures. Le sixième réunit les grands migrateurs, comme l'anguille, et des familles anciennes, comme les esturgeons. Le septième part sous les tropiques, jusqu'aux poissons d'aquarium. Le dernier traite de la pêche, de l'élevage et de la protection.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un chevesne, présenté dans une exposition à Prague. La dernière page montre un pêcheur à la mouche dans la Semois, en Belgique. La conclusion est « Le petit Poisson et le Pêcheur » de La Fontaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup d'espèces manquent, surtout celles des tropiques.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le petit Poisson et le Pêcheur — Jean de La Fontaine\n\nPetit poisson deviendra grand,\nPourvu que Dieu lui prête vie ;\nMais le lâcher en attendant,\nJe tiens pour moi que c’est folie,\nCar de le rattraper il n’est pas trop certain.\n\nUn carpeau qui n’était encore que fretin,\nFut pris par un pêcheur au bord d’une rivière.\nTout fait nombre, dit l’homme, en voyant son butin ;\nVoilà commencement de chère et de festin :\nMettons-le en notre gibecière.\nLe pauvre carpillon lui dit en sa manière :\nQue ferez-vous de moi ? je ne saurais fournir\nAu plus qu’une demi-bouchée.\nLaissez-moi carpe devenir :\nJe serai par vous repêchée ;\nQuelque gros partisan m’achètera bien cher :\nAu lieu qu’il vous en faut chercher\nPeut-être encor cent de ma taille\nPour faire un plat : quel plat ! croyez-moi, rien qui vaille.\nRien qui vaille ! eh bien ! soit, repartit le pêcheur ;\nPoisson, mon bel ami, qui faites le prêcheur,\nVous irez dans la poêle ; et, vous avez beau dire,\nDès ce soir on vous fera frire.\n\nUn Tiens, vaut, ce dit-on, mieux que deux Tu l’auras :\nL’un est sûr, l’autre ne l’est pas.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_petit_Poisson_et_le_P%C3%AAcheur",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson",
+     "selected": true
+    },
+    {
+     "title": "Poisson d'eau douce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_d%27eau_douce",
+     "selected": true
+    },
+    {
+     "title": "Ichtyologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ichtyologie",
+     "selected": true
+    },
+    {
+     "title": "Actinopterygii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Actinopterygii",
+     "selected": true
+    },
+    {
+     "title": "Teleostei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teleostei",
+     "selected": true
+    },
+    {
+     "title": "Osteichthyes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osteichthyes",
+     "selected": true
+    },
+    {
+     "title": "Anatomie des poissons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anatomie_des_poissons",
+     "selected": true
+    },
+    {
+     "title": "Branchie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Branchie",
+     "selected": true
+    },
+    {
+     "title": "Nageoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nageoire",
+     "selected": true
+    },
+    {
+     "title": "Vessie natatoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vessie_natatoire",
+     "selected": true
+    },
+    {
+     "title": "Ligne latérale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligne_lat%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Barbillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbillon",
+     "selected": true
+    },
+    {
+     "title": "Opercule (poisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opercule_%28poisson%29",
+     "selected": true
+    },
+    {
+     "title": "Otolithe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otolithe",
+     "selected": true
+    },
+    {
+     "title": "Osmorégulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osmor%C3%A9gulation",
+     "selected": true
+    },
+    {
+     "title": "Appareil de Weber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_de_Weber",
+     "selected": true
+    },
+    {
+     "title": "Frayère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fray%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Alevin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alevin",
+     "selected": true
+    },
+    {
+     "title": "Réempoissonnement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9empoissonnement",
+     "selected": true
+    },
+    {
+     "title": "Banc (zoologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banc_%28zoologie%29",
+     "selected": true
+    },
+    {
+     "title": "Migration des poissons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_des_poissons",
+     "selected": true
+    },
+    {
+     "title": "Reproduction des poissons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reproduction_des_poissons",
+     "selected": true
+    },
+    {
+     "title": "Eau douce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_douce",
+     "selected": true
+    },
+    {
+     "title": "Hydrobiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrobiologie",
+     "selected": true
+    },
+    {
+     "title": "Limnologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limnologie",
+     "selected": true
+    },
+    {
+     "title": "Rivière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rivi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Lac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac",
+     "selected": true
+    },
+    {
+     "title": "Étang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tang",
+     "selected": true
+    },
+    {
+     "title": "Ripisylve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ripisylve",
+     "selected": true
+    },
+    {
+     "title": "Eutrophisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eutrophisation",
+     "selected": true
+    },
+    {
+     "title": "Échelle à poissons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_%C3%A0_poissons",
+     "selected": true
+    },
+    {
+     "title": "Trame bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trame_bleue",
+     "selected": true
+    },
+    {
+     "title": "Indice poisson rivière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_poisson_rivi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Liste des poissons d'eau douce en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liste_des_poissons_d%27eau_douce_en_France",
+     "selected": true
+    },
+    {
+     "title": "Bras-mort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bras-mort",
+     "selected": true
+    },
+    {
+     "title": "Zone humide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_humide",
+     "selected": true
+    },
+    {
+     "title": "Organisme dulçaquicole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_dul%C3%A7aquicole",
+     "selected": true
+    },
+    {
+     "title": "Salmonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmonidae",
+     "selected": true
+    },
+    {
+     "title": "Truite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite",
+     "selected": true
+    },
+    {
+     "title": "Salmo trutta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmo_trutta",
+     "selected": true
+    },
+    {
+     "title": "Truite de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus mykiss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_mykiss",
+     "selected": true
+    },
+    {
+     "title": "Truite marbrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite_marbr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Salmo cettii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmo_cettii",
+     "selected": true
+    },
+    {
+     "title": "Saumon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumon",
+     "selected": true
+    },
+    {
+     "title": "Salmo salar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmo_salar",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus tshawytscha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_tshawytscha",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus nerka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_nerka",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus kisutch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_kisutch",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus keta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_keta",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus gorbuscha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_gorbuscha",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus clarkii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_clarkii",
+     "selected": true
+    },
+    {
+     "title": "Salvelinus alpinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvelinus_alpinus",
+     "selected": true
+    },
+    {
+     "title": "Salvelinus fontinalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvelinus_fontinalis",
+     "selected": true
+    },
+    {
+     "title": "Salvelinus namaycush",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvelinus_namaycush",
+     "selected": true
+    },
+    {
+     "title": "Hucho hucho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hucho_hucho",
+     "selected": true
+    },
+    {
+     "title": "Hucho taimen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hucho_taimen",
+     "selected": true
+    },
+    {
+     "title": "Thymallus thymallus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thymallus_thymallus",
+     "selected": true
+    },
+    {
+     "title": "Coregonus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coregonus",
+     "selected": true
+    },
+    {
+     "title": "Coregonus lavaretus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coregonus_lavaretus",
+     "selected": true
+    },
+    {
+     "title": "Coregonus fera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coregonus_fera",
+     "selected": true
+    },
+    {
+     "title": "Omoul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omoul",
+     "selected": true
+    },
+    {
+     "title": "Osmerus eperlanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osmerus_eperlanus",
+     "selected": true
+    },
+    {
+     "title": "Cyprinidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyprinidae",
+     "selected": true
+    },
+    {
+     "title": "Cypriniformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cypriniformes",
+     "selected": true
+    },
+    {
+     "title": "Cyprinus carpio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyprinus_carpio",
+     "selected": true
+    },
+    {
+     "title": "Carpe miroir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpe_miroir",
+     "selected": true
+    },
+    {
+     "title": "Koï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ko%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Carassius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carassius",
+     "selected": true
+    },
+    {
+     "title": "Carassius carassius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carassius_carassius",
+     "selected": true
+    },
+    {
+     "title": "Carassius gibelio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carassius_gibelio",
+     "selected": true
+    },
+    {
+     "title": "Carassius auratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carassius_auratus",
+     "selected": true
+    },
+    {
+     "title": "Tanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanche",
+     "selected": true
+    },
+    {
+     "title": "Rutilus rutilus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rutilus_rutilus",
+     "selected": true
+    },
+    {
+     "title": "Scardinius erythrophthalmus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scardinius_erythrophthalmus",
+     "selected": true
+    },
+    {
+     "title": "Abramis brama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abramis_brama",
+     "selected": true
+    },
+    {
+     "title": "Blicca bjoerkna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blicca_bjoerkna",
+     "selected": true
+    },
+    {
+     "title": "Alburnus alburnus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alburnus_alburnus",
+     "selected": true
+    },
+    {
+     "title": "Squalius cephalus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squalius_cephalus",
+     "selected": true
+    },
+    {
+     "title": "Leuciscus leuciscus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leuciscus_leuciscus",
+     "selected": true
+    },
+    {
+     "title": "Leuciscus idus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leuciscus_idus",
+     "selected": true
+    },
+    {
+     "title": "Barbus barbus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbus_barbus",
+     "selected": true
+    },
+    {
+     "title": "Barbus meridionalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbus_meridionalis",
+     "selected": true
+    },
+    {
+     "title": "Gobio gobio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gobio_gobio",
+     "selected": true
+    },
+    {
+     "title": "Phoxinus phoxinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoxinus_phoxinus",
+     "selected": true
+    },
+    {
+     "title": "Chondrostoma nasus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chondrostoma_nasus",
+     "selected": true
+    },
+    {
+     "title": "Parachondrostoma toxostoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parachondrostoma_toxostoma",
+     "selected": true
+    },
+    {
+     "title": "Rhodeus amarus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhodeus_amarus",
+     "selected": true
+    },
+    {
+     "title": "Alburnoides bipunctatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alburnoides_bipunctatus",
+     "selected": true
+    },
+    {
+     "title": "Able de Heckel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Able_de_Heckel",
+     "selected": true
+    },
+    {
+     "title": "Aspe (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspe_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Blageon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blageon",
+     "selected": true
+    },
+    {
+     "title": "Vimba vimba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vimba_vimba",
+     "selected": true
+    },
+    {
+     "title": "Pseudorasbora parva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudorasbora_parva",
+     "selected": true
+    },
+    {
+     "title": "Ctenopharyngodon idella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ctenopharyngodon_idella",
+     "selected": true
+    },
+    {
+     "title": "Hypophthalmichthys molitrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypophthalmichthys_molitrix",
+     "selected": true
+    },
+    {
+     "title": "Hypophthalmichthys nobilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypophthalmichthys_nobilis",
+     "selected": true
+    },
+    {
+     "title": "Barbatula barbatula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbatula_barbatula",
+     "selected": true
+    },
+    {
+     "title": "Cobitis taenia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobitis_taenia",
+     "selected": true
+    },
+    {
+     "title": "Misgurnus fossilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Misgurnus_fossilis",
+     "selected": true
+    },
+    {
+     "title": "Danio rerio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Danio_rerio",
+     "selected": true
+    },
+    {
+     "title": "Esox lucius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esox_lucius",
+     "selected": true
+    },
+    {
+     "title": "Esox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esox",
+     "selected": true
+    },
+    {
+     "title": "Maskinongé (poisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maskinong%C3%A9_%28poisson%29",
+     "selected": true
+    },
+    {
+     "title": "Brochet aquitain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brochet_aquitain",
+     "selected": true
+    },
+    {
+     "title": "Perca fluviatilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perca_fluviatilis",
+     "selected": true
+    },
+    {
+     "title": "Sander lucioperca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sander_lucioperca",
+     "selected": true
+    },
+    {
+     "title": "Gymnocephalus cernua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnocephalus_cernua",
+     "selected": true
+    },
+    {
+     "title": "Zingel asper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zingel_asper",
+     "selected": true
+    },
+    {
+     "title": "Achigan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achigan",
+     "selected": true
+    },
+    {
+     "title": "Micropterus salmoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micropterus_salmoides",
+     "selected": true
+    },
+    {
+     "title": "Micropterus dolomieu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micropterus_dolomieu",
+     "selected": true
+    },
+    {
+     "title": "Lepomis gibbosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepomis_gibbosus",
+     "selected": true
+    },
+    {
+     "title": "Silure glane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Silure_glane",
+     "selected": true
+    },
+    {
+     "title": "Poisson-chat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson-chat",
+     "selected": true
+    },
+    {
+     "title": "Ameiurus melas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ameiurus_melas",
+     "selected": true
+    },
+    {
+     "title": "Barbotte brune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbotte_brune",
+     "selected": true
+    },
+    {
+     "title": "Siluriformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siluriformes",
+     "selected": true
+    },
+    {
+     "title": "Lota lota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lota_lota",
+     "selected": true
+    },
+    {
+     "title": "Cottus gobio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cottus_gobio",
+     "selected": true
+    },
+    {
+     "title": "Gasterosteidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gasterosteidae",
+     "selected": true
+    },
+    {
+     "title": "Gasterosteus aculeatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gasterosteus_aculeatus",
+     "selected": true
+    },
+    {
+     "title": "Pungitius pungitius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pungitius_pungitius",
+     "selected": true
+    },
+    {
+     "title": "Salariopsis fluviatilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salariopsis_fluviatilis",
+     "selected": true
+    },
+    {
+     "title": "Umbra pygmaea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umbra_pygmaea",
+     "selected": true
+    },
+    {
+     "title": "Gambusia affinis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gambusia_affinis",
+     "selected": true
+    },
+    {
+     "title": "Gambusia holbrooki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gambusia_holbrooki",
+     "selected": true
+    },
+    {
+     "title": "Neogobius melanostomus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neogobius_melanostomus",
+     "selected": true
+    },
+    {
+     "title": "Cyprinodonte de Valence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyprinodonte_de_Valence",
+     "selected": true
+    },
+    {
+     "title": "Anguille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille",
+     "selected": true
+    },
+    {
+     "title": "Anguilla anguilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguilla_anguilla",
+     "selected": true
+    },
+    {
+     "title": "Civelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civelle",
+     "selected": true
+    },
+    {
+     "title": "Anguille d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Anguille du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Lamproie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamproie",
+     "selected": true
+    },
+    {
+     "title": "Petromyzon marinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petromyzon_marinus",
+     "selected": true
+    },
+    {
+     "title": "Lampetra fluviatilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampetra_fluviatilis",
+     "selected": true
+    },
+    {
+     "title": "Lampetra planeri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampetra_planeri",
+     "selected": true
+    },
+    {
+     "title": "Alosa alosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alosa_alosa",
+     "selected": true
+    },
+    {
+     "title": "Alosa fallax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alosa_fallax",
+     "selected": true
+    },
+    {
+     "title": "Acipenseridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acipenseridae",
+     "selected": true
+    },
+    {
+     "title": "Acipenser sturio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acipenser_sturio",
+     "selected": true
+    },
+    {
+     "title": "Huso baerii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huso_baerii",
+     "selected": true
+    },
+    {
+     "title": "Huso huso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huso_huso",
+     "selected": true
+    },
+    {
+     "title": "Huso ruthenus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huso_ruthenus",
+     "selected": true
+    },
+    {
+     "title": "Esturgeon jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esturgeon_jaune",
+     "selected": true
+    },
+    {
+     "title": "Esturgeon blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esturgeon_blanc",
+     "selected": true
+    },
+    {
+     "title": "Caviar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caviar",
+     "selected": true
+    },
+    {
+     "title": "Polyodon spathula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyodon_spathula",
+     "selected": true
+    },
+    {
+     "title": "Psephurus gladius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psephurus_gladius",
+     "selected": true
+    },
+    {
+     "title": "Lepisosteidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepisosteidae",
+     "selected": true
+    },
+    {
+     "title": "Atractosteus spatula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atractosteus_spatula",
+     "selected": true
+    },
+    {
+     "title": "Lépisosté osseux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9pisost%C3%A9_osseux",
+     "selected": true
+    },
+    {
+     "title": "Amia calva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amia_calva",
+     "selected": true
+    },
+    {
+     "title": "Chelon ramada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chelon_ramada",
+     "selected": true
+    },
+    {
+     "title": "Platichthys flesus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Platichthys_flesus",
+     "selected": true
+    },
+    {
+     "title": "Cichlidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cichlidae",
+     "selected": true
+    },
+    {
+     "title": "Tilapia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilapia",
+     "selected": true
+    },
+    {
+     "title": "Tilapia du Nil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilapia_du_Nil",
+     "selected": true
+    },
+    {
+     "title": "Perche du Nil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perche_du_Nil",
+     "selected": true
+    },
+    {
+     "title": "Arapaima gigas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arapaima_gigas",
+     "selected": true
+    },
+    {
+     "title": "Piranha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piranha",
+     "selected": true
+    },
+    {
+     "title": "Pygocentrus nattereri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygocentrus_nattereri",
+     "selected": true
+    },
+    {
+     "title": "Serrasalmidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serrasalmidae",
+     "selected": true
+    },
+    {
+     "title": "Colossoma macropomum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colossoma_macropomum",
+     "selected": true
+    },
+    {
+     "title": "Pacu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pacu",
+     "selected": true
+    },
+    {
+     "title": "Characidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Characidae",
+     "selected": true
+    },
+    {
+     "title": "Néon bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9on_bleu",
+     "selected": true
+    },
+    {
+     "title": "Anguille électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Poisson-éléphant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson-%C3%A9l%C3%A9phant",
+     "selected": true
+    },
+    {
+     "title": "Mormyridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mormyridae",
+     "selected": true
+    },
+    {
+     "title": "Ceratodontimorpha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratodontimorpha",
+     "selected": true
+    },
+    {
+     "title": "Neoceratodus forsteri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neoceratodus_forsteri",
+     "selected": true
+    },
+    {
+     "title": "Lepidosiren paradoxa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepidosiren_paradoxa",
+     "selected": true
+    },
+    {
+     "title": "Polypterus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypterus",
+     "selected": true
+    },
+    {
+     "title": "Polypteridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypteridae",
+     "selected": true
+    },
+    {
+     "title": "Poecilia reticulata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poecilia_reticulata",
+     "selected": true
+    },
+    {
+     "title": "Xiphophorus hellerii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xiphophorus_hellerii",
+     "selected": true
+    },
+    {
+     "title": "Poecilia sphenops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poecilia_sphenops",
+     "selected": true
+    },
+    {
+     "title": "Scalaire (poisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scalaire_%28poisson%29",
+     "selected": true
+    },
+    {
+     "title": "Symphysodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symphysodon",
+     "selected": true
+    },
+    {
+     "title": "Oscar (poisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oscar_%28poisson%29",
+     "selected": true
+    },
+    {
+     "title": "Combattant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combattant",
+     "selected": true
+    },
+    {
+     "title": "Gourami géant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gourami_g%C3%A9ant",
+     "selected": true
+    },
+    {
+     "title": "Macropodus opercularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macropodus_opercularis",
+     "selected": true
+    },
+    {
+     "title": "Corydoras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corydoras",
+     "selected": true
+    },
+    {
+     "title": "Loricariidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loricariidae",
+     "selected": true
+    },
+    {
+     "title": "Hypostomus plecostomus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypostomus_plecostomus",
+     "selected": true
+    },
+    {
+     "title": "Pangasianodon gigas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pangasianodon_gigas",
+     "selected": true
+    },
+    {
+     "title": "Pangasius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pangasius",
+     "selected": true
+    },
+    {
+     "title": "Pangasianodon hypophthalmus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pangasianodon_hypophthalmus",
+     "selected": true
+    },
+    {
+     "title": "Clarias",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clarias",
+     "selected": true
+    },
+    {
+     "title": "Clarias batrachus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clarias_batrachus",
+     "selected": true
+    },
+    {
+     "title": "Candiru (poisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Candiru_%28poisson%29",
+     "selected": true
+    },
+    {
+     "title": "Poisson tigre goliath",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_tigre_goliath",
+     "selected": true
+    },
+    {
+     "title": "Potamotrygon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potamotrygon",
+     "selected": true
+    },
+    {
+     "title": "Osteoglossum bicirrhosum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osteoglossum_bicirrhosum",
+     "selected": true
+    },
+    {
+     "title": "Scleropages formosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scleropages_formosus",
+     "selected": true
+    },
+    {
+     "title": "Osteoglossidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osteoglossidae",
+     "selected": true
+    },
+    {
+     "title": "Channa argus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Channa_argus",
+     "selected": true
+    },
+    {
+     "title": "Channidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Channidae",
+     "selected": true
+    },
+    {
+     "title": "Periophthalmus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Periophthalmus",
+     "selected": true
+    },
+    {
+     "title": "Toxotes jaculatrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toxotes_jaculatrix",
+     "selected": true
+    },
+    {
+     "title": "Carnegiella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnegiella",
+     "selected": true
+    },
+    {
+     "title": "Tétra aveugle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9tra_aveugle",
+     "selected": true
+    },
+    {
+     "title": "Nothobranchius furzeri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nothobranchius_furzeri",
+     "selected": true
+    },
+    {
+     "title": "Botia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botia",
+     "selected": true
+    },
+    {
+     "title": "Chromobotia macracanthus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chromobotia_macracanthus",
+     "selected": true
+    },
+    {
+     "title": "Phractocephalus hemioliopterus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phractocephalus_hemioliopterus",
+     "selected": true
+    },
+    {
+     "title": "Tor putitora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tor_putitora",
+     "selected": true
+    },
+    {
+     "title": "Catlocarpio siamensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catlocarpio_siamensis",
+     "selected": true
+    },
+    {
+     "title": "Apistogramma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apistogramma",
+     "selected": true
+    },
+    {
+     "title": "Pêche sportive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_sportive",
+     "selected": true
+    },
+    {
+     "title": "Pêche à la mouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%C3%A0_la_mouche",
+     "selected": true
+    },
+    {
+     "title": "Pêche au toc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_au_toc",
+     "selected": true
+    },
+    {
+     "title": "Pêche au quiver",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_au_quiver",
+     "selected": true
+    },
+    {
+     "title": "No-kill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/No-kill",
+     "selected": true
+    },
+    {
+     "title": "Appât",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/App%C3%A2t",
+     "selected": true
+    },
+    {
+     "title": "Hameçon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hame%C3%A7on",
+     "selected": true
+    },
+    {
+     "title": "Canne à pêche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canne_%C3%A0_p%C3%AAche",
+     "selected": true
+    },
+    {
+     "title": "Moulinet (pêche)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulinet_%28p%C3%AAche%29",
+     "selected": true
+    },
+    {
+     "title": "Nasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nasse",
+     "selected": true
+    },
+    {
+     "title": "Épuisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89puisette",
+     "selected": true
+    },
+    {
+     "title": "Permis de pêche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Permis_de_p%C3%AAche",
+     "selected": true
+    },
+    {
+     "title": "Association agréée de pêche et de protection des milieux aquatiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_agr%C3%A9%C3%A9e_de_p%C3%AAche_et_de_protection_des_milieux_aquatiques",
+     "selected": true
+    },
+    {
+     "title": "Office national de l'eau et des milieux aquatiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_national_de_l%27eau_et_des_milieux_aquatiques",
+     "selected": true
+    },
+    {
+     "title": "Pisciculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisciculture",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaculture",
+     "selected": true
+    },
+    {
+     "title": "Salmoniculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmoniculture",
+     "selected": true
+    },
+    {
+     "title": "Dombes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dombes",
+     "selected": true
+    },
+    {
+     "title": "Aquarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquarium",
+     "selected": true
+    },
+    {
+     "title": "Aquariophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquariophilie",
+     "selected": true
+    },
+    {
+     "title": "Aquarium d'eau douce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquarium_d%27eau_douce",
+     "selected": true
+    },
+    {
+     "title": "Espèce envahissante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_envahissante",
+     "selected": true
+    },
+    {
+     "title": "Ichthyophthirius multifiliis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ichthyophthirius_multifiliis",
+     "selected": true
+    },
+    {
+     "title": "Saprolegnia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saprolegnia",
+     "selected": true
+    },
+    {
+     "title": "Lutra lutra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutra_lutra",
+     "selected": true
+    },
+    {
+     "title": "Grand Cormoran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Cormoran",
+     "selected": true
+    },
+    {
+     "title": "Martin-pêcheur d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martin-p%C3%AAcheur_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Héron cendré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9ron_cendr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Balbuzard pêcheur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balbuzard_p%C3%AAcheur",
+     "selected": true
+    },
+    {
+     "title": "Izaac Walton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Izaac_Walton",
+     "selected": true
+    },
+    {
+     "title": "Le Parfait Pêcheur à la ligne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Parfait_P%C3%AAcheur_%C3%A0_la_ligne",
+     "selected": true
+    },
+    {
+     "title": "Pôchouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4chouse",
+     "selected": true
+    },
+    {
+     "title": "Waterzooï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waterzoo%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Truite au bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite_au_bleu",
+     "selected": true
+    },
+    {
+     "title": "Die Forelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Die_Forelle",
+     "selected": true
+    },
+    {
+     "title": "La Truite (Courbet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Truite_%28Courbet%29",
+     "selected": true
+    },
+    {
+     "title": "Le Petit Poisson et le Pêcheur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Petit_Poisson_et_le_P%C3%AAcheur",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le corps et la vie du poisson",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poisson",
+      "fr:title:poisson d'eau douce",
+      "fr:title:ichtyologie",
+      "fr:title:actinopterygii",
+      "fr:title:teleostei",
+      "fr:title:osteichthyes",
+      "fr:title:anatomie des poissons",
+      "fr:title:branchie",
+      "fr:title:nageoire",
+      "fr:title:vessie natatoire",
+      "fr:title:ligne latérale",
+      "fr:title:barbillon",
+      "fr:title:opercule (poisson)",
+      "fr:title:otolithe",
+      "fr:title:osmorégulation",
+      "fr:title:appareil de weber",
+      "fr:title:frayère",
+      "fr:title:alevin",
+      "fr:title:réempoissonnement",
+      "fr:title:banc (zoologie)",
+      "fr:title:migration des poissons",
+      "fr:title:reproduction des poissons"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Rivières, lacs et étangs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:eau douce",
+      "fr:title:hydrobiologie",
+      "fr:title:limnologie",
+      "fr:title:rivière",
+      "fr:title:lac",
+      "fr:title:étang",
+      "fr:title:ripisylve",
+      "fr:title:eutrophisation",
+      "fr:title:échelle à poissons",
+      "fr:title:trame bleue",
+      "fr:title:indice poisson rivière",
+      "fr:title:liste des poissons d'eau douce en france",
+      "fr:title:bras-mort",
+      "fr:title:zone humide",
+      "fr:title:organisme dulçaquicole"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Truites, saumons et corégones",
+     "level": 1,
+     "article_keys": [
+      "fr:title:salmonidae",
+      "fr:title:truite",
+      "fr:title:salmo trutta",
+      "fr:title:truite de mer",
+      "fr:title:oncorhynchus mykiss",
+      "fr:title:truite marbrée",
+      "fr:title:salmo cettii",
+      "fr:title:saumon",
+      "fr:title:salmo salar",
+      "fr:title:oncorhynchus tshawytscha",
+      "fr:title:oncorhynchus nerka",
+      "fr:title:oncorhynchus kisutch",
+      "fr:title:oncorhynchus keta",
+      "fr:title:oncorhynchus gorbuscha",
+      "fr:title:oncorhynchus clarkii",
+      "fr:title:salvelinus alpinus",
+      "fr:title:salvelinus fontinalis",
+      "fr:title:salvelinus namaycush",
+      "fr:title:hucho hucho",
+      "fr:title:hucho taimen",
+      "fr:title:thymallus thymallus",
+      "fr:title:coregonus",
+      "fr:title:coregonus lavaretus",
+      "fr:title:coregonus fera",
+      "fr:title:omoul",
+      "fr:title:osmerus eperlanus"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Carpes, gardons et autres cyprins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cyprinidae",
+      "fr:title:cypriniformes",
+      "fr:title:cyprinus carpio",
+      "fr:title:carpe miroir",
+      "fr:title:koï",
+      "fr:title:carassius",
+      "fr:title:carassius carassius",
+      "fr:title:carassius gibelio",
+      "fr:title:carassius auratus",
+      "fr:title:tanche",
+      "fr:title:rutilus rutilus",
+      "fr:title:scardinius erythrophthalmus",
+      "fr:title:abramis brama",
+      "fr:title:blicca bjoerkna",
+      "fr:title:alburnus alburnus",
+      "fr:title:squalius cephalus",
+      "fr:title:leuciscus leuciscus",
+      "fr:title:leuciscus idus",
+      "fr:title:barbus barbus",
+      "fr:title:barbus meridionalis",
+      "fr:title:gobio gobio",
+      "fr:title:phoxinus phoxinus",
+      "fr:title:chondrostoma nasus",
+      "fr:title:parachondrostoma toxostoma",
+      "fr:title:rhodeus amarus",
+      "fr:title:alburnoides bipunctatus",
+      "fr:title:able de heckel",
+      "fr:title:aspe (animal)",
+      "fr:title:blageon",
+      "fr:title:vimba vimba",
+      "fr:title:pseudorasbora parva",
+      "fr:title:ctenopharyngodon idella",
+      "fr:title:hypophthalmichthys molitrix",
+      "fr:title:hypophthalmichthys nobilis",
+      "fr:title:barbatula barbatula",
+      "fr:title:cobitis taenia",
+      "fr:title:misgurnus fossilis",
+      "fr:title:danio rerio"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Brochets, perches, silures et autres espèces d'Europe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:esox lucius",
+      "fr:title:esox",
+      "fr:title:maskinongé (poisson)",
+      "fr:title:brochet aquitain",
+      "fr:title:perca fluviatilis",
+      "fr:title:sander lucioperca",
+      "fr:title:gymnocephalus cernua",
+      "fr:title:zingel asper",
+      "fr:title:achigan",
+      "fr:title:micropterus salmoides",
+      "fr:title:micropterus dolomieu",
+      "fr:title:lepomis gibbosus",
+      "fr:title:silure glane",
+      "fr:title:poisson-chat",
+      "fr:title:ameiurus melas",
+      "fr:title:barbotte brune",
+      "fr:title:siluriformes",
+      "fr:title:lota lota",
+      "fr:title:cottus gobio",
+      "fr:title:gasterosteidae",
+      "fr:title:gasterosteus aculeatus",
+      "fr:title:pungitius pungitius",
+      "fr:title:salariopsis fluviatilis",
+      "fr:title:umbra pygmaea",
+      "fr:title:gambusia affinis",
+      "fr:title:gambusia holbrooki",
+      "fr:title:neogobius melanostomus",
+      "fr:title:cyprinodonte de valence"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les grands migrateurs et les espèces anciennes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:anguille",
+      "fr:title:anguilla anguilla",
+      "fr:title:civelle",
+      "fr:title:anguille d'amérique",
+      "fr:title:anguille du japon",
+      "fr:title:lamproie",
+      "fr:title:petromyzon marinus",
+      "fr:title:lampetra fluviatilis",
+      "fr:title:lampetra planeri",
+      "fr:title:alosa alosa",
+      "fr:title:alosa fallax",
+      "fr:title:acipenseridae",
+      "fr:title:acipenser sturio",
+      "fr:title:huso baerii",
+      "fr:title:huso huso",
+      "fr:title:huso ruthenus",
+      "fr:title:esturgeon jaune",
+      "fr:title:esturgeon blanc",
+      "fr:title:caviar",
+      "fr:title:polyodon spathula",
+      "fr:title:psephurus gladius",
+      "fr:title:lepisosteidae",
+      "fr:title:atractosteus spatula",
+      "fr:title:lépisosté osseux",
+      "fr:title:amia calva",
+      "fr:title:chelon ramada",
+      "fr:title:platichthys flesus"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les poissons des eaux tropicales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cichlidae",
+      "fr:title:tilapia",
+      "fr:title:tilapia du nil",
+      "fr:title:perche du nil",
+      "fr:title:arapaima gigas",
+      "fr:title:piranha",
+      "fr:title:pygocentrus nattereri",
+      "fr:title:serrasalmidae",
+      "fr:title:colossoma macropomum",
+      "fr:title:pacu",
+      "fr:title:characidae",
+      "fr:title:néon bleu",
+      "fr:title:anguille électrique",
+      "fr:title:poisson-éléphant",
+      "fr:title:mormyridae",
+      "fr:title:ceratodontimorpha",
+      "fr:title:neoceratodus forsteri",
+      "fr:title:lepidosiren paradoxa",
+      "fr:title:polypterus",
+      "fr:title:polypteridae",
+      "fr:title:poecilia reticulata",
+      "fr:title:xiphophorus hellerii",
+      "fr:title:poecilia sphenops",
+      "fr:title:scalaire (poisson)",
+      "fr:title:symphysodon",
+      "fr:title:oscar (poisson)",
+      "fr:title:combattant",
+      "fr:title:gourami géant",
+      "fr:title:macropodus opercularis",
+      "fr:title:corydoras",
+      "fr:title:loricariidae",
+      "fr:title:hypostomus plecostomus",
+      "fr:title:pangasianodon gigas",
+      "fr:title:pangasius",
+      "fr:title:pangasianodon hypophthalmus",
+      "fr:title:clarias",
+      "fr:title:clarias batrachus",
+      "fr:title:candiru (poisson)",
+      "fr:title:poisson tigre goliath",
+      "fr:title:potamotrygon",
+      "fr:title:osteoglossum bicirrhosum",
+      "fr:title:scleropages formosus",
+      "fr:title:osteoglossidae",
+      "fr:title:channa argus",
+      "fr:title:channidae",
+      "fr:title:periophthalmus",
+      "fr:title:toxotes jaculatrix",
+      "fr:title:carnegiella",
+      "fr:title:tétra aveugle",
+      "fr:title:nothobranchius furzeri",
+      "fr:title:botia",
+      "fr:title:chromobotia macracanthus",
+      "fr:title:phractocephalus hemioliopterus",
+      "fr:title:tor putitora",
+      "fr:title:catlocarpio siamensis",
+      "fr:title:apistogramma"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "La pêche, l'élevage et la protection",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pêche sportive",
+      "fr:title:pêche à la mouche",
+      "fr:title:pêche au toc",
+      "fr:title:pêche au quiver",
+      "fr:title:no-kill",
+      "fr:title:appât",
+      "fr:title:hameçon",
+      "fr:title:canne à pêche",
+      "fr:title:moulinet (pêche)",
+      "fr:title:nasse",
+      "fr:title:épuisette",
+      "fr:title:permis de pêche",
+      "fr:title:association agréée de pêche et de protection des milieux aquatiques",
+      "fr:title:office national de l'eau et des milieux aquatiques",
+      "fr:title:pisciculture",
+      "fr:title:aquaculture",
+      "fr:title:salmoniculture",
+      "fr:title:dombes",
+      "fr:title:aquarium",
+      "fr:title:aquariophilie",
+      "fr:title:aquarium d'eau douce",
+      "fr:title:espèce envahissante",
+      "fr:title:ichthyophthirius multifiliis",
+      "fr:title:saprolegnia",
+      "fr:title:lutra lutra",
+      "fr:title:grand cormoran",
+      "fr:title:martin-pêcheur d'europe",
+      "fr:title:héron cendré",
+      "fr:title:balbuzard pêcheur",
+      "fr:title:izaac walton",
+      "fr:title:le parfait pêcheur à la ligne",
+      "fr:title:pôchouse",
+      "fr:title:waterzooï",
+      "fr:title:truite au bleu",
+      "fr:title:die forelle",
+      "fr:title:la truite (courbet)",
+      "fr:title:le petit poisson et le pêcheur"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:poisson",
+    "fr:title:poisson d'eau douce",
+    "fr:title:ichtyologie",
+    "fr:title:actinopterygii",
+    "fr:title:teleostei",
+    "fr:title:osteichthyes",
+    "fr:title:anatomie des poissons",
+    "fr:title:branchie",
+    "fr:title:nageoire",
+    "fr:title:vessie natatoire",
+    "fr:title:ligne latérale",
+    "fr:title:barbillon",
+    "fr:title:opercule (poisson)",
+    "fr:title:otolithe",
+    "fr:title:osmorégulation",
+    "fr:title:appareil de weber",
+    "fr:title:frayère",
+    "fr:title:alevin",
+    "fr:title:réempoissonnement",
+    "fr:title:banc (zoologie)",
+    "fr:title:migration des poissons",
+    "fr:title:reproduction des poissons",
+    "fr:title:eau douce",
+    "fr:title:hydrobiologie",
+    "fr:title:limnologie",
+    "fr:title:rivière",
+    "fr:title:lac",
+    "fr:title:étang",
+    "fr:title:ripisylve",
+    "fr:title:eutrophisation",
+    "fr:title:échelle à poissons",
+    "fr:title:trame bleue",
+    "fr:title:indice poisson rivière",
+    "fr:title:liste des poissons d'eau douce en france",
+    "fr:title:bras-mort",
+    "fr:title:zone humide",
+    "fr:title:organisme dulçaquicole",
+    "fr:title:salmonidae",
+    "fr:title:truite",
+    "fr:title:salmo trutta",
+    "fr:title:truite de mer",
+    "fr:title:oncorhynchus mykiss",
+    "fr:title:truite marbrée",
+    "fr:title:salmo cettii",
+    "fr:title:saumon",
+    "fr:title:salmo salar",
+    "fr:title:oncorhynchus tshawytscha",
+    "fr:title:oncorhynchus nerka",
+    "fr:title:oncorhynchus kisutch",
+    "fr:title:oncorhynchus keta",
+    "fr:title:oncorhynchus gorbuscha",
+    "fr:title:oncorhynchus clarkii",
+    "fr:title:salvelinus alpinus",
+    "fr:title:salvelinus fontinalis",
+    "fr:title:salvelinus namaycush",
+    "fr:title:hucho hucho",
+    "fr:title:hucho taimen",
+    "fr:title:thymallus thymallus",
+    "fr:title:coregonus",
+    "fr:title:coregonus lavaretus",
+    "fr:title:coregonus fera",
+    "fr:title:omoul",
+    "fr:title:osmerus eperlanus",
+    "fr:title:cyprinidae",
+    "fr:title:cypriniformes",
+    "fr:title:cyprinus carpio",
+    "fr:title:carpe miroir",
+    "fr:title:koï",
+    "fr:title:carassius",
+    "fr:title:carassius carassius",
+    "fr:title:carassius gibelio",
+    "fr:title:carassius auratus",
+    "fr:title:tanche",
+    "fr:title:rutilus rutilus",
+    "fr:title:scardinius erythrophthalmus",
+    "fr:title:abramis brama",
+    "fr:title:blicca bjoerkna",
+    "fr:title:alburnus alburnus",
+    "fr:title:squalius cephalus",
+    "fr:title:leuciscus leuciscus",
+    "fr:title:leuciscus idus",
+    "fr:title:barbus barbus",
+    "fr:title:barbus meridionalis",
+    "fr:title:gobio gobio",
+    "fr:title:phoxinus phoxinus",
+    "fr:title:chondrostoma nasus",
+    "fr:title:parachondrostoma toxostoma",
+    "fr:title:rhodeus amarus",
+    "fr:title:alburnoides bipunctatus",
+    "fr:title:able de heckel",
+    "fr:title:aspe (animal)",
+    "fr:title:blageon",
+    "fr:title:vimba vimba",
+    "fr:title:pseudorasbora parva",
+    "fr:title:ctenopharyngodon idella",
+    "fr:title:hypophthalmichthys molitrix",
+    "fr:title:hypophthalmichthys nobilis",
+    "fr:title:barbatula barbatula",
+    "fr:title:cobitis taenia",
+    "fr:title:misgurnus fossilis",
+    "fr:title:danio rerio",
+    "fr:title:esox lucius",
+    "fr:title:esox",
+    "fr:title:maskinongé (poisson)",
+    "fr:title:brochet aquitain",
+    "fr:title:perca fluviatilis",
+    "fr:title:sander lucioperca",
+    "fr:title:gymnocephalus cernua",
+    "fr:title:zingel asper",
+    "fr:title:achigan",
+    "fr:title:micropterus salmoides",
+    "fr:title:micropterus dolomieu",
+    "fr:title:lepomis gibbosus",
+    "fr:title:silure glane",
+    "fr:title:poisson-chat",
+    "fr:title:ameiurus melas",
+    "fr:title:barbotte brune",
+    "fr:title:siluriformes",
+    "fr:title:lota lota",
+    "fr:title:cottus gobio",
+    "fr:title:gasterosteidae",
+    "fr:title:gasterosteus aculeatus",
+    "fr:title:pungitius pungitius",
+    "fr:title:salariopsis fluviatilis",
+    "fr:title:umbra pygmaea",
+    "fr:title:gambusia affinis",
+    "fr:title:gambusia holbrooki",
+    "fr:title:neogobius melanostomus",
+    "fr:title:cyprinodonte de valence",
+    "fr:title:anguille",
+    "fr:title:anguilla anguilla",
+    "fr:title:civelle",
+    "fr:title:anguille d'amérique",
+    "fr:title:anguille du japon",
+    "fr:title:lamproie",
+    "fr:title:petromyzon marinus",
+    "fr:title:lampetra fluviatilis",
+    "fr:title:lampetra planeri",
+    "fr:title:alosa alosa",
+    "fr:title:alosa fallax",
+    "fr:title:acipenseridae",
+    "fr:title:acipenser sturio",
+    "fr:title:huso baerii",
+    "fr:title:huso huso",
+    "fr:title:huso ruthenus",
+    "fr:title:esturgeon jaune",
+    "fr:title:esturgeon blanc",
+    "fr:title:caviar",
+    "fr:title:polyodon spathula",
+    "fr:title:psephurus gladius",
+    "fr:title:lepisosteidae",
+    "fr:title:atractosteus spatula",
+    "fr:title:lépisosté osseux",
+    "fr:title:amia calva",
+    "fr:title:chelon ramada",
+    "fr:title:platichthys flesus",
+    "fr:title:cichlidae",
+    "fr:title:tilapia",
+    "fr:title:tilapia du nil",
+    "fr:title:perche du nil",
+    "fr:title:arapaima gigas",
+    "fr:title:piranha",
+    "fr:title:pygocentrus nattereri",
+    "fr:title:serrasalmidae",
+    "fr:title:colossoma macropomum",
+    "fr:title:pacu",
+    "fr:title:characidae",
+    "fr:title:néon bleu",
+    "fr:title:anguille électrique",
+    "fr:title:poisson-éléphant",
+    "fr:title:mormyridae",
+    "fr:title:ceratodontimorpha",
+    "fr:title:neoceratodus forsteri",
+    "fr:title:lepidosiren paradoxa",
+    "fr:title:polypterus",
+    "fr:title:polypteridae",
+    "fr:title:poecilia reticulata",
+    "fr:title:xiphophorus hellerii",
+    "fr:title:poecilia sphenops",
+    "fr:title:scalaire (poisson)",
+    "fr:title:symphysodon",
+    "fr:title:oscar (poisson)",
+    "fr:title:combattant",
+    "fr:title:gourami géant",
+    "fr:title:macropodus opercularis",
+    "fr:title:corydoras",
+    "fr:title:loricariidae",
+    "fr:title:hypostomus plecostomus",
+    "fr:title:pangasianodon gigas",
+    "fr:title:pangasius",
+    "fr:title:pangasianodon hypophthalmus",
+    "fr:title:clarias",
+    "fr:title:clarias batrachus",
+    "fr:title:candiru (poisson)",
+    "fr:title:poisson tigre goliath",
+    "fr:title:potamotrygon",
+    "fr:title:osteoglossum bicirrhosum",
+    "fr:title:scleropages formosus",
+    "fr:title:osteoglossidae",
+    "fr:title:channa argus",
+    "fr:title:channidae",
+    "fr:title:periophthalmus",
+    "fr:title:toxotes jaculatrix",
+    "fr:title:carnegiella",
+    "fr:title:tétra aveugle",
+    "fr:title:nothobranchius furzeri",
+    "fr:title:botia",
+    "fr:title:chromobotia macracanthus",
+    "fr:title:phractocephalus hemioliopterus",
+    "fr:title:tor putitora",
+    "fr:title:catlocarpio siamensis",
+    "fr:title:apistogramma",
+    "fr:title:pêche sportive",
+    "fr:title:pêche à la mouche",
+    "fr:title:pêche au toc",
+    "fr:title:pêche au quiver",
+    "fr:title:no-kill",
+    "fr:title:appât",
+    "fr:title:hameçon",
+    "fr:title:canne à pêche",
+    "fr:title:moulinet (pêche)",
+    "fr:title:nasse",
+    "fr:title:épuisette",
+    "fr:title:permis de pêche",
+    "fr:title:association agréée de pêche et de protection des milieux aquatiques",
+    "fr:title:office national de l'eau et des milieux aquatiques",
+    "fr:title:pisciculture",
+    "fr:title:aquaculture",
+    "fr:title:salmoniculture",
+    "fr:title:dombes",
+    "fr:title:aquarium",
+    "fr:title:aquariophilie",
+    "fr:title:aquarium d'eau douce",
+    "fr:title:espèce envahissante",
+    "fr:title:ichthyophthirius multifiliis",
+    "fr:title:saprolegnia",
+    "fr:title:lutra lutra",
+    "fr:title:grand cormoran",
+    "fr:title:martin-pêcheur d'europe",
+    "fr:title:héron cendré",
+    "fr:title:balbuzard pêcheur",
+    "fr:title:izaac walton",
+    "fr:title:le parfait pêcheur à la ligne",
+    "fr:title:pôchouse",
+    "fr:title:waterzooï",
+    "fr:title:truite au bleu",
+    "fr:title:die forelle",
+    "fr:title:la truite (courbet)",
+    "fr:title:le petit poisson et le pêcheur"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Squalius_cephalus_Prague_Vltava_1.jpg",
+    "title": "Squalius_cephalus_Prague_Vltava_1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Semois_Ste_C%C3%A9cile.jpg",
+    "title": "Semois_Ste_Cécile.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2466 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-serpents",
+   "name": "Les serpents",
+   "book_title": "Les serpents",
+   "book_subtitle": "Espèces, venins et légendes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Boas, couleuvres, cobras, mambas, vipères et crotales : les grandes familles de serpents, leurs venins, les soins contre les morsures et les légendes qui les entourent.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les serpents, leurs espèces, leurs venins et leurs légendes. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur corps, une famille, une espèce, un venin, un savant, un mythe ou une œuvre.\n\nSept chapitres se suivent. Le premier décrit le corps, les crochets et les serpents fossiles. Quatre chapitres suivent les grandes familles : les boas, les pythons et les serpents fouisseurs, puis les couleuvres, puis les cobras, les mambas et les serpents marins, enfin les vipères et les crotales. Le sixième est consacré aux venins, aux morsures et à ceux qui ont mis au point les sérums. Le dernier réunit les mythes, les symboles, les constellations et les films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un cobra indien dressé, photographié dans le Karnataka. La dernière page montre une couleuvre helvétique, sans danger pour l'homme. La conclusion est « Le Serpent et la Lime », fable de La Fontaine prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup d'espèces manquent, et ce livre ne donne pas de conseil médical en cas de morsure.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Serpent et la Lime — Jean de La Fontaine\n\nOn conte qu’un serpent, voisin d’un horloger,\n(C’était pour l’horloger un mauvais voisinage),\nEntra dans sa boutique, et, cherchant à manger,\nN’y rencontra pour tout potage\nQu’une lime d’acier qu’il se mit à ronger.\nCette lime lui dit, sans se mettre en colère :\nPauvre ignorant, eh ! que prétends-tu faire ?\nTu te prends à plus dur que toi,\nPetit serpent à tête folle :\nPlutôt que d’emporter de moi\nSeulement le quart d’une obole,\nTu te romprais toutes les dents.\nJe ne crains que celles du temps.\n\nCeci s’adresse à vous, esprits du dernier ordre,\nQui, n’étant bons à rien, cherchez surtout à mordre.\nVous vous tourmentez vainement.\nCroyez-vous que vos dents impriment leurs outrages\nSur tant de beaux ouvrages ?\nIls sont pour vous d’airain, d’acier, de diamant.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Serpent_et_la_Lime",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Serpentes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpentes",
+     "selected": true
+    },
+    {
+     "title": "Squamata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squamata",
+     "selected": true
+    },
+    {
+     "title": "Reptiles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reptiles",
+     "selected": true
+    },
+    {
+     "title": "Lepidosauria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lepidosauria",
+     "selected": true
+    },
+    {
+     "title": "Herpétologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herp%C3%A9tologie",
+     "selected": true
+    },
+    {
+     "title": "Organe voméronasal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organe_vom%C3%A9ronasal",
+     "selected": true
+    },
+    {
+     "title": "Hémipénis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9mip%C3%A9nis",
+     "selected": true
+    },
+    {
+     "title": "Ovoviviparité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ovoviviparit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ectotherme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ectotherme",
+     "selected": true
+    },
+    {
+     "title": "Constriction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constriction",
+     "selected": true
+    },
+    {
+     "title": "Serpent marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_marin",
+     "selected": true
+    },
+    {
+     "title": "Hydrophiinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrophiinae",
+     "selected": true
+    },
+    {
+     "title": "Protéroglyphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9roglyphe",
+     "selected": true
+    },
+    {
+     "title": "Solénoglyphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sol%C3%A9noglyphe",
+     "selected": true
+    },
+    {
+     "title": "Najash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Najash",
+     "selected": true
+    },
+    {
+     "title": "Titanoboa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titanoboa",
+     "selected": true
+    },
+    {
+     "title": "Gigantophis garstini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gigantophis_garstini",
+     "selected": true
+    },
+    {
+     "title": "Pachyrhachis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachyrhachis",
+     "selected": true
+    },
+    {
+     "title": "Eupodophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eupodophis",
+     "selected": true
+    },
+    {
+     "title": "Tetrapodophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetrapodophis",
+     "selected": true
+    },
+    {
+     "title": "Dinilysia patagonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinilysia_patagonica",
+     "selected": true
+    },
+    {
+     "title": "Alethinophidia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alethinophidia",
+     "selected": true
+    },
+    {
+     "title": "Boidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boidae",
+     "selected": true
+    },
+    {
+     "title": "Boa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boa",
+     "selected": true
+    },
+    {
+     "title": "Boa constricteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boa_constricteur",
+     "selected": true
+    },
+    {
+     "title": "Boa imperator",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boa_imperator",
+     "selected": true
+    },
+    {
+     "title": "Eunectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eunectes",
+     "selected": true
+    },
+    {
+     "title": "Eunectes murinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eunectes_murinus",
+     "selected": true
+    },
+    {
+     "title": "Eunectes notaeus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eunectes_notaeus",
+     "selected": true
+    },
+    {
+     "title": "Corallus caninus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corallus_caninus",
+     "selected": true
+    },
+    {
+     "title": "Corallus hortulanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corallus_hortulanus",
+     "selected": true
+    },
+    {
+     "title": "Epicrates cenchria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Epicrates_cenchria",
+     "selected": true
+    },
+    {
+     "title": "Chilabothrus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chilabothrus",
+     "selected": true
+    },
+    {
+     "title": "Chilabothrus angulifer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chilabothrus_angulifer",
+     "selected": true
+    },
+    {
+     "title": "Sanzinia madagascariensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanzinia_madagascariensis",
+     "selected": true
+    },
+    {
+     "title": "Eryx jaculus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eryx_jaculus",
+     "selected": true
+    },
+    {
+     "title": "Charina bottae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charina_bottae",
+     "selected": true
+    },
+    {
+     "title": "Pythonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pythonidae",
+     "selected": true
+    },
+    {
+     "title": "Python (genre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_%28genre%29",
+     "selected": true
+    },
+    {
+     "title": "Python royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_royal",
+     "selected": true
+    },
+    {
+     "title": "Python molurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_molurus",
+     "selected": true
+    },
+    {
+     "title": "Python bivittatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_bivittatus",
+     "selected": true
+    },
+    {
+     "title": "Python réticulé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_r%C3%A9ticul%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Python de Seba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_de_Seba",
+     "selected": true
+    },
+    {
+     "title": "Python malais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_malais",
+     "selected": true
+    },
+    {
+     "title": "Python breitensteini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_breitensteini",
+     "selected": true
+    },
+    {
+     "title": "Morelia spilota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morelia_spilota",
+     "selected": true
+    },
+    {
+     "title": "Python vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_vert",
+     "selected": true
+    },
+    {
+     "title": "Aspidites melanocephalus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspidites_melanocephalus",
+     "selected": true
+    },
+    {
+     "title": "Simalia amethistina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Simalia_amethistina",
+     "selected": true
+    },
+    {
+     "title": "Loxocemus bicolor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxocemus_bicolor",
+     "selected": true
+    },
+    {
+     "title": "Xenopeltis unicolor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xenopeltis_unicolor",
+     "selected": true
+    },
+    {
+     "title": "Casarea dussumieri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casarea_dussumieri",
+     "selected": true
+    },
+    {
+     "title": "Acrochordus javanicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acrochordus_javanicus",
+     "selected": true
+    },
+    {
+     "title": "Typhlopidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Typhlopidae",
+     "selected": true
+    },
+    {
+     "title": "Leptotyphlopidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leptotyphlopidae",
+     "selected": true
+    },
+    {
+     "title": "Indotyphlops braminus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indotyphlops_braminus",
+     "selected": true
+    },
+    {
+     "title": "Anilius scytale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anilius_scytale",
+     "selected": true
+    },
+    {
+     "title": "Cylindrophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cylindrophis",
+     "selected": true
+    },
+    {
+     "title": "Colubridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colubridae",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre",
+     "selected": true
+    },
+    {
+     "title": "Natricidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natricidae",
+     "selected": true
+    },
+    {
+     "title": "Natrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natrix",
+     "selected": true
+    },
+    {
+     "title": "Natrix natrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natrix_natrix",
+     "selected": true
+    },
+    {
+     "title": "Natrix helvetica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natrix_helvetica",
+     "selected": true
+    },
+    {
+     "title": "Natrix maura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natrix_maura",
+     "selected": true
+    },
+    {
+     "title": "Natrix tessellata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natrix_tessellata",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre d'Esculape",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre_d%27Esculape",
+     "selected": true
+    },
+    {
+     "title": "Zamenis scalaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zamenis_scalaris",
+     "selected": true
+    },
+    {
+     "title": "Elaphe quatuorlineata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elaphe_quatuorlineata",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre léopard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre_l%C3%A9opard",
+     "selected": true
+    },
+    {
+     "title": "Coronella austriaca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coronella_austriaca",
+     "selected": true
+    },
+    {
+     "title": "Coronella girondica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coronella_girondica",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre verte et jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre_verte_et_jaune",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre de Montpellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre_de_Montpellier",
+     "selected": true
+    },
+    {
+     "title": "Hemorrhois hippocrepis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hemorrhois_hippocrepis",
+     "selected": true
+    },
+    {
+     "title": "Macroprotodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macroprotodon",
+     "selected": true
+    },
+    {
+     "title": "Serpent des blés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_des_bl%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Pantherophis obsoletus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pantherophis_obsoletus",
+     "selected": true
+    },
+    {
+     "title": "Lampropeltis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampropeltis",
+     "selected": true
+    },
+    {
+     "title": "Lampropeltis getula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampropeltis_getula",
+     "selected": true
+    },
+    {
+     "title": "Lampropeltis triangulum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampropeltis_triangulum",
+     "selected": true
+    },
+    {
+     "title": "Thamnophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thamnophis",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre rayée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre_ray%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Heterodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heterodon",
+     "selected": true
+    },
+    {
+     "title": "Heterodon nasicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heterodon_nasicus",
+     "selected": true
+    },
+    {
+     "title": "Heterodon platirhinos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heterodon_platirhinos",
+     "selected": true
+    },
+    {
+     "title": "Pituophis catenifer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pituophis_catenifer",
+     "selected": true
+    },
+    {
+     "title": "Ahaetulla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahaetulla",
+     "selected": true
+    },
+    {
+     "title": "Ahaetulla nasuta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahaetulla_nasuta",
+     "selected": true
+    },
+    {
+     "title": "Ahaetulla prasina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahaetulla_prasina",
+     "selected": true
+    },
+    {
+     "title": "Boiga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boiga",
+     "selected": true
+    },
+    {
+     "title": "Boiga irregularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boiga_irregularis",
+     "selected": true
+    },
+    {
+     "title": "Boiga dendrophila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boiga_dendrophila",
+     "selected": true
+    },
+    {
+     "title": "Dasypeltis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dasypeltis",
+     "selected": true
+    },
+    {
+     "title": "Dasypeltis scabra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dasypeltis_scabra",
+     "selected": true
+    },
+    {
+     "title": "Dispholidus typus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dispholidus_typus",
+     "selected": true
+    },
+    {
+     "title": "Philodryas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philodryas",
+     "selected": true
+    },
+    {
+     "title": "Dipsadidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dipsadidae",
+     "selected": true
+    },
+    {
+     "title": "Couleuvre verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couleuvre_verte",
+     "selected": true
+    },
+    {
+     "title": "Opheodrys aestivus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opheodrys_aestivus",
+     "selected": true
+    },
+    {
+     "title": "Rhabdophis tigrinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhabdophis_tigrinus",
+     "selected": true
+    },
+    {
+     "title": "Erpeton tentaculatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erpeton_tentaculatum",
+     "selected": true
+    },
+    {
+     "title": "Boaedon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boaedon",
+     "selected": true
+    },
+    {
+     "title": "Lamprophiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamprophiidae",
+     "selected": true
+    },
+    {
+     "title": "Coluber constrictor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coluber_constrictor",
+     "selected": true
+    },
+    {
+     "title": "Couresse de la Martinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couresse_de_la_Martinique",
+     "selected": true
+    },
+    {
+     "title": "Elapidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elapidae",
+     "selected": true
+    },
+    {
+     "title": "Cobra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra",
+     "selected": true
+    },
+    {
+     "title": "Naja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naja",
+     "selected": true
+    },
+    {
+     "title": "Cobra indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra_indien",
+     "selected": true
+    },
+    {
+     "title": "Cobra égyptien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra_%C3%A9gyptien",
+     "selected": true
+    },
+    {
+     "title": "Cobra à monocle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra_%C3%A0_monocle",
+     "selected": true
+    },
+    {
+     "title": "Naja nigricollis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naja_nigricollis",
+     "selected": true
+    },
+    {
+     "title": "Cobra du Cap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra_du_Cap",
+     "selected": true
+    },
+    {
+     "title": "Naja melanoleuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naja_melanoleuca",
+     "selected": true
+    },
+    {
+     "title": "Naja philippinensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naja_philippinensis",
+     "selected": true
+    },
+    {
+     "title": "Cobra royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra_royal",
+     "selected": true
+    },
+    {
+     "title": "Hemachatus haemachatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hemachatus_haemachatus",
+     "selected": true
+    },
+    {
+     "title": "Dendroaspis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendroaspis",
+     "selected": true
+    },
+    {
+     "title": "Dendroaspis polylepis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendroaspis_polylepis",
+     "selected": true
+    },
+    {
+     "title": "Dendroaspis angusticeps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendroaspis_angusticeps",
+     "selected": true
+    },
+    {
+     "title": "Dendroaspis viridis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendroaspis_viridis",
+     "selected": true
+    },
+    {
+     "title": "Dendroaspis jamesoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dendroaspis_jamesoni",
+     "selected": true
+    },
+    {
+     "title": "Bungarus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bungarus",
+     "selected": true
+    },
+    {
+     "title": "Bungarus fasciatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bungarus_fasciatus",
+     "selected": true
+    },
+    {
+     "title": "Bongare indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bongare_indien",
+     "selected": true
+    },
+    {
+     "title": "Bungarus multicinctus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bungarus_multicinctus",
+     "selected": true
+    },
+    {
+     "title": "Serpent corail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_corail",
+     "selected": true
+    },
+    {
+     "title": "Micrurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micrurus",
+     "selected": true
+    },
+    {
+     "title": "Micrurus corallinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micrurus_corallinus",
+     "selected": true
+    },
+    {
+     "title": "Taïpan du désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ta%C3%AFpan_du_d%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Pseudonaja textilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudonaja_textilis",
+     "selected": true
+    },
+    {
+     "title": "Serpent-tigre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent-tigre",
+     "selected": true
+    },
+    {
+     "title": "Pseudechis australis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudechis_australis",
+     "selected": true
+    },
+    {
+     "title": "Serpent noir à ventre rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_noir_%C3%A0_ventre_rouge",
+     "selected": true
+    },
+    {
+     "title": "Acanthophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acanthophis",
+     "selected": true
+    },
+    {
+     "title": "Vipère de la mort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_de_la_mort",
+     "selected": true
+    },
+    {
+     "title": "Laticauda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laticauda",
+     "selected": true
+    },
+    {
+     "title": "Laticauda colubrina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laticauda_colubrina",
+     "selected": true
+    },
+    {
+     "title": "Hydrophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrophis",
+     "selected": true
+    },
+    {
+     "title": "Hydrophis platurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrophis_platurus",
+     "selected": true
+    },
+    {
+     "title": "Hydrophis belcheri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrophis_belcheri",
+     "selected": true
+    },
+    {
+     "title": "Aipysurus laevis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aipysurus_laevis",
+     "selected": true
+    },
+    {
+     "title": "Atractaspis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atractaspis",
+     "selected": true
+    },
+    {
+     "title": "Viperidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viperidae",
+     "selected": true
+    },
+    {
+     "title": "Viperinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viperinae",
+     "selected": true
+    },
+    {
+     "title": "Vipera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vipera",
+     "selected": true
+    },
+    {
+     "title": "Vipère aspic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_aspic",
+     "selected": true
+    },
+    {
+     "title": "Vipère péliade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_p%C3%A9liade",
+     "selected": true
+    },
+    {
+     "title": "Vipère d'Orsini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_d%27Orsini",
+     "selected": true
+    },
+    {
+     "title": "Vipère de Séoane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_de_S%C3%A9oane",
+     "selected": true
+    },
+    {
+     "title": "Vipera latastei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vipera_latastei",
+     "selected": true
+    },
+    {
+     "title": "Vipera ammodytes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vipera_ammodytes",
+     "selected": true
+    },
+    {
+     "title": "Vipera kaznakovi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vipera_kaznakovi",
+     "selected": true
+    },
+    {
+     "title": "Vipère ottomane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_ottomane",
+     "selected": true
+    },
+    {
+     "title": "Macrovipera lebetinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrovipera_lebetinus",
+     "selected": true
+    },
+    {
+     "title": "Macrovipera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrovipera",
+     "selected": true
+    },
+    {
+     "title": "Daboia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daboia",
+     "selected": true
+    },
+    {
+     "title": "Daboia russelii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daboia_russelii",
+     "selected": true
+    },
+    {
+     "title": "Bitis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bitis",
+     "selected": true
+    },
+    {
+     "title": "Vipère heurtante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_heurtante",
+     "selected": true
+    },
+    {
+     "title": "Vipère du Gabon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_du_Gabon",
+     "selected": true
+    },
+    {
+     "title": "Vipère rhinocéros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_rhinoc%C3%A9ros",
+     "selected": true
+    },
+    {
+     "title": "Bitis atropos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bitis_atropos",
+     "selected": true
+    },
+    {
+     "title": "Cerastes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerastes",
+     "selected": true
+    },
+    {
+     "title": "Vipère à cornes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_%C3%A0_cornes",
+     "selected": true
+    },
+    {
+     "title": "Cerastes vipera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerastes_vipera",
+     "selected": true
+    },
+    {
+     "title": "Echis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echis",
+     "selected": true
+    },
+    {
+     "title": "Echis carinatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echis_carinatus",
+     "selected": true
+    },
+    {
+     "title": "Atheris squamigera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atheris_squamigera",
+     "selected": true
+    },
+    {
+     "title": "Atheris hispida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atheris_hispida",
+     "selected": true
+    },
+    {
+     "title": "Causus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Causus",
+     "selected": true
+    },
+    {
+     "title": "Pseudocerastes urarachnoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudocerastes_urarachnoides",
+     "selected": true
+    },
+    {
+     "title": "Crotalinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalinae",
+     "selected": true
+    },
+    {
+     "title": "Crotalus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus",
+     "selected": true
+    },
+    {
+     "title": "Crotalus atrox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus_atrox",
+     "selected": true
+    },
+    {
+     "title": "Crotale diamantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotale_diamantin",
+     "selected": true
+    },
+    {
+     "title": "Crotalus horridus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus_horridus",
+     "selected": true
+    },
+    {
+     "title": "Crotalus cerastes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus_cerastes",
+     "selected": true
+    },
+    {
+     "title": "Crotale cascabelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotale_cascabelle",
+     "selected": true
+    },
+    {
+     "title": "Crotalus viridis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus_viridis",
+     "selected": true
+    },
+    {
+     "title": "Crotalus scutulatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus_scutulatus",
+     "selected": true
+    },
+    {
+     "title": "Crotalus oreganus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crotalus_oreganus",
+     "selected": true
+    },
+    {
+     "title": "Sistrurus catenatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sistrurus_catenatus",
+     "selected": true
+    },
+    {
+     "title": "Agkistrodon contortrix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agkistrodon_contortrix",
+     "selected": true
+    },
+    {
+     "title": "Mocassin d'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mocassin_d%27eau",
+     "selected": true
+    },
+    {
+     "title": "Bothrops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bothrops",
+     "selected": true
+    },
+    {
+     "title": "Bothrops lanceolatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bothrops_lanceolatus",
+     "selected": true
+    },
+    {
+     "title": "Fer de lance commun (serpent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fer_de_lance_commun_%28serpent%29",
+     "selected": true
+    },
+    {
+     "title": "Bothrops asper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bothrops_asper",
+     "selected": true
+    },
+    {
+     "title": "Bothrops jararaca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bothrops_jararaca",
+     "selected": true
+    },
+    {
+     "title": "Jararaca-ilhoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jararaca-ilhoa",
+     "selected": true
+    },
+    {
+     "title": "Bothrops alternatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bothrops_alternatus",
+     "selected": true
+    },
+    {
+     "title": "Vipère de Schlegel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_de_Schlegel",
+     "selected": true
+    },
+    {
+     "title": "Lachesis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lachesis",
+     "selected": true
+    },
+    {
+     "title": "Lachesis muta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lachesis_muta",
+     "selected": true
+    },
+    {
+     "title": "Trimeresurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trimeresurus",
+     "selected": true
+    },
+    {
+     "title": "Trimeresurus albolabris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trimeresurus_albolabris",
+     "selected": true
+    },
+    {
+     "title": "Trimeresurus insularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trimeresurus_insularis",
+     "selected": true
+    },
+    {
+     "title": "Tropidolaemus wagleri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tropidolaemus_wagleri",
+     "selected": true
+    },
+    {
+     "title": "Calloselasma rhodostoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calloselasma_rhodostoma",
+     "selected": true
+    },
+    {
+     "title": "Deinagkistrodon acutus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deinagkistrodon_acutus",
+     "selected": true
+    },
+    {
+     "title": "Protobothrops flavoviridis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protobothrops_flavoviridis",
+     "selected": true
+    },
+    {
+     "title": "Protobothrops mucrosquamatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protobothrops_mucrosquamatus",
+     "selected": true
+    },
+    {
+     "title": "Gloydius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gloydius",
+     "selected": true
+    },
+    {
+     "title": "Gloydius blomhoffii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gloydius_blomhoffii",
+     "selected": true
+    },
+    {
+     "title": "Venin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Venin",
+     "selected": true
+    },
+    {
+     "title": "Hémotoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9motoxine",
+     "selected": true
+    },
+    {
+     "title": "Captopril",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Captopril",
+     "selected": true
+    },
+    {
+     "title": "Morsure de serpent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morsure_de_serpent",
+     "selected": true
+    },
+    {
+     "title": "Envenimation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Envenimation",
+     "selected": true
+    },
+    {
+     "title": "Antivenin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antivenin",
+     "selected": true
+    },
+    {
+     "title": "Aspivenin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspivenin",
+     "selected": true
+    },
+    {
+     "title": "Pierre à venin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_%C3%A0_venin",
+     "selected": true
+    },
+    {
+     "title": "Albert Calmette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Calmette",
+     "selected": true
+    },
+    {
+     "title": "Vital Brazil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vital_Brazil",
+     "selected": true
+    },
+    {
+     "title": "Institut Butantan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_Butantan",
+     "selected": true
+    },
+    {
+     "title": "Césaire Phisalix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9saire_Phisalix",
+     "selected": true
+    },
+    {
+     "title": "Marie Phisalix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Phisalix",
+     "selected": true
+    },
+    {
+     "title": "Mithridatisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mithridatisation",
+     "selected": true
+    },
+    {
+     "title": "Ophiophobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophiophobie",
+     "selected": true
+    },
+    {
+     "title": "Circaète Jean-le-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circa%C3%A8te_Jean-le-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Messager sagittaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messager_sagittaire",
+     "selected": true
+    },
+    {
+     "title": "Serpent dans la culture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_dans_la_culture",
+     "selected": true
+    },
+    {
+     "title": "Bâton de Moïse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2ton_de_Mo%C3%AFse",
+     "selected": true
+    },
+    {
+     "title": "Ouroboros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouroboros",
+     "selected": true
+    },
+    {
+     "title": "Bâton d'Asclépios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2ton_d%27Ascl%C3%A9pios",
+     "selected": true
+    },
+    {
+     "title": "Caducée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caduc%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Coupe d'Hygie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_d%27Hygie",
+     "selected": true
+    },
+    {
+     "title": "Méduse (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9duse_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Python (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Python_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Hydre de Lerne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydre_de_Lerne",
+     "selected": true
+    },
+    {
+     "title": "Laocoon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laocoon",
+     "selected": true
+    },
+    {
+     "title": "Groupe du Laocoon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_du_Laocoon",
+     "selected": true
+    },
+    {
+     "title": "Échidna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chidna",
+     "selected": true
+    },
+    {
+     "title": "Apophis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apophis",
+     "selected": true
+    },
+    {
+     "title": "Ouadjet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouadjet",
+     "selected": true
+    },
+    {
+     "title": "Uræus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ur%C3%A6us",
+     "selected": true
+    },
+    {
+     "title": "Mehen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mehen",
+     "selected": true
+    },
+    {
+     "title": "Nāga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C4%81ga",
+     "selected": true
+    },
+    {
+     "title": "Ananta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ananta",
+     "selected": true
+    },
+    {
+     "title": "Jörmungand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B6rmungand",
+     "selected": true
+    },
+    {
+     "title": "Nídhögg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%ADdh%C3%B6gg",
+     "selected": true
+    },
+    {
+     "title": "Serpent arc-en-ciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_arc-en-ciel",
+     "selected": true
+    },
+    {
+     "title": "Kukulkan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kukulkan",
+     "selected": true
+    },
+    {
+     "title": "Basilic (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilic_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Vouivre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vouivre",
+     "selected": true
+    },
+    {
+     "title": "Serpent à plumes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_%C3%A0_plumes",
+     "selected": true
+    },
+    {
+     "title": "Damballa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Damballa",
+     "selected": true
+    },
+    {
+     "title": "Charmeur de serpents",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charmeur_de_serpents",
+     "selected": true
+    },
+    {
+     "title": "Serpent de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Ophiuchus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophiuchus",
+     "selected": true
+    },
+    {
+     "title": "Serpent (constellation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpent_%28constellation%29",
+     "selected": true
+    },
+    {
+     "title": "Tumulus du Grand serpent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tumulus_du_Grand_serpent",
+     "selected": true
+    },
+    {
+     "title": "Kaa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaa",
+     "selected": true
+    },
+    {
+     "title": "Des serpents dans l'avion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Des_serpents_dans_l%27avion",
+     "selected": true
+    },
+    {
+     "title": "Anaconda, le prédateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anaconda%2C_le_pr%C3%A9dateur",
+     "selected": true
+    },
+    {
+     "title": "Serpents et échelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpents_et_%C3%A9chelles",
+     "selected": true
+    },
+    {
+     "title": "Alcool de serpent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcool_de_serpent",
+     "selected": true
+    },
+    {
+     "title": "Gorgones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorgones",
+     "selected": true
+    },
+    {
+     "title": "Quetzalcóatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quetzalc%C3%B3atl",
+     "selected": true
+    },
+    {
+     "title": "Légende du serpent blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gende_du_serpent_blanc",
+     "selected": true
+    },
+    {
+     "title": "Le Serpent et la Lime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Serpent_et_la_Lime",
+     "selected": true
+    },
+    {
+     "title": "Mélusine (fée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_%28f%C3%A9e%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le corps, la vie et les origines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:serpentes",
+      "fr:title:squamata",
+      "fr:title:reptiles",
+      "fr:title:lepidosauria",
+      "fr:title:herpétologie",
+      "fr:title:organe voméronasal",
+      "fr:title:hémipénis",
+      "fr:title:ovoviviparité",
+      "fr:title:ectotherme",
+      "fr:title:constriction",
+      "fr:title:serpent marin",
+      "fr:title:hydrophiinae",
+      "fr:title:protéroglyphe",
+      "fr:title:solénoglyphe",
+      "fr:title:najash",
+      "fr:title:titanoboa",
+      "fr:title:gigantophis garstini",
+      "fr:title:pachyrhachis",
+      "fr:title:eupodophis",
+      "fr:title:tetrapodophis",
+      "fr:title:dinilysia patagonica",
+      "fr:title:alethinophidia"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les boas, les pythons et les serpents fouisseurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:boidae",
+      "fr:title:boa",
+      "fr:title:boa constricteur",
+      "fr:title:boa imperator",
+      "fr:title:eunectes",
+      "fr:title:eunectes murinus",
+      "fr:title:eunectes notaeus",
+      "fr:title:corallus caninus",
+      "fr:title:corallus hortulanus",
+      "fr:title:epicrates cenchria",
+      "fr:title:chilabothrus",
+      "fr:title:chilabothrus angulifer",
+      "fr:title:sanzinia madagascariensis",
+      "fr:title:eryx jaculus",
+      "fr:title:charina bottae",
+      "fr:title:pythonidae",
+      "fr:title:python (genre)",
+      "fr:title:python royal",
+      "fr:title:python molurus",
+      "fr:title:python bivittatus",
+      "fr:title:python réticulé",
+      "fr:title:python de seba",
+      "fr:title:python malais",
+      "fr:title:python breitensteini",
+      "fr:title:morelia spilota",
+      "fr:title:python vert",
+      "fr:title:aspidites melanocephalus",
+      "fr:title:simalia amethistina",
+      "fr:title:loxocemus bicolor",
+      "fr:title:xenopeltis unicolor",
+      "fr:title:casarea dussumieri",
+      "fr:title:acrochordus javanicus",
+      "fr:title:typhlopidae",
+      "fr:title:leptotyphlopidae",
+      "fr:title:indotyphlops braminus",
+      "fr:title:anilius scytale",
+      "fr:title:cylindrophis"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les couleuvres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:colubridae",
+      "fr:title:couleuvre",
+      "fr:title:natricidae",
+      "fr:title:natrix",
+      "fr:title:natrix natrix",
+      "fr:title:natrix helvetica",
+      "fr:title:natrix maura",
+      "fr:title:natrix tessellata",
+      "fr:title:couleuvre d'esculape",
+      "fr:title:zamenis scalaris",
+      "fr:title:elaphe quatuorlineata",
+      "fr:title:couleuvre léopard",
+      "fr:title:coronella austriaca",
+      "fr:title:coronella girondica",
+      "fr:title:couleuvre verte et jaune",
+      "fr:title:couleuvre de montpellier",
+      "fr:title:hemorrhois hippocrepis",
+      "fr:title:macroprotodon",
+      "fr:title:serpent des blés",
+      "fr:title:pantherophis obsoletus",
+      "fr:title:lampropeltis",
+      "fr:title:lampropeltis getula",
+      "fr:title:lampropeltis triangulum",
+      "fr:title:thamnophis",
+      "fr:title:couleuvre rayée",
+      "fr:title:heterodon",
+      "fr:title:heterodon nasicus",
+      "fr:title:heterodon platirhinos",
+      "fr:title:pituophis catenifer",
+      "fr:title:ahaetulla",
+      "fr:title:ahaetulla nasuta",
+      "fr:title:ahaetulla prasina",
+      "fr:title:boiga",
+      "fr:title:boiga irregularis",
+      "fr:title:boiga dendrophila",
+      "fr:title:dasypeltis",
+      "fr:title:dasypeltis scabra",
+      "fr:title:dispholidus typus",
+      "fr:title:philodryas",
+      "fr:title:dipsadidae",
+      "fr:title:couleuvre verte",
+      "fr:title:opheodrys aestivus",
+      "fr:title:rhabdophis tigrinus",
+      "fr:title:erpeton tentaculatum",
+      "fr:title:boaedon",
+      "fr:title:lamprophiidae",
+      "fr:title:coluber constrictor",
+      "fr:title:couresse de la martinique"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les cobras, les mambas et les serpents marins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:elapidae",
+      "fr:title:cobra",
+      "fr:title:naja",
+      "fr:title:cobra indien",
+      "fr:title:cobra égyptien",
+      "fr:title:cobra à monocle",
+      "fr:title:naja nigricollis",
+      "fr:title:cobra du cap",
+      "fr:title:naja melanoleuca",
+      "fr:title:naja philippinensis",
+      "fr:title:cobra royal",
+      "fr:title:hemachatus haemachatus",
+      "fr:title:dendroaspis",
+      "fr:title:dendroaspis polylepis",
+      "fr:title:dendroaspis angusticeps",
+      "fr:title:dendroaspis viridis",
+      "fr:title:dendroaspis jamesoni",
+      "fr:title:bungarus",
+      "fr:title:bungarus fasciatus",
+      "fr:title:bongare indien",
+      "fr:title:bungarus multicinctus",
+      "fr:title:serpent corail",
+      "fr:title:micrurus",
+      "fr:title:micrurus corallinus",
+      "fr:title:taïpan du désert",
+      "fr:title:pseudonaja textilis",
+      "fr:title:serpent-tigre",
+      "fr:title:pseudechis australis",
+      "fr:title:serpent noir à ventre rouge",
+      "fr:title:acanthophis",
+      "fr:title:vipère de la mort",
+      "fr:title:laticauda",
+      "fr:title:laticauda colubrina",
+      "fr:title:hydrophis",
+      "fr:title:hydrophis platurus",
+      "fr:title:hydrophis belcheri",
+      "fr:title:aipysurus laevis",
+      "fr:title:atractaspis"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les vipères et les crotales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:viperidae",
+      "fr:title:viperinae",
+      "fr:title:vipera",
+      "fr:title:vipère aspic",
+      "fr:title:vipère péliade",
+      "fr:title:vipère d'orsini",
+      "fr:title:vipère de séoane",
+      "fr:title:vipera latastei",
+      "fr:title:vipera ammodytes",
+      "fr:title:vipera kaznakovi",
+      "fr:title:vipère ottomane",
+      "fr:title:macrovipera lebetinus",
+      "fr:title:macrovipera",
+      "fr:title:daboia",
+      "fr:title:daboia russelii",
+      "fr:title:bitis",
+      "fr:title:vipère heurtante",
+      "fr:title:vipère du gabon",
+      "fr:title:vipère rhinocéros",
+      "fr:title:bitis atropos",
+      "fr:title:cerastes",
+      "fr:title:vipère à cornes",
+      "fr:title:cerastes vipera",
+      "fr:title:echis",
+      "fr:title:echis carinatus",
+      "fr:title:atheris squamigera",
+      "fr:title:atheris hispida",
+      "fr:title:causus",
+      "fr:title:pseudocerastes urarachnoides",
+      "fr:title:crotalinae",
+      "fr:title:crotalus",
+      "fr:title:crotalus atrox",
+      "fr:title:crotale diamantin",
+      "fr:title:crotalus horridus",
+      "fr:title:crotalus cerastes",
+      "fr:title:crotale cascabelle",
+      "fr:title:crotalus viridis",
+      "fr:title:crotalus scutulatus",
+      "fr:title:crotalus oreganus",
+      "fr:title:sistrurus catenatus",
+      "fr:title:agkistrodon contortrix",
+      "fr:title:mocassin d'eau",
+      "fr:title:bothrops",
+      "fr:title:bothrops lanceolatus",
+      "fr:title:fer de lance commun (serpent)",
+      "fr:title:bothrops asper",
+      "fr:title:bothrops jararaca",
+      "fr:title:jararaca-ilhoa",
+      "fr:title:bothrops alternatus",
+      "fr:title:vipère de schlegel",
+      "fr:title:lachesis",
+      "fr:title:lachesis muta",
+      "fr:title:trimeresurus",
+      "fr:title:trimeresurus albolabris",
+      "fr:title:trimeresurus insularis",
+      "fr:title:tropidolaemus wagleri",
+      "fr:title:calloselasma rhodostoma",
+      "fr:title:deinagkistrodon acutus",
+      "fr:title:protobothrops flavoviridis",
+      "fr:title:protobothrops mucrosquamatus",
+      "fr:title:gloydius",
+      "fr:title:gloydius blomhoffii"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les venins et les morsures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:venin",
+      "fr:title:hémotoxine",
+      "fr:title:captopril",
+      "fr:title:morsure de serpent",
+      "fr:title:envenimation",
+      "fr:title:antivenin",
+      "fr:title:aspivenin",
+      "fr:title:pierre à venin",
+      "fr:title:albert calmette",
+      "fr:title:vital brazil",
+      "fr:title:institut butantan",
+      "fr:title:césaire phisalix",
+      "fr:title:marie phisalix",
+      "fr:title:mithridatisation",
+      "fr:title:ophiophobie",
+      "fr:title:circaète jean-le-blanc",
+      "fr:title:messager sagittaire"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Le serpent, les hommes et les mythes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:serpent dans la culture",
+      "fr:title:bâton de moïse",
+      "fr:title:ouroboros",
+      "fr:title:bâton d'asclépios",
+      "fr:title:caducée",
+      "fr:title:coupe d'hygie",
+      "fr:title:méduse (mythologie)",
+      "fr:title:python (mythologie)",
+      "fr:title:hydre de lerne",
+      "fr:title:laocoon",
+      "fr:title:groupe du laocoon",
+      "fr:title:échidna",
+      "fr:title:apophis",
+      "fr:title:ouadjet",
+      "fr:title:uræus",
+      "fr:title:mehen",
+      "fr:title:nāga",
+      "fr:title:ananta",
+      "fr:title:jörmungand",
+      "fr:title:nídhögg",
+      "fr:title:serpent arc-en-ciel",
+      "fr:title:kukulkan",
+      "fr:title:basilic (mythologie)",
+      "fr:title:vouivre",
+      "fr:title:serpent à plumes",
+      "fr:title:damballa",
+      "fr:title:charmeur de serpents",
+      "fr:title:serpent de mer",
+      "fr:title:ophiuchus",
+      "fr:title:serpent (constellation)",
+      "fr:title:tumulus du grand serpent",
+      "fr:title:kaa",
+      "fr:title:des serpents dans l'avion",
+      "fr:title:anaconda, le prédateur",
+      "fr:title:serpents et échelles",
+      "fr:title:alcool de serpent",
+      "fr:title:gorgones",
+      "fr:title:quetzalcóatl",
+      "fr:title:légende du serpent blanc",
+      "fr:title:le serpent et la lime",
+      "fr:title:mélusine (fée)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:serpentes",
+    "fr:title:squamata",
+    "fr:title:reptiles",
+    "fr:title:lepidosauria",
+    "fr:title:herpétologie",
+    "fr:title:organe voméronasal",
+    "fr:title:hémipénis",
+    "fr:title:ovoviviparité",
+    "fr:title:ectotherme",
+    "fr:title:constriction",
+    "fr:title:serpent marin",
+    "fr:title:hydrophiinae",
+    "fr:title:protéroglyphe",
+    "fr:title:solénoglyphe",
+    "fr:title:najash",
+    "fr:title:titanoboa",
+    "fr:title:gigantophis garstini",
+    "fr:title:pachyrhachis",
+    "fr:title:eupodophis",
+    "fr:title:tetrapodophis",
+    "fr:title:dinilysia patagonica",
+    "fr:title:alethinophidia",
+    "fr:title:boidae",
+    "fr:title:boa",
+    "fr:title:boa constricteur",
+    "fr:title:boa imperator",
+    "fr:title:eunectes",
+    "fr:title:eunectes murinus",
+    "fr:title:eunectes notaeus",
+    "fr:title:corallus caninus",
+    "fr:title:corallus hortulanus",
+    "fr:title:epicrates cenchria",
+    "fr:title:chilabothrus",
+    "fr:title:chilabothrus angulifer",
+    "fr:title:sanzinia madagascariensis",
+    "fr:title:eryx jaculus",
+    "fr:title:charina bottae",
+    "fr:title:pythonidae",
+    "fr:title:python (genre)",
+    "fr:title:python royal",
+    "fr:title:python molurus",
+    "fr:title:python bivittatus",
+    "fr:title:python réticulé",
+    "fr:title:python de seba",
+    "fr:title:python malais",
+    "fr:title:python breitensteini",
+    "fr:title:morelia spilota",
+    "fr:title:python vert",
+    "fr:title:aspidites melanocephalus",
+    "fr:title:simalia amethistina",
+    "fr:title:loxocemus bicolor",
+    "fr:title:xenopeltis unicolor",
+    "fr:title:casarea dussumieri",
+    "fr:title:acrochordus javanicus",
+    "fr:title:typhlopidae",
+    "fr:title:leptotyphlopidae",
+    "fr:title:indotyphlops braminus",
+    "fr:title:anilius scytale",
+    "fr:title:cylindrophis",
+    "fr:title:colubridae",
+    "fr:title:couleuvre",
+    "fr:title:natricidae",
+    "fr:title:natrix",
+    "fr:title:natrix natrix",
+    "fr:title:natrix helvetica",
+    "fr:title:natrix maura",
+    "fr:title:natrix tessellata",
+    "fr:title:couleuvre d'esculape",
+    "fr:title:zamenis scalaris",
+    "fr:title:elaphe quatuorlineata",
+    "fr:title:couleuvre léopard",
+    "fr:title:coronella austriaca",
+    "fr:title:coronella girondica",
+    "fr:title:couleuvre verte et jaune",
+    "fr:title:couleuvre de montpellier",
+    "fr:title:hemorrhois hippocrepis",
+    "fr:title:macroprotodon",
+    "fr:title:serpent des blés",
+    "fr:title:pantherophis obsoletus",
+    "fr:title:lampropeltis",
+    "fr:title:lampropeltis getula",
+    "fr:title:lampropeltis triangulum",
+    "fr:title:thamnophis",
+    "fr:title:couleuvre rayée",
+    "fr:title:heterodon",
+    "fr:title:heterodon nasicus",
+    "fr:title:heterodon platirhinos",
+    "fr:title:pituophis catenifer",
+    "fr:title:ahaetulla",
+    "fr:title:ahaetulla nasuta",
+    "fr:title:ahaetulla prasina",
+    "fr:title:boiga",
+    "fr:title:boiga irregularis",
+    "fr:title:boiga dendrophila",
+    "fr:title:dasypeltis",
+    "fr:title:dasypeltis scabra",
+    "fr:title:dispholidus typus",
+    "fr:title:philodryas",
+    "fr:title:dipsadidae",
+    "fr:title:couleuvre verte",
+    "fr:title:opheodrys aestivus",
+    "fr:title:rhabdophis tigrinus",
+    "fr:title:erpeton tentaculatum",
+    "fr:title:boaedon",
+    "fr:title:lamprophiidae",
+    "fr:title:coluber constrictor",
+    "fr:title:couresse de la martinique",
+    "fr:title:elapidae",
+    "fr:title:cobra",
+    "fr:title:naja",
+    "fr:title:cobra indien",
+    "fr:title:cobra égyptien",
+    "fr:title:cobra à monocle",
+    "fr:title:naja nigricollis",
+    "fr:title:cobra du cap",
+    "fr:title:naja melanoleuca",
+    "fr:title:naja philippinensis",
+    "fr:title:cobra royal",
+    "fr:title:hemachatus haemachatus",
+    "fr:title:dendroaspis",
+    "fr:title:dendroaspis polylepis",
+    "fr:title:dendroaspis angusticeps",
+    "fr:title:dendroaspis viridis",
+    "fr:title:dendroaspis jamesoni",
+    "fr:title:bungarus",
+    "fr:title:bungarus fasciatus",
+    "fr:title:bongare indien",
+    "fr:title:bungarus multicinctus",
+    "fr:title:serpent corail",
+    "fr:title:micrurus",
+    "fr:title:micrurus corallinus",
+    "fr:title:taïpan du désert",
+    "fr:title:pseudonaja textilis",
+    "fr:title:serpent-tigre",
+    "fr:title:pseudechis australis",
+    "fr:title:serpent noir à ventre rouge",
+    "fr:title:acanthophis",
+    "fr:title:vipère de la mort",
+    "fr:title:laticauda",
+    "fr:title:laticauda colubrina",
+    "fr:title:hydrophis",
+    "fr:title:hydrophis platurus",
+    "fr:title:hydrophis belcheri",
+    "fr:title:aipysurus laevis",
+    "fr:title:atractaspis",
+    "fr:title:viperidae",
+    "fr:title:viperinae",
+    "fr:title:vipera",
+    "fr:title:vipère aspic",
+    "fr:title:vipère péliade",
+    "fr:title:vipère d'orsini",
+    "fr:title:vipère de séoane",
+    "fr:title:vipera latastei",
+    "fr:title:vipera ammodytes",
+    "fr:title:vipera kaznakovi",
+    "fr:title:vipère ottomane",
+    "fr:title:macrovipera lebetinus",
+    "fr:title:macrovipera",
+    "fr:title:daboia",
+    "fr:title:daboia russelii",
+    "fr:title:bitis",
+    "fr:title:vipère heurtante",
+    "fr:title:vipère du gabon",
+    "fr:title:vipère rhinocéros",
+    "fr:title:bitis atropos",
+    "fr:title:cerastes",
+    "fr:title:vipère à cornes",
+    "fr:title:cerastes vipera",
+    "fr:title:echis",
+    "fr:title:echis carinatus",
+    "fr:title:atheris squamigera",
+    "fr:title:atheris hispida",
+    "fr:title:causus",
+    "fr:title:pseudocerastes urarachnoides",
+    "fr:title:crotalinae",
+    "fr:title:crotalus",
+    "fr:title:crotalus atrox",
+    "fr:title:crotale diamantin",
+    "fr:title:crotalus horridus",
+    "fr:title:crotalus cerastes",
+    "fr:title:crotale cascabelle",
+    "fr:title:crotalus viridis",
+    "fr:title:crotalus scutulatus",
+    "fr:title:crotalus oreganus",
+    "fr:title:sistrurus catenatus",
+    "fr:title:agkistrodon contortrix",
+    "fr:title:mocassin d'eau",
+    "fr:title:bothrops",
+    "fr:title:bothrops lanceolatus",
+    "fr:title:fer de lance commun (serpent)",
+    "fr:title:bothrops asper",
+    "fr:title:bothrops jararaca",
+    "fr:title:jararaca-ilhoa",
+    "fr:title:bothrops alternatus",
+    "fr:title:vipère de schlegel",
+    "fr:title:lachesis",
+    "fr:title:lachesis muta",
+    "fr:title:trimeresurus",
+    "fr:title:trimeresurus albolabris",
+    "fr:title:trimeresurus insularis",
+    "fr:title:tropidolaemus wagleri",
+    "fr:title:calloselasma rhodostoma",
+    "fr:title:deinagkistrodon acutus",
+    "fr:title:protobothrops flavoviridis",
+    "fr:title:protobothrops mucrosquamatus",
+    "fr:title:gloydius",
+    "fr:title:gloydius blomhoffii",
+    "fr:title:venin",
+    "fr:title:hémotoxine",
+    "fr:title:captopril",
+    "fr:title:morsure de serpent",
+    "fr:title:envenimation",
+    "fr:title:antivenin",
+    "fr:title:aspivenin",
+    "fr:title:pierre à venin",
+    "fr:title:albert calmette",
+    "fr:title:vital brazil",
+    "fr:title:institut butantan",
+    "fr:title:césaire phisalix",
+    "fr:title:marie phisalix",
+    "fr:title:mithridatisation",
+    "fr:title:ophiophobie",
+    "fr:title:circaète jean-le-blanc",
+    "fr:title:messager sagittaire",
+    "fr:title:serpent dans la culture",
+    "fr:title:bâton de moïse",
+    "fr:title:ouroboros",
+    "fr:title:bâton d'asclépios",
+    "fr:title:caducée",
+    "fr:title:coupe d'hygie",
+    "fr:title:méduse (mythologie)",
+    "fr:title:python (mythologie)",
+    "fr:title:hydre de lerne",
+    "fr:title:laocoon",
+    "fr:title:groupe du laocoon",
+    "fr:title:échidna",
+    "fr:title:apophis",
+    "fr:title:ouadjet",
+    "fr:title:uræus",
+    "fr:title:mehen",
+    "fr:title:nāga",
+    "fr:title:ananta",
+    "fr:title:jörmungand",
+    "fr:title:nídhögg",
+    "fr:title:serpent arc-en-ciel",
+    "fr:title:kukulkan",
+    "fr:title:basilic (mythologie)",
+    "fr:title:vouivre",
+    "fr:title:serpent à plumes",
+    "fr:title:damballa",
+    "fr:title:charmeur de serpents",
+    "fr:title:serpent de mer",
+    "fr:title:ophiuchus",
+    "fr:title:serpent (constellation)",
+    "fr:title:tumulus du grand serpent",
+    "fr:title:kaa",
+    "fr:title:des serpents dans l'avion",
+    "fr:title:anaconda, le prédateur",
+    "fr:title:serpents et échelles",
+    "fr:title:alcool de serpent",
+    "fr:title:gorgones",
+    "fr:title:quetzalcóatl",
+    "fr:title:légende du serpent blanc",
+    "fr:title:le serpent et la lime",
+    "fr:title:mélusine (fée)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Indian_Cobra%2C_crop.jpg",
+    "title": "Indian_Cobra,_crop.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:BennyTrapp_Natrix_helvetica.jpg",
+    "title": "BennyTrapp_Natrix_helvetica.jpg"
+   }
+  }
+ ]
+}

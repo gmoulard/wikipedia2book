@@ -1,0 +1,1080 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-bonsais",
+   "name": "Les bonsaïs",
+   "book_title": "Les bonsaïs",
+   "book_subtitle": "L'arbre miniature : histoire, gestes et espèces cultivées en pot",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "L'art du bonsaï et du penjing, ses maîtres et ses musées, les gestes de culture, les arbres les plus employés et les arts voisins du Japon et de la Chine.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le bonsaï, l'arbre miniature cultivé en pot, son histoire et les espèces qu'il emploie. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nSept chapitres se suivent. Le premier raconte l'art du bonsaï et du penjing, avec quelques arbres célèbres, des maîtres et des musées. Le deuxième explique l'arrosage, la ligature, le rempotage, la taille et la multiplication. Les quatre suivants présentent les arbres : conifères, feuillus, arbres à fleurs et à fruits, puis espèces de climat chaud cultivées à l'intérieur. Le dernier s'ouvre aux arts voisins, des pierres suiseki aux jardins japonais et chinois.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un érable trident du musée national américain du bonsaï et du penjing, dont les racines enserrent une roche. La dernière page montre un pin blanc du Japon exposé en Suisse. La conclusion est « Le Pavillon de porcelaine », poème chinois adapté par Judith Gautier et pris sur Wikisource : un paysage en miniature et son reflet.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les articles sur les arbres décrivent surtout l'espèce dans la nature, et parlent parfois peu de sa culture en pot. Ce livre ne remplace pas un manuel de culture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Pavillon de porcelaine — Judith Gautier\n\nAu milieu du petit lac artificiel s’élève un pavillon de porcelaine verte et blanche ; on y arrive par un pont de jade qui se voûte comme le dos d’un tigre.\n\nDans ce pavillon quelques amis vêtus de robes claires boivent ensemble des tasses de vin tiède.\n\nIls causent gaiement ou tracent des vers en repoussant leurs chapeaux en arrière, en relevant un peu leurs manches,\n\nEt, dans le lac où le petit pont renversé semble un croissant de jade, quelques amis vêtus de robes claires boivent, la tête en bas, dans un pavillon de porcelaine.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Livre_de_jade_(1867)/Le_Vin/Le_Pavillon_de_porcelaine",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Bonsaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonsa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Penjing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penjing",
+     "selected": true
+    },
+    {
+     "title": "Pin de Yamaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_de_Yamaki",
+     "selected": true
+    },
+    {
+     "title": "Goshin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goshin",
+     "selected": true
+    },
+    {
+     "title": "John Yoshio Naka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Yoshio_Naka",
+     "selected": true
+    },
+    {
+     "title": "Village du bonsaï d'Ōmiya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Village_du_bonsa%C3%AF_d%27%C5%8Cmiya",
+     "selected": true
+    },
+    {
+     "title": "Musée du Bonsaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Bonsa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Takagi Bonsai Museum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Takagi_Bonsai_Museum",
+     "selected": true
+    },
+    {
+     "title": "National Bonsai Foundation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/National_Bonsai_Foundation",
+     "selected": true
+    },
+    {
+     "title": "Masahiko Kimura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masahiko_Kimura",
+     "selected": true
+    },
+    {
+     "title": "Culture du bonsaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_du_bonsa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Arrosage du bonsaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arrosage_du_bonsa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Ligature (bonsaï)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligature_%28bonsa%C3%AF%29",
+     "selected": true
+    },
+    {
+     "title": "Outils d'entretien du bonsaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Outils_d%27entretien_du_bonsa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Maladies des bonsaïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_des_bonsa%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Shari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shari",
+     "selected": true
+    },
+    {
+     "title": "Akadama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Akadama",
+     "selected": true
+    },
+    {
+     "title": "Rempotage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rempotage",
+     "selected": true
+    },
+    {
+     "title": "Marcottage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcottage",
+     "selected": true
+    },
+    {
+     "title": "Bouturage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouturage",
+     "selected": true
+    },
+    {
+     "title": "Greffe (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Semis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semis",
+     "selected": true
+    },
+    {
+     "title": "Taille (arboriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_%28arboriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Mycorhize",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mycorhize",
+     "selected": true
+    },
+    {
+     "title": "Pin blanc du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_blanc_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Pin noir du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_noir_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Pin rouge du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_rouge_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Pin sylvestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_sylvestre",
+     "selected": true
+    },
+    {
+     "title": "Pinus mugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinus_mugo",
+     "selected": true
+    },
+    {
+     "title": "Genévrier de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gen%C3%A9vrier_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Genévrier rigide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gen%C3%A9vrier_rigide",
+     "selected": true
+    },
+    {
+     "title": "Juniperus sabina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juniperus_sabina",
+     "selected": true
+    },
+    {
+     "title": "Juniperus communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juniperus_communis",
+     "selected": true
+    },
+    {
+     "title": "Juniperus californica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juniperus_californica",
+     "selected": true
+    },
+    {
+     "title": "If du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/If_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "If commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/If_commun",
+     "selected": true
+    },
+    {
+     "title": "Cryptomeria japonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptomeria_japonica",
+     "selected": true
+    },
+    {
+     "title": "Chamaecyparis obtusa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamaecyparis_obtusa",
+     "selected": true
+    },
+    {
+     "title": "Picea glehnii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picea_glehnii",
+     "selected": true
+    },
+    {
+     "title": "Picea jezoensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picea_jezoensis",
+     "selected": true
+    },
+    {
+     "title": "Épicéa commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pic%C3%A9a_commun",
+     "selected": true
+    },
+    {
+     "title": "Larix decidua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larix_decidua",
+     "selected": true
+    },
+    {
+     "title": "Mélèze du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9l%C3%A8ze_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Taxodium distichum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taxodium_distichum",
+     "selected": true
+    },
+    {
+     "title": "Cèdre du Liban",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A8dre_du_Liban",
+     "selected": true
+    },
+    {
+     "title": "Cedrus atlantica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cedrus_atlantica",
+     "selected": true
+    },
+    {
+     "title": "Podocarpus macrophyllus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Podocarpus_macrophyllus",
+     "selected": true
+    },
+    {
+     "title": "Araucaria heterophylla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araucaria_heterophylla",
+     "selected": true
+    },
+    {
+     "title": "Ginkgo biloba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginkgo_biloba",
+     "selected": true
+    },
+    {
+     "title": "Érable palmé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_palm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Érable du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Érable trident",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_trident",
+     "selected": true
+    },
+    {
+     "title": "Érable champêtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_champ%C3%AAtre",
+     "selected": true
+    },
+    {
+     "title": "Érable de Montpellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_de_Montpellier",
+     "selected": true
+    },
+    {
+     "title": "Zelkova serrata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zelkova_serrata",
+     "selected": true
+    },
+    {
+     "title": "Orme de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orme_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Orme champêtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orme_champ%C3%AAtre",
+     "selected": true
+    },
+    {
+     "title": "Ulmus pumila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulmus_pumila",
+     "selected": true
+    },
+    {
+     "title": "Charme commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charme_commun",
+     "selected": true
+    },
+    {
+     "title": "Hêtre du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%AAtre_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Hêtre commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%AAtre_commun",
+     "selected": true
+    },
+    {
+     "title": "Chêne pédonculé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_p%C3%A9doncul%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Chêne vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne_vert",
+     "selected": true
+    },
+    {
+     "title": "Bouleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouleau",
+     "selected": true
+    },
+    {
+     "title": "Aulne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aulne",
+     "selected": true
+    },
+    {
+     "title": "Buis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buis",
+     "selected": true
+    },
+    {
+     "title": "Lonicera nitida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lonicera_nitida",
+     "selected": true
+    },
+    {
+     "title": "Tamarix gallica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamarix_gallica",
+     "selected": true
+    },
+    {
+     "title": "Abricotier du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abricotier_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Prunus serrulata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_serrulata",
+     "selected": true
+    },
+    {
+     "title": "Rhododendron indicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhododendron_indicum",
+     "selected": true
+    },
+    {
+     "title": "Rhododendron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhododendron",
+     "selected": true
+    },
+    {
+     "title": "Cognassier du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cognassier_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Cognassier de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cognassier_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Malus baccata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malus_baccata",
+     "selected": true
+    },
+    {
+     "title": "Malus sieboldii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malus_sieboldii",
+     "selected": true
+    },
+    {
+     "title": "Crataegus laevigata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crataegus_laevigata",
+     "selected": true
+    },
+    {
+     "title": "Pyracantha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyracantha",
+     "selected": true
+    },
+    {
+     "title": "Lagerstroemia indica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lagerstroemia_indica",
+     "selected": true
+    },
+    {
+     "title": "Rhaphiolepis indica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhaphiolepis_indica",
+     "selected": true
+    },
+    {
+     "title": "Nandina domestica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nandina_domestica",
+     "selected": true
+    },
+    {
+     "title": "Camélia du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cam%C3%A9lia_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Wisteria floribunda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wisteria_floribunda",
+     "selected": true
+    },
+    {
+     "title": "Kaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaki",
+     "selected": true
+    },
+    {
+     "title": "Grenadier commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenadier_commun",
+     "selected": true
+    },
+    {
+     "title": "Olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier",
+     "selected": true
+    },
+    {
+     "title": "Fusain d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fusain_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Ficus microcarpa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ficus_microcarpa",
+     "selected": true
+    },
+    {
+     "title": "Ficus benjamina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ficus_benjamina",
+     "selected": true
+    },
+    {
+     "title": "Carmona retusa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carmona_retusa",
+     "selected": true
+    },
+    {
+     "title": "Sageretia theezans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sageretia_theezans",
+     "selected": true
+    },
+    {
+     "title": "Schefflera actinophylla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schefflera_actinophylla",
+     "selected": true
+    },
+    {
+     "title": "Crassula ovata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crassula_ovata",
+     "selected": true
+    },
+    {
+     "title": "Portulacaria afra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portulacaria_afra",
+     "selected": true
+    },
+    {
+     "title": "Murraya paniculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murraya_paniculata",
+     "selected": true
+    },
+    {
+     "title": "Malpighia coccigera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malpighia_coccigera",
+     "selected": true
+    },
+    {
+     "title": "Pachira aquatica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachira_aquatica",
+     "selected": true
+    },
+    {
+     "title": "Jaboticaba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaboticaba",
+     "selected": true
+    },
+    {
+     "title": "Rose du désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_du_d%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Podocarpus latifolius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Podocarpus_latifolius",
+     "selected": true
+    },
+    {
+     "title": "Kusamono",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kusamono",
+     "selected": true
+    },
+    {
+     "title": "Kokedama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kokedama",
+     "selected": true
+    },
+    {
+     "title": "Suiseki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suiseki",
+     "selected": true
+    },
+    {
+     "title": "Niwaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Niwaki",
+     "selected": true
+    },
+    {
+     "title": "Jardin japonais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_japonais",
+     "selected": true
+    },
+    {
+     "title": "Jardin sec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_sec",
+     "selected": true
+    },
+    {
+     "title": "Jardin chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_chinois",
+     "selected": true
+    },
+    {
+     "title": "Ikebana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ikebana",
+     "selected": true
+    },
+    {
+     "title": "Tokonoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tokonoma",
+     "selected": true
+    },
+    {
+     "title": "Wabi-sabi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wabi-sabi",
+     "selected": true
+    },
+    {
+     "title": "Art topiaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_topiaire",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Un art venu d'Asie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bonsaï",
+      "fr:title:penjing",
+      "fr:title:pin de yamaki",
+      "fr:title:goshin",
+      "fr:title:john yoshio naka",
+      "fr:title:village du bonsaï d'ōmiya",
+      "fr:title:musée du bonsaï",
+      "fr:title:takagi bonsai museum",
+      "fr:title:national bonsai foundation",
+      "fr:title:masahiko kimura"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les gestes de la culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:culture du bonsaï",
+      "fr:title:arrosage du bonsaï",
+      "fr:title:ligature (bonsaï)",
+      "fr:title:outils d'entretien du bonsaï",
+      "fr:title:maladies des bonsaïs",
+      "fr:title:shari",
+      "fr:title:akadama",
+      "fr:title:rempotage",
+      "fr:title:marcottage",
+      "fr:title:bouturage",
+      "fr:title:greffe (botanique)",
+      "fr:title:semis",
+      "fr:title:taille (arboriculture)",
+      "fr:title:mycorhize"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pins, genévriers et autres conifères",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pin blanc du japon",
+      "fr:title:pin noir du japon",
+      "fr:title:pin rouge du japon",
+      "fr:title:pin sylvestre",
+      "fr:title:pinus mugo",
+      "fr:title:genévrier de chine",
+      "fr:title:genévrier rigide",
+      "fr:title:juniperus sabina",
+      "fr:title:juniperus communis",
+      "fr:title:juniperus californica",
+      "fr:title:if du japon",
+      "fr:title:if commun",
+      "fr:title:cryptomeria japonica",
+      "fr:title:chamaecyparis obtusa",
+      "fr:title:picea glehnii",
+      "fr:title:picea jezoensis",
+      "fr:title:épicéa commun",
+      "fr:title:larix decidua",
+      "fr:title:mélèze du japon",
+      "fr:title:taxodium distichum",
+      "fr:title:cèdre du liban",
+      "fr:title:cedrus atlantica",
+      "fr:title:podocarpus macrophyllus",
+      "fr:title:araucaria heterophylla",
+      "fr:title:ginkgo biloba"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Érables, ormes et autres feuillus",
+     "level": 1,
+     "article_keys": [
+      "fr:title:érable palmé",
+      "fr:title:érable du japon",
+      "fr:title:érable trident",
+      "fr:title:érable champêtre",
+      "fr:title:érable de montpellier",
+      "fr:title:zelkova serrata",
+      "fr:title:orme de chine",
+      "fr:title:orme champêtre",
+      "fr:title:ulmus pumila",
+      "fr:title:charme commun",
+      "fr:title:hêtre du japon",
+      "fr:title:hêtre commun",
+      "fr:title:chêne pédonculé",
+      "fr:title:chêne vert",
+      "fr:title:bouleau",
+      "fr:title:aulne",
+      "fr:title:buis",
+      "fr:title:lonicera nitida",
+      "fr:title:tamarix gallica"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Arbres à fleurs et à fruits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:abricotier du japon",
+      "fr:title:prunus serrulata",
+      "fr:title:rhododendron indicum",
+      "fr:title:rhododendron",
+      "fr:title:cognassier du japon",
+      "fr:title:cognassier de chine",
+      "fr:title:malus baccata",
+      "fr:title:malus sieboldii",
+      "fr:title:crataegus laevigata",
+      "fr:title:pyracantha",
+      "fr:title:lagerstroemia indica",
+      "fr:title:rhaphiolepis indica",
+      "fr:title:nandina domestica",
+      "fr:title:camélia du japon",
+      "fr:title:wisteria floribunda",
+      "fr:title:kaki",
+      "fr:title:grenadier commun",
+      "fr:title:olivier",
+      "fr:title:fusain d'europe"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les bonsaïs d'intérieur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ficus microcarpa",
+      "fr:title:ficus benjamina",
+      "fr:title:carmona retusa",
+      "fr:title:sageretia theezans",
+      "fr:title:schefflera actinophylla",
+      "fr:title:crassula ovata",
+      "fr:title:portulacaria afra",
+      "fr:title:murraya paniculata",
+      "fr:title:malpighia coccigera",
+      "fr:title:pachira aquatica",
+      "fr:title:jaboticaba",
+      "fr:title:rose du désert",
+      "fr:title:podocarpus latifolius"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Pierres, mousses et jardins : les arts voisins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:kusamono",
+      "fr:title:kokedama",
+      "fr:title:suiseki",
+      "fr:title:niwaki",
+      "fr:title:jardin japonais",
+      "fr:title:jardin sec",
+      "fr:title:jardin chinois",
+      "fr:title:ikebana",
+      "fr:title:tokonoma",
+      "fr:title:wabi-sabi",
+      "fr:title:art topiaire"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:bonsaï",
+    "fr:title:penjing",
+    "fr:title:pin de yamaki",
+    "fr:title:goshin",
+    "fr:title:john yoshio naka",
+    "fr:title:village du bonsaï d'ōmiya",
+    "fr:title:musée du bonsaï",
+    "fr:title:takagi bonsai museum",
+    "fr:title:national bonsai foundation",
+    "fr:title:masahiko kimura",
+    "fr:title:culture du bonsaï",
+    "fr:title:arrosage du bonsaï",
+    "fr:title:ligature (bonsaï)",
+    "fr:title:outils d'entretien du bonsaï",
+    "fr:title:maladies des bonsaïs",
+    "fr:title:shari",
+    "fr:title:akadama",
+    "fr:title:rempotage",
+    "fr:title:marcottage",
+    "fr:title:bouturage",
+    "fr:title:greffe (botanique)",
+    "fr:title:semis",
+    "fr:title:taille (arboriculture)",
+    "fr:title:mycorhize",
+    "fr:title:pin blanc du japon",
+    "fr:title:pin noir du japon",
+    "fr:title:pin rouge du japon",
+    "fr:title:pin sylvestre",
+    "fr:title:pinus mugo",
+    "fr:title:genévrier de chine",
+    "fr:title:genévrier rigide",
+    "fr:title:juniperus sabina",
+    "fr:title:juniperus communis",
+    "fr:title:juniperus californica",
+    "fr:title:if du japon",
+    "fr:title:if commun",
+    "fr:title:cryptomeria japonica",
+    "fr:title:chamaecyparis obtusa",
+    "fr:title:picea glehnii",
+    "fr:title:picea jezoensis",
+    "fr:title:épicéa commun",
+    "fr:title:larix decidua",
+    "fr:title:mélèze du japon",
+    "fr:title:taxodium distichum",
+    "fr:title:cèdre du liban",
+    "fr:title:cedrus atlantica",
+    "fr:title:podocarpus macrophyllus",
+    "fr:title:araucaria heterophylla",
+    "fr:title:ginkgo biloba",
+    "fr:title:érable palmé",
+    "fr:title:érable du japon",
+    "fr:title:érable trident",
+    "fr:title:érable champêtre",
+    "fr:title:érable de montpellier",
+    "fr:title:zelkova serrata",
+    "fr:title:orme de chine",
+    "fr:title:orme champêtre",
+    "fr:title:ulmus pumila",
+    "fr:title:charme commun",
+    "fr:title:hêtre du japon",
+    "fr:title:hêtre commun",
+    "fr:title:chêne pédonculé",
+    "fr:title:chêne vert",
+    "fr:title:bouleau",
+    "fr:title:aulne",
+    "fr:title:buis",
+    "fr:title:lonicera nitida",
+    "fr:title:tamarix gallica",
+    "fr:title:abricotier du japon",
+    "fr:title:prunus serrulata",
+    "fr:title:rhododendron indicum",
+    "fr:title:rhododendron",
+    "fr:title:cognassier du japon",
+    "fr:title:cognassier de chine",
+    "fr:title:malus baccata",
+    "fr:title:malus sieboldii",
+    "fr:title:crataegus laevigata",
+    "fr:title:pyracantha",
+    "fr:title:lagerstroemia indica",
+    "fr:title:rhaphiolepis indica",
+    "fr:title:nandina domestica",
+    "fr:title:camélia du japon",
+    "fr:title:wisteria floribunda",
+    "fr:title:kaki",
+    "fr:title:grenadier commun",
+    "fr:title:olivier",
+    "fr:title:fusain d'europe",
+    "fr:title:ficus microcarpa",
+    "fr:title:ficus benjamina",
+    "fr:title:carmona retusa",
+    "fr:title:sageretia theezans",
+    "fr:title:schefflera actinophylla",
+    "fr:title:crassula ovata",
+    "fr:title:portulacaria afra",
+    "fr:title:murraya paniculata",
+    "fr:title:malpighia coccigera",
+    "fr:title:pachira aquatica",
+    "fr:title:jaboticaba",
+    "fr:title:rose du désert",
+    "fr:title:podocarpus latifolius",
+    "fr:title:kusamono",
+    "fr:title:kokedama",
+    "fr:title:suiseki",
+    "fr:title:niwaki",
+    "fr:title:jardin japonais",
+    "fr:title:jardin sec",
+    "fr:title:jardin chinois",
+    "fr:title:ikebana",
+    "fr:title:tokonoma",
+    "fr:title:wabi-sabi",
+    "fr:title:art topiaire"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:BonsaiTridentMaple.jpg",
+    "title": "BonsaiTridentMaple.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bonsai_IMG_6424.jpg",
+    "title": "Bonsai_IMG_6424.jpg"
+   }
+  }
+ ]
+}

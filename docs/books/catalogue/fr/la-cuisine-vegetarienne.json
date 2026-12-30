@@ -1,0 +1,1993 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-cuisine-vegetarienne",
+   "name": "La cuisine végétarienne",
+   "book_title": "La cuisine végétarienne",
+   "book_subtitle": "Principes, produits et plats du monde",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "les principes et leur histoire, l'équilibre des repas, les légumineuses et le soja, les céréales et les légumes, et des plats sans viande de nombreux pays",
+   "introduction": "Comment les articles de ce livre ont été choisis\nLa cuisine végétarienne se passe de chair animale : ni viande, ni poisson, ni fruits de mer. Selon les pratiques, elle garde ou non les œufs, le lait et le miel. Ce livre en présente les principes, les produits et les plats, du falafel au dal et de la ratatouille au tempeh.\n\nLe premier chapitre explique les mots, ovo-lacto-végétarisme, végétalisme ou flexitarisme, et suit cette histoire de l'école de Pythagore aux temples bouddhistes du Japon. Le deuxième parle de nutrition : protéines, vitamine B12, oméga-3, fibres. Viennent ensuite les légumes secs, le tofu, le tempeh d'Indonésie et les substituts de viande, puis les céréales, les légumes, les graines, les œufs et les fromages. Le dernier chapitre réunit des plats, soupes, gratins, galettes, currys et salades.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un bol garni d'avocat, de radis, de fèves de soja et de riz ; en dernière page, des courgettes, des aubergines et des tomates au marché d'Apt, dans le Vaucluse.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Certains plats ont aussi des versions avec viande : vérifiez la recette. La présure des fromages et la gélatine, d'origine animale, ont leur article, car tous les végétariens ne les acceptent pas. Les articles sur la nutrition ne remplacent pas l'avis d'un médecin ou d'un diététicien.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Loup et les Bergers — Jean de La Fontaine\n\nUn loup rempli d’humanité\n(S’il en est de tels dans le monde)\nFit un jour sur sa cruauté,\nQuoiqu’il ne l’exerçât que par nécessité,\nUne réflexion profonde.\nJe suis haï, dit-il ; et de qui ? de chacun.\nLe loup est l’ennemi commun :\nChiens, chasseurs, villageois, s’assemblent pour sa perte ;\nJupiter est là-haut étourdi de leurs cris :\nC’est par là que de loups l’Angleterre est déserte,\nOn y mit notre tête à prix.\nIl n’est hobereau qui ne fasse\nContre nous tels bans publier ;\nIl n’est marmot n’osant crier\nQue du loup aussitôt sa mère ne menace.\nLe tout pour un âne rogneux,\nPour un mouton pourri, pour quelque chien hargneux,\nDont j’aurai passé mon envie.\nEh ! bien ne mangeons plus de chose ayant eu vie :\nPaissons l’herbe, broutons, mourons de faim plutôt.\nEst-ce une chose si cruelle ?\nVaut-il mieux s’attirer la haine universelle ?\nDisant ces mots, il vit des bergers, pour leur rôt,\nMangeant un agneau cuit en broche.\nOh ! oh ! dit-il, je me reproche\nLe sang de cette gent : voilà ses gardiens\nS’en repaissant eux et leurs chiens ;\nEt moi, loup, j’en ferai scrupule !\nNon, par tous les dieux ! non ; je serais ridicule :\nThibaut l’agnelet passera,\nSans qu’à la broche je le mette ;\nEt non-seulement lui, mais la mère qu’il tette,\nEt le père qui l’engendra !\n\nCe loup avait raison. Est-il dit qu’on nous voie\nFaire festin de toute proie,\nManger les animaux ; et nous les réduirons\nAux mets de l’âge d’or autant que nous pourrons ?\nIls n’auront ni croc ni marmite !\nBergers, bergers ! le loup n’a tort\nQue quand il n’est pas le plus fort :\nVoulez-vous qu’il vive en ermite ?\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Loup_et_les_Bergers",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cuisine végétarienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_v%C3%A9g%C3%A9tarienne",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme",
+     "selected": true
+    },
+    {
+     "title": "Histoire du végétarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_v%C3%A9g%C3%A9tarisme",
+     "selected": true
+    },
+    {
+     "title": "Végétalisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9talisme",
+     "selected": true
+    },
+    {
+     "title": "Véganisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9ganisme",
+     "selected": true
+    },
+    {
+     "title": "Flexitarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flexitarisme",
+     "selected": true
+    },
+    {
+     "title": "Pesco-végétarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesco-v%C3%A9g%C3%A9tarisme",
+     "selected": true
+    },
+    {
+     "title": "Crudivorisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crudivorisme",
+     "selected": true
+    },
+    {
+     "title": "Macrobiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrobiotique",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme bouddhique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme_bouddhique",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme dans le judaïsme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme_dans_le_juda%C3%AFsme",
+     "selected": true
+    },
+    {
+     "title": "Régime sattvique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_sattvique",
+     "selected": true
+    },
+    {
+     "title": "Shōjin ryōri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sh%C5%8Djin_ry%C5%8Dri",
+     "selected": true
+    },
+    {
+     "title": "Cuisine bouddhique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_bouddhique",
+     "selected": true
+    },
+    {
+     "title": "Ahimsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahimsa",
+     "selected": true
+    },
+    {
+     "title": "École pythagoricienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_pythagoricienne",
+     "selected": true
+    },
+    {
+     "title": "Lundi sans viande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lundi_sans_viande",
+     "selected": true
+    },
+    {
+     "title": "Journée mondiale du végétarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_mondiale_du_v%C3%A9g%C3%A9tarisme",
+     "selected": true
+    },
+    {
+     "title": "Repas végétariens et végétaliens dans les cantines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Repas_v%C3%A9g%C3%A9tariens_et_v%C3%A9g%C3%A9taliens_dans_les_cantines",
+     "selected": true
+    },
+    {
+     "title": "Hiltl (restaurant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hiltl_%28restaurant%29",
+     "selected": true
+    },
+    {
+     "title": "Association végétarienne de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_v%C3%A9g%C3%A9tarienne_de_France",
+     "selected": true
+    },
+    {
+     "title": "Vegetarian Society",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vegetarian_Society",
+     "selected": true
+    },
+    {
+     "title": "Paradoxe de la viande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paradoxe_de_la_viande",
+     "selected": true
+    },
+    {
+     "title": "Carême",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Car%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "Maximilian Oskar Bircher-Benner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maximilian_Oskar_Bircher-Benner",
+     "selected": true
+    },
+    {
+     "title": "John Harvey Kellogg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Harvey_Kellogg",
+     "selected": true
+    },
+    {
+     "title": "Impact environnemental de l'élevage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impact_environnemental_de_l%27%C3%A9levage",
+     "selected": true
+    },
+    {
+     "title": "Protéine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Combinaison de protéines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combinaison_de_prot%C3%A9ines",
+     "selected": true
+    },
+    {
+     "title": "Acide aminé essentiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_amin%C3%A9_essentiel",
+     "selected": true
+    },
+    {
+     "title": "Vitamine B12",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_B12",
+     "selected": true
+    },
+    {
+     "title": "Carence martiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carence_martiale",
+     "selected": true
+    },
+    {
+     "title": "Oméga-3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Om%C3%A9ga-3",
+     "selected": true
+    },
+    {
+     "title": "Acide alpha-linolénique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_alpha-linol%C3%A9nique",
+     "selected": true
+    },
+    {
+     "title": "Fibres alimentaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibres_alimentaires",
+     "selected": true
+    },
+    {
+     "title": "Pyramide alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Régime méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Complément alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compl%C3%A9ment_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Levure alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levure_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Spiruline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spiruline",
+     "selected": true
+    },
+    {
+     "title": "Arthrospira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthrospira",
+     "selected": true
+    },
+    {
+     "title": "Limnospira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limnospira",
+     "selected": true
+    },
+    {
+     "title": "Fabaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabaceae",
+     "selected": true
+    },
+    {
+     "title": "Légume sec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume_sec",
+     "selected": true
+    },
+    {
+     "title": "Haricot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot",
+     "selected": true
+    },
+    {
+     "title": "Haricot noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_noir",
+     "selected": true
+    },
+    {
+     "title": "Haricot mungo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_mungo",
+     "selected": true
+    },
+    {
+     "title": "Haricot azuki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_azuki",
+     "selected": true
+    },
+    {
+     "title": "Pois chiche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pois_chiche",
+     "selected": true
+    },
+    {
+     "title": "Lentille cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentille_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Lentille verte du Puy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentille_verte_du_Puy",
+     "selected": true
+    },
+    {
+     "title": "Fève",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A8ve",
+     "selected": true
+    },
+    {
+     "title": "Pois cultivé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pois_cultiv%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lupin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lupin",
+     "selected": true
+    },
+    {
+     "title": "Graine de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Edamame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edamame",
+     "selected": true
+    },
+    {
+     "title": "Tofu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tofu",
+     "selected": true
+    },
+    {
+     "title": "Tempeh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tempeh",
+     "selected": true
+    },
+    {
+     "title": "Oncom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncom",
+     "selected": true
+    },
+    {
+     "title": "Nattō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natt%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Miso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miso",
+     "selected": true
+    },
+    {
+     "title": "Peau de tofu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peau_de_tofu",
+     "selected": true
+    },
+    {
+     "title": "Lait de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Sauce de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Seitan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seitan",
+     "selected": true
+    },
+    {
+     "title": "Gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gluten",
+     "selected": true
+    },
+    {
+     "title": "Protéine végétale texturée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9ine_v%C3%A9g%C3%A9tale_textur%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Quorn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quorn",
+     "selected": true
+    },
+    {
+     "title": "Substitut de viande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substitut_de_viande",
+     "selected": true
+    },
+    {
+     "title": "Beyond Meat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beyond_Meat",
+     "selected": true
+    },
+    {
+     "title": "Impossible Foods",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impossible_Foods",
+     "selected": true
+    },
+    {
+     "title": "Bacon végétarien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacon_v%C3%A9g%C3%A9tarien",
+     "selected": true
+    },
+    {
+     "title": "Faux canard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faux_canard",
+     "selected": true
+    },
+    {
+     "title": "Fromage végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Lait végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Lait d'amande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_d%27amande",
+     "selected": true
+    },
+    {
+     "title": "Lait d'avoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_d%27avoine",
+     "selected": true
+    },
+    {
+     "title": "Lait de riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_riz",
+     "selected": true
+    },
+    {
+     "title": "Lait de coco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_coco",
+     "selected": true
+    },
+    {
+     "title": "Aquafaba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquafaba",
+     "selected": true
+    },
+    {
+     "title": "Amorphophallus konjac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amorphophallus_konjac",
+     "selected": true
+    },
+    {
+     "title": "Mycoprotéine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mycoprot%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Härkis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A4rkis",
+     "selected": true
+    },
+    {
+     "title": "Eat Just",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eat_Just",
+     "selected": true
+    },
+    {
+     "title": "Céréale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Boulgour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulgour",
+     "selected": true
+    },
+    {
+     "title": "Quinoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quinoa",
+     "selected": true
+    },
+    {
+     "title": "Épeautre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89peautre",
+     "selected": true
+    },
+    {
+     "title": "Avoine cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avoine_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Polenta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polenta",
+     "selected": true
+    },
+    {
+     "title": "Amarante (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amarante_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Teff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teff",
+     "selected": true
+    },
+    {
+     "title": "Pâtes alimentaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2tes_alimentaires",
+     "selected": true
+    },
+    {
+     "title": "Semoule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semoule",
+     "selected": true
+    },
+    {
+     "title": "Fruit à coque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_%C3%A0_coque",
+     "selected": true
+    },
+    {
+     "title": "Noix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix",
+     "selected": true
+    },
+    {
+     "title": "Amande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amande",
+     "selected": true
+    },
+    {
+     "title": "Noisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noisette",
+     "selected": true
+    },
+    {
+     "title": "Noix de cajou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix_de_cajou",
+     "selected": true
+    },
+    {
+     "title": "Pignon (pin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pignon_%28pin%29",
+     "selected": true
+    },
+    {
+     "title": "Graine de courge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine_de_courge",
+     "selected": true
+    },
+    {
+     "title": "Graine de tournesol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine_de_tournesol",
+     "selected": true
+    },
+    {
+     "title": "Sésame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9same",
+     "selected": true
+    },
+    {
+     "title": "Tahini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tahini",
+     "selected": true
+    },
+    {
+     "title": "Chia (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chia_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Légume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume",
+     "selected": true
+    },
+    {
+     "title": "Aubergine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aubergine",
+     "selected": true
+    },
+    {
+     "title": "Courgette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courgette",
+     "selected": true
+    },
+    {
+     "title": "Courge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courge",
+     "selected": true
+    },
+    {
+     "title": "Épinard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pinard",
+     "selected": true
+    },
+    {
+     "title": "Chou-fleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chou-fleur",
+     "selected": true
+    },
+    {
+     "title": "Chou frisé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chou_fris%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Poivron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poivron",
+     "selected": true
+    },
+    {
+     "title": "Avocat (fruit)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avocat_%28fruit%29",
+     "selected": true
+    },
+    {
+     "title": "Champignon comestible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champignon_comestible",
+     "selected": true
+    },
+    {
+     "title": "Lentinula edodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentinula_edodes",
+     "selected": true
+    },
+    {
+     "title": "Pleurotus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleurotus",
+     "selected": true
+    },
+    {
+     "title": "Algue alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Nori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nori",
+     "selected": true
+    },
+    {
+     "title": "Wakame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wakame",
+     "selected": true
+    },
+    {
+     "title": "Kombu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kombu",
+     "selected": true
+    },
+    {
+     "title": "Graine germée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine_germ%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Cuisine des fleurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_des_fleurs",
+     "selected": true
+    },
+    {
+     "title": "Jacquier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacquier",
+     "selected": true
+    },
+    {
+     "title": "Œuf (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uf_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Fromage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fromage",
+     "selected": true
+    },
+    {
+     "title": "Yaourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yaourt",
+     "selected": true
+    },
+    {
+     "title": "Panir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panir",
+     "selected": true
+    },
+    {
+     "title": "Halloumi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halloumi",
+     "selected": true
+    },
+    {
+     "title": "Présure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9sure",
+     "selected": true
+    },
+    {
+     "title": "Agar-agar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agar-agar",
+     "selected": true
+    },
+    {
+     "title": "Gélatine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9latine",
+     "selected": true
+    },
+    {
+     "title": "Miel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel",
+     "selected": true
+    },
+    {
+     "title": "Sirop d'agave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_d%27agave",
+     "selected": true
+    },
+    {
+     "title": "Sarrasin commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrasin_commun",
+     "selected": true
+    },
+    {
+     "title": "Orge commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orge_commune",
+     "selected": true
+    },
+    {
+     "title": "Yaourt de soja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yaourt_de_soja",
+     "selected": true
+    },
+    {
+     "title": "Houmous",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houmous",
+     "selected": true
+    },
+    {
+     "title": "Falafel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falafel",
+     "selected": true
+    },
+    {
+     "title": "Taboulé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taboul%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Caviar d'aubergine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caviar_d%27aubergine",
+     "selected": true
+    },
+    {
+     "title": "Baba ganousch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baba_ganousch",
+     "selected": true
+    },
+    {
+     "title": "Mjadra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mjadra",
+     "selected": true
+    },
+    {
+     "title": "Ratatouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ratatouille",
+     "selected": true
+    },
+    {
+     "title": "Tian provençal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tian_proven%C3%A7al",
+     "selected": true
+    },
+    {
+     "title": "Aligot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aligot",
+     "selected": true
+    },
+    {
+     "title": "Gratin dauphinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gratin_dauphinois",
+     "selected": true
+    },
+    {
+     "title": "Soupe au pistou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_au_pistou",
+     "selected": true
+    },
+    {
+     "title": "Soupe à l'oignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_%C3%A0_l%27oignon",
+     "selected": true
+    },
+    {
+     "title": "Gaspacho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaspacho",
+     "selected": true
+    },
+    {
+     "title": "Minestrone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minestrone",
+     "selected": true
+    },
+    {
+     "title": "Risotto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Risotto",
+     "selected": true
+    },
+    {
+     "title": "Gnocchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnocchi",
+     "selected": true
+    },
+    {
+     "title": "Pizza Margherita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_Margherita",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Parmigiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parmigiana",
+     "selected": true
+    },
+    {
+     "title": "Caponata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caponata",
+     "selected": true
+    },
+    {
+     "title": "Salade caprese",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_caprese",
+     "selected": true
+    },
+    {
+     "title": "Salade grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_grecque",
+     "selected": true
+    },
+    {
+     "title": "Spanakópita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spanak%C3%B3pita",
+     "selected": true
+    },
+    {
+     "title": "Tzatzíki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tzatz%C3%ADki",
+     "selected": true
+    },
+    {
+     "title": "Tortilla de patatas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortilla_de_patatas",
+     "selected": true
+    },
+    {
+     "title": "Omelette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omelette",
+     "selected": true
+    },
+    {
+     "title": "Rösti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%B6sti",
+     "selected": true
+    },
+    {
+     "title": "Fondue savoyarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondue_savoyarde",
+     "selected": true
+    },
+    {
+     "title": "Welsh (plat)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Welsh_%28plat%29",
+     "selected": true
+    },
+    {
+     "title": "Dal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dal",
+     "selected": true
+    },
+    {
+     "title": "Chana masala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chana_masala",
+     "selected": true
+    },
+    {
+     "title": "Palak paneer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palak_paneer",
+     "selected": true
+    },
+    {
+     "title": "Aloo gobi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_gobi",
+     "selected": true
+    },
+    {
+     "title": "Samoussa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samoussa",
+     "selected": true
+    },
+    {
+     "title": "Pakora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pakora",
+     "selected": true
+    },
+    {
+     "title": "Dosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dosa",
+     "selected": true
+    },
+    {
+     "title": "Idli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Idli",
+     "selected": true
+    },
+    {
+     "title": "Inarizushi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inarizushi",
+     "selected": true
+    },
+    {
+     "title": "Gado-gado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gado-gado",
+     "selected": true
+    },
+    {
+     "title": "Chakchouka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chakchouka",
+     "selected": true
+    },
+    {
+     "title": "Foul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foul",
+     "selected": true
+    },
+    {
+     "title": "Guacamole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guacamole",
+     "selected": true
+    },
+    {
+     "title": "Quesadilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quesadilla",
+     "selected": true
+    },
+    {
+     "title": "Frijoles refritos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frijoles_refritos",
+     "selected": true
+    },
+    {
+     "title": "Buddha bowl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buddha_bowl",
+     "selected": true
+    },
+    {
+     "title": "Salade composée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_compos%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Salade de chou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_de_chou",
+     "selected": true
+    },
+    {
+     "title": "Aubergines à la bonifacienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aubergines_%C3%A0_la_bonifacienne",
+     "selected": true
+    },
+    {
+     "title": "Champignons sautés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champignons_saut%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Pierogi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierogi",
+     "selected": true
+    },
+    {
+     "title": "Soupe aux griottes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_aux_griottes",
+     "selected": true
+    },
+    {
+     "title": "Bolani (pain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bolani_%28pain%29",
+     "selected": true
+    },
+    {
+     "title": "Aubergine frite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aubergine_frite",
+     "selected": true
+    },
+    {
+     "title": "Pain perdu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_perdu",
+     "selected": true
+    },
+    {
+     "title": "Hiyayakko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hiyayakko",
+     "selected": true
+    },
+    {
+     "title": "İmam bayıldı",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C4%B0mam_bay%C4%B1ld%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Zaalouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zaalouk",
+     "selected": true
+    },
+    {
+     "title": "Taktouka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taktouka",
+     "selected": true
+    },
+    {
+     "title": "Pizza marinara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pizza_marinara",
+     "selected": true
+    },
+    {
+     "title": "Farinata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farinata",
+     "selected": true
+    },
+    {
+     "title": "Panisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panisse",
+     "selected": true
+    },
+    {
+     "title": "Socca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Socca",
+     "selected": true
+    },
+    {
+     "title": "Potage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potage",
+     "selected": true
+    },
+    {
+     "title": "Purée de pommes de terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pur%C3%A9e_de_pommes_de_terre",
+     "selected": true
+    },
+    {
+     "title": "Muesli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muesli",
+     "selected": true
+    },
+    {
+     "title": "Rajma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rajma",
+     "selected": true
+    },
+    {
+     "title": "Dum aloo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dum_aloo",
+     "selected": true
+    },
+    {
+     "title": "Aloo matar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_matar",
+     "selected": true
+    },
+    {
+     "title": "Aloo tikki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_tikki",
+     "selected": true
+    },
+    {
+     "title": "Baingan bharta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baingan_bharta",
+     "selected": true
+    },
+    {
+     "title": "Pav bhaji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pav_bhaji",
+     "selected": true
+    },
+    {
+     "title": "Gratin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gratin",
+     "selected": true
+    },
+    {
+     "title": "Soupe de légumes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_de_l%C3%A9gumes",
+     "selected": true
+    },
+    {
+     "title": "Omelette au houblon sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omelette_au_houblon_sauvage",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Principes, histoire et pratiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine végétarienne",
+      "fr:title:végétarisme",
+      "fr:title:histoire du végétarisme",
+      "fr:title:végétalisme",
+      "fr:title:véganisme",
+      "fr:title:flexitarisme",
+      "fr:title:pesco-végétarisme",
+      "fr:title:crudivorisme",
+      "fr:title:macrobiotique",
+      "fr:title:végétarisme bouddhique",
+      "fr:title:végétarisme en inde",
+      "fr:title:végétarisme dans le judaïsme",
+      "fr:title:régime sattvique",
+      "fr:title:shōjin ryōri",
+      "fr:title:cuisine bouddhique",
+      "fr:title:ahimsa",
+      "fr:title:école pythagoricienne",
+      "fr:title:lundi sans viande",
+      "fr:title:journée mondiale du végétarisme",
+      "fr:title:repas végétariens et végétaliens dans les cantines",
+      "fr:title:hiltl (restaurant)",
+      "fr:title:association végétarienne de france",
+      "fr:title:vegetarian society",
+      "fr:title:paradoxe de la viande",
+      "fr:title:carême",
+      "fr:title:maximilian oskar bircher-benner",
+      "fr:title:john harvey kellogg",
+      "fr:title:impact environnemental de l'élevage"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Protéines, vitamines et équilibre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:protéine",
+      "fr:title:combinaison de protéines",
+      "fr:title:acide aminé essentiel",
+      "fr:title:vitamine b12",
+      "fr:title:carence martiale",
+      "fr:title:oméga-3",
+      "fr:title:acide alpha-linolénique",
+      "fr:title:fibres alimentaires",
+      "fr:title:pyramide alimentaire",
+      "fr:title:régime méditerranéen",
+      "fr:title:complément alimentaire",
+      "fr:title:levure alimentaire",
+      "fr:title:spiruline",
+      "fr:title:arthrospira",
+      "fr:title:limnospira"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Légumineuses, soja et substituts",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fabaceae",
+      "fr:title:légume sec",
+      "fr:title:haricot",
+      "fr:title:haricot noir",
+      "fr:title:haricot mungo",
+      "fr:title:haricot azuki",
+      "fr:title:pois chiche",
+      "fr:title:lentille cultivée",
+      "fr:title:lentille verte du puy",
+      "fr:title:fève",
+      "fr:title:pois cultivé",
+      "fr:title:lupin",
+      "fr:title:graine de soja",
+      "fr:title:edamame",
+      "fr:title:tofu",
+      "fr:title:tempeh",
+      "fr:title:oncom",
+      "fr:title:nattō",
+      "fr:title:miso",
+      "fr:title:peau de tofu",
+      "fr:title:lait de soja",
+      "fr:title:sauce de soja",
+      "fr:title:seitan",
+      "fr:title:gluten",
+      "fr:title:protéine végétale texturée",
+      "fr:title:quorn",
+      "fr:title:substitut de viande",
+      "fr:title:beyond meat",
+      "fr:title:impossible foods",
+      "fr:title:bacon végétarien",
+      "fr:title:faux canard",
+      "fr:title:fromage végétal",
+      "fr:title:lait végétal",
+      "fr:title:lait d'amande",
+      "fr:title:lait d'avoine",
+      "fr:title:lait de riz",
+      "fr:title:lait de coco",
+      "fr:title:aquafaba",
+      "fr:title:amorphophallus konjac",
+      "fr:title:mycoprotéine",
+      "fr:title:härkis",
+      "fr:title:eat just"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Céréales, légumes, fruits à coque et autres produits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:céréale",
+      "fr:title:riz",
+      "fr:title:blé",
+      "fr:title:boulgour",
+      "fr:title:quinoa",
+      "fr:title:épeautre",
+      "fr:title:avoine cultivée",
+      "fr:title:polenta",
+      "fr:title:amarante (plante)",
+      "fr:title:teff",
+      "fr:title:pâtes alimentaires",
+      "fr:title:semoule",
+      "fr:title:fruit à coque",
+      "fr:title:noix",
+      "fr:title:amande",
+      "fr:title:noisette",
+      "fr:title:noix de cajou",
+      "fr:title:pignon (pin)",
+      "fr:title:graine de courge",
+      "fr:title:graine de tournesol",
+      "fr:title:sésame",
+      "fr:title:tahini",
+      "fr:title:chia (plante)",
+      "fr:title:légume",
+      "fr:title:aubergine",
+      "fr:title:courgette",
+      "fr:title:courge",
+      "fr:title:épinard",
+      "fr:title:chou-fleur",
+      "fr:title:chou frisé",
+      "fr:title:poivron",
+      "fr:title:avocat (fruit)",
+      "fr:title:champignon comestible",
+      "fr:title:lentinula edodes",
+      "fr:title:pleurotus",
+      "fr:title:algue alimentaire",
+      "fr:title:nori",
+      "fr:title:wakame",
+      "fr:title:kombu",
+      "fr:title:graine germée",
+      "fr:title:cuisine des fleurs",
+      "fr:title:jacquier",
+      "fr:title:œuf (aliment)",
+      "fr:title:fromage",
+      "fr:title:yaourt",
+      "fr:title:panir",
+      "fr:title:halloumi",
+      "fr:title:présure",
+      "fr:title:agar-agar",
+      "fr:title:gélatine",
+      "fr:title:miel",
+      "fr:title:sirop d'agave",
+      "fr:title:sarrasin commun",
+      "fr:title:orge commune",
+      "fr:title:yaourt de soja"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Plats sans viande de tous les pays",
+     "level": 1,
+     "article_keys": [
+      "fr:title:houmous",
+      "fr:title:falafel",
+      "fr:title:taboulé",
+      "fr:title:caviar d'aubergine",
+      "fr:title:baba ganousch",
+      "fr:title:mjadra",
+      "fr:title:ratatouille",
+      "fr:title:tian provençal",
+      "fr:title:aligot",
+      "fr:title:gratin dauphinois",
+      "fr:title:soupe au pistou",
+      "fr:title:soupe à l'oignon",
+      "fr:title:gaspacho",
+      "fr:title:minestrone",
+      "fr:title:risotto",
+      "fr:title:gnocchi",
+      "fr:title:pizza margherita",
+      "fr:title:pesto",
+      "fr:title:parmigiana",
+      "fr:title:caponata",
+      "fr:title:salade caprese",
+      "fr:title:salade grecque",
+      "fr:title:spanakópita",
+      "fr:title:tzatzíki",
+      "fr:title:tortilla de patatas",
+      "fr:title:omelette",
+      "fr:title:rösti",
+      "fr:title:fondue savoyarde",
+      "fr:title:welsh (plat)",
+      "fr:title:dal",
+      "fr:title:chana masala",
+      "fr:title:palak paneer",
+      "fr:title:aloo gobi",
+      "fr:title:samoussa",
+      "fr:title:pakora",
+      "fr:title:dosa",
+      "fr:title:idli",
+      "fr:title:inarizushi",
+      "fr:title:gado-gado",
+      "fr:title:chakchouka",
+      "fr:title:foul",
+      "fr:title:guacamole",
+      "fr:title:quesadilla",
+      "fr:title:frijoles refritos",
+      "fr:title:buddha bowl",
+      "fr:title:salade composée",
+      "fr:title:salade de chou",
+      "fr:title:aubergines à la bonifacienne",
+      "fr:title:champignons sautés",
+      "fr:title:pierogi",
+      "fr:title:soupe aux griottes",
+      "fr:title:bolani (pain)",
+      "fr:title:aubergine frite",
+      "fr:title:pain perdu",
+      "fr:title:hiyayakko",
+      "fr:title:i̇mam bayıldı",
+      "fr:title:zaalouk",
+      "fr:title:taktouka",
+      "fr:title:pizza marinara",
+      "fr:title:farinata",
+      "fr:title:panisse",
+      "fr:title:socca",
+      "fr:title:potage",
+      "fr:title:purée de pommes de terre",
+      "fr:title:muesli",
+      "fr:title:rajma",
+      "fr:title:dum aloo",
+      "fr:title:aloo matar",
+      "fr:title:aloo tikki",
+      "fr:title:baingan bharta",
+      "fr:title:pav bhaji",
+      "fr:title:gratin",
+      "fr:title:soupe de légumes",
+      "fr:title:omelette au houblon sauvage"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cuisine végétarienne",
+    "fr:title:végétarisme",
+    "fr:title:histoire du végétarisme",
+    "fr:title:végétalisme",
+    "fr:title:véganisme",
+    "fr:title:flexitarisme",
+    "fr:title:pesco-végétarisme",
+    "fr:title:crudivorisme",
+    "fr:title:macrobiotique",
+    "fr:title:végétarisme bouddhique",
+    "fr:title:végétarisme en inde",
+    "fr:title:végétarisme dans le judaïsme",
+    "fr:title:régime sattvique",
+    "fr:title:shōjin ryōri",
+    "fr:title:cuisine bouddhique",
+    "fr:title:ahimsa",
+    "fr:title:école pythagoricienne",
+    "fr:title:lundi sans viande",
+    "fr:title:journée mondiale du végétarisme",
+    "fr:title:repas végétariens et végétaliens dans les cantines",
+    "fr:title:hiltl (restaurant)",
+    "fr:title:association végétarienne de france",
+    "fr:title:vegetarian society",
+    "fr:title:paradoxe de la viande",
+    "fr:title:carême",
+    "fr:title:maximilian oskar bircher-benner",
+    "fr:title:john harvey kellogg",
+    "fr:title:impact environnemental de l'élevage",
+    "fr:title:protéine",
+    "fr:title:combinaison de protéines",
+    "fr:title:acide aminé essentiel",
+    "fr:title:vitamine b12",
+    "fr:title:carence martiale",
+    "fr:title:oméga-3",
+    "fr:title:acide alpha-linolénique",
+    "fr:title:fibres alimentaires",
+    "fr:title:pyramide alimentaire",
+    "fr:title:régime méditerranéen",
+    "fr:title:complément alimentaire",
+    "fr:title:levure alimentaire",
+    "fr:title:spiruline",
+    "fr:title:arthrospira",
+    "fr:title:limnospira",
+    "fr:title:fabaceae",
+    "fr:title:légume sec",
+    "fr:title:haricot",
+    "fr:title:haricot noir",
+    "fr:title:haricot mungo",
+    "fr:title:haricot azuki",
+    "fr:title:pois chiche",
+    "fr:title:lentille cultivée",
+    "fr:title:lentille verte du puy",
+    "fr:title:fève",
+    "fr:title:pois cultivé",
+    "fr:title:lupin",
+    "fr:title:graine de soja",
+    "fr:title:edamame",
+    "fr:title:tofu",
+    "fr:title:tempeh",
+    "fr:title:oncom",
+    "fr:title:nattō",
+    "fr:title:miso",
+    "fr:title:peau de tofu",
+    "fr:title:lait de soja",
+    "fr:title:sauce de soja",
+    "fr:title:seitan",
+    "fr:title:gluten",
+    "fr:title:protéine végétale texturée",
+    "fr:title:quorn",
+    "fr:title:substitut de viande",
+    "fr:title:beyond meat",
+    "fr:title:impossible foods",
+    "fr:title:bacon végétarien",
+    "fr:title:faux canard",
+    "fr:title:fromage végétal",
+    "fr:title:lait végétal",
+    "fr:title:lait d'amande",
+    "fr:title:lait d'avoine",
+    "fr:title:lait de riz",
+    "fr:title:lait de coco",
+    "fr:title:aquafaba",
+    "fr:title:amorphophallus konjac",
+    "fr:title:mycoprotéine",
+    "fr:title:härkis",
+    "fr:title:eat just",
+    "fr:title:céréale",
+    "fr:title:riz",
+    "fr:title:blé",
+    "fr:title:boulgour",
+    "fr:title:quinoa",
+    "fr:title:épeautre",
+    "fr:title:avoine cultivée",
+    "fr:title:polenta",
+    "fr:title:amarante (plante)",
+    "fr:title:teff",
+    "fr:title:pâtes alimentaires",
+    "fr:title:semoule",
+    "fr:title:fruit à coque",
+    "fr:title:noix",
+    "fr:title:amande",
+    "fr:title:noisette",
+    "fr:title:noix de cajou",
+    "fr:title:pignon (pin)",
+    "fr:title:graine de courge",
+    "fr:title:graine de tournesol",
+    "fr:title:sésame",
+    "fr:title:tahini",
+    "fr:title:chia (plante)",
+    "fr:title:légume",
+    "fr:title:aubergine",
+    "fr:title:courgette",
+    "fr:title:courge",
+    "fr:title:épinard",
+    "fr:title:chou-fleur",
+    "fr:title:chou frisé",
+    "fr:title:poivron",
+    "fr:title:avocat (fruit)",
+    "fr:title:champignon comestible",
+    "fr:title:lentinula edodes",
+    "fr:title:pleurotus",
+    "fr:title:algue alimentaire",
+    "fr:title:nori",
+    "fr:title:wakame",
+    "fr:title:kombu",
+    "fr:title:graine germée",
+    "fr:title:cuisine des fleurs",
+    "fr:title:jacquier",
+    "fr:title:œuf (aliment)",
+    "fr:title:fromage",
+    "fr:title:yaourt",
+    "fr:title:panir",
+    "fr:title:halloumi",
+    "fr:title:présure",
+    "fr:title:agar-agar",
+    "fr:title:gélatine",
+    "fr:title:miel",
+    "fr:title:sirop d'agave",
+    "fr:title:sarrasin commun",
+    "fr:title:orge commune",
+    "fr:title:yaourt de soja",
+    "fr:title:houmous",
+    "fr:title:falafel",
+    "fr:title:taboulé",
+    "fr:title:caviar d'aubergine",
+    "fr:title:baba ganousch",
+    "fr:title:mjadra",
+    "fr:title:ratatouille",
+    "fr:title:tian provençal",
+    "fr:title:aligot",
+    "fr:title:gratin dauphinois",
+    "fr:title:soupe au pistou",
+    "fr:title:soupe à l'oignon",
+    "fr:title:gaspacho",
+    "fr:title:minestrone",
+    "fr:title:risotto",
+    "fr:title:gnocchi",
+    "fr:title:pizza margherita",
+    "fr:title:pesto",
+    "fr:title:parmigiana",
+    "fr:title:caponata",
+    "fr:title:salade caprese",
+    "fr:title:salade grecque",
+    "fr:title:spanakópita",
+    "fr:title:tzatzíki",
+    "fr:title:tortilla de patatas",
+    "fr:title:omelette",
+    "fr:title:rösti",
+    "fr:title:fondue savoyarde",
+    "fr:title:welsh (plat)",
+    "fr:title:dal",
+    "fr:title:chana masala",
+    "fr:title:palak paneer",
+    "fr:title:aloo gobi",
+    "fr:title:samoussa",
+    "fr:title:pakora",
+    "fr:title:dosa",
+    "fr:title:idli",
+    "fr:title:inarizushi",
+    "fr:title:gado-gado",
+    "fr:title:chakchouka",
+    "fr:title:foul",
+    "fr:title:guacamole",
+    "fr:title:quesadilla",
+    "fr:title:frijoles refritos",
+    "fr:title:buddha bowl",
+    "fr:title:salade composée",
+    "fr:title:salade de chou",
+    "fr:title:aubergines à la bonifacienne",
+    "fr:title:champignons sautés",
+    "fr:title:pierogi",
+    "fr:title:soupe aux griottes",
+    "fr:title:bolani (pain)",
+    "fr:title:aubergine frite",
+    "fr:title:pain perdu",
+    "fr:title:hiyayakko",
+    "fr:title:i̇mam bayıldı",
+    "fr:title:zaalouk",
+    "fr:title:taktouka",
+    "fr:title:pizza marinara",
+    "fr:title:farinata",
+    "fr:title:panisse",
+    "fr:title:socca",
+    "fr:title:potage",
+    "fr:title:purée de pommes de terre",
+    "fr:title:muesli",
+    "fr:title:rajma",
+    "fr:title:dum aloo",
+    "fr:title:aloo matar",
+    "fr:title:aloo tikki",
+    "fr:title:baingan bharta",
+    "fr:title:pav bhaji",
+    "fr:title:gratin",
+    "fr:title:soupe de légumes",
+    "fr:title:omelette au houblon sauvage"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:BuddhaBowlLot.jpg",
+    "title": "BuddhaBowlLot.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:L%C3%A9gumes_pour_ratatouille_au_march%C3%A9_d%27Apt.jpg",
+    "title": "Légumes_pour_ratatouille_au_marché_d'Apt.jpg"
+   }
+  }
+ ]
+}

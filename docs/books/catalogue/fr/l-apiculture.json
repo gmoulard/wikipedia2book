@@ -1,0 +1,1568 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-apiculture",
+   "name": "L'apiculture",
+   "book_title": "L'apiculture",
+   "book_subtitle": "Conduire un rucher : ruches, colonies, récolte et santé",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Le métier d'apiculteur : conduite des colonies, types de ruches, miels et produits de la ruche, maladies et ravageurs, inventeurs, organisations et races d'abeilles d'élevage.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente l'apiculture, l'art de conduire un rucher et de récolter le miel. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier parle des apiculteurs et de la vie des colonies : essaims, reines, couvain, nourrissement. Le deuxième décrit les principaux modèles de ruches et leurs éléments, puis les piqûres et l'allergie au venin. Le troisième réunit les miels, la cire, la propolis et la gelée royale. Le quatrième passe en revue les maladies, les parasites, les prédateurs et les insecticides. Le cinquième présente les inventeurs des ruches modernes, des savants et des organisations. Le dernier voyage à travers le monde, avec les races d'élevage et quelques films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un apiculteur qui inspecte un cadre. La dernière page montre un cadre de ruche Langstroth. La conclusion est « Les Frelons et les Mouches à miel » de Jean de La Fontaine, prise sur Wikisource, où le travail désigne le vrai propriétaire du miel.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre ne remplace ni une formation dans un rucher-école ni l'avis d'un vétérinaire ou d'un médecin. Pour l'insecte lui-même, voyez « Les abeilles ».\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Frelons et les Mouches à miel — Jean de La Fontaine\n\nÀ l’œuvre on connaît l’artisan.\n\nQuelques rayons de miel sans maître se trouvèrent\nDes frelons les réclamèrent ;\nDes abeilles s’opposant,\nDevant certaine guêpe on traduisit la cause.\nIl était malaisé de décider la chose :\nLes témoins déposaient qu’autour de ces rayons\nDes animaux ailés, bourdonnants, un peu longs,\nDe couleur fort tannée, et tels que les abeilles,\nAvaient longtemps paru. Mais quoi ! dans les frelons\nCes enseignes étaient pareilles.\nLa guêpe, ne sachant que dire à ces raisons,\nFit enquête nouvelle, et, pour plus de lumière,\nEntendit une fourmilière.\nLe point n’en put être éclairci.\nDe grâce, à quoi bon tout ceci ?\nDit une abeille fort prudente.\nDepuis tantôt six mois que l’affaire est pendante,\nNous voici comme aux premiers jours.\nPendant cela le miel se gâte.\nIl est temps désormais que le juge se hâte :\nN’a-t-il point assez léché l’ours ?\nSans tant de contredits, et d’interlocutoires,\nEt de fatras, et de grimoires,\nTravaillons, les frelons et nous :\nOn verra qui sait faire, avec un suc si doux,\nDes cellules si bien bâties.\nLe refus des frelons fit voir\nQue cet art passait leur savoir ;\nEt la guêpe adjugea le miel à leurs parties.\n\nPlût à Dieu qu’on réglât ainsi tous les procès !\nQue des Turcs en cela l’on suivît la méthode !\nLe simple sens commun nous tiendrait lieu de code.\nIl ne faudrait point tant de frais :\nAu lieu qu’on nous mange, on nous gruge ;\nOn nous mine par des longueurs :\nOn fait tant, à la fin, que l’huître est pour le juge,\nLes écailles pour les plaideurs.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Les_Frelons_et_les_Mouches_%C3%A0_miel",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture",
+     "selected": true
+    },
+    {
+     "title": "Apiculteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculteur",
+     "selected": true
+    },
+    {
+     "title": "Rucher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rucher",
+     "selected": true
+    },
+    {
+     "title": "Apiculture en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_en_France",
+     "selected": true
+    },
+    {
+     "title": "Apiculture urbaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_urbaine",
+     "selected": true
+    },
+    {
+     "title": "Apiculture de précision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_de_pr%C3%A9cision",
+     "selected": true
+    },
+    {
+     "title": "Flore mellifère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flore_mellif%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Essaimage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essaimage",
+     "selected": true
+    },
+    {
+     "title": "Essaim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essaim",
+     "selected": true
+    },
+    {
+     "title": "Élevage de reines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_reines",
+     "selected": true
+    },
+    {
+     "title": "Reine des abeilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reine_des_abeilles",
+     "selected": true
+    },
+    {
+     "title": "Couvain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couvain",
+     "selected": true
+    },
+    {
+     "title": "Nourrissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nourrissement",
+     "selected": true
+    },
+    {
+     "title": "Sucre candi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_candi",
+     "selected": true
+    },
+    {
+     "title": "Vol nuptial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vol_nuptial",
+     "selected": true
+    },
+    {
+     "title": "Buckfast",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buckfast",
+     "selected": true
+    },
+    {
+     "title": "Faux bourdon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faux_bourdon",
+     "selected": true
+    },
+    {
+     "title": "Culture apicole dans les arbres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_apicole_dans_les_arbres",
+     "selected": true
+    },
+    {
+     "title": "Indice cubital",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_cubital",
+     "selected": true
+    },
+    {
+     "title": "Apiculture dans les Pyrénées-Orientales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_dans_les_Pyr%C3%A9n%C3%A9es-Orientales",
+     "selected": true
+    },
+    {
+     "title": "Ruche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruche",
+     "selected": true
+    },
+    {
+     "title": "Dadant (ruche)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dadant_%28ruche%29",
+     "selected": true
+    },
+    {
+     "title": "Ruche Langstroth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruche_Langstroth",
+     "selected": true
+    },
+    {
+     "title": "Ruche Warré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruche_Warr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ruche horizontale à barres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruche_horizontale_%C3%A0_barres",
+     "selected": true
+    },
+    {
+     "title": "Ruche à robinet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruche_%C3%A0_robinet",
+     "selected": true
+    },
+    {
+     "title": "Cadre (apiculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadre_%28apiculture%29",
+     "selected": true
+    },
+    {
+     "title": "Hausse (apiculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hausse_%28apiculture%29",
+     "selected": true
+    },
+    {
+     "title": "Enclos-apier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enclos-apier",
+     "selected": true
+    },
+    {
+     "title": "Alvéole d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alv%C3%A9ole_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Un toit pour les abeilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_toit_pour_les_abeilles",
+     "selected": true
+    },
+    {
+     "title": "Réfractométrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9fractom%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Piqûre d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piq%C3%BBre_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Anaphylaxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anaphylaxie",
+     "selected": true
+    },
+    {
+     "title": "Apitoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apitoxine",
+     "selected": true
+    },
+    {
+     "title": "Adrénaline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adr%C3%A9naline",
+     "selected": true
+    },
+    {
+     "title": "Miel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel",
+     "selected": true
+    },
+    {
+     "title": "Chasse au miel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse_au_miel",
+     "selected": true
+    },
+    {
+     "title": "Miel de sapin des Vosges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_sapin_des_Vosges",
+     "selected": true
+    },
+    {
+     "title": "Miel de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Miel de Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_Provence",
+     "selected": true
+    },
+    {
+     "title": "Miel d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Miel de metcalfa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_metcalfa",
+     "selected": true
+    },
+    {
+     "title": "Miellat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miellat",
+     "selected": true
+    },
+    {
+     "title": "Hydroxyméthylfurfural",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroxym%C3%A9thylfurfural",
+     "selected": true
+    },
+    {
+     "title": "Invertase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Invertase",
+     "selected": true
+    },
+    {
+     "title": "Hydromel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydromel",
+     "selected": true
+    },
+    {
+     "title": "Pain d'épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_d%27%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Nougat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat",
+     "selected": true
+    },
+    {
+     "title": "Cire d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cire_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Propolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propolis",
+     "selected": true
+    },
+    {
+     "title": "Gelée royale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_royale",
+     "selected": true
+    },
+    {
+     "title": "Pollen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollen",
+     "selected": true
+    },
+    {
+     "title": "Pain d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Apithérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apith%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Miel de jujubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_jujubier",
+     "selected": true
+    },
+    {
+     "title": "Miel fou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_fou",
+     "selected": true
+    },
+    {
+     "title": "Miel vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_vert",
+     "selected": true
+    },
+    {
+     "title": "Famille Michaud apiculteurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famille_Michaud_apiculteurs",
+     "selected": true
+    },
+    {
+     "title": "Groupement des producteurs de gelée royale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupement_des_producteurs_de_gel%C3%A9e_royale",
+     "selected": true
+    },
+    {
+     "title": "Osmiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osmiculture",
+     "selected": true
+    },
+    {
+     "title": "Maladies de l'abeille domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_de_l%27abeille_domestique",
+     "selected": true
+    },
+    {
+     "title": "Varroa destructor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varroa_destructor",
+     "selected": true
+    },
+    {
+     "title": "Varroa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varroa",
+     "selected": true
+    },
+    {
+     "title": "Paenibacillus larvae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paenibacillus_larvae",
+     "selected": true
+    },
+    {
+     "title": "Loque européenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loque_europ%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Nosema ceranae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nosema_ceranae",
+     "selected": true
+    },
+    {
+     "title": "Nosema apis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nosema_apis",
+     "selected": true
+    },
+    {
+     "title": "Acarapis woodi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acarapis_woodi",
+     "selected": true
+    },
+    {
+     "title": "Acariose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acariose",
+     "selected": true
+    },
+    {
+     "title": "Maladie noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_noire",
+     "selected": true
+    },
+    {
+     "title": "Virus des ailes déformées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virus_des_ailes_d%C3%A9form%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Virus israélien de la paralysie aiguë",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virus_isra%C3%A9lien_de_la_paralysie_aigu%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Aethina tumida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aethina_tumida",
+     "selected": true
+    },
+    {
+     "title": "Galleria mellonella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galleria_mellonella",
+     "selected": true
+    },
+    {
+     "title": "Achroia grisella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achroia_grisella",
+     "selected": true
+    },
+    {
+     "title": "Vespa velutina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vespa_velutina",
+     "selected": true
+    },
+    {
+     "title": "Philanthus triangulum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philanthus_triangulum",
+     "selected": true
+    },
+    {
+     "title": "Guêpier d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gu%C3%AApier_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Bondrée apivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bondr%C3%A9e_apivore",
+     "selected": true
+    },
+    {
+     "title": "Sphinx tête de mort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphinx_t%C3%AAte_de_mort",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'effondrement des colonies d'abeilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27effondrement_des_colonies_d%27abeilles",
+     "selected": true
+    },
+    {
+     "title": "Intoxication des abeilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication_des_abeilles",
+     "selected": true
+    },
+    {
+     "title": "Néonicotinoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9onicotino%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Imidaclopride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imidaclopride",
+     "selected": true
+    },
+    {
+     "title": "Clothianidine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clothianidine",
+     "selected": true
+    },
+    {
+     "title": "Thiaméthoxame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thiam%C3%A9thoxame",
+     "selected": true
+    },
+    {
+     "title": "Fipronil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fipronil",
+     "selected": true
+    },
+    {
+     "title": "Amitraze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amitraze",
+     "selected": true
+    },
+    {
+     "title": "Fluvalinate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fluvalinate",
+     "selected": true
+    },
+    {
+     "title": "Coumaphos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coumaphos",
+     "selected": true
+    },
+    {
+     "title": "Acide oxalique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_oxalique",
+     "selected": true
+    },
+    {
+     "title": "Acide méthanoïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_m%C3%A9thano%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Thymol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thymol",
+     "selected": true
+    },
+    {
+     "title": "Ours brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ours_brun",
+     "selected": true
+    },
+    {
+     "title": "Ratel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ratel",
+     "selected": true
+    },
+    {
+     "title": "Trichodes apiarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichodes_apiarius",
+     "selected": true
+    },
+    {
+     "title": "Ascosphérose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascosph%C3%A9rose",
+     "selected": true
+    },
+    {
+     "title": "Tropilaelaps clareae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tropilaelaps_clareae",
+     "selected": true
+    },
+    {
+     "title": "Sulfoxaflor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sulfoxaflor",
+     "selected": true
+    },
+    {
+     "title": "Régent TS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gent_TS",
+     "selected": true
+    },
+    {
+     "title": "Réseau de vigilance et d'alerte de la filière apicole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_vigilance_et_d%27alerte_de_la_fili%C3%A8re_apicole",
+     "selected": true
+    },
+    {
+     "title": "Bee Friendly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bee_Friendly",
+     "selected": true
+    },
+    {
+     "title": "Lorenzo Langstroth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lorenzo_Langstroth",
+     "selected": true
+    },
+    {
+     "title": "Charles Dadant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Dadant",
+     "selected": true
+    },
+    {
+     "title": "Émile Warré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Warr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Georges de Layens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_de_Layens",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Voirnot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Voirnot",
+     "selected": true
+    },
+    {
+     "title": "François Huber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Huber",
+     "selected": true
+    },
+    {
+     "title": "Jan Dzierżon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jan_Dzier%C5%BCon",
+     "selected": true
+    },
+    {
+     "title": "Karl Kehrle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_Kehrle",
+     "selected": true
+    },
+    {
+     "title": "August von Berlepsch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/August_von_Berlepsch",
+     "selected": true
+    },
+    {
+     "title": "Anton Janša",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anton_Jan%C5%A1a",
+     "selected": true
+    },
+    {
+     "title": "René-Antoine Ferchault de Réaumur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Antoine_Ferchault_de_R%C3%A9aumur",
+     "selected": true
+    },
+    {
+     "title": "Gaston Bonnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_Bonnier",
+     "selected": true
+    },
+    {
+     "title": "Edmond Alphandéry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmond_Alphand%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Henri Louis Hamet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Louis_Hamet",
+     "selected": true
+    },
+    {
+     "title": "Rémy Chauvin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9my_Chauvin",
+     "selected": true
+    },
+    {
+     "title": "Aristée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arist%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Ambroise de Milan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambroise_de_Milan",
+     "selected": true
+    },
+    {
+     "title": "Virgile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virgile",
+     "selected": true
+    },
+    {
+     "title": "Géorgiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9orgiques",
+     "selected": true
+    },
+    {
+     "title": "Columelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Columelle",
+     "selected": true
+    },
+    {
+     "title": "Adam Gottlob Schirach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adam_Gottlob_Schirach",
+     "selected": true
+    },
+    {
+     "title": "Johannes Mehring",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johannes_Mehring",
+     "selected": true
+    },
+    {
+     "title": "Moses Quinby",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moses_Quinby",
+     "selected": true
+    },
+    {
+     "title": "Eva Crane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eva_Crane",
+     "selected": true
+    },
+    {
+     "title": "Edmund Hillary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmund_Hillary",
+     "selected": true
+    },
+    {
+     "title": "Maurice Maeterlinck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Maeterlinck",
+     "selected": true
+    },
+    {
+     "title": "Union nationale de l'apiculture française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_nationale_de_l%27apiculture_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Institut technique et scientifique de l'abeille et de la pollinisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_technique_et_scientifique_de_l%27abeille_et_de_la_pollinisation",
+     "selected": true
+    },
+    {
+     "title": "Société centrale d'apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_centrale_d%27apiculture",
+     "selected": true
+    },
+    {
+     "title": "Grigori Kojevnikov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grigori_Kojevnikov",
+     "selected": true
+    },
+    {
+     "title": "Nicolaï Krivtsov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicola%C3%AF_Krivtsov",
+     "selected": true
+    },
+    {
+     "title": "Magon le Carthaginois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magon_le_Carthaginois",
+     "selected": true
+    },
+    {
+     "title": "Éric Tourneret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Tourneret",
+     "selected": true
+    },
+    {
+     "title": "Traités antiques sur l'agriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_antiques_sur_l%27agriculture",
+     "selected": true
+    },
+    {
+     "title": "Capitulaire De Villis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capitulaire_De_Villis",
+     "selected": true
+    },
+    {
+     "title": "Bees for Development",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bees_for_Development",
+     "selected": true
+    },
+    {
+     "title": "Fédération vaudoise des sociétés d'apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_vaudoise_des_soci%C3%A9t%C3%A9s_d%27apiculture",
+     "selected": true
+    },
+    {
+     "title": "L'Apiculteur (revue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Apiculteur_%28revue%29",
+     "selected": true
+    },
+    {
+     "title": "Ptchelovodstvo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ptchelovodstvo",
+     "selected": true
+    },
+    {
+     "title": "Apiculture aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Apiculture au Brésil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_au_Br%C3%A9sil",
+     "selected": true
+    },
+    {
+     "title": "Apiculture au Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_au_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Apiculture en Hongrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_en_Hongrie",
+     "selected": true
+    },
+    {
+     "title": "Apiculture en Turquie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_en_Turquie",
+     "selected": true
+    },
+    {
+     "title": "Apiculture au Bénin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture_au_B%C3%A9nin",
+     "selected": true
+    },
+    {
+     "title": "Apis mellifera mellifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis_mellifera_mellifera",
+     "selected": true
+    },
+    {
+     "title": "Apis mellifera ligustica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis_mellifera_ligustica",
+     "selected": true
+    },
+    {
+     "title": "Apis mellifera carnica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis_mellifera_carnica",
+     "selected": true
+    },
+    {
+     "title": "Apis mellifera intermissa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis_mellifera_intermissa",
+     "selected": true
+    },
+    {
+     "title": "Rucher d'Inzerki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rucher_d%27Inzerki",
+     "selected": true
+    },
+    {
+     "title": "Annonce aux abeilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annonce_aux_abeilles",
+     "selected": true
+    },
+    {
+     "title": "L'Or de la vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Or_de_la_vie",
+     "selected": true
+    },
+    {
+     "title": "Honeyland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honeyland",
+     "selected": true
+    },
+    {
+     "title": "Le Secret de Lily Owens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Secret_de_Lily_Owens",
+     "selected": true
+    },
+    {
+     "title": "L'Apiculteur (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Apiculteur_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Cité des abeilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_des_abeilles",
+     "selected": true
+    },
+    {
+     "title": "Bugonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bugonia",
+     "selected": true
+    },
+    {
+     "title": "Mellona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mellona",
+     "selected": true
+    },
+    {
+     "title": "Des abeilles et des hommes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Des_abeilles_et_des_hommes",
+     "selected": true
+    },
+    {
+     "title": "De miel et de sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_miel_et_de_sang",
+     "selected": true
+    },
+    {
+     "title": "Les Merveilles (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Merveilles_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Oklahoma Honey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oklahoma_Honey",
+     "selected": true
+    },
+    {
+     "title": "L'Apiculteur (Kramskoï)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Apiculteur_%28Kramsko%C3%AF%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Conduire le rucher",
+     "level": 1,
+     "article_keys": [
+      "fr:title:apiculture",
+      "fr:title:apiculteur",
+      "fr:title:rucher",
+      "fr:title:apiculture en france",
+      "fr:title:apiculture urbaine",
+      "fr:title:apiculture de précision",
+      "fr:title:flore mellifère",
+      "fr:title:essaimage",
+      "fr:title:essaim",
+      "fr:title:élevage de reines",
+      "fr:title:reine des abeilles",
+      "fr:title:couvain",
+      "fr:title:nourrissement",
+      "fr:title:sucre candi",
+      "fr:title:vol nuptial",
+      "fr:title:buckfast",
+      "fr:title:faux bourdon",
+      "fr:title:culture apicole dans les arbres",
+      "fr:title:indice cubital",
+      "fr:title:apiculture dans les pyrénées-orientales"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Ruches, matériel et piqûres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ruche",
+      "fr:title:dadant (ruche)",
+      "fr:title:ruche langstroth",
+      "fr:title:ruche warré",
+      "fr:title:ruche horizontale à barres",
+      "fr:title:ruche à robinet",
+      "fr:title:cadre (apiculture)",
+      "fr:title:hausse (apiculture)",
+      "fr:title:enclos-apier",
+      "fr:title:alvéole d'abeille",
+      "fr:title:un toit pour les abeilles",
+      "fr:title:réfractométrie",
+      "fr:title:piqûre d'abeille",
+      "fr:title:anaphylaxie",
+      "fr:title:apitoxine",
+      "fr:title:adrénaline"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le miel et les produits de la ruche",
+     "level": 1,
+     "article_keys": [
+      "fr:title:miel",
+      "fr:title:chasse au miel",
+      "fr:title:miel de sapin des vosges",
+      "fr:title:miel de corse",
+      "fr:title:miel de provence",
+      "fr:title:miel d'alsace",
+      "fr:title:miel de metcalfa",
+      "fr:title:miellat",
+      "fr:title:hydroxyméthylfurfural",
+      "fr:title:invertase",
+      "fr:title:hydromel",
+      "fr:title:pain d'épices",
+      "fr:title:nougat",
+      "fr:title:cire d'abeille",
+      "fr:title:propolis",
+      "fr:title:gelée royale",
+      "fr:title:pollen",
+      "fr:title:pain d'abeille",
+      "fr:title:apithérapie",
+      "fr:title:miel de jujubier",
+      "fr:title:miel fou",
+      "fr:title:miel vert",
+      "fr:title:famille michaud apiculteurs",
+      "fr:title:groupement des producteurs de gelée royale",
+      "fr:title:osmiculture"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Maladies, parasites et dangers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maladies de l'abeille domestique",
+      "fr:title:varroa destructor",
+      "fr:title:varroa",
+      "fr:title:paenibacillus larvae",
+      "fr:title:loque européenne",
+      "fr:title:nosema ceranae",
+      "fr:title:nosema apis",
+      "fr:title:acarapis woodi",
+      "fr:title:acariose",
+      "fr:title:maladie noire",
+      "fr:title:virus des ailes déformées",
+      "fr:title:virus israélien de la paralysie aiguë",
+      "fr:title:aethina tumida",
+      "fr:title:galleria mellonella",
+      "fr:title:achroia grisella",
+      "fr:title:vespa velutina",
+      "fr:title:philanthus triangulum",
+      "fr:title:guêpier d'europe",
+      "fr:title:bondrée apivore",
+      "fr:title:sphinx tête de mort",
+      "fr:title:syndrome d'effondrement des colonies d'abeilles",
+      "fr:title:intoxication des abeilles",
+      "fr:title:néonicotinoïde",
+      "fr:title:imidaclopride",
+      "fr:title:clothianidine",
+      "fr:title:thiaméthoxame",
+      "fr:title:fipronil",
+      "fr:title:amitraze",
+      "fr:title:fluvalinate",
+      "fr:title:coumaphos",
+      "fr:title:acide oxalique",
+      "fr:title:acide méthanoïque",
+      "fr:title:thymol",
+      "fr:title:ours brun",
+      "fr:title:ratel",
+      "fr:title:trichodes apiarius",
+      "fr:title:ascosphérose",
+      "fr:title:tropilaelaps clareae",
+      "fr:title:sulfoxaflor",
+      "fr:title:régent ts",
+      "fr:title:réseau de vigilance et d'alerte de la filière apicole",
+      "fr:title:bee friendly"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Apiculteurs, inventeurs et organisations",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lorenzo langstroth",
+      "fr:title:charles dadant",
+      "fr:title:émile warré",
+      "fr:title:georges de layens",
+      "fr:title:jean-baptiste voirnot",
+      "fr:title:françois huber",
+      "fr:title:jan dzierżon",
+      "fr:title:karl kehrle",
+      "fr:title:august von berlepsch",
+      "fr:title:anton janša",
+      "fr:title:rené-antoine ferchault de réaumur",
+      "fr:title:gaston bonnier",
+      "fr:title:edmond alphandéry",
+      "fr:title:henri louis hamet",
+      "fr:title:rémy chauvin",
+      "fr:title:aristée",
+      "fr:title:ambroise de milan",
+      "fr:title:virgile",
+      "fr:title:géorgiques",
+      "fr:title:columelle",
+      "fr:title:adam gottlob schirach",
+      "fr:title:johannes mehring",
+      "fr:title:moses quinby",
+      "fr:title:eva crane",
+      "fr:title:edmund hillary",
+      "fr:title:maurice maeterlinck",
+      "fr:title:union nationale de l'apiculture française",
+      "fr:title:institut technique et scientifique de l'abeille et de la pollinisation",
+      "fr:title:société centrale d'apiculture",
+      "fr:title:grigori kojevnikov",
+      "fr:title:nicolaï krivtsov",
+      "fr:title:magon le carthaginois",
+      "fr:title:éric tourneret",
+      "fr:title:traités antiques sur l'agriculture",
+      "fr:title:capitulaire de villis",
+      "fr:title:bees for development",
+      "fr:title:fédération vaudoise des sociétés d'apiculture",
+      "fr:title:l'apiculteur (revue)",
+      "fr:title:ptchelovodstvo"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "L'apiculture dans le monde, races et culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:apiculture aux états-unis",
+      "fr:title:apiculture au brésil",
+      "fr:title:apiculture au mexique",
+      "fr:title:apiculture en hongrie",
+      "fr:title:apiculture en turquie",
+      "fr:title:apiculture au bénin",
+      "fr:title:apis mellifera mellifera",
+      "fr:title:apis mellifera ligustica",
+      "fr:title:apis mellifera carnica",
+      "fr:title:apis mellifera intermissa",
+      "fr:title:rucher d'inzerki",
+      "fr:title:annonce aux abeilles",
+      "fr:title:l'or de la vie",
+      "fr:title:honeyland",
+      "fr:title:le secret de lily owens",
+      "fr:title:l'apiculteur (film)",
+      "fr:title:cité des abeilles",
+      "fr:title:bugonia",
+      "fr:title:mellona",
+      "fr:title:des abeilles et des hommes",
+      "fr:title:de miel et de sang",
+      "fr:title:les merveilles (film)",
+      "fr:title:oklahoma honey",
+      "fr:title:l'apiculteur (kramskoï)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:apiculture",
+    "fr:title:apiculteur",
+    "fr:title:rucher",
+    "fr:title:apiculture en france",
+    "fr:title:apiculture urbaine",
+    "fr:title:apiculture de précision",
+    "fr:title:flore mellifère",
+    "fr:title:essaimage",
+    "fr:title:essaim",
+    "fr:title:élevage de reines",
+    "fr:title:reine des abeilles",
+    "fr:title:couvain",
+    "fr:title:nourrissement",
+    "fr:title:sucre candi",
+    "fr:title:vol nuptial",
+    "fr:title:buckfast",
+    "fr:title:faux bourdon",
+    "fr:title:culture apicole dans les arbres",
+    "fr:title:indice cubital",
+    "fr:title:apiculture dans les pyrénées-orientales",
+    "fr:title:ruche",
+    "fr:title:dadant (ruche)",
+    "fr:title:ruche langstroth",
+    "fr:title:ruche warré",
+    "fr:title:ruche horizontale à barres",
+    "fr:title:ruche à robinet",
+    "fr:title:cadre (apiculture)",
+    "fr:title:hausse (apiculture)",
+    "fr:title:enclos-apier",
+    "fr:title:alvéole d'abeille",
+    "fr:title:un toit pour les abeilles",
+    "fr:title:réfractométrie",
+    "fr:title:piqûre d'abeille",
+    "fr:title:anaphylaxie",
+    "fr:title:apitoxine",
+    "fr:title:adrénaline",
+    "fr:title:miel",
+    "fr:title:chasse au miel",
+    "fr:title:miel de sapin des vosges",
+    "fr:title:miel de corse",
+    "fr:title:miel de provence",
+    "fr:title:miel d'alsace",
+    "fr:title:miel de metcalfa",
+    "fr:title:miellat",
+    "fr:title:hydroxyméthylfurfural",
+    "fr:title:invertase",
+    "fr:title:hydromel",
+    "fr:title:pain d'épices",
+    "fr:title:nougat",
+    "fr:title:cire d'abeille",
+    "fr:title:propolis",
+    "fr:title:gelée royale",
+    "fr:title:pollen",
+    "fr:title:pain d'abeille",
+    "fr:title:apithérapie",
+    "fr:title:miel de jujubier",
+    "fr:title:miel fou",
+    "fr:title:miel vert",
+    "fr:title:famille michaud apiculteurs",
+    "fr:title:groupement des producteurs de gelée royale",
+    "fr:title:osmiculture",
+    "fr:title:maladies de l'abeille domestique",
+    "fr:title:varroa destructor",
+    "fr:title:varroa",
+    "fr:title:paenibacillus larvae",
+    "fr:title:loque européenne",
+    "fr:title:nosema ceranae",
+    "fr:title:nosema apis",
+    "fr:title:acarapis woodi",
+    "fr:title:acariose",
+    "fr:title:maladie noire",
+    "fr:title:virus des ailes déformées",
+    "fr:title:virus israélien de la paralysie aiguë",
+    "fr:title:aethina tumida",
+    "fr:title:galleria mellonella",
+    "fr:title:achroia grisella",
+    "fr:title:vespa velutina",
+    "fr:title:philanthus triangulum",
+    "fr:title:guêpier d'europe",
+    "fr:title:bondrée apivore",
+    "fr:title:sphinx tête de mort",
+    "fr:title:syndrome d'effondrement des colonies d'abeilles",
+    "fr:title:intoxication des abeilles",
+    "fr:title:néonicotinoïde",
+    "fr:title:imidaclopride",
+    "fr:title:clothianidine",
+    "fr:title:thiaméthoxame",
+    "fr:title:fipronil",
+    "fr:title:amitraze",
+    "fr:title:fluvalinate",
+    "fr:title:coumaphos",
+    "fr:title:acide oxalique",
+    "fr:title:acide méthanoïque",
+    "fr:title:thymol",
+    "fr:title:ours brun",
+    "fr:title:ratel",
+    "fr:title:trichodes apiarius",
+    "fr:title:ascosphérose",
+    "fr:title:tropilaelaps clareae",
+    "fr:title:sulfoxaflor",
+    "fr:title:régent ts",
+    "fr:title:réseau de vigilance et d'alerte de la filière apicole",
+    "fr:title:bee friendly",
+    "fr:title:lorenzo langstroth",
+    "fr:title:charles dadant",
+    "fr:title:émile warré",
+    "fr:title:georges de layens",
+    "fr:title:jean-baptiste voirnot",
+    "fr:title:françois huber",
+    "fr:title:jan dzierżon",
+    "fr:title:karl kehrle",
+    "fr:title:august von berlepsch",
+    "fr:title:anton janša",
+    "fr:title:rené-antoine ferchault de réaumur",
+    "fr:title:gaston bonnier",
+    "fr:title:edmond alphandéry",
+    "fr:title:henri louis hamet",
+    "fr:title:rémy chauvin",
+    "fr:title:aristée",
+    "fr:title:ambroise de milan",
+    "fr:title:virgile",
+    "fr:title:géorgiques",
+    "fr:title:columelle",
+    "fr:title:adam gottlob schirach",
+    "fr:title:johannes mehring",
+    "fr:title:moses quinby",
+    "fr:title:eva crane",
+    "fr:title:edmund hillary",
+    "fr:title:maurice maeterlinck",
+    "fr:title:union nationale de l'apiculture française",
+    "fr:title:institut technique et scientifique de l'abeille et de la pollinisation",
+    "fr:title:société centrale d'apiculture",
+    "fr:title:grigori kojevnikov",
+    "fr:title:nicolaï krivtsov",
+    "fr:title:magon le carthaginois",
+    "fr:title:éric tourneret",
+    "fr:title:traités antiques sur l'agriculture",
+    "fr:title:capitulaire de villis",
+    "fr:title:bees for development",
+    "fr:title:fédération vaudoise des sociétés d'apiculture",
+    "fr:title:l'apiculteur (revue)",
+    "fr:title:ptchelovodstvo",
+    "fr:title:apiculture aux états-unis",
+    "fr:title:apiculture au brésil",
+    "fr:title:apiculture au mexique",
+    "fr:title:apiculture en hongrie",
+    "fr:title:apiculture en turquie",
+    "fr:title:apiculture au bénin",
+    "fr:title:apis mellifera mellifera",
+    "fr:title:apis mellifera ligustica",
+    "fr:title:apis mellifera carnica",
+    "fr:title:apis mellifera intermissa",
+    "fr:title:rucher d'inzerki",
+    "fr:title:annonce aux abeilles",
+    "fr:title:l'or de la vie",
+    "fr:title:honeyland",
+    "fr:title:le secret de lily owens",
+    "fr:title:l'apiculteur (film)",
+    "fr:title:cité des abeilles",
+    "fr:title:bugonia",
+    "fr:title:mellona",
+    "fr:title:des abeilles et des hommes",
+    "fr:title:de miel et de sang",
+    "fr:title:les merveilles (film)",
+    "fr:title:oklahoma honey",
+    "fr:title:l'apiculteur (kramskoï)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Beekeeper_keeping_bees.jpg",
+    "title": "Beekeeper_keeping_bees.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Langstroth_Frames.jpg",
+    "title": "Langstroth_Frames.jpg"
+   }
+  }
+ ]
+}

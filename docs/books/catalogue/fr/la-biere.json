@@ -1,0 +1,2216 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-biere",
+   "name": "La bière",
+   "book_title": "La bière",
+   "book_subtitle": "Brassage, styles et brasseries",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "son histoire, le malt, le houblon et les levures, les styles du lambic au stout, les pays, les marques et les verres",
+   "introduction": "Comment les articles de ce livre ont été choisis\nDe l'eau, du malt d'orge, du houblon et des levures : avec si peu, on fait des bières blondes, noires, acides, fumées ou fruitées. La bière est la boisson la plus consommée au monde après l'eau et le thé. Ce livre raconte comment on la brasse et d'où viennent ses styles.\n\nOn commence par l'histoire, de la Mésopotamie à la cervoise des Gaulois, puis au décret bavarois de 1516 sur la pureté de la bière. Le deuxième chapitre entre dans la brasserie : maltage, houblonnage, fermentations haute, basse et spontanée, mesures d'amertume et de couleur. Le troisième décrit les styles, parmi lesquels le lambic de la région de Bruxelles. Viennent les pays et les abbayes trappistes, puis des bières et des brasseries connues. On finit par les verres, les fêtes et quelques plats.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un brasseur devant les cuves de cuivre de la brasserie Anchor, à San Francisco ; en dernière page, des cônes de houblon.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le chapitre des marques suit les articles existants : ce n'est ni un classement ni une publicité, et bien des petites brasseries y manquent. Peu de pays ont un article sur leurs bières. L'abus d'alcool est dangereux pour la santé : un article est consacré aux effets de la bière.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Roman — Arthur Rimbaud\n\nI\n\nOn n’est pas sérieux, quand on a dix-sept ans.\n— Un beau soir, foin des bocks et de la limonade,\nDes cafés tapageurs aux lustres éclatants !\n— On va sous les tilleuls verts de la promenade.\n\nLes tilleuls sentent bon dans les bons soirs de juin !\nL’air est parfois si doux, qu’on ferme la paupière ;\nLe vent chargé de bruits, — la ville n’est pas loin, —\nA des parfums de vigne et des parfums de bière…\n\nII\n\n— Voilà qu’on aperçoit un tout petit chiffon\nD’azur sombre, encadré d’une petite branche,\nPiqué d’une mauvaise étoile, qui se fond\nAvec de doux frissons, petite et toute blanche…\n\nNuit de juin ! Dix-sept ans ! — On se laisse griser.\nLa sève est du champagne et vous monte à la tête…\nOn divague ; on se sent aux lèvres un baiser\nQui palpite là, comme une petite bête…\n\nIII\n\nLe cœur fou Robinsonne à travers les romans,\n— Lorsque, dans la clarté d’un pâle réverbère,\nPasse une demoiselle aux petits airs charmants,\nSous l’ombre du faux-col effrayant de son père…\n\nEt, comme elle vous trouve immensément naïf,\nTout en faisant trotter ses petites bottines,\nElle se tourne, alerte et d’un mouvement vif…\n— Sur vos lèvres alors meurent les cavatines…\n\nIV\n\nVous êtes amoureux. Loué jusqu’au mois d’août.\nVous êtes amoureux. — Vos sonnets la font rire.\nTous vos amis s’en vont, vous êtes mauvais goût.\n— Puis l’adorée, un soir, a daigné vous écrire… !\n\n— Ce soir-là,… — vous rentrez aux cafés éclatants,\nVous demandez des bocks ou de la limonade…\n— On n’est pas sérieux, quand on a dix-sept ans\nEt qu’on a des tilleuls verts sur la promenade.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Rimbaud)/%C3%A9d._Vanier%2C_1895/Roman",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Cervoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cervoise",
+     "selected": true
+    },
+    {
+     "title": "Zythum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zythum",
+     "selected": true
+    },
+    {
+     "title": "Ninkasi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ninkasi",
+     "selected": true
+    },
+    {
+     "title": "Gambrinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gambrinus",
+     "selected": true
+    },
+    {
+     "title": "Hildegarde de Bingen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hildegarde_de_Bingen",
+     "selected": true
+    },
+    {
+     "title": "Reinheitsgebot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reinheitsgebot",
+     "selected": true
+    },
+    {
+     "title": "Carl von Linde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_von_Linde",
+     "selected": true
+    },
+    {
+     "title": "Prohibition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prohibition",
+     "selected": true
+    },
+    {
+     "title": "Beer Street et Gin Lane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beer_Street_et_Gin_Lane",
+     "selected": true
+    },
+    {
+     "title": "Biérologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A9rologie",
+     "selected": true
+    },
+    {
+     "title": "Effet de la bière sur la santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_de_la_bi%C3%A8re_sur_la_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Caractéristique nutritive de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caract%C3%A9ristique_nutritive_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Inondation de bière de Londres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inondation_de_bi%C3%A8re_de_Londres",
+     "selected": true
+    },
+    {
+     "title": "Notation de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Notation_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Tégestophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9gestophilie",
+     "selected": true
+    },
+    {
+     "title": "Cervalobélophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cervalob%C3%A9lophilie",
+     "selected": true
+    },
+    {
+     "title": "Tourisme brassicole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourisme_brassicole",
+     "selected": true
+    },
+    {
+     "title": "Michael Jackson (écrivain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Jackson_%28%C3%A9crivain%29",
+     "selected": true
+    },
+    {
+     "title": "Pierre Celis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Celis",
+     "selected": true
+    },
+    {
+     "title": "Josef Groll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Josef_Groll",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Sedlmayr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Sedlmayr",
+     "selected": true
+    },
+    {
+     "title": "Alewife",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alewife",
+     "selected": true
+    },
+    {
+     "title": "Belgian Family Brewers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belgian_Family_Brewers",
+     "selected": true
+    },
+    {
+     "title": "Die Freien Brauer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Die_Freien_Brauer",
+     "selected": true
+    },
+    {
+     "title": "Brassage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brassage",
+     "selected": true
+    },
+    {
+     "title": "Fabrication de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabrication_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Malt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malt",
+     "selected": true
+    },
+    {
+     "title": "Malterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malterie",
+     "selected": true
+    },
+    {
+     "title": "Houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houblon",
+     "selected": true
+    },
+    {
+     "title": "Lupuline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lupuline",
+     "selected": true
+    },
+    {
+     "title": "Humulone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humulone",
+     "selected": true
+    },
+    {
+     "title": "Lupulone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lupulone",
+     "selected": true
+    },
+    {
+     "title": "Myrcène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrc%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Houblonnage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houblonnage",
+     "selected": true
+    },
+    {
+     "title": "Cascade (houblon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cascade_%28houblon%29",
+     "selected": true
+    },
+    {
+     "title": "Hallertau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hallertau",
+     "selected": true
+    },
+    {
+     "title": "Levure de bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levure_de_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Saccharomyces cerevisiae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharomyces_cerevisiae",
+     "selected": true
+    },
+    {
+     "title": "Saccharomyces pastorianus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharomyces_pastorianus",
+     "selected": true
+    },
+    {
+     "title": "Brettanomyces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brettanomyces",
+     "selected": true
+    },
+    {
+     "title": "Fermentation alcoolique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_alcoolique",
+     "selected": true
+    },
+    {
+     "title": "Moût",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mo%C3%BBt",
+     "selected": true
+    },
+    {
+     "title": "Drêche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr%C3%AAche",
+     "selected": true
+    },
+    {
+     "title": "Amylase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amylase",
+     "selected": true
+    },
+    {
+     "title": "Maltose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maltose",
+     "selected": true
+    },
+    {
+     "title": "Degré Plato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_Plato",
+     "selected": true
+    },
+    {
+     "title": "International Bitterness Unit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/International_Bitterness_Unit",
+     "selected": true
+    },
+    {
+     "title": "European Brewery Convention",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/European_Brewery_Convention",
+     "selected": true
+    },
+    {
+     "title": "Degré d'alcool",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_d%27alcool",
+     "selected": true
+    },
+    {
+     "title": "Pasteurisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasteurisation",
+     "selected": true
+    },
+    {
+     "title": "Brassage amateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brassage_amateur",
+     "selected": true
+    },
+    {
+     "title": "Microbrasserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microbrasserie",
+     "selected": true
+    },
+    {
+     "title": "Gruit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gruit",
+     "selected": true
+    },
+    {
+     "title": "Myrica gale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrica_gale",
+     "selected": true
+    },
+    {
+     "title": "Fermentation de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Moût (brasserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mo%C3%BBt_%28brasserie%29",
+     "selected": true
+    },
+    {
+     "title": "Touraillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touraillage",
+     "selected": true
+    },
+    {
+     "title": "Touraille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touraille",
+     "selected": true
+    },
+    {
+     "title": "Acide alpha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_alpha",
+     "selected": true
+    },
+    {
+     "title": "Isohumulone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isohumulone",
+     "selected": true
+    },
+    {
+     "title": "Huile essentielle de houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_essentielle_de_houblon",
+     "selected": true
+    },
+    {
+     "title": "Liste de variétés de houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liste_de_vari%C3%A9t%C3%A9s_de_houblon",
+     "selected": true
+    },
+    {
+     "title": "Maladies du houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_du_houblon",
+     "selected": true
+    },
+    {
+     "title": "Pousse de houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pousse_de_houblon",
+     "selected": true
+    },
+    {
+     "title": "Centre de recherche sur le houblon de Hüll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_de_recherche_sur_le_houblon_de_H%C3%BCll",
+     "selected": true
+    },
+    {
+     "title": "Žatecký chmel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%BDateck%C3%BD_chmel",
+     "selected": true
+    },
+    {
+     "title": "Tettnanger Hopfen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tettnanger_Hopfen",
+     "selected": true
+    },
+    {
+     "title": "Spalt Spalter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spalt_Spalter",
+     "selected": true
+    },
+    {
+     "title": "Diacétyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diac%C3%A9tyle",
+     "selected": true
+    },
+    {
+     "title": "Degré Lovibond",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_Lovibond",
+     "selected": true
+    },
+    {
+     "title": "Institut français des boissons, de la brasserie et de la malterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_fran%C3%A7ais_des_boissons%2C_de_la_brasserie_et_de_la_malterie",
+     "selected": true
+    },
+    {
+     "title": "Liste des styles de bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liste_des_styles_de_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Classification des bières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_des_bi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Ale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ale",
+     "selected": true
+    },
+    {
+     "title": "Lager",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lager",
+     "selected": true
+    },
+    {
+     "title": "Pils (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pils_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Bock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bock",
+     "selected": true
+    },
+    {
+     "title": "Doppelbock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doppelbock",
+     "selected": true
+    },
+    {
+     "title": "Eisbock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eisbock",
+     "selected": true
+    },
+    {
+     "title": "Schwarzbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schwarzbier",
+     "selected": true
+    },
+    {
+     "title": "Märzen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A4rzen",
+     "selected": true
+    },
+    {
+     "title": "Altbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Altbier",
+     "selected": true
+    },
+    {
+     "title": "Weizenbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Weizenbier",
+     "selected": true
+    },
+    {
+     "title": "Bière blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_blanche",
+     "selected": true
+    },
+    {
+     "title": "Berliner Weisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berliner_Weisse",
+     "selected": true
+    },
+    {
+     "title": "Rauchbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rauchbier",
+     "selected": true
+    },
+    {
+     "title": "Zwickelbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zwickelbier",
+     "selected": true
+    },
+    {
+     "title": "Roggenbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roggenbier",
+     "selected": true
+    },
+    {
+     "title": "Bière ambrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_ambr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "India Pale Ale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/India_Pale_Ale",
+     "selected": true
+    },
+    {
+     "title": "Porter (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porter_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Stout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stout",
+     "selected": true
+    },
+    {
+     "title": "Barley wine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barley_wine",
+     "selected": true
+    },
+    {
+     "title": "Ale rousse irlandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ale_rousse_irlandaise",
+     "selected": true
+    },
+    {
+     "title": "Lambic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambic",
+     "selected": true
+    },
+    {
+     "title": "Gueuze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gueuze",
+     "selected": true
+    },
+    {
+     "title": "Faro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faro",
+     "selected": true
+    },
+    {
+     "title": "Kriek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kriek",
+     "selected": true
+    },
+    {
+     "title": "Framboise (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Framboise_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Trappiste (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trappiste_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Bière d'abbaye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_d%27abbaye",
+     "selected": true
+    },
+    {
+     "title": "Saison (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saison_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Bière de saison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_saison",
+     "selected": true
+    },
+    {
+     "title": "Bière brune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_brune",
+     "selected": true
+    },
+    {
+     "title": "Bière blonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_blonde",
+     "selected": true
+    },
+    {
+     "title": "Bière rousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_rousse",
+     "selected": true
+    },
+    {
+     "title": "Bière sans alcool",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_sans_alcool",
+     "selected": true
+    },
+    {
+     "title": "Bière sans gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_sans_gluten",
+     "selected": true
+    },
+    {
+     "title": "Bière de table",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_table",
+     "selected": true
+    },
+    {
+     "title": "Kvas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kvas",
+     "selected": true
+    },
+    {
+     "title": "Sahti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sahti",
+     "selected": true
+    },
+    {
+     "title": "Bière de mil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_mil",
+     "selected": true
+    },
+    {
+     "title": "Bouza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouza",
+     "selected": true
+    },
+    {
+     "title": "Happōshu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Happ%C5%8Dshu",
+     "selected": true
+    },
+    {
+     "title": "Panaché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panach%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Bière de banane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_banane",
+     "selected": true
+    },
+    {
+     "title": "Grodziskie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grodziskie",
+     "selected": true
+    },
+    {
+     "title": "Bière d'épinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_d%27%C3%A9pinette",
+     "selected": true
+    },
+    {
+     "title": "Tesgüino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tesg%C3%BCino",
+     "selected": true
+    },
+    {
+     "title": "Bière artisanale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_artisanale",
+     "selected": true
+    },
+    {
+     "title": "Bière traditionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_traditionnelle",
+     "selected": true
+    },
+    {
+     "title": "Croix de saint André (bières)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_de_saint_Andr%C3%A9_%28bi%C3%A8res%29",
+     "selected": true
+    },
+    {
+     "title": "Kölsch (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%B6lsch_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Gose (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gose_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Bière à façon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_%C3%A0_fa%C3%A7on",
+     "selected": true
+    },
+    {
+     "title": "Bière à étiquette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_%C3%A0_%C3%A9tiquette",
+     "selected": true
+    },
+    {
+     "title": "Bière belge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_belge",
+     "selected": true
+    },
+    {
+     "title": "Bière allemande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_allemande",
+     "selected": true
+    },
+    {
+     "title": "Bière d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Bière de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Bière britannique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_britannique",
+     "selected": true
+    },
+    {
+     "title": "Bière tchèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_tch%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Bière du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Bière japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Notre-Dame de Scourmont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_de_Scourmont",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Notre-Dame d'Orval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_d%27Orval",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Saint-Sixte de Westvleteren",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Sixte_de_Westvleteren",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Notre-Dame du Sacré-Cœur de Westmalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_du_Sacr%C3%A9-C%C5%93ur_de_Westmalle",
+     "selected": true
+    },
+    {
+     "title": "Musée bruxellois de la gueuze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_bruxellois_de_la_gueuze",
+     "selected": true
+    },
+    {
+     "title": "Chimay (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chimay_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Orval (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orval_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Rochefort (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rochefort_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Westmalle (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Westmalle_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Westvleteren (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Westvleteren_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Achel (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achel_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Affligem (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affligem_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Grimbergen (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grimbergen_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Hoegaarden (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hoegaarden_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Duvel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duvel",
+     "selected": true
+    },
+    {
+     "title": "Delirium Tremens (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Delirium_Tremens_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Chouffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouffe",
+     "selected": true
+    },
+    {
+     "title": "Stella Artois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stella_Artois",
+     "selected": true
+    },
+    {
+     "title": "Jupiler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jupiler",
+     "selected": true
+    },
+    {
+     "title": "Maes (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maes_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Rodenbach (brasserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rodenbach_%28brasserie%29",
+     "selected": true
+    },
+    {
+     "title": "Guinness",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guinness",
+     "selected": true
+    },
+    {
+     "title": "Heineken",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heineken",
+     "selected": true
+    },
+    {
+     "title": "Carlsberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carlsberg",
+     "selected": true
+    },
+    {
+     "title": "Tuborg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tuborg",
+     "selected": true
+    },
+    {
+     "title": "Kronenbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kronenbourg",
+     "selected": true
+    },
+    {
+     "title": "1664 (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/1664_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Kanterbräu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kanterbr%C3%A4u",
+     "selected": true
+    },
+    {
+     "title": "Pelforth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelforth",
+     "selected": true
+    },
+    {
+     "title": "Meteor (brasserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meteor_%28brasserie%29",
+     "selected": true
+    },
+    {
+     "title": "Fischer (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fischer_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Jenlain (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jenlain_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Brasserie Castelain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brasserie_Castelain",
+     "selected": true
+    },
+    {
+     "title": "3 Monts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/3_Monts",
+     "selected": true
+    },
+    {
+     "title": "Desperados (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Desperados_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Pilsner Urquell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilsner_Urquell",
+     "selected": true
+    },
+    {
+     "title": "Budweiser Budvar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Budweiser_Budvar",
+     "selected": true
+    },
+    {
+     "title": "Budweiser (Anheuser-Busch)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Budweiser_%28Anheuser-Busch%29",
+     "selected": true
+    },
+    {
+     "title": "Staropramen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Staropramen",
+     "selected": true
+    },
+    {
+     "title": "Paulaner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paulaner",
+     "selected": true
+    },
+    {
+     "title": "Löwenbräu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%B6wenbr%C3%A4u",
+     "selected": true
+    },
+    {
+     "title": "Spaten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaten",
+     "selected": true
+    },
+    {
+     "title": "Hofbräuhaus am Platzl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hofbr%C3%A4uhaus_am_Platzl",
+     "selected": true
+    },
+    {
+     "title": "Augustiner Bräu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Augustiner_Br%C3%A4u",
+     "selected": true
+    },
+    {
+     "title": "Erdinger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erdinger",
+     "selected": true
+    },
+    {
+     "title": "Weihenstephan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Weihenstephan",
+     "selected": true
+    },
+    {
+     "title": "Beck's",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beck%27s",
+     "selected": true
+    },
+    {
+     "title": "Warsteiner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Warsteiner",
+     "selected": true
+    },
+    {
+     "title": "Krombacher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krombacher",
+     "selected": true
+    },
+    {
+     "title": "Franziskaner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franziskaner",
+     "selected": true
+    },
+    {
+     "title": "Corona (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corona_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Kirin (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirin_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Sapporo Breweries",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapporo_Breweries",
+     "selected": true
+    },
+    {
+     "title": "Tsingtao (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsingtao_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Foster's",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foster%27s",
+     "selected": true
+    },
+    {
+     "title": "Unibroue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unibroue",
+     "selected": true
+    },
+    {
+     "title": "Molson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Molson",
+     "selected": true
+    },
+    {
+     "title": "Labatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Labatt",
+     "selected": true
+    },
+    {
+     "title": "Brasserie Coreff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brasserie_Coreff",
+     "selected": true
+    },
+    {
+     "title": "Kingfisher (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kingfisher_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Anheuser-Busch InBev",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anheuser-Busch_InBev",
+     "selected": true
+    },
+    {
+     "title": "SABMiller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SABMiller",
+     "selected": true
+    },
+    {
+     "title": "Brooklyn Brewery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brooklyn_Brewery",
+     "selected": true
+    },
+    {
+     "title": "Sierra Nevada Brewing Company",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sierra_Nevada_Brewing_Company",
+     "selected": true
+    },
+    {
+     "title": "Anchor Brewing Company",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anchor_Brewing_Company",
+     "selected": true
+    },
+    {
+     "title": "Newcastle Brown Ale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Newcastle_Brown_Ale",
+     "selected": true
+    },
+    {
+     "title": "Verre à bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verre_%C3%A0_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Chope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chope",
+     "selected": true
+    },
+    {
+     "title": "Pinte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinte",
+     "selected": true
+    },
+    {
+     "title": "Bouteille de bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouteille_de_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Décapsuleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9capsuleur",
+     "selected": true
+    },
+    {
+     "title": "Sous-bock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sous-bock",
+     "selected": true
+    },
+    {
+     "title": "Tireuse à bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tireuse_%C3%A0_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Fût (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%BBt_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Estaminet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estaminet",
+     "selected": true
+    },
+    {
+     "title": "Brasserie (restaurant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brasserie_%28restaurant%29",
+     "selected": true
+    },
+    {
+     "title": "Biergarten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biergarten",
+     "selected": true
+    },
+    {
+     "title": "Bistro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bistro",
+     "selected": true
+    },
+    {
+     "title": "Oktoberfest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oktoberfest",
+     "selected": true
+    },
+    {
+     "title": "Great British Beer Festival",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Great_British_Beer_Festival",
+     "selected": true
+    },
+    {
+     "title": "Campaign for Real Ale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campaign_for_Real_Ale",
+     "selected": true
+    },
+    {
+     "title": "Mondial de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mondial_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Cannstatter Volksfest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cannstatter_Volksfest",
+     "selected": true
+    },
+    {
+     "title": "Fête de la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_de_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Carbonade flamande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carbonade_flamande",
+     "selected": true
+    },
+    {
+     "title": "Coq à la bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coq_%C3%A0_la_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Welsh (plat)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Welsh_%28plat%29",
+     "selected": true
+    },
+    {
+     "title": "Bretzel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bretzel",
+     "selected": true
+    },
+    {
+     "title": "Obatzda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Obatzda",
+     "selected": true
+    },
+    {
+     "title": "Fish and chips",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fish_and_chips",
+     "selected": true
+    },
+    {
+     "title": "Picon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picon",
+     "selected": true
+    },
+    {
+     "title": "Michelada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michelada",
+     "selected": true
+    },
+    {
+     "title": "Monaco (cocktail)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monaco_%28cocktail%29",
+     "selected": true
+    },
+    {
+     "title": "Snakebite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Snakebite",
+     "selected": true
+    },
+    {
+     "title": "Bière-pong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8re-pong",
+     "selected": true
+    },
+    {
+     "title": "Musée de la bière Cardinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_bi%C3%A8re_Cardinal",
+     "selected": true
+    },
+    {
+     "title": "Musée de la Bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_Bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Yoga bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yoga_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Biéroduc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi%C3%A9roduc",
+     "selected": true
+    },
+    {
+     "title": "Étoile des brasseurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile_des_brasseurs",
+     "selected": true
+    },
+    {
+     "title": "Eau-de-vie de bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau-de-vie_de_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Omelette au houblon sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omelette_au_houblon_sauvage",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Histoire et culture de la bière",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bière",
+      "fr:title:histoire de la bière",
+      "fr:title:cervoise",
+      "fr:title:zythum",
+      "fr:title:ninkasi",
+      "fr:title:gambrinus",
+      "fr:title:hildegarde de bingen",
+      "fr:title:reinheitsgebot",
+      "fr:title:carl von linde",
+      "fr:title:prohibition",
+      "fr:title:beer street et gin lane",
+      "fr:title:biérologie",
+      "fr:title:effet de la bière sur la santé",
+      "fr:title:caractéristique nutritive de la bière",
+      "fr:title:inondation de bière de londres",
+      "fr:title:notation de la bière",
+      "fr:title:tégestophilie",
+      "fr:title:cervalobélophilie",
+      "fr:title:tourisme brassicole",
+      "fr:title:michael jackson (écrivain)",
+      "fr:title:pierre celis",
+      "fr:title:josef groll",
+      "fr:title:gabriel sedlmayr",
+      "fr:title:alewife",
+      "fr:title:belgian family brewers",
+      "fr:title:die freien brauer"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le brassage : malt, houblon et levures",
+     "level": 1,
+     "article_keys": [
+      "fr:title:brassage",
+      "fr:title:fabrication de la bière",
+      "fr:title:malt",
+      "fr:title:malterie",
+      "fr:title:houblon",
+      "fr:title:lupuline",
+      "fr:title:humulone",
+      "fr:title:lupulone",
+      "fr:title:myrcène",
+      "fr:title:houblonnage",
+      "fr:title:cascade (houblon)",
+      "fr:title:hallertau",
+      "fr:title:levure de bière",
+      "fr:title:saccharomyces cerevisiae",
+      "fr:title:saccharomyces pastorianus",
+      "fr:title:brettanomyces",
+      "fr:title:fermentation alcoolique",
+      "fr:title:moût",
+      "fr:title:drêche",
+      "fr:title:amylase",
+      "fr:title:maltose",
+      "fr:title:degré plato",
+      "fr:title:international bitterness unit",
+      "fr:title:european brewery convention",
+      "fr:title:degré d'alcool",
+      "fr:title:pasteurisation",
+      "fr:title:brassage amateur",
+      "fr:title:microbrasserie",
+      "fr:title:gruit",
+      "fr:title:myrica gale",
+      "fr:title:fermentation de la bière",
+      "fr:title:moût (brasserie)",
+      "fr:title:touraillage",
+      "fr:title:touraille",
+      "fr:title:acide alpha",
+      "fr:title:isohumulone",
+      "fr:title:huile essentielle de houblon",
+      "fr:title:liste de variétés de houblon",
+      "fr:title:maladies du houblon",
+      "fr:title:pousse de houblon",
+      "fr:title:centre de recherche sur le houblon de hüll",
+      "fr:title:žatecký chmel",
+      "fr:title:tettnanger hopfen",
+      "fr:title:spalt spalter",
+      "fr:title:diacétyle",
+      "fr:title:degré lovibond",
+      "fr:title:institut français des boissons, de la brasserie et de la malterie"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les styles de bière",
+     "level": 1,
+     "article_keys": [
+      "fr:title:liste des styles de bière",
+      "fr:title:classification des bières",
+      "fr:title:ale",
+      "fr:title:lager",
+      "fr:title:pils (bière)",
+      "fr:title:bock",
+      "fr:title:doppelbock",
+      "fr:title:eisbock",
+      "fr:title:schwarzbier",
+      "fr:title:märzen",
+      "fr:title:altbier",
+      "fr:title:weizenbier",
+      "fr:title:bière blanche",
+      "fr:title:berliner weisse",
+      "fr:title:rauchbier",
+      "fr:title:zwickelbier",
+      "fr:title:roggenbier",
+      "fr:title:bière ambrée",
+      "fr:title:india pale ale",
+      "fr:title:porter (bière)",
+      "fr:title:stout",
+      "fr:title:barley wine",
+      "fr:title:ale rousse irlandaise",
+      "fr:title:lambic",
+      "fr:title:gueuze",
+      "fr:title:faro",
+      "fr:title:kriek",
+      "fr:title:framboise (bière)",
+      "fr:title:trappiste (bière)",
+      "fr:title:bière d'abbaye",
+      "fr:title:saison (bière)",
+      "fr:title:bière de saison",
+      "fr:title:bière brune",
+      "fr:title:bière blonde",
+      "fr:title:bière rousse",
+      "fr:title:bière sans alcool",
+      "fr:title:bière sans gluten",
+      "fr:title:bière de table",
+      "fr:title:kvas",
+      "fr:title:sahti",
+      "fr:title:bière de mil",
+      "fr:title:bouza",
+      "fr:title:happōshu",
+      "fr:title:panaché",
+      "fr:title:bière de banane",
+      "fr:title:grodziskie",
+      "fr:title:bière d'épinette",
+      "fr:title:tesgüino",
+      "fr:title:bière artisanale",
+      "fr:title:bière traditionnelle",
+      "fr:title:croix de saint andré (bières)",
+      "fr:title:kölsch (bière)",
+      "fr:title:gose (bière)",
+      "fr:title:bière à façon",
+      "fr:title:bière à étiquette"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Pays et abbayes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bière belge",
+      "fr:title:bière allemande",
+      "fr:title:bière d'alsace",
+      "fr:title:bière de bretagne",
+      "fr:title:bière britannique",
+      "fr:title:bière tchèque",
+      "fr:title:bière du québec",
+      "fr:title:bière japonaise",
+      "fr:title:abbaye notre-dame de scourmont",
+      "fr:title:abbaye notre-dame d'orval",
+      "fr:title:abbaye saint-sixte de westvleteren",
+      "fr:title:abbaye notre-dame du sacré-cœur de westmalle",
+      "fr:title:musée bruxellois de la gueuze"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Bières et brasseries",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chimay (bière)",
+      "fr:title:orval (bière)",
+      "fr:title:rochefort (bière)",
+      "fr:title:westmalle (bière)",
+      "fr:title:westvleteren (bière)",
+      "fr:title:achel (bière)",
+      "fr:title:affligem (bière)",
+      "fr:title:grimbergen (bière)",
+      "fr:title:hoegaarden (bière)",
+      "fr:title:duvel",
+      "fr:title:delirium tremens (bière)",
+      "fr:title:chouffe",
+      "fr:title:stella artois",
+      "fr:title:jupiler",
+      "fr:title:maes (bière)",
+      "fr:title:rodenbach (brasserie)",
+      "fr:title:guinness",
+      "fr:title:heineken",
+      "fr:title:carlsberg",
+      "fr:title:tuborg",
+      "fr:title:kronenbourg",
+      "fr:title:1664 (bière)",
+      "fr:title:kanterbräu",
+      "fr:title:pelforth",
+      "fr:title:meteor (brasserie)",
+      "fr:title:fischer (bière)",
+      "fr:title:jenlain (bière)",
+      "fr:title:brasserie castelain",
+      "fr:title:3 monts",
+      "fr:title:desperados (bière)",
+      "fr:title:pilsner urquell",
+      "fr:title:budweiser budvar",
+      "fr:title:budweiser (anheuser-busch)",
+      "fr:title:staropramen",
+      "fr:title:paulaner",
+      "fr:title:löwenbräu",
+      "fr:title:spaten",
+      "fr:title:hofbräuhaus am platzl",
+      "fr:title:augustiner bräu",
+      "fr:title:erdinger",
+      "fr:title:weihenstephan",
+      "fr:title:beck's",
+      "fr:title:warsteiner",
+      "fr:title:krombacher",
+      "fr:title:franziskaner",
+      "fr:title:corona (bière)",
+      "fr:title:kirin (entreprise)",
+      "fr:title:sapporo breweries",
+      "fr:title:tsingtao (entreprise)",
+      "fr:title:foster's",
+      "fr:title:unibroue",
+      "fr:title:molson",
+      "fr:title:labatt",
+      "fr:title:brasserie coreff",
+      "fr:title:kingfisher (bière)",
+      "fr:title:anheuser-busch inbev",
+      "fr:title:sabmiller",
+      "fr:title:brooklyn brewery",
+      "fr:title:sierra nevada brewing company",
+      "fr:title:anchor brewing company",
+      "fr:title:newcastle brown ale"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Verres, fêtes, cafés et cuisine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:verre à bière",
+      "fr:title:chope",
+      "fr:title:pinte",
+      "fr:title:bouteille de bière",
+      "fr:title:décapsuleur",
+      "fr:title:sous-bock",
+      "fr:title:tireuse à bière",
+      "fr:title:fût (bière)",
+      "fr:title:estaminet",
+      "fr:title:brasserie (restaurant)",
+      "fr:title:biergarten",
+      "fr:title:bistro",
+      "fr:title:oktoberfest",
+      "fr:title:great british beer festival",
+      "fr:title:campaign for real ale",
+      "fr:title:mondial de la bière",
+      "fr:title:cannstatter volksfest",
+      "fr:title:fête de la bière",
+      "fr:title:carbonade flamande",
+      "fr:title:coq à la bière",
+      "fr:title:welsh (plat)",
+      "fr:title:bretzel",
+      "fr:title:obatzda",
+      "fr:title:fish and chips",
+      "fr:title:picon",
+      "fr:title:michelada",
+      "fr:title:monaco (cocktail)",
+      "fr:title:snakebite",
+      "fr:title:bière-pong",
+      "fr:title:musée de la bière cardinal",
+      "fr:title:musée de la bière",
+      "fr:title:yoga bière",
+      "fr:title:biéroduc",
+      "fr:title:étoile des brasseurs",
+      "fr:title:eau-de-vie de bière",
+      "fr:title:omelette au houblon sauvage"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:bière",
+    "fr:title:histoire de la bière",
+    "fr:title:cervoise",
+    "fr:title:zythum",
+    "fr:title:ninkasi",
+    "fr:title:gambrinus",
+    "fr:title:hildegarde de bingen",
+    "fr:title:reinheitsgebot",
+    "fr:title:carl von linde",
+    "fr:title:prohibition",
+    "fr:title:beer street et gin lane",
+    "fr:title:biérologie",
+    "fr:title:effet de la bière sur la santé",
+    "fr:title:caractéristique nutritive de la bière",
+    "fr:title:inondation de bière de londres",
+    "fr:title:notation de la bière",
+    "fr:title:tégestophilie",
+    "fr:title:cervalobélophilie",
+    "fr:title:tourisme brassicole",
+    "fr:title:michael jackson (écrivain)",
+    "fr:title:pierre celis",
+    "fr:title:josef groll",
+    "fr:title:gabriel sedlmayr",
+    "fr:title:alewife",
+    "fr:title:belgian family brewers",
+    "fr:title:die freien brauer",
+    "fr:title:brassage",
+    "fr:title:fabrication de la bière",
+    "fr:title:malt",
+    "fr:title:malterie",
+    "fr:title:houblon",
+    "fr:title:lupuline",
+    "fr:title:humulone",
+    "fr:title:lupulone",
+    "fr:title:myrcène",
+    "fr:title:houblonnage",
+    "fr:title:cascade (houblon)",
+    "fr:title:hallertau",
+    "fr:title:levure de bière",
+    "fr:title:saccharomyces cerevisiae",
+    "fr:title:saccharomyces pastorianus",
+    "fr:title:brettanomyces",
+    "fr:title:fermentation alcoolique",
+    "fr:title:moût",
+    "fr:title:drêche",
+    "fr:title:amylase",
+    "fr:title:maltose",
+    "fr:title:degré plato",
+    "fr:title:international bitterness unit",
+    "fr:title:european brewery convention",
+    "fr:title:degré d'alcool",
+    "fr:title:pasteurisation",
+    "fr:title:brassage amateur",
+    "fr:title:microbrasserie",
+    "fr:title:gruit",
+    "fr:title:myrica gale",
+    "fr:title:fermentation de la bière",
+    "fr:title:moût (brasserie)",
+    "fr:title:touraillage",
+    "fr:title:touraille",
+    "fr:title:acide alpha",
+    "fr:title:isohumulone",
+    "fr:title:huile essentielle de houblon",
+    "fr:title:liste de variétés de houblon",
+    "fr:title:maladies du houblon",
+    "fr:title:pousse de houblon",
+    "fr:title:centre de recherche sur le houblon de hüll",
+    "fr:title:žatecký chmel",
+    "fr:title:tettnanger hopfen",
+    "fr:title:spalt spalter",
+    "fr:title:diacétyle",
+    "fr:title:degré lovibond",
+    "fr:title:institut français des boissons, de la brasserie et de la malterie",
+    "fr:title:liste des styles de bière",
+    "fr:title:classification des bières",
+    "fr:title:ale",
+    "fr:title:lager",
+    "fr:title:pils (bière)",
+    "fr:title:bock",
+    "fr:title:doppelbock",
+    "fr:title:eisbock",
+    "fr:title:schwarzbier",
+    "fr:title:märzen",
+    "fr:title:altbier",
+    "fr:title:weizenbier",
+    "fr:title:bière blanche",
+    "fr:title:berliner weisse",
+    "fr:title:rauchbier",
+    "fr:title:zwickelbier",
+    "fr:title:roggenbier",
+    "fr:title:bière ambrée",
+    "fr:title:india pale ale",
+    "fr:title:porter (bière)",
+    "fr:title:stout",
+    "fr:title:barley wine",
+    "fr:title:ale rousse irlandaise",
+    "fr:title:lambic",
+    "fr:title:gueuze",
+    "fr:title:faro",
+    "fr:title:kriek",
+    "fr:title:framboise (bière)",
+    "fr:title:trappiste (bière)",
+    "fr:title:bière d'abbaye",
+    "fr:title:saison (bière)",
+    "fr:title:bière de saison",
+    "fr:title:bière brune",
+    "fr:title:bière blonde",
+    "fr:title:bière rousse",
+    "fr:title:bière sans alcool",
+    "fr:title:bière sans gluten",
+    "fr:title:bière de table",
+    "fr:title:kvas",
+    "fr:title:sahti",
+    "fr:title:bière de mil",
+    "fr:title:bouza",
+    "fr:title:happōshu",
+    "fr:title:panaché",
+    "fr:title:bière de banane",
+    "fr:title:grodziskie",
+    "fr:title:bière d'épinette",
+    "fr:title:tesgüino",
+    "fr:title:bière artisanale",
+    "fr:title:bière traditionnelle",
+    "fr:title:croix de saint andré (bières)",
+    "fr:title:kölsch (bière)",
+    "fr:title:gose (bière)",
+    "fr:title:bière à façon",
+    "fr:title:bière à étiquette",
+    "fr:title:bière belge",
+    "fr:title:bière allemande",
+    "fr:title:bière d'alsace",
+    "fr:title:bière de bretagne",
+    "fr:title:bière britannique",
+    "fr:title:bière tchèque",
+    "fr:title:bière du québec",
+    "fr:title:bière japonaise",
+    "fr:title:abbaye notre-dame de scourmont",
+    "fr:title:abbaye notre-dame d'orval",
+    "fr:title:abbaye saint-sixte de westvleteren",
+    "fr:title:abbaye notre-dame du sacré-cœur de westmalle",
+    "fr:title:musée bruxellois de la gueuze",
+    "fr:title:chimay (bière)",
+    "fr:title:orval (bière)",
+    "fr:title:rochefort (bière)",
+    "fr:title:westmalle (bière)",
+    "fr:title:westvleteren (bière)",
+    "fr:title:achel (bière)",
+    "fr:title:affligem (bière)",
+    "fr:title:grimbergen (bière)",
+    "fr:title:hoegaarden (bière)",
+    "fr:title:duvel",
+    "fr:title:delirium tremens (bière)",
+    "fr:title:chouffe",
+    "fr:title:stella artois",
+    "fr:title:jupiler",
+    "fr:title:maes (bière)",
+    "fr:title:rodenbach (brasserie)",
+    "fr:title:guinness",
+    "fr:title:heineken",
+    "fr:title:carlsberg",
+    "fr:title:tuborg",
+    "fr:title:kronenbourg",
+    "fr:title:1664 (bière)",
+    "fr:title:kanterbräu",
+    "fr:title:pelforth",
+    "fr:title:meteor (brasserie)",
+    "fr:title:fischer (bière)",
+    "fr:title:jenlain (bière)",
+    "fr:title:brasserie castelain",
+    "fr:title:3 monts",
+    "fr:title:desperados (bière)",
+    "fr:title:pilsner urquell",
+    "fr:title:budweiser budvar",
+    "fr:title:budweiser (anheuser-busch)",
+    "fr:title:staropramen",
+    "fr:title:paulaner",
+    "fr:title:löwenbräu",
+    "fr:title:spaten",
+    "fr:title:hofbräuhaus am platzl",
+    "fr:title:augustiner bräu",
+    "fr:title:erdinger",
+    "fr:title:weihenstephan",
+    "fr:title:beck's",
+    "fr:title:warsteiner",
+    "fr:title:krombacher",
+    "fr:title:franziskaner",
+    "fr:title:corona (bière)",
+    "fr:title:kirin (entreprise)",
+    "fr:title:sapporo breweries",
+    "fr:title:tsingtao (entreprise)",
+    "fr:title:foster's",
+    "fr:title:unibroue",
+    "fr:title:molson",
+    "fr:title:labatt",
+    "fr:title:brasserie coreff",
+    "fr:title:kingfisher (bière)",
+    "fr:title:anheuser-busch inbev",
+    "fr:title:sabmiller",
+    "fr:title:brooklyn brewery",
+    "fr:title:sierra nevada brewing company",
+    "fr:title:anchor brewing company",
+    "fr:title:newcastle brown ale",
+    "fr:title:verre à bière",
+    "fr:title:chope",
+    "fr:title:pinte",
+    "fr:title:bouteille de bière",
+    "fr:title:décapsuleur",
+    "fr:title:sous-bock",
+    "fr:title:tireuse à bière",
+    "fr:title:fût (bière)",
+    "fr:title:estaminet",
+    "fr:title:brasserie (restaurant)",
+    "fr:title:biergarten",
+    "fr:title:bistro",
+    "fr:title:oktoberfest",
+    "fr:title:great british beer festival",
+    "fr:title:campaign for real ale",
+    "fr:title:mondial de la bière",
+    "fr:title:cannstatter volksfest",
+    "fr:title:fête de la bière",
+    "fr:title:carbonade flamande",
+    "fr:title:coq à la bière",
+    "fr:title:welsh (plat)",
+    "fr:title:bretzel",
+    "fr:title:obatzda",
+    "fr:title:fish and chips",
+    "fr:title:picon",
+    "fr:title:michelada",
+    "fr:title:monaco (cocktail)",
+    "fr:title:snakebite",
+    "fr:title:bière-pong",
+    "fr:title:musée de la bière cardinal",
+    "fr:title:musée de la bière",
+    "fr:title:yoga bière",
+    "fr:title:biéroduc",
+    "fr:title:étoile des brasseurs",
+    "fr:title:eau-de-vie de bière",
+    "fr:title:omelette au houblon sauvage"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Anchor_Brewing_Company_brewhouse.jpg",
+    "title": "Anchor_Brewing_Company_brewhouse.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Feuilles_et_c%C3%B4nes_d%27un_pied_femelle_de_Houblon.jpg",
+    "title": "Feuilles_et_cônes_d'un_pied_femelle_de_Houblon.jpg"
+   }
+  }
+ ]
+}

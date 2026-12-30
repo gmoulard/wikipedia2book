@@ -1,0 +1,2446 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-algues",
+   "name": "Les algues",
+   "book_title": "Les algues",
+   "book_subtitle": "De l'assiette au climat : espèces, récolte, cuisine et rôle dans la planète",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Algues brunes, rouges et vertes, microalgues et cyanobactéries, algues de la cuisine, goémoniers et culture, marées vertes et cycle du carbone.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les algues, de la laminaire géante à la cellule isolée, leurs usages et leur place dans le climat. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nHuit chapitres se suivent. Le premier explique ce que l'on nomme algue, un mot qui réunit des êtres vivants peu parents entre eux. Les trois suivants présentent les algues brunes, rouges et vertes. Le cinquième est consacré aux microalgues et aux cyanobactéries, dont la spiruline. Le sixième passe à table, surtout au Japon et en Corée. Le septième réunit les goémoniers, la culture, l'industrie et les botanistes. Le dernier parle des forêts sous-marines, des marées vertes, des toxines et du carbone.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre du fucus vésiculeux dans un port suédois. La dernière page montre une culture d'algues Eucheuma aux Philippines. La conclusion est le sonnet « Les algues entr'ouvraient leurs âpres cassolettes » de Renée Vivien, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les espèces se comptent par milliers : ce choix n'en montre qu'une petite part. Les articles de cuisine et de santé n'ont pas valeur de conseil médical.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les algues entr’ouvraient leurs âpres cassolettes — Renée Vivien\n\nLes algues entr’ouvraient leurs âpres cassolettes\nD’où montait une odeur de phosphore et de sel,\nEt, jetant leurs reflets empourprés vers le ciel,\nSemblaient, au fond des eaux, des lits de violettes.\n\nLa blancheur d’un essor palpitant de mouettes\nMêlait au frais nuage un frisson fraternel ;\nLes vagues prolongeaient leur rêve et leur appel\nVers la tiédeur de l’air aux caresses muettes.\n\nLes flots très purs brillaient d’un reflet de miroir…\nLa Sirène aux cheveux rouges comme le soir\nChantait la volupté d’une mort amoureuse.\n\nDans la nuit, sanglotait et s’agitait encor\nUn soupir de la vie inquiète et fiévreuse…\nLes étoiles pleuraient de longues larmes d’or.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Cendres_et_Poussi%C3%A8res_(1902)/%C2%AB_Les_algues_entr%E2%80%99ouvraient_leurs_%C3%A2pres_cassolettes_%C2%BB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Algue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue",
+     "selected": true
+    },
+    {
+     "title": "Phycologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phycologie",
+     "selected": true
+    },
+    {
+     "title": "Macroalgue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macroalgue",
+     "selected": true
+    },
+    {
+     "title": "Microalgue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microalgue",
+     "selected": true
+    },
+    {
+     "title": "Phytoplancton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytoplancton",
+     "selected": true
+    },
+    {
+     "title": "Thalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thalle",
+     "selected": true
+    },
+    {
+     "title": "Photosynthèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photosynth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Chloroplaste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chloroplaste",
+     "selected": true
+    },
+    {
+     "title": "Endosymbiose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endosymbiose",
+     "selected": true
+    },
+    {
+     "title": "Théorie endosymbiotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_endosymbiotique",
+     "selected": true
+    },
+    {
+     "title": "Pigment photosynthétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pigment_photosynth%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Chlorophylle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorophylle",
+     "selected": true
+    },
+    {
+     "title": "Fucoxanthine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fucoxanthine",
+     "selected": true
+    },
+    {
+     "title": "Phycoérythrine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyco%C3%A9rythrine",
+     "selected": true
+    },
+    {
+     "title": "Phycocyanine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phycocyanine",
+     "selected": true
+    },
+    {
+     "title": "Pyrénoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyr%C3%A9no%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Zygote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zygote",
+     "selected": true
+    },
+    {
+     "title": "Alternance de générations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alternance_de_g%C3%A9n%C3%A9rations",
+     "selected": true
+    },
+    {
+     "title": "Zoospore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zoospore",
+     "selected": true
+    },
+    {
+     "title": "Archaeplastida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archaeplastida",
+     "selected": true
+    },
+    {
+     "title": "Chlorobionta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorobionta",
+     "selected": true
+    },
+    {
+     "title": "Heterokonta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heterokonta",
+     "selected": true
+    },
+    {
+     "title": "Estran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estran",
+     "selected": true
+    },
+    {
+     "title": "Étage médiolittoral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tage_m%C3%A9diolittoral",
+     "selected": true
+    },
+    {
+     "title": "Étage infralittoral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tage_infralittoral",
+     "selected": true
+    },
+    {
+     "title": "Laisse de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laisse_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Lichen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lichen",
+     "selected": true
+    },
+    {
+     "title": "Zooxanthelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zooxanthelle",
+     "selected": true
+    },
+    {
+     "title": "Épiphyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89piphyte",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la phycologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_phycologie",
+     "selected": true
+    },
+    {
+     "title": "Algue d'eau douce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_d%27eau_douce",
+     "selected": true
+    },
+    {
+     "title": "Algue filamenteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_filamenteuse",
+     "selected": true
+    },
+    {
+     "title": "Conceptacle algal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conceptacle_algal",
+     "selected": true
+    },
+    {
+     "title": "Lignée rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lign%C3%A9e_rouge",
+     "selected": true
+    },
+    {
+     "title": "Lignée verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lign%C3%A9e_verte",
+     "selected": true
+    },
+    {
+     "title": "Kleptoplastie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kleptoplastie",
+     "selected": true
+    },
+    {
+     "title": "AlgaeBase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/AlgaeBase",
+     "selected": true
+    },
+    {
+     "title": "Phaeophyceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phaeophyceae",
+     "selected": true
+    },
+    {
+     "title": "Laminariales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laminariales",
+     "selected": true
+    },
+    {
+     "title": "Laminaria digitata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laminaria_digitata",
+     "selected": true
+    },
+    {
+     "title": "Laminaria hyperborea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laminaria_hyperborea",
+     "selected": true
+    },
+    {
+     "title": "Saccharina latissima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharina_latissima",
+     "selected": true
+    },
+    {
+     "title": "Saccharina japonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharina_japonica",
+     "selected": true
+    },
+    {
+     "title": "Saccorhiza polyschides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccorhiza_polyschides",
+     "selected": true
+    },
+    {
+     "title": "Macrocystis pyrifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrocystis_pyrifera",
+     "selected": true
+    },
+    {
+     "title": "Macrocystis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrocystis",
+     "selected": true
+    },
+    {
+     "title": "Nereocystis luetkeana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nereocystis_luetkeana",
+     "selected": true
+    },
+    {
+     "title": "Alaria esculenta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alaria_esculenta",
+     "selected": true
+    },
+    {
+     "title": "Undaria pinnatifida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Undaria_pinnatifida",
+     "selected": true
+    },
+    {
+     "title": "Aramé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aram%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Durvillaea antarctica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Durvillaea_antarctica",
+     "selected": true
+    },
+    {
+     "title": "Fucales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fucales",
+     "selected": true
+    },
+    {
+     "title": "Fucus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fucus",
+     "selected": true
+    },
+    {
+     "title": "Fucus vésiculeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fucus_v%C3%A9siculeux",
+     "selected": true
+    },
+    {
+     "title": "Fucus serratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fucus_serratus",
+     "selected": true
+    },
+    {
+     "title": "Fucus spiralis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fucus_spiralis",
+     "selected": true
+    },
+    {
+     "title": "Ascophyllum nodosum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascophyllum_nodosum",
+     "selected": true
+    },
+    {
+     "title": "Pelvetia canaliculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelvetia_canaliculata",
+     "selected": true
+    },
+    {
+     "title": "Himanthalia elongata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Himanthalia_elongata",
+     "selected": true
+    },
+    {
+     "title": "Halidrys siliquosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halidrys_siliquosa",
+     "selected": true
+    },
+    {
+     "title": "Sargassum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sargassum",
+     "selected": true
+    },
+    {
+     "title": "Sargassum muticum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sargassum_muticum",
+     "selected": true
+    },
+    {
+     "title": "Cystoseira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cystoseira",
+     "selected": true
+    },
+    {
+     "title": "Bifurcaria bifurcata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bifurcaria_bifurcata",
+     "selected": true
+    },
+    {
+     "title": "Dictyota dichotoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dictyota_dichotoma",
+     "selected": true
+    },
+    {
+     "title": "Padina pavonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Padina_pavonica",
+     "selected": true
+    },
+    {
+     "title": "Ectocarpus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ectocarpus",
+     "selected": true
+    },
+    {
+     "title": "Ectocarpus siliculosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ectocarpus_siliculosus",
+     "selected": true
+    },
+    {
+     "title": "Chorda filum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chorda_filum",
+     "selected": true
+    },
+    {
+     "title": "Colpomenia peregrina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colpomenia_peregrina",
+     "selected": true
+    },
+    {
+     "title": "Desmarestia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Desmarestia",
+     "selected": true
+    },
+    {
+     "title": "Postelsia palmaeformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Postelsia_palmaeformis",
+     "selected": true
+    },
+    {
+     "title": "Laminaire (algue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laminaire_%28algue%29",
+     "selected": true
+    },
+    {
+     "title": "Phlorotanin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phlorotanin",
+     "selected": true
+    },
+    {
+     "title": "Hormosira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hormosira",
+     "selected": true
+    },
+    {
+     "title": "Rhodophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhodophyta",
+     "selected": true
+    },
+    {
+     "title": "Porphyra umbilicalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porphyra_umbilicalis",
+     "selected": true
+    },
+    {
+     "title": "Pyropia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyropia",
+     "selected": true
+    },
+    {
+     "title": "Chondrus crispus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chondrus_crispus",
+     "selected": true
+    },
+    {
+     "title": "Mastocarpus stellatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mastocarpus_stellatus",
+     "selected": true
+    },
+    {
+     "title": "Palmaria palmata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palmaria_palmata",
+     "selected": true
+    },
+    {
+     "title": "Gracilaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gracilaria",
+     "selected": true
+    },
+    {
+     "title": "Gelidium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gelidium",
+     "selected": true
+    },
+    {
+     "title": "Gelidium corneum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gelidium_corneum",
+     "selected": true
+    },
+    {
+     "title": "Eucheuma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eucheuma",
+     "selected": true
+    },
+    {
+     "title": "Kappaphycus alvarezii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kappaphycus_alvarezii",
+     "selected": true
+    },
+    {
+     "title": "Corallina officinalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corallina_officinalis",
+     "selected": true
+    },
+    {
+     "title": "Corallinales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corallinales",
+     "selected": true
+    },
+    {
+     "title": "Corallinaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corallinaceae",
+     "selected": true
+    },
+    {
+     "title": "Lithophyllum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithophyllum",
+     "selected": true
+    },
+    {
+     "title": "Lithothamnium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithothamnium",
+     "selected": true
+    },
+    {
+     "title": "Maërl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%ABrl",
+     "selected": true
+    },
+    {
+     "title": "Asparagopsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asparagopsis",
+     "selected": true
+    },
+    {
+     "title": "Asparagopsis armata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asparagopsis_armata",
+     "selected": true
+    },
+    {
+     "title": "Asparagopsis taxiformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asparagopsis_taxiformis",
+     "selected": true
+    },
+    {
+     "title": "Delesseria sanguinea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Delesseria_sanguinea",
+     "selected": true
+    },
+    {
+     "title": "Ceramium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceramium",
+     "selected": true
+    },
+    {
+     "title": "Polysiphonia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polysiphonia",
+     "selected": true
+    },
+    {
+     "title": "Vertebrata lanosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vertebrata_lanosa",
+     "selected": true
+    },
+    {
+     "title": "Laurencia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurencia",
+     "selected": true
+    },
+    {
+     "title": "Batrachospermum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batrachospermum",
+     "selected": true
+    },
+    {
+     "title": "Cyanidioschyzon merolae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanidioschyzon_merolae",
+     "selected": true
+    },
+    {
+     "title": "Bangia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bangia",
+     "selected": true
+    },
+    {
+     "title": "Algue verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_verte",
+     "selected": true
+    },
+    {
+     "title": "Chlorophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorophyta",
+     "selected": true
+    },
+    {
+     "title": "Charophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charophyta",
+     "selected": true
+    },
+    {
+     "title": "Ulva lactuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulva_lactuca",
+     "selected": true
+    },
+    {
+     "title": "Entéromorphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ent%C3%A9romorphe",
+     "selected": true
+    },
+    {
+     "title": "Ulva intestinalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulva_intestinalis",
+     "selected": true
+    },
+    {
+     "title": "Codium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codium",
+     "selected": true
+    },
+    {
+     "title": "Codium fragile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codium_fragile",
+     "selected": true
+    },
+    {
+     "title": "Caulerpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caulerpe",
+     "selected": true
+    },
+    {
+     "title": "Caulerpa taxifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caulerpa_taxifolia",
+     "selected": true
+    },
+    {
+     "title": "Caulerpa racemosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caulerpa_racemosa",
+     "selected": true
+    },
+    {
+     "title": "Caulerpa lentillifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caulerpa_lentillifera",
+     "selected": true
+    },
+    {
+     "title": "Acétabulaire (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ac%C3%A9tabulaire_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Acetabularia acetabulum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acetabularia_acetabulum",
+     "selected": true
+    },
+    {
+     "title": "Cladophora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cladophora",
+     "selected": true
+    },
+    {
+     "title": "Aegagropila linnaei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aegagropila_linnaei",
+     "selected": true
+    },
+    {
+     "title": "Valonia ventricosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valonia_ventricosa",
+     "selected": true
+    },
+    {
+     "title": "Halimeda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halimeda",
+     "selected": true
+    },
+    {
+     "title": "Bryopsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryopsis",
+     "selected": true
+    },
+    {
+     "title": "Characeae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Characeae",
+     "selected": true
+    },
+    {
+     "title": "Nitella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nitella",
+     "selected": true
+    },
+    {
+     "title": "Spirogyre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spirogyre",
+     "selected": true
+    },
+    {
+     "title": "Chlamydomonas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlamydomonas",
+     "selected": true
+    },
+    {
+     "title": "Chlamydomonas reinhardtii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlamydomonas_reinhardtii",
+     "selected": true
+    },
+    {
+     "title": "Chlamydomonas nivalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlamydomonas_nivalis",
+     "selected": true
+    },
+    {
+     "title": "Volvox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volvox",
+     "selected": true
+    },
+    {
+     "title": "Volvox carteri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volvox_carteri",
+     "selected": true
+    },
+    {
+     "title": "Chlorella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlorella",
+     "selected": true
+    },
+    {
+     "title": "Dunaliella salina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dunaliella_salina",
+     "selected": true
+    },
+    {
+     "title": "Desmidiales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Desmidiales",
+     "selected": true
+    },
+    {
+     "title": "Pediastrum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pediastrum",
+     "selected": true
+    },
+    {
+     "title": "Scenedesmus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scenedesmus",
+     "selected": true
+    },
+    {
+     "title": "Botryococcus braunii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botryococcus_braunii",
+     "selected": true
+    },
+    {
+     "title": "Ostreococcus tauri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ostreococcus_tauri",
+     "selected": true
+    },
+    {
+     "title": "Trentepohlia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trentepohlia",
+     "selected": true
+    },
+    {
+     "title": "Prasiola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prasiola",
+     "selected": true
+    },
+    {
+     "title": "Pleurococcus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleurococcus",
+     "selected": true
+    },
+    {
+     "title": "Zygnematales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zygnematales",
+     "selected": true
+    },
+    {
+     "title": "Bacillariophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacillariophyta",
+     "selected": true
+    },
+    {
+     "title": "Frustule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frustule",
+     "selected": true
+    },
+    {
+     "title": "Diatomite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diatomite",
+     "selected": true
+    },
+    {
+     "title": "Terre de diatomée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_de_diatom%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Haslea ostrearia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haslea_ostrearia",
+     "selected": true
+    },
+    {
+     "title": "Didymosphenia geminata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Didymosphenia_geminata",
+     "selected": true
+    },
+    {
+     "title": "Prymnesiophyceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prymnesiophyceae",
+     "selected": true
+    },
+    {
+     "title": "Gephyrocapsa huxleyi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gephyrocapsa_huxleyi",
+     "selected": true
+    },
+    {
+     "title": "Haptophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haptophyta",
+     "selected": true
+    },
+    {
+     "title": "Dinophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinophyta",
+     "selected": true
+    },
+    {
+     "title": "Noctiluca scintillans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noctiluca_scintillans",
+     "selected": true
+    },
+    {
+     "title": "Karenia brevis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karenia_brevis",
+     "selected": true
+    },
+    {
+     "title": "Dinophysis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinophysis",
+     "selected": true
+    },
+    {
+     "title": "Gambierdiscus toxicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gambierdiscus_toxicus",
+     "selected": true
+    },
+    {
+     "title": "Euglena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euglena",
+     "selected": true
+    },
+    {
+     "title": "Euglenophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euglenophyta",
+     "selected": true
+    },
+    {
+     "title": "Cryptophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptophyta",
+     "selected": true
+    },
+    {
+     "title": "Chrysophyceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysophyceae",
+     "selected": true
+    },
+    {
+     "title": "Xanthophyceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xanthophyceae",
+     "selected": true
+    },
+    {
+     "title": "Vaucheria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaucheria",
+     "selected": true
+    },
+    {
+     "title": "Glaucophyta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glaucophyta",
+     "selected": true
+    },
+    {
+     "title": "Cyanobacteriota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanobacteriota",
+     "selected": true
+    },
+    {
+     "title": "Spiruline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spiruline",
+     "selected": true
+    },
+    {
+     "title": "Spiruline alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spiruline_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Arthrospira platensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthrospira_platensis",
+     "selected": true
+    },
+    {
+     "title": "Nostoc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nostoc",
+     "selected": true
+    },
+    {
+     "title": "Anabaena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anabaena",
+     "selected": true
+    },
+    {
+     "title": "Microcystis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microcystis",
+     "selected": true
+    },
+    {
+     "title": "Prochlorococcus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prochlorococcus",
+     "selected": true
+    },
+    {
+     "title": "Synechococcus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synechococcus",
+     "selected": true
+    },
+    {
+     "title": "Trichodesmium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichodesmium",
+     "selected": true
+    },
+    {
+     "title": "Stromatolithe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stromatolithe",
+     "selected": true
+    },
+    {
+     "title": "Prymnesium parvum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prymnesium_parvum",
+     "selected": true
+    },
+    {
+     "title": "Algue alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Nori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nori",
+     "selected": true
+    },
+    {
+     "title": "Kombu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kombu",
+     "selected": true
+    },
+    {
+     "title": "Wakame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wakame",
+     "selected": true
+    },
+    {
+     "title": "Hijiki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hijiki",
+     "selected": true
+    },
+    {
+     "title": "Mozuku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mozuku",
+     "selected": true
+    },
+    {
+     "title": "Aonori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aonori",
+     "selected": true
+    },
+    {
+     "title": "Makizushi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Makizushi",
+     "selected": true
+    },
+    {
+     "title": "Onigiri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onigiri",
+     "selected": true
+    },
+    {
+     "title": "Dashi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dashi",
+     "selected": true
+    },
+    {
+     "title": "Umami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umami",
+     "selected": true
+    },
+    {
+     "title": "Miyeok-guk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miyeok-guk",
+     "selected": true
+    },
+    {
+     "title": "Agar-agar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agar-agar",
+     "selected": true
+    },
+    {
+     "title": "Carraghénane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carragh%C3%A9nane",
+     "selected": true
+    },
+    {
+     "title": "Alginate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alginate",
+     "selected": true
+    },
+    {
+     "title": "Alginate de sodium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alginate_de_sodium",
+     "selected": true
+    },
+    {
+     "title": "Iode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iode",
+     "selected": true
+    },
+    {
+     "title": "Oméga-3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Om%C3%A9ga-3",
+     "selected": true
+    },
+    {
+     "title": "Acide docosahexaénoïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_docosahexa%C3%A9no%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Kikunae Ikeda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kikunae_Ikeda",
+     "selected": true
+    },
+    {
+     "title": "Yōkan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Y%C5%8Dkan",
+     "selected": true
+    },
+    {
+     "title": "Cuisine japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine coréenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_cor%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Furikake",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Furikake",
+     "selected": true
+    },
+    {
+     "title": "Tsukudani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsukudani",
+     "selected": true
+    },
+    {
+     "title": "Algoculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algoculture",
+     "selected": true
+    },
+    {
+     "title": "Goémon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go%C3%A9mon",
+     "selected": true
+    },
+    {
+     "title": "Goémonier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go%C3%A9monier",
+     "selected": true
+    },
+    {
+     "title": "Four à goémon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Four_%C3%A0_go%C3%A9mon",
+     "selected": true
+    },
+    {
+     "title": "Bernard Courtois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Courtois",
+     "selected": true
+    },
+    {
+     "title": "Kathleen Mary Drew-Baker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kathleen_Mary_Drew-Baker",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture multitrophique intégrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaculture_multitrophique_int%C3%A9gr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaculture",
+     "selected": true
+    },
+    {
+     "title": "Photobioréacteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photobior%C3%A9acteur",
+     "selected": true
+    },
+    {
+     "title": "Algocarburant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algocarburant",
+     "selected": true
+    },
+    {
+     "title": "Bioplastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bioplastique",
+     "selected": true
+    },
+    {
+     "title": "Biostimulant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biostimulant",
+     "selected": true
+    },
+    {
+     "title": "Cosmétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cosm%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Thalassothérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thalassoth%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Centre d'étude et de valorisation des algues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_d%27%C3%A9tude_et_de_valorisation_des_algues",
+     "selected": true
+    },
+    {
+     "title": "Station biologique de Roscoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Station_biologique_de_Roscoff",
+     "selected": true
+    },
+    {
+     "title": "Laminarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laminarine",
+     "selected": true
+    },
+    {
+     "title": "Ulvane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulvane",
+     "selected": true
+    },
+    {
+     "title": "Jean Vincent Félix Lamouroux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Vincent_F%C3%A9lix_Lamouroux",
+     "selected": true
+    },
+    {
+     "title": "Dawson Turner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dawson_Turner",
+     "selected": true
+    },
+    {
+     "title": "William Henry Harvey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Henry_Harvey",
+     "selected": true
+    },
+    {
+     "title": "Anna Atkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anna_Atkins",
+     "selected": true
+    },
+    {
+     "title": "Carl Adolph Agardh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Adolph_Agardh",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Traugott Kützing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friedrich_Traugott_K%C3%BCtzing",
+     "selected": true
+    },
+    {
+     "title": "Camille Sauvageau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camille_Sauvageau",
+     "selected": true
+    },
+    {
+     "title": "Gustave Thuret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Thuret",
+     "selected": true
+    },
+    {
+     "title": "Jean Feldmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Feldmann",
+     "selected": true
+    },
+    {
+     "title": "Louis Alphonse de Brébisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Alphonse_de_Br%C3%A9bisson",
+     "selected": true
+    },
+    {
+     "title": "Robert Kaye Greville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Kaye_Greville",
+     "selected": true
+    },
+    {
+     "title": "Marie Lemoine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Lemoine",
+     "selected": true
+    },
+    {
+     "title": "Ernst Haeckel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernst_Haeckel",
+     "selected": true
+    },
+    {
+     "title": "Forêt de varech",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_varech",
+     "selected": true
+    },
+    {
+     "title": "Mer des Sargasses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_des_Sargasses",
+     "selected": true
+    },
+    {
+     "title": "Récif corallien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9cif_corallien",
+     "selected": true
+    },
+    {
+     "title": "Blanchissement des coraux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanchissement_des_coraux",
+     "selected": true
+    },
+    {
+     "title": "Marée verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9e_verte",
+     "selected": true
+    },
+    {
+     "title": "Les Algues vertes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Algues_vertes",
+     "selected": true
+    },
+    {
+     "title": "Inès Léraud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/In%C3%A8s_L%C3%A9raud",
+     "selected": true
+    },
+    {
+     "title": "Sulfure d'hydrogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sulfure_d%27hydrog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Eutrophisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eutrophisation",
+     "selected": true
+    },
+    {
+     "title": "Efflorescence algale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Efflorescence_algale",
+     "selected": true
+    },
+    {
+     "title": "Marée rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9e_rouge",
+     "selected": true
+    },
+    {
+     "title": "Phycotoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phycotoxine",
+     "selected": true
+    },
+    {
+     "title": "Ciguatera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciguatera",
+     "selected": true
+    },
+    {
+     "title": "Saxitoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saxitoxine",
+     "selected": true
+    },
+    {
+     "title": "Cyanotoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanotoxine",
+     "selected": true
+    },
+    {
+     "title": "Microcystine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microcystine",
+     "selected": true
+    },
+    {
+     "title": "Sang des glaciers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sang_des_glaciers",
+     "selected": true
+    },
+    {
+     "title": "Pompe biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_biologique",
+     "selected": true
+    },
+    {
+     "title": "Puits de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puits_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Carbone bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carbone_bleu",
+     "selected": true
+    },
+    {
+     "title": "Séquestration du dioxyde de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9questration_du_dioxyde_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Acidification des océans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acidification_des_oc%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Sulfure de diméthyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sulfure_de_dim%C3%A9thyle",
+     "selected": true
+    },
+    {
+     "title": "Production primaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_primaire",
+     "selected": true
+    },
+    {
+     "title": "Zone morte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_morte",
+     "selected": true
+    },
+    {
+     "title": "Echinoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echinoidea",
+     "selected": true
+    },
+    {
+     "title": "Loutre de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loutre_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Espèce envahissante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_envahissante",
+     "selected": true
+    },
+    {
+     "title": "Grande Oxydation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Oxydation",
+     "selected": true
+    },
+    {
+     "title": "Cycle du carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_du_carbone",
+     "selected": true
+    },
+    {
+     "title": "Bioluminescence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bioluminescence",
+     "selected": true
+    },
+    {
+     "title": "Dugong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dugong",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Qu'est-ce qu'une algue ?",
+     "level": 1,
+     "article_keys": [
+      "fr:title:algue",
+      "fr:title:phycologie",
+      "fr:title:macroalgue",
+      "fr:title:microalgue",
+      "fr:title:phytoplancton",
+      "fr:title:thalle",
+      "fr:title:photosynthèse",
+      "fr:title:chloroplaste",
+      "fr:title:endosymbiose",
+      "fr:title:théorie endosymbiotique",
+      "fr:title:pigment photosynthétique",
+      "fr:title:chlorophylle",
+      "fr:title:fucoxanthine",
+      "fr:title:phycoérythrine",
+      "fr:title:phycocyanine",
+      "fr:title:pyrénoïde",
+      "fr:title:zygote",
+      "fr:title:alternance de générations",
+      "fr:title:zoospore",
+      "fr:title:archaeplastida",
+      "fr:title:chlorobionta",
+      "fr:title:heterokonta",
+      "fr:title:estran",
+      "fr:title:étage médiolittoral",
+      "fr:title:étage infralittoral",
+      "fr:title:laisse de mer",
+      "fr:title:lichen",
+      "fr:title:zooxanthelle",
+      "fr:title:épiphyte",
+      "fr:title:histoire de la phycologie",
+      "fr:title:algue d'eau douce",
+      "fr:title:algue filamenteuse",
+      "fr:title:conceptacle algal",
+      "fr:title:lignée rouge",
+      "fr:title:lignée verte",
+      "fr:title:kleptoplastie",
+      "fr:title:algaebase"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les algues brunes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:phaeophyceae",
+      "fr:title:laminariales",
+      "fr:title:laminaria digitata",
+      "fr:title:laminaria hyperborea",
+      "fr:title:saccharina latissima",
+      "fr:title:saccharina japonica",
+      "fr:title:saccorhiza polyschides",
+      "fr:title:macrocystis pyrifera",
+      "fr:title:macrocystis",
+      "fr:title:nereocystis luetkeana",
+      "fr:title:alaria esculenta",
+      "fr:title:undaria pinnatifida",
+      "fr:title:aramé",
+      "fr:title:durvillaea antarctica",
+      "fr:title:fucales",
+      "fr:title:fucus",
+      "fr:title:fucus vésiculeux",
+      "fr:title:fucus serratus",
+      "fr:title:fucus spiralis",
+      "fr:title:ascophyllum nodosum",
+      "fr:title:pelvetia canaliculata",
+      "fr:title:himanthalia elongata",
+      "fr:title:halidrys siliquosa",
+      "fr:title:sargassum",
+      "fr:title:sargassum muticum",
+      "fr:title:cystoseira",
+      "fr:title:bifurcaria bifurcata",
+      "fr:title:dictyota dichotoma",
+      "fr:title:padina pavonica",
+      "fr:title:ectocarpus",
+      "fr:title:ectocarpus siliculosus",
+      "fr:title:chorda filum",
+      "fr:title:colpomenia peregrina",
+      "fr:title:desmarestia",
+      "fr:title:postelsia palmaeformis",
+      "fr:title:laminaire (algue)",
+      "fr:title:phlorotanin",
+      "fr:title:hormosira"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les algues rouges",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rhodophyta",
+      "fr:title:porphyra umbilicalis",
+      "fr:title:pyropia",
+      "fr:title:chondrus crispus",
+      "fr:title:mastocarpus stellatus",
+      "fr:title:palmaria palmata",
+      "fr:title:gracilaria",
+      "fr:title:gelidium",
+      "fr:title:gelidium corneum",
+      "fr:title:eucheuma",
+      "fr:title:kappaphycus alvarezii",
+      "fr:title:corallina officinalis",
+      "fr:title:corallinales",
+      "fr:title:corallinaceae",
+      "fr:title:lithophyllum",
+      "fr:title:lithothamnium",
+      "fr:title:maërl",
+      "fr:title:asparagopsis",
+      "fr:title:asparagopsis armata",
+      "fr:title:asparagopsis taxiformis",
+      "fr:title:delesseria sanguinea",
+      "fr:title:ceramium",
+      "fr:title:polysiphonia",
+      "fr:title:vertebrata lanosa",
+      "fr:title:laurencia",
+      "fr:title:batrachospermum",
+      "fr:title:cyanidioschyzon merolae",
+      "fr:title:bangia"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les algues vertes et leurs parentes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:algue verte",
+      "fr:title:chlorophyta",
+      "fr:title:charophyta",
+      "fr:title:ulva lactuca",
+      "fr:title:entéromorphe",
+      "fr:title:ulva intestinalis",
+      "fr:title:codium",
+      "fr:title:codium fragile",
+      "fr:title:caulerpe",
+      "fr:title:caulerpa taxifolia",
+      "fr:title:caulerpa racemosa",
+      "fr:title:caulerpa lentillifera",
+      "fr:title:acétabulaire (biologie)",
+      "fr:title:acetabularia acetabulum",
+      "fr:title:cladophora",
+      "fr:title:aegagropila linnaei",
+      "fr:title:valonia ventricosa",
+      "fr:title:halimeda",
+      "fr:title:bryopsis",
+      "fr:title:characeae",
+      "fr:title:nitella",
+      "fr:title:spirogyre",
+      "fr:title:chlamydomonas",
+      "fr:title:chlamydomonas reinhardtii",
+      "fr:title:chlamydomonas nivalis",
+      "fr:title:volvox",
+      "fr:title:volvox carteri",
+      "fr:title:chlorella",
+      "fr:title:dunaliella salina",
+      "fr:title:desmidiales",
+      "fr:title:pediastrum",
+      "fr:title:scenedesmus",
+      "fr:title:botryococcus braunii",
+      "fr:title:ostreococcus tauri",
+      "fr:title:trentepohlia",
+      "fr:title:prasiola",
+      "fr:title:pleurococcus",
+      "fr:title:zygnematales"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Microalgues et cyanobactéries",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bacillariophyta",
+      "fr:title:frustule",
+      "fr:title:diatomite",
+      "fr:title:terre de diatomée",
+      "fr:title:haslea ostrearia",
+      "fr:title:didymosphenia geminata",
+      "fr:title:prymnesiophyceae",
+      "fr:title:gephyrocapsa huxleyi",
+      "fr:title:haptophyta",
+      "fr:title:dinophyta",
+      "fr:title:noctiluca scintillans",
+      "fr:title:karenia brevis",
+      "fr:title:dinophysis",
+      "fr:title:gambierdiscus toxicus",
+      "fr:title:euglena",
+      "fr:title:euglenophyta",
+      "fr:title:cryptophyta",
+      "fr:title:chrysophyceae",
+      "fr:title:xanthophyceae",
+      "fr:title:vaucheria",
+      "fr:title:glaucophyta",
+      "fr:title:cyanobacteriota",
+      "fr:title:spiruline",
+      "fr:title:spiruline alimentaire",
+      "fr:title:arthrospira platensis",
+      "fr:title:nostoc",
+      "fr:title:anabaena",
+      "fr:title:microcystis",
+      "fr:title:prochlorococcus",
+      "fr:title:synechococcus",
+      "fr:title:trichodesmium",
+      "fr:title:stromatolithe",
+      "fr:title:prymnesium parvum"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les algues dans l'assiette",
+     "level": 1,
+     "article_keys": [
+      "fr:title:algue alimentaire",
+      "fr:title:nori",
+      "fr:title:kombu",
+      "fr:title:wakame",
+      "fr:title:hijiki",
+      "fr:title:mozuku",
+      "fr:title:aonori",
+      "fr:title:makizushi",
+      "fr:title:onigiri",
+      "fr:title:dashi",
+      "fr:title:umami",
+      "fr:title:miyeok-guk",
+      "fr:title:agar-agar",
+      "fr:title:carraghénane",
+      "fr:title:alginate",
+      "fr:title:alginate de sodium",
+      "fr:title:iode",
+      "fr:title:oméga-3",
+      "fr:title:acide docosahexaénoïque",
+      "fr:title:kikunae ikeda",
+      "fr:title:yōkan",
+      "fr:title:cuisine japonaise",
+      "fr:title:cuisine coréenne",
+      "fr:title:furikake",
+      "fr:title:tsukudani"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Récolter, cultiver, étudier",
+     "level": 1,
+     "article_keys": [
+      "fr:title:algoculture",
+      "fr:title:goémon",
+      "fr:title:goémonier",
+      "fr:title:four à goémon",
+      "fr:title:bernard courtois",
+      "fr:title:kathleen mary drew-baker",
+      "fr:title:aquaculture multitrophique intégrée",
+      "fr:title:aquaculture",
+      "fr:title:photobioréacteur",
+      "fr:title:algocarburant",
+      "fr:title:bioplastique",
+      "fr:title:biostimulant",
+      "fr:title:cosmétique",
+      "fr:title:thalassothérapie",
+      "fr:title:centre d'étude et de valorisation des algues",
+      "fr:title:station biologique de roscoff",
+      "fr:title:laminarine",
+      "fr:title:ulvane",
+      "fr:title:jean vincent félix lamouroux",
+      "fr:title:dawson turner",
+      "fr:title:william henry harvey",
+      "fr:title:anna atkins",
+      "fr:title:carl adolph agardh",
+      "fr:title:friedrich traugott kützing",
+      "fr:title:camille sauvageau",
+      "fr:title:gustave thuret",
+      "fr:title:jean feldmann",
+      "fr:title:louis alphonse de brébisson",
+      "fr:title:robert kaye greville",
+      "fr:title:marie lemoine",
+      "fr:title:ernst haeckel"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Mers, marées vertes et climat",
+     "level": 1,
+     "article_keys": [
+      "fr:title:forêt de varech",
+      "fr:title:mer des sargasses",
+      "fr:title:récif corallien",
+      "fr:title:blanchissement des coraux",
+      "fr:title:marée verte",
+      "fr:title:les algues vertes",
+      "fr:title:inès léraud",
+      "fr:title:sulfure d'hydrogène",
+      "fr:title:eutrophisation",
+      "fr:title:efflorescence algale",
+      "fr:title:marée rouge",
+      "fr:title:phycotoxine",
+      "fr:title:ciguatera",
+      "fr:title:saxitoxine",
+      "fr:title:cyanotoxine",
+      "fr:title:microcystine",
+      "fr:title:sang des glaciers",
+      "fr:title:pompe biologique",
+      "fr:title:puits de carbone",
+      "fr:title:carbone bleu",
+      "fr:title:séquestration du dioxyde de carbone",
+      "fr:title:acidification des océans",
+      "fr:title:sulfure de diméthyle",
+      "fr:title:production primaire",
+      "fr:title:zone morte",
+      "fr:title:echinoidea",
+      "fr:title:loutre de mer",
+      "fr:title:espèce envahissante",
+      "fr:title:grande oxydation",
+      "fr:title:cycle du carbone",
+      "fr:title:bioluminescence",
+      "fr:title:dugong"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:algue",
+    "fr:title:phycologie",
+    "fr:title:macroalgue",
+    "fr:title:microalgue",
+    "fr:title:phytoplancton",
+    "fr:title:thalle",
+    "fr:title:photosynthèse",
+    "fr:title:chloroplaste",
+    "fr:title:endosymbiose",
+    "fr:title:théorie endosymbiotique",
+    "fr:title:pigment photosynthétique",
+    "fr:title:chlorophylle",
+    "fr:title:fucoxanthine",
+    "fr:title:phycoérythrine",
+    "fr:title:phycocyanine",
+    "fr:title:pyrénoïde",
+    "fr:title:zygote",
+    "fr:title:alternance de générations",
+    "fr:title:zoospore",
+    "fr:title:archaeplastida",
+    "fr:title:chlorobionta",
+    "fr:title:heterokonta",
+    "fr:title:estran",
+    "fr:title:étage médiolittoral",
+    "fr:title:étage infralittoral",
+    "fr:title:laisse de mer",
+    "fr:title:lichen",
+    "fr:title:zooxanthelle",
+    "fr:title:épiphyte",
+    "fr:title:histoire de la phycologie",
+    "fr:title:algue d'eau douce",
+    "fr:title:algue filamenteuse",
+    "fr:title:conceptacle algal",
+    "fr:title:lignée rouge",
+    "fr:title:lignée verte",
+    "fr:title:kleptoplastie",
+    "fr:title:algaebase",
+    "fr:title:phaeophyceae",
+    "fr:title:laminariales",
+    "fr:title:laminaria digitata",
+    "fr:title:laminaria hyperborea",
+    "fr:title:saccharina latissima",
+    "fr:title:saccharina japonica",
+    "fr:title:saccorhiza polyschides",
+    "fr:title:macrocystis pyrifera",
+    "fr:title:macrocystis",
+    "fr:title:nereocystis luetkeana",
+    "fr:title:alaria esculenta",
+    "fr:title:undaria pinnatifida",
+    "fr:title:aramé",
+    "fr:title:durvillaea antarctica",
+    "fr:title:fucales",
+    "fr:title:fucus",
+    "fr:title:fucus vésiculeux",
+    "fr:title:fucus serratus",
+    "fr:title:fucus spiralis",
+    "fr:title:ascophyllum nodosum",
+    "fr:title:pelvetia canaliculata",
+    "fr:title:himanthalia elongata",
+    "fr:title:halidrys siliquosa",
+    "fr:title:sargassum",
+    "fr:title:sargassum muticum",
+    "fr:title:cystoseira",
+    "fr:title:bifurcaria bifurcata",
+    "fr:title:dictyota dichotoma",
+    "fr:title:padina pavonica",
+    "fr:title:ectocarpus",
+    "fr:title:ectocarpus siliculosus",
+    "fr:title:chorda filum",
+    "fr:title:colpomenia peregrina",
+    "fr:title:desmarestia",
+    "fr:title:postelsia palmaeformis",
+    "fr:title:laminaire (algue)",
+    "fr:title:phlorotanin",
+    "fr:title:hormosira",
+    "fr:title:rhodophyta",
+    "fr:title:porphyra umbilicalis",
+    "fr:title:pyropia",
+    "fr:title:chondrus crispus",
+    "fr:title:mastocarpus stellatus",
+    "fr:title:palmaria palmata",
+    "fr:title:gracilaria",
+    "fr:title:gelidium",
+    "fr:title:gelidium corneum",
+    "fr:title:eucheuma",
+    "fr:title:kappaphycus alvarezii",
+    "fr:title:corallina officinalis",
+    "fr:title:corallinales",
+    "fr:title:corallinaceae",
+    "fr:title:lithophyllum",
+    "fr:title:lithothamnium",
+    "fr:title:maërl",
+    "fr:title:asparagopsis",
+    "fr:title:asparagopsis armata",
+    "fr:title:asparagopsis taxiformis",
+    "fr:title:delesseria sanguinea",
+    "fr:title:ceramium",
+    "fr:title:polysiphonia",
+    "fr:title:vertebrata lanosa",
+    "fr:title:laurencia",
+    "fr:title:batrachospermum",
+    "fr:title:cyanidioschyzon merolae",
+    "fr:title:bangia",
+    "fr:title:algue verte",
+    "fr:title:chlorophyta",
+    "fr:title:charophyta",
+    "fr:title:ulva lactuca",
+    "fr:title:entéromorphe",
+    "fr:title:ulva intestinalis",
+    "fr:title:codium",
+    "fr:title:codium fragile",
+    "fr:title:caulerpe",
+    "fr:title:caulerpa taxifolia",
+    "fr:title:caulerpa racemosa",
+    "fr:title:caulerpa lentillifera",
+    "fr:title:acétabulaire (biologie)",
+    "fr:title:acetabularia acetabulum",
+    "fr:title:cladophora",
+    "fr:title:aegagropila linnaei",
+    "fr:title:valonia ventricosa",
+    "fr:title:halimeda",
+    "fr:title:bryopsis",
+    "fr:title:characeae",
+    "fr:title:nitella",
+    "fr:title:spirogyre",
+    "fr:title:chlamydomonas",
+    "fr:title:chlamydomonas reinhardtii",
+    "fr:title:chlamydomonas nivalis",
+    "fr:title:volvox",
+    "fr:title:volvox carteri",
+    "fr:title:chlorella",
+    "fr:title:dunaliella salina",
+    "fr:title:desmidiales",
+    "fr:title:pediastrum",
+    "fr:title:scenedesmus",
+    "fr:title:botryococcus braunii",
+    "fr:title:ostreococcus tauri",
+    "fr:title:trentepohlia",
+    "fr:title:prasiola",
+    "fr:title:pleurococcus",
+    "fr:title:zygnematales",
+    "fr:title:bacillariophyta",
+    "fr:title:frustule",
+    "fr:title:diatomite",
+    "fr:title:terre de diatomée",
+    "fr:title:haslea ostrearia",
+    "fr:title:didymosphenia geminata",
+    "fr:title:prymnesiophyceae",
+    "fr:title:gephyrocapsa huxleyi",
+    "fr:title:haptophyta",
+    "fr:title:dinophyta",
+    "fr:title:noctiluca scintillans",
+    "fr:title:karenia brevis",
+    "fr:title:dinophysis",
+    "fr:title:gambierdiscus toxicus",
+    "fr:title:euglena",
+    "fr:title:euglenophyta",
+    "fr:title:cryptophyta",
+    "fr:title:chrysophyceae",
+    "fr:title:xanthophyceae",
+    "fr:title:vaucheria",
+    "fr:title:glaucophyta",
+    "fr:title:cyanobacteriota",
+    "fr:title:spiruline",
+    "fr:title:spiruline alimentaire",
+    "fr:title:arthrospira platensis",
+    "fr:title:nostoc",
+    "fr:title:anabaena",
+    "fr:title:microcystis",
+    "fr:title:prochlorococcus",
+    "fr:title:synechococcus",
+    "fr:title:trichodesmium",
+    "fr:title:stromatolithe",
+    "fr:title:prymnesium parvum",
+    "fr:title:algue alimentaire",
+    "fr:title:nori",
+    "fr:title:kombu",
+    "fr:title:wakame",
+    "fr:title:hijiki",
+    "fr:title:mozuku",
+    "fr:title:aonori",
+    "fr:title:makizushi",
+    "fr:title:onigiri",
+    "fr:title:dashi",
+    "fr:title:umami",
+    "fr:title:miyeok-guk",
+    "fr:title:agar-agar",
+    "fr:title:carraghénane",
+    "fr:title:alginate",
+    "fr:title:alginate de sodium",
+    "fr:title:iode",
+    "fr:title:oméga-3",
+    "fr:title:acide docosahexaénoïque",
+    "fr:title:kikunae ikeda",
+    "fr:title:yōkan",
+    "fr:title:cuisine japonaise",
+    "fr:title:cuisine coréenne",
+    "fr:title:furikake",
+    "fr:title:tsukudani",
+    "fr:title:algoculture",
+    "fr:title:goémon",
+    "fr:title:goémonier",
+    "fr:title:four à goémon",
+    "fr:title:bernard courtois",
+    "fr:title:kathleen mary drew-baker",
+    "fr:title:aquaculture multitrophique intégrée",
+    "fr:title:aquaculture",
+    "fr:title:photobioréacteur",
+    "fr:title:algocarburant",
+    "fr:title:bioplastique",
+    "fr:title:biostimulant",
+    "fr:title:cosmétique",
+    "fr:title:thalassothérapie",
+    "fr:title:centre d'étude et de valorisation des algues",
+    "fr:title:station biologique de roscoff",
+    "fr:title:laminarine",
+    "fr:title:ulvane",
+    "fr:title:jean vincent félix lamouroux",
+    "fr:title:dawson turner",
+    "fr:title:william henry harvey",
+    "fr:title:anna atkins",
+    "fr:title:carl adolph agardh",
+    "fr:title:friedrich traugott kützing",
+    "fr:title:camille sauvageau",
+    "fr:title:gustave thuret",
+    "fr:title:jean feldmann",
+    "fr:title:louis alphonse de brébisson",
+    "fr:title:robert kaye greville",
+    "fr:title:marie lemoine",
+    "fr:title:ernst haeckel",
+    "fr:title:forêt de varech",
+    "fr:title:mer des sargasses",
+    "fr:title:récif corallien",
+    "fr:title:blanchissement des coraux",
+    "fr:title:marée verte",
+    "fr:title:les algues vertes",
+    "fr:title:inès léraud",
+    "fr:title:sulfure d'hydrogène",
+    "fr:title:eutrophisation",
+    "fr:title:efflorescence algale",
+    "fr:title:marée rouge",
+    "fr:title:phycotoxine",
+    "fr:title:ciguatera",
+    "fr:title:saxitoxine",
+    "fr:title:cyanotoxine",
+    "fr:title:microcystine",
+    "fr:title:sang des glaciers",
+    "fr:title:pompe biologique",
+    "fr:title:puits de carbone",
+    "fr:title:carbone bleu",
+    "fr:title:séquestration du dioxyde de carbone",
+    "fr:title:acidification des océans",
+    "fr:title:sulfure de diméthyle",
+    "fr:title:production primaire",
+    "fr:title:zone morte",
+    "fr:title:echinoidea",
+    "fr:title:loutre de mer",
+    "fr:title:espèce envahissante",
+    "fr:title:grande oxydation",
+    "fr:title:cycle du carbone",
+    "fr:title:bioluminescence",
+    "fr:title:dugong"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bladder_wrack_in_S%C3%A4mstad_harbor_1.jpg",
+    "title": "Bladder_wrack_in_Sämstad_harbor_1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eucheuma_farming%2C_Philippines_(5211726476).jpg",
+    "title": "Eucheuma_farming,_Philippines_(5211726476).jpg"
+   }
+  }
+ ]
+}

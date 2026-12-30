@@ -1,0 +1,2536 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-sommeil",
+   "name": "Le sommeil",
+   "book_title": "Le sommeil",
+   "book_subtitle": "Cycles, rêves, troubles et coutumes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Cycles et horloge biologique, rêves et cauchemars, insomnie, apnées et somnambulisme, lits et berceuses, animaux qui hibernent, dormeurs des contes et des tableaux : tout ce qui se passe quand on dort.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le sommeil, celui des humains et celui des animaux. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un mécanisme du corps, un rêve, un trouble, un objet, un animal, une personne ou une œuvre.\n\nHuit chapitres se suivent. Les deux premiers décrivent les phases du sommeil, puis l'horloge biologique qui règle la veille et le repos. Le troisième est consacré aux rêves et à ceux qui les ont étudiés. Le quatrième présente les troubles du sommeil, le cinquième les examens, les traitements et les chercheurs. Le sixième réunit les lits, les objets et les coutumes, le septième les animaux. Le dernier rassemble des dieux, des contes, des tableaux et des films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre « La Méridienne » de Vincent van Gogh, deux paysans endormis à midi. La dernière page montre une tête en bronze d'Hypnos, le dieu grec du sommeil. La conclusion est « L'Oreiller d'une petite fille » de Marceline Desbordes-Valmore, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre informe et ne remplace pas l'avis d'un médecin, en particulier pour les médicaments. Le sens donné aux rêves varie selon les cultures et les époques.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Oreiller d’une petite fille — Marceline Desbordes-Valmore\n\nCher petit oreiller, doux et chaud sous ma tête,\nPlein de plume choisie, et blanc ! et fait pour moi !\nQuand on a peur du vent, des loups, de la tempête,\nCher petit oreiller, que je dors bien sur toi !\n\nBeaucoup, beaucoup d’enfans pauvres et nus, sans mère,\nSans maison, n’ont jamais d’oreiller pour dormir ;\nIls ont toujours sommeil. Ô destinée amère !\nMaman ! douce maman ! cela me fait gémir.\n\nEt quand j’ai prié Dieu pour tous ces petits anges\nQui n’ont pas d’oreiller, moi j’embrasse le mien.\nSeule, dans mon doux nid qu’à tes pieds tu m’arranges,\nJe te bénis, ma mère, et je touche le tien !\n\nJe ne m’éveillerai qu’à la lueur première\nDe l’aube ; au rideau bleu c’est si gai de la voir !\nJe vais dire tout bas ma plus tendre prière :\nDonne encore un baiser, douce maman ! Bonsoir !\n\nPRIÈRE.\n\nDieu des enfans ! le cœur d’une petite fille,\nPlein de prière, (écoute !) est ici sous mes mains ;\nOn me parle toujours d’orphelins sans famille :\nDans l’avenir, mon Dieu, ne fais plus d’orphelins !\n\nLaisse descendre au soir un ange qui pardonne,\nPour répondre à des voix que l’on entend gémir.\nMets, sous l’enfant perdu que la mère abandonne,\nUn petit oreiller qui le fera dormir !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Pleurs/L%E2%80%99Oreiller_d%E2%80%99une_petite_fille",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommeil",
+     "selected": true
+    },
+    {
+     "title": "Cycle du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Sommeil paradoxal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommeil_paradoxal",
+     "selected": true
+    },
+    {
+     "title": "Assoupissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assoupissement",
+     "selected": true
+    },
+    {
+     "title": "État hypnagogique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_hypnagogique",
+     "selected": true
+    },
+    {
+     "title": "Inertie du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inertie_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Bâillement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2illement",
+     "selected": true
+    },
+    {
+     "title": "Complexe K",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Complexe_K",
+     "selected": true
+    },
+    {
+     "title": "Rythme delta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythme_delta",
+     "selected": true
+    },
+    {
+     "title": "Mouvement oculaire rapide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_oculaire_rapide",
+     "selected": true
+    },
+    {
+     "title": "Sommeil polyphasique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommeil_polyphasique",
+     "selected": true
+    },
+    {
+     "title": "Sieste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sieste",
+     "selected": true
+    },
+    {
+     "title": "Dette de sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dette_de_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Agrypnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agrypnie",
+     "selected": true
+    },
+    {
+     "title": "Hypnopédie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnop%C3%A9die",
+     "selected": true
+    },
+    {
+     "title": "Secousse hypnique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secousse_hypnique",
+     "selected": true
+    },
+    {
+     "title": "Système glymphatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_glymphatique",
+     "selected": true
+    },
+    {
+     "title": "Tumescence pénienne nocturne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tumescence_p%C3%A9nienne_nocturne",
+     "selected": true
+    },
+    {
+     "title": "Ronflement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ronflement",
+     "selected": true
+    },
+    {
+     "title": "Co-dodo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Co-dodo",
+     "selected": true
+    },
+    {
+     "title": "Mort subite du nourrisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mort_subite_du_nourrisson",
+     "selected": true
+    },
+    {
+     "title": "Rythme circadien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythme_circadien",
+     "selected": true
+    },
+    {
+     "title": "Chronobiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chronobiologie",
+     "selected": true
+    },
+    {
+     "title": "Horloge circadienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horloge_circadienne",
+     "selected": true
+    },
+    {
+     "title": "Noyau suprachiasmatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyau_suprachiasmatique",
+     "selected": true
+    },
+    {
+     "title": "Mélatonine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9latonine",
+     "selected": true
+    },
+    {
+     "title": "Glande pinéale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glande_pin%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Cortisol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cortisol",
+     "selected": true
+    },
+    {
+     "title": "Adénosine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ad%C3%A9nosine",
+     "selected": true
+    },
+    {
+     "title": "Orexine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orexine",
+     "selected": true
+    },
+    {
+     "title": "Cryptochrome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cryptochrome",
+     "selected": true
+    },
+    {
+     "title": "Mélanopsine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lanopsine",
+     "selected": true
+    },
+    {
+     "title": "Zeitgeber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zeitgeber",
+     "selected": true
+    },
+    {
+     "title": "Rythme infradien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythme_infradien",
+     "selected": true
+    },
+    {
+     "title": "Rythmes ultradiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythmes_ultradiens",
+     "selected": true
+    },
+    {
+     "title": "Rythme nycthéméral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythme_nycth%C3%A9m%C3%A9ral",
+     "selected": true
+    },
+    {
+     "title": "Chronotype",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chronotype",
+     "selected": true
+    },
+    {
+     "title": "Syndrome du décalage horaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_du_d%C3%A9calage_horaire",
+     "selected": true
+    },
+    {
+     "title": "Travail de nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_de_nuit",
+     "selected": true
+    },
+    {
+     "title": "Travail posté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_post%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Heure d'été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heure_d%27%C3%A9t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Luminothérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luminoth%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Lumière bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lumi%C3%A8re_bleue",
+     "selected": true
+    },
+    {
+     "title": "Pollution lumineuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollution_lumineuse",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de retard de phase du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_retard_de_phase_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'avance de phase du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27avance_de_phase_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Syndrome hypernycthéméral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_hypernycth%C3%A9m%C3%A9ral",
+     "selected": true
+    },
+    {
+     "title": "Dépression saisonnière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9pression_saisonni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Michel Siffre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Siffre",
+     "selected": true
+    },
+    {
+     "title": "Franz Halberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Halberg",
+     "selected": true
+    },
+    {
+     "title": "Jean-Jacques Dortous de Mairan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Jacques_Dortous_de_Mairan",
+     "selected": true
+    },
+    {
+     "title": "Jürgen Aschoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%BCrgen_Aschoff",
+     "selected": true
+    },
+    {
+     "title": "Jeffrey C. Hall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeffrey_C._Hall",
+     "selected": true
+    },
+    {
+     "title": "Michael Rosbash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Rosbash",
+     "selected": true
+    },
+    {
+     "title": "Michael W. Young",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_W._Young",
+     "selected": true
+    },
+    {
+     "title": "Nathaniel Kleitman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nathaniel_Kleitman",
+     "selected": true
+    },
+    {
+     "title": "Alain Reinberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Reinberg",
+     "selected": true
+    },
+    {
+     "title": "Nyctinastie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nyctinastie",
+     "selected": true
+    },
+    {
+     "title": "Crépuscule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9puscule",
+     "selected": true
+    },
+    {
+     "title": "Nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuit",
+     "selected": true
+    },
+    {
+     "title": "Minuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minuit",
+     "selected": true
+    },
+    {
+     "title": "Rêve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%AAve",
+     "selected": true
+    },
+    {
+     "title": "Cauchemar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cauchemar",
+     "selected": true
+    },
+    {
+     "title": "Rêve lucide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%AAve_lucide",
+     "selected": true
+    },
+    {
+     "title": "Rêverie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%AAverie",
+     "selected": true
+    },
+    {
+     "title": "Rêve éveillé dirigé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%AAve_%C3%A9veill%C3%A9_dirig%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Oniromancie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oniromancie",
+     "selected": true
+    },
+    {
+     "title": "Interprétation des rêves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interpr%C3%A9tation_des_r%C3%AAves",
+     "selected": true
+    },
+    {
+     "title": "L'Interprétation du rêve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Interpr%C3%A9tation_du_r%C3%AAve",
+     "selected": true
+    },
+    {
+     "title": "Travail du rêve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_du_r%C3%AAve",
+     "selected": true
+    },
+    {
+     "title": "Sigmund Freud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sigmund_Freud",
+     "selected": true
+    },
+    {
+     "title": "Carl Gustav Jung",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Gustav_Jung",
+     "selected": true
+    },
+    {
+     "title": "Artémidore de Daldis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A9midore_de_Daldis",
+     "selected": true
+    },
+    {
+     "title": "Léon d'Hervey de Saint-Denys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_d%27Hervey_de_Saint-Denys",
+     "selected": true
+    },
+    {
+     "title": "Alfred Maury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Maury",
+     "selected": true
+    },
+    {
+     "title": "Stephen LaBerge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stephen_LaBerge",
+     "selected": true
+    },
+    {
+     "title": "Frederik van Eeden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederik_van_Eeden",
+     "selected": true
+    },
+    {
+     "title": "Rêve récurrent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%AAve_r%C3%A9current",
+     "selected": true
+    },
+    {
+     "title": "Rêve prémonitoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%AAve_pr%C3%A9monitoire",
+     "selected": true
+    },
+    {
+     "title": "Incubation (rite)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incubation_%28rite%29",
+     "selected": true
+    },
+    {
+     "title": "Journal de rêves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journal_de_r%C3%AAves",
+     "selected": true
+    },
+    {
+     "title": "Yoga du rêve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yoga_du_r%C3%AAve",
+     "selected": true
+    },
+    {
+     "title": "Temps du rêve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temps_du_r%C3%AAve",
+     "selected": true
+    },
+    {
+     "title": "Capteur de rêves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capteur_de_r%C3%AAves",
+     "selected": true
+    },
+    {
+     "title": "Allan Hobson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allan_Hobson",
+     "selected": true
+    },
+    {
+     "title": "Eugene Aserinsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eugene_Aserinsky",
+     "selected": true
+    },
+    {
+     "title": "Aphantasie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphantasie",
+     "selected": true
+    },
+    {
+     "title": "Oneirophrénie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oneirophr%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Trouble du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Insomnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insomnie",
+     "selected": true
+    },
+    {
+     "title": "Hypersomnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypersomnie",
+     "selected": true
+    },
+    {
+     "title": "Narcolepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Narcolepsie",
+     "selected": true
+    },
+    {
+     "title": "Cataplexie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataplexie",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'apnées du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27apn%C3%A9es_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Syndrome des jambes sans repos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_des_jambes_sans_repos",
+     "selected": true
+    },
+    {
+     "title": "Parasomnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parasomnie",
+     "selected": true
+    },
+    {
+     "title": "Somnambulisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Somnambulisme",
+     "selected": true
+    },
+    {
+     "title": "Somniloquie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Somniloquie",
+     "selected": true
+    },
+    {
+     "title": "Terreur nocturne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terreur_nocturne",
+     "selected": true
+    },
+    {
+     "title": "Paralysie du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paralysie_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Énurésie nocturne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nur%C3%A9sie_nocturne",
+     "selected": true
+    },
+    {
+     "title": "Bruxisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruxisme",
+     "selected": true
+    },
+    {
+     "title": "Trouble du comportement en sommeil paradoxal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_du_comportement_en_sommeil_paradoxal",
+     "selected": true
+    },
+    {
+     "title": "Sexsomnie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sexsomnie",
+     "selected": true
+    },
+    {
+     "title": "Insomnie fatale familiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insomnie_fatale_familiale",
+     "selected": true
+    },
+    {
+     "title": "Maladie du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Encéphalite léthargique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enc%C3%A9phalite_l%C3%A9thargique",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Kleine-Levin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Kleine-Levin",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de la tête qui explose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_la_t%C3%AAte_qui_explose",
+     "selected": true
+    },
+    {
+     "title": "Catathrénie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catathr%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Clinophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clinophilie",
+     "selected": true
+    },
+    {
+     "title": "Rythmie du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rythmie_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de résignation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_r%C3%A9signation",
+     "selected": true
+    },
+    {
+     "title": "Paul Kern",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Kern",
+     "selected": true
+    },
+    {
+     "title": "Nyctophobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nyctophobie",
+     "selected": true
+    },
+    {
+     "title": "Hypnologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnologie",
+     "selected": true
+    },
+    {
+     "title": "Polysomnographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polysomnographie",
+     "selected": true
+    },
+    {
+     "title": "Actimétrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Actim%C3%A9trie",
+     "selected": true
+    },
+    {
+     "title": "Électroencéphalographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectroenc%C3%A9phalographie",
+     "selected": true
+    },
+    {
+     "title": "Échelle de somnolence d'Epworth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_somnolence_d%27Epworth",
+     "selected": true
+    },
+    {
+     "title": "Hygiène du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hygi%C3%A8ne_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Ventilation en pression positive continue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventilation_en_pression_positive_continue",
+     "selected": true
+    },
+    {
+     "title": "Orthèse d'avancée mandibulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orth%C3%A8se_d%27avanc%C3%A9e_mandibulaire",
+     "selected": true
+    },
+    {
+     "title": "Hypnotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnotique",
+     "selected": true
+    },
+    {
+     "title": "Benzodiazépine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benzodiaz%C3%A9pine",
+     "selected": true
+    },
+    {
+     "title": "Zolpidem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zolpidem",
+     "selected": true
+    },
+    {
+     "title": "Zopiclone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zopiclone",
+     "selected": true
+    },
+    {
+     "title": "Barbiturique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbiturique",
+     "selected": true
+    },
+    {
+     "title": "Doxylamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doxylamine",
+     "selected": true
+    },
+    {
+     "title": "Hypnogramme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnogramme",
+     "selected": true
+    },
+    {
+     "title": "Modafinil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Modafinil",
+     "selected": true
+    },
+    {
+     "title": "Caféine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Acide gamma-hydroxybutyrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_gamma-hydroxybutyrique",
+     "selected": true
+    },
+    {
+     "title": "Suvorexant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suvorexant",
+     "selected": true
+    },
+    {
+     "title": "Daridorexant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daridorexant",
+     "selected": true
+    },
+    {
+     "title": "Tisane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tisane",
+     "selected": true
+    },
+    {
+     "title": "Valériane officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale",
+     "selected": true
+    },
+    {
+     "title": "Passiflora incarnata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passiflora_incarnata",
+     "selected": true
+    },
+    {
+     "title": "Tilia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilia",
+     "selected": true
+    },
+    {
+     "title": "Houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houblon",
+     "selected": true
+    },
+    {
+     "title": "Laudanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laudanum",
+     "selected": true
+    },
+    {
+     "title": "Anesthésie générale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie_g%C3%A9n%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Sédation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9dation",
+     "selected": true
+    },
+    {
+     "title": "Hypnose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnose",
+     "selected": true
+    },
+    {
+     "title": "Sophrologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sophrologie",
+     "selected": true
+    },
+    {
+     "title": "Méditation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9ditation",
+     "selected": true
+    },
+    {
+     "title": "Bruit blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruit_blanc",
+     "selected": true
+    },
+    {
+     "title": "Bruit rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruit_rose",
+     "selected": true
+    },
+    {
+     "title": "Autonomous sensory meridian response",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autonomous_sensory_meridian_response",
+     "selected": true
+    },
+    {
+     "title": "Michel Jouvet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Jouvet",
+     "selected": true
+    },
+    {
+     "title": "William Charles Dement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Charles_Dement",
+     "selected": true
+    },
+    {
+     "title": "Constantin von Economo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_von_Economo",
+     "selected": true
+    },
+    {
+     "title": "Henri Piéron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Pi%C3%A9ron",
+     "selected": true
+    },
+    {
+     "title": "Journée internationale du sommeil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_internationale_du_sommeil",
+     "selected": true
+    },
+    {
+     "title": "Christian Guilleminault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Guilleminault",
+     "selected": true
+    },
+    {
+     "title": "Marie de Manacéïne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_de_Manac%C3%A9%C3%AFne",
+     "selected": true
+    },
+    {
+     "title": "Matelas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matelas",
+     "selected": true
+    },
+    {
+     "title": "Oreiller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oreiller",
+     "selected": true
+    },
+    {
+     "title": "Couverture (literie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couverture_%28literie%29",
+     "selected": true
+    },
+    {
+     "title": "Drap (literie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drap_%28literie%29",
+     "selected": true
+    },
+    {
+     "title": "Literie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Literie",
+     "selected": true
+    },
+    {
+     "title": "Lit-clos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lit-clos",
+     "selected": true
+    },
+    {
+     "title": "Lit à baldaquin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lit_%C3%A0_baldaquin",
+     "selected": true
+    },
+    {
+     "title": "Lit superposable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lit_superposable",
+     "selected": true
+    },
+    {
+     "title": "Futon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Futon",
+     "selected": true
+    },
+    {
+     "title": "Hamac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamac",
+     "selected": true
+    },
+    {
+     "title": "Sac de couchage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_de_couchage",
+     "selected": true
+    },
+    {
+     "title": "Berceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berceau",
+     "selected": true
+    },
+    {
+     "title": "Lit d'enfant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lit_d%27enfant",
+     "selected": true
+    },
+    {
+     "title": "Chambre à coucher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chambre_%C3%A0_coucher",
+     "selected": true
+    },
+    {
+     "title": "Dortoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dortoir",
+     "selected": true
+    },
+    {
+     "title": "Traversin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traversin",
+     "selected": true
+    },
+    {
+     "title": "Pyjama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyjama",
+     "selected": true
+    },
+    {
+     "title": "Chemise de nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chemise_de_nuit",
+     "selected": true
+    },
+    {
+     "title": "Bonnet de nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonnet_de_nuit",
+     "selected": true
+    },
+    {
+     "title": "Bouillotte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillotte",
+     "selected": true
+    },
+    {
+     "title": "Bassinoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassinoire",
+     "selected": true
+    },
+    {
+     "title": "Masque de nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masque_de_nuit",
+     "selected": true
+    },
+    {
+     "title": "Quies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quies",
+     "selected": true
+    },
+    {
+     "title": "Bouchon d'oreille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouchon_d%27oreille",
+     "selected": true
+    },
+    {
+     "title": "Réveille-matin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9veille-matin",
+     "selected": true
+    },
+    {
+     "title": "Knocker-up",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knocker-up",
+     "selected": true
+    },
+    {
+     "title": "Veilleuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veilleuse",
+     "selected": true
+    },
+    {
+     "title": "Table de chevet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Table_de_chevet",
+     "selected": true
+    },
+    {
+     "title": "Moustiquaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moustiquaire",
+     "selected": true
+    },
+    {
+     "title": "Punaise de lit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Punaise_de_lit",
+     "selected": true
+    },
+    {
+     "title": "Berceuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berceuse",
+     "selected": true
+    },
+    {
+     "title": "Au clair de la lune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Au_clair_de_la_lune",
+     "selected": true
+    },
+    {
+     "title": "Hôtel capsule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_capsule",
+     "selected": true
+    },
+    {
+     "title": "Couchette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couchette",
+     "selected": true
+    },
+    {
+     "title": "Sans-abri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sans-abri",
+     "selected": true
+    },
+    {
+     "title": "Lit de camp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lit_de_camp",
+     "selected": true
+    },
+    {
+     "title": "Ciel de lit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciel_de_lit",
+     "selected": true
+    },
+    {
+     "title": "Alcôve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alc%C3%B4ve",
+     "selected": true
+    },
+    {
+     "title": "Veillée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veill%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Veilleur de nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veilleur_de_nuit",
+     "selected": true
+    },
+    {
+     "title": "Hibernation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibernation",
+     "selected": true
+    },
+    {
+     "title": "Hivernation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hivernation",
+     "selected": true
+    },
+    {
+     "title": "Estivation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estivation",
+     "selected": true
+    },
+    {
+     "title": "Torpeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torpeur",
+     "selected": true
+    },
+    {
+     "title": "Dormance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dormance",
+     "selected": true
+    },
+    {
+     "title": "Diapause",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diapause",
+     "selected": true
+    },
+    {
+     "title": "Sommeil unihémisphérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommeil_unih%C3%A9misph%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Paresseux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paresseux",
+     "selected": true
+    },
+    {
+     "title": "Glis glis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glis_glis",
+     "selected": true
+    },
+    {
+     "title": "Marmotte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmotte",
+     "selected": true
+    },
+    {
+     "title": "Erinaceus europaeus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erinaceus_europaeus",
+     "selected": true
+    },
+    {
+     "title": "Koala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koala",
+     "selected": true
+    },
+    {
+     "title": "Chiroptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chiroptera",
+     "selected": true
+    },
+    {
+     "title": "Ours brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ours_brun",
+     "selected": true
+    },
+    {
+     "title": "Eliomys quercinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eliomys_quercinus",
+     "selected": true
+    },
+    {
+     "title": "Hamster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamster",
+     "selected": true
+    },
+    {
+     "title": "Nocturne (comportement animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nocturne_%28comportement_animal%29",
+     "selected": true
+    },
+    {
+     "title": "Diurne (comportement animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diurne_%28comportement_animal%29",
+     "selected": true
+    },
+    {
+     "title": "Crépusculaire (comportement animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9pusculaire_%28comportement_animal%29",
+     "selected": true
+    },
+    {
+     "title": "Cathéméral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9m%C3%A9ral",
+     "selected": true
+    },
+    {
+     "title": "Martinet noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martinet_noir",
+     "selected": true
+    },
+    {
+     "title": "Girafe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Girafe",
+     "selected": true
+    },
+    {
+     "title": "Engoulevent de Nuttall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engoulevent_de_Nuttall",
+     "selected": true
+    },
+    {
+     "title": "Tardigrada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tardigrada",
+     "selected": true
+    },
+    {
+     "title": "Drosophila melanogaster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosophila_melanogaster",
+     "selected": true
+    },
+    {
+     "title": "Cassiopea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cassiopea",
+     "selected": true
+    },
+    {
+     "title": "Grand cachalot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_cachalot",
+     "selected": true
+    },
+    {
+     "title": "Hypnos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnos",
+     "selected": true
+    },
+    {
+     "title": "Morphée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morph%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Somnus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Somnus",
+     "selected": true
+    },
+    {
+     "title": "Nyx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nyx",
+     "selected": true
+    },
+    {
+     "title": "Oneiroi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oneiroi",
+     "selected": true
+    },
+    {
+     "title": "Thanatos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thanatos",
+     "selected": true
+    },
+    {
+     "title": "Endymion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endymion",
+     "selected": true
+    },
+    {
+     "title": "Épiménide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pim%C3%A9nide",
+     "selected": true
+    },
+    {
+     "title": "Sept Dormants d'Éphèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sept_Dormants_d%27%C3%89ph%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "La Belle au bois dormant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant",
+     "selected": true
+    },
+    {
+     "title": "La Belle au bois dormant (film, 1959)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant_%28film%2C_1959%29",
+     "selected": true
+    },
+    {
+     "title": "La Belle au bois dormant (ballet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant_%28ballet%29",
+     "selected": true
+    },
+    {
+     "title": "Blanche-Neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche-Neige",
+     "selected": true
+    },
+    {
+     "title": "Rip Van Winkle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rip_Van_Winkle",
+     "selected": true
+    },
+    {
+     "title": "L'Homme au sable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Homme_au_sable",
+     "selected": true
+    },
+    {
+     "title": "Cauchemar (folklore)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cauchemar_%28folklore%29",
+     "selected": true
+    },
+    {
+     "title": "Incube",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incube",
+     "selected": true
+    },
+    {
+     "title": "Succube",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Succube",
+     "selected": true
+    },
+    {
+     "title": "Croque-mitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croque-mitaine",
+     "selected": true
+    },
+    {
+     "title": "Le Sommeil (Courbet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Sommeil_%28Courbet%29",
+     "selected": true
+    },
+    {
+     "title": "Le Sommeil (Dalí)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Sommeil_%28Dal%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "La Bohémienne endormie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Boh%C3%A9mienne_endormie",
+     "selected": true
+    },
+    {
+     "title": "La Méridienne (Van Gogh)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_M%C3%A9ridienne_%28Van_Gogh%29",
+     "selected": true
+    },
+    {
+     "title": "La Chambre de Van Gogh à Arles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Chambre_de_Van_Gogh_%C3%A0_Arles",
+     "selected": true
+    },
+    {
+     "title": "El sueño de la razon produce monstruos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_sue%C3%B1o_de_la_razon_produce_monstruos",
+     "selected": true
+    },
+    {
+     "title": "Le Songe d'une nuit d'été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Songe_d%27une_nuit_d%27%C3%A9t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Il sogno di Scipione",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Il_sogno_di_Scipione",
+     "selected": true
+    },
+    {
+     "title": "Hypnerotomachia Poliphili",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypnerotomachia_Poliphili",
+     "selected": true
+    },
+    {
+     "title": "Le Songe de Constantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Songe_de_Constantin",
+     "selected": true
+    },
+    {
+     "title": "La vie est un songe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_vie_est_un_songe",
+     "selected": true
+    },
+    {
+     "title": "Le Rêve (Rousseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_R%C3%AAve_%28Rousseau%29",
+     "selected": true
+    },
+    {
+     "title": "Le Rêve (Picasso)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_R%C3%AAve_%28Picasso%29",
+     "selected": true
+    },
+    {
+     "title": "Little Nemo in Slumberland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Little_Nemo_in_Slumberland",
+     "selected": true
+    },
+    {
+     "title": "Les Aventures d'Alice au pays des merveilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Aventures_d%27Alice_au_pays_des_merveilles",
+     "selected": true
+    },
+    {
+     "title": "La Science des rêves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Science_des_r%C3%AAves",
+     "selected": true
+    },
+    {
+     "title": "Inception",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inception",
+     "selected": true
+    },
+    {
+     "title": "Les Griffes de la nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Griffes_de_la_nuit",
+     "selected": true
+    },
+    {
+     "title": "Paprika (film, 2006)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paprika_%28film%2C_2006%29",
+     "selected": true
+    },
+    {
+     "title": "Insomnie (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insomnie_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "La sonnambula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_sonnambula",
+     "selected": true
+    },
+    {
+     "title": "Un homme qui dort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_homme_qui_dort",
+     "selected": true
+    },
+    {
+     "title": "La Boutique obscure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Boutique_obscure",
+     "selected": true
+    },
+    {
+     "title": "Sleep (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sleep_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Aurélia ou le Rêve et la Vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aur%C3%A9lia_ou_le_R%C3%AAve_et_la_Vie",
+     "selected": true
+    },
+    {
+     "title": "Oblomov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oblomov",
+     "selected": true
+    },
+    {
+     "title": "La Princesse au petit pois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Princesse_au_petit_pois",
+     "selected": true
+    },
+    {
+     "title": "Boucle d'or et les Trois Ours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boucle_d%27or_et_les_Trois_Ours",
+     "selected": true
+    },
+    {
+     "title": "Les Mille et Une Nuits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Mille_et_Une_Nuits",
+     "selected": true
+    },
+    {
+     "title": "Le Bon Gros Géant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bon_Gros_G%C3%A9ant",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Dormir, pourquoi et comment",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sommeil",
+      "fr:title:cycle du sommeil",
+      "fr:title:sommeil paradoxal",
+      "fr:title:assoupissement",
+      "fr:title:état hypnagogique",
+      "fr:title:inertie du sommeil",
+      "fr:title:bâillement",
+      "fr:title:complexe k",
+      "fr:title:rythme delta",
+      "fr:title:mouvement oculaire rapide",
+      "fr:title:sommeil polyphasique",
+      "fr:title:sieste",
+      "fr:title:dette de sommeil",
+      "fr:title:agrypnie",
+      "fr:title:hypnopédie",
+      "fr:title:secousse hypnique",
+      "fr:title:système glymphatique",
+      "fr:title:tumescence pénienne nocturne",
+      "fr:title:ronflement",
+      "fr:title:co-dodo",
+      "fr:title:mort subite du nourrisson"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "L'horloge du corps",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rythme circadien",
+      "fr:title:chronobiologie",
+      "fr:title:horloge circadienne",
+      "fr:title:noyau suprachiasmatique",
+      "fr:title:mélatonine",
+      "fr:title:glande pinéale",
+      "fr:title:cortisol",
+      "fr:title:adénosine",
+      "fr:title:orexine",
+      "fr:title:cryptochrome",
+      "fr:title:mélanopsine",
+      "fr:title:zeitgeber",
+      "fr:title:rythme infradien",
+      "fr:title:rythmes ultradiens",
+      "fr:title:rythme nycthéméral",
+      "fr:title:chronotype",
+      "fr:title:syndrome du décalage horaire",
+      "fr:title:travail de nuit",
+      "fr:title:travail posté",
+      "fr:title:heure d'été",
+      "fr:title:luminothérapie",
+      "fr:title:lumière bleue",
+      "fr:title:pollution lumineuse",
+      "fr:title:syndrome de retard de phase du sommeil",
+      "fr:title:syndrome d'avance de phase du sommeil",
+      "fr:title:syndrome hypernycthéméral",
+      "fr:title:dépression saisonnière",
+      "fr:title:michel siffre",
+      "fr:title:franz halberg",
+      "fr:title:jean-jacques dortous de mairan",
+      "fr:title:jürgen aschoff",
+      "fr:title:jeffrey c. hall",
+      "fr:title:michael rosbash",
+      "fr:title:michael w. young",
+      "fr:title:nathaniel kleitman",
+      "fr:title:alain reinberg",
+      "fr:title:nyctinastie",
+      "fr:title:crépuscule",
+      "fr:title:nuit",
+      "fr:title:minuit"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les rêves",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rêve",
+      "fr:title:cauchemar",
+      "fr:title:rêve lucide",
+      "fr:title:rêverie",
+      "fr:title:rêve éveillé dirigé",
+      "fr:title:oniromancie",
+      "fr:title:interprétation des rêves",
+      "fr:title:l'interprétation du rêve",
+      "fr:title:travail du rêve",
+      "fr:title:sigmund freud",
+      "fr:title:carl gustav jung",
+      "fr:title:artémidore de daldis",
+      "fr:title:léon d'hervey de saint-denys",
+      "fr:title:alfred maury",
+      "fr:title:stephen laberge",
+      "fr:title:frederik van eeden",
+      "fr:title:rêve récurrent",
+      "fr:title:rêve prémonitoire",
+      "fr:title:incubation (rite)",
+      "fr:title:journal de rêves",
+      "fr:title:yoga du rêve",
+      "fr:title:temps du rêve",
+      "fr:title:capteur de rêves",
+      "fr:title:allan hobson",
+      "fr:title:eugene aserinsky",
+      "fr:title:aphantasie",
+      "fr:title:oneirophrénie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les troubles du sommeil",
+     "level": 1,
+     "article_keys": [
+      "fr:title:trouble du sommeil",
+      "fr:title:insomnie",
+      "fr:title:hypersomnie",
+      "fr:title:narcolepsie",
+      "fr:title:cataplexie",
+      "fr:title:syndrome d'apnées du sommeil",
+      "fr:title:syndrome des jambes sans repos",
+      "fr:title:parasomnie",
+      "fr:title:somnambulisme",
+      "fr:title:somniloquie",
+      "fr:title:terreur nocturne",
+      "fr:title:paralysie du sommeil",
+      "fr:title:énurésie nocturne",
+      "fr:title:bruxisme",
+      "fr:title:trouble du comportement en sommeil paradoxal",
+      "fr:title:sexsomnie",
+      "fr:title:insomnie fatale familiale",
+      "fr:title:maladie du sommeil",
+      "fr:title:encéphalite léthargique",
+      "fr:title:syndrome de kleine-levin",
+      "fr:title:syndrome de la tête qui explose",
+      "fr:title:catathrénie",
+      "fr:title:clinophilie",
+      "fr:title:rythmie du sommeil",
+      "fr:title:syndrome de résignation",
+      "fr:title:paul kern",
+      "fr:title:nyctophobie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Mesurer et soigner",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hypnologie",
+      "fr:title:polysomnographie",
+      "fr:title:actimétrie",
+      "fr:title:électroencéphalographie",
+      "fr:title:échelle de somnolence d'epworth",
+      "fr:title:hygiène du sommeil",
+      "fr:title:ventilation en pression positive continue",
+      "fr:title:orthèse d'avancée mandibulaire",
+      "fr:title:hypnotique",
+      "fr:title:benzodiazépine",
+      "fr:title:zolpidem",
+      "fr:title:zopiclone",
+      "fr:title:barbiturique",
+      "fr:title:doxylamine",
+      "fr:title:hypnogramme",
+      "fr:title:modafinil",
+      "fr:title:caféine",
+      "fr:title:acide gamma-hydroxybutyrique",
+      "fr:title:suvorexant",
+      "fr:title:daridorexant",
+      "fr:title:tisane",
+      "fr:title:valériane officinale",
+      "fr:title:passiflora incarnata",
+      "fr:title:tilia",
+      "fr:title:houblon",
+      "fr:title:laudanum",
+      "fr:title:anesthésie générale",
+      "fr:title:sédation",
+      "fr:title:hypnose",
+      "fr:title:sophrologie",
+      "fr:title:méditation",
+      "fr:title:bruit blanc",
+      "fr:title:bruit rose",
+      "fr:title:autonomous sensory meridian response",
+      "fr:title:michel jouvet",
+      "fr:title:william charles dement",
+      "fr:title:constantin von economo",
+      "fr:title:henri piéron",
+      "fr:title:journée internationale du sommeil",
+      "fr:title:christian guilleminault",
+      "fr:title:marie de manacéïne"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Lits, berceuses et coutumes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:matelas",
+      "fr:title:oreiller",
+      "fr:title:couverture (literie)",
+      "fr:title:drap (literie)",
+      "fr:title:literie",
+      "fr:title:lit-clos",
+      "fr:title:lit à baldaquin",
+      "fr:title:lit superposable",
+      "fr:title:futon",
+      "fr:title:hamac",
+      "fr:title:sac de couchage",
+      "fr:title:berceau",
+      "fr:title:lit d'enfant",
+      "fr:title:chambre à coucher",
+      "fr:title:dortoir",
+      "fr:title:traversin",
+      "fr:title:pyjama",
+      "fr:title:chemise de nuit",
+      "fr:title:bonnet de nuit",
+      "fr:title:bouillotte",
+      "fr:title:bassinoire",
+      "fr:title:masque de nuit",
+      "fr:title:quies",
+      "fr:title:bouchon d'oreille",
+      "fr:title:réveille-matin",
+      "fr:title:knocker-up",
+      "fr:title:veilleuse",
+      "fr:title:table de chevet",
+      "fr:title:moustiquaire",
+      "fr:title:punaise de lit",
+      "fr:title:berceuse",
+      "fr:title:au clair de la lune",
+      "fr:title:hôtel capsule",
+      "fr:title:couchette",
+      "fr:title:sans-abri",
+      "fr:title:lit de camp",
+      "fr:title:ciel de lit",
+      "fr:title:alcôve",
+      "fr:title:veillée",
+      "fr:title:veilleur de nuit"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Le sommeil des animaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hibernation",
+      "fr:title:hivernation",
+      "fr:title:estivation",
+      "fr:title:torpeur",
+      "fr:title:dormance",
+      "fr:title:diapause",
+      "fr:title:sommeil unihémisphérique",
+      "fr:title:paresseux",
+      "fr:title:glis glis",
+      "fr:title:marmotte",
+      "fr:title:erinaceus europaeus",
+      "fr:title:koala",
+      "fr:title:chiroptera",
+      "fr:title:ours brun",
+      "fr:title:eliomys quercinus",
+      "fr:title:hamster",
+      "fr:title:nocturne (comportement animal)",
+      "fr:title:diurne (comportement animal)",
+      "fr:title:crépusculaire (comportement animal)",
+      "fr:title:cathéméral",
+      "fr:title:martinet noir",
+      "fr:title:girafe",
+      "fr:title:engoulevent de nuttall",
+      "fr:title:tardigrada",
+      "fr:title:drosophila melanogaster",
+      "fr:title:cassiopea",
+      "fr:title:grand cachalot"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Mythes, contes et tableaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hypnos",
+      "fr:title:morphée",
+      "fr:title:somnus",
+      "fr:title:nyx",
+      "fr:title:oneiroi",
+      "fr:title:thanatos",
+      "fr:title:endymion",
+      "fr:title:épiménide",
+      "fr:title:sept dormants d'éphèse",
+      "fr:title:la belle au bois dormant",
+      "fr:title:la belle au bois dormant (film, 1959)",
+      "fr:title:la belle au bois dormant (ballet)",
+      "fr:title:blanche-neige",
+      "fr:title:rip van winkle",
+      "fr:title:l'homme au sable",
+      "fr:title:cauchemar (folklore)",
+      "fr:title:incube",
+      "fr:title:succube",
+      "fr:title:croque-mitaine",
+      "fr:title:le sommeil (courbet)",
+      "fr:title:le sommeil (dalí)",
+      "fr:title:la bohémienne endormie",
+      "fr:title:la méridienne (van gogh)",
+      "fr:title:la chambre de van gogh à arles",
+      "fr:title:el sueño de la razon produce monstruos",
+      "fr:title:le songe d'une nuit d'été",
+      "fr:title:il sogno di scipione",
+      "fr:title:hypnerotomachia poliphili",
+      "fr:title:le songe de constantin",
+      "fr:title:la vie est un songe",
+      "fr:title:le rêve (rousseau)",
+      "fr:title:le rêve (picasso)",
+      "fr:title:little nemo in slumberland",
+      "fr:title:les aventures d'alice au pays des merveilles",
+      "fr:title:la science des rêves",
+      "fr:title:inception",
+      "fr:title:les griffes de la nuit",
+      "fr:title:paprika (film, 2006)",
+      "fr:title:insomnie (roman)",
+      "fr:title:la sonnambula",
+      "fr:title:un homme qui dort",
+      "fr:title:la boutique obscure",
+      "fr:title:sleep (film)",
+      "fr:title:aurélia ou le rêve et la vie",
+      "fr:title:oblomov",
+      "fr:title:la princesse au petit pois",
+      "fr:title:boucle d'or et les trois ours",
+      "fr:title:les mille et une nuits",
+      "fr:title:le bon gros géant"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sommeil",
+    "fr:title:cycle du sommeil",
+    "fr:title:sommeil paradoxal",
+    "fr:title:assoupissement",
+    "fr:title:état hypnagogique",
+    "fr:title:inertie du sommeil",
+    "fr:title:bâillement",
+    "fr:title:complexe k",
+    "fr:title:rythme delta",
+    "fr:title:mouvement oculaire rapide",
+    "fr:title:sommeil polyphasique",
+    "fr:title:sieste",
+    "fr:title:dette de sommeil",
+    "fr:title:agrypnie",
+    "fr:title:hypnopédie",
+    "fr:title:secousse hypnique",
+    "fr:title:système glymphatique",
+    "fr:title:tumescence pénienne nocturne",
+    "fr:title:ronflement",
+    "fr:title:co-dodo",
+    "fr:title:mort subite du nourrisson",
+    "fr:title:rythme circadien",
+    "fr:title:chronobiologie",
+    "fr:title:horloge circadienne",
+    "fr:title:noyau suprachiasmatique",
+    "fr:title:mélatonine",
+    "fr:title:glande pinéale",
+    "fr:title:cortisol",
+    "fr:title:adénosine",
+    "fr:title:orexine",
+    "fr:title:cryptochrome",
+    "fr:title:mélanopsine",
+    "fr:title:zeitgeber",
+    "fr:title:rythme infradien",
+    "fr:title:rythmes ultradiens",
+    "fr:title:rythme nycthéméral",
+    "fr:title:chronotype",
+    "fr:title:syndrome du décalage horaire",
+    "fr:title:travail de nuit",
+    "fr:title:travail posté",
+    "fr:title:heure d'été",
+    "fr:title:luminothérapie",
+    "fr:title:lumière bleue",
+    "fr:title:pollution lumineuse",
+    "fr:title:syndrome de retard de phase du sommeil",
+    "fr:title:syndrome d'avance de phase du sommeil",
+    "fr:title:syndrome hypernycthéméral",
+    "fr:title:dépression saisonnière",
+    "fr:title:michel siffre",
+    "fr:title:franz halberg",
+    "fr:title:jean-jacques dortous de mairan",
+    "fr:title:jürgen aschoff",
+    "fr:title:jeffrey c. hall",
+    "fr:title:michael rosbash",
+    "fr:title:michael w. young",
+    "fr:title:nathaniel kleitman",
+    "fr:title:alain reinberg",
+    "fr:title:nyctinastie",
+    "fr:title:crépuscule",
+    "fr:title:nuit",
+    "fr:title:minuit",
+    "fr:title:rêve",
+    "fr:title:cauchemar",
+    "fr:title:rêve lucide",
+    "fr:title:rêverie",
+    "fr:title:rêve éveillé dirigé",
+    "fr:title:oniromancie",
+    "fr:title:interprétation des rêves",
+    "fr:title:l'interprétation du rêve",
+    "fr:title:travail du rêve",
+    "fr:title:sigmund freud",
+    "fr:title:carl gustav jung",
+    "fr:title:artémidore de daldis",
+    "fr:title:léon d'hervey de saint-denys",
+    "fr:title:alfred maury",
+    "fr:title:stephen laberge",
+    "fr:title:frederik van eeden",
+    "fr:title:rêve récurrent",
+    "fr:title:rêve prémonitoire",
+    "fr:title:incubation (rite)",
+    "fr:title:journal de rêves",
+    "fr:title:yoga du rêve",
+    "fr:title:temps du rêve",
+    "fr:title:capteur de rêves",
+    "fr:title:allan hobson",
+    "fr:title:eugene aserinsky",
+    "fr:title:aphantasie",
+    "fr:title:oneirophrénie",
+    "fr:title:trouble du sommeil",
+    "fr:title:insomnie",
+    "fr:title:hypersomnie",
+    "fr:title:narcolepsie",
+    "fr:title:cataplexie",
+    "fr:title:syndrome d'apnées du sommeil",
+    "fr:title:syndrome des jambes sans repos",
+    "fr:title:parasomnie",
+    "fr:title:somnambulisme",
+    "fr:title:somniloquie",
+    "fr:title:terreur nocturne",
+    "fr:title:paralysie du sommeil",
+    "fr:title:énurésie nocturne",
+    "fr:title:bruxisme",
+    "fr:title:trouble du comportement en sommeil paradoxal",
+    "fr:title:sexsomnie",
+    "fr:title:insomnie fatale familiale",
+    "fr:title:maladie du sommeil",
+    "fr:title:encéphalite léthargique",
+    "fr:title:syndrome de kleine-levin",
+    "fr:title:syndrome de la tête qui explose",
+    "fr:title:catathrénie",
+    "fr:title:clinophilie",
+    "fr:title:rythmie du sommeil",
+    "fr:title:syndrome de résignation",
+    "fr:title:paul kern",
+    "fr:title:nyctophobie",
+    "fr:title:hypnologie",
+    "fr:title:polysomnographie",
+    "fr:title:actimétrie",
+    "fr:title:électroencéphalographie",
+    "fr:title:échelle de somnolence d'epworth",
+    "fr:title:hygiène du sommeil",
+    "fr:title:ventilation en pression positive continue",
+    "fr:title:orthèse d'avancée mandibulaire",
+    "fr:title:hypnotique",
+    "fr:title:benzodiazépine",
+    "fr:title:zolpidem",
+    "fr:title:zopiclone",
+    "fr:title:barbiturique",
+    "fr:title:doxylamine",
+    "fr:title:hypnogramme",
+    "fr:title:modafinil",
+    "fr:title:caféine",
+    "fr:title:acide gamma-hydroxybutyrique",
+    "fr:title:suvorexant",
+    "fr:title:daridorexant",
+    "fr:title:tisane",
+    "fr:title:valériane officinale",
+    "fr:title:passiflora incarnata",
+    "fr:title:tilia",
+    "fr:title:houblon",
+    "fr:title:laudanum",
+    "fr:title:anesthésie générale",
+    "fr:title:sédation",
+    "fr:title:hypnose",
+    "fr:title:sophrologie",
+    "fr:title:méditation",
+    "fr:title:bruit blanc",
+    "fr:title:bruit rose",
+    "fr:title:autonomous sensory meridian response",
+    "fr:title:michel jouvet",
+    "fr:title:william charles dement",
+    "fr:title:constantin von economo",
+    "fr:title:henri piéron",
+    "fr:title:journée internationale du sommeil",
+    "fr:title:christian guilleminault",
+    "fr:title:marie de manacéïne",
+    "fr:title:matelas",
+    "fr:title:oreiller",
+    "fr:title:couverture (literie)",
+    "fr:title:drap (literie)",
+    "fr:title:literie",
+    "fr:title:lit-clos",
+    "fr:title:lit à baldaquin",
+    "fr:title:lit superposable",
+    "fr:title:futon",
+    "fr:title:hamac",
+    "fr:title:sac de couchage",
+    "fr:title:berceau",
+    "fr:title:lit d'enfant",
+    "fr:title:chambre à coucher",
+    "fr:title:dortoir",
+    "fr:title:traversin",
+    "fr:title:pyjama",
+    "fr:title:chemise de nuit",
+    "fr:title:bonnet de nuit",
+    "fr:title:bouillotte",
+    "fr:title:bassinoire",
+    "fr:title:masque de nuit",
+    "fr:title:quies",
+    "fr:title:bouchon d'oreille",
+    "fr:title:réveille-matin",
+    "fr:title:knocker-up",
+    "fr:title:veilleuse",
+    "fr:title:table de chevet",
+    "fr:title:moustiquaire",
+    "fr:title:punaise de lit",
+    "fr:title:berceuse",
+    "fr:title:au clair de la lune",
+    "fr:title:hôtel capsule",
+    "fr:title:couchette",
+    "fr:title:sans-abri",
+    "fr:title:lit de camp",
+    "fr:title:ciel de lit",
+    "fr:title:alcôve",
+    "fr:title:veillée",
+    "fr:title:veilleur de nuit",
+    "fr:title:hibernation",
+    "fr:title:hivernation",
+    "fr:title:estivation",
+    "fr:title:torpeur",
+    "fr:title:dormance",
+    "fr:title:diapause",
+    "fr:title:sommeil unihémisphérique",
+    "fr:title:paresseux",
+    "fr:title:glis glis",
+    "fr:title:marmotte",
+    "fr:title:erinaceus europaeus",
+    "fr:title:koala",
+    "fr:title:chiroptera",
+    "fr:title:ours brun",
+    "fr:title:eliomys quercinus",
+    "fr:title:hamster",
+    "fr:title:nocturne (comportement animal)",
+    "fr:title:diurne (comportement animal)",
+    "fr:title:crépusculaire (comportement animal)",
+    "fr:title:cathéméral",
+    "fr:title:martinet noir",
+    "fr:title:girafe",
+    "fr:title:engoulevent de nuttall",
+    "fr:title:tardigrada",
+    "fr:title:drosophila melanogaster",
+    "fr:title:cassiopea",
+    "fr:title:grand cachalot",
+    "fr:title:hypnos",
+    "fr:title:morphée",
+    "fr:title:somnus",
+    "fr:title:nyx",
+    "fr:title:oneiroi",
+    "fr:title:thanatos",
+    "fr:title:endymion",
+    "fr:title:épiménide",
+    "fr:title:sept dormants d'éphèse",
+    "fr:title:la belle au bois dormant",
+    "fr:title:la belle au bois dormant (film, 1959)",
+    "fr:title:la belle au bois dormant (ballet)",
+    "fr:title:blanche-neige",
+    "fr:title:rip van winkle",
+    "fr:title:l'homme au sable",
+    "fr:title:cauchemar (folklore)",
+    "fr:title:incube",
+    "fr:title:succube",
+    "fr:title:croque-mitaine",
+    "fr:title:le sommeil (courbet)",
+    "fr:title:le sommeil (dalí)",
+    "fr:title:la bohémienne endormie",
+    "fr:title:la méridienne (van gogh)",
+    "fr:title:la chambre de van gogh à arles",
+    "fr:title:el sueño de la razon produce monstruos",
+    "fr:title:le songe d'une nuit d'été",
+    "fr:title:il sogno di scipione",
+    "fr:title:hypnerotomachia poliphili",
+    "fr:title:le songe de constantin",
+    "fr:title:la vie est un songe",
+    "fr:title:le rêve (rousseau)",
+    "fr:title:le rêve (picasso)",
+    "fr:title:little nemo in slumberland",
+    "fr:title:les aventures d'alice au pays des merveilles",
+    "fr:title:la science des rêves",
+    "fr:title:inception",
+    "fr:title:les griffes de la nuit",
+    "fr:title:paprika (film, 2006)",
+    "fr:title:insomnie (roman)",
+    "fr:title:la sonnambula",
+    "fr:title:un homme qui dort",
+    "fr:title:la boutique obscure",
+    "fr:title:sleep (film)",
+    "fr:title:aurélia ou le rêve et la vie",
+    "fr:title:oblomov",
+    "fr:title:la princesse au petit pois",
+    "fr:title:boucle d'or et les trois ours",
+    "fr:title:les mille et une nuits",
+    "fr:title:le bon gros géant"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Noon%2C_rest_from_work_-_Van_Gogh.jpeg",
+    "title": "Noon,_rest_from_work_-_Van_Gogh.jpeg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hypnos_(Petit_Palais%2C_Paris)_(32419933577).jpg",
+    "title": "Hypnos_(Petit_Palais,_Paris)_(32419933577).jpg"
+   }
+  }
+ ]
+}

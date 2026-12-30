@@ -591,7 +591,7 @@ def check(book):
         page = book.theme_page(language).read_text(encoding="utf-8")
         verify(page.count(f"%2F{json_path.name}") == 2, "carte absente ou en double")
         count = re.search(rf'<a href="{book.data["theme"]}\.html">.*?</a><p>(\d+) ', book.portal(language).read_text(encoding="utf-8"))
-        verify(count and int(count[1]) == page.count('<div class="card">'), "compteur du portail faux")
+        verify(count and int(count[1]) == len(re.findall(r'<div class="card(?: contrib)?">', page)), "compteur du portail faux")
         plain = Project.model_validate({**data, "cover_image": None, "back_image": None})
         cover = pages(build_cover_html(plain, language))
         verify(cover == 2, f"couverture et introduction sur {cover} pages au lieu de 2")

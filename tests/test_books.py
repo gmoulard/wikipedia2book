@@ -100,7 +100,8 @@ class BooksTest(unittest.TestCase):
         page = (self.root / "docs/books/history.md").read_text(encoding="utf-8")
         self.assertEqual(page.count('<div class="card">'), before + 1)
         self.assertIn("<h4>L&#x27;essai &amp; &lt;la&gt; suite</h4>", page)
-        self.assertRegex((self.root / "docs/books/README.md").read_text(encoding="utf-8"), rf'<a href="history\.html">.*?</a><p>{before + 1} ')
+        mine = sum(book["theme"] == "history" for book in books.community.contributor_books("en"))
+        self.assertRegex((self.root / "docs/books/README.md").read_text(encoding="utf-8"), rf'<a href="history\.html">.*?</a><p>{before + 1 + mine} ')
         portal = (self.root / "docs/books/books.fr.md").read_text(encoding="utf-8")
         self.assertIn(f"**{self.total + 1} livres**", portal)
         project = json.loads(self.book.files("fr")[0].read_text(encoding="utf-8"))["projects"][0]

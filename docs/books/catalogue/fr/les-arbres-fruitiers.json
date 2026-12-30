@@ -1,0 +1,2723 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-arbres-fruitiers",
+   "name": "Les arbres fruitiers",
+   "book_title": "Les arbres fruitiers",
+   "book_subtitle": "Vergers, greffes et variétés, du pommier au manguier",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Des arbres et des fruits, de nombreuses pommes et poires, l'art de greffer et de tailler, les hommes qui ont créé les variétés et les ennemis du verger.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les arbres fruitiers, leur culture et leurs variétés. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nNeuf chapitres se suivent. Le premier va du verger aux pomologues qui ont décrit et créé les variétés. Le deuxième explique la greffe, la taille, la floraison et la pollinisation. Six chapitres rangent ensuite les arbres : pommier, poirier et ses cousins, arbres à noyau, arbres à coque, fruitiers des pays chauds, puis des tropiques. Le dernier décrit les maladies, les insectes et quelques alliés.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des pêchers en fleur à La Rinconada, en Andalousie. La dernière page montre des moutons dans un pré-verger du Jura souabe, en Allemagne. La conclusion est « Le Vieillard et les trois jeunes Hommes » de La Fontaine, prise sur Wikisource, où un octogénaire plante des arbres pour ses arrière-neveux.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les pommes et les poires sont un choix parmi des centaines de variétés. Les agrumes ne sont qu'évoqués, car un autre livre de la bibliothèque leur est consacré.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Vieillard et les trois jeunes Hommes — Jean de La Fontaine\n\nUn octogénaire plantait.\nPasse encor de bâtir ; mais planter à cet âge !\nDisaient trois jouvenceaux, enfants du voisinage :\nAssurément il radotait.\nCar au nom des dieux, je vous prie,\nQuel fruit de ce labeur pouvez-vous recueillir ?\nAutant qu’un patriarche il vous faudrait vieillir.\nÀ quoi bon charger votre vie\nDes soins d’un avenir qui n’est pas fait pour vous ?\nNe songez désormais qu’à vos erreurs passées ;\nQuittez le long espoir et les vastes pensées ;\nTout cela ne convient qu’à nous.\nIl ne convient pas à vous-mêmes,\nRepartit le vieillard. Tout établissement\nVient tard, et dure peu. La main des Parques blêmes\nDe vos jours et des miens se joue également.\nNos termes sont pareils par leur courte durée.\nQui de nous des clartés de la voûte azurée\nDoit jouir le dernier ? Est-il aucun moment\nQui vous puisse assurer d’un second seulement ?\nMes arrière-neveux me devront cet ombrage :\nEh bien ! défendez-vous au sage\nDe se donner des soins pour le plaisir d’autrui ?\nCela même est un fruit que je goûte aujourd’hui :\nJ’en puis jouir demain, et quelques jours encore ;\nJe puis enfin compter l’aurore\nPlus d’une fois sur vos tombeaux.\nLe vieillard eut raison : l’un des trois jouvenceaux\nSe noya dès le port, allant à l’Amérique ;\nL’autre, afin de monter aux grandes dignités,\nDans les emplois de Mars servant la république,\nPar un coup imprévu vit ses jours emportés ;\nLe troisième tomba d’un arbre\nQue lui-même il voulut enter ;\nEt, pleurés du vieillard, il grava sur leur marbre\nCe que je viens de raconter.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Vieillard_et_les_trois_jeunes_Hommes",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Arbre fruitier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_fruitier",
+     "selected": true
+    },
+    {
+     "title": "Verger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verger",
+     "selected": true
+    },
+    {
+     "title": "Pré-verger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9-verger",
+     "selected": true
+    },
+    {
+     "title": "Arboriculture fruitière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboriculture_fruiti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Arboriculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboriculture",
+     "selected": true
+    },
+    {
+     "title": "Pomologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomologie",
+     "selected": true
+    },
+    {
+     "title": "Fruit à coque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_%C3%A0_coque",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste de La Quintinie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_La_Quintinie",
+     "selected": true
+    },
+    {
+     "title": "Henri Louis Duhamel du Monceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Louis_Duhamel_du_Monceau",
+     "selected": true
+    },
+    {
+     "title": "André Leroy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Leroy",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Antoine Poiteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Antoine_Poiteau",
+     "selected": true
+    },
+    {
+     "title": "Antoine Risso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Risso",
+     "selected": true
+    },
+    {
+     "title": "Charles Baltet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Baltet",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Van Mons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Van_Mons",
+     "selected": true
+    },
+    {
+     "title": "Mur à pêches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mur_%C3%A0_p%C3%AAches",
+     "selected": true
+    },
+    {
+     "title": "Potager du Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potager_du_Roi",
+     "selected": true
+    },
+    {
+     "title": "Verger conservatoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verger_conservatoire",
+     "selected": true
+    },
+    {
+     "title": "Les Croqueurs de pommes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Croqueurs_de_pommes",
+     "selected": true
+    },
+    {
+     "title": "Johnny Appleseed",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johnny_Appleseed",
+     "selected": true
+    },
+    {
+     "title": "Luther Burbank",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luther_Burbank",
+     "selected": true
+    },
+    {
+     "title": "Ivan Mitchourine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivan_Mitchourine",
+     "selected": true
+    },
+    {
+     "title": "Thomas Andrew Knight",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Andrew_Knight",
+     "selected": true
+    },
+    {
+     "title": "Alphonse Mas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alphonse_Mas",
+     "selected": true
+    },
+    {
+     "title": "Société pomologique de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_pomologique_de_France",
+     "selected": true
+    },
+    {
+     "title": "Joseph Decaisne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Decaisne",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Hardenpont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Hardenpont",
+     "selected": true
+    },
+    {
+     "title": "Korbinian Aigner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Korbinian_Aigner",
+     "selected": true
+    },
+    {
+     "title": "Ulysses Prentiss Hedrick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulysses_Prentiss_Hedrick",
+     "selected": true
+    },
+    {
+     "title": "Léon Leclerc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Leclerc",
+     "selected": true
+    },
+    {
+     "title": "Jardins fruitiers de Laquenexy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_fruitiers_de_Laquenexy",
+     "selected": true
+    },
+    {
+     "title": "Greffe (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Greffe en fente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_en_fente",
+     "selected": true
+    },
+    {
+     "title": "Greffe en écusson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_en_%C3%A9cusson",
+     "selected": true
+    },
+    {
+     "title": "Greffe en couronne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_en_couronne",
+     "selected": true
+    },
+    {
+     "title": "Greffe anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_anglaise",
+     "selected": true
+    },
+    {
+     "title": "Greffe en incrustation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_en_incrustation",
+     "selected": true
+    },
+    {
+     "title": "Chip budding",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chip_budding",
+     "selected": true
+    },
+    {
+     "title": "Greffoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffoir",
+     "selected": true
+    },
+    {
+     "title": "Porte-greffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte-greffe",
+     "selected": true
+    },
+    {
+     "title": "Drageon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drageon",
+     "selected": true
+    },
+    {
+     "title": "Marcottage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcottage",
+     "selected": true
+    },
+    {
+     "title": "Bouturage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouturage",
+     "selected": true
+    },
+    {
+     "title": "Pépinière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Pépiniériste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9pini%C3%A9riste",
+     "selected": true
+    },
+    {
+     "title": "Taille des arbres fruitiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_des_arbres_fruitiers",
+     "selected": true
+    },
+    {
+     "title": "Taille (arboriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_%28arboriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Espalier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Espalier",
+     "selected": true
+    },
+    {
+     "title": "Taille en cordon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_en_cordon",
+     "selected": true
+    },
+    {
+     "title": "Palmette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palmette",
+     "selected": true
+    },
+    {
+     "title": "Sécateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9cateur",
+     "selected": true
+    },
+    {
+     "title": "Élagage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lagage",
+     "selected": true
+    },
+    {
+     "title": "Éclaircissage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89claircissage",
+     "selected": true
+    },
+    {
+     "title": "Aoûtement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ao%C3%BBtement",
+     "selected": true
+    },
+    {
+     "title": "Dormance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dormance",
+     "selected": true
+    },
+    {
+     "title": "Vernalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernalisation",
+     "selected": true
+    },
+    {
+     "title": "Floraison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Floraison",
+     "selected": true
+    },
+    {
+     "title": "Pollinisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollinisation",
+     "selected": true
+    },
+    {
+     "title": "Pollinisation des pommiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollinisation_des_pommiers",
+     "selected": true
+    },
+    {
+     "title": "Auto-incompatibilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auto-incompatibilit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Fruit climactérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_climact%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Cultivar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cultivar",
+     "selected": true
+    },
+    {
+     "title": "Multiplication des arbres fruitiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Multiplication_des_arbres_fruitiers",
+     "selected": true
+    },
+    {
+     "title": "Franc (arboriculture fruitière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franc_%28arboriculture_fruiti%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Alternance (arboriculture fruitière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alternance_%28arboriculture_fruiti%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Pommier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pommier",
+     "selected": true
+    },
+    {
+     "title": "Pommier domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pommier_domestique",
+     "selected": true
+    },
+    {
+     "title": "Pomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme",
+     "selected": true
+    },
+    {
+     "title": "Malus sieversii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malus_sieversii",
+     "selected": true
+    },
+    {
+     "title": "Malus sylvestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malus_sylvestris",
+     "selected": true
+    },
+    {
+     "title": "Golden Delicious",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golden_Delicious",
+     "selected": true
+    },
+    {
+     "title": "Granny Smith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granny_Smith",
+     "selected": true
+    },
+    {
+     "title": "Reine des reinettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reine_des_reinettes",
+     "selected": true
+    },
+    {
+     "title": "Reinette du Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reinette_du_Canada",
+     "selected": true
+    },
+    {
+     "title": "Gala (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gala_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Fuji (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fuji_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Braeburn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Braeburn",
+     "selected": true
+    },
+    {
+     "title": "Cox's Orange Pippin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cox%27s_Orange_Pippin",
+     "selected": true
+    },
+    {
+     "title": "Belle de Boskoop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belle_de_Boskoop",
+     "selected": true
+    },
+    {
+     "title": "Calville blanc d'hiver",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calville_blanc_d%27hiver",
+     "selected": true
+    },
+    {
+     "title": "Jonagold",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jonagold",
+     "selected": true
+    },
+    {
+     "title": "Jonathan (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jonathan_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Idared",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Idared",
+     "selected": true
+    },
+    {
+     "title": "Elstar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elstar",
+     "selected": true
+    },
+    {
+     "title": "McIntosh (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/McIntosh_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Red Delicious",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Red_Delicious",
+     "selected": true
+    },
+    {
+     "title": "Melrose (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Melrose_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Pink Lady (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pink_Lady_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Ariane (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ariane_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Chantecler (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantecler_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Court-Pendu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Court-Pendu",
+     "selected": true
+    },
+    {
+     "title": "Reinette Clochard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reinette_Clochard",
+     "selected": true
+    },
+    {
+     "title": "Reinette du Mans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reinette_du_Mans",
+     "selected": true
+    },
+    {
+     "title": "Transparente de Croncels",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transparente_de_Croncels",
+     "selected": true
+    },
+    {
+     "title": "Transparente blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transparente_blanche",
+     "selected": true
+    },
+    {
+     "title": "Gravenstein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gravenstein",
+     "selected": true
+    },
+    {
+     "title": "Honeycrisp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honeycrisp",
+     "selected": true
+    },
+    {
+     "title": "Akane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Akane",
+     "selected": true
+    },
+    {
+     "title": "Winter Banana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winter_Banana",
+     "selected": true
+    },
+    {
+     "title": "Rambour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rambour",
+     "selected": true
+    },
+    {
+     "title": "Pomme à cidre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_%C3%A0_cidre",
+     "selected": true
+    },
+    {
+     "title": "Pomme d'api (fruit)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_d%27api_%28fruit%29",
+     "selected": true
+    },
+    {
+     "title": "Belle fille de Salins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belle_fille_de_Salins",
+     "selected": true
+    },
+    {
+     "title": "Belle fleur jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belle_fleur_jaune",
+     "selected": true
+    },
+    {
+     "title": "Bramley (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bramley_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Calville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calville",
+     "selected": true
+    },
+    {
+     "title": "Drap d'or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drap_d%27or",
+     "selected": true
+    },
+    {
+     "title": "Fenouillet (pomme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenouillet_%28pomme%29",
+     "selected": true
+    },
+    {
+     "title": "Starking Delicious",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Starking_Delicious",
+     "selected": true
+    },
+    {
+     "title": "Rambour d'hiver",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rambour_d%27hiver",
+     "selected": true
+    },
+    {
+     "title": "Reinette étoilée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reinette_%C3%A9toil%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Patte de loup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patte_de_loup",
+     "selected": true
+    },
+    {
+     "title": "Antonovka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antonovka",
+     "selected": true
+    },
+    {
+     "title": "Northern Spy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Northern_Spy",
+     "selected": true
+    },
+    {
+     "title": "Cidre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cidre",
+     "selected": true
+    },
+    {
+     "title": "Poirier commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poirier_commun",
+     "selected": true
+    },
+    {
+     "title": "Poire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poire",
+     "selected": true
+    },
+    {
+     "title": "Pyrus pyraster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrus_pyraster",
+     "selected": true
+    },
+    {
+     "title": "Conférence (poire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_%28poire%29",
+     "selected": true
+    },
+    {
+     "title": "Doyenné du Comice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doyenn%C3%A9_du_Comice",
+     "selected": true
+    },
+    {
+     "title": "Beurré Hardy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurr%C3%A9_Hardy",
+     "selected": true
+    },
+    {
+     "title": "Passe-Crassane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passe-Crassane",
+     "selected": true
+    },
+    {
+     "title": "Louise-Bonne d'Avranches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louise-Bonne_d%27Avranches",
+     "selected": true
+    },
+    {
+     "title": "Docteur Jules Guyot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Docteur_Jules_Guyot",
+     "selected": true
+    },
+    {
+     "title": "Comtesse de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comtesse_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Curé (poire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cur%C3%A9_%28poire%29",
+     "selected": true
+    },
+    {
+     "title": "Duchesse d'Angoulême (poire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duchesse_d%27Angoul%C3%AAme_%28poire%29",
+     "selected": true
+    },
+    {
+     "title": "Beurré d'Anjou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurr%C3%A9_d%27Anjou",
+     "selected": true
+    },
+    {
+     "title": "Beurré Giffard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurr%C3%A9_Giffard",
+     "selected": true
+    },
+    {
+     "title": "Catillac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catillac",
+     "selected": true
+    },
+    {
+     "title": "Général Leclerc (poire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ral_Leclerc_%28poire%29",
+     "selected": true
+    },
+    {
+     "title": "Nashi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nashi",
+     "selected": true
+    },
+    {
+     "title": "Pyrus pyrifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrus_pyrifolia",
+     "selected": true
+    },
+    {
+     "title": "Cognassier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cognassier",
+     "selected": true
+    },
+    {
+     "title": "Coing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coing",
+     "selected": true
+    },
+    {
+     "title": "Néflier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9flier",
+     "selected": true
+    },
+    {
+     "title": "Eriobotrya japonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eriobotrya_japonica",
+     "selected": true
+    },
+    {
+     "title": "Cormier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cormier",
+     "selected": true
+    },
+    {
+     "title": "Sorbus aucuparia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorbus_aucuparia",
+     "selected": true
+    },
+    {
+     "title": "Torminalis glaberrima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torminalis_glaberrima",
+     "selected": true
+    },
+    {
+     "title": "Amélanchier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lanchier",
+     "selected": true
+    },
+    {
+     "title": "Crataegus azarolus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crataegus_azarolus",
+     "selected": true
+    },
+    {
+     "title": "Bon-Chrétien Williams",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bon-Chr%C3%A9tien_Williams",
+     "selected": true
+    },
+    {
+     "title": "Abbé Fétel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abb%C3%A9_F%C3%A9tel",
+     "selected": true
+    },
+    {
+     "title": "Angélys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lys",
+     "selected": true
+    },
+    {
+     "title": "Beurré Bosc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurr%C3%A9_Bosc",
+     "selected": true
+    },
+    {
+     "title": "Beurré Superfin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurr%C3%A9_Superfin",
+     "selected": true
+    },
+    {
+     "title": "Cuisse madame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisse_madame",
+     "selected": true
+    },
+    {
+     "title": "Le Lectier (poire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Lectier_%28poire%29",
+     "selected": true
+    },
+    {
+     "title": "Packham's Triumph",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Packham%27s_Triumph",
+     "selected": true
+    },
+    {
+     "title": "Triomphe de Vienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triomphe_de_Vienne",
+     "selected": true
+    },
+    {
+     "title": "Poiré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poir%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Poire tapée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poire_tap%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Prunier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunier",
+     "selected": true
+    },
+    {
+     "title": "Prune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prune",
+     "selected": true
+    },
+    {
+     "title": "Mirabelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirabelle",
+     "selected": true
+    },
+    {
+     "title": "Mirabelle de Lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirabelle_de_Lorraine",
+     "selected": true
+    },
+    {
+     "title": "Quetsche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quetsche",
+     "selected": true
+    },
+    {
+     "title": "Reine-claude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reine-claude",
+     "selected": true
+    },
+    {
+     "title": "Prunier d'ente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunier_d%27ente",
+     "selected": true
+    },
+    {
+     "title": "Pruneau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pruneau",
+     "selected": true
+    },
+    {
+     "title": "Prunus cerasifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_cerasifera",
+     "selected": true
+    },
+    {
+     "title": "Prunellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunellier",
+     "selected": true
+    },
+    {
+     "title": "Prunus salicina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_salicina",
+     "selected": true
+    },
+    {
+     "title": "Cerisier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerisier",
+     "selected": true
+    },
+    {
+     "title": "Prunus avium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_avium",
+     "selected": true
+    },
+    {
+     "title": "Prunus cerasus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_cerasus",
+     "selected": true
+    },
+    {
+     "title": "Cerise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerise",
+     "selected": true
+    },
+    {
+     "title": "Burlat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Burlat",
+     "selected": true
+    },
+    {
+     "title": "Cerise bigarreau Napoléon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerise_bigarreau_Napol%C3%A9on",
+     "selected": true
+    },
+    {
+     "title": "Cerise de Montmorency",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerise_de_Montmorency",
+     "selected": true
+    },
+    {
+     "title": "Abricotier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abricotier",
+     "selected": true
+    },
+    {
+     "title": "Abricot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abricot",
+     "selected": true
+    },
+    {
+     "title": "Pêche (fruit)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%28fruit%29",
+     "selected": true
+    },
+    {
+     "title": "Nectarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nectarine",
+     "selected": true
+    },
+    {
+     "title": "Pêche plate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_plate",
+     "selected": true
+    },
+    {
+     "title": "Brugnon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brugnon",
+     "selected": true
+    },
+    {
+     "title": "Amandier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amandier",
+     "selected": true
+    },
+    {
+     "title": "Amande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amande",
+     "selected": true
+    },
+    {
+     "title": "Pêcher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAcher",
+     "selected": true
+    },
+    {
+     "title": "Mirabellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirabellier",
+     "selected": true
+    },
+    {
+     "title": "Prunier de Damas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunier_de_Damas",
+     "selected": true
+    },
+    {
+     "title": "Victoria (prune)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victoria_%28prune%29",
+     "selected": true
+    },
+    {
+     "title": "Cerise noire d'Itxassou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerise_noire_d%27Itxassou",
+     "selected": true
+    },
+    {
+     "title": "Noyer commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyer_commun",
+     "selected": true
+    },
+    {
+     "title": "Noix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix",
+     "selected": true
+    },
+    {
+     "title": "Noix de Grenoble",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix_de_Grenoble",
+     "selected": true
+    },
+    {
+     "title": "Castanea sativa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castanea_sativa",
+     "selected": true
+    },
+    {
+     "title": "Châtaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2taigne",
+     "selected": true
+    },
+    {
+     "title": "Clède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Corylus avellana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corylus_avellana",
+     "selected": true
+    },
+    {
+     "title": "Noisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noisette",
+     "selected": true
+    },
+    {
+     "title": "Corylus colurna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corylus_colurna",
+     "selected": true
+    },
+    {
+     "title": "Pistacia vera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pistacia_vera",
+     "selected": true
+    },
+    {
+     "title": "Pistache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pistache",
+     "selected": true
+    },
+    {
+     "title": "Pacanier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pacanier",
+     "selected": true
+    },
+    {
+     "title": "Pin parasol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_parasol",
+     "selected": true
+    },
+    {
+     "title": "Noyer noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyer_noir",
+     "selected": true
+    },
+    {
+     "title": "Macadamia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macadamia",
+     "selected": true
+    },
+    {
+     "title": "Anacardier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anacardier",
+     "selected": true
+    },
+    {
+     "title": "Ficus carica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ficus_carica",
+     "selected": true
+    },
+    {
+     "title": "Figue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figue",
+     "selected": true
+    },
+    {
+     "title": "Olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier",
+     "selected": true
+    },
+    {
+     "title": "Oléiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ol%C3%A9iculture",
+     "selected": true
+    },
+    {
+     "title": "Grenadier commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grenadier_commun",
+     "selected": true
+    },
+    {
+     "title": "Kaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaki",
+     "selected": true
+    },
+    {
+     "title": "Plaqueminier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaqueminier",
+     "selected": true
+    },
+    {
+     "title": "Diospyros virginiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diospyros_virginiana",
+     "selected": true
+    },
+    {
+     "title": "Jujubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jujubier",
+     "selected": true
+    },
+    {
+     "title": "Caroubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caroubier",
+     "selected": true
+    },
+    {
+     "title": "Arbousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbousier",
+     "selected": true
+    },
+    {
+     "title": "Mûrier noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBrier_noir",
+     "selected": true
+    },
+    {
+     "title": "Mûrier blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBrier_blanc",
+     "selected": true
+    },
+    {
+     "title": "Feijoa sellowiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feijoa_sellowiana",
+     "selected": true
+    },
+    {
+     "title": "Asiminier trilobé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asiminier_trilob%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Argousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argousier",
+     "selected": true
+    },
+    {
+     "title": "Cornus mas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornus_mas",
+     "selected": true
+    },
+    {
+     "title": "Oranger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oranger",
+     "selected": true
+    },
+    {
+     "title": "Citronnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citronnier",
+     "selected": true
+    },
+    {
+     "title": "Mandarinier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandarinier",
+     "selected": true
+    },
+    {
+     "title": "Orangerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orangerie",
+     "selected": true
+    },
+    {
+     "title": "Agrume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agrume",
+     "selected": true
+    },
+    {
+     "title": "Manguier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manguier",
+     "selected": true
+    },
+    {
+     "title": "Avocatier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avocatier",
+     "selected": true
+    },
+    {
+     "title": "Goyavier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goyavier",
+     "selected": true
+    },
+    {
+     "title": "Litchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litchi",
+     "selected": true
+    },
+    {
+     "title": "Longane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longane",
+     "selected": true
+    },
+    {
+     "title": "Ramboutan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ramboutan",
+     "selected": true
+    },
+    {
+     "title": "Mangoustanier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mangoustanier",
+     "selected": true
+    },
+    {
+     "title": "Durian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Durian",
+     "selected": true
+    },
+    {
+     "title": "Jacquier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacquier",
+     "selected": true
+    },
+    {
+     "title": "Arbre à pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_%C3%A0_pain",
+     "selected": true
+    },
+    {
+     "title": "Annona muricata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annona_muricata",
+     "selected": true
+    },
+    {
+     "title": "Annona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annona",
+     "selected": true
+    },
+    {
+     "title": "Annona cherimola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annona_cherimola",
+     "selected": true
+    },
+    {
+     "title": "Attier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attier",
+     "selected": true
+    },
+    {
+     "title": "Tamarinier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamarinier",
+     "selected": true
+    },
+    {
+     "title": "Carambolier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carambolier",
+     "selected": true
+    },
+    {
+     "title": "Sapotillier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapotillier",
+     "selected": true
+    },
+    {
+     "title": "Pouteria sapota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouteria_sapota",
+     "selected": true
+    },
+    {
+     "title": "Chrysophyllum cainito",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysophyllum_cainito",
+     "selected": true
+    },
+    {
+     "title": "Quenettier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quenettier",
+     "selected": true
+    },
+    {
+     "title": "Jamrosat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jamrosat",
+     "selected": true
+    },
+    {
+     "title": "Cerisier de Cayenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerisier_de_Cayenne",
+     "selected": true
+    },
+    {
+     "title": "Acérola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ac%C3%A9rola",
+     "selected": true
+    },
+    {
+     "title": "Spondias mombin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spondias_mombin",
+     "selected": true
+    },
+    {
+     "title": "Cocotier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cocotier",
+     "selected": true
+    },
+    {
+     "title": "Phoenix dactylifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoenix_dactylifera",
+     "selected": true
+    },
+    {
+     "title": "Cacaoyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacaoyer",
+     "selected": true
+    },
+    {
+     "title": "Karité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Safoutier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Safoutier",
+     "selected": true
+    },
+    {
+     "title": "Arganier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arganier",
+     "selected": true
+    },
+    {
+     "title": "Jaboticaba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaboticaba",
+     "selected": true
+    },
+    {
+     "title": "Marula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marula",
+     "selected": true
+    },
+    {
+     "title": "Prunier de Cythère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunier_de_Cyth%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Tavelure du pommier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tavelure_du_pommier",
+     "selected": true
+    },
+    {
+     "title": "Feu bactérien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_bact%C3%A9rien",
+     "selected": true
+    },
+    {
+     "title": "Moniliose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moniliose",
+     "selected": true
+    },
+    {
+     "title": "Chancre nectrien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chancre_nectrien",
+     "selected": true
+    },
+    {
+     "title": "Oïdium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/O%C3%AFdium",
+     "selected": true
+    },
+    {
+     "title": "Oïdium du pommier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/O%C3%AFdium_du_pommier",
+     "selected": true
+    },
+    {
+     "title": "Cloque du pêcher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cloque_du_p%C3%AAcher",
+     "selected": true
+    },
+    {
+     "title": "Sharka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sharka",
+     "selected": true
+    },
+    {
+     "title": "Gommose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gommose",
+     "selected": true
+    },
+    {
+     "title": "Pourridié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pourridi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Armillaria mellea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armillaria_mellea",
+     "selected": true
+    },
+    {
+     "title": "Maladie de l'encre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_l%27encre",
+     "selected": true
+    },
+    {
+     "title": "Chancre de l'écorce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chancre_de_l%27%C3%A9corce",
+     "selected": true
+    },
+    {
+     "title": "Rouille grillagée du poirier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouille_grillag%C3%A9e_du_poirier",
+     "selected": true
+    },
+    {
+     "title": "Carpocapse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpocapse",
+     "selected": true
+    },
+    {
+     "title": "Carpocapse des pommes et des poires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpocapse_des_pommes_et_des_poires",
+     "selected": true
+    },
+    {
+     "title": "Mouche de la cerise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche_de_la_cerise",
+     "selected": true
+    },
+    {
+     "title": "Ceratitis capitata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratitis_capitata",
+     "selected": true
+    },
+    {
+     "title": "Drosophila suzukii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosophila_suzukii",
+     "selected": true
+    },
+    {
+     "title": "Puceron lanigère du pommier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puceron_lanig%C3%A8re_du_pommier",
+     "selected": true
+    },
+    {
+     "title": "Puceron vert du pêcher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puceron_vert_du_p%C3%AAcher",
+     "selected": true
+    },
+    {
+     "title": "Puceron cendré du pommier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puceron_cendr%C3%A9_du_pommier",
+     "selected": true
+    },
+    {
+     "title": "Anthonomus pomorum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anthonomus_pomorum",
+     "selected": true
+    },
+    {
+     "title": "Hoplocampe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hoplocampe",
+     "selected": true
+    },
+    {
+     "title": "Diaspidiotus perniciosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspidiotus_perniciosus",
+     "selected": true
+    },
+    {
+     "title": "Cynips du châtaignier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cynips_du_ch%C3%A2taignier",
+     "selected": true
+    },
+    {
+     "title": "Balanin des noisettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balanin_des_noisettes",
+     "selected": true
+    },
+    {
+     "title": "Balanin des châtaignes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balanin_des_ch%C3%A2taignes",
+     "selected": true
+    },
+    {
+     "title": "Yponomeutidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yponomeutidae",
+     "selected": true
+    },
+    {
+     "title": "Panonychus ulmi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panonychus_ulmi",
+     "selected": true
+    },
+    {
+     "title": "Mouche de l'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche_de_l%27olive",
+     "selected": true
+    },
+    {
+     "title": "Xylella fastidiosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xylella_fastidiosa",
+     "selected": true
+    },
+    {
+     "title": "Maladie du dragon jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_du_dragon_jaune",
+     "selected": true
+    },
+    {
+     "title": "Bouillie bordelaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillie_bordelaise",
+     "selected": true
+    },
+    {
+     "title": "Osmia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osmia",
+     "selected": true
+    },
+    {
+     "title": "Osmia cornuta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osmia_cornuta",
+     "selected": true
+    },
+    {
+     "title": "Protection biologique intégrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protection_biologique_int%C3%A9gr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Maladie des proliférations du pommier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_des_prolif%C3%A9rations_du_pommier",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le verger et les pomologues",
+     "level": 1,
+     "article_keys": [
+      "fr:title:arbre fruitier",
+      "fr:title:verger",
+      "fr:title:pré-verger",
+      "fr:title:arboriculture fruitière",
+      "fr:title:arboriculture",
+      "fr:title:pomologie",
+      "fr:title:fruit à coque",
+      "fr:title:jean-baptiste de la quintinie",
+      "fr:title:henri louis duhamel du monceau",
+      "fr:title:andré leroy",
+      "fr:title:pierre-antoine poiteau",
+      "fr:title:antoine risso",
+      "fr:title:charles baltet",
+      "fr:title:jean-baptiste van mons",
+      "fr:title:mur à pêches",
+      "fr:title:potager du roi",
+      "fr:title:verger conservatoire",
+      "fr:title:les croqueurs de pommes",
+      "fr:title:johnny appleseed",
+      "fr:title:luther burbank",
+      "fr:title:ivan mitchourine",
+      "fr:title:thomas andrew knight",
+      "fr:title:alphonse mas",
+      "fr:title:société pomologique de france",
+      "fr:title:joseph decaisne",
+      "fr:title:nicolas hardenpont",
+      "fr:title:korbinian aigner",
+      "fr:title:ulysses prentiss hedrick",
+      "fr:title:léon leclerc",
+      "fr:title:jardins fruitiers de laquenexy"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Greffer, multiplier, tailler",
+     "level": 1,
+     "article_keys": [
+      "fr:title:greffe (botanique)",
+      "fr:title:greffe en fente",
+      "fr:title:greffe en écusson",
+      "fr:title:greffe en couronne",
+      "fr:title:greffe anglaise",
+      "fr:title:greffe en incrustation",
+      "fr:title:chip budding",
+      "fr:title:greffoir",
+      "fr:title:porte-greffe",
+      "fr:title:drageon",
+      "fr:title:marcottage",
+      "fr:title:bouturage",
+      "fr:title:pépinière",
+      "fr:title:pépiniériste",
+      "fr:title:taille des arbres fruitiers",
+      "fr:title:taille (arboriculture)",
+      "fr:title:espalier",
+      "fr:title:taille en cordon",
+      "fr:title:palmette",
+      "fr:title:sécateur",
+      "fr:title:élagage",
+      "fr:title:éclaircissage",
+      "fr:title:aoûtement",
+      "fr:title:dormance",
+      "fr:title:vernalisation",
+      "fr:title:floraison",
+      "fr:title:pollinisation",
+      "fr:title:pollinisation des pommiers",
+      "fr:title:auto-incompatibilité",
+      "fr:title:fruit climactérique",
+      "fr:title:cultivar",
+      "fr:title:multiplication des arbres fruitiers",
+      "fr:title:franc (arboriculture fruitière)",
+      "fr:title:alternance (arboriculture fruitière)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le pommier et les pommes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pommier",
+      "fr:title:pommier domestique",
+      "fr:title:pomme",
+      "fr:title:malus sieversii",
+      "fr:title:malus sylvestris",
+      "fr:title:golden delicious",
+      "fr:title:granny smith",
+      "fr:title:reine des reinettes",
+      "fr:title:reinette du canada",
+      "fr:title:gala (pomme)",
+      "fr:title:fuji (pomme)",
+      "fr:title:braeburn",
+      "fr:title:cox's orange pippin",
+      "fr:title:belle de boskoop",
+      "fr:title:calville blanc d'hiver",
+      "fr:title:jonagold",
+      "fr:title:jonathan (pomme)",
+      "fr:title:idared",
+      "fr:title:elstar",
+      "fr:title:mcintosh (pomme)",
+      "fr:title:red delicious",
+      "fr:title:melrose (pomme)",
+      "fr:title:pink lady (pomme)",
+      "fr:title:ariane (pomme)",
+      "fr:title:chantecler (pomme)",
+      "fr:title:court-pendu",
+      "fr:title:reinette clochard",
+      "fr:title:reinette du mans",
+      "fr:title:transparente de croncels",
+      "fr:title:transparente blanche",
+      "fr:title:gravenstein",
+      "fr:title:honeycrisp",
+      "fr:title:akane",
+      "fr:title:winter banana",
+      "fr:title:rambour",
+      "fr:title:pomme à cidre",
+      "fr:title:pomme d'api (fruit)",
+      "fr:title:belle fille de salins",
+      "fr:title:belle fleur jaune",
+      "fr:title:bramley (pomme)",
+      "fr:title:calville",
+      "fr:title:drap d'or",
+      "fr:title:fenouillet (pomme)",
+      "fr:title:starking delicious",
+      "fr:title:rambour d'hiver",
+      "fr:title:reinette étoilée",
+      "fr:title:patte de loup",
+      "fr:title:antonovka",
+      "fr:title:northern spy",
+      "fr:title:cidre"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le poirier et les autres arbres à pépins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poirier commun",
+      "fr:title:poire",
+      "fr:title:pyrus pyraster",
+      "fr:title:conférence (poire)",
+      "fr:title:doyenné du comice",
+      "fr:title:beurré hardy",
+      "fr:title:passe-crassane",
+      "fr:title:louise-bonne d'avranches",
+      "fr:title:docteur jules guyot",
+      "fr:title:comtesse de paris",
+      "fr:title:curé (poire)",
+      "fr:title:duchesse d'angoulême (poire)",
+      "fr:title:beurré d'anjou",
+      "fr:title:beurré giffard",
+      "fr:title:catillac",
+      "fr:title:général leclerc (poire)",
+      "fr:title:nashi",
+      "fr:title:pyrus pyrifolia",
+      "fr:title:cognassier",
+      "fr:title:coing",
+      "fr:title:néflier",
+      "fr:title:eriobotrya japonica",
+      "fr:title:cormier",
+      "fr:title:sorbus aucuparia",
+      "fr:title:torminalis glaberrima",
+      "fr:title:amélanchier",
+      "fr:title:crataegus azarolus",
+      "fr:title:bon-chrétien williams",
+      "fr:title:abbé fétel",
+      "fr:title:angélys",
+      "fr:title:beurré bosc",
+      "fr:title:beurré superfin",
+      "fr:title:cuisse madame",
+      "fr:title:le lectier (poire)",
+      "fr:title:packham's triumph",
+      "fr:title:triomphe de vienne",
+      "fr:title:poiré",
+      "fr:title:poire tapée"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les arbres à noyau",
+     "level": 1,
+     "article_keys": [
+      "fr:title:prunier",
+      "fr:title:prune",
+      "fr:title:mirabelle",
+      "fr:title:mirabelle de lorraine",
+      "fr:title:quetsche",
+      "fr:title:reine-claude",
+      "fr:title:prunier d'ente",
+      "fr:title:pruneau",
+      "fr:title:prunus cerasifera",
+      "fr:title:prunellier",
+      "fr:title:prunus salicina",
+      "fr:title:cerisier",
+      "fr:title:prunus avium",
+      "fr:title:prunus cerasus",
+      "fr:title:cerise",
+      "fr:title:burlat",
+      "fr:title:cerise bigarreau napoléon",
+      "fr:title:cerise de montmorency",
+      "fr:title:abricotier",
+      "fr:title:abricot",
+      "fr:title:pêche (fruit)",
+      "fr:title:nectarine",
+      "fr:title:pêche plate",
+      "fr:title:brugnon",
+      "fr:title:amandier",
+      "fr:title:amande",
+      "fr:title:pêcher",
+      "fr:title:mirabellier",
+      "fr:title:prunier de damas",
+      "fr:title:victoria (prune)",
+      "fr:title:cerise noire d'itxassou"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les arbres à coque",
+     "level": 1,
+     "article_keys": [
+      "fr:title:noyer commun",
+      "fr:title:noix",
+      "fr:title:noix de grenoble",
+      "fr:title:castanea sativa",
+      "fr:title:châtaigne",
+      "fr:title:clède",
+      "fr:title:corylus avellana",
+      "fr:title:noisette",
+      "fr:title:corylus colurna",
+      "fr:title:pistacia vera",
+      "fr:title:pistache",
+      "fr:title:pacanier",
+      "fr:title:pin parasol",
+      "fr:title:noyer noir",
+      "fr:title:macadamia",
+      "fr:title:anacardier"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les fruitiers du soleil",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ficus carica",
+      "fr:title:figue",
+      "fr:title:olivier",
+      "fr:title:oléiculture",
+      "fr:title:grenadier commun",
+      "fr:title:kaki",
+      "fr:title:plaqueminier",
+      "fr:title:diospyros virginiana",
+      "fr:title:jujubier",
+      "fr:title:caroubier",
+      "fr:title:arbousier",
+      "fr:title:mûrier noir",
+      "fr:title:mûrier blanc",
+      "fr:title:feijoa sellowiana",
+      "fr:title:asiminier trilobé",
+      "fr:title:argousier",
+      "fr:title:cornus mas",
+      "fr:title:oranger",
+      "fr:title:citronnier",
+      "fr:title:mandarinier",
+      "fr:title:orangerie",
+      "fr:title:agrume"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les fruitiers des tropiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:manguier",
+      "fr:title:avocatier",
+      "fr:title:goyavier",
+      "fr:title:litchi",
+      "fr:title:longane",
+      "fr:title:ramboutan",
+      "fr:title:mangoustanier",
+      "fr:title:durian",
+      "fr:title:jacquier",
+      "fr:title:arbre à pain",
+      "fr:title:annona muricata",
+      "fr:title:annona",
+      "fr:title:annona cherimola",
+      "fr:title:attier",
+      "fr:title:tamarinier",
+      "fr:title:carambolier",
+      "fr:title:sapotillier",
+      "fr:title:pouteria sapota",
+      "fr:title:chrysophyllum cainito",
+      "fr:title:quenettier",
+      "fr:title:jamrosat",
+      "fr:title:cerisier de cayenne",
+      "fr:title:acérola",
+      "fr:title:spondias mombin",
+      "fr:title:cocotier",
+      "fr:title:phoenix dactylifera",
+      "fr:title:cacaoyer",
+      "fr:title:karité",
+      "fr:title:safoutier",
+      "fr:title:arganier",
+      "fr:title:jaboticaba",
+      "fr:title:marula",
+      "fr:title:prunier de cythère"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Les ennemis et les alliés du verger",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tavelure du pommier",
+      "fr:title:feu bactérien",
+      "fr:title:moniliose",
+      "fr:title:chancre nectrien",
+      "fr:title:oïdium",
+      "fr:title:oïdium du pommier",
+      "fr:title:cloque du pêcher",
+      "fr:title:sharka",
+      "fr:title:gommose",
+      "fr:title:pourridié",
+      "fr:title:armillaria mellea",
+      "fr:title:maladie de l'encre",
+      "fr:title:chancre de l'écorce",
+      "fr:title:rouille grillagée du poirier",
+      "fr:title:carpocapse",
+      "fr:title:carpocapse des pommes et des poires",
+      "fr:title:mouche de la cerise",
+      "fr:title:ceratitis capitata",
+      "fr:title:drosophila suzukii",
+      "fr:title:puceron lanigère du pommier",
+      "fr:title:puceron vert du pêcher",
+      "fr:title:puceron cendré du pommier",
+      "fr:title:anthonomus pomorum",
+      "fr:title:hoplocampe",
+      "fr:title:diaspidiotus perniciosus",
+      "fr:title:cynips du châtaignier",
+      "fr:title:balanin des noisettes",
+      "fr:title:balanin des châtaignes",
+      "fr:title:yponomeutidae",
+      "fr:title:panonychus ulmi",
+      "fr:title:mouche de l'olive",
+      "fr:title:xylella fastidiosa",
+      "fr:title:maladie du dragon jaune",
+      "fr:title:bouillie bordelaise",
+      "fr:title:osmia",
+      "fr:title:osmia cornuta",
+      "fr:title:protection biologique intégrée",
+      "fr:title:maladie des proliférations du pommier"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:arbre fruitier",
+    "fr:title:verger",
+    "fr:title:pré-verger",
+    "fr:title:arboriculture fruitière",
+    "fr:title:arboriculture",
+    "fr:title:pomologie",
+    "fr:title:fruit à coque",
+    "fr:title:jean-baptiste de la quintinie",
+    "fr:title:henri louis duhamel du monceau",
+    "fr:title:andré leroy",
+    "fr:title:pierre-antoine poiteau",
+    "fr:title:antoine risso",
+    "fr:title:charles baltet",
+    "fr:title:jean-baptiste van mons",
+    "fr:title:mur à pêches",
+    "fr:title:potager du roi",
+    "fr:title:verger conservatoire",
+    "fr:title:les croqueurs de pommes",
+    "fr:title:johnny appleseed",
+    "fr:title:luther burbank",
+    "fr:title:ivan mitchourine",
+    "fr:title:thomas andrew knight",
+    "fr:title:alphonse mas",
+    "fr:title:société pomologique de france",
+    "fr:title:joseph decaisne",
+    "fr:title:nicolas hardenpont",
+    "fr:title:korbinian aigner",
+    "fr:title:ulysses prentiss hedrick",
+    "fr:title:léon leclerc",
+    "fr:title:jardins fruitiers de laquenexy",
+    "fr:title:greffe (botanique)",
+    "fr:title:greffe en fente",
+    "fr:title:greffe en écusson",
+    "fr:title:greffe en couronne",
+    "fr:title:greffe anglaise",
+    "fr:title:greffe en incrustation",
+    "fr:title:chip budding",
+    "fr:title:greffoir",
+    "fr:title:porte-greffe",
+    "fr:title:drageon",
+    "fr:title:marcottage",
+    "fr:title:bouturage",
+    "fr:title:pépinière",
+    "fr:title:pépiniériste",
+    "fr:title:taille des arbres fruitiers",
+    "fr:title:taille (arboriculture)",
+    "fr:title:espalier",
+    "fr:title:taille en cordon",
+    "fr:title:palmette",
+    "fr:title:sécateur",
+    "fr:title:élagage",
+    "fr:title:éclaircissage",
+    "fr:title:aoûtement",
+    "fr:title:dormance",
+    "fr:title:vernalisation",
+    "fr:title:floraison",
+    "fr:title:pollinisation",
+    "fr:title:pollinisation des pommiers",
+    "fr:title:auto-incompatibilité",
+    "fr:title:fruit climactérique",
+    "fr:title:cultivar",
+    "fr:title:multiplication des arbres fruitiers",
+    "fr:title:franc (arboriculture fruitière)",
+    "fr:title:alternance (arboriculture fruitière)",
+    "fr:title:pommier",
+    "fr:title:pommier domestique",
+    "fr:title:pomme",
+    "fr:title:malus sieversii",
+    "fr:title:malus sylvestris",
+    "fr:title:golden delicious",
+    "fr:title:granny smith",
+    "fr:title:reine des reinettes",
+    "fr:title:reinette du canada",
+    "fr:title:gala (pomme)",
+    "fr:title:fuji (pomme)",
+    "fr:title:braeburn",
+    "fr:title:cox's orange pippin",
+    "fr:title:belle de boskoop",
+    "fr:title:calville blanc d'hiver",
+    "fr:title:jonagold",
+    "fr:title:jonathan (pomme)",
+    "fr:title:idared",
+    "fr:title:elstar",
+    "fr:title:mcintosh (pomme)",
+    "fr:title:red delicious",
+    "fr:title:melrose (pomme)",
+    "fr:title:pink lady (pomme)",
+    "fr:title:ariane (pomme)",
+    "fr:title:chantecler (pomme)",
+    "fr:title:court-pendu",
+    "fr:title:reinette clochard",
+    "fr:title:reinette du mans",
+    "fr:title:transparente de croncels",
+    "fr:title:transparente blanche",
+    "fr:title:gravenstein",
+    "fr:title:honeycrisp",
+    "fr:title:akane",
+    "fr:title:winter banana",
+    "fr:title:rambour",
+    "fr:title:pomme à cidre",
+    "fr:title:pomme d'api (fruit)",
+    "fr:title:belle fille de salins",
+    "fr:title:belle fleur jaune",
+    "fr:title:bramley (pomme)",
+    "fr:title:calville",
+    "fr:title:drap d'or",
+    "fr:title:fenouillet (pomme)",
+    "fr:title:starking delicious",
+    "fr:title:rambour d'hiver",
+    "fr:title:reinette étoilée",
+    "fr:title:patte de loup",
+    "fr:title:antonovka",
+    "fr:title:northern spy",
+    "fr:title:cidre",
+    "fr:title:poirier commun",
+    "fr:title:poire",
+    "fr:title:pyrus pyraster",
+    "fr:title:conférence (poire)",
+    "fr:title:doyenné du comice",
+    "fr:title:beurré hardy",
+    "fr:title:passe-crassane",
+    "fr:title:louise-bonne d'avranches",
+    "fr:title:docteur jules guyot",
+    "fr:title:comtesse de paris",
+    "fr:title:curé (poire)",
+    "fr:title:duchesse d'angoulême (poire)",
+    "fr:title:beurré d'anjou",
+    "fr:title:beurré giffard",
+    "fr:title:catillac",
+    "fr:title:général leclerc (poire)",
+    "fr:title:nashi",
+    "fr:title:pyrus pyrifolia",
+    "fr:title:cognassier",
+    "fr:title:coing",
+    "fr:title:néflier",
+    "fr:title:eriobotrya japonica",
+    "fr:title:cormier",
+    "fr:title:sorbus aucuparia",
+    "fr:title:torminalis glaberrima",
+    "fr:title:amélanchier",
+    "fr:title:crataegus azarolus",
+    "fr:title:bon-chrétien williams",
+    "fr:title:abbé fétel",
+    "fr:title:angélys",
+    "fr:title:beurré bosc",
+    "fr:title:beurré superfin",
+    "fr:title:cuisse madame",
+    "fr:title:le lectier (poire)",
+    "fr:title:packham's triumph",
+    "fr:title:triomphe de vienne",
+    "fr:title:poiré",
+    "fr:title:poire tapée",
+    "fr:title:prunier",
+    "fr:title:prune",
+    "fr:title:mirabelle",
+    "fr:title:mirabelle de lorraine",
+    "fr:title:quetsche",
+    "fr:title:reine-claude",
+    "fr:title:prunier d'ente",
+    "fr:title:pruneau",
+    "fr:title:prunus cerasifera",
+    "fr:title:prunellier",
+    "fr:title:prunus salicina",
+    "fr:title:cerisier",
+    "fr:title:prunus avium",
+    "fr:title:prunus cerasus",
+    "fr:title:cerise",
+    "fr:title:burlat",
+    "fr:title:cerise bigarreau napoléon",
+    "fr:title:cerise de montmorency",
+    "fr:title:abricotier",
+    "fr:title:abricot",
+    "fr:title:pêche (fruit)",
+    "fr:title:nectarine",
+    "fr:title:pêche plate",
+    "fr:title:brugnon",
+    "fr:title:amandier",
+    "fr:title:amande",
+    "fr:title:pêcher",
+    "fr:title:mirabellier",
+    "fr:title:prunier de damas",
+    "fr:title:victoria (prune)",
+    "fr:title:cerise noire d'itxassou",
+    "fr:title:noyer commun",
+    "fr:title:noix",
+    "fr:title:noix de grenoble",
+    "fr:title:castanea sativa",
+    "fr:title:châtaigne",
+    "fr:title:clède",
+    "fr:title:corylus avellana",
+    "fr:title:noisette",
+    "fr:title:corylus colurna",
+    "fr:title:pistacia vera",
+    "fr:title:pistache",
+    "fr:title:pacanier",
+    "fr:title:pin parasol",
+    "fr:title:noyer noir",
+    "fr:title:macadamia",
+    "fr:title:anacardier",
+    "fr:title:ficus carica",
+    "fr:title:figue",
+    "fr:title:olivier",
+    "fr:title:oléiculture",
+    "fr:title:grenadier commun",
+    "fr:title:kaki",
+    "fr:title:plaqueminier",
+    "fr:title:diospyros virginiana",
+    "fr:title:jujubier",
+    "fr:title:caroubier",
+    "fr:title:arbousier",
+    "fr:title:mûrier noir",
+    "fr:title:mûrier blanc",
+    "fr:title:feijoa sellowiana",
+    "fr:title:asiminier trilobé",
+    "fr:title:argousier",
+    "fr:title:cornus mas",
+    "fr:title:oranger",
+    "fr:title:citronnier",
+    "fr:title:mandarinier",
+    "fr:title:orangerie",
+    "fr:title:agrume",
+    "fr:title:manguier",
+    "fr:title:avocatier",
+    "fr:title:goyavier",
+    "fr:title:litchi",
+    "fr:title:longane",
+    "fr:title:ramboutan",
+    "fr:title:mangoustanier",
+    "fr:title:durian",
+    "fr:title:jacquier",
+    "fr:title:arbre à pain",
+    "fr:title:annona muricata",
+    "fr:title:annona",
+    "fr:title:annona cherimola",
+    "fr:title:attier",
+    "fr:title:tamarinier",
+    "fr:title:carambolier",
+    "fr:title:sapotillier",
+    "fr:title:pouteria sapota",
+    "fr:title:chrysophyllum cainito",
+    "fr:title:quenettier",
+    "fr:title:jamrosat",
+    "fr:title:cerisier de cayenne",
+    "fr:title:acérola",
+    "fr:title:spondias mombin",
+    "fr:title:cocotier",
+    "fr:title:phoenix dactylifera",
+    "fr:title:cacaoyer",
+    "fr:title:karité",
+    "fr:title:safoutier",
+    "fr:title:arganier",
+    "fr:title:jaboticaba",
+    "fr:title:marula",
+    "fr:title:prunier de cythère",
+    "fr:title:tavelure du pommier",
+    "fr:title:feu bactérien",
+    "fr:title:moniliose",
+    "fr:title:chancre nectrien",
+    "fr:title:oïdium",
+    "fr:title:oïdium du pommier",
+    "fr:title:cloque du pêcher",
+    "fr:title:sharka",
+    "fr:title:gommose",
+    "fr:title:pourridié",
+    "fr:title:armillaria mellea",
+    "fr:title:maladie de l'encre",
+    "fr:title:chancre de l'écorce",
+    "fr:title:rouille grillagée du poirier",
+    "fr:title:carpocapse",
+    "fr:title:carpocapse des pommes et des poires",
+    "fr:title:mouche de la cerise",
+    "fr:title:ceratitis capitata",
+    "fr:title:drosophila suzukii",
+    "fr:title:puceron lanigère du pommier",
+    "fr:title:puceron vert du pêcher",
+    "fr:title:puceron cendré du pommier",
+    "fr:title:anthonomus pomorum",
+    "fr:title:hoplocampe",
+    "fr:title:diaspidiotus perniciosus",
+    "fr:title:cynips du châtaignier",
+    "fr:title:balanin des noisettes",
+    "fr:title:balanin des châtaignes",
+    "fr:title:yponomeutidae",
+    "fr:title:panonychus ulmi",
+    "fr:title:mouche de l'olive",
+    "fr:title:xylella fastidiosa",
+    "fr:title:maladie du dragon jaune",
+    "fr:title:bouillie bordelaise",
+    "fr:title:osmia",
+    "fr:title:osmia cornuta",
+    "fr:title:protection biologique intégrée",
+    "fr:title:maladie des proliférations du pommier"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Floraci%C3%B3n_del_melocotonero.jpg",
+    "title": "Floración_del_melocotonero.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Schafe_auf_streuobstwiese.jpg",
+    "title": "Schafe_auf_streuobstwiese.jpg"
+   }
+  }
+ ]
+}
