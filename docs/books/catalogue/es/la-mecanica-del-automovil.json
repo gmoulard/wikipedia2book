@@ -1,0 +1,1384 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-la-mecanica-del-automovil",
+   "name": "La mecánica del automóvil",
+   "book_title": "La mecánica del automóvil",
+   "book_subtitle": "Del motor a los frenos, pieza a pieza",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Miles de piezas trabajan juntas en cuanto se gira la llave. Motor, cambio, frenos, dirección: para qué sirve cada una y cómo se mantiene.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro explica cómo funciona un coche, sistema por sistema. La lista se ha preparado artículo por artículo en torno a ese tema, y no mediante una recogida automática de enlaces: cada página trata de una pieza, un sistema, un principio, una herramienta o un inventor. Las marcas, los modelos y las carreras no aparecen: la biblioteca les dedica otros libros.\n\nOcho capítulos siguen la mecánica. El primero presenta los tipos de motor y sus inventores. El segundo abre el motor, del pistón al cigüeñal. El tercero sigue el aire, el combustible, la chispa y los gases de escape. El cuarto lleva la potencia hasta las ruedas. El quinto trata del chasis, la suspensión, la dirección y los neumáticos. El sexto reúne los frenos y la seguridad, y el séptimo la electricidad, la electrónica y los coches eléctricos. El último entra en el taller.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa primera página muestra un motor Chevrolet expuesto en un museo de California y la última un freno de disco. La conclusión es «Himno de las ruedas», de Lisímaco Chavarría, tomado de Wikisource: canta las ruedas de las carretas, no las del automóvil.\n\nLímites que conviene conocer\nLa selección no es completa y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe. Este libro no sustituye ni el manual del fabricante ni a un mecánico.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Himno de las ruedas — Chavarría\n\nDilúyense en las auras aromas de violetas\ny el Sol pone en la ermita nenúfares de fuego;\ndesciende de las abras el rústico labriego\ny cantan sus estrofas de vida las carretas.\n\nParece que anunciaran sus triunfos a las metas\ndel plácido cortijo que es urna de sosiego;\nsimulan epinicios, o bien un largo ruego\nque llevan a otros campos las brisas indiscretas.\n\nYa bajan de los montes, cantando por los flancos\ny tejen con sus notas urdimbre de las arias\nque saben las campiñas, las cumbres y barrancos.\n\nSepulta el Sol su disco detrás del bosque verde,\ninciensan a la noche las rosas y las guarias\ny el himno de las ruedas prolóngase... y se pierde...\n\nSource : Wikisource, https://es.wikisource.org/wiki/Himno_de_las_ruedas",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Automóvil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Autom%C3%B3vil",
+     "selected": true
+    },
+    {
+     "title": "Ingeniería automotriz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ingenier%C3%ADa_automotriz",
+     "selected": true
+    },
+    {
+     "title": "Motor de combustión interna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_combusti%C3%B3n_interna",
+     "selected": true
+    },
+    {
+     "title": "Nicolaus Otto",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nicolaus_Otto",
+     "selected": true
+    },
+    {
+     "title": "Étienne Lenoir",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%89tienne_Lenoir",
+     "selected": true
+    },
+    {
+     "title": "Carl Benz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carl_Benz",
+     "selected": true
+    },
+    {
+     "title": "Gottlieb Daimler",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gottlieb_Daimler",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Diesel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rudolf_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Ciclo Otto",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ciclo_Otto",
+     "selected": true
+    },
+    {
+     "title": "Ciclo Diesel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ciclo_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Ciclo de cuatro tiempos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ciclo_de_cuatro_tiempos",
+     "selected": true
+    },
+    {
+     "title": "Motor de dos tiempos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_dos_tiempos",
+     "selected": true
+    },
+    {
+     "title": "Motor de gasolina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_gasolina",
+     "selected": true
+    },
+    {
+     "title": "Motor diésel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_di%C3%A9sel",
+     "selected": true
+    },
+    {
+     "title": "Motor Wankel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_Wankel",
+     "selected": true
+    },
+    {
+     "title": "Motor eléctrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_el%C3%A9ctrico",
+     "selected": true
+    },
+    {
+     "title": "Cilindro (motor)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cilindro_%28motor%29",
+     "selected": true
+    },
+    {
+     "title": "Culata (motor)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Culata_%28motor%29",
+     "selected": true
+    },
+    {
+     "title": "Bloque del motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bloque_del_motor",
+     "selected": true
+    },
+    {
+     "title": "Pistón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pist%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Segmento (mecánica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Segmento_%28mec%C3%A1nica%29",
+     "selected": true
+    },
+    {
+     "title": "Biela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Biela",
+     "selected": true
+    },
+    {
+     "title": "Cigüeñal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cig%C3%BCe%C3%B1al",
+     "selected": true
+    },
+    {
+     "title": "Árbol de levas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%81rbol_de_levas",
+     "selected": true
+    },
+    {
+     "title": "Motor con árbol de levas en cabeza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_con_%C3%A1rbol_de_levas_en_cabeza",
+     "selected": true
+    },
+    {
+     "title": "Motor OHV",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_OHV",
+     "selected": true
+    },
+    {
+     "title": "Válvula de asiento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/V%C3%A1lvula_de_asiento",
+     "selected": true
+    },
+    {
+     "title": "Correa de distribución",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Correa_de_distribuci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Volante de inercia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Volante_de_inercia",
+     "selected": true
+    },
+    {
+     "title": "Cilindrada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cilindrada",
+     "selected": true
+    },
+    {
+     "title": "Relación de compresión (motores)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Relaci%C3%B3n_de_compresi%C3%B3n_%28motores%29",
+     "selected": true
+    },
+    {
+     "title": "Motor V6",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_V6",
+     "selected": true
+    },
+    {
+     "title": "Motor V8",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_V8",
+     "selected": true
+    },
+    {
+     "title": "Motor plano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_plano",
+     "selected": true
+    },
+    {
+     "title": "Motor de cuatro cilindros en línea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_cuatro_cilindros_en_l%C3%ADnea",
+     "selected": true
+    },
+    {
+     "title": "Orden de explosión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Orden_de_explosi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Cárter",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/C%C3%A1rter",
+     "selected": true
+    },
+    {
+     "title": "Junta de culata",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Junta_de_culata",
+     "selected": true
+    },
+    {
+     "title": "Carburador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carburador",
+     "selected": true
+    },
+    {
+     "title": "Inyección de combustible",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Inyecci%C3%B3n_de_combustible",
+     "selected": true
+    },
+    {
+     "title": "Common-rail",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Common-rail",
+     "selected": true
+    },
+    {
+     "title": "Bujía",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buj%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Encendido del motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Encendido_del_motor",
+     "selected": true
+    },
+    {
+     "title": "Bobina de encendido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bobina_de_encendido",
+     "selected": true
+    },
+    {
+     "title": "Distribuidor (automóvil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Distribuidor_%28autom%C3%B3vil%29",
+     "selected": true
+    },
+    {
+     "title": "Avance del encendido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Avance_del_encendido",
+     "selected": true
+    },
+    {
+     "title": "Turbocompresor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbocompresor",
+     "selected": true
+    },
+    {
+     "title": "Sobrealimentador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sobrealimentador",
+     "selected": true
+    },
+    {
+     "title": "Interenfriador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Interenfriador",
+     "selected": true
+    },
+    {
+     "title": "Colector de admisión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Colector_de_admisi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Filtro de aire",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Filtro_de_aire",
+     "selected": true
+    },
+    {
+     "title": "Bomba de combustible",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_de_combustible",
+     "selected": true
+    },
+    {
+     "title": "Acelerador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acelerador",
+     "selected": true
+    },
+    {
+     "title": "Picado de bielas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Picado_de_bielas",
+     "selected": true
+    },
+    {
+     "title": "Número de octano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/N%C3%BAmero_de_octano",
+     "selected": true
+    },
+    {
+     "title": "Gasolina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gasolina",
+     "selected": true
+    },
+    {
+     "title": "Diésel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Di%C3%A9sel",
+     "selected": true
+    },
+    {
+     "title": "Sistema de escape (motor)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_escape_%28motor%29",
+     "selected": true
+    },
+    {
+     "title": "Colector de escape",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Colector_de_escape",
+     "selected": true
+    },
+    {
+     "title": "Silenciador (motores)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Silenciador_%28motores%29",
+     "selected": true
+    },
+    {
+     "title": "Convertidor catalítico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Convertidor_catal%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Filtro antipartículas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Filtro_antipart%C3%ADculas",
+     "selected": true
+    },
+    {
+     "title": "Recirculación de gases de escape",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Recirculaci%C3%B3n_de_gases_de_escape",
+     "selected": true
+    },
+    {
+     "title": "Radiador (motores)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Radiador_%28motores%29",
+     "selected": true
+    },
+    {
+     "title": "Refrigeración en motores de combustión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Refrigeraci%C3%B3n_en_motores_de_combusti%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Aceite de motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aceite_de_motor",
+     "selected": true
+    },
+    {
+     "title": "Filtro de aceite",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Filtro_de_aceite",
+     "selected": true
+    },
+    {
+     "title": "Bomba de aceite en motores de combustión interna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_de_aceite_en_motores_de_combusti%C3%B3n_interna",
+     "selected": true
+    },
+    {
+     "title": "Bujía de precalentamiento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Buj%C3%ADa_de_precalentamiento",
+     "selected": true
+    },
+    {
+     "title": "Transmisión (vehículos)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Transmisi%C3%B3n_%28veh%C3%ADculos%29",
+     "selected": true
+    },
+    {
+     "title": "Transmisión manual",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Transmisi%C3%B3n_manual",
+     "selected": true
+    },
+    {
+     "title": "Transmisión automática",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Transmisi%C3%B3n_autom%C3%A1tica",
+     "selected": true
+    },
+    {
+     "title": "Caja de cambios de doble embrague",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Caja_de_cambios_de_doble_embrague",
+     "selected": true
+    },
+    {
+     "title": "Transmisión variable continua",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Transmisi%C3%B3n_variable_continua",
+     "selected": true
+    },
+    {
+     "title": "Embrague",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Embrague",
+     "selected": true
+    },
+    {
+     "title": "Convertidor de par",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Convertidor_de_par",
+     "selected": true
+    },
+    {
+     "title": "Engranaje planetario",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Engranaje_planetario",
+     "selected": true
+    },
+    {
+     "title": "Eje de transmisión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eje_de_transmisi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Cardán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Card%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Junta homocinética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Junta_homocin%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Mecanismo diferencial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mecanismo_diferencial",
+     "selected": true
+    },
+    {
+     "title": "Tracción delantera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tracci%C3%B3n_delantera",
+     "selected": true
+    },
+    {
+     "title": "Tracción trasera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tracci%C3%B3n_trasera",
+     "selected": true
+    },
+    {
+     "title": "Tracción en las cuatro ruedas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tracci%C3%B3n_en_las_cuatro_ruedas",
+     "selected": true
+    },
+    {
+     "title": "Caja de cambios",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Caja_de_cambios",
+     "selected": true
+    },
+    {
+     "title": "Diferencial autoblocante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Diferencial_autoblocante",
+     "selected": true
+    },
+    {
+     "title": "Suspensión (automóvil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Suspensi%C3%B3n_%28autom%C3%B3vil%29",
+     "selected": true
+    },
+    {
+     "title": "Suspensión MacPherson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Suspensi%C3%B3n_MacPherson",
+     "selected": true
+    },
+    {
+     "title": "Suspensión de doble horquilla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Suspensi%C3%B3n_de_doble_horquilla",
+     "selected": true
+    },
+    {
+     "title": "Amortiguador (automóvil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Amortiguador_%28autom%C3%B3vil%29",
+     "selected": true
+    },
+    {
+     "title": "Muelle helicoidal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Muelle_helicoidal",
+     "selected": true
+    },
+    {
+     "title": "Suspensión de ballesta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Suspensi%C3%B3n_de_ballesta",
+     "selected": true
+    },
+    {
+     "title": "Barra de torsión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barra_de_torsi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Barra estabilizadora",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barra_estabilizadora",
+     "selected": true
+    },
+    {
+     "title": "Suspensión hidroneumática",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Suspensi%C3%B3n_hidroneum%C3%A1tica",
+     "selected": true
+    },
+    {
+     "title": "Dirección (automóvil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Direcci%C3%B3n_%28autom%C3%B3vil%29",
+     "selected": true
+    },
+    {
+     "title": "Cremallera (mecanismo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cremallera_%28mecanismo%29",
+     "selected": true
+    },
+    {
+     "title": "Dirección asistida",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Direcci%C3%B3n_asistida",
+     "selected": true
+    },
+    {
+     "title": "Geometría de Ackermann",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Geometr%C3%ADa_de_Ackermann",
+     "selected": true
+    },
+    {
+     "title": "Ángulo de caída",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%81ngulo_de_ca%C3%ADda",
+     "selected": true
+    },
+    {
+     "title": "Lanzamiento (geometría de la suspensión)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lanzamiento_%28geometr%C3%ADa_de_la_suspensi%C3%B3n%29",
+     "selected": true
+    },
+    {
+     "title": "Convergencia (automóvil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Convergencia_%28autom%C3%B3vil%29",
+     "selected": true
+    },
+    {
+     "title": "Neumático",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Neum%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Llanta de aleación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Llanta_de_aleaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Cojinete",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cojinete",
+     "selected": true
+    },
+    {
+     "title": "Chasis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Chasis",
+     "selected": true
+    },
+    {
+     "title": "Freno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freno",
+     "selected": true
+    },
+    {
+     "title": "Freno de disco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freno_de_disco",
+     "selected": true
+    },
+    {
+     "title": "Freno de tambor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freno_de_tambor",
+     "selected": true
+    },
+    {
+     "title": "Freno hidráulico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freno_hidr%C3%A1ulico",
+     "selected": true
+    },
+    {
+     "title": "Líquido de frenos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/L%C3%ADquido_de_frenos",
+     "selected": true
+    },
+    {
+     "title": "Pastilla de freno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pastilla_de_freno",
+     "selected": true
+    },
+    {
+     "title": "Freno de estacionamiento",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freno_de_estacionamiento",
+     "selected": true
+    },
+    {
+     "title": "Sistema de frenos antibloqueo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_frenos_antibloqueo",
+     "selected": true
+    },
+    {
+     "title": "Control de estabilidad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Control_de_estabilidad",
+     "selected": true
+    },
+    {
+     "title": "Control de tracción",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Control_de_tracci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Cinturón de seguridad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cintur%C3%B3n_de_seguridad",
+     "selected": true
+    },
+    {
+     "title": "Airbag (automóvil)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Airbag_%28autom%C3%B3vil%29",
+     "selected": true
+    },
+    {
+     "title": "Freno regenerativo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freno_regenerativo",
+     "selected": true
+    },
+    {
+     "title": "Batería de automóvil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_autom%C3%B3vil",
+     "selected": true
+    },
+    {
+     "title": "Alternador del motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alternador_del_motor",
+     "selected": true
+    },
+    {
+     "title": "Motor de arranque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_arranque",
+     "selected": true
+    },
+    {
+     "title": "Faro (vehículo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Faro_%28veh%C3%ADculo%29",
+     "selected": true
+    },
+    {
+     "title": "Unidad de control de motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Unidad_de_control_de_motor",
+     "selected": true
+    },
+    {
+     "title": "OBD",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OBD",
+     "selected": true
+    },
+    {
+     "title": "Bus CAN",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bus_CAN",
+     "selected": true
+    },
+    {
+     "title": "Sonda lambda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sonda_lambda",
+     "selected": true
+    },
+    {
+     "title": "Vehículo híbrido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Veh%C3%ADculo_h%C3%ADbrido",
+     "selected": true
+    },
+    {
+     "title": "Vehículo híbrido eléctrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Veh%C3%ADculo_h%C3%ADbrido_el%C3%A9ctrico",
+     "selected": true
+    },
+    {
+     "title": "Automóvil eléctrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Autom%C3%B3vil_el%C3%A9ctrico",
+     "selected": true
+    },
+    {
+     "title": "Batería de ion de litio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_ion_de_litio",
+     "selected": true
+    },
+    {
+     "title": "Mecánico de automóviles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mec%C3%A1nico_de_autom%C3%B3viles",
+     "selected": true
+    },
+    {
+     "title": "Taller mecánico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Taller_mec%C3%A1nico",
+     "selected": true
+    },
+    {
+     "title": "Servicio (motor de auto)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Servicio_%28motor_de_auto%29",
+     "selected": true
+    },
+    {
+     "title": "Inspección técnica de vehículos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Inspecci%C3%B3n_t%C3%A9cnica_de_veh%C3%ADculos",
+     "selected": true
+    },
+    {
+     "title": "Gato (dispositivo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gato_%28dispositivo%29",
+     "selected": true
+    },
+    {
+     "title": "Llave dinamométrica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Llave_dinamom%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Llave (herramienta)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Llave_%28herramienta%29",
+     "selected": true
+    },
+    {
+     "title": "Rueda de repuesto",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rueda_de_repuesto",
+     "selected": true
+    },
+    {
+     "title": "Anticongelante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anticongelante",
+     "selected": true
+    },
+    {
+     "title": "Lubricante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lubricante",
+     "selected": true
+    },
+    {
+     "title": "Geometría de la suspensión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Geometr%C3%ADa_de_la_suspensi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Dinamómetro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dinam%C3%B3metro",
+     "selected": true
+    },
+    {
+     "title": "Multímetro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mult%C3%ADmetro",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Los motores y sus inventores",
+     "level": 1,
+     "article_keys": [
+      "es:title:automóvil",
+      "es:title:ingeniería automotriz",
+      "es:title:motor de combustión interna",
+      "es:title:nicolaus otto",
+      "es:title:étienne lenoir",
+      "es:title:carl benz",
+      "es:title:gottlieb daimler",
+      "es:title:rudolf diesel",
+      "es:title:ciclo otto",
+      "es:title:ciclo diesel",
+      "es:title:ciclo de cuatro tiempos",
+      "es:title:motor de dos tiempos",
+      "es:title:motor de gasolina",
+      "es:title:motor diésel",
+      "es:title:motor wankel",
+      "es:title:motor eléctrico"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Dentro del motor",
+     "level": 1,
+     "article_keys": [
+      "es:title:cilindro (motor)",
+      "es:title:culata (motor)",
+      "es:title:bloque del motor",
+      "es:title:pistón",
+      "es:title:segmento (mecánica)",
+      "es:title:biela",
+      "es:title:cigüeñal",
+      "es:title:árbol de levas",
+      "es:title:motor con árbol de levas en cabeza",
+      "es:title:motor ohv",
+      "es:title:válvula de asiento",
+      "es:title:correa de distribución",
+      "es:title:volante de inercia",
+      "es:title:cilindrada",
+      "es:title:relación de compresión (motores)",
+      "es:title:motor v6",
+      "es:title:motor v8",
+      "es:title:motor plano",
+      "es:title:motor de cuatro cilindros en línea",
+      "es:title:orden de explosión",
+      "es:title:cárter",
+      "es:title:junta de culata"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Alimentación, encendido y escape",
+     "level": 1,
+     "article_keys": [
+      "es:title:carburador",
+      "es:title:inyección de combustible",
+      "es:title:common-rail",
+      "es:title:bujía",
+      "es:title:encendido del motor",
+      "es:title:bobina de encendido",
+      "es:title:distribuidor (automóvil)",
+      "es:title:avance del encendido",
+      "es:title:turbocompresor",
+      "es:title:sobrealimentador",
+      "es:title:interenfriador",
+      "es:title:colector de admisión",
+      "es:title:filtro de aire",
+      "es:title:bomba de combustible",
+      "es:title:acelerador",
+      "es:title:picado de bielas",
+      "es:title:número de octano",
+      "es:title:gasolina",
+      "es:title:diésel",
+      "es:title:sistema de escape (motor)",
+      "es:title:colector de escape",
+      "es:title:silenciador (motores)",
+      "es:title:convertidor catalítico",
+      "es:title:filtro antipartículas",
+      "es:title:recirculación de gases de escape",
+      "es:title:radiador (motores)",
+      "es:title:refrigeración en motores de combustión",
+      "es:title:aceite de motor",
+      "es:title:filtro de aceite",
+      "es:title:bomba de aceite en motores de combustión interna",
+      "es:title:bujía de precalentamiento"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La transmisión",
+     "level": 1,
+     "article_keys": [
+      "es:title:transmisión (vehículos)",
+      "es:title:transmisión manual",
+      "es:title:transmisión automática",
+      "es:title:caja de cambios de doble embrague",
+      "es:title:transmisión variable continua",
+      "es:title:embrague",
+      "es:title:convertidor de par",
+      "es:title:engranaje planetario",
+      "es:title:eje de transmisión",
+      "es:title:cardán",
+      "es:title:junta homocinética",
+      "es:title:mecanismo diferencial",
+      "es:title:tracción delantera",
+      "es:title:tracción trasera",
+      "es:title:tracción en las cuatro ruedas",
+      "es:title:caja de cambios",
+      "es:title:diferencial autoblocante"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Chasis, suspensión y dirección",
+     "level": 1,
+     "article_keys": [
+      "es:title:suspensión (automóvil)",
+      "es:title:suspensión macpherson",
+      "es:title:suspensión de doble horquilla",
+      "es:title:amortiguador (automóvil)",
+      "es:title:muelle helicoidal",
+      "es:title:suspensión de ballesta",
+      "es:title:barra de torsión",
+      "es:title:barra estabilizadora",
+      "es:title:suspensión hidroneumática",
+      "es:title:dirección (automóvil)",
+      "es:title:cremallera (mecanismo)",
+      "es:title:dirección asistida",
+      "es:title:geometría de ackermann",
+      "es:title:ángulo de caída",
+      "es:title:lanzamiento (geometría de la suspensión)",
+      "es:title:convergencia (automóvil)",
+      "es:title:neumático",
+      "es:title:llanta de aleación",
+      "es:title:cojinete",
+      "es:title:chasis"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Frenos y seguridad",
+     "level": 1,
+     "article_keys": [
+      "es:title:freno",
+      "es:title:freno de disco",
+      "es:title:freno de tambor",
+      "es:title:freno hidráulico",
+      "es:title:líquido de frenos",
+      "es:title:pastilla de freno",
+      "es:title:freno de estacionamiento",
+      "es:title:sistema de frenos antibloqueo",
+      "es:title:control de estabilidad",
+      "es:title:control de tracción",
+      "es:title:cinturón de seguridad",
+      "es:title:airbag (automóvil)",
+      "es:title:freno regenerativo"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Electricidad y electrónica",
+     "level": 1,
+     "article_keys": [
+      "es:title:batería de automóvil",
+      "es:title:alternador del motor",
+      "es:title:motor de arranque",
+      "es:title:faro (vehículo)",
+      "es:title:unidad de control de motor",
+      "es:title:obd",
+      "es:title:bus can",
+      "es:title:sonda lambda",
+      "es:title:vehículo híbrido",
+      "es:title:vehículo híbrido eléctrico",
+      "es:title:automóvil eléctrico",
+      "es:title:batería de ion de litio"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "El taller y el mantenimiento",
+     "level": 1,
+     "article_keys": [
+      "es:title:mecánico de automóviles",
+      "es:title:taller mecánico",
+      "es:title:servicio (motor de auto)",
+      "es:title:inspección técnica de vehículos",
+      "es:title:gato (dispositivo)",
+      "es:title:llave dinamométrica",
+      "es:title:llave (herramienta)",
+      "es:title:rueda de repuesto",
+      "es:title:anticongelante",
+      "es:title:lubricante",
+      "es:title:geometría de la suspensión",
+      "es:title:dinamómetro",
+      "es:title:multímetro"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:automóvil",
+    "es:title:ingeniería automotriz",
+    "es:title:motor de combustión interna",
+    "es:title:nicolaus otto",
+    "es:title:étienne lenoir",
+    "es:title:carl benz",
+    "es:title:gottlieb daimler",
+    "es:title:rudolf diesel",
+    "es:title:ciclo otto",
+    "es:title:ciclo diesel",
+    "es:title:ciclo de cuatro tiempos",
+    "es:title:motor de dos tiempos",
+    "es:title:motor de gasolina",
+    "es:title:motor diésel",
+    "es:title:motor wankel",
+    "es:title:motor eléctrico",
+    "es:title:cilindro (motor)",
+    "es:title:culata (motor)",
+    "es:title:bloque del motor",
+    "es:title:pistón",
+    "es:title:segmento (mecánica)",
+    "es:title:biela",
+    "es:title:cigüeñal",
+    "es:title:árbol de levas",
+    "es:title:motor con árbol de levas en cabeza",
+    "es:title:motor ohv",
+    "es:title:válvula de asiento",
+    "es:title:correa de distribución",
+    "es:title:volante de inercia",
+    "es:title:cilindrada",
+    "es:title:relación de compresión (motores)",
+    "es:title:motor v6",
+    "es:title:motor v8",
+    "es:title:motor plano",
+    "es:title:motor de cuatro cilindros en línea",
+    "es:title:orden de explosión",
+    "es:title:cárter",
+    "es:title:junta de culata",
+    "es:title:carburador",
+    "es:title:inyección de combustible",
+    "es:title:common-rail",
+    "es:title:bujía",
+    "es:title:encendido del motor",
+    "es:title:bobina de encendido",
+    "es:title:distribuidor (automóvil)",
+    "es:title:avance del encendido",
+    "es:title:turbocompresor",
+    "es:title:sobrealimentador",
+    "es:title:interenfriador",
+    "es:title:colector de admisión",
+    "es:title:filtro de aire",
+    "es:title:bomba de combustible",
+    "es:title:acelerador",
+    "es:title:picado de bielas",
+    "es:title:número de octano",
+    "es:title:gasolina",
+    "es:title:diésel",
+    "es:title:sistema de escape (motor)",
+    "es:title:colector de escape",
+    "es:title:silenciador (motores)",
+    "es:title:convertidor catalítico",
+    "es:title:filtro antipartículas",
+    "es:title:recirculación de gases de escape",
+    "es:title:radiador (motores)",
+    "es:title:refrigeración en motores de combustión",
+    "es:title:aceite de motor",
+    "es:title:filtro de aceite",
+    "es:title:bomba de aceite en motores de combustión interna",
+    "es:title:bujía de precalentamiento",
+    "es:title:transmisión (vehículos)",
+    "es:title:transmisión manual",
+    "es:title:transmisión automática",
+    "es:title:caja de cambios de doble embrague",
+    "es:title:transmisión variable continua",
+    "es:title:embrague",
+    "es:title:convertidor de par",
+    "es:title:engranaje planetario",
+    "es:title:eje de transmisión",
+    "es:title:cardán",
+    "es:title:junta homocinética",
+    "es:title:mecanismo diferencial",
+    "es:title:tracción delantera",
+    "es:title:tracción trasera",
+    "es:title:tracción en las cuatro ruedas",
+    "es:title:caja de cambios",
+    "es:title:diferencial autoblocante",
+    "es:title:suspensión (automóvil)",
+    "es:title:suspensión macpherson",
+    "es:title:suspensión de doble horquilla",
+    "es:title:amortiguador (automóvil)",
+    "es:title:muelle helicoidal",
+    "es:title:suspensión de ballesta",
+    "es:title:barra de torsión",
+    "es:title:barra estabilizadora",
+    "es:title:suspensión hidroneumática",
+    "es:title:dirección (automóvil)",
+    "es:title:cremallera (mecanismo)",
+    "es:title:dirección asistida",
+    "es:title:geometría de ackermann",
+    "es:title:ángulo de caída",
+    "es:title:lanzamiento (geometría de la suspensión)",
+    "es:title:convergencia (automóvil)",
+    "es:title:neumático",
+    "es:title:llanta de aleación",
+    "es:title:cojinete",
+    "es:title:chasis",
+    "es:title:freno",
+    "es:title:freno de disco",
+    "es:title:freno de tambor",
+    "es:title:freno hidráulico",
+    "es:title:líquido de frenos",
+    "es:title:pastilla de freno",
+    "es:title:freno de estacionamiento",
+    "es:title:sistema de frenos antibloqueo",
+    "es:title:control de estabilidad",
+    "es:title:control de tracción",
+    "es:title:cinturón de seguridad",
+    "es:title:airbag (automóvil)",
+    "es:title:freno regenerativo",
+    "es:title:batería de automóvil",
+    "es:title:alternador del motor",
+    "es:title:motor de arranque",
+    "es:title:faro (vehículo)",
+    "es:title:unidad de control de motor",
+    "es:title:obd",
+    "es:title:bus can",
+    "es:title:sonda lambda",
+    "es:title:vehículo híbrido",
+    "es:title:vehículo híbrido eléctrico",
+    "es:title:automóvil eléctrico",
+    "es:title:batería de ion de litio",
+    "es:title:mecánico de automóviles",
+    "es:title:taller mecánico",
+    "es:title:servicio (motor de auto)",
+    "es:title:inspección técnica de vehículos",
+    "es:title:gato (dispositivo)",
+    "es:title:llave dinamométrica",
+    "es:title:llave (herramienta)",
+    "es:title:rueda de repuesto",
+    "es:title:anticongelante",
+    "es:title:lubricante",
+    "es:title:geometría de la suspensión",
+    "es:title:dinamómetro",
+    "es:title:multímetro"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chevrolet_small-block_engine_-_Automobile_Driving_Museum_-_El_Segundo%2C_CA_-_DSC01736.jpg",
+    "title": "Chevrolet_small-block_engine_-_Automobile_Driving_Museum_-_El_Segundo,_CA_-_DSC01736.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Disk_brake_dsc03682.jpg",
+    "title": "Disk_brake_dsc03682.jpg"
+   }
+  }
+ ]
+}

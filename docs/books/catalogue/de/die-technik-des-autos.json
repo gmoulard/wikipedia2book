@@ -1,0 +1,1321 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-die-technik-des-autos",
+   "name": "Die Technik des Autos",
+   "book_title": "Die Technik des Autos",
+   "book_subtitle": "Vom Motor bis zur Bremse, Teil für Teil",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "description": "Tausende Teile arbeiten zusammen, sobald man den Schlüssel dreht. Motor, Getriebe, Bremsen, Lenkung: Wozu jedes dient und wie man es wartet.",
+   "introduction": "Wie die Artikel dieses Buches ausgewählt wurden\nDieses Buch erklärt, wie ein Auto funktioniert, Baugruppe für Baugruppe. Die Liste wurde Artikel für Artikel rund um dieses Thema zusammengestellt und nicht automatisch aus Links gesammelt: Jede Seite behandelt ein Bauteil, ein System, ein Prinzip, ein Werkzeug oder einen Erfinder. Marken, Modelle und Motorsport fehlen: Ihnen sind andere Bücher der Bibliothek gewidmet.\n\nAcht Kapitel folgen der Technik. Das erste stellt die Motorarten und ihre Erfinder vor. Das zweite öffnet den Motor, vom Kolben bis zur Kurbelwelle. Das dritte folgt der Luft, dem Kraftstoff, dem Zündfunken und den Abgasen. Das vierte bringt die Leistung zu den Rädern. Das fünfte behandelt Fahrgestell, Federung, Lenkung und Reifen. Das sechste versammelt Bremsen und Sicherheit, das siebte Elektrik, Elektronik und Elektroautos. Das letzte Kapitel führt in die Werkstatt, zu ihren Werkzeugen und Prüfungen.\n\nWas jeder Artikel enthält\nJeder Artikel ist das offizielle PDF der Wikipedia, unverändert vom Tag, an dem Sie das Buch erzeugen. Zwei Exemplare von verschiedenen Tagen können sich daher unterscheiden. Das Inhaltsverzeichnis führt zur ersten Seite jedes Artikels, und die Seiten sind nummeriert.\n\nFotos und Gedicht\nDie erste Seite zeigt einen Chevrolet-Motor in einem kalifornischen Museum, die letzte eine Scheibenbremse. Den Schluss bildet »Neujahrsnachtfahrt« von Joachim Ringelnatz aus Wikisource: Das Gedicht erzählt von einer nächtlichen Fahrt im Auto, nicht von seiner Technik.\n\nGrenzen der Auswahl\nDie Auswahl ist nicht vollständig, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege. Dieses Buch ersetzt weder das Handbuch des Herstellers noch eine Fachwerkstatt.\n\nDas Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
+   "conclusion": "Neujahrsnachtfahrt — Ringelnatz\n\nWenn du nachts in ein Auto steigst\nUnd dir ist bang und winterlich zu Mut,\nUnd du dem Chauffeur die Richtung zeigst,\nUnd sagst: „Sie fahren gut.“\n\nWenn du so den Kopf des Wagenlenkers lenkst,\nDaß er's gar nicht gewahrt,\nWie du traurig bist und an Sterben denkst, —\nDas ist nächtliche Fahrt.\n\nDraußen leuchtet Volk und lacht und schießt. —\nMitlächelnd denkst du fremdwärts still\nAn etwas, was du vom Flugzeug aus siehst,\nAn ein Flüßchen, das unter dir weit fließt\nSohin, dorthin, wo es muß; nicht will.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Neujahrsnachtfahrt",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Automobil",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Automobil",
+     "selected": true
+    },
+    {
+     "title": "Fahrzeugtechnik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrzeugtechnik",
+     "selected": true
+    },
+    {
+     "title": "Verbrennungsmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Verbrennungsmotor",
+     "selected": true
+    },
+    {
+     "title": "Nicolaus Otto",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nicolaus_Otto",
+     "selected": true
+    },
+    {
+     "title": "Étienne Lenoir (Erfinder)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%89tienne_Lenoir_%28Erfinder%29",
+     "selected": true
+    },
+    {
+     "title": "Carl Benz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Carl_Benz",
+     "selected": true
+    },
+    {
+     "title": "Gottlieb Daimler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gottlieb_Daimler",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Diesel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rudolf_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Otto-Kreisprozess",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Otto-Kreisprozess",
+     "selected": true
+    },
+    {
+     "title": "Diesel-Kreisprozess",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Diesel-Kreisprozess",
+     "selected": true
+    },
+    {
+     "title": "Viertaktmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Viertaktmotor",
+     "selected": true
+    },
+    {
+     "title": "Zweitaktmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zweitaktmotor",
+     "selected": true
+    },
+    {
+     "title": "Benzinmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Benzinmotor",
+     "selected": true
+    },
+    {
+     "title": "Dieselmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dieselmotor",
+     "selected": true
+    },
+    {
+     "title": "Wankelmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wankelmotor",
+     "selected": true
+    },
+    {
+     "title": "Elektromotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Elektromotor",
+     "selected": true
+    },
+    {
+     "title": "Zylinder (Technik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zylinder_%28Technik%29",
+     "selected": true
+    },
+    {
+     "title": "Zylinderkopf",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zylinderkopf",
+     "selected": true
+    },
+    {
+     "title": "Motorblock",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Motorblock",
+     "selected": true
+    },
+    {
+     "title": "Kolben (Technik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kolben_%28Technik%29",
+     "selected": true
+    },
+    {
+     "title": "Kolbenring",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kolbenring",
+     "selected": true
+    },
+    {
+     "title": "Pleuel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pleuel",
+     "selected": true
+    },
+    {
+     "title": "Kurbelwelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurbelwelle",
+     "selected": true
+    },
+    {
+     "title": "Nockenwelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nockenwelle",
+     "selected": true
+    },
+    {
+     "title": "OHC-Ventilsteuerung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/OHC-Ventilsteuerung",
+     "selected": true
+    },
+    {
+     "title": "OHV-Ventilsteuerung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/OHV-Ventilsteuerung",
+     "selected": true
+    },
+    {
+     "title": "Tellerventil",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tellerventil",
+     "selected": true
+    },
+    {
+     "title": "Zahnriemen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zahnriemen",
+     "selected": true
+    },
+    {
+     "title": "Schwungrad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schwungrad",
+     "selected": true
+    },
+    {
+     "title": "Hubraum",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hubraum",
+     "selected": true
+    },
+    {
+     "title": "Verdichtungsverhältnis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Verdichtungsverh%C3%A4ltnis",
+     "selected": true
+    },
+    {
+     "title": "V-Motor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/V-Motor",
+     "selected": true
+    },
+    {
+     "title": "Boxermotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Boxermotor",
+     "selected": true
+    },
+    {
+     "title": "Zündfolge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Z%C3%BCndfolge",
+     "selected": true
+    },
+    {
+     "title": "Kurbelgehäuse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurbelgeh%C3%A4use",
+     "selected": true
+    },
+    {
+     "title": "Zylinderkopfdichtung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zylinderkopfdichtung",
+     "selected": true
+    },
+    {
+     "title": "Reihenmotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reihenmotor",
+     "selected": true
+    },
+    {
+     "title": "Vierzylindermotor",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vierzylindermotor",
+     "selected": true
+    },
+    {
+     "title": "Vergaser",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vergaser",
+     "selected": true
+    },
+    {
+     "title": "Kraftstoffeinspritzung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kraftstoffeinspritzung",
+     "selected": true
+    },
+    {
+     "title": "Common-Rail-Einspritzung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Common-Rail-Einspritzung",
+     "selected": true
+    },
+    {
+     "title": "Zündkerze",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Z%C3%BCndkerze",
+     "selected": true
+    },
+    {
+     "title": "Zündung (Verbrennungsmotor)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Z%C3%BCndung_%28Verbrennungsmotor%29",
+     "selected": true
+    },
+    {
+     "title": "Zündspule",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Z%C3%BCndspule",
+     "selected": true
+    },
+    {
+     "title": "Zündverteiler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Z%C3%BCndverteiler",
+     "selected": true
+    },
+    {
+     "title": "Turbolader",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Turbolader",
+     "selected": true
+    },
+    {
+     "title": "Ladeluftkühler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ladeluftk%C3%BChler",
+     "selected": true
+    },
+    {
+     "title": "Ansaugstutzen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ansaugstutzen",
+     "selected": true
+    },
+    {
+     "title": "Luftfilter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Luftfilter",
+     "selected": true
+    },
+    {
+     "title": "Kraftstoffpumpe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kraftstoffpumpe",
+     "selected": true
+    },
+    {
+     "title": "Drosselklappe (Motor)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Drosselklappe_%28Motor%29",
+     "selected": true
+    },
+    {
+     "title": "Klopfen (Verbrennungsmotor)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Klopfen_%28Verbrennungsmotor%29",
+     "selected": true
+    },
+    {
+     "title": "Oktanzahl",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Oktanzahl",
+     "selected": true
+    },
+    {
+     "title": "Motorenbenzin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Motorenbenzin",
+     "selected": true
+    },
+    {
+     "title": "Dieselkraftstoff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dieselkraftstoff",
+     "selected": true
+    },
+    {
+     "title": "Auspuff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Auspuff",
+     "selected": true
+    },
+    {
+     "title": "Abgaskrümmer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abgaskr%C3%BCmmer",
+     "selected": true
+    },
+    {
+     "title": "Schalldämpfer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schalld%C3%A4mpfer",
+     "selected": true
+    },
+    {
+     "title": "Fahrzeugkatalysator",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrzeugkatalysator",
+     "selected": true
+    },
+    {
+     "title": "Dieselrußpartikelfilter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dieselru%C3%9Fpartikelfilter",
+     "selected": true
+    },
+    {
+     "title": "Abgasrückführung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abgasr%C3%BCckf%C3%BChrung",
+     "selected": true
+    },
+    {
+     "title": "Kühlung (Verbrennungsmotor)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/K%C3%BChlung_%28Verbrennungsmotor%29",
+     "selected": true
+    },
+    {
+     "title": "Motoröl",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Motor%C3%B6l",
+     "selected": true
+    },
+    {
+     "title": "Ölfilter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%96lfilter",
+     "selected": true
+    },
+    {
+     "title": "Ölpumpe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%96lpumpe",
+     "selected": true
+    },
+    {
+     "title": "Glühkerze",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gl%C3%BChkerze",
+     "selected": true
+    },
+    {
+     "title": "Wasserkühlung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wasserk%C3%BChlung",
+     "selected": true
+    },
+    {
+     "title": "Getriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Getriebe",
+     "selected": true
+    },
+    {
+     "title": "Doppelkupplungsgetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Doppelkupplungsgetriebe",
+     "selected": true
+    },
+    {
+     "title": "Stufenloses Getriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Stufenloses_Getriebe",
+     "selected": true
+    },
+    {
+     "title": "Kupplung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kupplung",
+     "selected": true
+    },
+    {
+     "title": "Drehmomentwandler (hydrodynamisch)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Drehmomentwandler_%28hydrodynamisch%29",
+     "selected": true
+    },
+    {
+     "title": "Umlaufrädergetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Umlaufr%C3%A4dergetriebe",
+     "selected": true
+    },
+    {
+     "title": "Antriebswelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Antriebswelle",
+     "selected": true
+    },
+    {
+     "title": "Kreuzgelenk",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kreuzgelenk",
+     "selected": true
+    },
+    {
+     "title": "Homokinetisches Gelenk",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Homokinetisches_Gelenk",
+     "selected": true
+    },
+    {
+     "title": "Differentialgetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Differentialgetriebe",
+     "selected": true
+    },
+    {
+     "title": "Frontantrieb",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Frontantrieb",
+     "selected": true
+    },
+    {
+     "title": "Hinterradantrieb",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hinterradantrieb",
+     "selected": true
+    },
+    {
+     "title": "Fahrzeuggetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrzeuggetriebe",
+     "selected": true
+    },
+    {
+     "title": "Allradantrieb",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Allradantrieb",
+     "selected": true
+    },
+    {
+     "title": "Sperrdifferential",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sperrdifferential",
+     "selected": true
+    },
+    {
+     "title": "Fahrgestell",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrgestell",
+     "selected": true
+    },
+    {
+     "title": "Federung (Fahrzeug)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Federung_%28Fahrzeug%29",
+     "selected": true
+    },
+    {
+     "title": "MacPherson-Federbein",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/MacPherson-Federbein",
+     "selected": true
+    },
+    {
+     "title": "Doppelquerlenkerachse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Doppelquerlenkerachse",
+     "selected": true
+    },
+    {
+     "title": "Stoßdämpfer (Fahrwerk)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sto%C3%9Fd%C3%A4mpfer_%28Fahrwerk%29",
+     "selected": true
+    },
+    {
+     "title": "Drehstabfeder",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Drehstabfeder",
+     "selected": true
+    },
+    {
+     "title": "Stabilisator (Automobil)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Stabilisator_%28Automobil%29",
+     "selected": true
+    },
+    {
+     "title": "Hydropneumatik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hydropneumatik",
+     "selected": true
+    },
+    {
+     "title": "Lenkung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lenkung",
+     "selected": true
+    },
+    {
+     "title": "Zahnstange",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zahnstange",
+     "selected": true
+    },
+    {
+     "title": "Servolenkung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Servolenkung",
+     "selected": true
+    },
+    {
+     "title": "Radsturz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Radsturz",
+     "selected": true
+    },
+    {
+     "title": "Reifen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reifen",
+     "selected": true
+    },
+    {
+     "title": "Autofelge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Autofelge",
+     "selected": true
+    },
+    {
+     "title": "Lager (Maschinenelement)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lager_%28Maschinenelement%29",
+     "selected": true
+    },
+    {
+     "title": "Karosserie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Karosserie",
+     "selected": true
+    },
+    {
+     "title": "Radaufhängung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Radaufh%C3%A4ngung",
+     "selected": true
+    },
+    {
+     "title": "Fahrwerk",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrwerk",
+     "selected": true
+    },
+    {
+     "title": "Bremse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bremse",
+     "selected": true
+    },
+    {
+     "title": "Scheibenbremse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Scheibenbremse",
+     "selected": true
+    },
+    {
+     "title": "Trommelbremse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Trommelbremse",
+     "selected": true
+    },
+    {
+     "title": "Hydraulikbremse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hydraulikbremse",
+     "selected": true
+    },
+    {
+     "title": "Bremsflüssigkeit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bremsfl%C3%BCssigkeit",
+     "selected": true
+    },
+    {
+     "title": "Bremsbelag",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bremsbelag",
+     "selected": true
+    },
+    {
+     "title": "Hauptbremszylinder",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hauptbremszylinder",
+     "selected": true
+    },
+    {
+     "title": "Feststellbremse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Feststellbremse",
+     "selected": true
+    },
+    {
+     "title": "Antiblockiersystem",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Antiblockiersystem",
+     "selected": true
+    },
+    {
+     "title": "Fahrdynamikregelung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrdynamikregelung",
+     "selected": true
+    },
+    {
+     "title": "Antriebsschlupfregelung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Antriebsschlupfregelung",
+     "selected": true
+    },
+    {
+     "title": "Nutzbremse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nutzbremse",
+     "selected": true
+    },
+    {
+     "title": "Sicherheitsgurt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sicherheitsgurt",
+     "selected": true
+    },
+    {
+     "title": "Airbag",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Airbag",
+     "selected": true
+    },
+    {
+     "title": "Starterbatterie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Starterbatterie",
+     "selected": true
+    },
+    {
+     "title": "Lichtmaschine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lichtmaschine",
+     "selected": true
+    },
+    {
+     "title": "Motoranlasser",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Motoranlasser",
+     "selected": true
+    },
+    {
+     "title": "Fahrzeugscheinwerfer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fahrzeugscheinwerfer",
+     "selected": true
+    },
+    {
+     "title": "Motorsteuerung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Motorsteuerung",
+     "selected": true
+    },
+    {
+     "title": "On-Board-Diagnose",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/On-Board-Diagnose",
+     "selected": true
+    },
+    {
+     "title": "Controller Area Network",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Controller_Area_Network",
+     "selected": true
+    },
+    {
+     "title": "Lambdasonde",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lambdasonde",
+     "selected": true
+    },
+    {
+     "title": "Hybridfahrzeug",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hybridfahrzeug",
+     "selected": true
+    },
+    {
+     "title": "Hybridelektrokraftfahrzeug",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hybridelektrokraftfahrzeug",
+     "selected": true
+    },
+    {
+     "title": "Elektroauto",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Elektroauto",
+     "selected": true
+    },
+    {
+     "title": "Lithium-Ionen-Akkumulator",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lithium-Ionen-Akkumulator",
+     "selected": true
+    },
+    {
+     "title": "Kfz-Mechatroniker",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kfz-Mechatroniker",
+     "selected": true
+    },
+    {
+     "title": "Autowerkstatt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Autowerkstatt",
+     "selected": true
+    },
+    {
+     "title": "Hauptuntersuchung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hauptuntersuchung",
+     "selected": true
+    },
+    {
+     "title": "Wagenheber",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wagenheber",
+     "selected": true
+    },
+    {
+     "title": "Drehmomentschlüssel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Drehmomentschl%C3%BCssel",
+     "selected": true
+    },
+    {
+     "title": "Schraubenschlüssel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schraubenschl%C3%BCssel",
+     "selected": true
+    },
+    {
+     "title": "Reserverad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reserverad",
+     "selected": true
+    },
+    {
+     "title": "Gefrierschutzmittel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gefrierschutzmittel",
+     "selected": true
+    },
+    {
+     "title": "Schmierstoff",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schmierstoff",
+     "selected": true
+    },
+    {
+     "title": "Multimeter",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Multimeter",
+     "selected": true
+    },
+    {
+     "title": "Kraftfahrzeugmechaniker",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kraftfahrzeugmechaniker",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Die Motoren und ihre Erfinder",
+     "level": 1,
+     "article_keys": [
+      "de:title:automobil",
+      "de:title:fahrzeugtechnik",
+      "de:title:verbrennungsmotor",
+      "de:title:nicolaus otto",
+      "de:title:étienne lenoir (erfinder)",
+      "de:title:carl benz",
+      "de:title:gottlieb daimler",
+      "de:title:rudolf diesel",
+      "de:title:otto-kreisprozess",
+      "de:title:diesel-kreisprozess",
+      "de:title:viertaktmotor",
+      "de:title:zweitaktmotor",
+      "de:title:benzinmotor",
+      "de:title:dieselmotor",
+      "de:title:wankelmotor",
+      "de:title:elektromotor"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Im Inneren des Motors",
+     "level": 1,
+     "article_keys": [
+      "de:title:zylinder (technik)",
+      "de:title:zylinderkopf",
+      "de:title:motorblock",
+      "de:title:kolben (technik)",
+      "de:title:kolbenring",
+      "de:title:pleuel",
+      "de:title:kurbelwelle",
+      "de:title:nockenwelle",
+      "de:title:ohc-ventilsteuerung",
+      "de:title:ohv-ventilsteuerung",
+      "de:title:tellerventil",
+      "de:title:zahnriemen",
+      "de:title:schwungrad",
+      "de:title:hubraum",
+      "de:title:verdichtungsverhältnis",
+      "de:title:v-motor",
+      "de:title:boxermotor",
+      "de:title:zündfolge",
+      "de:title:kurbelgehäuse",
+      "de:title:zylinderkopfdichtung",
+      "de:title:reihenmotor",
+      "de:title:vierzylindermotor"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Kraftstoff, Zündung und Abgas",
+     "level": 1,
+     "article_keys": [
+      "de:title:vergaser",
+      "de:title:kraftstoffeinspritzung",
+      "de:title:common-rail-einspritzung",
+      "de:title:zündkerze",
+      "de:title:zündung (verbrennungsmotor)",
+      "de:title:zündspule",
+      "de:title:zündverteiler",
+      "de:title:turbolader",
+      "de:title:ladeluftkühler",
+      "de:title:ansaugstutzen",
+      "de:title:luftfilter",
+      "de:title:kraftstoffpumpe",
+      "de:title:drosselklappe (motor)",
+      "de:title:klopfen (verbrennungsmotor)",
+      "de:title:oktanzahl",
+      "de:title:motorenbenzin",
+      "de:title:dieselkraftstoff",
+      "de:title:auspuff",
+      "de:title:abgaskrümmer",
+      "de:title:schalldämpfer",
+      "de:title:fahrzeugkatalysator",
+      "de:title:dieselrußpartikelfilter",
+      "de:title:abgasrückführung",
+      "de:title:kühlung (verbrennungsmotor)",
+      "de:title:motoröl",
+      "de:title:ölfilter",
+      "de:title:ölpumpe",
+      "de:title:glühkerze",
+      "de:title:wasserkühlung"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Die Kraftübertragung",
+     "level": 1,
+     "article_keys": [
+      "de:title:getriebe",
+      "de:title:doppelkupplungsgetriebe",
+      "de:title:stufenloses getriebe",
+      "de:title:kupplung",
+      "de:title:drehmomentwandler (hydrodynamisch)",
+      "de:title:umlaufrädergetriebe",
+      "de:title:antriebswelle",
+      "de:title:kreuzgelenk",
+      "de:title:homokinetisches gelenk",
+      "de:title:differentialgetriebe",
+      "de:title:frontantrieb",
+      "de:title:hinterradantrieb",
+      "de:title:fahrzeuggetriebe",
+      "de:title:allradantrieb",
+      "de:title:sperrdifferential"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Fahrgestell, Federung und Lenkung",
+     "level": 1,
+     "article_keys": [
+      "de:title:fahrgestell",
+      "de:title:federung (fahrzeug)",
+      "de:title:macpherson-federbein",
+      "de:title:doppelquerlenkerachse",
+      "de:title:stoßdämpfer (fahrwerk)",
+      "de:title:drehstabfeder",
+      "de:title:stabilisator (automobil)",
+      "de:title:hydropneumatik",
+      "de:title:lenkung",
+      "de:title:zahnstange",
+      "de:title:servolenkung",
+      "de:title:radsturz",
+      "de:title:reifen",
+      "de:title:autofelge",
+      "de:title:lager (maschinenelement)",
+      "de:title:karosserie",
+      "de:title:radaufhängung",
+      "de:title:fahrwerk"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Bremsen und Sicherheit",
+     "level": 1,
+     "article_keys": [
+      "de:title:bremse",
+      "de:title:scheibenbremse",
+      "de:title:trommelbremse",
+      "de:title:hydraulikbremse",
+      "de:title:bremsflüssigkeit",
+      "de:title:bremsbelag",
+      "de:title:hauptbremszylinder",
+      "de:title:feststellbremse",
+      "de:title:antiblockiersystem",
+      "de:title:fahrdynamikregelung",
+      "de:title:antriebsschlupfregelung",
+      "de:title:nutzbremse",
+      "de:title:sicherheitsgurt",
+      "de:title:airbag"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Elektrik und Elektronik",
+     "level": 1,
+     "article_keys": [
+      "de:title:starterbatterie",
+      "de:title:lichtmaschine",
+      "de:title:motoranlasser",
+      "de:title:fahrzeugscheinwerfer",
+      "de:title:motorsteuerung",
+      "de:title:on-board-diagnose",
+      "de:title:controller area network",
+      "de:title:lambdasonde",
+      "de:title:hybridfahrzeug",
+      "de:title:hybridelektrokraftfahrzeug",
+      "de:title:elektroauto",
+      "de:title:lithium-ionen-akkumulator"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Werkstatt und Wartung",
+     "level": 1,
+     "article_keys": [
+      "de:title:kfz-mechatroniker",
+      "de:title:autowerkstatt",
+      "de:title:hauptuntersuchung",
+      "de:title:wagenheber",
+      "de:title:drehmomentschlüssel",
+      "de:title:schraubenschlüssel",
+      "de:title:reserverad",
+      "de:title:gefrierschutzmittel",
+      "de:title:schmierstoff",
+      "de:title:multimeter",
+      "de:title:kraftfahrzeugmechaniker"
+     ]
+    }
+   ],
+   "article_order": [
+    "de:title:automobil",
+    "de:title:fahrzeugtechnik",
+    "de:title:verbrennungsmotor",
+    "de:title:nicolaus otto",
+    "de:title:étienne lenoir (erfinder)",
+    "de:title:carl benz",
+    "de:title:gottlieb daimler",
+    "de:title:rudolf diesel",
+    "de:title:otto-kreisprozess",
+    "de:title:diesel-kreisprozess",
+    "de:title:viertaktmotor",
+    "de:title:zweitaktmotor",
+    "de:title:benzinmotor",
+    "de:title:dieselmotor",
+    "de:title:wankelmotor",
+    "de:title:elektromotor",
+    "de:title:zylinder (technik)",
+    "de:title:zylinderkopf",
+    "de:title:motorblock",
+    "de:title:kolben (technik)",
+    "de:title:kolbenring",
+    "de:title:pleuel",
+    "de:title:kurbelwelle",
+    "de:title:nockenwelle",
+    "de:title:ohc-ventilsteuerung",
+    "de:title:ohv-ventilsteuerung",
+    "de:title:tellerventil",
+    "de:title:zahnriemen",
+    "de:title:schwungrad",
+    "de:title:hubraum",
+    "de:title:verdichtungsverhältnis",
+    "de:title:v-motor",
+    "de:title:boxermotor",
+    "de:title:zündfolge",
+    "de:title:kurbelgehäuse",
+    "de:title:zylinderkopfdichtung",
+    "de:title:reihenmotor",
+    "de:title:vierzylindermotor",
+    "de:title:vergaser",
+    "de:title:kraftstoffeinspritzung",
+    "de:title:common-rail-einspritzung",
+    "de:title:zündkerze",
+    "de:title:zündung (verbrennungsmotor)",
+    "de:title:zündspule",
+    "de:title:zündverteiler",
+    "de:title:turbolader",
+    "de:title:ladeluftkühler",
+    "de:title:ansaugstutzen",
+    "de:title:luftfilter",
+    "de:title:kraftstoffpumpe",
+    "de:title:drosselklappe (motor)",
+    "de:title:klopfen (verbrennungsmotor)",
+    "de:title:oktanzahl",
+    "de:title:motorenbenzin",
+    "de:title:dieselkraftstoff",
+    "de:title:auspuff",
+    "de:title:abgaskrümmer",
+    "de:title:schalldämpfer",
+    "de:title:fahrzeugkatalysator",
+    "de:title:dieselrußpartikelfilter",
+    "de:title:abgasrückführung",
+    "de:title:kühlung (verbrennungsmotor)",
+    "de:title:motoröl",
+    "de:title:ölfilter",
+    "de:title:ölpumpe",
+    "de:title:glühkerze",
+    "de:title:wasserkühlung",
+    "de:title:getriebe",
+    "de:title:doppelkupplungsgetriebe",
+    "de:title:stufenloses getriebe",
+    "de:title:kupplung",
+    "de:title:drehmomentwandler (hydrodynamisch)",
+    "de:title:umlaufrädergetriebe",
+    "de:title:antriebswelle",
+    "de:title:kreuzgelenk",
+    "de:title:homokinetisches gelenk",
+    "de:title:differentialgetriebe",
+    "de:title:frontantrieb",
+    "de:title:hinterradantrieb",
+    "de:title:fahrzeuggetriebe",
+    "de:title:allradantrieb",
+    "de:title:sperrdifferential",
+    "de:title:fahrgestell",
+    "de:title:federung (fahrzeug)",
+    "de:title:macpherson-federbein",
+    "de:title:doppelquerlenkerachse",
+    "de:title:stoßdämpfer (fahrwerk)",
+    "de:title:drehstabfeder",
+    "de:title:stabilisator (automobil)",
+    "de:title:hydropneumatik",
+    "de:title:lenkung",
+    "de:title:zahnstange",
+    "de:title:servolenkung",
+    "de:title:radsturz",
+    "de:title:reifen",
+    "de:title:autofelge",
+    "de:title:lager (maschinenelement)",
+    "de:title:karosserie",
+    "de:title:radaufhängung",
+    "de:title:fahrwerk",
+    "de:title:bremse",
+    "de:title:scheibenbremse",
+    "de:title:trommelbremse",
+    "de:title:hydraulikbremse",
+    "de:title:bremsflüssigkeit",
+    "de:title:bremsbelag",
+    "de:title:hauptbremszylinder",
+    "de:title:feststellbremse",
+    "de:title:antiblockiersystem",
+    "de:title:fahrdynamikregelung",
+    "de:title:antriebsschlupfregelung",
+    "de:title:nutzbremse",
+    "de:title:sicherheitsgurt",
+    "de:title:airbag",
+    "de:title:starterbatterie",
+    "de:title:lichtmaschine",
+    "de:title:motoranlasser",
+    "de:title:fahrzeugscheinwerfer",
+    "de:title:motorsteuerung",
+    "de:title:on-board-diagnose",
+    "de:title:controller area network",
+    "de:title:lambdasonde",
+    "de:title:hybridfahrzeug",
+    "de:title:hybridelektrokraftfahrzeug",
+    "de:title:elektroauto",
+    "de:title:lithium-ionen-akkumulator",
+    "de:title:kfz-mechatroniker",
+    "de:title:autowerkstatt",
+    "de:title:hauptuntersuchung",
+    "de:title:wagenheber",
+    "de:title:drehmomentschlüssel",
+    "de:title:schraubenschlüssel",
+    "de:title:reserverad",
+    "de:title:gefrierschutzmittel",
+    "de:title:schmierstoff",
+    "de:title:multimeter",
+    "de:title:kraftfahrzeugmechaniker"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chevrolet_small-block_engine_-_Automobile_Driving_Museum_-_El_Segundo%2C_CA_-_DSC01736.jpg",
+    "title": "Chevrolet_small-block_engine_-_Automobile_Driving_Museum_-_El_Segundo,_CA_-_DSC01736.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Disk_brake_dsc03682.jpg",
+    "title": "Disk_brake_dsc03682.jpg"
+   }
+  }
+ ]
+}
