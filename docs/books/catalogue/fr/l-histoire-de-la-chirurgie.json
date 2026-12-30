@@ -1,0 +1,2577 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-histoire-de-la-chirurgie",
+   "name": "L'histoire de la chirurgie",
+   "book_title": "L'histoire de la chirurgie",
+   "book_subtitle": "De la trépanation au robot",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "De la trépanation au robot : barbiers, chirurgiens du roi et des armées, anesthésie, antisepsie, grandes opérations, gueules cassées, greffes et cœur ouvert, racontés par ceux qui les ont faits.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente l'histoire de la chirurgie. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un chirurgien, une opération, un instrument, un livre, une institution ou une œuvre.\n\nDix chapitres se suivent. Les deux premiers vont de la trépanation et de l'Antiquité aux barbiers et aux anatomistes de la Renaissance. Le troisième est consacré à l'Académie royale de chirurgie, le quatrième aux chirurgiens de guerre et aux grands opérateurs. Les deux suivants racontent l'anesthésie, puis la lutte contre l'infection. Le septième réunit les grandes opérations, le huitième la chirurgie réparatrice, le neuvième les greffes et le cœur. Le dernier présente la chirurgie d'aujourd'hui.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le théâtre anatomique de Padoue. La dernière page montre un robot chirurgical da Vinci. La conclusion est « Le Squelette laboureur » de Charles Baudelaire, inspiré par des planches d'anatomie, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre raconte une histoire et ne remplace pas l'avis d'un médecin. La neurochirurgie et la médecine ont leurs propres livres.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Squelette laboureur — Charles Baudelaire\n\nI\nDans les planches d’anatomie\nQui traînent sur ces quais poudreux\nOù maint livre cadavéreux\nDort comme une antique momie,\n\nDessins auxquels la gravité\nEt le savoir d’un vieil artiste,\nBien que le sujet en soit triste,\nOnt communiqué la Beauté,\nOn voit, ce qui rend plus complètes\nCes mystérieuses horreurs,\nBêchant comme des laboureurs,\nDes Écorchés et des Squelettes.\n\nII\nDe ce terrain que vous fouillez,\nManants résignés et funèbres,\nDe tout l’effort de vos vertèbres,\nOu de vos muscles dépouillés,\n\nDites, quelle moisson étrange,\nForçats arrachés au charnier,\nTirez-vous, et de quel fermier\nAvez-vous à remplir la grange ?\n\nVoulez-vous (d’un destin trop dur\nÉpouvantable et clair emblème !)\nMontrer que dans la fosse même\nLe sommeil promis n’est pas sûr ;\n\nQu’envers nous le Néant est traître ;\nQue tout, même la Mort, nous ment,\nEt que sempiternellement,\nHélas ! il nous faudra peut-être\nDans quelque pays inconnu\nÉcorcher la terre revêche\nEt pousser une lourde bêche\nSous notre pied sanglant et nu ?\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Squelette_laboureur",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Chirurgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la chirurgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_chirurgie",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la médecine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_m%C3%A9decine",
+     "selected": true
+    },
+    {
+     "title": "Trépanation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%A9panation",
+     "selected": true
+    },
+    {
+     "title": "Ötzi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%96tzi",
+     "selected": true
+    },
+    {
+     "title": "Médecine dans l'Égypte antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_dans_l%27%C3%89gypte_antique",
+     "selected": true
+    },
+    {
+     "title": "Papyrus Edwin Smith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papyrus_Edwin_Smith",
+     "selected": true
+    },
+    {
+     "title": "Sushruta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sushruta",
+     "selected": true
+    },
+    {
+     "title": "Rhinoplastie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhinoplastie",
+     "selected": true
+    },
+    {
+     "title": "Hippocrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippocrate",
+     "selected": true
+    },
+    {
+     "title": "Banc d'Hippocrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banc_d%27Hippocrate",
+     "selected": true
+    },
+    {
+     "title": "Hérophile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9rophile",
+     "selected": true
+    },
+    {
+     "title": "Érasistrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rasistrate",
+     "selected": true
+    },
+    {
+     "title": "Aulus Cornelius Celsus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aulus_Cornelius_Celsus",
+     "selected": true
+    },
+    {
+     "title": "Claude Galien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Galien",
+     "selected": true
+    },
+    {
+     "title": "Médecine en Grèce antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_en_Gr%C3%A8ce_antique",
+     "selected": true
+    },
+    {
+     "title": "Médecine durant l'Antiquité romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_durant_l%27Antiquit%C3%A9_romaine",
+     "selected": true
+    },
+    {
+     "title": "Antyllus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antyllus",
+     "selected": true
+    },
+    {
+     "title": "Paul d'Égine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_d%27%C3%89gine",
+     "selected": true
+    },
+    {
+     "title": "Hua Tuo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hua_Tuo",
+     "selected": true
+    },
+    {
+     "title": "Côme et Damien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4me_et_Damien",
+     "selected": true
+    },
+    {
+     "title": "Barbier chirurgien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbier_chirurgien",
+     "selected": true
+    },
+    {
+     "title": "Abu Al-Qasim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abu_Al-Qasim",
+     "selected": true
+    },
+    {
+     "title": "Al-Tasrif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al-Tasrif",
+     "selected": true
+    },
+    {
+     "title": "Avicenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avicenne",
+     "selected": true
+    },
+    {
+     "title": "Médecine médiévale dans l'Occident chrétien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_m%C3%A9di%C3%A9vale_dans_l%27Occident_chr%C3%A9tien",
+     "selected": true
+    },
+    {
+     "title": "École de médecine de Salerne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_de_m%C3%A9decine_de_Salerne",
+     "selected": true
+    },
+    {
+     "title": "Roger de Salerne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roger_de_Salerne",
+     "selected": true
+    },
+    {
+     "title": "Rolando da Parma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rolando_da_Parma",
+     "selected": true
+    },
+    {
+     "title": "Théodoric Borgognoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odoric_Borgognoni",
+     "selected": true
+    },
+    {
+     "title": "Guillaume de Salicet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_de_Salicet",
+     "selected": true
+    },
+    {
+     "title": "Lanfranc de Milan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lanfranc_de_Milan",
+     "selected": true
+    },
+    {
+     "title": "Henri de Mondeville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_de_Mondeville",
+     "selected": true
+    },
+    {
+     "title": "Guy de Chauliac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guy_de_Chauliac",
+     "selected": true
+    },
+    {
+     "title": "John Arderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Arderne",
+     "selected": true
+    },
+    {
+     "title": "Jean Pitard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Pitard",
+     "selected": true
+    },
+    {
+     "title": "Confrérie de Saint-Côme et de Saint-Damien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confr%C3%A9rie_de_Saint-C%C3%B4me_et_de_Saint-Damien",
+     "selected": true
+    },
+    {
+     "title": "Hans von Gersdorff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_von_Gersdorff",
+     "selected": true
+    },
+    {
+     "title": "Ambroise Paré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambroise_Par%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "André Vésale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_V%C3%A9sale",
+     "selected": true
+    },
+    {
+     "title": "De humani corporis fabrica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_humani_corporis_fabrica",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Fallope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Fallope",
+     "selected": true
+    },
+    {
+     "title": "Gaspare Tagliacozzi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaspare_Tagliacozzi",
+     "selected": true
+    },
+    {
+     "title": "Pierre Franco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Franco",
+     "selected": true
+    },
+    {
+     "title": "Girolamo Fabrizi d'Acquapendente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Girolamo_Fabrizi_d%27Acquapendente",
+     "selected": true
+    },
+    {
+     "title": "Théâtre anatomique de Padoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_anatomique_de_Padoue",
+     "selected": true
+    },
+    {
+     "title": "Dissection",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dissection",
+     "selected": true
+    },
+    {
+     "title": "Şerafeddin Sabuncuoğlu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%9Eerafeddin_Sabuncuo%C4%9Flu",
+     "selected": true
+    },
+    {
+     "title": "Lithotomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithotomie",
+     "selected": true
+    },
+    {
+     "title": "Cautérisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caut%C3%A9risation",
+     "selected": true
+    },
+    {
+     "title": "La Lithotomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Lithotomie",
+     "selected": true
+    },
+    {
+     "title": "Académie royale de chirurgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_royale_de_chirurgie",
+     "selected": true
+    },
+    {
+     "title": "Charles-François Félix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles-Fran%C3%A7ois_F%C3%A9lix",
+     "selected": true
+    },
+    {
+     "title": "Georges Mareschal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Mareschal",
+     "selected": true
+    },
+    {
+     "title": "Pierre Dionis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Dionis",
+     "selected": true
+    },
+    {
+     "title": "Henri François Le Dran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Fran%C3%A7ois_Le_Dran",
+     "selected": true
+    },
+    {
+     "title": "René-Jacques Croissant de Garengeot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Jacques_Croissant_de_Garengeot",
+     "selected": true
+    },
+    {
+     "title": "Pierre Joseph Desault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Joseph_Desault",
+     "selected": true
+    },
+    {
+     "title": "Antoine Louis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Louis",
+     "selected": true
+    },
+    {
+     "title": "Jacques Daviel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Daviel",
+     "selected": true
+    },
+    {
+     "title": "François Chopart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Chopart",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Andry de Boisregard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Andry_de_Boisregard",
+     "selected": true
+    },
+    {
+     "title": "Jean Méry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_M%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "William Cheselden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Cheselden",
+     "selected": true
+    },
+    {
+     "title": "Percivall Pott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Percivall_Pott",
+     "selected": true
+    },
+    {
+     "title": "John Hunter (chirurgien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Hunter_%28chirurgien%29",
+     "selected": true
+    },
+    {
+     "title": "Lorenz Heister",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lorenz_Heister",
+     "selected": true
+    },
+    {
+     "title": "Claudius Amyand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claudius_Amyand",
+     "selected": true
+    },
+    {
+     "title": "Antonio Scarpa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antonio_Scarpa",
+     "selected": true
+    },
+    {
+     "title": "Jean Scultet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Scultet",
+     "selected": true
+    },
+    {
+     "title": "Richard Wiseman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Wiseman",
+     "selected": true
+    },
+    {
+     "title": "Dominique Anel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dominique_Anel",
+     "selected": true
+    },
+    {
+     "title": "François Mauriceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Mauriceau",
+     "selected": true
+    },
+    {
+     "title": "Forceps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forceps",
+     "selected": true
+    },
+    {
+     "title": "Médecin de marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decin_de_marine",
+     "selected": true
+    },
+    {
+     "title": "Chirurgien-dentiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgien-dentiste",
+     "selected": true
+    },
+    {
+     "title": "Pierre Fauchard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Fauchard",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Dupuytren",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Dupuytren",
+     "selected": true
+    },
+    {
+     "title": "Hanaoka Seishū",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanaoka_Seish%C5%AB",
+     "selected": true
+    },
+    {
+     "title": "Académie nationale de chirurgie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_nationale_de_chirurgie",
+     "selected": true
+    },
+    {
+     "title": "Dominique-Jean Larrey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dominique-Jean_Larrey",
+     "selected": true
+    },
+    {
+     "title": "Pierre-François Percy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Percy",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Heurteloup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Heurteloup",
+     "selected": true
+    },
+    {
+     "title": "Jacques Lisfranc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Lisfranc",
+     "selected": true
+    },
+    {
+     "title": "Alexis Boyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexis_Boyer",
+     "selected": true
+    },
+    {
+     "title": "Joseph Récamier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_R%C3%A9camier",
+     "selected": true
+    },
+    {
+     "title": "Alfred Velpeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Velpeau",
+     "selected": true
+    },
+    {
+     "title": "Philibert Joseph Roux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philibert_Joseph_Roux",
+     "selected": true
+    },
+    {
+     "title": "Joseph-François Malgaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph-Fran%C3%A7ois_Malgaigne",
+     "selected": true
+    },
+    {
+     "title": "Auguste Nélaton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_N%C3%A9laton",
+     "selected": true
+    },
+    {
+     "title": "Jean Civiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Civiale",
+     "selected": true
+    },
+    {
+     "title": "Lithotripsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lithotripsie",
+     "selected": true
+    },
+    {
+     "title": "Astley Paston Cooper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astley_Paston_Cooper",
+     "selected": true
+    },
+    {
+     "title": "Ephraim McDowell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ephraim_McDowell",
+     "selected": true
+    },
+    {
+     "title": "J. Marion Sims",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J._Marion_Sims",
+     "selected": true
+    },
+    {
+     "title": "Nikolaï Pirogov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Pirogov",
+     "selected": true
+    },
+    {
+     "title": "Johann Friedrich Dieffenbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johann_Friedrich_Dieffenbach",
+     "selected": true
+    },
+    {
+     "title": "Bernhard von Langenbeck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernhard_von_Langenbeck",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Amputation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amputation",
+     "selected": true
+    },
+    {
+     "title": "Garrot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garrot",
+     "selected": true
+    },
+    {
+     "title": "Charles-Emmanuel Sédillot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles-Emmanuel_S%C3%A9dillot",
+     "selected": true
+    },
+    {
+     "title": "Plâtre chirurgical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pl%C3%A2tre_chirurgical",
+     "selected": true
+    },
+    {
+     "title": "Prothèse (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proth%C3%A8se_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Jambe de bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jambe_de_bois",
+     "selected": true
+    },
+    {
+     "title": "Mary Edwards Walker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Edwards_Walker",
+     "selected": true
+    },
+    {
+     "title": "Édouard Chassaignac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89douard_Chassaignac",
+     "selected": true
+    },
+    {
+     "title": "Joseph Gensoul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Gensoul",
+     "selected": true
+    },
+    {
+     "title": "Anesthésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'anesthésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27anesth%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Anesthésie générale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie_g%C3%A9n%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Anesthésie locale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie_locale",
+     "selected": true
+    },
+    {
+     "title": "Rachianesthésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rachianesth%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Anesthésie péridurale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9sie_p%C3%A9ridurale",
+     "selected": true
+    },
+    {
+     "title": "Protoxyde d'azote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protoxyde_d%27azote",
+     "selected": true
+    },
+    {
+     "title": "Éther diéthylique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ther_di%C3%A9thylique",
+     "selected": true
+    },
+    {
+     "title": "Chloroforme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chloroforme",
+     "selected": true
+    },
+    {
+     "title": "Curare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curare",
+     "selected": true
+    },
+    {
+     "title": "Horace Wells",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horace_Wells",
+     "selected": true
+    },
+    {
+     "title": "William Thomas Green Morton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Thomas_Green_Morton",
+     "selected": true
+    },
+    {
+     "title": "Crawford Long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crawford_Long",
+     "selected": true
+    },
+    {
+     "title": "Humphry Davy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humphry_Davy",
+     "selected": true
+    },
+    {
+     "title": "James Young Simpson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Young_Simpson",
+     "selected": true
+    },
+    {
+     "title": "John Snow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Snow",
+     "selected": true
+    },
+    {
+     "title": "Carl Koller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Koller",
+     "selected": true
+    },
+    {
+     "title": "William Halsted",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Halsted",
+     "selected": true
+    },
+    {
+     "title": "Laudanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laudanum",
+     "selected": true
+    },
+    {
+     "title": "Morphine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morphine",
+     "selected": true
+    },
+    {
+     "title": "Anesthésiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anesth%C3%A9siste",
+     "selected": true
+    },
+    {
+     "title": "Infirmier anesthésiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infirmier_anesth%C3%A9siste",
+     "selected": true
+    },
+    {
+     "title": "Louis Ombrédanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Ombr%C3%A9danne",
+     "selected": true
+    },
+    {
+     "title": "Intubation trachéale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intubation_trach%C3%A9ale",
+     "selected": true
+    },
+    {
+     "title": "Victor Horsley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Horsley",
+     "selected": true
+    },
+    {
+     "title": "Théodore Tuffier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odore_Tuffier",
+     "selected": true
+    },
+    {
+     "title": "Antisepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antisepsie",
+     "selected": true
+    },
+    {
+     "title": "Asepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asepsie",
+     "selected": true
+    },
+    {
+     "title": "Joseph Lister",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Lister",
+     "selected": true
+    },
+    {
+     "title": "Ignace Philippe Semmelweis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ignace_Philippe_Semmelweis",
+     "selected": true
+    },
+    {
+     "title": "Phénol (composé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9nol_%28compos%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Fièvre puerpérale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_puerp%C3%A9rale",
+     "selected": true
+    },
+    {
+     "title": "Gangrène gazeuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gangr%C3%A8ne_gazeuse",
+     "selected": true
+    },
+    {
+     "title": "Infection nosocomiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infection_nosocomiale",
+     "selected": true
+    },
+    {
+     "title": "Just Lucas-Championnière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Just_Lucas-Championni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Alphonse Guérin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alphonse_Gu%C3%A9rin",
+     "selected": true
+    },
+    {
+     "title": "Ernst von Bergmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernst_von_Bergmann",
+     "selected": true
+    },
+    {
+     "title": "Autoclave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autoclave",
+     "selected": true
+    },
+    {
+     "title": "Stérilisation (microbiologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9rilisation_%28microbiologie%29",
+     "selected": true
+    },
+    {
+     "title": "Gant médical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gant_m%C3%A9dical",
+     "selected": true
+    },
+    {
+     "title": "Solution de Dakin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solution_de_Dakin",
+     "selected": true
+    },
+    {
+     "title": "Alexis Carrel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexis_Carrel",
+     "selected": true
+    },
+    {
+     "title": "Pénicilline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
+     "selected": true
+    },
+    {
+     "title": "Hygiène des mains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hygi%C3%A8ne_des_mains",
+     "selected": true
+    },
+    {
+     "title": "Théorie microbienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_microbienne",
+     "selected": true
+    },
+    {
+     "title": "Catgut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catgut",
+     "selected": true
+    },
+    {
+     "title": "Theodor Billroth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theodor_Billroth",
+     "selected": true
+    },
+    {
+     "title": "Emil Theodor Kocher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emil_Theodor_Kocher",
+     "selected": true
+    },
+    {
+     "title": "Jules Péan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_P%C3%A9an",
+     "selected": true
+    },
+    {
+     "title": "Samuel Pozzi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_Pozzi",
+     "selected": true
+    },
+    {
+     "title": "Eugène Doyen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Doyen",
+     "selected": true
+    },
+    {
+     "title": "Louis-Hubert Farabeuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Hubert_Farabeuf",
+     "selected": true
+    },
+    {
+     "title": "Mathieu Jaboulay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mathieu_Jaboulay",
+     "selected": true
+    },
+    {
+     "title": "Antonin Gosset",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antonin_Gosset",
+     "selected": true
+    },
+    {
+     "title": "Ferdinand Sauerbruch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferdinand_Sauerbruch",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Trendelenburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friedrich_Trendelenburg",
+     "selected": true
+    },
+    {
+     "title": "Charles Horace Mayo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Horace_Mayo",
+     "selected": true
+    },
+    {
+     "title": "Mayo Clinic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayo_Clinic",
+     "selected": true
+    },
+    {
+     "title": "Harvey Cushing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harvey_Cushing",
+     "selected": true
+    },
+    {
+     "title": "Appendicectomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appendicectomie",
+     "selected": true
+    },
+    {
+     "title": "Cholécystectomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chol%C3%A9cystectomie",
+     "selected": true
+    },
+    {
+     "title": "Gastrectomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gastrectomie",
+     "selected": true
+    },
+    {
+     "title": "Césarienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9sarienne",
+     "selected": true
+    },
+    {
+     "title": "Mastectomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mastectomie",
+     "selected": true
+    },
+    {
+     "title": "Thyroïdectomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thyro%C3%AFdectomie",
+     "selected": true
+    },
+    {
+     "title": "Hernie inguinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hernie_inguinale",
+     "selected": true
+    },
+    {
+     "title": "Edoardo Bassini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edoardo_Bassini",
+     "selected": true
+    },
+    {
+     "title": "Laparotomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laparotomie",
+     "selected": true
+    },
+    {
+     "title": "Radiographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Radiographie",
+     "selected": true
+    },
+    {
+     "title": "Voiture radiologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voiture_radiologique",
+     "selected": true
+    },
+    {
+     "title": "Transfusion sanguine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transfusion_sanguine",
+     "selected": true
+    },
+    {
+     "title": "Karl Landsteiner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_Landsteiner",
+     "selected": true
+    },
+    {
+     "title": "Daniel Hale Williams",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Hale_Williams",
+     "selected": true
+    },
+    {
+     "title": "René Leriche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Leriche",
+     "selected": true
+    },
+    {
+     "title": "Thierry de Martel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thierry_de_Martel",
+     "selected": true
+    },
+    {
+     "title": "Clovis Vincent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clovis_Vincent",
+     "selected": true
+    },
+    {
+     "title": "Henri Mondor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Mondor",
+     "selected": true
+    },
+    {
+     "title": "Louisa Aldrich-Blake",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louisa_Aldrich-Blake",
+     "selected": true
+    },
+    {
+     "title": "Suzanne Noël",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suzanne_No%C3%ABl",
+     "selected": true
+    },
+    {
+     "title": "Leonid Rogozov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leonid_Rogozov",
+     "selected": true
+    },
+    {
+     "title": "Evan O'Neill Kane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Evan_O%27Neill_Kane",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_plastique",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie maxillofaciale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_maxillofaciale",
+     "selected": true
+    },
+    {
+     "title": "Gueules cassées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gueules_cass%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Hippolyte Morestin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippolyte_Morestin",
+     "selected": true
+    },
+    {
+     "title": "Greffe cutanée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_cutan%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Paul Tessier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Tessier",
+     "selected": true
+    },
+    {
+     "title": "Jaques-Louis Reverdin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaques-Louis_Reverdin",
+     "selected": true
+    },
+    {
+     "title": "Léon Dufourmentel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Dufourmentel",
+     "selected": true
+    },
+    {
+     "title": "Ambulance chirurgicale automobile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambulance_chirurgicale_automobile",
+     "selected": true
+    },
+    {
+     "title": "Hôpital d'instruction des armées du Val-de-Grâce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4pital_d%27instruction_des_arm%C3%A9es_du_Val-de-Gr%C3%A2ce",
+     "selected": true
+    },
+    {
+     "title": "Anna Coleman Ladd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anna_Coleman_Ladd",
+     "selected": true
+    },
+    {
+     "title": "Greffe de visage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_de_visage",
+     "selected": true
+    },
+    {
+     "title": "Bernard Devauchelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Devauchelle",
+     "selected": true
+    },
+    {
+     "title": "Laurent Lantieri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Lantieri",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie de la main",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_de_la_main",
+     "selected": true
+    },
+    {
+     "title": "Jean-Michel Dubernard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Dubernard",
+     "selected": true
+    },
+    {
+     "title": "Norman Bethune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norman_Bethune",
+     "selected": true
+    },
+    {
+     "title": "La Chambre des officiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Chambre_des_officiers",
+     "selected": true
+    },
+    {
+     "title": "Greffe (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Joseph Murray (médecin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Murray_%28m%C3%A9decin%29",
+     "selected": true
+    },
+    {
+     "title": "Jean Hamburger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Hamburger",
+     "selected": true
+    },
+    {
+     "title": "René Küss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_K%C3%BCss",
+     "selected": true
+    },
+    {
+     "title": "Transplantation rénale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transplantation_r%C3%A9nale",
+     "selected": true
+    },
+    {
+     "title": "Transplantation cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transplantation_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Christiaan Barnard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christiaan_Barnard",
+     "selected": true
+    },
+    {
+     "title": "Norman Shumway",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norman_Shumway",
+     "selected": true
+    },
+    {
+     "title": "Christian Cabrol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Cabrol",
+     "selected": true
+    },
+    {
+     "title": "Transplantation hépatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transplantation_h%C3%A9patique",
+     "selected": true
+    },
+    {
+     "title": "Thomas Starzl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Starzl",
+     "selected": true
+    },
+    {
+     "title": "Transplantation pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transplantation_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Xénogreffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/X%C3%A9nogreffe",
+     "selected": true
+    },
+    {
+     "title": "Rejet de greffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rejet_de_greffe",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Circulation extracorporelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_extracorporelle",
+     "selected": true
+    },
+    {
+     "title": "John Heysham Gibbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Heysham_Gibbon",
+     "selected": true
+    },
+    {
+     "title": "C. Walton Lillehei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C._Walton_Lillehei",
+     "selected": true
+    },
+    {
+     "title": "Vivien Thomas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vivien_Thomas",
+     "selected": true
+    },
+    {
+     "title": "Alfred Blalock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Blalock",
+     "selected": true
+    },
+    {
+     "title": "Helen Taussig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helen_Taussig",
+     "selected": true
+    },
+    {
+     "title": "Michael E. DeBakey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_E._DeBakey",
+     "selected": true
+    },
+    {
+     "title": "Pontage coronarien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pontage_coronarien",
+     "selected": true
+    },
+    {
+     "title": "René Favaloro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Favaloro",
+     "selected": true
+    },
+    {
+     "title": "Alain Carpentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Carpentier",
+     "selected": true
+    },
+    {
+     "title": "Cœur artificiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur_artificiel",
+     "selected": true
+    },
+    {
+     "title": "John Charnley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Charnley",
+     "selected": true
+    },
+    {
+     "title": "Prothèse totale de hanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proth%C3%A8se_totale_de_hanche",
+     "selected": true
+    },
+    {
+     "title": "Gavriil Ilizarov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gavriil_Ilizarov",
+     "selected": true
+    },
+    {
+     "title": "Fixateur externe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fixateur_externe",
+     "selected": true
+    },
+    {
+     "title": "Ostéosynthèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ost%C3%A9osynth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Vladimir Demikhov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vladimir_Demikhov",
+     "selected": true
+    },
+    {
+     "title": "Serge Voronoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serge_Voronoff",
+     "selected": true
+    },
+    {
+     "title": "Magdi Yacoub",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magdi_Yacoub",
+     "selected": true
+    },
+    {
+     "title": "Hamilton Naki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamilton_Naki",
+     "selected": true
+    },
+    {
+     "title": "Cœlioscopie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93lioscopie",
+     "selected": true
+    },
+    {
+     "title": "Endoscopie chirurgicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endoscopie_chirurgicale",
+     "selected": true
+    },
+    {
+     "title": "Raoul Palmer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raoul_Palmer",
+     "selected": true
+    },
+    {
+     "title": "Philippe Mouret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Mouret",
+     "selected": true
+    },
+    {
+     "title": "Arthroscopie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthroscopie",
+     "selected": true
+    },
+    {
+     "title": "Robot médical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robot_m%C3%A9dical",
+     "selected": true
+    },
+    {
+     "title": "Da Vinci (chirurgie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Da_Vinci_%28chirurgie%29",
+     "selected": true
+    },
+    {
+     "title": "Opération Lindbergh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Jacques Marescaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Marescaux",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie au laser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_au_laser",
+     "selected": true
+    },
+    {
+     "title": "Lasik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasik",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie ambulatoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_ambulatoire",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie bariatrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_bariatrique",
+     "selected": true
+    },
+    {
+     "title": "Orthopédie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orthop%C3%A9die",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie digestive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_digestive",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie vasculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_vasculaire",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie thoracique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_thoracique",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie pédiatrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_p%C3%A9diatrique",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie fœtale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_f%C5%93tale",
+     "selected": true
+    },
+    {
+     "title": "Bloc opératoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bloc_op%C3%A9ratoire",
+     "selected": true
+    },
+    {
+     "title": "Chirurgien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgien",
+     "selected": true
+    },
+    {
+     "title": "Infirmier de bloc opératoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infirmier_de_bloc_op%C3%A9ratoire",
+     "selected": true
+    },
+    {
+     "title": "Instrument chirurgical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Instrument_chirurgical",
+     "selected": true
+    },
+    {
+     "title": "Bistouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bistouri",
+     "selected": true
+    },
+    {
+     "title": "Suture (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suture_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Atul Gawande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atul_Gawande",
+     "selected": true
+    },
+    {
+     "title": "Complication (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Complication_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Textilome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Textilome",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Histoire de la médecine (Paris)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Histoire_de_la_m%C3%A9decine_%28Paris%29",
+     "selected": true
+    },
+    {
+     "title": "La Leçon d'anatomie du docteur Tulp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Le%C3%A7on_d%27anatomie_du_docteur_Tulp",
+     "selected": true
+    },
+    {
+     "title": "La Clinique du docteur Gross",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Clinique_du_docteur_Gross",
+     "selected": true
+    },
+    {
+     "title": "The Knick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Knick",
+     "selected": true
+    },
+    {
+     "title": "Réparer les vivants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9parer_les_vivants",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les origines, de la trépanation à Galien",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chirurgie",
+      "fr:title:histoire de la chirurgie",
+      "fr:title:histoire de la médecine",
+      "fr:title:trépanation",
+      "fr:title:ötzi",
+      "fr:title:médecine dans l'égypte antique",
+      "fr:title:papyrus edwin smith",
+      "fr:title:sushruta",
+      "fr:title:rhinoplastie",
+      "fr:title:hippocrate",
+      "fr:title:banc d'hippocrate",
+      "fr:title:hérophile",
+      "fr:title:érasistrate",
+      "fr:title:aulus cornelius celsus",
+      "fr:title:claude galien",
+      "fr:title:médecine en grèce antique",
+      "fr:title:médecine durant l'antiquité romaine",
+      "fr:title:antyllus",
+      "fr:title:paul d'égine",
+      "fr:title:hua tuo",
+      "fr:title:côme et damien"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Barbiers et chirurgiens du Moyen Âge à la Renaissance",
+     "level": 1,
+     "article_keys": [
+      "fr:title:barbier chirurgien",
+      "fr:title:abu al-qasim",
+      "fr:title:al-tasrif",
+      "fr:title:avicenne",
+      "fr:title:médecine médiévale dans l'occident chrétien",
+      "fr:title:école de médecine de salerne",
+      "fr:title:roger de salerne",
+      "fr:title:rolando da parma",
+      "fr:title:théodoric borgognoni",
+      "fr:title:guillaume de salicet",
+      "fr:title:lanfranc de milan",
+      "fr:title:henri de mondeville",
+      "fr:title:guy de chauliac",
+      "fr:title:john arderne",
+      "fr:title:jean pitard",
+      "fr:title:confrérie de saint-côme et de saint-damien",
+      "fr:title:hans von gersdorff",
+      "fr:title:ambroise paré",
+      "fr:title:andré vésale",
+      "fr:title:de humani corporis fabrica",
+      "fr:title:gabriel fallope",
+      "fr:title:gaspare tagliacozzi",
+      "fr:title:pierre franco",
+      "fr:title:girolamo fabrizi d'acquapendente",
+      "fr:title:théâtre anatomique de padoue",
+      "fr:title:dissection",
+      "fr:title:şerafeddin sabuncuoğlu",
+      "fr:title:lithotomie",
+      "fr:title:cautérisation",
+      "fr:title:la lithotomie"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le siècle de l'Académie royale de chirurgie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:académie royale de chirurgie",
+      "fr:title:charles-françois félix",
+      "fr:title:georges mareschal",
+      "fr:title:pierre dionis",
+      "fr:title:henri françois le dran",
+      "fr:title:rené-jacques croissant de garengeot",
+      "fr:title:pierre joseph desault",
+      "fr:title:antoine louis",
+      "fr:title:jacques daviel",
+      "fr:title:françois chopart",
+      "fr:title:nicolas andry de boisregard",
+      "fr:title:jean méry",
+      "fr:title:william cheselden",
+      "fr:title:percivall pott",
+      "fr:title:john hunter (chirurgien)",
+      "fr:title:lorenz heister",
+      "fr:title:claudius amyand",
+      "fr:title:antonio scarpa",
+      "fr:title:jean scultet",
+      "fr:title:richard wiseman",
+      "fr:title:dominique anel",
+      "fr:title:françois mauriceau",
+      "fr:title:forceps",
+      "fr:title:médecin de marine",
+      "fr:title:chirurgien-dentiste",
+      "fr:title:pierre fauchard",
+      "fr:title:guillaume dupuytren",
+      "fr:title:hanaoka seishū",
+      "fr:title:académie nationale de chirurgie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Chirurgiens de guerre et grands opérateurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dominique-jean larrey",
+      "fr:title:pierre-françois percy",
+      "fr:title:nicolas heurteloup",
+      "fr:title:jacques lisfranc",
+      "fr:title:alexis boyer",
+      "fr:title:joseph récamier",
+      "fr:title:alfred velpeau",
+      "fr:title:philibert joseph roux",
+      "fr:title:joseph-françois malgaigne",
+      "fr:title:auguste nélaton",
+      "fr:title:jean civiale",
+      "fr:title:lithotripsie",
+      "fr:title:astley paston cooper",
+      "fr:title:ephraim mcdowell",
+      "fr:title:j. marion sims",
+      "fr:title:nikolaï pirogov",
+      "fr:title:johann friedrich dieffenbach",
+      "fr:title:bernhard von langenbeck",
+      "fr:title:paul broca",
+      "fr:title:amputation",
+      "fr:title:garrot",
+      "fr:title:charles-emmanuel sédillot",
+      "fr:title:plâtre chirurgical",
+      "fr:title:prothèse (médecine)",
+      "fr:title:jambe de bois",
+      "fr:title:mary edwards walker",
+      "fr:title:édouard chassaignac",
+      "fr:title:joseph gensoul"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "L'anesthésie, fin de la douleur opératoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:anesthésie",
+      "fr:title:histoire de l'anesthésie",
+      "fr:title:anesthésie générale",
+      "fr:title:anesthésie locale",
+      "fr:title:rachianesthésie",
+      "fr:title:anesthésie péridurale",
+      "fr:title:protoxyde d'azote",
+      "fr:title:éther diéthylique",
+      "fr:title:chloroforme",
+      "fr:title:curare",
+      "fr:title:horace wells",
+      "fr:title:william thomas green morton",
+      "fr:title:crawford long",
+      "fr:title:humphry davy",
+      "fr:title:james young simpson",
+      "fr:title:john snow",
+      "fr:title:carl koller",
+      "fr:title:william halsted",
+      "fr:title:laudanum",
+      "fr:title:morphine",
+      "fr:title:anesthésiste",
+      "fr:title:infirmier anesthésiste",
+      "fr:title:louis ombrédanne",
+      "fr:title:intubation trachéale",
+      "fr:title:victor horsley",
+      "fr:title:théodore tuffier"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vaincre l'infection",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antisepsie",
+      "fr:title:asepsie",
+      "fr:title:joseph lister",
+      "fr:title:ignace philippe semmelweis",
+      "fr:title:phénol (composé)",
+      "fr:title:fièvre puerpérale",
+      "fr:title:gangrène gazeuse",
+      "fr:title:infection nosocomiale",
+      "fr:title:just lucas-championnière",
+      "fr:title:alphonse guérin",
+      "fr:title:ernst von bergmann",
+      "fr:title:autoclave",
+      "fr:title:stérilisation (microbiologie)",
+      "fr:title:gant médical",
+      "fr:title:solution de dakin",
+      "fr:title:alexis carrel",
+      "fr:title:pénicilline",
+      "fr:title:hygiène des mains",
+      "fr:title:théorie microbienne",
+      "fr:title:catgut"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "L'âge d'or des opérations",
+     "level": 1,
+     "article_keys": [
+      "fr:title:theodor billroth",
+      "fr:title:emil theodor kocher",
+      "fr:title:jules péan",
+      "fr:title:samuel pozzi",
+      "fr:title:eugène doyen",
+      "fr:title:louis-hubert farabeuf",
+      "fr:title:mathieu jaboulay",
+      "fr:title:antonin gosset",
+      "fr:title:ferdinand sauerbruch",
+      "fr:title:friedrich trendelenburg",
+      "fr:title:charles horace mayo",
+      "fr:title:mayo clinic",
+      "fr:title:harvey cushing",
+      "fr:title:appendicectomie",
+      "fr:title:cholécystectomie",
+      "fr:title:gastrectomie",
+      "fr:title:césarienne",
+      "fr:title:mastectomie",
+      "fr:title:thyroïdectomie",
+      "fr:title:hernie inguinale",
+      "fr:title:edoardo bassini",
+      "fr:title:laparotomie",
+      "fr:title:radiographie",
+      "fr:title:voiture radiologique",
+      "fr:title:transfusion sanguine",
+      "fr:title:karl landsteiner",
+      "fr:title:daniel hale williams",
+      "fr:title:rené leriche",
+      "fr:title:thierry de martel",
+      "fr:title:clovis vincent",
+      "fr:title:henri mondor",
+      "fr:title:louisa aldrich-blake",
+      "fr:title:suzanne noël",
+      "fr:title:leonid rogozov",
+      "fr:title:evan o'neill kane"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les gueules cassées et la chirurgie réparatrice",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chirurgie plastique",
+      "fr:title:chirurgie maxillofaciale",
+      "fr:title:gueules cassées",
+      "fr:title:hippolyte morestin",
+      "fr:title:greffe cutanée",
+      "fr:title:paul tessier",
+      "fr:title:jaques-louis reverdin",
+      "fr:title:léon dufourmentel",
+      "fr:title:ambulance chirurgicale automobile",
+      "fr:title:hôpital d'instruction des armées du val-de-grâce",
+      "fr:title:anna coleman ladd",
+      "fr:title:greffe de visage",
+      "fr:title:bernard devauchelle",
+      "fr:title:laurent lantieri",
+      "fr:title:chirurgie de la main",
+      "fr:title:jean-michel dubernard",
+      "fr:title:norman bethune",
+      "fr:title:la chambre des officiers"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Greffes, cœur ouvert et prothèses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:greffe (médecine)",
+      "fr:title:joseph murray (médecin)",
+      "fr:title:jean hamburger",
+      "fr:title:rené küss",
+      "fr:title:transplantation rénale",
+      "fr:title:transplantation cardiaque",
+      "fr:title:christiaan barnard",
+      "fr:title:norman shumway",
+      "fr:title:christian cabrol",
+      "fr:title:transplantation hépatique",
+      "fr:title:thomas starzl",
+      "fr:title:transplantation pulmonaire",
+      "fr:title:xénogreffe",
+      "fr:title:rejet de greffe",
+      "fr:title:chirurgie cardiaque",
+      "fr:title:circulation extracorporelle",
+      "fr:title:john heysham gibbon",
+      "fr:title:c. walton lillehei",
+      "fr:title:vivien thomas",
+      "fr:title:alfred blalock",
+      "fr:title:helen taussig",
+      "fr:title:michael e. debakey",
+      "fr:title:pontage coronarien",
+      "fr:title:rené favaloro",
+      "fr:title:alain carpentier",
+      "fr:title:cœur artificiel",
+      "fr:title:john charnley",
+      "fr:title:prothèse totale de hanche",
+      "fr:title:gavriil ilizarov",
+      "fr:title:fixateur externe",
+      "fr:title:ostéosynthèse",
+      "fr:title:vladimir demikhov",
+      "fr:title:serge voronoff",
+      "fr:title:magdi yacoub",
+      "fr:title:hamilton naki"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Des écrans et des robots",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cœlioscopie",
+      "fr:title:endoscopie chirurgicale",
+      "fr:title:raoul palmer",
+      "fr:title:philippe mouret",
+      "fr:title:arthroscopie",
+      "fr:title:robot médical",
+      "fr:title:da vinci (chirurgie)",
+      "fr:title:opération lindbergh",
+      "fr:title:jacques marescaux",
+      "fr:title:chirurgie au laser",
+      "fr:title:lasik",
+      "fr:title:chirurgie ambulatoire",
+      "fr:title:chirurgie bariatrique",
+      "fr:title:orthopédie",
+      "fr:title:chirurgie digestive",
+      "fr:title:chirurgie vasculaire",
+      "fr:title:chirurgie thoracique",
+      "fr:title:chirurgie pédiatrique",
+      "fr:title:chirurgie fœtale",
+      "fr:title:bloc opératoire",
+      "fr:title:chirurgien",
+      "fr:title:infirmier de bloc opératoire",
+      "fr:title:instrument chirurgical",
+      "fr:title:bistouri",
+      "fr:title:suture (médecine)",
+      "fr:title:atul gawande",
+      "fr:title:complication (médecine)",
+      "fr:title:textilome",
+      "fr:title:musée d'histoire de la médecine (paris)",
+      "fr:title:la leçon d'anatomie du docteur tulp",
+      "fr:title:la clinique du docteur gross",
+      "fr:title:the knick",
+      "fr:title:réparer les vivants"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:chirurgie",
+    "fr:title:histoire de la chirurgie",
+    "fr:title:histoire de la médecine",
+    "fr:title:trépanation",
+    "fr:title:ötzi",
+    "fr:title:médecine dans l'égypte antique",
+    "fr:title:papyrus edwin smith",
+    "fr:title:sushruta",
+    "fr:title:rhinoplastie",
+    "fr:title:hippocrate",
+    "fr:title:banc d'hippocrate",
+    "fr:title:hérophile",
+    "fr:title:érasistrate",
+    "fr:title:aulus cornelius celsus",
+    "fr:title:claude galien",
+    "fr:title:médecine en grèce antique",
+    "fr:title:médecine durant l'antiquité romaine",
+    "fr:title:antyllus",
+    "fr:title:paul d'égine",
+    "fr:title:hua tuo",
+    "fr:title:côme et damien",
+    "fr:title:barbier chirurgien",
+    "fr:title:abu al-qasim",
+    "fr:title:al-tasrif",
+    "fr:title:avicenne",
+    "fr:title:médecine médiévale dans l'occident chrétien",
+    "fr:title:école de médecine de salerne",
+    "fr:title:roger de salerne",
+    "fr:title:rolando da parma",
+    "fr:title:théodoric borgognoni",
+    "fr:title:guillaume de salicet",
+    "fr:title:lanfranc de milan",
+    "fr:title:henri de mondeville",
+    "fr:title:guy de chauliac",
+    "fr:title:john arderne",
+    "fr:title:jean pitard",
+    "fr:title:confrérie de saint-côme et de saint-damien",
+    "fr:title:hans von gersdorff",
+    "fr:title:ambroise paré",
+    "fr:title:andré vésale",
+    "fr:title:de humani corporis fabrica",
+    "fr:title:gabriel fallope",
+    "fr:title:gaspare tagliacozzi",
+    "fr:title:pierre franco",
+    "fr:title:girolamo fabrizi d'acquapendente",
+    "fr:title:théâtre anatomique de padoue",
+    "fr:title:dissection",
+    "fr:title:şerafeddin sabuncuoğlu",
+    "fr:title:lithotomie",
+    "fr:title:cautérisation",
+    "fr:title:la lithotomie",
+    "fr:title:académie royale de chirurgie",
+    "fr:title:charles-françois félix",
+    "fr:title:georges mareschal",
+    "fr:title:pierre dionis",
+    "fr:title:henri françois le dran",
+    "fr:title:rené-jacques croissant de garengeot",
+    "fr:title:pierre joseph desault",
+    "fr:title:antoine louis",
+    "fr:title:jacques daviel",
+    "fr:title:françois chopart",
+    "fr:title:nicolas andry de boisregard",
+    "fr:title:jean méry",
+    "fr:title:william cheselden",
+    "fr:title:percivall pott",
+    "fr:title:john hunter (chirurgien)",
+    "fr:title:lorenz heister",
+    "fr:title:claudius amyand",
+    "fr:title:antonio scarpa",
+    "fr:title:jean scultet",
+    "fr:title:richard wiseman",
+    "fr:title:dominique anel",
+    "fr:title:françois mauriceau",
+    "fr:title:forceps",
+    "fr:title:médecin de marine",
+    "fr:title:chirurgien-dentiste",
+    "fr:title:pierre fauchard",
+    "fr:title:guillaume dupuytren",
+    "fr:title:hanaoka seishū",
+    "fr:title:académie nationale de chirurgie",
+    "fr:title:dominique-jean larrey",
+    "fr:title:pierre-françois percy",
+    "fr:title:nicolas heurteloup",
+    "fr:title:jacques lisfranc",
+    "fr:title:alexis boyer",
+    "fr:title:joseph récamier",
+    "fr:title:alfred velpeau",
+    "fr:title:philibert joseph roux",
+    "fr:title:joseph-françois malgaigne",
+    "fr:title:auguste nélaton",
+    "fr:title:jean civiale",
+    "fr:title:lithotripsie",
+    "fr:title:astley paston cooper",
+    "fr:title:ephraim mcdowell",
+    "fr:title:j. marion sims",
+    "fr:title:nikolaï pirogov",
+    "fr:title:johann friedrich dieffenbach",
+    "fr:title:bernhard von langenbeck",
+    "fr:title:paul broca",
+    "fr:title:amputation",
+    "fr:title:garrot",
+    "fr:title:charles-emmanuel sédillot",
+    "fr:title:plâtre chirurgical",
+    "fr:title:prothèse (médecine)",
+    "fr:title:jambe de bois",
+    "fr:title:mary edwards walker",
+    "fr:title:édouard chassaignac",
+    "fr:title:joseph gensoul",
+    "fr:title:anesthésie",
+    "fr:title:histoire de l'anesthésie",
+    "fr:title:anesthésie générale",
+    "fr:title:anesthésie locale",
+    "fr:title:rachianesthésie",
+    "fr:title:anesthésie péridurale",
+    "fr:title:protoxyde d'azote",
+    "fr:title:éther diéthylique",
+    "fr:title:chloroforme",
+    "fr:title:curare",
+    "fr:title:horace wells",
+    "fr:title:william thomas green morton",
+    "fr:title:crawford long",
+    "fr:title:humphry davy",
+    "fr:title:james young simpson",
+    "fr:title:john snow",
+    "fr:title:carl koller",
+    "fr:title:william halsted",
+    "fr:title:laudanum",
+    "fr:title:morphine",
+    "fr:title:anesthésiste",
+    "fr:title:infirmier anesthésiste",
+    "fr:title:louis ombrédanne",
+    "fr:title:intubation trachéale",
+    "fr:title:victor horsley",
+    "fr:title:théodore tuffier",
+    "fr:title:antisepsie",
+    "fr:title:asepsie",
+    "fr:title:joseph lister",
+    "fr:title:ignace philippe semmelweis",
+    "fr:title:phénol (composé)",
+    "fr:title:fièvre puerpérale",
+    "fr:title:gangrène gazeuse",
+    "fr:title:infection nosocomiale",
+    "fr:title:just lucas-championnière",
+    "fr:title:alphonse guérin",
+    "fr:title:ernst von bergmann",
+    "fr:title:autoclave",
+    "fr:title:stérilisation (microbiologie)",
+    "fr:title:gant médical",
+    "fr:title:solution de dakin",
+    "fr:title:alexis carrel",
+    "fr:title:pénicilline",
+    "fr:title:hygiène des mains",
+    "fr:title:théorie microbienne",
+    "fr:title:catgut",
+    "fr:title:theodor billroth",
+    "fr:title:emil theodor kocher",
+    "fr:title:jules péan",
+    "fr:title:samuel pozzi",
+    "fr:title:eugène doyen",
+    "fr:title:louis-hubert farabeuf",
+    "fr:title:mathieu jaboulay",
+    "fr:title:antonin gosset",
+    "fr:title:ferdinand sauerbruch",
+    "fr:title:friedrich trendelenburg",
+    "fr:title:charles horace mayo",
+    "fr:title:mayo clinic",
+    "fr:title:harvey cushing",
+    "fr:title:appendicectomie",
+    "fr:title:cholécystectomie",
+    "fr:title:gastrectomie",
+    "fr:title:césarienne",
+    "fr:title:mastectomie",
+    "fr:title:thyroïdectomie",
+    "fr:title:hernie inguinale",
+    "fr:title:edoardo bassini",
+    "fr:title:laparotomie",
+    "fr:title:radiographie",
+    "fr:title:voiture radiologique",
+    "fr:title:transfusion sanguine",
+    "fr:title:karl landsteiner",
+    "fr:title:daniel hale williams",
+    "fr:title:rené leriche",
+    "fr:title:thierry de martel",
+    "fr:title:clovis vincent",
+    "fr:title:henri mondor",
+    "fr:title:louisa aldrich-blake",
+    "fr:title:suzanne noël",
+    "fr:title:leonid rogozov",
+    "fr:title:evan o'neill kane",
+    "fr:title:chirurgie plastique",
+    "fr:title:chirurgie maxillofaciale",
+    "fr:title:gueules cassées",
+    "fr:title:hippolyte morestin",
+    "fr:title:greffe cutanée",
+    "fr:title:paul tessier",
+    "fr:title:jaques-louis reverdin",
+    "fr:title:léon dufourmentel",
+    "fr:title:ambulance chirurgicale automobile",
+    "fr:title:hôpital d'instruction des armées du val-de-grâce",
+    "fr:title:anna coleman ladd",
+    "fr:title:greffe de visage",
+    "fr:title:bernard devauchelle",
+    "fr:title:laurent lantieri",
+    "fr:title:chirurgie de la main",
+    "fr:title:jean-michel dubernard",
+    "fr:title:norman bethune",
+    "fr:title:la chambre des officiers",
+    "fr:title:greffe (médecine)",
+    "fr:title:joseph murray (médecin)",
+    "fr:title:jean hamburger",
+    "fr:title:rené küss",
+    "fr:title:transplantation rénale",
+    "fr:title:transplantation cardiaque",
+    "fr:title:christiaan barnard",
+    "fr:title:norman shumway",
+    "fr:title:christian cabrol",
+    "fr:title:transplantation hépatique",
+    "fr:title:thomas starzl",
+    "fr:title:transplantation pulmonaire",
+    "fr:title:xénogreffe",
+    "fr:title:rejet de greffe",
+    "fr:title:chirurgie cardiaque",
+    "fr:title:circulation extracorporelle",
+    "fr:title:john heysham gibbon",
+    "fr:title:c. walton lillehei",
+    "fr:title:vivien thomas",
+    "fr:title:alfred blalock",
+    "fr:title:helen taussig",
+    "fr:title:michael e. debakey",
+    "fr:title:pontage coronarien",
+    "fr:title:rené favaloro",
+    "fr:title:alain carpentier",
+    "fr:title:cœur artificiel",
+    "fr:title:john charnley",
+    "fr:title:prothèse totale de hanche",
+    "fr:title:gavriil ilizarov",
+    "fr:title:fixateur externe",
+    "fr:title:ostéosynthèse",
+    "fr:title:vladimir demikhov",
+    "fr:title:serge voronoff",
+    "fr:title:magdi yacoub",
+    "fr:title:hamilton naki",
+    "fr:title:cœlioscopie",
+    "fr:title:endoscopie chirurgicale",
+    "fr:title:raoul palmer",
+    "fr:title:philippe mouret",
+    "fr:title:arthroscopie",
+    "fr:title:robot médical",
+    "fr:title:da vinci (chirurgie)",
+    "fr:title:opération lindbergh",
+    "fr:title:jacques marescaux",
+    "fr:title:chirurgie au laser",
+    "fr:title:lasik",
+    "fr:title:chirurgie ambulatoire",
+    "fr:title:chirurgie bariatrique",
+    "fr:title:orthopédie",
+    "fr:title:chirurgie digestive",
+    "fr:title:chirurgie vasculaire",
+    "fr:title:chirurgie thoracique",
+    "fr:title:chirurgie pédiatrique",
+    "fr:title:chirurgie fœtale",
+    "fr:title:bloc opératoire",
+    "fr:title:chirurgien",
+    "fr:title:infirmier de bloc opératoire",
+    "fr:title:instrument chirurgical",
+    "fr:title:bistouri",
+    "fr:title:suture (médecine)",
+    "fr:title:atul gawande",
+    "fr:title:complication (médecine)",
+    "fr:title:textilome",
+    "fr:title:musée d'histoire de la médecine (paris)",
+    "fr:title:la leçon d'anatomie du docteur tulp",
+    "fr:title:la clinique du docteur gross",
+    "fr:title:the knick",
+    "fr:title:réparer les vivants"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Th%C3%A9%C3%A2tre-anatomique-Padoue.JPG",
+    "title": "Théâtre-anatomique-Padoue.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Laproscopic_Surgery_Robot.jpg",
+    "title": "Laproscopic_Surgery_Robot.jpg"
+   }
+  }
+ ]
+}

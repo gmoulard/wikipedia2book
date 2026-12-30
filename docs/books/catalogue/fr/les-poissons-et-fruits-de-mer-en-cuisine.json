@@ -1,0 +1,2693 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-poissons-et-fruits-de-mer-en-cuisine",
+   "name": "Les poissons et fruits de mer en cuisine",
+   "book_title": "Les poissons et fruits de mer en cuisine",
+   "book_subtitle": "De l'étal à l'assiette",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "la pêche, l'élevage et la poissonnerie, les poissons, coquillages et crustacés, les conserves et salaisons, et les plats d'Europe et du monde",
+   "introduction": "Comment les articles de ce livre ont été choisis\nUn poisson change plusieurs fois de mains avant d'arriver dans l'assiette : pêcheur ou éleveur, halle à marée, mareyeur, poissonnier. Ce livre suit ce chemin, puis passe en cuisine, avec les poissons, les coquillages, les crustacés et les plats qu'on en fait, de la bouillabaisse au sushi.\n\nLe premier chapitre parle de pêche, d'élevage, de marchés et de cuissons simples. Les deux suivants présentent les espèces, d'abord les poissons, du bar au tilapia, puis les huîtres, les moules, les crabes, les calmars et les algues. Le quatrième explique comment on garde le poisson : morue salée, stockfisch, hareng saur, sardines en boîte, caviar et sauces de poisson. Viennent les soupes et les plats d'Europe et d'Amérique du Nord, et enfin les sushis, les poissons crus et des recettes d'Asie, d'Afrique, des Antilles et du Pacifique.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un plateau de fruits de mer avec huîtres, crevettes et bulots ; en dernière page, des maquereaux sur la glace d'un étal.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les articles sur les espèces parlent surtout de biologie et peu de cuisine. Certaines espèces sont menacées ou soumises à des quotas ; l'article sur la surpêche donne des repères. Les poissons d'eau douce n'ont ici que l'essentiel : la bibliothèque leur consacre un autre livre.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Hareng saur — Charles Cros\n\nIl était un grand mur blanc ― nu, nu, nu,\nContre le mur une échelle ― haute, haute, haute,\nEt, par terre, un hareng saur ― sec, sec, sec.\n\nIl vient, tenant dans ses mains ― sales, sales, sales,\nUn marteau lourd, un grand clou ― pointu, pointu, pointu,\nUn peloton de ficelle ― gros, gros, gros.\n\nAlors il monte à l’échelle ― haute, haute, haute,\nEt plante le clou pointu ― toc, toc, toc,\nTout en haut du grand mur nu ― nu, nu, nu.\n\nIl laisse aller le marteau ― qui tombe, qui tombe, qui tombe,\nAttache au clou la ficelle ― longue, longue, longue,\nEt, au bout, le hareng saur ― sec, sec, sec.\n\nIl redescend de l’échelle ― haute, haute, haute,\nL’emporte avec le marteau ― lourd, lourd, lourd ;\nEt puis, il s’en va ailleurs ― loin, loin, loin.\n\nEt, depuis, le hareng saur ― sec, sec, sec,\nAu bout de cette ficelle ― longue, longue, longue,\nTrès lentement se balance ― toujours, toujours, toujours.\n\nJ’ai composé cette histoire ― simple, simple, simple,\nPour mettre en fureur les gens ― graves, graves, graves,\nEt amuser les enfants ― petits, petits, petits.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Coffret_de_santal_(%C3%A9d._1879)/Le_Hareng_saur",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Poisson (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Fruits de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruits_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Produits de la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Produits_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Poissonnerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poissonnerie",
+     "selected": true
+    },
+    {
+     "title": "Poissonnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poissonnier",
+     "selected": true
+    },
+    {
+     "title": "Mareyage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mareyage",
+     "selected": true
+    },
+    {
+     "title": "Halle à marée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halle_%C3%A0_mar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Marché aux poissons de Tsukiji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/March%C3%A9_aux_poissons_de_Tsukiji",
+     "selected": true
+    },
+    {
+     "title": "Marché d'intérêt national de Rungis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/March%C3%A9_d%27int%C3%A9r%C3%AAt_national_de_Rungis",
+     "selected": true
+    },
+    {
+     "title": "Pêche (halieutique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%28halieutique%29",
+     "selected": true
+    },
+    {
+     "title": "Surpêche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surp%C3%AAche",
+     "selected": true
+    },
+    {
+     "title": "Marine Stewardship Council",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marine_Stewardship_Council",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaculture",
+     "selected": true
+    },
+    {
+     "title": "Pisciculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisciculture",
+     "selected": true
+    },
+    {
+     "title": "Conchyliculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conchyliculture",
+     "selected": true
+    },
+    {
+     "title": "Ostréiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ostr%C3%A9iculture",
+     "selected": true
+    },
+    {
+     "title": "Mytiliculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mytiliculture",
+     "selected": true
+    },
+    {
+     "title": "Élevage de crevettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_de_crevettes",
+     "selected": true
+    },
+    {
+     "title": "Saumure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumure",
+     "selected": true
+    },
+    {
+     "title": "Fumage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fumage",
+     "selected": true
+    },
+    {
+     "title": "Ikejime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ikejime",
+     "selected": true
+    },
+    {
+     "title": "Chaîne du froid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_du_froid",
+     "selected": true
+    },
+    {
+     "title": "Conserve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conserve",
+     "selected": true
+    },
+    {
+     "title": "Conserve de sardines à l'huile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conserve_de_sardines_%C3%A0_l%27huile",
+     "selected": true
+    },
+    {
+     "title": "Huile de foie de morue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_de_foie_de_morue",
+     "selected": true
+    },
+    {
+     "title": "Anisakis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anisakis",
+     "selected": true
+    },
+    {
+     "title": "Ciguatera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciguatera",
+     "selected": true
+    },
+    {
+     "title": "Court-bouillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Court-bouillon",
+     "selected": true
+    },
+    {
+     "title": "Fumet de poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fumet_de_poisson",
+     "selected": true
+    },
+    {
+     "title": "Sole meunière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sole_meuni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Croûte salée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cro%C3%BBte_sal%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Céphalopodes utilisés en cuisine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9phalopodes_utilis%C3%A9s_en_cuisine",
+     "selected": true
+    },
+    {
+     "title": "Poisson fumé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_fum%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Raie au beurre noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raie_au_beurre_noir",
+     "selected": true
+    },
+    {
+     "title": "Truite meunière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite_meuni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Dicentrarchus labrax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicentrarchus_labrax",
+     "selected": true
+    },
+    {
+     "title": "Sparus aurata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sparus_aurata",
+     "selected": true
+    },
+    {
+     "title": "Morue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morue",
+     "selected": true
+    },
+    {
+     "title": "Morue de l'Atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morue_de_l%27Atlantique",
+     "selected": true
+    },
+    {
+     "title": "Merlu commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merlu_commun",
+     "selected": true
+    },
+    {
+     "title": "Lieu noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lieu_noir",
+     "selected": true
+    },
+    {
+     "title": "Lieu jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lieu_jaune",
+     "selected": true
+    },
+    {
+     "title": "Merlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merlan",
+     "selected": true
+    },
+    {
+     "title": "Aiglefin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aiglefin",
+     "selected": true
+    },
+    {
+     "title": "Haddock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haddock",
+     "selected": true
+    },
+    {
+     "title": "Sole commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sole_commune",
+     "selected": true
+    },
+    {
+     "title": "Scophthalmus maximus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scophthalmus_maximus",
+     "selected": true
+    },
+    {
+     "title": "Pleuronectes platessa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pleuronectes_platessa",
+     "selected": true
+    },
+    {
+     "title": "Flétan de l'Atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fl%C3%A9tan_de_l%27Atlantique",
+     "selected": true
+    },
+    {
+     "title": "Raie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raie",
+     "selected": true
+    },
+    {
+     "title": "Baudroie commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baudroie_commune",
+     "selected": true
+    },
+    {
+     "title": "Mullus surmuletus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mullus_surmuletus",
+     "selected": true
+    },
+    {
+     "title": "Rascasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rascasse",
+     "selected": true
+    },
+    {
+     "title": "Zeus faber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zeus_faber",
+     "selected": true
+    },
+    {
+     "title": "Mérou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9rou",
+     "selected": true
+    },
+    {
+     "title": "Epinephelus marginatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Epinephelus_marginatus",
+     "selected": true
+    },
+    {
+     "title": "Conger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conger",
+     "selected": true
+    },
+    {
+     "title": "Anguille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille",
+     "selected": true
+    },
+    {
+     "title": "Lamproie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamproie",
+     "selected": true
+    },
+    {
+     "title": "Sardina pilchardus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sardina_pilchardus",
+     "selected": true
+    },
+    {
+     "title": "Engraulis encrasicolus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engraulis_encrasicolus",
+     "selected": true
+    },
+    {
+     "title": "Scomber scombrus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scomber_scombrus",
+     "selected": true
+    },
+    {
+     "title": "Clupea harengus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clupea_harengus",
+     "selected": true
+    },
+    {
+     "title": "Sprattus sprattus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sprattus_sprattus",
+     "selected": true
+    },
+    {
+     "title": "Thunnus thynnus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thunnus_thynnus",
+     "selected": true
+    },
+    {
+     "title": "Thunnus alalunga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thunnus_alalunga",
+     "selected": true
+    },
+    {
+     "title": "Thon jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thon_jaune",
+     "selected": true
+    },
+    {
+     "title": "Espadon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Espadon",
+     "selected": true
+    },
+    {
+     "title": "Bonite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonite",
+     "selected": true
+    },
+    {
+     "title": "Saumon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumon",
+     "selected": true
+    },
+    {
+     "title": "Salmo salar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmo_salar",
+     "selected": true
+    },
+    {
+     "title": "Truite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite",
+     "selected": true
+    },
+    {
+     "title": "Oncorhynchus mykiss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oncorhynchus_mykiss",
+     "selected": true
+    },
+    {
+     "title": "Acipenseridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acipenseridae",
+     "selected": true
+    },
+    {
+     "title": "Pangasianodon hypophthalmus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pangasianodon_hypophthalmus",
+     "selected": true
+    },
+    {
+     "title": "Tilapia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilapia",
+     "selected": true
+    },
+    {
+     "title": "Perche du Nil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perche_du_Nil",
+     "selected": true
+    },
+    {
+     "title": "Sander lucioperca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sander_lucioperca",
+     "selected": true
+    },
+    {
+     "title": "Brochet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brochet",
+     "selected": true
+    },
+    {
+     "title": "Éperlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89perlan",
+     "selected": true
+    },
+    {
+     "title": "Alose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alose",
+     "selected": true
+    },
+    {
+     "title": "Mugil cephalus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mugil_cephalus",
+     "selected": true
+    },
+    {
+     "title": "Saumonette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumonette",
+     "selected": true
+    },
+    {
+     "title": "Fugu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fugu",
+     "selected": true
+    },
+    {
+     "title": "Surimi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surimi",
+     "selected": true
+    },
+    {
+     "title": "Civelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civelle",
+     "selected": true
+    },
+    {
+     "title": "Huître",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hu%C3%AEtre",
+     "selected": true
+    },
+    {
+     "title": "Magallana gigas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magallana_gigas",
+     "selected": true
+    },
+    {
+     "title": "Ostrea edulis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ostrea_edulis",
+     "selected": true
+    },
+    {
+     "title": "Moule commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moule_commune",
+     "selected": true
+    },
+    {
+     "title": "Coquille Saint-Jacques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coquille_Saint-Jacques",
+     "selected": true
+    },
+    {
+     "title": "Pétoncle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9toncle",
+     "selected": true
+    },
+    {
+     "title": "Palourde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palourde",
+     "selected": true
+    },
+    {
+     "title": "Cerastoderma edule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerastoderma_edule",
+     "selected": true
+    },
+    {
+     "title": "Praire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Praire",
+     "selected": true
+    },
+    {
+     "title": "Buccinum undatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buccinum_undatum",
+     "selected": true
+    },
+    {
+     "title": "Bigorneau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bigorneau",
+     "selected": true
+    },
+    {
+     "title": "Haliotis tuberculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haliotis_tuberculata",
+     "selected": true
+    },
+    {
+     "title": "Amande de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amande_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Telline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Telline",
+     "selected": true
+    },
+    {
+     "title": "Pouce-pied",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouce-pied",
+     "selected": true
+    },
+    {
+     "title": "Echinoidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echinoidea",
+     "selected": true
+    },
+    {
+     "title": "Figue de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figue_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Calmar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calmar",
+     "selected": true
+    },
+    {
+     "title": "Pieuvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pieuvre",
+     "selected": true
+    },
+    {
+     "title": "Seiche (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seiche_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Homard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homard",
+     "selected": true
+    },
+    {
+     "title": "Homard européen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homard_europ%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Homard américain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homard_am%C3%A9ricain",
+     "selected": true
+    },
+    {
+     "title": "Palinuridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palinuridae",
+     "selected": true
+    },
+    {
+     "title": "Langoustine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langoustine",
+     "selected": true
+    },
+    {
+     "title": "Crabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crabe",
+     "selected": true
+    },
+    {
+     "title": "Cancer pagurus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cancer_pagurus",
+     "selected": true
+    },
+    {
+     "title": "Araignée de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araign%C3%A9e_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Maja squinado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maja_squinado",
+     "selected": true
+    },
+    {
+     "title": "Étrille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89trille",
+     "selected": true
+    },
+    {
+     "title": "Crabe royal du Kamtchatka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crabe_royal_du_Kamtchatka",
+     "selected": true
+    },
+    {
+     "title": "Chionoecetes opilio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chionoecetes_opilio",
+     "selected": true
+    },
+    {
+     "title": "Crevette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crevette",
+     "selected": true
+    },
+    {
+     "title": "Crevette grise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crevette_grise",
+     "selected": true
+    },
+    {
+     "title": "Écrevisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89crevisse",
+     "selected": true
+    },
+    {
+     "title": "Scyllaridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scyllaridae",
+     "selected": true
+    },
+    {
+     "title": "Aliger gigas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliger_gigas",
+     "selected": true
+    },
+    {
+     "title": "Algue alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Salicorne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salicorne",
+     "selected": true
+    },
+    {
+     "title": "Plateau de fruits de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plateau_de_fruits_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Crabe en mue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crabe_en_mue",
+     "selected": true
+    },
+    {
+     "title": "Demoiselles de Cherbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demoiselles_de_Cherbourg",
+     "selected": true
+    },
+    {
+     "title": "Morue salée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morue_sal%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Stockfisch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stockfisch",
+     "selected": true
+    },
+    {
+     "title": "Lutefisk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutefisk",
+     "selected": true
+    },
+    {
+     "title": "Hareng saur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hareng_saur",
+     "selected": true
+    },
+    {
+     "title": "Kipper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kipper",
+     "selected": true
+    },
+    {
+     "title": "Rollmops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rollmops",
+     "selected": true
+    },
+    {
+     "title": "Surströmming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surstr%C3%B6mming",
+     "selected": true
+    },
+    {
+     "title": "Hákarl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A1karl",
+     "selected": true
+    },
+    {
+     "title": "Rakfisk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rakfisk",
+     "selected": true
+    },
+    {
+     "title": "Gravlax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gravlax",
+     "selected": true
+    },
+    {
+     "title": "Saumon fumé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saumon_fum%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Anchois de Collioure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anchois_de_Collioure",
+     "selected": true
+    },
+    {
+     "title": "Anchoïade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancho%C3%AFade",
+     "selected": true
+    },
+    {
+     "title": "Tapenade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapenade",
+     "selected": true
+    },
+    {
+     "title": "Garum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garum",
+     "selected": true
+    },
+    {
+     "title": "Sauce de poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_de_poisson",
+     "selected": true
+    },
+    {
+     "title": "Pâte de crevettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_de_crevettes",
+     "selected": true
+    },
+    {
+     "title": "Sauce d'huître",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_d%27hu%C3%AEtre",
+     "selected": true
+    },
+    {
+     "title": "Pissalat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pissalat",
+     "selected": true
+    },
+    {
+     "title": "Sauce Worcestershire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_Worcestershire",
+     "selected": true
+    },
+    {
+     "title": "Katsuobushi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katsuobushi",
+     "selected": true
+    },
+    {
+     "title": "Dashi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dashi",
+     "selected": true
+    },
+    {
+     "title": "Caviar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caviar",
+     "selected": true
+    },
+    {
+     "title": "Rogue (anatomie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rogue_%28anatomie%29",
+     "selected": true
+    },
+    {
+     "title": "Œufs de lump",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92ufs_de_lump",
+     "selected": true
+    },
+    {
+     "title": "Poutargue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poutargue",
+     "selected": true
+    },
+    {
+     "title": "Œufs de saumon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92ufs_de_saumon",
+     "selected": true
+    },
+    {
+     "title": "Tobiko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tobiko",
+     "selected": true
+    },
+    {
+     "title": "Mojama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mojama",
+     "selected": true
+    },
+    {
+     "title": "Escavèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escav%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Escabèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escab%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Gwell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gwell",
+     "selected": true
+    },
+    {
+     "title": "La Belle-Iloise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle-Iloise",
+     "selected": true
+    },
+    {
+     "title": "Penn Sardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penn_Sardin",
+     "selected": true
+    },
+    {
+     "title": "Connétable (conserverie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conn%C3%A9table_%28conserverie%29",
+     "selected": true
+    },
+    {
+     "title": "Maquereau au vin blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maquereau_au_vin_blanc",
+     "selected": true
+    },
+    {
+     "title": "Caviar de Kalix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caviar_de_Kalix",
+     "selected": true
+    },
+    {
+     "title": "Shirako (gastronomie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shirako_%28gastronomie%29",
+     "selected": true
+    },
+    {
+     "title": "Acciughe sotto sale del Mar Ligure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acciughe_sotto_sale_del_Mar_Ligure",
+     "selected": true
+    },
+    {
+     "title": "Bouillabaisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillabaisse",
+     "selected": true
+    },
+    {
+     "title": "Bourride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourride",
+     "selected": true
+    },
+    {
+     "title": "Cotriade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotriade",
+     "selected": true
+    },
+    {
+     "title": "Chaudrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Soupe de poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_de_poisson",
+     "selected": true
+    },
+    {
+     "title": "Chaudrée de palourdes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudr%C3%A9e_de_palourdes",
+     "selected": true
+    },
+    {
+     "title": "Bisque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bisque",
+     "selected": true
+    },
+    {
+     "title": "Waterzooï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waterzoo%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Pôchouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4chouse",
+     "selected": true
+    },
+    {
+     "title": "Ttoro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ttoro",
+     "selected": true
+    },
+    {
+     "title": "Marmite de bonite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmite_de_bonite",
+     "selected": true
+    },
+    {
+     "title": "Caldeirada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caldeirada",
+     "selected": true
+    },
+    {
+     "title": "Cataplana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataplana",
+     "selected": true
+    },
+    {
+     "title": "Cacciucco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacciucco",
+     "selected": true
+    },
+    {
+     "title": "Kakavia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kakavia",
+     "selected": true
+    },
+    {
+     "title": "Oukha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oukha",
+     "selected": true
+    },
+    {
+     "title": "Suquet de peix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suquet_de_peix",
+     "selected": true
+    },
+    {
+     "title": "Beurre blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurre_blanc",
+     "selected": true
+    },
+    {
+     "title": "Sauce Nantua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_Nantua",
+     "selected": true
+    },
+    {
+     "title": "Homard à l'américaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homard_%C3%A0_l%27am%C3%A9ricaine",
+     "selected": true
+    },
+    {
+     "title": "Homard Thermidor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homard_Thermidor",
+     "selected": true
+    },
+    {
+     "title": "Guédille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9dille",
+     "selected": true
+    },
+    {
+     "title": "Huîtres Rockefeller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hu%C3%AEtres_Rockefeller",
+     "selected": true
+    },
+    {
+     "title": "Moules marinières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moules_marini%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Moules-frites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moules-frites",
+     "selected": true
+    },
+    {
+     "title": "Mouclade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouclade",
+     "selected": true
+    },
+    {
+     "title": "Éclade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89clade",
+     "selected": true
+    },
+    {
+     "title": "Brandade de morue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brandade_de_morue",
+     "selected": true
+    },
+    {
+     "title": "Acras de morue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acras_de_morue",
+     "selected": true
+    },
+    {
+     "title": "Estofinade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estofinade",
+     "selected": true
+    },
+    {
+     "title": "Bacalhau à Brás",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacalhau_%C3%A0_Br%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Bolinho de bacalhau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bolinho_de_bacalhau",
+     "selected": true
+    },
+    {
+     "title": "Sardinade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sardinade",
+     "selected": true
+    },
+    {
+     "title": "Fish and chips",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fish_and_chips",
+     "selected": true
+    },
+    {
+     "title": "Poisson pané",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_pan%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Kedgeree",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kedgeree",
+     "selected": true
+    },
+    {
+     "title": "Paella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paella",
+     "selected": true
+    },
+    {
+     "title": "Fideuà",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fideu%C3%A0",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti alle vongole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaghetti_alle_vongole",
+     "selected": true
+    },
+    {
+     "title": "Pasta con le sarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasta_con_le_sarde",
+     "selected": true
+    },
+    {
+     "title": "Sarde in saor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarde_in_saor",
+     "selected": true
+    },
+    {
+     "title": "Quenelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quenelle",
+     "selected": true
+    },
+    {
+     "title": "Gefilte fish",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gefilte_fish",
+     "selected": true
+    },
+    {
+     "title": "Anguille au vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anguille_au_vert",
+     "selected": true
+    },
+    {
+     "title": "Truite au bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Truite_au_bleu",
+     "selected": true
+    },
+    {
+     "title": "Escalope de saumon à l'oseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalope_de_saumon_%C3%A0_l%27oseille",
+     "selected": true
+    },
+    {
+     "title": "Koulibiak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koulibiak",
+     "selected": true
+    },
+    {
+     "title": "Poulpe à la galicienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulpe_%C3%A0_la_galicienne",
+     "selected": true
+    },
+    {
+     "title": "Clambake",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clambake",
+     "selected": true
+    },
+    {
+     "title": "Cioppino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cioppino",
+     "selected": true
+    },
+    {
+     "title": "Ceviche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceviche",
+     "selected": true
+    },
+    {
+     "title": "Tartare de saumon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tartare_de_saumon",
+     "selected": true
+    },
+    {
+     "title": "Bourride à la sétoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourride_%C3%A0_la_s%C3%A9toise",
+     "selected": true
+    },
+    {
+     "title": "Marmite dieppoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmite_dieppoise",
+     "selected": true
+    },
+    {
+     "title": "Matelote (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matelote_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Merlu koxkera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merlu_koxkera",
+     "selected": true
+    },
+    {
+     "title": "Kokotxa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kokotxa",
+     "selected": true
+    },
+    {
+     "title": "Txangurro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Txangurro",
+     "selected": true
+    },
+    {
+     "title": "Sarsuela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarsuela",
+     "selected": true
+    },
+    {
+     "title": "Lamproie à la bordelaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamproie_%C3%A0_la_bordelaise",
+     "selected": true
+    },
+    {
+     "title": "Civelles à la bilbayenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civelles_%C3%A0_la_bilbayenne",
+     "selected": true
+    },
+    {
+     "title": "Huîtres chaudes au champagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hu%C3%AEtres_chaudes_au_champagne",
+     "selected": true
+    },
+    {
+     "title": "Palourdes marinières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palourdes_marini%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Oursinade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oursinade",
+     "selected": true
+    },
+    {
+     "title": "Tielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tielle",
+     "selected": true
+    },
+    {
+     "title": "Arroz de marisco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arroz_de_marisco",
+     "selected": true
+    },
+    {
+     "title": "Bacalhau à Gomes de Sá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacalhau_%C3%A0_Gomes_de_S%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Baccalà mantecato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baccal%C3%A0_mantecato",
+     "selected": true
+    },
+    {
+     "title": "Brudet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brudet",
+     "selected": true
+    },
+    {
+     "title": "Caldéro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cald%C3%A9ro",
+     "selected": true
+    },
+    {
+     "title": "Halászlé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hal%C3%A1szl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cullen skink",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cullen_skink",
+     "selected": true
+    },
+    {
+     "title": "Gelée d'anguille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_d%27anguille",
+     "selected": true
+    },
+    {
+     "title": "Stargazy pie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stargazy_pie",
+     "selected": true
+    },
+    {
+     "title": "Kibbeling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kibbeling",
+     "selected": true
+    },
+    {
+     "title": "Plokkfiskur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plokkfiskur",
+     "selected": true
+    },
+    {
+     "title": "Steckerlfisch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steckerlfisch",
+     "selected": true
+    },
+    {
+     "title": "Rastégaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rast%C3%A9ga%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Sushi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sushi",
+     "selected": true
+    },
+    {
+     "title": "Sashimi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sashimi",
+     "selected": true
+    },
+    {
+     "title": "Makizushi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Makizushi",
+     "selected": true
+    },
+    {
+     "title": "Chirashi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirashi",
+     "selected": true
+    },
+    {
+     "title": "Tempura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tempura",
+     "selected": true
+    },
+    {
+     "title": "Kabayaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kabayaki",
+     "selected": true
+    },
+    {
+     "title": "Takoyaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Takoyaki",
+     "selected": true
+    },
+    {
+     "title": "Ikizukuri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ikizukuri",
+     "selected": true
+    },
+    {
+     "title": "Kamaboko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kamaboko",
+     "selected": true
+    },
+    {
+     "title": "Narutomaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Narutomaki",
+     "selected": true
+    },
+    {
+     "title": "Chikuwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chikuwa",
+     "selected": true
+    },
+    {
+     "title": "Boulette de poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulette_de_poisson",
+     "selected": true
+    },
+    {
+     "title": "Soupe d'ailerons de requin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupe_d%27ailerons_de_requin",
+     "selected": true
+    },
+    {
+     "title": "Yusheng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yusheng",
+     "selected": true
+    },
+    {
+     "title": "Chili de crabe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chili_de_crabe",
+     "selected": true
+    },
+    {
+     "title": "Crabe sauce d'huître",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crabe_sauce_d%27hu%C3%AEtre",
+     "selected": true
+    },
+    {
+     "title": "Tom yum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tom_yum",
+     "selected": true
+    },
+    {
+     "title": "Curry de tête de poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curry_de_t%C3%AAte_de_poisson",
+     "selected": true
+    },
+    {
+     "title": "Otak-otak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otak-otak",
+     "selected": true
+    },
+    {
+     "title": "Thiéboudiène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thi%C3%A9boudi%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Liboke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liboke",
+     "selected": true
+    },
+    {
+     "title": "Moqueca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moqueca",
+     "selected": true
+    },
+    {
+     "title": "Acarajé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acaraj%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Encebollado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encebollado",
+     "selected": true
+    },
+    {
+     "title": "Charmoula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charmoula",
+     "selected": true
+    },
+    {
+     "title": "Sayoudié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sayoudi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Le poisson cru, plat traditionnel du Pacifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_poisson_cru%2C_plat_traditionnel_du_Pacifique",
+     "selected": true
+    },
+    {
+     "title": "Poisson cru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poisson_cru",
+     "selected": true
+    },
+    {
+     "title": "Blaff de poissons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blaff_de_poissons",
+     "selected": true
+    },
+    {
+     "title": "Féroce d'avocat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9roce_d%27avocat",
+     "selected": true
+    },
+    {
+     "title": "Kinilaw",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kinilaw",
+     "selected": true
+    },
+    {
+     "title": "Sinigang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sinigang",
+     "selected": true
+    },
+    {
+     "title": "Huachinango a la veracruzana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huachinango_a_la_veracruzana",
+     "selected": true
+    },
+    {
+     "title": "Balchão",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balch%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Alose hilsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alose_hilsa",
+     "selected": true
+    },
+    {
+     "title": "Smörrebröd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sm%C3%B6rrebr%C3%B6d",
+     "selected": true
+    },
+    {
+     "title": "Janssons frestelse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Janssons_frestelse",
+     "selected": true
+    },
+    {
+     "title": "Toast Skagen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toast_Skagen",
+     "selected": true
+    },
+    {
+     "title": "Pissaladière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pissaladi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Salade niçoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_ni%C3%A7oise",
+     "selected": true
+    },
+    {
+     "title": "Court-bouillon de poissons à la créole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Court-bouillon_de_poissons_%C3%A0_la_cr%C3%A9ole",
+     "selected": true
+    },
+    {
+     "title": "Poke (plat)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poke_%28plat%29",
+     "selected": true
+    },
+    {
+     "title": "Ika mata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ika_mata",
+     "selected": true
+    },
+    {
+     "title": "Ikan bakar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ikan_bakar",
+     "selected": true
+    },
+    {
+     "title": "Hoe-deopbap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hoe-deopbap",
+     "selected": true
+    },
+    {
+     "title": "Sannakji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sannakji",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "De la mer à la cuisine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poisson (aliment)",
+      "fr:title:fruits de mer",
+      "fr:title:produits de la mer",
+      "fr:title:poissonnerie",
+      "fr:title:poissonnier",
+      "fr:title:mareyage",
+      "fr:title:halle à marée",
+      "fr:title:marché aux poissons de tsukiji",
+      "fr:title:marché d'intérêt national de rungis",
+      "fr:title:pêche (halieutique)",
+      "fr:title:surpêche",
+      "fr:title:marine stewardship council",
+      "fr:title:aquaculture",
+      "fr:title:pisciculture",
+      "fr:title:conchyliculture",
+      "fr:title:ostréiculture",
+      "fr:title:mytiliculture",
+      "fr:title:élevage de crevettes",
+      "fr:title:saumure",
+      "fr:title:fumage",
+      "fr:title:ikejime",
+      "fr:title:chaîne du froid",
+      "fr:title:conserve",
+      "fr:title:conserve de sardines à l'huile",
+      "fr:title:huile de foie de morue",
+      "fr:title:anisakis",
+      "fr:title:ciguatera",
+      "fr:title:court-bouillon",
+      "fr:title:fumet de poisson",
+      "fr:title:sole meunière",
+      "fr:title:croûte salée",
+      "fr:title:céphalopodes utilisés en cuisine",
+      "fr:title:poisson fumé",
+      "fr:title:raie au beurre noir",
+      "fr:title:truite meunière"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les poissons de l'étal",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dicentrarchus labrax",
+      "fr:title:sparus aurata",
+      "fr:title:morue",
+      "fr:title:morue de l'atlantique",
+      "fr:title:merlu commun",
+      "fr:title:lieu noir",
+      "fr:title:lieu jaune",
+      "fr:title:merlan",
+      "fr:title:aiglefin",
+      "fr:title:haddock",
+      "fr:title:sole commune",
+      "fr:title:scophthalmus maximus",
+      "fr:title:pleuronectes platessa",
+      "fr:title:flétan de l'atlantique",
+      "fr:title:raie",
+      "fr:title:baudroie commune",
+      "fr:title:mullus surmuletus",
+      "fr:title:rascasse",
+      "fr:title:zeus faber",
+      "fr:title:mérou",
+      "fr:title:epinephelus marginatus",
+      "fr:title:conger",
+      "fr:title:anguille",
+      "fr:title:lamproie",
+      "fr:title:sardina pilchardus",
+      "fr:title:engraulis encrasicolus",
+      "fr:title:scomber scombrus",
+      "fr:title:clupea harengus",
+      "fr:title:sprattus sprattus",
+      "fr:title:thunnus thynnus",
+      "fr:title:thunnus alalunga",
+      "fr:title:thon jaune",
+      "fr:title:espadon",
+      "fr:title:bonite",
+      "fr:title:saumon",
+      "fr:title:salmo salar",
+      "fr:title:truite",
+      "fr:title:oncorhynchus mykiss",
+      "fr:title:acipenseridae",
+      "fr:title:pangasianodon hypophthalmus",
+      "fr:title:tilapia",
+      "fr:title:perche du nil",
+      "fr:title:sander lucioperca",
+      "fr:title:brochet",
+      "fr:title:éperlan",
+      "fr:title:alose",
+      "fr:title:mugil cephalus",
+      "fr:title:saumonette",
+      "fr:title:fugu",
+      "fr:title:surimi",
+      "fr:title:civelle"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Coquillages, crustacés et mollusques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:huître",
+      "fr:title:magallana gigas",
+      "fr:title:ostrea edulis",
+      "fr:title:moule commune",
+      "fr:title:coquille saint-jacques",
+      "fr:title:pétoncle",
+      "fr:title:palourde",
+      "fr:title:cerastoderma edule",
+      "fr:title:praire",
+      "fr:title:buccinum undatum",
+      "fr:title:bigorneau",
+      "fr:title:haliotis tuberculata",
+      "fr:title:amande de mer",
+      "fr:title:telline",
+      "fr:title:pouce-pied",
+      "fr:title:echinoidea",
+      "fr:title:figue de mer",
+      "fr:title:calmar",
+      "fr:title:pieuvre",
+      "fr:title:seiche (animal)",
+      "fr:title:homard",
+      "fr:title:homard européen",
+      "fr:title:homard américain",
+      "fr:title:palinuridae",
+      "fr:title:langoustine",
+      "fr:title:crabe",
+      "fr:title:cancer pagurus",
+      "fr:title:araignée de mer",
+      "fr:title:maja squinado",
+      "fr:title:étrille",
+      "fr:title:crabe royal du kamtchatka",
+      "fr:title:chionoecetes opilio",
+      "fr:title:crevette",
+      "fr:title:crevette grise",
+      "fr:title:écrevisse",
+      "fr:title:scyllaridae",
+      "fr:title:aliger gigas",
+      "fr:title:algue alimentaire",
+      "fr:title:salicorne",
+      "fr:title:plateau de fruits de mer",
+      "fr:title:crabe en mue",
+      "fr:title:demoiselles de cherbourg"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Fumer, saler, sécher, mettre en boîte",
+     "level": 1,
+     "article_keys": [
+      "fr:title:morue salée",
+      "fr:title:stockfisch",
+      "fr:title:lutefisk",
+      "fr:title:hareng saur",
+      "fr:title:kipper",
+      "fr:title:rollmops",
+      "fr:title:surströmming",
+      "fr:title:hákarl",
+      "fr:title:rakfisk",
+      "fr:title:gravlax",
+      "fr:title:saumon fumé",
+      "fr:title:anchois de collioure",
+      "fr:title:anchoïade",
+      "fr:title:tapenade",
+      "fr:title:garum",
+      "fr:title:sauce de poisson",
+      "fr:title:pâte de crevettes",
+      "fr:title:sauce d'huître",
+      "fr:title:pissalat",
+      "fr:title:sauce worcestershire",
+      "fr:title:katsuobushi",
+      "fr:title:dashi",
+      "fr:title:caviar",
+      "fr:title:rogue (anatomie)",
+      "fr:title:œufs de lump",
+      "fr:title:poutargue",
+      "fr:title:œufs de saumon",
+      "fr:title:tobiko",
+      "fr:title:mojama",
+      "fr:title:escavèche",
+      "fr:title:escabèche",
+      "fr:title:gwell",
+      "fr:title:la belle-iloise",
+      "fr:title:penn sardin",
+      "fr:title:connétable (conserverie)",
+      "fr:title:maquereau au vin blanc",
+      "fr:title:caviar de kalix",
+      "fr:title:shirako (gastronomie)",
+      "fr:title:acciughe sotto sale del mar ligure"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Soupes et plats d'Europe et d'Amérique du Nord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bouillabaisse",
+      "fr:title:bourride",
+      "fr:title:cotriade",
+      "fr:title:chaudrée",
+      "fr:title:soupe de poisson",
+      "fr:title:chaudrée de palourdes",
+      "fr:title:bisque",
+      "fr:title:waterzooï",
+      "fr:title:pôchouse",
+      "fr:title:ttoro",
+      "fr:title:marmite de bonite",
+      "fr:title:caldeirada",
+      "fr:title:cataplana",
+      "fr:title:cacciucco",
+      "fr:title:kakavia",
+      "fr:title:oukha",
+      "fr:title:suquet de peix",
+      "fr:title:beurre blanc",
+      "fr:title:sauce nantua",
+      "fr:title:homard à l'américaine",
+      "fr:title:homard thermidor",
+      "fr:title:guédille",
+      "fr:title:huîtres rockefeller",
+      "fr:title:moules marinières",
+      "fr:title:moules-frites",
+      "fr:title:mouclade",
+      "fr:title:éclade",
+      "fr:title:brandade de morue",
+      "fr:title:acras de morue",
+      "fr:title:estofinade",
+      "fr:title:bacalhau à brás",
+      "fr:title:bolinho de bacalhau",
+      "fr:title:sardinade",
+      "fr:title:fish and chips",
+      "fr:title:poisson pané",
+      "fr:title:kedgeree",
+      "fr:title:paella",
+      "fr:title:fideuà",
+      "fr:title:spaghetti alle vongole",
+      "fr:title:pasta con le sarde",
+      "fr:title:sarde in saor",
+      "fr:title:quenelle",
+      "fr:title:gefilte fish",
+      "fr:title:anguille au vert",
+      "fr:title:truite au bleu",
+      "fr:title:escalope de saumon à l'oseille",
+      "fr:title:koulibiak",
+      "fr:title:poulpe à la galicienne",
+      "fr:title:clambake",
+      "fr:title:cioppino",
+      "fr:title:ceviche",
+      "fr:title:tartare de saumon",
+      "fr:title:bourride à la sétoise",
+      "fr:title:marmite dieppoise",
+      "fr:title:matelote (cuisine)",
+      "fr:title:merlu koxkera",
+      "fr:title:kokotxa",
+      "fr:title:txangurro",
+      "fr:title:sarsuela",
+      "fr:title:lamproie à la bordelaise",
+      "fr:title:civelles à la bilbayenne",
+      "fr:title:huîtres chaudes au champagne",
+      "fr:title:palourdes marinières",
+      "fr:title:oursinade",
+      "fr:title:tielle",
+      "fr:title:arroz de marisco",
+      "fr:title:bacalhau à gomes de sá",
+      "fr:title:baccalà mantecato",
+      "fr:title:brudet",
+      "fr:title:caldéro",
+      "fr:title:halászlé",
+      "fr:title:cullen skink",
+      "fr:title:gelée d'anguille",
+      "fr:title:stargazy pie",
+      "fr:title:kibbeling",
+      "fr:title:plokkfiskur",
+      "fr:title:steckerlfisch",
+      "fr:title:rastégaï"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Sushis, poissons crus et plats du monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sushi",
+      "fr:title:sashimi",
+      "fr:title:makizushi",
+      "fr:title:chirashi",
+      "fr:title:tempura",
+      "fr:title:kabayaki",
+      "fr:title:takoyaki",
+      "fr:title:ikizukuri",
+      "fr:title:kamaboko",
+      "fr:title:narutomaki",
+      "fr:title:chikuwa",
+      "fr:title:boulette de poisson",
+      "fr:title:soupe d'ailerons de requin",
+      "fr:title:yusheng",
+      "fr:title:chili de crabe",
+      "fr:title:crabe sauce d'huître",
+      "fr:title:tom yum",
+      "fr:title:curry de tête de poisson",
+      "fr:title:otak-otak",
+      "fr:title:thiéboudiène",
+      "fr:title:liboke",
+      "fr:title:moqueca",
+      "fr:title:acarajé",
+      "fr:title:encebollado",
+      "fr:title:charmoula",
+      "fr:title:sayoudié",
+      "fr:title:le poisson cru, plat traditionnel du pacifique",
+      "fr:title:poisson cru",
+      "fr:title:blaff de poissons",
+      "fr:title:féroce d'avocat",
+      "fr:title:kinilaw",
+      "fr:title:sinigang",
+      "fr:title:huachinango a la veracruzana",
+      "fr:title:balchão",
+      "fr:title:alose hilsa",
+      "fr:title:smörrebröd",
+      "fr:title:janssons frestelse",
+      "fr:title:toast skagen",
+      "fr:title:pissaladière",
+      "fr:title:salade niçoise",
+      "fr:title:court-bouillon de poissons à la créole",
+      "fr:title:poke (plat)",
+      "fr:title:ika mata",
+      "fr:title:ikan bakar",
+      "fr:title:hoe-deopbap",
+      "fr:title:sannakji"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:poisson (aliment)",
+    "fr:title:fruits de mer",
+    "fr:title:produits de la mer",
+    "fr:title:poissonnerie",
+    "fr:title:poissonnier",
+    "fr:title:mareyage",
+    "fr:title:halle à marée",
+    "fr:title:marché aux poissons de tsukiji",
+    "fr:title:marché d'intérêt national de rungis",
+    "fr:title:pêche (halieutique)",
+    "fr:title:surpêche",
+    "fr:title:marine stewardship council",
+    "fr:title:aquaculture",
+    "fr:title:pisciculture",
+    "fr:title:conchyliculture",
+    "fr:title:ostréiculture",
+    "fr:title:mytiliculture",
+    "fr:title:élevage de crevettes",
+    "fr:title:saumure",
+    "fr:title:fumage",
+    "fr:title:ikejime",
+    "fr:title:chaîne du froid",
+    "fr:title:conserve",
+    "fr:title:conserve de sardines à l'huile",
+    "fr:title:huile de foie de morue",
+    "fr:title:anisakis",
+    "fr:title:ciguatera",
+    "fr:title:court-bouillon",
+    "fr:title:fumet de poisson",
+    "fr:title:sole meunière",
+    "fr:title:croûte salée",
+    "fr:title:céphalopodes utilisés en cuisine",
+    "fr:title:poisson fumé",
+    "fr:title:raie au beurre noir",
+    "fr:title:truite meunière",
+    "fr:title:dicentrarchus labrax",
+    "fr:title:sparus aurata",
+    "fr:title:morue",
+    "fr:title:morue de l'atlantique",
+    "fr:title:merlu commun",
+    "fr:title:lieu noir",
+    "fr:title:lieu jaune",
+    "fr:title:merlan",
+    "fr:title:aiglefin",
+    "fr:title:haddock",
+    "fr:title:sole commune",
+    "fr:title:scophthalmus maximus",
+    "fr:title:pleuronectes platessa",
+    "fr:title:flétan de l'atlantique",
+    "fr:title:raie",
+    "fr:title:baudroie commune",
+    "fr:title:mullus surmuletus",
+    "fr:title:rascasse",
+    "fr:title:zeus faber",
+    "fr:title:mérou",
+    "fr:title:epinephelus marginatus",
+    "fr:title:conger",
+    "fr:title:anguille",
+    "fr:title:lamproie",
+    "fr:title:sardina pilchardus",
+    "fr:title:engraulis encrasicolus",
+    "fr:title:scomber scombrus",
+    "fr:title:clupea harengus",
+    "fr:title:sprattus sprattus",
+    "fr:title:thunnus thynnus",
+    "fr:title:thunnus alalunga",
+    "fr:title:thon jaune",
+    "fr:title:espadon",
+    "fr:title:bonite",
+    "fr:title:saumon",
+    "fr:title:salmo salar",
+    "fr:title:truite",
+    "fr:title:oncorhynchus mykiss",
+    "fr:title:acipenseridae",
+    "fr:title:pangasianodon hypophthalmus",
+    "fr:title:tilapia",
+    "fr:title:perche du nil",
+    "fr:title:sander lucioperca",
+    "fr:title:brochet",
+    "fr:title:éperlan",
+    "fr:title:alose",
+    "fr:title:mugil cephalus",
+    "fr:title:saumonette",
+    "fr:title:fugu",
+    "fr:title:surimi",
+    "fr:title:civelle",
+    "fr:title:huître",
+    "fr:title:magallana gigas",
+    "fr:title:ostrea edulis",
+    "fr:title:moule commune",
+    "fr:title:coquille saint-jacques",
+    "fr:title:pétoncle",
+    "fr:title:palourde",
+    "fr:title:cerastoderma edule",
+    "fr:title:praire",
+    "fr:title:buccinum undatum",
+    "fr:title:bigorneau",
+    "fr:title:haliotis tuberculata",
+    "fr:title:amande de mer",
+    "fr:title:telline",
+    "fr:title:pouce-pied",
+    "fr:title:echinoidea",
+    "fr:title:figue de mer",
+    "fr:title:calmar",
+    "fr:title:pieuvre",
+    "fr:title:seiche (animal)",
+    "fr:title:homard",
+    "fr:title:homard européen",
+    "fr:title:homard américain",
+    "fr:title:palinuridae",
+    "fr:title:langoustine",
+    "fr:title:crabe",
+    "fr:title:cancer pagurus",
+    "fr:title:araignée de mer",
+    "fr:title:maja squinado",
+    "fr:title:étrille",
+    "fr:title:crabe royal du kamtchatka",
+    "fr:title:chionoecetes opilio",
+    "fr:title:crevette",
+    "fr:title:crevette grise",
+    "fr:title:écrevisse",
+    "fr:title:scyllaridae",
+    "fr:title:aliger gigas",
+    "fr:title:algue alimentaire",
+    "fr:title:salicorne",
+    "fr:title:plateau de fruits de mer",
+    "fr:title:crabe en mue",
+    "fr:title:demoiselles de cherbourg",
+    "fr:title:morue salée",
+    "fr:title:stockfisch",
+    "fr:title:lutefisk",
+    "fr:title:hareng saur",
+    "fr:title:kipper",
+    "fr:title:rollmops",
+    "fr:title:surströmming",
+    "fr:title:hákarl",
+    "fr:title:rakfisk",
+    "fr:title:gravlax",
+    "fr:title:saumon fumé",
+    "fr:title:anchois de collioure",
+    "fr:title:anchoïade",
+    "fr:title:tapenade",
+    "fr:title:garum",
+    "fr:title:sauce de poisson",
+    "fr:title:pâte de crevettes",
+    "fr:title:sauce d'huître",
+    "fr:title:pissalat",
+    "fr:title:sauce worcestershire",
+    "fr:title:katsuobushi",
+    "fr:title:dashi",
+    "fr:title:caviar",
+    "fr:title:rogue (anatomie)",
+    "fr:title:œufs de lump",
+    "fr:title:poutargue",
+    "fr:title:œufs de saumon",
+    "fr:title:tobiko",
+    "fr:title:mojama",
+    "fr:title:escavèche",
+    "fr:title:escabèche",
+    "fr:title:gwell",
+    "fr:title:la belle-iloise",
+    "fr:title:penn sardin",
+    "fr:title:connétable (conserverie)",
+    "fr:title:maquereau au vin blanc",
+    "fr:title:caviar de kalix",
+    "fr:title:shirako (gastronomie)",
+    "fr:title:acciughe sotto sale del mar ligure",
+    "fr:title:bouillabaisse",
+    "fr:title:bourride",
+    "fr:title:cotriade",
+    "fr:title:chaudrée",
+    "fr:title:soupe de poisson",
+    "fr:title:chaudrée de palourdes",
+    "fr:title:bisque",
+    "fr:title:waterzooï",
+    "fr:title:pôchouse",
+    "fr:title:ttoro",
+    "fr:title:marmite de bonite",
+    "fr:title:caldeirada",
+    "fr:title:cataplana",
+    "fr:title:cacciucco",
+    "fr:title:kakavia",
+    "fr:title:oukha",
+    "fr:title:suquet de peix",
+    "fr:title:beurre blanc",
+    "fr:title:sauce nantua",
+    "fr:title:homard à l'américaine",
+    "fr:title:homard thermidor",
+    "fr:title:guédille",
+    "fr:title:huîtres rockefeller",
+    "fr:title:moules marinières",
+    "fr:title:moules-frites",
+    "fr:title:mouclade",
+    "fr:title:éclade",
+    "fr:title:brandade de morue",
+    "fr:title:acras de morue",
+    "fr:title:estofinade",
+    "fr:title:bacalhau à brás",
+    "fr:title:bolinho de bacalhau",
+    "fr:title:sardinade",
+    "fr:title:fish and chips",
+    "fr:title:poisson pané",
+    "fr:title:kedgeree",
+    "fr:title:paella",
+    "fr:title:fideuà",
+    "fr:title:spaghetti alle vongole",
+    "fr:title:pasta con le sarde",
+    "fr:title:sarde in saor",
+    "fr:title:quenelle",
+    "fr:title:gefilte fish",
+    "fr:title:anguille au vert",
+    "fr:title:truite au bleu",
+    "fr:title:escalope de saumon à l'oseille",
+    "fr:title:koulibiak",
+    "fr:title:poulpe à la galicienne",
+    "fr:title:clambake",
+    "fr:title:cioppino",
+    "fr:title:ceviche",
+    "fr:title:tartare de saumon",
+    "fr:title:bourride à la sétoise",
+    "fr:title:marmite dieppoise",
+    "fr:title:matelote (cuisine)",
+    "fr:title:merlu koxkera",
+    "fr:title:kokotxa",
+    "fr:title:txangurro",
+    "fr:title:sarsuela",
+    "fr:title:lamproie à la bordelaise",
+    "fr:title:civelles à la bilbayenne",
+    "fr:title:huîtres chaudes au champagne",
+    "fr:title:palourdes marinières",
+    "fr:title:oursinade",
+    "fr:title:tielle",
+    "fr:title:arroz de marisco",
+    "fr:title:bacalhau à gomes de sá",
+    "fr:title:baccalà mantecato",
+    "fr:title:brudet",
+    "fr:title:caldéro",
+    "fr:title:halászlé",
+    "fr:title:cullen skink",
+    "fr:title:gelée d'anguille",
+    "fr:title:stargazy pie",
+    "fr:title:kibbeling",
+    "fr:title:plokkfiskur",
+    "fr:title:steckerlfisch",
+    "fr:title:rastégaï",
+    "fr:title:sushi",
+    "fr:title:sashimi",
+    "fr:title:makizushi",
+    "fr:title:chirashi",
+    "fr:title:tempura",
+    "fr:title:kabayaki",
+    "fr:title:takoyaki",
+    "fr:title:ikizukuri",
+    "fr:title:kamaboko",
+    "fr:title:narutomaki",
+    "fr:title:chikuwa",
+    "fr:title:boulette de poisson",
+    "fr:title:soupe d'ailerons de requin",
+    "fr:title:yusheng",
+    "fr:title:chili de crabe",
+    "fr:title:crabe sauce d'huître",
+    "fr:title:tom yum",
+    "fr:title:curry de tête de poisson",
+    "fr:title:otak-otak",
+    "fr:title:thiéboudiène",
+    "fr:title:liboke",
+    "fr:title:moqueca",
+    "fr:title:acarajé",
+    "fr:title:encebollado",
+    "fr:title:charmoula",
+    "fr:title:sayoudié",
+    "fr:title:le poisson cru, plat traditionnel du pacifique",
+    "fr:title:poisson cru",
+    "fr:title:blaff de poissons",
+    "fr:title:féroce d'avocat",
+    "fr:title:kinilaw",
+    "fr:title:sinigang",
+    "fr:title:huachinango a la veracruzana",
+    "fr:title:balchão",
+    "fr:title:alose hilsa",
+    "fr:title:smörrebröd",
+    "fr:title:janssons frestelse",
+    "fr:title:toast skagen",
+    "fr:title:pissaladière",
+    "fr:title:salade niçoise",
+    "fr:title:court-bouillon de poissons à la créole",
+    "fr:title:poke (plat)",
+    "fr:title:ika mata",
+    "fr:title:ikan bakar",
+    "fr:title:hoe-deopbap",
+    "fr:title:sannakji"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Plateau_de_fruits_de_mer_03.jpg",
+    "title": "Plateau_de_fruits_de_mer_03.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Maquereaux_etal.jpg",
+    "title": "Maquereaux_etal.jpg"
+   }
+  }
+ ]
+}

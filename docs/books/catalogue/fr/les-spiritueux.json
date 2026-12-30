@@ -1,0 +1,2378 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-spiritueux",
+   "name": "Les spiritueux",
+   "book_title": "Les spiritueux",
+   "book_subtitle": "Eaux-de-vie, rhums et liqueurs, de l'alambic au verre",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "la distillation, le cognac et les eaux-de-vie de vin, de cidre et de grain, le rhum, la tequila et les alcools d'Asie, les fruits et les liqueurs",
+   "introduction": "Comment les articles de ce livre ont été choisis\nUn spiritueux naît deux fois : d'abord par la fermentation d'un fruit, d'un grain ou d'une plante, puis par la distillation, qui le sépare de la bière ou du vin. Ce livre suit ce chemin, de l'alambic au tonneau, puis fait le tour des eaux-de-vie du monde.\n\nLe premier chapitre présente l'alambic, la colonne, le bouilleur de cru, la part des anges et les mentions portées sur les étiquettes. Le deuxième réunit le cognac, l'armagnac, le calvados, les marcs et leurs cousins étrangers. Le troisième passe aux grains, avec les grandes familles de whisky, la vodka, le gin et le genièvre. Le quatrième va des rhums aux agaves du Mexique et aux alcools d'Asie et d'Afrique. Suivent les eaux-de-vie de fruits, l'absinthe, les amers et les liqueurs, puis la cuisine et la vie sociale.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un alambic à cognac en Charente ; en dernière page, des fûts dans un chai de calvados.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le whisky et les cocktails n'ont ici que l'essentiel : la bibliothèque leur consacre d'autres livres. L'abus d'alcool est dangereux pour la santé ; des articles sur l'alcoolisme et la loi Évin figurent au dernier chapitre.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Comédie de la soif (extrait) — Arthur Rimbaud\n\nÉternelles Ondines,\nDivisez l’eau fine ;\nVénus, sœur de l’azur,\nÉmeus le flot pur.\n\nJuifs errants de Norwège,\nDites-moi la neige ;\nAnciens exilés chers,\nDites-moi la mer…\n\n— Non, plus ces boissons pures, \nCes fleurs d’eau pour verres ; \nLégendes ni figures\nNe me désaltèrent ;\nChansonnier, ta filleule\nC’est ma soif si folle ;\nHydre intime, sans gueule,\nQui mine et désole !\n\nViens ! les vins sont aux plages, \nEt les flots, par millions !\nVois le bitter sauvage\nRouler du haut des monts ;\n\nGagnons, pèlerins sages,\nL’absinthe aux verts piliers…\n\nMoi — Plus ces paysages.\nQu’est l’ivresse, amis ?\n\nJ’aime autant, mieux, même\nPourrir dans l’étang,\nSous l’affreuse crème,\nPrès des bois flottants.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Illuminations_(%C3%A9d._1886)/%C2%AB_Nous_sommes_tes_grands_parents_%C2%BB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Boisson spiritueuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boisson_spiritueuse",
+     "selected": true
+    },
+    {
+     "title": "Eau-de-vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau-de-vie",
+     "selected": true
+    },
+    {
+     "title": "Distillation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distillation",
+     "selected": true
+    },
+    {
+     "title": "Alambic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alambic",
+     "selected": true
+    },
+    {
+     "title": "Aeneas Coffey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aeneas_Coffey",
+     "selected": true
+    },
+    {
+     "title": "Bouilleur de cru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouilleur_de_cru",
+     "selected": true
+    },
+    {
+     "title": "Distillerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distillerie",
+     "selected": true
+    },
+    {
+     "title": "Fermentation alcoolique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_alcoolique",
+     "selected": true
+    },
+    {
+     "title": "Degré d'alcool",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_d%27alcool",
+     "selected": true
+    },
+    {
+     "title": "Louis Joseph Gay-Lussac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Joseph_Gay-Lussac",
+     "selected": true
+    },
+    {
+     "title": "Tonneau (récipient)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonneau_%28r%C3%A9cipient%29",
+     "selected": true
+    },
+    {
+     "title": "Part des anges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Part_des_anges",
+     "selected": true
+    },
+    {
+     "title": "Rancio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rancio",
+     "selected": true
+    },
+    {
+     "title": "Marc de raisin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_de_raisin",
+     "selected": true
+    },
+    {
+     "title": "Mélasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lasse",
+     "selected": true
+    },
+    {
+     "title": "Méthanol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thanol",
+     "selected": true
+    },
+    {
+     "title": "Accise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accise",
+     "selected": true
+    },
+    {
+     "title": "Prohibition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prohibition",
+     "selected": true
+    },
+    {
+     "title": "Alcool dénaturé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcool_d%C3%A9natur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Alambic à colonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alambic_%C3%A0_colonne",
+     "selected": true
+    },
+    {
+     "title": "Alambic charentais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alambic_charentais",
+     "selected": true
+    },
+    {
+     "title": "Appareil de Pistorius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_de_Pistorius",
+     "selected": true
+    },
+    {
+     "title": "Mentions de vieillissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mentions_de_vieillissement",
+     "selected": true
+    },
+    {
+     "title": "De consideratione quintae essentiae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_consideratione_quintae_essentiae",
+     "selected": true
+    },
+    {
+     "title": "Liber de arte distillandi de simplicibus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liber_de_arte_distillandi_de_simplicibus",
+     "selected": true
+    },
+    {
+     "title": "Cognac (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cognac_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Bureau national interprofessionnel du cognac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bureau_national_interprofessionnel_du_cognac",
+     "selected": true
+    },
+    {
+     "title": "Hennessy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hennessy",
+     "selected": true
+    },
+    {
+     "title": "Martell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martell",
+     "selected": true
+    },
+    {
+     "title": "Courvoisier (cognac)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courvoisier_%28cognac%29",
+     "selected": true
+    },
+    {
+     "title": "Camus (cognac)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camus_%28cognac%29",
+     "selected": true
+    },
+    {
+     "title": "Otard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otard",
+     "selected": true
+    },
+    {
+     "title": "Delamain (cognac)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Delamain_%28cognac%29",
+     "selected": true
+    },
+    {
+     "title": "Trebbiano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trebbiano",
+     "selected": true
+    },
+    {
+     "title": "Folle-blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Folle-blanche",
+     "selected": true
+    },
+    {
+     "title": "Colombar (cépage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colombar_%28c%C3%A9page%29",
+     "selected": true
+    },
+    {
+     "title": "Fine Champagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fine_Champagne",
+     "selected": true
+    },
+    {
+     "title": "Crus de cognac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crus_de_cognac",
+     "selected": true
+    },
+    {
+     "title": "Pineau des Charentes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pineau_des_Charentes",
+     "selected": true
+    },
+    {
+     "title": "Armagnac (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armagnac_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Floc de Gascogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Floc_de_Gascogne",
+     "selected": true
+    },
+    {
+     "title": "Baco blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baco_blanc",
+     "selected": true
+    },
+    {
+     "title": "Calvados (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calvados_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Pommeau de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pommeau_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Lambig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambig",
+     "selected": true
+    },
+    {
+     "title": "Trou normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trou_normand",
+     "selected": true
+    },
+    {
+     "title": "Marc (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Marc de Bourgogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_de_Bourgogne",
+     "selected": true
+    },
+    {
+     "title": "Marc champenois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_champenois",
+     "selected": true
+    },
+    {
+     "title": "Marc d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Marc du Jura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_du_Jura",
+     "selected": true
+    },
+    {
+     "title": "Grappa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grappa",
+     "selected": true
+    },
+    {
+     "title": "Pisco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisco",
+     "selected": true
+    },
+    {
+     "title": "Metaxa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Metaxa",
+     "selected": true
+    },
+    {
+     "title": "Tsípouro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ts%C3%ADpouro",
+     "selected": true
+    },
+    {
+     "title": "Zivanía",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zivan%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Rakija",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rakija",
+     "selected": true
+    },
+    {
+     "title": "Orujo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orujo",
+     "selected": true
+    },
+    {
+     "title": "Fine (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fine_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Fine Bordeaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fine_Bordeaux",
+     "selected": true
+    },
+    {
+     "title": "Brandy (alcool)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brandy_%28alcool%29",
+     "selected": true
+    },
+    {
+     "title": "Brandy de xérès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brandy_de_x%C3%A9r%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Ararat (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ararat_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Fine du Maine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fine_du_Maine",
+     "selected": true
+    },
+    {
+     "title": "Applejack",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Applejack",
+     "selected": true
+    },
+    {
+     "title": "Tchatcha (alcool)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tchatcha_%28alcool%29",
+     "selected": true
+    },
+    {
+     "title": "Whisky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Whisky",
+     "selected": true
+    },
+    {
+     "title": "Scotch whisky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scotch_whisky",
+     "selected": true
+    },
+    {
+     "title": "Single malt whisky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Single_malt_whisky",
+     "selected": true
+    },
+    {
+     "title": "Blend",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blend",
+     "selected": true
+    },
+    {
+     "title": "Irish whiskey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irish_whiskey",
+     "selected": true
+    },
+    {
+     "title": "Bourbon (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourbon_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Tennessee whiskey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tennessee_whiskey",
+     "selected": true
+    },
+    {
+     "title": "Rye whisky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rye_whisky",
+     "selected": true
+    },
+    {
+     "title": "Whisky japonais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Whisky_japonais",
+     "selected": true
+    },
+    {
+     "title": "Whisky breton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Whisky_breton",
+     "selected": true
+    },
+    {
+     "title": "Poteen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poteen",
+     "selected": true
+    },
+    {
+     "title": "Malt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malt",
+     "selected": true
+    },
+    {
+     "title": "Vodka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vodka",
+     "selected": true
+    },
+    {
+     "title": "Smirnoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Smirnoff",
+     "selected": true
+    },
+    {
+     "title": "Absolut Vodka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Absolut_Vodka",
+     "selected": true
+    },
+    {
+     "title": "Stolitchnaïa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stolitchna%C3%AFa",
+     "selected": true
+    },
+    {
+     "title": "Żubrówka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%BBubr%C3%B3wka",
+     "selected": true
+    },
+    {
+     "title": "Belvedere (vodka)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belvedere_%28vodka%29",
+     "selected": true
+    },
+    {
+     "title": "Finlandia (vodka)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finlandia_%28vodka%29",
+     "selected": true
+    },
+    {
+     "title": "Gin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin",
+     "selected": true
+    },
+    {
+     "title": "Gin tonic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin_tonic",
+     "selected": true
+    },
+    {
+     "title": "Péket",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ket",
+     "selected": true
+    },
+    {
+     "title": "Baie de genièvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baie_de_geni%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Juniperus communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juniperus_communis",
+     "selected": true
+    },
+    {
+     "title": "Bombay Sapphire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombay_Sapphire",
+     "selected": true
+    },
+    {
+     "title": "Sloe gin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sloe_gin",
+     "selected": true
+    },
+    {
+     "title": "Aquavit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquavit",
+     "selected": true
+    },
+    {
+     "title": "Brennivín",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brenniv%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Schnaps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schnaps",
+     "selected": true
+    },
+    {
+     "title": "Horilka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horilka",
+     "selected": true
+    },
+    {
+     "title": "Genièvre (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geni%C3%A8vre_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Old Tom gin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Old_Tom_gin",
+     "selected": true
+    },
+    {
+     "title": "Gin Craze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin_Craze",
+     "selected": true
+    },
+    {
+     "title": "Gin Gordon’s",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin_Gordon%E2%80%99s",
+     "selected": true
+    },
+    {
+     "title": "Beefeater",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beefeater",
+     "selected": true
+    },
+    {
+     "title": "Gin De Mahón",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin_De_Mah%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Brännvin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Br%C3%A4nnvin",
+     "selected": true
+    },
+    {
+     "title": "Eau-de-vie de bière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau-de-vie_de_bi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Rhum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum",
+     "selected": true
+    },
+    {
+     "title": "Rhum agricole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_agricole",
+     "selected": true
+    },
+    {
+     "title": "Rhum industriel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_industriel",
+     "selected": true
+    },
+    {
+     "title": "Rhum de Martinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_de_Martinique",
+     "selected": true
+    },
+    {
+     "title": "Rhum de Guadeloupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_de_Guadeloupe",
+     "selected": true
+    },
+    {
+     "title": "Rhum de La Réunion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_de_La_R%C3%A9union",
+     "selected": true
+    },
+    {
+     "title": "Rhum arrangé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_arrang%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Rhum Barbancourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_Barbancourt",
+     "selected": true
+    },
+    {
+     "title": "Rhum Clément",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_Cl%C3%A9ment",
+     "selected": true
+    },
+    {
+     "title": "Rhum J.M",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_J.M",
+     "selected": true
+    },
+    {
+     "title": "Distillerie Damoiseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distillerie_Damoiseau",
+     "selected": true
+    },
+    {
+     "title": "Rhum Trois Rivières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhum_Trois_Rivi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Bacardí",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacard%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Havana Club",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Havana_Club",
+     "selected": true
+    },
+    {
+     "title": "Captain Morgan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Captain_Morgan",
+     "selected": true
+    },
+    {
+     "title": "Appleton Estate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appleton_Estate",
+     "selected": true
+    },
+    {
+     "title": "Grog",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grog",
+     "selected": true
+    },
+    {
+     "title": "Ti-punch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ti-punch",
+     "selected": true
+    },
+    {
+     "title": "Punch (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Punch_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Canne à sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canne_%C3%A0_sucre",
+     "selected": true
+    },
+    {
+     "title": "Vesou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vesou",
+     "selected": true
+    },
+    {
+     "title": "Clairin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clairin",
+     "selected": true
+    },
+    {
+     "title": "Cachaça",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacha%C3%A7a",
+     "selected": true
+    },
+    {
+     "title": "Habitation Clément",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Habitation_Cl%C3%A9ment",
+     "selected": true
+    },
+    {
+     "title": "Tequila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tequila",
+     "selected": true
+    },
+    {
+     "title": "Mezcal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mezcal",
+     "selected": true
+    },
+    {
+     "title": "Agave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agave",
+     "selected": true
+    },
+    {
+     "title": "Raicilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raicilla",
+     "selected": true
+    },
+    {
+     "title": "Sotol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sotol",
+     "selected": true
+    },
+    {
+     "title": "Bacanora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacanora",
+     "selected": true
+    },
+    {
+     "title": "Aguardiente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aguardiente",
+     "selected": true
+    },
+    {
+     "title": "Arrack",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arrack",
+     "selected": true
+    },
+    {
+     "title": "Arak (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arak_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Rakı",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rak%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Ouzo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouzo",
+     "selected": true
+    },
+    {
+     "title": "Mastika",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mastika",
+     "selected": true
+    },
+    {
+     "title": "Baijiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baijiu",
+     "selected": true
+    },
+    {
+     "title": "Maotai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maotai",
+     "selected": true
+    },
+    {
+     "title": "Kaoliang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaoliang",
+     "selected": true
+    },
+    {
+     "title": "Erguotou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erguotou",
+     "selected": true
+    },
+    {
+     "title": "Soju",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soju",
+     "selected": true
+    },
+    {
+     "title": "Awamori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Awamori",
+     "selected": true
+    },
+    {
+     "title": "Fenny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenny",
+     "selected": true
+    },
+    {
+     "title": "Sodabi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sodabi",
+     "selected": true
+    },
+    {
+     "title": "Koutoukou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koutoukou",
+     "selected": true
+    },
+    {
+     "title": "Waragi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waragi",
+     "selected": true
+    },
+    {
+     "title": "Ogogoro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ogogoro",
+     "selected": true
+    },
+    {
+     "title": "Boukha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boukha",
+     "selected": true
+    },
+    {
+     "title": "Mahia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mahia",
+     "selected": true
+    },
+    {
+     "title": "Mirto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirto",
+     "selected": true
+    },
+    {
+     "title": "Arkhi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arkhi",
+     "selected": true
+    },
+    {
+     "title": "Vin de palme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_palme",
+     "selected": true
+    },
+    {
+     "title": "Navy rum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navy_rum",
+     "selected": true
+    },
+    {
+     "title": "Stroh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stroh",
+     "selected": true
+    },
+    {
+     "title": "Grogue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grogue",
+     "selected": true
+    },
+    {
+     "title": "Charanda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charanda",
+     "selected": true
+    },
+    {
+     "title": "Pox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pox",
+     "selected": true
+    },
+    {
+     "title": "Cocoroco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cocoroco",
+     "selected": true
+    },
+    {
+     "title": "Guaro (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guaro_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Shōchū (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sh%C5%8Dch%C5%AB_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Thibarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thibarine",
+     "selected": true
+    },
+    {
+     "title": "Kirsch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirsch",
+     "selected": true
+    },
+    {
+     "title": "Kirsch de Fougerolles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirsch_de_Fougerolles",
+     "selected": true
+    },
+    {
+     "title": "Slivovitz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Slivovitz",
+     "selected": true
+    },
+    {
+     "title": "Pálinka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A1linka",
+     "selected": true
+    },
+    {
+     "title": "Țuică",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C8%9Auic%C4%83",
+     "selected": true
+    },
+    {
+     "title": "Bon-Chrétien Williams",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bon-Chr%C3%A9tien_Williams",
+     "selected": true
+    },
+    {
+     "title": "Damassine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Damassine",
+     "selected": true
+    },
+    {
+     "title": "Abricotine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abricotine",
+     "selected": true
+    },
+    {
+     "title": "Williamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Williamine",
+     "selected": true
+    },
+    {
+     "title": "Absinthe (spiritueux)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Absinthe_%28spiritueux%29",
+     "selected": true
+    },
+    {
+     "title": "Pastis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastis",
+     "selected": true
+    },
+    {
+     "title": "Pernod",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pernod",
+     "selected": true
+    },
+    {
+     "title": "Pernod Ricard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pernod_Ricard",
+     "selected": true
+    },
+    {
+     "title": "Paul Ricard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Ricard",
+     "selected": true
+    },
+    {
+     "title": "Anisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anisette",
+     "selected": true
+    },
+    {
+     "title": "Sambuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambuca",
+     "selected": true
+    },
+    {
+     "title": "Fernet-Branca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fernet-Branca",
+     "selected": true
+    },
+    {
+     "title": "Jägermeister",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A4germeister",
+     "selected": true
+    },
+    {
+     "title": "Underberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Underberg",
+     "selected": true
+    },
+    {
+     "title": "Campari Group",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campari_Group",
+     "selected": true
+    },
+    {
+     "title": "Picon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picon",
+     "selected": true
+    },
+    {
+     "title": "Chartreuse (liqueur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chartreuse_%28liqueur%29",
+     "selected": true
+    },
+    {
+     "title": "Génépi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9pi",
+     "selected": true
+    },
+    {
+     "title": "Verveine du Velay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verveine_du_Velay",
+     "selected": true
+    },
+    {
+     "title": "Liqueur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liqueur",
+     "selected": true
+    },
+    {
+     "title": "Crème de cassis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_de_cassis",
+     "selected": true
+    },
+    {
+     "title": "Grand Marnier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Marnier",
+     "selected": true
+    },
+    {
+     "title": "Cointreau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cointreau",
+     "selected": true
+    },
+    {
+     "title": "Triple sec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triple_sec",
+     "selected": true
+    },
+    {
+     "title": "Curaçao (liqueur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cura%C3%A7ao_%28liqueur%29",
+     "selected": true
+    },
+    {
+     "title": "Marie Brizard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Brizard",
+     "selected": true
+    },
+    {
+     "title": "Limoncello",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Limoncello",
+     "selected": true
+    },
+    {
+     "title": "Amaretto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amaretto",
+     "selected": true
+    },
+    {
+     "title": "Marasquin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marasquin",
+     "selected": true
+    },
+    {
+     "title": "Guignolet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guignolet",
+     "selected": true
+    },
+    {
+     "title": "Drambuie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drambuie",
+     "selected": true
+    },
+    {
+     "title": "Baileys Irish Cream",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baileys_Irish_Cream",
+     "selected": true
+    },
+    {
+     "title": "Kahlúa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kahl%C3%BAa",
+     "selected": true
+    },
+    {
+     "title": "Advocaat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Advocaat",
+     "selected": true
+    },
+    {
+     "title": "Malibu (alcool)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malibu_%28alcool%29",
+     "selected": true
+    },
+    {
+     "title": "Frangelico",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frangelico",
+     "selected": true
+    },
+    {
+     "title": "Get 27",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Get_27",
+     "selected": true
+    },
+    {
+     "title": "Kummel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kummel",
+     "selected": true
+    },
+    {
+     "title": "Goldwasser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goldwasser",
+     "selected": true
+    },
+    {
+     "title": "Arquebuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arquebuse",
+     "selected": true
+    },
+    {
+     "title": "Becherovka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Becherovka",
+     "selected": true
+    },
+    {
+     "title": "Hypocras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypocras",
+     "selected": true
+    },
+    {
+     "title": "Ratafia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ratafia",
+     "selected": true
+    },
+    {
+     "title": "Geist (spiritueux)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geist_%28spiritueux%29",
+     "selected": true
+    },
+    {
+     "title": "Himbeergeist",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Himbeergeist",
+     "selected": true
+    },
+    {
+     "title": "Quetsch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quetsch",
+     "selected": true
+    },
+    {
+     "title": "Vieille Prune de Souillac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vieille_Prune_de_Souillac",
+     "selected": true
+    },
+    {
+     "title": "Mirabelle de Lorraine (eau de vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirabelle_de_Lorraine_%28eau_de_vie%29",
+     "selected": true
+    },
+    {
+     "title": "Barackpálinka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barackp%C3%A1linka",
+     "selected": true
+    },
+    {
+     "title": "Eau-de-vie d'alisier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau-de-vie_d%27alisier",
+     "selected": true
+    },
+    {
+     "title": "Bénédictine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9n%C3%A9dictine",
+     "selected": true
+    },
+    {
+     "title": "Izarra (liqueur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Izarra_%28liqueur%29",
+     "selected": true
+    },
+    {
+     "title": "Menthe-pastille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menthe-pastille",
+     "selected": true
+    },
+    {
+     "title": "Ginjinha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginjinha",
+     "selected": true
+    },
+    {
+     "title": "Midori (liqueur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Midori_%28liqueur%29",
+     "selected": true
+    },
+    {
+     "title": "Parfait Amour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parfait_Amour",
+     "selected": true
+    },
+    {
+     "title": "Liqueur de café",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liqueur_de_caf%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Liqueur de Chambord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liqueur_de_Chambord",
+     "selected": true
+    },
+    {
+     "title": "Southern Comfort (liqueur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Southern_Comfort_%28liqueur%29",
+     "selected": true
+    },
+    {
+     "title": "Amarula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amarula",
+     "selected": true
+    },
+    {
+     "title": "Prunelle de Bourgogne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunelle_de_Bourgogne",
+     "selected": true
+    },
+    {
+     "title": "Vana Tallinn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vana_Tallinn",
+     "selected": true
+    },
+    {
+     "title": "Patxaran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patxaran",
+     "selected": true
+    },
+    {
+     "title": "Acerum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acerum",
+     "selected": true
+    },
+    {
+     "title": "Cocktail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cocktail",
+     "selected": true
+    },
+    {
+     "title": "Mixologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mixologie",
+     "selected": true
+    },
+    {
+     "title": "Barman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barman",
+     "selected": true
+    },
+    {
+     "title": "Jerry Thomas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jerry_Thomas",
+     "selected": true
+    },
+    {
+     "title": "Digestif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digestif",
+     "selected": true
+    },
+    {
+     "title": "Apéritif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ap%C3%A9ritif",
+     "selected": true
+    },
+    {
+     "title": "Flambage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flambage",
+     "selected": true
+    },
+    {
+     "title": "Baba au rhum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baba_au_rhum",
+     "selected": true
+    },
+    {
+     "title": "Crêpe Suzette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%AApe_Suzette",
+     "selected": true
+    },
+    {
+     "title": "Alcoolisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcoolisme",
+     "selected": true
+    },
+    {
+     "title": "Consommation d'alcool",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consommation_d%27alcool",
+     "selected": true
+    },
+    {
+     "title": "Consommation d'alcool en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consommation_d%27alcool_en_France",
+     "selected": true
+    },
+    {
+     "title": "Loi Évin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_%C3%89vin",
+     "selected": true
+    },
+    {
+     "title": "Ivresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivresse",
+     "selected": true
+    },
+    {
+     "title": "Unité d'alcool",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9_d%27alcool",
+     "selected": true
+    },
+    {
+     "title": "Diageo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diageo",
+     "selected": true
+    },
+    {
+     "title": "William Grant & Sons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Grant_%26_Sons",
+     "selected": true
+    },
+    {
+     "title": "Brown-Forman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brown-Forman",
+     "selected": true
+    },
+    {
+     "title": "La Martiniquaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Martiniquaise",
+     "selected": true
+    },
+    {
+     "title": "Groupe Rémy Cointreau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_R%C3%A9my_Cointreau",
+     "selected": true
+    },
+    {
+     "title": "Colonel (sorbet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonel_%28sorbet%29",
+     "selected": true
+    },
+    {
+     "title": "Queimada (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queimada_%28boisson%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Distillation, fûts et règles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:boisson spiritueuse",
+      "fr:title:eau-de-vie",
+      "fr:title:distillation",
+      "fr:title:alambic",
+      "fr:title:aeneas coffey",
+      "fr:title:bouilleur de cru",
+      "fr:title:distillerie",
+      "fr:title:fermentation alcoolique",
+      "fr:title:degré d'alcool",
+      "fr:title:louis joseph gay-lussac",
+      "fr:title:tonneau (récipient)",
+      "fr:title:part des anges",
+      "fr:title:rancio",
+      "fr:title:marc de raisin",
+      "fr:title:mélasse",
+      "fr:title:méthanol",
+      "fr:title:accise",
+      "fr:title:prohibition",
+      "fr:title:alcool dénaturé",
+      "fr:title:alambic à colonne",
+      "fr:title:alambic charentais",
+      "fr:title:appareil de pistorius",
+      "fr:title:mentions de vieillissement",
+      "fr:title:de consideratione quintae essentiae",
+      "fr:title:liber de arte distillandi de simplicibus"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Cognac, armagnac, calvados et eaux-de-vie de vin",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cognac (eau-de-vie)",
+      "fr:title:bureau national interprofessionnel du cognac",
+      "fr:title:hennessy",
+      "fr:title:martell",
+      "fr:title:courvoisier (cognac)",
+      "fr:title:camus (cognac)",
+      "fr:title:otard",
+      "fr:title:delamain (cognac)",
+      "fr:title:trebbiano",
+      "fr:title:folle-blanche",
+      "fr:title:colombar (cépage)",
+      "fr:title:fine champagne",
+      "fr:title:crus de cognac",
+      "fr:title:pineau des charentes",
+      "fr:title:armagnac (eau-de-vie)",
+      "fr:title:floc de gascogne",
+      "fr:title:baco blanc",
+      "fr:title:calvados (eau-de-vie)",
+      "fr:title:pommeau de normandie",
+      "fr:title:lambig",
+      "fr:title:trou normand",
+      "fr:title:marc (eau-de-vie)",
+      "fr:title:marc de bourgogne",
+      "fr:title:marc champenois",
+      "fr:title:marc d'alsace",
+      "fr:title:marc du jura",
+      "fr:title:grappa",
+      "fr:title:pisco",
+      "fr:title:metaxa",
+      "fr:title:tsípouro",
+      "fr:title:zivanía",
+      "fr:title:rakija",
+      "fr:title:orujo",
+      "fr:title:fine (eau-de-vie)",
+      "fr:title:fine bordeaux",
+      "fr:title:brandy (alcool)",
+      "fr:title:brandy de xérès",
+      "fr:title:ararat (boisson)",
+      "fr:title:fine du maine",
+      "fr:title:applejack",
+      "fr:title:tchatcha (alcool)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Whiskys, vodkas, gins et alcools de grain",
+     "level": 1,
+     "article_keys": [
+      "fr:title:whisky",
+      "fr:title:scotch whisky",
+      "fr:title:single malt whisky",
+      "fr:title:blend",
+      "fr:title:irish whiskey",
+      "fr:title:bourbon (eau-de-vie)",
+      "fr:title:tennessee whiskey",
+      "fr:title:rye whisky",
+      "fr:title:whisky japonais",
+      "fr:title:whisky breton",
+      "fr:title:poteen",
+      "fr:title:malt",
+      "fr:title:vodka",
+      "fr:title:smirnoff",
+      "fr:title:absolut vodka",
+      "fr:title:stolitchnaïa",
+      "fr:title:żubrówka",
+      "fr:title:belvedere (vodka)",
+      "fr:title:finlandia (vodka)",
+      "fr:title:gin",
+      "fr:title:gin tonic",
+      "fr:title:péket",
+      "fr:title:baie de genièvre",
+      "fr:title:juniperus communis",
+      "fr:title:bombay sapphire",
+      "fr:title:sloe gin",
+      "fr:title:aquavit",
+      "fr:title:brennivín",
+      "fr:title:schnaps",
+      "fr:title:horilka",
+      "fr:title:genièvre (boisson)",
+      "fr:title:old tom gin",
+      "fr:title:gin craze",
+      "fr:title:gin gordon’s",
+      "fr:title:beefeater",
+      "fr:title:gin de mahón",
+      "fr:title:brännvin",
+      "fr:title:eau-de-vie de bière"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Rhums, agaves et alcools du monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rhum",
+      "fr:title:rhum agricole",
+      "fr:title:rhum industriel",
+      "fr:title:rhum de martinique",
+      "fr:title:rhum de guadeloupe",
+      "fr:title:rhum de la réunion",
+      "fr:title:rhum arrangé",
+      "fr:title:rhum barbancourt",
+      "fr:title:rhum clément",
+      "fr:title:rhum j.m",
+      "fr:title:distillerie damoiseau",
+      "fr:title:rhum trois rivières",
+      "fr:title:bacardí",
+      "fr:title:havana club",
+      "fr:title:captain morgan",
+      "fr:title:appleton estate",
+      "fr:title:grog",
+      "fr:title:ti-punch",
+      "fr:title:punch (boisson)",
+      "fr:title:canne à sucre",
+      "fr:title:vesou",
+      "fr:title:clairin",
+      "fr:title:cachaça",
+      "fr:title:habitation clément",
+      "fr:title:tequila",
+      "fr:title:mezcal",
+      "fr:title:agave",
+      "fr:title:raicilla",
+      "fr:title:sotol",
+      "fr:title:bacanora",
+      "fr:title:aguardiente",
+      "fr:title:arrack",
+      "fr:title:arak (boisson)",
+      "fr:title:rakı",
+      "fr:title:ouzo",
+      "fr:title:mastika",
+      "fr:title:baijiu",
+      "fr:title:maotai",
+      "fr:title:kaoliang",
+      "fr:title:erguotou",
+      "fr:title:soju",
+      "fr:title:awamori",
+      "fr:title:fenny",
+      "fr:title:sodabi",
+      "fr:title:koutoukou",
+      "fr:title:waragi",
+      "fr:title:ogogoro",
+      "fr:title:boukha",
+      "fr:title:mahia",
+      "fr:title:mirto",
+      "fr:title:arkhi",
+      "fr:title:vin de palme",
+      "fr:title:navy rum",
+      "fr:title:stroh",
+      "fr:title:grogue",
+      "fr:title:charanda",
+      "fr:title:pox",
+      "fr:title:cocoroco",
+      "fr:title:guaro (boisson)",
+      "fr:title:shōchū (boisson)",
+      "fr:title:thibarine"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Eaux-de-vie de fruits, anisés, amers et liqueurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:kirsch",
+      "fr:title:kirsch de fougerolles",
+      "fr:title:slivovitz",
+      "fr:title:pálinka",
+      "fr:title:țuică",
+      "fr:title:bon-chrétien williams",
+      "fr:title:damassine",
+      "fr:title:abricotine",
+      "fr:title:williamine",
+      "fr:title:absinthe (spiritueux)",
+      "fr:title:pastis",
+      "fr:title:pernod",
+      "fr:title:pernod ricard",
+      "fr:title:paul ricard",
+      "fr:title:anisette",
+      "fr:title:sambuca",
+      "fr:title:fernet-branca",
+      "fr:title:jägermeister",
+      "fr:title:underberg",
+      "fr:title:campari group",
+      "fr:title:picon",
+      "fr:title:chartreuse (liqueur)",
+      "fr:title:génépi",
+      "fr:title:verveine du velay",
+      "fr:title:liqueur",
+      "fr:title:crème de cassis",
+      "fr:title:grand marnier",
+      "fr:title:cointreau",
+      "fr:title:triple sec",
+      "fr:title:curaçao (liqueur)",
+      "fr:title:marie brizard",
+      "fr:title:limoncello",
+      "fr:title:amaretto",
+      "fr:title:marasquin",
+      "fr:title:guignolet",
+      "fr:title:drambuie",
+      "fr:title:baileys irish cream",
+      "fr:title:kahlúa",
+      "fr:title:advocaat",
+      "fr:title:malibu (alcool)",
+      "fr:title:frangelico",
+      "fr:title:get 27",
+      "fr:title:kummel",
+      "fr:title:goldwasser",
+      "fr:title:arquebuse",
+      "fr:title:becherovka",
+      "fr:title:hypocras",
+      "fr:title:ratafia",
+      "fr:title:geist (spiritueux)",
+      "fr:title:himbeergeist",
+      "fr:title:quetsch",
+      "fr:title:vieille prune de souillac",
+      "fr:title:mirabelle de lorraine (eau de vie)",
+      "fr:title:barackpálinka",
+      "fr:title:eau-de-vie d'alisier",
+      "fr:title:bénédictine",
+      "fr:title:izarra (liqueur)",
+      "fr:title:menthe-pastille",
+      "fr:title:ginjinha",
+      "fr:title:midori (liqueur)",
+      "fr:title:parfait amour",
+      "fr:title:liqueur de café",
+      "fr:title:liqueur de chambord",
+      "fr:title:southern comfort (liqueur)",
+      "fr:title:amarula",
+      "fr:title:prunelle de bourgogne",
+      "fr:title:vana tallinn",
+      "fr:title:patxaran",
+      "fr:title:acerum"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "À table et dans la société",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cocktail",
+      "fr:title:mixologie",
+      "fr:title:barman",
+      "fr:title:jerry thomas",
+      "fr:title:digestif",
+      "fr:title:apéritif",
+      "fr:title:flambage",
+      "fr:title:baba au rhum",
+      "fr:title:crêpe suzette",
+      "fr:title:alcoolisme",
+      "fr:title:consommation d'alcool",
+      "fr:title:consommation d'alcool en france",
+      "fr:title:loi évin",
+      "fr:title:ivresse",
+      "fr:title:unité d'alcool",
+      "fr:title:diageo",
+      "fr:title:william grant & sons",
+      "fr:title:brown-forman",
+      "fr:title:la martiniquaise",
+      "fr:title:groupe rémy cointreau",
+      "fr:title:colonel (sorbet)",
+      "fr:title:queimada (boisson)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:boisson spiritueuse",
+    "fr:title:eau-de-vie",
+    "fr:title:distillation",
+    "fr:title:alambic",
+    "fr:title:aeneas coffey",
+    "fr:title:bouilleur de cru",
+    "fr:title:distillerie",
+    "fr:title:fermentation alcoolique",
+    "fr:title:degré d'alcool",
+    "fr:title:louis joseph gay-lussac",
+    "fr:title:tonneau (récipient)",
+    "fr:title:part des anges",
+    "fr:title:rancio",
+    "fr:title:marc de raisin",
+    "fr:title:mélasse",
+    "fr:title:méthanol",
+    "fr:title:accise",
+    "fr:title:prohibition",
+    "fr:title:alcool dénaturé",
+    "fr:title:alambic à colonne",
+    "fr:title:alambic charentais",
+    "fr:title:appareil de pistorius",
+    "fr:title:mentions de vieillissement",
+    "fr:title:de consideratione quintae essentiae",
+    "fr:title:liber de arte distillandi de simplicibus",
+    "fr:title:cognac (eau-de-vie)",
+    "fr:title:bureau national interprofessionnel du cognac",
+    "fr:title:hennessy",
+    "fr:title:martell",
+    "fr:title:courvoisier (cognac)",
+    "fr:title:camus (cognac)",
+    "fr:title:otard",
+    "fr:title:delamain (cognac)",
+    "fr:title:trebbiano",
+    "fr:title:folle-blanche",
+    "fr:title:colombar (cépage)",
+    "fr:title:fine champagne",
+    "fr:title:crus de cognac",
+    "fr:title:pineau des charentes",
+    "fr:title:armagnac (eau-de-vie)",
+    "fr:title:floc de gascogne",
+    "fr:title:baco blanc",
+    "fr:title:calvados (eau-de-vie)",
+    "fr:title:pommeau de normandie",
+    "fr:title:lambig",
+    "fr:title:trou normand",
+    "fr:title:marc (eau-de-vie)",
+    "fr:title:marc de bourgogne",
+    "fr:title:marc champenois",
+    "fr:title:marc d'alsace",
+    "fr:title:marc du jura",
+    "fr:title:grappa",
+    "fr:title:pisco",
+    "fr:title:metaxa",
+    "fr:title:tsípouro",
+    "fr:title:zivanía",
+    "fr:title:rakija",
+    "fr:title:orujo",
+    "fr:title:fine (eau-de-vie)",
+    "fr:title:fine bordeaux",
+    "fr:title:brandy (alcool)",
+    "fr:title:brandy de xérès",
+    "fr:title:ararat (boisson)",
+    "fr:title:fine du maine",
+    "fr:title:applejack",
+    "fr:title:tchatcha (alcool)",
+    "fr:title:whisky",
+    "fr:title:scotch whisky",
+    "fr:title:single malt whisky",
+    "fr:title:blend",
+    "fr:title:irish whiskey",
+    "fr:title:bourbon (eau-de-vie)",
+    "fr:title:tennessee whiskey",
+    "fr:title:rye whisky",
+    "fr:title:whisky japonais",
+    "fr:title:whisky breton",
+    "fr:title:poteen",
+    "fr:title:malt",
+    "fr:title:vodka",
+    "fr:title:smirnoff",
+    "fr:title:absolut vodka",
+    "fr:title:stolitchnaïa",
+    "fr:title:żubrówka",
+    "fr:title:belvedere (vodka)",
+    "fr:title:finlandia (vodka)",
+    "fr:title:gin",
+    "fr:title:gin tonic",
+    "fr:title:péket",
+    "fr:title:baie de genièvre",
+    "fr:title:juniperus communis",
+    "fr:title:bombay sapphire",
+    "fr:title:sloe gin",
+    "fr:title:aquavit",
+    "fr:title:brennivín",
+    "fr:title:schnaps",
+    "fr:title:horilka",
+    "fr:title:genièvre (boisson)",
+    "fr:title:old tom gin",
+    "fr:title:gin craze",
+    "fr:title:gin gordon’s",
+    "fr:title:beefeater",
+    "fr:title:gin de mahón",
+    "fr:title:brännvin",
+    "fr:title:eau-de-vie de bière",
+    "fr:title:rhum",
+    "fr:title:rhum agricole",
+    "fr:title:rhum industriel",
+    "fr:title:rhum de martinique",
+    "fr:title:rhum de guadeloupe",
+    "fr:title:rhum de la réunion",
+    "fr:title:rhum arrangé",
+    "fr:title:rhum barbancourt",
+    "fr:title:rhum clément",
+    "fr:title:rhum j.m",
+    "fr:title:distillerie damoiseau",
+    "fr:title:rhum trois rivières",
+    "fr:title:bacardí",
+    "fr:title:havana club",
+    "fr:title:captain morgan",
+    "fr:title:appleton estate",
+    "fr:title:grog",
+    "fr:title:ti-punch",
+    "fr:title:punch (boisson)",
+    "fr:title:canne à sucre",
+    "fr:title:vesou",
+    "fr:title:clairin",
+    "fr:title:cachaça",
+    "fr:title:habitation clément",
+    "fr:title:tequila",
+    "fr:title:mezcal",
+    "fr:title:agave",
+    "fr:title:raicilla",
+    "fr:title:sotol",
+    "fr:title:bacanora",
+    "fr:title:aguardiente",
+    "fr:title:arrack",
+    "fr:title:arak (boisson)",
+    "fr:title:rakı",
+    "fr:title:ouzo",
+    "fr:title:mastika",
+    "fr:title:baijiu",
+    "fr:title:maotai",
+    "fr:title:kaoliang",
+    "fr:title:erguotou",
+    "fr:title:soju",
+    "fr:title:awamori",
+    "fr:title:fenny",
+    "fr:title:sodabi",
+    "fr:title:koutoukou",
+    "fr:title:waragi",
+    "fr:title:ogogoro",
+    "fr:title:boukha",
+    "fr:title:mahia",
+    "fr:title:mirto",
+    "fr:title:arkhi",
+    "fr:title:vin de palme",
+    "fr:title:navy rum",
+    "fr:title:stroh",
+    "fr:title:grogue",
+    "fr:title:charanda",
+    "fr:title:pox",
+    "fr:title:cocoroco",
+    "fr:title:guaro (boisson)",
+    "fr:title:shōchū (boisson)",
+    "fr:title:thibarine",
+    "fr:title:kirsch",
+    "fr:title:kirsch de fougerolles",
+    "fr:title:slivovitz",
+    "fr:title:pálinka",
+    "fr:title:țuică",
+    "fr:title:bon-chrétien williams",
+    "fr:title:damassine",
+    "fr:title:abricotine",
+    "fr:title:williamine",
+    "fr:title:absinthe (spiritueux)",
+    "fr:title:pastis",
+    "fr:title:pernod",
+    "fr:title:pernod ricard",
+    "fr:title:paul ricard",
+    "fr:title:anisette",
+    "fr:title:sambuca",
+    "fr:title:fernet-branca",
+    "fr:title:jägermeister",
+    "fr:title:underberg",
+    "fr:title:campari group",
+    "fr:title:picon",
+    "fr:title:chartreuse (liqueur)",
+    "fr:title:génépi",
+    "fr:title:verveine du velay",
+    "fr:title:liqueur",
+    "fr:title:crème de cassis",
+    "fr:title:grand marnier",
+    "fr:title:cointreau",
+    "fr:title:triple sec",
+    "fr:title:curaçao (liqueur)",
+    "fr:title:marie brizard",
+    "fr:title:limoncello",
+    "fr:title:amaretto",
+    "fr:title:marasquin",
+    "fr:title:guignolet",
+    "fr:title:drambuie",
+    "fr:title:baileys irish cream",
+    "fr:title:kahlúa",
+    "fr:title:advocaat",
+    "fr:title:malibu (alcool)",
+    "fr:title:frangelico",
+    "fr:title:get 27",
+    "fr:title:kummel",
+    "fr:title:goldwasser",
+    "fr:title:arquebuse",
+    "fr:title:becherovka",
+    "fr:title:hypocras",
+    "fr:title:ratafia",
+    "fr:title:geist (spiritueux)",
+    "fr:title:himbeergeist",
+    "fr:title:quetsch",
+    "fr:title:vieille prune de souillac",
+    "fr:title:mirabelle de lorraine (eau de vie)",
+    "fr:title:barackpálinka",
+    "fr:title:eau-de-vie d'alisier",
+    "fr:title:bénédictine",
+    "fr:title:izarra (liqueur)",
+    "fr:title:menthe-pastille",
+    "fr:title:ginjinha",
+    "fr:title:midori (liqueur)",
+    "fr:title:parfait amour",
+    "fr:title:liqueur de café",
+    "fr:title:liqueur de chambord",
+    "fr:title:southern comfort (liqueur)",
+    "fr:title:amarula",
+    "fr:title:prunelle de bourgogne",
+    "fr:title:vana tallinn",
+    "fr:title:patxaran",
+    "fr:title:acerum",
+    "fr:title:cocktail",
+    "fr:title:mixologie",
+    "fr:title:barman",
+    "fr:title:jerry thomas",
+    "fr:title:digestif",
+    "fr:title:apéritif",
+    "fr:title:flambage",
+    "fr:title:baba au rhum",
+    "fr:title:crêpe suzette",
+    "fr:title:alcoolisme",
+    "fr:title:consommation d'alcool",
+    "fr:title:consommation d'alcool en france",
+    "fr:title:loi évin",
+    "fr:title:ivresse",
+    "fr:title:unité d'alcool",
+    "fr:title:diageo",
+    "fr:title:william grant & sons",
+    "fr:title:brown-forman",
+    "fr:title:la martiniquaise",
+    "fr:title:groupe rémy cointreau",
+    "fr:title:colonel (sorbet)",
+    "fr:title:queimada (boisson)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Cognac_pot_still_-_20091205.jpg",
+    "title": "Cognac_pot_still_-_20091205.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:F%C3%BBts_dans_un_chai_de_Calvados.jpg",
+    "title": "Fûts_dans_un_chai_de_Calvados.jpg"
+   }
+  }
+ ]
+}
