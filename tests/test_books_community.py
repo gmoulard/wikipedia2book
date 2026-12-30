@@ -45,6 +45,13 @@ class ContributorBooksTest(unittest.TestCase):
         self.assertNotIn('class="card contrib"', portal)
         self.assertEqual(community.portal_page(portal, community.contributor_books(), {}), portal)
 
+    def test_contributor_cards_show_an_escaped_subtitle_and_note(self):
+        for book in community.contributor_books():
+            self.assertTrue(book["subtitle"] and book["note"], book["title"])
+        hostile = dict(community.contributor_books()[0], subtitle="<b>{{ a }}", note="{% b %}")
+        card = community.card(hostile)
+        self.assertIn('<p class="sub">&lt;b&gt;&#123;&#123; a }}</p><p class="note">&#123;% b %}</p>', card)
+
     def test_no_source_page_is_listed_twice(self):
         addresses = [book["url"] for book in community.contributor_books()]
         self.assertEqual(len(set(addresses)), len(addresses))
