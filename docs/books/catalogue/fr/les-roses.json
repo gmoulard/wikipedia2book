@@ -1,0 +1,2588 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-roses",
+   "name": "Les roses",
+   "book_title": "Les roses",
+   "book_subtitle": "Histoire, espèces et variétés, de l'églantier aux roses modernes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Les rosiers sauvages et les grandes familles, des roses anciennes et modernes une par une, ceux qui les ont créées, les roseraies où les voir et leur place dans l'histoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les roses, leur histoire et leurs variétés. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nNeuf chapitres se suivent. Les trois premiers vont de la fleur et de sa culture aux espèces sauvages, puis aux grandes familles cultivées. Les deux suivants présentent des variétés, d'abord anciennes, puis modernes. Viennent ensuite les rosiéristes qui les ont créées et les roseraies où les admirer. Le huitième suit la rose dans l'histoire, la peinture, la poésie et le parfum. Le dernier décrit ses maladies et ses insectes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une rose Madame Antoine Meilland, connue dans le monde sous le nom de Peace. La dernière page montre la roseraie de Bagatelle, à Paris. La conclusion est « Le Spectre de la Rose » de Théophile Gautier, pris sur Wikisource, où une rose portée au bal revient en songe.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les variétés présentées sont un choix : il en existe des milliers, et beaucoup de roses célèbres manquent.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Spectre de la Rose — Théophile Gautier\n\nSoulève ta paupière close\nQu’effleure un songe virginal ;\nJe suis le spectre d’une rose\nQue tu portais hier au bal.\nTu me pris encore emperlée\nDes pleurs d’argent de l’arrosoir,\nEt parmi la fête étoilée\nTu me promenas tout le soir.\n\nÔ toi qui de ma mort fus cause,\nSans que tu puisses le chasser,\nToute la nuit mon spectre rose\nÀ ton chevet viendra danser.\nMais ne crains rien, je ne réclame\nNi messe ni De Profundis ;\nCe léger parfum est mon âme,\nEt j’arrive du paradis.\n\nMon destin fut digne d’envie :\nPour avoir un trépas si beau\nPlus d’un aurait donné sa vie,\nCar j’ai ta gorge pour tombeau,\nEt sur l’albâtre où je repose\nUn poète avec un baiser\nÉcrivit : Ci-gît une rose\nQue tous les rois vont jalouser.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Spectre_de_la_Rose",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Rose (fleur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_%28fleur%29",
+     "selected": true
+    },
+    {
+     "title": "Rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier",
+     "selected": true
+    },
+    {
+     "title": "Culture des rosiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_rosiers",
+     "selected": true
+    },
+    {
+     "title": "Rosiériste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosi%C3%A9riste",
+     "selected": true
+    },
+    {
+     "title": "Roseraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie",
+     "selected": true
+    },
+    {
+     "title": "Cynorhodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cynorhodon",
+     "selected": true
+    },
+    {
+     "title": "Greffe en écusson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_en_%C3%A9cusson",
+     "selected": true
+    },
+    {
+     "title": "Rose bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_bleue",
+     "selected": true
+    },
+    {
+     "title": "Rose noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_noire",
+     "selected": true
+    },
+    {
+     "title": "Rose verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_verte",
+     "selected": true
+    },
+    {
+     "title": "Rosier ADR",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_ADR",
+     "selected": true
+    },
+    {
+     "title": "All-America Rose Selections",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/All-America_Rose_Selections",
+     "selected": true
+    },
+    {
+     "title": "Rose favorite du monde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_favorite_du_monde",
+     "selected": true
+    },
+    {
+     "title": "Concours international de roses nouvelles de Bagatelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concours_international_de_roses_nouvelles_de_Bagatelle",
+     "selected": true
+    },
+    {
+     "title": "Société française des roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_fran%C3%A7aise_des_roses",
+     "selected": true
+    },
+    {
+     "title": "Journal des roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journal_des_roses",
+     "selected": true
+    },
+    {
+     "title": "Rosen-Zeitung",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosen-Zeitung",
+     "selected": true
+    },
+    {
+     "title": "Rosa canina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_canina",
+     "selected": true
+    },
+    {
+     "title": "Rosa gallica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_gallica",
+     "selected": true
+    },
+    {
+     "title": "Rosa rubiginosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_rubiginosa",
+     "selected": true
+    },
+    {
+     "title": "Rosier des champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_des_champs",
+     "selected": true
+    },
+    {
+     "title": "Rosa pimpinellifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_pimpinellifolia",
+     "selected": true
+    },
+    {
+     "title": "Rosier des Alpes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_des_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Rosa glauca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_glauca",
+     "selected": true
+    },
+    {
+     "title": "Rosa majalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_majalis",
+     "selected": true
+    },
+    {
+     "title": "Rosa sempervirens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_sempervirens",
+     "selected": true
+    },
+    {
+     "title": "Rosa tomentosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_tomentosa",
+     "selected": true
+    },
+    {
+     "title": "Rosa villosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_villosa",
+     "selected": true
+    },
+    {
+     "title": "Rosa agrestis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_agrestis",
+     "selected": true
+    },
+    {
+     "title": "Rosa micrantha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_micrantha",
+     "selected": true
+    },
+    {
+     "title": "Rosa montana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_montana",
+     "selected": true
+    },
+    {
+     "title": "Rosa obtusifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_obtusifolia",
+     "selected": true
+    },
+    {
+     "title": "Rosa sicula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_sicula",
+     "selected": true
+    },
+    {
+     "title": "Rosa phoenicia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_phoenicia",
+     "selected": true
+    },
+    {
+     "title": "Rosa foetida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_foetida",
+     "selected": true
+    },
+    {
+     "title": "Rosa hemisphaerica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_hemisphaerica",
+     "selected": true
+    },
+    {
+     "title": "Rosa persica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_persica",
+     "selected": true
+    },
+    {
+     "title": "Rosa moschata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_moschata",
+     "selected": true
+    },
+    {
+     "title": "Rosa brunonii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_brunonii",
+     "selected": true
+    },
+    {
+     "title": "Rosa chinensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_chinensis",
+     "selected": true
+    },
+    {
+     "title": "Rosa ×odorata nothovar. gigantea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_%C3%97odorata_nothovar._gigantea",
+     "selected": true
+    },
+    {
+     "title": "Rosa multiflora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_multiflora",
+     "selected": true
+    },
+    {
+     "title": "Rosa luciae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_luciae",
+     "selected": true
+    },
+    {
+     "title": "Rosa rugosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_rugosa",
+     "selected": true
+    },
+    {
+     "title": "Rosa banksiae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_banksiae",
+     "selected": true
+    },
+    {
+     "title": "Rosa laevigata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_laevigata",
+     "selected": true
+    },
+    {
+     "title": "Rosa bracteata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_bracteata",
+     "selected": true
+    },
+    {
+     "title": "Rosa cymosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_cymosa",
+     "selected": true
+    },
+    {
+     "title": "Rosa davidii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_davidii",
+     "selected": true
+    },
+    {
+     "title": "Rosa ecae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_ecae",
+     "selected": true
+    },
+    {
+     "title": "Rosa filipes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_filipes",
+     "selected": true
+    },
+    {
+     "title": "Rosa helenae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_helenae",
+     "selected": true
+    },
+    {
+     "title": "Rosa hugonis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_hugonis",
+     "selected": true
+    },
+    {
+     "title": "Rosa moyesii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_moyesii",
+     "selected": true
+    },
+    {
+     "title": "Rosa mulliganii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_mulliganii",
+     "selected": true
+    },
+    {
+     "title": "Rosa omeiensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_omeiensis",
+     "selected": true
+    },
+    {
+     "title": "Rosa roxburghii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_roxburghii",
+     "selected": true
+    },
+    {
+     "title": "Rosa sericea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_sericea",
+     "selected": true
+    },
+    {
+     "title": "Rosa soulieana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_soulieana",
+     "selected": true
+    },
+    {
+     "title": "Rosa xanthina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_xanthina",
+     "selected": true
+    },
+    {
+     "title": "Rosa acicularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_acicularis",
+     "selected": true
+    },
+    {
+     "title": "Rosa arkansana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_arkansana",
+     "selected": true
+    },
+    {
+     "title": "Rosa blanda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_blanda",
+     "selected": true
+    },
+    {
+     "title": "Rosa californica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_californica",
+     "selected": true
+    },
+    {
+     "title": "Rosa carolina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_carolina",
+     "selected": true
+    },
+    {
+     "title": "Rosa minutifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_minutifolia",
+     "selected": true
+    },
+    {
+     "title": "Rosa nutkana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_nutkana",
+     "selected": true
+    },
+    {
+     "title": "Rosa palustris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_palustris",
+     "selected": true
+    },
+    {
+     "title": "Rosa setigera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_setigera",
+     "selected": true
+    },
+    {
+     "title": "Rosa stellata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_stellata",
+     "selected": true
+    },
+    {
+     "title": "Rosa virginiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_virginiana",
+     "selected": true
+    },
+    {
+     "title": "Rosa woodsii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_woodsii",
+     "selected": true
+    },
+    {
+     "title": "Rosa ×alba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_%C3%97alba",
+     "selected": true
+    },
+    {
+     "title": "Rosa ×centifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_%C3%97centifolia",
+     "selected": true
+    },
+    {
+     "title": "Rosa ×damascena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_%C3%97damascena",
+     "selected": true
+    },
+    {
+     "title": "Rosa ×odorata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_%C3%97odorata",
+     "selected": true
+    },
+    {
+     "title": "Rose de Provins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_de_Provins",
+     "selected": true
+    },
+    {
+     "title": "Rosier mousseux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_mousseux",
+     "selected": true
+    },
+    {
+     "title": "Rosier de Portland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_de_Portland",
+     "selected": true
+    },
+    {
+     "title": "Rosier Bourbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_Bourbon",
+     "selected": true
+    },
+    {
+     "title": "Rosier de Noisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_de_Noisette",
+     "selected": true
+    },
+    {
+     "title": "Rosier de Boursault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_de_Boursault",
+     "selected": true
+    },
+    {
+     "title": "Rosier thé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Hybride remontant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hybride_remontant",
+     "selected": true
+    },
+    {
+     "title": "Hybride de thé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hybride_de_th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Rosier polyantha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_polyantha",
+     "selected": true
+    },
+    {
+     "title": "Rosier floribunda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_floribunda",
+     "selected": true
+    },
+    {
+     "title": "Rosier miniature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_miniature",
+     "selected": true
+    },
+    {
+     "title": "Rosier grimpant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_grimpant",
+     "selected": true
+    },
+    {
+     "title": "Belle Isis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belle_Isis",
+     "selected": true
+    },
+    {
+     "title": "Cardinal de Richelieu (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardinal_de_Richelieu_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Charles de Mills",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_de_Mills",
+     "selected": true
+    },
+    {
+     "title": "La Belle Sultane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_Sultane",
+     "selected": true
+    },
+    {
+     "title": "Madame Hardy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_Hardy",
+     "selected": true
+    },
+    {
+     "title": "Ispahan (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ispahan_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Mousseux Ancien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mousseux_Ancien",
+     "selected": true
+    },
+    {
+     "title": "Old Blush (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Old_Blush_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Comte de Chambord (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comte_de_Chambord_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Souvenir de la Malmaison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souvenir_de_la_Malmaison",
+     "selected": true
+    },
+    {
+     "title": "Louise Odier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louise_Odier",
+     "selected": true
+    },
+    {
+     "title": "Madame Isaac Pereire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_Isaac_Pereire",
+     "selected": true
+    },
+    {
+     "title": "Zéphirine Drouhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9phirine_Drouhin",
+     "selected": true
+    },
+    {
+     "title": "Aimée Vibert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aim%C3%A9e_Vibert",
+     "selected": true
+    },
+    {
+     "title": "Gloire de Dijon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gloire_de_Dijon",
+     "selected": true
+    },
+    {
+     "title": "Maréchal Niel (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mar%C3%A9chal_Niel_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Madame Alfred Carrière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_Alfred_Carri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Félicité et Perpétue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9licit%C3%A9_et_Perp%C3%A9tue",
+     "selected": true
+    },
+    {
+     "title": "Adélaïde d'Orléans (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ad%C3%A9la%C3%AFde_d%27Orl%C3%A9ans_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Duchesse de Brabant (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duchesse_de_Brabant_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Lady Hillingdon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lady_Hillingdon",
+     "selected": true
+    },
+    {
+     "title": "La Reine (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Reine_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Baronne Prévost",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baronne_Pr%C3%A9vost",
+     "selected": true
+    },
+    {
+     "title": "Géant des Batailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ant_des_Batailles",
+     "selected": true
+    },
+    {
+     "title": "Général Jacqueminot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ral_Jacqueminot",
+     "selected": true
+    },
+    {
+     "title": "Empereur du Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empereur_du_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Paul Neyron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Neyron",
+     "selected": true
+    },
+    {
+     "title": "Ferdinand Pichard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferdinand_Pichard",
+     "selected": true
+    },
+    {
+     "title": "Souvenir du Docteur Jamain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souvenir_du_Docteur_Jamain",
+     "selected": true
+    },
+    {
+     "title": "Frau Karl Druschki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frau_Karl_Druschki",
+     "selected": true
+    },
+    {
+     "title": "La France (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_France_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Madame Caroline Testout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_Caroline_Testout",
+     "selected": true
+    },
+    {
+     "title": "Soleil d'Or (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soleil_d%27Or_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Cécile Brünner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9cile_Br%C3%BCnner",
+     "selected": true
+    },
+    {
+     "title": "Blanc Double de Coubert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanc_Double_de_Coubert",
+     "selected": true
+    },
+    {
+     "title": "Albéric Barbier (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alb%C3%A9ric_Barbier_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Crimson Rambler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crimson_Rambler",
+     "selected": true
+    },
+    {
+     "title": "Dorothy Perkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorothy_Perkins",
+     "selected": true
+    },
+    {
+     "title": "American Pillar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/American_Pillar",
+     "selected": true
+    },
+    {
+     "title": "Étoile de Hollande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile_de_Hollande",
+     "selected": true
+    },
+    {
+     "title": "Madame Antoine Meilland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_Antoine_Meilland",
+     "selected": true
+    },
+    {
+     "title": "New Dawn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/New_Dawn",
+     "selected": true
+    },
+    {
+     "title": "Mermaid (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mermaid_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Nevada (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nevada_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Frühlingsgold",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%BChlingsgold",
+     "selected": true
+    },
+    {
+     "title": "Buff Beauty",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buff_Beauty",
+     "selected": true
+    },
+    {
+     "title": "Cornelia (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornelia_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Penelope (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Penelope_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Ballerina (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballerina_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Ena Harkness",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ena_Harkness",
+     "selected": true
+    },
+    {
+     "title": "Crimson Glory (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crimson_Glory_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Chrysler Imperial (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrysler_Imperial_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Elizabeth (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queen_Elizabeth_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Fée des Neiges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9e_des_Neiges",
+     "selected": true
+    },
+    {
+     "title": "Super Star (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Super_Star_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Papa Meilland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papa_Meilland",
+     "selected": true
+    },
+    {
+     "title": "Mister Lincoln",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mister_Lincoln",
+     "selected": true
+    },
+    {
+     "title": "Nuage Parfumé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuage_Parfum%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pascali",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pascali",
+     "selected": true
+    },
+    {
+     "title": "Baccara (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baccara_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Black Baccara (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_Baccara_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Osiria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osiria",
+     "selected": true
+    },
+    {
+     "title": "Just Joey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Just_Joey",
+     "selected": true
+    },
+    {
+     "title": "Double Delight",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Double_Delight",
+     "selected": true
+    },
+    {
+     "title": "Constance Spry (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constance_Spry_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Graham Thomas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graham_Thomas",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Jekyll (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gertrude_Jekyll_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Abraham Darby (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abraham_Darby_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Mary Rose (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Rose_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Pierre de Ronsard (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_de_Ronsard_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Bonica 82",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonica_82",
+     "selected": true
+    },
+    {
+     "title": "Cocktail (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cocktail_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Clair Matin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clair_Matin",
+     "selected": true
+    },
+    {
+     "title": "Knock Out (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Knock_Out_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Rhapsody in Blue (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhapsody_in_Blue_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Bobbie James (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bobbie_James_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Rambling Rector",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rambling_Rector",
+     "selected": true
+    },
+    {
+     "title": "Ghislaine de Féligonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ghislaine_de_F%C3%A9ligonde",
+     "selected": true
+    },
+    {
+     "title": "Charles de Gaulle (rose)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle_%28rose%29",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Louis Descemet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-Louis_Descemet",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Vibert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Vibert",
+     "selected": true
+    },
+    {
+     "title": "Jean Laffay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Laffay",
+     "selected": true
+    },
+    {
+     "title": "Louis Claude Noisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Claude_Noisette",
+     "selected": true
+    },
+    {
+     "title": "Louis Joseph Ghislain Parmentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Joseph_Ghislain_Parmentier",
+     "selected": true
+    },
+    {
+     "title": "Jacques Julien Margottin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Julien_Margottin",
+     "selected": true
+    },
+    {
+     "title": "Victor Verdier (horticulteur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Verdier_%28horticulteur%29",
+     "selected": true
+    },
+    {
+     "title": "Eugène Verdier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Verdier",
+     "selected": true
+    },
+    {
+     "title": "François Lacharme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Lacharme",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Guillot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Guillot",
+     "selected": true
+    },
+    {
+     "title": "Antoine Levet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Levet",
+     "selected": true
+    },
+    {
+     "title": "Jean Liabaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Liabaud",
+     "selected": true
+    },
+    {
+     "title": "Joseph Schwartz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Schwartz",
+     "selected": true
+    },
+    {
+     "title": "Gilbert Nabonnand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilbert_Nabonnand",
+     "selected": true
+    },
+    {
+     "title": "Joseph Pernet-Ducher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Pernet-Ducher",
+     "selected": true
+    },
+    {
+     "title": "Albert Barbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Barbier",
+     "selected": true
+    },
+    {
+     "title": "Meilland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meilland",
+     "selected": true
+    },
+    {
+     "title": "Georges Delbard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Delbard",
+     "selected": true
+    },
+    {
+     "title": "André Eve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Eve",
+     "selected": true
+    },
+    {
+     "title": "Paul Croix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Croix",
+     "selected": true
+    },
+    {
+     "title": "Jules Gravereaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Gravereaux",
+     "selected": true
+    },
+    {
+     "title": "Claude Antoine Thory",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Antoine_Thory",
+     "selected": true
+    },
+    {
+     "title": "Camille Bernardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camille_Bernardin",
+     "selected": true
+    },
+    {
+     "title": "Henry Bennett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Bennett",
+     "selected": true
+    },
+    {
+     "title": "William Paul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Paul",
+     "selected": true
+    },
+    {
+     "title": "Joseph Hardwick Pemberton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Hardwick_Pemberton",
+     "selected": true
+    },
+    {
+     "title": "Harkness Roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harkness_Roses",
+     "selected": true
+    },
+    {
+     "title": "David Austin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Austin",
+     "selected": true
+    },
+    {
+     "title": "Peter Beales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Beales",
+     "selected": true
+    },
+    {
+     "title": "Dickson Nurseries",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dickson_Nurseries",
+     "selected": true
+    },
+    {
+     "title": "Samuel McGredy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_McGredy",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Geschwind",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rudolf_Geschwind",
+     "selected": true
+    },
+    {
+     "title": "Peter Lambert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Lambert",
+     "selected": true
+    },
+    {
+     "title": "Kordes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kordes",
+     "selected": true
+    },
+    {
+     "title": "Mathias Tantau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mathias_Tantau",
+     "selected": true
+    },
+    {
+     "title": "Soupert & Notting",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soupert_%26_Notting",
+     "selected": true
+    },
+    {
+     "title": "Louis Lens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Lens",
+     "selected": true
+    },
+    {
+     "title": "Poulsen Roser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulsen_Roser",
+     "selected": true
+    },
+    {
+     "title": "Pedro Dot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pedro_Dot",
+     "selected": true
+    },
+    {
+     "title": "Alister Clark",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alister_Clark",
+     "selected": true
+    },
+    {
+     "title": "Walter Van Fleet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walter_Van_Fleet",
+     "selected": true
+    },
+    {
+     "title": "Jackson & Perkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jackson_%26_Perkins",
+     "selected": true
+    },
+    {
+     "title": "Herbert Swim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbert_Swim",
+     "selected": true
+    },
+    {
+     "title": "Ralph Moore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ralph_Moore",
+     "selected": true
+    },
+    {
+     "title": "Griffith Buck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Griffith_Buck",
+     "selected": true
+    },
+    {
+     "title": "Felicitas Svejda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Felicitas_Svejda",
+     "selected": true
+    },
+    {
+     "title": "Seizō Suzuki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seiz%C5%8D_Suzuki",
+     "selected": true
+    },
+    {
+     "title": "Château de Malmaison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Malmaison",
+     "selected": true
+    },
+    {
+     "title": "Roseraie du Val-de-Marne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_du_Val-de-Marne",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Bagatelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Bagatelle",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Provins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Provins",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Saverne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Saverne",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Schiltigheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Schiltigheim",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de l'abbaye de Chaalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_l%27abbaye_de_Chaalis",
+     "selected": true
+    },
+    {
+     "title": "Roseraie François-Mitterrand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_Fran%C3%A7ois-Mitterrand",
+     "selected": true
+    },
+    {
+     "title": "Roseraie Jean-Dupont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_Jean-Dupont",
+     "selected": true
+    },
+    {
+     "title": "La Bonne Maison (Jardin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Bonne_Maison_%28Jardin%29",
+     "selected": true
+    },
+    {
+     "title": "Clos Barbisier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clos_Barbisier",
+     "selected": true
+    },
+    {
+     "title": "Europa-Rosarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Europa-Rosarium",
+     "selected": true
+    },
+    {
+     "title": "Roseraie internationale de Courtrai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_internationale_de_Courtrai",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Berne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Berne",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Rome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Rome",
+     "selected": true
+    },
+    {
+     "title": "Roseraie botanique Carla Fineschi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_botanique_Carla_Fineschi",
+     "selected": true
+    },
+    {
+     "title": "Roseraie Niso Fumagalli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_Niso_Fumagalli",
+     "selected": true
+    },
+    {
+     "title": "Giardino delle Rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giardino_delle_Rose",
+     "selected": true
+    },
+    {
+     "title": "Roseraie du jardin botanique royal de Madrid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_du_jardin_botanique_royal_de_Madrid",
+     "selected": true
+    },
+    {
+     "title": "Parc de l'Ouest (Madrid)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_l%27Ouest_%28Madrid%29",
+     "selected": true
+    },
+    {
+     "title": "Abbaye de Mottisfont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Mottisfont",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Petřín",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Pet%C5%99%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "International Rose Test Garden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/International_Rose_Test_Garden",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Berkeley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Berkeley",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de la Maison-Blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_la_Maison-Blanche",
+     "selected": true
+    },
+    {
+     "title": "Roseraie municipale de San José",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_municipale_de_San_Jos%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "El Rosedal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Rosedal",
+     "selected": true
+    },
+    {
+     "title": "Roseraie de Parnell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_de_Parnell",
+     "selected": true
+    },
+    {
+     "title": "Rosier millénaire de Hildesheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosier_mill%C3%A9naire_de_Hildesheim",
+     "selected": true
+    },
+    {
+     "title": "Joséphine de Beauharnais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_de_Beauharnais",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Joseph Redouté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Joseph_Redout%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Mignonne, allons voir si la rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mignonne%2C_allons_voir_si_la_rose",
+     "selected": true
+    },
+    {
+     "title": "Le Roman de la Rose (Guillaume de Lorris et Jean de Meung)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Roman_de_la_Rose_%28Guillaume_de_Lorris_et_Jean_de_Meung%29",
+     "selected": true
+    },
+    {
+     "title": "Les Roses d'Héliogabale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Roses_d%27H%C3%A9liogabale",
+     "selected": true
+    },
+    {
+     "title": "Le Spectre de la rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Spectre_de_la_rose",
+     "selected": true
+    },
+    {
+     "title": "La Rose et le Réséda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Rose_et_le_R%C3%A9s%C3%A9da",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Deux-Roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Deux-Roses",
+     "selected": true
+    },
+    {
+     "title": "Rose Tudor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_Tudor",
+     "selected": true
+    },
+    {
+     "title": "Rose blanche d'York",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_blanche_d%27York",
+     "selected": true
+    },
+    {
+     "title": "Rose rouge de Lancastre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_rouge_de_Lancastre",
+     "selected": true
+    },
+    {
+     "title": "Rose d'or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_d%27or",
+     "selected": true
+    },
+    {
+     "title": "Langage des fleurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langage_des_fleurs",
+     "selected": true
+    },
+    {
+     "title": "Eau de rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_de_rose",
+     "selected": true
+    },
+    {
+     "title": "Huile essentielle de rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_essentielle_de_rose",
+     "selected": true
+    },
+    {
+     "title": "Bulgarsko rozovo maslo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bulgarsko_rozovo_maslo",
+     "selected": true
+    },
+    {
+     "title": "Vallée des Roses (Bulgarie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_des_Roses_%28Bulgarie%29",
+     "selected": true
+    },
+    {
+     "title": "Vallée des roses (Maroc)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_des_roses_%28Maroc%29",
+     "selected": true
+    },
+    {
+     "title": "Géraniol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9raniol",
+     "selected": true
+    },
+    {
+     "title": "Oïdium du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/O%C3%AFdium_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Rouille du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouille_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Taches noires du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taches_noires_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Mildiou du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mildiou_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Chancre du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chancre_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Mosaïque du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mosa%C3%AFque_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Rosette du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosette_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Puceron vert du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puceron_vert_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Cynips du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cynips_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Tordeuse du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tordeuse_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Thrips du rosier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thrips_du_rosier",
+     "selected": true
+    },
+    {
+     "title": "Arge ochropus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arge_ochropus",
+     "selected": true
+    },
+    {
+     "title": "Allantus cinctus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allantus_cinctus",
+     "selected": true
+    },
+    {
+     "title": "Phyllocoptes fructiphilus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyllocoptes_fructiphilus",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La rose et sa culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rose (fleur)",
+      "fr:title:rosier",
+      "fr:title:culture des rosiers",
+      "fr:title:rosiériste",
+      "fr:title:roseraie",
+      "fr:title:cynorhodon",
+      "fr:title:greffe en écusson",
+      "fr:title:rose bleue",
+      "fr:title:rose noire",
+      "fr:title:rose verte",
+      "fr:title:rosier adr",
+      "fr:title:all-america rose selections",
+      "fr:title:rose favorite du monde",
+      "fr:title:concours international de roses nouvelles de bagatelle",
+      "fr:title:société française des roses",
+      "fr:title:journal des roses",
+      "fr:title:rosen-zeitung"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les rosiers sauvages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rosa canina",
+      "fr:title:rosa gallica",
+      "fr:title:rosa rubiginosa",
+      "fr:title:rosier des champs",
+      "fr:title:rosa pimpinellifolia",
+      "fr:title:rosier des alpes",
+      "fr:title:rosa glauca",
+      "fr:title:rosa majalis",
+      "fr:title:rosa sempervirens",
+      "fr:title:rosa tomentosa",
+      "fr:title:rosa villosa",
+      "fr:title:rosa agrestis",
+      "fr:title:rosa micrantha",
+      "fr:title:rosa montana",
+      "fr:title:rosa obtusifolia",
+      "fr:title:rosa sicula",
+      "fr:title:rosa phoenicia",
+      "fr:title:rosa foetida",
+      "fr:title:rosa hemisphaerica",
+      "fr:title:rosa persica",
+      "fr:title:rosa moschata",
+      "fr:title:rosa brunonii",
+      "fr:title:rosa chinensis",
+      "fr:title:rosa ×odorata nothovar. gigantea",
+      "fr:title:rosa multiflora",
+      "fr:title:rosa luciae",
+      "fr:title:rosa rugosa",
+      "fr:title:rosa banksiae",
+      "fr:title:rosa laevigata",
+      "fr:title:rosa bracteata",
+      "fr:title:rosa cymosa",
+      "fr:title:rosa davidii",
+      "fr:title:rosa ecae",
+      "fr:title:rosa filipes",
+      "fr:title:rosa helenae",
+      "fr:title:rosa hugonis",
+      "fr:title:rosa moyesii",
+      "fr:title:rosa mulliganii",
+      "fr:title:rosa omeiensis",
+      "fr:title:rosa roxburghii",
+      "fr:title:rosa sericea",
+      "fr:title:rosa soulieana",
+      "fr:title:rosa xanthina",
+      "fr:title:rosa acicularis",
+      "fr:title:rosa arkansana",
+      "fr:title:rosa blanda",
+      "fr:title:rosa californica",
+      "fr:title:rosa carolina",
+      "fr:title:rosa minutifolia",
+      "fr:title:rosa nutkana",
+      "fr:title:rosa palustris",
+      "fr:title:rosa setigera",
+      "fr:title:rosa stellata",
+      "fr:title:rosa virginiana",
+      "fr:title:rosa woodsii"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les grandes familles de rosiers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rosa ×alba",
+      "fr:title:rosa ×centifolia",
+      "fr:title:rosa ×damascena",
+      "fr:title:rosa ×odorata",
+      "fr:title:rose de provins",
+      "fr:title:rosier mousseux",
+      "fr:title:rosier de portland",
+      "fr:title:rosier bourbon",
+      "fr:title:rosier de noisette",
+      "fr:title:rosier de boursault",
+      "fr:title:rosier thé",
+      "fr:title:hybride remontant",
+      "fr:title:hybride de thé",
+      "fr:title:rosier polyantha",
+      "fr:title:rosier floribunda",
+      "fr:title:rosier miniature",
+      "fr:title:rosier grimpant"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Des roses anciennes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:belle isis",
+      "fr:title:cardinal de richelieu (rose)",
+      "fr:title:charles de mills",
+      "fr:title:la belle sultane",
+      "fr:title:madame hardy",
+      "fr:title:ispahan (rose)",
+      "fr:title:mousseux ancien",
+      "fr:title:old blush (rose)",
+      "fr:title:comte de chambord (rose)",
+      "fr:title:souvenir de la malmaison",
+      "fr:title:louise odier",
+      "fr:title:madame isaac pereire",
+      "fr:title:zéphirine drouhin",
+      "fr:title:aimée vibert",
+      "fr:title:gloire de dijon",
+      "fr:title:maréchal niel (rose)",
+      "fr:title:madame alfred carrière",
+      "fr:title:félicité et perpétue",
+      "fr:title:adélaïde d'orléans (rose)",
+      "fr:title:duchesse de brabant (rose)",
+      "fr:title:lady hillingdon",
+      "fr:title:la reine (rose)",
+      "fr:title:baronne prévost",
+      "fr:title:géant des batailles",
+      "fr:title:général jacqueminot",
+      "fr:title:empereur du maroc",
+      "fr:title:paul neyron",
+      "fr:title:ferdinand pichard",
+      "fr:title:souvenir du docteur jamain",
+      "fr:title:frau karl druschki",
+      "fr:title:la france (rose)",
+      "fr:title:madame caroline testout",
+      "fr:title:soleil d'or (rose)",
+      "fr:title:cécile brünner",
+      "fr:title:blanc double de coubert",
+      "fr:title:albéric barbier (rose)",
+      "fr:title:crimson rambler",
+      "fr:title:dorothy perkins",
+      "fr:title:american pillar"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Des roses modernes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:étoile de hollande",
+      "fr:title:madame antoine meilland",
+      "fr:title:new dawn",
+      "fr:title:mermaid (rose)",
+      "fr:title:nevada (rose)",
+      "fr:title:frühlingsgold",
+      "fr:title:buff beauty",
+      "fr:title:cornelia (rose)",
+      "fr:title:penelope (rose)",
+      "fr:title:ballerina (rose)",
+      "fr:title:ena harkness",
+      "fr:title:crimson glory (rose)",
+      "fr:title:chrysler imperial (rose)",
+      "fr:title:queen elizabeth (rose)",
+      "fr:title:fée des neiges",
+      "fr:title:super star (rose)",
+      "fr:title:papa meilland",
+      "fr:title:mister lincoln",
+      "fr:title:nuage parfumé",
+      "fr:title:pascali",
+      "fr:title:baccara (rose)",
+      "fr:title:black baccara (rose)",
+      "fr:title:osiria",
+      "fr:title:just joey",
+      "fr:title:double delight",
+      "fr:title:constance spry (rose)",
+      "fr:title:graham thomas",
+      "fr:title:gertrude jekyll (rose)",
+      "fr:title:abraham darby (rose)",
+      "fr:title:mary rose (rose)",
+      "fr:title:pierre de ronsard (rose)",
+      "fr:title:bonica 82",
+      "fr:title:cocktail (rose)",
+      "fr:title:clair matin",
+      "fr:title:knock out (rose)",
+      "fr:title:rhapsody in blue (rose)",
+      "fr:title:bobbie james (rose)",
+      "fr:title:rambling rector",
+      "fr:title:ghislaine de féligonde",
+      "fr:title:charles de gaulle (rose)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les créateurs de roses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jacques-louis descemet",
+      "fr:title:jean-pierre vibert",
+      "fr:title:jean laffay",
+      "fr:title:louis claude noisette",
+      "fr:title:louis joseph ghislain parmentier",
+      "fr:title:jacques julien margottin",
+      "fr:title:victor verdier (horticulteur)",
+      "fr:title:eugène verdier",
+      "fr:title:françois lacharme",
+      "fr:title:jean-baptiste guillot",
+      "fr:title:antoine levet",
+      "fr:title:jean liabaud",
+      "fr:title:joseph schwartz",
+      "fr:title:gilbert nabonnand",
+      "fr:title:joseph pernet-ducher",
+      "fr:title:albert barbier",
+      "fr:title:meilland",
+      "fr:title:georges delbard",
+      "fr:title:andré eve",
+      "fr:title:paul croix",
+      "fr:title:jules gravereaux",
+      "fr:title:claude antoine thory",
+      "fr:title:camille bernardin",
+      "fr:title:henry bennett",
+      "fr:title:william paul",
+      "fr:title:joseph hardwick pemberton",
+      "fr:title:harkness roses",
+      "fr:title:david austin",
+      "fr:title:peter beales",
+      "fr:title:dickson nurseries",
+      "fr:title:samuel mcgredy",
+      "fr:title:rudolf geschwind",
+      "fr:title:peter lambert",
+      "fr:title:kordes",
+      "fr:title:mathias tantau",
+      "fr:title:soupert & notting",
+      "fr:title:louis lens",
+      "fr:title:poulsen roser",
+      "fr:title:pedro dot",
+      "fr:title:alister clark",
+      "fr:title:walter van fleet",
+      "fr:title:jackson & perkins",
+      "fr:title:herbert swim",
+      "fr:title:ralph moore",
+      "fr:title:griffith buck",
+      "fr:title:felicitas svejda",
+      "fr:title:seizō suzuki"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les roseraies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:château de malmaison",
+      "fr:title:roseraie du val-de-marne",
+      "fr:title:roseraie de bagatelle",
+      "fr:title:roseraie de provins",
+      "fr:title:roseraie de saverne",
+      "fr:title:roseraie de schiltigheim",
+      "fr:title:roseraie de l'abbaye de chaalis",
+      "fr:title:roseraie françois-mitterrand",
+      "fr:title:roseraie jean-dupont",
+      "fr:title:la bonne maison (jardin)",
+      "fr:title:clos barbisier",
+      "fr:title:europa-rosarium",
+      "fr:title:roseraie internationale de courtrai",
+      "fr:title:roseraie de berne",
+      "fr:title:roseraie de rome",
+      "fr:title:roseraie botanique carla fineschi",
+      "fr:title:roseraie niso fumagalli",
+      "fr:title:giardino delle rose",
+      "fr:title:roseraie du jardin botanique royal de madrid",
+      "fr:title:parc de l'ouest (madrid)",
+      "fr:title:abbaye de mottisfont",
+      "fr:title:roseraie de petřín",
+      "fr:title:international rose test garden",
+      "fr:title:roseraie de berkeley",
+      "fr:title:roseraie de la maison-blanche",
+      "fr:title:roseraie municipale de san josé",
+      "fr:title:el rosedal",
+      "fr:title:roseraie de parnell",
+      "fr:title:rosier millénaire de hildesheim"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "La rose dans l'histoire, les arts et le parfum",
+     "level": 1,
+     "article_keys": [
+      "fr:title:joséphine de beauharnais",
+      "fr:title:pierre-joseph redouté",
+      "fr:title:mignonne, allons voir si la rose",
+      "fr:title:le roman de la rose (guillaume de lorris et jean de meung)",
+      "fr:title:les roses d'héliogabale",
+      "fr:title:le spectre de la rose",
+      "fr:title:la rose et le réséda",
+      "fr:title:guerre des deux-roses",
+      "fr:title:rose tudor",
+      "fr:title:rose blanche d'york",
+      "fr:title:rose rouge de lancastre",
+      "fr:title:rose d'or",
+      "fr:title:langage des fleurs",
+      "fr:title:eau de rose",
+      "fr:title:huile essentielle de rose",
+      "fr:title:bulgarsko rozovo maslo",
+      "fr:title:vallée des roses (bulgarie)",
+      "fr:title:vallée des roses (maroc)",
+      "fr:title:géraniol"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Les maladies et les ravageurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:oïdium du rosier",
+      "fr:title:rouille du rosier",
+      "fr:title:taches noires du rosier",
+      "fr:title:mildiou du rosier",
+      "fr:title:chancre du rosier",
+      "fr:title:mosaïque du rosier",
+      "fr:title:rosette du rosier",
+      "fr:title:puceron vert du rosier",
+      "fr:title:cynips du rosier",
+      "fr:title:tordeuse du rosier",
+      "fr:title:thrips du rosier",
+      "fr:title:arge ochropus",
+      "fr:title:allantus cinctus",
+      "fr:title:phyllocoptes fructiphilus"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:rose (fleur)",
+    "fr:title:rosier",
+    "fr:title:culture des rosiers",
+    "fr:title:rosiériste",
+    "fr:title:roseraie",
+    "fr:title:cynorhodon",
+    "fr:title:greffe en écusson",
+    "fr:title:rose bleue",
+    "fr:title:rose noire",
+    "fr:title:rose verte",
+    "fr:title:rosier adr",
+    "fr:title:all-america rose selections",
+    "fr:title:rose favorite du monde",
+    "fr:title:concours international de roses nouvelles de bagatelle",
+    "fr:title:société française des roses",
+    "fr:title:journal des roses",
+    "fr:title:rosen-zeitung",
+    "fr:title:rosa canina",
+    "fr:title:rosa gallica",
+    "fr:title:rosa rubiginosa",
+    "fr:title:rosier des champs",
+    "fr:title:rosa pimpinellifolia",
+    "fr:title:rosier des alpes",
+    "fr:title:rosa glauca",
+    "fr:title:rosa majalis",
+    "fr:title:rosa sempervirens",
+    "fr:title:rosa tomentosa",
+    "fr:title:rosa villosa",
+    "fr:title:rosa agrestis",
+    "fr:title:rosa micrantha",
+    "fr:title:rosa montana",
+    "fr:title:rosa obtusifolia",
+    "fr:title:rosa sicula",
+    "fr:title:rosa phoenicia",
+    "fr:title:rosa foetida",
+    "fr:title:rosa hemisphaerica",
+    "fr:title:rosa persica",
+    "fr:title:rosa moschata",
+    "fr:title:rosa brunonii",
+    "fr:title:rosa chinensis",
+    "fr:title:rosa ×odorata nothovar. gigantea",
+    "fr:title:rosa multiflora",
+    "fr:title:rosa luciae",
+    "fr:title:rosa rugosa",
+    "fr:title:rosa banksiae",
+    "fr:title:rosa laevigata",
+    "fr:title:rosa bracteata",
+    "fr:title:rosa cymosa",
+    "fr:title:rosa davidii",
+    "fr:title:rosa ecae",
+    "fr:title:rosa filipes",
+    "fr:title:rosa helenae",
+    "fr:title:rosa hugonis",
+    "fr:title:rosa moyesii",
+    "fr:title:rosa mulliganii",
+    "fr:title:rosa omeiensis",
+    "fr:title:rosa roxburghii",
+    "fr:title:rosa sericea",
+    "fr:title:rosa soulieana",
+    "fr:title:rosa xanthina",
+    "fr:title:rosa acicularis",
+    "fr:title:rosa arkansana",
+    "fr:title:rosa blanda",
+    "fr:title:rosa californica",
+    "fr:title:rosa carolina",
+    "fr:title:rosa minutifolia",
+    "fr:title:rosa nutkana",
+    "fr:title:rosa palustris",
+    "fr:title:rosa setigera",
+    "fr:title:rosa stellata",
+    "fr:title:rosa virginiana",
+    "fr:title:rosa woodsii",
+    "fr:title:rosa ×alba",
+    "fr:title:rosa ×centifolia",
+    "fr:title:rosa ×damascena",
+    "fr:title:rosa ×odorata",
+    "fr:title:rose de provins",
+    "fr:title:rosier mousseux",
+    "fr:title:rosier de portland",
+    "fr:title:rosier bourbon",
+    "fr:title:rosier de noisette",
+    "fr:title:rosier de boursault",
+    "fr:title:rosier thé",
+    "fr:title:hybride remontant",
+    "fr:title:hybride de thé",
+    "fr:title:rosier polyantha",
+    "fr:title:rosier floribunda",
+    "fr:title:rosier miniature",
+    "fr:title:rosier grimpant",
+    "fr:title:belle isis",
+    "fr:title:cardinal de richelieu (rose)",
+    "fr:title:charles de mills",
+    "fr:title:la belle sultane",
+    "fr:title:madame hardy",
+    "fr:title:ispahan (rose)",
+    "fr:title:mousseux ancien",
+    "fr:title:old blush (rose)",
+    "fr:title:comte de chambord (rose)",
+    "fr:title:souvenir de la malmaison",
+    "fr:title:louise odier",
+    "fr:title:madame isaac pereire",
+    "fr:title:zéphirine drouhin",
+    "fr:title:aimée vibert",
+    "fr:title:gloire de dijon",
+    "fr:title:maréchal niel (rose)",
+    "fr:title:madame alfred carrière",
+    "fr:title:félicité et perpétue",
+    "fr:title:adélaïde d'orléans (rose)",
+    "fr:title:duchesse de brabant (rose)",
+    "fr:title:lady hillingdon",
+    "fr:title:la reine (rose)",
+    "fr:title:baronne prévost",
+    "fr:title:géant des batailles",
+    "fr:title:général jacqueminot",
+    "fr:title:empereur du maroc",
+    "fr:title:paul neyron",
+    "fr:title:ferdinand pichard",
+    "fr:title:souvenir du docteur jamain",
+    "fr:title:frau karl druschki",
+    "fr:title:la france (rose)",
+    "fr:title:madame caroline testout",
+    "fr:title:soleil d'or (rose)",
+    "fr:title:cécile brünner",
+    "fr:title:blanc double de coubert",
+    "fr:title:albéric barbier (rose)",
+    "fr:title:crimson rambler",
+    "fr:title:dorothy perkins",
+    "fr:title:american pillar",
+    "fr:title:étoile de hollande",
+    "fr:title:madame antoine meilland",
+    "fr:title:new dawn",
+    "fr:title:mermaid (rose)",
+    "fr:title:nevada (rose)",
+    "fr:title:frühlingsgold",
+    "fr:title:buff beauty",
+    "fr:title:cornelia (rose)",
+    "fr:title:penelope (rose)",
+    "fr:title:ballerina (rose)",
+    "fr:title:ena harkness",
+    "fr:title:crimson glory (rose)",
+    "fr:title:chrysler imperial (rose)",
+    "fr:title:queen elizabeth (rose)",
+    "fr:title:fée des neiges",
+    "fr:title:super star (rose)",
+    "fr:title:papa meilland",
+    "fr:title:mister lincoln",
+    "fr:title:nuage parfumé",
+    "fr:title:pascali",
+    "fr:title:baccara (rose)",
+    "fr:title:black baccara (rose)",
+    "fr:title:osiria",
+    "fr:title:just joey",
+    "fr:title:double delight",
+    "fr:title:constance spry (rose)",
+    "fr:title:graham thomas",
+    "fr:title:gertrude jekyll (rose)",
+    "fr:title:abraham darby (rose)",
+    "fr:title:mary rose (rose)",
+    "fr:title:pierre de ronsard (rose)",
+    "fr:title:bonica 82",
+    "fr:title:cocktail (rose)",
+    "fr:title:clair matin",
+    "fr:title:knock out (rose)",
+    "fr:title:rhapsody in blue (rose)",
+    "fr:title:bobbie james (rose)",
+    "fr:title:rambling rector",
+    "fr:title:ghislaine de féligonde",
+    "fr:title:charles de gaulle (rose)",
+    "fr:title:jacques-louis descemet",
+    "fr:title:jean-pierre vibert",
+    "fr:title:jean laffay",
+    "fr:title:louis claude noisette",
+    "fr:title:louis joseph ghislain parmentier",
+    "fr:title:jacques julien margottin",
+    "fr:title:victor verdier (horticulteur)",
+    "fr:title:eugène verdier",
+    "fr:title:françois lacharme",
+    "fr:title:jean-baptiste guillot",
+    "fr:title:antoine levet",
+    "fr:title:jean liabaud",
+    "fr:title:joseph schwartz",
+    "fr:title:gilbert nabonnand",
+    "fr:title:joseph pernet-ducher",
+    "fr:title:albert barbier",
+    "fr:title:meilland",
+    "fr:title:georges delbard",
+    "fr:title:andré eve",
+    "fr:title:paul croix",
+    "fr:title:jules gravereaux",
+    "fr:title:claude antoine thory",
+    "fr:title:camille bernardin",
+    "fr:title:henry bennett",
+    "fr:title:william paul",
+    "fr:title:joseph hardwick pemberton",
+    "fr:title:harkness roses",
+    "fr:title:david austin",
+    "fr:title:peter beales",
+    "fr:title:dickson nurseries",
+    "fr:title:samuel mcgredy",
+    "fr:title:rudolf geschwind",
+    "fr:title:peter lambert",
+    "fr:title:kordes",
+    "fr:title:mathias tantau",
+    "fr:title:soupert & notting",
+    "fr:title:louis lens",
+    "fr:title:poulsen roser",
+    "fr:title:pedro dot",
+    "fr:title:alister clark",
+    "fr:title:walter van fleet",
+    "fr:title:jackson & perkins",
+    "fr:title:herbert swim",
+    "fr:title:ralph moore",
+    "fr:title:griffith buck",
+    "fr:title:felicitas svejda",
+    "fr:title:seizō suzuki",
+    "fr:title:château de malmaison",
+    "fr:title:roseraie du val-de-marne",
+    "fr:title:roseraie de bagatelle",
+    "fr:title:roseraie de provins",
+    "fr:title:roseraie de saverne",
+    "fr:title:roseraie de schiltigheim",
+    "fr:title:roseraie de l'abbaye de chaalis",
+    "fr:title:roseraie françois-mitterrand",
+    "fr:title:roseraie jean-dupont",
+    "fr:title:la bonne maison (jardin)",
+    "fr:title:clos barbisier",
+    "fr:title:europa-rosarium",
+    "fr:title:roseraie internationale de courtrai",
+    "fr:title:roseraie de berne",
+    "fr:title:roseraie de rome",
+    "fr:title:roseraie botanique carla fineschi",
+    "fr:title:roseraie niso fumagalli",
+    "fr:title:giardino delle rose",
+    "fr:title:roseraie du jardin botanique royal de madrid",
+    "fr:title:parc de l'ouest (madrid)",
+    "fr:title:abbaye de mottisfont",
+    "fr:title:roseraie de petřín",
+    "fr:title:international rose test garden",
+    "fr:title:roseraie de berkeley",
+    "fr:title:roseraie de la maison-blanche",
+    "fr:title:roseraie municipale de san josé",
+    "fr:title:el rosedal",
+    "fr:title:roseraie de parnell",
+    "fr:title:rosier millénaire de hildesheim",
+    "fr:title:joséphine de beauharnais",
+    "fr:title:pierre-joseph redouté",
+    "fr:title:mignonne, allons voir si la rose",
+    "fr:title:le roman de la rose (guillaume de lorris et jean de meung)",
+    "fr:title:les roses d'héliogabale",
+    "fr:title:le spectre de la rose",
+    "fr:title:la rose et le réséda",
+    "fr:title:guerre des deux-roses",
+    "fr:title:rose tudor",
+    "fr:title:rose blanche d'york",
+    "fr:title:rose rouge de lancastre",
+    "fr:title:rose d'or",
+    "fr:title:langage des fleurs",
+    "fr:title:eau de rose",
+    "fr:title:huile essentielle de rose",
+    "fr:title:bulgarsko rozovo maslo",
+    "fr:title:vallée des roses (bulgarie)",
+    "fr:title:vallée des roses (maroc)",
+    "fr:title:géraniol",
+    "fr:title:oïdium du rosier",
+    "fr:title:rouille du rosier",
+    "fr:title:taches noires du rosier",
+    "fr:title:mildiou du rosier",
+    "fr:title:chancre du rosier",
+    "fr:title:mosaïque du rosier",
+    "fr:title:rosette du rosier",
+    "fr:title:puceron vert du rosier",
+    "fr:title:cynips du rosier",
+    "fr:title:tordeuse du rosier",
+    "fr:title:thrips du rosier",
+    "fr:title:arge ochropus",
+    "fr:title:allantus cinctus",
+    "fr:title:phyllocoptes fructiphilus"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Rosa_%E2%80%98Gloria_Dei%E2%80%99_syn._%E2%80%98Peace%E2%80%99.jpg",
+    "title": "Rosa_‘Gloria_Dei’_syn._‘Peace’.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Paris_Bagatelle_Roseraie.jpg",
+    "title": "Paris_Bagatelle_Roseraie.jpg"
+   }
+  }
+ ]
+}
