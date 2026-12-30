@@ -207,6 +207,8 @@ class AdaptTest(unittest.TestCase):
         books.community.TEXTS.pop("pt", None)
         self.addCleanup(setattr, books.community, "PORTALS", books.community.PORTALS)
         books.community.PORTALS = (("README.md", ""), ("books.pt.md", ".pt"))
+        self.addCleanup(setattr, books.community, "data_files", books.community.data_files)
+        books.community.data_files = lambda language: ()
         for page in self.pages.glob("*.pt.md"):
             page.unlink()
 
