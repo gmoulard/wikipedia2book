@@ -11,6 +11,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
 | LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun | [ ] |
+| LOT-2 | Livres mécanique et navigation à la voile | TODO-30dec26-00:14-120, TODO-30dec26-00:14-882, TODO-30dec26-00:14-750, TODO-30dec26-00:14-796 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
 
@@ -19,6 +20,10 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 ## 1. Nouvelles fonctionnalités
 
 - [ ] **[TODO-22dec26-04:40-940](item/TODO-22dec26-04h40-940.md)**: Sélecteur « Simple » / « Étendu » à côté du titre « Préparer le livre » (demande du 17/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:14-120](item/TODO-30dec26-00h14-120.md)**: Livre « Mécanique bateau » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:14-882](item/TODO-30dec26-00h14-882.md)**: Livre « Mécanique automobile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:14-750](item/TODO-30dec26-00h14-750.md)**: Livre « Mécanique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [ ] **[TODO-30dec26-00:14-796](item/TODO-30dec26-00h14-796.md)**: Livre « Guide de navigation à la voile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 
