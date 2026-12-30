@@ -73,7 +73,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-247](item/TODO-30dec26-00h25-247.md)**: Livre « La Nouvelle-Zélande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-248](item/TODO-30dec26-00h25-248.md)**: Livre « L'Antarctique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-975](item/TODO-30dec26-00h25-975.md)**: Livre « La Méditerranée » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-573](item/TODO-30dec26-00h25-573.md)**: Livre « Les expéditions polaires » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [!] **[TODO-30dec26-00:25-573](item/TODO-30dec26-00h25-573.md)**: Livre « Les expéditions polaires » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Bloqué par : livres non français bloqués à la demande de l\'utilisateur (30/12/2026).
 - [ ] **[TODO-30dec26-00:25-233](item/TODO-30dec26-00h25-233.md)**: Livre « La conquête de l'Everest » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-99](item/TODO-30dec26-00h25-99.md)**: Livre « L'alpinisme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-181](item/TODO-30dec26-00h25-181.md)**: Livre « La spéléologie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.

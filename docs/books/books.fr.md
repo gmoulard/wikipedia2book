@@ -17,7 +17,7 @@ Les **livres générés (MCP)** sont des exemples composés automatiquement : v�
 Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et gardez la même licence) ; chaque photo a la licence indiquée sur la page de son fichier. Choisissez un thème.
 
 <div class="stats">
-<div markdown="span">**301 livres** générés</div>
+<div markdown="span">**302 livres** générés</div>
 <div markdown="span">**305 livres** de contributeurs</div>
 </div>
 
@@ -40,7 +40,7 @@ Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et garde
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Personnalités</h4></a><p>3 livres</p></div>
 <div class="card"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Régions de France</h4></a><p>116 livres</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>Monde et peuples</h4></a><p>41 livres</p></div>
-<div class="card"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>Exploration et aventure</h4></a><p>12 livres</p></div>
+<div class="card"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>Exploration et aventure</h4></a><p>10 livres</p></div>
 <div class="card"><a href="society.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"><h4>Politique et société</h4></a><p>33 livres</p></div>
 <div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>Idées et croyances</h4></a><p>29 livres</p></div>
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Littérature et langues</h4></a><p>21 livres</p></div>

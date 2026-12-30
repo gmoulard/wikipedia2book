@@ -1,0 +1,695 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-expeditions-polaires",
+   "name": "Les expéditions polaires",
+   "book_title": "Les expéditions polaires",
+   "book_subtitle": "Amundsen, Scott, Charcot et les glaces",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Partir vers les glaces, c'était disparaître des mois ou des années. Franklin, Nansen, Amundsen, Scott, Shackleton et Charcot : les navires, les traîneaux et le prix payé.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte comment les régions polaires ont été atteintes, traversées puis habitées. Les articles ont été retenus un par un autour des expéditions, sans collecte automatique de liens : chacun porte sur un lieu, un explorateur, un navire, une expédition ou une épreuve du grand froid.\n\nSix chapitres se suivent. Le premier présente les deux régions. Le deuxième suit les passages du Nord, de Franklin à Nansen. Le troisième descend vers le sud, de James Cook à Shackleton. Le quatrième oppose Amundsen et Scott. Le cinquième réunit Charcot, les prétendants au pôle Nord et les dirigeables. Le dernier va de Paul-Émile Victor aux maux du froid.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre l'Endurance prise dans la banquise, et la dernière page l'expédition d'Amundsen au pôle Sud. La conclusion est « Paysage polaire », sonnet de Leconte de Lisle pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les expéditions russes, japonaises ou récentes sont peu représentées, et les découvertes scientifiques faites sur place ne sont qu'effleurées.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Paysage polaire — Leconte de Lisle\n\nUn monde mort, immense écume de la mer,\nGouffre d’ombre stérile et de lueurs spectrales,\nJets de pics convulsifs étirés en spirales\nQui vont éperdument dans le brouillard amer.\n\nUn ciel rugueux roulant par blocs, un âpre enfer\nOù passent à plein vol les clameurs sépulcrales,\nLes rires, les sanglots, les cris aigus, les râles\nQu’un vent sinistre arrache à son clairon de fer.\n\nSur les hauts caps branlants, rongés des flots voraces,\nSe roidissent les Dieux brumeux des vieilles races,\nCongelés dans leur rêve et leur lividité ;\n\nEt les grands ours, blanchis par les neiges antiques,\nÇà et là, balançant leurs cous épileptiques,\nIvres et monstrueux, bavent de volupté.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Paysage_polaire",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Régions polaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gions_polaires",
+     "selected": true
+    },
+    {
+     "title": "Arctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arctique",
+     "selected": true
+    },
+    {
+     "title": "Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Pôle Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Nord",
+     "selected": true
+    },
+    {
+     "title": "Pôle Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Sud",
+     "selected": true
+    },
+    {
+     "title": "Banquise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banquise",
+     "selected": true
+    },
+    {
+     "title": "Iceberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iceberg",
+     "selected": true
+    },
+    {
+     "title": "Inlandsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inlandsis",
+     "selected": true
+    },
+    {
+     "title": "Exploration polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exploration_polaire",
+     "selected": true
+    },
+    {
+     "title": "Année polaire internationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_polaire_internationale",
+     "selected": true
+    },
+    {
+     "title": "Passage du Nord-Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_du_Nord-Ouest",
+     "selected": true
+    },
+    {
+     "title": "Route maritime du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_maritime_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "John Franklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Franklin",
+     "selected": true
+    },
+    {
+     "title": "Expédition Franklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Franklin",
+     "selected": true
+    },
+    {
+     "title": "HMS Erebus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HMS_Erebus",
+     "selected": true
+    },
+    {
+     "title": "HMS Terror (1813)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HMS_Terror_%281813%29",
+     "selected": true
+    },
+    {
+     "title": "Robert McClure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_McClure",
+     "selected": true
+    },
+    {
+     "title": "Adolf Erik Nordenskiöld",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adolf_Erik_Nordenski%C3%B6ld",
+     "selected": true
+    },
+    {
+     "title": "Fridtjof Nansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fridtjof_Nansen",
+     "selected": true
+    },
+    {
+     "title": "Expédition Fram",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Fram",
+     "selected": true
+    },
+    {
+     "title": "Fram (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fram_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Otto Sverdrup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otto_Sverdrup",
+     "selected": true
+    },
+    {
+     "title": "James Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Cook",
+     "selected": true
+    },
+    {
+     "title": "Fabian Gottlieb von Bellingshausen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen",
+     "selected": true
+    },
+    {
+     "title": "Jules Dumont d'Urville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Dumont_d%27Urville",
+     "selected": true
+    },
+    {
+     "title": "James Clark Ross",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Clark_Ross",
+     "selected": true
+    },
+    {
+     "title": "Adrien de Gerlache de Gomery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adrien_de_Gerlache_de_Gomery",
+     "selected": true
+    },
+    {
+     "title": "Expédition antarctique belge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_antarctique_belge",
+     "selected": true
+    },
+    {
+     "title": "Expédition Discovery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Discovery",
+     "selected": true
+    },
+    {
+     "title": "Expédition Nimrod",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Nimrod",
+     "selected": true
+    },
+    {
+     "title": "Ernest Shackleton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernest_Shackleton",
+     "selected": true
+    },
+    {
+     "title": "Expédition Endurance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Endurance",
+     "selected": true
+    },
+    {
+     "title": "Endurance (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endurance_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Douglas Mawson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douglas_Mawson",
+     "selected": true
+    },
+    {
+     "title": "Roald Amundsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
+     "selected": true
+    },
+    {
+     "title": "Gjøa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gj%C3%B8a",
+     "selected": true
+    },
+    {
+     "title": "Expédition Amundsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Amundsen",
+     "selected": true
+    },
+    {
+     "title": "Robert Falcon Scott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Falcon_Scott",
+     "selected": true
+    },
+    {
+     "title": "Expédition Terra Nova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Terra_Nova",
+     "selected": true
+    },
+    {
+     "title": "Edward Adrian Wilson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Adrian_Wilson",
+     "selected": true
+    },
+    {
+     "title": "Lawrence Oates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lawrence_Oates",
+     "selected": true
+    },
+    {
+     "title": "Henry Robertson Bowers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Robertson_Bowers",
+     "selected": true
+    },
+    {
+     "title": "Apsley Cherry-Garrard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apsley_Cherry-Garrard",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique Amundsen-Scott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_Amundsen-Scott",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Charcot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Pourquoi Pas ? IV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pourquoi_Pas_%3F_IV",
+     "selected": true
+    },
+    {
+     "title": "Première expédition Charcot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_exp%C3%A9dition_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Seconde expédition Charcot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seconde_exp%C3%A9dition_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Robert Peary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Peary",
+     "selected": true
+    },
+    {
+     "title": "Matthew Henson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matthew_Henson",
+     "selected": true
+    },
+    {
+     "title": "Frederick Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Cook",
+     "selected": true
+    },
+    {
+     "title": "Expédition polaire de S. A. Andrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_polaire_de_S._A._Andr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Umberto Nobile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umberto_Nobile",
+     "selected": true
+    },
+    {
+     "title": "Norge (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norge_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Italia (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Italia_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Richard Byrd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Byrd",
+     "selected": true
+    },
+    {
+     "title": "Paul-Émile Victor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul-%C3%89mile_Victor",
+     "selected": true
+    },
+    {
+     "title": "Expéditions polaires françaises",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9ditions_polaires_fran%C3%A7aises",
+     "selected": true
+    },
+    {
+     "title": "Terre Adélie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_Ad%C3%A9lie",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique Dumont-d'Urville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_Dumont-d%27Urville",
+     "selected": true
+    },
+    {
+     "title": "Traité sur l'Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l%27Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Expédition Fuchs-Hillary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Fuchs-Hillary",
+     "selected": true
+    },
+    {
+     "title": "Jean-Louis Étienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Louis_%C3%89tienne",
+     "selected": true
+    },
+    {
+     "title": "Scorbut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scorbut",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Gelure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gelure",
+     "selected": true
+    },
+    {
+     "title": "Chien d'attelage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chien_d%27attelage",
+     "selected": true
+    },
+    {
+     "title": "Brise-glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brise-glace",
+     "selected": true
+    },
+    {
+     "title": "Inuits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inuits",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les deux mondes glacés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:régions polaires",
+      "fr:title:arctique",
+      "fr:title:antarctique",
+      "fr:title:pôle nord",
+      "fr:title:pôle sud",
+      "fr:title:banquise",
+      "fr:title:iceberg",
+      "fr:title:inlandsis",
+      "fr:title:exploration polaire",
+      "fr:title:année polaire internationale"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les passages du Nord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:passage du nord-ouest",
+      "fr:title:route maritime du nord",
+      "fr:title:john franklin",
+      "fr:title:expédition franklin",
+      "fr:title:hms erebus",
+      "fr:title:hms terror (1813)",
+      "fr:title:robert mcclure",
+      "fr:title:adolf erik nordenskiöld",
+      "fr:title:fridtjof nansen",
+      "fr:title:expédition fram",
+      "fr:title:fram (navire)",
+      "fr:title:otto sverdrup"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Vers le continent austral",
+     "level": 1,
+     "article_keys": [
+      "fr:title:james cook",
+      "fr:title:fabian gottlieb von bellingshausen",
+      "fr:title:jules dumont d'urville",
+      "fr:title:james clark ross",
+      "fr:title:adrien de gerlache de gomery",
+      "fr:title:expédition antarctique belge",
+      "fr:title:expédition discovery",
+      "fr:title:expédition nimrod",
+      "fr:title:ernest shackleton",
+      "fr:title:expédition endurance",
+      "fr:title:endurance (bateau)",
+      "fr:title:douglas mawson"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La course au pôle Sud",
+     "level": 1,
+     "article_keys": [
+      "fr:title:roald amundsen",
+      "fr:title:gjøa",
+      "fr:title:expédition amundsen",
+      "fr:title:robert falcon scott",
+      "fr:title:expédition terra nova",
+      "fr:title:edward adrian wilson",
+      "fr:title:lawrence oates",
+      "fr:title:henry robertson bowers",
+      "fr:title:apsley cherry-garrard",
+      "fr:title:base antarctique amundsen-scott"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Charcot, les airs et le pôle Nord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jean-baptiste charcot",
+      "fr:title:pourquoi pas ? iv",
+      "fr:title:première expédition charcot",
+      "fr:title:seconde expédition charcot",
+      "fr:title:robert peary",
+      "fr:title:matthew henson",
+      "fr:title:frederick cook",
+      "fr:title:expédition polaire de s. a. andrée",
+      "fr:title:umberto nobile",
+      "fr:title:norge (dirigeable)",
+      "fr:title:italia (dirigeable)",
+      "fr:title:richard byrd"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vivre et travailler aux pôles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:paul-émile victor",
+      "fr:title:expéditions polaires françaises",
+      "fr:title:terre adélie",
+      "fr:title:base antarctique dumont-d'urville",
+      "fr:title:traité sur l'antarctique",
+      "fr:title:expédition fuchs-hillary",
+      "fr:title:jean-louis étienne",
+      "fr:title:scorbut",
+      "fr:title:hypothermie",
+      "fr:title:gelure",
+      "fr:title:chien d'attelage",
+      "fr:title:brise-glace",
+      "fr:title:inuits"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:régions polaires",
+    "fr:title:arctique",
+    "fr:title:antarctique",
+    "fr:title:pôle nord",
+    "fr:title:pôle sud",
+    "fr:title:banquise",
+    "fr:title:iceberg",
+    "fr:title:inlandsis",
+    "fr:title:exploration polaire",
+    "fr:title:année polaire internationale",
+    "fr:title:passage du nord-ouest",
+    "fr:title:route maritime du nord",
+    "fr:title:john franklin",
+    "fr:title:expédition franklin",
+    "fr:title:hms erebus",
+    "fr:title:hms terror (1813)",
+    "fr:title:robert mcclure",
+    "fr:title:adolf erik nordenskiöld",
+    "fr:title:fridtjof nansen",
+    "fr:title:expédition fram",
+    "fr:title:fram (navire)",
+    "fr:title:otto sverdrup",
+    "fr:title:james cook",
+    "fr:title:fabian gottlieb von bellingshausen",
+    "fr:title:jules dumont d'urville",
+    "fr:title:james clark ross",
+    "fr:title:adrien de gerlache de gomery",
+    "fr:title:expédition antarctique belge",
+    "fr:title:expédition discovery",
+    "fr:title:expédition nimrod",
+    "fr:title:ernest shackleton",
+    "fr:title:expédition endurance",
+    "fr:title:endurance (bateau)",
+    "fr:title:douglas mawson",
+    "fr:title:roald amundsen",
+    "fr:title:gjøa",
+    "fr:title:expédition amundsen",
+    "fr:title:robert falcon scott",
+    "fr:title:expédition terra nova",
+    "fr:title:edward adrian wilson",
+    "fr:title:lawrence oates",
+    "fr:title:henry robertson bowers",
+    "fr:title:apsley cherry-garrard",
+    "fr:title:base antarctique amundsen-scott",
+    "fr:title:jean-baptiste charcot",
+    "fr:title:pourquoi pas ? iv",
+    "fr:title:première expédition charcot",
+    "fr:title:seconde expédition charcot",
+    "fr:title:robert peary",
+    "fr:title:matthew henson",
+    "fr:title:frederick cook",
+    "fr:title:expédition polaire de s. a. andrée",
+    "fr:title:umberto nobile",
+    "fr:title:norge (dirigeable)",
+    "fr:title:italia (dirigeable)",
+    "fr:title:richard byrd",
+    "fr:title:paul-émile victor",
+    "fr:title:expéditions polaires françaises",
+    "fr:title:terre adélie",
+    "fr:title:base antarctique dumont-d'urville",
+    "fr:title:traité sur l'antarctique",
+    "fr:title:expédition fuchs-hillary",
+    "fr:title:jean-louis étienne",
+    "fr:title:scorbut",
+    "fr:title:hypothermie",
+    "fr:title:gelure",
+    "fr:title:chien d'attelage",
+    "fr:title:brise-glace",
+    "fr:title:inuits"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Endurance_trapped_in_pack_ice.jpg",
+    "title": "Endurance_trapped_in_pack_ice.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amundsen%27s_expedition_at_the_South_Pole_-_LOC_3b17880u.jpg",
+    "title": "Amundsen's_expedition_at_the_South_Pole_-_LOC_3b17880u.jpg"
+   }
+  }
+ ]
+}
