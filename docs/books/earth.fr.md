@@ -11,6 +11,15 @@ nav_exclude: true
 
 <p><a href="./">← Tous les thèmes</a></p>
 
+<!-- contributeurs -->
+## Les livres des contributeurs
+
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FUtilisateur%3ACorbeau89%2FLivres%2F%25C3%2589chelle_des_temps_g%25C3%25A9ologiques"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>L&#x27;échelle des temps géologiques</h4><p class="sub">Terre : Archéen, Cambrien, Jurassique, …</p><p class="note">Les éons et les périodes de l&#x27;histoire de la Terre.</p><p class="note count">25 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Utilisateur:Corbeau89/Livres/%C3%89chelle_des_temps_g%C3%A9ologiques">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FUtilisateur%3ACorbeau89%2FLivres%2F%25C3%2589chelle_des_temps_g%25C3%25A9ologiques">Ouvrir</a></p></div>
+</div>
+
+## Livres générés
+<!-- /contributeurs -->
 <div class="grid">
 <div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fles-volcans-complet.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Généré (MCP)</span><h4>Les volcans</h4><p class="sub">Nature : Volcan, Éruption volcanique, Lave, …</p><p class="note">Les volcans détruisent et fertilisent à la fois. Ils ouvrent une fenêtre sur le cœur brûlant de la Terre.</p><p class="note count">350 articles · 2 volumes</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fles-volcans-complet.json">Ouvrir</a><a class="yaml" href="catalogue/fr/les-volcans.yaml">YAML</a></p></div>
 <div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fla-montagne-complet.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Himalayas.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Généré (MCP)</span><h4>La montagne</h4><p class="sub">Géographie et voyages : Montagne, Alpes, Himalaya, …</p><p class="note">Les montagnes sont les châteaux d&#x27;eau du monde. Elles attirent les alpinistes et protègent une vie rare.</p><p class="note count">403 articles · 2 volumes</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fla-montagne-complet.json">Ouvrir</a><a class="yaml" href="catalogue/fr/la-montagne.yaml">YAML</a></p></div>

@@ -107,6 +107,21 @@ class BooksTest(unittest.TestCase):
         self.assertEqual([chapter["article_keys"] for chapter in project["chapters"]], [["fr:title:alpha", "fr:title:beta"], ["fr:title:gamma", "fr:title:ajout"]])
         self.assertTrue(project["conclusion"].startswith("Poème — Auteur\n\nPremier vers\nSecond vers\n\nDernier vers\n\nSource : Wikisource, "))
 
+    def test_french_only_definition_leaves_other_languages_alone(self):
+        folder = self.root / "docs/books"
+        others = [page for page in folder.glob("*.md") if not page.name.endswith(".fr.md")]
+        books.community.apply(folder)
+        before = {page: page.read_text(encoding="utf-8") for page in others}
+        definition = {**self.definition, "languages": {"fr": self.definition["languages"]["fr"], "en": {}}}
+        self.path.write_text(f"BOOK = {definition!r}\n", encoding="utf-8")
+        self.book = books.Book(self.path, self.root)
+        self.build()
+        self.assertEqual(self.book.languages, ["fr"])
+        self.assertTrue(self.book.files("fr")[0].exists())
+        self.assertEqual({page: page.read_text(encoding="utf-8") for page in others}, before)
+        with self.assertRaises(SystemExit):
+            books.close(self.book)
+
     def test_published_portals_match_their_theme_pages(self):
         for language in books.LANGUAGES:
             suffix = "" if language == "en" else f".{language}"
