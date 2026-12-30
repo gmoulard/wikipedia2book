@@ -96,5 +96,29 @@ class ContributorBooksTest(unittest.TestCase):
             self.assertEqual(community.theme_page(page, mine), page, path.name)
 
 
+    def test_pages_of_every_other_language_are_up_to_date(self):
+        for language, words in community.TEXTS.items():
+            books = community.contributor_books(language)
+            if language == "fr" or not books:
+                continue
+            portal = (FRENCH / words["portal"]).read_text(encoding="utf-8")
+            self.assertEqual(community.portal_page(portal, books, {}, language), portal, language)
+            self.assertIn(f"**{len(books)} {words['books']}** {words['stats_contributors']}", portal)
+            self.assertEqual(len({book["url"] for book in books}), len(books), language)
+            for theme in {book["theme"] for book in books}:
+                page = (FRENCH / f"{theme}{words['suffix']}.md").read_text(encoding="utf-8")
+                mine = [book for book in books if book["theme"] == theme]
+                self.assertIn(community.shelf(mine, language), page, f"{language}: {theme}")
+                self.assertEqual(community.theme_page(page, mine, language), page, f"{language}: {theme}")
+
+    def test_a_card_of_another_language_opens_and_credits_the_source_page(self):
+        book = {"title": "A & B", "url": "https://en.wikibooks.org/wiki/A", "count": 1, "subtitle": "s", "note": "n"}
+        card = community.card(book, "en")
+        self.assertIn('<span class="badge wb">Wikibooks</span><h4>A &amp; B</h4>', card)
+        self.assertIn('<div class="nophoto"></div>', card)
+        self.assertIn('<p class="note count">1 page</p>', card)
+        self.assertEqual(len(re.findall(r'href="([^"]*)"', card)), 3)
+
+
 if __name__ == "__main__":
     unittest.main()
