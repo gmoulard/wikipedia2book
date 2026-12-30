@@ -1,0 +1,2063 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-el-esqui",
+   "name": "El esquí",
+   "book_title": "El esquí",
+   "book_subtitle": "Deportes y ocio : Esquí, Esquí alpino, Esquí de fondo, …",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "De las tablas de los pioneros a las pistas de hoy, el esquí hace deslizarse al mundo entero sobre la nieve.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro se ha compuesto a partir de Wikipedia. Parte de un grupo de artículos principales: Esquí, Esquí alpino, Esquí de fondo, Salto de esquí, Esquí acrobático, Combinada nórdica, Biatlón, Esquí de travesía, ….\n\nDespués se recogieron los enlaces de esas páginas. Un enlace se conserva cuando su título contiene una palabra del tema, o cuando el comienzo de su introducción habla de este deporte: así se han encontrado deportistas y lugares. Unas reglas excluyen fechas, países, listas, páginas de identificadores, ediciones anuales y homónimos ajenos al tema.\n\nEn total se reúnen 221 artículos. La selección no es exhaustiva: un deportista o un lugar que esas páginas no citan no figura en ella.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está: el texto, las imágenes, las tablas y las referencias son los de la enciclopedia el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir.\n\nLas fotos y el poema\nLa primera y la última página llevan dos fotos distintas, tomadas de Wikipedia o de Wikimedia Commons. La conclusión reproduce un poema existente de Wikisource, con la dirección de su fuente. Se ha elegido por su relación con el tema, la nieve, la montaña o el agua, y puede sustituirlo.\n\nLímites que conviene conocer\nEsta selección no se ha revisado artículo por artículo. Puede contener páginas ajenas al tema, páginas repetidas en su contenido, páginas muy breves o listas, y puede omitir otras importantes. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe.\n\nReutilizar y completar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos y para cambiar el título, los capítulos, las fotos o los textos; después genere su PDF y exporte el archivo JSON para conservarlo. Los textos de los artículos tienen licencia CC BY-SA 4.0: puede compartirlos y modificarlos si cita Wikipedia y mantiene la misma licencia. Cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "La nieve\n\n¡QUE triste es ver la nieve\nCubriendo montes, llanos,\nFlorestas y jardines.\nCornisas y tejados\nCon una blanca sábana\nCual fúnebre sudario!\n¡Qué triste es ver los árboles\nInmóviles, escuálidos,\nDobladas las aristas\nCon témpanos helados.\nSin hojas que murmuren,\nSin balanceos lánguidos,\nSin aves en sus ramas,\nSin ramas en sus brazos,\nComo esqueletos, mudos,\n\nComo fantasmas pardos,\nComo recuerdos tristes\nDe días que pasaron,\nComo despojos yertos\nDel mundo ya olvidados!\n\nParece que la vida\nHuyó con los amagos\nDel soplo del invierno\nQue barre estos collados;\nQue todo sobre el suelo\nPor siempre se ha acabado.\nQue ya no habrá más flores.\nQue no ha de haber más pájaros\nNi leves mariposas\nNi insectos en los campos.\n¡Qué triste está la tierra,\nQué triste está aquí abajo;\nTan triste como el cielo\nBrumoso y aplomado\nComo si ya por siempre\nSe hubiesen acabado\nLos cielos de zafiro.\nLas nubes de topacio,\nLas límpidas auroras,\n\nLas tintas del ocaso,\nLos cirrus y los limbus\nDe grana matizados.\nUn velo ceniciento,\nImpenetrable, helado.\nCon el color de vértigo\nCubrió todo el espacio.\n\nYo solo, en el silencio\nQue me rodea en tanto,\nContemplo absorto y ledo\nEl pavoroso cuadro.\nParece que ha vivido\nCien mil millones de años\nNuestro infelíz planeta,\nY exánime y cansado,\nCaduco y moribundo,\nMas sin cesar rodando.\nNo tiene ya en su atmósfera\nSino en turbión helado,\nUn gran laboratorio\nDe nieve vuelta en granos,\nQue cae eternamente\nSin tregua ni descanso\nPara borrar las huellas\n\nDel suelo que habitamos.\n¡Qué triste es ver la nieve!\n¡Qué triste es ver los campos!\n¡Qué triste es esa bóveda\nDe velos funerarios!\n\n¡Qué triste es estar solo;\nParece que ha acabado\nCuanto en el mundo existe,\nY vamos caminando,\nEn espiral inmensa,\nEl mundo agonizando,\nY yo el postrer viviente,\nMuy triste, contemplándolo!\n\nSource : Wikisource, https://es.wikisource.org/wiki/La_nieve",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Esquí alpino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_alpino",
+     "selected": true
+    },
+    {
+     "title": "Esquí de fondo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_de_fondo",
+     "selected": true
+    },
+    {
+     "title": "Salto de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Salto_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Esquí acrobático",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_acrob%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Combinada nórdica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Combinada_n%C3%B3rdica",
+     "selected": true
+    },
+    {
+     "title": "Biatlón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Biatl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Esquí de travesía",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_de_traves%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Telemark",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Telemark",
+     "selected": true
+    },
+    {
+     "title": "Estación de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Copa del Mundo de Esquí Alpino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Mundo_de_Esqu%C3%AD_Alpino",
+     "selected": true
+    },
+    {
+     "title": "Federación Internacional de Esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Internacional_de_Esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Esquí de velocidad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_de_velocidad",
+     "selected": true
+    },
+    {
+     "title": "Esquí de montaña",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_de_monta%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Freeride",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freeride",
+     "selected": true
+    },
+    {
+     "title": "Aksel Lund Svindal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aksel_Lund_Svindal",
+     "selected": true
+    },
+    {
+     "title": "Alain Laroche",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alain_Laroche",
+     "selected": true
+    },
+    {
+     "title": "Alberto Tomba",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alberto_Tomba",
+     "selected": true
+    },
+    {
+     "title": "Aleksander Aamodt Kilde",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aleksander_Aamodt_Kilde",
+     "selected": true
+    },
+    {
+     "title": "Alexandr Tíjonov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alexandr_T%C3%ADjonov",
+     "selected": true
+    },
+    {
+     "title": "Alexandra Meissnitzer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alexandra_Meissnitzer",
+     "selected": true
+    },
+    {
+     "title": "Alexis Pinturault",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alexis_Pinturault",
+     "selected": true
+    },
+    {
+     "title": "Alpe d'Huez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alpe_d%27Huez",
+     "selected": true
+    },
+    {
+     "title": "Andrea Henkel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andrea_Henkel",
+     "selected": true
+    },
+    {
+     "title": "Andreas Wenzel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andreas_Wenzel",
+     "selected": true
+    },
+    {
+     "title": "Andrus Veerpalu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andrus_Veerpalu",
+     "selected": true
+    },
+    {
+     "title": "Anita Wachter",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anita_Wachter",
+     "selected": true
+    },
+    {
+     "title": "Anja Pärson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anja_P%C3%A4rson",
+     "selected": true
+    },
+    {
+     "title": "Annemarie Moser-Pröll",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Annemarie_Moser-Pr%C3%B6ll",
+     "selected": true
+    },
+    {
+     "title": "Atudem",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Atudem",
+     "selected": true
+    },
+    {
+     "title": "Baqueira Beret",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Baqueira_Beret",
+     "selected": true
+    },
+    {
+     "title": "Benjamin Raich",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Benjamin_Raich",
+     "selected": true
+    },
+    {
+     "title": "Bente Skari",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bente_Skari",
+     "selected": true
+    },
+    {
+     "title": "Big air",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Big_air",
+     "selected": true
+    },
+    {
+     "title": "Bjørn Dæhlie",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie",
+     "selected": true
+    },
+    {
+     "title": "Bode Miller",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bode_Miller",
+     "selected": true
+    },
+    {
+     "title": "Bota de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bota_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Europeo de Biatlón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Europeo_de_Biatl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Biatlón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Biatl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Esquí Acrobático",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Esqu%C3%AD_Acrob%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Esquí Alpino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Esqu%C3%AD_Alpino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Esquí Nórdico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Esqu%C3%AD_N%C3%B3rdico",
+     "selected": true
+    },
+    {
+     "title": "Candanchú",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Candanch%C3%BA",
+     "selected": true
+    },
+    {
+     "title": "Carina Vogt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carina_Vogt",
+     "selected": true
+    },
+    {
+     "title": "Carlo Janka",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carlo_Janka",
+     "selected": true
+    },
+    {
+     "title": "Carving",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carving",
+     "selected": true
+    },
+    {
+     "title": "César Baena",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/C%C3%A9sar_Baena",
+     "selected": true
+    },
+    {
+     "title": "Chacaltaya",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Chacaltaya",
+     "selected": true
+    },
+    {
+     "title": "Christine Rossi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Christine_Rossi",
+     "selected": true
+    },
+    {
+     "title": "Compañía de Esquiadores Escaladores de Viella",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Compa%C3%B1%C3%ADa_de_Esquiadores_Escaladores_de_Viella",
+     "selected": true
+    },
+    {
+     "title": "Copa del Mundo de Biatlón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Mundo_de_Biatl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Copa del Mundo de Combinada Nórdica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Mundo_de_Combinada_N%C3%B3rdica",
+     "selected": true
+    },
+    {
+     "title": "Copa del Mundo de Esquí de Fondo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Mundo_de_Esqu%C3%AD_de_Fondo",
+     "selected": true
+    },
+    {
+     "title": "Copa del Mundo de Saltos de Esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Mundo_de_Saltos_de_Esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Copa Mundial de Biatlón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_Biatl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Deporte de invierno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Deporte_de_invierno",
+     "selected": true
+    },
+    {
+     "title": "Donna Weinbrecht",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Donna_Weinbrecht",
+     "selected": true
+    },
+    {
+     "title": "Edgar Grospiron",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Edgar_Grospiron",
+     "selected": true
+    },
+    {
+     "title": "Eero Mäntyranta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eero_M%C3%A4ntyranta",
+     "selected": true
+    },
+    {
+     "title": "Eirik Kvalfoss",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eirik_Kvalfoss",
+     "selected": true
+    },
+    {
+     "title": "El Colorado (Chile)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/El_Colorado_%28Chile%29",
+     "selected": true
+    },
+    {
+     "title": "Ellen Breen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ellen_Breen",
+     "selected": true
+    },
+    {
+     "title": "Emil Hegle Svendsen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Emil_Hegle_Svendsen",
+     "selected": true
+    },
+    {
+     "title": "Erika Hess",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Erika_Hess",
+     "selected": true
+    },
+    {
+     "title": "Eslalon gigante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eslalon_gigante",
+     "selected": true
+    },
+    {
+     "title": "Esquí de fondo (deporte)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_de_fondo_%28deporte%29",
+     "selected": true
+    },
+    {
+     "title": "Esquí en Argentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_en_Argentina",
+     "selected": true
+    },
+    {
+     "title": "Esquí en Chile",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_en_Chile",
+     "selected": true
+    },
+    {
+     "title": "Esquí en el Perú",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_en_el_Per%C3%BA",
+     "selected": true
+    },
+    {
+     "title": "Esquí en España",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_en_Espa%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Esquí en México",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_en_M%C3%A9xico",
+     "selected": true
+    },
+    {
+     "title": "Esquí fuera de pista",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_fuera_de_pista",
+     "selected": true
+    },
+    {
+     "title": "Esquí nórdico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%AD_n%C3%B3rdico",
+     "selected": true
+    },
+    {
+     "title": "Esquíes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Esqu%C3%ADes",
+     "selected": true
+    },
+    {
+     "title": "Estación de esquí de Sierra Nevada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_esqu%C3%AD_de_Sierra_Nevada",
+     "selected": true
+    },
+    {
+     "title": "Estaciones de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estaciones_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Eva Korpela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eva_Korpela",
+     "selected": true
+    },
+    {
+     "title": "Fabrice Becker",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fabrice_Becker",
+     "selected": true
+    },
+    {
+     "title": "Federación de Ski y Snowboard de Chile",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_de_Ski_y_Snowboard_de_Chile",
+     "selected": true
+    },
+    {
+     "title": "Federica Brignone",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federica_Brignone",
+     "selected": true
+    },
+    {
+     "title": "Fijación de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fijaci%C3%B3n_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "FIS",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/FIS",
+     "selected": true
+    },
+    {
+     "title": "Forfait",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Forfait",
+     "selected": true
+    },
+    {
+     "title": "Frank Luck",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Frank_Luck",
+     "selected": true
+    },
+    {
+     "title": "Frank Ullrich",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Frank_Ullrich",
+     "selected": true
+    },
+    {
+     "title": "Fridtjof Nansen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fridtjof_Nansen",
+     "selected": true
+    },
+    {
+     "title": "Frode Andresen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Frode_Andresen",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Gabl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gertrude_Gabl",
+     "selected": true
+    },
+    {
+     "title": "Gian Franco Kasper",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gian_Franco_Kasper",
+     "selected": true
+    },
+    {
+     "title": "Grandvalira",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Grandvalira",
+     "selected": true
+    },
+    {
+     "title": "Gunde Svan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gunde_Svan",
+     "selected": true
+    },
+    {
+     "title": "Gustav Thöni",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gustav_Th%C3%B6ni",
+     "selected": true
+    },
+    {
+     "title": "Hannah Kearney",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hannah_Kearney",
+     "selected": true
+    },
+    {
+     "title": "Hanni Wenzel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hanni_Wenzel",
+     "selected": true
+    },
+    {
+     "title": "Heini Baumgartner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Heini_Baumgartner",
+     "selected": true
+    },
+    {
+     "title": "Heliesquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Heliesqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Henrik Harlaut",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Henrik_Harlaut",
+     "selected": true
+    },
+    {
+     "title": "Hermann Maier",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hermann_Maier",
+     "selected": true
+    },
+    {
+     "title": "Hermann Reitberger",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hermann_Reitberger",
+     "selected": true
+    },
+    {
+     "title": "Ian Edmondson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ian_Edmondson",
+     "selected": true
+    },
+    {
+     "title": "Ingemar Stenmark",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ingemar_Stenmark",
+     "selected": true
+    },
+    {
+     "title": "Ivica Kostelić",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ivica_Kosteli%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Jacqui Cooper",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jacqui_Cooper",
+     "selected": true
+    },
+    {
+     "title": "Jan Bucher",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jan_Bucher",
+     "selected": true
+    },
+    {
+     "title": "Janica Kostelić",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Janica_Kosteli%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Janne Lahtela",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Janne_Lahtela",
+     "selected": true
+    },
+    {
+     "title": "Jean-Claude Killy",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jean-Claude_Killy",
+     "selected": true
+    },
+    {
+     "title": "Jean-Luc Brassard",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jean-Luc_Brassard",
+     "selected": true
+    },
+    {
+     "title": "Jennifer Heil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jennifer_Heil",
+     "selected": true
+    },
+    {
+     "title": "Johan Eliasch",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Johan_Eliasch",
+     "selected": true
+    },
+    {
+     "title": "Johann Mühlegg",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Johann_M%C3%BChlegg",
+     "selected": true
+    },
+    {
+     "title": "Juegos Olímpicos de Invierno",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Invierno",
+     "selected": true
+    },
+    {
+     "title": "Justyna Kowalczyk",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Justyna_Kowalczyk",
+     "selected": true
+    },
+    {
+     "title": "Kari Traa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kari_Traa",
+     "selected": true
+    },
+    {
+     "title": "Karl Schranz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Karl_Schranz",
+     "selected": true
+    },
+    {
+     "title": "Kateřina Neumannová",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kate%C5%99ina_Neumannov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Kati Wilhelm",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kati_Wilhelm",
+     "selected": true
+    },
+    {
+     "title": "Katja Seizinger",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Katja_Seizinger",
+     "selected": true
+    },
+    {
+     "title": "Kirstie Marshall",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kirstie_Marshall",
+     "selected": true
+    },
+    {
+     "title": "Kjetil André Aamodt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kjetil_Andr%C3%A9_Aamodt",
+     "selected": true
+    },
+    {
+     "title": "La Molina (estación de esquí)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/La_Molina_%28estaci%C3%B3n_de_esqu%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "La Parva",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/La_Parva",
+     "selected": true
+    },
+    {
+     "title": "Lane Spina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lane_Spina",
+     "selected": true
+    },
+    {
+     "title": "Lara Gut-Behrami",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lara_Gut-Behrami",
+     "selected": true
+    },
+    {
+     "title": "Lars Berger",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lars_Berger",
+     "selected": true
+    },
+    {
+     "title": "Lasse Kjus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lasse_Kjus",
+     "selected": true
+    },
+    {
+     "title": "Lindsey Vonn",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lindsey_Vonn",
+     "selected": true
+    },
+    {
+     "title": "Lise-Marie Morerod",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lise-Marie_Morerod",
+     "selected": true
+    },
+    {
+     "title": "Lloyd Langlois",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lloyd_Langlois",
+     "selected": true
+    },
+    {
+     "title": "Luc Alphand",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Luc_Alphand",
+     "selected": true
+    },
+    {
+     "title": "Lydia Lassila",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lydia_Lassila",
+     "selected": true
+    },
+    {
+     "title": "Magdalena Forsberg",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Magdalena_Forsberg",
+     "selected": true
+    },
+    {
+     "title": "Magdalena Neuner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Magdalena_Neuner",
+     "selected": true
+    },
+    {
+     "title": "Maja Schmid",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Maja_Schmid",
+     "selected": true
+    },
+    {
+     "title": "Marc Girardelli",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marc_Girardelli",
+     "selected": true
+    },
+    {
+     "title": "Marcel Hirscher",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marcel_Hirscher",
+     "selected": true
+    },
+    {
+     "title": "Marco Odermatt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marco_Odermatt",
+     "selected": true
+    },
+    {
+     "title": "Maria Walliser",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Maria_Walliser",
+     "selected": true
+    },
+    {
+     "title": "Marie-Theres Nadig",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marie-Theres_Nadig",
+     "selected": true
+    },
+    {
+     "title": "Marit Bjørgen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marit_Bj%C3%B8rgen",
+     "selected": true
+    },
+    {
+     "title": "Marja-Liisa Kirvesniemi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marja-Liisa_Kirvesniemi",
+     "selected": true
+    },
+    {
+     "title": "Martin Fourcade",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Martin_Fourcade",
+     "selected": true
+    },
+    {
+     "title": "Mary Jo Tiampo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mary_Jo_Tiampo",
+     "selected": true
+    },
+    {
+     "title": "Meredith Gardner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Meredith_Gardner",
+     "selected": true
+    },
+    {
+     "title": "Michaela Dorfmeister",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Michaela_Dorfmeister",
+     "selected": true
+    },
+    {
+     "title": "Michela Figini",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Michela_Figini",
+     "selected": true
+    },
+    {
+     "title": "Michèle Jacot",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mich%C3%A8le_Jacot",
+     "selected": true
+    },
+    {
+     "title": "Mikaela Shiffrin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mikaela_Shiffrin",
+     "selected": true
+    },
+    {
+     "title": "Nancy Greene",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nancy_Greene",
+     "selected": true
+    },
+    {
+     "title": "Nelson Carmichael",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nelson_Carmichael",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Fontaine (esquiador)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nicolas_Fontaine_%28esquiador%29",
+     "selected": true
+    },
+    {
+     "title": "Nicole Hosp",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nicole_Hosp",
+     "selected": true
+    },
+    {
+     "title": "Oberhofen am Thunersee",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Oberhofen_am_Thunersee",
+     "selected": true
+    },
+    {
+     "title": "Ole Einar Bjørndalen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
+     "selected": true
+    },
+    {
+     "title": "Olympic Valley",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Olympic_Valley",
+     "selected": true
+    },
+    {
+     "title": "Ordino-Arcalís",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ordino-Arcal%C3%ADs",
+     "selected": true
+    },
+    {
+     "title": "Patrullas de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Patrullas_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Paul Accola",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paul_Accola",
+     "selected": true
+    },
+    {
+     "title": "Pernilla Wiberg",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pernilla_Wiberg",
+     "selected": true
+    },
+    {
+     "title": "Peter Lüscher",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Peter_L%C3%BCscher",
+     "selected": true
+    },
+    {
+     "title": "Peter Prevc",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Peter_Prevc",
+     "selected": true
+    },
+    {
+     "title": "Petra Behle",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Petra_Behle",
+     "selected": true
+    },
+    {
+     "title": "Petra Kronberger",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Petra_Kronberger",
+     "selected": true
+    },
+    {
+     "title": "Petra Majdič",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Petra_Majdi%C4%8D",
+     "selected": true
+    },
+    {
+     "title": "Petra Vlhová",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Petra_Vlhov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Petter Northug",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Petter_Northug",
+     "selected": true
+    },
+    {
+     "title": "Phil Mahre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Phil_Mahre",
+     "selected": true
+    },
+    {
+     "title": "Piero Gros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Piero_Gros",
+     "selected": true
+    },
+    {
+     "title": "Pirmin Zurbriggen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirmin_Zurbriggen",
+     "selected": true
+    },
+    {
+     "title": "Pistero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pistero",
+     "selected": true
+    },
+    {
+     "title": "Puerto de Navacerrada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Puerto_de_Navacerrada",
+     "selected": true
+    },
+    {
+     "title": "Raphaël Poirée",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rapha%C3%ABl_Poir%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Remonte",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Remonte",
+     "selected": true
+    },
+    {
+     "title": "Remonte (esquí)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Remonte_%28esqu%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "Renate Götschl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Renate_G%C3%B6tschl",
+     "selected": true
+    },
+    {
+     "title": "Ricco Groß",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ricco_Gro%C3%9F",
+     "selected": true
+    },
+    {
+     "title": "Richard Schabl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Richard_Schabl",
+     "selected": true
+    },
+    {
+     "title": "Rosi Mittermaier",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rosi_Mittermaier",
+     "selected": true
+    },
+    {
+     "title": "Rune Kristiansen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rune_Kristiansen",
+     "selected": true
+    },
+    {
+     "title": "Salto en esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Salto_en_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Saltos en esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Saltos_en_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Sara Takanashi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sara_Takanashi",
+     "selected": true
+    },
+    {
+     "title": "Sarah Burke",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sarah_Burke",
+     "selected": true
+    },
+    {
+     "title": "Serguéi Chépikov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sergu%C3%A9i_Ch%C3%A9pikov",
+     "selected": true
+    },
+    {
+     "title": "Sierra Nevada (estación de esquí)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sierra_Nevada_%28estaci%C3%B3n_de_esqu%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "Sixten Jernberg",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sixten_Jernberg",
+     "selected": true
+    },
+    {
+     "title": "Ski",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ski",
+     "selected": true
+    },
+    {
+     "title": "Ski cross",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ski_cross",
+     "selected": true
+    },
+    {
+     "title": "Sondre Nordheim",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sondre_Nordheim",
+     "selected": true
+    },
+    {
+     "title": "Stefan Kraft",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stefan_Kraft",
+     "selected": true
+    },
+    {
+     "title": "Stefania Belmondo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stefania_Belmondo",
+     "selected": true
+    },
+    {
+     "title": "Stein Eriksen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stein_Eriksen",
+     "selected": true
+    },
+    {
+     "title": "Stephan Eberharter",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stephan_Eberharter",
+     "selected": true
+    },
+    {
+     "title": "Steve Omischl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Steve_Omischl",
+     "selected": true
+    },
+    {
+     "title": "Stine Lise Hattestad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stine_Lise_Hattestad",
+     "selected": true
+    },
+    {
+     "title": "Sun Valley (Idaho)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sun_Valley_%28Idaho%29",
+     "selected": true
+    },
+    {
+     "title": "Supergigante (esquí)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Supergigante_%28esqu%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "Sven Fischer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sven_Fischer",
+     "selected": true
+    },
+    {
+     "title": "Tabla de esquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tabla_de_esqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Tamara McKinney",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tamara_McKinney",
+     "selected": true
+    },
+    {
+     "title": "Tatjana Mittermayer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tatjana_Mittermayer",
+     "selected": true
+    },
+    {
+     "title": "Telemark (esquí)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Telemark_%28esqu%C3%AD%29",
+     "selected": true
+    },
+    {
+     "title": "Telesilla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Telesilla",
+     "selected": true
+    },
+    {
+     "title": "Telesquí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Telesqu%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Therese Johaug",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Therese_Johaug",
+     "selected": true
+    },
+    {
+     "title": "Thomas Alsgaard",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Thomas_Alsgaard",
+     "selected": true
+    },
+    {
+     "title": "Tina Maze",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tina_Maze",
+     "selected": true
+    },
+    {
+     "title": "Tiril Eckhoff",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tiril_Eckhoff",
+     "selected": true
+    },
+    {
+     "title": "Tora Berger",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tora_Berger",
+     "selected": true
+    },
+    {
+     "title": "Trace Worthington",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Trace_Worthington",
+     "selected": true
+    },
+    {
+     "title": "Trineo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Trineo",
+     "selected": true
+    },
+    {
+     "title": "Unión Internacional de Biatlón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Internacional_de_Biatl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Uschi Disl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Uschi_Disl",
+     "selected": true
+    },
+    {
+     "title": "Vallnord",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vallnord",
+     "selected": true
+    },
+    {
+     "title": "Vallnord - Pal Arinsal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vallnord_-_Pal_Arinsal",
+     "selected": true
+    },
+    {
+     "title": "Veikko Hakulinen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Veikko_Hakulinen",
+     "selected": true
+    },
+    {
+     "title": "Veronica Brenner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Veronica_Brenner",
+     "selected": true
+    },
+    {
+     "title": "Vikersund",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vikersund",
+     "selected": true
+    },
+    {
+     "title": "Vreni Schneider",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vreni_Schneider",
+     "selected": true
+    },
+    {
+     "title": "Whitefish Mountain Resort",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Whitefish_Mountain_Resort",
+     "selected": true
+    },
+    {
+     "title": "Yelena Välbe",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Yelena_V%C3%A4lbe",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Lo esencial",
+     "level": 1,
+     "article_keys": [
+      "es:title:esquí",
+      "es:title:esquí alpino",
+      "es:title:esquí de fondo",
+      "es:title:salto de esquí",
+      "es:title:esquí acrobático",
+      "es:title:combinada nórdica",
+      "es:title:biatlón",
+      "es:title:esquí de travesía",
+      "es:title:telemark",
+      "es:title:estación de esquí",
+      "es:title:copa del mundo de esquí alpino",
+      "es:title:federación internacional de esquí",
+      "es:title:esquí de velocidad",
+      "es:title:esquí de montaña",
+      "es:title:freeride"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Para saber más: A – C",
+     "level": 1,
+     "article_keys": [
+      "es:title:aksel lund svindal",
+      "es:title:alain laroche",
+      "es:title:alberto tomba",
+      "es:title:aleksander aamodt kilde",
+      "es:title:alexandr tíjonov",
+      "es:title:alexandra meissnitzer",
+      "es:title:alexis pinturault",
+      "es:title:alpe d'huez",
+      "es:title:andrea henkel",
+      "es:title:andreas wenzel",
+      "es:title:andrus veerpalu",
+      "es:title:anita wachter",
+      "es:title:anja pärson",
+      "es:title:annemarie moser-pröll",
+      "es:title:atudem",
+      "es:title:baqueira beret",
+      "es:title:benjamin raich",
+      "es:title:bente skari",
+      "es:title:big air",
+      "es:title:bjørn dæhlie",
+      "es:title:bode miller",
+      "es:title:bota de esquí",
+      "es:title:campeonato europeo de biatlón",
+      "es:title:campeonato mundial de biatlón",
+      "es:title:campeonato mundial de esquí acrobático",
+      "es:title:campeonato mundial de esquí alpino",
+      "es:title:campeonato mundial de esquí nórdico",
+      "es:title:candanchú",
+      "es:title:carina vogt",
+      "es:title:carlo janka",
+      "es:title:carving",
+      "es:title:césar baena",
+      "es:title:chacaltaya",
+      "es:title:christine rossi",
+      "es:title:compañía de esquiadores escaladores de viella",
+      "es:title:copa del mundo de biatlón",
+      "es:title:copa del mundo de combinada nórdica",
+      "es:title:copa del mundo de esquí de fondo",
+      "es:title:copa del mundo de saltos de esquí",
+      "es:title:copa mundial de biatlón"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Para saber más: D – H",
+     "level": 1,
+     "article_keys": [
+      "es:title:deporte de invierno",
+      "es:title:donna weinbrecht",
+      "es:title:edgar grospiron",
+      "es:title:eero mäntyranta",
+      "es:title:eirik kvalfoss",
+      "es:title:el colorado (chile)",
+      "es:title:ellen breen",
+      "es:title:emil hegle svendsen",
+      "es:title:erika hess",
+      "es:title:eslalon gigante",
+      "es:title:esquí de fondo (deporte)",
+      "es:title:esquí en argentina",
+      "es:title:esquí en chile",
+      "es:title:esquí en el perú",
+      "es:title:esquí en españa",
+      "es:title:esquí en méxico",
+      "es:title:esquí fuera de pista",
+      "es:title:esquí nórdico",
+      "es:title:esquíes",
+      "es:title:estación de esquí de sierra nevada",
+      "es:title:estaciones de esquí",
+      "es:title:eva korpela",
+      "es:title:fabrice becker",
+      "es:title:federación de ski y snowboard de chile",
+      "es:title:federica brignone",
+      "es:title:fijación de esquí",
+      "es:title:fis",
+      "es:title:forfait",
+      "es:title:frank luck",
+      "es:title:frank ullrich",
+      "es:title:fridtjof nansen",
+      "es:title:frode andresen",
+      "es:title:gertrude gabl",
+      "es:title:gian franco kasper",
+      "es:title:grandvalira",
+      "es:title:gunde svan",
+      "es:title:gustav thöni",
+      "es:title:hannah kearney",
+      "es:title:hanni wenzel",
+      "es:title:heini baumgartner",
+      "es:title:heliesquí",
+      "es:title:henrik harlaut",
+      "es:title:hermann maier",
+      "es:title:hermann reitberger"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Para saber más: I – M",
+     "level": 1,
+     "article_keys": [
+      "es:title:ian edmondson",
+      "es:title:ingemar stenmark",
+      "es:title:ivica kostelić",
+      "es:title:jacqui cooper",
+      "es:title:jan bucher",
+      "es:title:janica kostelić",
+      "es:title:janne lahtela",
+      "es:title:jean-claude killy",
+      "es:title:jean-luc brassard",
+      "es:title:jennifer heil",
+      "es:title:johan eliasch",
+      "es:title:johann mühlegg",
+      "es:title:juegos olímpicos de invierno",
+      "es:title:justyna kowalczyk",
+      "es:title:kari traa",
+      "es:title:karl schranz",
+      "es:title:kateřina neumannová",
+      "es:title:kati wilhelm",
+      "es:title:katja seizinger",
+      "es:title:kirstie marshall",
+      "es:title:kjetil andré aamodt",
+      "es:title:la molina (estación de esquí)",
+      "es:title:la parva",
+      "es:title:lane spina",
+      "es:title:lara gut-behrami",
+      "es:title:lars berger",
+      "es:title:lasse kjus",
+      "es:title:lindsey vonn",
+      "es:title:lise-marie morerod",
+      "es:title:lloyd langlois",
+      "es:title:luc alphand",
+      "es:title:lydia lassila",
+      "es:title:magdalena forsberg",
+      "es:title:magdalena neuner",
+      "es:title:maja schmid",
+      "es:title:marc girardelli",
+      "es:title:marcel hirscher",
+      "es:title:marco odermatt",
+      "es:title:maria walliser",
+      "es:title:marie-theres nadig",
+      "es:title:marit bjørgen",
+      "es:title:marja-liisa kirvesniemi",
+      "es:title:martin fourcade",
+      "es:title:mary jo tiampo",
+      "es:title:meredith gardner",
+      "es:title:michaela dorfmeister",
+      "es:title:michela figini",
+      "es:title:michèle jacot",
+      "es:title:mikaela shiffrin"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Para saber más: N – S",
+     "level": 1,
+     "article_keys": [
+      "es:title:nancy greene",
+      "es:title:nelson carmichael",
+      "es:title:nicolas fontaine (esquiador)",
+      "es:title:nicole hosp",
+      "es:title:oberhofen am thunersee",
+      "es:title:ole einar bjørndalen",
+      "es:title:olympic valley",
+      "es:title:ordino-arcalís",
+      "es:title:patrullas de esquí",
+      "es:title:paul accola",
+      "es:title:pernilla wiberg",
+      "es:title:peter lüscher",
+      "es:title:peter prevc",
+      "es:title:petra behle",
+      "es:title:petra kronberger",
+      "es:title:petra majdič",
+      "es:title:petra vlhová",
+      "es:title:petter northug",
+      "es:title:phil mahre",
+      "es:title:piero gros",
+      "es:title:pirmin zurbriggen",
+      "es:title:pistero",
+      "es:title:puerto de navacerrada",
+      "es:title:raphaël poirée",
+      "es:title:remonte",
+      "es:title:remonte (esquí)",
+      "es:title:renate götschl",
+      "es:title:ricco groß",
+      "es:title:richard schabl",
+      "es:title:rosi mittermaier",
+      "es:title:rune kristiansen",
+      "es:title:salto en esquí",
+      "es:title:saltos en esquí",
+      "es:title:sara takanashi",
+      "es:title:sarah burke",
+      "es:title:serguéi chépikov",
+      "es:title:sierra nevada (estación de esquí)",
+      "es:title:sixten jernberg",
+      "es:title:ski",
+      "es:title:ski cross",
+      "es:title:sondre nordheim",
+      "es:title:stefan kraft",
+      "es:title:stefania belmondo",
+      "es:title:stein eriksen",
+      "es:title:stephan eberharter",
+      "es:title:steve omischl",
+      "es:title:stine lise hattestad",
+      "es:title:sun valley (idaho)",
+      "es:title:supergigante (esquí)",
+      "es:title:sven fischer"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Para saber más: T – Y",
+     "level": 1,
+     "article_keys": [
+      "es:title:tabla de esquí",
+      "es:title:tamara mckinney",
+      "es:title:tatjana mittermayer",
+      "es:title:telemark (esquí)",
+      "es:title:telesilla",
+      "es:title:telesquí",
+      "es:title:therese johaug",
+      "es:title:thomas alsgaard",
+      "es:title:tina maze",
+      "es:title:tiril eckhoff",
+      "es:title:tora berger",
+      "es:title:trace worthington",
+      "es:title:trineo",
+      "es:title:unión internacional de biatlón",
+      "es:title:uschi disl",
+      "es:title:vallnord",
+      "es:title:vallnord - pal arinsal",
+      "es:title:veikko hakulinen",
+      "es:title:veronica brenner",
+      "es:title:vikersund",
+      "es:title:vreni schneider",
+      "es:title:whitefish mountain resort",
+      "es:title:yelena välbe"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:esquí",
+    "es:title:esquí alpino",
+    "es:title:esquí de fondo",
+    "es:title:salto de esquí",
+    "es:title:esquí acrobático",
+    "es:title:combinada nórdica",
+    "es:title:biatlón",
+    "es:title:esquí de travesía",
+    "es:title:telemark",
+    "es:title:estación de esquí",
+    "es:title:copa del mundo de esquí alpino",
+    "es:title:federación internacional de esquí",
+    "es:title:esquí de velocidad",
+    "es:title:esquí de montaña",
+    "es:title:freeride",
+    "es:title:aksel lund svindal",
+    "es:title:alain laroche",
+    "es:title:alberto tomba",
+    "es:title:aleksander aamodt kilde",
+    "es:title:alexandr tíjonov",
+    "es:title:alexandra meissnitzer",
+    "es:title:alexis pinturault",
+    "es:title:alpe d'huez",
+    "es:title:andrea henkel",
+    "es:title:andreas wenzel",
+    "es:title:andrus veerpalu",
+    "es:title:anita wachter",
+    "es:title:anja pärson",
+    "es:title:annemarie moser-pröll",
+    "es:title:atudem",
+    "es:title:baqueira beret",
+    "es:title:benjamin raich",
+    "es:title:bente skari",
+    "es:title:big air",
+    "es:title:bjørn dæhlie",
+    "es:title:bode miller",
+    "es:title:bota de esquí",
+    "es:title:campeonato europeo de biatlón",
+    "es:title:campeonato mundial de biatlón",
+    "es:title:campeonato mundial de esquí acrobático",
+    "es:title:campeonato mundial de esquí alpino",
+    "es:title:campeonato mundial de esquí nórdico",
+    "es:title:candanchú",
+    "es:title:carina vogt",
+    "es:title:carlo janka",
+    "es:title:carving",
+    "es:title:césar baena",
+    "es:title:chacaltaya",
+    "es:title:christine rossi",
+    "es:title:compañía de esquiadores escaladores de viella",
+    "es:title:copa del mundo de biatlón",
+    "es:title:copa del mundo de combinada nórdica",
+    "es:title:copa del mundo de esquí de fondo",
+    "es:title:copa del mundo de saltos de esquí",
+    "es:title:copa mundial de biatlón",
+    "es:title:deporte de invierno",
+    "es:title:donna weinbrecht",
+    "es:title:edgar grospiron",
+    "es:title:eero mäntyranta",
+    "es:title:eirik kvalfoss",
+    "es:title:el colorado (chile)",
+    "es:title:ellen breen",
+    "es:title:emil hegle svendsen",
+    "es:title:erika hess",
+    "es:title:eslalon gigante",
+    "es:title:esquí de fondo (deporte)",
+    "es:title:esquí en argentina",
+    "es:title:esquí en chile",
+    "es:title:esquí en el perú",
+    "es:title:esquí en españa",
+    "es:title:esquí en méxico",
+    "es:title:esquí fuera de pista",
+    "es:title:esquí nórdico",
+    "es:title:esquíes",
+    "es:title:estación de esquí de sierra nevada",
+    "es:title:estaciones de esquí",
+    "es:title:eva korpela",
+    "es:title:fabrice becker",
+    "es:title:federación de ski y snowboard de chile",
+    "es:title:federica brignone",
+    "es:title:fijación de esquí",
+    "es:title:fis",
+    "es:title:forfait",
+    "es:title:frank luck",
+    "es:title:frank ullrich",
+    "es:title:fridtjof nansen",
+    "es:title:frode andresen",
+    "es:title:gertrude gabl",
+    "es:title:gian franco kasper",
+    "es:title:grandvalira",
+    "es:title:gunde svan",
+    "es:title:gustav thöni",
+    "es:title:hannah kearney",
+    "es:title:hanni wenzel",
+    "es:title:heini baumgartner",
+    "es:title:heliesquí",
+    "es:title:henrik harlaut",
+    "es:title:hermann maier",
+    "es:title:hermann reitberger",
+    "es:title:ian edmondson",
+    "es:title:ingemar stenmark",
+    "es:title:ivica kostelić",
+    "es:title:jacqui cooper",
+    "es:title:jan bucher",
+    "es:title:janica kostelić",
+    "es:title:janne lahtela",
+    "es:title:jean-claude killy",
+    "es:title:jean-luc brassard",
+    "es:title:jennifer heil",
+    "es:title:johan eliasch",
+    "es:title:johann mühlegg",
+    "es:title:juegos olímpicos de invierno",
+    "es:title:justyna kowalczyk",
+    "es:title:kari traa",
+    "es:title:karl schranz",
+    "es:title:kateřina neumannová",
+    "es:title:kati wilhelm",
+    "es:title:katja seizinger",
+    "es:title:kirstie marshall",
+    "es:title:kjetil andré aamodt",
+    "es:title:la molina (estación de esquí)",
+    "es:title:la parva",
+    "es:title:lane spina",
+    "es:title:lara gut-behrami",
+    "es:title:lars berger",
+    "es:title:lasse kjus",
+    "es:title:lindsey vonn",
+    "es:title:lise-marie morerod",
+    "es:title:lloyd langlois",
+    "es:title:luc alphand",
+    "es:title:lydia lassila",
+    "es:title:magdalena forsberg",
+    "es:title:magdalena neuner",
+    "es:title:maja schmid",
+    "es:title:marc girardelli",
+    "es:title:marcel hirscher",
+    "es:title:marco odermatt",
+    "es:title:maria walliser",
+    "es:title:marie-theres nadig",
+    "es:title:marit bjørgen",
+    "es:title:marja-liisa kirvesniemi",
+    "es:title:martin fourcade",
+    "es:title:mary jo tiampo",
+    "es:title:meredith gardner",
+    "es:title:michaela dorfmeister",
+    "es:title:michela figini",
+    "es:title:michèle jacot",
+    "es:title:mikaela shiffrin",
+    "es:title:nancy greene",
+    "es:title:nelson carmichael",
+    "es:title:nicolas fontaine (esquiador)",
+    "es:title:nicole hosp",
+    "es:title:oberhofen am thunersee",
+    "es:title:ole einar bjørndalen",
+    "es:title:olympic valley",
+    "es:title:ordino-arcalís",
+    "es:title:patrullas de esquí",
+    "es:title:paul accola",
+    "es:title:pernilla wiberg",
+    "es:title:peter lüscher",
+    "es:title:peter prevc",
+    "es:title:petra behle",
+    "es:title:petra kronberger",
+    "es:title:petra majdič",
+    "es:title:petra vlhová",
+    "es:title:petter northug",
+    "es:title:phil mahre",
+    "es:title:piero gros",
+    "es:title:pirmin zurbriggen",
+    "es:title:pistero",
+    "es:title:puerto de navacerrada",
+    "es:title:raphaël poirée",
+    "es:title:remonte",
+    "es:title:remonte (esquí)",
+    "es:title:renate götschl",
+    "es:title:ricco groß",
+    "es:title:richard schabl",
+    "es:title:rosi mittermaier",
+    "es:title:rune kristiansen",
+    "es:title:salto en esquí",
+    "es:title:saltos en esquí",
+    "es:title:sara takanashi",
+    "es:title:sarah burke",
+    "es:title:serguéi chépikov",
+    "es:title:sierra nevada (estación de esquí)",
+    "es:title:sixten jernberg",
+    "es:title:ski",
+    "es:title:ski cross",
+    "es:title:sondre nordheim",
+    "es:title:stefan kraft",
+    "es:title:stefania belmondo",
+    "es:title:stein eriksen",
+    "es:title:stephan eberharter",
+    "es:title:steve omischl",
+    "es:title:stine lise hattestad",
+    "es:title:sun valley (idaho)",
+    "es:title:supergigante (esquí)",
+    "es:title:sven fischer",
+    "es:title:tabla de esquí",
+    "es:title:tamara mckinney",
+    "es:title:tatjana mittermayer",
+    "es:title:telemark (esquí)",
+    "es:title:telesilla",
+    "es:title:telesquí",
+    "es:title:therese johaug",
+    "es:title:thomas alsgaard",
+    "es:title:tina maze",
+    "es:title:tiril eckhoff",
+    "es:title:tora berger",
+    "es:title:trace worthington",
+    "es:title:trineo",
+    "es:title:unión internacional de biatlón",
+    "es:title:uschi disl",
+    "es:title:vallnord",
+    "es:title:vallnord - pal arinsal",
+    "es:title:veikko hakulinen",
+    "es:title:veronica brenner",
+    "es:title:vikersund",
+    "es:title:vreni schneider",
+    "es:title:whitefish mountain resort",
+    "es:title:yelena välbe"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Skitour_at_Badus.jpg",
+    "title": "Skitour_at_Badus.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Priit_Narusk_at_Tour_de_Ski.jpg",
+    "title": "Priit_Narusk_at_Tour_de_Ski.jpg"
+   }
+  }
+ ]
+}
