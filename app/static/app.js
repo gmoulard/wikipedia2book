@@ -597,7 +597,7 @@ function renderBookSettings() {
   });
   const orientation = $(`input[name="orientation"][value="${project.orientation || 'portrait'}"]`);
   if (orientation) orientation.checked = true;
-  $('#customDimensions').hidden = project.page_format !== 'custom';
+  $('#customDimensions').disabled = project.page_format !== 'custom';
   $('#pageNumbers').checked = project.page_numbers || false;
   ['coverPage', 'licensePage', 'backCoverPage'].forEach((id) => { $(`#${id}`).checked = project[PAGE_SWITCHES[id]] !== false; });
   $('#licensePageHint').hidden = project.license_page !== false;
@@ -879,7 +879,7 @@ function marginPresetOf(project) {
 
 function applyMarginPreset(name) {
   const margins = MARGIN_PRESETS[name];
-  if (!margins) { $('.margin-details').open = true; return; }
+  if (!margins) return;
   queueSave({ ...margins });
   renderBookSettings();
 }
@@ -973,19 +973,13 @@ function renderEdition() {
   const summaries = blockSummaries(project);
   $('#editionAutoText').textContent = t('edition.autoSummary', summaries);
   $$('.edition-block').forEach((block) => { block.querySelector('.edition-block-summary').textContent = summaries[block.dataset.block]; });
-  $('#coverOptions').hidden = project.cover_page === false;
-  $('#backOptions').hidden = project.back_cover_page === false;
+  $('#coverOptions').disabled = project.cover_page === false;
+  $('#backOptions').disabled = project.back_cover_page === false;
   const imageChosen = Boolean(project.cover_image) || state.coverImageChosen;
   $(`input[name="coverBackground"][value="${imageChosen ? 'image' : 'plain'}"]`).checked = true;
-  $('.background-field[data-background="cover_image"]').classList.toggle('plain', !imageChosen);
+  $('#coverImageOptions').disabled = !imageChosen;
   $('#coverPlainLabel').textContent = t(project.cover_color ? 'edition.backgroundColorChoice' : 'edition.backgroundWhite');
-  renderBlockToggle();
   renderCoverPreview(project);
-}
-
-function renderBlockToggle() {
-  const allOpen = $$('.edition-block').every((block) => block.open);
-  $('#toggleBlocks').textContent = t(allOpen ? 'edition.closeAll' : 'edition.openAll');
 }
 
 function setEditionMode(mode) {
@@ -1450,7 +1444,7 @@ function patchSetting(id, field, transform = (v) => v) {
   const value = transform(el.value);
   queueSave({ [field]: value });
   state.project[field] = value;
-  if (id === 'pageFormat') $('#customDimensions').hidden = value !== 'custom';
+  if (id === 'pageFormat') $('#customDimensions').disabled = value !== 'custom';
 }
 
 function collectLayoutSettings() {
@@ -1842,12 +1836,6 @@ document.addEventListener('click', async (event) => {
   if (event.target.closest('#topExportButton, #exportButton')) { await exportPdf(); return; }
   if (event.target.closest('#openExtended')) { setEditionMode('extended'); return; }
   if (event.target.closest('.edition-reset')) { resetExtendedSettings(); return; }
-  if (event.target.closest('#toggleBlocks')) {
-    const open = !$$('.edition-block').every((block) => block.open);
-    $$('.edition-block').forEach((block) => { block.open = open; });
-    renderBlockToggle();
-    return;
-  }
   const articleCardEl = event.target.closest('.article-card');
   if (articleCardEl && event.target.closest('.remove-article')) {
     const key = articleCardEl.dataset.articleKey;
@@ -1972,7 +1960,6 @@ $('#workspaceFileInput').addEventListener('change', async (event) => {
 window.addEventListener('beforeunload', (event) => {
   if (state.isDirty) { event.preventDefault(); event.returnValue = ''; }
 });
-document.addEventListener('toggle', (event) => { if (event.target.matches?.('.edition-block')) renderBlockToggle(); }, true);
 $('#languageSelect').addEventListener('change', (event) => {
   setLanguage(event.target.value);
   if (state.project) renderWorkspace();

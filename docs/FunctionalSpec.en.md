@@ -561,19 +561,19 @@ The application is a single page, organized in three steps reachable through tab
 
 * 02 — Organization: reordering articles, imported documents, chapters and volumes.
 
-* 03 — Editing, in two modes (since 1.24.0, mockup of 2026-12-17): a "Simple / Extended" switch at the top of the step shows only the essentials by default. The step always opens in "Simple" mode; the chosen mode is kept neither in the browser nor in the book.
+* 03 — Editing, in two modes (since 1.24.0, mockup of 2026-12-17): a "Simple / Extended" switch, next to the "Prepare the book" title and on the same line (since 1.30.0), smartphones included, shows only the essentials by default. The step always opens in "Simple" mode; the chosen mode is kept neither in the browser nor in the book.
 
   * **Simple**, shown by default: "Book title", "Subtitle", "Author or publisher", "Cover note" and "Table of contents" ("None", "At the start", "At the end"). Below, a box "Everything else is already set" sums up the other settings (for example "Cover: White · Serif · Wikipedia logo. Paper: A4 · Portrait · Standard. Numbered pages · License page.") and gives the link "Open the extended settings". If extended settings have been changed, its title becomes for example "2 extended settings changed" and a link "Restore the defaults" is added; this link, also shown at the top of the extended settings, changes neither the fields of the Simple mode, nor the introduction, nor the conclusion, which are not counted as changed settings.
 
-  * **Extended**: the same fields at the top, then "Extended settings" in four collapsible blocks, the first one open, with an "Open all" / "Close all" link. The title of each block is followed by a summary of its values. No current setting is removed:
+  * **Extended**: the same fields at the top, then "Extended settings" in four blocks, all shown in full (since 1.30.0): no collapsed block, no hidden setting. A setting that has no effect with the current choices stays displayed, greyed out and not editable. The title of each block is followed by a summary of its values:
 
-    * "Cover": "Generate the cover page" (when unchecked, it hides the rest of the block), "White" or "Image" background, background image ("Choose a file", address and "Use the address", "Remove", recommended size), font, background color, text color, Wikipedia logo. With a background color, the "White" choice takes that color and is called "Color"; picking a color checks its box; going back to "White" removes the image;
+    * "Cover": "Generate the cover page" (when unchecked, it greys out the rest of the block), "White" or "Image" background, background image ("Choose a file", address and "Use the address", "Remove", recommended size; greyed out unless the background is "Image"), font, background color, text color, Wikipedia logo. With a background color, the "White" choice takes that color and is called "Color"; picking a color checks its box; going back to "White" removes the image;
 
     * "Texts and added pages": introduction, conclusion, "Number the pages", "Add the license page" and its warning when it is unchecked;
 
-    * "Last page": "Generate the last page" (when unchecked, it hides the rest of the block), background image (same controls as for the cover), background color, Wikipedia logo;
+    * "Last page": "Generate the last page" (when unchecked, it greys out the rest of the block), background image (same controls as for the cover), background color, Wikipedia logo;
 
-    * "Paper and margins": paper format (the nine standard formats and "Custom", with width and height), orientation, margins ("Standard", "Narrow", "Wide", "For binding", "Custom") and "Fine-tune margins (mm)".
+    * "Paper and margins": paper format (the nine standard formats and "Custom", with width and height, greyed out for a standard format), orientation, margins ("Standard", "Narrow", "Wide", "For binding", "Custom") and "Fine-tune margins (mm)".
 
   * A preview of the cover, in the proportions of the chosen format, follows what is typed (title, subtitle, author, note, background, colors, font, logo), with the "Generate PDF" button and the reminder that all pages are fitted to the book format below it; it is to the right of the settings, and below them on a small screen.
 

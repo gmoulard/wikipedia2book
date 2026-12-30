@@ -561,19 +561,19 @@ L'application est une page unique, organisée en trois étapes accessibles par d
 
 * 02 — Organisation : réorganisation des articles, documents importés, chapitres et volumes.
 
-* 03 — Édition, en deux modes (depuis la 1.24.0, maquette du 17/12/2026) : un sélecteur « Simple / Étendu », en haut de l'étape, n'en montre que l'essentiel par défaut. L'étape s'ouvre toujours en mode « Simple » ; le mode choisi n'est gardé ni dans le navigateur, ni dans le livre.
+* 03 — Édition, en deux modes (depuis la 1.24.0, maquette du 17/12/2026) : un sélecteur « Simple / Étendu », à côté du titre « Préparer le livre » et sur la même ligne (depuis la 1.30.0), y compris sur smartphone, n'en montre que l'essentiel par défaut. L'étape s'ouvre toujours en mode « Simple » ; le mode choisi n'est gardé ni dans le navigateur, ni dans le livre.
 
   * **Simple**, affiché par défaut : « Titre du livre », « Sous-titre », « Auteur ou éditeur », « Note de couverture » et « Table des matières » (« Aucune », « Au début », « À la fin »). Dessous, un encadré « Le reste est déjà réglé » résume les autres réglages (par exemple « Couverture : Blanche · Avec empattements · Logo Wikipédia. Papier : A4 · Portrait · Standard. Pages numérotées · Page de licence. ») et donne le lien « Ouvrir les réglages étendus ». Si des réglages étendus ont été changés, son titre devient par exemple « 2 réglages étendus modifiés » et un lien « Revenir aux valeurs par défaut » s'ajoute ; ce lien, présent aussi en tête des réglages étendus, ne touche ni aux champs du mode Simple, ni à l'introduction, ni à la conclusion, qui ne sont pas comptées comme des réglages modifiés.
 
-  * **Étendu** : les mêmes champs en haut, puis « Réglages étendus » en quatre blocs repliables, le premier ouvert, avec un lien « Tout ouvrir » / « Tout fermer ». Le titre de chaque bloc est suivi d'un résumé de ses valeurs. Aucun réglage actuel n'est supprimé :
+  * **Étendu** : les mêmes champs en haut, puis « Réglages étendus » en quatre blocs, tous affichés en entier (depuis la 1.30.0) : aucun bloc replié, aucun réglage caché. Un réglage sans effet avec les choix en cours reste affiché, grisé et non modifiable. Le titre de chaque bloc est suivi d'un résumé de ses valeurs :
 
-    * « Couverture » : « Générer la page de couverture » (décochée, elle masque le reste du bloc), fond « Blanche » ou « Image », image de fond (« Choisir un fichier », adresse et « Utiliser l'adresse », « Retirer », taille conseillée), police, couleur de fond, couleur du texte, logo Wikipédia. Avec une couleur de fond, le choix « Blanche » prend cette couleur et s'appelle « Couleur » ; choisir une couleur coche sa case ; revenir à « Blanche » retire l'image ;
+    * « Couverture » : « Générer la page de couverture » (décochée, elle grise le reste du bloc), fond « Blanche » ou « Image », image de fond (« Choisir un fichier », adresse et « Utiliser l'adresse », « Retirer », taille conseillée ; grisée tant que le fond n'est pas « Image »), police, couleur de fond, couleur du texte, logo Wikipédia. Avec une couleur de fond, le choix « Blanche » prend cette couleur et s'appelle « Couleur » ; choisir une couleur coche sa case ; revenir à « Blanche » retire l'image ;
 
     * « Textes et pages ajoutées » : introduction, conclusion, « Numéroter les pages », « Ajouter la page de licence » et son avertissement quand elle est décochée ;
 
-    * « Dernière page » : « Générer la dernière page » (décochée, elle masque le reste du bloc), image de fond (mêmes commandes que pour la couverture), couleur de fond, logo Wikipédia ;
+    * « Dernière page » : « Générer la dernière page » (décochée, elle grise le reste du bloc), image de fond (mêmes commandes que pour la couverture), couleur de fond, logo Wikipédia ;
 
-    * « Papier et marges » : format papier (les neuf formats standards et « Personnalisé », avec largeur et hauteur), orientation, marges (« Standard », « Étroites », « Larges », « Pour reliure », « Personnalisées ») et « Régler les marges au millimètre ».
+    * « Papier et marges » : format papier (les neuf formats standards et « Personnalisé », avec largeur et hauteur, grisées pour un format standard), orientation, marges (« Standard », « Étroites », « Larges », « Pour reliure », « Personnalisées ») et « Régler les marges au millimètre ».
 
   * Un aperçu de la couverture, aux proportions du format choisi, suit la saisie (titre, sous-titre, auteur, note, fond, couleurs, police, logo), avec le bouton « Générer le PDF » et le rappel que toutes les pages sont adaptées au format du livre dessous ; il est à droite des réglages, et sous eux sur un petit écran.
 
