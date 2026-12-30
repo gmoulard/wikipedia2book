@@ -45,6 +45,10 @@ def contributor_books():
     return featured_books() + json.loads(LIBRARY.read_text(encoding="utf-8"))
 
 
+def text(value):
+    return html.escape(value).replace("{", "&#123;")
+
+
 def card(book):
     wikibook = "wikibooks.org" in book["url"]
     badge, site, unit = ("wb", "Wikilivres", "pages") if wikibook else ("wp", "Wikipédia", "articles")
@@ -56,6 +60,7 @@ def card(book):
     return (
         f'<div class="card contrib"><a href="{app}"><img src="{photo}" alt="" loading="lazy"{position}></a>'
         f'<span class="badge {badge}">{site}</span><h4>{html.escape(book["title"])}</h4>'
+        f'<p class="sub">{text(book["subtitle"])}</p><p class="note">{text(book["note"])}</p>'
         f'<p class="note count">{book["count"]} {unit}</p><p class="note"><a href="{book["url"]}">Page d’origine et auteurs ↗</a></p>'
         f'<p class="actions"><a class="open" href="{app}">Ouvrir</a></p></div>\n'
     )
