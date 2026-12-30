@@ -19,7 +19,7 @@ import html
 import json
 import re
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
@@ -50,7 +50,7 @@ def text(value):
 
 
 def card(book):
-    wikibook = "wikibooks.org" in book["url"]
+    wikibook = urlsplit(book["url"]).hostname.endswith(".wikibooks.org")
     badge, site, unit = ("wb", "Wikilivres", "pages") if wikibook else ("wp", "Wikipédia", "articles")
     app = "https://wikipedia2book.toolforge.org/app?source=" + quote(book["url"], safe="")
     if book["count"] == 1:
