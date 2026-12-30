@@ -21,7 +21,7 @@ nav_exclude: true
 ## 生成的图书
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshichong-zhiwu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>食虫植物</h4><p class="sub">植物与花园：捕蝇草、猪笼草、茅膏菜……</p><p class="note">有些植物会捕捉猎物：有的叶片能合拢，有的长满黏毛，有的像瓶子，有的能把猎物吸进去。本书按陷阱的类型逐一介绍。</p><p class="note count">103 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshichong-zhiwu.json">打开</a><a class="yaml" href="catalogue/zh/shichong-zhiwu.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshichong-zhiwu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>食虫植物</h4><p class="sub">植物与园艺：捕蝇草、猪笼草、茅膏菜……</p><p class="note">有些植物会捕捉猎物：有的叶片能合拢，有的长满黏毛，有的像瓶子，有的能把猎物吸进去。本书按陷阱的类型逐一介绍。</p><p class="note count">103 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fshichong-zhiwu.json">打开</a><a class="yaml" href="catalogue/zh/shichong-zhiwu.yaml">YAML</a></p></div>
 </div>
 
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

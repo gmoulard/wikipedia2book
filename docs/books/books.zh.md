@@ -17,7 +17,7 @@ title: 图书
 条目文字采用 CC BY-SA 4.0 许可协议（请注明来源并保留相同的许可协议）；每张照片的许可协议见其文件页面。请选择一个主题。
 
 <div class="stats">
-<div markdown="span">**7 本书** 由 MCP 生成</div>
+<div markdown="span">**8 本书** 由 MCP 生成</div>
 <div markdown="span">**92 本书** 来自贡献者</div>
 </div>
 
@@ -46,7 +46,7 @@ title: 图书
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>文学与语言</h4></a><p>16 本书</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>艺术</h4></a><p>1 本书</p></div>
 <div class="card" style="display:none"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>音乐与表演艺术</h4></a><p>0 本书</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>饮食</h4></a><p>2 本书</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>饮食</h4></a><p>3 本书</p></div>
 <div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>体育与游戏</h4></a><p>2 本书</p></div>
 <div class="card" style="display:none"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>休闲与收藏</h4></a><p>0 本书</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>发明、工艺与职业</h4></a><p>0 本书</p></div>

@@ -48,7 +48,7 @@ nav_exclude: true
 ## 生成的图书
 <!-- /contributeurs -->
 <div class="grid">
-<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdianzixue.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>电子学</h4><p class="sub">数字技术：晶体管、二极管、集成电路……</p><p class="note">电子学控制电子的流动，用来放大信号、计算和通信。从晶体管到芯片，它几乎存在于我们身边的每一件电器里。</p><p class="note count">226 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdianzixue.json">打开</a><a class="yaml" href="catalogue/zh/dianzixue.yaml">YAML</a></p></div>
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdianzixue.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>电子学</h4><p class="sub">计算机与电子：晶体管、二极管、集成电路……</p><p class="note">电子学控制电子的流动，用来放大信号、计算和通信。从晶体管到芯片，它几乎存在于我们身边的每一件电器里。</p><p class="note count">226 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdianzixue.json">打开</a><a class="yaml" href="catalogue/zh/dianzixue.yaml">YAML</a></p></div>
 </div>
 
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
