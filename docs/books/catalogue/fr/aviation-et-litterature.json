@@ -1,0 +1,569 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-aviation-et-litterature",
+   "name": "Aviation et littérature",
+   "book_title": "Aviation et littérature",
+   "book_subtitle": "De Saint-Exupéry aux récits de pilotes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Des écrivains ont pris les commandes et des pilotes ont pris la plume. De la nuit de Saint-Exupéry aux grands raids, voici le ciel raconté par ceux qui l'ont rêvé ou traversé.",
+   "introduction": "Comment les articles de ce livre ont été choisis\n\nCe livre suit la rencontre de l'avion et de l'écriture. La liste a été établie article par article autour de ce sujet, et non par une collecte automatique de liens : chaque page porte sur un écrivain qui a volé, un aviateur qui a raconté, une œuvre ou un exploit qui a nourri ces récits.\n\nSix chapitres organisent la lecture. Le premier est consacré à Antoine de Saint-Exupéry et à ses livres. Le deuxième présente l'Aéropostale, ses hommes et ses avions, décor de plusieurs de ces ouvrages. Viennent ensuite des romanciers et des poètes, puis des pilotes de guerre, dont certains ont publié leurs souvenirs. Le cinquième chapitre rassemble les raids et les traversées, le dernier remonte au mythe d'Icare et à l'histoire du vol.\n\nCe que contient chaque article\n\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\n\nLa première page montre Saint-Exupéry, la dernière un avion Latécoère 28. La conclusion est le poème « Premiers aéroplanes » d'Émile Verhaeren, pris sur Wikisource : écrit au temps de la guerre, il regarde les avions depuis le sol.\n\nLes limites à connaître\n\nLa sélection n'est pas complète : bien des auteurs et des récits de vol manquent, parfois faute d'article. Les pages n'ont pas été relues en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous.\n\nAdapter ce livre\n\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Premiers aéroplanes — Émile Verhaeren\n\nLes roses de l’été — couleur, parfum et miel —\nPeuplent l’air diaphane ;\nMais la guerre parsème effrayamment le ciel\nDe grands aéroplanes.\n\nIls s’envolent si haut qu’on ne les entend pas\nVrombir dans la lumière\nEt que l’ombre qu’ils allongent de haut en bas\nS’arrête avant la terre.\n\nL’aile courbe et rigide et le châssis tendu,\nIls vont, passent et rôdent,\nEt promènent partout le danger suspendu\nDe leur brusque maraude.\n\nCeux des villes les regardant virer et fuir\nNe distinguent pas même\nSur leur avant d’acier ou sur leur flanc de cuir\nLeur marque ou leur emblème.\n\nOn crie, — et nul ne sait quelle âme habite en eux,\nNi vers quel but de guerre\nLeur vol tout à la fois sinistre et lumineux\nDirige son mystère.\n\nIls s’éloignent soudain dans la pleine clarté,\nDieu sait par quelle voie,\nEn emportant l’affre et la peur de la cité\nPour butin et pour proie.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Premiers_a%C3%A9roplanes_(Verhaeren)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Antoine de Saint-Exupéry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "L'Aviateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aviateur",
+     "selected": true
+    },
+    {
+     "title": "Courrier sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courrier_sud",
+     "selected": true
+    },
+    {
+     "title": "Vol de nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vol_de_nuit",
+     "selected": true
+    },
+    {
+     "title": "Terre des hommes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_des_hommes",
+     "selected": true
+    },
+    {
+     "title": "Pilote de guerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilote_de_guerre",
+     "selected": true
+    },
+    {
+     "title": "Lettre à un otage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lettre_%C3%A0_un_otage",
+     "selected": true
+    },
+    {
+     "title": "Le Petit Prince",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+     "selected": true
+    },
+    {
+     "title": "Citadelle (livre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citadelle_%28livre%29",
+     "selected": true
+    },
+    {
+     "title": "Consuelo de Saint-Exupéry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consuelo_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Compagnie générale aéropostale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_g%C3%A9n%C3%A9rale_a%C3%A9ropostale",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Georges Latécoère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Georges_Lat%C3%A9co%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Didier Daurat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Didier_Daurat",
+     "selected": true
+    },
+    {
+     "title": "Jean Mermoz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Mermoz",
+     "selected": true
+    },
+    {
+     "title": "Henri Guillaumet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Guillaumet",
+     "selected": true
+    },
+    {
+     "title": "Marcel Reine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcel_Reine",
+     "selected": true
+    },
+    {
+     "title": "Tarfaya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarfaya",
+     "selected": true
+    },
+    {
+     "title": "Breguet 14",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Breguet_14",
+     "selected": true
+    },
+    {
+     "title": "Latécoère 28",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lat%C3%A9co%C3%A8re_28",
+     "selected": true
+    },
+    {
+     "title": "Joseph Kessel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Kessel",
+     "selected": true
+    },
+    {
+     "title": "L'Équipage (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%89quipage_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "Romain Gary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romain_Gary",
+     "selected": true
+    },
+    {
+     "title": "La Promesse de l'aube",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Promesse_de_l%27aube",
+     "selected": true
+    },
+    {
+     "title": "Jules Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Roy",
+     "selected": true
+    },
+    {
+     "title": "Gabriele D'Annunzio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriele_D%27Annunzio",
+     "selected": true
+    },
+    {
+     "title": "Aéropoésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9ropo%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Aéropeinture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9ropeinture",
+     "selected": true
+    },
+    {
+     "title": "William Faulkner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Faulkner",
+     "selected": true
+    },
+    {
+     "title": "Pylône (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyl%C3%B4ne_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "Richard Bach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Bach",
+     "selected": true
+    },
+    {
+     "title": "Jonathan Livingston le goéland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jonathan_Livingston_le_go%C3%A9land",
+     "selected": true
+    },
+    {
+     "title": "Roald Dahl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roald_Dahl",
+     "selected": true
+    },
+    {
+     "title": "James Salter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Salter",
+     "selected": true
+    },
+    {
+     "title": "Pierre Clostermann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Clostermann",
+     "selected": true
+    },
+    {
+     "title": "Le Grand Cirque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Grand_Cirque",
+     "selected": true
+    },
+    {
+     "title": "Manfred von Richthofen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manfred_von_Richthofen",
+     "selected": true
+    },
+    {
+     "title": "Georges Guynemer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Guynemer",
+     "selected": true
+    },
+    {
+     "title": "René Fonck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Fonck",
+     "selected": true
+    },
+    {
+     "title": "Francis Chichester",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Chichester",
+     "selected": true
+    },
+    {
+     "title": "Ernst Udet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernst_Udet",
+     "selected": true
+    },
+    {
+     "title": "Louis Blériot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+     "selected": true
+    },
+    {
+     "title": "Roland Garros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roland_Garros",
+     "selected": true
+    },
+    {
+     "title": "Alberto Santos-Dumont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alberto_Santos-Dumont",
+     "selected": true
+    },
+    {
+     "title": "Charles Lindbergh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Spirit of St. Louis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spirit_of_St._Louis",
+     "selected": true
+    },
+    {
+     "title": "L'Oiseau blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Oiseau_blanc",
+     "selected": true
+    },
+    {
+     "title": "Amelia Earhart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amelia_Earhart",
+     "selected": true
+    },
+    {
+     "title": "Beryl Markham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beryl_Markham",
+     "selected": true
+    },
+    {
+     "title": "Anne Morrow Lindbergh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Morrow_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Maryse Bastié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maryse_Basti%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Hélène Boucher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Boucher",
+     "selected": true
+    },
+    {
+     "title": "Icare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Icare",
+     "selected": true
+    },
+    {
+     "title": "Dédale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9dale",
+     "selected": true
+    },
+    {
+     "title": "Léonard de Vinci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'aviation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27aviation",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Saint-Exupéry, pilote et écrivain",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antoine de saint-exupéry",
+      "fr:title:l'aviateur",
+      "fr:title:courrier sud",
+      "fr:title:vol de nuit",
+      "fr:title:terre des hommes",
+      "fr:title:pilote de guerre",
+      "fr:title:lettre à un otage",
+      "fr:title:le petit prince",
+      "fr:title:citadelle (livre)",
+      "fr:title:consuelo de saint-exupéry"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "L'Aéropostale et ses héros",
+     "level": 1,
+     "article_keys": [
+      "fr:title:compagnie générale aéropostale",
+      "fr:title:pierre-georges latécoère",
+      "fr:title:didier daurat",
+      "fr:title:jean mermoz",
+      "fr:title:henri guillaumet",
+      "fr:title:marcel reine",
+      "fr:title:tarfaya",
+      "fr:title:breguet 14",
+      "fr:title:latécoère 28"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Romanciers et poètes dans le ciel",
+     "level": 1,
+     "article_keys": [
+      "fr:title:joseph kessel",
+      "fr:title:l'équipage (roman)",
+      "fr:title:romain gary",
+      "fr:title:la promesse de l'aube",
+      "fr:title:jules roy",
+      "fr:title:gabriele d'annunzio",
+      "fr:title:aéropoésie",
+      "fr:title:aéropeinture",
+      "fr:title:william faulkner",
+      "fr:title:pylône (roman)",
+      "fr:title:richard bach",
+      "fr:title:jonathan livingston le goéland",
+      "fr:title:roald dahl",
+      "fr:title:james salter"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Récits de pilotes de guerre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pierre clostermann",
+      "fr:title:le grand cirque",
+      "fr:title:manfred von richthofen",
+      "fr:title:georges guynemer",
+      "fr:title:rené fonck",
+      "fr:title:francis chichester",
+      "fr:title:ernst udet"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Raids et traversées racontés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:louis blériot",
+      "fr:title:roland garros",
+      "fr:title:alberto santos-dumont",
+      "fr:title:charles lindbergh",
+      "fr:title:spirit of st. louis",
+      "fr:title:l'oiseau blanc",
+      "fr:title:amelia earhart",
+      "fr:title:beryl markham",
+      "fr:title:anne morrow lindbergh",
+      "fr:title:maryse bastié",
+      "fr:title:hélène boucher"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Le mythe du vol",
+     "level": 1,
+     "article_keys": [
+      "fr:title:icare",
+      "fr:title:dédale",
+      "fr:title:léonard de vinci",
+      "fr:title:histoire de l'aviation"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:antoine de saint-exupéry",
+    "fr:title:l'aviateur",
+    "fr:title:courrier sud",
+    "fr:title:vol de nuit",
+    "fr:title:terre des hommes",
+    "fr:title:pilote de guerre",
+    "fr:title:lettre à un otage",
+    "fr:title:le petit prince",
+    "fr:title:citadelle (livre)",
+    "fr:title:consuelo de saint-exupéry",
+    "fr:title:compagnie générale aéropostale",
+    "fr:title:pierre-georges latécoère",
+    "fr:title:didier daurat",
+    "fr:title:jean mermoz",
+    "fr:title:henri guillaumet",
+    "fr:title:marcel reine",
+    "fr:title:tarfaya",
+    "fr:title:breguet 14",
+    "fr:title:latécoère 28",
+    "fr:title:joseph kessel",
+    "fr:title:l'équipage (roman)",
+    "fr:title:romain gary",
+    "fr:title:la promesse de l'aube",
+    "fr:title:jules roy",
+    "fr:title:gabriele d'annunzio",
+    "fr:title:aéropoésie",
+    "fr:title:aéropeinture",
+    "fr:title:william faulkner",
+    "fr:title:pylône (roman)",
+    "fr:title:richard bach",
+    "fr:title:jonathan livingston le goéland",
+    "fr:title:roald dahl",
+    "fr:title:james salter",
+    "fr:title:pierre clostermann",
+    "fr:title:le grand cirque",
+    "fr:title:manfred von richthofen",
+    "fr:title:georges guynemer",
+    "fr:title:rené fonck",
+    "fr:title:francis chichester",
+    "fr:title:ernst udet",
+    "fr:title:louis blériot",
+    "fr:title:roland garros",
+    "fr:title:alberto santos-dumont",
+    "fr:title:charles lindbergh",
+    "fr:title:spirit of st. louis",
+    "fr:title:l'oiseau blanc",
+    "fr:title:amelia earhart",
+    "fr:title:beryl markham",
+    "fr:title:anne morrow lindbergh",
+    "fr:title:maryse bastié",
+    "fr:title:hélène boucher",
+    "fr:title:icare",
+    "fr:title:dédale",
+    "fr:title:léonard de vinci",
+    "fr:title:histoire de l'aviation"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Antoine_de_Saint-Euxpery_(1920).jpg",
+    "title": "Antoine_de_Saint-Euxpery_(1920).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:1Fi1056_-_Lat%C3%A9co%C3%A8re_28_%C3%A0_Montaudran.jpg",
+    "title": "1Fi1056_-_Latécoère_28_à_Montaudran.jpg"
+   }
+  }
+ ]
+}

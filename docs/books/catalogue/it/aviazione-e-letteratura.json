@@ -1,0 +1,434 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-aviazione-e-letteratura",
+   "name": "Aviazione e letteratura",
+   "book_title": "Aviazione e letteratura",
+   "book_subtitle": "Da Saint-Exupéry ai racconti dei piloti",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Scrittori ai comandi e piloti con la penna in mano. Dai voli di notte di Saint-Exupéry alle grandi trasvolate, ecco il cielo raccontato da chi lo ha sognato o attraversato.",
+   "introduction": "Come sono state scelte le voci di questo libro\n\nQuesto libro segue l'incontro tra l'aeroplano e la scrittura. L'elenco è stato preparato voce per voce attorno a questo tema, e non raccogliendo automaticamente i collegamenti: ogni pagina riguarda uno scrittore che ha volato, un aviatore che ha raccontato, un'opera o un'impresa che ha alimentato questi racconti.\n\nSei capitoli ordinano la lettura. Il primo è dedicato ad Antoine de Saint-Exupéry e ai suoi libri. Il secondo presenta l'Aéropostale e i suoi piloti, sfondo di diverse di quelle opere. Il terzo è riservato a D'Annunzio e all'ala italiana, tra romanzo, volo su Vienna e futurismo. Vengono poi altri scrittori del cielo, quindi assi e trasvolatori. L'ultimo capitolo risale al mito di Icaro e alla storia del volo.\n\nChe cosa contiene ogni voce\n\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è nel giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\n\nLa prima pagina mostra Saint-Exupéry, l'ultima un aereo Latécoère 28. La conclusione è la poesia «L'ala sul mare» di Gabriele D'Annunzio, dalla raccolta «Alcyone», presa da Wikisource: un'ala abbandonata sulle onde ricorda il volo di Icaro.\n\nLimiti da conoscere\n\nLa selezione non è completa: mancano molti autori e racconti di volo, a volte perché non c'è la voce. Le pagine non sono state rilette per intero, e alcune possono essere molto brevi. Wikipedia è scritta da volontari: verifica nelle fonti le informazioni che ti interessano.\n\nAdattare questo libro\n\nQuesto libro è un esempio: aprilo in Wikipedia2Book per togliere, aggiungere o spostare voci, poi genera il tuo PDF ed esporta il file JSON. I testi sono sotto licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del suo file.",
+   "conclusion": "L'ala sul mare — Gabriele D'Annunzio\n\nARDI, un’ala sul mare è solitaria.\nOndeggia come pallido rottame.\nE le sue penne, senza più legame,\nsparse tremano ad ogni soffio d’aria.\n\nArdi, veggo la cera! E’ l’ala icaria,\nquella che il fabro della vacca infame\nfoggiò quando fu servo nel reame\ndel re gnòssio per l’opera nefaria.\n\nChi la raccoglierà? Chi con più forte\nlega saprà rigiugnere le penne\nsparse per ritentare il folle volo?\n\nOh del figlio di Dedalo alta sorte!\nLungi dal medio limite si tenne\nil prode, e ruinò nei gorghi solo.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Alcyone/L'ala_sul_mare",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Antoine de Saint-Exupéry",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Corriere del sud",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corriere_del_sud",
+     "selected": true
+    },
+    {
+     "title": "Volo di notte (romanzo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Volo_di_notte_%28romanzo%29",
+     "selected": true
+    },
+    {
+     "title": "Terra degli uomini",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Terra_degli_uomini",
+     "selected": true
+    },
+    {
+     "title": "Il piccolo principe",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Il_piccolo_principe",
+     "selected": true
+    },
+    {
+     "title": "Consuelo de Saint-Exupéry",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Consuelo_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Aéropostale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/A%C3%A9ropostale",
+     "selected": true
+    },
+    {
+     "title": "Jean Mermoz",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Jean_Mermoz",
+     "selected": true
+    },
+    {
+     "title": "Henri Guillaumet",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Henri_Guillaumet",
+     "selected": true
+    },
+    {
+     "title": "Gabriele D'Annunzio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gabriele_D%27Annunzio",
+     "selected": true
+    },
+    {
+     "title": "Forse che sì forse che no",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Forse_che_s%C3%AC_forse_che_no",
+     "selected": true
+    },
+    {
+     "title": "Volo su Vienna",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Volo_su_Vienna",
+     "selected": true
+    },
+    {
+     "title": "Aeropittura",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Aeropittura",
+     "selected": true
+    },
+    {
+     "title": "Filippo Tommaso Marinetti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Filippo_Tommaso_Marinetti",
+     "selected": true
+    },
+    {
+     "title": "Mario de Bernardi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mario_de_Bernardi",
+     "selected": true
+    },
+    {
+     "title": "Natale Palli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Natale_Palli",
+     "selected": true
+    },
+    {
+     "title": "Joseph Kessel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Joseph_Kessel",
+     "selected": true
+    },
+    {
+     "title": "Romain Gary",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Romain_Gary",
+     "selected": true
+    },
+    {
+     "title": "Roald Dahl",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roald_Dahl",
+     "selected": true
+    },
+    {
+     "title": "Richard Bach",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Richard_Bach",
+     "selected": true
+    },
+    {
+     "title": "Il gabbiano Jonathan Livingston",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Il_gabbiano_Jonathan_Livingston",
+     "selected": true
+    },
+    {
+     "title": "William Faulkner",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/William_Faulkner",
+     "selected": true
+    },
+    {
+     "title": "Daniele Del Giudice",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Daniele_Del_Giudice",
+     "selected": true
+    },
+    {
+     "title": "Staccando l'ombra da terra",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Staccando_l%27ombra_da_terra",
+     "selected": true
+    },
+    {
+     "title": "Francesco Baracca",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Francesco_Baracca",
+     "selected": true
+    },
+    {
+     "title": "Manfred von Richthofen",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Manfred_von_Richthofen",
+     "selected": true
+    },
+    {
+     "title": "Italo Balbo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Italo_Balbo",
+     "selected": true
+    },
+    {
+     "title": "Crociera aerea del Decennale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Crociera_aerea_del_Decennale",
+     "selected": true
+    },
+    {
+     "title": "Francesco de Pinedo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Francesco_de_Pinedo",
+     "selected": true
+    },
+    {
+     "title": "Arturo Ferrarin",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arturo_Ferrarin",
+     "selected": true
+    },
+    {
+     "title": "Raid Roma-Tokyo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Raid_Roma-Tokyo",
+     "selected": true
+    },
+    {
+     "title": "Umberto Nobile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Umberto_Nobile",
+     "selected": true
+    },
+    {
+     "title": "Charles Lindbergh",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Lindbergh",
+     "selected": true
+    },
+    {
+     "title": "Amelia Earhart",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Amelia_Earhart",
+     "selected": true
+    },
+    {
+     "title": "Beryl Markham",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Beryl_Markham",
+     "selected": true
+    },
+    {
+     "title": "Louis Blériot",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+     "selected": true
+    },
+    {
+     "title": "Icaro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Icaro",
+     "selected": true
+    },
+    {
+     "title": "Dedalo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dedalo",
+     "selected": true
+    },
+    {
+     "title": "Leonardo da Vinci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Leonardo_da_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Storia dell'aviazione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Storia_dell%27aviazione",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Saint-Exupéry, pilota e scrittore",
+     "level": 1,
+     "article_keys": [
+      "it:title:antoine de saint-exupéry",
+      "it:title:corriere del sud",
+      "it:title:volo di notte (romanzo)",
+      "it:title:terra degli uomini",
+      "it:title:il piccolo principe",
+      "it:title:consuelo de saint-exupéry"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "L'Aéropostale",
+     "level": 1,
+     "article_keys": [
+      "it:title:aéropostale",
+      "it:title:jean mermoz",
+      "it:title:henri guillaumet"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "D'Annunzio e l'ala italiana",
+     "level": 1,
+     "article_keys": [
+      "it:title:gabriele d'annunzio",
+      "it:title:forse che sì forse che no",
+      "it:title:volo su vienna",
+      "it:title:aeropittura",
+      "it:title:filippo tommaso marinetti",
+      "it:title:mario de bernardi",
+      "it:title:natale palli"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Scrittori nel cielo",
+     "level": 1,
+     "article_keys": [
+      "it:title:joseph kessel",
+      "it:title:romain gary",
+      "it:title:roald dahl",
+      "it:title:richard bach",
+      "it:title:il gabbiano jonathan livingston",
+      "it:title:william faulkner",
+      "it:title:daniele del giudice",
+      "it:title:staccando l'ombra da terra"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Assi e trasvolatori",
+     "level": 1,
+     "article_keys": [
+      "it:title:francesco baracca",
+      "it:title:manfred von richthofen",
+      "it:title:italo balbo",
+      "it:title:crociera aerea del decennale",
+      "it:title:francesco de pinedo",
+      "it:title:arturo ferrarin",
+      "it:title:raid roma-tokyo",
+      "it:title:umberto nobile",
+      "it:title:charles lindbergh",
+      "it:title:amelia earhart",
+      "it:title:beryl markham",
+      "it:title:louis blériot"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Il sogno del volo",
+     "level": 1,
+     "article_keys": [
+      "it:title:icaro",
+      "it:title:dedalo",
+      "it:title:leonardo da vinci",
+      "it:title:storia dell'aviazione"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:antoine de saint-exupéry",
+    "it:title:corriere del sud",
+    "it:title:volo di notte (romanzo)",
+    "it:title:terra degli uomini",
+    "it:title:il piccolo principe",
+    "it:title:consuelo de saint-exupéry",
+    "it:title:aéropostale",
+    "it:title:jean mermoz",
+    "it:title:henri guillaumet",
+    "it:title:gabriele d'annunzio",
+    "it:title:forse che sì forse che no",
+    "it:title:volo su vienna",
+    "it:title:aeropittura",
+    "it:title:filippo tommaso marinetti",
+    "it:title:mario de bernardi",
+    "it:title:natale palli",
+    "it:title:joseph kessel",
+    "it:title:romain gary",
+    "it:title:roald dahl",
+    "it:title:richard bach",
+    "it:title:il gabbiano jonathan livingston",
+    "it:title:william faulkner",
+    "it:title:daniele del giudice",
+    "it:title:staccando l'ombra da terra",
+    "it:title:francesco baracca",
+    "it:title:manfred von richthofen",
+    "it:title:italo balbo",
+    "it:title:crociera aerea del decennale",
+    "it:title:francesco de pinedo",
+    "it:title:arturo ferrarin",
+    "it:title:raid roma-tokyo",
+    "it:title:umberto nobile",
+    "it:title:charles lindbergh",
+    "it:title:amelia earhart",
+    "it:title:beryl markham",
+    "it:title:louis blériot",
+    "it:title:icaro",
+    "it:title:dedalo",
+    "it:title:leonardo da vinci",
+    "it:title:storia dell'aviazione"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Antoine_de_Saint-Euxpery_(1920).jpg",
+    "title": "Antoine_de_Saint-Euxpery_(1920).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:1Fi1056_-_Lat%C3%A9co%C3%A8re_28_%C3%A0_Montaudran.jpg",
+    "title": "1Fi1056_-_Latécoère_28_à_Montaudran.jpg"
+   }
+  }
+ ]
+}
