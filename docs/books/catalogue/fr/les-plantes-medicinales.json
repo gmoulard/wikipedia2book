@@ -1,0 +1,2701 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-plantes-medicinales",
+   "name": "Les plantes médicinales",
+   "book_title": "Les plantes médicinales",
+   "book_subtitle": "Histoire, usages et précautions, en onze chapitres",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Du jardin de simples au médicament : l'histoire des remèdes, les plantes et leurs préparations, les molécules qu'on en tire et les dangers à connaître. Ce livre ne remplace pas un avis médical.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les plantes médicinales, leurs usages et leurs dangers. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nQuatre chapitres posent le sujet : les notions, l'histoire, les médecines traditionnelles, les préparations. Cinq rangent les plantes par aspect ou par origine, et non par maladie, pour ne pas suggérer de traitement. Le dixième suit les molécules tirées des plantes, de la quinine à l'artémisinine. Le dernier traite des précautions : plantes toxiques, interactions, contrôle et preuves.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre l'apothicairerie reconstituée de l'Hôtel-Dieu de Lyon ; la dernière page, un jardin de simples reconstitué au château de Caen. La conclusion est « Le Thé et la Sauge », fable d'Antoine Le Bailly prise sur Wikisource, où deux plantes à tisane se croisent en mer.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre ne donne aucun conseil médical et ne remplace pas un avis médical. Un usage cité n'est pas une preuve d'efficacité. Avant de prendre une plante, demandez l'avis d'un médecin ou d'un pharmacien.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Thé et la Sauge — Antoine-François Le Bailly\n\nLa Sauge sur les mers fit rencontre du Thé\nComme il arrivait de la Chine :\n— Hé, bonjour ! où vas-tu ? lui dit la pélerine.\n— En Europe, ma bonne, où je suis tant fêté.\nMais pourrais-je savoir moi-même\nOù tu vas ? — À la Chine. — À la Chine, dis-tu !\n— Oui-da ! c’est un pays que j’aime ;\nOn sait y reconnaître et payer ma vertu\nEn Europe on me traite, hélas, d’herbe sauvage !\nAinsi je rends grâces à Dieu\nD’avoir entrepris mon voyage ;\nJe suis prisée en Chine, et je m’y rends ; adieu. —\n\nPour punir les mépris d’une ingrate patrie\nCombien de talens précieux\nS’en vont enrichir d’autres lieux\nDes trésors de leur industrie !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Th%C3%A9_et_la_Sauge_(Le_Bailly)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Plante médicinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_m%C3%A9dicinale",
+     "selected": true
+    },
+    {
+     "title": "Phytothérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytoth%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Herboristerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herboristerie",
+     "selected": true
+    },
+    {
+     "title": "Herboriste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herboriste",
+     "selected": true
+    },
+    {
+     "title": "Pharmacognosie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharmacognosie",
+     "selected": true
+    },
+    {
+     "title": "Ethnobotanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ethnobotanique",
+     "selected": true
+    },
+    {
+     "title": "Ethnopharmacologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ethnopharmacologie",
+     "selected": true
+    },
+    {
+     "title": "Pharmacopée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharmacop%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Pharmacopée européenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharmacop%C3%A9e_europ%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Drogue végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drogue_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Substance active (médicament)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substance_active_%28m%C3%A9dicament%29",
+     "selected": true
+    },
+    {
+     "title": "Médicament",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9dicament",
+     "selected": true
+    },
+    {
+     "title": "Complément alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compl%C3%A9ment_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Herbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbier",
+     "selected": true
+    },
+    {
+     "title": "Jardin médicinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_m%C3%A9dicinal",
+     "selected": true
+    },
+    {
+     "title": "Papyrus Ebers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papyrus_Ebers",
+     "selected": true
+    },
+    {
+     "title": "Hippocrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippocrate",
+     "selected": true
+    },
+    {
+     "title": "Théophraste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ophraste",
+     "selected": true
+    },
+    {
+     "title": "Dioscoride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioscoride",
+     "selected": true
+    },
+    {
+     "title": "Dioscoride de Vienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioscoride_de_Vienne",
+     "selected": true
+    },
+    {
+     "title": "Pline l'Ancien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pline_l%27Ancien",
+     "selected": true
+    },
+    {
+     "title": "Claude Galien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Galien",
+     "selected": true
+    },
+    {
+     "title": "Thériaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9riaque",
+     "selected": true
+    },
+    {
+     "title": "Avicenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avicenne",
+     "selected": true
+    },
+    {
+     "title": "Qanûn (Avicenne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qan%C3%BBn_%28Avicenne%29",
+     "selected": true
+    },
+    {
+     "title": "Abu Muhammad Ibn al-Baitar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abu_Muhammad_Ibn_al-Baitar",
+     "selected": true
+    },
+    {
+     "title": "Capitulaire De Villis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capitulaire_De_Villis",
+     "selected": true
+    },
+    {
+     "title": "Hildegarde de Bingen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hildegarde_de_Bingen",
+     "selected": true
+    },
+    {
+     "title": "École de médecine de Salerne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_de_m%C3%A9decine_de_Salerne",
+     "selected": true
+    },
+    {
+     "title": "Livre des simples médecines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Livre_des_simples_m%C3%A9decines",
+     "selected": true
+    },
+    {
+     "title": "Tacuinum sanitatis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tacuinum_sanitatis",
+     "selected": true
+    },
+    {
+     "title": "Le Jardin de santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Jardin_de_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Hortus sanitatis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hortus_sanitatis",
+     "selected": true
+    },
+    {
+     "title": "Otto Brunfels",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otto_Brunfels",
+     "selected": true
+    },
+    {
+     "title": "Jérôme Bock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Bock",
+     "selected": true
+    },
+    {
+     "title": "Leonhart Fuchs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leonhart_Fuchs",
+     "selected": true
+    },
+    {
+     "title": "Pierandrea Mattioli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierandrea_Mattioli",
+     "selected": true
+    },
+    {
+     "title": "Rembert Dodoens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rembert_Dodoens",
+     "selected": true
+    },
+    {
+     "title": "Charles de L'Écluse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_de_L%27%C3%89cluse",
+     "selected": true
+    },
+    {
+     "title": "Paracelse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paracelse",
+     "selected": true
+    },
+    {
+     "title": "Théorie des signatures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_signatures",
+     "selected": true
+    },
+    {
+     "title": "Garcia de Orta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garcia_de_Orta",
+     "selected": true
+    },
+    {
+     "title": "Francisco Hernández",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francisco_Hern%C3%A1ndez",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Lémery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_L%C3%A9mery",
+     "selected": true
+    },
+    {
+     "title": "Apothicaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apothicaire",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Padoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Padoue",
+     "selected": true
+    },
+    {
+     "title": "Jardin des plantes de Montpellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_plantes_de_Montpellier",
+     "selected": true
+    },
+    {
+     "title": "William Withering",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Withering",
+     "selected": true
+    },
+    {
+     "title": "François-Joseph Cazin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Joseph_Cazin",
+     "selected": true
+    },
+    {
+     "title": "Henri Leclerc (médecin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Leclerc_%28m%C3%A9decin%29",
+     "selected": true
+    },
+    {
+     "title": "Pierre Lieutaghi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Lieutaghi",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Pharmacopée chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharmacop%C3%A9e_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Shennong bencao jing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shennong_bencao_jing",
+     "selected": true
+    },
+    {
+     "title": "Li Shizhen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Shizhen",
+     "selected": true
+    },
+    {
+     "title": "Bencao gangmu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bencao_gangmu",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle coréenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle_cor%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle mongole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle_mongole",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle vietnamienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle_vietnamienne",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle tibétaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle_tib%C3%A9taine",
+     "selected": true
+    },
+    {
+     "title": "Ayurveda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ayurveda",
+     "selected": true
+    },
+    {
+     "title": "Médecine Siddha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_Siddha",
+     "selected": true
+    },
+    {
+     "title": "Yunâni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yun%C3%A2ni",
+     "selected": true
+    },
+    {
+     "title": "Médecine arabe au Moyen Âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_arabe_au_Moyen_%C3%82ge",
+     "selected": true
+    },
+    {
+     "title": "Médecine traditionnelle africaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_traditionnelle_africaine",
+     "selected": true
+    },
+    {
+     "title": "Tradipraticien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tradipraticien",
+     "selected": true
+    },
+    {
+     "title": "Forme galénique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forme_gal%C3%A9nique",
+     "selected": true
+    },
+    {
+     "title": "Mortier et pilon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mortier_et_pilon",
+     "selected": true
+    },
+    {
+     "title": "Tisane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tisane",
+     "selected": true
+    },
+    {
+     "title": "Infusion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infusion",
+     "selected": true
+    },
+    {
+     "title": "Décoction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9coction",
+     "selected": true
+    },
+    {
+     "title": "Alcoolature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcoolature",
+     "selected": true
+    },
+    {
+     "title": "Alcoolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcoolat",
+     "selected": true
+    },
+    {
+     "title": "Eau de mélisse des Carmes Boyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_de_m%C3%A9lisse_des_Carmes_Boyer",
+     "selected": true
+    },
+    {
+     "title": "Distillation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Distillation",
+     "selected": true
+    },
+    {
+     "title": "Huile essentielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_essentielle",
+     "selected": true
+    },
+    {
+     "title": "Aromathérapie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aromath%C3%A9rapie",
+     "selected": true
+    },
+    {
+     "title": "Hydrolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrolat",
+     "selected": true
+    },
+    {
+     "title": "Eau de rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_de_rose",
+     "selected": true
+    },
+    {
+     "title": "Oléorésine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ol%C3%A9or%C3%A9sine",
+     "selected": true
+    },
+    {
+     "title": "Sirop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop",
+     "selected": true
+    },
+    {
+     "title": "Gélule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9lule",
+     "selected": true
+    },
+    {
+     "title": "Pommade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pommade",
+     "selected": true
+    },
+    {
+     "title": "Cérat de Galien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9rat_de_Galien",
+     "selected": true
+    },
+    {
+     "title": "Cataplasme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataplasme",
+     "selected": true
+    },
+    {
+     "title": "Gargarisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gargarisme",
+     "selected": true
+    },
+    {
+     "title": "Thymus vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thymus_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Serpolet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpolet",
+     "selected": true
+    },
+    {
+     "title": "Romarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romarin",
+     "selected": true
+    },
+    {
+     "title": "Sauge officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauge_officinale",
+     "selected": true
+    },
+    {
+     "title": "Lavandula angustifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lavandula_angustifolia",
+     "selected": true
+    },
+    {
+     "title": "Menthe poivrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menthe_poivr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Mentha spicata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mentha_spicata",
+     "selected": true
+    },
+    {
+     "title": "Menthe pouliot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menthe_pouliot",
+     "selected": true
+    },
+    {
+     "title": "Mélisse officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lisse_officinale",
+     "selected": true
+    },
+    {
+     "title": "Origan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Origan",
+     "selected": true
+    },
+    {
+     "title": "Marjolaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marjolaine",
+     "selected": true
+    },
+    {
+     "title": "Satureja montana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Satureja_montana",
+     "selected": true
+    },
+    {
+     "title": "Hysope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hysope",
+     "selected": true
+    },
+    {
+     "title": "Basilic (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilic_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Marrube blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marrube_blanc",
+     "selected": true
+    },
+    {
+     "title": "Laurus nobilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurus_nobilis",
+     "selected": true
+    },
+    {
+     "title": "Fenouil commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenouil_commun",
+     "selected": true
+    },
+    {
+     "title": "Anis vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anis_vert",
+     "selected": true
+    },
+    {
+     "title": "Aneth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aneth",
+     "selected": true
+    },
+    {
+     "title": "Carvi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carvi",
+     "selected": true
+    },
+    {
+     "title": "Angélique officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_officinale",
+     "selected": true
+    },
+    {
+     "title": "Livèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liv%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Absinthe (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Absinthe_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Artemisia vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Artemisia_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Tanacetum parthenium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanacetum_parthenium",
+     "selected": true
+    },
+    {
+     "title": "Camomille romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camomille_romaine",
+     "selected": true
+    },
+    {
+     "title": "Matricaria chamomilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matricaria_chamomilla",
+     "selected": true
+    },
+    {
+     "title": "Helichrysum italicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helichrysum_italicum",
+     "selected": true
+    },
+    {
+     "title": "Aloysia citrodora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloysia_citrodora",
+     "selected": true
+    },
+    {
+     "title": "Millepertuis perforé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Millepertuis_perfor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Souci officinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souci_officinal",
+     "selected": true
+    },
+    {
+     "title": "Arnica des montagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arnica_des_montagnes",
+     "selected": true
+    },
+    {
+     "title": "Achillée millefeuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achill%C3%A9e_millefeuille",
+     "selected": true
+    },
+    {
+     "title": "Grande ortie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_ortie",
+     "selected": true
+    },
+    {
+     "title": "Taraxacum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taraxacum",
+     "selected": true
+    },
+    {
+     "title": "Plantago lanceolata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantago_lanceolata",
+     "selected": true
+    },
+    {
+     "title": "Grand Plantain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Plantain",
+     "selected": true
+    },
+    {
+     "title": "Bourrache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourrache",
+     "selected": true
+    },
+    {
+     "title": "Consoude officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consoude_officinale",
+     "selected": true
+    },
+    {
+     "title": "Grande Mauve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Mauve",
+     "selected": true
+    },
+    {
+     "title": "Guimauve officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guimauve_officinale",
+     "selected": true
+    },
+    {
+     "title": "Coquelicot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coquelicot",
+     "selected": true
+    },
+    {
+     "title": "Cyanus segetum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanus_segetum",
+     "selected": true
+    },
+    {
+     "title": "Filipendula ulmaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filipendula_ulmaria",
+     "selected": true
+    },
+    {
+     "title": "Aigremoine eupatoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigremoine_eupatoire",
+     "selected": true
+    },
+    {
+     "title": "Alchémille commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alch%C3%A9mille_commune",
+     "selected": true
+    },
+    {
+     "title": "Potentilla erecta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentilla_erecta",
+     "selected": true
+    },
+    {
+     "title": "Tussilage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tussilage",
+     "selected": true
+    },
+    {
+     "title": "Grande bardane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_bardane",
+     "selected": true
+    },
+    {
+     "title": "Cichorium intybus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cichorium_intybus",
+     "selected": true
+    },
+    {
+     "title": "Chardon-Marie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chardon-Marie",
+     "selected": true
+    },
+    {
+     "title": "Chelidonium majus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chelidonium_majus",
+     "selected": true
+    },
+    {
+     "title": "Verveine officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verveine_officinale",
+     "selected": true
+    },
+    {
+     "title": "Violette odorante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violette_odorante",
+     "selected": true
+    },
+    {
+     "title": "Viola tricolor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viola_tricolor",
+     "selected": true
+    },
+    {
+     "title": "Primevère officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Primev%C3%A8re_officinale",
+     "selected": true
+    },
+    {
+     "title": "Bouillon-blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillon-blanc",
+     "selected": true
+    },
+    {
+     "title": "Pulmonaire officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pulmonaire_officinale",
+     "selected": true
+    },
+    {
+     "title": "Euphraise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euphraise",
+     "selected": true
+    },
+    {
+     "title": "Centaurium erythraea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centaurium_erythraea",
+     "selected": true
+    },
+    {
+     "title": "Prêle des champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%AAle_des_champs",
+     "selected": true
+    },
+    {
+     "title": "Capsella bursa-pastoris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsella_bursa-pastoris",
+     "selected": true
+    },
+    {
+     "title": "Mélilot officinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lilot_officinal",
+     "selected": true
+    },
+    {
+     "title": "Lierre terrestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lierre_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Lin cultivé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lin_cultiv%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Fenugrec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenugrec",
+     "selected": true
+    },
+    {
+     "title": "Tilia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilia",
+     "selected": true
+    },
+    {
+     "title": "Crataegus monogyna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crataegus_monogyna",
+     "selected": true
+    },
+    {
+     "title": "Sambucus nigra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambucus_nigra",
+     "selected": true
+    },
+    {
+     "title": "Salix alba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salix_alba",
+     "selected": true
+    },
+    {
+     "title": "Bouleau verruqueux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouleau_verruqueux",
+     "selected": true
+    },
+    {
+     "title": "Aesculus hippocastanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aesculus_hippocastanum",
+     "selected": true
+    },
+    {
+     "title": "Hamamelis virginiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamamelis_virginiana",
+     "selected": true
+    },
+    {
+     "title": "Ginkgo biloba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginkgo_biloba",
+     "selected": true
+    },
+    {
+     "title": "Olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier",
+     "selected": true
+    },
+    {
+     "title": "Vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vigne",
+     "selected": true
+    },
+    {
+     "title": "Ribes nigrum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ribes_nigrum",
+     "selected": true
+    },
+    {
+     "title": "Myrtille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrtille",
+     "selected": true
+    },
+    {
+     "title": "Canneberge à gros fruits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canneberge_%C3%A0_gros_fruits",
+     "selected": true
+    },
+    {
+     "title": "Arctostaphylos uva-ursi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arctostaphylos_uva-ursi",
+     "selected": true
+    },
+    {
+     "title": "Rosa canina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_canina",
+     "selected": true
+    },
+    {
+     "title": "Juniperus communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juniperus_communis",
+     "selected": true
+    },
+    {
+     "title": "Eucalyptus globulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eucalyptus_globulus",
+     "selected": true
+    },
+    {
+     "title": "Arbre à thé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_%C3%A0_th%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Argousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argousier",
+     "selected": true
+    },
+    {
+     "title": "Bourdaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourdaine",
+     "selected": true
+    },
+    {
+     "title": "Ruscus aculeatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruscus_aculeatus",
+     "selected": true
+    },
+    {
+     "title": "Houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houblon",
+     "selected": true
+    },
+    {
+     "title": "Gui (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gui_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Camphrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camphrier",
+     "selected": true
+    },
+    {
+     "title": "Giroflier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giroflier",
+     "selected": true
+    },
+    {
+     "title": "Cannelier de Ceylan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cannelier_de_Ceylan",
+     "selected": true
+    },
+    {
+     "title": "Valériane officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Val%C3%A9riane_officinale",
+     "selected": true
+    },
+    {
+     "title": "Gentiane jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gentiane_jaune",
+     "selected": true
+    },
+    {
+     "title": "Réglisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9glisse",
+     "selected": true
+    },
+    {
+     "title": "Raifort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raifort",
+     "selected": true
+    },
+    {
+     "title": "Ail cultivé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ail_cultiv%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Rhubarbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhubarbe",
+     "selected": true
+    },
+    {
+     "title": "Harpagophytum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpagophytum",
+     "selected": true
+    },
+    {
+     "title": "Rhodiola rosea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhodiola_rosea",
+     "selected": true
+    },
+    {
+     "title": "Éleuthérocoque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89leuth%C3%A9rocoque",
+     "selected": true
+    },
+    {
+     "title": "Ginseng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginseng",
+     "selected": true
+    },
+    {
+     "title": "Ginseng américain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginseng_am%C3%A9ricain",
+     "selected": true
+    },
+    {
+     "title": "Angélique de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Astragalus mongholicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astragalus_mongholicus",
+     "selected": true
+    },
+    {
+     "title": "Pivoine de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pivoine_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Gingembre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gingembre",
+     "selected": true
+    },
+    {
+     "title": "Curcuma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curcuma",
+     "selected": true
+    },
+    {
+     "title": "Carapichea ipecacuanha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carapichea_ipecacuanha",
+     "selected": true
+    },
+    {
+     "title": "Salsepareille d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salsepareille_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Mandragore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandragore",
+     "selected": true
+    },
+    {
+     "title": "Schisandra chinensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schisandra_chinensis",
+     "selected": true
+    },
+    {
+     "title": "Badianier de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Badianier_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Ashwagandha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ashwagandha",
+     "selected": true
+    },
+    {
+     "title": "Centella asiatica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centella_asiatica",
+     "selected": true
+    },
+    {
+     "title": "Ocimum tenuiflorum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ocimum_tenuiflorum",
+     "selected": true
+    },
+    {
+     "title": "Margousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Margousier",
+     "selected": true
+    },
+    {
+     "title": "Moringa oleifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moringa_oleifera",
+     "selected": true
+    },
+    {
+     "title": "Cardamome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardamome",
+     "selected": true
+    },
+    {
+     "title": "Nigelle cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nigelle_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Plantago ovata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantago_ovata",
+     "selected": true
+    },
+    {
+     "title": "Séné (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9n%C3%A9_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Aloe vera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloe_vera",
+     "selected": true
+    },
+    {
+     "title": "Aloe ferox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloe_ferox",
+     "selected": true
+    },
+    {
+     "title": "Hibiscus sabdariffa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibiscus_sabdariffa",
+     "selected": true
+    },
+    {
+     "title": "Prunus africana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_africana",
+     "selected": true
+    },
+    {
+     "title": "Myrrhe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrrhe",
+     "selected": true
+    },
+    {
+     "title": "Encens (résine oliban)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encens_%28r%C3%A9sine_oliban%29",
+     "selected": true
+    },
+    {
+     "title": "Benjoin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benjoin",
+     "selected": true
+    },
+    {
+     "title": "Echinacea purpurea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Echinacea_purpurea",
+     "selected": true
+    },
+    {
+     "title": "Passiflora incarnata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passiflora_incarnata",
+     "selected": true
+    },
+    {
+     "title": "Actaea racemosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Actaea_racemosa",
+     "selected": true
+    },
+    {
+     "title": "Serenoa repens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serenoa_repens",
+     "selected": true
+    },
+    {
+     "title": "Uncaria tomentosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uncaria_tomentosa",
+     "selected": true
+    },
+    {
+     "title": "Boldo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boldo",
+     "selected": true
+    },
+    {
+     "title": "Baumier du Pérou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baumier_du_P%C3%A9rou",
+     "selected": true
+    },
+    {
+     "title": "Maca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maca",
+     "selected": true
+    },
+    {
+     "title": "Kava",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kava",
+     "selected": true
+    },
+    {
+     "title": "Alcaloïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcalo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Hétéroside",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9t%C3%A9roside",
+     "selected": true
+    },
+    {
+     "title": "Flavonoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flavono%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Tanin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanin",
+     "selected": true
+    },
+    {
+     "title": "Saponine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saponine",
+     "selected": true
+    },
+    {
+     "title": "Terpène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terp%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Quinquina (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quinquina_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Quinine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quinine",
+     "selected": true
+    },
+    {
+     "title": "Pierre Joseph Pelletier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Joseph_Pelletier",
+     "selected": true
+    },
+    {
+     "title": "Joseph Bienaimé Caventou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Bienaim%C3%A9_Caventou",
+     "selected": true
+    },
+    {
+     "title": "Pavot somnifère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pavot_somnif%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Opium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opium",
+     "selected": true
+    },
+    {
+     "title": "Friedrich Wilhelm Adam Sertürner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friedrich_Wilhelm_Adam_Sert%C3%BCrner",
+     "selected": true
+    },
+    {
+     "title": "Morphine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morphine",
+     "selected": true
+    },
+    {
+     "title": "Acide salicylique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_salicylique",
+     "selected": true
+    },
+    {
+     "title": "Acide acétylsalicylique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_ac%C3%A9tylsalicylique",
+     "selected": true
+    },
+    {
+     "title": "Digitalis purpurea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digitalis_purpurea",
+     "selected": true
+    },
+    {
+     "title": "Digitoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digitoxine",
+     "selected": true
+    },
+    {
+     "title": "Colchique d'automne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colchique_d%27automne",
+     "selected": true
+    },
+    {
+     "title": "Colchicine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colchicine",
+     "selected": true
+    },
+    {
+     "title": "Galéga officinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gal%C3%A9ga_officinal",
+     "selected": true
+    },
+    {
+     "title": "Metformine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Metformine",
+     "selected": true
+    },
+    {
+     "title": "Pervenche de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pervenche_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Vincristine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vincristine",
+     "selected": true
+    },
+    {
+     "title": "If commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/If_commun",
+     "selected": true
+    },
+    {
+     "title": "Paclitaxel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paclitaxel",
+     "selected": true
+    },
+    {
+     "title": "Belladone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belladone",
+     "selected": true
+    },
+    {
+     "title": "Atropine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atropine",
+     "selected": true
+    },
+    {
+     "title": "Rauvolfia serpentina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rauvolfia_serpentina",
+     "selected": true
+    },
+    {
+     "title": "Réserpine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9serpine",
+     "selected": true
+    },
+    {
+     "title": "Curare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curare",
+     "selected": true
+    },
+    {
+     "title": "Galantamine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galantamine",
+     "selected": true
+    },
+    {
+     "title": "Armoise annuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armoise_annuelle",
+     "selected": true
+    },
+    {
+     "title": "Artémisinine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A9misinine",
+     "selected": true
+    },
+    {
+     "title": "Tu Youyou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tu_Youyou",
+     "selected": true
+    },
+    {
+     "title": "Plante toxique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_toxique",
+     "selected": true
+    },
+    {
+     "title": "Automédication",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autom%C3%A9dication",
+     "selected": true
+    },
+    {
+     "title": "Effet indésirable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_ind%C3%A9sirable",
+     "selected": true
+    },
+    {
+     "title": "Interaction médicamenteuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interaction_m%C3%A9dicamenteuse",
+     "selected": true
+    },
+    {
+     "title": "CYP3A4",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CYP3A4",
+     "selected": true
+    },
+    {
+     "title": "Allergie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allergie",
+     "selected": true
+    },
+    {
+     "title": "Photodermatose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photodermatose",
+     "selected": true
+    },
+    {
+     "title": "Furocoumarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Furocoumarine",
+     "selected": true
+    },
+    {
+     "title": "Thuyone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thuyone",
+     "selected": true
+    },
+    {
+     "title": "Alcaloïde pyrrolizidinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcalo%C3%AFde_pyrrolizidinique",
+     "selected": true
+    },
+    {
+     "title": "Acide aristolochique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_aristolochique",
+     "selected": true
+    },
+    {
+     "title": "Aristoloche clématite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristoloche_cl%C3%A9matite",
+     "selected": true
+    },
+    {
+     "title": "Grande ciguë",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_cigu%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Aconit napel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aconit_napel",
+     "selected": true
+    },
+    {
+     "title": "Datura stramonium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Datura_stramonium",
+     "selected": true
+    },
+    {
+     "title": "Jusquiame noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jusquiame_noire",
+     "selected": true
+    },
+    {
+     "title": "Laurier-rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurier-rose",
+     "selected": true
+    },
+    {
+     "title": "Médicament contrefait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9dicament_contrefait",
+     "selected": true
+    },
+    {
+     "title": "Centre antipoison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_antipoison",
+     "selected": true
+    },
+    {
+     "title": "Pharmacovigilance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharmacovigilance",
+     "selected": true
+    },
+    {
+     "title": "Agence nationale de sécurité du médicament et des produits de santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_nationale_de_s%C3%A9curit%C3%A9_du_m%C3%A9dicament_et_des_produits_de_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Agence européenne des médicaments",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_europ%C3%A9enne_des_m%C3%A9dicaments",
+     "selected": true
+    },
+    {
+     "title": "Essai clinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essai_clinique",
+     "selected": true
+    },
+    {
+     "title": "Étude randomisée en double aveugle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tude_randomis%C3%A9e_en_double_aveugle",
+     "selected": true
+    },
+    {
+     "title": "Médecine fondée sur les faits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_fond%C3%A9e_sur_les_faits",
+     "selected": true
+    },
+    {
+     "title": "Effet placebo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_placebo",
+     "selected": true
+    },
+    {
+     "title": "Médecine non conventionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_non_conventionnelle",
+     "selected": true
+    },
+    {
+     "title": "Biopiraterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biopiraterie",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "De la plante au remède",
+     "level": 1,
+     "article_keys": [
+      "fr:title:plante médicinale",
+      "fr:title:phytothérapie",
+      "fr:title:herboristerie",
+      "fr:title:herboriste",
+      "fr:title:pharmacognosie",
+      "fr:title:ethnobotanique",
+      "fr:title:ethnopharmacologie",
+      "fr:title:pharmacopée",
+      "fr:title:pharmacopée européenne",
+      "fr:title:drogue végétale",
+      "fr:title:substance active (médicament)",
+      "fr:title:médicament",
+      "fr:title:complément alimentaire",
+      "fr:title:herbier",
+      "fr:title:jardin médicinal"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Une longue histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:papyrus ebers",
+      "fr:title:hippocrate",
+      "fr:title:théophraste",
+      "fr:title:dioscoride",
+      "fr:title:dioscoride de vienne",
+      "fr:title:pline l'ancien",
+      "fr:title:claude galien",
+      "fr:title:thériaque",
+      "fr:title:avicenne",
+      "fr:title:qanûn (avicenne)",
+      "fr:title:abu muhammad ibn al-baitar",
+      "fr:title:capitulaire de villis",
+      "fr:title:hildegarde de bingen",
+      "fr:title:école de médecine de salerne",
+      "fr:title:livre des simples médecines",
+      "fr:title:tacuinum sanitatis",
+      "fr:title:le jardin de santé",
+      "fr:title:hortus sanitatis",
+      "fr:title:otto brunfels",
+      "fr:title:jérôme bock",
+      "fr:title:leonhart fuchs",
+      "fr:title:pierandrea mattioli",
+      "fr:title:rembert dodoens",
+      "fr:title:charles de l'écluse",
+      "fr:title:paracelse",
+      "fr:title:théorie des signatures",
+      "fr:title:garcia de orta",
+      "fr:title:francisco hernández",
+      "fr:title:nicolas lémery",
+      "fr:title:apothicaire",
+      "fr:title:jardin botanique de padoue",
+      "fr:title:jardin des plantes de montpellier",
+      "fr:title:william withering",
+      "fr:title:françois-joseph cazin",
+      "fr:title:henri leclerc (médecin)",
+      "fr:title:pierre lieutaghi"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les médecines traditionnelles du monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:médecine traditionnelle",
+      "fr:title:médecine traditionnelle chinoise",
+      "fr:title:pharmacopée chinoise",
+      "fr:title:shennong bencao jing",
+      "fr:title:li shizhen",
+      "fr:title:bencao gangmu",
+      "fr:title:médecine traditionnelle coréenne",
+      "fr:title:médecine traditionnelle mongole",
+      "fr:title:médecine traditionnelle vietnamienne",
+      "fr:title:médecine traditionnelle tibétaine",
+      "fr:title:ayurveda",
+      "fr:title:médecine siddha",
+      "fr:title:yunâni",
+      "fr:title:médecine arabe au moyen âge",
+      "fr:title:médecine traditionnelle africaine",
+      "fr:title:tradipraticien"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les préparations",
+     "level": 1,
+     "article_keys": [
+      "fr:title:forme galénique",
+      "fr:title:mortier et pilon",
+      "fr:title:tisane",
+      "fr:title:infusion",
+      "fr:title:décoction",
+      "fr:title:alcoolature",
+      "fr:title:alcoolat",
+      "fr:title:eau de mélisse des carmes boyer",
+      "fr:title:distillation",
+      "fr:title:huile essentielle",
+      "fr:title:aromathérapie",
+      "fr:title:hydrolat",
+      "fr:title:eau de rose",
+      "fr:title:oléorésine",
+      "fr:title:sirop",
+      "fr:title:gélule",
+      "fr:title:pommade",
+      "fr:title:cérat de galien",
+      "fr:title:cataplasme",
+      "fr:title:gargarisme"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les plantes aromatiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:thymus vulgaris",
+      "fr:title:serpolet",
+      "fr:title:romarin",
+      "fr:title:sauge officinale",
+      "fr:title:lavandula angustifolia",
+      "fr:title:menthe poivrée",
+      "fr:title:mentha spicata",
+      "fr:title:menthe pouliot",
+      "fr:title:mélisse officinale",
+      "fr:title:origan",
+      "fr:title:marjolaine",
+      "fr:title:satureja montana",
+      "fr:title:hysope",
+      "fr:title:basilic (plante)",
+      "fr:title:marrube blanc",
+      "fr:title:laurus nobilis",
+      "fr:title:fenouil commun",
+      "fr:title:anis vert",
+      "fr:title:aneth",
+      "fr:title:carvi",
+      "fr:title:angélique officinale",
+      "fr:title:livèche",
+      "fr:title:absinthe (plante)",
+      "fr:title:artemisia vulgaris",
+      "fr:title:tanacetum parthenium",
+      "fr:title:camomille romaine",
+      "fr:title:matricaria chamomilla",
+      "fr:title:helichrysum italicum",
+      "fr:title:aloysia citrodora"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les fleurs et les herbes des champs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:millepertuis perforé",
+      "fr:title:souci officinal",
+      "fr:title:arnica des montagnes",
+      "fr:title:achillée millefeuille",
+      "fr:title:grande ortie",
+      "fr:title:taraxacum",
+      "fr:title:plantago lanceolata",
+      "fr:title:grand plantain",
+      "fr:title:bourrache",
+      "fr:title:consoude officinale",
+      "fr:title:grande mauve",
+      "fr:title:guimauve officinale",
+      "fr:title:coquelicot",
+      "fr:title:cyanus segetum",
+      "fr:title:filipendula ulmaria",
+      "fr:title:aigremoine eupatoire",
+      "fr:title:alchémille commune",
+      "fr:title:potentilla erecta",
+      "fr:title:tussilage",
+      "fr:title:grande bardane",
+      "fr:title:cichorium intybus",
+      "fr:title:chardon-marie",
+      "fr:title:chelidonium majus",
+      "fr:title:verveine officinale",
+      "fr:title:violette odorante",
+      "fr:title:viola tricolor",
+      "fr:title:primevère officinale",
+      "fr:title:bouillon-blanc",
+      "fr:title:pulmonaire officinale",
+      "fr:title:euphraise",
+      "fr:title:centaurium erythraea",
+      "fr:title:prêle des champs",
+      "fr:title:capsella bursa-pastoris",
+      "fr:title:mélilot officinal",
+      "fr:title:lierre terrestre",
+      "fr:title:lin cultivé",
+      "fr:title:fenugrec"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les arbres et les arbustes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tilia",
+      "fr:title:crataegus monogyna",
+      "fr:title:sambucus nigra",
+      "fr:title:salix alba",
+      "fr:title:bouleau verruqueux",
+      "fr:title:aesculus hippocastanum",
+      "fr:title:hamamelis virginiana",
+      "fr:title:ginkgo biloba",
+      "fr:title:olivier",
+      "fr:title:vigne",
+      "fr:title:ribes nigrum",
+      "fr:title:myrtille",
+      "fr:title:canneberge à gros fruits",
+      "fr:title:arctostaphylos uva-ursi",
+      "fr:title:rosa canina",
+      "fr:title:juniperus communis",
+      "fr:title:eucalyptus globulus",
+      "fr:title:arbre à thé",
+      "fr:title:argousier",
+      "fr:title:bourdaine",
+      "fr:title:ruscus aculeatus",
+      "fr:title:houblon",
+      "fr:title:gui (plante)",
+      "fr:title:camphrier",
+      "fr:title:giroflier",
+      "fr:title:cannelier de ceylan"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les racines, les bulbes et les rhizomes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:valériane officinale",
+      "fr:title:gentiane jaune",
+      "fr:title:réglisse",
+      "fr:title:raifort",
+      "fr:title:ail cultivé",
+      "fr:title:rhubarbe",
+      "fr:title:harpagophytum",
+      "fr:title:rhodiola rosea",
+      "fr:title:éleuthérocoque",
+      "fr:title:ginseng",
+      "fr:title:ginseng américain",
+      "fr:title:angélique de chine",
+      "fr:title:astragalus mongholicus",
+      "fr:title:pivoine de chine",
+      "fr:title:gingembre",
+      "fr:title:curcuma",
+      "fr:title:carapichea ipecacuanha",
+      "fr:title:salsepareille d'europe",
+      "fr:title:mandragore"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Les plantes d'autres continents",
+     "level": 1,
+     "article_keys": [
+      "fr:title:schisandra chinensis",
+      "fr:title:badianier de chine",
+      "fr:title:ashwagandha",
+      "fr:title:centella asiatica",
+      "fr:title:ocimum tenuiflorum",
+      "fr:title:margousier",
+      "fr:title:moringa oleifera",
+      "fr:title:cardamome",
+      "fr:title:nigelle cultivée",
+      "fr:title:plantago ovata",
+      "fr:title:séné (plante)",
+      "fr:title:aloe vera",
+      "fr:title:aloe ferox",
+      "fr:title:hibiscus sabdariffa",
+      "fr:title:prunus africana",
+      "fr:title:myrrhe",
+      "fr:title:encens (résine oliban)",
+      "fr:title:benjoin",
+      "fr:title:echinacea purpurea",
+      "fr:title:passiflora incarnata",
+      "fr:title:actaea racemosa",
+      "fr:title:serenoa repens",
+      "fr:title:uncaria tomentosa",
+      "fr:title:boldo",
+      "fr:title:baumier du pérou",
+      "fr:title:maca",
+      "fr:title:kava"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "De la plante à la molécule",
+     "level": 1,
+     "article_keys": [
+      "fr:title:alcaloïde",
+      "fr:title:hétéroside",
+      "fr:title:flavonoïde",
+      "fr:title:tanin",
+      "fr:title:saponine",
+      "fr:title:terpène",
+      "fr:title:quinquina (botanique)",
+      "fr:title:quinine",
+      "fr:title:pierre joseph pelletier",
+      "fr:title:joseph bienaimé caventou",
+      "fr:title:pavot somnifère",
+      "fr:title:opium",
+      "fr:title:friedrich wilhelm adam sertürner",
+      "fr:title:morphine",
+      "fr:title:acide salicylique",
+      "fr:title:acide acétylsalicylique",
+      "fr:title:digitalis purpurea",
+      "fr:title:digitoxine",
+      "fr:title:colchique d'automne",
+      "fr:title:colchicine",
+      "fr:title:galéga officinal",
+      "fr:title:metformine",
+      "fr:title:pervenche de madagascar",
+      "fr:title:vincristine",
+      "fr:title:if commun",
+      "fr:title:paclitaxel",
+      "fr:title:belladone",
+      "fr:title:atropine",
+      "fr:title:rauvolfia serpentina",
+      "fr:title:réserpine",
+      "fr:title:curare",
+      "fr:title:galantamine",
+      "fr:title:armoise annuelle",
+      "fr:title:artémisinine",
+      "fr:title:tu youyou"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Les précautions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:plante toxique",
+      "fr:title:automédication",
+      "fr:title:effet indésirable",
+      "fr:title:interaction médicamenteuse",
+      "fr:title:cyp3a4",
+      "fr:title:allergie",
+      "fr:title:photodermatose",
+      "fr:title:furocoumarine",
+      "fr:title:thuyone",
+      "fr:title:alcaloïde pyrrolizidinique",
+      "fr:title:acide aristolochique",
+      "fr:title:aristoloche clématite",
+      "fr:title:grande ciguë",
+      "fr:title:aconit napel",
+      "fr:title:datura stramonium",
+      "fr:title:jusquiame noire",
+      "fr:title:laurier-rose",
+      "fr:title:médicament contrefait",
+      "fr:title:centre antipoison",
+      "fr:title:pharmacovigilance",
+      "fr:title:agence nationale de sécurité du médicament et des produits de santé",
+      "fr:title:agence européenne des médicaments",
+      "fr:title:essai clinique",
+      "fr:title:étude randomisée en double aveugle",
+      "fr:title:médecine fondée sur les faits",
+      "fr:title:effet placebo",
+      "fr:title:médecine non conventionnelle",
+      "fr:title:biopiraterie"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:plante médicinale",
+    "fr:title:phytothérapie",
+    "fr:title:herboristerie",
+    "fr:title:herboriste",
+    "fr:title:pharmacognosie",
+    "fr:title:ethnobotanique",
+    "fr:title:ethnopharmacologie",
+    "fr:title:pharmacopée",
+    "fr:title:pharmacopée européenne",
+    "fr:title:drogue végétale",
+    "fr:title:substance active (médicament)",
+    "fr:title:médicament",
+    "fr:title:complément alimentaire",
+    "fr:title:herbier",
+    "fr:title:jardin médicinal",
+    "fr:title:papyrus ebers",
+    "fr:title:hippocrate",
+    "fr:title:théophraste",
+    "fr:title:dioscoride",
+    "fr:title:dioscoride de vienne",
+    "fr:title:pline l'ancien",
+    "fr:title:claude galien",
+    "fr:title:thériaque",
+    "fr:title:avicenne",
+    "fr:title:qanûn (avicenne)",
+    "fr:title:abu muhammad ibn al-baitar",
+    "fr:title:capitulaire de villis",
+    "fr:title:hildegarde de bingen",
+    "fr:title:école de médecine de salerne",
+    "fr:title:livre des simples médecines",
+    "fr:title:tacuinum sanitatis",
+    "fr:title:le jardin de santé",
+    "fr:title:hortus sanitatis",
+    "fr:title:otto brunfels",
+    "fr:title:jérôme bock",
+    "fr:title:leonhart fuchs",
+    "fr:title:pierandrea mattioli",
+    "fr:title:rembert dodoens",
+    "fr:title:charles de l'écluse",
+    "fr:title:paracelse",
+    "fr:title:théorie des signatures",
+    "fr:title:garcia de orta",
+    "fr:title:francisco hernández",
+    "fr:title:nicolas lémery",
+    "fr:title:apothicaire",
+    "fr:title:jardin botanique de padoue",
+    "fr:title:jardin des plantes de montpellier",
+    "fr:title:william withering",
+    "fr:title:françois-joseph cazin",
+    "fr:title:henri leclerc (médecin)",
+    "fr:title:pierre lieutaghi",
+    "fr:title:médecine traditionnelle",
+    "fr:title:médecine traditionnelle chinoise",
+    "fr:title:pharmacopée chinoise",
+    "fr:title:shennong bencao jing",
+    "fr:title:li shizhen",
+    "fr:title:bencao gangmu",
+    "fr:title:médecine traditionnelle coréenne",
+    "fr:title:médecine traditionnelle mongole",
+    "fr:title:médecine traditionnelle vietnamienne",
+    "fr:title:médecine traditionnelle tibétaine",
+    "fr:title:ayurveda",
+    "fr:title:médecine siddha",
+    "fr:title:yunâni",
+    "fr:title:médecine arabe au moyen âge",
+    "fr:title:médecine traditionnelle africaine",
+    "fr:title:tradipraticien",
+    "fr:title:forme galénique",
+    "fr:title:mortier et pilon",
+    "fr:title:tisane",
+    "fr:title:infusion",
+    "fr:title:décoction",
+    "fr:title:alcoolature",
+    "fr:title:alcoolat",
+    "fr:title:eau de mélisse des carmes boyer",
+    "fr:title:distillation",
+    "fr:title:huile essentielle",
+    "fr:title:aromathérapie",
+    "fr:title:hydrolat",
+    "fr:title:eau de rose",
+    "fr:title:oléorésine",
+    "fr:title:sirop",
+    "fr:title:gélule",
+    "fr:title:pommade",
+    "fr:title:cérat de galien",
+    "fr:title:cataplasme",
+    "fr:title:gargarisme",
+    "fr:title:thymus vulgaris",
+    "fr:title:serpolet",
+    "fr:title:romarin",
+    "fr:title:sauge officinale",
+    "fr:title:lavandula angustifolia",
+    "fr:title:menthe poivrée",
+    "fr:title:mentha spicata",
+    "fr:title:menthe pouliot",
+    "fr:title:mélisse officinale",
+    "fr:title:origan",
+    "fr:title:marjolaine",
+    "fr:title:satureja montana",
+    "fr:title:hysope",
+    "fr:title:basilic (plante)",
+    "fr:title:marrube blanc",
+    "fr:title:laurus nobilis",
+    "fr:title:fenouil commun",
+    "fr:title:anis vert",
+    "fr:title:aneth",
+    "fr:title:carvi",
+    "fr:title:angélique officinale",
+    "fr:title:livèche",
+    "fr:title:absinthe (plante)",
+    "fr:title:artemisia vulgaris",
+    "fr:title:tanacetum parthenium",
+    "fr:title:camomille romaine",
+    "fr:title:matricaria chamomilla",
+    "fr:title:helichrysum italicum",
+    "fr:title:aloysia citrodora",
+    "fr:title:millepertuis perforé",
+    "fr:title:souci officinal",
+    "fr:title:arnica des montagnes",
+    "fr:title:achillée millefeuille",
+    "fr:title:grande ortie",
+    "fr:title:taraxacum",
+    "fr:title:plantago lanceolata",
+    "fr:title:grand plantain",
+    "fr:title:bourrache",
+    "fr:title:consoude officinale",
+    "fr:title:grande mauve",
+    "fr:title:guimauve officinale",
+    "fr:title:coquelicot",
+    "fr:title:cyanus segetum",
+    "fr:title:filipendula ulmaria",
+    "fr:title:aigremoine eupatoire",
+    "fr:title:alchémille commune",
+    "fr:title:potentilla erecta",
+    "fr:title:tussilage",
+    "fr:title:grande bardane",
+    "fr:title:cichorium intybus",
+    "fr:title:chardon-marie",
+    "fr:title:chelidonium majus",
+    "fr:title:verveine officinale",
+    "fr:title:violette odorante",
+    "fr:title:viola tricolor",
+    "fr:title:primevère officinale",
+    "fr:title:bouillon-blanc",
+    "fr:title:pulmonaire officinale",
+    "fr:title:euphraise",
+    "fr:title:centaurium erythraea",
+    "fr:title:prêle des champs",
+    "fr:title:capsella bursa-pastoris",
+    "fr:title:mélilot officinal",
+    "fr:title:lierre terrestre",
+    "fr:title:lin cultivé",
+    "fr:title:fenugrec",
+    "fr:title:tilia",
+    "fr:title:crataegus monogyna",
+    "fr:title:sambucus nigra",
+    "fr:title:salix alba",
+    "fr:title:bouleau verruqueux",
+    "fr:title:aesculus hippocastanum",
+    "fr:title:hamamelis virginiana",
+    "fr:title:ginkgo biloba",
+    "fr:title:olivier",
+    "fr:title:vigne",
+    "fr:title:ribes nigrum",
+    "fr:title:myrtille",
+    "fr:title:canneberge à gros fruits",
+    "fr:title:arctostaphylos uva-ursi",
+    "fr:title:rosa canina",
+    "fr:title:juniperus communis",
+    "fr:title:eucalyptus globulus",
+    "fr:title:arbre à thé",
+    "fr:title:argousier",
+    "fr:title:bourdaine",
+    "fr:title:ruscus aculeatus",
+    "fr:title:houblon",
+    "fr:title:gui (plante)",
+    "fr:title:camphrier",
+    "fr:title:giroflier",
+    "fr:title:cannelier de ceylan",
+    "fr:title:valériane officinale",
+    "fr:title:gentiane jaune",
+    "fr:title:réglisse",
+    "fr:title:raifort",
+    "fr:title:ail cultivé",
+    "fr:title:rhubarbe",
+    "fr:title:harpagophytum",
+    "fr:title:rhodiola rosea",
+    "fr:title:éleuthérocoque",
+    "fr:title:ginseng",
+    "fr:title:ginseng américain",
+    "fr:title:angélique de chine",
+    "fr:title:astragalus mongholicus",
+    "fr:title:pivoine de chine",
+    "fr:title:gingembre",
+    "fr:title:curcuma",
+    "fr:title:carapichea ipecacuanha",
+    "fr:title:salsepareille d'europe",
+    "fr:title:mandragore",
+    "fr:title:schisandra chinensis",
+    "fr:title:badianier de chine",
+    "fr:title:ashwagandha",
+    "fr:title:centella asiatica",
+    "fr:title:ocimum tenuiflorum",
+    "fr:title:margousier",
+    "fr:title:moringa oleifera",
+    "fr:title:cardamome",
+    "fr:title:nigelle cultivée",
+    "fr:title:plantago ovata",
+    "fr:title:séné (plante)",
+    "fr:title:aloe vera",
+    "fr:title:aloe ferox",
+    "fr:title:hibiscus sabdariffa",
+    "fr:title:prunus africana",
+    "fr:title:myrrhe",
+    "fr:title:encens (résine oliban)",
+    "fr:title:benjoin",
+    "fr:title:echinacea purpurea",
+    "fr:title:passiflora incarnata",
+    "fr:title:actaea racemosa",
+    "fr:title:serenoa repens",
+    "fr:title:uncaria tomentosa",
+    "fr:title:boldo",
+    "fr:title:baumier du pérou",
+    "fr:title:maca",
+    "fr:title:kava",
+    "fr:title:alcaloïde",
+    "fr:title:hétéroside",
+    "fr:title:flavonoïde",
+    "fr:title:tanin",
+    "fr:title:saponine",
+    "fr:title:terpène",
+    "fr:title:quinquina (botanique)",
+    "fr:title:quinine",
+    "fr:title:pierre joseph pelletier",
+    "fr:title:joseph bienaimé caventou",
+    "fr:title:pavot somnifère",
+    "fr:title:opium",
+    "fr:title:friedrich wilhelm adam sertürner",
+    "fr:title:morphine",
+    "fr:title:acide salicylique",
+    "fr:title:acide acétylsalicylique",
+    "fr:title:digitalis purpurea",
+    "fr:title:digitoxine",
+    "fr:title:colchique d'automne",
+    "fr:title:colchicine",
+    "fr:title:galéga officinal",
+    "fr:title:metformine",
+    "fr:title:pervenche de madagascar",
+    "fr:title:vincristine",
+    "fr:title:if commun",
+    "fr:title:paclitaxel",
+    "fr:title:belladone",
+    "fr:title:atropine",
+    "fr:title:rauvolfia serpentina",
+    "fr:title:réserpine",
+    "fr:title:curare",
+    "fr:title:galantamine",
+    "fr:title:armoise annuelle",
+    "fr:title:artémisinine",
+    "fr:title:tu youyou",
+    "fr:title:plante toxique",
+    "fr:title:automédication",
+    "fr:title:effet indésirable",
+    "fr:title:interaction médicamenteuse",
+    "fr:title:cyp3a4",
+    "fr:title:allergie",
+    "fr:title:photodermatose",
+    "fr:title:furocoumarine",
+    "fr:title:thuyone",
+    "fr:title:alcaloïde pyrrolizidinique",
+    "fr:title:acide aristolochique",
+    "fr:title:aristoloche clématite",
+    "fr:title:grande ciguë",
+    "fr:title:aconit napel",
+    "fr:title:datura stramonium",
+    "fr:title:jusquiame noire",
+    "fr:title:laurier-rose",
+    "fr:title:médicament contrefait",
+    "fr:title:centre antipoison",
+    "fr:title:pharmacovigilance",
+    "fr:title:agence nationale de sécurité du médicament et des produits de santé",
+    "fr:title:agence européenne des médicaments",
+    "fr:title:essai clinique",
+    "fr:title:étude randomisée en double aveugle",
+    "fr:title:médecine fondée sur les faits",
+    "fr:title:effet placebo",
+    "fr:title:médecine non conventionnelle",
+    "fr:title:biopiraterie"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Apothicairerie_(H%C3%B4tel-Dieu_Lyon)_3.JPG",
+    "title": "Apothicairerie_(Hôtel-Dieu_Lyon)_3.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Caen_Ch%C3%A2teau_de_Caen_Innenhof_07.jpg",
+    "title": "Caen_Château_de_Caen_Innenhof_07.jpg"
+   }
+  }
+ ]
+}
