@@ -287,11 +287,10 @@ class ImageFormatTest(unittest.TestCase):
         self.assertTrue(pdf_generator.image_to_pdf(png_bytes(), 210, 297).startswith(b"%PDF"))
 
     def test_background_disguised_as_png_is_never_handed_to_ghostscript(self):
-        from app.book_builder import cover_text_style, fit_background
+        from app.book_builder import fit_background
 
         image = BookImage(mime_type="image/png", data_base64=base64.b64encode(EPS).decode())
         self.assertIs(fit_background(image, 10, 10), image)
-        self.assertEqual(cover_text_style(image, 210, 297, (0, 0, 210, 200)), "mixed")
         self.assertEqual(self.ghostscript_calls, [])
 
     def test_weasyprint_has_the_image_and_fetcher_fixes(self):

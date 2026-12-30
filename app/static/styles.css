@@ -277,6 +277,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { border-color
 /* NE PAS passer l'aperçu aux couleurs du thème : il représente la page imprimée, blanche par défaut, y compris en thème sombre. */
 .cover-preview { display: flex; box-sizing: border-box; flex-direction: column; align-items: center; justify-content: space-between; gap: 8px; padding: 20px 14px; overflow: hidden; background: #fff center / cover no-repeat; box-shadow: 0 2px 6px rgb(0 0 0 / 25%); color: #202122; text-align: center; overflow-wrap: anywhere; }
 .cover-preview p { margin: 0; }
+.cover-preview-text { display: contents; }
+.cover-preview.has-image { justify-content: flex-end; padding: 0; text-align: left; }
+.cover-preview.has-image .cover-preview-text { display: flex; flex-direction: column; gap: 6px; padding: 48px 14px 14px; background: linear-gradient(rgb(0 0 0 / 0%), rgb(0 0 0 / 75%) 48px, rgb(0 0 0 / 90%)); }
+.cover-preview.has-image.dark-text .cover-preview-text { background: linear-gradient(rgb(255 255 255 / 0%), rgb(255 255 255 / 75%) 48px, rgb(255 255 255 / 90%)); }
+.cover-preview.has-image .cover-preview-logo { align-self: flex-end; }
 .cover-preview-title { font-size: 20px; line-height: 1.2; }
 .cover-preview-small { font-size: 13px; }
 .cover-preview-logo { padding: 4px 8px; border: 1px dashed currentColor; font-size: 12px; }

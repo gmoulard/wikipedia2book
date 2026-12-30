@@ -85,39 +85,31 @@ def png(color, size=(300, 400), mode="RGB", split=None):
     return BookImage(title="fond.png", mime_type="image/png", data_base64=base64.b64encode(buffer.getvalue()).decode("ascii"))
 
 
-class CoverTextStyleTest(unittest.TestCase):
-    AREA = (16, 18, 192, 188)
+class ImageCoverTest(unittest.TestCase):
+    def test_white_text_on_a_dark_gradient_at_the_bottom(self):
+        html = book_builder.build_cover_html(Project(name="Livre", cover_image=png("white")))
+        self.assertIn(".cover, .cover .author, .cover .volume, .cover .cover-note { color: #fff; }", html)
+        self.assertIn(".cover-text { position: absolute;", html)
+        self.assertIn("linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75)", html)
+        self.assertIn(".cover h1 { margin: 0 0 10pt; padding-bottom: 6pt; font-size: 36pt;", html)
 
-    def test_text_color_follows_the_background(self):
-        cases = {
-            "dark": png("white"),
-            "light": png("black"),
-            "mixed": png("white", split=(0, 0, 0)),
-        }
-        for style, image in cases.items():
-            with self.subTest(style=style):
-                self.assertEqual(book_builder.cover_text_style(image, 210, 297, self.AREA), style)
+    def test_white_gradient_under_a_dark_chosen_color(self):
+        dark = book_builder.build_cover_html(Project(name="Livre", cover_image=png("black"), cover_text_color="#202122"))
+        self.assertIn("rgba(255, 255, 255, 0.75)", dark)
+        gold = book_builder.build_cover_html(Project(name="Livre", cover_image=png("black"), cover_text_color="#d4af37"))
+        self.assertIn("rgba(0, 0, 0, 0.75)", gold)
 
-    def test_transparent_image_is_read_on_white_paper(self):
-        self.assertEqual(book_builder.cover_text_style(png((0, 0, 0, 0), mode="RGBA"), 210, 297, self.AREA), "dark")
+    def test_long_text_on_a_small_page_is_reduced(self):
+        project = Project(name="Livre", cover_image=png("white"), description="mot " * 500, page_format="A6")
+        html = book_builder.build_cover_html(project)
+        self.assertNotIn("font-size: 36pt;", html)
+        self.assertIn("max-width: 100%", html)
 
-    def test_only_the_visible_part_behind_the_text_counts(self):
-        wide = png("white", size=(1200, 400), split=(0, 0, 0))
-        self.assertEqual(book_builder.cover_text_style(wide, 210, 297, (120, 18, 192, 188)), "dark")
-
-    def test_unreadable_image_is_mixed(self):
-        svg = BookImage(mime_type="image/svg+xml", data_base64=base64.b64encode(b'<svg xmlns="http://www.w3.org/2000/svg"/>').decode("ascii"))
-        self.assertEqual(book_builder.cover_text_style(svg, 210, 297, self.AREA), "mixed")
-
-    def test_cover_html_applies_the_style(self):
-        dark = book_builder.build_cover_html(Project(name="Livre", cover_image=png("black")))
-        self.assertIn(".cover, .cover .author, .cover .volume, .cover .cover-note { color: #fff; }", dark)
-        mixed = book_builder.build_cover_html(Project(name="Livre", cover_image=png("white", split=(0, 0, 0))))
-        self.assertNotIn(".cover-text {", mixed)
-        self.assertNotIn("rgba(255, 255, 255", mixed)
+    def test_cover_without_image_is_unchanged(self):
         plain = book_builder.build_cover_html(Project(name="Livre", cover_color=None))
         self.assertNotIn("color: #fff", plain)
         self.assertNotIn(".cover-text {", plain)
+        self.assertNotIn("linear-gradient", plain)
 
 
 def encoded(picture, fmt, **options):
