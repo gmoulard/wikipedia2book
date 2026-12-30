@@ -14,9 +14,13 @@ permalink: /books/
 <div markdown="span">**114 books** by contributors</div>
 </div>
 
-These books are **examples, generated automatically**: check them, complete them and reuse them as you like. They are free to reuse: article texts are under CC BY-SA 4.0 (credit Wikipedia and keep the same licence), and each photo has the licence shown on its file page. To keep a book, save its **YAML** file on your computer: it lists every article, and you can complete it, for example with an AI assistant. To edit the book in Wikipedia2Book, click **Open**, change it, then export the JSON file.
+The library brings together two kinds of books.
 
-Choose a theme.
+The **books by contributors** were put together by users of Wikipedia and Wikibooks: **Open** loads them into [Wikipedia2Book](https://wikipedia2book.toolforge.org/) from their original page, and “Original page and authors” leads to that page. Their content has not been reviewed: check it.
+
+The **generated books (MCP)** are examples composed automatically: check them and complete them. **Open** loads one into Wikipedia2Book, where you can change it, generate the PDF and export the JSON file; its **YAML** file lists every article.
+
+Article texts are under CC BY-SA 4.0 (credit the source and keep the same licence); each photo has the licence shown on its file page. Choose a theme.
 
 <div class="grid">
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Animals</h4></a><p>25 books</p></div>
@@ -48,7 +52,7 @@ Choose a theme.
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adults (18+): sexuality and erotic literature</h4></a><p>0 books</p></div>
 </div>
 
-Each book is built from Wikipedia and Wikisource: **Open** loads it in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), where you can generate the PDF; **YAML** lists its contents.
+Each generated book is built from Wikipedia and Wikisource: **Open** loads it in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), where you can generate the PDF; **YAML** lists its contents.
 
 Make your own book: [prompts to copy](prompts.md).
 
