@@ -25,7 +25,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -40,6 +40,12 @@ TEXTS = {
         "pages": ("page", "pages"), "source": "Original page and authors", "open": "Open", "soon": "Books are coming soon.",
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
+    },
+    "zh": {
+        "portal": "books.zh.md", "suffix": ".zh", "title": "贡献者的图书", "generated_title": "生成的图书",
+        "generated": "生成（MCP）", "wikibooks": "维基教科书", "wikipedia": "维基百科", "articles": ("篇条目",), "pages": ("页",),
+        "source": "原页面与作者", "open": "打开", "soon": "图书即将推出。", "photos": "照片", "books": ("本书",),
+        "stats_generated": "由 MCP 生成", "stats_contributors": "来自贡献者", "total": "",
     },
 }
 PLURALS = {
