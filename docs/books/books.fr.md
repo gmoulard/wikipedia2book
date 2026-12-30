@@ -16,10 +16,32 @@ Les **livres générés (MCP)** sont des exemples composés automatiquement : v�
 
 Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et gardez la même licence) ; chaque photo a la licence indiquée sur la page de son fichier. Choisissez un thème.
 
-<div class="stats">
-<div markdown="span">**358 livres** générés</div>
-<div markdown="span">**750 livres** de contributeurs</div>
+<!-- anneau -->
+<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}.donut svg{width:15rem;max-width:100%;height:auto;margin:0 auto}.donut svg text{fill:currentColor;text-anchor:middle}.main-content .donut ul{list-style:none;margin:0;padding:0;flex:1 1 16rem;max-width:24rem}.main-content .donut ul>li{display:grid;grid-template-columns:.8rem 1fr auto 3rem;gap:0 .6rem;align-items:center;margin:.35rem 0}.main-content .donut ul>li::before{content:none}.donut i{width:.8rem;height:.8rem;border-radius:3px}.donut b,.donut .part{text-align:right;font-variant-numeric:tabular-nums}.donut small{grid-column:2/-1;opacity:.8}</style>
+<div class="donut">
+<svg viewBox="0 0 200 200" role="img" aria-label="2 471 livres au total, toutes langues ; détail par langue dans la liste">
+<circle r="80" cx="100" cy="100" fill="none" stroke="#2a78d6" stroke-width="35" stroke-dasharray="223.89 502.65" stroke-dashoffset="-0.00" transform="rotate(-90 100 100)"><title>Français : 1 108 livres</title></circle>
+<circle r="80" cx="100" cy="100" fill="none" stroke="#eb6834" stroke-width="35" stroke-dasharray="95.33 502.65" stroke-dashoffset="-225.39" transform="rotate(-90 100 100)"><title>Anglais : 476 livres</title></circle>
+<circle r="80" cx="100" cy="100" fill="none" stroke="#1baf7a" stroke-width="35" stroke-dasharray="78.24 502.65" stroke-dashoffset="-322.22" transform="rotate(-90 100 100)"><title>Allemand : 392 livres</title></circle>
+<circle r="80" cx="100" cy="100" fill="none" stroke="#eda100" stroke-width="35" stroke-dasharray="44.27 502.65" stroke-dashoffset="-401.96" transform="rotate(-90 100 100)"><title>Italien : 225 livres</title></circle>
+<circle r="80" cx="100" cy="100" fill="none" stroke="#e87ba4" stroke-width="35" stroke-dasharray="29.42 502.65" stroke-dashoffset="-447.73" transform="rotate(-90 100 100)"><title>Espagnol : 152 livres</title></circle>
+<circle r="80" cx="100" cy="100" fill="none" stroke="#008300" stroke-width="35" stroke-dasharray="11.52 502.65" stroke-dashoffset="-478.65" transform="rotate(-90 100 100)"><title>Japonais : 64 livres</title></circle>
+<circle r="80" cx="100" cy="100" fill="none" stroke="#4a3aa7" stroke-width="35" stroke-dasharray="9.48 502.65" stroke-dashoffset="-491.67" transform="rotate(-90 100 100)"><title>Coréen : 54 livres</title></circle>
+<text x="100" y="100" font-size="30" font-weight="700">2 471</text>
+<text x="100" y="118" font-size="12">livres au total</text>
+<text x="100" y="132" font-size="10">toutes langues</text>
+</svg>
+<ul aria-label="Nombre de livres par langue">
+<li><i style="background:#2a78d6" aria-hidden="true"></i><span>Français</span><b>1 108</b><span class="part">45 %</span><small>dont 358 générés et 750 de contributeurs</small></li>
+<li><i style="background:#eb6834" aria-hidden="true"></i><span>Anglais</span><b>476</b><span class="part">19 %</span></li>
+<li><i style="background:#1baf7a" aria-hidden="true"></i><span>Allemand</span><b>392</b><span class="part">16 %</span></li>
+<li><i style="background:#eda100" aria-hidden="true"></i><span>Italien</span><b>225</b><span class="part">9 %</span></li>
+<li><i style="background:#e87ba4" aria-hidden="true"></i><span>Espagnol</span><b>152</b><span class="part">6 %</span></li>
+<li><i style="background:#008300" aria-hidden="true"></i><span>Japonais</span><b>64</b><span class="part">3 %</span></li>
+<li><i style="background:#4a3aa7" aria-hidden="true"></i><span>Coréen</span><b>54</b><span class="part">2 %</span></li>
+</ul>
 </div>
+<!-- /anneau -->
 
 ## Tous les thèmes
 
