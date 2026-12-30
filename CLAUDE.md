@@ -82,6 +82,7 @@ Valeurs propres à ce dépôt, lues par les skills génériques de `.claude/skil
   - filtres : non ; lots : tableau « Lots » en tête de `docs/todo/TODO.md`.
 - **Agent `todo`** (`.claude/agents/todo.md`, lien vers le sous-module) :
   - branche de push : celle de la session, puis `main` sur demande ; une action = un commit ;
+  - réservation des lots : sur `main` ; les commits de réservation et de libération d'un lot (cette seule ligne du tableau « Lots ») se poussent sur `main` sans le demander (choix de l'utilisateur), jamais sur `production-toolforge` ;
   - vérification après chaque action : `python3 -m unittest discover -s tests` ; le niveau de version se demande à l'utilisateur avant tout commit qui touche l'application (skill `release`) : l'agent ne le décide pas ;
   - lancement depuis la session principale : « Réalise LOT-n avec l'agent todo » (un lot) ou « Réalise le TODO avec l'agent todo » (tous les lots réalisables, à la suite).
   - branches à ne jamais supprimer : `main`, `production-toolforge` ;
