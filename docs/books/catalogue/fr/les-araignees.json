@@ -1,0 +1,1935 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-araignees",
+   "name": "Les araignées",
+   "book_title": "Les araignées",
+   "book_subtitle": "Soie, venins et mythes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Fileuses de toiles, chasseuses à l'affût, mygales et veuves noires : la vie des araignées, leur soie, leurs venins et la place qu'elles tiennent dans les mythes et les récits.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les araignées, leur soie, leurs venins et les histoires qu'on en raconte. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur corps, une famille, une espèce, un venin, un savant, un mythe ou une œuvre.\n\nSept chapitres se suivent. Le premier décrit le corps, le classement et les origines. Le deuxième est consacré à la soie et aux fileuses de toiles, le troisième aux chasseuses, des araignées sauteuses aux araignées-loups et à l'argyronète, qui vit sous l'eau. Le quatrième présente les araignées de la maison, le cinquième les mygales. Le sixième explique les venins et les espèces dangereuses pour l'homme. Le dernier réunit les mythes, les récits, les œuvres et les savants.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une argiope frelon sur sa toile. La dernière page montre une mygale du Mexique aux genoux orangés. La conclusion est « J'aime l'araignée et j'aime l'ortie » de Victor Hugo, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup d'espèces manquent, et ce livre ne donne pas de conseil médical en cas de morsure.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "J'aime l'araignée et j'aime l'ortie — Victor Hugo\n\nJ’aime l’araignée et j’aime l’ortie,\nParce qu’on les hait ;\nEt que rien n’exauce et que tout châtie\nLeur morne souhait ;\n\nParce qu’elles sont maudites, chétives,\nNoirs êtres rampants ;\nParce qu’elles sont les tristes captives\nDe leur guet-apens ;\n\nParce qu’elles sont prises dans leur œuvre ;\nÔ sort ! fatals nœuds !\nParce que l’ortie est une couleuvre,\nL’araignée un gueux ;\n\nParce qu’elles ont l’ombre des abîmes,\nParce qu’on les fuit,\nParce qu’elles sont toutes deux victimes\nDe la sombre nuit.\n\nPassants, faites grâce à la plante obscure,\nAu pauvre animal.\nPlaignez la laideur, plaignez la piqûre,\nOh ! plaignez le mal !\n\nIl n’est rien qui n’ait sa mélancolie ;\nTout veut un baiser.\nDans leur fauve horreur, pour peu qu’on oublie\nDe les écraser,\n\nPour peu qu’on leur jette un œil moins superbe,\nTout bas, loin du jour,\nLa vilaine bête et la mauvaise herbe\nMurmurent : Amour !\n\nJuillet 1842.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Contemplations/%C2%AB_J%E2%80%99aime_l%E2%80%99araign%C3%A9e_et_j%E2%80%99aime_l%E2%80%99ortie_%C2%BB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Araneae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneae",
+     "selected": true
+    },
+    {
+     "title": "Arachnologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arachnologie",
+     "selected": true
+    },
+    {
+     "title": "Aranéologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aran%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Arachnida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arachnida",
+     "selected": true
+    },
+    {
+     "title": "Chelicerata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chelicerata",
+     "selected": true
+    },
+    {
+     "title": "Anatomie des araignées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anatomie_des_araign%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Prosome (anatomie des arthropodes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prosome_%28anatomie_des_arthropodes%29",
+     "selected": true
+    },
+    {
+     "title": "Opisthosome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opisthosome",
+     "selected": true
+    },
+    {
+     "title": "Chélicère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A9lic%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Pédipalpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9dipalpe",
+     "selected": true
+    },
+    {
+     "title": "Scopula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scopula",
+     "selected": true
+    },
+    {
+     "title": "Attercopus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attercopus",
+     "selected": true
+    },
+    {
+     "title": "Uraraneida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uraraneida",
+     "selected": true
+    },
+    {
+     "title": "Mygalomorphae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mygalomorphae",
+     "selected": true
+    },
+    {
+     "title": "Araneomorphae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneomorphae",
+     "selected": true
+    },
+    {
+     "title": "Mesothelae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mesothelae",
+     "selected": true
+    },
+    {
+     "title": "Opisthothelae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opisthothelae",
+     "selected": true
+    },
+    {
+     "title": "Liphistiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liphistiidae",
+     "selected": true
+    },
+    {
+     "title": "Toile d'araignée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toile_d%27araign%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Soie d'araignée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soie_d%27araign%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Fibroïne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibro%C3%AFne",
+     "selected": true
+    },
+    {
+     "title": "Ballooning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballooning",
+     "selected": true
+    },
+    {
+     "title": "Stabilimentum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stabilimentum",
+     "selected": true
+    },
+    {
+     "title": "Argiope frelon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argiope_frelon",
+     "selected": true
+    },
+    {
+     "title": "Argiope lobata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argiope_lobata",
+     "selected": true
+    },
+    {
+     "title": "Argiope aurantia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argiope_aurantia",
+     "selected": true
+    },
+    {
+     "title": "Araneidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneidae",
+     "selected": true
+    },
+    {
+     "title": "Araneus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneus",
+     "selected": true
+    },
+    {
+     "title": "Épeire diadème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89peire_diad%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Araneus quadratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneus_quadratus",
+     "selected": true
+    },
+    {
+     "title": "Araneus marmoreus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneus_marmoreus",
+     "selected": true
+    },
+    {
+     "title": "Araneus angulatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araneus_angulatus",
+     "selected": true
+    },
+    {
+     "title": "Zygiella x-notata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zygiella_x-notata",
+     "selected": true
+    },
+    {
+     "title": "Larinioides cornutus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larinioides_cornutus",
+     "selected": true
+    },
+    {
+     "title": "Cyclosa conica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclosa_conica",
+     "selected": true
+    },
+    {
+     "title": "Araniella cucurbitina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araniella_cucurbitina",
+     "selected": true
+    },
+    {
+     "title": "Mangora acalypha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mangora_acalypha",
+     "selected": true
+    },
+    {
+     "title": "Gasteracantha cancriformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gasteracantha_cancriformis",
+     "selected": true
+    },
+    {
+     "title": "Gasteracantha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gasteracantha",
+     "selected": true
+    },
+    {
+     "title": "Nephila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nephila",
+     "selected": true
+    },
+    {
+     "title": "Trichonephila clavipes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichonephila_clavipes",
+     "selected": true
+    },
+    {
+     "title": "Trichonephila clavata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichonephila_clavata",
+     "selected": true
+    },
+    {
+     "title": "Nephila pilipes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nephila_pilipes",
+     "selected": true
+    },
+    {
+     "title": "Trichonephila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichonephila",
+     "selected": true
+    },
+    {
+     "title": "Caerostris darwini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caerostris_darwini",
+     "selected": true
+    },
+    {
+     "title": "Tetragnathidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetragnathidae",
+     "selected": true
+    },
+    {
+     "title": "Tetragnatha extensa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetragnatha_extensa",
+     "selected": true
+    },
+    {
+     "title": "Metellina segmentata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Metellina_segmentata",
+     "selected": true
+    },
+    {
+     "title": "Meta menardi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meta_menardi",
+     "selected": true
+    },
+    {
+     "title": "Uloboridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uloboridae",
+     "selected": true
+    },
+    {
+     "title": "Uloborus walckenaerius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uloborus_walckenaerius",
+     "selected": true
+    },
+    {
+     "title": "Deinopidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deinopidae",
+     "selected": true
+    },
+    {
+     "title": "Deinopis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deinopis",
+     "selected": true
+    },
+    {
+     "title": "Linyphiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linyphiidae",
+     "selected": true
+    },
+    {
+     "title": "Linyphia triangularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linyphia_triangularis",
+     "selected": true
+    },
+    {
+     "title": "Theridiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theridiidae",
+     "selected": true
+    },
+    {
+     "title": "Agelenidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agelenidae",
+     "selected": true
+    },
+    {
+     "title": "Agelena labyrinthica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agelena_labyrinthica",
+     "selected": true
+    },
+    {
+     "title": "Salticidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salticidae",
+     "selected": true
+    },
+    {
+     "title": "Saltique chevronnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saltique_chevronn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Phidippus audax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phidippus_audax",
+     "selected": true
+    },
+    {
+     "title": "Phidippus regius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phidippus_regius",
+     "selected": true
+    },
+    {
+     "title": "Portia fimbriata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portia_fimbriata",
+     "selected": true
+    },
+    {
+     "title": "Maratus volans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maratus_volans",
+     "selected": true
+    },
+    {
+     "title": "Maratus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maratus",
+     "selected": true
+    },
+    {
+     "title": "Bagheera kiplingi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagheera_kiplingi",
+     "selected": true
+    },
+    {
+     "title": "Myrmarachne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmarachne",
+     "selected": true
+    },
+    {
+     "title": "Evarcha arcuata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Evarcha_arcuata",
+     "selected": true
+    },
+    {
+     "title": "Philaeus chrysops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philaeus_chrysops",
+     "selected": true
+    },
+    {
+     "title": "Thomisidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomisidae",
+     "selected": true
+    },
+    {
+     "title": "Misumena vatia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Misumena_vatia",
+     "selected": true
+    },
+    {
+     "title": "Thomise enflée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomise_enfl%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Synema globosum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Synema_globosum",
+     "selected": true
+    },
+    {
+     "title": "Xysticus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xysticus",
+     "selected": true
+    },
+    {
+     "title": "Philodromidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philodromidae",
+     "selected": true
+    },
+    {
+     "title": "Lycosidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycosidae",
+     "selected": true
+    },
+    {
+     "title": "Lycosa tarantula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycosa_tarantula",
+     "selected": true
+    },
+    {
+     "title": "Hogna radiata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hogna_radiata",
+     "selected": true
+    },
+    {
+     "title": "Pardosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pardosa",
+     "selected": true
+    },
+    {
+     "title": "Pardosa lugubris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pardosa_lugubris",
+     "selected": true
+    },
+    {
+     "title": "Pardosa amentata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pardosa_amentata",
+     "selected": true
+    },
+    {
+     "title": "Trochosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trochosa",
+     "selected": true
+    },
+    {
+     "title": "Pirata piraticus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pirata_piraticus",
+     "selected": true
+    },
+    {
+     "title": "Pisauridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisauridae",
+     "selected": true
+    },
+    {
+     "title": "Pisaura mirabilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisaura_mirabilis",
+     "selected": true
+    },
+    {
+     "title": "Dolomedes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolomedes",
+     "selected": true
+    },
+    {
+     "title": "Dolomedes fimbriatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolomedes_fimbriatus",
+     "selected": true
+    },
+    {
+     "title": "Dolomedes plantarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolomedes_plantarius",
+     "selected": true
+    },
+    {
+     "title": "Argyroneta aquatica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argyroneta_aquatica",
+     "selected": true
+    },
+    {
+     "title": "Sparassidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sparassidae",
+     "selected": true
+    },
+    {
+     "title": "Micrommata virescens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micrommata_virescens",
+     "selected": true
+    },
+    {
+     "title": "Babouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Babouk",
+     "selected": true
+    },
+    {
+     "title": "Heteropoda maxima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heteropoda_maxima",
+     "selected": true
+    },
+    {
+     "title": "Oxyopidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyopidae",
+     "selected": true
+    },
+    {
+     "title": "Peucetia viridans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peucetia_viridans",
+     "selected": true
+    },
+    {
+     "title": "Eresidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eresidae",
+     "selected": true
+    },
+    {
+     "title": "Érèse coccinelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89r%C3%A8se_coccinelle",
+     "selected": true
+    },
+    {
+     "title": "Eresus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eresus",
+     "selected": true
+    },
+    {
+     "title": "Dysdera crocata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dysdera_crocata",
+     "selected": true
+    },
+    {
+     "title": "Clubionidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clubionidae",
+     "selected": true
+    },
+    {
+     "title": "Gnaphosidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnaphosidae",
+     "selected": true
+    },
+    {
+     "title": "Zodariidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zodariidae",
+     "selected": true
+    },
+    {
+     "title": "Scytodidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scytodidae",
+     "selected": true
+    },
+    {
+     "title": "Scytodes thoracica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scytodes_thoracica",
+     "selected": true
+    },
+    {
+     "title": "Selenopidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selenopidae",
+     "selected": true
+    },
+    {
+     "title": "Ctenidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ctenidae",
+     "selected": true
+    },
+    {
+     "title": "Ségestrie florentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9gestrie_florentine",
+     "selected": true
+    },
+    {
+     "title": "Cebrennus rechenbergi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cebrennus_rechenbergi",
+     "selected": true
+    },
+    {
+     "title": "Tegenaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tegenaria",
+     "selected": true
+    },
+    {
+     "title": "Tegenaria domestica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tegenaria_domestica",
+     "selected": true
+    },
+    {
+     "title": "Tégénaire noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9g%C3%A9naire_noire",
+     "selected": true
+    },
+    {
+     "title": "Tégénaire des murs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9g%C3%A9naire_des_murs",
+     "selected": true
+    },
+    {
+     "title": "Tégénaire des champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9g%C3%A9naire_des_champs",
+     "selected": true
+    },
+    {
+     "title": "Eratigena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eratigena",
+     "selected": true
+    },
+    {
+     "title": "Pholcidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pholcidae",
+     "selected": true
+    },
+    {
+     "title": "Pholcus phalangioides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pholcus_phalangioides",
+     "selected": true
+    },
+    {
+     "title": "Steatoda grossa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steatoda_grossa",
+     "selected": true
+    },
+    {
+     "title": "Steatoda bipunctata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steatoda_bipunctata",
+     "selected": true
+    },
+    {
+     "title": "Steatoda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steatoda",
+     "selected": true
+    },
+    {
+     "title": "Steatoda nobilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steatoda_nobilis",
+     "selected": true
+    },
+    {
+     "title": "Steatoda paykulliana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steatoda_paykulliana",
+     "selected": true
+    },
+    {
+     "title": "Zoropsis spinimana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zoropsis_spinimana",
+     "selected": true
+    },
+    {
+     "title": "Amaurobius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amaurobius",
+     "selected": true
+    },
+    {
+     "title": "Parasteatoda tepidariorum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parasteatoda_tepidariorum",
+     "selected": true
+    },
+    {
+     "title": "Cheiracanthium punctorium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cheiracanthium_punctorium",
+     "selected": true
+    },
+    {
+     "title": "Theraphosidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theraphosidae",
+     "selected": true
+    },
+    {
+     "title": "Theraphosa blondi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theraphosa_blondi",
+     "selected": true
+    },
+    {
+     "title": "Brachypelma smithi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brachypelma_smithi",
+     "selected": true
+    },
+    {
+     "title": "Brachypelma hamorii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brachypelma_hamorii",
+     "selected": true
+    },
+    {
+     "title": "Brachypelma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brachypelma",
+     "selected": true
+    },
+    {
+     "title": "Grammostola rosea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grammostola_rosea",
+     "selected": true
+    },
+    {
+     "title": "Avicularia avicularia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avicularia_avicularia",
+     "selected": true
+    },
+    {
+     "title": "Avicularia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avicularia",
+     "selected": true
+    },
+    {
+     "title": "Poecilotheria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poecilotheria",
+     "selected": true
+    },
+    {
+     "title": "Poecilotheria metallica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poecilotheria_metallica",
+     "selected": true
+    },
+    {
+     "title": "Poecilotheria regalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poecilotheria_regalis",
+     "selected": true
+    },
+    {
+     "title": "Aphonopelma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphonopelma",
+     "selected": true
+    },
+    {
+     "title": "Aphonopelma chalcodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphonopelma_chalcodes",
+     "selected": true
+    },
+    {
+     "title": "Lasiodora parahybana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasiodora_parahybana",
+     "selected": true
+    },
+    {
+     "title": "Tliltocatl albopilosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tliltocatl_albopilosus",
+     "selected": true
+    },
+    {
+     "title": "Tliltocatl vagans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tliltocatl_vagans",
+     "selected": true
+    },
+    {
+     "title": "Acanthoscurria geniculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acanthoscurria_geniculata",
+     "selected": true
+    },
+    {
+     "title": "Caribena versicolor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caribena_versicolor",
+     "selected": true
+    },
+    {
+     "title": "Pterinochilus murinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pterinochilus_murinus",
+     "selected": true
+    },
+    {
+     "title": "Heteroscodra maculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heteroscodra_maculata",
+     "selected": true
+    },
+    {
+     "title": "Chromatopelma cyaneopubescens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chromatopelma_cyaneopubescens",
+     "selected": true
+    },
+    {
+     "title": "Ctenizidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ctenizidae",
+     "selected": true
+    },
+    {
+     "title": "Cteniza sauvagesi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cteniza_sauvagesi",
+     "selected": true
+    },
+    {
+     "title": "Atypidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atypidae",
+     "selected": true
+    },
+    {
+     "title": "Atypus affinis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atypus_affinis",
+     "selected": true
+    },
+    {
+     "title": "Nemesiidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nemesiidae",
+     "selected": true
+    },
+    {
+     "title": "Nemesia caementaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nemesia_caementaria",
+     "selected": true
+    },
+    {
+     "title": "Actinopodidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Actinopodidae",
+     "selected": true
+    },
+    {
+     "title": "Missulena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Missulena",
+     "selected": true
+    },
+    {
+     "title": "Euagridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euagridae",
+     "selected": true
+    },
+    {
+     "title": "Pepsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pepsis",
+     "selected": true
+    },
+    {
+     "title": "Pompilidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompilidae",
+     "selected": true
+    },
+    {
+     "title": "Venin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Venin",
+     "selected": true
+    },
+    {
+     "title": "Latrodectisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latrodectisme",
+     "selected": true
+    },
+    {
+     "title": "Veuve noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veuve_noire",
+     "selected": true
+    },
+    {
+     "title": "Latrodectus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latrodectus",
+     "selected": true
+    },
+    {
+     "title": "Latrodectus tredecimguttatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latrodectus_tredecimguttatus",
+     "selected": true
+    },
+    {
+     "title": "Latrodectus hasselti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latrodectus_hasselti",
+     "selected": true
+    },
+    {
+     "title": "Latrodectus geometricus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latrodectus_geometricus",
+     "selected": true
+    },
+    {
+     "title": "Latrodectus katipo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Latrodectus_katipo",
+     "selected": true
+    },
+    {
+     "title": "Loxosceles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxosceles",
+     "selected": true
+    },
+    {
+     "title": "Loxosceles reclusa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxosceles_reclusa",
+     "selected": true
+    },
+    {
+     "title": "Loxosceles rufescens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxosceles_rufescens",
+     "selected": true
+    },
+    {
+     "title": "Loxosceles laeta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loxosceles_laeta",
+     "selected": true
+    },
+    {
+     "title": "Sicarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sicarius",
+     "selected": true
+    },
+    {
+     "title": "Hexophthalma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hexophthalma",
+     "selected": true
+    },
+    {
+     "title": "Sicariidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sicariidae",
+     "selected": true
+    },
+    {
+     "title": "Atrax robustus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atrax_robustus",
+     "selected": true
+    },
+    {
+     "title": "Atrax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atrax",
+     "selected": true
+    },
+    {
+     "title": "Hadronyche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hadronyche",
+     "selected": true
+    },
+    {
+     "title": "Atracidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atracidae",
+     "selected": true
+    },
+    {
+     "title": "Phoneutria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoneutria",
+     "selected": true
+    },
+    {
+     "title": "Phoneutria nigriventer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoneutria_nigriventer",
+     "selected": true
+    },
+    {
+     "title": "Morsure d'araignée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morsure_d%27araign%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Envenimation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Envenimation",
+     "selected": true
+    },
+    {
+     "title": "Antivenin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antivenin",
+     "selected": true
+    },
+    {
+     "title": "Tarentisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarentisme",
+     "selected": true
+    },
+    {
+     "title": "Arachnophobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arachnophobie",
+     "selected": true
+    },
+    {
+     "title": "Arachné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arachn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Anansi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anansi",
+     "selected": true
+    },
+    {
+     "title": "Iktomi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iktomi",
+     "selected": true
+    },
+    {
+     "title": "Jorōgumo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jor%C5%8Dgumo",
+     "selected": true
+    },
+    {
+     "title": "Tsuchigumo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsuchigumo",
+     "selected": true
+    },
+    {
+     "title": "Maman (sculpture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maman_%28sculpture%29",
+     "selected": true
+    },
+    {
+     "title": "Arachnophobie (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arachnophobie_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Arac Attack, les monstres à huit pattes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arac_Attack%2C_les_monstres_%C3%A0_huit_pattes",
+     "selected": true
+    },
+    {
+     "title": "La Toile de Charlotte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Toile_de_Charlotte",
+     "selected": true
+    },
+    {
+     "title": "Tarentelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarentelle",
+     "selected": true
+    },
+    {
+     "title": "Araigne (Terre du Milieu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araigne_%28Terre_du_Milieu%29",
+     "selected": true
+    },
+    {
+     "title": "Ungoliant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ungoliant",
+     "selected": true
+    },
+    {
+     "title": "Eugène Simon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Simon",
+     "selected": true
+    },
+    {
+     "title": "Carl Alexander Clerck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Alexander_Clerck",
+     "selected": true
+    },
+    {
+     "title": "Tord Tamerlan Teodor Thorell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tord_Tamerlan_Teodor_Thorell",
+     "selected": true
+    },
+    {
+     "title": "Charles Athanase Walckenaer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Athanase_Walckenaer",
+     "selected": true
+    },
+    {
+     "title": "Octavius Pickard-Cambridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Octavius_Pickard-Cambridge",
+     "selected": true
+    },
+    {
+     "title": "Ludwig Carl Christian Koch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ludwig_Carl_Christian_Koch",
+     "selected": true
+    },
+    {
+     "title": "Christine Rollard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christine_Rollard",
+     "selected": true
+    },
+    {
+     "title": "Jean-Henri Fabre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Henri_Fabre",
+     "selected": true
+    },
+    {
+     "title": "Araignée dans la culture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Araign%C3%A9e_dans_la_culture",
+     "selected": true
+    },
+    {
+     "title": "Le Festin de l'araignée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Festin_de_l%27araign%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Un éléphant qui se balançait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_%C3%A9l%C3%A9phant_qui_se_balan%C3%A7ait",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le corps, la vie et les origines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:araneae",
+      "fr:title:arachnologie",
+      "fr:title:aranéologie",
+      "fr:title:arachnida",
+      "fr:title:chelicerata",
+      "fr:title:anatomie des araignées",
+      "fr:title:prosome (anatomie des arthropodes)",
+      "fr:title:opisthosome",
+      "fr:title:chélicère",
+      "fr:title:pédipalpe",
+      "fr:title:scopula",
+      "fr:title:attercopus",
+      "fr:title:uraraneida",
+      "fr:title:mygalomorphae",
+      "fr:title:araneomorphae",
+      "fr:title:mesothelae",
+      "fr:title:opisthothelae",
+      "fr:title:liphistiidae"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La soie et les toiles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:toile d'araignée",
+      "fr:title:soie d'araignée",
+      "fr:title:fibroïne",
+      "fr:title:ballooning",
+      "fr:title:stabilimentum",
+      "fr:title:argiope frelon",
+      "fr:title:argiope lobata",
+      "fr:title:argiope aurantia",
+      "fr:title:araneidae",
+      "fr:title:araneus",
+      "fr:title:épeire diadème",
+      "fr:title:araneus quadratus",
+      "fr:title:araneus marmoreus",
+      "fr:title:araneus angulatus",
+      "fr:title:zygiella x-notata",
+      "fr:title:larinioides cornutus",
+      "fr:title:cyclosa conica",
+      "fr:title:araniella cucurbitina",
+      "fr:title:mangora acalypha",
+      "fr:title:gasteracantha cancriformis",
+      "fr:title:gasteracantha",
+      "fr:title:nephila",
+      "fr:title:trichonephila clavipes",
+      "fr:title:trichonephila clavata",
+      "fr:title:nephila pilipes",
+      "fr:title:trichonephila",
+      "fr:title:caerostris darwini",
+      "fr:title:tetragnathidae",
+      "fr:title:tetragnatha extensa",
+      "fr:title:metellina segmentata",
+      "fr:title:meta menardi",
+      "fr:title:uloboridae",
+      "fr:title:uloborus walckenaerius",
+      "fr:title:deinopidae",
+      "fr:title:deinopis",
+      "fr:title:linyphiidae",
+      "fr:title:linyphia triangularis",
+      "fr:title:theridiidae",
+      "fr:title:agelenidae",
+      "fr:title:agelena labyrinthica"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les araignées chasseuses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:salticidae",
+      "fr:title:saltique chevronnée",
+      "fr:title:phidippus audax",
+      "fr:title:phidippus regius",
+      "fr:title:portia fimbriata",
+      "fr:title:maratus volans",
+      "fr:title:maratus",
+      "fr:title:bagheera kiplingi",
+      "fr:title:myrmarachne",
+      "fr:title:evarcha arcuata",
+      "fr:title:philaeus chrysops",
+      "fr:title:thomisidae",
+      "fr:title:misumena vatia",
+      "fr:title:thomise enflée",
+      "fr:title:synema globosum",
+      "fr:title:xysticus",
+      "fr:title:philodromidae",
+      "fr:title:lycosidae",
+      "fr:title:lycosa tarantula",
+      "fr:title:hogna radiata",
+      "fr:title:pardosa",
+      "fr:title:pardosa lugubris",
+      "fr:title:pardosa amentata",
+      "fr:title:trochosa",
+      "fr:title:pirata piraticus",
+      "fr:title:pisauridae",
+      "fr:title:pisaura mirabilis",
+      "fr:title:dolomedes",
+      "fr:title:dolomedes fimbriatus",
+      "fr:title:dolomedes plantarius",
+      "fr:title:argyroneta aquatica",
+      "fr:title:sparassidae",
+      "fr:title:micrommata virescens",
+      "fr:title:babouk",
+      "fr:title:heteropoda maxima",
+      "fr:title:oxyopidae",
+      "fr:title:peucetia viridans",
+      "fr:title:eresidae",
+      "fr:title:érèse coccinelle",
+      "fr:title:eresus",
+      "fr:title:dysdera crocata",
+      "fr:title:clubionidae",
+      "fr:title:gnaphosidae",
+      "fr:title:zodariidae",
+      "fr:title:scytodidae",
+      "fr:title:scytodes thoracica",
+      "fr:title:selenopidae",
+      "fr:title:ctenidae",
+      "fr:title:ségestrie florentine",
+      "fr:title:cebrennus rechenbergi"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les araignées de la maison",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tegenaria",
+      "fr:title:tegenaria domestica",
+      "fr:title:tégénaire noire",
+      "fr:title:tégénaire des murs",
+      "fr:title:tégénaire des champs",
+      "fr:title:eratigena",
+      "fr:title:pholcidae",
+      "fr:title:pholcus phalangioides",
+      "fr:title:steatoda grossa",
+      "fr:title:steatoda bipunctata",
+      "fr:title:steatoda",
+      "fr:title:steatoda nobilis",
+      "fr:title:steatoda paykulliana",
+      "fr:title:zoropsis spinimana",
+      "fr:title:amaurobius",
+      "fr:title:parasteatoda tepidariorum",
+      "fr:title:cheiracanthium punctorium"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les mygales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:theraphosidae",
+      "fr:title:theraphosa blondi",
+      "fr:title:brachypelma smithi",
+      "fr:title:brachypelma hamorii",
+      "fr:title:brachypelma",
+      "fr:title:grammostola rosea",
+      "fr:title:avicularia avicularia",
+      "fr:title:avicularia",
+      "fr:title:poecilotheria",
+      "fr:title:poecilotheria metallica",
+      "fr:title:poecilotheria regalis",
+      "fr:title:aphonopelma",
+      "fr:title:aphonopelma chalcodes",
+      "fr:title:lasiodora parahybana",
+      "fr:title:tliltocatl albopilosus",
+      "fr:title:tliltocatl vagans",
+      "fr:title:acanthoscurria geniculata",
+      "fr:title:caribena versicolor",
+      "fr:title:pterinochilus murinus",
+      "fr:title:heteroscodra maculata",
+      "fr:title:chromatopelma cyaneopubescens",
+      "fr:title:ctenizidae",
+      "fr:title:cteniza sauvagesi",
+      "fr:title:atypidae",
+      "fr:title:atypus affinis",
+      "fr:title:nemesiidae",
+      "fr:title:nemesia caementaria",
+      "fr:title:actinopodidae",
+      "fr:title:missulena",
+      "fr:title:euagridae",
+      "fr:title:pepsis",
+      "fr:title:pompilidae"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les venins et les espèces dangereuses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:venin",
+      "fr:title:latrodectisme",
+      "fr:title:veuve noire",
+      "fr:title:latrodectus",
+      "fr:title:latrodectus tredecimguttatus",
+      "fr:title:latrodectus hasselti",
+      "fr:title:latrodectus geometricus",
+      "fr:title:latrodectus katipo",
+      "fr:title:loxosceles",
+      "fr:title:loxosceles reclusa",
+      "fr:title:loxosceles rufescens",
+      "fr:title:loxosceles laeta",
+      "fr:title:sicarius",
+      "fr:title:hexophthalma",
+      "fr:title:sicariidae",
+      "fr:title:atrax robustus",
+      "fr:title:atrax",
+      "fr:title:hadronyche",
+      "fr:title:atracidae",
+      "fr:title:phoneutria",
+      "fr:title:phoneutria nigriventer",
+      "fr:title:morsure d'araignée",
+      "fr:title:envenimation",
+      "fr:title:antivenin",
+      "fr:title:tarentisme",
+      "fr:title:arachnophobie"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Mythes, récits et portraits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:arachné",
+      "fr:title:anansi",
+      "fr:title:iktomi",
+      "fr:title:jorōgumo",
+      "fr:title:tsuchigumo",
+      "fr:title:maman (sculpture)",
+      "fr:title:arachnophobie (film)",
+      "fr:title:arac attack, les monstres à huit pattes",
+      "fr:title:la toile de charlotte",
+      "fr:title:tarentelle",
+      "fr:title:araigne (terre du milieu)",
+      "fr:title:ungoliant",
+      "fr:title:eugène simon",
+      "fr:title:carl alexander clerck",
+      "fr:title:tord tamerlan teodor thorell",
+      "fr:title:charles athanase walckenaer",
+      "fr:title:octavius pickard-cambridge",
+      "fr:title:ludwig carl christian koch",
+      "fr:title:christine rollard",
+      "fr:title:jean-henri fabre",
+      "fr:title:araignée dans la culture",
+      "fr:title:le festin de l'araignée",
+      "fr:title:un éléphant qui se balançait"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:araneae",
+    "fr:title:arachnologie",
+    "fr:title:aranéologie",
+    "fr:title:arachnida",
+    "fr:title:chelicerata",
+    "fr:title:anatomie des araignées",
+    "fr:title:prosome (anatomie des arthropodes)",
+    "fr:title:opisthosome",
+    "fr:title:chélicère",
+    "fr:title:pédipalpe",
+    "fr:title:scopula",
+    "fr:title:attercopus",
+    "fr:title:uraraneida",
+    "fr:title:mygalomorphae",
+    "fr:title:araneomorphae",
+    "fr:title:mesothelae",
+    "fr:title:opisthothelae",
+    "fr:title:liphistiidae",
+    "fr:title:toile d'araignée",
+    "fr:title:soie d'araignée",
+    "fr:title:fibroïne",
+    "fr:title:ballooning",
+    "fr:title:stabilimentum",
+    "fr:title:argiope frelon",
+    "fr:title:argiope lobata",
+    "fr:title:argiope aurantia",
+    "fr:title:araneidae",
+    "fr:title:araneus",
+    "fr:title:épeire diadème",
+    "fr:title:araneus quadratus",
+    "fr:title:araneus marmoreus",
+    "fr:title:araneus angulatus",
+    "fr:title:zygiella x-notata",
+    "fr:title:larinioides cornutus",
+    "fr:title:cyclosa conica",
+    "fr:title:araniella cucurbitina",
+    "fr:title:mangora acalypha",
+    "fr:title:gasteracantha cancriformis",
+    "fr:title:gasteracantha",
+    "fr:title:nephila",
+    "fr:title:trichonephila clavipes",
+    "fr:title:trichonephila clavata",
+    "fr:title:nephila pilipes",
+    "fr:title:trichonephila",
+    "fr:title:caerostris darwini",
+    "fr:title:tetragnathidae",
+    "fr:title:tetragnatha extensa",
+    "fr:title:metellina segmentata",
+    "fr:title:meta menardi",
+    "fr:title:uloboridae",
+    "fr:title:uloborus walckenaerius",
+    "fr:title:deinopidae",
+    "fr:title:deinopis",
+    "fr:title:linyphiidae",
+    "fr:title:linyphia triangularis",
+    "fr:title:theridiidae",
+    "fr:title:agelenidae",
+    "fr:title:agelena labyrinthica",
+    "fr:title:salticidae",
+    "fr:title:saltique chevronnée",
+    "fr:title:phidippus audax",
+    "fr:title:phidippus regius",
+    "fr:title:portia fimbriata",
+    "fr:title:maratus volans",
+    "fr:title:maratus",
+    "fr:title:bagheera kiplingi",
+    "fr:title:myrmarachne",
+    "fr:title:evarcha arcuata",
+    "fr:title:philaeus chrysops",
+    "fr:title:thomisidae",
+    "fr:title:misumena vatia",
+    "fr:title:thomise enflée",
+    "fr:title:synema globosum",
+    "fr:title:xysticus",
+    "fr:title:philodromidae",
+    "fr:title:lycosidae",
+    "fr:title:lycosa tarantula",
+    "fr:title:hogna radiata",
+    "fr:title:pardosa",
+    "fr:title:pardosa lugubris",
+    "fr:title:pardosa amentata",
+    "fr:title:trochosa",
+    "fr:title:pirata piraticus",
+    "fr:title:pisauridae",
+    "fr:title:pisaura mirabilis",
+    "fr:title:dolomedes",
+    "fr:title:dolomedes fimbriatus",
+    "fr:title:dolomedes plantarius",
+    "fr:title:argyroneta aquatica",
+    "fr:title:sparassidae",
+    "fr:title:micrommata virescens",
+    "fr:title:babouk",
+    "fr:title:heteropoda maxima",
+    "fr:title:oxyopidae",
+    "fr:title:peucetia viridans",
+    "fr:title:eresidae",
+    "fr:title:érèse coccinelle",
+    "fr:title:eresus",
+    "fr:title:dysdera crocata",
+    "fr:title:clubionidae",
+    "fr:title:gnaphosidae",
+    "fr:title:zodariidae",
+    "fr:title:scytodidae",
+    "fr:title:scytodes thoracica",
+    "fr:title:selenopidae",
+    "fr:title:ctenidae",
+    "fr:title:ségestrie florentine",
+    "fr:title:cebrennus rechenbergi",
+    "fr:title:tegenaria",
+    "fr:title:tegenaria domestica",
+    "fr:title:tégénaire noire",
+    "fr:title:tégénaire des murs",
+    "fr:title:tégénaire des champs",
+    "fr:title:eratigena",
+    "fr:title:pholcidae",
+    "fr:title:pholcus phalangioides",
+    "fr:title:steatoda grossa",
+    "fr:title:steatoda bipunctata",
+    "fr:title:steatoda",
+    "fr:title:steatoda nobilis",
+    "fr:title:steatoda paykulliana",
+    "fr:title:zoropsis spinimana",
+    "fr:title:amaurobius",
+    "fr:title:parasteatoda tepidariorum",
+    "fr:title:cheiracanthium punctorium",
+    "fr:title:theraphosidae",
+    "fr:title:theraphosa blondi",
+    "fr:title:brachypelma smithi",
+    "fr:title:brachypelma hamorii",
+    "fr:title:brachypelma",
+    "fr:title:grammostola rosea",
+    "fr:title:avicularia avicularia",
+    "fr:title:avicularia",
+    "fr:title:poecilotheria",
+    "fr:title:poecilotheria metallica",
+    "fr:title:poecilotheria regalis",
+    "fr:title:aphonopelma",
+    "fr:title:aphonopelma chalcodes",
+    "fr:title:lasiodora parahybana",
+    "fr:title:tliltocatl albopilosus",
+    "fr:title:tliltocatl vagans",
+    "fr:title:acanthoscurria geniculata",
+    "fr:title:caribena versicolor",
+    "fr:title:pterinochilus murinus",
+    "fr:title:heteroscodra maculata",
+    "fr:title:chromatopelma cyaneopubescens",
+    "fr:title:ctenizidae",
+    "fr:title:cteniza sauvagesi",
+    "fr:title:atypidae",
+    "fr:title:atypus affinis",
+    "fr:title:nemesiidae",
+    "fr:title:nemesia caementaria",
+    "fr:title:actinopodidae",
+    "fr:title:missulena",
+    "fr:title:euagridae",
+    "fr:title:pepsis",
+    "fr:title:pompilidae",
+    "fr:title:venin",
+    "fr:title:latrodectisme",
+    "fr:title:veuve noire",
+    "fr:title:latrodectus",
+    "fr:title:latrodectus tredecimguttatus",
+    "fr:title:latrodectus hasselti",
+    "fr:title:latrodectus geometricus",
+    "fr:title:latrodectus katipo",
+    "fr:title:loxosceles",
+    "fr:title:loxosceles reclusa",
+    "fr:title:loxosceles rufescens",
+    "fr:title:loxosceles laeta",
+    "fr:title:sicarius",
+    "fr:title:hexophthalma",
+    "fr:title:sicariidae",
+    "fr:title:atrax robustus",
+    "fr:title:atrax",
+    "fr:title:hadronyche",
+    "fr:title:atracidae",
+    "fr:title:phoneutria",
+    "fr:title:phoneutria nigriventer",
+    "fr:title:morsure d'araignée",
+    "fr:title:envenimation",
+    "fr:title:antivenin",
+    "fr:title:tarentisme",
+    "fr:title:arachnophobie",
+    "fr:title:arachné",
+    "fr:title:anansi",
+    "fr:title:iktomi",
+    "fr:title:jorōgumo",
+    "fr:title:tsuchigumo",
+    "fr:title:maman (sculpture)",
+    "fr:title:arachnophobie (film)",
+    "fr:title:arac attack, les monstres à huit pattes",
+    "fr:title:la toile de charlotte",
+    "fr:title:tarentelle",
+    "fr:title:araigne (terre du milieu)",
+    "fr:title:ungoliant",
+    "fr:title:eugène simon",
+    "fr:title:carl alexander clerck",
+    "fr:title:tord tamerlan teodor thorell",
+    "fr:title:charles athanase walckenaer",
+    "fr:title:octavius pickard-cambridge",
+    "fr:title:ludwig carl christian koch",
+    "fr:title:christine rollard",
+    "fr:title:jean-henri fabre",
+    "fr:title:araignée dans la culture",
+    "fr:title:le festin de l'araignée",
+    "fr:title:un éléphant qui se balançait"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:(MHNT)_Argiope_bruennichi_female_dorsal.jpg",
+    "title": "(MHNT)_Argiope_bruennichi_female_dorsal.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Brachypelma_smithi_2009_G09.jpg",
+    "title": "Brachypelma_smithi_2009_G09.jpg"
+   }
+  }
+ ]
+}
