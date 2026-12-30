@@ -1,0 +1,2338 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-zh-danao-yu-shenjing-kexue",
+   "name": "大脑与神经科学",
+   "book_title": "大脑与神经科学",
+   "book_subtitle": "健康与人体：神经元、记忆、阿尔茨海默病……",
+   "book_author": "由 Wikipedia2Book - MCP 生成",
+   "description": "大脑的结构、神经元与突触、记忆与意识、成像技术、疾病，还有学者与著名病例：大脑是什么样的，人们又是怎样认识它的。",
+   "introduction": "本书条目的选择方式\n本书改编自一本法语的维基百科图书。我们通过维基数据逐一查找法语条目对应的中文条目，去掉没有中文版本、过短或重复的条目，最后留下 250 篇。\n\n前三章从结构讲起：大脑的各个区域、神经元怎样传递信号，以及神经系统的可塑性。第四章讲记忆、注意、意识、睡眠等功能，第五章介绍脑电图、磁共振成像等观察大脑的方法。第六章收入常见的神经系统疾病和障碍。第七章是人物：从盖伦、维萨里到卡哈尔和坎德尔，还有菲尼亚斯·盖吉、亨利·莫莱森等著名病例。最后一章谈流行的误解，以及相关的书籍与电影。没有生物学基础的读者，可以先读第四章和第七章。\n\n每篇条目的内容\n每篇条目都是维基百科的官方 PDF，与您生成本书当天的内容完全一致，因此不同日期生成的两本书可能有所不同。目录指向每篇条目的第一页，各页均有页码。\n\n照片与诗歌\n首页是显微镜下发出荧光的小脑浦肯野细胞，末页是神经科学家圣地亚哥·拉蒙-卡哈尔的肖像。结尾选用唐代诗人李商隐的《锦瑟》，写的是梦、往事与追忆。\n\n需要了解的局限\n所选条目并不完整，也没有逐篇从头到尾审读。维基百科由志愿者撰写：对您重要的信息，请依据条目所列的参考资料加以核实。 本书不能代替医生的诊断和建议。神经科学发展很快，有关疾病和治疗的条目可能落后于最新研究。\n\n修改本书\n在 Wikipedia2Book 中打开本书，可以删除、添加或移动条目，然后生成 PDF，并导出 JSON 文件加以保存。条目文字采用 CC BY-SA 4.0 许可协议；每张照片各有其许可协议，见其文件页面。",
+   "conclusion": "錦瑟 — 李商隱\n\n錦瑟無端五十絃，一絃一柱思華年。\n莊生曉夢迷蝴蝶，望帝春心託杜鵑。\n滄海月明珠有淚，藍田日暖玉生煙。\n此情可待成追憶，只是當時已惘然。\n\n来源：Wikisource, https://zh.wikisource.org/wiki/%E9%8C%A6%E7%91%9F",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "人腦",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E8%85%A6",
+     "selected": true
+    },
+    {
+     "title": "神经系统",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E7%B3%BB%E7%BB%9F",
+     "selected": true
+    },
+    {
+     "title": "中樞神經系統",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%A8%9E%E7%A5%9E%E7%B6%93%E7%B3%BB%E7%B5%B1",
+     "selected": true
+    },
+    {
+     "title": "大脑皮质",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%84%91%E7%9A%AE%E8%B4%A8",
+     "selected": true
+    },
+    {
+     "title": "新皮质",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%9A%AE%E8%B4%A8",
+     "selected": true
+    },
+    {
+     "title": "額葉",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E8%91%89",
+     "selected": true
+    },
+    {
+     "title": "顶叶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A1%B6%E5%8F%B6",
+     "selected": true
+    },
+    {
+     "title": "颞叶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A2%9E%E5%8F%B6",
+     "selected": true
+    },
+    {
+     "title": "枕叶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9E%95%E5%8F%B6",
+     "selected": true
+    },
+    {
+     "title": "前額葉皮質",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%89%8D%E9%A1%8D%E8%91%89%E7%9A%AE%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "运动皮层",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%90%E5%8A%A8%E7%9A%AE%E5%B1%82",
+     "selected": true
+    },
+    {
+     "title": "视觉皮层",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A7%86%E8%A7%89%E7%9A%AE%E5%B1%82",
+     "selected": true
+    },
+    {
+     "title": "岛叶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B2%9B%E5%8F%B6",
+     "selected": true
+    },
+    {
+     "title": "海马体",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E9%A9%AC%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "杏仁核",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%8F%E4%BB%81%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "胼胝体",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%83%BC%E8%83%9D%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "丘脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%98%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "下丘脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E4%B8%98%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "纹状体",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%B9%E7%8A%B6%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "尾状核",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B0%BE%E7%8A%B6%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "黑质",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%B4%A8",
+     "selected": true
+    },
+    {
+     "title": "伏隔核",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BC%8F%E9%9A%94%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "小脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "腦幹",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E5%B9%B9",
+     "selected": true
+    },
+    {
+     "title": "延髓",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BB%B6%E9%AB%93",
+     "selected": true
+    },
+    {
+     "title": "中腦",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%85%A6",
+     "selected": true
+    },
+    {
+     "title": "脊髓",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%8A%E9%AB%93",
+     "selected": true
+    },
+    {
+     "title": "腦下垂體",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E4%B8%8B%E5%9E%82%E9%AB%94",
+     "selected": true
+    },
+    {
+     "title": "松果體",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E6%9E%9C%E9%AB%94",
+     "selected": true
+    },
+    {
+     "title": "脑脊膜",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E8%84%8A%E8%86%9C",
+     "selected": true
+    },
+    {
+     "title": "腦脊液",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E8%84%8A%E6%B6%B2",
+     "selected": true
+    },
+    {
+     "title": "脑室",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E5%AE%A4",
+     "selected": true
+    },
+    {
+     "title": "血腦屏障",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A1%80%E8%85%A6%E5%B1%8F%E9%9A%9C",
+     "selected": true
+    },
+    {
+     "title": "灰质",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%81%B0%E8%B4%A8",
+     "selected": true
+    },
+    {
+     "title": "脑神经",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E7%A5%9E%E7%BB%8F",
+     "selected": true
+    },
+    {
+     "title": "嗅球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%97%85%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "布若卡氏区",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E8%8B%A5%E5%8D%A1%E6%B0%8F%E5%8C%BA",
+     "selected": true
+    },
+    {
+     "title": "韦尼克区",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%9F%A6%E5%B0%BC%E5%85%8B%E5%8C%BA",
+     "selected": true
+    },
+    {
+     "title": "布罗德曼分区系统",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E7%BD%97%E5%BE%B7%E6%9B%BC%E5%88%86%E5%8C%BA%E7%B3%BB%E7%BB%9F",
+     "selected": true
+    },
+    {
+     "title": "大脑半球",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%84%91%E5%8D%8A%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "视交叉上核",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A7%86%E4%BA%A4%E5%8F%89%E4%B8%8A%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "蓝斑核",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%93%9D%E6%96%91%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "神經元",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E5%85%83",
+     "selected": true
+    },
+    {
+     "title": "突触",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AA%81%E8%A7%A6",
+     "selected": true
+    },
+    {
+     "title": "轴突",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BD%B4%E7%AA%81",
+     "selected": true
+    },
+    {
+     "title": "树突",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%A0%91%E7%AA%81",
+     "selected": true
+    },
+    {
+     "title": "髓磷脂",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%AB%93%E7%A3%B7%E8%84%82",
+     "selected": true
+    },
+    {
+     "title": "郎氏結",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%83%8E%E6%B0%8F%E7%B5%90",
+     "selected": true
+    },
+    {
+     "title": "神經膠質細胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E8%86%A0%E8%B3%AA%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "星形膠質細胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%BD%A2%E8%86%A0%E8%B3%AA%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "寡突膠質細胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AF%A1%E7%AA%81%E8%86%A0%E8%B3%AA%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "小胶质细胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%83%B6%E8%B4%A8%E7%BB%86%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "許旺細胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A8%B1%E6%97%BA%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "锥体细胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%94%A5%E4%BD%93%E7%BB%86%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "浦肯野细胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B5%A6%E8%82%AF%E9%87%8E%E7%BB%86%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "中間神經元",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%96%93%E7%A5%9E%E7%B6%93%E5%85%83",
+     "selected": true
+    },
+    {
+     "title": "镜像神经元",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%95%9C%E5%83%8F%E7%A5%9E%E7%BB%8F%E5%85%83",
+     "selected": true
+    },
+    {
+     "title": "运动神经元",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%90%E5%8A%A8%E7%A5%9E%E7%BB%8F%E5%85%83",
+     "selected": true
+    },
+    {
+     "title": "位置细胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BD%8D%E7%BD%AE%E7%BB%86%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "网格细胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BD%91%E6%A0%BC%E7%BB%86%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "动作电位",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8A%A8%E4%BD%9C%E7%94%B5%E4%BD%8D",
+     "selected": true
+    },
+    {
+     "title": "静息电位",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%9D%99%E6%81%AF%E7%94%B5%E4%BD%8D",
+     "selected": true
+    },
+    {
+     "title": "离子通道",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A6%BB%E5%AD%90%E9%80%9A%E9%81%93",
+     "selected": true
+    },
+    {
+     "title": "钙通道",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%92%99%E9%80%9A%E9%81%93",
+     "selected": true
+    },
+    {
+     "title": "神经递质",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E9%80%92%E8%B4%A8",
+     "selected": true
+    },
+    {
+     "title": "多巴胺",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%B7%B4%E8%83%BA",
+     "selected": true
+    },
+    {
+     "title": "血清素",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A1%80%E6%B8%85%E7%B4%A0",
+     "selected": true
+    },
+    {
+     "title": "谷氨酸",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B0%B7%E6%B0%A8%E9%85%B8",
+     "selected": true
+    },
+    {
+     "title": "Γ-氨基丁酸",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%CE%93-%E6%B0%A8%E5%9F%BA%E4%B8%81%E9%85%B8",
+     "selected": true
+    },
+    {
+     "title": "乙酰胆碱",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B9%99%E9%85%B0%E8%83%86%E7%A2%B1",
+     "selected": true
+    },
+    {
+     "title": "去甲肾上腺素",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8E%BB%E7%94%B2%E8%82%BE%E4%B8%8A%E8%85%BA%E7%B4%A0",
+     "selected": true
+    },
+    {
+     "title": "内啡肽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E5%95%A1%E8%82%BD",
+     "selected": true
+    },
+    {
+     "title": "催产素",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%82%AC%E4%BA%A7%E7%B4%A0",
+     "selected": true
+    },
+    {
+     "title": "N-甲基-D-天門冬胺酸受體",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/N-%E7%94%B2%E5%9F%BA-D-%E5%A4%A9%E9%96%80%E5%86%AC%E8%83%BA%E9%85%B8%E5%8F%97%E9%AB%94",
+     "selected": true
+    },
+    {
+     "title": "神经肌肉接点",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E8%82%8C%E8%82%89%E6%8E%A5%E7%82%B9",
+     "selected": true
+    },
+    {
+     "title": "反射 (生理学)",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%B0%84_%28%E7%94%9F%E7%90%86%E5%AD%A6%29",
+     "selected": true
+    },
+    {
+     "title": "脑源性神经营养因子",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E6%BA%90%E6%80%A7%E7%A5%9E%E7%BB%8F%E8%90%A5%E5%85%BB%E5%9B%A0%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "突触修剪",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AA%81%E8%A7%A6%E4%BF%AE%E5%89%AA",
+     "selected": true
+    },
+    {
+     "title": "神经可塑性",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E5%8F%AF%E5%A1%91%E6%80%A7",
+     "selected": true
+    },
+    {
+     "title": "長期增強作用",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%9C%9F%E5%A2%9E%E5%BC%B7%E4%BD%9C%E7%94%A8",
+     "selected": true
+    },
+    {
+     "title": "赫布理论",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E5%B8%83%E7%90%86%E8%AE%BA",
+     "selected": true
+    },
+    {
+     "title": "神經幹細胞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E5%B9%B9%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "脑化指数",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E5%8C%96%E6%8C%87%E6%95%B0",
+     "selected": true
+    },
+    {
+     "title": "三重脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E9%87%8D%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "连接组",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%9E%E6%8E%A5%E7%BB%84",
+     "selected": true
+    },
+    {
+     "title": "記憶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "短期记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9F%AD%E6%9C%9F%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "工作记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "长期记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "情节记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%83%85%E8%8A%82%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "语义记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AF%AD%E4%B9%89%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "内隐记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E9%9A%90%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "陳述性記憶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%99%B3%E8%BF%B0%E6%80%A7%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "遗忘",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%81%97%E5%BF%98",
+     "selected": true
+    },
+    {
+     "title": "遗忘曲线",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%81%97%E5%BF%98%E6%9B%B2%E7%BA%BF",
+     "selected": true
+    },
+    {
+     "title": "注意",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B3%A8%E6%84%8F",
+     "selected": true
+    },
+    {
+     "title": "意识",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%84%8F%E8%AF%86",
+     "selected": true
+    },
+    {
+     "title": "知觉难题",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9F%A5%E8%A7%89%E9%9A%BE%E9%A2%98",
+     "selected": true
+    },
+    {
+     "title": "管控功能",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AE%A1%E6%8E%A7%E5%8A%9F%E8%83%BD",
+     "selected": true
+    },
+    {
+     "title": "情绪",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%83%85%E7%BB%AA",
+     "selected": true
+    },
+    {
+     "title": "犒赏系统",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%8A%92%E8%B5%8F%E7%B3%BB%E7%BB%9F",
+     "selected": true
+    },
+    {
+     "title": "神经语言学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E8%AF%AD%E8%A8%80%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "知觉",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9F%A5%E8%A7%89",
+     "selected": true
+    },
+    {
+     "title": "体感",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BD%93%E6%84%9F",
+     "selected": true
+    },
+    {
+     "title": "疼痛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%96%BC%E7%97%9B",
+     "selected": true
+    },
+    {
+     "title": "联觉",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%81%94%E8%A7%89",
+     "selected": true
+    },
+    {
+     "title": "脑功能侧化",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E5%8A%9F%E8%83%BD%E4%BE%A7%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "裂腦",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A3%82%E8%85%A6",
+     "selected": true
+    },
+    {
+     "title": "同理心",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%90%86%E5%BF%83",
+     "selected": true
+    },
+    {
+     "title": "心智理論",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BF%83%E6%99%BA%E7%90%86%E8%AB%96",
+     "selected": true
+    },
+    {
+     "title": "皮质小人",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E8%B4%A8%E5%B0%8F%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "睡眠",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9D%A1%E7%9C%A0",
+     "selected": true
+    },
+    {
+     "title": "昼夜节律",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%98%BC%E5%A4%9C%E8%8A%82%E5%BE%8B",
+     "selected": true
+    },
+    {
+     "title": "預設模式網路",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A0%90%E8%A8%AD%E6%A8%A1%E5%BC%8F%E7%B6%B2%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "幻肢",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B9%BB%E8%82%A2",
+     "selected": true
+    },
+    {
+     "title": "遗觉记忆",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%81%97%E8%A7%89%E8%AE%B0%E5%BF%86",
+     "selected": true
+    },
+    {
+     "title": "超忆症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E5%BF%86%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "認知神經科學",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AA%8D%E7%9F%A5%E7%A5%9E%E7%B6%93%E7%A7%91%E5%AD%B8",
+     "selected": true
+    },
+    {
+     "title": "計算神經科學",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E7%A5%9E%E7%B6%93%E7%A7%91%E5%AD%B8",
+     "selected": true
+    },
+    {
+     "title": "神经科学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E7%A7%91%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "神經內科",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E5%85%A7%E7%A7%91",
+     "selected": true
+    },
+    {
+     "title": "神经心理学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E5%BF%83%E7%90%86%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "神经成像",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E6%88%90%E5%83%8F",
+     "selected": true
+    },
+    {
+     "title": "腦電描記術",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E9%9B%BB%E6%8F%8F%E8%A8%98%E8%A1%93",
+     "selected": true
+    },
+    {
+     "title": "腦磁波儀",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E7%A3%81%E6%B3%A2%E5%84%80",
+     "selected": true
+    },
+    {
+     "title": "磁共振成像",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A3%81%E5%85%B1%E6%8C%AF%E6%88%90%E5%83%8F",
+     "selected": true
+    },
+    {
+     "title": "功能性磁共振成像",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8A%9F%E8%83%BD%E6%80%A7%E7%A3%81%E5%85%B1%E6%8C%AF%E6%88%90%E5%83%8F",
+     "selected": true
+    },
+    {
+     "title": "擴散磁振造影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%93%B4%E6%95%A3%E7%A3%81%E6%8C%AF%E9%80%A0%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "正子斷層造影",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%AD%90%E6%96%B7%E5%B1%A4%E9%80%A0%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "经颅磁刺激",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E9%A2%85%E7%A3%81%E5%88%BA%E6%BF%80",
+     "selected": true
+    },
+    {
+     "title": "腦深部刺激",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E6%B7%B1%E9%83%A8%E5%88%BA%E6%BF%80",
+     "selected": true
+    },
+    {
+     "title": "电生理学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%94%B5%E7%94%9F%E7%90%86%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "膜片钳",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%86%9C%E7%89%87%E9%92%B3",
+     "selected": true
+    },
+    {
+     "title": "光遺傳學",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%89%E9%81%BA%E5%82%B3%E5%AD%B8",
+     "selected": true
+    },
+    {
+     "title": "人類連接組計劃",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E9%80%A3%E6%8E%A5%E7%B5%84%E8%A8%88%E5%8A%83",
+     "selected": true
+    },
+    {
+     "title": "人腦計畫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E8%85%A6%E8%A8%88%E7%95%AB",
+     "selected": true
+    },
+    {
+     "title": "藍腦計畫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%97%8D%E8%85%A6%E8%A8%88%E7%95%AB",
+     "selected": true
+    },
+    {
+     "title": "脑机接口",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3",
+     "selected": true
+    },
+    {
+     "title": "人工耳蜗",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E8%80%B3%E8%9C%97",
+     "selected": true
+    },
+    {
+     "title": "類人腦",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A1%9E%E4%BA%BA%E8%85%A6",
+     "selected": true
+    },
+    {
+     "title": "神经系统变性疾病",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E7%B3%BB%E7%BB%9F%E5%8F%98%E6%80%A7%E7%96%BE%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "阿茲海默症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8C%B2%E6%B5%B7%E9%BB%98%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "帕金森氏症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E9%87%91%E6%A3%AE%E6%B0%8F%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "亨廷頓病",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%BB%B7%E9%A0%93%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "多发性硬化症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%8F%91%E6%80%A7%E7%A1%AC%E5%8C%96%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "肌萎缩侧索硬化",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%82%8C%E8%90%8E%E7%BC%A9%E4%BE%A7%E7%B4%A2%E7%A1%AC%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "中風",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%A2%A8",
+     "selected": true
+    },
+    {
+     "title": "癫痫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%99%AB%E7%97%AB",
+     "selected": true
+    },
+    {
+     "title": "偏頭痛",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%81%8F%E9%A0%AD%E7%97%9B",
+     "selected": true
+    },
+    {
+     "title": "创伤性脑损伤",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%88%9B%E4%BC%A4%E6%80%A7%E8%84%91%E6%8D%9F%E4%BC%A4",
+     "selected": true
+    },
+    {
+     "title": "腦震盪",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E9%9C%87%E7%9B%AA",
+     "selected": true
+    },
+    {
+     "title": "昏迷",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%98%8F%E8%BF%B7",
+     "selected": true
+    },
+    {
+     "title": "闭锁综合征",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%97%AD%E9%94%81%E7%BB%BC%E5%90%88%E5%BE%81",
+     "selected": true
+    },
+    {
+     "title": "脑死",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E6%AD%BB",
+     "selected": true
+    },
+    {
+     "title": "失语症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E8%AF%AD%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "失认症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E8%AE%A4%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "臉盲症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%87%89%E7%9B%B2%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "健忘症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%81%A5%E5%BF%98%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "短暂性全面性遗忘",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9F%AD%E6%9A%82%E6%80%A7%E5%85%A8%E9%9D%A2%E6%80%A7%E9%81%97%E5%BF%98",
+     "selected": true
+    },
+    {
+     "title": "科尔萨科夫综合征",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%B0%94%E8%90%A8%E7%A7%91%E5%A4%AB%E7%BB%BC%E5%90%88%E5%BE%81",
+     "selected": true
+    },
+    {
+     "title": "失智症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E6%99%BA%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "路易氏體失智症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E6%B0%8F%E9%AB%94%E5%A4%B1%E6%99%BA%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "半侧空间忽略",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E4%BE%A7%E7%A9%BA%E9%97%B4%E5%BF%BD%E7%95%A5",
+     "selected": true
+    },
+    {
+     "title": "異手症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%95%B0%E6%89%8B%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "共济失调",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%B1%E6%B5%8E%E5%A4%B1%E8%B0%83",
+     "selected": true
+    },
+    {
+     "title": "妥瑞氏症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A6%A5%E7%91%9E%E6%B0%8F%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "失讀症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E8%AE%80%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "注意力不足過動症",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B3%A8%E6%84%8F%E5%8A%9B%E4%B8%8D%E8%B6%B3%E9%81%8E%E5%8B%95%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "孤独症谱系障碍",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AD%A4%E7%8B%AC%E7%97%87%E8%B0%B1%E7%B3%BB%E9%9A%9C%E7%A2%8D",
+     "selected": true
+    },
+    {
+     "title": "脑炎",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E7%82%8E",
+     "selected": true
+    },
+    {
+     "title": "脑膜炎",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E8%86%9C%E7%82%8E",
+     "selected": true
+    },
+    {
+     "title": "流行性腦炎",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%B5%81%E8%A1%8C%E6%80%A7%E8%85%A6%E7%82%8E",
+     "selected": true
+    },
+    {
+     "title": "克雅二氏病",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%9B%85%E4%BA%8C%E6%B0%8F%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "朊毒體",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9C%8A%E6%AF%92%E9%AB%94",
+     "selected": true
+    },
+    {
+     "title": "脑积水",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E7%A7%AF%E6%B0%B4",
+     "selected": true
+    },
+    {
+     "title": "腦瘤",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E7%98%A4",
+     "selected": true
+    },
+    {
+     "title": "胶质母细胞瘤",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%83%B6%E8%B4%A8%E6%AF%8D%E7%BB%86%E8%83%9E%E7%98%A4",
+     "selected": true
+    },
+    {
+     "title": "腦動脈瘤",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E5%8B%95%E8%84%88%E7%98%A4",
+     "selected": true
+    },
+    {
+     "title": "發作性睡病",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%99%BC%E4%BD%9C%E6%80%A7%E7%9D%A1%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "Tau蛋白",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/Tau%E8%9B%8B%E7%99%BD",
+     "selected": true
+    },
+    {
+     "title": "脑白质切除术",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%84%91%E7%99%BD%E8%B4%A8%E5%88%87%E9%99%A4%E6%9C%AF",
+     "selected": true
+    },
+    {
+     "title": "圣地亚哥·拉蒙-卡哈尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5%C2%B7%E6%8B%89%E8%92%99-%E5%8D%A1%E5%93%88%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "卡米洛·高尔基",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%B1%B3%E6%B4%9B%C2%B7%E9%AB%98%E5%B0%94%E5%9F%BA",
+     "selected": true
+    },
+    {
+     "title": "保罗·布罗卡",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E7%BD%97%C2%B7%E5%B8%83%E7%BD%97%E5%8D%A1",
+     "selected": true
+    },
+    {
+     "title": "卡爾·韋尼克",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%88%BE%C2%B7%E9%9F%8B%E5%B0%BC%E5%85%8B",
+     "selected": true
+    },
+    {
+     "title": "让-马丁·沙可",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E9%A9%AC%E4%B8%81%C2%B7%E6%B2%99%E5%8F%AF",
+     "selected": true
+    },
+    {
+     "title": "查尔斯·斯科特·谢灵顿",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%B0%94%E6%96%AF%C2%B7%E6%96%AF%E7%A7%91%E7%89%B9%C2%B7%E8%B0%A2%E7%81%B5%E9%A1%BF",
+     "selected": true
+    },
+    {
+     "title": "第一代阿德里安男爵埃德加·阿德里安",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E4%BB%A3%E9%98%BF%E5%BE%B7%E9%87%8C%E5%AE%89%E7%94%B7%E7%88%B5%E5%9F%83%E5%BE%B7%E5%8A%A0%C2%B7%E9%98%BF%E5%BE%B7%E9%87%8C%E5%AE%89",
+     "selected": true
+    },
+    {
+     "title": "奥托·勒维",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%89%98%C2%B7%E5%8B%92%E7%BB%B4",
+     "selected": true
+    },
+    {
+     "title": "亨利·哈利特·戴尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%93%88%E5%88%A9%E7%89%B9%C2%B7%E6%88%B4%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "艾倫·勞埃德·霍奇金",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%80%AB%C2%B7%E5%8B%9E%E5%9F%83%E5%BE%B7%C2%B7%E9%9C%8D%E5%A5%87%E9%87%91",
+     "selected": true
+    },
+    {
+     "title": "安德魯·赫胥黎",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%BE%B7%E9%AD%AF%C2%B7%E8%B5%AB%E8%83%A5%E9%BB%8E",
+     "selected": true
+    },
+    {
+     "title": "约翰·卡鲁·埃克尔斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%8D%A1%E9%B2%81%C2%B7%E5%9F%83%E5%85%8B%E5%B0%94%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "伯纳德·卡茨",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E7%BA%B3%E5%BE%B7%C2%B7%E5%8D%A1%E8%8C%A8",
+     "selected": true
+    },
+    {
+     "title": "阿尔维德·卡尔森",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E7%BB%B4%E5%BE%B7%C2%B7%E5%8D%A1%E5%B0%94%E6%A3%AE",
+     "selected": true
+    },
+    {
+     "title": "保罗·格林加德",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E7%BD%97%C2%B7%E6%A0%BC%E6%9E%97%E5%8A%A0%E5%BE%B7",
+     "selected": true
+    },
+    {
+     "title": "埃里克·坎德尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%9F%83%E9%87%8C%E5%85%8B%C2%B7%E5%9D%8E%E5%BE%B7%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "罗杰·斯佩里",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%9D%B0%C2%B7%E6%96%AF%E4%BD%A9%E9%87%8C",
+     "selected": true
+    },
+    {
+     "title": "大衛·休伯爾",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%A1%9B%C2%B7%E4%BC%91%E4%BC%AF%E7%88%BE",
+     "selected": true
+    },
+    {
+     "title": "托斯坦·威泽尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E6%96%AF%E5%9D%A6%C2%B7%E5%A8%81%E6%B3%BD%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "懷爾德·潘菲爾德",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%87%B7%E7%88%BE%E5%BE%B7%C2%B7%E6%BD%98%E8%8F%B2%E7%88%BE%E5%BE%B7",
+     "selected": true
+    },
+    {
+     "title": "布倫達·米爾納",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%80%AB%E9%81%94%C2%B7%E7%B1%B3%E7%88%BE%E7%B4%8D",
+     "selected": true
+    },
+    {
+     "title": "唐纳德·赫布",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E7%BA%B3%E5%BE%B7%C2%B7%E8%B5%AB%E5%B8%83",
+     "selected": true
+    },
+    {
+     "title": "亚历山大·鲁利亚",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%C2%B7%E9%B2%81%E5%88%A9%E4%BA%9A",
+     "selected": true
+    },
+    {
+     "title": "奧利佛·薩克斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%88%A9%E4%BD%9B%C2%B7%E8%96%A9%E5%85%8B%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "安东尼奥·达马西奥",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E8%BE%BE%E9%A9%AC%E8%A5%BF%E5%A5%A5",
+     "selected": true
+    },
+    {
+     "title": "約瑟夫·勒杜克斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B4%84%E7%91%9F%E5%A4%AB%C2%B7%E5%8B%92%E6%9D%9C%E5%85%8B%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "邁克爾·葛詹尼加",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%82%81%E5%85%8B%E7%88%BE%C2%B7%E8%91%9B%E8%A9%B9%E5%B0%BC%E5%8A%A0",
+     "selected": true
+    },
+    {
+     "title": "维莱亚努尔·拉马钱德兰",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E8%8E%B1%E4%BA%9A%E5%8A%AA%E5%B0%94%C2%B7%E6%8B%89%E9%A9%AC%E9%92%B1%E5%BE%B7%E5%85%B0",
+     "selected": true
+    },
+    {
+     "title": "让-皮埃尔·尚热",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E5%B0%9A%E7%83%AD",
+     "selected": true
+    },
+    {
+     "title": "米歇尔·朱维特",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E6%AD%87%E5%B0%94%C2%B7%E6%9C%B1%E7%BB%B4%E7%89%B9",
+     "selected": true
+    },
+    {
+     "title": "贾科莫·里佐拉蒂",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E7%A7%91%E8%8E%AB%C2%B7%E9%87%8C%E4%BD%90%E6%8B%89%E8%92%82",
+     "selected": true
+    },
+    {
+     "title": "约翰·奥基夫",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A5%A5%E5%9F%BA%E5%A4%AB",
+     "selected": true
+    },
+    {
+     "title": "爱德华·莫泽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%BE%B7%E5%8D%8E%C2%B7%E8%8E%AB%E6%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "迈-布里特·莫泽",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%BF%88-%E5%B8%83%E9%87%8C%E7%89%B9%C2%B7%E8%8E%AB%E6%B3%BD",
+     "selected": true
+    },
+    {
+     "title": "丽塔·列维-蒙塔尔奇尼",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E5%A1%94%C2%B7%E5%88%97%E7%BB%B4-%E8%92%99%E5%A1%94%E5%B0%94%E5%A5%87%E5%B0%BC",
+     "selected": true
+    },
+    {
+     "title": "史坦利·布魯希納",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E5%9D%A6%E5%88%A9%C2%B7%E5%B8%83%E9%AD%AF%E5%B8%8C%E7%B4%8D",
+     "selected": true
+    },
+    {
+     "title": "弗朗兹·约瑟夫·加尔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E5%85%B9%C2%B7%E7%BA%A6%E7%91%9F%E5%A4%AB%C2%B7%E5%8A%A0%E5%B0%94",
+     "selected": true
+    },
+    {
+     "title": "颅相学",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A2%85%E7%9B%B8%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "路易吉·伽伐尼",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93%E5%90%89%C2%B7%E4%BC%BD%E4%BC%90%E5%B0%BC",
+     "selected": true
+    },
+    {
+     "title": "赫尔曼·冯·亥姆霍兹",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E5%B0%94%E6%9B%BC%C2%B7%E5%86%AF%C2%B7%E4%BA%A5%E5%A7%86%E9%9C%8D%E5%85%B9",
+     "selected": true
+    },
+    {
+     "title": "科比尼安·布洛德曼",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%AF%94%E5%B0%BC%E5%AE%89%C2%B7%E5%B8%83%E6%B4%9B%E5%BE%B7%E6%9B%BC",
+     "selected": true
+    },
+    {
+     "title": "路易-安托万·郎飞",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E6%98%93-%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E9%83%8E%E9%A3%9E",
+     "selected": true
+    },
+    {
+     "title": "愛羅斯·阿茲海默",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%84%9B%E7%BE%85%E6%96%AF%C2%B7%E9%98%BF%E8%8C%B2%E6%B5%B7%E9%BB%98",
+     "selected": true
+    },
+    {
+     "title": "詹姆斯·帕金森",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%B8%95%E9%87%91%E6%A3%AE",
+     "selected": true
+    },
+    {
+     "title": "约翰·休林·杰克逊",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E4%BC%91%E6%9E%97%C2%B7%E6%9D%B0%E5%85%8B%E9%80%8A",
+     "selected": true
+    },
+    {
+     "title": "安东尼奥·埃加斯·莫尼斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E5%9F%83%E5%8A%A0%E6%96%AF%C2%B7%E8%8E%AB%E5%B0%BC%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "托马斯·威利斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E5%A8%81%E5%88%A9%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "安德烈亚斯·维萨留斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%BE%B7%E7%83%88%E4%BA%9A%E6%96%AF%C2%B7%E7%BB%B4%E8%90%A8%E7%95%99%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "盖伦",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9B%96%E4%BC%A6",
+     "selected": true
+    },
+    {
+     "title": "希罗菲卢斯",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%BD%97%E8%8F%B2%E5%8D%A2%E6%96%AF",
+     "selected": true
+    },
+    {
+     "title": "艾德溫·史密斯紙草文稿",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%BE%B7%E6%BA%AB%C2%B7%E5%8F%B2%E5%AF%86%E6%96%AF%E7%B4%99%E8%8D%89%E6%96%87%E7%A8%BF",
+     "selected": true
+    },
+    {
+     "title": "費尼斯·蓋吉",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E5%B0%BC%E6%96%AF%C2%B7%E8%93%8B%E5%90%89",
+     "selected": true
+    },
+    {
+     "title": "亨利·莫萊森",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E8%8E%AB%E8%90%8A%E6%A3%AE",
+     "selected": true
+    },
+    {
+     "title": "阿尔伯特·爱因斯坦的大脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6%E7%9A%84%E5%A4%A7%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "金·匹克",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%87%91%C2%B7%E5%8C%B9%E5%85%8B",
+     "selected": true
+    },
+    {
+     "title": "所罗门·维尼亚米诺维奇·舍雷舍夫斯基",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%89%80%E7%BD%97%E9%97%A8%C2%B7%E7%BB%B4%E5%B0%BC%E4%BA%9A%E7%B1%B3%E8%AF%BA%E7%BB%B4%E5%A5%87%C2%B7%E8%88%8D%E9%9B%B7%E8%88%8D%E5%A4%AB%E6%96%AF%E5%9F%BA",
+     "selected": true
+    },
+    {
+     "title": "卡尔·戴塞罗思",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%B0%94%C2%B7%E6%88%B4%E5%A1%9E%E7%BD%97%E6%80%9D",
+     "selected": true
+    },
+    {
+     "title": "10%腦力迷思",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/10%25%E8%85%A6%E5%8A%9B%E8%BF%B7%E6%80%9D",
+     "selected": true
+    },
+    {
+     "title": "错把太太当帽子的人",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%94%99%E6%8A%8A%E5%A4%AA%E5%A4%AA%E5%BD%93%E5%B8%BD%E5%AD%90%E7%9A%84%E4%BA%BA",
+     "selected": true
+    },
+    {
+     "title": "無語問蒼天",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%84%A1%E8%AA%9E%E5%95%8F%E8%92%BC%E5%A4%A9",
+     "selected": true
+    },
+    {
+     "title": "缸中之脑",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%BC%B8%E4%B8%AD%E4%B9%8B%E8%84%91",
+     "selected": true
+    },
+    {
+     "title": "心物問題",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E5%BF%83%E7%89%A9%E5%95%8F%E9%A1%8C",
+     "selected": true
+    },
+    {
+     "title": "潛水鐘與蝴蝶",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E6%BD%9B%E6%B0%B4%E9%90%98%E8%88%87%E8%9D%B4%E8%9D%B6",
+     "selected": true
+    },
+    {
+     "title": "讓-多米尼克·鮑比",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%AE%93-%E5%A4%9A%E7%B1%B3%E5%B0%BC%E5%85%8B%C2%B7%E9%AE%91%E6%AF%94",
+     "selected": true
+    },
+    {
+     "title": "腦筋急轉彎 (電影)",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E8%85%A6%E7%AD%8B%E6%80%A5%E8%BD%89%E5%BD%8E_%28%E9%9B%BB%E5%BD%B1%29",
+     "selected": true
+    },
+    {
+     "title": "益智藥",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%9B%8A%E6%99%BA%E8%97%A5",
+     "selected": true
+    },
+    {
+     "title": "精神外科",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E7%B2%BE%E7%A5%9E%E5%A4%96%E7%A7%91",
+     "selected": true
+    },
+    {
+     "title": "頭部穿孔",
+     "language": "zh",
+     "site": "wikipedia",
+     "url": "https://zh.wikipedia.org/wiki/%E9%A0%AD%E9%83%A8%E7%A9%BF%E5%AD%94",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "大脑的结构",
+     "level": 1,
+     "article_keys": [
+      "zh:title:脑",
+      "zh:title:人腦",
+      "zh:title:神经系统",
+      "zh:title:中樞神經系統",
+      "zh:title:大脑皮质",
+      "zh:title:新皮质",
+      "zh:title:額葉",
+      "zh:title:顶叶",
+      "zh:title:颞叶",
+      "zh:title:枕叶",
+      "zh:title:前額葉皮質",
+      "zh:title:运动皮层",
+      "zh:title:视觉皮层",
+      "zh:title:岛叶",
+      "zh:title:海马体",
+      "zh:title:杏仁核",
+      "zh:title:胼胝体",
+      "zh:title:丘脑",
+      "zh:title:下丘脑",
+      "zh:title:纹状体",
+      "zh:title:尾状核",
+      "zh:title:黑质",
+      "zh:title:伏隔核",
+      "zh:title:小脑",
+      "zh:title:腦幹",
+      "zh:title:延髓",
+      "zh:title:中腦",
+      "zh:title:脊髓",
+      "zh:title:腦下垂體",
+      "zh:title:松果體",
+      "zh:title:脑脊膜",
+      "zh:title:腦脊液",
+      "zh:title:脑室",
+      "zh:title:血腦屏障",
+      "zh:title:灰质",
+      "zh:title:脑神经",
+      "zh:title:嗅球",
+      "zh:title:布若卡氏区",
+      "zh:title:韦尼克区",
+      "zh:title:布罗德曼分区系统",
+      "zh:title:大脑半球",
+      "zh:title:视交叉上核",
+      "zh:title:蓝斑核"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "神经元与信号",
+     "level": 1,
+     "article_keys": [
+      "zh:title:神經元",
+      "zh:title:突触",
+      "zh:title:轴突",
+      "zh:title:树突",
+      "zh:title:髓磷脂",
+      "zh:title:郎氏結",
+      "zh:title:神經膠質細胞",
+      "zh:title:星形膠質細胞",
+      "zh:title:寡突膠質細胞",
+      "zh:title:小胶质细胞",
+      "zh:title:許旺細胞",
+      "zh:title:锥体细胞",
+      "zh:title:浦肯野细胞",
+      "zh:title:中間神經元",
+      "zh:title:镜像神经元",
+      "zh:title:运动神经元",
+      "zh:title:位置细胞",
+      "zh:title:网格细胞",
+      "zh:title:动作电位",
+      "zh:title:静息电位",
+      "zh:title:离子通道",
+      "zh:title:钙通道",
+      "zh:title:神经递质",
+      "zh:title:多巴胺",
+      "zh:title:血清素",
+      "zh:title:谷氨酸",
+      "zh:title:γ-氨基丁酸",
+      "zh:title:乙酰胆碱",
+      "zh:title:去甲肾上腺素",
+      "zh:title:内啡肽",
+      "zh:title:催产素",
+      "zh:title:n-甲基-d-天門冬胺酸受體",
+      "zh:title:神经肌肉接点",
+      "zh:title:反射 (生理学)",
+      "zh:title:脑源性神经营养因子"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "神经系统的发育与可塑性",
+     "level": 1,
+     "article_keys": [
+      "zh:title:突触修剪",
+      "zh:title:神经可塑性",
+      "zh:title:長期增強作用",
+      "zh:title:赫布理论",
+      "zh:title:神經幹細胞",
+      "zh:title:脑化指数",
+      "zh:title:三重脑",
+      "zh:title:连接组"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "记忆、感觉与思维",
+     "level": 1,
+     "article_keys": [
+      "zh:title:記憶",
+      "zh:title:短期记忆",
+      "zh:title:工作记忆",
+      "zh:title:长期记忆",
+      "zh:title:情节记忆",
+      "zh:title:语义记忆",
+      "zh:title:内隐记忆",
+      "zh:title:陳述性記憶",
+      "zh:title:遗忘",
+      "zh:title:遗忘曲线",
+      "zh:title:注意",
+      "zh:title:意识",
+      "zh:title:知觉难题",
+      "zh:title:管控功能",
+      "zh:title:情绪",
+      "zh:title:犒赏系统",
+      "zh:title:神经语言学",
+      "zh:title:知觉",
+      "zh:title:体感",
+      "zh:title:疼痛",
+      "zh:title:联觉",
+      "zh:title:脑功能侧化",
+      "zh:title:裂腦",
+      "zh:title:同理心",
+      "zh:title:心智理論",
+      "zh:title:皮质小人",
+      "zh:title:睡眠",
+      "zh:title:昼夜节律",
+      "zh:title:預設模式網路",
+      "zh:title:幻肢",
+      "zh:title:遗觉记忆",
+      "zh:title:超忆症",
+      "zh:title:認知神經科學",
+      "zh:title:計算神經科學"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "观察与测量大脑",
+     "level": 1,
+     "article_keys": [
+      "zh:title:神经科学",
+      "zh:title:神經內科",
+      "zh:title:神经心理学",
+      "zh:title:神经成像",
+      "zh:title:腦電描記術",
+      "zh:title:腦磁波儀",
+      "zh:title:磁共振成像",
+      "zh:title:功能性磁共振成像",
+      "zh:title:擴散磁振造影",
+      "zh:title:正子斷層造影",
+      "zh:title:经颅磁刺激",
+      "zh:title:腦深部刺激",
+      "zh:title:电生理学",
+      "zh:title:膜片钳",
+      "zh:title:光遺傳學",
+      "zh:title:人類連接組計劃",
+      "zh:title:人腦計畫",
+      "zh:title:藍腦計畫",
+      "zh:title:脑机接口",
+      "zh:title:人工耳蜗",
+      "zh:title:類人腦"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "疾病与障碍",
+     "level": 1,
+     "article_keys": [
+      "zh:title:神经系统变性疾病",
+      "zh:title:阿茲海默症",
+      "zh:title:帕金森氏症",
+      "zh:title:亨廷頓病",
+      "zh:title:多发性硬化症",
+      "zh:title:肌萎缩侧索硬化",
+      "zh:title:中風",
+      "zh:title:癫痫",
+      "zh:title:偏頭痛",
+      "zh:title:创伤性脑损伤",
+      "zh:title:腦震盪",
+      "zh:title:昏迷",
+      "zh:title:闭锁综合征",
+      "zh:title:脑死",
+      "zh:title:失语症",
+      "zh:title:失认症",
+      "zh:title:臉盲症",
+      "zh:title:健忘症",
+      "zh:title:短暂性全面性遗忘",
+      "zh:title:科尔萨科夫综合征",
+      "zh:title:失智症",
+      "zh:title:路易氏體失智症",
+      "zh:title:半侧空间忽略",
+      "zh:title:異手症",
+      "zh:title:共济失调",
+      "zh:title:妥瑞氏症",
+      "zh:title:失讀症",
+      "zh:title:注意力不足過動症",
+      "zh:title:孤独症谱系障碍",
+      "zh:title:脑炎",
+      "zh:title:脑膜炎",
+      "zh:title:流行性腦炎",
+      "zh:title:克雅二氏病",
+      "zh:title:朊毒體",
+      "zh:title:脑积水",
+      "zh:title:腦瘤",
+      "zh:title:胶质母细胞瘤",
+      "zh:title:腦動脈瘤",
+      "zh:title:發作性睡病",
+      "zh:title:tau蛋白",
+      "zh:title:脑白质切除术"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "著名学者与病例",
+     "level": 1,
+     "article_keys": [
+      "zh:title:圣地亚哥·拉蒙-卡哈尔",
+      "zh:title:卡米洛·高尔基",
+      "zh:title:保罗·布罗卡",
+      "zh:title:卡爾·韋尼克",
+      "zh:title:让-马丁·沙可",
+      "zh:title:查尔斯·斯科特·谢灵顿",
+      "zh:title:第一代阿德里安男爵埃德加·阿德里安",
+      "zh:title:奥托·勒维",
+      "zh:title:亨利·哈利特·戴尔",
+      "zh:title:艾倫·勞埃德·霍奇金",
+      "zh:title:安德魯·赫胥黎",
+      "zh:title:约翰·卡鲁·埃克尔斯",
+      "zh:title:伯纳德·卡茨",
+      "zh:title:阿尔维德·卡尔森",
+      "zh:title:保罗·格林加德",
+      "zh:title:埃里克·坎德尔",
+      "zh:title:罗杰·斯佩里",
+      "zh:title:大衛·休伯爾",
+      "zh:title:托斯坦·威泽尔",
+      "zh:title:懷爾德·潘菲爾德",
+      "zh:title:布倫達·米爾納",
+      "zh:title:唐纳德·赫布",
+      "zh:title:亚历山大·鲁利亚",
+      "zh:title:奧利佛·薩克斯",
+      "zh:title:安东尼奥·达马西奥",
+      "zh:title:約瑟夫·勒杜克斯",
+      "zh:title:邁克爾·葛詹尼加",
+      "zh:title:维莱亚努尔·拉马钱德兰",
+      "zh:title:让-皮埃尔·尚热",
+      "zh:title:米歇尔·朱维特",
+      "zh:title:贾科莫·里佐拉蒂",
+      "zh:title:约翰·奥基夫",
+      "zh:title:爱德华·莫泽",
+      "zh:title:迈-布里特·莫泽",
+      "zh:title:丽塔·列维-蒙塔尔奇尼",
+      "zh:title:史坦利·布魯希納",
+      "zh:title:弗朗兹·约瑟夫·加尔",
+      "zh:title:颅相学",
+      "zh:title:路易吉·伽伐尼",
+      "zh:title:赫尔曼·冯·亥姆霍兹",
+      "zh:title:科比尼安·布洛德曼",
+      "zh:title:路易-安托万·郎飞",
+      "zh:title:愛羅斯·阿茲海默",
+      "zh:title:詹姆斯·帕金森",
+      "zh:title:约翰·休林·杰克逊",
+      "zh:title:安东尼奥·埃加斯·莫尼斯",
+      "zh:title:托马斯·威利斯",
+      "zh:title:安德烈亚斯·维萨留斯",
+      "zh:title:盖伦",
+      "zh:title:希罗菲卢斯",
+      "zh:title:艾德溫·史密斯紙草文稿",
+      "zh:title:費尼斯·蓋吉",
+      "zh:title:亨利·莫萊森",
+      "zh:title:阿尔伯特·爱因斯坦的大脑",
+      "zh:title:金·匹克",
+      "zh:title:所罗门·维尼亚米诺维奇·舍雷舍夫斯基",
+      "zh:title:卡尔·戴塞罗思"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "误解、书籍与电影",
+     "level": 1,
+     "article_keys": [
+      "zh:title:10%腦力迷思",
+      "zh:title:错把太太当帽子的人",
+      "zh:title:無語問蒼天",
+      "zh:title:缸中之脑",
+      "zh:title:心物問題",
+      "zh:title:潛水鐘與蝴蝶",
+      "zh:title:讓-多米尼克·鮑比",
+      "zh:title:腦筋急轉彎 (電影)",
+      "zh:title:益智藥",
+      "zh:title:精神外科",
+      "zh:title:頭部穿孔"
+     ]
+    }
+   ],
+   "article_order": [
+    "zh:title:脑",
+    "zh:title:人腦",
+    "zh:title:神经系统",
+    "zh:title:中樞神經系統",
+    "zh:title:大脑皮质",
+    "zh:title:新皮质",
+    "zh:title:額葉",
+    "zh:title:顶叶",
+    "zh:title:颞叶",
+    "zh:title:枕叶",
+    "zh:title:前額葉皮質",
+    "zh:title:运动皮层",
+    "zh:title:视觉皮层",
+    "zh:title:岛叶",
+    "zh:title:海马体",
+    "zh:title:杏仁核",
+    "zh:title:胼胝体",
+    "zh:title:丘脑",
+    "zh:title:下丘脑",
+    "zh:title:纹状体",
+    "zh:title:尾状核",
+    "zh:title:黑质",
+    "zh:title:伏隔核",
+    "zh:title:小脑",
+    "zh:title:腦幹",
+    "zh:title:延髓",
+    "zh:title:中腦",
+    "zh:title:脊髓",
+    "zh:title:腦下垂體",
+    "zh:title:松果體",
+    "zh:title:脑脊膜",
+    "zh:title:腦脊液",
+    "zh:title:脑室",
+    "zh:title:血腦屏障",
+    "zh:title:灰质",
+    "zh:title:脑神经",
+    "zh:title:嗅球",
+    "zh:title:布若卡氏区",
+    "zh:title:韦尼克区",
+    "zh:title:布罗德曼分区系统",
+    "zh:title:大脑半球",
+    "zh:title:视交叉上核",
+    "zh:title:蓝斑核",
+    "zh:title:神經元",
+    "zh:title:突触",
+    "zh:title:轴突",
+    "zh:title:树突",
+    "zh:title:髓磷脂",
+    "zh:title:郎氏結",
+    "zh:title:神經膠質細胞",
+    "zh:title:星形膠質細胞",
+    "zh:title:寡突膠質細胞",
+    "zh:title:小胶质细胞",
+    "zh:title:許旺細胞",
+    "zh:title:锥体细胞",
+    "zh:title:浦肯野细胞",
+    "zh:title:中間神經元",
+    "zh:title:镜像神经元",
+    "zh:title:运动神经元",
+    "zh:title:位置细胞",
+    "zh:title:网格细胞",
+    "zh:title:动作电位",
+    "zh:title:静息电位",
+    "zh:title:离子通道",
+    "zh:title:钙通道",
+    "zh:title:神经递质",
+    "zh:title:多巴胺",
+    "zh:title:血清素",
+    "zh:title:谷氨酸",
+    "zh:title:γ-氨基丁酸",
+    "zh:title:乙酰胆碱",
+    "zh:title:去甲肾上腺素",
+    "zh:title:内啡肽",
+    "zh:title:催产素",
+    "zh:title:n-甲基-d-天門冬胺酸受體",
+    "zh:title:神经肌肉接点",
+    "zh:title:反射 (生理学)",
+    "zh:title:脑源性神经营养因子",
+    "zh:title:突触修剪",
+    "zh:title:神经可塑性",
+    "zh:title:長期增強作用",
+    "zh:title:赫布理论",
+    "zh:title:神經幹細胞",
+    "zh:title:脑化指数",
+    "zh:title:三重脑",
+    "zh:title:连接组",
+    "zh:title:記憶",
+    "zh:title:短期记忆",
+    "zh:title:工作记忆",
+    "zh:title:长期记忆",
+    "zh:title:情节记忆",
+    "zh:title:语义记忆",
+    "zh:title:内隐记忆",
+    "zh:title:陳述性記憶",
+    "zh:title:遗忘",
+    "zh:title:遗忘曲线",
+    "zh:title:注意",
+    "zh:title:意识",
+    "zh:title:知觉难题",
+    "zh:title:管控功能",
+    "zh:title:情绪",
+    "zh:title:犒赏系统",
+    "zh:title:神经语言学",
+    "zh:title:知觉",
+    "zh:title:体感",
+    "zh:title:疼痛",
+    "zh:title:联觉",
+    "zh:title:脑功能侧化",
+    "zh:title:裂腦",
+    "zh:title:同理心",
+    "zh:title:心智理論",
+    "zh:title:皮质小人",
+    "zh:title:睡眠",
+    "zh:title:昼夜节律",
+    "zh:title:預設模式網路",
+    "zh:title:幻肢",
+    "zh:title:遗觉记忆",
+    "zh:title:超忆症",
+    "zh:title:認知神經科學",
+    "zh:title:計算神經科學",
+    "zh:title:神经科学",
+    "zh:title:神經內科",
+    "zh:title:神经心理学",
+    "zh:title:神经成像",
+    "zh:title:腦電描記術",
+    "zh:title:腦磁波儀",
+    "zh:title:磁共振成像",
+    "zh:title:功能性磁共振成像",
+    "zh:title:擴散磁振造影",
+    "zh:title:正子斷層造影",
+    "zh:title:经颅磁刺激",
+    "zh:title:腦深部刺激",
+    "zh:title:电生理学",
+    "zh:title:膜片钳",
+    "zh:title:光遺傳學",
+    "zh:title:人類連接組計劃",
+    "zh:title:人腦計畫",
+    "zh:title:藍腦計畫",
+    "zh:title:脑机接口",
+    "zh:title:人工耳蜗",
+    "zh:title:類人腦",
+    "zh:title:神经系统变性疾病",
+    "zh:title:阿茲海默症",
+    "zh:title:帕金森氏症",
+    "zh:title:亨廷頓病",
+    "zh:title:多发性硬化症",
+    "zh:title:肌萎缩侧索硬化",
+    "zh:title:中風",
+    "zh:title:癫痫",
+    "zh:title:偏頭痛",
+    "zh:title:创伤性脑损伤",
+    "zh:title:腦震盪",
+    "zh:title:昏迷",
+    "zh:title:闭锁综合征",
+    "zh:title:脑死",
+    "zh:title:失语症",
+    "zh:title:失认症",
+    "zh:title:臉盲症",
+    "zh:title:健忘症",
+    "zh:title:短暂性全面性遗忘",
+    "zh:title:科尔萨科夫综合征",
+    "zh:title:失智症",
+    "zh:title:路易氏體失智症",
+    "zh:title:半侧空间忽略",
+    "zh:title:異手症",
+    "zh:title:共济失调",
+    "zh:title:妥瑞氏症",
+    "zh:title:失讀症",
+    "zh:title:注意力不足過動症",
+    "zh:title:孤独症谱系障碍",
+    "zh:title:脑炎",
+    "zh:title:脑膜炎",
+    "zh:title:流行性腦炎",
+    "zh:title:克雅二氏病",
+    "zh:title:朊毒體",
+    "zh:title:脑积水",
+    "zh:title:腦瘤",
+    "zh:title:胶质母细胞瘤",
+    "zh:title:腦動脈瘤",
+    "zh:title:發作性睡病",
+    "zh:title:tau蛋白",
+    "zh:title:脑白质切除术",
+    "zh:title:圣地亚哥·拉蒙-卡哈尔",
+    "zh:title:卡米洛·高尔基",
+    "zh:title:保罗·布罗卡",
+    "zh:title:卡爾·韋尼克",
+    "zh:title:让-马丁·沙可",
+    "zh:title:查尔斯·斯科特·谢灵顿",
+    "zh:title:第一代阿德里安男爵埃德加·阿德里安",
+    "zh:title:奥托·勒维",
+    "zh:title:亨利·哈利特·戴尔",
+    "zh:title:艾倫·勞埃德·霍奇金",
+    "zh:title:安德魯·赫胥黎",
+    "zh:title:约翰·卡鲁·埃克尔斯",
+    "zh:title:伯纳德·卡茨",
+    "zh:title:阿尔维德·卡尔森",
+    "zh:title:保罗·格林加德",
+    "zh:title:埃里克·坎德尔",
+    "zh:title:罗杰·斯佩里",
+    "zh:title:大衛·休伯爾",
+    "zh:title:托斯坦·威泽尔",
+    "zh:title:懷爾德·潘菲爾德",
+    "zh:title:布倫達·米爾納",
+    "zh:title:唐纳德·赫布",
+    "zh:title:亚历山大·鲁利亚",
+    "zh:title:奧利佛·薩克斯",
+    "zh:title:安东尼奥·达马西奥",
+    "zh:title:約瑟夫·勒杜克斯",
+    "zh:title:邁克爾·葛詹尼加",
+    "zh:title:维莱亚努尔·拉马钱德兰",
+    "zh:title:让-皮埃尔·尚热",
+    "zh:title:米歇尔·朱维特",
+    "zh:title:贾科莫·里佐拉蒂",
+    "zh:title:约翰·奥基夫",
+    "zh:title:爱德华·莫泽",
+    "zh:title:迈-布里特·莫泽",
+    "zh:title:丽塔·列维-蒙塔尔奇尼",
+    "zh:title:史坦利·布魯希納",
+    "zh:title:弗朗兹·约瑟夫·加尔",
+    "zh:title:颅相学",
+    "zh:title:路易吉·伽伐尼",
+    "zh:title:赫尔曼·冯·亥姆霍兹",
+    "zh:title:科比尼安·布洛德曼",
+    "zh:title:路易-安托万·郎飞",
+    "zh:title:愛羅斯·阿茲海默",
+    "zh:title:詹姆斯·帕金森",
+    "zh:title:约翰·休林·杰克逊",
+    "zh:title:安东尼奥·埃加斯·莫尼斯",
+    "zh:title:托马斯·威利斯",
+    "zh:title:安德烈亚斯·维萨留斯",
+    "zh:title:盖伦",
+    "zh:title:希罗菲卢斯",
+    "zh:title:艾德溫·史密斯紙草文稿",
+    "zh:title:費尼斯·蓋吉",
+    "zh:title:亨利·莫萊森",
+    "zh:title:阿尔伯特·爱因斯坦的大脑",
+    "zh:title:金·匹克",
+    "zh:title:所罗门·维尼亚米诺维奇·舍雷舍夫斯基",
+    "zh:title:卡尔·戴塞罗思",
+    "zh:title:10%腦力迷思",
+    "zh:title:错把太太当帽子的人",
+    "zh:title:無語問蒼天",
+    "zh:title:缸中之脑",
+    "zh:title:心物問題",
+    "zh:title:潛水鐘與蝴蝶",
+    "zh:title:讓-多米尼克·鮑比",
+    "zh:title:腦筋急轉彎 (電影)",
+    "zh:title:益智藥",
+    "zh:title:精神外科",
+    "zh:title:頭部穿孔"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
