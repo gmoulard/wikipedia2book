@@ -123,7 +123,9 @@ class BooksTest(unittest.TestCase):
             books.close(self.book)
 
     def test_published_portals_match_their_theme_pages(self):
-        for language in books.LANGUAGES:
+        for language in books.ALL_LANGUAGES:
+            if language in books.ADAPTED_LANGUAGES and not (ROOT / "docs" / "books" / f"books.{language}.md").exists():
+                continue
             suffix = "" if language == "en" else f".{language}"
             portal = (ROOT / "docs" / "books" / ("README.md" if language == "en" else f"books.{language}.md")).read_text(encoding="utf-8")
             counts = re.findall(r'<a href="([a-z0-9-]+)\.html">.*?</a><p>(\d+) ', portal)
@@ -132,7 +134,7 @@ class BooksTest(unittest.TestCase):
                 page = (ROOT / "docs" / "books" / f"{theme}{suffix}.md").read_text(encoding="utf-8")
                 shown = page.count('<div class="card">') + page.count('<div class="card contrib">')
                 self.assertEqual(shown, int(count), (language, theme))
-            self.assertRegex(portal, rf"\*\*{books.book_total(ROOT / 'docs' / 'books', language, portal)} \w+\*\*")
+            self.assertRegex(portal, rf"\*\*{books.book_total(ROOT / 'docs' / 'books', language, portal)} [^*]+\*\*")
 
     def test_introduction_length_is_enforced(self):
         self.book.data["languages"]["fr"]["about"] = "court"
@@ -160,6 +162,119 @@ class BooksTest(unittest.TestCase):
         self.assertIn(f"- [x] a\n- [x] **{ACTION}** Livre « L'essai & <la> suite »", (todo / "Todo-done.md").read_text(encoding="utf-8"))
         self.assertIn("Constaté sur le site publié", sheet.read_text(encoding="utf-8"))
         self.assertIn("PDF complets non générés.", sheet.read_text(encoding="utf-8"))
+
+
+PORTUGUESE = {
+    "portal": "books.pt.md", "suffix": ".pt", "title": "Livros dos contribuidores", "generated_title": "Livros gerados",
+    "generated": "Gerado (MCP)", "wikibooks": "Wikilivros", "wikipedia": "Wikipédia", "articles": ("artigo", "artigos"),
+    "pages": ("página", "páginas"), "source": "Página de origem", "open": "Abrir", "soon": "Em breve.",
+    "photos": "Fotografias", "books": ("livro", "livros"), "stats_generated": "gerados", "stats_contributors": "de contribuidores",
+    "total": " no total",
+}
+
+
+class LinkedWiki:
+    def __init__(self, cache):
+        self.requests = 0
+
+    def articles(self, language, titles):
+        if language == "fr":
+            return {title: row(title, item=f"Q{title}") for title in titles}
+        return {title: row(title, length=10 if "requin" in title else 5000) for title in titles}
+
+    def sitelinks(self, items):
+        return {item: {"fr": item[1:], "pt": f"pt {item[1:]}"} for item in items if item != "QKayak de mer"}
+
+
+class AdaptTest(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name) / "repo"
+        self.pages = self.root / "docs" / "books"
+        (self.pages / "catalogue" / "fr").mkdir(parents=True)
+        for page in (ROOT / "docs" / "books").glob("*.md"):
+            shutil.copy(page, self.pages / page.name)
+        self.source = self.pages / "catalogue" / "fr" / "le-kayak.yaml"
+        shutil.copy(ROOT / "docs" / "books" / "catalogue" / "fr" / "le-kayak.yaml", self.source)
+        self.path = Path(folder.name) / "work" / "kayak.py"
+        for name, value in (("Wiki", LinkedWiki), ("poem", lambda book, language: "Poema")):
+            self.addCleanup(setattr, books, name, getattr(books, name))
+            setattr(books, name, value)
+        texts = dict(books.community.TEXTS)
+        self.addCleanup(lambda: (books.community.TEXTS.clear(), books.community.TEXTS.update(texts)))
+        books.community.TEXTS.pop("pt", None)
+        self.addCleanup(setattr, books.community, "PORTALS", books.community.PORTALS)
+        books.community.PORTALS = (("README.md", ""), ("books.pt.md", ".pt"))
+        for page in self.pages.glob("*.pt.md"):
+            page.unlink()
+
+    def open_portal(self):
+        books.community.TEXTS["pt"] = PORTUGUESE
+        (self.pages / "books.pt.md").write_text(
+            '**0 livros** no total.\n\n<div class="grid">\n<div class="card" style="display:none"><a href="sports.html"><h4>Desporto</h4></a><p>0 livros</p></div>\n</div>\n',
+            encoding="utf-8",
+        )
+        (self.pages / "sports.pt.md").write_text("---\ntitle: Desporto\n---\n\n<style>x</style>\n\nEm breve.\n\nFotografias: Wikimedia Commons.\n", encoding="utf-8")
+
+    def adapt(self, language="pt"):
+        with contextlib.redirect_stdout(io.StringIO()) as output:
+            books.adapt(self.source, self.path, language, self.root)
+        return output.getvalue()
+
+    def complete(self):
+        namespace = {}
+        exec(self.path.read_text(encoding="utf-8"), namespace)
+        definition = namespace["BOOK"]
+        text = definition["languages"]["pt"]
+        text.update(title="O caiaque", subtitle="Remar", note="Nota", slug="o-caiaque", about=" ".join(["palavra"] * 150), plan="Plano", pictures="Fotos", limits="Limites")
+        text["chapters"] = [f"Parte {number}" for number in range(len(text["chapters"]))]
+        self.path.write_text(f"BOOK = {definition!r}\n", encoding="utf-8")
+
+    def test_language_without_portal_is_refused(self):
+        for language in ("pt", "hu"):
+            with self.assertRaisesRegex(SystemExit, f"{language} : pas de portail docs/books/books.{language}.md"):
+                self.adapt(language)
+        self.assertFalse(self.path.exists())
+
+    def test_adapted_book_is_built_in_its_language_only(self):
+        self.open_portal()
+        output = self.adapt()
+        self.assertIn("thème sports", output)
+        book = books.Book(self.path, self.root)
+        source = arrange.ExistingBook(self.source).titles()
+        titles = [title for chapter in book.chapters for title in chapter]
+        self.assertEqual(titles, [f"pt {title}" for title in source if title != "Kayak de mer" and "requin" not in title])
+        self.assertEqual(books.select(book, "pt")[0], book.chapters)
+        with self.assertRaisesRegex(SystemExit, "textes à compléter"):
+            books.build(book)
+        self.complete()
+        before = {page: page.read_text(encoding="utf-8") for page in self.pages.glob("*.md") if not page.name.endswith(".pt.md")}
+        book = books.Book(self.path, self.root)
+        for _ in range(2):
+            with contextlib.redirect_stdout(io.StringIO()):
+                books.build(book)
+        self.assertEqual({page: page.read_text(encoding="utf-8") for page in before}, before)
+        page = (self.pages / "sports.pt.md").read_text(encoding="utf-8")
+        self.assertEqual(page.count('<div class="card">'), 1)
+        self.assertNotIn("Em breve", page)
+        self.assertIn(f"{len(titles)} artigos · 1 volume</p>", page)
+        self.assertIn(">Abrir</a>", page)
+        portal = (self.pages / "books.pt.md").read_text(encoding="utf-8")
+        self.assertIn("**1 livro** no total", portal)
+        self.assertIn("<p>1 livro</p>", portal)
+        self.assertNotIn("display:none", portal)
+        self.path.unlink()
+        (self.pages / "catalogue" / "pt" / "le-kayak.yaml").write_text("x", encoding="utf-8")
+        with self.assertRaisesRegex(SystemExit, "existe déjà"):
+            self.adapt()
+
+    def test_every_language_has_its_words(self):
+        for language in books.ALL_LANGUAGES:
+            self.assertEqual(set(books.FRAME[language]) | {"source"}, set(books.FRAME["pt"]), language)
+        self.assertEqual(set(books.VOLUMES), set(books.ADAPTED_LANGUAGES))
+        self.assertEqual(books.introduction_size("ja", "あ い\n" * 400), (800, True))
+        self.assertEqual(books.introduction_size("fr", "mot " * 299), (299, False))
 
 
 class FakeWiki:

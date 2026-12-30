@@ -386,7 +386,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-09:54-440](item/TODO-30dec26-09h54-440.md)**: Bibliothèque en vietnamien : les livres existants des contributeurs (vi) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-482](item/TODO-30dec26-09h54-482.md)**: Bibliothèque en ukrainien : les livres existants des contributeurs (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-316](item/TODO-30dec26-09h54-316.md)**: Bibliothèque en hongrois : les livres existants des contributeurs (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
-- [ ] **[TODO-30dec26-16:50-975](item/TODO-30dec26-16h50-975.md)**: Outils des livres générés : 20 langues et adaptation d'un livre français existant (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-16:50-170](item/TODO-30dec26-16h50-170.md)**: Livres générés (MCP) en portugais : 10 livres (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-994.
 - [ ] **[TODO-30dec26-16:50-583](item/TODO-30dec26-16h50-583.md)**: Livres générés (MCP) en néerlandais : 10 livres (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-230.
 - [ ] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : 10 livres (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.

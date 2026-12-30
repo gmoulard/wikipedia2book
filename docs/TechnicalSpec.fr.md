@@ -1008,11 +1008,12 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 
 ### 1.15 Livres de la bibliothèque (`scripts/books/`)
 
-`scripts/books/books.py` construit un livre de `docs/books/` dans les 5 langues à partir d'un fichier de définition gardé hors du dépôt (listes d'articles et textes) ; `scripts/books/browser.js` l'ouvre dans Chromium. Usage : `python scripts/books/books.py <commande> <définition.py>`, dans cet ordre :
+`scripts/books/books.py` construit un livre de `docs/books/` dans les 5 langues à partir d'un fichier de définition gardé hors du dépôt (listes d'articles et textes), ou un livre adapté du français dans une des 15 autres langues de l'interface (`adapt`) ; `scripts/books/browser.js` l'ouvre dans Chromium. Usage : `python scripts/books/books.py <commande> <définition.py>`, dans cet ordre :
 
+* `adapt` : part d'un livre français et prépare sa définition dans une autre langue : `python scripts/books/books.py adapt <définition.py> --source docs/books/catalogue/fr/<livre>.yaml --language pt`. Les articles sont trouvés par Wikidata, 50 à la fois, dans l'ordre et les chapitres du livre français ; ceux qui manquent, trop courts ou en double sont écartés, un chapitre vide disparaît. La définition écrite porte les titres de la langue, le thème, les photos et, pour mémoire, les textes français ; restent à écrire les textes de la langue, puis `poem`, `build`, `check` et `open`. Le cache à côté de la définition sert aux langues suivantes du même livre. Sont refusés : une langue sans portail `books.<langue>.md`, une définition ou un livre du même nom déjà là (rien n'est remplacé), plus de 300 articles.
 * `resolve` : cherche chaque titre anglais sur Wikipédia, puis son article dans les autres langues par Wikidata ; affiche les titres écartés (absents, homonymies, redirections vers une section, moins de 1 200 octets). Une requête à la fois par site, réponses gardées dans `cache/` à côté de la définition, attente sur HTTP 429 et 503.
 * `poem` (`--language`) : affiche le poème lu sur Wikisource, chaque saut de page marqué `§`, pour relire les strophes. Sans `start`, toute la page est affichée.
-* `build` : écrit le JSON et le YAML, la carte de la page de thème et les compteurs du portail (cartes du thème, total des livres distincts). Relancé, il remplace le livre et sa carte sans rien doubler. L'introduction doit faire 300 à 350 mots.
+* `build` : écrit le JSON et le YAML, la carte de la page de thème et les compteurs du portail (cartes du thème, total des livres distincts). Relancé, il remplace le livre et sa carte sans rien doubler. Seules les pages des langues de la définition sont réécrites. L'introduction doit faire 300 à 350 mots (200 à 350 dans une langue adaptée, 280 à 480 en vietnamien, 550 à 900 caractères en chinois, 700 à 1 150 en japonais ; `check` vérifie qu'elle tient sur une page).
 * `check` : modèle `Project`, titres vérifiés par `resolve`, JSON et YAML identiques, aucune balise dans les textes, introduction sur une seule page (rendu WeasyPrint, seulement là où il est installé).
 * `open` : ouvre les 5 livres par leur bouton **Open** avec les fichiers locaux, sans serveur ; `live` : même contrôle sur le site publié.
 * `close` : clôt l'action du TODO une fois `live` réussi (ligne `[~]` et fiche).
@@ -1042,7 +1043,7 @@ BOOK = {
 }
 ```
 
-`chapters` porte les titres anglais, un texte par chapitre ; `extra`, les titres propres à une langue, par numéro de chapitre ; `drop`, les titres à retirer ; les 5 langues ont la même forme que `fr`. Une langue absente ou vide (`{}`) n'est pas construite : un livre en français seulement ne porte que `fr`, ses commandes ne touchent pas aux autres langues, et `close` le refuse, son action restant au TODO en `[!]`. Champs facultatifs du poème : `end` (texte où s'arrêter), `replace` (paires de corrections), `stanzas` (débuts des strophes placées après un saut de page), `stanza_lines` (nombre de vers par strophe).
+`chapters` porte les titres anglais (ou ceux de la langue donnée par `titles`, comme l'écrit `adapt`), un texte ou une liste par chapitre ; `extra`, les titres propres à une langue, par numéro de chapitre ; `drop`, les titres à retirer ; les 5 langues ont la même forme que `fr`. Une langue absente ou vide (`{}`) n'est pas construite : un livre en français seulement ne porte que `fr`, ses commandes ne touchent pas aux autres langues, et `close` le refuse, son action restant au TODO en `[!]`. Champs facultatifs du poème : `end` (texte où s'arrêter), `replace` (paires de corrections), `stanzas` (débuts des strophes placées après un saut de page), `stanza_lines` (nombre de vers par strophe).
 
 ## 2\. Sécurité et robustesse
 

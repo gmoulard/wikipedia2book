@@ -72,10 +72,12 @@ def text(value):
     return html.escape(value).replace("{", "&#123;")
 
 
+def form(language, forms, number):
+    return forms[min(PLURALS.get(language, lambda count: count != 1)(number), len(forms) - 1)]
+
+
 def counted(language, kind, number):
-    forms = TEXTS[language][kind]
-    form = PLURALS.get(language, lambda count: count != 1)(number)
-    return f"{number} {forms[min(form, len(forms) - 1)]}"
+    return f"{number} {form(language, TEXTS[language][kind], number)}"
 
 
 def generated_badge(language):
@@ -150,8 +152,10 @@ def theme_tiles(folder, portal, suffix):
     return re.sub(r'<div class="card"(?: style="display:none")?><a href="([a-z0-9-]+)\.html">', tile, portal)
 
 
-def hide_empty_tiles(folder=BOOKS):
+def hide_empty_tiles(folder=BOOKS, languages=None):
     for name, suffix in PORTALS:
+        if languages and (suffix[1:] or "en") not in languages:
+            continue
         path = folder / name
         path.write_text(theme_tiles(folder, path.read_text(encoding="utf-8"), suffix), encoding="utf-8")
 
@@ -174,11 +178,11 @@ def apply_language(folder, language):
     portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, counts, language), encoding="utf-8")
 
 
-def apply(folder=BOOKS):
+def apply(folder=BOOKS, languages=None):
     for language in TEXTS:
-        if contributor_books(language):
+        if (not languages or language in languages) and contributor_books(language):
             apply_language(folder, language)
-    hide_empty_tiles(folder)
+    hide_empty_tiles(folder, languages)
 
 
 if __name__ == "__main__":
