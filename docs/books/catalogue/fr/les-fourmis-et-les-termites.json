@@ -1,0 +1,2563 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-fourmis-et-les-termites",
+   "name": "Les fourmis et les termites",
+   "book_title": "Les fourmis et les termites",
+   "book_subtitle": "Des sociétés de millions d'insectes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Colonies, reines et ouvrières, champignonnières, fourmis légionnaires, termitières géantes : la vie de ces insectes sociaux, les plantes et les bêtes qui en vivent, les savants, les fables et les films.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les fourmis et les termites, deux groupes d'insectes qui vivent en colonies. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur corps, leur vie en société, un genre, une espèce, un allié, un ennemi, un savant ou une œuvre.\n\nHuit chapitres se suivent. Le premier présente la famille des fourmis, le deuxième la vie en société. Les deux suivants réunissent les espèces, puis les coupeuses de feuilles, les légionnaires et les envahisseuses. Le cinquième montre les plantes, les papillons et les mangeurs de fourmis. Le sixième est consacré aux termites, plus proches des blattes que des fourmis. Le septième rassemble les savants et les usages, le dernier les fables, les livres et les films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une fourmi rousse des bois. La dernière page montre des termites souterrains de Formose. La conclusion est « La Colombe et la Fourmi », fable de La Fontaine prise sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les termites ont moins d'articles longs que les fourmis.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Colombe et la Fourmi — Jean de La Fontaine\n\nLe long d’un clair ruisseau buvait une colombe,\nQuand sur l’eau se penchant une fourmis y tombe ;\nEt dans cet océan on eût vu la fourmis\nS’efforcer, mais en vain, de regagner la rive.\nLa colombe aussitôt usa de charité :\nUn brin d’herbe dans l’eau par elle étant jeté,\nCe fut un promontoire où la fourmis arrive.\nElle se sauve. Et là-dessus\nPasse un certain croquant qui marchait les pieds nus :\nCe croquant, par hasard, avait une arbalète.\nDès qu’il voit l’oiseau de Vénus,\nIl le croit en son pot, et déjà lui fait fête.\nTandis qu’à le tuer mon villageois s’apprête,\nLa fourmi le pique au talon.\nLe vilain retourne la tête :\nLa colombe l’entend, part, et tire de long.\nLe souper du croquant avec elle s’envole :\nPoint de pigeon pour une obole.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/La_Colombe_et_la_Fourmi",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Fourmi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi",
+     "selected": true
+    },
+    {
+     "title": "Hymenoptera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hymenoptera",
+     "selected": true
+    },
+    {
+     "title": "Apocrita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apocrita",
+     "selected": true
+    },
+    {
+     "title": "Aculeata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aculeata",
+     "selected": true
+    },
+    {
+     "title": "Myrmécologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrm%C3%A9cologie",
+     "selected": true
+    },
+    {
+     "title": "Reine (insecte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reine_%28insecte%29",
+     "selected": true
+    },
+    {
+     "title": "Acide méthanoïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_m%C3%A9thano%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Glande métapleurale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glande_m%C3%A9tapleurale",
+     "selected": true
+    },
+    {
+     "title": "Jabot social",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jabot_social",
+     "selected": true
+    },
+    {
+     "title": "Fourmilière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmili%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Haidomyrmecini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haidomyrmecini",
+     "selected": true
+    },
+    {
+     "title": "Formiciinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formiciinae",
+     "selected": true
+    },
+    {
+     "title": "Titanomyrma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titanomyrma",
+     "selected": true
+    },
+    {
+     "title": "Ceratomyrmex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceratomyrmex",
+     "selected": true
+    },
+    {
+     "title": "Système de détermination sexuelle haplodiploïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_d%C3%A9termination_sexuelle_haplodiplo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Nothomyrmecia macrops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nothomyrmecia_macrops",
+     "selected": true
+    },
+    {
+     "title": "Martialis heureka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martialis_heureka",
+     "selected": true
+    },
+    {
+     "title": "Myrmicinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmicinae",
+     "selected": true
+    },
+    {
+     "title": "Formicinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formicinae",
+     "selected": true
+    },
+    {
+     "title": "Dolichoderinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolichoderinae",
+     "selected": true
+    },
+    {
+     "title": "Dorylinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorylinae",
+     "selected": true
+    },
+    {
+     "title": "Ectatomminae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ectatomminae",
+     "selected": true
+    },
+    {
+     "title": "Sphecomyrminae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphecomyrminae",
+     "selected": true
+    },
+    {
+     "title": "Eusocialité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eusocialit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Guerre (fourmis)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_%28fourmis%29",
+     "selected": true
+    },
+    {
+     "title": "Supercolonie de fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Supercolonie_de_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Fourmi ailée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_ail%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Phragmose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phragmose",
+     "selected": true
+    },
+    {
+     "title": "Insecte social",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insecte_social",
+     "selected": true
+    },
+    {
+     "title": "Superorganisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Superorganisme",
+     "selected": true
+    },
+    {
+     "title": "Trophallaxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trophallaxie",
+     "selected": true
+    },
+    {
+     "title": "Phéromone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9romone",
+     "selected": true
+    },
+    {
+     "title": "Stigmergie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stigmergie",
+     "selected": true
+    },
+    {
+     "title": "Vol nuptial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vol_nuptial",
+     "selected": true
+    },
+    {
+     "title": "Essaimage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essaimage",
+     "selected": true
+    },
+    {
+     "title": "Polyéthisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poly%C3%A9thisme",
+     "selected": true
+    },
+    {
+     "title": "Sélection de parentèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9lection_de_parent%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "William Donald Hamilton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Donald_Hamilton",
+     "selected": true
+    },
+    {
+     "title": "Supercolonie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Supercolonie",
+     "selected": true
+    },
+    {
+     "title": "Moulin de fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_de_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Intelligence distribuée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intelligence_distribu%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Algorithme de colonies de fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algorithme_de_colonies_de_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Fourmi de Langton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_de_Langton",
+     "selected": true
+    },
+    {
+     "title": "Nécrophorèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9crophor%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Autothyse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autothyse",
+     "selected": true
+    },
+    {
+     "title": "Hydrocarbure cuticulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrocarbure_cuticulaire",
+     "selected": true
+    },
+    {
+     "title": "Sociobiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sociobiologie",
+     "selected": true
+    },
+    {
+     "title": "Lasius niger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasius_niger",
+     "selected": true
+    },
+    {
+     "title": "Lasius flavus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasius_flavus",
+     "selected": true
+    },
+    {
+     "title": "Lasius fuliginosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasius_fuliginosus",
+     "selected": true
+    },
+    {
+     "title": "Lasius neglectus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasius_neglectus",
+     "selected": true
+    },
+    {
+     "title": "Lasius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasius",
+     "selected": true
+    },
+    {
+     "title": "Lasius emarginatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasius_emarginatus",
+     "selected": true
+    },
+    {
+     "title": "Formica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formica",
+     "selected": true
+    },
+    {
+     "title": "Formica rufa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formica_rufa",
+     "selected": true
+    },
+    {
+     "title": "Formica fusca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formica_fusca",
+     "selected": true
+    },
+    {
+     "title": "Formica sanguinea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formica_sanguinea",
+     "selected": true
+    },
+    {
+     "title": "Formica cunicularia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formica_cunicularia",
+     "selected": true
+    },
+    {
+     "title": "Formica paralugubris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formica_paralugubris",
+     "selected": true
+    },
+    {
+     "title": "Camponotus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus",
+     "selected": true
+    },
+    {
+     "title": "Camponotus ligniperdus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus_ligniperdus",
+     "selected": true
+    },
+    {
+     "title": "Camponotus herculeanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus_herculeanus",
+     "selected": true
+    },
+    {
+     "title": "Camponotus vagus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus_vagus",
+     "selected": true
+    },
+    {
+     "title": "Dinomyrmex gigas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinomyrmex_gigas",
+     "selected": true
+    },
+    {
+     "title": "Fourmi ensanglantée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_ensanglant%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Camponotus lateralis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus_lateralis",
+     "selected": true
+    },
+    {
+     "title": "Camponotus saundersi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus_saundersi",
+     "selected": true
+    },
+    {
+     "title": "Camponotus floridanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camponotus_floridanus",
+     "selected": true
+    },
+    {
+     "title": "Messor barbarus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messor_barbarus",
+     "selected": true
+    },
+    {
+     "title": "Messor structor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messor_structor",
+     "selected": true
+    },
+    {
+     "title": "Messor capitatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messor_capitatus",
+     "selected": true
+    },
+    {
+     "title": "Messor (genre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messor_%28genre%29",
+     "selected": true
+    },
+    {
+     "title": "Tetramorium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetramorium",
+     "selected": true
+    },
+    {
+     "title": "Myrmica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmica",
+     "selected": true
+    },
+    {
+     "title": "Myrmica rubra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmica_rubra",
+     "selected": true
+    },
+    {
+     "title": "Myrmica ruginodis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmica_ruginodis",
+     "selected": true
+    },
+    {
+     "title": "Myrmica sabuleti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmica_sabuleti",
+     "selected": true
+    },
+    {
+     "title": "Temnothorax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temnothorax",
+     "selected": true
+    },
+    {
+     "title": "Aphaenogaster senilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphaenogaster_senilis",
+     "selected": true
+    },
+    {
+     "title": "Crematogaster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crematogaster",
+     "selected": true
+    },
+    {
+     "title": "Crematogaster scutellaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crematogaster_scutellaris",
+     "selected": true
+    },
+    {
+     "title": "Pheidole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pheidole",
+     "selected": true
+    },
+    {
+     "title": "Pheidole megacephala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pheidole_megacephala",
+     "selected": true
+    },
+    {
+     "title": "Tapinoma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapinoma",
+     "selected": true
+    },
+    {
+     "title": "Complexe taxonomique de Tapinoma nigerrimum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Complexe_taxonomique_de_Tapinoma_nigerrimum",
+     "selected": true
+    },
+    {
+     "title": "Cataglyphis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataglyphis",
+     "selected": true
+    },
+    {
+     "title": "Cataglyphis bombycina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataglyphis_bombycina",
+     "selected": true
+    },
+    {
+     "title": "Cataglyphis fortis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataglyphis_fortis",
+     "selected": true
+    },
+    {
+     "title": "Solenopsis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solenopsis",
+     "selected": true
+    },
+    {
+     "title": "Fourmi pharaon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_pharaon",
+     "selected": true
+    },
+    {
+     "title": "Dolichoderus quadripunctatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dolichoderus_quadripunctatus",
+     "selected": true
+    },
+    {
+     "title": "Polyrhachis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyrhachis",
+     "selected": true
+    },
+    {
+     "title": "Pogonomyrmex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pogonomyrmex",
+     "selected": true
+    },
+    {
+     "title": "Pogonomyrmex barbatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pogonomyrmex_barbatus",
+     "selected": true
+    },
+    {
+     "title": "Paraponera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paraponera",
+     "selected": true
+    },
+    {
+     "title": "Dinoponera quadriceps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinoponera_quadriceps",
+     "selected": true
+    },
+    {
+     "title": "Dinoponera gigantea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinoponera_gigantea",
+     "selected": true
+    },
+    {
+     "title": "Odontomachus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odontomachus",
+     "selected": true
+    },
+    {
+     "title": "Myrmecia pilosula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecia_pilosula",
+     "selected": true
+    },
+    {
+     "title": "Myrmecia pyriformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecia_pyriformis",
+     "selected": true
+    },
+    {
+     "title": "Myrmecia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecia",
+     "selected": true
+    },
+    {
+     "title": "Cephalotes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cephalotes",
+     "selected": true
+    },
+    {
+     "title": "Pachycondyla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachycondyla",
+     "selected": true
+    },
+    {
+     "title": "Rhytidoponera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhytidoponera",
+     "selected": true
+    },
+    {
+     "title": "Iridomyrmex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iridomyrmex",
+     "selected": true
+    },
+    {
+     "title": "Iridomyrmex purpureus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iridomyrmex_purpureus",
+     "selected": true
+    },
+    {
+     "title": "Myrmicaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmicaria",
+     "selected": true
+    },
+    {
+     "title": "Liometopum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liometopum",
+     "selected": true
+    },
+    {
+     "title": "Nylanderia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nylanderia",
+     "selected": true
+    },
+    {
+     "title": "Atta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atta",
+     "selected": true
+    },
+    {
+     "title": "Atta cephalotes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atta_cephalotes",
+     "selected": true
+    },
+    {
+     "title": "Atta laevigata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atta_laevigata",
+     "selected": true
+    },
+    {
+     "title": "Acromyrmex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acromyrmex",
+     "selected": true
+    },
+    {
+     "title": "Acromyrmex echinatior",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acromyrmex_echinatior",
+     "selected": true
+    },
+    {
+     "title": "Attini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attini",
+     "selected": true
+    },
+    {
+     "title": "Fourmi coupe-feuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_coupe-feuille",
+     "selected": true
+    },
+    {
+     "title": "Leucoagaricus gongylophorus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leucoagaricus_gongylophorus",
+     "selected": true
+    },
+    {
+     "title": "Fourmi légionnaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_l%C3%A9gionnaire",
+     "selected": true
+    },
+    {
+     "title": "Eciton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eciton",
+     "selected": true
+    },
+    {
+     "title": "Eciton burchellii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eciton_burchellii",
+     "selected": true
+    },
+    {
+     "title": "Dorylus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorylus",
+     "selected": true
+    },
+    {
+     "title": "Aenictus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aenictus",
+     "selected": true
+    },
+    {
+     "title": "Oecophylla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oecophylla",
+     "selected": true
+    },
+    {
+     "title": "Oecophylla smaragdina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oecophylla_smaragdina",
+     "selected": true
+    },
+    {
+     "title": "Oecophylla longinoda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oecophylla_longinoda",
+     "selected": true
+    },
+    {
+     "title": "Fourmi pot-de-miel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_pot-de-miel",
+     "selected": true
+    },
+    {
+     "title": "Myrmecocystus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecocystus",
+     "selected": true
+    },
+    {
+     "title": "Fourmi esclavagiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_esclavagiste",
+     "selected": true
+    },
+    {
+     "title": "Polyergus rufescens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyergus_rufescens",
+     "selected": true
+    },
+    {
+     "title": "Harpagoxenus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpagoxenus",
+     "selected": true
+    },
+    {
+     "title": "Tetramorium inquilinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetramorium_inquilinum",
+     "selected": true
+    },
+    {
+     "title": "Linepithema humile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Linepithema_humile",
+     "selected": true
+    },
+    {
+     "title": "Solenopsis invicta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solenopsis_invicta",
+     "selected": true
+    },
+    {
+     "title": "Solenopsis geminata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solenopsis_geminata",
+     "selected": true
+    },
+    {
+     "title": "Wasmannia auropunctata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wasmannia_auropunctata",
+     "selected": true
+    },
+    {
+     "title": "Anoplolepis gracilipes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anoplolepis_gracilipes",
+     "selected": true
+    },
+    {
+     "title": "Paratrechina longicornis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paratrechina_longicornis",
+     "selected": true
+    },
+    {
+     "title": "Pseudomyrmex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudomyrmex",
+     "selected": true
+    },
+    {
+     "title": "Azteca (genre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azteca_%28genre%29",
+     "selected": true
+    },
+    {
+     "title": "Brachymyrmex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brachymyrmex",
+     "selected": true
+    },
+    {
+     "title": "Tetraponera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tetraponera",
+     "selected": true
+    },
+    {
+     "title": "Myrmécophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrm%C3%A9cophilie",
+     "selected": true
+    },
+    {
+     "title": "Myrmécochorie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrm%C3%A9cochorie",
+     "selected": true
+    },
+    {
+     "title": "Domatie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domatie",
+     "selected": true
+    },
+    {
+     "title": "Élaïosome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89la%C3%AFosome",
+     "selected": true
+    },
+    {
+     "title": "Vachellia cornigera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vachellia_cornigera",
+     "selected": true
+    },
+    {
+     "title": "Cecropia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cecropia",
+     "selected": true
+    },
+    {
+     "title": "Myrmecodia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecodia",
+     "selected": true
+    },
+    {
+     "title": "Hydnophytum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydnophytum",
+     "selected": true
+    },
+    {
+     "title": "Jardin de fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Jardin du diable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_du_diable",
+     "selected": true
+    },
+    {
+     "title": "Miellat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miellat",
+     "selected": true
+    },
+    {
+     "title": "Aphididae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphididae",
+     "selected": true
+    },
+    {
+     "title": "Trophobiose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trophobiose",
+     "selected": true
+    },
+    {
+     "title": "Mutualisme (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mutualisme_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Azuré du serpolet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azur%C3%A9_du_serpolet",
+     "selected": true
+    },
+    {
+     "title": "Azuré des mouillères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azur%C3%A9_des_mouill%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Azuré de la croisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azur%C3%A9_de_la_croisette",
+     "selected": true
+    },
+    {
+     "title": "Phengaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phengaris",
+     "selected": true
+    },
+    {
+     "title": "Lycaenidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycaenidae",
+     "selected": true
+    },
+    {
+     "title": "Myrmeleontidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmeleontidae",
+     "selected": true
+    },
+    {
+     "title": "Myrmeleon formicarius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmeleon_formicarius",
+     "selected": true
+    },
+    {
+     "title": "Ophiocordyceps unilateralis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+     "selected": true
+    },
+    {
+     "title": "Ophiocordyceps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ophiocordyceps",
+     "selected": true
+    },
+    {
+     "title": "Dicrocoelium dendriticum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dicrocoelium_dendriticum",
+     "selected": true
+    },
+    {
+     "title": "Phoridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoridae",
+     "selected": true
+    },
+    {
+     "title": "Myrmarachne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmarachne",
+     "selected": true
+    },
+    {
+     "title": "Myrmécomorphisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrm%C3%A9comorphisme",
+     "selected": true
+    },
+    {
+     "title": "Lomechusa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lomechusa",
+     "selected": true
+    },
+    {
+     "title": "Clavigeritae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clavigeritae",
+     "selected": true
+    },
+    {
+     "title": "Paussinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paussinae",
+     "selected": true
+    },
+    {
+     "title": "Mutillidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mutillidae",
+     "selected": true
+    },
+    {
+     "title": "Fourmilier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmilier",
+     "selected": true
+    },
+    {
+     "title": "Tamanoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamanoir",
+     "selected": true
+    },
+    {
+     "title": "Oryctérope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oryct%C3%A9rope",
+     "selected": true
+    },
+    {
+     "title": "Échidné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chidn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pic vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pic_vert",
+     "selected": true
+    },
+    {
+     "title": "Torcol fourmilier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torcol_fourmilier",
+     "selected": true
+    },
+    {
+     "title": "Bain de fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bain_de_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Formicariidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formicariidae",
+     "selected": true
+    },
+    {
+     "title": "Thamnophilidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thamnophilidae",
+     "selected": true
+    },
+    {
+     "title": "Moloch horridus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moloch_horridus",
+     "selected": true
+    },
+    {
+     "title": "Myrmecobius fasciatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecobius_fasciatus",
+     "selected": true
+    },
+    {
+     "title": "Protèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prot%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Priodontes maximus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Priodontes_maximus",
+     "selected": true
+    },
+    {
+     "title": "Myrmecophagidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmecophagidae",
+     "selected": true
+    },
+    {
+     "title": "Zodariidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zodariidae",
+     "selected": true
+    },
+    {
+     "title": "Termite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termite",
+     "selected": true
+    },
+    {
+     "title": "Termitophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termitophilie",
+     "selected": true
+    },
+    {
+     "title": "Blattodea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blattodea",
+     "selected": true
+    },
+    {
+     "title": "Mastotermitidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mastotermitidae",
+     "selected": true
+    },
+    {
+     "title": "Kalotermitidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kalotermitidae",
+     "selected": true
+    },
+    {
+     "title": "Termopsidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termopsidae",
+     "selected": true
+    },
+    {
+     "title": "Termitidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termitidae",
+     "selected": true
+    },
+    {
+     "title": "Macrotermitinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macrotermitinae",
+     "selected": true
+    },
+    {
+     "title": "Nasutitermitinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nasutitermitinae",
+     "selected": true
+    },
+    {
+     "title": "Reticulitermes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reticulitermes",
+     "selected": true
+    },
+    {
+     "title": "Reticulitermes flavipes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reticulitermes_flavipes",
+     "selected": true
+    },
+    {
+     "title": "Amitermes meridionalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amitermes_meridionalis",
+     "selected": true
+    },
+    {
+     "title": "Trinervitermes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trinervitermes",
+     "selected": true
+    },
+    {
+     "title": "Termitière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termiti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Termitomyces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Termitomyces",
+     "selected": true
+    },
+    {
+     "title": "Champignonnière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champignonni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Parabasalia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parabasalia",
+     "selected": true
+    },
+    {
+     "title": "Organisme xylophage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_xylophage",
+     "selected": true
+    },
+    {
+     "title": "Fipronil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fipronil",
+     "selected": true
+    },
+    {
+     "title": "Cercle de fées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cercle_de_f%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Biomimétisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biomim%C3%A9tisme",
+     "selected": true
+    },
+    {
+     "title": "Didjeridoo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Didjeridoo",
+     "selected": true
+    },
+    {
+     "title": "Fourmis habillées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmis_habill%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Fourmi (héraldique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_%28h%C3%A9raldique%29",
+     "selected": true
+    },
+    {
+     "title": "Edward Osborne Wilson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Osborne_Wilson",
+     "selected": true
+    },
+    {
+     "title": "Bert Hölldobler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bert_H%C3%B6lldobler",
+     "selected": true
+    },
+    {
+     "title": "Auguste Forel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Forel",
+     "selected": true
+    },
+    {
+     "title": "William Morton Wheeler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Morton_Wheeler",
+     "selected": true
+    },
+    {
+     "title": "Carlo Emery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carlo_Emery",
+     "selected": true
+    },
+    {
+     "title": "Félix Santschi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Santschi",
+     "selected": true
+    },
+    {
+     "title": "Pierre-André Latreille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Andr%C3%A9_Latreille",
+     "selected": true
+    },
+    {
+     "title": "Pierre Huber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Huber",
+     "selected": true
+    },
+    {
+     "title": "René-Antoine Ferchault de Réaumur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Antoine_Ferchault_de_R%C3%A9aumur",
+     "selected": true
+    },
+    {
+     "title": "John Lubbock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Lubbock",
+     "selected": true
+    },
+    {
+     "title": "Rémy Chauvin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9my_Chauvin",
+     "selected": true
+    },
+    {
+     "title": "Laurent Keller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurent_Keller",
+     "selected": true
+    },
+    {
+     "title": "Audrey Dussutour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Audrey_Dussutour",
+     "selected": true
+    },
+    {
+     "title": "Deborah Gordon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deborah_Gordon",
+     "selected": true
+    },
+    {
+     "title": "Horace Donisthorpe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horace_Donisthorpe",
+     "selected": true
+    },
+    {
+     "title": "Erich Wasmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erich_Wasmann",
+     "selected": true
+    },
+    {
+     "title": "Barry Bolton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barry_Bolton",
+     "selected": true
+    },
+    {
+     "title": "Mary Talbot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Talbot",
+     "selected": true
+    },
+    {
+     "title": "Charles Janet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Janet",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Paul Grassé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Paul_Grass%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Eugène Marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Marais",
+     "selected": true
+    },
+    {
+     "title": "Maurice Maeterlinck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Maeterlinck",
+     "selected": true
+    },
+    {
+     "title": "Marco Dorigo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marco_Dorigo",
+     "selected": true
+    },
+    {
+     "title": "Henry Smeathman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Smeathman",
+     "selected": true
+    },
+    {
+     "title": "AntWeb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/AntWeb",
+     "selected": true
+    },
+    {
+     "title": "Élevage des fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_des_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Entomophagie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entomophagie",
+     "selected": true
+    },
+    {
+     "title": "Escamoles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escamoles",
+     "selected": true
+    },
+    {
+     "title": "Lutte biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutte_biologique",
+     "selected": true
+    },
+    {
+     "title": "Piqûre d'insecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piq%C3%BBre_d%27insecte",
+     "selected": true
+    },
+    {
+     "title": "Justin O. Schmidt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justin_O._Schmidt",
+     "selected": true
+    },
+    {
+     "title": "Insectarium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insectarium",
+     "selected": true
+    },
+    {
+     "title": "La Cigale et la Fourmi (La Fontaine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cigale_et_la_Fourmi_%28La_Fontaine%29",
+     "selected": true
+    },
+    {
+     "title": "La Colombe et la Fourmi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Colombe_et_la_Fourmi",
+     "selected": true
+    },
+    {
+     "title": "La Mouche et la Fourmi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Mouche_et_la_Fourmi",
+     "selected": true
+    },
+    {
+     "title": "Le Jour des fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Jour_des_fourmis",
+     "selected": true
+    },
+    {
+     "title": "La Révolution des fourmis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volution_des_fourmis",
+     "selected": true
+    },
+    {
+     "title": "Bernard Werber",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Werber",
+     "selected": true
+    },
+    {
+     "title": "L'Encyclopédie du savoir relatif et absolu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Encyclop%C3%A9die_du_savoir_relatif_et_absolu",
+     "selected": true
+    },
+    {
+     "title": "Fourmiz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmiz",
+     "selected": true
+    },
+    {
+     "title": "1 001 Pattes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/1_001_Pattes",
+     "selected": true
+    },
+    {
+     "title": "Lucas, fourmi malgré lui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucas%2C_fourmi_malgr%C3%A9_lui",
+     "selected": true
+    },
+    {
+     "title": "Minuscule : La Vie privée des insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minuscule_%3A_La_Vie_priv%C3%A9e_des_insectes",
+     "selected": true
+    },
+    {
+     "title": "Minuscule : La Vallée des fourmis perdues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minuscule_%3A_La_Vall%C3%A9e_des_fourmis_perdues",
+     "selected": true
+    },
+    {
+     "title": "Ant-Man",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ant-Man",
+     "selected": true
+    },
+    {
+     "title": "Ant-Man (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ant-Man_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Henry Pym",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Pym",
+     "selected": true
+    },
+    {
+     "title": "Des monstres attaquent la ville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Des_monstres_attaquent_la_ville",
+     "selected": true
+    },
+    {
+     "title": "Phase IV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phase_IV",
+     "selected": true
+    },
+    {
+     "title": "Quand la Marabunta gronde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quand_la_Marabunta_gronde",
+     "selected": true
+    },
+    {
+     "title": "Marabunta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marabunta",
+     "selected": true
+    },
+    {
+     "title": "L'Empire des fourmis géantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Empire_des_fourmis_g%C3%A9antes",
+     "selected": true
+    },
+    {
+     "title": "Les Fourmis (jeu vidéo, 2000)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Fourmis_%28jeu_vid%C3%A9o%2C_2000%29",
+     "selected": true
+    },
+    {
+     "title": "SimAnt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SimAnt",
+     "selected": true
+    },
+    {
+     "title": "Une fourmi de dix-huit mètres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Une_fourmi_de_dix-huit_m%C3%A8tres",
+     "selected": true
+    },
+    {
+     "title": "Myrmidons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrmidons",
+     "selected": true
+    },
+    {
+     "title": "Éaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89aque",
+     "selected": true
+    },
+    {
+     "title": "Fourmi chercheuse d'or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourmi_chercheuse_d%27or",
+     "selected": true
+    },
+    {
+     "title": "An-Naml",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An-Naml",
+     "selected": true
+    },
+    {
+     "title": "Ondřej Sekora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ond%C5%99ej_Sekora",
+     "selected": true
+    },
+    {
+     "title": "Atomas, la fourmi atomique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atomas%2C_la_fourmi_atomique",
+     "selected": true
+    },
+    {
+     "title": "Tamanoir et Fourmi rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamanoir_et_Fourmi_rouge",
+     "selected": true
+    },
+    {
+     "title": "Grounded",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grounded",
+     "selected": true
+    },
+    {
+     "title": "La Citadelle assiégée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Citadelle_assi%C3%A9g%C3%A9e",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les fourmis : corps et famille",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fourmi",
+      "fr:title:hymenoptera",
+      "fr:title:apocrita",
+      "fr:title:aculeata",
+      "fr:title:myrmécologie",
+      "fr:title:reine (insecte)",
+      "fr:title:acide méthanoïque",
+      "fr:title:glande métapleurale",
+      "fr:title:jabot social",
+      "fr:title:fourmilière",
+      "fr:title:haidomyrmecini",
+      "fr:title:formiciinae",
+      "fr:title:titanomyrma",
+      "fr:title:ceratomyrmex",
+      "fr:title:système de détermination sexuelle haplodiploïde",
+      "fr:title:nothomyrmecia macrops",
+      "fr:title:martialis heureka",
+      "fr:title:myrmicinae",
+      "fr:title:formicinae",
+      "fr:title:dolichoderinae",
+      "fr:title:dorylinae",
+      "fr:title:ectatomminae",
+      "fr:title:sphecomyrminae"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La vie en société",
+     "level": 1,
+     "article_keys": [
+      "fr:title:eusocialité",
+      "fr:title:guerre (fourmis)",
+      "fr:title:supercolonie de fourmis",
+      "fr:title:fourmi ailée",
+      "fr:title:phragmose",
+      "fr:title:insecte social",
+      "fr:title:superorganisme",
+      "fr:title:trophallaxie",
+      "fr:title:phéromone",
+      "fr:title:stigmergie",
+      "fr:title:vol nuptial",
+      "fr:title:essaimage",
+      "fr:title:polyéthisme",
+      "fr:title:sélection de parentèle",
+      "fr:title:william donald hamilton",
+      "fr:title:supercolonie",
+      "fr:title:moulin de fourmis",
+      "fr:title:intelligence distribuée",
+      "fr:title:algorithme de colonies de fourmis",
+      "fr:title:fourmi de langton",
+      "fr:title:nécrophorèse",
+      "fr:title:autothyse",
+      "fr:title:hydrocarbure cuticulaire",
+      "fr:title:sociobiologie"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Espèces et genres de fourmis",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lasius niger",
+      "fr:title:lasius flavus",
+      "fr:title:lasius fuliginosus",
+      "fr:title:lasius neglectus",
+      "fr:title:lasius",
+      "fr:title:lasius emarginatus",
+      "fr:title:formica",
+      "fr:title:formica rufa",
+      "fr:title:formica fusca",
+      "fr:title:formica sanguinea",
+      "fr:title:formica cunicularia",
+      "fr:title:formica paralugubris",
+      "fr:title:camponotus",
+      "fr:title:camponotus ligniperdus",
+      "fr:title:camponotus herculeanus",
+      "fr:title:camponotus vagus",
+      "fr:title:dinomyrmex gigas",
+      "fr:title:fourmi ensanglantée",
+      "fr:title:camponotus lateralis",
+      "fr:title:camponotus saundersi",
+      "fr:title:camponotus floridanus",
+      "fr:title:messor barbarus",
+      "fr:title:messor structor",
+      "fr:title:messor capitatus",
+      "fr:title:messor (genre)",
+      "fr:title:tetramorium",
+      "fr:title:myrmica",
+      "fr:title:myrmica rubra",
+      "fr:title:myrmica ruginodis",
+      "fr:title:myrmica sabuleti",
+      "fr:title:temnothorax",
+      "fr:title:aphaenogaster senilis",
+      "fr:title:crematogaster",
+      "fr:title:crematogaster scutellaris",
+      "fr:title:pheidole",
+      "fr:title:pheidole megacephala",
+      "fr:title:tapinoma",
+      "fr:title:complexe taxonomique de tapinoma nigerrimum",
+      "fr:title:cataglyphis",
+      "fr:title:cataglyphis bombycina",
+      "fr:title:cataglyphis fortis",
+      "fr:title:solenopsis",
+      "fr:title:fourmi pharaon",
+      "fr:title:dolichoderus quadripunctatus",
+      "fr:title:polyrhachis",
+      "fr:title:pogonomyrmex",
+      "fr:title:pogonomyrmex barbatus",
+      "fr:title:paraponera",
+      "fr:title:dinoponera quadriceps",
+      "fr:title:dinoponera gigantea",
+      "fr:title:odontomachus",
+      "fr:title:myrmecia pilosula",
+      "fr:title:myrmecia pyriformis",
+      "fr:title:myrmecia",
+      "fr:title:cephalotes",
+      "fr:title:pachycondyla",
+      "fr:title:rhytidoponera",
+      "fr:title:iridomyrmex",
+      "fr:title:iridomyrmex purpureus",
+      "fr:title:myrmicaria",
+      "fr:title:liometopum",
+      "fr:title:nylanderia"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Coupeuses de feuilles, légionnaires et envahisseuses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:atta",
+      "fr:title:atta cephalotes",
+      "fr:title:atta laevigata",
+      "fr:title:acromyrmex",
+      "fr:title:acromyrmex echinatior",
+      "fr:title:attini",
+      "fr:title:fourmi coupe-feuille",
+      "fr:title:leucoagaricus gongylophorus",
+      "fr:title:fourmi légionnaire",
+      "fr:title:eciton",
+      "fr:title:eciton burchellii",
+      "fr:title:dorylus",
+      "fr:title:aenictus",
+      "fr:title:oecophylla",
+      "fr:title:oecophylla smaragdina",
+      "fr:title:oecophylla longinoda",
+      "fr:title:fourmi pot-de-miel",
+      "fr:title:myrmecocystus",
+      "fr:title:fourmi esclavagiste",
+      "fr:title:polyergus rufescens",
+      "fr:title:harpagoxenus",
+      "fr:title:tetramorium inquilinum",
+      "fr:title:linepithema humile",
+      "fr:title:solenopsis invicta",
+      "fr:title:solenopsis geminata",
+      "fr:title:wasmannia auropunctata",
+      "fr:title:anoplolepis gracilipes",
+      "fr:title:paratrechina longicornis",
+      "fr:title:pseudomyrmex",
+      "fr:title:azteca (genre)",
+      "fr:title:brachymyrmex",
+      "fr:title:tetraponera"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Alliés, ennemis et plantes à fourmis",
+     "level": 1,
+     "article_keys": [
+      "fr:title:myrmécophilie",
+      "fr:title:myrmécochorie",
+      "fr:title:domatie",
+      "fr:title:élaïosome",
+      "fr:title:vachellia cornigera",
+      "fr:title:cecropia",
+      "fr:title:myrmecodia",
+      "fr:title:hydnophytum",
+      "fr:title:jardin de fourmis",
+      "fr:title:jardin du diable",
+      "fr:title:miellat",
+      "fr:title:aphididae",
+      "fr:title:trophobiose",
+      "fr:title:mutualisme (biologie)",
+      "fr:title:azuré du serpolet",
+      "fr:title:azuré des mouillères",
+      "fr:title:azuré de la croisette",
+      "fr:title:phengaris",
+      "fr:title:lycaenidae",
+      "fr:title:myrmeleontidae",
+      "fr:title:myrmeleon formicarius",
+      "fr:title:ophiocordyceps unilateralis",
+      "fr:title:ophiocordyceps",
+      "fr:title:dicrocoelium dendriticum",
+      "fr:title:phoridae",
+      "fr:title:myrmarachne",
+      "fr:title:myrmécomorphisme",
+      "fr:title:lomechusa",
+      "fr:title:clavigeritae",
+      "fr:title:paussinae",
+      "fr:title:mutillidae",
+      "fr:title:fourmilier",
+      "fr:title:tamanoir",
+      "fr:title:oryctérope",
+      "fr:title:échidné",
+      "fr:title:pic vert",
+      "fr:title:torcol fourmilier",
+      "fr:title:bain de fourmis",
+      "fr:title:formicariidae",
+      "fr:title:thamnophilidae",
+      "fr:title:moloch horridus",
+      "fr:title:myrmecobius fasciatus",
+      "fr:title:protèle",
+      "fr:title:priodontes maximus",
+      "fr:title:myrmecophagidae",
+      "fr:title:zodariidae"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les termites",
+     "level": 1,
+     "article_keys": [
+      "fr:title:termite",
+      "fr:title:termitophilie",
+      "fr:title:blattodea",
+      "fr:title:mastotermitidae",
+      "fr:title:kalotermitidae",
+      "fr:title:termopsidae",
+      "fr:title:termitidae",
+      "fr:title:macrotermitinae",
+      "fr:title:nasutitermitinae",
+      "fr:title:reticulitermes",
+      "fr:title:reticulitermes flavipes",
+      "fr:title:amitermes meridionalis",
+      "fr:title:trinervitermes",
+      "fr:title:termitière",
+      "fr:title:termitomyces",
+      "fr:title:champignonnière",
+      "fr:title:parabasalia",
+      "fr:title:organisme xylophage",
+      "fr:title:fipronil",
+      "fr:title:cercle de fées",
+      "fr:title:biomimétisme",
+      "fr:title:didjeridoo"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les savants et les hommes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fourmis habillées",
+      "fr:title:fourmi (héraldique)",
+      "fr:title:edward osborne wilson",
+      "fr:title:bert hölldobler",
+      "fr:title:auguste forel",
+      "fr:title:william morton wheeler",
+      "fr:title:carlo emery",
+      "fr:title:félix santschi",
+      "fr:title:pierre-andré latreille",
+      "fr:title:pierre huber",
+      "fr:title:rené-antoine ferchault de réaumur",
+      "fr:title:john lubbock",
+      "fr:title:rémy chauvin",
+      "fr:title:laurent keller",
+      "fr:title:audrey dussutour",
+      "fr:title:deborah gordon",
+      "fr:title:horace donisthorpe",
+      "fr:title:erich wasmann",
+      "fr:title:barry bolton",
+      "fr:title:mary talbot",
+      "fr:title:charles janet",
+      "fr:title:pierre-paul grassé",
+      "fr:title:eugène marais",
+      "fr:title:maurice maeterlinck",
+      "fr:title:marco dorigo",
+      "fr:title:henry smeathman",
+      "fr:title:antweb",
+      "fr:title:élevage des fourmis",
+      "fr:title:entomophagie",
+      "fr:title:escamoles",
+      "fr:title:lutte biologique",
+      "fr:title:piqûre d'insecte",
+      "fr:title:justin o. schmidt",
+      "fr:title:insectarium"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Fables, livres et films",
+     "level": 1,
+     "article_keys": [
+      "fr:title:la cigale et la fourmi (la fontaine)",
+      "fr:title:la colombe et la fourmi",
+      "fr:title:la mouche et la fourmi",
+      "fr:title:le jour des fourmis",
+      "fr:title:la révolution des fourmis",
+      "fr:title:bernard werber",
+      "fr:title:l'encyclopédie du savoir relatif et absolu",
+      "fr:title:fourmiz",
+      "fr:title:1 001 pattes",
+      "fr:title:lucas, fourmi malgré lui",
+      "fr:title:minuscule : la vie privée des insectes",
+      "fr:title:minuscule : la vallée des fourmis perdues",
+      "fr:title:ant-man",
+      "fr:title:ant-man (film)",
+      "fr:title:henry pym",
+      "fr:title:des monstres attaquent la ville",
+      "fr:title:phase iv",
+      "fr:title:quand la marabunta gronde",
+      "fr:title:marabunta",
+      "fr:title:l'empire des fourmis géantes",
+      "fr:title:les fourmis (jeu vidéo, 2000)",
+      "fr:title:simant",
+      "fr:title:une fourmi de dix-huit mètres",
+      "fr:title:myrmidons",
+      "fr:title:éaque",
+      "fr:title:fourmi chercheuse d'or",
+      "fr:title:an-naml",
+      "fr:title:ondřej sekora",
+      "fr:title:atomas, la fourmi atomique",
+      "fr:title:tamanoir et fourmi rouge",
+      "fr:title:grounded",
+      "fr:title:la citadelle assiégée"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:fourmi",
+    "fr:title:hymenoptera",
+    "fr:title:apocrita",
+    "fr:title:aculeata",
+    "fr:title:myrmécologie",
+    "fr:title:reine (insecte)",
+    "fr:title:acide méthanoïque",
+    "fr:title:glande métapleurale",
+    "fr:title:jabot social",
+    "fr:title:fourmilière",
+    "fr:title:haidomyrmecini",
+    "fr:title:formiciinae",
+    "fr:title:titanomyrma",
+    "fr:title:ceratomyrmex",
+    "fr:title:système de détermination sexuelle haplodiploïde",
+    "fr:title:nothomyrmecia macrops",
+    "fr:title:martialis heureka",
+    "fr:title:myrmicinae",
+    "fr:title:formicinae",
+    "fr:title:dolichoderinae",
+    "fr:title:dorylinae",
+    "fr:title:ectatomminae",
+    "fr:title:sphecomyrminae",
+    "fr:title:eusocialité",
+    "fr:title:guerre (fourmis)",
+    "fr:title:supercolonie de fourmis",
+    "fr:title:fourmi ailée",
+    "fr:title:phragmose",
+    "fr:title:insecte social",
+    "fr:title:superorganisme",
+    "fr:title:trophallaxie",
+    "fr:title:phéromone",
+    "fr:title:stigmergie",
+    "fr:title:vol nuptial",
+    "fr:title:essaimage",
+    "fr:title:polyéthisme",
+    "fr:title:sélection de parentèle",
+    "fr:title:william donald hamilton",
+    "fr:title:supercolonie",
+    "fr:title:moulin de fourmis",
+    "fr:title:intelligence distribuée",
+    "fr:title:algorithme de colonies de fourmis",
+    "fr:title:fourmi de langton",
+    "fr:title:nécrophorèse",
+    "fr:title:autothyse",
+    "fr:title:hydrocarbure cuticulaire",
+    "fr:title:sociobiologie",
+    "fr:title:lasius niger",
+    "fr:title:lasius flavus",
+    "fr:title:lasius fuliginosus",
+    "fr:title:lasius neglectus",
+    "fr:title:lasius",
+    "fr:title:lasius emarginatus",
+    "fr:title:formica",
+    "fr:title:formica rufa",
+    "fr:title:formica fusca",
+    "fr:title:formica sanguinea",
+    "fr:title:formica cunicularia",
+    "fr:title:formica paralugubris",
+    "fr:title:camponotus",
+    "fr:title:camponotus ligniperdus",
+    "fr:title:camponotus herculeanus",
+    "fr:title:camponotus vagus",
+    "fr:title:dinomyrmex gigas",
+    "fr:title:fourmi ensanglantée",
+    "fr:title:camponotus lateralis",
+    "fr:title:camponotus saundersi",
+    "fr:title:camponotus floridanus",
+    "fr:title:messor barbarus",
+    "fr:title:messor structor",
+    "fr:title:messor capitatus",
+    "fr:title:messor (genre)",
+    "fr:title:tetramorium",
+    "fr:title:myrmica",
+    "fr:title:myrmica rubra",
+    "fr:title:myrmica ruginodis",
+    "fr:title:myrmica sabuleti",
+    "fr:title:temnothorax",
+    "fr:title:aphaenogaster senilis",
+    "fr:title:crematogaster",
+    "fr:title:crematogaster scutellaris",
+    "fr:title:pheidole",
+    "fr:title:pheidole megacephala",
+    "fr:title:tapinoma",
+    "fr:title:complexe taxonomique de tapinoma nigerrimum",
+    "fr:title:cataglyphis",
+    "fr:title:cataglyphis bombycina",
+    "fr:title:cataglyphis fortis",
+    "fr:title:solenopsis",
+    "fr:title:fourmi pharaon",
+    "fr:title:dolichoderus quadripunctatus",
+    "fr:title:polyrhachis",
+    "fr:title:pogonomyrmex",
+    "fr:title:pogonomyrmex barbatus",
+    "fr:title:paraponera",
+    "fr:title:dinoponera quadriceps",
+    "fr:title:dinoponera gigantea",
+    "fr:title:odontomachus",
+    "fr:title:myrmecia pilosula",
+    "fr:title:myrmecia pyriformis",
+    "fr:title:myrmecia",
+    "fr:title:cephalotes",
+    "fr:title:pachycondyla",
+    "fr:title:rhytidoponera",
+    "fr:title:iridomyrmex",
+    "fr:title:iridomyrmex purpureus",
+    "fr:title:myrmicaria",
+    "fr:title:liometopum",
+    "fr:title:nylanderia",
+    "fr:title:atta",
+    "fr:title:atta cephalotes",
+    "fr:title:atta laevigata",
+    "fr:title:acromyrmex",
+    "fr:title:acromyrmex echinatior",
+    "fr:title:attini",
+    "fr:title:fourmi coupe-feuille",
+    "fr:title:leucoagaricus gongylophorus",
+    "fr:title:fourmi légionnaire",
+    "fr:title:eciton",
+    "fr:title:eciton burchellii",
+    "fr:title:dorylus",
+    "fr:title:aenictus",
+    "fr:title:oecophylla",
+    "fr:title:oecophylla smaragdina",
+    "fr:title:oecophylla longinoda",
+    "fr:title:fourmi pot-de-miel",
+    "fr:title:myrmecocystus",
+    "fr:title:fourmi esclavagiste",
+    "fr:title:polyergus rufescens",
+    "fr:title:harpagoxenus",
+    "fr:title:tetramorium inquilinum",
+    "fr:title:linepithema humile",
+    "fr:title:solenopsis invicta",
+    "fr:title:solenopsis geminata",
+    "fr:title:wasmannia auropunctata",
+    "fr:title:anoplolepis gracilipes",
+    "fr:title:paratrechina longicornis",
+    "fr:title:pseudomyrmex",
+    "fr:title:azteca (genre)",
+    "fr:title:brachymyrmex",
+    "fr:title:tetraponera",
+    "fr:title:myrmécophilie",
+    "fr:title:myrmécochorie",
+    "fr:title:domatie",
+    "fr:title:élaïosome",
+    "fr:title:vachellia cornigera",
+    "fr:title:cecropia",
+    "fr:title:myrmecodia",
+    "fr:title:hydnophytum",
+    "fr:title:jardin de fourmis",
+    "fr:title:jardin du diable",
+    "fr:title:miellat",
+    "fr:title:aphididae",
+    "fr:title:trophobiose",
+    "fr:title:mutualisme (biologie)",
+    "fr:title:azuré du serpolet",
+    "fr:title:azuré des mouillères",
+    "fr:title:azuré de la croisette",
+    "fr:title:phengaris",
+    "fr:title:lycaenidae",
+    "fr:title:myrmeleontidae",
+    "fr:title:myrmeleon formicarius",
+    "fr:title:ophiocordyceps unilateralis",
+    "fr:title:ophiocordyceps",
+    "fr:title:dicrocoelium dendriticum",
+    "fr:title:phoridae",
+    "fr:title:myrmarachne",
+    "fr:title:myrmécomorphisme",
+    "fr:title:lomechusa",
+    "fr:title:clavigeritae",
+    "fr:title:paussinae",
+    "fr:title:mutillidae",
+    "fr:title:fourmilier",
+    "fr:title:tamanoir",
+    "fr:title:oryctérope",
+    "fr:title:échidné",
+    "fr:title:pic vert",
+    "fr:title:torcol fourmilier",
+    "fr:title:bain de fourmis",
+    "fr:title:formicariidae",
+    "fr:title:thamnophilidae",
+    "fr:title:moloch horridus",
+    "fr:title:myrmecobius fasciatus",
+    "fr:title:protèle",
+    "fr:title:priodontes maximus",
+    "fr:title:myrmecophagidae",
+    "fr:title:zodariidae",
+    "fr:title:termite",
+    "fr:title:termitophilie",
+    "fr:title:blattodea",
+    "fr:title:mastotermitidae",
+    "fr:title:kalotermitidae",
+    "fr:title:termopsidae",
+    "fr:title:termitidae",
+    "fr:title:macrotermitinae",
+    "fr:title:nasutitermitinae",
+    "fr:title:reticulitermes",
+    "fr:title:reticulitermes flavipes",
+    "fr:title:amitermes meridionalis",
+    "fr:title:trinervitermes",
+    "fr:title:termitière",
+    "fr:title:termitomyces",
+    "fr:title:champignonnière",
+    "fr:title:parabasalia",
+    "fr:title:organisme xylophage",
+    "fr:title:fipronil",
+    "fr:title:cercle de fées",
+    "fr:title:biomimétisme",
+    "fr:title:didjeridoo",
+    "fr:title:fourmis habillées",
+    "fr:title:fourmi (héraldique)",
+    "fr:title:edward osborne wilson",
+    "fr:title:bert hölldobler",
+    "fr:title:auguste forel",
+    "fr:title:william morton wheeler",
+    "fr:title:carlo emery",
+    "fr:title:félix santschi",
+    "fr:title:pierre-andré latreille",
+    "fr:title:pierre huber",
+    "fr:title:rené-antoine ferchault de réaumur",
+    "fr:title:john lubbock",
+    "fr:title:rémy chauvin",
+    "fr:title:laurent keller",
+    "fr:title:audrey dussutour",
+    "fr:title:deborah gordon",
+    "fr:title:horace donisthorpe",
+    "fr:title:erich wasmann",
+    "fr:title:barry bolton",
+    "fr:title:mary talbot",
+    "fr:title:charles janet",
+    "fr:title:pierre-paul grassé",
+    "fr:title:eugène marais",
+    "fr:title:maurice maeterlinck",
+    "fr:title:marco dorigo",
+    "fr:title:henry smeathman",
+    "fr:title:antweb",
+    "fr:title:élevage des fourmis",
+    "fr:title:entomophagie",
+    "fr:title:escamoles",
+    "fr:title:lutte biologique",
+    "fr:title:piqûre d'insecte",
+    "fr:title:justin o. schmidt",
+    "fr:title:insectarium",
+    "fr:title:la cigale et la fourmi (la fontaine)",
+    "fr:title:la colombe et la fourmi",
+    "fr:title:la mouche et la fourmi",
+    "fr:title:le jour des fourmis",
+    "fr:title:la révolution des fourmis",
+    "fr:title:bernard werber",
+    "fr:title:l'encyclopédie du savoir relatif et absolu",
+    "fr:title:fourmiz",
+    "fr:title:1 001 pattes",
+    "fr:title:lucas, fourmi malgré lui",
+    "fr:title:minuscule : la vie privée des insectes",
+    "fr:title:minuscule : la vallée des fourmis perdues",
+    "fr:title:ant-man",
+    "fr:title:ant-man (film)",
+    "fr:title:henry pym",
+    "fr:title:des monstres attaquent la ville",
+    "fr:title:phase iv",
+    "fr:title:quand la marabunta gronde",
+    "fr:title:marabunta",
+    "fr:title:l'empire des fourmis géantes",
+    "fr:title:les fourmis (jeu vidéo, 2000)",
+    "fr:title:simant",
+    "fr:title:une fourmi de dix-huit mètres",
+    "fr:title:myrmidons",
+    "fr:title:éaque",
+    "fr:title:fourmi chercheuse d'or",
+    "fr:title:an-naml",
+    "fr:title:ondřej sekora",
+    "fr:title:atomas, la fourmi atomique",
+    "fr:title:tamanoir et fourmi rouge",
+    "fr:title:grounded",
+    "fr:title:la citadelle assiégée"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Formica_rufa_a1.jpg",
+    "title": "Formica_rufa_a1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Coptotermes_formosanus_shiraki_USGov_k8204-7.jpg",
+    "title": "Coptotermes_formosanus_shiraki_USGov_k8204-7.jpg"
+   }
+  }
+ ]
+}
