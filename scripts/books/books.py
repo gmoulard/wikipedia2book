@@ -434,11 +434,21 @@ def card(language, slug, details, cover, open_label, articles):
     )
 
 
-def set_portal_count(page, theme, count):
-    page, changed = re.subn(rf'(<a href="{re.escape(theme)}\.html">.*?</a><p>)\d+( )', rf"\g<1>{count}\g<2>", page)
+def book_total(folder, language, portal):
+    suffix = "" if language == "en" else f".{language}"
+    themes = re.findall(r'<a href="([a-z0-9-]+)\.html">.*?</a><p>\d+ ', portal)
+    pages = [(folder / f"{theme}{suffix}.md").read_text(encoding="utf-8") for theme in themes]
+    return len({address for page in pages for address in re.findall(r'<div class="card"><a href="([^"]*)"', page)})
+
+
+def set_portal_counts(portal, theme, count, total):
+    portal, changed = re.subn(rf'(<a href="{re.escape(theme)}\.html">.*?</a><p>)\d+( )', rf"\g<1>{count}\g<2>", portal)
     if changed != 1:
         raise SystemExit(f"compteur du thème {theme} introuvable sur le portail")
-    return page
+    portal, changed = re.subn(r"\*\*\d+( \w+)\*\*", rf"**{total}\g<1>**", portal, count=1)
+    if changed != 1:
+        raise SystemExit("total des livres introuvable sur le portail")
+    return portal
 
 
 def build(book):
@@ -480,7 +490,8 @@ def build(book):
         page = "".join(rows)
         theme_path.write_text(page, encoding="utf-8")
         portal = portal_path.read_text(encoding="utf-8")
-        portal_path.write_text(set_portal_count(portal, theme, page.count('<div class="card">')), encoding="utf-8")
+        portal = set_portal_counts(portal, theme, page.count('<div class="card">'), book_total(book.books, language, portal))
+        portal_path.write_text(portal, encoding="utf-8")
         print(language, text["slug"], sum(map(len, chapters)), "articles, introduction de", words, "mots")
 
 
