@@ -14,7 +14,7 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # NE PAS retirer MALLOC_ARENA_MAX : sans lui, la glibc ouvre une réserve de mémoire par fil d'exécution (téléchargements, recompositions) et le serveur garde des centaines de Mo inutilisés.
 ENV PYTHONDONTWRITEBYTECODE=1 \
