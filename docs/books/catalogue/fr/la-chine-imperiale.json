@@ -1,0 +1,2581 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-chine-imperiale",
+   "name": "La Chine impériale",
+   "book_title": "La Chine impériale",
+   "book_subtitle": "Des Qin aux Qing",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "De 221 av. J.-C. à 1912, des empereurs gouvernent la Chine. L'armée de terre cuite, les Han, la poésie des Tang, l'imprimerie, les Mongols, la Cité interdite et Cixi.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte la Chine impériale, de l'unification par les Qin en 221 av. J.-C. à l'abdication du dernier empereur Qing en 1912. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : chacun porte sur une dynastie, un empereur, un penseur, une guerre, une ville, une invention, un monument ou un livre.\n\nHuit chapitres suivent l'ordre du temps. Le premier part des Royaumes combattants et présente Qin Shi Huang, son armée de terre cuite et la Grande Muraille. Viennent ensuite les Han et les royaumes qui leur succèdent, puis les Sui et les Tang avec leurs poètes, les Song et leurs inventions, les Mongols avec Kubilai Khan et Marco Polo, les Ming avec la Cité interdite et Zheng He. Les deux derniers suivent les Qing, de Kangxi à Puyi.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la Grande Muraille à Jinshanling, et la dernière page l'armée de terre cuite, près de Xi'an. La conclusion est « La Fleur rouge », poème en prose que Judith Gautier publie en 1867 dans « Le Livre de jade » et présente comme inspiré de Li Bai, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les noms chinois suivent la transcription de chaque article.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Fleur rouge, selon Li-Taï-Pé — Judith Gautier\n\nEn travaillant tristement près de ma fenêtre, je me suis piquée au doigt ; et la fleur blanche que je brodais est devenue une fleur rouge.\n\nAlors j’ai songé brusquement à celui qui est parti pour combattre les révoltés ; j’ai pensé que son sang coulait aussi, et des larmes sont tombées de mes yeux.\n\nMais j’ai cru entendre le bruit des pas de son cheval, et je me suis levée toute joyeuse ; c’était mon cœur qui, en battant trop vite, imitait le bruit des pas de son cheval.\n\nJe me suis remise à mon ouvrage près de la fenêtre, et mes larmes ont brodé de perles l’étoffe tendue sur le métier.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Livre_de_jade_(1867)/La_Guerre/La_Fleur_rouge",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Histoire de la Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Chine",
+     "selected": true
+    },
+    {
+     "title": "Chronologie des dynasties chinoises",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chronologie_des_dynasties_chinoises",
+     "selected": true
+    },
+    {
+     "title": "Empereur de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empereur_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Mandat du Ciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandat_du_Ciel",
+     "selected": true
+    },
+    {
+     "title": "Période des Royaumes combattants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9riode_des_Royaumes_combattants",
+     "selected": true
+    },
+    {
+     "title": "État de Qin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_de_Qin",
+     "selected": true
+    },
+    {
+     "title": "Shang Yang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shang_Yang",
+     "selected": true
+    },
+    {
+     "title": "Légisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gisme",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Qin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Qin",
+     "selected": true
+    },
+    {
+     "title": "Qin Shi Huang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qin_Shi_Huang",
+     "selected": true
+    },
+    {
+     "title": "Li Si",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Si",
+     "selected": true
+    },
+    {
+     "title": "Mausolée de l'empereur Qin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_de_l%27empereur_Qin",
+     "selected": true
+    },
+    {
+     "title": "Armée de terre cuite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_de_terre_cuite",
+     "selected": true
+    },
+    {
+     "title": "Incendie des livres et enterrement des lettrés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incendie_des_livres_et_enterrement_des_lettr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Palais Epang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_Epang",
+     "selected": true
+    },
+    {
+     "title": "Canal Lingqu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_Lingqu",
+     "selected": true
+    },
+    {
+     "title": "Xianyang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xianyang",
+     "selected": true
+    },
+    {
+     "title": "Meng Tian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meng_Tian",
+     "selected": true
+    },
+    {
+     "title": "Soulèvement de Dazexiang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_de_Dazexiang",
+     "selected": true
+    },
+    {
+     "title": "Qin Er Shi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qin_Er_Shi",
+     "selected": true
+    },
+    {
+     "title": "Zhao Gao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhao_Gao",
+     "selected": true
+    },
+    {
+     "title": "Xiang Yu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xiang_Yu",
+     "selected": true
+    },
+    {
+     "title": "Guerre Chu-Han",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_Chu-Han",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Gaixia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gaixia",
+     "selected": true
+    },
+    {
+     "title": "Grande Muraille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Muraille",
+     "selected": true
+    },
+    {
+     "title": "Sima Qian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sima_Qian",
+     "selected": true
+    },
+    {
+     "title": "Shiji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shiji",
+     "selected": true
+    },
+    {
+     "title": "Guerres d'unification de Qin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_d%27unification_de_Qin",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Han",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Han",
+     "selected": true
+    },
+    {
+     "title": "Han Gaozu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Han_Gaozu",
+     "selected": true
+    },
+    {
+     "title": "Lü Zhi (impératrice)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%BC_Zhi_%28imp%C3%A9ratrice%29",
+     "selected": true
+    },
+    {
+     "title": "Han Wendi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Han_Wendi",
+     "selected": true
+    },
+    {
+     "title": "Rébellion des sept États",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9bellion_des_sept_%C3%89tats",
+     "selected": true
+    },
+    {
+     "title": "Han Wudi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Han_Wudi",
+     "selected": true
+    },
+    {
+     "title": "Chang'an",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chang%27an",
+     "selected": true
+    },
+    {
+     "title": "Luoyang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luoyang",
+     "selected": true
+    },
+    {
+     "title": "Confucianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confucianisme",
+     "selected": true
+    },
+    {
+     "title": "Dong Zhongshu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dong_Zhongshu",
+     "selected": true
+    },
+    {
+     "title": "Zhang Qian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhang_Qian",
+     "selected": true
+    },
+    {
+     "title": "Route de la soie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_de_la_soie",
+     "selected": true
+    },
+    {
+     "title": "Xiongnu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xiongnu",
+     "selected": true
+    },
+    {
+     "title": "Guerre entre la dynastie Han et les Xiongnu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_entre_la_dynastie_Han_et_les_Xiongnu",
+     "selected": true
+    },
+    {
+     "title": "Protectorat des Régions de l'Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protectorat_des_R%C3%A9gions_de_l%27Ouest",
+     "selected": true
+    },
+    {
+     "title": "Ban Chao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ban_Chao",
+     "selected": true
+    },
+    {
+     "title": "Ban Zhao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ban_Zhao",
+     "selected": true
+    },
+    {
+     "title": "Ban Gu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ban_Gu",
+     "selected": true
+    },
+    {
+     "title": "Livre des Han",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Livre_des_Han",
+     "selected": true
+    },
+    {
+     "title": "Mawangdui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mawangdui",
+     "selected": true
+    },
+    {
+     "title": "Wang Mang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wang_Mang",
+     "selected": true
+    },
+    {
+     "title": "Han Guang Wudi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Han_Guang_Wudi",
+     "selected": true
+    },
+    {
+     "title": "Cai Lun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cai_Lun",
+     "selected": true
+    },
+    {
+     "title": "Zhang Heng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhang_Heng",
+     "selected": true
+    },
+    {
+     "title": "Nanyue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanyue",
+     "selected": true
+    },
+    {
+     "title": "Sœurs Trung",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C5%93urs_Trung",
+     "selected": true
+    },
+    {
+     "title": "Rébellion des Turbans jaunes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9bellion_des_Turbans_jaunes",
+     "selected": true
+    },
+    {
+     "title": "Cao Cao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cao_Cao",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Falaise rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Falaise_rouge",
+     "selected": true
+    },
+    {
+     "title": "Trois Royaumes de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_Royaumes_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "Liu Bei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liu_Bei",
+     "selected": true
+    },
+    {
+     "title": "Zhuge Liang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhuge_Liang",
+     "selected": true
+    },
+    {
+     "title": "Sun Quan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sun_Quan",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Jin (265-420)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Jin_%28265-420%29",
+     "selected": true
+    },
+    {
+     "title": "Seize Royaumes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seize_Royaumes",
+     "selected": true
+    },
+    {
+     "title": "Dynasties du Sud et du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynasties_du_Sud_et_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Wei du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Wei_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Xianbei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xianbei",
+     "selected": true
+    },
+    {
+     "title": "Temple du Cheval blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temple_du_Cheval_blanc",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Yungang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_Yungang",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Longmen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_Longmen",
+     "selected": true
+    },
+    {
+     "title": "Wang Xizhi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wang_Xizhi",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Sui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Sui",
+     "selected": true
+    },
+    {
+     "title": "Sui Wendi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sui_Wendi",
+     "selected": true
+    },
+    {
+     "title": "Sui Yangdi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sui_Yangdi",
+     "selected": true
+    },
+    {
+     "title": "Grand Canal (Chine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Canal_%28Chine%29",
+     "selected": true
+    },
+    {
+     "title": "Guerres Koguryo-Sui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_Koguryo-Sui",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Tang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Tang",
+     "selected": true
+    },
+    {
+     "title": "Tang Gaozu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tang_Gaozu",
+     "selected": true
+    },
+    {
+     "title": "Tang Taizong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tang_Taizong",
+     "selected": true
+    },
+    {
+     "title": "Coup de la porte Xuanwu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coup_de_la_porte_Xuanwu",
+     "selected": true
+    },
+    {
+     "title": "Wu Zetian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wu_Zetian",
+     "selected": true
+    },
+    {
+     "title": "Tang Xuanzong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tang_Xuanzong",
+     "selected": true
+    },
+    {
+     "title": "Yang Guifei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yang_Guifei",
+     "selected": true
+    },
+    {
+     "title": "Révolte d'An Lushan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_d%27An_Lushan",
+     "selected": true
+    },
+    {
+     "title": "Huang Chao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huang_Chao",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Talas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Talas",
+     "selected": true
+    },
+    {
+     "title": "Xuanzang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xuanzang",
+     "selected": true
+    },
+    {
+     "title": "Grande pagode de l'oie sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_pagode_de_l%27oie_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Mogao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_Mogao",
+     "selected": true
+    },
+    {
+     "title": "Sūtra du Diamant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C5%ABtra_du_Diamant",
+     "selected": true
+    },
+    {
+     "title": "Li Bai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Bai",
+     "selected": true
+    },
+    {
+     "title": "Du Fu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Du_Fu",
+     "selected": true
+    },
+    {
+     "title": "Wang Wei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wang_Wei",
+     "selected": true
+    },
+    {
+     "title": "Bai Juyi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bai_Juyi",
+     "selected": true
+    },
+    {
+     "title": "Han Yu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Han_Yu",
+     "selected": true
+    },
+    {
+     "title": "Stèle nestorienne de Xi'an",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A8le_nestorienne_de_Xi%27an",
+     "selected": true
+    },
+    {
+     "title": "Khaganat ouïghour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Khaganat_ou%C3%AFghour",
+     "selected": true
+    },
+    {
+     "title": "Empire du Tibet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_du_Tibet",
+     "selected": true
+    },
+    {
+     "title": "Grande persécution anti-bouddhiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_pers%C3%A9cution_anti-bouddhiste",
+     "selected": true
+    },
+    {
+     "title": "Sancai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sancai",
+     "selected": true
+    },
+    {
+     "title": "Mausolée de Qianling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_de_Qianling",
+     "selected": true
+    },
+    {
+     "title": "Examens impériaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Examens_imp%C3%A9riaux",
+     "selected": true
+    },
+    {
+     "title": "Trois départements et six ministères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_d%C3%A9partements_et_six_minist%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Code Tang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_Tang",
+     "selected": true
+    },
+    {
+     "title": "Période des Cinq Dynasties et des Dix Royaumes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9riode_des_Cinq_Dynasties_et_des_Dix_Royaumes",
+     "selected": true
+    },
+    {
+     "title": "Peinture chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peinture_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Song",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Song",
+     "selected": true
+    },
+    {
+     "title": "Song Taizu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Song_Taizu",
+     "selected": true
+    },
+    {
+     "title": "Kaifeng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaifeng",
+     "selected": true
+    },
+    {
+     "title": "La Fête de Qingming au bord de la rivière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_F%C3%AAte_de_Qingming_au_bord_de_la_rivi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Empereur Huizong des Song",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empereur_Huizong_des_Song",
+     "selected": true
+    },
+    {
+     "title": "Wang Anshi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wang_Anshi",
+     "selected": true
+    },
+    {
+     "title": "Sima Guang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sima_Guang",
+     "selected": true
+    },
+    {
+     "title": "Su Shi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Su_Shi",
+     "selected": true
+    },
+    {
+     "title": "Li Qingzhao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Qingzhao",
+     "selected": true
+    },
+    {
+     "title": "Ouyang Xiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouyang_Xiu",
+     "selected": true
+    },
+    {
+     "title": "Néoconfucianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9oconfucianisme",
+     "selected": true
+    },
+    {
+     "title": "Zhu Xi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhu_Xi",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Liao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Liao",
+     "selected": true
+    },
+    {
+     "title": "Khitans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Khitans",
+     "selected": true
+    },
+    {
+     "title": "Dynastie des Xia occidentaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_des_Xia_occidentaux",
+     "selected": true
+    },
+    {
+     "title": "Traité de Shanyuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Shanyuan",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Jin (1115-1234)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Jin_%281115-1234%29",
+     "selected": true
+    },
+    {
+     "title": "Jürchen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%BCrchen",
+     "selected": true
+    },
+    {
+     "title": "Incident de Jingkang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incident_de_Jingkang",
+     "selected": true
+    },
+    {
+     "title": "Yue Fei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yue_Fei",
+     "selected": true
+    },
+    {
+     "title": "Hangzhou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hangzhou",
+     "selected": true
+    },
+    {
+     "title": "Bi Sheng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bi_Sheng",
+     "selected": true
+    },
+    {
+     "title": "Impression au bloc de bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impression_au_bloc_de_bois",
+     "selected": true
+    },
+    {
+     "title": "Poudre noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poudre_noire",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la poudre à canon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_poudre_%C3%A0_canon",
+     "selected": true
+    },
+    {
+     "title": "Lance de feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lance_de_feu",
+     "selected": true
+    },
+    {
+     "title": "Boussole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boussole",
+     "selected": true
+    },
+    {
+     "title": "Shen Kuo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shen_Kuo",
+     "selected": true
+    },
+    {
+     "title": "Su Song",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Su_Song",
+     "selected": true
+    },
+    {
+     "title": "Meng xi bi tan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meng_xi_bi_tan",
+     "selected": true
+    },
+    {
+     "title": "Jiaozi (monnaie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jiaozi_%28monnaie%29",
+     "selected": true
+    },
+    {
+     "title": "Culture sous la dynastie Song",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_sous_la_dynastie_Song",
+     "selected": true
+    },
+    {
+     "title": "Fan Kuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fan_Kuan",
+     "selected": true
+    },
+    {
+     "title": "Ma Yuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma_Yuan",
+     "selected": true
+    },
+    {
+     "title": "Céladon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ladon",
+     "selected": true
+    },
+    {
+     "title": "Pieds bandés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pieds_band%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Jonque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jonque",
+     "selected": true
+    },
+    {
+     "title": "Empire mongol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_mongol",
+     "selected": true
+    },
+    {
+     "title": "Gengis Khan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gengis_Khan",
+     "selected": true
+    },
+    {
+     "title": "Invasion mongole en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Invasion_mongole_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Kubilai Khan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kubilai_Khan",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Yuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Yuan",
+     "selected": true
+    },
+    {
+     "title": "Cambaluc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cambaluc",
+     "selected": true
+    },
+    {
+     "title": "Shangdu (Yuan)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shangdu_%28Yuan%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Yamen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Yamen",
+     "selected": true
+    },
+    {
+     "title": "Invasions mongoles du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Invasions_mongoles_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Marco Polo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marco_Polo",
+     "selected": true
+    },
+    {
+     "title": "Le Livre de Marco Polo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Livre_de_Marco_Polo",
+     "selected": true
+    },
+    {
+     "title": "Guillaume de Rubrouck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_de_Rubrouck",
+     "selected": true
+    },
+    {
+     "title": "Rabban Bar Sauma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rabban_Bar_Sauma",
+     "selected": true
+    },
+    {
+     "title": "Écriture phagpa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89criture_phagpa",
+     "selected": true
+    },
+    {
+     "title": "Guo Shoujing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guo_Shoujing",
+     "selected": true
+    },
+    {
+     "title": "Zhao Mengfu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zhao_Mengfu",
+     "selected": true
+    },
+    {
+     "title": "Huang Gongwang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huang_Gongwang",
+     "selected": true
+    },
+    {
+     "title": "Séjour dans les Monts Fuchun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9jour_dans_les_Monts_Fuchun",
+     "selected": true
+    },
+    {
+     "title": "Céramique bleu et blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_bleu_et_blanc",
+     "selected": true
+    },
+    {
+     "title": "Guan Hanqing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guan_Hanqing",
+     "selected": true
+    },
+    {
+     "title": "Zaju",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zaju",
+     "selected": true
+    },
+    {
+     "title": "Peste noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_noire",
+     "selected": true
+    },
+    {
+     "title": "Révolte des Turbans rouges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Turbans_rouges",
+     "selected": true
+    },
+    {
+     "title": "Bataille du lac Poyang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_lac_Poyang",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Ming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Ming",
+     "selected": true
+    },
+    {
+     "title": "Hongwu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hongwu",
+     "selected": true
+    },
+    {
+     "title": "Jianwen (empereur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jianwen_%28empereur%29",
+     "selected": true
+    },
+    {
+     "title": "Ming Yongle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ming_Yongle",
+     "selected": true
+    },
+    {
+     "title": "Encyclopédie de Yongle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_de_Yongle",
+     "selected": true
+    },
+    {
+     "title": "Cité interdite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_interdite",
+     "selected": true
+    },
+    {
+     "title": "Temple du Ciel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temple_du_Ciel",
+     "selected": true
+    },
+    {
+     "title": "Tombeaux des Ming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombeaux_des_Ming",
+     "selected": true
+    },
+    {
+     "title": "Pékin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9kin",
+     "selected": true
+    },
+    {
+     "title": "Nankin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nankin",
+     "selected": true
+    },
+    {
+     "title": "Zheng He",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zheng_He",
+     "selected": true
+    },
+    {
+     "title": "Expéditions maritimes de Zheng He",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9ditions_maritimes_de_Zheng_He",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la forteresse de Tumu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_forteresse_de_Tumu",
+     "selected": true
+    },
+    {
+     "title": "Wakō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wak%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Qi Jiguang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qi_Jiguang",
+     "selected": true
+    },
+    {
+     "title": "Wanli (empereur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wanli_%28empereur%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre d'Imjin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_d%27Imjin",
+     "selected": true
+    },
+    {
+     "title": "Mouvement Donglin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_Donglin",
+     "selected": true
+    },
+    {
+     "title": "Haijin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haijin",
+     "selected": true
+    },
+    {
+     "title": "Macao (colonie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macao_%28colonie%29",
+     "selected": true
+    },
+    {
+     "title": "Matteo Ricci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matteo_Ricci",
+     "selected": true
+    },
+    {
+     "title": "Xu Guangqi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xu_Guangqi",
+     "selected": true
+    },
+    {
+     "title": "Mission jésuite en Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mission_j%C3%A9suite_en_Chine",
+     "selected": true
+    },
+    {
+     "title": "Li Shizhen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Shizhen",
+     "selected": true
+    },
+    {
+     "title": "Bencao gangmu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bencao_gangmu",
+     "selected": true
+    },
+    {
+     "title": "Wang Yangming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wang_Yangming",
+     "selected": true
+    },
+    {
+     "title": "Grande Muraille Ming",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Muraille_Ming",
+     "selected": true
+    },
+    {
+     "title": "Badaling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Badaling",
+     "selected": true
+    },
+    {
+     "title": "Jingdezhen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jingdezhen",
+     "selected": true
+    },
+    {
+     "title": "Céramique chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9ramique_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Au bord de l'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Au_bord_de_l%27eau",
+     "selected": true
+    },
+    {
+     "title": "Les Trois Royaumes (roman)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trois_Royaumes_%28roman%29",
+     "selected": true
+    },
+    {
+     "title": "La Pérégrination vers l'Ouest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_P%C3%A9r%C3%A9grination_vers_l%27Ouest",
+     "selected": true
+    },
+    {
+     "title": "Jin Ping Mei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jin_Ping_Mei",
+     "selected": true
+    },
+    {
+     "title": "Le Pavillon aux pivoines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Pavillon_aux_pivoines",
+     "selected": true
+    },
+    {
+     "title": "Jardins classiques de Suzhou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_classiques_de_Suzhou",
+     "selected": true
+    },
+    {
+     "title": "Chongzhen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chongzhen",
+     "selected": true
+    },
+    {
+     "title": "Li Zicheng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Zicheng",
+     "selected": true
+    },
+    {
+     "title": "Koxinga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koxinga",
+     "selected": true
+    },
+    {
+     "title": "Fonctionnaire érudit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonctionnaire_%C3%A9rudit",
+     "selected": true
+    },
+    {
+     "title": "Dynastie Qing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_Qing",
+     "selected": true
+    },
+    {
+     "title": "Nurhachi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nurhachi",
+     "selected": true
+    },
+    {
+     "title": "Huang Taiji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huang_Taiji",
+     "selected": true
+    },
+    {
+     "title": "Mandchous",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandchous",
+     "selected": true
+    },
+    {
+     "title": "Huit Bannières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huit_Banni%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Transition des Ming aux Qing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transition_des_Ming_aux_Qing",
+     "selected": true
+    },
+    {
+     "title": "Wu Sangui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wu_Sangui",
+     "selected": true
+    },
+    {
+     "title": "Natte mandchoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Natte_mandchoue",
+     "selected": true
+    },
+    {
+     "title": "Shunzhi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shunzhi",
+     "selected": true
+    },
+    {
+     "title": "Kangxi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kangxi",
+     "selected": true
+    },
+    {
+     "title": "Rébellion des trois feudataires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9bellion_des_trois_feudataires",
+     "selected": true
+    },
+    {
+     "title": "Traité de Nertchinsk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Nertchinsk",
+     "selected": true
+    },
+    {
+     "title": "Dictionnaire de caractères de Kangxi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dictionnaire_de_caract%C3%A8res_de_Kangxi",
+     "selected": true
+    },
+    {
+     "title": "Yongzheng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yongzheng",
+     "selected": true
+    },
+    {
+     "title": "Qianlong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qianlong",
+     "selected": true
+    },
+    {
+     "title": "Dix Grandes Campagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dix_Grandes_Campagnes",
+     "selected": true
+    },
+    {
+     "title": "Guerre Dzoungar-Qing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_Dzoungar-Qing",
+     "selected": true
+    },
+    {
+     "title": "Siku Quanshu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Siku_Quanshu",
+     "selected": true
+    },
+    {
+     "title": "Palais d'Été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_d%27%C3%89t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ancien Palais d'Été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancien_Palais_d%27%C3%89t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Résidence de montagne de Chengde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sidence_de_montagne_de_Chengde",
+     "selected": true
+    },
+    {
+     "title": "Giuseppe Castiglione",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giuseppe_Castiglione",
+     "selected": true
+    },
+    {
+     "title": "Querelle des rites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Querelle_des_rites",
+     "selected": true
+    },
+    {
+     "title": "Heshen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heshen",
+     "selected": true
+    },
+    {
+     "title": "Le Rêve dans le pavillon rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_R%C3%AAve_dans_le_pavillon_rouge",
+     "selected": true
+    },
+    {
+     "title": "Cao Xueqin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cao_Xueqin",
+     "selected": true
+    },
+    {
+     "title": "Pu Songling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pu_Songling",
+     "selected": true
+    },
+    {
+     "title": "Opéra de Pékin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_P%C3%A9kin",
+     "selected": true
+    },
+    {
+     "title": "Qipao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qipao",
+     "selected": true
+    },
+    {
+     "title": "Mandarin (fonctionnaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandarin_%28fonctionnaire%29",
+     "selected": true
+    },
+    {
+     "title": "Carré mandarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carr%C3%A9_mandarin",
+     "selected": true
+    },
+    {
+     "title": "Joseph-Marie Amiot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph-Marie_Amiot",
+     "selected": true
+    },
+    {
+     "title": "Opium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Opium",
+     "selected": true
+    },
+    {
+     "title": "Première guerre de l'opium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_de_l%27opium",
+     "selected": true
+    },
+    {
+     "title": "Lin Zexu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lin_Zexu",
+     "selected": true
+    },
+    {
+     "title": "Traité de Nankin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Nankin",
+     "selected": true
+    },
+    {
+     "title": "Traités inégaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_in%C3%A9gaux",
+     "selected": true
+    },
+    {
+     "title": "Hong Kong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hong_Kong",
+     "selected": true
+    },
+    {
+     "title": "Révolte des Taiping",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Taiping",
+     "selected": true
+    },
+    {
+     "title": "Hong Xiuquan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hong_Xiuquan",
+     "selected": true
+    },
+    {
+     "title": "Révolte des Nian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Nian",
+     "selected": true
+    },
+    {
+     "title": "Seconde guerre de l'opium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seconde_guerre_de_l%27opium",
+     "selected": true
+    },
+    {
+     "title": "Convention de Pékin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_de_P%C3%A9kin",
+     "selected": true
+    },
+    {
+     "title": "Zeng Guofan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zeng_Guofan",
+     "selected": true
+    },
+    {
+     "title": "Mouvement d'auto-renforcement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_d%27auto-renforcement",
+     "selected": true
+    },
+    {
+     "title": "Li Hongzhang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li_Hongzhang",
+     "selected": true
+    },
+    {
+     "title": "Cixi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cixi",
+     "selected": true
+    },
+    {
+     "title": "Tongzhi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tongzhi",
+     "selected": true
+    },
+    {
+     "title": "Guerre franco-chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_franco-chinoise",
+     "selected": true
+    },
+    {
+     "title": "Première guerre sino-japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_guerre_sino-japonaise",
+     "selected": true
+    },
+    {
+     "title": "Traité de Shimonoseki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Shimonoseki",
+     "selected": true
+    },
+    {
+     "title": "Guangxu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guangxu",
+     "selected": true
+    },
+    {
+     "title": "Réforme des Cent Jours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9forme_des_Cent_Jours",
+     "selected": true
+    },
+    {
+     "title": "Kang Youwei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kang_Youwei",
+     "selected": true
+    },
+    {
+     "title": "Révolte des Boxers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Boxers",
+     "selected": true
+    },
+    {
+     "title": "Alliance des huit nations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliance_des_huit_nations",
+     "selected": true
+    },
+    {
+     "title": "Guerre russo-japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_russo-japonaise",
+     "selected": true
+    },
+    {
+     "title": "Concession internationale de Shanghai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concession_internationale_de_Shanghai",
+     "selected": true
+    },
+    {
+     "title": "Réformes Qing (1901-1912)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9formes_Qing_%281901-1912%29",
+     "selected": true
+    },
+    {
+     "title": "Sun Yat-sen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sun_Yat-sen",
+     "selected": true
+    },
+    {
+     "title": "Révolution chinoise de 1911",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_chinoise_de_1911",
+     "selected": true
+    },
+    {
+     "title": "Soulèvement de Wuchang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soul%C3%A8vement_de_Wuchang",
+     "selected": true
+    },
+    {
+     "title": "Yuan Shikai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yuan_Shikai",
+     "selected": true
+    },
+    {
+     "title": "Puyi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puyi",
+     "selected": true
+    },
+    {
+     "title": "Gouvernement de Beiyang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouvernement_de_Beiyang",
+     "selected": true
+    },
+    {
+     "title": "Le Dernier Empereur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Dernier_Empereur",
+     "selected": true
+    },
+    {
+     "title": "Musée du palais impérial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_palais_imp%C3%A9rial",
+     "selected": true
+    },
+    {
+     "title": "Musée national du Palais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_du_Palais",
+     "selected": true
+    },
+    {
+     "title": "Concession française de Shanghai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concession_fran%C3%A7aise_de_Shanghai",
+     "selected": true
+    },
+    {
+     "title": "Les 55 Jours de Pékin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_55_Jours_de_P%C3%A9kin",
+     "selected": true
+    },
+    {
+     "title": "Victor Segalen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Segalen",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les Qin et le premier empereur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la chine",
+      "fr:title:chronologie des dynasties chinoises",
+      "fr:title:empereur de chine",
+      "fr:title:mandat du ciel",
+      "fr:title:période des royaumes combattants",
+      "fr:title:état de qin",
+      "fr:title:shang yang",
+      "fr:title:légisme",
+      "fr:title:dynastie qin",
+      "fr:title:qin shi huang",
+      "fr:title:li si",
+      "fr:title:mausolée de l'empereur qin",
+      "fr:title:armée de terre cuite",
+      "fr:title:incendie des livres et enterrement des lettrés",
+      "fr:title:palais epang",
+      "fr:title:canal lingqu",
+      "fr:title:xianyang",
+      "fr:title:meng tian",
+      "fr:title:soulèvement de dazexiang",
+      "fr:title:qin er shi",
+      "fr:title:zhao gao",
+      "fr:title:xiang yu",
+      "fr:title:guerre chu-han",
+      "fr:title:bataille de gaixia",
+      "fr:title:grande muraille",
+      "fr:title:sima qian",
+      "fr:title:shiji",
+      "fr:title:guerres d'unification de qin"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Des Han aux royaumes divisés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dynastie han",
+      "fr:title:han gaozu",
+      "fr:title:lü zhi (impératrice)",
+      "fr:title:han wendi",
+      "fr:title:rébellion des sept états",
+      "fr:title:han wudi",
+      "fr:title:chang'an",
+      "fr:title:luoyang",
+      "fr:title:confucianisme",
+      "fr:title:dong zhongshu",
+      "fr:title:zhang qian",
+      "fr:title:route de la soie",
+      "fr:title:xiongnu",
+      "fr:title:guerre entre la dynastie han et les xiongnu",
+      "fr:title:protectorat des régions de l'ouest",
+      "fr:title:ban chao",
+      "fr:title:ban zhao",
+      "fr:title:ban gu",
+      "fr:title:livre des han",
+      "fr:title:mawangdui",
+      "fr:title:wang mang",
+      "fr:title:han guang wudi",
+      "fr:title:cai lun",
+      "fr:title:zhang heng",
+      "fr:title:nanyue",
+      "fr:title:sœurs trung",
+      "fr:title:rébellion des turbans jaunes",
+      "fr:title:cao cao",
+      "fr:title:bataille de la falaise rouge",
+      "fr:title:trois royaumes de chine",
+      "fr:title:liu bei",
+      "fr:title:zhuge liang",
+      "fr:title:sun quan",
+      "fr:title:dynastie jin (265-420)",
+      "fr:title:seize royaumes",
+      "fr:title:dynasties du sud et du nord",
+      "fr:title:dynastie wei du nord",
+      "fr:title:xianbei",
+      "fr:title:temple du cheval blanc",
+      "fr:title:grottes de yungang",
+      "fr:title:grottes de longmen",
+      "fr:title:wang xizhi"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les Sui et les Tang",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dynastie sui",
+      "fr:title:sui wendi",
+      "fr:title:sui yangdi",
+      "fr:title:grand canal (chine)",
+      "fr:title:guerres koguryo-sui",
+      "fr:title:dynastie tang",
+      "fr:title:tang gaozu",
+      "fr:title:tang taizong",
+      "fr:title:coup de la porte xuanwu",
+      "fr:title:wu zetian",
+      "fr:title:tang xuanzong",
+      "fr:title:yang guifei",
+      "fr:title:révolte d'an lushan",
+      "fr:title:huang chao",
+      "fr:title:bataille de talas",
+      "fr:title:xuanzang",
+      "fr:title:grande pagode de l'oie sauvage",
+      "fr:title:grottes de mogao",
+      "fr:title:sūtra du diamant",
+      "fr:title:li bai",
+      "fr:title:du fu",
+      "fr:title:wang wei",
+      "fr:title:bai juyi",
+      "fr:title:han yu",
+      "fr:title:stèle nestorienne de xi'an",
+      "fr:title:khaganat ouïghour",
+      "fr:title:empire du tibet",
+      "fr:title:grande persécution anti-bouddhiste",
+      "fr:title:sancai",
+      "fr:title:mausolée de qianling",
+      "fr:title:examens impériaux",
+      "fr:title:trois départements et six ministères",
+      "fr:title:code tang",
+      "fr:title:période des cinq dynasties et des dix royaumes",
+      "fr:title:peinture chinoise"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les Song et leurs voisins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dynastie song",
+      "fr:title:song taizu",
+      "fr:title:kaifeng",
+      "fr:title:la fête de qingming au bord de la rivière",
+      "fr:title:empereur huizong des song",
+      "fr:title:wang anshi",
+      "fr:title:sima guang",
+      "fr:title:su shi",
+      "fr:title:li qingzhao",
+      "fr:title:ouyang xiu",
+      "fr:title:néoconfucianisme",
+      "fr:title:zhu xi",
+      "fr:title:dynastie liao",
+      "fr:title:khitans",
+      "fr:title:dynastie des xia occidentaux",
+      "fr:title:traité de shanyuan",
+      "fr:title:dynastie jin (1115-1234)",
+      "fr:title:jürchen",
+      "fr:title:incident de jingkang",
+      "fr:title:yue fei",
+      "fr:title:hangzhou",
+      "fr:title:bi sheng",
+      "fr:title:impression au bloc de bois",
+      "fr:title:poudre noire",
+      "fr:title:histoire de la poudre à canon",
+      "fr:title:lance de feu",
+      "fr:title:boussole",
+      "fr:title:shen kuo",
+      "fr:title:su song",
+      "fr:title:meng xi bi tan",
+      "fr:title:jiaozi (monnaie)",
+      "fr:title:culture sous la dynastie song",
+      "fr:title:fan kuan",
+      "fr:title:ma yuan",
+      "fr:title:céladon",
+      "fr:title:pieds bandés",
+      "fr:title:jonque"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les Mongols et les Yuan",
+     "level": 1,
+     "article_keys": [
+      "fr:title:empire mongol",
+      "fr:title:gengis khan",
+      "fr:title:invasion mongole en chine",
+      "fr:title:kubilai khan",
+      "fr:title:dynastie yuan",
+      "fr:title:cambaluc",
+      "fr:title:shangdu (yuan)",
+      "fr:title:bataille de yamen",
+      "fr:title:invasions mongoles du japon",
+      "fr:title:marco polo",
+      "fr:title:le livre de marco polo",
+      "fr:title:guillaume de rubrouck",
+      "fr:title:rabban bar sauma",
+      "fr:title:écriture phagpa",
+      "fr:title:guo shoujing",
+      "fr:title:zhao mengfu",
+      "fr:title:huang gongwang",
+      "fr:title:séjour dans les monts fuchun",
+      "fr:title:céramique bleu et blanc",
+      "fr:title:guan hanqing",
+      "fr:title:zaju",
+      "fr:title:peste noire",
+      "fr:title:révolte des turbans rouges",
+      "fr:title:bataille du lac poyang"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les Ming",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dynastie ming",
+      "fr:title:hongwu",
+      "fr:title:jianwen (empereur)",
+      "fr:title:ming yongle",
+      "fr:title:encyclopédie de yongle",
+      "fr:title:cité interdite",
+      "fr:title:temple du ciel",
+      "fr:title:tombeaux des ming",
+      "fr:title:pékin",
+      "fr:title:nankin",
+      "fr:title:zheng he",
+      "fr:title:expéditions maritimes de zheng he",
+      "fr:title:bataille de la forteresse de tumu",
+      "fr:title:wakō",
+      "fr:title:qi jiguang",
+      "fr:title:wanli (empereur)",
+      "fr:title:guerre d'imjin",
+      "fr:title:mouvement donglin",
+      "fr:title:haijin",
+      "fr:title:macao (colonie)",
+      "fr:title:matteo ricci",
+      "fr:title:xu guangqi",
+      "fr:title:mission jésuite en chine",
+      "fr:title:li shizhen",
+      "fr:title:bencao gangmu",
+      "fr:title:wang yangming",
+      "fr:title:grande muraille ming",
+      "fr:title:badaling",
+      "fr:title:jingdezhen",
+      "fr:title:céramique chinoise",
+      "fr:title:au bord de l'eau",
+      "fr:title:les trois royaumes (roman)",
+      "fr:title:la pérégrination vers l'ouest",
+      "fr:title:jin ping mei",
+      "fr:title:le pavillon aux pivoines",
+      "fr:title:jardins classiques de suzhou",
+      "fr:title:chongzhen",
+      "fr:title:li zicheng",
+      "fr:title:koxinga",
+      "fr:title:fonctionnaire érudit"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "L'apogée des Qing",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dynastie qing",
+      "fr:title:nurhachi",
+      "fr:title:huang taiji",
+      "fr:title:mandchous",
+      "fr:title:huit bannières",
+      "fr:title:transition des ming aux qing",
+      "fr:title:wu sangui",
+      "fr:title:natte mandchoue",
+      "fr:title:shunzhi",
+      "fr:title:kangxi",
+      "fr:title:rébellion des trois feudataires",
+      "fr:title:traité de nertchinsk",
+      "fr:title:dictionnaire de caractères de kangxi",
+      "fr:title:yongzheng",
+      "fr:title:qianlong",
+      "fr:title:dix grandes campagnes",
+      "fr:title:guerre dzoungar-qing",
+      "fr:title:siku quanshu",
+      "fr:title:palais d'été",
+      "fr:title:ancien palais d'été",
+      "fr:title:résidence de montagne de chengde",
+      "fr:title:giuseppe castiglione",
+      "fr:title:querelle des rites",
+      "fr:title:heshen",
+      "fr:title:le rêve dans le pavillon rouge",
+      "fr:title:cao xueqin",
+      "fr:title:pu songling",
+      "fr:title:opéra de pékin",
+      "fr:title:qipao",
+      "fr:title:mandarin (fonctionnaire)",
+      "fr:title:carré mandarin",
+      "fr:title:joseph-marie amiot"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "La fin de l'empire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:opium",
+      "fr:title:première guerre de l'opium",
+      "fr:title:lin zexu",
+      "fr:title:traité de nankin",
+      "fr:title:traités inégaux",
+      "fr:title:hong kong",
+      "fr:title:révolte des taiping",
+      "fr:title:hong xiuquan",
+      "fr:title:révolte des nian",
+      "fr:title:seconde guerre de l'opium",
+      "fr:title:convention de pékin",
+      "fr:title:zeng guofan",
+      "fr:title:mouvement d'auto-renforcement",
+      "fr:title:li hongzhang",
+      "fr:title:cixi",
+      "fr:title:tongzhi",
+      "fr:title:guerre franco-chinoise",
+      "fr:title:première guerre sino-japonaise",
+      "fr:title:traité de shimonoseki",
+      "fr:title:guangxu",
+      "fr:title:réforme des cent jours",
+      "fr:title:kang youwei",
+      "fr:title:révolte des boxers",
+      "fr:title:alliance des huit nations",
+      "fr:title:guerre russo-japonaise",
+      "fr:title:concession internationale de shanghai",
+      "fr:title:réformes qing (1901-1912)",
+      "fr:title:sun yat-sen",
+      "fr:title:révolution chinoise de 1911",
+      "fr:title:soulèvement de wuchang",
+      "fr:title:yuan shikai",
+      "fr:title:puyi",
+      "fr:title:gouvernement de beiyang",
+      "fr:title:le dernier empereur",
+      "fr:title:musée du palais impérial",
+      "fr:title:musée national du palais",
+      "fr:title:concession française de shanghai",
+      "fr:title:les 55 jours de pékin",
+      "fr:title:victor segalen"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:histoire de la chine",
+    "fr:title:chronologie des dynasties chinoises",
+    "fr:title:empereur de chine",
+    "fr:title:mandat du ciel",
+    "fr:title:période des royaumes combattants",
+    "fr:title:état de qin",
+    "fr:title:shang yang",
+    "fr:title:légisme",
+    "fr:title:dynastie qin",
+    "fr:title:qin shi huang",
+    "fr:title:li si",
+    "fr:title:mausolée de l'empereur qin",
+    "fr:title:armée de terre cuite",
+    "fr:title:incendie des livres et enterrement des lettrés",
+    "fr:title:palais epang",
+    "fr:title:canal lingqu",
+    "fr:title:xianyang",
+    "fr:title:meng tian",
+    "fr:title:soulèvement de dazexiang",
+    "fr:title:qin er shi",
+    "fr:title:zhao gao",
+    "fr:title:xiang yu",
+    "fr:title:guerre chu-han",
+    "fr:title:bataille de gaixia",
+    "fr:title:grande muraille",
+    "fr:title:sima qian",
+    "fr:title:shiji",
+    "fr:title:guerres d'unification de qin",
+    "fr:title:dynastie han",
+    "fr:title:han gaozu",
+    "fr:title:lü zhi (impératrice)",
+    "fr:title:han wendi",
+    "fr:title:rébellion des sept états",
+    "fr:title:han wudi",
+    "fr:title:chang'an",
+    "fr:title:luoyang",
+    "fr:title:confucianisme",
+    "fr:title:dong zhongshu",
+    "fr:title:zhang qian",
+    "fr:title:route de la soie",
+    "fr:title:xiongnu",
+    "fr:title:guerre entre la dynastie han et les xiongnu",
+    "fr:title:protectorat des régions de l'ouest",
+    "fr:title:ban chao",
+    "fr:title:ban zhao",
+    "fr:title:ban gu",
+    "fr:title:livre des han",
+    "fr:title:mawangdui",
+    "fr:title:wang mang",
+    "fr:title:han guang wudi",
+    "fr:title:cai lun",
+    "fr:title:zhang heng",
+    "fr:title:nanyue",
+    "fr:title:sœurs trung",
+    "fr:title:rébellion des turbans jaunes",
+    "fr:title:cao cao",
+    "fr:title:bataille de la falaise rouge",
+    "fr:title:trois royaumes de chine",
+    "fr:title:liu bei",
+    "fr:title:zhuge liang",
+    "fr:title:sun quan",
+    "fr:title:dynastie jin (265-420)",
+    "fr:title:seize royaumes",
+    "fr:title:dynasties du sud et du nord",
+    "fr:title:dynastie wei du nord",
+    "fr:title:xianbei",
+    "fr:title:temple du cheval blanc",
+    "fr:title:grottes de yungang",
+    "fr:title:grottes de longmen",
+    "fr:title:wang xizhi",
+    "fr:title:dynastie sui",
+    "fr:title:sui wendi",
+    "fr:title:sui yangdi",
+    "fr:title:grand canal (chine)",
+    "fr:title:guerres koguryo-sui",
+    "fr:title:dynastie tang",
+    "fr:title:tang gaozu",
+    "fr:title:tang taizong",
+    "fr:title:coup de la porte xuanwu",
+    "fr:title:wu zetian",
+    "fr:title:tang xuanzong",
+    "fr:title:yang guifei",
+    "fr:title:révolte d'an lushan",
+    "fr:title:huang chao",
+    "fr:title:bataille de talas",
+    "fr:title:xuanzang",
+    "fr:title:grande pagode de l'oie sauvage",
+    "fr:title:grottes de mogao",
+    "fr:title:sūtra du diamant",
+    "fr:title:li bai",
+    "fr:title:du fu",
+    "fr:title:wang wei",
+    "fr:title:bai juyi",
+    "fr:title:han yu",
+    "fr:title:stèle nestorienne de xi'an",
+    "fr:title:khaganat ouïghour",
+    "fr:title:empire du tibet",
+    "fr:title:grande persécution anti-bouddhiste",
+    "fr:title:sancai",
+    "fr:title:mausolée de qianling",
+    "fr:title:examens impériaux",
+    "fr:title:trois départements et six ministères",
+    "fr:title:code tang",
+    "fr:title:période des cinq dynasties et des dix royaumes",
+    "fr:title:peinture chinoise",
+    "fr:title:dynastie song",
+    "fr:title:song taizu",
+    "fr:title:kaifeng",
+    "fr:title:la fête de qingming au bord de la rivière",
+    "fr:title:empereur huizong des song",
+    "fr:title:wang anshi",
+    "fr:title:sima guang",
+    "fr:title:su shi",
+    "fr:title:li qingzhao",
+    "fr:title:ouyang xiu",
+    "fr:title:néoconfucianisme",
+    "fr:title:zhu xi",
+    "fr:title:dynastie liao",
+    "fr:title:khitans",
+    "fr:title:dynastie des xia occidentaux",
+    "fr:title:traité de shanyuan",
+    "fr:title:dynastie jin (1115-1234)",
+    "fr:title:jürchen",
+    "fr:title:incident de jingkang",
+    "fr:title:yue fei",
+    "fr:title:hangzhou",
+    "fr:title:bi sheng",
+    "fr:title:impression au bloc de bois",
+    "fr:title:poudre noire",
+    "fr:title:histoire de la poudre à canon",
+    "fr:title:lance de feu",
+    "fr:title:boussole",
+    "fr:title:shen kuo",
+    "fr:title:su song",
+    "fr:title:meng xi bi tan",
+    "fr:title:jiaozi (monnaie)",
+    "fr:title:culture sous la dynastie song",
+    "fr:title:fan kuan",
+    "fr:title:ma yuan",
+    "fr:title:céladon",
+    "fr:title:pieds bandés",
+    "fr:title:jonque",
+    "fr:title:empire mongol",
+    "fr:title:gengis khan",
+    "fr:title:invasion mongole en chine",
+    "fr:title:kubilai khan",
+    "fr:title:dynastie yuan",
+    "fr:title:cambaluc",
+    "fr:title:shangdu (yuan)",
+    "fr:title:bataille de yamen",
+    "fr:title:invasions mongoles du japon",
+    "fr:title:marco polo",
+    "fr:title:le livre de marco polo",
+    "fr:title:guillaume de rubrouck",
+    "fr:title:rabban bar sauma",
+    "fr:title:écriture phagpa",
+    "fr:title:guo shoujing",
+    "fr:title:zhao mengfu",
+    "fr:title:huang gongwang",
+    "fr:title:séjour dans les monts fuchun",
+    "fr:title:céramique bleu et blanc",
+    "fr:title:guan hanqing",
+    "fr:title:zaju",
+    "fr:title:peste noire",
+    "fr:title:révolte des turbans rouges",
+    "fr:title:bataille du lac poyang",
+    "fr:title:dynastie ming",
+    "fr:title:hongwu",
+    "fr:title:jianwen (empereur)",
+    "fr:title:ming yongle",
+    "fr:title:encyclopédie de yongle",
+    "fr:title:cité interdite",
+    "fr:title:temple du ciel",
+    "fr:title:tombeaux des ming",
+    "fr:title:pékin",
+    "fr:title:nankin",
+    "fr:title:zheng he",
+    "fr:title:expéditions maritimes de zheng he",
+    "fr:title:bataille de la forteresse de tumu",
+    "fr:title:wakō",
+    "fr:title:qi jiguang",
+    "fr:title:wanli (empereur)",
+    "fr:title:guerre d'imjin",
+    "fr:title:mouvement donglin",
+    "fr:title:haijin",
+    "fr:title:macao (colonie)",
+    "fr:title:matteo ricci",
+    "fr:title:xu guangqi",
+    "fr:title:mission jésuite en chine",
+    "fr:title:li shizhen",
+    "fr:title:bencao gangmu",
+    "fr:title:wang yangming",
+    "fr:title:grande muraille ming",
+    "fr:title:badaling",
+    "fr:title:jingdezhen",
+    "fr:title:céramique chinoise",
+    "fr:title:au bord de l'eau",
+    "fr:title:les trois royaumes (roman)",
+    "fr:title:la pérégrination vers l'ouest",
+    "fr:title:jin ping mei",
+    "fr:title:le pavillon aux pivoines",
+    "fr:title:jardins classiques de suzhou",
+    "fr:title:chongzhen",
+    "fr:title:li zicheng",
+    "fr:title:koxinga",
+    "fr:title:fonctionnaire érudit",
+    "fr:title:dynastie qing",
+    "fr:title:nurhachi",
+    "fr:title:huang taiji",
+    "fr:title:mandchous",
+    "fr:title:huit bannières",
+    "fr:title:transition des ming aux qing",
+    "fr:title:wu sangui",
+    "fr:title:natte mandchoue",
+    "fr:title:shunzhi",
+    "fr:title:kangxi",
+    "fr:title:rébellion des trois feudataires",
+    "fr:title:traité de nertchinsk",
+    "fr:title:dictionnaire de caractères de kangxi",
+    "fr:title:yongzheng",
+    "fr:title:qianlong",
+    "fr:title:dix grandes campagnes",
+    "fr:title:guerre dzoungar-qing",
+    "fr:title:siku quanshu",
+    "fr:title:palais d'été",
+    "fr:title:ancien palais d'été",
+    "fr:title:résidence de montagne de chengde",
+    "fr:title:giuseppe castiglione",
+    "fr:title:querelle des rites",
+    "fr:title:heshen",
+    "fr:title:le rêve dans le pavillon rouge",
+    "fr:title:cao xueqin",
+    "fr:title:pu songling",
+    "fr:title:opéra de pékin",
+    "fr:title:qipao",
+    "fr:title:mandarin (fonctionnaire)",
+    "fr:title:carré mandarin",
+    "fr:title:joseph-marie amiot",
+    "fr:title:opium",
+    "fr:title:première guerre de l'opium",
+    "fr:title:lin zexu",
+    "fr:title:traité de nankin",
+    "fr:title:traités inégaux",
+    "fr:title:hong kong",
+    "fr:title:révolte des taiping",
+    "fr:title:hong xiuquan",
+    "fr:title:révolte des nian",
+    "fr:title:seconde guerre de l'opium",
+    "fr:title:convention de pékin",
+    "fr:title:zeng guofan",
+    "fr:title:mouvement d'auto-renforcement",
+    "fr:title:li hongzhang",
+    "fr:title:cixi",
+    "fr:title:tongzhi",
+    "fr:title:guerre franco-chinoise",
+    "fr:title:première guerre sino-japonaise",
+    "fr:title:traité de shimonoseki",
+    "fr:title:guangxu",
+    "fr:title:réforme des cent jours",
+    "fr:title:kang youwei",
+    "fr:title:révolte des boxers",
+    "fr:title:alliance des huit nations",
+    "fr:title:guerre russo-japonaise",
+    "fr:title:concession internationale de shanghai",
+    "fr:title:réformes qing (1901-1912)",
+    "fr:title:sun yat-sen",
+    "fr:title:révolution chinoise de 1911",
+    "fr:title:soulèvement de wuchang",
+    "fr:title:yuan shikai",
+    "fr:title:puyi",
+    "fr:title:gouvernement de beiyang",
+    "fr:title:le dernier empereur",
+    "fr:title:musée du palais impérial",
+    "fr:title:musée national du palais",
+    "fr:title:concession française de shanghai",
+    "fr:title:les 55 jours de pékin",
+    "fr:title:victor segalen"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "title": "The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:51714-Terracota-Army.jpg",
+    "title": "51714-Terracota-Army.jpg"
+   }
+  }
+ ]
+}
