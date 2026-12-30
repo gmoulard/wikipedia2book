@@ -1,0 +1,2104 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-premiers-secours",
+   "name": "Les premiers secours",
+   "book_title": "Les premiers secours",
+   "book_subtitle": "Gestes, secouristes et histoire",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "La réanimation, la position latérale de sécurité, les malaises, les blessures et les brûlures, les formations, les pompiers et les secouristes, et l'histoire du secours aux blessés.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les premiers secours et ceux qui les portent. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un geste, un matériel, un accident, une formation, un métier, une organisation ou une personne.\n\nHuit chapitres se suivent. Le premier présente le secourisme, l'alerte et les numéros d'urgence, le deuxième les gestes et le matériel. Les deux suivants décrivent les malaises et les détresses, puis les blessures, les brûlures et les intoxications. Le cinquième réunit les formations, le sixième les services, les métiers et les associations. Le septième traite des accidents collectifs. Le dernier raconte l'histoire du secours aux blessés.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un défibrillateur dans un stade de Saint-Cyr-sur-Menthon, en France. La dernière page montre une trousse de secours ouverte. La conclusion est « Après la bataille » de Victor Hugo, le récit d'un blessé à qui l'on donne à boire, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre ne remplace ni une formation aux premiers secours, ni l'appel des secours en cas d'urgence, ni l'avis d'un médecin. Les gestes recommandés ont varié avec les progrès de la médecine. La Croix-Rouge a son propre livre.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Après la bataille — Victor Hugo\n\nMon père, ce héros au sourire si doux,\nSuivi d’un seul housard qu’il aimait entre tous\nPour sa grande bravoure et pour sa haute taille,\nParcourait à cheval, le soir d’une bataille,\nLe champ couvert de morts sur qui tombait la nuit.\nIl lui sembla dans l’ombre entendre un faible bruit.\nC’était un Espagnol de l’armée en déroute\nQui se traînait sanglant sur le bord de la route,\nRâlant, brisé, livide, et mort plus qu’à moitié,\nEt qui disait : « À boire ! à boire par pitié ! »\nMon père, ému, tendit à son housard fidèle\nUne gourde de rhum qui pendait à sa selle,\nEt dit : « Tiens, donne à boire à ce pauvre blessé. »\nTout à coup, au moment où le housard baissé\nSe penchait vers lui, l’homme, une espèce de maure,\nSaisit un pistolet qu’il étreignait encore,\nEt vise au front mon père en criant : « Caramba ! »\nLe coup passa si près, que le chapeau tomba\nEt que le cheval fit un écart en arrière.\n« Donne-lui tout de même à boire, » dit mon père.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_L%C3%A9gende_des_si%C3%A8cles/Apr%C3%A8s_la_bataille",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Secourisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secourisme",
+     "selected": true
+    },
+    {
+     "title": "Secouriste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secouriste",
+     "selected": true
+    },
+    {
+     "title": "Premiers secours (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premiers_secours_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Bilan (premiers secours)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bilan_%28premiers_secours%29",
+     "selected": true
+    },
+    {
+     "title": "Aide médicale urgente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aide_m%C3%A9dicale_urgente",
+     "selected": true
+    },
+    {
+     "title": "Médecine d'urgence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_d%27urgence",
+     "selected": true
+    },
+    {
+     "title": "Urgences",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urgences",
+     "selected": true
+    },
+    {
+     "title": "Numéro d'appel d'urgence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Num%C3%A9ro_d%27appel_d%27urgence",
+     "selected": true
+    },
+    {
+     "title": "112 (numéro d'appel d'urgence)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/112_%28num%C3%A9ro_d%27appel_d%27urgence%29",
+     "selected": true
+    },
+    {
+     "title": "Alerte (premiers secours)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alerte_%28premiers_secours%29",
+     "selected": true
+    },
+    {
+     "title": "911 (numéro d'appel d'urgence)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/911_%28num%C3%A9ro_d%27appel_d%27urgence%29",
+     "selected": true
+    },
+    {
+     "title": "Dégagement d'urgence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9gagement_d%27urgence",
+     "selected": true
+    },
+    {
+     "title": "Heure d'or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heure_d%27or",
+     "selected": true
+    },
+    {
+     "title": "Triage médical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triage_m%C3%A9dical",
+     "selected": true
+    },
+    {
+     "title": "Non-assistance à personne en danger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Non-assistance_%C3%A0_personne_en_danger",
+     "selected": true
+    },
+    {
+     "title": "Non-assistance à personne en danger en droit français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Non-assistance_%C3%A0_personne_en_danger_en_droit_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Trousse de secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trousse_de_secours",
+     "selected": true
+    },
+    {
+     "title": "Accident de la vie courante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_de_la_vie_courante",
+     "selected": true
+    },
+    {
+     "title": "Accident de la route",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_de_la_route",
+     "selected": true
+    },
+    {
+     "title": "Accident du travail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_du_travail",
+     "selected": true
+    },
+    {
+     "title": "Prehospital Trauma Life Support",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prehospital_Trauma_Life_Support",
+     "selected": true
+    },
+    {
+     "title": "Advanced trauma life support",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Advanced_trauma_life_support",
+     "selected": true
+    },
+    {
+     "title": "Réanimation cardiopulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9animation_cardiopulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Compression thoracique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compression_thoracique",
+     "selected": true
+    },
+    {
+     "title": "Ventilation artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventilation_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Défibrillateur automatisé externe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fibrillateur_automatis%C3%A9_externe",
+     "selected": true
+    },
+    {
+     "title": "Défibrillation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fibrillation",
+     "selected": true
+    },
+    {
+     "title": "Position latérale de sécurité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Position_lat%C3%A9rale_de_s%C3%A9curit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Libération des voies aériennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_des_voies_a%C3%A9riennes",
+     "selected": true
+    },
+    {
+     "title": "Méthode de Heimlich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Heimlich",
+     "selected": true
+    },
+    {
+     "title": "Garrot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garrot",
+     "selected": true
+    },
+    {
+     "title": "Pansement compressif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pansement_compressif",
+     "selected": true
+    },
+    {
+     "title": "Point de compression",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_de_compression",
+     "selected": true
+    },
+    {
+     "title": "Pansement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pansement",
+     "selected": true
+    },
+    {
+     "title": "Compresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compresse",
+     "selected": true
+    },
+    {
+     "title": "Attelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attelle",
+     "selected": true
+    },
+    {
+     "title": "Collier cervical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collier_cervical",
+     "selected": true
+    },
+    {
+     "title": "Décubitus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9cubitus",
+     "selected": true
+    },
+    {
+     "title": "Oxygénothérapie normobare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyg%C3%A9noth%C3%A9rapie_normobare",
+     "selected": true
+    },
+    {
+     "title": "Ballon autoremplisseur à valve unidirectionnelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_autoremplisseur_%C3%A0_valve_unidirectionnelle",
+     "selected": true
+    },
+    {
+     "title": "Canule de Guedel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canule_de_Guedel",
+     "selected": true
+    },
+    {
+     "title": "Couverture de survie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couverture_de_survie",
+     "selected": true
+    },
+    {
+     "title": "Hémostase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9mostase",
+     "selected": true
+    },
+    {
+     "title": "Désinfection",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sinfection",
+     "selected": true
+    },
+    {
+     "title": "Antiseptique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antiseptique",
+     "selected": true
+    },
+    {
+     "title": "Gant médical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gant_m%C3%A9dical",
+     "selected": true
+    },
+    {
+     "title": "Naloxone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naloxone",
+     "selected": true
+    },
+    {
+     "title": "Matelas immobilisateur à dépression",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matelas_immobilisateur_%C3%A0_d%C3%A9pression",
+     "selected": true
+    },
+    {
+     "title": "Brancard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brancard",
+     "selected": true
+    },
+    {
+     "title": "Brancardage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brancardage",
+     "selected": true
+    },
+    {
+     "title": "Pouls",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouls",
+     "selected": true
+    },
+    {
+     "title": "Tensiomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tensiom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Oxymétrie colorimétrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxym%C3%A9trie_colorim%C3%A9trique",
+     "selected": true
+    },
+    {
+     "title": "Fréquence respiratoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9quence_respiratoire",
+     "selected": true
+    },
+    {
+     "title": "Arrêt cardiorespiratoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arr%C3%AAt_cardiorespiratoire",
+     "selected": true
+    },
+    {
+     "title": "Fibrillation ventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibrillation_ventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Infarctus du myocarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infarctus_du_myocarde",
+     "selected": true
+    },
+    {
+     "title": "Accident vasculaire cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_vasculaire_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Malaise vagal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malaise_vagal",
+     "selected": true
+    },
+    {
+     "title": "Syncope (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syncope_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Perte de connaissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perte_de_connaissance",
+     "selected": true
+    },
+    {
+     "title": "Coma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coma",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Glasgow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Glasgow",
+     "selected": true
+    },
+    {
+     "title": "Convulsion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convulsion",
+     "selected": true
+    },
+    {
+     "title": "Épilepsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pilepsie",
+     "selected": true
+    },
+    {
+     "title": "Asthme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asthme",
+     "selected": true
+    },
+    {
+     "title": "État de choc circulatoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_de_choc_circulatoire",
+     "selected": true
+    },
+    {
+     "title": "Anaphylaxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anaphylaxie",
+     "selected": true
+    },
+    {
+     "title": "Hypoglycémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypoglyc%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Asphyxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asphyxie",
+     "selected": true
+    },
+    {
+     "title": "Fausse route",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fausse_route",
+     "selected": true
+    },
+    {
+     "title": "Détresse respiratoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9tresse_respiratoire",
+     "selected": true
+    },
+    {
+     "title": "Dyspnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dyspn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Cyanose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanose",
+     "selected": true
+    },
+    {
+     "title": "Hypoxie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypoxie",
+     "selected": true
+    },
+    {
+     "title": "Mort subite du nourrisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mort_subite_du_nourrisson",
+     "selected": true
+    },
+    {
+     "title": "Attaque de panique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attaque_de_panique",
+     "selected": true
+    },
+    {
+     "title": "Hyperthermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyperthermie",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Tétanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9tanie",
+     "selected": true
+    },
+    {
+     "title": "Douleur thoracique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douleur_thoracique",
+     "selected": true
+    },
+    {
+     "title": "Spasmophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spasmophilie",
+     "selected": true
+    },
+    {
+     "title": "Hyperventilation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyperventilation",
+     "selected": true
+    },
+    {
+     "title": "Plaie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaie",
+     "selected": true
+    },
+    {
+     "title": "Hémorragie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9morragie",
+     "selected": true
+    },
+    {
+     "title": "Épistaxis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pistaxis",
+     "selected": true
+    },
+    {
+     "title": "Hématome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9matome",
+     "selected": true
+    },
+    {
+     "title": "Ecchymose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ecchymose",
+     "selected": true
+    },
+    {
+     "title": "Abrasion (médecine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abrasion_%28m%C3%A9decine%29",
+     "selected": true
+    },
+    {
+     "title": "Amputation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amputation",
+     "selected": true
+    },
+    {
+     "title": "Fracture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fracture",
+     "selected": true
+    },
+    {
+     "title": "Fracture ouverte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fracture_ouverte",
+     "selected": true
+    },
+    {
+     "title": "Fracture de l'extrémité supérieure du fémur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fracture_de_l%27extr%C3%A9mit%C3%A9_sup%C3%A9rieure_du_f%C3%A9mur",
+     "selected": true
+    },
+    {
+     "title": "Luxation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luxation",
+     "selected": true
+    },
+    {
+     "title": "Traumatisme crânien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traumatisme_cr%C3%A2nien",
+     "selected": true
+    },
+    {
+     "title": "Commotion cérébrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commotion_c%C3%A9r%C3%A9brale",
+     "selected": true
+    },
+    {
+     "title": "Polytraumatisé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polytraumatis%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Brûlure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Br%C3%BBlure",
+     "selected": true
+    },
+    {
+     "title": "Brûlure chimique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Br%C3%BBlure_chimique",
+     "selected": true
+    },
+    {
+     "title": "Électrocution",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectrocution",
+     "selected": true
+    },
+    {
+     "title": "Phlyctène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phlyct%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Gelure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gelure",
+     "selected": true
+    },
+    {
+     "title": "Coup de soleil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coup_de_soleil",
+     "selected": true
+    },
+    {
+     "title": "Foudroiement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foudroiement",
+     "selected": true
+    },
+    {
+     "title": "Morsure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morsure",
+     "selected": true
+    },
+    {
+     "title": "Morsure de serpent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morsure_de_serpent",
+     "selected": true
+    },
+    {
+     "title": "Piqûre d'insecte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piq%C3%BBre_d%27insecte",
+     "selected": true
+    },
+    {
+     "title": "Envenimation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Envenimation",
+     "selected": true
+    },
+    {
+     "title": "Tétanos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9tanos",
+     "selected": true
+    },
+    {
+     "title": "Rage (maladie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rage_%28maladie%29",
+     "selected": true
+    },
+    {
+     "title": "Intoxication",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication",
+     "selected": true
+    },
+    {
+     "title": "Intoxication au monoxyde de carbone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication_au_monoxyde_de_carbone",
+     "selected": true
+    },
+    {
+     "title": "Intoxication alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intoxication_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Centre antipoison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_antipoison",
+     "selected": true
+    },
+    {
+     "title": "Overdose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Overdose",
+     "selected": true
+    },
+    {
+     "title": "Noyade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyade",
+     "selected": true
+    },
+    {
+     "title": "Hydrocution",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrocution",
+     "selected": true
+    },
+    {
+     "title": "Accident de plongée sous-marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_de_plong%C3%A9e_sous-marine",
+     "selected": true
+    },
+    {
+     "title": "Accident de décompression",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_de_d%C3%A9compression",
+     "selected": true
+    },
+    {
+     "title": "Mal aigu des montagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mal_aigu_des_montagnes",
+     "selected": true
+    },
+    {
+     "title": "Syndrome des ensevelis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_des_ensevelis",
+     "selected": true
+    },
+    {
+     "title": "Pneumothorax",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pneumothorax",
+     "selected": true
+    },
+    {
+     "title": "Tique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tique",
+     "selected": true
+    },
+    {
+     "title": "Crampe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crampe",
+     "selected": true
+    },
+    {
+     "title": "Premiers secours citoyen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premiers_secours_citoyen",
+     "selected": true
+    },
+    {
+     "title": "Formation aux premiers secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Formation_aux_premiers_secours",
+     "selected": true
+    },
+    {
+     "title": "Sauveteur secouriste du travail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauveteur_secouriste_du_travail",
+     "selected": true
+    },
+    {
+     "title": "PSSM France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/PSSM_France",
+     "selected": true
+    },
+    {
+     "title": "Premiers secours psychologiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premiers_secours_psychologiques",
+     "selected": true
+    },
+    {
+     "title": "Resusci Anne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Resusci_Anne",
+     "selected": true
+    },
+    {
+     "title": "American Heart Association",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/American_Heart_Association",
+     "selected": true
+    },
+    {
+     "title": "International Liaison Committee on Resuscitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/International_Liaison_Committee_on_Resuscitation",
+     "selected": true
+    },
+    {
+     "title": "Observatoire national du secourisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Observatoire_national_du_secourisme",
+     "selected": true
+    },
+    {
+     "title": "Jeune sapeur-pompier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeune_sapeur-pompier",
+     "selected": true
+    },
+    {
+     "title": "Pompier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompier",
+     "selected": true
+    },
+    {
+     "title": "Sapeurs-pompiers (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapeurs-pompiers_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Pompier volontaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompier_volontaire",
+     "selected": true
+    },
+    {
+     "title": "Brigade de sapeurs-pompiers de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brigade_de_sapeurs-pompiers_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Bataillon de marins-pompiers de Marseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataillon_de_marins-pompiers_de_Marseille",
+     "selected": true
+    },
+    {
+     "title": "Service départemental d'incendie et de secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_d%C3%A9partemental_d%27incendie_et_de_secours",
+     "selected": true
+    },
+    {
+     "title": "Service d'aide médicale urgente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_d%27aide_m%C3%A9dicale_urgente",
+     "selected": true
+    },
+    {
+     "title": "Structure mobile d'urgence et de réanimation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Structure_mobile_d%27urgence_et_de_r%C3%A9animation",
+     "selected": true
+    },
+    {
+     "title": "Accueil et traitement des urgences",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accueil_et_traitement_des_urgences",
+     "selected": true
+    },
+    {
+     "title": "Urgentiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urgentiste",
+     "selected": true
+    },
+    {
+     "title": "Infirmier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infirmier",
+     "selected": true
+    },
+    {
+     "title": "Infirmier sapeur-pompier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infirmier_sapeur-pompier",
+     "selected": true
+    },
+    {
+     "title": "Ambulancier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambulancier",
+     "selected": true
+    },
+    {
+     "title": "Paramédic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Param%C3%A9dic",
+     "selected": true
+    },
+    {
+     "title": "Régulation médicosanitaire des urgences",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gulation_m%C3%A9dicosanitaire_des_urgences",
+     "selected": true
+    },
+    {
+     "title": "Assistant de régulation médicale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assistant_de_r%C3%A9gulation_m%C3%A9dicale",
+     "selected": true
+    },
+    {
+     "title": "Ambulance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambulance",
+     "selected": true
+    },
+    {
+     "title": "Véhicule de secours et d'assistance aux victimes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_de_secours_et_d%27assistance_aux_victimes",
+     "selected": true
+    },
+    {
+     "title": "Unité mobile hospitalière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9_mobile_hospitali%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Évacuation sanitaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89vacuation_sanitaire",
+     "selected": true
+    },
+    {
+     "title": "Protection civile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protection_civile",
+     "selected": true
+    },
+    {
+     "title": "Fédération nationale de protection civile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_nationale_de_protection_civile",
+     "selected": true
+    },
+    {
+     "title": "Sécurité civile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_civile",
+     "selected": true
+    },
+    {
+     "title": "Sécurité civile en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_civile_en_France",
+     "selected": true
+    },
+    {
+     "title": "Mouvement international de la Croix-Rouge et du Croissant-Rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_international_de_la_Croix-Rouge_et_du_Croissant-Rouge",
+     "selected": true
+    },
+    {
+     "title": "Croix-Rouge française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix-Rouge_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Croix-Rouge suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix-Rouge_suisse",
+     "selected": true
+    },
+    {
+     "title": "Samaritains Suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samaritains_Suisse",
+     "selected": true
+    },
+    {
+     "title": "Œuvres hospitalières françaises de l'ordre de Malte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92uvres_hospitali%C3%A8res_fran%C3%A7aises_de_l%27ordre_de_Malte",
+     "selected": true
+    },
+    {
+     "title": "Fédération des Secouristes Français Croix-Blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_des_Secouristes_Fran%C3%A7ais_Croix-Blanche",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de sauvetage et de secourisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_sauvetage_et_de_secourisme",
+     "selected": true
+    },
+    {
+     "title": "Ambulance Saint-Jean",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambulance_Saint-Jean",
+     "selected": true
+    },
+    {
+     "title": "Étoile de vie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89toile_de_vie",
+     "selected": true
+    },
+    {
+     "title": "Société nationale de sauvetage en mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_nationale_de_sauvetage_en_mer",
+     "selected": true
+    },
+    {
+     "title": "Sauvetage aquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauvetage_aquatique",
+     "selected": true
+    },
+    {
+     "title": "Maître-nageur sauveteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre-nageur_sauveteur",
+     "selected": true
+    },
+    {
+     "title": "Association nationale des premiers secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_nationale_des_premiers_secours",
+     "selected": true
+    },
+    {
+     "title": "Centre français de secourisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_fran%C3%A7ais_de_secourisme",
+     "selected": true
+    },
+    {
+     "title": "Pisteur-secouriste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pisteur-secouriste",
+     "selected": true
+    },
+    {
+     "title": "Unités de montagne de la Gendarmerie nationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9s_de_montagne_de_la_Gendarmerie_nationale",
+     "selected": true
+    },
+    {
+     "title": "Secours en montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secours_en_montagne",
+     "selected": true
+    },
+    {
+     "title": "Recherche et sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recherche_et_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Air Zermatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Air_Zermatt",
+     "selected": true
+    },
+    {
+     "title": "Garde aérienne suisse de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garde_a%C3%A9rienne_suisse_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "Chien de sauvetage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chien_de_sauvetage",
+     "selected": true
+    },
+    {
+     "title": "United Hatzalah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/United_Hatzalah",
+     "selected": true
+    },
+    {
+     "title": "London Ambulance Service",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/London_Ambulance_Service",
+     "selected": true
+    },
+    {
+     "title": "Urgences-santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urgences-sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Royal National Lifeboat Institution",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royal_National_Lifeboat_Institution",
+     "selected": true
+    },
+    {
+     "title": "Dispositif ORSEC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dispositif_ORSEC",
+     "selected": true
+    },
+    {
+     "title": "Plan blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_blanc",
+     "selected": true
+    },
+    {
+     "title": "Plan Novi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_Novi",
+     "selected": true
+    },
+    {
+     "title": "Hôpital de campagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4pital_de_campagne",
+     "selected": true
+    },
+    {
+     "title": "Poste de secours en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poste_de_secours_en_France",
+     "selected": true
+    },
+    {
+     "title": "Cellule d'urgence médico-psychologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cellule_d%27urgence_m%C3%A9dico-psychologique",
+     "selected": true
+    },
+    {
+     "title": "Trouble de stress post-traumatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_de_stress_post-traumatique",
+     "selected": true
+    },
+    {
+     "title": "Sauvetage-déblaiement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauvetage-d%C3%A9blaiement",
+     "selected": true
+    },
+    {
+     "title": "Désincarcération",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sincarc%C3%A9ration",
+     "selected": true
+    },
+    {
+     "title": "Avalanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avalanche",
+     "selected": true
+    },
+    {
+     "title": "Détecteur de victimes d'avalanches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9tecteur_de_victimes_d%27avalanches",
+     "selected": true
+    },
+    {
+     "title": "Incendie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incendie",
+     "selected": true
+    },
+    {
+     "title": "Séisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme",
+     "selected": true
+    },
+    {
+     "title": "Inondation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inondation",
+     "selected": true
+    },
+    {
+     "title": "Décontamination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9contamination",
+     "selected": true
+    },
+    {
+     "title": "Médecine militaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_militaire",
+     "selected": true
+    },
+    {
+     "title": "Service de santé des armées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_de_sant%C3%A9_des_arm%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Casques blancs (Syrie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casques_blancs_%28Syrie%29",
+     "selected": true
+    },
+    {
+     "title": "Médecins sans frontières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decins_sans_fronti%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Kit de survie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kit_de_survie",
+     "selected": true
+    },
+    {
+     "title": "Sac d'évacuation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_d%27%C3%A9vacuation",
+     "selected": true
+    },
+    {
+     "title": "Dominique-Jean Larrey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dominique-Jean_Larrey",
+     "selected": true
+    },
+    {
+     "title": "Pierre-François Percy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Fran%C3%A7ois_Percy",
+     "selected": true
+    },
+    {
+     "title": "Henry Dunant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Dunant",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Solférino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Solf%C3%A9rino",
+     "selected": true
+    },
+    {
+     "title": "Un souvenir de Solférino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Un_souvenir_de_Solf%C3%A9rino",
+     "selected": true
+    },
+    {
+     "title": "Florence Nightingale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Florence_Nightingale",
+     "selected": true
+    },
+    {
+     "title": "Clara Barton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clara_Barton",
+     "selected": true
+    },
+    {
+     "title": "Henry J. Heimlich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_J._Heimlich",
+     "selected": true
+    },
+    {
+     "title": "Peter Safar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Safar",
+     "selected": true
+    },
+    {
+     "title": "Frank Pantridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frank_Pantridge",
+     "selected": true
+    },
+    {
+     "title": "Bernard Lown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Lown",
+     "selected": true
+    },
+    {
+     "title": "Louis Lareng",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Lareng",
+     "selected": true
+    },
+    {
+     "title": "Marcel Arnaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcel_Arnaud",
+     "selected": true
+    },
+    {
+     "title": "SAMU social",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SAMU_social",
+     "selected": true
+    },
+    {
+     "title": "Xavier Emmanuelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xavier_Emmanuelli",
+     "selected": true
+    },
+    {
+     "title": "Ordre de Saint-Jean de Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordre_de_Saint-Jean_de_J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Hospice du Grand-Saint-Bernard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hospice_du_Grand-Saint-Bernard",
+     "selected": true
+    },
+    {
+     "title": "Barry (chien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barry_%28chien%29",
+     "selected": true
+    },
+    {
+     "title": "Saint-bernard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-bernard",
+     "selected": true
+    },
+    {
+     "title": "Bon Samaritain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bon_Samaritain",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le secourisme et la chaîne de survie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:secourisme",
+      "fr:title:secouriste",
+      "fr:title:premiers secours (médecine)",
+      "fr:title:bilan (premiers secours)",
+      "fr:title:aide médicale urgente",
+      "fr:title:médecine d'urgence",
+      "fr:title:urgences",
+      "fr:title:numéro d'appel d'urgence",
+      "fr:title:112 (numéro d'appel d'urgence)",
+      "fr:title:alerte (premiers secours)",
+      "fr:title:911 (numéro d'appel d'urgence)",
+      "fr:title:dégagement d'urgence",
+      "fr:title:heure d'or",
+      "fr:title:triage médical",
+      "fr:title:non-assistance à personne en danger",
+      "fr:title:non-assistance à personne en danger en droit français",
+      "fr:title:trousse de secours",
+      "fr:title:accident de la vie courante",
+      "fr:title:accident de la route",
+      "fr:title:accident du travail",
+      "fr:title:prehospital trauma life support",
+      "fr:title:advanced trauma life support"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les gestes qui sauvent",
+     "level": 1,
+     "article_keys": [
+      "fr:title:réanimation cardiopulmonaire",
+      "fr:title:compression thoracique",
+      "fr:title:ventilation artificielle",
+      "fr:title:défibrillateur automatisé externe",
+      "fr:title:défibrillation",
+      "fr:title:position latérale de sécurité",
+      "fr:title:libération des voies aériennes",
+      "fr:title:méthode de heimlich",
+      "fr:title:garrot",
+      "fr:title:pansement compressif",
+      "fr:title:point de compression",
+      "fr:title:pansement",
+      "fr:title:compresse",
+      "fr:title:attelle",
+      "fr:title:collier cervical",
+      "fr:title:décubitus",
+      "fr:title:oxygénothérapie normobare",
+      "fr:title:ballon autoremplisseur à valve unidirectionnelle",
+      "fr:title:canule de guedel",
+      "fr:title:couverture de survie",
+      "fr:title:hémostase",
+      "fr:title:désinfection",
+      "fr:title:antiseptique",
+      "fr:title:gant médical",
+      "fr:title:naloxone",
+      "fr:title:matelas immobilisateur à dépression",
+      "fr:title:brancard",
+      "fr:title:brancardage",
+      "fr:title:pouls",
+      "fr:title:tensiomètre",
+      "fr:title:oxymétrie colorimétrique",
+      "fr:title:fréquence respiratoire"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Malaises et détresses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:arrêt cardiorespiratoire",
+      "fr:title:fibrillation ventriculaire",
+      "fr:title:infarctus du myocarde",
+      "fr:title:accident vasculaire cérébral",
+      "fr:title:malaise vagal",
+      "fr:title:syncope (médecine)",
+      "fr:title:perte de connaissance",
+      "fr:title:coma",
+      "fr:title:échelle de glasgow",
+      "fr:title:convulsion",
+      "fr:title:épilepsie",
+      "fr:title:asthme",
+      "fr:title:état de choc circulatoire",
+      "fr:title:anaphylaxie",
+      "fr:title:hypoglycémie",
+      "fr:title:asphyxie",
+      "fr:title:fausse route",
+      "fr:title:détresse respiratoire",
+      "fr:title:dyspnée",
+      "fr:title:cyanose",
+      "fr:title:hypoxie",
+      "fr:title:mort subite du nourrisson",
+      "fr:title:attaque de panique",
+      "fr:title:hyperthermie",
+      "fr:title:hypothermie",
+      "fr:title:tétanie",
+      "fr:title:douleur thoracique",
+      "fr:title:spasmophilie",
+      "fr:title:hyperventilation"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Blessures, brûlures et intoxications",
+     "level": 1,
+     "article_keys": [
+      "fr:title:plaie",
+      "fr:title:hémorragie",
+      "fr:title:épistaxis",
+      "fr:title:hématome",
+      "fr:title:ecchymose",
+      "fr:title:abrasion (médecine)",
+      "fr:title:amputation",
+      "fr:title:fracture",
+      "fr:title:fracture ouverte",
+      "fr:title:fracture de l'extrémité supérieure du fémur",
+      "fr:title:luxation",
+      "fr:title:traumatisme crânien",
+      "fr:title:commotion cérébrale",
+      "fr:title:polytraumatisé",
+      "fr:title:brûlure",
+      "fr:title:brûlure chimique",
+      "fr:title:électrocution",
+      "fr:title:phlyctène",
+      "fr:title:gelure",
+      "fr:title:coup de soleil",
+      "fr:title:foudroiement",
+      "fr:title:morsure",
+      "fr:title:morsure de serpent",
+      "fr:title:piqûre d'insecte",
+      "fr:title:envenimation",
+      "fr:title:tétanos",
+      "fr:title:rage (maladie)",
+      "fr:title:intoxication",
+      "fr:title:intoxication au monoxyde de carbone",
+      "fr:title:intoxication alimentaire",
+      "fr:title:centre antipoison",
+      "fr:title:overdose",
+      "fr:title:noyade",
+      "fr:title:hydrocution",
+      "fr:title:accident de plongée sous-marine",
+      "fr:title:accident de décompression",
+      "fr:title:mal aigu des montagnes",
+      "fr:title:syndrome des ensevelis",
+      "fr:title:pneumothorax",
+      "fr:title:tique",
+      "fr:title:crampe"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Apprendre à secourir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:premiers secours citoyen",
+      "fr:title:formation aux premiers secours",
+      "fr:title:sauveteur secouriste du travail",
+      "fr:title:pssm france",
+      "fr:title:premiers secours psychologiques",
+      "fr:title:resusci anne",
+      "fr:title:american heart association",
+      "fr:title:international liaison committee on resuscitation",
+      "fr:title:observatoire national du secourisme",
+      "fr:title:jeune sapeur-pompier"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Ceux qui interviennent",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pompier",
+      "fr:title:sapeurs-pompiers (france)",
+      "fr:title:pompier volontaire",
+      "fr:title:brigade de sapeurs-pompiers de paris",
+      "fr:title:bataillon de marins-pompiers de marseille",
+      "fr:title:service départemental d'incendie et de secours",
+      "fr:title:service d'aide médicale urgente",
+      "fr:title:structure mobile d'urgence et de réanimation",
+      "fr:title:accueil et traitement des urgences",
+      "fr:title:urgentiste",
+      "fr:title:infirmier",
+      "fr:title:infirmier sapeur-pompier",
+      "fr:title:ambulancier",
+      "fr:title:paramédic",
+      "fr:title:régulation médicosanitaire des urgences",
+      "fr:title:assistant de régulation médicale",
+      "fr:title:ambulance",
+      "fr:title:véhicule de secours et d'assistance aux victimes",
+      "fr:title:unité mobile hospitalière",
+      "fr:title:évacuation sanitaire",
+      "fr:title:protection civile",
+      "fr:title:fédération nationale de protection civile",
+      "fr:title:sécurité civile",
+      "fr:title:sécurité civile en france",
+      "fr:title:mouvement international de la croix-rouge et du croissant-rouge",
+      "fr:title:croix-rouge française",
+      "fr:title:croix-rouge suisse",
+      "fr:title:samaritains suisse",
+      "fr:title:œuvres hospitalières françaises de l'ordre de malte",
+      "fr:title:fédération des secouristes français croix-blanche",
+      "fr:title:fédération française de sauvetage et de secourisme",
+      "fr:title:ambulance saint-jean",
+      "fr:title:étoile de vie",
+      "fr:title:société nationale de sauvetage en mer",
+      "fr:title:sauvetage aquatique",
+      "fr:title:maître-nageur sauveteur",
+      "fr:title:association nationale des premiers secours",
+      "fr:title:centre français de secourisme",
+      "fr:title:pisteur-secouriste",
+      "fr:title:unités de montagne de la gendarmerie nationale",
+      "fr:title:secours en montagne",
+      "fr:title:recherche et sauvetage",
+      "fr:title:air zermatt",
+      "fr:title:garde aérienne suisse de sauvetage",
+      "fr:title:chien de sauvetage",
+      "fr:title:united hatzalah",
+      "fr:title:london ambulance service",
+      "fr:title:urgences-santé",
+      "fr:title:royal national lifeboat institution"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Accidents collectifs et catastrophes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dispositif orsec",
+      "fr:title:plan blanc",
+      "fr:title:plan novi",
+      "fr:title:hôpital de campagne",
+      "fr:title:poste de secours en france",
+      "fr:title:cellule d'urgence médico-psychologique",
+      "fr:title:trouble de stress post-traumatique",
+      "fr:title:sauvetage-déblaiement",
+      "fr:title:désincarcération",
+      "fr:title:avalanche",
+      "fr:title:détecteur de victimes d'avalanches",
+      "fr:title:incendie",
+      "fr:title:séisme",
+      "fr:title:inondation",
+      "fr:title:décontamination",
+      "fr:title:médecine militaire",
+      "fr:title:service de santé des armées",
+      "fr:title:casques blancs (syrie)",
+      "fr:title:médecins sans frontières",
+      "fr:title:kit de survie",
+      "fr:title:sac d'évacuation"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "L'histoire du secours aux blessés",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dominique-jean larrey",
+      "fr:title:pierre-françois percy",
+      "fr:title:henry dunant",
+      "fr:title:bataille de solférino",
+      "fr:title:un souvenir de solférino",
+      "fr:title:florence nightingale",
+      "fr:title:clara barton",
+      "fr:title:henry j. heimlich",
+      "fr:title:peter safar",
+      "fr:title:frank pantridge",
+      "fr:title:bernard lown",
+      "fr:title:louis lareng",
+      "fr:title:marcel arnaud",
+      "fr:title:samu social",
+      "fr:title:xavier emmanuelli",
+      "fr:title:ordre de saint-jean de jérusalem",
+      "fr:title:hospice du grand-saint-bernard",
+      "fr:title:barry (chien)",
+      "fr:title:saint-bernard",
+      "fr:title:bon samaritain"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:secourisme",
+    "fr:title:secouriste",
+    "fr:title:premiers secours (médecine)",
+    "fr:title:bilan (premiers secours)",
+    "fr:title:aide médicale urgente",
+    "fr:title:médecine d'urgence",
+    "fr:title:urgences",
+    "fr:title:numéro d'appel d'urgence",
+    "fr:title:112 (numéro d'appel d'urgence)",
+    "fr:title:alerte (premiers secours)",
+    "fr:title:911 (numéro d'appel d'urgence)",
+    "fr:title:dégagement d'urgence",
+    "fr:title:heure d'or",
+    "fr:title:triage médical",
+    "fr:title:non-assistance à personne en danger",
+    "fr:title:non-assistance à personne en danger en droit français",
+    "fr:title:trousse de secours",
+    "fr:title:accident de la vie courante",
+    "fr:title:accident de la route",
+    "fr:title:accident du travail",
+    "fr:title:prehospital trauma life support",
+    "fr:title:advanced trauma life support",
+    "fr:title:réanimation cardiopulmonaire",
+    "fr:title:compression thoracique",
+    "fr:title:ventilation artificielle",
+    "fr:title:défibrillateur automatisé externe",
+    "fr:title:défibrillation",
+    "fr:title:position latérale de sécurité",
+    "fr:title:libération des voies aériennes",
+    "fr:title:méthode de heimlich",
+    "fr:title:garrot",
+    "fr:title:pansement compressif",
+    "fr:title:point de compression",
+    "fr:title:pansement",
+    "fr:title:compresse",
+    "fr:title:attelle",
+    "fr:title:collier cervical",
+    "fr:title:décubitus",
+    "fr:title:oxygénothérapie normobare",
+    "fr:title:ballon autoremplisseur à valve unidirectionnelle",
+    "fr:title:canule de guedel",
+    "fr:title:couverture de survie",
+    "fr:title:hémostase",
+    "fr:title:désinfection",
+    "fr:title:antiseptique",
+    "fr:title:gant médical",
+    "fr:title:naloxone",
+    "fr:title:matelas immobilisateur à dépression",
+    "fr:title:brancard",
+    "fr:title:brancardage",
+    "fr:title:pouls",
+    "fr:title:tensiomètre",
+    "fr:title:oxymétrie colorimétrique",
+    "fr:title:fréquence respiratoire",
+    "fr:title:arrêt cardiorespiratoire",
+    "fr:title:fibrillation ventriculaire",
+    "fr:title:infarctus du myocarde",
+    "fr:title:accident vasculaire cérébral",
+    "fr:title:malaise vagal",
+    "fr:title:syncope (médecine)",
+    "fr:title:perte de connaissance",
+    "fr:title:coma",
+    "fr:title:échelle de glasgow",
+    "fr:title:convulsion",
+    "fr:title:épilepsie",
+    "fr:title:asthme",
+    "fr:title:état de choc circulatoire",
+    "fr:title:anaphylaxie",
+    "fr:title:hypoglycémie",
+    "fr:title:asphyxie",
+    "fr:title:fausse route",
+    "fr:title:détresse respiratoire",
+    "fr:title:dyspnée",
+    "fr:title:cyanose",
+    "fr:title:hypoxie",
+    "fr:title:mort subite du nourrisson",
+    "fr:title:attaque de panique",
+    "fr:title:hyperthermie",
+    "fr:title:hypothermie",
+    "fr:title:tétanie",
+    "fr:title:douleur thoracique",
+    "fr:title:spasmophilie",
+    "fr:title:hyperventilation",
+    "fr:title:plaie",
+    "fr:title:hémorragie",
+    "fr:title:épistaxis",
+    "fr:title:hématome",
+    "fr:title:ecchymose",
+    "fr:title:abrasion (médecine)",
+    "fr:title:amputation",
+    "fr:title:fracture",
+    "fr:title:fracture ouverte",
+    "fr:title:fracture de l'extrémité supérieure du fémur",
+    "fr:title:luxation",
+    "fr:title:traumatisme crânien",
+    "fr:title:commotion cérébrale",
+    "fr:title:polytraumatisé",
+    "fr:title:brûlure",
+    "fr:title:brûlure chimique",
+    "fr:title:électrocution",
+    "fr:title:phlyctène",
+    "fr:title:gelure",
+    "fr:title:coup de soleil",
+    "fr:title:foudroiement",
+    "fr:title:morsure",
+    "fr:title:morsure de serpent",
+    "fr:title:piqûre d'insecte",
+    "fr:title:envenimation",
+    "fr:title:tétanos",
+    "fr:title:rage (maladie)",
+    "fr:title:intoxication",
+    "fr:title:intoxication au monoxyde de carbone",
+    "fr:title:intoxication alimentaire",
+    "fr:title:centre antipoison",
+    "fr:title:overdose",
+    "fr:title:noyade",
+    "fr:title:hydrocution",
+    "fr:title:accident de plongée sous-marine",
+    "fr:title:accident de décompression",
+    "fr:title:mal aigu des montagnes",
+    "fr:title:syndrome des ensevelis",
+    "fr:title:pneumothorax",
+    "fr:title:tique",
+    "fr:title:crampe",
+    "fr:title:premiers secours citoyen",
+    "fr:title:formation aux premiers secours",
+    "fr:title:sauveteur secouriste du travail",
+    "fr:title:pssm france",
+    "fr:title:premiers secours psychologiques",
+    "fr:title:resusci anne",
+    "fr:title:american heart association",
+    "fr:title:international liaison committee on resuscitation",
+    "fr:title:observatoire national du secourisme",
+    "fr:title:jeune sapeur-pompier",
+    "fr:title:pompier",
+    "fr:title:sapeurs-pompiers (france)",
+    "fr:title:pompier volontaire",
+    "fr:title:brigade de sapeurs-pompiers de paris",
+    "fr:title:bataillon de marins-pompiers de marseille",
+    "fr:title:service départemental d'incendie et de secours",
+    "fr:title:service d'aide médicale urgente",
+    "fr:title:structure mobile d'urgence et de réanimation",
+    "fr:title:accueil et traitement des urgences",
+    "fr:title:urgentiste",
+    "fr:title:infirmier",
+    "fr:title:infirmier sapeur-pompier",
+    "fr:title:ambulancier",
+    "fr:title:paramédic",
+    "fr:title:régulation médicosanitaire des urgences",
+    "fr:title:assistant de régulation médicale",
+    "fr:title:ambulance",
+    "fr:title:véhicule de secours et d'assistance aux victimes",
+    "fr:title:unité mobile hospitalière",
+    "fr:title:évacuation sanitaire",
+    "fr:title:protection civile",
+    "fr:title:fédération nationale de protection civile",
+    "fr:title:sécurité civile",
+    "fr:title:sécurité civile en france",
+    "fr:title:mouvement international de la croix-rouge et du croissant-rouge",
+    "fr:title:croix-rouge française",
+    "fr:title:croix-rouge suisse",
+    "fr:title:samaritains suisse",
+    "fr:title:œuvres hospitalières françaises de l'ordre de malte",
+    "fr:title:fédération des secouristes français croix-blanche",
+    "fr:title:fédération française de sauvetage et de secourisme",
+    "fr:title:ambulance saint-jean",
+    "fr:title:étoile de vie",
+    "fr:title:société nationale de sauvetage en mer",
+    "fr:title:sauvetage aquatique",
+    "fr:title:maître-nageur sauveteur",
+    "fr:title:association nationale des premiers secours",
+    "fr:title:centre français de secourisme",
+    "fr:title:pisteur-secouriste",
+    "fr:title:unités de montagne de la gendarmerie nationale",
+    "fr:title:secours en montagne",
+    "fr:title:recherche et sauvetage",
+    "fr:title:air zermatt",
+    "fr:title:garde aérienne suisse de sauvetage",
+    "fr:title:chien de sauvetage",
+    "fr:title:united hatzalah",
+    "fr:title:london ambulance service",
+    "fr:title:urgences-santé",
+    "fr:title:royal national lifeboat institution",
+    "fr:title:dispositif orsec",
+    "fr:title:plan blanc",
+    "fr:title:plan novi",
+    "fr:title:hôpital de campagne",
+    "fr:title:poste de secours en france",
+    "fr:title:cellule d'urgence médico-psychologique",
+    "fr:title:trouble de stress post-traumatique",
+    "fr:title:sauvetage-déblaiement",
+    "fr:title:désincarcération",
+    "fr:title:avalanche",
+    "fr:title:détecteur de victimes d'avalanches",
+    "fr:title:incendie",
+    "fr:title:séisme",
+    "fr:title:inondation",
+    "fr:title:décontamination",
+    "fr:title:médecine militaire",
+    "fr:title:service de santé des armées",
+    "fr:title:casques blancs (syrie)",
+    "fr:title:médecins sans frontières",
+    "fr:title:kit de survie",
+    "fr:title:sac d'évacuation",
+    "fr:title:dominique-jean larrey",
+    "fr:title:pierre-françois percy",
+    "fr:title:henry dunant",
+    "fr:title:bataille de solférino",
+    "fr:title:un souvenir de solférino",
+    "fr:title:florence nightingale",
+    "fr:title:clara barton",
+    "fr:title:henry j. heimlich",
+    "fr:title:peter safar",
+    "fr:title:frank pantridge",
+    "fr:title:bernard lown",
+    "fr:title:louis lareng",
+    "fr:title:marcel arnaud",
+    "fr:title:samu social",
+    "fr:title:xavier emmanuelli",
+    "fr:title:ordre de saint-jean de jérusalem",
+    "fr:title:hospice du grand-saint-bernard",
+    "fr:title:barry (chien)",
+    "fr:title:saint-bernard",
+    "fr:title:bon samaritain"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:D%C3%A9fibrilateur_Stade_Pelletier_St_Cyr_Menthon_3.jpg",
+    "title": "Défibrilateur_Stade_Pelletier_St_Cyr_Menthon_3.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kit_pronto_soccorso_moto_(aperto).JPG",
+    "title": "Kit_pronto_soccorso_moto_(aperto).JPG"
+   }
+  }
+ ]
+}
