@@ -15,7 +15,7 @@ nav_exclude: true
 ## Les livres des contributeurs
 
 <div class="grid contrib">
-<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FArmes_Blanches"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Iranian_handicraft.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Armes Blanches</h4><p class="sub">Inventions : Hallebarde, Poignard, Glaive, …</p><p class="note">Les armes blanches : armes d&#x27;hast, couteaux, dagues, flèches, haches et sabres.</p><p class="note count">45 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/Armes_Blanches">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FArmes_Blanches">Ouvrir</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FArmes_Blanches"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Iranian_handicraft.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Armes Blanches</h4><p class="note count">45 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/Armes_Blanches">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FArmes_Blanches">Ouvrir</a></p></div>
 </div>
 
 ## Livres générés
