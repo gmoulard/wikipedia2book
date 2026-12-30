@@ -1,0 +1,1897 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-celtes-et-les-gaulois",
+   "name": "Les Celtes et les Gaulois",
+   "book_title": "Les Celtes et les Gaulois",
+   "book_subtitle": "Tribus, druides, oppidums",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Des princes de Hallstatt à Vercingétorix, les Celtes ont peuplé une grande part de l'Europe. Voici leurs tribus, leurs oppidums, leurs dieux et leurs guerres.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les Celtes de l'Antiquité, et surtout les Gaulois. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : chacun porte sur un peuple, une ville fortifiée, un objet, une divinité, une bataille, un chef ou une langue.\n\nHuit chapitres se suivent. Le premier explique qui étaient les Celtes et d'où viennent les mots pour les nommer. Le deuxième passe en revue les peuples de la Gaule, des Arvernes aux Vénètes. Le troisième sort de Gaule, vers l'Espagne, l'Italie du Nord, le Danube, l'Asie Mineure et la Bretagne. Suivent les oppidums, puis l'art, les armes et les monnaies. Le sixième chapitre réunit les druides et les dieux. Le septième raconte les guerres, de la prise de Rome à la révolte de Boadicée. Le dernier va de la Gaule romaine aux langues celtiques d'aujourd'hui.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le chaudron de Gundestrup, trouvé au Danemark, et la dernière page la statue de Vercingétorix à Alise-Sainte-Reine. La conclusion est « Le Dieu Hêtre » de José-Maria de Heredia, pris sur Wikisource : un homme libre y vit sous l'arbre qu'il vénère.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les Gaulois ont peu écrit : beaucoup de récits viennent de leurs adversaires.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Dieu Hêtre — Heredia\n\nLe Garumne a bâti sa rustique maison\nSous un grand hêtre au tronc musculeux comme un torse\nDont la sève d’un Dieu gonfle la blanche écorce.\nLa forêt maternelle est tout son horizon.\n\nCar l’homme libre y trouve, au gré de la saison,\nLes faînes, le bois, l’ombre et les bêtes qu’il force\nAvec l’arc ou l’épieu, le filet ou l’amorce,\nPour en manger la chair et vêtir leur toison.\n\nLongtemps il a vécu riche, heureux et sans maître,\nEt le soir, lorsqu’il rentre au logis, le vieux Hêtre\nDe ses bras familiers semble lui faire accueil ;\n\nEt quand la Mort viendra courber sa tête franche,\nSes petits-fils auront pour tailler son cercueil\nL’incorruptible cœur de la maîtresse branche.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Le_Dieu_H%C3%AAtre",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Celtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtes",
+     "selected": true
+    },
+    {
+     "title": "Gaulois (peuples)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaulois_%28peuples%29",
+     "selected": true
+    },
+    {
+     "title": "Gaule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule",
+     "selected": true
+    },
+    {
+     "title": "Culture des champs d'urnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_champs_d%27urnes",
+     "selected": true
+    },
+    {
+     "title": "Culture de Hallstatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_de_Hallstatt",
+     "selected": true
+    },
+    {
+     "title": "Hallstatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hallstatt",
+     "selected": true
+    },
+    {
+     "title": "La Tène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_T%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "La Tène (site archéologique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_T%C3%A8ne_%28site_arch%C3%A9ologique%29",
+     "selected": true
+    },
+    {
+     "title": "Heuneburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heuneburg",
+     "selected": true
+    },
+    {
+     "title": "Sépulture de Hochdorf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9pulture_de_Hochdorf",
+     "selected": true
+    },
+    {
+     "title": "Mont Lassois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Lassois",
+     "selected": true
+    },
+    {
+     "title": "Tombe de Vix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombe_de_Vix",
+     "selected": true
+    },
+    {
+     "title": "Glauberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glauberg",
+     "selected": true
+    },
+    {
+     "title": "Langues celtiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langues_celtiques",
+     "selected": true
+    },
+    {
+     "title": "Proto-celtique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proto-celtique",
+     "selected": true
+    },
+    {
+     "title": "Gaulois (langue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaulois_%28langue%29",
+     "selected": true
+    },
+    {
+     "title": "Celtibère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtib%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Lépontique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9pontique",
+     "selected": true
+    },
+    {
+     "title": "Ligures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligures",
+     "selected": true
+    },
+    {
+     "title": "Gaule celtique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule_celtique",
+     "selected": true
+    },
+    {
+     "title": "Gaule belgique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule_belgique",
+     "selected": true
+    },
+    {
+     "title": "Gaule aquitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule_aquitaine",
+     "selected": true
+    },
+    {
+     "title": "Gaule narbonnaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule_narbonnaise",
+     "selected": true
+    },
+    {
+     "title": "Éduens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89duens",
+     "selected": true
+    },
+    {
+     "title": "Arvernes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arvernes",
+     "selected": true
+    },
+    {
+     "title": "Séquanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9quanes",
+     "selected": true
+    },
+    {
+     "title": "Helvètes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helv%C3%A8tes",
+     "selected": true
+    },
+    {
+     "title": "Bituriges Cubes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bituriges_Cubes",
+     "selected": true
+    },
+    {
+     "title": "Carnutes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnutes",
+     "selected": true
+    },
+    {
+     "title": "Sénons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9nons",
+     "selected": true
+    },
+    {
+     "title": "Parisii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parisii",
+     "selected": true
+    },
+    {
+     "title": "Lingons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lingons",
+     "selected": true
+    },
+    {
+     "title": "Mandubiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mandubiens",
+     "selected": true
+    },
+    {
+     "title": "Cadurques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadurques",
+     "selected": true
+    },
+    {
+     "title": "Rutènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rut%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Pictons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pictons",
+     "selected": true
+    },
+    {
+     "title": "Santons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Santons",
+     "selected": true
+    },
+    {
+     "title": "Vénètes (Gaule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9n%C3%A8tes_%28Gaule%29",
+     "selected": true
+    },
+    {
+     "title": "Osismes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Osismes",
+     "selected": true
+    },
+    {
+     "title": "Riedones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riedones",
+     "selected": true
+    },
+    {
+     "title": "Namnètes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Namn%C3%A8tes",
+     "selected": true
+    },
+    {
+     "title": "Belges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belges",
+     "selected": true
+    },
+    {
+     "title": "Rèmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8mes",
+     "selected": true
+    },
+    {
+     "title": "Bellovaques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bellovaques",
+     "selected": true
+    },
+    {
+     "title": "Atrébates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atr%C3%A9bates",
+     "selected": true
+    },
+    {
+     "title": "Nerviens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nerviens",
+     "selected": true
+    },
+    {
+     "title": "Éburons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89burons",
+     "selected": true
+    },
+    {
+     "title": "Trévires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%A9vires",
+     "selected": true
+    },
+    {
+     "title": "Allobroges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allobroges",
+     "selected": true
+    },
+    {
+     "title": "Salyens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salyens",
+     "selected": true
+    },
+    {
+     "title": "Volques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volques",
+     "selected": true
+    },
+    {
+     "title": "Celtibères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtib%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Arvaques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arvaques",
+     "selected": true
+    },
+    {
+     "title": "Vettons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vettons",
+     "selected": true
+    },
+    {
+     "title": "Gallaeci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gallaeci",
+     "selected": true
+    },
+    {
+     "title": "Celtici",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtici",
+     "selected": true
+    },
+    {
+     "title": "Numance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Numance",
+     "selected": true
+    },
+    {
+     "title": "Gaule cisalpine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule_cisalpine",
+     "selected": true
+    },
+    {
+     "title": "Insubres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insubres",
+     "selected": true
+    },
+    {
+     "title": "Cénomans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9nomans",
+     "selected": true
+    },
+    {
+     "title": "Scordiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scordiques",
+     "selected": true
+    },
+    {
+     "title": "Taurisques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taurisques",
+     "selected": true
+    },
+    {
+     "title": "Norique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norique",
+     "selected": true
+    },
+    {
+     "title": "Vendéliques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vend%C3%A9liques",
+     "selected": true
+    },
+    {
+     "title": "Galates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galates",
+     "selected": true
+    },
+    {
+     "title": "Galatie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galatie",
+     "selected": true
+    },
+    {
+     "title": "Bretons insulaires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bretons_insulaires",
+     "selected": true
+    },
+    {
+     "title": "Iceni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iceni",
+     "selected": true
+    },
+    {
+     "title": "Catuvellauni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catuvellauni",
+     "selected": true
+    },
+    {
+     "title": "Trinovantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trinovantes",
+     "selected": true
+    },
+    {
+     "title": "Brigantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brigantes",
+     "selected": true
+    },
+    {
+     "title": "Pictes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pictes",
+     "selected": true
+    },
+    {
+     "title": "Gaëls",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABls",
+     "selected": true
+    },
+    {
+     "title": "Boïens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bo%C3%AFens",
+     "selected": true
+    },
+    {
+     "title": "Oppidum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oppidum",
+     "selected": true
+    },
+    {
+     "title": "Murus gallicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murus_gallicus",
+     "selected": true
+    },
+    {
+     "title": "Colline fortifiée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colline_fortifi%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bibracte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bibracte",
+     "selected": true
+    },
+    {
+     "title": "Site archéologique d'Alésia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_d%27Al%C3%A9sia",
+     "selected": true
+    },
+    {
+     "title": "Avaricum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avaricum",
+     "selected": true
+    },
+    {
+     "title": "Cenabum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cenabum",
+     "selected": true
+    },
+    {
+     "title": "Lutèce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lut%C3%A8ce",
+     "selected": true
+    },
+    {
+     "title": "Uxellodunum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uxellodunum",
+     "selected": true
+    },
+    {
+     "title": "Oppidum d'Entremont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oppidum_d%27Entremont",
+     "selected": true
+    },
+    {
+     "title": "Oppidum d'Ensérune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oppidum_d%27Ens%C3%A9rune",
+     "selected": true
+    },
+    {
+     "title": "Oppidum de Manching",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oppidum_de_Manching",
+     "selected": true
+    },
+    {
+     "title": "Ringwall de Otzenhausen (Sarre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ringwall_de_Otzenhausen_%28Sarre%29",
+     "selected": true
+    },
+    {
+     "title": "Titelberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titelberg",
+     "selected": true
+    },
+    {
+     "title": "Culture des castros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_des_castros",
+     "selected": true
+    },
+    {
+     "title": "Castro de Santa Trega",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castro_de_Santa_Trega",
+     "selected": true
+    },
+    {
+     "title": "Maiden Castle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maiden_Castle",
+     "selected": true
+    },
+    {
+     "title": "Danebury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Danebury",
+     "selected": true
+    },
+    {
+     "title": "Atlantic roundhouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atlantic_roundhouse",
+     "selected": true
+    },
+    {
+     "title": "Crannog",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crannog",
+     "selected": true
+    },
+    {
+     "title": "Gergovie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gergovie",
+     "selected": true
+    },
+    {
+     "title": "Oppidum de Závist",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oppidum_de_Z%C3%A1vist",
+     "selected": true
+    },
+    {
+     "title": "Citânia de Briteiros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cit%C3%A2nia_de_Briteiros",
+     "selected": true
+    },
+    {
+     "title": "Art celte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_celte",
+     "selected": true
+    },
+    {
+     "title": "Torque (collier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torque_%28collier%29",
+     "selected": true
+    },
+    {
+     "title": "Fibule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibule",
+     "selected": true
+    },
+    {
+     "title": "Carnyx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnyx",
+     "selected": true
+    },
+    {
+     "title": "Chaudron de Gundestrup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudron_de_Gundestrup",
+     "selected": true
+    },
+    {
+     "title": "Casque d'Agris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casque_d%27Agris",
+     "selected": true
+    },
+    {
+     "title": "Bouclier de Battersea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouclier_de_Battersea",
+     "selected": true
+    },
+    {
+     "title": "Casque du Waterloo Bridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casque_du_Waterloo_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Œnochoés de Basse-Yutz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92nocho%C3%A9s_de_Basse-Yutz",
+     "selected": true
+    },
+    {
+     "title": "Monnaie gauloise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monnaie_gauloise",
+     "selected": true
+    },
+    {
+     "title": "Calendrier de Coligny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calendrier_de_Coligny",
+     "selected": true
+    },
+    {
+     "title": "Plomb du Larzac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plomb_du_Larzac",
+     "selected": true
+    },
+    {
+     "title": "Tablette de Chamalières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tablette_de_Chamali%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Char",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Char",
+     "selected": true
+    },
+    {
+     "title": "Cotte de mailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotte_de_mailles",
+     "selected": true
+    },
+    {
+     "title": "Tonneau (récipient)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonneau_%28r%C3%A9cipient%29",
+     "selected": true
+    },
+    {
+     "title": "Braies (vêtement)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Braies_%28v%C3%AAtement%29",
+     "selected": true
+    },
+    {
+     "title": "Vergobret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vergobret",
+     "selected": true
+    },
+    {
+     "title": "Guerre chez les Celtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_chez_les_Celtes",
+     "selected": true
+    },
+    {
+     "title": "Homme de Lindow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homme_de_Lindow",
+     "selected": true
+    },
+    {
+     "title": "Triskèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trisk%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Gésates",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9sates",
+     "selected": true
+    },
+    {
+     "title": "Druide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Druide",
+     "selected": true
+    },
+    {
+     "title": "Barde (druidisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barde_%28druidisme%29",
+     "selected": true
+    },
+    {
+     "title": "Vate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vate",
+     "selected": true
+    },
+    {
+     "title": "Religion des Celtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_des_Celtes",
+     "selected": true
+    },
+    {
+     "title": "Mythologie celtique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythologie_celtique",
+     "selected": true
+    },
+    {
+     "title": "Divinités celtiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Divinit%C3%A9s_celtiques",
+     "selected": true
+    },
+    {
+     "title": "Taranis (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taranis_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Teutatès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teutat%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Ésus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89sus",
+     "selected": true
+    },
+    {
+     "title": "Lug (dieu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lug_%28dieu%29",
+     "selected": true
+    },
+    {
+     "title": "Cernunnos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cernunnos",
+     "selected": true
+    },
+    {
+     "title": "Épona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pona",
+     "selected": true
+    },
+    {
+     "title": "Belenos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belenos",
+     "selected": true
+    },
+    {
+     "title": "Belisama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belisama",
+     "selected": true
+    },
+    {
+     "title": "Sucellos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucellos",
+     "selected": true
+    },
+    {
+     "title": "Ogmios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ogmios",
+     "selected": true
+    },
+    {
+     "title": "Rosmerta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosmerta",
+     "selected": true
+    },
+    {
+     "title": "Matrones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matrones",
+     "selected": true
+    },
+    {
+     "title": "Grannos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grannos",
+     "selected": true
+    },
+    {
+     "title": "Sirona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirona",
+     "selected": true
+    },
+    {
+     "title": "Borvo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Borvo",
+     "selected": true
+    },
+    {
+     "title": "Maponos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maponos",
+     "selected": true
+    },
+    {
+     "title": "Nemeton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nemeton",
+     "selected": true
+    },
+    {
+     "title": "Pilier des Nautes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilier_des_Nautes",
+     "selected": true
+    },
+    {
+     "title": "Roquepertuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roquepertuse",
+     "selected": true
+    },
+    {
+     "title": "Samain (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samain_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Beltaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beltaine",
+     "selected": true
+    },
+    {
+     "title": "Mythologie celtique irlandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythologie_celtique_irlandaise",
+     "selected": true
+    },
+    {
+     "title": "Cúchulainn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%BAchulainn",
+     "selected": true
+    },
+    {
+     "title": "Mabinogion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mabinogion",
+     "selected": true
+    },
+    {
+     "title": "Gournay-sur-Aronde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gournay-sur-Aronde",
+     "selected": true
+    },
+    {
+     "title": "Brennus (IVe siècle av. J.-C.)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brennus_%28IVe_si%C3%A8cle_av._J.-C.%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de l'Allia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_l%27Allia",
+     "selected": true
+    },
+    {
+     "title": "Brennos (IIIe siècle av. J.-C.)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brennos_%28IIIe_si%C3%A8cle_av._J.-C.%29",
+     "selected": true
+    },
+    {
+     "title": "Grande Expédition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Exp%C3%A9dition",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Télamon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_T%C3%A9lamon",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Cimbres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Cimbres",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Gaules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Gaules",
+     "selected": true
+    },
+    {
+     "title": "Jules César",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_C%C3%A9sar",
+     "selected": true
+    },
+    {
+     "title": "Commentaires sur la guerre des Gaules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commentaires_sur_la_guerre_des_Gaules",
+     "selected": true
+    },
+    {
+     "title": "Orgétorix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Org%C3%A9torix",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Bibracte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bibracte",
+     "selected": true
+    },
+    {
+     "title": "Diviciacos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diviciacos",
+     "selected": true
+    },
+    {
+     "title": "Dumnorix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dumnorix",
+     "selected": true
+    },
+    {
+     "title": "Bataille du Sabis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_Sabis",
+     "selected": true
+    },
+    {
+     "title": "Ambiorix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambiorix",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Vénètes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_V%C3%A9n%C3%A8tes",
+     "selected": true
+    },
+    {
+     "title": "Expéditions de Jules César en Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9ditions_de_Jules_C%C3%A9sar_en_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Cassivellaunos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cassivellaunos",
+     "selected": true
+    },
+    {
+     "title": "Vercingétorix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix",
+     "selected": true
+    },
+    {
+     "title": "Siège de Gergovie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Gergovie",
+     "selected": true
+    },
+    {
+     "title": "Siège d'Alésia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Al%C3%A9sia",
+     "selected": true
+    },
+    {
+     "title": "Siège d'Uxellodunum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_d%27Uxellodunum",
+     "selected": true
+    },
+    {
+     "title": "Commios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commios",
+     "selected": true
+    },
+    {
+     "title": "Viriate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viriate",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Numance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Numance",
+     "selected": true
+    },
+    {
+     "title": "Conquête romaine de la Grande-Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_romaine_de_la_Grande-Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Caratacos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caratacos",
+     "selected": true
+    },
+    {
+     "title": "Boudica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boudica",
+     "selected": true
+    },
+    {
+     "title": "Galate mourant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galate_mourant",
+     "selected": true
+    },
+    {
+     "title": "Suicide du Galate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suicide_du_Galate",
+     "selected": true
+    },
+    {
+     "title": "Gaule romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaule_romaine",
+     "selected": true
+    },
+    {
+     "title": "Culture gallo-romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_gallo-romaine",
+     "selected": true
+    },
+    {
+     "title": "Lyon pendant l'Antiquité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lyon_pendant_l%27Antiquit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Julius Sacrovir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Julius_Sacrovir",
+     "selected": true
+    },
+    {
+     "title": "Empire des Gaules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_des_Gaules",
+     "selected": true
+    },
+    {
+     "title": "Bretagne (province romaine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bretagne_%28province_romaine%29",
+     "selected": true
+    },
+    {
+     "title": "Posidonios",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Posidonios",
+     "selected": true
+    },
+    {
+     "title": "Joseph Déchelette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_D%C3%A9chelette",
+     "selected": true
+    },
+    {
+     "title": "Camille Jullian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camille_Jullian",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Archéologie nationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Arch%C3%A9ologie_nationale",
+     "selected": true
+    },
+    {
+     "title": "Celtologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtologie",
+     "selected": true
+    },
+    {
+     "title": "Celtic revival",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Celtic_revival",
+     "selected": true
+    },
+    {
+     "title": "Monument à Vercingétorix (Millet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monument_%C3%A0_Vercing%C3%A9torix_%28Millet%29",
+     "selected": true
+    },
+    {
+     "title": "Astérix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix",
+     "selected": true
+    },
+    {
+     "title": "Pays celtiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pays_celtiques",
+     "selected": true
+    },
+    {
+     "title": "Breton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Breton",
+     "selected": true
+    },
+    {
+     "title": "Gallois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gallois",
+     "selected": true
+    },
+    {
+     "title": "Irlandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irlandais",
+     "selected": true
+    },
+    {
+     "title": "Croix celtique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_celtique",
+     "selected": true
+    },
+    {
+     "title": "Ogham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ogham",
+     "selected": true
+    },
+    {
+     "title": "Néodruidisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9odruidisme",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Qui étaient les Celtes ?",
+     "level": 1,
+     "article_keys": [
+      "fr:title:celtes",
+      "fr:title:gaulois (peuples)",
+      "fr:title:gaule",
+      "fr:title:culture des champs d'urnes",
+      "fr:title:culture de hallstatt",
+      "fr:title:hallstatt",
+      "fr:title:la tène",
+      "fr:title:la tène (site archéologique)",
+      "fr:title:heuneburg",
+      "fr:title:sépulture de hochdorf",
+      "fr:title:mont lassois",
+      "fr:title:tombe de vix",
+      "fr:title:glauberg",
+      "fr:title:langues celtiques",
+      "fr:title:proto-celtique",
+      "fr:title:gaulois (langue)",
+      "fr:title:celtibère",
+      "fr:title:lépontique",
+      "fr:title:ligures"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les peuples de la Gaule",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gaule celtique",
+      "fr:title:gaule belgique",
+      "fr:title:gaule aquitaine",
+      "fr:title:gaule narbonnaise",
+      "fr:title:éduens",
+      "fr:title:arvernes",
+      "fr:title:séquanes",
+      "fr:title:helvètes",
+      "fr:title:bituriges cubes",
+      "fr:title:carnutes",
+      "fr:title:sénons",
+      "fr:title:parisii",
+      "fr:title:lingons",
+      "fr:title:mandubiens",
+      "fr:title:cadurques",
+      "fr:title:rutènes",
+      "fr:title:pictons",
+      "fr:title:santons",
+      "fr:title:vénètes (gaule)",
+      "fr:title:osismes",
+      "fr:title:riedones",
+      "fr:title:namnètes",
+      "fr:title:belges",
+      "fr:title:rèmes",
+      "fr:title:bellovaques",
+      "fr:title:atrébates",
+      "fr:title:nerviens",
+      "fr:title:éburons",
+      "fr:title:trévires",
+      "fr:title:allobroges",
+      "fr:title:salyens",
+      "fr:title:volques"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les Celtes hors de Gaule",
+     "level": 1,
+     "article_keys": [
+      "fr:title:celtibères",
+      "fr:title:arvaques",
+      "fr:title:vettons",
+      "fr:title:gallaeci",
+      "fr:title:celtici",
+      "fr:title:numance",
+      "fr:title:gaule cisalpine",
+      "fr:title:insubres",
+      "fr:title:cénomans",
+      "fr:title:scordiques",
+      "fr:title:taurisques",
+      "fr:title:norique",
+      "fr:title:vendéliques",
+      "fr:title:galates",
+      "fr:title:galatie",
+      "fr:title:bretons insulaires",
+      "fr:title:iceni",
+      "fr:title:catuvellauni",
+      "fr:title:trinovantes",
+      "fr:title:brigantes",
+      "fr:title:pictes",
+      "fr:title:gaëls",
+      "fr:title:boïens"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les oppidums",
+     "level": 1,
+     "article_keys": [
+      "fr:title:oppidum",
+      "fr:title:murus gallicus",
+      "fr:title:colline fortifiée",
+      "fr:title:bibracte",
+      "fr:title:site archéologique d'alésia",
+      "fr:title:avaricum",
+      "fr:title:cenabum",
+      "fr:title:lutèce",
+      "fr:title:uxellodunum",
+      "fr:title:oppidum d'entremont",
+      "fr:title:oppidum d'ensérune",
+      "fr:title:oppidum de manching",
+      "fr:title:ringwall de otzenhausen (sarre)",
+      "fr:title:titelberg",
+      "fr:title:culture des castros",
+      "fr:title:castro de santa trega",
+      "fr:title:maiden castle",
+      "fr:title:danebury",
+      "fr:title:atlantic roundhouse",
+      "fr:title:crannog",
+      "fr:title:gergovie",
+      "fr:title:oppidum de závist",
+      "fr:title:citânia de briteiros"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Artisans, guerriers, monnaies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art celte",
+      "fr:title:torque (collier)",
+      "fr:title:fibule",
+      "fr:title:carnyx",
+      "fr:title:chaudron de gundestrup",
+      "fr:title:casque d'agris",
+      "fr:title:bouclier de battersea",
+      "fr:title:casque du waterloo bridge",
+      "fr:title:œnochoés de basse-yutz",
+      "fr:title:monnaie gauloise",
+      "fr:title:calendrier de coligny",
+      "fr:title:plomb du larzac",
+      "fr:title:tablette de chamalières",
+      "fr:title:char",
+      "fr:title:cotte de mailles",
+      "fr:title:tonneau (récipient)",
+      "fr:title:braies (vêtement)",
+      "fr:title:vergobret",
+      "fr:title:guerre chez les celtes",
+      "fr:title:homme de lindow",
+      "fr:title:triskèle",
+      "fr:title:gésates"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Druides et dieux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:druide",
+      "fr:title:barde (druidisme)",
+      "fr:title:vate",
+      "fr:title:religion des celtes",
+      "fr:title:mythologie celtique",
+      "fr:title:divinités celtiques",
+      "fr:title:taranis (mythologie)",
+      "fr:title:teutatès",
+      "fr:title:ésus",
+      "fr:title:lug (dieu)",
+      "fr:title:cernunnos",
+      "fr:title:épona",
+      "fr:title:belenos",
+      "fr:title:belisama",
+      "fr:title:sucellos",
+      "fr:title:ogmios",
+      "fr:title:rosmerta",
+      "fr:title:matrones",
+      "fr:title:grannos",
+      "fr:title:sirona",
+      "fr:title:borvo",
+      "fr:title:maponos",
+      "fr:title:nemeton",
+      "fr:title:pilier des nautes",
+      "fr:title:roquepertuse",
+      "fr:title:samain (mythologie)",
+      "fr:title:beltaine",
+      "fr:title:mythologie celtique irlandaise",
+      "fr:title:cúchulainn",
+      "fr:title:mabinogion",
+      "fr:title:gournay-sur-aronde"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "De Brennus à Boadicée",
+     "level": 1,
+     "article_keys": [
+      "fr:title:brennus (ive siècle av. j.-c.)",
+      "fr:title:bataille de l'allia",
+      "fr:title:brennos (iiie siècle av. j.-c.)",
+      "fr:title:grande expédition",
+      "fr:title:bataille de télamon",
+      "fr:title:guerre des cimbres",
+      "fr:title:guerre des gaules",
+      "fr:title:jules césar",
+      "fr:title:commentaires sur la guerre des gaules",
+      "fr:title:orgétorix",
+      "fr:title:bataille de bibracte",
+      "fr:title:diviciacos",
+      "fr:title:dumnorix",
+      "fr:title:bataille du sabis",
+      "fr:title:ambiorix",
+      "fr:title:guerre des vénètes",
+      "fr:title:expéditions de jules césar en bretagne",
+      "fr:title:cassivellaunos",
+      "fr:title:vercingétorix",
+      "fr:title:siège de gergovie",
+      "fr:title:siège d'alésia",
+      "fr:title:siège d'uxellodunum",
+      "fr:title:commios",
+      "fr:title:viriate",
+      "fr:title:guerre de numance",
+      "fr:title:conquête romaine de la grande-bretagne",
+      "fr:title:caratacos",
+      "fr:title:boudica",
+      "fr:title:galate mourant",
+      "fr:title:suicide du galate"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "L'héritage",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gaule romaine",
+      "fr:title:culture gallo-romaine",
+      "fr:title:lyon pendant l'antiquité",
+      "fr:title:julius sacrovir",
+      "fr:title:empire des gaules",
+      "fr:title:bretagne (province romaine)",
+      "fr:title:posidonios",
+      "fr:title:joseph déchelette",
+      "fr:title:camille jullian",
+      "fr:title:musée d'archéologie nationale",
+      "fr:title:celtologie",
+      "fr:title:celtic revival",
+      "fr:title:monument à vercingétorix (millet)",
+      "fr:title:astérix",
+      "fr:title:pays celtiques",
+      "fr:title:breton",
+      "fr:title:gallois",
+      "fr:title:irlandais",
+      "fr:title:croix celtique",
+      "fr:title:ogham",
+      "fr:title:néodruidisme"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:celtes",
+    "fr:title:gaulois (peuples)",
+    "fr:title:gaule",
+    "fr:title:culture des champs d'urnes",
+    "fr:title:culture de hallstatt",
+    "fr:title:hallstatt",
+    "fr:title:la tène",
+    "fr:title:la tène (site archéologique)",
+    "fr:title:heuneburg",
+    "fr:title:sépulture de hochdorf",
+    "fr:title:mont lassois",
+    "fr:title:tombe de vix",
+    "fr:title:glauberg",
+    "fr:title:langues celtiques",
+    "fr:title:proto-celtique",
+    "fr:title:gaulois (langue)",
+    "fr:title:celtibère",
+    "fr:title:lépontique",
+    "fr:title:ligures",
+    "fr:title:gaule celtique",
+    "fr:title:gaule belgique",
+    "fr:title:gaule aquitaine",
+    "fr:title:gaule narbonnaise",
+    "fr:title:éduens",
+    "fr:title:arvernes",
+    "fr:title:séquanes",
+    "fr:title:helvètes",
+    "fr:title:bituriges cubes",
+    "fr:title:carnutes",
+    "fr:title:sénons",
+    "fr:title:parisii",
+    "fr:title:lingons",
+    "fr:title:mandubiens",
+    "fr:title:cadurques",
+    "fr:title:rutènes",
+    "fr:title:pictons",
+    "fr:title:santons",
+    "fr:title:vénètes (gaule)",
+    "fr:title:osismes",
+    "fr:title:riedones",
+    "fr:title:namnètes",
+    "fr:title:belges",
+    "fr:title:rèmes",
+    "fr:title:bellovaques",
+    "fr:title:atrébates",
+    "fr:title:nerviens",
+    "fr:title:éburons",
+    "fr:title:trévires",
+    "fr:title:allobroges",
+    "fr:title:salyens",
+    "fr:title:volques",
+    "fr:title:celtibères",
+    "fr:title:arvaques",
+    "fr:title:vettons",
+    "fr:title:gallaeci",
+    "fr:title:celtici",
+    "fr:title:numance",
+    "fr:title:gaule cisalpine",
+    "fr:title:insubres",
+    "fr:title:cénomans",
+    "fr:title:scordiques",
+    "fr:title:taurisques",
+    "fr:title:norique",
+    "fr:title:vendéliques",
+    "fr:title:galates",
+    "fr:title:galatie",
+    "fr:title:bretons insulaires",
+    "fr:title:iceni",
+    "fr:title:catuvellauni",
+    "fr:title:trinovantes",
+    "fr:title:brigantes",
+    "fr:title:pictes",
+    "fr:title:gaëls",
+    "fr:title:boïens",
+    "fr:title:oppidum",
+    "fr:title:murus gallicus",
+    "fr:title:colline fortifiée",
+    "fr:title:bibracte",
+    "fr:title:site archéologique d'alésia",
+    "fr:title:avaricum",
+    "fr:title:cenabum",
+    "fr:title:lutèce",
+    "fr:title:uxellodunum",
+    "fr:title:oppidum d'entremont",
+    "fr:title:oppidum d'ensérune",
+    "fr:title:oppidum de manching",
+    "fr:title:ringwall de otzenhausen (sarre)",
+    "fr:title:titelberg",
+    "fr:title:culture des castros",
+    "fr:title:castro de santa trega",
+    "fr:title:maiden castle",
+    "fr:title:danebury",
+    "fr:title:atlantic roundhouse",
+    "fr:title:crannog",
+    "fr:title:gergovie",
+    "fr:title:oppidum de závist",
+    "fr:title:citânia de briteiros",
+    "fr:title:art celte",
+    "fr:title:torque (collier)",
+    "fr:title:fibule",
+    "fr:title:carnyx",
+    "fr:title:chaudron de gundestrup",
+    "fr:title:casque d'agris",
+    "fr:title:bouclier de battersea",
+    "fr:title:casque du waterloo bridge",
+    "fr:title:œnochoés de basse-yutz",
+    "fr:title:monnaie gauloise",
+    "fr:title:calendrier de coligny",
+    "fr:title:plomb du larzac",
+    "fr:title:tablette de chamalières",
+    "fr:title:char",
+    "fr:title:cotte de mailles",
+    "fr:title:tonneau (récipient)",
+    "fr:title:braies (vêtement)",
+    "fr:title:vergobret",
+    "fr:title:guerre chez les celtes",
+    "fr:title:homme de lindow",
+    "fr:title:triskèle",
+    "fr:title:gésates",
+    "fr:title:druide",
+    "fr:title:barde (druidisme)",
+    "fr:title:vate",
+    "fr:title:religion des celtes",
+    "fr:title:mythologie celtique",
+    "fr:title:divinités celtiques",
+    "fr:title:taranis (mythologie)",
+    "fr:title:teutatès",
+    "fr:title:ésus",
+    "fr:title:lug (dieu)",
+    "fr:title:cernunnos",
+    "fr:title:épona",
+    "fr:title:belenos",
+    "fr:title:belisama",
+    "fr:title:sucellos",
+    "fr:title:ogmios",
+    "fr:title:rosmerta",
+    "fr:title:matrones",
+    "fr:title:grannos",
+    "fr:title:sirona",
+    "fr:title:borvo",
+    "fr:title:maponos",
+    "fr:title:nemeton",
+    "fr:title:pilier des nautes",
+    "fr:title:roquepertuse",
+    "fr:title:samain (mythologie)",
+    "fr:title:beltaine",
+    "fr:title:mythologie celtique irlandaise",
+    "fr:title:cúchulainn",
+    "fr:title:mabinogion",
+    "fr:title:gournay-sur-aronde",
+    "fr:title:brennus (ive siècle av. j.-c.)",
+    "fr:title:bataille de l'allia",
+    "fr:title:brennos (iiie siècle av. j.-c.)",
+    "fr:title:grande expédition",
+    "fr:title:bataille de télamon",
+    "fr:title:guerre des cimbres",
+    "fr:title:guerre des gaules",
+    "fr:title:jules césar",
+    "fr:title:commentaires sur la guerre des gaules",
+    "fr:title:orgétorix",
+    "fr:title:bataille de bibracte",
+    "fr:title:diviciacos",
+    "fr:title:dumnorix",
+    "fr:title:bataille du sabis",
+    "fr:title:ambiorix",
+    "fr:title:guerre des vénètes",
+    "fr:title:expéditions de jules césar en bretagne",
+    "fr:title:cassivellaunos",
+    "fr:title:vercingétorix",
+    "fr:title:siège de gergovie",
+    "fr:title:siège d'alésia",
+    "fr:title:siège d'uxellodunum",
+    "fr:title:commios",
+    "fr:title:viriate",
+    "fr:title:guerre de numance",
+    "fr:title:conquête romaine de la grande-bretagne",
+    "fr:title:caratacos",
+    "fr:title:boudica",
+    "fr:title:galate mourant",
+    "fr:title:suicide du galate",
+    "fr:title:gaule romaine",
+    "fr:title:culture gallo-romaine",
+    "fr:title:lyon pendant l'antiquité",
+    "fr:title:julius sacrovir",
+    "fr:title:empire des gaules",
+    "fr:title:bretagne (province romaine)",
+    "fr:title:posidonios",
+    "fr:title:joseph déchelette",
+    "fr:title:camille jullian",
+    "fr:title:musée d'archéologie nationale",
+    "fr:title:celtologie",
+    "fr:title:celtic revival",
+    "fr:title:monument à vercingétorix (millet)",
+    "fr:title:astérix",
+    "fr:title:pays celtiques",
+    "fr:title:breton",
+    "fr:title:gallois",
+    "fr:title:irlandais",
+    "fr:title:croix celtique",
+    "fr:title:ogham",
+    "fr:title:néodruidisme"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Silver_cauldron.jpg",
+    "title": "Silver_cauldron.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Alise-Sainte-Reine_-_Statue_de_Vercing%C3%A9torix_-_02.jpg",
+    "title": "Alise-Sainte-Reine_-_Statue_de_Vercingétorix_-_02.jpg"
+   }
+  }
+ ]
+}

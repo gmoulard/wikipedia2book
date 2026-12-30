@@ -1,0 +1,1717 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-i-celti-e-i-galli",
+   "name": "I Celti e i Galli",
+   "book_title": "I Celti e i Galli",
+   "book_subtitle": "Tribù, druidi, oppida",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Dai principi di Hallstatt a Vercingetorige, i Celti hanno popolato gran parte dell'Europa. Ecco le loro tribù, i loro oppida, i loro dei e le loro guerre.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro presenta i Celti dell'antichità, e soprattutto i Galli. Le voci sono state scelte una per una intorno a questo tema, e non con una raccolta automatica di collegamenti: ognuna riguarda un popolo, una città fortificata, un oggetto, una divinità, una battaglia, un capo o una lingua.\n\nI capitoli sono otto. Il primo spiega chi erano i Celti e come li riconoscono archeologi e linguisti. Il secondo passa in rassegna i popoli della Gallia, dagli Arverni ai Veneti dell'Armorica. Il terzo esce dalla Gallia, verso la Spagna, l'Italia settentrionale, il Danubio, l'Asia Minore e la Britannia. Seguono gli oppida, poi l'arte, le armi e le monete. Il sesto riunisce i druidi e gli dei. Il settimo racconta le guerre, dal sacco di Roma alla rivolta di Budicca. L'ultimo va dalla Gallia romana alle lingue celtiche di oggi.\n\nChe cosa contiene ogni voce\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è il giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\nLa copertina mostra il calderone di Gundestrup, trovato in Danimarca, e l'ultima pagina la statua di Vercingetorige ad Alise-Sainte-Reine. La conclusione è «Casta Diva», dalla Norma di Felice Romani, tratta da Wikisource: la sacerdotessa dei druidi chiede alla Luna la pace.\n\nLimiti da conoscere\nLa selezione non è completa e le voci non sono state lette per intero. Wikipedia è scritta da volontari: verifica nelle fonti citate le informazioni che ti interessano. I Galli scrissero poco: molti racconti vengono dai loro nemici.\n\nAdattare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare le voci, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi sono distribuiti con licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del file.",
+   "conclusion": "Casta Diva — Romani\n\nCasta Diva, che inargenti\nQueste sacre antiche piante,\nA noi volgi il bel sembiante\nSenza nube e senza vel.\n\nTempra o Diva\nTempra tu de' cori ardenti,\nTempra ancor lo zelo audace,\nSpargi in terra quella pace\nChe regnar tu fai nel ciel.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Casta_Diva",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Celti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Celti",
+     "selected": true
+    },
+    {
+     "title": "Galli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galli",
+     "selected": true
+    },
+    {
+     "title": "Gallia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gallia",
+     "selected": true
+    },
+    {
+     "title": "Cultura dei campi di urne",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cultura_dei_campi_di_urne",
+     "selected": true
+    },
+    {
+     "title": "Cultura di Hallstatt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cultura_di_Hallstatt",
+     "selected": true
+    },
+    {
+     "title": "Hallstatt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hallstatt",
+     "selected": true
+    },
+    {
+     "title": "Cultura di La Tène",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cultura_di_La_T%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "La Tène (sito archeologico)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/La_T%C3%A8ne_%28sito_archeologico%29",
+     "selected": true
+    },
+    {
+     "title": "Heuneburg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Heuneburg",
+     "selected": true
+    },
+    {
+     "title": "Tomba di Hochdorf",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tomba_di_Hochdorf",
+     "selected": true
+    },
+    {
+     "title": "Mont Lassois",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mont_Lassois",
+     "selected": true
+    },
+    {
+     "title": "Tomba di Vix",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tomba_di_Vix",
+     "selected": true
+    },
+    {
+     "title": "Glauberg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Glauberg",
+     "selected": true
+    },
+    {
+     "title": "Lingue celtiche",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingue_celtiche",
+     "selected": true
+    },
+    {
+     "title": "Lingua protoceltica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_protoceltica",
+     "selected": true
+    },
+    {
+     "title": "Lingua gallica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_gallica",
+     "selected": true
+    },
+    {
+     "title": "Lingua celtiberica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_celtiberica",
+     "selected": true
+    },
+    {
+     "title": "Lingua leponzia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_leponzia",
+     "selected": true
+    },
+    {
+     "title": "Liguri",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Liguri",
+     "selected": true
+    },
+    {
+     "title": "Cultura di Golasecca",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cultura_di_Golasecca",
+     "selected": true
+    },
+    {
+     "title": "Cultura di Canegrate",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cultura_di_Canegrate",
+     "selected": true
+    },
+    {
+     "title": "Gallia Belgica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gallia_Belgica",
+     "selected": true
+    },
+    {
+     "title": "Gallia Aquitania",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gallia_Aquitania",
+     "selected": true
+    },
+    {
+     "title": "Gallia Narbonense",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gallia_Narbonense",
+     "selected": true
+    },
+    {
+     "title": "Edui",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Edui",
+     "selected": true
+    },
+    {
+     "title": "Arverni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arverni",
+     "selected": true
+    },
+    {
+     "title": "Sequani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sequani",
+     "selected": true
+    },
+    {
+     "title": "Elvezi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elvezi",
+     "selected": true
+    },
+    {
+     "title": "Biturigi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Biturigi",
+     "selected": true
+    },
+    {
+     "title": "Carnuti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Carnuti",
+     "selected": true
+    },
+    {
+     "title": "Senoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Senoni",
+     "selected": true
+    },
+    {
+     "title": "Parisi (Gallia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Parisi_%28Gallia%29",
+     "selected": true
+    },
+    {
+     "title": "Lingoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingoni",
+     "selected": true
+    },
+    {
+     "title": "Cadurci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cadurci",
+     "selected": true
+    },
+    {
+     "title": "Ruteni (Celti)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ruteni_%28Celti%29",
+     "selected": true
+    },
+    {
+     "title": "Pictoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pictoni",
+     "selected": true
+    },
+    {
+     "title": "Veneti (Celti)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Veneti_%28Celti%29",
+     "selected": true
+    },
+    {
+     "title": "Osismi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Osismi",
+     "selected": true
+    },
+    {
+     "title": "Redoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Redoni",
+     "selected": true
+    },
+    {
+     "title": "Belgi (popolo antico)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Belgi_%28popolo_antico%29",
+     "selected": true
+    },
+    {
+     "title": "Remi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Remi",
+     "selected": true
+    },
+    {
+     "title": "Bellovaci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bellovaci",
+     "selected": true
+    },
+    {
+     "title": "Atrebati",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Atrebati",
+     "selected": true
+    },
+    {
+     "title": "Nervi (popolo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nervi_%28popolo%29",
+     "selected": true
+    },
+    {
+     "title": "Eburoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eburoni",
+     "selected": true
+    },
+    {
+     "title": "Treveri",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Treveri",
+     "selected": true
+    },
+    {
+     "title": "Allobrogi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Allobrogi",
+     "selected": true
+    },
+    {
+     "title": "Salluvi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Salluvi",
+     "selected": true
+    },
+    {
+     "title": "Volci (popolo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Volci_%28popolo%29",
+     "selected": true
+    },
+    {
+     "title": "Celtiberi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Celtiberi",
+     "selected": true
+    },
+    {
+     "title": "Arevaci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arevaci",
+     "selected": true
+    },
+    {
+     "title": "Vettoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vettoni",
+     "selected": true
+    },
+    {
+     "title": "Galleci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galleci",
+     "selected": true
+    },
+    {
+     "title": "Numanzia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Numanzia",
+     "selected": true
+    },
+    {
+     "title": "Gallia Cisalpina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gallia_Cisalpina",
+     "selected": true
+    },
+    {
+     "title": "Insubri",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Insubri",
+     "selected": true
+    },
+    {
+     "title": "Cenomani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cenomani",
+     "selected": true
+    },
+    {
+     "title": "Scordisci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scordisci",
+     "selected": true
+    },
+    {
+     "title": "Taurisci",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Taurisci",
+     "selected": true
+    },
+    {
+     "title": "Norico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Norico",
+     "selected": true
+    },
+    {
+     "title": "Vindelici",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vindelici",
+     "selected": true
+    },
+    {
+     "title": "Galati",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galati",
+     "selected": true
+    },
+    {
+     "title": "Galazia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galazia",
+     "selected": true
+    },
+    {
+     "title": "Britanni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Britanni",
+     "selected": true
+    },
+    {
+     "title": "Iceni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Iceni",
+     "selected": true
+    },
+    {
+     "title": "Catuvellauni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Catuvellauni",
+     "selected": true
+    },
+    {
+     "title": "Trinovanti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Trinovanti",
+     "selected": true
+    },
+    {
+     "title": "Briganti (popolo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Briganti_%28popolo%29",
+     "selected": true
+    },
+    {
+     "title": "Pitti (popolo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pitti_%28popolo%29",
+     "selected": true
+    },
+    {
+     "title": "Caledoni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Caledoni",
+     "selected": true
+    },
+    {
+     "title": "Gaeli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gaeli",
+     "selected": true
+    },
+    {
+     "title": "Boi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Boi",
+     "selected": true
+    },
+    {
+     "title": "Oppidum",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Oppidum",
+     "selected": true
+    },
+    {
+     "title": "Murus gallicus",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Murus_gallicus",
+     "selected": true
+    },
+    {
+     "title": "Fortezza di collina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fortezza_di_collina",
+     "selected": true
+    },
+    {
+     "title": "Bibracte",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bibracte",
+     "selected": true
+    },
+    {
+     "title": "Alesia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alesia",
+     "selected": true
+    },
+    {
+     "title": "Lutezia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lutezia",
+     "selected": true
+    },
+    {
+     "title": "Uxelloduno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Uxelloduno",
+     "selected": true
+    },
+    {
+     "title": "Oppidum di Entremont",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Oppidum_di_Entremont",
+     "selected": true
+    },
+    {
+     "title": "Oppidum d'Ensérune",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Oppidum_d%27Ens%C3%A9rune",
+     "selected": true
+    },
+    {
+     "title": "Oppidum di Manching",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Oppidum_di_Manching",
+     "selected": true
+    },
+    {
+     "title": "Castrocultura",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Castrocultura",
+     "selected": true
+    },
+    {
+     "title": "Maiden Castle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maiden_Castle",
+     "selected": true
+    },
+    {
+     "title": "Crannóg",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Crann%C3%B3g",
+     "selected": true
+    },
+    {
+     "title": "Gergovia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gergovia",
+     "selected": true
+    },
+    {
+     "title": "Citânia de Briteiros",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cit%C3%A2nia_de_Briteiros",
+     "selected": true
+    },
+    {
+     "title": "Monte Bibele",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monte_Bibele",
+     "selected": true
+    },
+    {
+     "title": "Arte celtica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arte_celtica",
+     "selected": true
+    },
+    {
+     "title": "Torque",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Torque",
+     "selected": true
+    },
+    {
+     "title": "Fibula (spilla)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fibula_%28spilla%29",
+     "selected": true
+    },
+    {
+     "title": "Carnyx",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Carnyx",
+     "selected": true
+    },
+    {
+     "title": "Calderone di Gundestrup",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Calderone_di_Gundestrup",
+     "selected": true
+    },
+    {
+     "title": "Elmo di Agris",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elmo_di_Agris",
+     "selected": true
+    },
+    {
+     "title": "Scudo di Battersea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scudo_di_Battersea",
+     "selected": true
+    },
+    {
+     "title": "Elmo di Waterloo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elmo_di_Waterloo",
+     "selected": true
+    },
+    {
+     "title": "Monetazione celtica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monetazione_celtica",
+     "selected": true
+    },
+    {
+     "title": "Calendario di Coligny",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Calendario_di_Coligny",
+     "selected": true
+    },
+    {
+     "title": "Piombo di Larzac",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Piombo_di_Larzac",
+     "selected": true
+    },
+    {
+     "title": "Carro da guerra",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Carro_da_guerra",
+     "selected": true
+    },
+    {
+     "title": "Cotta di maglia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cotta_di_maglia",
+     "selected": true
+    },
+    {
+     "title": "Botte",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Botte",
+     "selected": true
+    },
+    {
+     "title": "Vergobret",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vergobret",
+     "selected": true
+    },
+    {
+     "title": "Organizzazione militare dei Celti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Organizzazione_militare_dei_Celti",
+     "selected": true
+    },
+    {
+     "title": "Uomo di Lindow",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Uomo_di_Lindow",
+     "selected": true
+    },
+    {
+     "title": "Triscele",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Triscele",
+     "selected": true
+    },
+    {
+     "title": "Gesati",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gesati",
+     "selected": true
+    },
+    {
+     "title": "Druido",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Druido",
+     "selected": true
+    },
+    {
+     "title": "Bardo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bardo",
+     "selected": true
+    },
+    {
+     "title": "Antica religione celtica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Antica_religione_celtica",
+     "selected": true
+    },
+    {
+     "title": "Mitologia celtica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mitologia_celtica",
+     "selected": true
+    },
+    {
+     "title": "Divinità celtiche",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Divinit%C3%A0_celtiche",
+     "selected": true
+    },
+    {
+     "title": "Taranis",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Taranis",
+     "selected": true
+    },
+    {
+     "title": "Toutatis",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Toutatis",
+     "selected": true
+    },
+    {
+     "title": "Esus",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Esus",
+     "selected": true
+    },
+    {
+     "title": "Lugus (divinità)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lugus_%28divinit%C3%A0%29",
+     "selected": true
+    },
+    {
+     "title": "Cernunnos",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cernunnos",
+     "selected": true
+    },
+    {
+     "title": "Epona",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Epona",
+     "selected": true
+    },
+    {
+     "title": "Beleno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Beleno",
+     "selected": true
+    },
+    {
+     "title": "Belisma",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Belisma",
+     "selected": true
+    },
+    {
+     "title": "Sucellos",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sucellos",
+     "selected": true
+    },
+    {
+     "title": "Ogmios",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ogmios",
+     "selected": true
+    },
+    {
+     "title": "Rosmerta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rosmerta",
+     "selected": true
+    },
+    {
+     "title": "Matres e Matronae",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Matres_e_Matronae",
+     "selected": true
+    },
+    {
+     "title": "Granno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Granno",
+     "selected": true
+    },
+    {
+     "title": "Sirona",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sirona",
+     "selected": true
+    },
+    {
+     "title": "Borvo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Borvo",
+     "selected": true
+    },
+    {
+     "title": "Maponos",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maponos",
+     "selected": true
+    },
+    {
+     "title": "Pilastro dei nauti",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pilastro_dei_nauti",
+     "selected": true
+    },
+    {
+     "title": "Roquepertuse",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Roquepertuse",
+     "selected": true
+    },
+    {
+     "title": "Samhain",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Samhain",
+     "selected": true
+    },
+    {
+     "title": "Beltane",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Beltane",
+     "selected": true
+    },
+    {
+     "title": "Mitologia irlandese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mitologia_irlandese",
+     "selected": true
+    },
+    {
+     "title": "Cú Chulainn",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/C%C3%BA_Chulainn",
+     "selected": true
+    },
+    {
+     "title": "Mabinogion",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mabinogion",
+     "selected": true
+    },
+    {
+     "title": "Brenno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brenno",
+     "selected": true
+    },
+    {
+     "title": "Battaglia del fiume Allia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_del_fiume_Allia",
+     "selected": true
+    },
+    {
+     "title": "Brenno (III secolo a.C.)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Brenno_%28III_secolo_a.C.%29",
+     "selected": true
+    },
+    {
+     "title": "Spedizioni celtiche nei Balcani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Spedizioni_celtiche_nei_Balcani",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Talamone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Talamone",
+     "selected": true
+    },
+    {
+     "title": "Guerre cimbriche",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerre_cimbriche",
+     "selected": true
+    },
+    {
+     "title": "Conquista della Gallia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Conquista_della_Gallia",
+     "selected": true
+    },
+    {
+     "title": "Gaio Giulio Cesare",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gaio_Giulio_Cesare",
+     "selected": true
+    },
+    {
+     "title": "Commentarii de bello Gallico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Commentarii_de_bello_Gallico",
+     "selected": true
+    },
+    {
+     "title": "Orgetorige",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Orgetorige",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Bibracte",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Bibracte",
+     "selected": true
+    },
+    {
+     "title": "Diviziaco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Diviziaco",
+     "selected": true
+    },
+    {
+     "title": "Dumnorige",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dumnorige",
+     "selected": true
+    },
+    {
+     "title": "Battaglia del fiume Sabis",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_del_fiume_Sabis",
+     "selected": true
+    },
+    {
+     "title": "Ambiorige",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ambiorige",
+     "selected": true
+    },
+    {
+     "title": "Battaglia del Morbihan",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_del_Morbihan",
+     "selected": true
+    },
+    {
+     "title": "Spedizioni cesariane in Britannia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Spedizioni_cesariane_in_Britannia",
+     "selected": true
+    },
+    {
+     "title": "Cassivellauno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cassivellauno",
+     "selected": true
+    },
+    {
+     "title": "Vercingetorige",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Vercingetorige",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Gergovia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Gergovia",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Alesia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Alesia",
+     "selected": true
+    },
+    {
+     "title": "Commio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Commio",
+     "selected": true
+    },
+    {
+     "title": "Viriato",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Viriato",
+     "selected": true
+    },
+    {
+     "title": "Guerre celtibere",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerre_celtibere",
+     "selected": true
+    },
+    {
+     "title": "Conquista della Britannia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Conquista_della_Britannia",
+     "selected": true
+    },
+    {
+     "title": "Carataco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Carataco",
+     "selected": true
+    },
+    {
+     "title": "Boudicca",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Boudicca",
+     "selected": true
+    },
+    {
+     "title": "Galata morente",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galata_morente",
+     "selected": true
+    },
+    {
+     "title": "Galata suicida",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Galata_suicida",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Avarico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Avarico",
+     "selected": true
+    },
+    {
+     "title": "Gallo-romani",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gallo-romani",
+     "selected": true
+    },
+    {
+     "title": "Lugdunum",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lugdunum",
+     "selected": true
+    },
+    {
+     "title": "Impero delle Gallie",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impero_delle_Gallie",
+     "selected": true
+    },
+    {
+     "title": "Britannia (provincia romana)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Britannia_%28provincia_romana%29",
+     "selected": true
+    },
+    {
+     "title": "Posidonio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Posidonio",
+     "selected": true
+    },
+    {
+     "title": "Joseph Déchelette",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Joseph_D%C3%A9chelette",
+     "selected": true
+    },
+    {
+     "title": "Camille Jullian",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Camille_Jullian",
+     "selected": true
+    },
+    {
+     "title": "Monumento a Vercingetorige",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monumento_a_Vercingetorige",
+     "selected": true
+    },
+    {
+     "title": "Asterix",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Asterix",
+     "selected": true
+    },
+    {
+     "title": "Nazioni celtiche",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nazioni_celtiche",
+     "selected": true
+    },
+    {
+     "title": "Lingua bretone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_bretone",
+     "selected": true
+    },
+    {
+     "title": "Lingua gallese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_gallese",
+     "selected": true
+    },
+    {
+     "title": "Lingua irlandese",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_irlandese",
+     "selected": true
+    },
+    {
+     "title": "Croce celtica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Croce_celtica",
+     "selected": true
+    },
+    {
+     "title": "Alfabeto ogamico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alfabeto_ogamico",
+     "selected": true
+    },
+    {
+     "title": "Druidismo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Druidismo",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Chi erano i Celti?",
+     "level": 1,
+     "article_keys": [
+      "it:title:celti",
+      "it:title:galli",
+      "it:title:gallia",
+      "it:title:cultura dei campi di urne",
+      "it:title:cultura di hallstatt",
+      "it:title:hallstatt",
+      "it:title:cultura di la tène",
+      "it:title:la tène (sito archeologico)",
+      "it:title:heuneburg",
+      "it:title:tomba di hochdorf",
+      "it:title:mont lassois",
+      "it:title:tomba di vix",
+      "it:title:glauberg",
+      "it:title:lingue celtiche",
+      "it:title:lingua protoceltica",
+      "it:title:lingua gallica",
+      "it:title:lingua celtiberica",
+      "it:title:lingua leponzia",
+      "it:title:liguri",
+      "it:title:cultura di golasecca",
+      "it:title:cultura di canegrate"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "I popoli della Gallia",
+     "level": 1,
+     "article_keys": [
+      "it:title:gallia belgica",
+      "it:title:gallia aquitania",
+      "it:title:gallia narbonense",
+      "it:title:edui",
+      "it:title:arverni",
+      "it:title:sequani",
+      "it:title:elvezi",
+      "it:title:biturigi",
+      "it:title:carnuti",
+      "it:title:senoni",
+      "it:title:parisi (gallia)",
+      "it:title:lingoni",
+      "it:title:cadurci",
+      "it:title:ruteni (celti)",
+      "it:title:pictoni",
+      "it:title:veneti (celti)",
+      "it:title:osismi",
+      "it:title:redoni",
+      "it:title:belgi (popolo antico)",
+      "it:title:remi",
+      "it:title:bellovaci",
+      "it:title:atrebati",
+      "it:title:nervi (popolo)",
+      "it:title:eburoni",
+      "it:title:treveri",
+      "it:title:allobrogi",
+      "it:title:salluvi",
+      "it:title:volci (popolo)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "I Celti fuori dalla Gallia",
+     "level": 1,
+     "article_keys": [
+      "it:title:celtiberi",
+      "it:title:arevaci",
+      "it:title:vettoni",
+      "it:title:galleci",
+      "it:title:numanzia",
+      "it:title:gallia cisalpina",
+      "it:title:insubri",
+      "it:title:cenomani",
+      "it:title:scordisci",
+      "it:title:taurisci",
+      "it:title:norico",
+      "it:title:vindelici",
+      "it:title:galati",
+      "it:title:galazia",
+      "it:title:britanni",
+      "it:title:iceni",
+      "it:title:catuvellauni",
+      "it:title:trinovanti",
+      "it:title:briganti (popolo)",
+      "it:title:pitti (popolo)",
+      "it:title:caledoni",
+      "it:title:gaeli",
+      "it:title:boi"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Gli oppida e le fortezze",
+     "level": 1,
+     "article_keys": [
+      "it:title:oppidum",
+      "it:title:murus gallicus",
+      "it:title:fortezza di collina",
+      "it:title:bibracte",
+      "it:title:alesia",
+      "it:title:lutezia",
+      "it:title:uxelloduno",
+      "it:title:oppidum di entremont",
+      "it:title:oppidum d'ensérune",
+      "it:title:oppidum di manching",
+      "it:title:castrocultura",
+      "it:title:maiden castle",
+      "it:title:crannóg",
+      "it:title:gergovia",
+      "it:title:citânia de briteiros",
+      "it:title:monte bibele"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Artigiani, guerrieri, monete",
+     "level": 1,
+     "article_keys": [
+      "it:title:arte celtica",
+      "it:title:torque",
+      "it:title:fibula (spilla)",
+      "it:title:carnyx",
+      "it:title:calderone di gundestrup",
+      "it:title:elmo di agris",
+      "it:title:scudo di battersea",
+      "it:title:elmo di waterloo",
+      "it:title:monetazione celtica",
+      "it:title:calendario di coligny",
+      "it:title:piombo di larzac",
+      "it:title:carro da guerra",
+      "it:title:cotta di maglia",
+      "it:title:botte",
+      "it:title:vergobret",
+      "it:title:organizzazione militare dei celti",
+      "it:title:uomo di lindow",
+      "it:title:triscele",
+      "it:title:gesati"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Druidi e dei",
+     "level": 1,
+     "article_keys": [
+      "it:title:druido",
+      "it:title:bardo",
+      "it:title:antica religione celtica",
+      "it:title:mitologia celtica",
+      "it:title:divinità celtiche",
+      "it:title:taranis",
+      "it:title:toutatis",
+      "it:title:esus",
+      "it:title:lugus (divinità)",
+      "it:title:cernunnos",
+      "it:title:epona",
+      "it:title:beleno",
+      "it:title:belisma",
+      "it:title:sucellos",
+      "it:title:ogmios",
+      "it:title:rosmerta",
+      "it:title:matres e matronae",
+      "it:title:granno",
+      "it:title:sirona",
+      "it:title:borvo",
+      "it:title:maponos",
+      "it:title:pilastro dei nauti",
+      "it:title:roquepertuse",
+      "it:title:samhain",
+      "it:title:beltane",
+      "it:title:mitologia irlandese",
+      "it:title:cú chulainn",
+      "it:title:mabinogion"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Da Brenno a Budicca",
+     "level": 1,
+     "article_keys": [
+      "it:title:brenno",
+      "it:title:battaglia del fiume allia",
+      "it:title:brenno (iii secolo a.c.)",
+      "it:title:spedizioni celtiche nei balcani",
+      "it:title:battaglia di talamone",
+      "it:title:guerre cimbriche",
+      "it:title:conquista della gallia",
+      "it:title:gaio giulio cesare",
+      "it:title:commentarii de bello gallico",
+      "it:title:orgetorige",
+      "it:title:battaglia di bibracte",
+      "it:title:diviziaco",
+      "it:title:dumnorige",
+      "it:title:battaglia del fiume sabis",
+      "it:title:ambiorige",
+      "it:title:battaglia del morbihan",
+      "it:title:spedizioni cesariane in britannia",
+      "it:title:cassivellauno",
+      "it:title:vercingetorige",
+      "it:title:battaglia di gergovia",
+      "it:title:battaglia di alesia",
+      "it:title:commio",
+      "it:title:viriato",
+      "it:title:guerre celtibere",
+      "it:title:conquista della britannia",
+      "it:title:carataco",
+      "it:title:boudicca",
+      "it:title:galata morente",
+      "it:title:galata suicida",
+      "it:title:battaglia di avarico"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "L'eredità",
+     "level": 1,
+     "article_keys": [
+      "it:title:gallo-romani",
+      "it:title:lugdunum",
+      "it:title:impero delle gallie",
+      "it:title:britannia (provincia romana)",
+      "it:title:posidonio",
+      "it:title:joseph déchelette",
+      "it:title:camille jullian",
+      "it:title:monumento a vercingetorige",
+      "it:title:asterix",
+      "it:title:nazioni celtiche",
+      "it:title:lingua bretone",
+      "it:title:lingua gallese",
+      "it:title:lingua irlandese",
+      "it:title:croce celtica",
+      "it:title:alfabeto ogamico",
+      "it:title:druidismo"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:celti",
+    "it:title:galli",
+    "it:title:gallia",
+    "it:title:cultura dei campi di urne",
+    "it:title:cultura di hallstatt",
+    "it:title:hallstatt",
+    "it:title:cultura di la tène",
+    "it:title:la tène (sito archeologico)",
+    "it:title:heuneburg",
+    "it:title:tomba di hochdorf",
+    "it:title:mont lassois",
+    "it:title:tomba di vix",
+    "it:title:glauberg",
+    "it:title:lingue celtiche",
+    "it:title:lingua protoceltica",
+    "it:title:lingua gallica",
+    "it:title:lingua celtiberica",
+    "it:title:lingua leponzia",
+    "it:title:liguri",
+    "it:title:cultura di golasecca",
+    "it:title:cultura di canegrate",
+    "it:title:gallia belgica",
+    "it:title:gallia aquitania",
+    "it:title:gallia narbonense",
+    "it:title:edui",
+    "it:title:arverni",
+    "it:title:sequani",
+    "it:title:elvezi",
+    "it:title:biturigi",
+    "it:title:carnuti",
+    "it:title:senoni",
+    "it:title:parisi (gallia)",
+    "it:title:lingoni",
+    "it:title:cadurci",
+    "it:title:ruteni (celti)",
+    "it:title:pictoni",
+    "it:title:veneti (celti)",
+    "it:title:osismi",
+    "it:title:redoni",
+    "it:title:belgi (popolo antico)",
+    "it:title:remi",
+    "it:title:bellovaci",
+    "it:title:atrebati",
+    "it:title:nervi (popolo)",
+    "it:title:eburoni",
+    "it:title:treveri",
+    "it:title:allobrogi",
+    "it:title:salluvi",
+    "it:title:volci (popolo)",
+    "it:title:celtiberi",
+    "it:title:arevaci",
+    "it:title:vettoni",
+    "it:title:galleci",
+    "it:title:numanzia",
+    "it:title:gallia cisalpina",
+    "it:title:insubri",
+    "it:title:cenomani",
+    "it:title:scordisci",
+    "it:title:taurisci",
+    "it:title:norico",
+    "it:title:vindelici",
+    "it:title:galati",
+    "it:title:galazia",
+    "it:title:britanni",
+    "it:title:iceni",
+    "it:title:catuvellauni",
+    "it:title:trinovanti",
+    "it:title:briganti (popolo)",
+    "it:title:pitti (popolo)",
+    "it:title:caledoni",
+    "it:title:gaeli",
+    "it:title:boi",
+    "it:title:oppidum",
+    "it:title:murus gallicus",
+    "it:title:fortezza di collina",
+    "it:title:bibracte",
+    "it:title:alesia",
+    "it:title:lutezia",
+    "it:title:uxelloduno",
+    "it:title:oppidum di entremont",
+    "it:title:oppidum d'ensérune",
+    "it:title:oppidum di manching",
+    "it:title:castrocultura",
+    "it:title:maiden castle",
+    "it:title:crannóg",
+    "it:title:gergovia",
+    "it:title:citânia de briteiros",
+    "it:title:monte bibele",
+    "it:title:arte celtica",
+    "it:title:torque",
+    "it:title:fibula (spilla)",
+    "it:title:carnyx",
+    "it:title:calderone di gundestrup",
+    "it:title:elmo di agris",
+    "it:title:scudo di battersea",
+    "it:title:elmo di waterloo",
+    "it:title:monetazione celtica",
+    "it:title:calendario di coligny",
+    "it:title:piombo di larzac",
+    "it:title:carro da guerra",
+    "it:title:cotta di maglia",
+    "it:title:botte",
+    "it:title:vergobret",
+    "it:title:organizzazione militare dei celti",
+    "it:title:uomo di lindow",
+    "it:title:triscele",
+    "it:title:gesati",
+    "it:title:druido",
+    "it:title:bardo",
+    "it:title:antica religione celtica",
+    "it:title:mitologia celtica",
+    "it:title:divinità celtiche",
+    "it:title:taranis",
+    "it:title:toutatis",
+    "it:title:esus",
+    "it:title:lugus (divinità)",
+    "it:title:cernunnos",
+    "it:title:epona",
+    "it:title:beleno",
+    "it:title:belisma",
+    "it:title:sucellos",
+    "it:title:ogmios",
+    "it:title:rosmerta",
+    "it:title:matres e matronae",
+    "it:title:granno",
+    "it:title:sirona",
+    "it:title:borvo",
+    "it:title:maponos",
+    "it:title:pilastro dei nauti",
+    "it:title:roquepertuse",
+    "it:title:samhain",
+    "it:title:beltane",
+    "it:title:mitologia irlandese",
+    "it:title:cú chulainn",
+    "it:title:mabinogion",
+    "it:title:brenno",
+    "it:title:battaglia del fiume allia",
+    "it:title:brenno (iii secolo a.c.)",
+    "it:title:spedizioni celtiche nei balcani",
+    "it:title:battaglia di talamone",
+    "it:title:guerre cimbriche",
+    "it:title:conquista della gallia",
+    "it:title:gaio giulio cesare",
+    "it:title:commentarii de bello gallico",
+    "it:title:orgetorige",
+    "it:title:battaglia di bibracte",
+    "it:title:diviziaco",
+    "it:title:dumnorige",
+    "it:title:battaglia del fiume sabis",
+    "it:title:ambiorige",
+    "it:title:battaglia del morbihan",
+    "it:title:spedizioni cesariane in britannia",
+    "it:title:cassivellauno",
+    "it:title:vercingetorige",
+    "it:title:battaglia di gergovia",
+    "it:title:battaglia di alesia",
+    "it:title:commio",
+    "it:title:viriato",
+    "it:title:guerre celtibere",
+    "it:title:conquista della britannia",
+    "it:title:carataco",
+    "it:title:boudicca",
+    "it:title:galata morente",
+    "it:title:galata suicida",
+    "it:title:battaglia di avarico",
+    "it:title:gallo-romani",
+    "it:title:lugdunum",
+    "it:title:impero delle gallie",
+    "it:title:britannia (provincia romana)",
+    "it:title:posidonio",
+    "it:title:joseph déchelette",
+    "it:title:camille jullian",
+    "it:title:monumento a vercingetorige",
+    "it:title:asterix",
+    "it:title:nazioni celtiche",
+    "it:title:lingua bretone",
+    "it:title:lingua gallese",
+    "it:title:lingua irlandese",
+    "it:title:croce celtica",
+    "it:title:alfabeto ogamico",
+    "it:title:druidismo"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Silver_cauldron.jpg",
+    "title": "Silver_cauldron.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Alise-Sainte-Reine_-_Statue_de_Vercing%C3%A9torix_-_02.jpg",
+    "title": "Alise-Sainte-Reine_-_Statue_de_Vercingétorix_-_02.jpg"
+   }
+  }
+ ]
+}
