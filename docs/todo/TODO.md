@@ -107,7 +107,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-928](item/TODO-30dec26-00h25-928.md)**: Livre « L'aviron » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-719](item/TODO-30dec26-00h25-719.md)**: Livre « Le sauvetage en mer » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-944](item/TODO-30dec26-00h25-944.md)**: Livre « L'ostréiculture et la conchyliculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-200](item/TODO-30dec26-00h25-200.md)**: Livre « Le volley-ball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [!] **[TODO-30dec26-00:25-200](item/TODO-30dec26-00h25-200.md)**: Livre « Le volley-ball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Bloqué par : livres non français bloqués à la demande de l'utilisateur (français fait).
 - [ ] **[TODO-30dec26-00:25-535](item/TODO-30dec26-00h25-535.md)**: Livre « La natation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-765](item/TODO-30dec26-00h25-765.md)**: Livre « L'athlétisme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-443](item/TODO-30dec26-00h25-443.md)**: Livre « Le golf » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
