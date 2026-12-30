@@ -1,0 +1,2131 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-permaculture",
+   "name": "La permaculture",
+   "book_title": "La permaculture",
+   "book_subtitle": "Des cultures durables : principes, pionniers, sols, arbres, eau et vie collective",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Concevoir des lieux de culture durables : les idées et les personnes, le sol vivant, les buttes et associations, le jardin-forêt, l'eau, les animaux et les projets collectifs.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la permaculture, une façon de concevoir des cultures durables en s'inspirant des écosystèmes. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nHuit chapitres se suivent. Le premier expose les principes et les courants voisins, de l'agroécologie à l'agriculture naturelle. Le deuxième présente des pionniers et des praticiens. Les trois suivants vont du sol à l'arbre : humus et compost, buttes et associations de plantes, puis jardin-forêt, haies et agroforesterie. Viennent ensuite la gestion de l'eau et l'aide des animaux. Le dernier parle des écovillages, de l'entraide, des circuits courts et de l'habitat économe.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un jardin cultivé en permaculture. La dernière page montre une milpa au Mexique, où maïs, haricots et courges poussent ensemble. La conclusion est « Le Laboureur et ses enfants » de Jean de La Fontaine, prise sur Wikisource : le vrai trésor est la terre bien travaillée.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Certaines méthodes sont peu étudiées ou discutées ; les articles le signalent parfois. Pour le jardinage courant, voyez les livres « Le jardinage » et « Le potager ».\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Laboureur et ses enfants — Jean de La Fontaine\n\nTravaillez, prenez de la peine :\nC’est le fonds qui manque le moins.\n\nUn riche laboureur, sentant sa mort prochaine,\nFit venir ses enfants, leur parla sans témoins.\nGardez-vous, leur dit-il, de vendre l’héritage\nQue nous ont laissé nos parents :\nUn trésor est caché dedans.\nJe ne sais pas l’endroit ; mais un peu de courage\nVous le fera trouver : vous en viendrez à bout.\nRemuez votre champ dès qu’on aura fait l’oût :\nCreusez, fouillez, bêchez ; ne laissez nulle place\nOù la main ne passe et repasse.\nLe père mort, les fils vous retournent le champ,\nDe çà, de là, partout ; si bien qu’au bout de l’an\nIl en rapporta davantage.\nD’argent, point de caché. Mais le père fut sage\nDe leur montrer, avant sa mort,\nQue le travail est un trésor.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Le_Laboureur_et_ses_enfants",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Permaculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Permaculture",
+     "selected": true
+    },
+    {
+     "title": "Bill Mollison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bill_Mollison",
+     "selected": true
+    },
+    {
+     "title": "David Holmgren",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Holmgren",
+     "selected": true
+    },
+    {
+     "title": "Masanobu Fukuoka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masanobu_Fukuoka",
+     "selected": true
+    },
+    {
+     "title": "Agriculture naturelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_naturelle",
+     "selected": true
+    },
+    {
+     "title": "Agriculture naturelle coréenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_naturelle_cor%C3%A9enne",
+     "selected": true
+    },
+    {
+     "title": "Agriculture régénératrice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_r%C3%A9g%C3%A9n%C3%A9ratrice",
+     "selected": true
+    },
+    {
+     "title": "Agroécologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agro%C3%A9cologie",
+     "selected": true
+    },
+    {
+     "title": "Agriculture biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_biologique",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'agriculture biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27agriculture_biologique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture syntropique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_syntropique",
+     "selected": true
+    },
+    {
+     "title": "Agriculture durable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_durable",
+     "selected": true
+    },
+    {
+     "title": "Agriculture de conservation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_de_conservation",
+     "selected": true
+    },
+    {
+     "title": "Biomimétisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biomim%C3%A9tisme",
+     "selected": true
+    },
+    {
+     "title": "Écologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cologie",
+     "selected": true
+    },
+    {
+     "title": "Écosystème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cosyst%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Résilience (écologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9silience_%28%C3%A9cologie%29",
+     "selected": true
+    },
+    {
+     "title": "Service écosystémique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_%C3%A9cosyst%C3%A9mique",
+     "selected": true
+    },
+    {
+     "title": "Biodiversité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biodiversit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Écotone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cotone",
+     "selected": true
+    },
+    {
+     "title": "Effet de lisière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effet_de_lisi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Succession écologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Succession_%C3%A9cologique",
+     "selected": true
+    },
+    {
+     "title": "Niche écologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Niche_%C3%A9cologique",
+     "selected": true
+    },
+    {
+     "title": "Holobionte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Holobionte",
+     "selected": true
+    },
+    {
+     "title": "La Révolution d'un seul brin de paille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9volution_d%27un_seul_brin_de_paille",
+     "selected": true
+    },
+    {
+     "title": "Percival Alfred Yeomans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Percival_Alfred_Yeomans",
+     "selected": true
+    },
+    {
+     "title": "Howard T. Odum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Howard_T._Odum",
+     "selected": true
+    },
+    {
+     "title": "Judith Bakirya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Judith_Bakirya",
+     "selected": true
+    },
+    {
+     "title": "Marc Bonfils",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_Bonfils",
+     "selected": true
+    },
+    {
+     "title": "Gilbert Cardon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilbert_Cardon",
+     "selected": true
+    },
+    {
+     "title": "Alan Chadwick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alan_Chadwick",
+     "selected": true
+    },
+    {
+     "title": "Gilles Clément",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilles_Cl%C3%A9ment",
+     "selected": true
+    },
+    {
+     "title": "Eliot Coleman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eliot_Coleman",
+     "selected": true
+    },
+    {
+     "title": "Martin Crawford",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martin_Crawford",
+     "selected": true
+    },
+    {
+     "title": "Robyn Francis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robyn_Francis",
+     "selected": true
+    },
+    {
+     "title": "Claude Genest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Genest",
+     "selected": true
+    },
+    {
+     "title": "Robert Hart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Hart",
+     "selected": true
+    },
+    {
+     "title": "Emilia Hazelip",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emilia_Hazelip",
+     "selected": true
+    },
+    {
+     "title": "Toby Hemenway",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toby_Hemenway",
+     "selected": true
+    },
+    {
+     "title": "Sepp Holzer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sepp_Holzer",
+     "selected": true
+    },
+    {
+     "title": "Rob Hopkins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rob_Hopkins",
+     "selected": true
+    },
+    {
+     "title": "Albert Howard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Howard",
+     "selected": true
+    },
+    {
+     "title": "Wes Jackson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wes_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Declan Kennedy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Declan_Kennedy",
+     "selected": true
+    },
+    {
+     "title": "Deepika Kundaji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deepika_Kundaji",
+     "selected": true
+    },
+    {
+     "title": "Geoff Lawton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geoff_Lawton",
+     "selected": true
+    },
+    {
+     "title": "John D. Liu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_D._Liu",
+     "selected": true
+    },
+    {
+     "title": "Xavier Mathias",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xavier_Mathias",
+     "selected": true
+    },
+    {
+     "title": "Rosemary Morrow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosemary_Morrow",
+     "selected": true
+    },
+    {
+     "title": "Mike Oehler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mike_Oehler",
+     "selected": true
+    },
+    {
+     "title": "Jean Pain (inventeur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Pain_%28inventeur%29",
+     "selected": true
+    },
+    {
+     "title": "Maxime de Rostolan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maxime_de_Rostolan",
+     "selected": true
+    },
+    {
+     "title": "Allan Savory",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allan_Savory",
+     "selected": true
+    },
+    {
+     "title": "Yacouba Sawadogo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yacouba_Sawadogo",
+     "selected": true
+    },
+    {
+     "title": "Dominique Soltner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dominique_Soltner",
+     "selected": true
+    },
+    {
+     "title": "Paul Stamets",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Stamets",
+     "selected": true
+    },
+    {
+     "title": "Ruth Stout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruth_Stout",
+     "selected": true
+    },
+    {
+     "title": "André Voisin (agronome)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Voisin_%28agronome%29",
+     "selected": true
+    },
+    {
+     "title": "Patrick Whitefield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patrick_Whitefield",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Fortier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Martin_Fortier",
+     "selected": true
+    },
+    {
+     "title": "Pierre Rabhi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Rabhi",
+     "selected": true
+    },
+    {
+     "title": "Claude Bourguignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Bourguignon",
+     "selected": true
+    },
+    {
+     "title": "Eve Balfour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eve_Balfour",
+     "selected": true
+    },
+    {
+     "title": "Sol (pédologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sol_%28p%C3%A9dologie%29",
+     "selected": true
+    },
+    {
+     "title": "Humus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humus",
+     "selected": true
+    },
+    {
+     "title": "Complexe argilo-humique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Complexe_argilo-humique",
+     "selected": true
+    },
+    {
+     "title": "Lumbricina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lumbricina",
+     "selected": true
+    },
+    {
+     "title": "Lumbricus terrestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lumbricus_terrestris",
+     "selected": true
+    },
+    {
+     "title": "Mycorhize",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mycorhize",
+     "selected": true
+    },
+    {
+     "title": "Rhizobium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhizobium",
+     "selected": true
+    },
+    {
+     "title": "Rhizosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhizosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Fixation biologique du diazote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fixation_biologique_du_diazote",
+     "selected": true
+    },
+    {
+     "title": "Faune du sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faune_du_sol",
+     "selected": true
+    },
+    {
+     "title": "Fertilité des sols",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fertilit%C3%A9_des_sols",
+     "selected": true
+    },
+    {
+     "title": "Compostage (biologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compostage_%28biologie%29",
+     "selected": true
+    },
+    {
+     "title": "Vermicompost",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vermicompost",
+     "selected": true
+    },
+    {
+     "title": "Bokashi (compostage urbain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bokashi_%28compostage_urbain%29",
+     "selected": true
+    },
+    {
+     "title": "Terra preta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terra_preta",
+     "selected": true
+    },
+    {
+     "title": "Biochar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biochar",
+     "selected": true
+    },
+    {
+     "title": "Engrais vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engrais_vert",
+     "selected": true
+    },
+    {
+     "title": "Couvert végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couvert_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Paillis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paillis",
+     "selected": true
+    },
+    {
+     "title": "Bois raméal fragmenté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois_ram%C3%A9al_fragment%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Purin végétal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Purin_v%C3%A9g%C3%A9tal",
+     "selected": true
+    },
+    {
+     "title": "Litière (écologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liti%C3%A8re_%28%C3%A9cologie%29",
+     "selected": true
+    },
+    {
+     "title": "Érosion des sols",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rosion_des_sols",
+     "selected": true
+    },
+    {
+     "title": "Micro-organisme efficace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micro-organisme_efficace",
+     "selected": true
+    },
+    {
+     "title": "Toilettes sèches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toilettes_s%C3%A8ches",
+     "selected": true
+    },
+    {
+     "title": "Culture sur butte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_sur_butte",
+     "selected": true
+    },
+    {
+     "title": "Jardinage en lasagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardinage_en_lasagnes",
+     "selected": true
+    },
+    {
+     "title": "Jardinage sans bêcher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardinage_sans_b%C3%AAcher",
+     "selected": true
+    },
+    {
+     "title": "Jardin circulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_circulaire",
+     "selected": true
+    },
+    {
+     "title": "Jardin en trou de serrure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_en_trou_de_serrure",
+     "selected": true
+    },
+    {
+     "title": "Jardinage en carrés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardinage_en_carr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Jardinage surélevé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardinage_sur%C3%A9lev%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Culture associée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_associ%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Trois sœurs (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_s%C5%93urs_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Rotation culturale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotation_culturale",
+     "selected": true
+    },
+    {
+     "title": "Polyculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyculture",
+     "selected": true
+    },
+    {
+     "title": "Semis direct sous couvert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semis_direct_sous_couvert",
+     "selected": true
+    },
+    {
+     "title": "Semis direct sur couverture végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semis_direct_sur_couverture_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Semis direct",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semis_direct",
+     "selected": true
+    },
+    {
+     "title": "Plante couvre-sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_couvre-sol",
+     "selected": true
+    },
+    {
+     "title": "Plante vivace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_vivace",
+     "selected": true
+    },
+    {
+     "title": "Légume vivace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gume_vivace",
+     "selected": true
+    },
+    {
+     "title": "Consoude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consoude",
+     "selected": true
+    },
+    {
+     "title": "Consoude (plante médicinale)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consoude_%28plante_m%C3%A9dicinale%29",
+     "selected": true
+    },
+    {
+     "title": "Spirale d'aromatiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spirale_d%27aromatiques",
+     "selected": true
+    },
+    {
+     "title": "Grelinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grelinette",
+     "selected": true
+    },
+    {
+     "title": "Semence paysanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semence_paysanne",
+     "selected": true
+    },
+    {
+     "title": "Autoproduction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autoproduction",
+     "selected": true
+    },
+    {
+     "title": "Sécurité alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Jardin potager",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_potager",
+     "selected": true
+    },
+    {
+     "title": "Agropyre intermédiaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agropyre_interm%C3%A9diaire",
+     "selected": true
+    },
+    {
+     "title": "Boulette de graines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulette_de_graines",
+     "selected": true
+    },
+    {
+     "title": "Muvuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muvuca",
+     "selected": true
+    },
+    {
+     "title": "Micro-agriculture biointensive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micro-agriculture_biointensive",
+     "selected": true
+    },
+    {
+     "title": "Zaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Za%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Œillet d'Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92illet_d%27Inde",
+     "selected": true
+    },
+    {
+     "title": "Grande capucine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_capucine",
+     "selected": true
+    },
+    {
+     "title": "Jardin-forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin-for%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Agroforesterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agroforesterie",
+     "selected": true
+    },
+    {
+     "title": "Foresterie analogue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foresterie_analogue",
+     "selected": true
+    },
+    {
+     "title": "Arbre fertilisant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_fertilisant",
+     "selected": true
+    },
+    {
+     "title": "Haie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haie",
+     "selected": true
+    },
+    {
+     "title": "Haie morte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haie_morte",
+     "selected": true
+    },
+    {
+     "title": "Bocage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bocage",
+     "selected": true
+    },
+    {
+     "title": "Pré-verger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9-verger",
+     "selected": true
+    },
+    {
+     "title": "Hautain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hautain",
+     "selected": true
+    },
+    {
+     "title": "Joualle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joualle",
+     "selected": true
+    },
+    {
+     "title": "Sylvopastoralisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylvopastoralisme",
+     "selected": true
+    },
+    {
+     "title": "Agrosylvopastoralisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agrosylvopastoralisme",
+     "selected": true
+    },
+    {
+     "title": "Microforêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microfor%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Akira Miyawaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Akira_Miyawaki",
+     "selected": true
+    },
+    {
+     "title": "Trogne (arbre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trogne_%28arbre%29",
+     "selected": true
+    },
+    {
+     "title": "Taillis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taillis",
+     "selected": true
+    },
+    {
+     "title": "Brise-vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brise-vent",
+     "selected": true
+    },
+    {
+     "title": "Robinia pseudoacacia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robinia_pseudoacacia",
+     "selected": true
+    },
+    {
+     "title": "Aulne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aulne",
+     "selected": true
+    },
+    {
+     "title": "Argousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argousier",
+     "selected": true
+    },
+    {
+     "title": "Elaeagnus umbellata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elaeagnus_umbellata",
+     "selected": true
+    },
+    {
+     "title": "Elaeagnus ×submacrophylla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elaeagnus_%C3%97submacrophylla",
+     "selected": true
+    },
+    {
+     "title": "Noisetier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noisetier",
+     "selected": true
+    },
+    {
+     "title": "Castanea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castanea",
+     "selected": true
+    },
+    {
+     "title": "Caragana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caragana",
+     "selected": true
+    },
+    {
+     "title": "Mûrier blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBrier_blanc",
+     "selected": true
+    },
+    {
+     "title": "Régénération naturelle assistée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9g%C3%A9n%C3%A9ration_naturelle_assist%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau",
+     "selected": true
+    },
+    {
+     "title": "Collecte des eaux pluviales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collecte_des_eaux_pluviales",
+     "selected": true
+    },
+    {
+     "title": "Installation de récupération d'eau de pluie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Installation_de_r%C3%A9cup%C3%A9ration_d%27eau_de_pluie",
+     "selected": true
+    },
+    {
+     "title": "Noue (fossé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noue_%28foss%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Culture en terrasses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_en_terrasses",
+     "selected": true
+    },
+    {
+     "title": "Mare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mare",
+     "selected": true
+    },
+    {
+     "title": "Étang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tang",
+     "selected": true
+    },
+    {
+     "title": "Phytoépuration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyto%C3%A9puration",
+     "selected": true
+    },
+    {
+     "title": "Lagunage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lagunage",
+     "selected": true
+    },
+    {
+     "title": "Eaux grises",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eaux_grises",
+     "selected": true
+    },
+    {
+     "title": "Oya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oya",
+     "selected": true
+    },
+    {
+     "title": "Irrigation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irrigation",
+     "selected": true
+    },
+    {
+     "title": "Aquaponie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaponie",
+     "selected": true
+    },
+    {
+     "title": "Aquaculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquaculture",
+     "selected": true
+    },
+    {
+     "title": "Chinampa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chinampa",
+     "selected": true
+    },
+    {
+     "title": "Jardin de pluie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_pluie",
+     "selected": true
+    },
+    {
+     "title": "Serre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serre",
+     "selected": true
+    },
+    {
+     "title": "Goutte-à-goutte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goutte-%C3%A0-goutte",
+     "selected": true
+    },
+    {
+     "title": "Microclimat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microclimat",
+     "selected": true
+    },
+    {
+     "title": "Permaculture marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Permaculture_marine",
+     "selected": true
+    },
+    {
+     "title": "Demi-lune (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demi-lune_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Plateau de Lœss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plateau_de_L%C5%93ss",
+     "selected": true
+    },
+    {
+     "title": "Organisme auxiliaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisme_auxiliaire",
+     "selected": true
+    },
+    {
+     "title": "Lutte biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutte_biologique",
+     "selected": true
+    },
+    {
+     "title": "Pollinisateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollinisateur",
+     "selected": true
+    },
+    {
+     "title": "Coccinellidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coccinellidae",
+     "selected": true
+    },
+    {
+     "title": "Syrphidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syrphidae",
+     "selected": true
+    },
+    {
+     "title": "Hôtel à insectes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_%C3%A0_insectes",
+     "selected": true
+    },
+    {
+     "title": "Nichoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nichoir",
+     "selected": true
+    },
+    {
+     "title": "Crapaud commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapaud_commun",
+     "selected": true
+    },
+    {
+     "title": "Erinaceus europaeus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erinaceus_europaeus",
+     "selected": true
+    },
+    {
+     "title": "Push-pull (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Push-pull_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Poule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poule",
+     "selected": true
+    },
+    {
+     "title": "Coureur indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coureur_indien",
+     "selected": true
+    },
+    {
+     "title": "Tracteur à poules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tracteur_%C3%A0_poules",
+     "selected": true
+    },
+    {
+     "title": "Poulailler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulailler",
+     "selected": true
+    },
+    {
+     "title": "Apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture",
+     "selected": true
+    },
+    {
+     "title": "Abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abeille",
+     "selected": true
+    },
+    {
+     "title": "Oie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oie",
+     "selected": true
+    },
+    {
+     "title": "Porc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porc",
+     "selected": true
+    },
+    {
+     "title": "Chèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Flore mellifère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flore_mellif%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Prairie fleurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prairie_fleurie",
+     "selected": true
+    },
+    {
+     "title": "Écovillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89covillage",
+     "selected": true
+    },
+    {
+     "title": "Findhorn Ecovillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Findhorn_Ecovillage",
+     "selected": true
+    },
+    {
+     "title": "Ville en transition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ville_en_transition",
+     "selected": true
+    },
+    {
+     "title": "Incroyables Comestibles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incroyables_Comestibles",
+     "selected": true
+    },
+    {
+     "title": "Jardin communautaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_communautaire",
+     "selected": true
+    },
+    {
+     "title": "Agriculture urbaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_urbaine",
+     "selected": true
+    },
+    {
+     "title": "Guerrilla gardening",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerrilla_gardening",
+     "selected": true
+    },
+    {
+     "title": "Ferme du Bec-Hellouin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferme_du_Bec-Hellouin",
+     "selected": true
+    },
+    {
+     "title": "Association pour le maintien d'une agriculture paysanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Association_pour_le_maintien_d%27une_agriculture_paysanne",
+     "selected": true
+    },
+    {
+     "title": "Mouvement Colibris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_Colibris",
+     "selected": true
+    },
+    {
+     "title": "WWOOF",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/WWOOF",
+     "selected": true
+    },
+    {
+     "title": "Terre de Liens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_de_Liens",
+     "selected": true
+    },
+    {
+     "title": "Projet Chikukwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_Chikukwa",
+     "selected": true
+    },
+    {
+     "title": "Le Potager de mon grand-père",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Potager_de_mon_grand-p%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Demain (film, 2015)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demain_%28film%2C_2015%29",
+     "selected": true
+    },
+    {
+     "title": "Agriculture vivrière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_vivri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Souveraineté alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souverainet%C3%A9_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Agriculture paysanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agriculture_paysanne",
+     "selected": true
+    },
+    {
+     "title": "Circuit court",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circuit_court",
+     "selected": true
+    },
+    {
+     "title": "Locavorisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Locavorisme",
+     "selected": true
+    },
+    {
+     "title": "Monnaie locale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monnaie_locale",
+     "selected": true
+    },
+    {
+     "title": "Système d'échange local",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27%C3%A9change_local",
+     "selected": true
+    },
+    {
+     "title": "Simplicité volontaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Simplicit%C3%A9_volontaire",
+     "selected": true
+    },
+    {
+     "title": "Solarpunk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solarpunk",
+     "selected": true
+    },
+    {
+     "title": "Réemploi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9emploi",
+     "selected": true
+    },
+    {
+     "title": "Low-tech",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Low-tech",
+     "selected": true
+    },
+    {
+     "title": "Cohabitat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cohabitat",
+     "selected": true
+    },
+    {
+     "title": "Maison en paille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_en_paille",
+     "selected": true
+    },
+    {
+     "title": "Géonef",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9onef",
+     "selected": true
+    },
+    {
+     "title": "Pisé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pis%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Torchis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torchis",
+     "selected": true
+    },
+    {
+     "title": "Cuiseur solaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuiseur_solaire",
+     "selected": true
+    },
+    {
+     "title": "Poêle de masse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Po%C3%AAle_de_masse",
+     "selected": true
+    },
+    {
+     "title": "Poêle de masse rocket",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Po%C3%AAle_de_masse_rocket",
+     "selected": true
+    },
+    {
+     "title": "Architecture bioclimatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_bioclimatique",
+     "selected": true
+    },
+    {
+     "title": "Organopónicos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organop%C3%B3nicos",
+     "selected": true
+    },
+    {
+     "title": "Zéro déchet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9ro_d%C3%A9chet",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Principes et idées voisines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:permaculture",
+      "fr:title:bill mollison",
+      "fr:title:david holmgren",
+      "fr:title:masanobu fukuoka",
+      "fr:title:agriculture naturelle",
+      "fr:title:agriculture naturelle coréenne",
+      "fr:title:agriculture régénératrice",
+      "fr:title:agroécologie",
+      "fr:title:agriculture biologique",
+      "fr:title:histoire de l'agriculture biologique",
+      "fr:title:agriculture syntropique",
+      "fr:title:agriculture durable",
+      "fr:title:agriculture de conservation",
+      "fr:title:biomimétisme",
+      "fr:title:écologie",
+      "fr:title:écosystème",
+      "fr:title:résilience (écologie)",
+      "fr:title:service écosystémique",
+      "fr:title:biodiversité",
+      "fr:title:écotone",
+      "fr:title:effet de lisière",
+      "fr:title:succession écologique",
+      "fr:title:niche écologique",
+      "fr:title:holobionte",
+      "fr:title:la révolution d'un seul brin de paille",
+      "fr:title:percival alfred yeomans",
+      "fr:title:howard t. odum"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Pionniers et praticiens",
+     "level": 1,
+     "article_keys": [
+      "fr:title:judith bakirya",
+      "fr:title:marc bonfils",
+      "fr:title:gilbert cardon",
+      "fr:title:alan chadwick",
+      "fr:title:gilles clément",
+      "fr:title:eliot coleman",
+      "fr:title:martin crawford",
+      "fr:title:robyn francis",
+      "fr:title:claude genest",
+      "fr:title:robert hart",
+      "fr:title:emilia hazelip",
+      "fr:title:toby hemenway",
+      "fr:title:sepp holzer",
+      "fr:title:rob hopkins",
+      "fr:title:albert howard",
+      "fr:title:wes jackson",
+      "fr:title:declan kennedy",
+      "fr:title:deepika kundaji",
+      "fr:title:geoff lawton",
+      "fr:title:john d. liu",
+      "fr:title:xavier mathias",
+      "fr:title:rosemary morrow",
+      "fr:title:mike oehler",
+      "fr:title:jean pain (inventeur)",
+      "fr:title:maxime de rostolan",
+      "fr:title:allan savory",
+      "fr:title:yacouba sawadogo",
+      "fr:title:dominique soltner",
+      "fr:title:paul stamets",
+      "fr:title:ruth stout",
+      "fr:title:andré voisin (agronome)",
+      "fr:title:patrick whitefield",
+      "fr:title:jean-martin fortier",
+      "fr:title:pierre rabhi",
+      "fr:title:claude bourguignon",
+      "fr:title:eve balfour"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Un sol vivant",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sol (pédologie)",
+      "fr:title:humus",
+      "fr:title:complexe argilo-humique",
+      "fr:title:lumbricina",
+      "fr:title:lumbricus terrestris",
+      "fr:title:mycorhize",
+      "fr:title:rhizobium",
+      "fr:title:rhizosphère",
+      "fr:title:fixation biologique du diazote",
+      "fr:title:faune du sol",
+      "fr:title:fertilité des sols",
+      "fr:title:compostage (biologie)",
+      "fr:title:vermicompost",
+      "fr:title:bokashi (compostage urbain)",
+      "fr:title:terra preta",
+      "fr:title:biochar",
+      "fr:title:engrais vert",
+      "fr:title:couvert végétal",
+      "fr:title:paillis",
+      "fr:title:bois raméal fragmenté",
+      "fr:title:purin végétal",
+      "fr:title:litière (écologie)",
+      "fr:title:érosion des sols",
+      "fr:title:micro-organisme efficace",
+      "fr:title:toilettes sèches"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Buttes, associations et semis",
+     "level": 1,
+     "article_keys": [
+      "fr:title:culture sur butte",
+      "fr:title:jardinage en lasagnes",
+      "fr:title:jardinage sans bêcher",
+      "fr:title:jardin circulaire",
+      "fr:title:jardin en trou de serrure",
+      "fr:title:jardinage en carrés",
+      "fr:title:jardinage surélevé",
+      "fr:title:culture associée",
+      "fr:title:trois sœurs (agriculture)",
+      "fr:title:rotation culturale",
+      "fr:title:polyculture",
+      "fr:title:semis direct sous couvert",
+      "fr:title:semis direct sur couverture végétale",
+      "fr:title:semis direct",
+      "fr:title:plante couvre-sol",
+      "fr:title:plante vivace",
+      "fr:title:légume vivace",
+      "fr:title:consoude",
+      "fr:title:consoude (plante médicinale)",
+      "fr:title:spirale d'aromatiques",
+      "fr:title:grelinette",
+      "fr:title:semence paysanne",
+      "fr:title:autoproduction",
+      "fr:title:sécurité alimentaire",
+      "fr:title:jardin potager",
+      "fr:title:agropyre intermédiaire",
+      "fr:title:boulette de graines",
+      "fr:title:muvuca",
+      "fr:title:micro-agriculture biointensive",
+      "fr:title:zaï",
+      "fr:title:œillet d'inde",
+      "fr:title:grande capucine"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le jardin-forêt et la haie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin-forêt",
+      "fr:title:agroforesterie",
+      "fr:title:foresterie analogue",
+      "fr:title:arbre fertilisant",
+      "fr:title:haie",
+      "fr:title:haie morte",
+      "fr:title:bocage",
+      "fr:title:pré-verger",
+      "fr:title:hautain",
+      "fr:title:joualle",
+      "fr:title:sylvopastoralisme",
+      "fr:title:agrosylvopastoralisme",
+      "fr:title:microforêt",
+      "fr:title:akira miyawaki",
+      "fr:title:trogne (arbre)",
+      "fr:title:taillis",
+      "fr:title:brise-vent",
+      "fr:title:robinia pseudoacacia",
+      "fr:title:aulne",
+      "fr:title:argousier",
+      "fr:title:elaeagnus umbellata",
+      "fr:title:elaeagnus ×submacrophylla",
+      "fr:title:noisetier",
+      "fr:title:castanea",
+      "fr:title:caragana",
+      "fr:title:mûrier blanc",
+      "fr:title:régénération naturelle assistée"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "L'eau et le climat du lieu",
+     "level": 1,
+     "article_keys": [
+      "fr:title:eau",
+      "fr:title:collecte des eaux pluviales",
+      "fr:title:installation de récupération d'eau de pluie",
+      "fr:title:noue (fossé)",
+      "fr:title:culture en terrasses",
+      "fr:title:mare",
+      "fr:title:étang",
+      "fr:title:phytoépuration",
+      "fr:title:lagunage",
+      "fr:title:eaux grises",
+      "fr:title:oya",
+      "fr:title:irrigation",
+      "fr:title:aquaponie",
+      "fr:title:aquaculture",
+      "fr:title:chinampa",
+      "fr:title:jardin de pluie",
+      "fr:title:serre",
+      "fr:title:goutte-à-goutte",
+      "fr:title:microclimat",
+      "fr:title:permaculture marine",
+      "fr:title:demi-lune (agriculture)",
+      "fr:title:plateau de lœss"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les animaux au travail",
+     "level": 1,
+     "article_keys": [
+      "fr:title:organisme auxiliaire",
+      "fr:title:lutte biologique",
+      "fr:title:pollinisateur",
+      "fr:title:coccinellidae",
+      "fr:title:syrphidae",
+      "fr:title:hôtel à insectes",
+      "fr:title:nichoir",
+      "fr:title:crapaud commun",
+      "fr:title:erinaceus europaeus",
+      "fr:title:push-pull (agriculture)",
+      "fr:title:poule",
+      "fr:title:coureur indien",
+      "fr:title:tracteur à poules",
+      "fr:title:poulailler",
+      "fr:title:apiculture",
+      "fr:title:abeille",
+      "fr:title:oie",
+      "fr:title:porc",
+      "fr:title:chèvre",
+      "fr:title:flore mellifère",
+      "fr:title:prairie fleurie"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Vivre et construire ensemble",
+     "level": 1,
+     "article_keys": [
+      "fr:title:écovillage",
+      "fr:title:findhorn ecovillage",
+      "fr:title:ville en transition",
+      "fr:title:incroyables comestibles",
+      "fr:title:jardin communautaire",
+      "fr:title:agriculture urbaine",
+      "fr:title:guerrilla gardening",
+      "fr:title:ferme du bec-hellouin",
+      "fr:title:association pour le maintien d'une agriculture paysanne",
+      "fr:title:mouvement colibris",
+      "fr:title:wwoof",
+      "fr:title:terre de liens",
+      "fr:title:projet chikukwa",
+      "fr:title:le potager de mon grand-père",
+      "fr:title:demain (film, 2015)",
+      "fr:title:agriculture vivrière",
+      "fr:title:souveraineté alimentaire",
+      "fr:title:agriculture paysanne",
+      "fr:title:circuit court",
+      "fr:title:locavorisme",
+      "fr:title:monnaie locale",
+      "fr:title:système d'échange local",
+      "fr:title:simplicité volontaire",
+      "fr:title:solarpunk",
+      "fr:title:réemploi",
+      "fr:title:low-tech",
+      "fr:title:cohabitat",
+      "fr:title:maison en paille",
+      "fr:title:géonef",
+      "fr:title:pisé",
+      "fr:title:torchis",
+      "fr:title:cuiseur solaire",
+      "fr:title:poêle de masse",
+      "fr:title:poêle de masse rocket",
+      "fr:title:architecture bioclimatique",
+      "fr:title:organopónicos",
+      "fr:title:zéro déchet"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:permaculture",
+    "fr:title:bill mollison",
+    "fr:title:david holmgren",
+    "fr:title:masanobu fukuoka",
+    "fr:title:agriculture naturelle",
+    "fr:title:agriculture naturelle coréenne",
+    "fr:title:agriculture régénératrice",
+    "fr:title:agroécologie",
+    "fr:title:agriculture biologique",
+    "fr:title:histoire de l'agriculture biologique",
+    "fr:title:agriculture syntropique",
+    "fr:title:agriculture durable",
+    "fr:title:agriculture de conservation",
+    "fr:title:biomimétisme",
+    "fr:title:écologie",
+    "fr:title:écosystème",
+    "fr:title:résilience (écologie)",
+    "fr:title:service écosystémique",
+    "fr:title:biodiversité",
+    "fr:title:écotone",
+    "fr:title:effet de lisière",
+    "fr:title:succession écologique",
+    "fr:title:niche écologique",
+    "fr:title:holobionte",
+    "fr:title:la révolution d'un seul brin de paille",
+    "fr:title:percival alfred yeomans",
+    "fr:title:howard t. odum",
+    "fr:title:judith bakirya",
+    "fr:title:marc bonfils",
+    "fr:title:gilbert cardon",
+    "fr:title:alan chadwick",
+    "fr:title:gilles clément",
+    "fr:title:eliot coleman",
+    "fr:title:martin crawford",
+    "fr:title:robyn francis",
+    "fr:title:claude genest",
+    "fr:title:robert hart",
+    "fr:title:emilia hazelip",
+    "fr:title:toby hemenway",
+    "fr:title:sepp holzer",
+    "fr:title:rob hopkins",
+    "fr:title:albert howard",
+    "fr:title:wes jackson",
+    "fr:title:declan kennedy",
+    "fr:title:deepika kundaji",
+    "fr:title:geoff lawton",
+    "fr:title:john d. liu",
+    "fr:title:xavier mathias",
+    "fr:title:rosemary morrow",
+    "fr:title:mike oehler",
+    "fr:title:jean pain (inventeur)",
+    "fr:title:maxime de rostolan",
+    "fr:title:allan savory",
+    "fr:title:yacouba sawadogo",
+    "fr:title:dominique soltner",
+    "fr:title:paul stamets",
+    "fr:title:ruth stout",
+    "fr:title:andré voisin (agronome)",
+    "fr:title:patrick whitefield",
+    "fr:title:jean-martin fortier",
+    "fr:title:pierre rabhi",
+    "fr:title:claude bourguignon",
+    "fr:title:eve balfour",
+    "fr:title:sol (pédologie)",
+    "fr:title:humus",
+    "fr:title:complexe argilo-humique",
+    "fr:title:lumbricina",
+    "fr:title:lumbricus terrestris",
+    "fr:title:mycorhize",
+    "fr:title:rhizobium",
+    "fr:title:rhizosphère",
+    "fr:title:fixation biologique du diazote",
+    "fr:title:faune du sol",
+    "fr:title:fertilité des sols",
+    "fr:title:compostage (biologie)",
+    "fr:title:vermicompost",
+    "fr:title:bokashi (compostage urbain)",
+    "fr:title:terra preta",
+    "fr:title:biochar",
+    "fr:title:engrais vert",
+    "fr:title:couvert végétal",
+    "fr:title:paillis",
+    "fr:title:bois raméal fragmenté",
+    "fr:title:purin végétal",
+    "fr:title:litière (écologie)",
+    "fr:title:érosion des sols",
+    "fr:title:micro-organisme efficace",
+    "fr:title:toilettes sèches",
+    "fr:title:culture sur butte",
+    "fr:title:jardinage en lasagnes",
+    "fr:title:jardinage sans bêcher",
+    "fr:title:jardin circulaire",
+    "fr:title:jardin en trou de serrure",
+    "fr:title:jardinage en carrés",
+    "fr:title:jardinage surélevé",
+    "fr:title:culture associée",
+    "fr:title:trois sœurs (agriculture)",
+    "fr:title:rotation culturale",
+    "fr:title:polyculture",
+    "fr:title:semis direct sous couvert",
+    "fr:title:semis direct sur couverture végétale",
+    "fr:title:semis direct",
+    "fr:title:plante couvre-sol",
+    "fr:title:plante vivace",
+    "fr:title:légume vivace",
+    "fr:title:consoude",
+    "fr:title:consoude (plante médicinale)",
+    "fr:title:spirale d'aromatiques",
+    "fr:title:grelinette",
+    "fr:title:semence paysanne",
+    "fr:title:autoproduction",
+    "fr:title:sécurité alimentaire",
+    "fr:title:jardin potager",
+    "fr:title:agropyre intermédiaire",
+    "fr:title:boulette de graines",
+    "fr:title:muvuca",
+    "fr:title:micro-agriculture biointensive",
+    "fr:title:zaï",
+    "fr:title:œillet d'inde",
+    "fr:title:grande capucine",
+    "fr:title:jardin-forêt",
+    "fr:title:agroforesterie",
+    "fr:title:foresterie analogue",
+    "fr:title:arbre fertilisant",
+    "fr:title:haie",
+    "fr:title:haie morte",
+    "fr:title:bocage",
+    "fr:title:pré-verger",
+    "fr:title:hautain",
+    "fr:title:joualle",
+    "fr:title:sylvopastoralisme",
+    "fr:title:agrosylvopastoralisme",
+    "fr:title:microforêt",
+    "fr:title:akira miyawaki",
+    "fr:title:trogne (arbre)",
+    "fr:title:taillis",
+    "fr:title:brise-vent",
+    "fr:title:robinia pseudoacacia",
+    "fr:title:aulne",
+    "fr:title:argousier",
+    "fr:title:elaeagnus umbellata",
+    "fr:title:elaeagnus ×submacrophylla",
+    "fr:title:noisetier",
+    "fr:title:castanea",
+    "fr:title:caragana",
+    "fr:title:mûrier blanc",
+    "fr:title:régénération naturelle assistée",
+    "fr:title:eau",
+    "fr:title:collecte des eaux pluviales",
+    "fr:title:installation de récupération d'eau de pluie",
+    "fr:title:noue (fossé)",
+    "fr:title:culture en terrasses",
+    "fr:title:mare",
+    "fr:title:étang",
+    "fr:title:phytoépuration",
+    "fr:title:lagunage",
+    "fr:title:eaux grises",
+    "fr:title:oya",
+    "fr:title:irrigation",
+    "fr:title:aquaponie",
+    "fr:title:aquaculture",
+    "fr:title:chinampa",
+    "fr:title:jardin de pluie",
+    "fr:title:serre",
+    "fr:title:goutte-à-goutte",
+    "fr:title:microclimat",
+    "fr:title:permaculture marine",
+    "fr:title:demi-lune (agriculture)",
+    "fr:title:plateau de lœss",
+    "fr:title:organisme auxiliaire",
+    "fr:title:lutte biologique",
+    "fr:title:pollinisateur",
+    "fr:title:coccinellidae",
+    "fr:title:syrphidae",
+    "fr:title:hôtel à insectes",
+    "fr:title:nichoir",
+    "fr:title:crapaud commun",
+    "fr:title:erinaceus europaeus",
+    "fr:title:push-pull (agriculture)",
+    "fr:title:poule",
+    "fr:title:coureur indien",
+    "fr:title:tracteur à poules",
+    "fr:title:poulailler",
+    "fr:title:apiculture",
+    "fr:title:abeille",
+    "fr:title:oie",
+    "fr:title:porc",
+    "fr:title:chèvre",
+    "fr:title:flore mellifère",
+    "fr:title:prairie fleurie",
+    "fr:title:écovillage",
+    "fr:title:findhorn ecovillage",
+    "fr:title:ville en transition",
+    "fr:title:incroyables comestibles",
+    "fr:title:jardin communautaire",
+    "fr:title:agriculture urbaine",
+    "fr:title:guerrilla gardening",
+    "fr:title:ferme du bec-hellouin",
+    "fr:title:association pour le maintien d'une agriculture paysanne",
+    "fr:title:mouvement colibris",
+    "fr:title:wwoof",
+    "fr:title:terre de liens",
+    "fr:title:projet chikukwa",
+    "fr:title:le potager de mon grand-père",
+    "fr:title:demain (film, 2015)",
+    "fr:title:agriculture vivrière",
+    "fr:title:souveraineté alimentaire",
+    "fr:title:agriculture paysanne",
+    "fr:title:circuit court",
+    "fr:title:locavorisme",
+    "fr:title:monnaie locale",
+    "fr:title:système d'échange local",
+    "fr:title:simplicité volontaire",
+    "fr:title:solarpunk",
+    "fr:title:réemploi",
+    "fr:title:low-tech",
+    "fr:title:cohabitat",
+    "fr:title:maison en paille",
+    "fr:title:géonef",
+    "fr:title:pisé",
+    "fr:title:torchis",
+    "fr:title:cuiseur solaire",
+    "fr:title:poêle de masse",
+    "fr:title:poêle de masse rocket",
+    "fr:title:architecture bioclimatique",
+    "fr:title:organopónicos",
+    "fr:title:zéro déchet"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jardin_en_permaculture.jpg",
+    "title": "Jardin_en_permaculture.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Association_culturale_ma%C3%AFs-Haricot-Courge_dans_la_r%C3%A9gion_du_Mixtepec_au_Mexique.JPG",
+    "title": "Association_culturale_maïs-Haricot-Courge_dans_la_région_du_Mixtepec_au_Mexique.JPG"
+   }
+  }
+ ]
+}
