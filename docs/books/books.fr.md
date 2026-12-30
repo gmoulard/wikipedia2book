@@ -17,7 +17,7 @@ Les **livres générés (MCP)** sont des exemples composés automatiquement : v�
 Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et gardez la même licence) ; chaque photo a la licence indiquée sur la page de son fichier. Choisissez un thème.
 
 <div class="stats">
-<div markdown="span">**336 livres** générés</div>
+<div markdown="span">**337 livres** générés</div>
 <div markdown="span">**405 livres** de contributeurs</div>
 </div>
 
