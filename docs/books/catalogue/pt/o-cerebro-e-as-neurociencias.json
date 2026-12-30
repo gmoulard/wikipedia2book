@@ -1,0 +1,2419 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pt-o-cerebro-e-as-neurociencias",
+   "name": "O cérebro e as neurociências",
+   "book_title": "O cérebro e as neurociências",
+   "book_subtitle": "Neurónios, memória, doenças e descobertas",
+   "book_author": "Gerado por Wikipedia2Book - MCP",
+   "description": "Anatomia do cérebro, neurónios e sinapses, memória e consciência, imagiologia, doenças neurológicas, cientistas e doentes célebres: como é feito o cérebro e como foi sendo compreendido.",
+   "introduction": "Como foram escolhidos os artigos deste livro\nEste livro apresenta o cérebro e as ciências que o estudam. Parte de um livro em francês da mesma biblioteca, cujos artigos foram escolhidos um a um; aqui ficaram os que existem na Wikipédia em português.\n\nO livro tem oito capítulos. Os dois primeiros descrevem a anatomia do cérebro e, depois, os neurónios e as substâncias que levam as suas mensagens. O terceiro trata do desenvolvimento e da plasticidade. O quarto reúne a memória, os sentidos e o pensamento. O quinto apresenta as técnicas de observação, o sexto as doenças e as perturbações. O sétimo é dedicado aos cientistas, entre eles António Egas Moniz e António Damásio, e aos doentes célebres. O último aborda ideias feitas, livros e filmes.\n\nO que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.\n\nAs fotografias e o poema\nA capa mostra células de Purkinje, neurónios do cerebelo, vistas ao microscópio confocal. A última página mostra Santiago Ramón y Cajal, que mostrou que os neurónios são células separadas. A conclusão é o soneto «A Ideia», de Augusto dos Anjos, tirado do Wikisource.\n\nLimites a conhecer\nA seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes. Este livro informa e não substitui a opinião de um médico.\n\nAdaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+   "conclusion": "A Ideia, de Augusto dos Anjos\n\nDe onde ella vem?! De que materia bruta\nVem essa luz que sobre as nebulosas\nCáe de incógnitas cryptas mysteriosas\nComo as estalactites duma gruta?!\n\nVem da psychogenética e alta luta\nDo feixe de moléculas nervosas,\nQue, em desintegrações maravilhosas,\nDelibera, e depois, quer e executa!\n\nVem do encephalo absconso que a constringe,\nChega em seguida ás cordas do larynge,\nTisica, tenue, minima, rachitica.\n\nQuebra a força centripeta que a amarra,\nMas, de repente, e quasi morta, esbarra\nNo mulambo da lingua paralytica!\n\nFonte: Wikisource, https://pt.wikisource.org/wiki/Eu_(Augusto_dos_Anjos%2C_1912)/A_Ideia",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cérebro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9rebro",
+     "selected": true
+    },
+    {
+     "title": "Cérebro humano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9rebro_humano",
+     "selected": true
+    },
+    {
+     "title": "Sistema nervoso",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_nervoso",
+     "selected": true
+    },
+    {
+     "title": "Sistema nervoso central",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_nervoso_central",
+     "selected": true
+    },
+    {
+     "title": "Córtex cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%B3rtex_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Neocórtex",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neoc%C3%B3rtex",
+     "selected": true
+    },
+    {
+     "title": "Lobo frontal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lobo_frontal",
+     "selected": true
+    },
+    {
+     "title": "Lobo parietal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lobo_parietal",
+     "selected": true
+    },
+    {
+     "title": "Lobo temporal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lobo_temporal",
+     "selected": true
+    },
+    {
+     "title": "Córtex pré-frontal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%B3rtex_pr%C3%A9-frontal",
+     "selected": true
+    },
+    {
+     "title": "Córtex motor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%B3rtex_motor",
+     "selected": true
+    },
+    {
+     "title": "Córtex visual",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%B3rtex_visual",
+     "selected": true
+    },
+    {
+     "title": "Lobo da ínsula",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lobo_da_%C3%ADnsula",
+     "selected": true
+    },
+    {
+     "title": "Hipocampo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hipocampo",
+     "selected": true
+    },
+    {
+     "title": "Amígdala cerebelosa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Am%C3%ADgdala_cerebelosa",
+     "selected": true
+    },
+    {
+     "title": "Corpo caloso",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Corpo_caloso",
+     "selected": true
+    },
+    {
+     "title": "Tálamo (anatomia)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/T%C3%A1lamo_%28anatomia%29",
+     "selected": true
+    },
+    {
+     "title": "Hipotálamo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hipot%C3%A1lamo",
+     "selected": true
+    },
+    {
+     "title": "Corpo estriado",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Corpo_estriado",
+     "selected": true
+    },
+    {
+     "title": "Substância negra",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Subst%C3%A2ncia_negra",
+     "selected": true
+    },
+    {
+     "title": "Núcleo accumbens",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/N%C3%BAcleo_accumbens",
+     "selected": true
+    },
+    {
+     "title": "Cerebelo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cerebelo",
+     "selected": true
+    },
+    {
+     "title": "Tronco cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tronco_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Bulbo raquidiano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bulbo_raquidiano",
+     "selected": true
+    },
+    {
+     "title": "Mesencéfalo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mesenc%C3%A9falo",
+     "selected": true
+    },
+    {
+     "title": "Medula espinhal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Medula_espinhal",
+     "selected": true
+    },
+    {
+     "title": "Hipófise",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hip%C3%B3fise",
+     "selected": true
+    },
+    {
+     "title": "Glândula pineal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Gl%C3%A2ndula_pineal",
+     "selected": true
+    },
+    {
+     "title": "Meninge",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Meninge",
+     "selected": true
+    },
+    {
+     "title": "Líquido cefalorraquidiano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/L%C3%ADquido_cefalorraquidiano",
+     "selected": true
+    },
+    {
+     "title": "Sistema ventricular",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_ventricular",
+     "selected": true
+    },
+    {
+     "title": "Barreira hematoencefálica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Barreira_hematoencef%C3%A1lica",
+     "selected": true
+    },
+    {
+     "title": "Substância cinzenta",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Subst%C3%A2ncia_cinzenta",
+     "selected": true
+    },
+    {
+     "title": "Nervo craniano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nervo_craniano",
+     "selected": true
+    },
+    {
+     "title": "Bulbo olfactório",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bulbo_olfact%C3%B3rio",
+     "selected": true
+    },
+    {
+     "title": "Área de Broca",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81rea_de_Broca",
+     "selected": true
+    },
+    {
+     "title": "Área de Wernicke",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81rea_de_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Área de Brodmann",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81rea_de_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Núcleo supraquiasmático",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/N%C3%BAcleo_supraquiasm%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Cerúleo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cer%C3%BAleo",
+     "selected": true
+    },
+    {
+     "title": "Neurónio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neur%C3%B3nio",
+     "selected": true
+    },
+    {
+     "title": "Sinapse",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sinapse",
+     "selected": true
+    },
+    {
+     "title": "Axónio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ax%C3%B3nio",
+     "selected": true
+    },
+    {
+     "title": "Dendrito",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dendrito",
+     "selected": true
+    },
+    {
+     "title": "Espinha dendrítica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Espinha_dendr%C3%ADtica",
+     "selected": true
+    },
+    {
+     "title": "Nódulo de Ranvier",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/N%C3%B3dulo_de_Ranvier",
+     "selected": true
+    },
+    {
+     "title": "Neuróglia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neur%C3%B3glia",
+     "selected": true
+    },
+    {
+     "title": "Astrócito",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Astr%C3%B3cito",
+     "selected": true
+    },
+    {
+     "title": "Oligodendrócito",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Oligodendr%C3%B3cito",
+     "selected": true
+    },
+    {
+     "title": "Micróglia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Micr%C3%B3glia",
+     "selected": true
+    },
+    {
+     "title": "Célula de Schwann",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9lula_de_Schwann",
+     "selected": true
+    },
+    {
+     "title": "Célula piramidal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9lula_piramidal",
+     "selected": true
+    },
+    {
+     "title": "Célula de Purkinje",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9lula_de_Purkinje",
+     "selected": true
+    },
+    {
+     "title": "Interneurônio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Interneur%C3%B4nio",
+     "selected": true
+    },
+    {
+     "title": "Neurónio espelho",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neur%C3%B3nio_espelho",
+     "selected": true
+    },
+    {
+     "title": "Neurônio motor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neur%C3%B4nio_motor",
+     "selected": true
+    },
+    {
+     "title": "Célula de lugar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9lula_de_lugar",
+     "selected": true
+    },
+    {
+     "title": "Potencial de ação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Potencial_de_a%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Potencial de repouso",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Potencial_de_repouso",
+     "selected": true
+    },
+    {
+     "title": "Canal iónico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Canal_i%C3%B3nico",
+     "selected": true
+    },
+    {
+     "title": "Canal de cálcio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Canal_de_c%C3%A1lcio",
+     "selected": true
+    },
+    {
+     "title": "Neurotransmissor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neurotransmissor",
+     "selected": true
+    },
+    {
+     "title": "Dopamina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dopamina",
+     "selected": true
+    },
+    {
+     "title": "Serotonina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Serotonina",
+     "selected": true
+    },
+    {
+     "title": "Ácido glutâmico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81cido_glut%C3%A2mico",
+     "selected": true
+    },
+    {
+     "title": "Ácido gama-aminobutírico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81cido_gama-aminobut%C3%ADrico",
+     "selected": true
+    },
+    {
+     "title": "Acetilcolina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Acetilcolina",
+     "selected": true
+    },
+    {
+     "title": "Noradrenalina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Noradrenalina",
+     "selected": true
+    },
+    {
+     "title": "Endorfina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Endorfina",
+     "selected": true
+    },
+    {
+     "title": "Ocitocina",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ocitocina",
+     "selected": true
+    },
+    {
+     "title": "Receptor NMDA",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Receptor_NMDA",
+     "selected": true
+    },
+    {
+     "title": "Junção neuromuscular",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jun%C3%A7%C3%A3o_neuromuscular",
+     "selected": true
+    },
+    {
+     "title": "Modelo de Hodgkin-Huxley",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Modelo_de_Hodgkin-Huxley",
+     "selected": true
+    },
+    {
+     "title": "Reflexo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Reflexo",
+     "selected": true
+    },
+    {
+     "title": "Fator neurotrófico derivado do cérebro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fator_neurotr%C3%B3fico_derivado_do_c%C3%A9rebro",
+     "selected": true
+    },
+    {
+     "title": "Neurogénese",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neurog%C3%A9nese",
+     "selected": true
+    },
+    {
+     "title": "Tubo neural",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tubo_neural",
+     "selected": true
+    },
+    {
+     "title": "Sinaptogênese",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sinaptog%C3%AAnese",
+     "selected": true
+    },
+    {
+     "title": "Neuroplasticidade",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuroplasticidade",
+     "selected": true
+    },
+    {
+     "title": "Potenciação de longa duração",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Potencia%C3%A7%C3%A3o_de_longa_dura%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Teoria hebbiana",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Teoria_hebbiana",
+     "selected": true
+    },
+    {
+     "title": "Período crítico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Per%C3%ADodo_cr%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Quociente de encefalização",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Quociente_de_encefaliza%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Evolução do cérebro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o_do_c%C3%A9rebro",
+     "selected": true
+    },
+    {
+     "title": "Teoria do cérebro trino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Teoria_do_c%C3%A9rebro_trino",
+     "selected": true
+    },
+    {
+     "title": "Conectoma",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Conectoma",
+     "selected": true
+    },
+    {
+     "title": "Memória",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria",
+     "selected": true
+    },
+    {
+     "title": "Memória a curto prazo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_a_curto_prazo",
+     "selected": true
+    },
+    {
+     "title": "Memória de trabalho",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_de_trabalho",
+     "selected": true
+    },
+    {
+     "title": "Memória de longa duração",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_de_longa_dura%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Memória episódica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_epis%C3%B3dica",
+     "selected": true
+    },
+    {
+     "title": "Memória processual",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_processual",
+     "selected": true
+    },
+    {
+     "title": "Memória espacial",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_espacial",
+     "selected": true
+    },
+    {
+     "title": "Esquecimento",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Esquecimento",
+     "selected": true
+    },
+    {
+     "title": "Curva do esquecimento",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Curva_do_esquecimento",
+     "selected": true
+    },
+    {
+     "title": "Habituação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Habitua%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Atenção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Aten%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Consciência",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Consci%C3%AAncia",
+     "selected": true
+    },
+    {
+     "title": "Problema difícil da consciência",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Problema_dif%C3%ADcil_da_consci%C3%AAncia",
+     "selected": true
+    },
+    {
+     "title": "Função executiva",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_executiva",
+     "selected": true
+    },
+    {
+     "title": "Emoção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Emo%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Sistema de recompensa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_de_recompensa",
+     "selected": true
+    },
+    {
+     "title": "Neurolinguística",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neurolingu%C3%ADstica",
+     "selected": true
+    },
+    {
+     "title": "Percepção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Percep%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Sistema somatossensorial",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_somatossensorial",
+     "selected": true
+    },
+    {
+     "title": "Propriocepção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Propriocep%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Dor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dor",
+     "selected": true
+    },
+    {
+     "title": "Nocicepção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nocicep%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Sinestesia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sinestesia",
+     "selected": true
+    },
+    {
+     "title": "Lateralização da função cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lateraliza%C3%A7%C3%A3o_da_fun%C3%A7%C3%A3o_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Cérebro dividido",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9rebro_dividido",
+     "selected": true
+    },
+    {
+     "title": "Empatia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Empatia",
+     "selected": true
+    },
+    {
+     "title": "Teoria da mente",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Teoria_da_mente",
+     "selected": true
+    },
+    {
+     "title": "Sono",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sono",
+     "selected": true
+    },
+    {
+     "title": "Ritmo circadiano",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ritmo_circadiano",
+     "selected": true
+    },
+    {
+     "title": "Rede de modo padrão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Rede_de_modo_padr%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Hipótese do marcador somático",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hip%C3%B3tese_do_marcador_som%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Dor do membro fantasma",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dor_do_membro_fantasma",
+     "selected": true
+    },
+    {
+     "title": "Memória eidética",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_eid%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Hipertimesia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hipertimesia",
+     "selected": true
+    },
+    {
+     "title": "Neurociência cognitiva",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuroci%C3%AAncia_cognitiva",
+     "selected": true
+    },
+    {
+     "title": "Neurociência computacional",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuroci%C3%AAncia_computacional",
+     "selected": true
+    },
+    {
+     "title": "Neurociência",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuroci%C3%AAncia",
+     "selected": true
+    },
+    {
+     "title": "Neurologia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neurologia",
+     "selected": true
+    },
+    {
+     "title": "Neuropsicologia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuropsicologia",
+     "selected": true
+    },
+    {
+     "title": "Neuroimagiologia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuroimagiologia",
+     "selected": true
+    },
+    {
+     "title": "Eletroencefalografia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletroencefalografia",
+     "selected": true
+    },
+    {
+     "title": "Magnetoencefalografia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Magnetoencefalografia",
+     "selected": true
+    },
+    {
+     "title": "Imagem por ressonância magnética",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Imagem_por_resson%C3%A2ncia_magn%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Imagem por ressonância magnética funcional",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Imagem_por_resson%C3%A2ncia_magn%C3%A9tica_funcional",
+     "selected": true
+    },
+    {
+     "title": "MRI de difusão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/MRI_de_difus%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Tomografia por emissão de positrões",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tomografia_por_emiss%C3%A3o_de_positr%C3%B5es",
+     "selected": true
+    },
+    {
+     "title": "Estimulação magnética transcraniana",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Estimula%C3%A7%C3%A3o_magn%C3%A9tica_transcraniana",
+     "selected": true
+    },
+    {
+     "title": "Estimulação transcraniana por corrente contínua",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Estimula%C3%A7%C3%A3o_transcraniana_por_corrente_cont%C3%ADnua",
+     "selected": true
+    },
+    {
+     "title": "Estimulação cerebral profunda",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Estimula%C3%A7%C3%A3o_cerebral_profunda",
+     "selected": true
+    },
+    {
+     "title": "Eletrofisiologia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletrofisiologia",
+     "selected": true
+    },
+    {
+     "title": "Patch clamp",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Patch_clamp",
+     "selected": true
+    },
+    {
+     "title": "Optogenética",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Optogen%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Institut du cerveau et de la moelle épinière",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Institut_du_cerveau_et_de_la_moelle_%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Interface cérebro-computador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Interface_c%C3%A9rebro-computador",
+     "selected": true
+    },
+    {
+     "title": "Implante coclear",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Implante_coclear",
+     "selected": true
+    },
+    {
+     "title": "Neurônio artificial",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neur%C3%B4nio_artificial",
+     "selected": true
+    },
+    {
+     "title": "Organoide cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Organoide_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Doença de Alzheimer",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Doen%C3%A7a_de_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "Doença de Parkinson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Doen%C3%A7a_de_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Doença de Huntington",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Doen%C3%A7a_de_Huntington",
+     "selected": true
+    },
+    {
+     "title": "Esclerose múltipla",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Esclerose_m%C3%BAltipla",
+     "selected": true
+    },
+    {
+     "title": "Esclerose lateral amiotrófica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Esclerose_lateral_amiotr%C3%B3fica",
+     "selected": true
+    },
+    {
+     "title": "Acidente vascular cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Acidente_vascular_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Epilepsia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Epilepsia",
+     "selected": true
+    },
+    {
+     "title": "Enxaqueca",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Enxaqueca",
+     "selected": true
+    },
+    {
+     "title": "Traumatismo cranioencefálico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Traumatismo_cranioencef%C3%A1lico",
+     "selected": true
+    },
+    {
+     "title": "Concussão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Concuss%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Coma",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Coma",
+     "selected": true
+    },
+    {
+     "title": "Síndrome do encarceramento",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_do_encarceramento",
+     "selected": true
+    },
+    {
+     "title": "Morte encefálica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Morte_encef%C3%A1lica",
+     "selected": true
+    },
+    {
+     "title": "Afasia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Afasia",
+     "selected": true
+    },
+    {
+     "title": "Apraxia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Apraxia",
+     "selected": true
+    },
+    {
+     "title": "Agnosia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Agnosia",
+     "selected": true
+    },
+    {
+     "title": "Prosopagnosia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Prosopagnosia",
+     "selected": true
+    },
+    {
+     "title": "Amnésia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Amn%C3%A9sia",
+     "selected": true
+    },
+    {
+     "title": "Amnésia global transitória",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Amn%C3%A9sia_global_transit%C3%B3ria",
+     "selected": true
+    },
+    {
+     "title": "Síndrome de Korsakov",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Korsakov",
+     "selected": true
+    },
+    {
+     "title": "Demência",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dem%C3%AAncia",
+     "selected": true
+    },
+    {
+     "title": "Demência com corpos de Lewy",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dem%C3%AAncia_com_corpos_de_Lewy",
+     "selected": true
+    },
+    {
+     "title": "Negligência unilateral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neglig%C3%AAncia_unilateral",
+     "selected": true
+    },
+    {
+     "title": "Anosognosia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Anosognosia",
+     "selected": true
+    },
+    {
+     "title": "Síndrome da mão alheia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_da_m%C3%A3o_alheia",
+     "selected": true
+    },
+    {
+     "title": "Ataxia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ataxia",
+     "selected": true
+    },
+    {
+     "title": "Tremor essencial",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tremor_essencial",
+     "selected": true
+    },
+    {
+     "title": "Síndrome de Tourette",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Tourette",
+     "selected": true
+    },
+    {
+     "title": "Dislexia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dislexia",
+     "selected": true
+    },
+    {
+     "title": "Transtorno do déficit de atenção e hiperatividade",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transtorno_do_d%C3%A9ficit_de_aten%C3%A7%C3%A3o_e_hiperatividade",
+     "selected": true
+    },
+    {
+     "title": "Transtorno do espectro autista",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transtorno_do_espectro_autista",
+     "selected": true
+    },
+    {
+     "title": "Encefalite",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Encefalite",
+     "selected": true
+    },
+    {
+     "title": "Meningite",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Meningite",
+     "selected": true
+    },
+    {
+     "title": "Encefalite letárgica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Encefalite_let%C3%A1rgica",
+     "selected": true
+    },
+    {
+     "title": "Doença de Creutzfeldt-Jakob",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Doen%C3%A7a_de_Creutzfeldt-Jakob",
+     "selected": true
+    },
+    {
+     "title": "Príon",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pr%C3%ADon",
+     "selected": true
+    },
+    {
+     "title": "Hidrocefalia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hidrocefalia",
+     "selected": true
+    },
+    {
+     "title": "Tumor cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tumor_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Glioblastoma multiforme",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Glioblastoma_multiforme",
+     "selected": true
+    },
+    {
+     "title": "Aneurisma cerebral",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Aneurisma_cerebral",
+     "selected": true
+    },
+    {
+     "title": "Narcolepsia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Narcolepsia",
+     "selected": true
+    },
+    {
+     "title": "Proteína tau",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Prote%C3%ADna_tau",
+     "selected": true
+    },
+    {
+     "title": "Lobotomia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lobotomia",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Carl Wernicke",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carl_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Douglas Adrian",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Edgar_Douglas_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Dale",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Henry_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Hodgkin",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Alan_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Huxley",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Andrew_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Eccles",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/John_Eccles",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger Sperry",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Roger_Sperry",
+     "selected": true
+    },
+    {
+     "title": "David Hubel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/David_Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten Wiesel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Torsten_Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Wilder Penfield",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Wilder_Penfield",
+     "selected": true
+    },
+    {
+     "title": "Brenda Milner",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Brenda_Milner",
+     "selected": true
+    },
+    {
+     "title": "Donald Olding Hebb",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Donald_Olding_Hebb",
+     "selected": true
+    },
+    {
+     "title": "Alexander Luria",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Alexander_Luria",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "António Damásio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+     "selected": true
+    },
+    {
+     "title": "Joseph E. LeDoux",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Joseph_E._LeDoux",
+     "selected": true
+    },
+    {
+     "title": "Michael Gazzaniga",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Michael_Gazzaniga",
+     "selected": true
+    },
+    {
+     "title": "Vilayanur S. Ramachandran",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Vilayanur_S._Ramachandran",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Changeux",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jean-Pierre_Changeux",
+     "selected": true
+    },
+    {
+     "title": "Stanislas Dehaene",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Stanislas_Dehaene",
+     "selected": true
+    },
+    {
+     "title": "Michel Jouvet",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Michel_Jouvet",
+     "selected": true
+    },
+    {
+     "title": "Giacomo Rizzolatti",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Giacomo_Rizzolatti",
+     "selected": true
+    },
+    {
+     "title": "John O'Keefe",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/John_O%27Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moser",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/May-Britt_Moser",
+     "selected": true
+    },
+    {
+     "title": "Rita Levi-Montalcini",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Rita_Levi-Montalcini",
+     "selected": true
+    },
+    {
+     "title": "Stanley Prusiner",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Stanley_Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Franz Joseph Gall",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Franz_Joseph_Gall",
+     "selected": true
+    },
+    {
+     "title": "Frenologia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Frenologia",
+     "selected": true
+    },
+    {
+     "title": "Jean Pierre Flourens",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jean_Pierre_Flourens",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann von Helmholtz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hermann_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Korbinian Brodmann",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Korbinian_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Alois Alzheimer",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Alois_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "James Parkinson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/James_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "John Hughlings Jackson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/John_Hughlings_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Duchenne",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Guillaume_Duchenne",
+     "selected": true
+    },
+    {
+     "title": "Joseph Jules Dejerine",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Joseph_Jules_Dejerine",
+     "selected": true
+    },
+    {
+     "title": "António Egas Moniz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Thomas Willis",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Thomas_Willis",
+     "selected": true
+    },
+    {
+     "title": "Andreas Vesalius",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Andreas_Vesalius",
+     "selected": true
+    },
+    {
+     "title": "Cláudio Galeno",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cl%C3%A1udio_Galeno",
+     "selected": true
+    },
+    {
+     "title": "Herófilo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Her%C3%B3filo",
+     "selected": true
+    },
+    {
+     "title": "Papiro de Edwin Smith",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Papiro_de_Edwin_Smith",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "Henry Molaison",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Henry_Molaison",
+     "selected": true
+    },
+    {
+     "title": "Cérebro de Albert Einstein",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9rebro_de_Albert_Einstein",
+     "selected": true
+    },
+    {
+     "title": "Kim Peek",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Kim_Peek",
+     "selected": true
+    },
+    {
+     "title": "Catherine Dulac",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Catherine_Dulac",
+     "selected": true
+    },
+    {
+     "title": "Karl Deisseroth",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Karl_Deisseroth",
+     "selected": true
+    },
+    {
+     "title": "Mito do uso de 10% do cérebro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mito_do_uso_de_10%25_do_c%C3%A9rebro",
+     "selected": true
+    },
+    {
+     "title": "The Man Who Mistook His Wife for a Hat",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/The_Man_Who_Mistook_His_Wife_for_a_Hat",
+     "selected": true
+    },
+    {
+     "title": "Awakenings",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Awakenings",
+     "selected": true
+    },
+    {
+     "title": "Cérebro numa cuba",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9rebro_numa_cuba",
+     "selected": true
+    },
+    {
+     "title": "Problema mente-corpo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Problema_mente-corpo",
+     "selected": true
+    },
+    {
+     "title": "Neuroeducação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neuroeduca%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "O Escafandro e a Borboleta",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/O_Escafandro_e_a_Borboleta",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Bauby",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jean-Dominique_Bauby",
+     "selected": true
+    },
+    {
+     "title": "Inside Out (filme de 2015)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Inside_Out_%28filme_de_2015%29",
+     "selected": true
+    },
+    {
+     "title": "Nootrópico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nootr%C3%B3pico",
+     "selected": true
+    },
+    {
+     "title": "Psicocirurgia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Psicocirurgia",
+     "selected": true
+    },
+    {
+     "title": "Trepanação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Trepana%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Palácio da memória",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pal%C3%A1cio_da_mem%C3%B3ria",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A anatomia do cérebro",
+     "level": 1,
+     "article_keys": [
+      "pt:title:cérebro",
+      "pt:title:cérebro humano",
+      "pt:title:sistema nervoso",
+      "pt:title:sistema nervoso central",
+      "pt:title:córtex cerebral",
+      "pt:title:neocórtex",
+      "pt:title:lobo frontal",
+      "pt:title:lobo parietal",
+      "pt:title:lobo temporal",
+      "pt:title:córtex pré-frontal",
+      "pt:title:córtex motor",
+      "pt:title:córtex visual",
+      "pt:title:lobo da ínsula",
+      "pt:title:hipocampo",
+      "pt:title:amígdala cerebelosa",
+      "pt:title:corpo caloso",
+      "pt:title:tálamo (anatomia)",
+      "pt:title:hipotálamo",
+      "pt:title:corpo estriado",
+      "pt:title:substância negra",
+      "pt:title:núcleo accumbens",
+      "pt:title:cerebelo",
+      "pt:title:tronco cerebral",
+      "pt:title:bulbo raquidiano",
+      "pt:title:mesencéfalo",
+      "pt:title:medula espinhal",
+      "pt:title:hipófise",
+      "pt:title:glândula pineal",
+      "pt:title:meninge",
+      "pt:title:líquido cefalorraquidiano",
+      "pt:title:sistema ventricular",
+      "pt:title:barreira hematoencefálica",
+      "pt:title:substância cinzenta",
+      "pt:title:nervo craniano",
+      "pt:title:bulbo olfactório",
+      "pt:title:área de broca",
+      "pt:title:área de wernicke",
+      "pt:title:área de brodmann",
+      "pt:title:núcleo supraquiasmático",
+      "pt:title:cerúleo"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Os neurónios e as suas mensagens",
+     "level": 1,
+     "article_keys": [
+      "pt:title:neurónio",
+      "pt:title:sinapse",
+      "pt:title:axónio",
+      "pt:title:dendrito",
+      "pt:title:espinha dendrítica",
+      "pt:title:nódulo de ranvier",
+      "pt:title:neuróglia",
+      "pt:title:astrócito",
+      "pt:title:oligodendrócito",
+      "pt:title:micróglia",
+      "pt:title:célula de schwann",
+      "pt:title:célula piramidal",
+      "pt:title:célula de purkinje",
+      "pt:title:interneurônio",
+      "pt:title:neurónio espelho",
+      "pt:title:neurônio motor",
+      "pt:title:célula de lugar",
+      "pt:title:potencial de ação",
+      "pt:title:potencial de repouso",
+      "pt:title:canal iónico",
+      "pt:title:canal de cálcio",
+      "pt:title:neurotransmissor",
+      "pt:title:dopamina",
+      "pt:title:serotonina",
+      "pt:title:ácido glutâmico",
+      "pt:title:ácido gama-aminobutírico",
+      "pt:title:acetilcolina",
+      "pt:title:noradrenalina",
+      "pt:title:endorfina",
+      "pt:title:ocitocina",
+      "pt:title:receptor nmda",
+      "pt:title:junção neuromuscular",
+      "pt:title:modelo de hodgkin-huxley",
+      "pt:title:reflexo",
+      "pt:title:fator neurotrófico derivado do cérebro"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Nascimento e desenvolvimento do sistema nervoso",
+     "level": 1,
+     "article_keys": [
+      "pt:title:neurogénese",
+      "pt:title:tubo neural",
+      "pt:title:sinaptogênese",
+      "pt:title:neuroplasticidade",
+      "pt:title:potenciação de longa duração",
+      "pt:title:teoria hebbiana",
+      "pt:title:período crítico",
+      "pt:title:quociente de encefalização",
+      "pt:title:evolução do cérebro",
+      "pt:title:teoria do cérebro trino",
+      "pt:title:conectoma"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Memória, sentidos e pensamento",
+     "level": 1,
+     "article_keys": [
+      "pt:title:memória",
+      "pt:title:memória a curto prazo",
+      "pt:title:memória de trabalho",
+      "pt:title:memória de longa duração",
+      "pt:title:memória episódica",
+      "pt:title:memória processual",
+      "pt:title:memória espacial",
+      "pt:title:esquecimento",
+      "pt:title:curva do esquecimento",
+      "pt:title:habituação",
+      "pt:title:atenção",
+      "pt:title:consciência",
+      "pt:title:problema difícil da consciência",
+      "pt:title:função executiva",
+      "pt:title:emoção",
+      "pt:title:sistema de recompensa",
+      "pt:title:neurolinguística",
+      "pt:title:percepção",
+      "pt:title:sistema somatossensorial",
+      "pt:title:propriocepção",
+      "pt:title:dor",
+      "pt:title:nocicepção",
+      "pt:title:sinestesia",
+      "pt:title:lateralização da função cerebral",
+      "pt:title:cérebro dividido",
+      "pt:title:empatia",
+      "pt:title:teoria da mente",
+      "pt:title:sono",
+      "pt:title:ritmo circadiano",
+      "pt:title:rede de modo padrão",
+      "pt:title:hipótese do marcador somático",
+      "pt:title:dor do membro fantasma",
+      "pt:title:memória eidética",
+      "pt:title:hipertimesia",
+      "pt:title:neurociência cognitiva",
+      "pt:title:neurociência computacional"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Observar e medir o cérebro",
+     "level": 1,
+     "article_keys": [
+      "pt:title:neurociência",
+      "pt:title:neurologia",
+      "pt:title:neuropsicologia",
+      "pt:title:neuroimagiologia",
+      "pt:title:eletroencefalografia",
+      "pt:title:magnetoencefalografia",
+      "pt:title:imagem por ressonância magnética",
+      "pt:title:imagem por ressonância magnética funcional",
+      "pt:title:mri de difusão",
+      "pt:title:tomografia por emissão de positrões",
+      "pt:title:estimulação magnética transcraniana",
+      "pt:title:estimulação transcraniana por corrente contínua",
+      "pt:title:estimulação cerebral profunda",
+      "pt:title:eletrofisiologia",
+      "pt:title:patch clamp",
+      "pt:title:optogenética",
+      "pt:title:institut du cerveau et de la moelle épinière",
+      "pt:title:interface cérebro-computador",
+      "pt:title:implante coclear",
+      "pt:title:neurônio artificial",
+      "pt:title:organoide cerebral"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "As doenças e as perturbações",
+     "level": 1,
+     "article_keys": [
+      "pt:title:doença de alzheimer",
+      "pt:title:doença de parkinson",
+      "pt:title:doença de huntington",
+      "pt:title:esclerose múltipla",
+      "pt:title:esclerose lateral amiotrófica",
+      "pt:title:acidente vascular cerebral",
+      "pt:title:epilepsia",
+      "pt:title:enxaqueca",
+      "pt:title:traumatismo cranioencefálico",
+      "pt:title:concussão",
+      "pt:title:coma",
+      "pt:title:síndrome do encarceramento",
+      "pt:title:morte encefálica",
+      "pt:title:afasia",
+      "pt:title:apraxia",
+      "pt:title:agnosia",
+      "pt:title:prosopagnosia",
+      "pt:title:amnésia",
+      "pt:title:amnésia global transitória",
+      "pt:title:síndrome de korsakov",
+      "pt:title:demência",
+      "pt:title:demência com corpos de lewy",
+      "pt:title:negligência unilateral",
+      "pt:title:anosognosia",
+      "pt:title:síndrome da mão alheia",
+      "pt:title:ataxia",
+      "pt:title:tremor essencial",
+      "pt:title:síndrome de tourette",
+      "pt:title:dislexia",
+      "pt:title:transtorno do déficit de atenção e hiperatividade",
+      "pt:title:transtorno do espectro autista",
+      "pt:title:encefalite",
+      "pt:title:meningite",
+      "pt:title:encefalite letárgica",
+      "pt:title:doença de creutzfeldt-jakob",
+      "pt:title:príon",
+      "pt:title:hidrocefalia",
+      "pt:title:tumor cerebral",
+      "pt:title:glioblastoma multiforme",
+      "pt:title:aneurisma cerebral",
+      "pt:title:narcolepsia",
+      "pt:title:proteína tau",
+      "pt:title:lobotomia"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Os cientistas e os doentes célebres",
+     "level": 1,
+     "article_keys": [
+      "pt:title:santiago ramón y cajal",
+      "pt:title:camillo golgi",
+      "pt:title:paul broca",
+      "pt:title:carl wernicke",
+      "pt:title:jean-martin charcot",
+      "pt:title:charles scott sherrington",
+      "pt:title:edgar douglas adrian",
+      "pt:title:otto loewi",
+      "pt:title:henry dale",
+      "pt:title:alan hodgkin",
+      "pt:title:andrew huxley",
+      "pt:title:john eccles",
+      "pt:title:bernard katz",
+      "pt:title:arvid carlsson",
+      "pt:title:paul greengard",
+      "pt:title:eric kandel",
+      "pt:title:roger sperry",
+      "pt:title:david hubel",
+      "pt:title:torsten wiesel",
+      "pt:title:wilder penfield",
+      "pt:title:brenda milner",
+      "pt:title:donald olding hebb",
+      "pt:title:alexander luria",
+      "pt:title:oliver sacks",
+      "pt:title:antónio damásio",
+      "pt:title:joseph e. ledoux",
+      "pt:title:michael gazzaniga",
+      "pt:title:vilayanur s. ramachandran",
+      "pt:title:jean-pierre changeux",
+      "pt:title:stanislas dehaene",
+      "pt:title:michel jouvet",
+      "pt:title:giacomo rizzolatti",
+      "pt:title:john o'keefe",
+      "pt:title:edvard moser",
+      "pt:title:may-britt moser",
+      "pt:title:rita levi-montalcini",
+      "pt:title:stanley prusiner",
+      "pt:title:franz joseph gall",
+      "pt:title:frenologia",
+      "pt:title:jean pierre flourens",
+      "pt:title:luigi galvani",
+      "pt:title:hermann von helmholtz",
+      "pt:title:korbinian brodmann",
+      "pt:title:alois alzheimer",
+      "pt:title:james parkinson",
+      "pt:title:john hughlings jackson",
+      "pt:title:guillaume duchenne",
+      "pt:title:joseph jules dejerine",
+      "pt:title:antónio egas moniz",
+      "pt:title:thomas willis",
+      "pt:title:andreas vesalius",
+      "pt:title:cláudio galeno",
+      "pt:title:herófilo",
+      "pt:title:papiro de edwin smith",
+      "pt:title:phineas gage",
+      "pt:title:henry molaison",
+      "pt:title:cérebro de albert einstein",
+      "pt:title:kim peek",
+      "pt:title:catherine dulac",
+      "pt:title:karl deisseroth"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Ideias feitas, livros e filmes",
+     "level": 1,
+     "article_keys": [
+      "pt:title:mito do uso de 10% do cérebro",
+      "pt:title:the man who mistook his wife for a hat",
+      "pt:title:awakenings",
+      "pt:title:cérebro numa cuba",
+      "pt:title:problema mente-corpo",
+      "pt:title:neuroeducação",
+      "pt:title:o escafandro e a borboleta",
+      "pt:title:jean-dominique bauby",
+      "pt:title:inside out (filme de 2015)",
+      "pt:title:nootrópico",
+      "pt:title:psicocirurgia",
+      "pt:title:trepanação",
+      "pt:title:palácio da memória"
+     ]
+    }
+   ],
+   "article_order": [
+    "pt:title:cérebro",
+    "pt:title:cérebro humano",
+    "pt:title:sistema nervoso",
+    "pt:title:sistema nervoso central",
+    "pt:title:córtex cerebral",
+    "pt:title:neocórtex",
+    "pt:title:lobo frontal",
+    "pt:title:lobo parietal",
+    "pt:title:lobo temporal",
+    "pt:title:córtex pré-frontal",
+    "pt:title:córtex motor",
+    "pt:title:córtex visual",
+    "pt:title:lobo da ínsula",
+    "pt:title:hipocampo",
+    "pt:title:amígdala cerebelosa",
+    "pt:title:corpo caloso",
+    "pt:title:tálamo (anatomia)",
+    "pt:title:hipotálamo",
+    "pt:title:corpo estriado",
+    "pt:title:substância negra",
+    "pt:title:núcleo accumbens",
+    "pt:title:cerebelo",
+    "pt:title:tronco cerebral",
+    "pt:title:bulbo raquidiano",
+    "pt:title:mesencéfalo",
+    "pt:title:medula espinhal",
+    "pt:title:hipófise",
+    "pt:title:glândula pineal",
+    "pt:title:meninge",
+    "pt:title:líquido cefalorraquidiano",
+    "pt:title:sistema ventricular",
+    "pt:title:barreira hematoencefálica",
+    "pt:title:substância cinzenta",
+    "pt:title:nervo craniano",
+    "pt:title:bulbo olfactório",
+    "pt:title:área de broca",
+    "pt:title:área de wernicke",
+    "pt:title:área de brodmann",
+    "pt:title:núcleo supraquiasmático",
+    "pt:title:cerúleo",
+    "pt:title:neurónio",
+    "pt:title:sinapse",
+    "pt:title:axónio",
+    "pt:title:dendrito",
+    "pt:title:espinha dendrítica",
+    "pt:title:nódulo de ranvier",
+    "pt:title:neuróglia",
+    "pt:title:astrócito",
+    "pt:title:oligodendrócito",
+    "pt:title:micróglia",
+    "pt:title:célula de schwann",
+    "pt:title:célula piramidal",
+    "pt:title:célula de purkinje",
+    "pt:title:interneurônio",
+    "pt:title:neurónio espelho",
+    "pt:title:neurônio motor",
+    "pt:title:célula de lugar",
+    "pt:title:potencial de ação",
+    "pt:title:potencial de repouso",
+    "pt:title:canal iónico",
+    "pt:title:canal de cálcio",
+    "pt:title:neurotransmissor",
+    "pt:title:dopamina",
+    "pt:title:serotonina",
+    "pt:title:ácido glutâmico",
+    "pt:title:ácido gama-aminobutírico",
+    "pt:title:acetilcolina",
+    "pt:title:noradrenalina",
+    "pt:title:endorfina",
+    "pt:title:ocitocina",
+    "pt:title:receptor nmda",
+    "pt:title:junção neuromuscular",
+    "pt:title:modelo de hodgkin-huxley",
+    "pt:title:reflexo",
+    "pt:title:fator neurotrófico derivado do cérebro",
+    "pt:title:neurogénese",
+    "pt:title:tubo neural",
+    "pt:title:sinaptogênese",
+    "pt:title:neuroplasticidade",
+    "pt:title:potenciação de longa duração",
+    "pt:title:teoria hebbiana",
+    "pt:title:período crítico",
+    "pt:title:quociente de encefalização",
+    "pt:title:evolução do cérebro",
+    "pt:title:teoria do cérebro trino",
+    "pt:title:conectoma",
+    "pt:title:memória",
+    "pt:title:memória a curto prazo",
+    "pt:title:memória de trabalho",
+    "pt:title:memória de longa duração",
+    "pt:title:memória episódica",
+    "pt:title:memória processual",
+    "pt:title:memória espacial",
+    "pt:title:esquecimento",
+    "pt:title:curva do esquecimento",
+    "pt:title:habituação",
+    "pt:title:atenção",
+    "pt:title:consciência",
+    "pt:title:problema difícil da consciência",
+    "pt:title:função executiva",
+    "pt:title:emoção",
+    "pt:title:sistema de recompensa",
+    "pt:title:neurolinguística",
+    "pt:title:percepção",
+    "pt:title:sistema somatossensorial",
+    "pt:title:propriocepção",
+    "pt:title:dor",
+    "pt:title:nocicepção",
+    "pt:title:sinestesia",
+    "pt:title:lateralização da função cerebral",
+    "pt:title:cérebro dividido",
+    "pt:title:empatia",
+    "pt:title:teoria da mente",
+    "pt:title:sono",
+    "pt:title:ritmo circadiano",
+    "pt:title:rede de modo padrão",
+    "pt:title:hipótese do marcador somático",
+    "pt:title:dor do membro fantasma",
+    "pt:title:memória eidética",
+    "pt:title:hipertimesia",
+    "pt:title:neurociência cognitiva",
+    "pt:title:neurociência computacional",
+    "pt:title:neurociência",
+    "pt:title:neurologia",
+    "pt:title:neuropsicologia",
+    "pt:title:neuroimagiologia",
+    "pt:title:eletroencefalografia",
+    "pt:title:magnetoencefalografia",
+    "pt:title:imagem por ressonância magnética",
+    "pt:title:imagem por ressonância magnética funcional",
+    "pt:title:mri de difusão",
+    "pt:title:tomografia por emissão de positrões",
+    "pt:title:estimulação magnética transcraniana",
+    "pt:title:estimulação transcraniana por corrente contínua",
+    "pt:title:estimulação cerebral profunda",
+    "pt:title:eletrofisiologia",
+    "pt:title:patch clamp",
+    "pt:title:optogenética",
+    "pt:title:institut du cerveau et de la moelle épinière",
+    "pt:title:interface cérebro-computador",
+    "pt:title:implante coclear",
+    "pt:title:neurônio artificial",
+    "pt:title:organoide cerebral",
+    "pt:title:doença de alzheimer",
+    "pt:title:doença de parkinson",
+    "pt:title:doença de huntington",
+    "pt:title:esclerose múltipla",
+    "pt:title:esclerose lateral amiotrófica",
+    "pt:title:acidente vascular cerebral",
+    "pt:title:epilepsia",
+    "pt:title:enxaqueca",
+    "pt:title:traumatismo cranioencefálico",
+    "pt:title:concussão",
+    "pt:title:coma",
+    "pt:title:síndrome do encarceramento",
+    "pt:title:morte encefálica",
+    "pt:title:afasia",
+    "pt:title:apraxia",
+    "pt:title:agnosia",
+    "pt:title:prosopagnosia",
+    "pt:title:amnésia",
+    "pt:title:amnésia global transitória",
+    "pt:title:síndrome de korsakov",
+    "pt:title:demência",
+    "pt:title:demência com corpos de lewy",
+    "pt:title:negligência unilateral",
+    "pt:title:anosognosia",
+    "pt:title:síndrome da mão alheia",
+    "pt:title:ataxia",
+    "pt:title:tremor essencial",
+    "pt:title:síndrome de tourette",
+    "pt:title:dislexia",
+    "pt:title:transtorno do déficit de atenção e hiperatividade",
+    "pt:title:transtorno do espectro autista",
+    "pt:title:encefalite",
+    "pt:title:meningite",
+    "pt:title:encefalite letárgica",
+    "pt:title:doença de creutzfeldt-jakob",
+    "pt:title:príon",
+    "pt:title:hidrocefalia",
+    "pt:title:tumor cerebral",
+    "pt:title:glioblastoma multiforme",
+    "pt:title:aneurisma cerebral",
+    "pt:title:narcolepsia",
+    "pt:title:proteína tau",
+    "pt:title:lobotomia",
+    "pt:title:santiago ramón y cajal",
+    "pt:title:camillo golgi",
+    "pt:title:paul broca",
+    "pt:title:carl wernicke",
+    "pt:title:jean-martin charcot",
+    "pt:title:charles scott sherrington",
+    "pt:title:edgar douglas adrian",
+    "pt:title:otto loewi",
+    "pt:title:henry dale",
+    "pt:title:alan hodgkin",
+    "pt:title:andrew huxley",
+    "pt:title:john eccles",
+    "pt:title:bernard katz",
+    "pt:title:arvid carlsson",
+    "pt:title:paul greengard",
+    "pt:title:eric kandel",
+    "pt:title:roger sperry",
+    "pt:title:david hubel",
+    "pt:title:torsten wiesel",
+    "pt:title:wilder penfield",
+    "pt:title:brenda milner",
+    "pt:title:donald olding hebb",
+    "pt:title:alexander luria",
+    "pt:title:oliver sacks",
+    "pt:title:antónio damásio",
+    "pt:title:joseph e. ledoux",
+    "pt:title:michael gazzaniga",
+    "pt:title:vilayanur s. ramachandran",
+    "pt:title:jean-pierre changeux",
+    "pt:title:stanislas dehaene",
+    "pt:title:michel jouvet",
+    "pt:title:giacomo rizzolatti",
+    "pt:title:john o'keefe",
+    "pt:title:edvard moser",
+    "pt:title:may-britt moser",
+    "pt:title:rita levi-montalcini",
+    "pt:title:stanley prusiner",
+    "pt:title:franz joseph gall",
+    "pt:title:frenologia",
+    "pt:title:jean pierre flourens",
+    "pt:title:luigi galvani",
+    "pt:title:hermann von helmholtz",
+    "pt:title:korbinian brodmann",
+    "pt:title:alois alzheimer",
+    "pt:title:james parkinson",
+    "pt:title:john hughlings jackson",
+    "pt:title:guillaume duchenne",
+    "pt:title:joseph jules dejerine",
+    "pt:title:antónio egas moniz",
+    "pt:title:thomas willis",
+    "pt:title:andreas vesalius",
+    "pt:title:cláudio galeno",
+    "pt:title:herófilo",
+    "pt:title:papiro de edwin smith",
+    "pt:title:phineas gage",
+    "pt:title:henry molaison",
+    "pt:title:cérebro de albert einstein",
+    "pt:title:kim peek",
+    "pt:title:catherine dulac",
+    "pt:title:karl deisseroth",
+    "pt:title:mito do uso de 10% do cérebro",
+    "pt:title:the man who mistook his wife for a hat",
+    "pt:title:awakenings",
+    "pt:title:cérebro numa cuba",
+    "pt:title:problema mente-corpo",
+    "pt:title:neuroeducação",
+    "pt:title:o escafandro e a borboleta",
+    "pt:title:jean-dominique bauby",
+    "pt:title:inside out (filme de 2015)",
+    "pt:title:nootrópico",
+    "pt:title:psicocirurgia",
+    "pt:title:trepanação",
+    "pt:title:palácio da memória"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
