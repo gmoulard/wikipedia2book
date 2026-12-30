@@ -17,7 +17,7 @@ Les **livres générés (MCP)** sont des exemples composés automatiquement : v�
 Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et gardez la même licence) ; chaque photo a la licence indiquée sur la page de son fichier. Choisissez un thème.
 
 <div class="stats">
-<div markdown="span">**348 livres** générés</div>
+<div markdown="span">**349 livres** générés</div>
 <div markdown="span">**540 livres** de contributeurs</div>
 </div>
 
@@ -30,7 +30,7 @@ Les textes des articles sont sous licence CC BY-SA 4.0 (citez la source et garde
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Terre et environnement</h4></a><p>11 livres</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Espace</h4></a><p>22 livres</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Sciences</h4></a><p>48 livres</p></div>
-<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Santé et corps</h4></a><p>32 livres</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Santé et corps</h4></a><p>33 livres</p></div>
 <div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Numérique et électronique</h4></a><p>77 livres</p></div>
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Techniques et ingénierie</h4></a><p>19 livres</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Transports</h4></a><p>24 livres</p></div>
