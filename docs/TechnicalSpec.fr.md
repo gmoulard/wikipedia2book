@@ -1041,7 +1041,7 @@ BOOK = {
 }
 ```
 
-`chapters` porte les titres anglais, un texte par chapitre ; `extra`, les titres propres à une langue, par numéro de chapitre ; `drop`, les titres à retirer ; les 5 langues ont la même forme que `fr`. Champs facultatifs du poème : `end` (texte où s'arrêter), `replace` (paires de corrections), `stanzas` (débuts des strophes placées après un saut de page), `stanza_lines` (nombre de vers par strophe).
+`chapters` porte les titres anglais, un texte par chapitre ; `extra`, les titres propres à une langue, par numéro de chapitre ; `drop`, les titres à retirer ; les 5 langues ont la même forme que `fr`. Une langue absente ou vide (`{}`) n'est pas construite : un livre en français seulement ne porte que `fr`, ses commandes ne touchent pas aux autres langues, et `close` le refuse, son action restant au TODO en `[!]`. Champs facultatifs du poème : `end` (texte où s'arrêter), `replace` (paires de corrections), `stanzas` (débuts des strophes placées après un saut de page), `stanza_lines` (nombre de vers par strophe).
 
 ## 2\. Sécurité et robustesse
 
