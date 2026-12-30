@@ -41,6 +41,13 @@ TEXTS = {
         "book": "book", "books": "books", "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
     },
+    "de": {
+        "portal": "books.de.md", "suffix": ".de", "title": "Bücher von Mitwirkenden", "generated_title": "Erzeugte Bücher",
+        "generated": "Erzeugt (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": "Artikel",
+        "pages": "Seiten", "source": "Originalseite und Autoren", "open": "Öffnen", "soon": "Bücher folgen in Kürze.",
+        "book": "Buch", "books": "Bücher", "stats_generated": "erzeugt", "stats_contributors": "von Mitwirkenden",
+        "total": "", "before_total": "Insgesamt ", "photos": "Fotos",
+    },
 }
 STYLE = (
     '<style class="community">.card .badge{align-self:flex-start;margin:.6rem .7rem 0;font-size:.68rem;font-weight:600;'
@@ -113,7 +120,8 @@ def theme_page(page, books, language="fr"):
             page = page.replace('<div class="grid">\n', block + '<div class="grid">\n', 1)
         else:
             block = f"{head}\n<!-- /contributeurs -->\n"
-            page = page.replace(f"{words['soon']}\n\n", "").replace("Photos", block + "Photos", 1)
+            photos = words.get("photos", "Photos")
+            page = page.replace(f"{words['soon']}\n\n", "").replace(photos, block + photos, 1)
     return add_style(page)
 
 
@@ -124,11 +132,11 @@ def portal_page(page, books, counts, language="fr"):
         f'<div class="stats">\n<div markdown="span">{total} {words["stats_generated"]}</div>\n'
         f'<div markdown="span">**{len(books)} {words["books"]}** {words["stats_contributors"]}</div>\n</div>\n'
     )
-    pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ {words["books"]}\*\*{words["total"]}\.\n)\n*'
+    pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|{words.get("before_total", "")}\*\*\d+ {words["books"]}\*\*{words["total"]}\.\n)\n*'
     page = re.sub(pattern, lambda found: f"{stats}\n", page, count=1, flags=re.S)
     for theme, count in counts.items():
         unit = words["book"] if count == 1 else words["books"]
-        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ {words["book"]}s?', rf"\g<1>{count} {unit}", page)
+        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ (?:{words["books"]}|{words["book"]}s?)', rf"\g<1>{count} {unit}", page)
     return add_style(page)
 
 
