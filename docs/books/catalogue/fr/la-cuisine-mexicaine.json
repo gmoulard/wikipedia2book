@@ -1,0 +1,2117 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-cuisine-mexicaine",
+   "name": "La cuisine mexicaine",
+   "book_title": "La cuisine mexicaine",
+   "book_subtitle": "Maïs, piments et chocolat",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "l'héritage aztèque et maya, le maïs et les tortillas, les piments et les sauces, les tacos et les plats de fête, le chocolat, la tequila et le mezcal",
+   "introduction": "Comment les articles de ce livre ont été choisis\nBien avant l'arrivée des Espagnols, les peuples du Mexique cultivaient ensemble le maïs, le haricot et la courge, relevés de piment. Cette base n'a pas changé. Le porc, le blé, le lait et la canne à sucre s'y sont ajoutés, et la rencontre a donné l'une des cuisines les plus riches du monde.\n\nLe livre s'ouvre sur la cuisine aztèque, les jardins flottants, la meule de pierre et le jour des Morts. Le deuxième chapitre suit le maïs, de la graine traitée à la chaux jusqu'à la tortilla et au tamal. Le troisième passe des piments aux moles et au guacamole. Viennent les tacos, les viandes cuites en terre, les haricots et les insectes, puis les fromages, l'avocat, le cactus et les fruits. On finit par le chocolat, les pains sucrés, l'agave et ses alcools.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un mortier de pierre volcanique rempli de piments séchés ; en dernière page, des épis de maïs de toutes les couleurs.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les cuisines des États, Oaxaca, Puebla ou Yucatán, n'ont pas d'article propre en français : elles paraissent ici par leurs plats. La cuisine tex-mex, née aux États-Unis, est présente pour éviter la confusion.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Colibri — Leconte de Lisle\n\nLe vert colibri, le roi des collines,\nVoyant la rosée et le soleil clair\nLuire dans son nid tissé d’herbes fines,\nComme un frais rayon s’échappe dans l’air.\n\nIl se hâte et vole aux sources voisines\nOù les bambous font le bruit de la mer,\nOù l’açoka rouge, aux odeurs divines,\nS’ouvre et porte au cœur un humide éclair.\n\nVers la fleur dorée il descend, se pose,\nEt boit tant d’amour dans la coupe rose,\nQu’il meurt, ne sachant s’il l’a pu tarir.\n\nSur ta lèvre pure, ô ma bien-aimée,\nTelle aussi mon âme eût voulu mourir\nDu premier baiser qui l’a parfumée !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Colibri",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cuisine mexicaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_mexicaine",
+     "selected": true
+    },
+    {
+     "title": "Cuisine aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Trois sœurs (agriculture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_s%C5%93urs_%28agriculture%29",
+     "selected": true
+    },
+    {
+     "title": "Chinampa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chinampa",
+     "selected": true
+    },
+    {
+     "title": "Cuisine tex-mex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_tex-mex",
+     "selected": true
+    },
+    {
+     "title": "Jour des morts (Mexique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jour_des_morts_%28Mexique%29",
+     "selected": true
+    },
+    {
+     "title": "Tianguis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tianguis",
+     "selected": true
+    },
+    {
+     "title": "Métate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tate",
+     "selected": true
+    },
+    {
+     "title": "Molcajete",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Molcajete",
+     "selected": true
+    },
+    {
+     "title": "Comal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comal",
+     "selected": true
+    },
+    {
+     "title": "Molinillo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Molinillo",
+     "selected": true
+    },
+    {
+     "title": "Bernardino de Sahagún",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernardino_de_Sahag%C3%BAn",
+     "selected": true
+    },
+    {
+     "title": "Codex de Florence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_de_Florence",
+     "selected": true
+    },
+    {
+     "title": "Chipotle Mexican Grill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chipotle_Mexican_Grill",
+     "selected": true
+    },
+    {
+     "title": "Taco Bell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taco_Bell",
+     "selected": true
+    },
+    {
+     "title": "Mexico-Tenochtitlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mexico-Tenochtitlan",
+     "selected": true
+    },
+    {
+     "title": "Civilisation du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Cinco de Mayo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cinco_de_Mayo",
+     "selected": true
+    },
+    {
+     "title": "Las Posadas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Las_Posadas",
+     "selected": true
+    },
+    {
+     "title": "Antojito",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antojito",
+     "selected": true
+    },
+    {
+     "title": "Quelite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quelite",
+     "selected": true
+    },
+    {
+     "title": "Cambarellus montezumae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cambarellus_montezumae",
+     "selected": true
+    },
+    {
+     "title": "Maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Zea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zea",
+     "selected": true
+    },
+    {
+     "title": "Nixtamalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nixtamalisation",
+     "selected": true
+    },
+    {
+     "title": "Tortilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortilla",
+     "selected": true
+    },
+    {
+     "title": "Tortilla de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tortilla_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Tamal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamal",
+     "selected": true
+    },
+    {
+     "title": "Pozole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pozole",
+     "selected": true
+    },
+    {
+     "title": "Atole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atole",
+     "selected": true
+    },
+    {
+     "title": "Champurrado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champurrado",
+     "selected": true
+    },
+    {
+     "title": "Tostada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tostada",
+     "selected": true
+    },
+    {
+     "title": "Nachos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nachos",
+     "selected": true
+    },
+    {
+     "title": "Chips tortillas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chips_tortillas",
+     "selected": true
+    },
+    {
+     "title": "Esquites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esquites",
+     "selected": true
+    },
+    {
+     "title": "Charbon du maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charbon_du_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Maïs violet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs_violet",
+     "selected": true
+    },
+    {
+     "title": "Hominy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hominy",
+     "selected": true
+    },
+    {
+     "title": "Sope (nourriture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sope_%28nourriture%29",
+     "selected": true
+    },
+    {
+     "title": "Gordita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gordita",
+     "selected": true
+    },
+    {
+     "title": "Tlacoyo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tlacoyo",
+     "selected": true
+    },
+    {
+     "title": "Tlayuda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tlayuda",
+     "selected": true
+    },
+    {
+     "title": "Memela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Memela",
+     "selected": true
+    },
+    {
+     "title": "Panucho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panucho",
+     "selected": true
+    },
+    {
+     "title": "Tejuino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tejuino",
+     "selected": true
+    },
+    {
+     "title": "Tesgüino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tesg%C3%BCino",
+     "selected": true
+    },
+    {
+     "title": "Pinole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinole",
+     "selected": true
+    },
+    {
+     "title": "Centeotl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centeotl",
+     "selected": true
+    },
+    {
+     "title": "Chicomecoatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicomecoatl",
+     "selected": true
+    },
+    {
+     "title": "Pop-corn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pop-corn",
+     "selected": true
+    },
+    {
+     "title": "Farine de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Masa (maïs)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masa_%28ma%C3%AFs%29",
+     "selected": true
+    },
+    {
+     "title": "Corunda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corunda",
+     "selected": true
+    },
+    {
+     "title": "Zacahuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zacahuil",
+     "selected": true
+    },
+    {
+     "title": "Chochoyote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chochoyote",
+     "selected": true
+    },
+    {
+     "title": "Tiswin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiswin",
+     "selected": true
+    },
+    {
+     "title": "Dzotobilchay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dzotobilchay",
+     "selected": true
+    },
+    {
+     "title": "Chileatole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chileatole",
+     "selected": true
+    },
+    {
+     "title": "Piment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment",
+     "selected": true
+    },
+    {
+     "title": "Capsicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsicum",
+     "selected": true
+    },
+    {
+     "title": "Capsicum annuum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsicum_annuum",
+     "selected": true
+    },
+    {
+     "title": "Piment habanero",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_habanero",
+     "selected": true
+    },
+    {
+     "title": "Capsicum frutescens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsicum_frutescens",
+     "selected": true
+    },
+    {
+     "title": "Piment rocoto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_rocoto",
+     "selected": true
+    },
+    {
+     "title": "Chipotle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chipotle",
+     "selected": true
+    },
+    {
+     "title": "Piment Serrano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_Serrano",
+     "selected": true
+    },
+    {
+     "title": "Pasilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pasilla",
+     "selected": true
+    },
+    {
+     "title": "Chile de árbol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chile_de_%C3%A1rbol",
+     "selected": true
+    },
+    {
+     "title": "Capsaïcine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsa%C3%AFcine",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Scoville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Scoville",
+     "selected": true
+    },
+    {
+     "title": "Wilbur Scoville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilbur_Scoville",
+     "selected": true
+    },
+    {
+     "title": "Sauce piquante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_piquante",
+     "selected": true
+    },
+    {
+     "title": "Pico de gallo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pico_de_gallo",
+     "selected": true
+    },
+    {
+     "title": "Salsa verde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salsa_verde",
+     "selected": true
+    },
+    {
+     "title": "Salsa roja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salsa_roja",
+     "selected": true
+    },
+    {
+     "title": "Guacamole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guacamole",
+     "selected": true
+    },
+    {
+     "title": "Mole poblano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mole_poblano",
+     "selected": true
+    },
+    {
+     "title": "Adobo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adobo",
+     "selected": true
+    },
+    {
+     "title": "Recado rojo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Recado_rojo",
+     "selected": true
+    },
+    {
+     "title": "Roucou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roucou",
+     "selected": true
+    },
+    {
+     "title": "Tabasco (sauce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tabasco_%28sauce%29",
+     "selected": true
+    },
+    {
+     "title": "Chili (mélange d'épices)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chili_%28m%C3%A9lange_d%27%C3%A9pices%29",
+     "selected": true
+    },
+    {
+     "title": "Dysphania ambrosioides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dysphania_ambrosioides",
+     "selected": true
+    },
+    {
+     "title": "Piper auritum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piper_auritum",
+     "selected": true
+    },
+    {
+     "title": "Vanille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanille",
+     "selected": true
+    },
+    {
+     "title": "Piment de la Jamaïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_de_la_Jama%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Sauce salsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauce_salsa",
+     "selected": true
+    },
+    {
+     "title": "Mole (sauce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mole_%28sauce%29",
+     "selected": true
+    },
+    {
+     "title": "Mole oaxaqueño",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mole_oaxaque%C3%B1o",
+     "selected": true
+    },
+    {
+     "title": "Mole rosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mole_rosa",
+     "selected": true
+    },
+    {
+     "title": "Mole de caderas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mole_de_caderas",
+     "selected": true
+    },
+    {
+     "title": "Huaxmole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huaxmole",
+     "selected": true
+    },
+    {
+     "title": "Michmole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michmole",
+     "selected": true
+    },
+    {
+     "title": "Chamoy (sauce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamoy_%28sauce%29",
+     "selected": true
+    },
+    {
+     "title": "Piment jalapeño",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_jalape%C3%B1o",
+     "selected": true
+    },
+    {
+     "title": "Piment Mulato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_Mulato",
+     "selected": true
+    },
+    {
+     "title": "Piment Cascabel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_Cascabel",
+     "selected": true
+    },
+    {
+     "title": "Piment tepin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment_tepin",
+     "selected": true
+    },
+    {
+     "title": "Taco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taco",
+     "selected": true
+    },
+    {
+     "title": "Al pastor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al_pastor",
+     "selected": true
+    },
+    {
+     "title": "Burrito",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Burrito",
+     "selected": true
+    },
+    {
+     "title": "Quesadilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quesadilla",
+     "selected": true
+    },
+    {
+     "title": "Enchilada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enchilada",
+     "selected": true
+    },
+    {
+     "title": "Fajita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fajita",
+     "selected": true
+    },
+    {
+     "title": "Chimichanga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chimichanga",
+     "selected": true
+    },
+    {
+     "title": "Mollete",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mollete",
+     "selected": true
+    },
+    {
+     "title": "Carnitas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnitas",
+     "selected": true
+    },
+    {
+     "title": "Carne asada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carne_asada",
+     "selected": true
+    },
+    {
+     "title": "Barbacoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbacoa",
+     "selected": true
+    },
+    {
+     "title": "Cochinita pibil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochinita_pibil",
+     "selected": true
+    },
+    {
+     "title": "Chicharrón",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicharr%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Chorizo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chorizo",
+     "selected": true
+    },
+    {
+     "title": "Cecina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cecina",
+     "selected": true
+    },
+    {
+     "title": "Chiles en nogada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chiles_en_nogada",
+     "selected": true
+    },
+    {
+     "title": "Chili con carne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chili_con_carne",
+     "selected": true
+    },
+    {
+     "title": "Mixiote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mixiote",
+     "selected": true
+    },
+    {
+     "title": "Ceviche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceviche",
+     "selected": true
+    },
+    {
+     "title": "Chapulín",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapul%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Escamoles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escamoles",
+     "selected": true
+    },
+    {
+     "title": "Axayacatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Axayacatl",
+     "selected": true
+    },
+    {
+     "title": "Dinde domestique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dinde_domestique",
+     "selected": true
+    },
+    {
+     "title": "Dindon sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dindon_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Frijoles refritos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frijoles_refritos",
+     "selected": true
+    },
+    {
+     "title": "Haricot noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_noir",
+     "selected": true
+    },
+    {
+     "title": "Haricot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot",
+     "selected": true
+    },
+    {
+     "title": "Salade César",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_C%C3%A9sar",
+     "selected": true
+    },
+    {
+     "title": "Alambre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alambre",
+     "selected": true
+    },
+    {
+     "title": "Pambazo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pambazo",
+     "selected": true
+    },
+    {
+     "title": "Guajolota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guajolota",
+     "selected": true
+    },
+    {
+     "title": "Hot-dog de Sonora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hot-dog_de_Sonora",
+     "selected": true
+    },
+    {
+     "title": "Dip à sept couches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dip_%C3%A0_sept_couches",
+     "selected": true
+    },
+    {
+     "title": "Huachinango a la veracruzana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huachinango_a_la_veracruzana",
+     "selected": true
+    },
+    {
+     "title": "Huevos rancheros (recette)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huevos_rancheros_%28recette%29",
+     "selected": true
+    },
+    {
+     "title": "Ropa vieja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ropa_vieja",
+     "selected": true
+    },
+    {
+     "title": "Caldo de piedra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caldo_de_piedra",
+     "selected": true
+    },
+    {
+     "title": "Caldo de zorra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caldo_de_zorra",
+     "selected": true
+    },
+    {
+     "title": "Poulet mukbil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_mukbil",
+     "selected": true
+    },
+    {
+     "title": "Sel de gusano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sel_de_gusano",
+     "selected": true
+    },
+    {
+     "title": "Comadia redtenbacheri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comadia_redtenbacheri",
+     "selected": true
+    },
+    {
+     "title": "Scyphophorus acupunctatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scyphophorus_acupunctatus",
+     "selected": true
+    },
+    {
+     "title": "Oaxaca (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oaxaca_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Cotija",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotija",
+     "selected": true
+    },
+    {
+     "title": "Asadero",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asadero",
+     "selected": true
+    },
+    {
+     "title": "Chile con queso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chile_con_queso",
+     "selected": true
+    },
+    {
+     "title": "Avocat (fruit)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avocat_%28fruit%29",
+     "selected": true
+    },
+    {
+     "title": "Avocatier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avocatier",
+     "selected": true
+    },
+    {
+     "title": "Tomatille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tomatille",
+     "selected": true
+    },
+    {
+     "title": "Figuier de Barbarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figuier_de_Barbarie",
+     "selected": true
+    },
+    {
+     "title": "Figue de Barbarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figue_de_Barbarie",
+     "selected": true
+    },
+    {
+     "title": "Chayote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chayote",
+     "selected": true
+    },
+    {
+     "title": "Courge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courge",
+     "selected": true
+    },
+    {
+     "title": "Cucurbita pepo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cucurbita_pepo",
+     "selected": true
+    },
+    {
+     "title": "Beignets de fleurs de courgette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beignets_de_fleurs_de_courgette",
+     "selected": true
+    },
+    {
+     "title": "Graine de courge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graine_de_courge",
+     "selected": true
+    },
+    {
+     "title": "Amarante (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amarante_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Amaranthus hypochondriacus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amaranthus_hypochondriacus",
+     "selected": true
+    },
+    {
+     "title": "Amaranthus cruentus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amaranthus_cruentus",
+     "selected": true
+    },
+    {
+     "title": "Chia (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chia_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Pois patate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pois_patate",
+     "selected": true
+    },
+    {
+     "title": "Pachyrhizus erosus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachyrhizus_erosus",
+     "selected": true
+    },
+    {
+     "title": "Mamey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mamey",
+     "selected": true
+    },
+    {
+     "title": "Pouteria sapota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouteria_sapota",
+     "selected": true
+    },
+    {
+     "title": "Sapotille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapotille",
+     "selected": true
+    },
+    {
+     "title": "Sapotier blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapotier_blanc",
+     "selected": true
+    },
+    {
+     "title": "Sapotier noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapotier_noir",
+     "selected": true
+    },
+    {
+     "title": "Annona cherimola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annona_cherimola",
+     "selected": true
+    },
+    {
+     "title": "Pitaya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pitaya",
+     "selected": true
+    },
+    {
+     "title": "Aubépine du Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aub%C3%A9pine_du_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Lime (fruit)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lime_%28fruit%29",
+     "selected": true
+    },
+    {
+     "title": "Agave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agave",
+     "selected": true
+    },
+    {
+     "title": "Chocolat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat",
+     "selected": true
+    },
+    {
+     "title": "Chocolat chaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat_chaud",
+     "selected": true
+    },
+    {
+     "title": "Cacao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacao",
+     "selected": true
+    },
+    {
+     "title": "Cacaoyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacaoyer",
+     "selected": true
+    },
+    {
+     "title": "Xocoatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xocoatl",
+     "selected": true
+    },
+    {
+     "title": "Churro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Churro",
+     "selected": true
+    },
+    {
+     "title": "Gâteau aux trois laits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A2teau_aux_trois_laits",
+     "selected": true
+    },
+    {
+     "title": "Confiture de lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiture_de_lait",
+     "selected": true
+    },
+    {
+     "title": "Pain de mort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_de_mort",
+     "selected": true
+    },
+    {
+     "title": "Buñuelos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bu%C3%B1uelos",
+     "selected": true
+    },
+    {
+     "title": "Capirotada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capirotada",
+     "selected": true
+    },
+    {
+     "title": "Sopaipilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sopaipilla",
+     "selected": true
+    },
+    {
+     "title": "Polvorón",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polvor%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Cocada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cocada",
+     "selected": true
+    },
+    {
+     "title": "Panela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panela",
+     "selected": true
+    },
+    {
+     "title": "Vanilla planifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanilla_planifolia",
+     "selected": true
+    },
+    {
+     "title": "Papantla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papantla",
+     "selected": true
+    },
+    {
+     "title": "Chiclé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Tequila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tequila",
+     "selected": true
+    },
+    {
+     "title": "Mezcal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mezcal",
+     "selected": true
+    },
+    {
+     "title": "Pulque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pulque",
+     "selected": true
+    },
+    {
+     "title": "Agave tequilana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agave_tequilana",
+     "selected": true
+    },
+    {
+     "title": "Agave salmiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agave_salmiana",
+     "selected": true
+    },
+    {
+     "title": "Tequila (Jalisco)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tequila_%28Jalisco%29",
+     "selected": true
+    },
+    {
+     "title": "Margarita (cocktail)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Margarita_%28cocktail%29",
+     "selected": true
+    },
+    {
+     "title": "Paloma (cocktail)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paloma_%28cocktail%29",
+     "selected": true
+    },
+    {
+     "title": "Tequila sunrise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tequila_sunrise",
+     "selected": true
+    },
+    {
+     "title": "Michelada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michelada",
+     "selected": true
+    },
+    {
+     "title": "Corona (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corona_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Grupo Modelo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grupo_Modelo",
+     "selected": true
+    },
+    {
+     "title": "José Cuervo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Cuervo",
+     "selected": true
+    },
+    {
+     "title": "Patrón (tequila)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patr%C3%B3n_%28tequila%29",
+     "selected": true
+    },
+    {
+     "title": "Kahlúa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kahl%C3%BAa",
+     "selected": true
+    },
+    {
+     "title": "Sotol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sotol",
+     "selected": true
+    },
+    {
+     "title": "Bacanora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bacanora",
+     "selected": true
+    },
+    {
+     "title": "Raicilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raicilla",
+     "selected": true
+    },
+    {
+     "title": "Xtabentún",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xtabent%C3%BAn",
+     "selected": true
+    },
+    {
+     "title": "Horchata de chufa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horchata_de_chufa",
+     "selected": true
+    },
+    {
+     "title": "Hibiscus sabdariffa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibiscus_sabdariffa",
+     "selected": true
+    },
+    {
+     "title": "Café de olla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9_de_olla",
+     "selected": true
+    },
+    {
+     "title": "Viticulture au Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viticulture_au_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Charanda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charanda",
+     "selected": true
+    },
+    {
+     "title": "Mayahuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayahuel",
+     "selected": true
+    },
+    {
+     "title": "Coyotas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coyotas",
+     "selected": true
+    },
+    {
+     "title": "Cochinito de piloncillo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochinito_de_piloncillo",
+     "selected": true
+    },
+    {
+     "title": "Nicuatole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicuatole",
+     "selected": true
+    },
+    {
+     "title": "Sirop d'agave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_d%27agave",
+     "selected": true
+    },
+    {
+     "title": "Tascalate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tascalate",
+     "selected": true
+    },
+    {
+     "title": "Tejate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tejate",
+     "selected": true
+    },
+    {
+     "title": "Popo (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Popo_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Chilate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chilate",
+     "selected": true
+    },
+    {
+     "title": "Tepache (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tepache_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Balché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balch%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pox",
+     "selected": true
+    },
+    {
+     "title": "Rompope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rompope",
+     "selected": true
+    },
+    {
+     "title": "Torito",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torito",
+     "selected": true
+    },
+    {
+     "title": "Mexican Coke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mexican_Coke",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Histoire, ustensiles et fêtes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine mexicaine",
+      "fr:title:cuisine aztèque",
+      "fr:title:trois sœurs (agriculture)",
+      "fr:title:chinampa",
+      "fr:title:cuisine tex-mex",
+      "fr:title:jour des morts (mexique)",
+      "fr:title:tianguis",
+      "fr:title:métate",
+      "fr:title:molcajete",
+      "fr:title:comal",
+      "fr:title:molinillo",
+      "fr:title:bernardino de sahagún",
+      "fr:title:codex de florence",
+      "fr:title:chipotle mexican grill",
+      "fr:title:taco bell",
+      "fr:title:mexico-tenochtitlan",
+      "fr:title:civilisation du maïs",
+      "fr:title:cinco de mayo",
+      "fr:title:las posadas",
+      "fr:title:antojito",
+      "fr:title:quelite",
+      "fr:title:cambarellus montezumae"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le maïs, les tortillas et les tamales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maïs",
+      "fr:title:zea",
+      "fr:title:nixtamalisation",
+      "fr:title:tortilla",
+      "fr:title:tortilla de maïs",
+      "fr:title:tamal",
+      "fr:title:pozole",
+      "fr:title:atole",
+      "fr:title:champurrado",
+      "fr:title:tostada",
+      "fr:title:nachos",
+      "fr:title:chips tortillas",
+      "fr:title:esquites",
+      "fr:title:charbon du maïs",
+      "fr:title:maïs violet",
+      "fr:title:hominy",
+      "fr:title:sope (nourriture)",
+      "fr:title:gordita",
+      "fr:title:tlacoyo",
+      "fr:title:tlayuda",
+      "fr:title:memela",
+      "fr:title:panucho",
+      "fr:title:tejuino",
+      "fr:title:tesgüino",
+      "fr:title:pinole",
+      "fr:title:centeotl",
+      "fr:title:chicomecoatl",
+      "fr:title:pop-corn",
+      "fr:title:farine de maïs",
+      "fr:title:masa (maïs)",
+      "fr:title:corunda",
+      "fr:title:zacahuil",
+      "fr:title:chochoyote",
+      "fr:title:tiswin",
+      "fr:title:dzotobilchay",
+      "fr:title:chileatole"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les piments, les sauces et les aromates",
+     "level": 1,
+     "article_keys": [
+      "fr:title:piment",
+      "fr:title:capsicum",
+      "fr:title:capsicum annuum",
+      "fr:title:piment habanero",
+      "fr:title:capsicum frutescens",
+      "fr:title:piment rocoto",
+      "fr:title:chipotle",
+      "fr:title:piment serrano",
+      "fr:title:pasilla",
+      "fr:title:chile de árbol",
+      "fr:title:capsaïcine",
+      "fr:title:échelle de scoville",
+      "fr:title:wilbur scoville",
+      "fr:title:sauce piquante",
+      "fr:title:pico de gallo",
+      "fr:title:salsa verde",
+      "fr:title:salsa roja",
+      "fr:title:guacamole",
+      "fr:title:mole poblano",
+      "fr:title:adobo",
+      "fr:title:recado rojo",
+      "fr:title:roucou",
+      "fr:title:tabasco (sauce)",
+      "fr:title:chili (mélange d'épices)",
+      "fr:title:dysphania ambrosioides",
+      "fr:title:piper auritum",
+      "fr:title:vanille",
+      "fr:title:piment de la jamaïque",
+      "fr:title:sauce salsa",
+      "fr:title:mole (sauce)",
+      "fr:title:mole oaxaqueño",
+      "fr:title:mole rosa",
+      "fr:title:mole de caderas",
+      "fr:title:huaxmole",
+      "fr:title:michmole",
+      "fr:title:chamoy (sauce)",
+      "fr:title:piment jalapeño",
+      "fr:title:piment mulato",
+      "fr:title:piment cascabel",
+      "fr:title:piment tepin"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Tacos, viandes, haricots et insectes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:taco",
+      "fr:title:al pastor",
+      "fr:title:burrito",
+      "fr:title:quesadilla",
+      "fr:title:enchilada",
+      "fr:title:fajita",
+      "fr:title:chimichanga",
+      "fr:title:mollete",
+      "fr:title:carnitas",
+      "fr:title:carne asada",
+      "fr:title:barbacoa",
+      "fr:title:cochinita pibil",
+      "fr:title:chicharrón",
+      "fr:title:chorizo",
+      "fr:title:cecina",
+      "fr:title:chiles en nogada",
+      "fr:title:chili con carne",
+      "fr:title:mixiote",
+      "fr:title:ceviche",
+      "fr:title:chapulín",
+      "fr:title:escamoles",
+      "fr:title:axayacatl",
+      "fr:title:dinde domestique",
+      "fr:title:dindon sauvage",
+      "fr:title:frijoles refritos",
+      "fr:title:haricot noir",
+      "fr:title:haricot",
+      "fr:title:salade césar",
+      "fr:title:alambre",
+      "fr:title:pambazo",
+      "fr:title:guajolota",
+      "fr:title:hot-dog de sonora",
+      "fr:title:dip à sept couches",
+      "fr:title:huachinango a la veracruzana",
+      "fr:title:huevos rancheros (recette)",
+      "fr:title:ropa vieja",
+      "fr:title:caldo de piedra",
+      "fr:title:caldo de zorra",
+      "fr:title:poulet mukbil",
+      "fr:title:sel de gusano",
+      "fr:title:comadia redtenbacheri",
+      "fr:title:scyphophorus acupunctatus"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Fromages, avocat, cactus et fruits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:oaxaca (fromage)",
+      "fr:title:cotija",
+      "fr:title:asadero",
+      "fr:title:chile con queso",
+      "fr:title:avocat (fruit)",
+      "fr:title:avocatier",
+      "fr:title:tomatille",
+      "fr:title:figuier de barbarie",
+      "fr:title:figue de barbarie",
+      "fr:title:chayote",
+      "fr:title:courge",
+      "fr:title:cucurbita pepo",
+      "fr:title:beignets de fleurs de courgette",
+      "fr:title:graine de courge",
+      "fr:title:amarante (plante)",
+      "fr:title:amaranthus hypochondriacus",
+      "fr:title:amaranthus cruentus",
+      "fr:title:chia (plante)",
+      "fr:title:pois patate",
+      "fr:title:pachyrhizus erosus",
+      "fr:title:mamey",
+      "fr:title:pouteria sapota",
+      "fr:title:sapotille",
+      "fr:title:sapotier blanc",
+      "fr:title:sapotier noir",
+      "fr:title:annona cherimola",
+      "fr:title:pitaya",
+      "fr:title:aubépine du mexique",
+      "fr:title:lime (fruit)",
+      "fr:title:agave"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Chocolat, douceurs et boissons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chocolat",
+      "fr:title:chocolat chaud",
+      "fr:title:cacao",
+      "fr:title:cacaoyer",
+      "fr:title:xocoatl",
+      "fr:title:churro",
+      "fr:title:gâteau aux trois laits",
+      "fr:title:confiture de lait",
+      "fr:title:pain de mort",
+      "fr:title:buñuelos",
+      "fr:title:capirotada",
+      "fr:title:sopaipilla",
+      "fr:title:polvorón",
+      "fr:title:cocada",
+      "fr:title:panela",
+      "fr:title:vanilla planifolia",
+      "fr:title:papantla",
+      "fr:title:chiclé",
+      "fr:title:tequila",
+      "fr:title:mezcal",
+      "fr:title:pulque",
+      "fr:title:agave tequilana",
+      "fr:title:agave salmiana",
+      "fr:title:tequila (jalisco)",
+      "fr:title:margarita (cocktail)",
+      "fr:title:paloma (cocktail)",
+      "fr:title:tequila sunrise",
+      "fr:title:michelada",
+      "fr:title:corona (bière)",
+      "fr:title:grupo modelo",
+      "fr:title:josé cuervo",
+      "fr:title:patrón (tequila)",
+      "fr:title:kahlúa",
+      "fr:title:sotol",
+      "fr:title:bacanora",
+      "fr:title:raicilla",
+      "fr:title:xtabentún",
+      "fr:title:horchata de chufa",
+      "fr:title:hibiscus sabdariffa",
+      "fr:title:café de olla",
+      "fr:title:viticulture au mexique",
+      "fr:title:charanda",
+      "fr:title:mayahuel",
+      "fr:title:coyotas",
+      "fr:title:cochinito de piloncillo",
+      "fr:title:nicuatole",
+      "fr:title:sirop d'agave",
+      "fr:title:tascalate",
+      "fr:title:tejate",
+      "fr:title:popo (boisson)",
+      "fr:title:chilate",
+      "fr:title:tepache (boisson)",
+      "fr:title:balché",
+      "fr:title:pox",
+      "fr:title:rompope",
+      "fr:title:torito",
+      "fr:title:mexican coke"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cuisine mexicaine",
+    "fr:title:cuisine aztèque",
+    "fr:title:trois sœurs (agriculture)",
+    "fr:title:chinampa",
+    "fr:title:cuisine tex-mex",
+    "fr:title:jour des morts (mexique)",
+    "fr:title:tianguis",
+    "fr:title:métate",
+    "fr:title:molcajete",
+    "fr:title:comal",
+    "fr:title:molinillo",
+    "fr:title:bernardino de sahagún",
+    "fr:title:codex de florence",
+    "fr:title:chipotle mexican grill",
+    "fr:title:taco bell",
+    "fr:title:mexico-tenochtitlan",
+    "fr:title:civilisation du maïs",
+    "fr:title:cinco de mayo",
+    "fr:title:las posadas",
+    "fr:title:antojito",
+    "fr:title:quelite",
+    "fr:title:cambarellus montezumae",
+    "fr:title:maïs",
+    "fr:title:zea",
+    "fr:title:nixtamalisation",
+    "fr:title:tortilla",
+    "fr:title:tortilla de maïs",
+    "fr:title:tamal",
+    "fr:title:pozole",
+    "fr:title:atole",
+    "fr:title:champurrado",
+    "fr:title:tostada",
+    "fr:title:nachos",
+    "fr:title:chips tortillas",
+    "fr:title:esquites",
+    "fr:title:charbon du maïs",
+    "fr:title:maïs violet",
+    "fr:title:hominy",
+    "fr:title:sope (nourriture)",
+    "fr:title:gordita",
+    "fr:title:tlacoyo",
+    "fr:title:tlayuda",
+    "fr:title:memela",
+    "fr:title:panucho",
+    "fr:title:tejuino",
+    "fr:title:tesgüino",
+    "fr:title:pinole",
+    "fr:title:centeotl",
+    "fr:title:chicomecoatl",
+    "fr:title:pop-corn",
+    "fr:title:farine de maïs",
+    "fr:title:masa (maïs)",
+    "fr:title:corunda",
+    "fr:title:zacahuil",
+    "fr:title:chochoyote",
+    "fr:title:tiswin",
+    "fr:title:dzotobilchay",
+    "fr:title:chileatole",
+    "fr:title:piment",
+    "fr:title:capsicum",
+    "fr:title:capsicum annuum",
+    "fr:title:piment habanero",
+    "fr:title:capsicum frutescens",
+    "fr:title:piment rocoto",
+    "fr:title:chipotle",
+    "fr:title:piment serrano",
+    "fr:title:pasilla",
+    "fr:title:chile de árbol",
+    "fr:title:capsaïcine",
+    "fr:title:échelle de scoville",
+    "fr:title:wilbur scoville",
+    "fr:title:sauce piquante",
+    "fr:title:pico de gallo",
+    "fr:title:salsa verde",
+    "fr:title:salsa roja",
+    "fr:title:guacamole",
+    "fr:title:mole poblano",
+    "fr:title:adobo",
+    "fr:title:recado rojo",
+    "fr:title:roucou",
+    "fr:title:tabasco (sauce)",
+    "fr:title:chili (mélange d'épices)",
+    "fr:title:dysphania ambrosioides",
+    "fr:title:piper auritum",
+    "fr:title:vanille",
+    "fr:title:piment de la jamaïque",
+    "fr:title:sauce salsa",
+    "fr:title:mole (sauce)",
+    "fr:title:mole oaxaqueño",
+    "fr:title:mole rosa",
+    "fr:title:mole de caderas",
+    "fr:title:huaxmole",
+    "fr:title:michmole",
+    "fr:title:chamoy (sauce)",
+    "fr:title:piment jalapeño",
+    "fr:title:piment mulato",
+    "fr:title:piment cascabel",
+    "fr:title:piment tepin",
+    "fr:title:taco",
+    "fr:title:al pastor",
+    "fr:title:burrito",
+    "fr:title:quesadilla",
+    "fr:title:enchilada",
+    "fr:title:fajita",
+    "fr:title:chimichanga",
+    "fr:title:mollete",
+    "fr:title:carnitas",
+    "fr:title:carne asada",
+    "fr:title:barbacoa",
+    "fr:title:cochinita pibil",
+    "fr:title:chicharrón",
+    "fr:title:chorizo",
+    "fr:title:cecina",
+    "fr:title:chiles en nogada",
+    "fr:title:chili con carne",
+    "fr:title:mixiote",
+    "fr:title:ceviche",
+    "fr:title:chapulín",
+    "fr:title:escamoles",
+    "fr:title:axayacatl",
+    "fr:title:dinde domestique",
+    "fr:title:dindon sauvage",
+    "fr:title:frijoles refritos",
+    "fr:title:haricot noir",
+    "fr:title:haricot",
+    "fr:title:salade césar",
+    "fr:title:alambre",
+    "fr:title:pambazo",
+    "fr:title:guajolota",
+    "fr:title:hot-dog de sonora",
+    "fr:title:dip à sept couches",
+    "fr:title:huachinango a la veracruzana",
+    "fr:title:huevos rancheros (recette)",
+    "fr:title:ropa vieja",
+    "fr:title:caldo de piedra",
+    "fr:title:caldo de zorra",
+    "fr:title:poulet mukbil",
+    "fr:title:sel de gusano",
+    "fr:title:comadia redtenbacheri",
+    "fr:title:scyphophorus acupunctatus",
+    "fr:title:oaxaca (fromage)",
+    "fr:title:cotija",
+    "fr:title:asadero",
+    "fr:title:chile con queso",
+    "fr:title:avocat (fruit)",
+    "fr:title:avocatier",
+    "fr:title:tomatille",
+    "fr:title:figuier de barbarie",
+    "fr:title:figue de barbarie",
+    "fr:title:chayote",
+    "fr:title:courge",
+    "fr:title:cucurbita pepo",
+    "fr:title:beignets de fleurs de courgette",
+    "fr:title:graine de courge",
+    "fr:title:amarante (plante)",
+    "fr:title:amaranthus hypochondriacus",
+    "fr:title:amaranthus cruentus",
+    "fr:title:chia (plante)",
+    "fr:title:pois patate",
+    "fr:title:pachyrhizus erosus",
+    "fr:title:mamey",
+    "fr:title:pouteria sapota",
+    "fr:title:sapotille",
+    "fr:title:sapotier blanc",
+    "fr:title:sapotier noir",
+    "fr:title:annona cherimola",
+    "fr:title:pitaya",
+    "fr:title:aubépine du mexique",
+    "fr:title:lime (fruit)",
+    "fr:title:agave",
+    "fr:title:chocolat",
+    "fr:title:chocolat chaud",
+    "fr:title:cacao",
+    "fr:title:cacaoyer",
+    "fr:title:xocoatl",
+    "fr:title:churro",
+    "fr:title:gâteau aux trois laits",
+    "fr:title:confiture de lait",
+    "fr:title:pain de mort",
+    "fr:title:buñuelos",
+    "fr:title:capirotada",
+    "fr:title:sopaipilla",
+    "fr:title:polvorón",
+    "fr:title:cocada",
+    "fr:title:panela",
+    "fr:title:vanilla planifolia",
+    "fr:title:papantla",
+    "fr:title:chiclé",
+    "fr:title:tequila",
+    "fr:title:mezcal",
+    "fr:title:pulque",
+    "fr:title:agave tequilana",
+    "fr:title:agave salmiana",
+    "fr:title:tequila (jalisco)",
+    "fr:title:margarita (cocktail)",
+    "fr:title:paloma (cocktail)",
+    "fr:title:tequila sunrise",
+    "fr:title:michelada",
+    "fr:title:corona (bière)",
+    "fr:title:grupo modelo",
+    "fr:title:josé cuervo",
+    "fr:title:patrón (tequila)",
+    "fr:title:kahlúa",
+    "fr:title:sotol",
+    "fr:title:bacanora",
+    "fr:title:raicilla",
+    "fr:title:xtabentún",
+    "fr:title:horchata de chufa",
+    "fr:title:hibiscus sabdariffa",
+    "fr:title:café de olla",
+    "fr:title:viticulture au mexique",
+    "fr:title:charanda",
+    "fr:title:mayahuel",
+    "fr:title:coyotas",
+    "fr:title:cochinito de piloncillo",
+    "fr:title:nicuatole",
+    "fr:title:sirop d'agave",
+    "fr:title:tascalate",
+    "fr:title:tejate",
+    "fr:title:popo (boisson)",
+    "fr:title:chilate",
+    "fr:title:tepache (boisson)",
+    "fr:title:balché",
+    "fr:title:pox",
+    "fr:title:rompope",
+    "fr:title:torito",
+    "fr:title:mexican coke"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Molcajete_y_tejolote.jpg",
+    "title": "Molcajete_y_tejolote.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Corncobs.jpg",
+    "title": "Corncobs.jpg"
+   }
+  }
+ ]
+}
