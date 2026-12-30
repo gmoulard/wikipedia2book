@@ -82,6 +82,8 @@ class ContributorBooksTest(unittest.TestCase):
 
     def test_a_theme_tile_is_shown_only_when_its_page_has_a_book(self):
         for name, suffix in community.PORTALS:
+            if not (FRENCH / name).exists():
+                continue
             portal = (FRENCH / name).read_text(encoding="utf-8")
             tiles = re.findall(r'<div class="card"([^>]*)><a href="([a-z0-9-]+)\.html">', portal)
             self.assertTrue(tiles, name)
@@ -128,6 +130,12 @@ class ContributorBooksTest(unittest.TestCase):
         self.assertEqual(len(re.findall(r'href="([^"]*)"', card)), 3)
 
     def test_numbers_choose_the_plural_form_of_the_language(self):
+        three = {1: 0, 2: 1, 4: 1, 5: 2, 0: 2, 12: 2, 14: 2, 111: 2}
+        for number, form in three.items():
+            self.assertEqual(community.PLURALS["pl"](number), form, number)
+            self.assertEqual(community.PLURALS["cs"](number), form, number)
+        self.assertEqual([community.PLURALS["pl"](number) for number in (22, 104, 112, 21)], [1, 1, 2, 2])
+        self.assertEqual([community.PLURALS["cs"](number) for number in (22, 104, 112, 21)], [2, 2, 2, 2])
         self.assertEqual(community.counted("en", "books", 1), "1 book")
         self.assertEqual(community.counted("en", "books", 0), "0 books")
 

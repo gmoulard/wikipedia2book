@@ -41,7 +41,7 @@
     const names = { fr: "Français", en: "English", de: "Deutsch", es: "Español", it: "Italiano", pt: "Português", nl: "Nederlands", tr: "Türkçe", zh: "中文", ja: "日本語", fa: "فارسی", ar: "العربية", ru: "Русский", pl: "Polski", id: "Bahasa Indonesia", cs: "Čeština", ko: "한국어", vi: "Tiếng Việt", uk: "Українська", hu: "Magyar" };
     const flags = { fr: "fr", en: "gb", de: "de", es: "es", it: "it", pt: "pt", nl: "nl", tr: "tr", zh: "cn", ja: "jp", fa: "ir", ar: "arab", ru: "ru", pl: "pl", id: "id", cs: "cz", ko: "kr", vi: "vn", uk: "ua", hu: "hu" };
     const label = (code) => `<span class="fi fi-${flags[code]}" aria-hidden="true"></span><span lang="${code}">${names[code]}</span>`;
-    const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), FunctionalSpec: ["en", "fr"], TechnicalSpec: ["en", "fr"], books: ["en", "fr", "es", "it", "de", "ja"], prompts: ["en", "fr", "es", "it", "de", "ja"] };
+    const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), FunctionalSpec: ["en", "fr"], TechnicalSpec: ["en", "fr"], books: ["en", "fr", "es", "it", "de", "pl", "ja"], prompts: ["en", "fr", "es", "it", "de", "pl", "ja"] };
     const page = /\/books\/(?:index\.html)?$/.test(location.pathname) ? "books" : location.pathname.match(/\/([A-Za-z]+)(?:\.html)?$/)?.[1];
     const languages = translations[page] ?? (/\/books\//.test(location.pathname) ? translations.books : undefined);
     if (!languages) return;

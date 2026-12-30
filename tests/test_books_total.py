@@ -23,7 +23,7 @@ TOTALS = {
     "fr": "**{n} livres** générés",
     "es": "**{n} libros** en total.",
     "it": "**{n} libri** in totale.",
-    "de": "Insgesamt **{n} Bücher**.",
+    "de": "**{n} Bücher** erzeugt",
 }
 
 

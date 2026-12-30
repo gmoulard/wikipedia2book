@@ -25,7 +25,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "ja")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -40,6 +40,27 @@ TEXTS = {
         "pages": ("page", "pages"), "source": "Original page and authors", "open": "Open", "soon": "Books are coming soon.",
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
+    },
+    "de": {
+        "portal": "books.de.md", "suffix": ".de", "title": "Bücher von Mitwirkenden", "generated_title": "Erzeugte Bücher",
+        "generated": "Erzeugt (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("Artikel",),
+        "pages": ("Seite", "Seiten"), "source": "Originalseite und Autoren", "open": "Öffnen", "soon": "Bücher folgen in Kürze.",
+        "photos": "Fotos", "books": ("Buch", "Bücher"), "stats_generated": "erzeugt", "stats_contributors": "von Mitwirkenden",
+        "total": "",
+    },
+    "zh": {
+        "portal": "books.zh.md", "suffix": ".zh", "title": "贡献者的图书", "generated_title": "生成的图书",
+        "generated": "生成（MCP）", "wikibooks": "维基教科书", "wikipedia": "维基百科", "articles": ("篇条目",), "pages": ("页",),
+        "source": "原页面与作者", "open": "打开", "soon": "图书即将推出。", "photos": "照片", "books": ("本书",),
+        "stats_generated": "由 MCP 生成", "stats_contributors": "来自贡献者", "total": "",
+    },
+    "pl": {
+        "portal": "books.pl.md", "suffix": ".pl", "title": "Książki autorstwa użytkowników", "generated_title": "Książki wygenerowane",
+        "generated": "Wygenerowana (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia",
+        "articles": ("artykuł", "artykuły", "artykułów"), "pages": ("strona", "strony", "stron"),
+        "source": "Strona oryginalna i autorzy", "open": "Otwórz", "soon": "Książki pojawią się wkrótce.", "photos": "Zdjęcia",
+        "books": ("książka", "książki", "książek"), "stats_generated": "wygenerowanych przez MCP",
+        "stats_contributors": "od użytkowników", "total": "",
     },
     "ja": {
         "portal": "books.ja.md", "suffix": ".ja", "title": "投稿者による本", "generated_title": "自動生成の本",
@@ -163,6 +184,8 @@ def hide_empty_tiles(folder=BOOKS, languages=None):
         if languages and (suffix[1:] or "en") not in languages:
             continue
         path = folder / name
+        if not path.exists():
+            continue
         path.write_text(theme_tiles(folder, path.read_text(encoding="utf-8"), suffix), encoding="utf-8")
 
 
