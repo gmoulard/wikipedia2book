@@ -1,0 +1,2000 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-cuisine-indienne",
+   "name": "La cuisine indienne",
+   "book_title": "La cuisine indienne",
+   "book_subtitle": "Épices, currys, pains et douceurs",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "les épices et leurs mélanges, les pains, le riz et les lentilles, les currys, la cuisine de rue, les régions, les desserts et le thé",
+   "introduction": "Comment les articles de ce livre ont été choisis\nLe mot curry est commode, mais il cache des centaines de plats. En Inde, chaque région a ses épices, ses pains, ses jours sans viande et ses façons de faire lever, griller ou mijoter. Ce livre va des graines de moutarde qui sautent dans l'huile chaude aux sirops parfumés à la rose.\n\nOn commence par la table : le thali, le four tandoor, la cantine des temples sikhs, les porteurs de repas de Mumbai et le végétarisme. Le deuxième chapitre passe les épices en revue, du curcuma à l'ase fétide, avec leur commerce. Puis viennent les pains, les crêpes de riz fermenté, les riz et les lentilles ; ensuite les currys, les volailles marinées et les légumes. Le cinquième chapitre réunit les beignets de rue, les chutneys, quelques cuisines régionales et celles des pays voisins. On termine par les douceurs au lait, le thé et les boissons fraîches.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, un thali de poisson de Goa ; en dernière page, des sacs d'épices au marché de Mapusa, dans le même État.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Peu de cuisines régionales de l'Inde ont un article en français : le livre les montre surtout par leurs plats. La fable de la fin a une lointaine parente dans le Pañchatantra, recueil de contes indiens.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Laitière et le Pot au lait — Jean de La Fontaine\n\nPerrette, sur sa tête ayant un pot au lait\nBien posé sur un coussinet,\nPrétendait arriver sans encombre à la ville.\nLégère et court vêtue, elle allait à grands pas,\nAyant mis ce jour-là, pour être plus agile,\nCotillon simple et souliers plats.\nNotre laitière ainsi troussée\nComptait déjà dans sa pensée\nTout le prix de son lait ; en employait l’argent ;\nAchetait un cent d’œufs ; faisait triple couvée :\nLa chose allait à bien par son soin diligent.\nIl m’est, disait-elle, facile\nD’élever des poulets autour de ma maison ;\nLe renard sera bien habile\nS’il ne m’en laisse assez pour avoir un cochon.\nLe porc à s’engraisser coûtera peu de son ;\nIl était, quand je l’eus, de grosseur raisonnable :\nJ’aurai, le revendant, de l’argent bel et bon.\nEt qui m’empêchera de mettre en notre étable,\nVu le prix dont il est, une vache et son veau,\nQue je verrai sauter au milieu du troupeau ?\nPerrette là-dessus saute aussi, transportée :\nLe lait tombe ; adieu veau, vache, cochon, couvée.\nLa dame de ces biens, quittant d’un œil marri\nSa fortune ainsi répandue,\nVa s’excuser à son mari,\nEn grand danger d’être battue.\nLe récit en farce en fut fait ;\nOn l’appela le Pot au lait.\n\nQuel esprit ne bat la campagne ?\nQui ne fait châteaux en Espagne ?\nPicrochole, Pyrrhus, la laitière, enfin tous,\nAutant les sages que les fous.\nChacun songe en veillant ; il n’est rien de plus doux\nUne flatteuse erreur emporte alors nos âmes ;\nTout le bien du monde est à nous,\nTous les honneurs, toutes les femmes.\nQuand je suis seul, je fais au plus brave un défi ;\nJe m’écarte, je vais détrôner le sophi ;\nOn m’élit roi, mon peuple m’aime ;\nLes diadèmes vont sur ma tête pleuvant :\nQuelque accident fait-il que je rentre en moi-même ;\nJe suis Gros-Jean comme devant.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/La_Laiti%C3%A8re_et_le_Pot_au_lait",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cuisine indienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_indienne",
+     "selected": true
+    },
+    {
+     "title": "Végétarisme en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Vache sacrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vache_sacr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Ahimsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahimsa",
+     "selected": true
+    },
+    {
+     "title": "Thali",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thali",
+     "selected": true
+    },
+    {
+     "title": "Tandoor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tandoor",
+     "selected": true
+    },
+    {
+     "title": "Dabbawallah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dabbawallah",
+     "selected": true
+    },
+    {
+     "title": "Langar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langar",
+     "selected": true
+    },
+    {
+     "title": "Prasād",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pras%C4%81d",
+     "selected": true
+    },
+    {
+     "title": "Ayurveda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ayurveda",
+     "selected": true
+    },
+    {
+     "title": "Curry house",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curry_house",
+     "selected": true
+    },
+    {
+     "title": "Madhur Jaffrey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madhur_Jaffrey",
+     "selected": true
+    },
+    {
+     "title": "Gaggan Anand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaggan_Anand",
+     "selected": true
+    },
+    {
+     "title": "Feuille de bananier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuille_de_bananier",
+     "selected": true
+    },
+    {
+     "title": "Divali",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Divali",
+     "selected": true
+    },
+    {
+     "title": "Tiffin (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiffin_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Curry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curry",
+     "selected": true
+    },
+    {
+     "title": "Curry (plat)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curry_%28plat%29",
+     "selected": true
+    },
+    {
+     "title": "Garam masala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garam_masala",
+     "selected": true
+    },
+    {
+     "title": "Curcuma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curcuma",
+     "selected": true
+    },
+    {
+     "title": "Cumin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cumin",
+     "selected": true
+    },
+    {
+     "title": "Cardamome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardamome",
+     "selected": true
+    },
+    {
+     "title": "Amomum subulatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amomum_subulatum",
+     "selected": true
+    },
+    {
+     "title": "Clou de girofle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clou_de_girofle",
+     "selected": true
+    },
+    {
+     "title": "Cannelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cannelle",
+     "selected": true
+    },
+    {
+     "title": "Cannelier de Ceylan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cannelier_de_Ceylan",
+     "selected": true
+    },
+    {
+     "title": "Poivrier noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poivrier_noir",
+     "selected": true
+    },
+    {
+     "title": "Poivrier long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poivrier_long",
+     "selected": true
+    },
+    {
+     "title": "Gingembre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gingembre",
+     "selected": true
+    },
+    {
+     "title": "Piment",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piment",
+     "selected": true
+    },
+    {
+     "title": "Fenugrec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenugrec",
+     "selected": true
+    },
+    {
+     "title": "Moutarde brune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moutarde_brune",
+     "selected": true
+    },
+    {
+     "title": "Ase fétide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ase_f%C3%A9tide",
+     "selected": true
+    },
+    {
+     "title": "Kaloupilé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaloupil%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Nigelle cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nigelle_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Ajowan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ajowan",
+     "selected": true
+    },
+    {
+     "title": "Amchur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amchur",
+     "selected": true
+    },
+    {
+     "title": "Tamarinier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamarinier",
+     "selected": true
+    },
+    {
+     "title": "Noix de muscade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix_de_muscade",
+     "selected": true
+    },
+    {
+     "title": "Macis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macis",
+     "selected": true
+    },
+    {
+     "title": "Sel noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sel_noir",
+     "selected": true
+    },
+    {
+     "title": "Lait de coco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_de_coco",
+     "selected": true
+    },
+    {
+     "title": "Noix de coco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix_de_coco",
+     "selected": true
+    },
+    {
+     "title": "Ghi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ghi",
+     "selected": true
+    },
+    {
+     "title": "Huile de coco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_de_coco",
+     "selected": true
+    },
+    {
+     "title": "Jaggery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaggery",
+     "selected": true
+    },
+    {
+     "title": "Commerce des épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commerce_des_%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Côte de Malabar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4te_de_Malabar",
+     "selected": true
+    },
+    {
+     "title": "Cinnamomum tamala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cinnamomum_tamala",
+     "selected": true
+    },
+    {
+     "title": "Safran (épice)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Safran_%28%C3%A9pice%29",
+     "selected": true
+    },
+    {
+     "title": "Tandoori (mélange d'épices)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tandoori_%28m%C3%A9lange_d%27%C3%A9pices%29",
+     "selected": true
+    },
+    {
+     "title": "Tadka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tadka",
+     "selected": true
+    },
+    {
+     "title": "Kewra (huile essentielle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kewra_%28huile_essentielle%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire du commerce des épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_commerce_des_%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Pain indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_indien",
+     "selected": true
+    },
+    {
+     "title": "Naan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naan",
+     "selected": true
+    },
+    {
+     "title": "Chapati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapati",
+     "selected": true
+    },
+    {
+     "title": "Paratha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paratha",
+     "selected": true
+    },
+    {
+     "title": "Kulcha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kulcha",
+     "selected": true
+    },
+    {
+     "title": "Papadum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papadum",
+     "selected": true
+    },
+    {
+     "title": "Dosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dosa",
+     "selected": true
+    },
+    {
+     "title": "Idli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Idli",
+     "selected": true
+    },
+    {
+     "title": "Vada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vada",
+     "selected": true
+    },
+    {
+     "title": "Uttapam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uttapam",
+     "selected": true
+    },
+    {
+     "title": "Appam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appam",
+     "selected": true
+    },
+    {
+     "title": "Puttu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puttu",
+     "selected": true
+    },
+    {
+     "title": "Pesarattu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesarattu",
+     "selected": true
+    },
+    {
+     "title": "Farine de pois chiche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_de_pois_chiche",
+     "selected": true
+    },
+    {
+     "title": "Farine atta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_atta",
+     "selected": true
+    },
+    {
+     "title": "Riz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz",
+     "selected": true
+    },
+    {
+     "title": "Basmati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basmati",
+     "selected": true
+    },
+    {
+     "title": "Biryani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biryani",
+     "selected": true
+    },
+    {
+     "title": "Riz pilaf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_pilaf",
+     "selected": true
+    },
+    {
+     "title": "Pongal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pongal",
+     "selected": true
+    },
+    {
+     "title": "Riz soufflé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_souffl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Riz Ponni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riz_Ponni",
+     "selected": true
+    },
+    {
+     "title": "Dal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dal",
+     "selected": true
+    },
+    {
+     "title": "Rasam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rasam",
+     "selected": true
+    },
+    {
+     "title": "Chana masala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chana_masala",
+     "selected": true
+    },
+    {
+     "title": "Rajma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rajma",
+     "selected": true
+    },
+    {
+     "title": "Pois chiche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pois_chiche",
+     "selected": true
+    },
+    {
+     "title": "Lentille cultivée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentille_cultiv%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Haricot urd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_urd",
+     "selected": true
+    },
+    {
+     "title": "Haricot mungo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haricot_mungo",
+     "selected": true
+    },
+    {
+     "title": "Pois d'Angole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pois_d%27Angole",
+     "selected": true
+    },
+    {
+     "title": "Kadhi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kadhi",
+     "selected": true
+    },
+    {
+     "title": "Dhokla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dhokla",
+     "selected": true
+    },
+    {
+     "title": "Puri (pain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puri_%28pain%29",
+     "selected": true
+    },
+    {
+     "title": "Sambar (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambar_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Aloo paratha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_paratha",
+     "selected": true
+    },
+    {
+     "title": "Bhakri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bhakri",
+     "selected": true
+    },
+    {
+     "title": "Bhatoora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bhatoora",
+     "selected": true
+    },
+    {
+     "title": "Dhebra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dhebra",
+     "selected": true
+    },
+    {
+     "title": "Khakhra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Khakhra",
+     "selected": true
+    },
+    {
+     "title": "Pain tandoori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_tandoori",
+     "selected": true
+    },
+    {
+     "title": "Pathiri (pain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pathiri_%28pain%29",
+     "selected": true
+    },
+    {
+     "title": "Thalipeeth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thalipeeth",
+     "selected": true
+    },
+    {
+     "title": "Farine maida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine_maida",
+     "selected": true
+    },
+    {
+     "title": "Ambemohar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambemohar",
+     "selected": true
+    },
+    {
+     "title": "Bisi bele bath",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bisi_bele_bath",
+     "selected": true
+    },
+    {
+     "title": "Ponganalu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ponganalu",
+     "selected": true
+    },
+    {
+     "title": "Murtabak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murtabak",
+     "selected": true
+    },
+    {
+     "title": "Poulet tandoori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_tandoori",
+     "selected": true
+    },
+    {
+     "title": "Poulet tikka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_tikka",
+     "selected": true
+    },
+    {
+     "title": "Poulet tikka masala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_tikka_masala",
+     "selected": true
+    },
+    {
+     "title": "Butter chicken",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Butter_chicken",
+     "selected": true
+    },
+    {
+     "title": "Korma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Korma",
+     "selected": true
+    },
+    {
+     "title": "Vindaloo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vindaloo",
+     "selected": true
+    },
+    {
+     "title": "Rogan josh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rogan_josh",
+     "selected": true
+    },
+    {
+     "title": "Balti (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balti_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Keema",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Keema",
+     "selected": true
+    },
+    {
+     "title": "Kedgeree",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kedgeree",
+     "selected": true
+    },
+    {
+     "title": "Alose hilsa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alose_hilsa",
+     "selected": true
+    },
+    {
+     "title": "Harpadon nehereus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpadon_nehereus",
+     "selected": true
+    },
+    {
+     "title": "Chicken 65",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chicken_65",
+     "selected": true
+    },
+    {
+     "title": "Panir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panir",
+     "selected": true
+    },
+    {
+     "title": "Palak paneer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palak_paneer",
+     "selected": true
+    },
+    {
+     "title": "Aloo gobi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_gobi",
+     "selected": true
+    },
+    {
+     "title": "Baingan bharta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baingan_bharta",
+     "selected": true
+    },
+    {
+     "title": "Gombo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gombo",
+     "selected": true
+    },
+    {
+     "title": "Kefta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kefta",
+     "selected": true
+    },
+    {
+     "title": "Dum aloo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dum_aloo",
+     "selected": true
+    },
+    {
+     "title": "Pav bhaji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pav_bhaji",
+     "selected": true
+    },
+    {
+     "title": "Saag",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saag",
+     "selected": true
+    },
+    {
+     "title": "Jacquier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacquier",
+     "selected": true
+    },
+    {
+     "title": "Poulet au curry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulet_au_curry",
+     "selected": true
+    },
+    {
+     "title": "Curry de chèvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Curry_de_ch%C3%A8vre",
+     "selected": true
+    },
+    {
+     "title": "Aloo gosht",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_gosht",
+     "selected": true
+    },
+    {
+     "title": "Pathia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pathia",
+     "selected": true
+    },
+    {
+     "title": "Tandoori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tandoori",
+     "selected": true
+    },
+    {
+     "title": "Aloo matar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_matar",
+     "selected": true
+    },
+    {
+     "title": "Bagara baingan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagara_baingan",
+     "selected": true
+    },
+    {
+     "title": "Bhurta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bhurta",
+     "selected": true
+    },
+    {
+     "title": "Dahi baigana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dahi_baigana",
+     "selected": true
+    },
+    {
+     "title": "Poriyal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poriyal",
+     "selected": true
+    },
+    {
+     "title": "Manchurian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manchurian",
+     "selected": true
+    },
+    {
+     "title": "Chok wangun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chok_wangun",
+     "selected": true
+    },
+    {
+     "title": "Samoussa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samoussa",
+     "selected": true
+    },
+    {
+     "title": "Pakora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pakora",
+     "selected": true
+    },
+    {
+     "title": "Bhajji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bhajji",
+     "selected": true
+    },
+    {
+     "title": "Panipuri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panipuri",
+     "selected": true
+    },
+    {
+     "title": "Dahi vada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dahi_vada",
+     "selected": true
+    },
+    {
+     "title": "Aloo tikki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_tikki",
+     "selected": true
+    },
+    {
+     "title": "Kachori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kachori",
+     "selected": true
+    },
+    {
+     "title": "Murukku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murukku",
+     "selected": true
+    },
+    {
+     "title": "Raïta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ra%C3%AFta",
+     "selected": true
+    },
+    {
+     "title": "Chutney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chutney",
+     "selected": true
+    },
+    {
+     "title": "Achard (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achard_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Lassi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lassi",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Pendjab",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Pendjab",
+     "selected": true
+    },
+    {
+     "title": "Cuisine de Goa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_de_Goa",
+     "selected": true
+    },
+    {
+     "title": "Cuisine tamoule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_tamoule",
+     "selected": true
+    },
+    {
+     "title": "Cuisine pakistanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_pakistanaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine du Bangladesh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_du_Bangladesh",
+     "selected": true
+    },
+    {
+     "title": "Cuisine srilankaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_srilankaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine népalaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_n%C3%A9palaise",
+     "selected": true
+    },
+    {
+     "title": "Chaat (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaat_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Aloo chaat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aloo_chaat",
+     "selected": true
+    },
+    {
+     "title": "Batata vada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batata_vada",
+     "selected": true
+    },
+    {
+     "title": "Bhajji aux oignons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bhajji_aux_oignons",
+     "selected": true
+    },
+    {
+     "title": "Bonda (Inde)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonda_%28Inde%29",
+     "selected": true
+    },
+    {
+     "title": "Boondi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boondi",
+     "selected": true
+    },
+    {
+     "title": "Hari mirchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hari_mirchi",
+     "selected": true
+    },
+    {
+     "title": "Ragda patties",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ragda_patties",
+     "selected": true
+    },
+    {
+     "title": "Lukhmi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lukhmi",
+     "selected": true
+    },
+    {
+     "title": "Thecha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thecha",
+     "selected": true
+    },
+    {
+     "title": "Amba (cuisine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amba_%28cuisine%29",
+     "selected": true
+    },
+    {
+     "title": "Cuisine awadhie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_awadhie",
+     "selected": true
+    },
+    {
+     "title": "Gulab jamun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gulab_jamun",
+     "selected": true
+    },
+    {
+     "title": "Zlabia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zlabia",
+     "selected": true
+    },
+    {
+     "title": "Rasgulla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rasgulla",
+     "selected": true
+    },
+    {
+     "title": "Barfi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barfi",
+     "selected": true
+    },
+    {
+     "title": "Laddu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laddu",
+     "selected": true
+    },
+    {
+     "title": "Halva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halva",
+     "selected": true
+    },
+    {
+     "title": "Kheer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kheer",
+     "selected": true
+    },
+    {
+     "title": "Kulfi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kulfi",
+     "selected": true
+    },
+    {
+     "title": "Mysore pak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mysore_pak",
+     "selected": true
+    },
+    {
+     "title": "Modak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Modak",
+     "selected": true
+    },
+    {
+     "title": "Khoa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Khoa",
+     "selected": true
+    },
+    {
+     "title": "Falooda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falooda",
+     "selected": true
+    },
+    {
+     "title": "Imarti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imarti",
+     "selected": true
+    },
+    {
+     "title": "Mangue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mangue",
+     "selected": true
+    },
+    {
+     "title": "Thé en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Chai (thé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chai_%28th%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Darjeeling (thé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Darjeeling_%28th%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Assam (thé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assam_%28th%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Nilgiri (thé)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nilgiri_%28th%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Café filtre indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9_filtre_indien",
+     "selected": true
+    },
+    {
+     "title": "Nimbu pani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nimbu_pani",
+     "selected": true
+    },
+    {
+     "title": "Sharbat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sharbat",
+     "selected": true
+    },
+    {
+     "title": "Bhang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bhang",
+     "selected": true
+    },
+    {
+     "title": "Jal-jeera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jal-jeera",
+     "selected": true
+    },
+    {
+     "title": "Chaas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaas",
+     "selected": true
+    },
+    {
+     "title": "Vin de palme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_palme",
+     "selected": true
+    },
+    {
+     "title": "Fenny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenny",
+     "selected": true
+    },
+    {
+     "title": "Arrack",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arrack",
+     "selected": true
+    },
+    {
+     "title": "Kingfisher (bière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kingfisher_%28bi%C3%A8re%29",
+     "selected": true
+    },
+    {
+     "title": "Paan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paan",
+     "selected": true
+    },
+    {
+     "title": "Noix d'arec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noix_d%27arec",
+     "selected": true
+    },
+    {
+     "title": "Mukhwas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mukhwas",
+     "selected": true
+    },
+    {
+     "title": "Eau de rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_de_rose",
+     "selected": true
+    },
+    {
+     "title": "Bebinca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bebinca",
+     "selected": true
+    },
+    {
+     "title": "Gujia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gujia",
+     "selected": true
+    },
+    {
+     "title": "Kesari bhath",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kesari_bhath",
+     "selected": true
+    },
+    {
+     "title": "Angoori rasmalai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angoori_rasmalai",
+     "selected": true
+    },
+    {
+     "title": "Ras malaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ras_mala%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Balushahi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balushahi",
+     "selected": true
+    },
+    {
+     "title": "Kozhakkattai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kozhakkattai",
+     "selected": true
+    },
+    {
+     "title": "Panjiri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panjiri",
+     "selected": true
+    },
+    {
+     "title": "Rooh Afza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rooh_Afza",
+     "selected": true
+    },
+    {
+     "title": "Shikanjvi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shikanjvi",
+     "selected": true
+    },
+    {
+     "title": "Banta (boisson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banta_%28boisson%29",
+     "selected": true
+    },
+    {
+     "title": "Thums Up",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thums_Up",
+     "selected": true
+    },
+    {
+     "title": "Kahwah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kahwah",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Repas, usages et croyances",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine indienne",
+      "fr:title:végétarisme en inde",
+      "fr:title:vache sacrée",
+      "fr:title:ahimsa",
+      "fr:title:thali",
+      "fr:title:tandoor",
+      "fr:title:dabbawallah",
+      "fr:title:langar",
+      "fr:title:prasād",
+      "fr:title:ayurveda",
+      "fr:title:curry house",
+      "fr:title:madhur jaffrey",
+      "fr:title:gaggan anand",
+      "fr:title:feuille de bananier",
+      "fr:title:divali",
+      "fr:title:tiffin (cuisine)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les épices et les matières grasses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:curry",
+      "fr:title:curry (plat)",
+      "fr:title:garam masala",
+      "fr:title:curcuma",
+      "fr:title:cumin",
+      "fr:title:cardamome",
+      "fr:title:amomum subulatum",
+      "fr:title:clou de girofle",
+      "fr:title:cannelle",
+      "fr:title:cannelier de ceylan",
+      "fr:title:poivrier noir",
+      "fr:title:poivrier long",
+      "fr:title:gingembre",
+      "fr:title:piment",
+      "fr:title:fenugrec",
+      "fr:title:moutarde brune",
+      "fr:title:ase fétide",
+      "fr:title:kaloupilé",
+      "fr:title:nigelle cultivée",
+      "fr:title:ajowan",
+      "fr:title:amchur",
+      "fr:title:tamarinier",
+      "fr:title:noix de muscade",
+      "fr:title:macis",
+      "fr:title:sel noir",
+      "fr:title:lait de coco",
+      "fr:title:noix de coco",
+      "fr:title:ghi",
+      "fr:title:huile de coco",
+      "fr:title:jaggery",
+      "fr:title:commerce des épices",
+      "fr:title:côte de malabar",
+      "fr:title:cinnamomum tamala",
+      "fr:title:safran (épice)",
+      "fr:title:tandoori (mélange d'épices)",
+      "fr:title:tadka",
+      "fr:title:kewra (huile essentielle)",
+      "fr:title:histoire du commerce des épices"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pains, galettes, riz et légumes secs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pain indien",
+      "fr:title:naan",
+      "fr:title:chapati",
+      "fr:title:paratha",
+      "fr:title:kulcha",
+      "fr:title:papadum",
+      "fr:title:dosa",
+      "fr:title:idli",
+      "fr:title:vada",
+      "fr:title:uttapam",
+      "fr:title:appam",
+      "fr:title:puttu",
+      "fr:title:pesarattu",
+      "fr:title:farine de pois chiche",
+      "fr:title:farine atta",
+      "fr:title:riz",
+      "fr:title:basmati",
+      "fr:title:biryani",
+      "fr:title:riz pilaf",
+      "fr:title:pongal",
+      "fr:title:riz soufflé",
+      "fr:title:riz ponni",
+      "fr:title:dal",
+      "fr:title:rasam",
+      "fr:title:chana masala",
+      "fr:title:rajma",
+      "fr:title:pois chiche",
+      "fr:title:lentille cultivée",
+      "fr:title:haricot urd",
+      "fr:title:haricot mungo",
+      "fr:title:pois d'angole",
+      "fr:title:kadhi",
+      "fr:title:dhokla",
+      "fr:title:puri (pain)",
+      "fr:title:sambar (cuisine)",
+      "fr:title:aloo paratha",
+      "fr:title:bhakri",
+      "fr:title:bhatoora",
+      "fr:title:dhebra",
+      "fr:title:khakhra",
+      "fr:title:pain tandoori",
+      "fr:title:pathiri (pain)",
+      "fr:title:thalipeeth",
+      "fr:title:farine maida",
+      "fr:title:ambemohar",
+      "fr:title:bisi bele bath",
+      "fr:title:ponganalu",
+      "fr:title:murtabak"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Currys, grillades et plats de légumes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poulet tandoori",
+      "fr:title:poulet tikka",
+      "fr:title:poulet tikka masala",
+      "fr:title:butter chicken",
+      "fr:title:korma",
+      "fr:title:vindaloo",
+      "fr:title:rogan josh",
+      "fr:title:balti (cuisine)",
+      "fr:title:keema",
+      "fr:title:kedgeree",
+      "fr:title:alose hilsa",
+      "fr:title:harpadon nehereus",
+      "fr:title:chicken 65",
+      "fr:title:panir",
+      "fr:title:palak paneer",
+      "fr:title:aloo gobi",
+      "fr:title:baingan bharta",
+      "fr:title:gombo",
+      "fr:title:kefta",
+      "fr:title:dum aloo",
+      "fr:title:pav bhaji",
+      "fr:title:saag",
+      "fr:title:jacquier",
+      "fr:title:poulet au curry",
+      "fr:title:curry de chèvre",
+      "fr:title:aloo gosht",
+      "fr:title:pathia",
+      "fr:title:tandoori",
+      "fr:title:aloo matar",
+      "fr:title:bagara baingan",
+      "fr:title:bhurta",
+      "fr:title:dahi baigana",
+      "fr:title:poriyal",
+      "fr:title:manchurian",
+      "fr:title:chok wangun"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Beignets, condiments et cuisines des régions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:samoussa",
+      "fr:title:pakora",
+      "fr:title:bhajji",
+      "fr:title:panipuri",
+      "fr:title:dahi vada",
+      "fr:title:aloo tikki",
+      "fr:title:kachori",
+      "fr:title:murukku",
+      "fr:title:raïta",
+      "fr:title:chutney",
+      "fr:title:achard (cuisine)",
+      "fr:title:lassi",
+      "fr:title:cuisine du pendjab",
+      "fr:title:cuisine de goa",
+      "fr:title:cuisine tamoule",
+      "fr:title:cuisine pakistanaise",
+      "fr:title:cuisine du bangladesh",
+      "fr:title:cuisine srilankaise",
+      "fr:title:cuisine népalaise",
+      "fr:title:chaat (cuisine)",
+      "fr:title:aloo chaat",
+      "fr:title:batata vada",
+      "fr:title:bhajji aux oignons",
+      "fr:title:bonda (inde)",
+      "fr:title:boondi",
+      "fr:title:hari mirchi",
+      "fr:title:ragda patties",
+      "fr:title:lukhmi",
+      "fr:title:thecha",
+      "fr:title:amba (cuisine)",
+      "fr:title:cuisine awadhie"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Desserts, thés et boissons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gulab jamun",
+      "fr:title:zlabia",
+      "fr:title:rasgulla",
+      "fr:title:barfi",
+      "fr:title:laddu",
+      "fr:title:halva",
+      "fr:title:kheer",
+      "fr:title:kulfi",
+      "fr:title:mysore pak",
+      "fr:title:modak",
+      "fr:title:khoa",
+      "fr:title:falooda",
+      "fr:title:imarti",
+      "fr:title:mangue",
+      "fr:title:thé en inde",
+      "fr:title:chai (thé)",
+      "fr:title:darjeeling (thé)",
+      "fr:title:assam (thé)",
+      "fr:title:nilgiri (thé)",
+      "fr:title:café filtre indien",
+      "fr:title:nimbu pani",
+      "fr:title:sharbat",
+      "fr:title:bhang",
+      "fr:title:jal-jeera",
+      "fr:title:chaas",
+      "fr:title:vin de palme",
+      "fr:title:fenny",
+      "fr:title:arrack",
+      "fr:title:kingfisher (bière)",
+      "fr:title:paan",
+      "fr:title:noix d'arec",
+      "fr:title:mukhwas",
+      "fr:title:eau de rose",
+      "fr:title:bebinca",
+      "fr:title:gujia",
+      "fr:title:kesari bhath",
+      "fr:title:angoori rasmalai",
+      "fr:title:ras malaï",
+      "fr:title:balushahi",
+      "fr:title:kozhakkattai",
+      "fr:title:panjiri",
+      "fr:title:rooh afza",
+      "fr:title:shikanjvi",
+      "fr:title:banta (boisson)",
+      "fr:title:thums up",
+      "fr:title:kahwah"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cuisine indienne",
+    "fr:title:végétarisme en inde",
+    "fr:title:vache sacrée",
+    "fr:title:ahimsa",
+    "fr:title:thali",
+    "fr:title:tandoor",
+    "fr:title:dabbawallah",
+    "fr:title:langar",
+    "fr:title:prasād",
+    "fr:title:ayurveda",
+    "fr:title:curry house",
+    "fr:title:madhur jaffrey",
+    "fr:title:gaggan anand",
+    "fr:title:feuille de bananier",
+    "fr:title:divali",
+    "fr:title:tiffin (cuisine)",
+    "fr:title:curry",
+    "fr:title:curry (plat)",
+    "fr:title:garam masala",
+    "fr:title:curcuma",
+    "fr:title:cumin",
+    "fr:title:cardamome",
+    "fr:title:amomum subulatum",
+    "fr:title:clou de girofle",
+    "fr:title:cannelle",
+    "fr:title:cannelier de ceylan",
+    "fr:title:poivrier noir",
+    "fr:title:poivrier long",
+    "fr:title:gingembre",
+    "fr:title:piment",
+    "fr:title:fenugrec",
+    "fr:title:moutarde brune",
+    "fr:title:ase fétide",
+    "fr:title:kaloupilé",
+    "fr:title:nigelle cultivée",
+    "fr:title:ajowan",
+    "fr:title:amchur",
+    "fr:title:tamarinier",
+    "fr:title:noix de muscade",
+    "fr:title:macis",
+    "fr:title:sel noir",
+    "fr:title:lait de coco",
+    "fr:title:noix de coco",
+    "fr:title:ghi",
+    "fr:title:huile de coco",
+    "fr:title:jaggery",
+    "fr:title:commerce des épices",
+    "fr:title:côte de malabar",
+    "fr:title:cinnamomum tamala",
+    "fr:title:safran (épice)",
+    "fr:title:tandoori (mélange d'épices)",
+    "fr:title:tadka",
+    "fr:title:kewra (huile essentielle)",
+    "fr:title:histoire du commerce des épices",
+    "fr:title:pain indien",
+    "fr:title:naan",
+    "fr:title:chapati",
+    "fr:title:paratha",
+    "fr:title:kulcha",
+    "fr:title:papadum",
+    "fr:title:dosa",
+    "fr:title:idli",
+    "fr:title:vada",
+    "fr:title:uttapam",
+    "fr:title:appam",
+    "fr:title:puttu",
+    "fr:title:pesarattu",
+    "fr:title:farine de pois chiche",
+    "fr:title:farine atta",
+    "fr:title:riz",
+    "fr:title:basmati",
+    "fr:title:biryani",
+    "fr:title:riz pilaf",
+    "fr:title:pongal",
+    "fr:title:riz soufflé",
+    "fr:title:riz ponni",
+    "fr:title:dal",
+    "fr:title:rasam",
+    "fr:title:chana masala",
+    "fr:title:rajma",
+    "fr:title:pois chiche",
+    "fr:title:lentille cultivée",
+    "fr:title:haricot urd",
+    "fr:title:haricot mungo",
+    "fr:title:pois d'angole",
+    "fr:title:kadhi",
+    "fr:title:dhokla",
+    "fr:title:puri (pain)",
+    "fr:title:sambar (cuisine)",
+    "fr:title:aloo paratha",
+    "fr:title:bhakri",
+    "fr:title:bhatoora",
+    "fr:title:dhebra",
+    "fr:title:khakhra",
+    "fr:title:pain tandoori",
+    "fr:title:pathiri (pain)",
+    "fr:title:thalipeeth",
+    "fr:title:farine maida",
+    "fr:title:ambemohar",
+    "fr:title:bisi bele bath",
+    "fr:title:ponganalu",
+    "fr:title:murtabak",
+    "fr:title:poulet tandoori",
+    "fr:title:poulet tikka",
+    "fr:title:poulet tikka masala",
+    "fr:title:butter chicken",
+    "fr:title:korma",
+    "fr:title:vindaloo",
+    "fr:title:rogan josh",
+    "fr:title:balti (cuisine)",
+    "fr:title:keema",
+    "fr:title:kedgeree",
+    "fr:title:alose hilsa",
+    "fr:title:harpadon nehereus",
+    "fr:title:chicken 65",
+    "fr:title:panir",
+    "fr:title:palak paneer",
+    "fr:title:aloo gobi",
+    "fr:title:baingan bharta",
+    "fr:title:gombo",
+    "fr:title:kefta",
+    "fr:title:dum aloo",
+    "fr:title:pav bhaji",
+    "fr:title:saag",
+    "fr:title:jacquier",
+    "fr:title:poulet au curry",
+    "fr:title:curry de chèvre",
+    "fr:title:aloo gosht",
+    "fr:title:pathia",
+    "fr:title:tandoori",
+    "fr:title:aloo matar",
+    "fr:title:bagara baingan",
+    "fr:title:bhurta",
+    "fr:title:dahi baigana",
+    "fr:title:poriyal",
+    "fr:title:manchurian",
+    "fr:title:chok wangun",
+    "fr:title:samoussa",
+    "fr:title:pakora",
+    "fr:title:bhajji",
+    "fr:title:panipuri",
+    "fr:title:dahi vada",
+    "fr:title:aloo tikki",
+    "fr:title:kachori",
+    "fr:title:murukku",
+    "fr:title:raïta",
+    "fr:title:chutney",
+    "fr:title:achard (cuisine)",
+    "fr:title:lassi",
+    "fr:title:cuisine du pendjab",
+    "fr:title:cuisine de goa",
+    "fr:title:cuisine tamoule",
+    "fr:title:cuisine pakistanaise",
+    "fr:title:cuisine du bangladesh",
+    "fr:title:cuisine srilankaise",
+    "fr:title:cuisine népalaise",
+    "fr:title:chaat (cuisine)",
+    "fr:title:aloo chaat",
+    "fr:title:batata vada",
+    "fr:title:bhajji aux oignons",
+    "fr:title:bonda (inde)",
+    "fr:title:boondi",
+    "fr:title:hari mirchi",
+    "fr:title:ragda patties",
+    "fr:title:lukhmi",
+    "fr:title:thecha",
+    "fr:title:amba (cuisine)",
+    "fr:title:cuisine awadhie",
+    "fr:title:gulab jamun",
+    "fr:title:zlabia",
+    "fr:title:rasgulla",
+    "fr:title:barfi",
+    "fr:title:laddu",
+    "fr:title:halva",
+    "fr:title:kheer",
+    "fr:title:kulfi",
+    "fr:title:mysore pak",
+    "fr:title:modak",
+    "fr:title:khoa",
+    "fr:title:falooda",
+    "fr:title:imarti",
+    "fr:title:mangue",
+    "fr:title:thé en inde",
+    "fr:title:chai (thé)",
+    "fr:title:darjeeling (thé)",
+    "fr:title:assam (thé)",
+    "fr:title:nilgiri (thé)",
+    "fr:title:café filtre indien",
+    "fr:title:nimbu pani",
+    "fr:title:sharbat",
+    "fr:title:bhang",
+    "fr:title:jal-jeera",
+    "fr:title:chaas",
+    "fr:title:vin de palme",
+    "fr:title:fenny",
+    "fr:title:arrack",
+    "fr:title:kingfisher (bière)",
+    "fr:title:paan",
+    "fr:title:noix d'arec",
+    "fr:title:mukhwas",
+    "fr:title:eau de rose",
+    "fr:title:bebinca",
+    "fr:title:gujia",
+    "fr:title:kesari bhath",
+    "fr:title:angoori rasmalai",
+    "fr:title:ras malaï",
+    "fr:title:balushahi",
+    "fr:title:kozhakkattai",
+    "fr:title:panjiri",
+    "fr:title:rooh afza",
+    "fr:title:shikanjvi",
+    "fr:title:banta (boisson)",
+    "fr:title:thums up",
+    "fr:title:kahwah"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Goan_Fish_Thali_-_Goa_-_20221204_134740.jpg",
+    "title": "Goan_Fish_Thali_-_Goa_-_20221204_134740.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Spices_in_an_Indian_market.jpg",
+    "title": "Spices_in_an_Indian_market.jpg"
+   }
+  }
+ ]
+}
