@@ -1,0 +1,805 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-handball",
+   "name": "Le handball",
+   "book_title": "Le handball",
+   "book_subtitle": "Les règles, les compétitions et les grandes équipes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Sept joueurs, un ballon et un but : les règles du handball, ses grandes compétitions, ses équipes et ses figures.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le handball, ses règles et ses grandes équipes. La liste a été établie article par article autour de ce sujet, et non par une collecte automatique de liens : chaque page retenue porte sur le jeu, une compétition, une instance, une équipe, un joueur ou un entraîneur de ce sport.\n\nCinq chapitres vont du terrain aux personnes. Le premier explique le jeu : le handball lui-même, ses postes, son ballon, puis ses variantes à onze et sur sable. Le deuxième réunit les fédérations et les compétitions, des championnats du monde et d'Europe aux Jeux olympiques et aux coupes des clubs. Le troisième est consacré à des équipes nationales, le quatrième à des clubs de France et d'Europe, et le cinquième à des joueuses, des joueurs et des entraîneurs.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre une rencontre du championnat d'Europe de 2010 entre la Croatie et le Danemark, la dernière un ballon de handball. La conclusion est le poème « L'Athlète » de Louis Ménard, pris sur Wikisource : il évoque l'effort et la lutte, et non le handball lui-même.\n\nLes limites à connaître\nLa sélection n'est pas complète : de nombreuses équipes et bien des champions n'y figurent pas, et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Athlète — Louis Ménard\n\nJe suis initié, je connais le mystère\nDe la vie : une arène où l’immortalité\nEst le prix de la lutte, et je m’y suis jeté\nLibrement, voulant naître et vivre sur la terre.\n\nLes héros demi-Dieux ont souffert et lutté\nPour conquérir au ciel leur place héréditaire :\nQue la lutte virile et la douleur austère\nTrempent comme l’airain ma libre volonté.\n\nSuivons sans peur le cours de nos metempsycoses,\nEt de l’ascension montons le dur chemin,\nSous les yeux de nos morts qui nous tendent la main.\n\nIls recevront, du haut de leurs apothéoses,\nDans l’Olympe étoilé conquis par leur vertu,\nL’âme qui combattra comme ils ont combattu.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/R%C3%AAveries_d%E2%80%99un_pa%C3%AFen_mystique/L%E2%80%99Athl%C3%A8te",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Handball",
+     "selected": true
+    },
+    {
+     "title": "Gardien de but (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gardien_de_but_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Demi-centre (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demi-centre_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Arrière (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arri%C3%A8re_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Ailier (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ailier_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Pivot (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pivot_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Ballon de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Handball à onze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Handball_%C3%A0_onze",
+     "selected": true
+    },
+    {
+     "title": "Beach handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beach_handball",
+     "selected": true
+    },
+    {
+     "title": "Fédération internationale de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_internationale_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Fédération européenne de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_europ%C3%A9enne_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Ligue nationale de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_nationale_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat du monde masculin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_du_monde_masculin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat du monde féminin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_du_monde_f%C3%A9minin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat d'Europe masculin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_masculin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat d'Europe féminin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_f%C3%A9minin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Handball aux Jeux olympiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Handball_aux_Jeux_olympiques",
+     "selected": true
+    },
+    {
+     "title": "Ligue des champions masculine de l'EHF",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_des_champions_masculine_de_l%27EHF",
+     "selected": true
+    },
+    {
+     "title": "Ligue des champions féminine de l'EHF",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_des_champions_f%C3%A9minine_de_l%27EHF",
+     "selected": true
+    },
+    {
+     "title": "Championnat de France masculin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_masculin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat de France féminin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_de_France_f%C3%A9minin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat d'Allemagne masculin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Allemagne_masculin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Championnat d'Espagne masculin de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Espagne_masculin_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Coupe de France masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_de_France_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de France masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de France féminine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_f%C3%A9minine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe du Danemark masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_du_Danemark_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe d'Allemagne masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Allemagne_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de Suède masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Su%C3%A8de_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe d'Espagne masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Espagne_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de Croatie masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Croatie_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de Norvège féminine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Norv%C3%A8ge_f%C3%A9minine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de Russie féminine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Russie_f%C3%A9minine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "Équipe de Norvège masculine de handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Norv%C3%A8ge_masculine_de_handball",
+     "selected": true
+    },
+    {
+     "title": "FC Barcelone (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FC_Barcelone_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "THW Kiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/THW_Kiel",
+     "selected": true
+    },
+    {
+     "title": "Paris Saint-Germain (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paris_Saint-Germain_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Montpellier Handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montpellier_Handball",
+     "selected": true
+    },
+    {
+     "title": "Handball Club de Nantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Handball_Club_de_Nantes",
+     "selected": true
+    },
+    {
+     "title": "Fenix Toulouse Handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenix_Toulouse_Handball",
+     "selected": true
+    },
+    {
+     "title": "Chambéry Savoie Mont Blanc Handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamb%C3%A9ry_Savoie_Mont_Blanc_Handball",
+     "selected": true
+    },
+    {
+     "title": "Veszprém KSE",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veszpr%C3%A9m_KSE",
+     "selected": true
+    },
+    {
+     "title": "KS Kielce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/KS_Kielce",
+     "selected": true
+    },
+    {
+     "title": "SG Flensburg-Handewitt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SG_Flensburg-Handewitt",
+     "selected": true
+    },
+    {
+     "title": "SC Magdebourg (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SC_Magdebourg_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Rhein-Neckar Löwen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhein-Neckar_L%C3%B6wen",
+     "selected": true
+    },
+    {
+     "title": "Club Balonmano Ciudad Real",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Club_Balonmano_Ciudad_Real",
+     "selected": true
+    },
+    {
+     "title": "VfL Gummersbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/VfL_Gummersbach",
+     "selected": true
+    },
+    {
+     "title": "Győri ETO KC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gy%C5%91ri_ETO_KC",
+     "selected": true
+    },
+    {
+     "title": "Metz Handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Metz_Handball",
+     "selected": true
+    },
+    {
+     "title": "Brest Bretagne Handball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brest_Bretagne_Handball",
+     "selected": true
+    },
+    {
+     "title": "Larvik HK",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Larvik_HK",
+     "selected": true
+    },
+    {
+     "title": "Union sportive d'Ivry (handball)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_sportive_d%27Ivry_%28handball%29",
+     "selected": true
+    },
+    {
+     "title": "Olympique de Marseille Vitrolles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olympique_de_Marseille_Vitrolles",
+     "selected": true
+    },
+    {
+     "title": "Nikola Karabatic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nikola_Karabatic",
+     "selected": true
+    },
+    {
+     "title": "Jackson Richardson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jackson_Richardson",
+     "selected": true
+    },
+    {
+     "title": "Thierry Omeyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thierry_Omeyer",
+     "selected": true
+    },
+    {
+     "title": "Daniel Narcisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Narcisse",
+     "selected": true
+    },
+    {
+     "title": "Didier Dinart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Didier_Dinart",
+     "selected": true
+    },
+    {
+     "title": "Jérôme Fernandez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Fernandez",
+     "selected": true
+    },
+    {
+     "title": "Luc Abalo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luc_Abalo",
+     "selected": true
+    },
+    {
+     "title": "Mikkel Hansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mikkel_Hansen",
+     "selected": true
+    },
+    {
+     "title": "Talant Dujshebaev",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Talant_Dujshebaev",
+     "selected": true
+    },
+    {
+     "title": "Ivano Balić",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivano_Bali%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Magnus Wislander",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magnus_Wislander",
+     "selected": true
+    },
+    {
+     "title": "Stefan Lövgren",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stefan_L%C3%B6vgren",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Volle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Volle",
+     "selected": true
+    },
+    {
+     "title": "Stéphane Stoecklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Stoecklin",
+     "selected": true
+    },
+    {
+     "title": "Claude Onesta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Onesta",
+     "selected": true
+    },
+    {
+     "title": "Daniel Costantini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Costantini",
+     "selected": true
+    },
+    {
+     "title": "Olivier Krumbholz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier_Krumbholz",
+     "selected": true
+    },
+    {
+     "title": "Allison Pineau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allison_Pineau",
+     "selected": true
+    },
+    {
+     "title": "Estelle Nze Minko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estelle_Nze_Minko",
+     "selected": true
+    },
+    {
+     "title": "Cléopâtre Darleux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_Darleux",
+     "selected": true
+    },
+    {
+     "title": "Amandine Leynaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amandine_Leynaud",
+     "selected": true
+    },
+    {
+     "title": "Heidi Løke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heidi_L%C3%B8ke",
+     "selected": true
+    },
+    {
+     "title": "Nora Mørk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nora_M%C3%B8rk",
+     "selected": true
+    },
+    {
+     "title": "Dika Mem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dika_Mem",
+     "selected": true
+    },
+    {
+     "title": "Mathias Gidsel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mathias_Gidsel",
+     "selected": true
+    },
+    {
+     "title": "Sander Sagosen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sander_Sagosen",
+     "selected": true
+    },
+    {
+     "title": "Cristina Neagu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cristina_Neagu",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le jeu et ses règles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:handball",
+      "fr:title:gardien de but (handball)",
+      "fr:title:demi-centre (handball)",
+      "fr:title:arrière (handball)",
+      "fr:title:ailier (handball)",
+      "fr:title:pivot (handball)",
+      "fr:title:ballon de handball",
+      "fr:title:handball à onze",
+      "fr:title:beach handball"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les instances et les compétitions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fédération internationale de handball",
+      "fr:title:fédération européenne de handball",
+      "fr:title:fédération française de handball",
+      "fr:title:ligue nationale de handball",
+      "fr:title:championnat du monde masculin de handball",
+      "fr:title:championnat du monde féminin de handball",
+      "fr:title:championnat d'europe masculin de handball",
+      "fr:title:championnat d'europe féminin de handball",
+      "fr:title:handball aux jeux olympiques",
+      "fr:title:ligue des champions masculine de l'ehf",
+      "fr:title:ligue des champions féminine de l'ehf",
+      "fr:title:championnat de france masculin de handball",
+      "fr:title:championnat de france féminin de handball",
+      "fr:title:championnat d'allemagne masculin de handball",
+      "fr:title:championnat d'espagne masculin de handball",
+      "fr:title:coupe de france masculine de handball"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les grandes équipes nationales",
+     "level": 1,
+     "article_keys": [
+      "fr:title:équipe de france masculine de handball",
+      "fr:title:équipe de france féminine de handball",
+      "fr:title:équipe du danemark masculine de handball",
+      "fr:title:équipe d'allemagne masculine de handball",
+      "fr:title:équipe de suède masculine de handball",
+      "fr:title:équipe d'espagne masculine de handball",
+      "fr:title:équipe de croatie masculine de handball",
+      "fr:title:équipe de norvège féminine de handball",
+      "fr:title:équipe de russie féminine de handball",
+      "fr:title:équipe de norvège masculine de handball"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les grands clubs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fc barcelone (handball)",
+      "fr:title:thw kiel",
+      "fr:title:paris saint-germain (handball)",
+      "fr:title:montpellier handball",
+      "fr:title:handball club de nantes",
+      "fr:title:fenix toulouse handball",
+      "fr:title:chambéry savoie mont blanc handball",
+      "fr:title:veszprém kse",
+      "fr:title:ks kielce",
+      "fr:title:sg flensburg-handewitt",
+      "fr:title:sc magdebourg (handball)",
+      "fr:title:rhein-neckar löwen",
+      "fr:title:club balonmano ciudad real",
+      "fr:title:vfl gummersbach",
+      "fr:title:győri eto kc",
+      "fr:title:metz handball",
+      "fr:title:brest bretagne handball",
+      "fr:title:larvik hk",
+      "fr:title:union sportive d'ivry (handball)",
+      "fr:title:olympique de marseille vitrolles"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Joueurs, joueuses et entraîneurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nikola karabatic",
+      "fr:title:jackson richardson",
+      "fr:title:thierry omeyer",
+      "fr:title:daniel narcisse",
+      "fr:title:didier dinart",
+      "fr:title:jérôme fernandez",
+      "fr:title:luc abalo",
+      "fr:title:mikkel hansen",
+      "fr:title:talant dujshebaev",
+      "fr:title:ivano balić",
+      "fr:title:magnus wislander",
+      "fr:title:stefan lövgren",
+      "fr:title:frédéric volle",
+      "fr:title:stéphane stoecklin",
+      "fr:title:claude onesta",
+      "fr:title:daniel costantini",
+      "fr:title:olivier krumbholz",
+      "fr:title:allison pineau",
+      "fr:title:estelle nze minko",
+      "fr:title:cléopâtre darleux",
+      "fr:title:amandine leynaud",
+      "fr:title:heidi løke",
+      "fr:title:nora mørk",
+      "fr:title:dika mem",
+      "fr:title:mathias gidsel",
+      "fr:title:sander sagosen",
+      "fr:title:cristina neagu"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:handball",
+    "fr:title:gardien de but (handball)",
+    "fr:title:demi-centre (handball)",
+    "fr:title:arrière (handball)",
+    "fr:title:ailier (handball)",
+    "fr:title:pivot (handball)",
+    "fr:title:ballon de handball",
+    "fr:title:handball à onze",
+    "fr:title:beach handball",
+    "fr:title:fédération internationale de handball",
+    "fr:title:fédération européenne de handball",
+    "fr:title:fédération française de handball",
+    "fr:title:ligue nationale de handball",
+    "fr:title:championnat du monde masculin de handball",
+    "fr:title:championnat du monde féminin de handball",
+    "fr:title:championnat d'europe masculin de handball",
+    "fr:title:championnat d'europe féminin de handball",
+    "fr:title:handball aux jeux olympiques",
+    "fr:title:ligue des champions masculine de l'ehf",
+    "fr:title:ligue des champions féminine de l'ehf",
+    "fr:title:championnat de france masculin de handball",
+    "fr:title:championnat de france féminin de handball",
+    "fr:title:championnat d'allemagne masculin de handball",
+    "fr:title:championnat d'espagne masculin de handball",
+    "fr:title:coupe de france masculine de handball",
+    "fr:title:équipe de france masculine de handball",
+    "fr:title:équipe de france féminine de handball",
+    "fr:title:équipe du danemark masculine de handball",
+    "fr:title:équipe d'allemagne masculine de handball",
+    "fr:title:équipe de suède masculine de handball",
+    "fr:title:équipe d'espagne masculine de handball",
+    "fr:title:équipe de croatie masculine de handball",
+    "fr:title:équipe de norvège féminine de handball",
+    "fr:title:équipe de russie féminine de handball",
+    "fr:title:équipe de norvège masculine de handball",
+    "fr:title:fc barcelone (handball)",
+    "fr:title:thw kiel",
+    "fr:title:paris saint-germain (handball)",
+    "fr:title:montpellier handball",
+    "fr:title:handball club de nantes",
+    "fr:title:fenix toulouse handball",
+    "fr:title:chambéry savoie mont blanc handball",
+    "fr:title:veszprém kse",
+    "fr:title:ks kielce",
+    "fr:title:sg flensburg-handewitt",
+    "fr:title:sc magdebourg (handball)",
+    "fr:title:rhein-neckar löwen",
+    "fr:title:club balonmano ciudad real",
+    "fr:title:vfl gummersbach",
+    "fr:title:győri eto kc",
+    "fr:title:metz handball",
+    "fr:title:brest bretagne handball",
+    "fr:title:larvik hk",
+    "fr:title:union sportive d'ivry (handball)",
+    "fr:title:olympique de marseille vitrolles",
+    "fr:title:nikola karabatic",
+    "fr:title:jackson richardson",
+    "fr:title:thierry omeyer",
+    "fr:title:daniel narcisse",
+    "fr:title:didier dinart",
+    "fr:title:jérôme fernandez",
+    "fr:title:luc abalo",
+    "fr:title:mikkel hansen",
+    "fr:title:talant dujshebaev",
+    "fr:title:ivano balić",
+    "fr:title:magnus wislander",
+    "fr:title:stefan lövgren",
+    "fr:title:frédéric volle",
+    "fr:title:stéphane stoecklin",
+    "fr:title:claude onesta",
+    "fr:title:daniel costantini",
+    "fr:title:olivier krumbholz",
+    "fr:title:allison pineau",
+    "fr:title:estelle nze minko",
+    "fr:title:cléopâtre darleux",
+    "fr:title:amandine leynaud",
+    "fr:title:heidi løke",
+    "fr:title:nora mørk",
+    "fr:title:dika mem",
+    "fr:title:mathias gidsel",
+    "fr:title:sander sagosen",
+    "fr:title:cristina neagu"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CRO_-_DEN_(03)_-_2010_European_Men%27s_Handball_Championship.jpg",
+    "title": "CRO_-_DEN_(03)_-_2010_European_Men's_Handball_Championship.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Handball_the_ball.jpg",
+    "title": "Handball_the_ball.jpg"
+   }
+  }
+ ]
+}

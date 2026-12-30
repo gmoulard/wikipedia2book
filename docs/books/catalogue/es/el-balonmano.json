@@ -1,0 +1,724 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-el-balonmano",
+   "name": "El balonmano",
+   "book_title": "El balonmano",
+   "book_subtitle": "Reglas, competiciones y grandes equipos",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Siete jugadores, un balón y una portería: las reglas del balonmano, sus grandes competiciones, sus equipos y sus figuras.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro trata del balonmano, de sus reglas y de sus grandes equipos. La lista se ha preparado artículo por artículo en torno a este tema, y no con una recogida automática de enlaces: cada página trata del juego, de una competición, de un organismo, de un equipo, de un jugador o de un entrenador de este deporte.\n\nCinco capítulos van de la pista a las personas. El primero explica el juego: el balonmano, sus posiciones y sus variantes a once y en la playa. El segundo reúne las federaciones y las competiciones, desde los campeonatos mundiales y europeos hasta los Juegos Olímpicos y las copas de clubes. El tercero se dedica a las selecciones nacionales, el cuarto a clubes de España y de Europa, y el quinto a jugadoras, jugadores y entrenadores.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa primera página muestra un partido entre Croacia y Dinamarca en el Campeonato de Europa de 2010, y la última un balón de balonmano. La conclusión es el poema «Caupolicán» de Rubén Darío, tomado de Wikisource: canta la fuerza y la resistencia de un guerrero, no el balonmano.\n\nLímites que conviene conocer\nLa selección no es completa: faltan muchos equipos y campeones, y los artículos no se han revisado de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos y para cambiar el título, los capítulos o las fotos; después genere su PDF y exporte el archivo JSON para conservarlo. Los textos de los artículos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Caupolicán — Rubén Darío\n\nES algo formidable que vió la vieja raza:\nrobusto tronco de árbol al hombro de un campeón\nsalvaje y aguerrido, cuya fornida maza\nblandiera el brazo de Hércules, o el brazo de Sansón.\n\nPor casco sus cabellos, su pecho por coraza,\npudiera tal guerrero, de Arauco en la región,\nlancero de los bosques, Nenrod que todo caza,\ndesjarretar un toro, o estrangular un león.\n\nAnduvo, anduvo, anduvo. Le vió la luz del día,\nle vió la tarde pálida, le vió la noche fría,\ny siempre el tronco de árbol a cuestas del titán.\n\n«¡El Toqui, el Toqui!» clama la conmovida casta.\nAnduvo, anduvo, anduvo. La Aurora dijo: «Basta»,\ne irguióse la alta frente del gran Caupolicán.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Caupolic%C3%A1n",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Balonmano",
+     "selected": true
+    },
+    {
+     "title": "Balonmano playa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Balonmano_playa",
+     "selected": true
+    },
+    {
+     "title": "Balonmano a 11",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Balonmano_a_11",
+     "selected": true
+    },
+    {
+     "title": "Guardameta (balonmano)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guardameta_%28balonmano%29",
+     "selected": true
+    },
+    {
+     "title": "Central (balonmano)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Central_%28balonmano%29",
+     "selected": true
+    },
+    {
+     "title": "Lateral (balonmano)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lateral_%28balonmano%29",
+     "selected": true
+    },
+    {
+     "title": "Extremo (balonmano)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Extremo_%28balonmano%29",
+     "selected": true
+    },
+    {
+     "title": "Pivote (balonmano)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pivote_%28balonmano%29",
+     "selected": true
+    },
+    {
+     "title": "Federación Internacional de Balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Internacional_de_Balonmano",
+     "selected": true
+    },
+    {
+     "title": "Federación Europea de Balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Europea_de_Balonmano",
+     "selected": true
+    },
+    {
+     "title": "Real Federación Española de Balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Real_Federaci%C3%B3n_Espa%C3%B1ola_de_Balonmano",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Balonmano Masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Balonmano_Masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Balonmano Femenino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Balonmano_Femenino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Europeo de Balonmano Masculino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Europeo_de_Balonmano_Masculino",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Europeo de Balonmano Femenino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Europeo_de_Balonmano_Femenino",
+     "selected": true
+    },
+    {
+     "title": "Balonmano en los Juegos Olímpicos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Balonmano_en_los_Juegos_Ol%C3%ADmpicos",
+     "selected": true
+    },
+    {
+     "title": "Liga de Campeones de la EHF",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_EHF",
+     "selected": true
+    },
+    {
+     "title": "Liga de Campeones de la EHF femenina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_EHF_femenina",
+     "selected": true
+    },
+    {
+     "title": "Liga Europea de la EHF",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_Europea_de_la_EHF",
+     "selected": true
+    },
+    {
+     "title": "Liga Asobal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_Asobal",
+     "selected": true
+    },
+    {
+     "title": "Copa del Rey de balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Copa_del_Rey_de_balonmano",
+     "selected": true
+    },
+    {
+     "title": "Liga de Alemania de balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liga_de_Alemania_de_balonmano",
+     "selected": true
+    },
+    {
+     "title": "División de Honor femenina de balonmano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_femenina_de_balonmano",
+     "selected": true
+    },
+    {
+     "title": "Selección de balonmano de España",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_balonmano_de_Espa%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de balonmano de España",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_balonmano_de_Espa%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Selección de balonmano de Francia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_balonmano_de_Francia",
+     "selected": true
+    },
+    {
+     "title": "Selección de balonmano de Dinamarca",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_balonmano_de_Dinamarca",
+     "selected": true
+    },
+    {
+     "title": "Selección de balonmano de Alemania",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_balonmano_de_Alemania",
+     "selected": true
+    },
+    {
+     "title": "Selección de balonmano de Suecia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_balonmano_de_Suecia",
+     "selected": true
+    },
+    {
+     "title": "Selección de balonmano de Croacia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_balonmano_de_Croacia",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de balonmano de Noruega",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_balonmano_de_Noruega",
+     "selected": true
+    },
+    {
+     "title": "Selección femenina de balonmano de Francia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_femenina_de_balonmano_de_Francia",
+     "selected": true
+    },
+    {
+     "title": "Selección de handball de Argentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_handball_de_Argentina",
+     "selected": true
+    },
+    {
+     "title": "Fútbol Club Barcelona (balonmano)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_Barcelona_%28balonmano%29",
+     "selected": true
+    },
+    {
+     "title": "THW Kiel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/THW_Kiel",
+     "selected": true
+    },
+    {
+     "title": "Paris Saint-Germain Handball",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paris_Saint-Germain_Handball",
+     "selected": true
+    },
+    {
+     "title": "Montpellier Handball",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Montpellier_Handball",
+     "selected": true
+    },
+    {
+     "title": "Veszprém KSE",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Veszpr%C3%A9m_KSE",
+     "selected": true
+    },
+    {
+     "title": "KS Kielce",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/KS_Kielce",
+     "selected": true
+    },
+    {
+     "title": "SG Flensburg-Handewitt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SG_Flensburg-Handewitt",
+     "selected": true
+    },
+    {
+     "title": "SC Magdeburg",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/SC_Magdeburg",
+     "selected": true
+    },
+    {
+     "title": "Club Balonmano Ciudad Real",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Balonmano_Ciudad_Real",
+     "selected": true
+    },
+    {
+     "title": "Club Deportivo Bidasoa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Deportivo_Bidasoa",
+     "selected": true
+    },
+    {
+     "title": "Club Balonmano Granollers",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Balonmano_Granollers",
+     "selected": true
+    },
+    {
+     "title": "Sociedad Deportiva Cultural San Antonio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sociedad_Deportiva_Cultural_San_Antonio",
+     "selected": true
+    },
+    {
+     "title": "Club Balonmano Ademar León",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Balonmano_Ademar_Le%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Győri ETO KC",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gy%C5%91ri_ETO_KC",
+     "selected": true
+    },
+    {
+     "title": "VfL Gummersbach",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/VfL_Gummersbach",
+     "selected": true
+    },
+    {
+     "title": "Club Balonmano Cantabria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Club_Balonmano_Cantabria",
+     "selected": true
+    },
+    {
+     "title": "Nikola Karabatić",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nikola_Karabati%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Mikkel Hansen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mikkel_Hansen",
+     "selected": true
+    },
+    {
+     "title": "Talant Dujshebaev",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Talant_Dujshebaev",
+     "selected": true
+    },
+    {
+     "title": "Ivano Balić",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ivano_Bali%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Iñaki Urdangarin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/I%C3%B1aki_Urdangarin",
+     "selected": true
+    },
+    {
+     "title": "David Barrufet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/David_Barrufet",
+     "selected": true
+    },
+    {
+     "title": "Enric Masip",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Enric_Masip",
+     "selected": true
+    },
+    {
+     "title": "Rafa Guijosa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rafa_Guijosa",
+     "selected": true
+    },
+    {
+     "title": "Arpad Šterbik",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arpad_%C5%A0terbik",
+     "selected": true
+    },
+    {
+     "title": "Raúl Entrerríos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Entrerr%C3%ADos",
+     "selected": true
+    },
+    {
+     "title": "Julen Aguinagalde",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Julen_Aguinagalde",
+     "selected": true
+    },
+    {
+     "title": "Alberto Entrerríos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alberto_Entrerr%C3%ADos",
+     "selected": true
+    },
+    {
+     "title": "Valero Rivera López",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Valero_Rivera_L%C3%B3pez",
+     "selected": true
+    },
+    {
+     "title": "Juan Carlos Pastor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juan_Carlos_Pastor",
+     "selected": true
+    },
+    {
+     "title": "Alex Dujshebaev",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alex_Dujshebaev",
+     "selected": true
+    },
+    {
+     "title": "Carmen Martín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carmen_Mart%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Nerea Pena",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nerea_Pena",
+     "selected": true
+    },
+    {
+     "title": "Silvia Navarro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Silvia_Navarro",
+     "selected": true
+    },
+    {
+     "title": "Mathias Gidsel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mathias_Gidsel",
+     "selected": true
+    },
+    {
+     "title": "Sander Sagosen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sander_Sagosen",
+     "selected": true
+    },
+    {
+     "title": "Cristina Neagu",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cristina_Neagu",
+     "selected": true
+    },
+    {
+     "title": "Thierry Omeyer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Thierry_Omeyer",
+     "selected": true
+    },
+    {
+     "title": "Jordi Ribera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jordi_Ribera",
+     "selected": true
+    },
+    {
+     "title": "Manolo Cadenas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manolo_Cadenas",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "El juego y sus reglas",
+     "level": 1,
+     "article_keys": [
+      "es:title:balonmano",
+      "es:title:balonmano playa",
+      "es:title:balonmano a 11",
+      "es:title:guardameta (balonmano)",
+      "es:title:central (balonmano)",
+      "es:title:lateral (balonmano)",
+      "es:title:extremo (balonmano)",
+      "es:title:pivote (balonmano)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Organismos y competiciones",
+     "level": 1,
+     "article_keys": [
+      "es:title:federación internacional de balonmano",
+      "es:title:federación europea de balonmano",
+      "es:title:real federación española de balonmano",
+      "es:title:campeonato mundial de balonmano masculino",
+      "es:title:campeonato mundial de balonmano femenino",
+      "es:title:campeonato europeo de balonmano masculino",
+      "es:title:campeonato europeo de balonmano femenino",
+      "es:title:balonmano en los juegos olímpicos",
+      "es:title:liga de campeones de la ehf",
+      "es:title:liga de campeones de la ehf femenina",
+      "es:title:liga europea de la ehf",
+      "es:title:liga asobal",
+      "es:title:copa del rey de balonmano",
+      "es:title:liga de alemania de balonmano",
+      "es:title:división de honor femenina de balonmano"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Grandes selecciones",
+     "level": 1,
+     "article_keys": [
+      "es:title:selección de balonmano de españa",
+      "es:title:selección femenina de balonmano de españa",
+      "es:title:selección de balonmano de francia",
+      "es:title:selección de balonmano de dinamarca",
+      "es:title:selección de balonmano de alemania",
+      "es:title:selección de balonmano de suecia",
+      "es:title:selección de balonmano de croacia",
+      "es:title:selección femenina de balonmano de noruega",
+      "es:title:selección femenina de balonmano de francia",
+      "es:title:selección de handball de argentina"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Grandes clubes",
+     "level": 1,
+     "article_keys": [
+      "es:title:fútbol club barcelona (balonmano)",
+      "es:title:thw kiel",
+      "es:title:paris saint-germain handball",
+      "es:title:montpellier handball",
+      "es:title:veszprém kse",
+      "es:title:ks kielce",
+      "es:title:sg flensburg-handewitt",
+      "es:title:sc magdeburg",
+      "es:title:club balonmano ciudad real",
+      "es:title:club deportivo bidasoa",
+      "es:title:club balonmano granollers",
+      "es:title:sociedad deportiva cultural san antonio",
+      "es:title:club balonmano ademar león",
+      "es:title:győri eto kc",
+      "es:title:vfl gummersbach",
+      "es:title:club balonmano cantabria"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Jugadores y entrenadores",
+     "level": 1,
+     "article_keys": [
+      "es:title:nikola karabatić",
+      "es:title:mikkel hansen",
+      "es:title:talant dujshebaev",
+      "es:title:ivano balić",
+      "es:title:iñaki urdangarin",
+      "es:title:david barrufet",
+      "es:title:enric masip",
+      "es:title:rafa guijosa",
+      "es:title:arpad šterbik",
+      "es:title:raúl entrerríos",
+      "es:title:julen aguinagalde",
+      "es:title:alberto entrerríos",
+      "es:title:valero rivera lópez",
+      "es:title:juan carlos pastor",
+      "es:title:alex dujshebaev",
+      "es:title:carmen martín",
+      "es:title:nerea pena",
+      "es:title:silvia navarro",
+      "es:title:mathias gidsel",
+      "es:title:sander sagosen",
+      "es:title:cristina neagu",
+      "es:title:thierry omeyer",
+      "es:title:jordi ribera",
+      "es:title:manolo cadenas"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:balonmano",
+    "es:title:balonmano playa",
+    "es:title:balonmano a 11",
+    "es:title:guardameta (balonmano)",
+    "es:title:central (balonmano)",
+    "es:title:lateral (balonmano)",
+    "es:title:extremo (balonmano)",
+    "es:title:pivote (balonmano)",
+    "es:title:federación internacional de balonmano",
+    "es:title:federación europea de balonmano",
+    "es:title:real federación española de balonmano",
+    "es:title:campeonato mundial de balonmano masculino",
+    "es:title:campeonato mundial de balonmano femenino",
+    "es:title:campeonato europeo de balonmano masculino",
+    "es:title:campeonato europeo de balonmano femenino",
+    "es:title:balonmano en los juegos olímpicos",
+    "es:title:liga de campeones de la ehf",
+    "es:title:liga de campeones de la ehf femenina",
+    "es:title:liga europea de la ehf",
+    "es:title:liga asobal",
+    "es:title:copa del rey de balonmano",
+    "es:title:liga de alemania de balonmano",
+    "es:title:división de honor femenina de balonmano",
+    "es:title:selección de balonmano de españa",
+    "es:title:selección femenina de balonmano de españa",
+    "es:title:selección de balonmano de francia",
+    "es:title:selección de balonmano de dinamarca",
+    "es:title:selección de balonmano de alemania",
+    "es:title:selección de balonmano de suecia",
+    "es:title:selección de balonmano de croacia",
+    "es:title:selección femenina de balonmano de noruega",
+    "es:title:selección femenina de balonmano de francia",
+    "es:title:selección de handball de argentina",
+    "es:title:fútbol club barcelona (balonmano)",
+    "es:title:thw kiel",
+    "es:title:paris saint-germain handball",
+    "es:title:montpellier handball",
+    "es:title:veszprém kse",
+    "es:title:ks kielce",
+    "es:title:sg flensburg-handewitt",
+    "es:title:sc magdeburg",
+    "es:title:club balonmano ciudad real",
+    "es:title:club deportivo bidasoa",
+    "es:title:club balonmano granollers",
+    "es:title:sociedad deportiva cultural san antonio",
+    "es:title:club balonmano ademar león",
+    "es:title:győri eto kc",
+    "es:title:vfl gummersbach",
+    "es:title:club balonmano cantabria",
+    "es:title:nikola karabatić",
+    "es:title:mikkel hansen",
+    "es:title:talant dujshebaev",
+    "es:title:ivano balić",
+    "es:title:iñaki urdangarin",
+    "es:title:david barrufet",
+    "es:title:enric masip",
+    "es:title:rafa guijosa",
+    "es:title:arpad šterbik",
+    "es:title:raúl entrerríos",
+    "es:title:julen aguinagalde",
+    "es:title:alberto entrerríos",
+    "es:title:valero rivera lópez",
+    "es:title:juan carlos pastor",
+    "es:title:alex dujshebaev",
+    "es:title:carmen martín",
+    "es:title:nerea pena",
+    "es:title:silvia navarro",
+    "es:title:mathias gidsel",
+    "es:title:sander sagosen",
+    "es:title:cristina neagu",
+    "es:title:thierry omeyer",
+    "es:title:jordi ribera",
+    "es:title:manolo cadenas"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CRO_-_DEN_(03)_-_2010_European_Men%27s_Handball_Championship.jpg",
+    "title": "CRO_-_DEN_(03)_-_2010_European_Men's_Handball_Championship.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Handball_the_ball.jpg",
+    "title": "Handball_the_ball.jpg"
+   }
+  }
+ ]
+}
