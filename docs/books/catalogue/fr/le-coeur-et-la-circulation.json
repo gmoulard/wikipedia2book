@@ -1,0 +1,2669 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-coeur-et-la-circulation",
+   "name": "Le cœur et la circulation",
+   "book_title": "Le cœur et la circulation",
+   "book_subtitle": "Pompe, vaisseaux, sang et histoire d'une découverte",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Le cœur, les vaisseaux et le sang, les maladies cardiovasculaires, les examens et les traitements, et l'histoire de la découverte de la circulation.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le cœur, un muscle creux qui pompe le sang vers les vaisseaux, et la circulation. William Harvey démontra la circulation générale du sang dans un ouvrage de 1628. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un organe, une maladie, un examen, un traitement, une personne ou une œuvre.\n\nNeuf chapitres se suivent. Le premier décrit le cœur et son rythme, le deuxième les vaisseaux et la pression du sang, le troisième le sang lui-même. Les deux suivants présentent les maladies du cœur, puis celles des vaisseaux. Le sixième explique les examens, du stéthoscope de Laennec à l'électrocardiogramme d'Einthoven. Le septième réunit les soins, des médicaments à la greffe, réussie pour la première fois par Christiaan Barnard en 1967. Le huitième raconte l'histoire des découvertes. Le dernier montre la place du cœur dans les croyances, les récits et les coutumes.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un stéthoscope, qui sert à écouter le cœur. La dernière page montre un stimulateur cardiaque. La conclusion est « Il pleure dans mon cœur », de Paul Verlaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre informe et ne remplace pas l'avis d'un médecin.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Il pleure dans mon cœur — Paul Verlaine\n\nIl pleure dans mon cœur\nComme il pleut sur la ville,\nQuelle est cette langueur\nQui pénètre mon cœur ?\n\nÔ bruit doux de la pluie\nPar terre et sur les toits !\nPour un cœur qui s’ennuie,\nÔ le chant de la pluie !\n\nIl pleure sans raison\nDans ce cœur qui s’écœure.\nQuoi ! nulle trahison ?\nCe deuil est sans raison.\nC’est bien la pire peine\nDe ne savoir pourquoi,\nSans amour et sans haine,\nMon cœur a tant de peine !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Romances_sans_paroles/%C2%AB_Il_pleure_dans_mon_c%C5%93ur_%C2%BB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Cœur humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur_humain",
+     "selected": true
+    },
+    {
+     "title": "Myocarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myocarde",
+     "selected": true
+    },
+    {
+     "title": "Endocarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endocarde",
+     "selected": true
+    },
+    {
+     "title": "Péricarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ricarde",
+     "selected": true
+    },
+    {
+     "title": "Atrium (anatomie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atrium_%28anatomie%29",
+     "selected": true
+    },
+    {
+     "title": "Ventricule cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ventricule_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Valve cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valve_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Valve atrio-ventriculaire gauche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valve_atrio-ventriculaire_gauche",
+     "selected": true
+    },
+    {
+     "title": "Valve aortique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valve_aortique",
+     "selected": true
+    },
+    {
+     "title": "Valve atrio-ventriculaire droite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valve_atrio-ventriculaire_droite",
+     "selected": true
+    },
+    {
+     "title": "Valve du tronc pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valve_du_tronc_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Artère coronaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A8re_coronaire",
+     "selected": true
+    },
+    {
+     "title": "Nœud sinu-atrial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_sinu-atrial",
+     "selected": true
+    },
+    {
+     "title": "Nœud atrioventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_atrioventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Faisceau atrio-ventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faisceau_atrio-ventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Réseau de Purkinje",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_Purkinje",
+     "selected": true
+    },
+    {
+     "title": "Système de conduction du cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_conduction_du_c%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Cardiomyocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardiomyocyte",
+     "selected": true
+    },
+    {
+     "title": "Cycle cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Systole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Systole",
+     "selected": true
+    },
+    {
+     "title": "Diastole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diastole",
+     "selected": true
+    },
+    {
+     "title": "Fraction d'éjection",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fraction_d%27%C3%A9jection",
+     "selected": true
+    },
+    {
+     "title": "Débit cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9bit_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Fréquence cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9quence_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Variabilité de la fréquence cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variabilit%C3%A9_de_la_fr%C3%A9quence_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Loi de Frank-Starling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_de_Frank-Starling",
+     "selected": true
+    },
+    {
+     "title": "Développement du cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_du_c%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Foramen ovale du cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foramen_ovale_du_c%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Facteur atrial natriurétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facteur_atrial_natriur%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Potentiel d'action cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentiel_d%27action_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Appareil cardiovasculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_cardiovasculaire",
+     "selected": true
+    },
+    {
+     "title": "Vaisseau sanguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaisseau_sanguin",
+     "selected": true
+    },
+    {
+     "title": "Artère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Veine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veine",
+     "selected": true
+    },
+    {
+     "title": "Capillaire sanguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capillaire_sanguin",
+     "selected": true
+    },
+    {
+     "title": "Artériole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A9riole",
+     "selected": true
+    },
+    {
+     "title": "Veinule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veinule",
+     "selected": true
+    },
+    {
+     "title": "Endothélium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endoth%C3%A9lium",
+     "selected": true
+    },
+    {
+     "title": "Aorte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aorte",
+     "selected": true
+    },
+    {
+     "title": "Arc de l'aorte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arc_de_l%27aorte",
+     "selected": true
+    },
+    {
+     "title": "Aorte abdominale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aorte_abdominale",
+     "selected": true
+    },
+    {
+     "title": "Artère carotide commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A8re_carotide_commune",
+     "selected": true
+    },
+    {
+     "title": "Artère pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A8re_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Artère fémorale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A8re_f%C3%A9morale",
+     "selected": true
+    },
+    {
+     "title": "Veine cave inférieure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veine_cave_inf%C3%A9rieure",
+     "selected": true
+    },
+    {
+     "title": "Veine pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veine_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Veine porte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veine_porte",
+     "selected": true
+    },
+    {
+     "title": "Veine saphène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veine_saph%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Circulation pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Circulation systémique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_syst%C3%A9mique",
+     "selected": true
+    },
+    {
+     "title": "Circulation fœtale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_f%C5%93tale",
+     "selected": true
+    },
+    {
+     "title": "Canal artériel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_art%C3%A9riel",
+     "selected": true
+    },
+    {
+     "title": "Cordon ombilical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cordon_ombilical",
+     "selected": true
+    },
+    {
+     "title": "Cercle artériel du cerveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cercle_art%C3%A9riel_du_cerveau",
+     "selected": true
+    },
+    {
+     "title": "Microcirculation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Microcirculation",
+     "selected": true
+    },
+    {
+     "title": "Système lymphatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_lymphatique",
+     "selected": true
+    },
+    {
+     "title": "Vaisseau lymphatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaisseau_lymphatique",
+     "selected": true
+    },
+    {
+     "title": "Lymphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lymphe",
+     "selected": true
+    },
+    {
+     "title": "Vasoconstriction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vasoconstriction",
+     "selected": true
+    },
+    {
+     "title": "Baroréflexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baror%C3%A9flexe",
+     "selected": true
+    },
+    {
+     "title": "Retour veineux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retour_veineux",
+     "selected": true
+    },
+    {
+     "title": "Hémodynamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9modynamique",
+     "selected": true
+    },
+    {
+     "title": "Écoulement de Poiseuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89coulement_de_Poiseuille",
+     "selected": true
+    },
+    {
+     "title": "Pression artérielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pression_art%C3%A9rielle",
+     "selected": true
+    },
+    {
+     "title": "Pouls",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouls",
+     "selected": true
+    },
+    {
+     "title": "Système rénine-angiotensine-aldostérone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_r%C3%A9nine-angiotensine-aldost%C3%A9rone",
+     "selected": true
+    },
+    {
+     "title": "Monoxyde d'azote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monoxyde_d%27azote",
+     "selected": true
+    },
+    {
+     "title": "Branchie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Branchie",
+     "selected": true
+    },
+    {
+     "title": "Hémolymphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9molymphe",
+     "selected": true
+    },
+    {
+     "title": "Sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sang",
+     "selected": true
+    },
+    {
+     "title": "Plasma sanguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plasma_sanguin",
+     "selected": true
+    },
+    {
+     "title": "Érythrocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rythrocyte",
+     "selected": true
+    },
+    {
+     "title": "Leucocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leucocyte",
+     "selected": true
+    },
+    {
+     "title": "Thrombocyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thrombocyte",
+     "selected": true
+    },
+    {
+     "title": "Hémoglobine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9moglobine",
+     "selected": true
+    },
+    {
+     "title": "Hématopoïèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9matopo%C3%AF%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Érythropoïèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rythropo%C3%AF%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Érythropoïétine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rythropo%C3%AF%C3%A9tine",
+     "selected": true
+    },
+    {
+     "title": "Moelle osseuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moelle_osseuse",
+     "selected": true
+    },
+    {
+     "title": "Coagulation sanguine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coagulation_sanguine",
+     "selected": true
+    },
+    {
+     "title": "Hémostase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9mostase",
+     "selected": true
+    },
+    {
+     "title": "Fibrine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibrine",
+     "selected": true
+    },
+    {
+     "title": "Fibrinogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibrinog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Groupe sanguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_sanguin",
+     "selected": true
+    },
+    {
+     "title": "Système ABO",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_ABO",
+     "selected": true
+    },
+    {
+     "title": "Système Rhésus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_Rh%C3%A9sus",
+     "selected": true
+    },
+    {
+     "title": "Transfusion sanguine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transfusion_sanguine",
+     "selected": true
+    },
+    {
+     "title": "Don de sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Don_de_sang",
+     "selected": true
+    },
+    {
+     "title": "Hématologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9matologie",
+     "selected": true
+    },
+    {
+     "title": "Hémogramme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9mogramme",
+     "selected": true
+    },
+    {
+     "title": "Prélèvement sanguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9l%C3%A8vement_sanguin",
+     "selected": true
+    },
+    {
+     "title": "Volémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vol%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Anémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Hémophilie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9mophilie",
+     "selected": true
+    },
+    {
+     "title": "Drépanocytose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr%C3%A9panocytose",
+     "selected": true
+    },
+    {
+     "title": "Leucémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leuc%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Substitut sanguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Substitut_sanguin",
+     "selected": true
+    },
+    {
+     "title": "Établissement français du sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tablissement_fran%C3%A7ais_du_sang",
+     "selected": true
+    },
+    {
+     "title": "Anticoagulant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anticoagulant",
+     "selected": true
+    },
+    {
+     "title": "Héparine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9parine",
+     "selected": true
+    },
+    {
+     "title": "Hémorragie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9morragie",
+     "selected": true
+    },
+    {
+     "title": "Cardiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardiologie",
+     "selected": true
+    },
+    {
+     "title": "Maladie cardiovasculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_cardiovasculaire",
+     "selected": true
+    },
+    {
+     "title": "Infarctus du myocarde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infarctus_du_myocarde",
+     "selected": true
+    },
+    {
+     "title": "Angine de poitrine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angine_de_poitrine",
+     "selected": true
+    },
+    {
+     "title": "Maladie coronarienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_coronarienne",
+     "selected": true
+    },
+    {
+     "title": "Insuffisance cardiaque chez l'humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insuffisance_cardiaque_chez_l%27humain",
+     "selected": true
+    },
+    {
+     "title": "Œdème aigu du poumon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92d%C3%A8me_aigu_du_poumon",
+     "selected": true
+    },
+    {
+     "title": "Trouble du rythme cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_du_rythme_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Fibrillation atriale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibrillation_atriale",
+     "selected": true
+    },
+    {
+     "title": "Fibrillation ventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fibrillation_ventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Tachycardie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tachycardie",
+     "selected": true
+    },
+    {
+     "title": "Bradycardie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bradycardie",
+     "selected": true
+    },
+    {
+     "title": "Palpitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palpitation",
+     "selected": true
+    },
+    {
+     "title": "Bloc atrio-ventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bloc_atrio-ventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Wolff-Parkinson-White",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Wolff-Parkinson-White",
+     "selected": true
+    },
+    {
+     "title": "Syndrome du QT long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_du_QT_long",
+     "selected": true
+    },
+    {
+     "title": "Arrêt cardiorespiratoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arr%C3%AAt_cardiorespiratoire",
+     "selected": true
+    },
+    {
+     "title": "Cardiomyopathie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardiomyopathie",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de tako-tsubo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_tako-tsubo",
+     "selected": true
+    },
+    {
+     "title": "Myocardite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myocardite",
+     "selected": true
+    },
+    {
+     "title": "Endocardite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endocardite",
+     "selected": true
+    },
+    {
+     "title": "Péricardite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ricardite",
+     "selected": true
+    },
+    {
+     "title": "Tamponnade cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tamponnade_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Valvulopathie cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valvulopathie_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Rétrécissement aortique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9tr%C3%A9cissement_aortique",
+     "selected": true
+    },
+    {
+     "title": "Insuffisance mitrale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insuffisance_mitrale",
+     "selected": true
+    },
+    {
+     "title": "Souffle cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souffle_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Rhumatisme articulaire aigu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhumatisme_articulaire_aigu",
+     "selected": true
+    },
+    {
+     "title": "Cardiopathie congénitale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardiopathie_cong%C3%A9nitale",
+     "selected": true
+    },
+    {
+     "title": "Tétralogie de Fallot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9tralogie_de_Fallot",
+     "selected": true
+    },
+    {
+     "title": "Communication interventriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Communication_interventriculaire",
+     "selected": true
+    },
+    {
+     "title": "Choc cardiogénique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choc_cardiog%C3%A9nique",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Chagas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Chagas",
+     "selected": true
+    },
+    {
+     "title": "Hypertension artérielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypertension_art%C3%A9rielle",
+     "selected": true
+    },
+    {
+     "title": "Hypotension artérielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypotension_art%C3%A9rielle",
+     "selected": true
+    },
+    {
+     "title": "Athérosclérose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9roscl%C3%A9rose",
+     "selected": true
+    },
+    {
+     "title": "Anévrisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/An%C3%A9vrisme",
+     "selected": true
+    },
+    {
+     "title": "Dissection aortique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dissection_aortique",
+     "selected": true
+    },
+    {
+     "title": "Artériopathie oblitérante des membres inférieurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art%C3%A9riopathie_oblit%C3%A9rante_des_membres_inf%C3%A9rieurs",
+     "selected": true
+    },
+    {
+     "title": "Accident vasculaire cérébral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_vasculaire_c%C3%A9r%C3%A9bral",
+     "selected": true
+    },
+    {
+     "title": "Accident ischémique transitoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_isch%C3%A9mique_transitoire",
+     "selected": true
+    },
+    {
+     "title": "Thrombose veineuse profonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thrombose_veineuse_profonde",
+     "selected": true
+    },
+    {
+     "title": "Embolie pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embolie_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Varice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varice",
+     "selected": true
+    },
+    {
+     "title": "Insuffisance veineuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Insuffisance_veineuse",
+     "selected": true
+    },
+    {
+     "title": "Hypertension artérielle pulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypertension_art%C3%A9rielle_pulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Vascularite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vascularite",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Raynaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Raynaud",
+     "selected": true
+    },
+    {
+     "title": "Syndrome de Marfan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_de_Marfan",
+     "selected": true
+    },
+    {
+     "title": "Ischémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isch%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Syndrome métabolique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_m%C3%A9tabolique",
+     "selected": true
+    },
+    {
+     "title": "Hypercholestérolémie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypercholest%C3%A9rol%C3%A9mie",
+     "selected": true
+    },
+    {
+     "title": "Cholestérol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cholest%C3%A9rol",
+     "selected": true
+    },
+    {
+     "title": "Tabagisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tabagisme",
+     "selected": true
+    },
+    {
+     "title": "Facteur de risque cardiovasculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Facteur_de_risque_cardiovasculaire",
+     "selected": true
+    },
+    {
+     "title": "Sédentarité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9dentarit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Étude de Framingham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tude_de_Framingham",
+     "selected": true
+    },
+    {
+     "title": "Prééclampsie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9%C3%A9clampsie",
+     "selected": true
+    },
+    {
+     "title": "Angiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angiologie",
+     "selected": true
+    },
+    {
+     "title": "Stéthoscope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9thoscope",
+     "selected": true
+    },
+    {
+     "title": "Auscultation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auscultation",
+     "selected": true
+    },
+    {
+     "title": "René Laennec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Laennec",
+     "selected": true
+    },
+    {
+     "title": "Tensiomètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tensiom%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Électrocardiographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lectrocardiographie",
+     "selected": true
+    },
+    {
+     "title": "Épreuve d'effort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89preuve_d%27effort",
+     "selected": true
+    },
+    {
+     "title": "Holter cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Holter_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Norman Holter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norman_Holter",
+     "selected": true
+    },
+    {
+     "title": "Échocardiographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chocardiographie",
+     "selected": true
+    },
+    {
+     "title": "Échographie Doppler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chographie_Doppler",
+     "selected": true
+    },
+    {
+     "title": "Coronarographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coronarographie",
+     "selected": true
+    },
+    {
+     "title": "Angiographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angiographie",
+     "selected": true
+    },
+    {
+     "title": "Cathétérisme cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9t%C3%A9risme_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Werner Forssmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Werner_Forssmann",
+     "selected": true
+    },
+    {
+     "title": "André Frédéric Cournand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Fr%C3%A9d%C3%A9ric_Cournand",
+     "selected": true
+    },
+    {
+     "title": "Dickinson Richards",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dickinson_Richards",
+     "selected": true
+    },
+    {
+     "title": "IRM cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/IRM_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Troponine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troponine",
+     "selected": true
+    },
+    {
+     "title": "Cardiofréquencemètre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardiofr%C3%A9quencem%C3%A8tre",
+     "selected": true
+    },
+    {
+     "title": "Oxymétrie colorimétrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxym%C3%A9trie_colorim%C3%A9trique",
+     "selected": true
+    },
+    {
+     "title": "Willem Einthoven",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Willem_Einthoven",
+     "selected": true
+    },
+    {
+     "title": "Étienne-Jules Marey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne-Jules_Marey",
+     "selected": true
+    },
+    {
+     "title": "Sphygmographe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphygmographe",
+     "selected": true
+    },
+    {
+     "title": "Scipione Riva-Rocci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scipione_Riva-Rocci",
+     "selected": true
+    },
+    {
+     "title": "Nikolaï Korotkov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nikola%C3%AF_Korotkov",
+     "selected": true
+    },
+    {
+     "title": "Réanimation cardiopulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9animation_cardiopulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Défibrillation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fibrillation",
+     "selected": true
+    },
+    {
+     "title": "Défibrillateur automatisé externe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fibrillateur_automatis%C3%A9_externe",
+     "selected": true
+    },
+    {
+     "title": "Défibrillateur automatique implantable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fibrillateur_automatique_implantable",
+     "selected": true
+    },
+    {
+     "title": "Stimulateur cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stimulateur_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Wilson Greatbatch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilson_Greatbatch",
+     "selected": true
+    },
+    {
+     "title": "Angioplastie coronaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angioplastie_coronaire",
+     "selected": true
+    },
+    {
+     "title": "Endoprothèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endoproth%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Andreas Gruentzig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andreas_Gruentzig",
+     "selected": true
+    },
+    {
+     "title": "Pontage coronarien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pontage_coronarien",
+     "selected": true
+    },
+    {
+     "title": "René Favaloro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Favaloro",
+     "selected": true
+    },
+    {
+     "title": "Chirurgie cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chirurgie_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Circulation extracorporelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circulation_extracorporelle",
+     "selected": true
+    },
+    {
+     "title": "Oxygénation par membrane extracorporelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxyg%C3%A9nation_par_membrane_extracorporelle",
+     "selected": true
+    },
+    {
+     "title": "John Heysham Gibbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Heysham_Gibbon",
+     "selected": true
+    },
+    {
+     "title": "C. Walton Lillehei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C._Walton_Lillehei",
+     "selected": true
+    },
+    {
+     "title": "Alfred Blalock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Blalock",
+     "selected": true
+    },
+    {
+     "title": "Vivien Thomas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vivien_Thomas",
+     "selected": true
+    },
+    {
+     "title": "Helen Taussig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helen_Taussig",
+     "selected": true
+    },
+    {
+     "title": "Alain Cribier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Cribier",
+     "selected": true
+    },
+    {
+     "title": "Alain Carpentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Carpentier",
+     "selected": true
+    },
+    {
+     "title": "Carmat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carmat",
+     "selected": true
+    },
+    {
+     "title": "Cœur artificiel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur_artificiel",
+     "selected": true
+    },
+    {
+     "title": "Transplantation cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transplantation_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Christiaan Barnard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christiaan_Barnard",
+     "selected": true
+    },
+    {
+     "title": "Christian Cabrol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Cabrol",
+     "selected": true
+    },
+    {
+     "title": "Michael E. DeBakey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_E._DeBakey",
+     "selected": true
+    },
+    {
+     "title": "Bêta-bloquant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%AAta-bloquant",
+     "selected": true
+    },
+    {
+     "title": "James Whyte Black",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Whyte_Black",
+     "selected": true
+    },
+    {
+     "title": "Inhibiteur de l'enzyme de conversion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inhibiteur_de_l%27enzyme_de_conversion",
+     "selected": true
+    },
+    {
+     "title": "Diurétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diur%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Statine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statine",
+     "selected": true
+    },
+    {
+     "title": "Acide acétylsalicylique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_ac%C3%A9tylsalicylique",
+     "selected": true
+    },
+    {
+     "title": "Coumaphène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coumaph%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Nitroglycérine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nitroglyc%C3%A9rine",
+     "selected": true
+    },
+    {
+     "title": "Digitoxine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digitoxine",
+     "selected": true
+    },
+    {
+     "title": "William Withering",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Withering",
+     "selected": true
+    },
+    {
+     "title": "Digitalis purpurea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digitalis_purpurea",
+     "selected": true
+    },
+    {
+     "title": "Antiarythmique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antiarythmique",
+     "selected": true
+    },
+    {
+     "title": "Thrombolyse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thrombolyse",
+     "selected": true
+    },
+    {
+     "title": "Réadaptation cardiaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9adaptation_cardiaque",
+     "selected": true
+    },
+    {
+     "title": "Contention élastique des membres inférieurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contention_%C3%A9lastique_des_membres_inf%C3%A9rieurs",
+     "selected": true
+    },
+    {
+     "title": "Antihypertenseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antihypertenseur",
+     "selected": true
+    },
+    {
+     "title": "Régime méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Activité physique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Activit%C3%A9_physique",
+     "selected": true
+    },
+    {
+     "title": "William Harvey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Harvey",
+     "selected": true
+    },
+    {
+     "title": "Exercitatio Anatomica de Motu Cordis et Sanguinis in Animalibus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exercitatio_Anatomica_de_Motu_Cordis_et_Sanguinis_in_Animalibus",
+     "selected": true
+    },
+    {
+     "title": "Claude Galien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Galien",
+     "selected": true
+    },
+    {
+     "title": "Hippocrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippocrate",
+     "selected": true
+    },
+    {
+     "title": "Aristote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristote",
+     "selected": true
+    },
+    {
+     "title": "Érasistrate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rasistrate",
+     "selected": true
+    },
+    {
+     "title": "Praxagoras de Cos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Praxagoras_de_Cos",
+     "selected": true
+    },
+    {
+     "title": "Ibn al-Nafis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ibn_al-Nafis",
+     "selected": true
+    },
+    {
+     "title": "Michel Servet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Servet",
+     "selected": true
+    },
+    {
+     "title": "Realdo Colombo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Realdo_Colombo",
+     "selected": true
+    },
+    {
+     "title": "Andrea Cesalpino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrea_Cesalpino",
+     "selected": true
+    },
+    {
+     "title": "André Vésale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_V%C3%A9sale",
+     "selected": true
+    },
+    {
+     "title": "Léonard de Vinci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Marcello Malpighi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcello_Malpighi",
+     "selected": true
+    },
+    {
+     "title": "Jean Riolan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Riolan",
+     "selected": true
+    },
+    {
+     "title": "René Descartes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+     "selected": true
+    },
+    {
+     "title": "Jean Pecquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Pecquet",
+     "selected": true
+    },
+    {
+     "title": "Raymond Vieussens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raymond_Vieussens",
+     "selected": true
+    },
+    {
+     "title": "Stephen Hales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stephen_Hales",
+     "selected": true
+    },
+    {
+     "title": "Jean Baptiste Denis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Baptiste_Denis",
+     "selected": true
+    },
+    {
+     "title": "Jean-Nicolas Corvisart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Nicolas_Corvisart",
+     "selected": true
+    },
+    {
+     "title": "Leopold Auenbrugger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leopold_Auenbrugger",
+     "selected": true
+    },
+    {
+     "title": "William Heberden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Heberden",
+     "selected": true
+    },
+    {
+     "title": "Jean-Léonard-Marie Poiseuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-L%C3%A9onard-Marie_Poiseuille",
+     "selected": true
+    },
+    {
+     "title": "Claude Bernard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Bernard",
+     "selected": true
+    },
+    {
+     "title": "Carl Ludwig",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carl_Ludwig",
+     "selected": true
+    },
+    {
+     "title": "Ernest Starling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernest_Starling",
+     "selected": true
+    },
+    {
+     "title": "Jan Evangelista Purkinje",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jan_Evangelista_Purkinje",
+     "selected": true
+    },
+    {
+     "title": "Karl Landsteiner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_Landsteiner",
+     "selected": true
+    },
+    {
+     "title": "Théorie des humeurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_humeurs",
+     "selected": true
+    },
+    {
+     "title": "Hirudo medicinalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hirudo_medicinalis",
+     "selected": true
+    },
+    {
+     "title": "Médecine dans l'Égypte antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_dans_l%27%C3%89gypte_antique",
+     "selected": true
+    },
+    {
+     "title": "Papyrus Ebers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papyrus_Ebers",
+     "selected": true
+    },
+    {
+     "title": "Pierre Carle Édouard Potain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Carle_%C3%89douard_Potain",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Bouillaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Bouillaud",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de cardiologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_cardiologie",
+     "selected": true
+    },
+    {
+     "title": "Bernard Lown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Lown",
+     "selected": true
+    },
+    {
+     "title": "Symbolique du cœur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symbolique_du_c%C5%93ur",
+     "selected": true
+    },
+    {
+     "title": "Sacré-Cœur de Jésus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur_de_J%C3%A9sus",
+     "selected": true
+    },
+    {
+     "title": "Basilique du Sacré-Cœur de Montmartre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre",
+     "selected": true
+    },
+    {
+     "title": "Ex-voto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ex-voto",
+     "selected": true
+    },
+    {
+     "title": "Saint-Valentin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Valentin",
+     "selected": true
+    },
+    {
+     "title": "Pesée des âmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pes%C3%A9e_des_%C3%A2mes",
+     "selected": true
+    },
+    {
+     "title": "Cardiotaphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardiotaphe",
+     "selected": true
+    },
+    {
+     "title": "Tripartition du corps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tripartition_du_corps",
+     "selected": true
+    },
+    {
+     "title": "Écrin du cœur d'Anne de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89crin_du_c%C5%93ur_d%27Anne_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Amour courtois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amour_courtois",
+     "selected": true
+    },
+    {
+     "title": "Le Cœur révélateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_C%C5%93ur_r%C3%A9v%C3%A9lateur",
+     "selected": true
+    },
+    {
+     "title": "Cœur de chien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur_de_chien",
+     "selected": true
+    },
+    {
+     "title": "Janvier de Bénévent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Janvier_de_B%C3%A9n%C3%A9vent",
+     "selected": true
+    },
+    {
+     "title": "Sacrifice humain chez les Aztèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacrifice_humain_chez_les_Azt%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Coup de foudre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coup_de_foudre",
+     "selected": true
+    },
+    {
+     "title": "Réparer les vivants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9parer_les_vivants",
+     "selected": true
+    },
+    {
+     "title": "Cœur mangé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C5%93ur_mang%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Chagrin d'amour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chagrin_d%27amour",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le cœur, une pompe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cœur",
+      "fr:title:cœur humain",
+      "fr:title:myocarde",
+      "fr:title:endocarde",
+      "fr:title:péricarde",
+      "fr:title:atrium (anatomie)",
+      "fr:title:ventricule cardiaque",
+      "fr:title:valve cardiaque",
+      "fr:title:valve atrio-ventriculaire gauche",
+      "fr:title:valve aortique",
+      "fr:title:valve atrio-ventriculaire droite",
+      "fr:title:valve du tronc pulmonaire",
+      "fr:title:artère coronaire",
+      "fr:title:nœud sinu-atrial",
+      "fr:title:nœud atrioventriculaire",
+      "fr:title:faisceau atrio-ventriculaire",
+      "fr:title:réseau de purkinje",
+      "fr:title:système de conduction du cœur",
+      "fr:title:cardiomyocyte",
+      "fr:title:cycle cardiaque",
+      "fr:title:systole",
+      "fr:title:diastole",
+      "fr:title:fraction d'éjection",
+      "fr:title:débit cardiaque",
+      "fr:title:fréquence cardiaque",
+      "fr:title:variabilité de la fréquence cardiaque",
+      "fr:title:loi de frank-starling",
+      "fr:title:développement du cœur",
+      "fr:title:foramen ovale du cœur",
+      "fr:title:facteur atrial natriurétique",
+      "fr:title:potentiel d'action cardiaque"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les vaisseaux et la circulation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:appareil cardiovasculaire",
+      "fr:title:vaisseau sanguin",
+      "fr:title:artère",
+      "fr:title:veine",
+      "fr:title:capillaire sanguin",
+      "fr:title:artériole",
+      "fr:title:veinule",
+      "fr:title:endothélium",
+      "fr:title:aorte",
+      "fr:title:arc de l'aorte",
+      "fr:title:aorte abdominale",
+      "fr:title:artère carotide commune",
+      "fr:title:artère pulmonaire",
+      "fr:title:artère fémorale",
+      "fr:title:veine cave inférieure",
+      "fr:title:veine pulmonaire",
+      "fr:title:veine porte",
+      "fr:title:veine saphène",
+      "fr:title:circulation pulmonaire",
+      "fr:title:circulation systémique",
+      "fr:title:circulation fœtale",
+      "fr:title:canal artériel",
+      "fr:title:cordon ombilical",
+      "fr:title:cercle artériel du cerveau",
+      "fr:title:microcirculation",
+      "fr:title:système lymphatique",
+      "fr:title:vaisseau lymphatique",
+      "fr:title:lymphe",
+      "fr:title:vasoconstriction",
+      "fr:title:baroréflexe",
+      "fr:title:retour veineux",
+      "fr:title:hémodynamique",
+      "fr:title:écoulement de poiseuille",
+      "fr:title:pression artérielle",
+      "fr:title:pouls",
+      "fr:title:système rénine-angiotensine-aldostérone",
+      "fr:title:monoxyde d'azote",
+      "fr:title:branchie",
+      "fr:title:hémolymphe"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le sang",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sang",
+      "fr:title:plasma sanguin",
+      "fr:title:érythrocyte",
+      "fr:title:leucocyte",
+      "fr:title:thrombocyte",
+      "fr:title:hémoglobine",
+      "fr:title:hématopoïèse",
+      "fr:title:érythropoïèse",
+      "fr:title:érythropoïétine",
+      "fr:title:moelle osseuse",
+      "fr:title:coagulation sanguine",
+      "fr:title:hémostase",
+      "fr:title:fibrine",
+      "fr:title:fibrinogène",
+      "fr:title:groupe sanguin",
+      "fr:title:système abo",
+      "fr:title:système rhésus",
+      "fr:title:transfusion sanguine",
+      "fr:title:don de sang",
+      "fr:title:hématologie",
+      "fr:title:hémogramme",
+      "fr:title:prélèvement sanguin",
+      "fr:title:volémie",
+      "fr:title:anémie",
+      "fr:title:hémophilie",
+      "fr:title:drépanocytose",
+      "fr:title:leucémie",
+      "fr:title:substitut sanguin",
+      "fr:title:établissement français du sang",
+      "fr:title:anticoagulant",
+      "fr:title:héparine",
+      "fr:title:hémorragie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les maladies du cœur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cardiologie",
+      "fr:title:maladie cardiovasculaire",
+      "fr:title:infarctus du myocarde",
+      "fr:title:angine de poitrine",
+      "fr:title:maladie coronarienne",
+      "fr:title:insuffisance cardiaque chez l'humain",
+      "fr:title:œdème aigu du poumon",
+      "fr:title:trouble du rythme cardiaque",
+      "fr:title:fibrillation atriale",
+      "fr:title:fibrillation ventriculaire",
+      "fr:title:tachycardie",
+      "fr:title:bradycardie",
+      "fr:title:palpitation",
+      "fr:title:bloc atrio-ventriculaire",
+      "fr:title:syndrome de wolff-parkinson-white",
+      "fr:title:syndrome du qt long",
+      "fr:title:arrêt cardiorespiratoire",
+      "fr:title:cardiomyopathie",
+      "fr:title:syndrome de tako-tsubo",
+      "fr:title:myocardite",
+      "fr:title:endocardite",
+      "fr:title:péricardite",
+      "fr:title:tamponnade cardiaque",
+      "fr:title:valvulopathie cardiaque",
+      "fr:title:rétrécissement aortique",
+      "fr:title:insuffisance mitrale",
+      "fr:title:souffle cardiaque",
+      "fr:title:rhumatisme articulaire aigu",
+      "fr:title:cardiopathie congénitale",
+      "fr:title:tétralogie de fallot",
+      "fr:title:communication interventriculaire",
+      "fr:title:choc cardiogénique",
+      "fr:title:maladie de chagas"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les maladies des vaisseaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hypertension artérielle",
+      "fr:title:hypotension artérielle",
+      "fr:title:athérosclérose",
+      "fr:title:anévrisme",
+      "fr:title:dissection aortique",
+      "fr:title:artériopathie oblitérante des membres inférieurs",
+      "fr:title:accident vasculaire cérébral",
+      "fr:title:accident ischémique transitoire",
+      "fr:title:thrombose veineuse profonde",
+      "fr:title:embolie pulmonaire",
+      "fr:title:varice",
+      "fr:title:insuffisance veineuse",
+      "fr:title:hypertension artérielle pulmonaire",
+      "fr:title:vascularite",
+      "fr:title:syndrome de raynaud",
+      "fr:title:syndrome de marfan",
+      "fr:title:ischémie",
+      "fr:title:syndrome métabolique",
+      "fr:title:hypercholestérolémie",
+      "fr:title:cholestérol",
+      "fr:title:tabagisme",
+      "fr:title:facteur de risque cardiovasculaire",
+      "fr:title:sédentarité",
+      "fr:title:étude de framingham",
+      "fr:title:prééclampsie",
+      "fr:title:angiologie"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Écouter, mesurer, voir le cœur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:stéthoscope",
+      "fr:title:auscultation",
+      "fr:title:rené laennec",
+      "fr:title:tensiomètre",
+      "fr:title:électrocardiographie",
+      "fr:title:épreuve d'effort",
+      "fr:title:holter cardiaque",
+      "fr:title:norman holter",
+      "fr:title:échocardiographie",
+      "fr:title:échographie doppler",
+      "fr:title:coronarographie",
+      "fr:title:angiographie",
+      "fr:title:cathétérisme cardiaque",
+      "fr:title:werner forssmann",
+      "fr:title:andré frédéric cournand",
+      "fr:title:dickinson richards",
+      "fr:title:irm cardiaque",
+      "fr:title:troponine",
+      "fr:title:cardiofréquencemètre",
+      "fr:title:oxymétrie colorimétrique",
+      "fr:title:willem einthoven",
+      "fr:title:étienne-jules marey",
+      "fr:title:sphygmographe",
+      "fr:title:scipione riva-rocci",
+      "fr:title:nikolaï korotkov"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Soigner et opérer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:réanimation cardiopulmonaire",
+      "fr:title:défibrillation",
+      "fr:title:défibrillateur automatisé externe",
+      "fr:title:défibrillateur automatique implantable",
+      "fr:title:stimulateur cardiaque",
+      "fr:title:wilson greatbatch",
+      "fr:title:angioplastie coronaire",
+      "fr:title:endoprothèse",
+      "fr:title:andreas gruentzig",
+      "fr:title:pontage coronarien",
+      "fr:title:rené favaloro",
+      "fr:title:chirurgie cardiaque",
+      "fr:title:circulation extracorporelle",
+      "fr:title:oxygénation par membrane extracorporelle",
+      "fr:title:john heysham gibbon",
+      "fr:title:c. walton lillehei",
+      "fr:title:alfred blalock",
+      "fr:title:vivien thomas",
+      "fr:title:helen taussig",
+      "fr:title:alain cribier",
+      "fr:title:alain carpentier",
+      "fr:title:carmat",
+      "fr:title:cœur artificiel",
+      "fr:title:transplantation cardiaque",
+      "fr:title:christiaan barnard",
+      "fr:title:christian cabrol",
+      "fr:title:michael e. debakey",
+      "fr:title:bêta-bloquant",
+      "fr:title:james whyte black",
+      "fr:title:inhibiteur de l'enzyme de conversion",
+      "fr:title:diurétique",
+      "fr:title:statine",
+      "fr:title:acide acétylsalicylique",
+      "fr:title:coumaphène",
+      "fr:title:nitroglycérine",
+      "fr:title:digitoxine",
+      "fr:title:william withering",
+      "fr:title:digitalis purpurea",
+      "fr:title:antiarythmique",
+      "fr:title:thrombolyse",
+      "fr:title:réadaptation cardiaque",
+      "fr:title:contention élastique des membres inférieurs",
+      "fr:title:antihypertenseur",
+      "fr:title:régime méditerranéen",
+      "fr:title:activité physique"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "De Galien à Harvey, l'histoire d'une découverte",
+     "level": 1,
+     "article_keys": [
+      "fr:title:william harvey",
+      "fr:title:exercitatio anatomica de motu cordis et sanguinis in animalibus",
+      "fr:title:claude galien",
+      "fr:title:hippocrate",
+      "fr:title:aristote",
+      "fr:title:érasistrate",
+      "fr:title:praxagoras de cos",
+      "fr:title:ibn al-nafis",
+      "fr:title:michel servet",
+      "fr:title:realdo colombo",
+      "fr:title:andrea cesalpino",
+      "fr:title:andré vésale",
+      "fr:title:léonard de vinci",
+      "fr:title:marcello malpighi",
+      "fr:title:jean riolan",
+      "fr:title:rené descartes",
+      "fr:title:jean pecquet",
+      "fr:title:raymond vieussens",
+      "fr:title:stephen hales",
+      "fr:title:jean baptiste denis",
+      "fr:title:jean-nicolas corvisart",
+      "fr:title:leopold auenbrugger",
+      "fr:title:william heberden",
+      "fr:title:jean-léonard-marie poiseuille",
+      "fr:title:claude bernard",
+      "fr:title:carl ludwig",
+      "fr:title:ernest starling",
+      "fr:title:jan evangelista purkinje",
+      "fr:title:karl landsteiner",
+      "fr:title:théorie des humeurs",
+      "fr:title:hirudo medicinalis",
+      "fr:title:médecine dans l'égypte antique",
+      "fr:title:papyrus ebers",
+      "fr:title:pierre carle édouard potain",
+      "fr:title:jean-baptiste bouillaud",
+      "fr:title:fédération française de cardiologie",
+      "fr:title:bernard lown"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Le cœur des hommes et des symboles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:symbolique du cœur",
+      "fr:title:sacré-cœur de jésus",
+      "fr:title:basilique du sacré-cœur de montmartre",
+      "fr:title:ex-voto",
+      "fr:title:saint-valentin",
+      "fr:title:pesée des âmes",
+      "fr:title:cardiotaphe",
+      "fr:title:tripartition du corps",
+      "fr:title:écrin du cœur d'anne de bretagne",
+      "fr:title:amour courtois",
+      "fr:title:le cœur révélateur",
+      "fr:title:cœur de chien",
+      "fr:title:janvier de bénévent",
+      "fr:title:sacrifice humain chez les aztèques",
+      "fr:title:coup de foudre",
+      "fr:title:réparer les vivants",
+      "fr:title:cœur mangé",
+      "fr:title:chagrin d'amour"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cœur",
+    "fr:title:cœur humain",
+    "fr:title:myocarde",
+    "fr:title:endocarde",
+    "fr:title:péricarde",
+    "fr:title:atrium (anatomie)",
+    "fr:title:ventricule cardiaque",
+    "fr:title:valve cardiaque",
+    "fr:title:valve atrio-ventriculaire gauche",
+    "fr:title:valve aortique",
+    "fr:title:valve atrio-ventriculaire droite",
+    "fr:title:valve du tronc pulmonaire",
+    "fr:title:artère coronaire",
+    "fr:title:nœud sinu-atrial",
+    "fr:title:nœud atrioventriculaire",
+    "fr:title:faisceau atrio-ventriculaire",
+    "fr:title:réseau de purkinje",
+    "fr:title:système de conduction du cœur",
+    "fr:title:cardiomyocyte",
+    "fr:title:cycle cardiaque",
+    "fr:title:systole",
+    "fr:title:diastole",
+    "fr:title:fraction d'éjection",
+    "fr:title:débit cardiaque",
+    "fr:title:fréquence cardiaque",
+    "fr:title:variabilité de la fréquence cardiaque",
+    "fr:title:loi de frank-starling",
+    "fr:title:développement du cœur",
+    "fr:title:foramen ovale du cœur",
+    "fr:title:facteur atrial natriurétique",
+    "fr:title:potentiel d'action cardiaque",
+    "fr:title:appareil cardiovasculaire",
+    "fr:title:vaisseau sanguin",
+    "fr:title:artère",
+    "fr:title:veine",
+    "fr:title:capillaire sanguin",
+    "fr:title:artériole",
+    "fr:title:veinule",
+    "fr:title:endothélium",
+    "fr:title:aorte",
+    "fr:title:arc de l'aorte",
+    "fr:title:aorte abdominale",
+    "fr:title:artère carotide commune",
+    "fr:title:artère pulmonaire",
+    "fr:title:artère fémorale",
+    "fr:title:veine cave inférieure",
+    "fr:title:veine pulmonaire",
+    "fr:title:veine porte",
+    "fr:title:veine saphène",
+    "fr:title:circulation pulmonaire",
+    "fr:title:circulation systémique",
+    "fr:title:circulation fœtale",
+    "fr:title:canal artériel",
+    "fr:title:cordon ombilical",
+    "fr:title:cercle artériel du cerveau",
+    "fr:title:microcirculation",
+    "fr:title:système lymphatique",
+    "fr:title:vaisseau lymphatique",
+    "fr:title:lymphe",
+    "fr:title:vasoconstriction",
+    "fr:title:baroréflexe",
+    "fr:title:retour veineux",
+    "fr:title:hémodynamique",
+    "fr:title:écoulement de poiseuille",
+    "fr:title:pression artérielle",
+    "fr:title:pouls",
+    "fr:title:système rénine-angiotensine-aldostérone",
+    "fr:title:monoxyde d'azote",
+    "fr:title:branchie",
+    "fr:title:hémolymphe",
+    "fr:title:sang",
+    "fr:title:plasma sanguin",
+    "fr:title:érythrocyte",
+    "fr:title:leucocyte",
+    "fr:title:thrombocyte",
+    "fr:title:hémoglobine",
+    "fr:title:hématopoïèse",
+    "fr:title:érythropoïèse",
+    "fr:title:érythropoïétine",
+    "fr:title:moelle osseuse",
+    "fr:title:coagulation sanguine",
+    "fr:title:hémostase",
+    "fr:title:fibrine",
+    "fr:title:fibrinogène",
+    "fr:title:groupe sanguin",
+    "fr:title:système abo",
+    "fr:title:système rhésus",
+    "fr:title:transfusion sanguine",
+    "fr:title:don de sang",
+    "fr:title:hématologie",
+    "fr:title:hémogramme",
+    "fr:title:prélèvement sanguin",
+    "fr:title:volémie",
+    "fr:title:anémie",
+    "fr:title:hémophilie",
+    "fr:title:drépanocytose",
+    "fr:title:leucémie",
+    "fr:title:substitut sanguin",
+    "fr:title:établissement français du sang",
+    "fr:title:anticoagulant",
+    "fr:title:héparine",
+    "fr:title:hémorragie",
+    "fr:title:cardiologie",
+    "fr:title:maladie cardiovasculaire",
+    "fr:title:infarctus du myocarde",
+    "fr:title:angine de poitrine",
+    "fr:title:maladie coronarienne",
+    "fr:title:insuffisance cardiaque chez l'humain",
+    "fr:title:œdème aigu du poumon",
+    "fr:title:trouble du rythme cardiaque",
+    "fr:title:fibrillation atriale",
+    "fr:title:fibrillation ventriculaire",
+    "fr:title:tachycardie",
+    "fr:title:bradycardie",
+    "fr:title:palpitation",
+    "fr:title:bloc atrio-ventriculaire",
+    "fr:title:syndrome de wolff-parkinson-white",
+    "fr:title:syndrome du qt long",
+    "fr:title:arrêt cardiorespiratoire",
+    "fr:title:cardiomyopathie",
+    "fr:title:syndrome de tako-tsubo",
+    "fr:title:myocardite",
+    "fr:title:endocardite",
+    "fr:title:péricardite",
+    "fr:title:tamponnade cardiaque",
+    "fr:title:valvulopathie cardiaque",
+    "fr:title:rétrécissement aortique",
+    "fr:title:insuffisance mitrale",
+    "fr:title:souffle cardiaque",
+    "fr:title:rhumatisme articulaire aigu",
+    "fr:title:cardiopathie congénitale",
+    "fr:title:tétralogie de fallot",
+    "fr:title:communication interventriculaire",
+    "fr:title:choc cardiogénique",
+    "fr:title:maladie de chagas",
+    "fr:title:hypertension artérielle",
+    "fr:title:hypotension artérielle",
+    "fr:title:athérosclérose",
+    "fr:title:anévrisme",
+    "fr:title:dissection aortique",
+    "fr:title:artériopathie oblitérante des membres inférieurs",
+    "fr:title:accident vasculaire cérébral",
+    "fr:title:accident ischémique transitoire",
+    "fr:title:thrombose veineuse profonde",
+    "fr:title:embolie pulmonaire",
+    "fr:title:varice",
+    "fr:title:insuffisance veineuse",
+    "fr:title:hypertension artérielle pulmonaire",
+    "fr:title:vascularite",
+    "fr:title:syndrome de raynaud",
+    "fr:title:syndrome de marfan",
+    "fr:title:ischémie",
+    "fr:title:syndrome métabolique",
+    "fr:title:hypercholestérolémie",
+    "fr:title:cholestérol",
+    "fr:title:tabagisme",
+    "fr:title:facteur de risque cardiovasculaire",
+    "fr:title:sédentarité",
+    "fr:title:étude de framingham",
+    "fr:title:prééclampsie",
+    "fr:title:angiologie",
+    "fr:title:stéthoscope",
+    "fr:title:auscultation",
+    "fr:title:rené laennec",
+    "fr:title:tensiomètre",
+    "fr:title:électrocardiographie",
+    "fr:title:épreuve d'effort",
+    "fr:title:holter cardiaque",
+    "fr:title:norman holter",
+    "fr:title:échocardiographie",
+    "fr:title:échographie doppler",
+    "fr:title:coronarographie",
+    "fr:title:angiographie",
+    "fr:title:cathétérisme cardiaque",
+    "fr:title:werner forssmann",
+    "fr:title:andré frédéric cournand",
+    "fr:title:dickinson richards",
+    "fr:title:irm cardiaque",
+    "fr:title:troponine",
+    "fr:title:cardiofréquencemètre",
+    "fr:title:oxymétrie colorimétrique",
+    "fr:title:willem einthoven",
+    "fr:title:étienne-jules marey",
+    "fr:title:sphygmographe",
+    "fr:title:scipione riva-rocci",
+    "fr:title:nikolaï korotkov",
+    "fr:title:réanimation cardiopulmonaire",
+    "fr:title:défibrillation",
+    "fr:title:défibrillateur automatisé externe",
+    "fr:title:défibrillateur automatique implantable",
+    "fr:title:stimulateur cardiaque",
+    "fr:title:wilson greatbatch",
+    "fr:title:angioplastie coronaire",
+    "fr:title:endoprothèse",
+    "fr:title:andreas gruentzig",
+    "fr:title:pontage coronarien",
+    "fr:title:rené favaloro",
+    "fr:title:chirurgie cardiaque",
+    "fr:title:circulation extracorporelle",
+    "fr:title:oxygénation par membrane extracorporelle",
+    "fr:title:john heysham gibbon",
+    "fr:title:c. walton lillehei",
+    "fr:title:alfred blalock",
+    "fr:title:vivien thomas",
+    "fr:title:helen taussig",
+    "fr:title:alain cribier",
+    "fr:title:alain carpentier",
+    "fr:title:carmat",
+    "fr:title:cœur artificiel",
+    "fr:title:transplantation cardiaque",
+    "fr:title:christiaan barnard",
+    "fr:title:christian cabrol",
+    "fr:title:michael e. debakey",
+    "fr:title:bêta-bloquant",
+    "fr:title:james whyte black",
+    "fr:title:inhibiteur de l'enzyme de conversion",
+    "fr:title:diurétique",
+    "fr:title:statine",
+    "fr:title:acide acétylsalicylique",
+    "fr:title:coumaphène",
+    "fr:title:nitroglycérine",
+    "fr:title:digitoxine",
+    "fr:title:william withering",
+    "fr:title:digitalis purpurea",
+    "fr:title:antiarythmique",
+    "fr:title:thrombolyse",
+    "fr:title:réadaptation cardiaque",
+    "fr:title:contention élastique des membres inférieurs",
+    "fr:title:antihypertenseur",
+    "fr:title:régime méditerranéen",
+    "fr:title:activité physique",
+    "fr:title:william harvey",
+    "fr:title:exercitatio anatomica de motu cordis et sanguinis in animalibus",
+    "fr:title:claude galien",
+    "fr:title:hippocrate",
+    "fr:title:aristote",
+    "fr:title:érasistrate",
+    "fr:title:praxagoras de cos",
+    "fr:title:ibn al-nafis",
+    "fr:title:michel servet",
+    "fr:title:realdo colombo",
+    "fr:title:andrea cesalpino",
+    "fr:title:andré vésale",
+    "fr:title:léonard de vinci",
+    "fr:title:marcello malpighi",
+    "fr:title:jean riolan",
+    "fr:title:rené descartes",
+    "fr:title:jean pecquet",
+    "fr:title:raymond vieussens",
+    "fr:title:stephen hales",
+    "fr:title:jean baptiste denis",
+    "fr:title:jean-nicolas corvisart",
+    "fr:title:leopold auenbrugger",
+    "fr:title:william heberden",
+    "fr:title:jean-léonard-marie poiseuille",
+    "fr:title:claude bernard",
+    "fr:title:carl ludwig",
+    "fr:title:ernest starling",
+    "fr:title:jan evangelista purkinje",
+    "fr:title:karl landsteiner",
+    "fr:title:théorie des humeurs",
+    "fr:title:hirudo medicinalis",
+    "fr:title:médecine dans l'égypte antique",
+    "fr:title:papyrus ebers",
+    "fr:title:pierre carle édouard potain",
+    "fr:title:jean-baptiste bouillaud",
+    "fr:title:fédération française de cardiologie",
+    "fr:title:bernard lown",
+    "fr:title:symbolique du cœur",
+    "fr:title:sacré-cœur de jésus",
+    "fr:title:basilique du sacré-cœur de montmartre",
+    "fr:title:ex-voto",
+    "fr:title:saint-valentin",
+    "fr:title:pesée des âmes",
+    "fr:title:cardiotaphe",
+    "fr:title:tripartition du corps",
+    "fr:title:écrin du cœur d'anne de bretagne",
+    "fr:title:amour courtois",
+    "fr:title:le cœur révélateur",
+    "fr:title:cœur de chien",
+    "fr:title:janvier de bénévent",
+    "fr:title:sacrifice humain chez les aztèques",
+    "fr:title:coup de foudre",
+    "fr:title:réparer les vivants",
+    "fr:title:cœur mangé",
+    "fr:title:chagrin d'amour"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:2023_Stetoskop.jpg",
+    "title": "2023_Stetoskop.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pacemaker_GuidantMeridianSR.jpg",
+    "title": "Pacemaker_GuidantMeridianSR.jpg"
+   }
+  }
+ ]
+}
