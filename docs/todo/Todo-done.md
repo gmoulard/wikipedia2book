@@ -7,6 +7,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 | Lot | Titre | Actions | Dépend de |
 |-----|-------|---------|-----------|
 | LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun |
+| LOT-2 | Livres mécanique et navigation à la voile | TODO-30dec26-00:14-120, TODO-30dec26-00:14-882, TODO-30dec26-00:14-750, TODO-30dec26-00:14-796 | aucun |
 
 ## 0. Suivi et statistiques
 
