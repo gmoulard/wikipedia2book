@@ -1006,6 +1006,42 @@ The 250 refusals at 500 are HTTP 503 responses from the Toolforge platform, sent
 * **Link to the PDF.** `POST /api/pdf/link` (a `Project` book, `language`, `volume`) returns `{"url": …}`, the address `GET /api/pdf/from-link?language=…&book=…`, which generates the PDF when it is opened. `book` is the whole book (`app/book_link.py`): JSON without the default values or the unselected articles, compressed by zlib, in URL-safe base64. 8,000 characters at most (the Toolforge proxy refuses an address of 16,000 characters), about 250 articles with chapters; decompression limited to 1 MB; images and documents by address only; HTTP 422 otherwise. The access log of the server does not write the content of the link. The book of a link goes through the same validation and limits as `POST /api/pdf`.
 * **Memory.** The SDK (about 25 MB) is loaded only by the server process, not by the generation processes.
 
+### 1.15 Library books (`scripts/books/`)
+
+`scripts/books/books.py` builds a `docs/books/` book in the 5 languages from a definition file kept outside the repository (article lists and texts); `scripts/books/browser.js` opens it in Chromium. Usage: `python scripts/books/books.py <command> <definition.py>`, in this order:
+
+* `resolve`: looks up each English title on Wikipedia, then its article in the other languages through Wikidata; prints the titles left out (missing, disambiguation pages, redirects to a section, under 1,200 bytes). One request at a time per site, answers kept in `cache/` next to the definition, waits on HTTP 429 and 503.
+* `poem` (`--language`): prints the poem read from Wikisource, with each page break marked `§`, to proofread the stanzas. Without `start`, the whole page is printed.
+* `build`: writes the JSON and YAML files, the card of the theme page and the count of the portal. Run again, it replaces the book and its card without duplicating anything. The introduction must be 300 to 350 words long.
+* `check`: `Project` model, titles verified by `resolve`, identical JSON and YAML, no markup in the texts, introduction on a single page (WeasyPrint rendering, only where it is installed).
+* `open`: opens the 5 books through their **Open** button with the local files, without a server; `live`: same check on the published site.
+* `close`: closes the TODO action once `live` has succeeded (`[~]` line and sheet).
+
+Definition file:
+
+```python
+BOOK = {
+    "todo": "TODO-30dec26-00:25-478",
+    "theme": "history",
+    "cover": "Cover photo.jpg",
+    "back": "Last page photo.jpg",
+    "chapters": ["American Civil War; Slavery in the United States", "Abraham Lincoln; Fort Sumter"],
+    "extra": {"fr": {2: "Expédition du Mexique"}},
+    "drop": {"all": "Preston Brooks", "fr": "Aparcería"},
+    "languages": {
+        "fr": {
+            "title": "…", "slug": "…", "subtitle": "…", "note": "…",
+            "chapters": ["…", "…"],
+            "about": "…", "plan": "…", "pictures": "…", "limits": "…",
+            "poem": {"page": "…", "title": "…", "start": "…"},
+        },
+        "en": {}, "es": {}, "it": {}, "de": {},
+    },
+}
+```
+
+`chapters` holds the English titles, one text per chapter; `extra`, the titles specific to a language, by chapter number; `drop`, the titles to remove; the 5 languages have the same form as `fr`. Optional fields of the poem: `end` (text to stop at), `replace` (pairs of corrections), `stanzas` (first words of the stanzas that follow a page break), `stanza_lines` (number of lines per stanza).
+
 ## 2\. Security and robustness
 
 The software currently implements:
@@ -1141,6 +1177,8 @@ Wikipedia2Book/
 │   ├── toolviews_chart.py
 │   ├── benchmark.py
 │   ├── benchmark_table.py      (benchmark results table, section 1.11)
+│   ├── books/books.py          (builds and checks the docs/books books, section 1.15)
+│   ├── books/browser.js        (checks the books in Chromium, locally and on the published site)
 │   ├── limit_check.py
 │   └── perf/                  (scenarios.json, reference.json)
 │
@@ -1167,6 +1205,7 @@ Wikipedia2Book/
 │   ├── test_toolviews_chart.py
 │   ├── test_benchmark.py
 │   ├── test_benchmark_table.py
+│   ├── test_books.py
 │   ├── test_limit_check.py
 │   ├── test_security.py
 │   ├── test_android.py

@@ -1006,6 +1006,42 @@ Les 250 refus à 500 sont des réponses HTTP 503 de la plateforme Toolforge, ém
 * **Lien vers le PDF.** `POST /api/pdf/link` (un livre `Project`, `language`, `volume`) rend `{"url": …}`, l'adresse `GET /api/pdf/from-link?language=…&book=…`, qui génère le PDF quand on l'ouvre. `book` est le livre entier (`app/book_link.py`) : JSON sans les valeurs par défaut ni les articles non sélectionnés, compressé par zlib, en base64 pour adresses. 8 000 caractères au plus (le proxy de Toolforge refuse une adresse de 16 000 caractères), soit environ 250 articles avec chapitres ; décompression bornée à 1 Mo ; images et documents par adresse seulement ; HTTP 422 sinon. Le journal d'accès du serveur n'écrit pas le contenu du lien. Le livre d'un lien passe par les mêmes validations et limites que `POST /api/pdf`.
 * **Mémoire.** Le SDK (environ 25 Mo) n'est chargé que par le processus du serveur, pas par ceux de génération.
 
+### 1.15 Livres de la bibliothèque (`scripts/books/`)
+
+`scripts/books/books.py` construit un livre de `docs/books/` dans les 5 langues à partir d'un fichier de définition gardé hors du dépôt (listes d'articles et textes) ; `scripts/books/browser.js` l'ouvre dans Chromium. Usage : `python scripts/books/books.py <commande> <définition.py>`, dans cet ordre :
+
+* `resolve` : cherche chaque titre anglais sur Wikipédia, puis son article dans les autres langues par Wikidata ; affiche les titres écartés (absents, homonymies, redirections vers une section, moins de 1 200 octets). Une requête à la fois par site, réponses gardées dans `cache/` à côté de la définition, attente sur HTTP 429 et 503.
+* `poem` (`--language`) : affiche le poème lu sur Wikisource, chaque saut de page marqué `§`, pour relire les strophes. Sans `start`, toute la page est affichée.
+* `build` : écrit le JSON et le YAML, la carte de la page de thème et le compteur du portail. Relancé, il remplace le livre et sa carte sans rien doubler. L'introduction doit faire 300 à 350 mots.
+* `check` : modèle `Project`, titres vérifiés par `resolve`, JSON et YAML identiques, aucune balise dans les textes, introduction sur une seule page (rendu WeasyPrint, seulement là où il est installé).
+* `open` : ouvre les 5 livres par leur bouton **Open** avec les fichiers locaux, sans serveur ; `live` : même contrôle sur le site publié.
+* `close` : clôt l'action du TODO une fois `live` réussi (ligne `[~]` et fiche).
+
+Fichier de définition :
+
+```python
+BOOK = {
+    "todo": "TODO-30dec26-00:25-478",
+    "theme": "history",
+    "cover": "Cover photo.jpg",
+    "back": "Last page photo.jpg",
+    "chapters": ["American Civil War; Slavery in the United States", "Abraham Lincoln; Fort Sumter"],
+    "extra": {"fr": {2: "Expédition du Mexique"}},
+    "drop": {"all": "Preston Brooks", "fr": "Aparcería"},
+    "languages": {
+        "fr": {
+            "title": "…", "slug": "…", "subtitle": "…", "note": "…",
+            "chapters": ["…", "…"],
+            "about": "…", "plan": "…", "pictures": "…", "limits": "…",
+            "poem": {"page": "…", "title": "…", "start": "…"},
+        },
+        "en": {}, "es": {}, "it": {}, "de": {},
+    },
+}
+```
+
+`chapters` porte les titres anglais, un texte par chapitre ; `extra`, les titres propres à une langue, par numéro de chapitre ; `drop`, les titres à retirer ; les 5 langues ont la même forme que `fr`. Champs facultatifs du poème : `end` (texte où s'arrêter), `replace` (paires de corrections), `stanzas` (débuts des strophes placées après un saut de page), `stanza_lines` (nombre de vers par strophe).
+
 ## 2\. Sécurité et robustesse
 
 Le logiciel met en œuvre aujourd'hui :
@@ -1141,6 +1177,8 @@ Wikipedia2Book/
 │   ├── toolviews_chart.py
 │   ├── benchmark.py
 │   ├── benchmark_table.py      (tableau des résultats du benchmark, section 1.11)
+│   ├── books/books.py          (construction et contrôle des livres de docs/books, section 1.15)
+│   ├── books/browser.js        (contrôle des livres dans Chromium, local et site publié)
 │   ├── limit_check.py
 │   └── perf/                  (scenarios.json, reference.json)
 │
@@ -1167,6 +1205,7 @@ Wikipedia2Book/
 │   ├── test_toolviews_chart.py
 │   ├── test_benchmark.py
 │   ├── test_benchmark_table.py
+│   ├── test_books.py
 │   ├── test_limit_check.py
 │   ├── test_security.py
 │   ├── test_android.py

@@ -112,6 +112,7 @@ wikipedia2book/
 │   ├── toolviews_chart.py       # Usage charts page for GitHub Pages
 │   ├── benchmark.py, benchmark/     # Benchmark run before each production release
 │   ├── benchmark_table.py       # Builds the benchmark results table of the specifications from docs/benchmark-results.csv
+│   ├── books/                   # Builds and checks the books of docs/books (section 1.15 of the technical specification)
 │   └── limit_check.py           # Limit test: largest book a deployment can generate (section 1.12 of the technical specification)
 ├── tests/                       # unittest suite (no network, WeasyPrint stubbed when missing)
 ├── .github/workflows/           # Toolforge deployment, Toolviews stats, GitHub Pages, tag check, benchmark, security, Android app, iOS app
