@@ -41,6 +41,13 @@ TEXTS = {
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
     },
+    "es": {
+        "portal": "books.es.md", "suffix": ".es", "title": "Los libros de los colaboradores", "generated_title": "Libros generados",
+        "generated": "Generado (MCP)", "wikibooks": "Wikilibros", "wikipedia": "Wikipedia", "articles": ("artículo", "artículos"),
+        "pages": ("página", "páginas"), "source": "Página de origen y autores", "open": "Abrir", "soon": "Pronto habrá libros.",
+        "photos": "Fotos", "books": ("libro", "libros"), "stats_generated": "generados", "stats_contributors": "de colaboradores",
+        "total": " en total",
+    },
 }
 PLURALS = {
     "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,

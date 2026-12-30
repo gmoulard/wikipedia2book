@@ -6,11 +6,19 @@ title: Libros
 
 <style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin:1rem 0 2rem}.card{display:flex;flex-direction:column;border:1px solid #d9dfe0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08);background:#fff;color:#1d2927}.card img,.card .nophoto{width:100%;height:130px;flex:none;object-fit:cover;display:block;background:#cfdedb}.card h4{margin:.6rem .7rem .3rem;font-size:.95rem;line-height:1.3;color:#1d2927}.card p{margin:.3rem .7rem .6rem;font-size:.8rem}.card p.sub{margin:0 .7rem .35rem;font-size:.75rem;line-height:1.35;font-style:italic;color:#4a5856}.card p.note{margin:0 .7rem .5rem;font-size:.7rem;line-height:1.4;color:#6b7775}.card p.actions{display:flex;align-items:center;gap:.7rem;margin:auto .7rem .6rem}.card p.actions a{min-width:3.2rem;text-align:center;font-size:.8rem;line-height:1.6;border:1px solid #2b6c62;border-radius:999px;padding:0 .7rem;background:#2b6c62;color:#fff}</style>
 
-**301 libros** en total.
+La biblioteca reúne dos clases de libros.
 
-Estos libros son **ejemplos generados automáticamente**: revíselos, complételos y reutilícelos libremente. Se pueden reutilizar: los textos de los artículos tienen licencia CC BY-SA 4.0 (cite Wikipedia y mantenga la misma licencia), y cada foto tiene la licencia indicada en la página de su archivo. Para conservar un libro, guarde su archivo **YAML** en su ordenador: enumera todos los artículos y puede completarlo, por ejemplo con un asistente de IA. Para modificar el libro en Wikipedia2Book, pulse **Abrir**, cámbielo y exporte el archivo JSON.
+Los **libros de los colaboradores** fueron compuestos por usuarios de Wikipedia y Wikilibros: **Abrir** los carga en [Wikipedia2Book](https://wikipedia2book.toolforge.org/) desde su página de origen, y «Página de origen y autores» lleva a esa página. Su contenido no se ha revisado: compruébelo.
 
-Elija un tema.
+Los **libros generados (MCP)** son ejemplos compuestos automáticamente: revíselos y complételos. **Abrir** los carga en Wikipedia2Book, donde puede modificarlos, generar el PDF y exportar el archivo JSON; su archivo **YAML** enumera todos los artículos.
+
+Los textos de los artículos tienen licencia CC BY-SA 4.0 (cite la fuente y mantenga la misma licencia); cada foto tiene la licencia indicada en la página de su archivo. Elija un tema.
+
+<div class="stats">
+<div markdown="span">**301 libros** x</div>
+</div>
+
+## Todos los temas
 
 <div class="grid">
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Animales</h4></a><p>8 libros</p></div>
@@ -41,8 +49,6 @@ Elija un tema.
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventos, artesanía y oficios</h4></a><p>3 libros</p></div>
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adultos (18+): sexualidad y literatura erótica</h4></a><p>0 libros</p></div>
 </div>
-
-Cada libro se compone a partir de Wikipedia y Wikisource: **Abrir** lo carga en [Wikipedia2Book](https://wikipedia2book.toolforge.org/), donde puede generar el PDF; **YAML** muestra su contenido.
 
 Cree su propio libro: [instrucciones para copiar](prompts.md).
 
