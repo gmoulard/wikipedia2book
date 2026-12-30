@@ -1,0 +1,2464 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-civilisations-precolombiennes",
+   "name": "Les civilisations précolombiennes",
+   "book_title": "Les civilisations précolombiennes",
+   "book_subtitle": "Mayas, Aztèques et Incas",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Avant 1492, l'Amérique a ses cités, ses calendriers et ses empires. Teotihuacan, Tikal, Tenochtitlan, Nazca, le Machu Picchu, puis la conquête espagnole.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les civilisations de l'Amérique d'avant Christophe Colomb, surtout les Mayas, les Aztèques et les Incas. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : chacun porte sur un peuple, une cité, un souverain, un dieu, un calendrier, un manuscrit, une plante, un monument ou un épisode de la conquête.\n\nHuit chapitres se suivent. Le premier va des Olmèques à Teotihuacan et aux Toltèques. Les deux suivants décrivent les cités mayas, puis leur écriture, leurs calendriers et leurs dieux. Le quatrième et le cinquième font de même pour les Aztèques. Le sixième parcourt les Andes avant les Incas, de Caral à Nazca et à Chan Chan, avec quelques voisins du Nord et des Antilles. Le septième est consacré aux Incas, le dernier à la conquête espagnole et à ses témoins.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le Machu Picchu, au Pérou, et la dernière page la pyramide de Kukulcán à Chichén Itzá, au Mexique. La conclusion est « Les Conquérants » de José-Maria de Heredia, sonnet pris sur Wikisource : des marins espagnols partent vers un monde qu'ils ignorent.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les dates anciennes changent avec les fouilles.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Conquérants — José-Maria de Heredia\n\nComme un vol de gerfauts hors du charnier natal,\nFatigués de porter leurs misères hautaines,\nDe Palos de Moguer, routiers et capitaines\nPartaient, ivres d’un rêve héroïque et brutal.\n\nIls allaient conquérir le fabuleux métal\nQue Cipango mûrit dans ses mines lointaines,\nEt les vents alizés inclinaient leurs antennes\nAux bords mystérieux du monde Occidental.\n\nChaque soir, espérant des lendemains épiques,\nL’azur phosphorescent de la mer des Tropiques\nEnchantait leur sommeil d’un mirage doré ;\n\nOu penchés à l’avant des blanches caravelles,\nIls regardaient monter en un ciel ignoré\nDu fond de l’Océan des étoiles nouvelles.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Les_Conqu%C3%A9rants",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Civilisations précolombiennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisations_pr%C3%A9colombiennes",
+     "selected": true
+    },
+    {
+     "title": "Premier peuplement de l'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_peuplement_de_l%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Mésoamérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9soam%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Périodisation de la Mésoamérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9riodisation_de_la_M%C3%A9soam%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Olmèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olm%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Tête colossale olmèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAte_colossale_olm%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "La Venta (Mexique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Venta_%28Mexique%29",
+     "selected": true
+    },
+    {
+     "title": "San Lorenzo (Veracruz)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/San_Lorenzo_%28Veracruz%29",
+     "selected": true
+    },
+    {
+     "title": "Tres Zapotes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tres_Zapotes",
+     "selected": true
+    },
+    {
+     "title": "Maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Fève de cacao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A8ve_de_cacao",
+     "selected": true
+    },
+    {
+     "title": "Civilisation zapotèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_zapot%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Monte Albán",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monte_Alb%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Mitla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mitla",
+     "selected": true
+    },
+    {
+     "title": "Mixtèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mixt%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Teotihuacan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teotihuacan",
+     "selected": true
+    },
+    {
+     "title": "Pyramide du Soleil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_du_Soleil",
+     "selected": true
+    },
+    {
+     "title": "Pyramide de la Lune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_de_la_Lune",
+     "selected": true
+    },
+    {
+     "title": "Pyramide du Serpent à plumes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_du_Serpent_%C3%A0_plumes",
+     "selected": true
+    },
+    {
+     "title": "El Tajín",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Taj%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Culture classique de Veracruz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_classique_de_Veracruz",
+     "selected": true
+    },
+    {
+     "title": "Toltèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tolt%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Tula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tula",
+     "selected": true
+    },
+    {
+     "title": "Xochicalco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xochicalco",
+     "selected": true
+    },
+    {
+     "title": "Cacaxtla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cacaxtla",
+     "selected": true
+    },
+    {
+     "title": "Grande Pyramide de Cholula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Pyramide_de_Cholula",
+     "selected": true
+    },
+    {
+     "title": "Royaume tarasque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_tarasque",
+     "selected": true
+    },
+    {
+     "title": "Totonaques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Totonaques",
+     "selected": true
+    },
+    {
+     "title": "Huaxtèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huaxt%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Jeu de balle (Mésoamérique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_balle_%28M%C3%A9soam%C3%A9rique%29",
+     "selected": true
+    },
+    {
+     "title": "Civilisation maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_maya",
+     "selected": true
+    },
+    {
+     "title": "Mayas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayas",
+     "selected": true
+    },
+    {
+     "title": "El Mirador",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Mirador",
+     "selected": true
+    },
+    {
+     "title": "Tikal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tikal",
+     "selected": true
+    },
+    {
+     "title": "Temple du grand jaguar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temple_du_grand_jaguar",
+     "selected": true
+    },
+    {
+     "title": "Calakmul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calakmul",
+     "selected": true
+    },
+    {
+     "title": "Palenque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palenque",
+     "selected": true
+    },
+    {
+     "title": "K'inich Janaab' Pakal Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%27inich_Janaab%27_Pakal_Ier",
+     "selected": true
+    },
+    {
+     "title": "Temple des Inscriptions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temple_des_Inscriptions",
+     "selected": true
+    },
+    {
+     "title": "Copán",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cop%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Uaxaclajuun Ubʼaah Kʼawiil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uaxaclajuun_Ub%CA%BCaah_K%CA%BCawiil",
+     "selected": true
+    },
+    {
+     "title": "Quiriguá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quirigu%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Yaxchilan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yaxchilan",
+     "selected": true
+    },
+    {
+     "title": "Bonampak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonampak",
+     "selected": true
+    },
+    {
+     "title": "Piedras Negras (Guatemala)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piedras_Negras_%28Guatemala%29",
+     "selected": true
+    },
+    {
+     "title": "Caracol (Belize)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caracol_%28Belize%29",
+     "selected": true
+    },
+    {
+     "title": "Uxmal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uxmal",
+     "selected": true
+    },
+    {
+     "title": "Puuc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puuc",
+     "selected": true
+    },
+    {
+     "title": "Kabah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kabah",
+     "selected": true
+    },
+    {
+     "title": "Effondrement de la civilisation maya classique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effondrement_de_la_civilisation_maya_classique",
+     "selected": true
+    },
+    {
+     "title": "Chichén Itzá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chich%C3%A9n_Itz%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Pyramide de Kukulcán",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_de_Kukulc%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Mayapan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayapan",
+     "selected": true
+    },
+    {
+     "title": "Tulum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tulum",
+     "selected": true
+    },
+    {
+     "title": "Cobá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cob%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Dzibilchaltún",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dzibilchalt%C3%BAn",
+     "selected": true
+    },
+    {
+     "title": "Edzná",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edzn%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Altun Ha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Altun_Ha",
+     "selected": true
+    },
+    {
+     "title": "Lamanai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamanai",
+     "selected": true
+    },
+    {
+     "title": "Joya de Cerén",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joya_de_Cer%C3%A9n",
+     "selected": true
+    },
+    {
+     "title": "Kaminaljuyú",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaminaljuy%C3%BA",
+     "selected": true
+    },
+    {
+     "title": "Iximché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iximch%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Q'umarkaj",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Q%27umarkaj",
+     "selected": true
+    },
+    {
+     "title": "Écriture maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89criture_maya",
+     "selected": true
+    },
+    {
+     "title": "Codex maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_maya",
+     "selected": true
+    },
+    {
+     "title": "Codex de Dresde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_de_Dresde",
+     "selected": true
+    },
+    {
+     "title": "Codex Tro-Cortesianus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_Tro-Cortesianus",
+     "selected": true
+    },
+    {
+     "title": "Codex de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Popol Vuh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Popol_Vuh",
+     "selected": true
+    },
+    {
+     "title": "Chilam Balam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chilam_Balam",
+     "selected": true
+    },
+    {
+     "title": "Calendrier maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calendrier_maya",
+     "selected": true
+    },
+    {
+     "title": "Compte long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compte_long",
+     "selected": true
+    },
+    {
+     "title": "Calendrier Tzolk'in",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calendrier_Tzolk%27in",
+     "selected": true
+    },
+    {
+     "title": "Calendrier haab",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calendrier_haab",
+     "selected": true
+    },
+    {
+     "title": "Numération maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Num%C3%A9ration_maya",
+     "selected": true
+    },
+    {
+     "title": "Astronomie maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astronomie_maya",
+     "selected": true
+    },
+    {
+     "title": "Religion maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_maya",
+     "selected": true
+    },
+    {
+     "title": "Mythologie maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythologie_maya",
+     "selected": true
+    },
+    {
+     "title": "Itzamna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Itzamna",
+     "selected": true
+    },
+    {
+     "title": "Chac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chac",
+     "selected": true
+    },
+    {
+     "title": "Kukulkan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kukulkan",
+     "selected": true
+    },
+    {
+     "title": "Xibalba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xibalba",
+     "selected": true
+    },
+    {
+     "title": "Hunahpu et Ixbalanque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hunahpu_et_Ixbalanque",
+     "selected": true
+    },
+    {
+     "title": "Architecture maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_maya",
+     "selected": true
+    },
+    {
+     "title": "Stèle maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A8le_maya",
+     "selected": true
+    },
+    {
+     "title": "Sacrifice humain chez les Mayas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacrifice_humain_chez_les_Mayas",
+     "selected": true
+    },
+    {
+     "title": "Textiles mayas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Textiles_mayas",
+     "selected": true
+    },
+    {
+     "title": "Sak K'uk'",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sak_K%27uk%27",
+     "selected": true
+    },
+    {
+     "title": "Diego de Landa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diego_de_Landa",
+     "selected": true
+    },
+    {
+     "title": "Youri Knorozov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Youri_Knorozov",
+     "selected": true
+    },
+    {
+     "title": "Tatiana Proskouriakoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tatiana_Proskouriakoff",
+     "selected": true
+    },
+    {
+     "title": "John Lloyd Stephens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Lloyd_Stephens",
+     "selected": true
+    },
+    {
+     "title": "Frederick Catherwood",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Catherwood",
+     "selected": true
+    },
+    {
+     "title": "Alfred Maudslay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Maudslay",
+     "selected": true
+    },
+    {
+     "title": "Cénote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9note",
+     "selected": true
+    },
+    {
+     "title": "Art maya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_maya",
+     "selected": true
+    },
+    {
+     "title": "Aztèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azt%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Mexicas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mexicas",
+     "selected": true
+    },
+    {
+     "title": "Aztlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aztlan",
+     "selected": true
+    },
+    {
+     "title": "Empire aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Mexico-Tenochtitlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mexico-Tenochtitlan",
+     "selected": true
+    },
+    {
+     "title": "Templo Mayor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Templo_Mayor",
+     "selected": true
+    },
+    {
+     "title": "Tezcoco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tezcoco",
+     "selected": true
+    },
+    {
+     "title": "Tlacopan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tlacopan",
+     "selected": true
+    },
+    {
+     "title": "Lac Texcoco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Texcoco",
+     "selected": true
+    },
+    {
+     "title": "Chinampa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chinampa",
+     "selected": true
+    },
+    {
+     "title": "Acamapichtli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acamapichtli",
+     "selected": true
+    },
+    {
+     "title": "Itzcoatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Itzcoatl",
+     "selected": true
+    },
+    {
+     "title": "Moctezuma Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moctezuma_Ier",
+     "selected": true
+    },
+    {
+     "title": "Axayacatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Axayacatl",
+     "selected": true
+    },
+    {
+     "title": "Ahuitzotl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahuitzotl",
+     "selected": true
+    },
+    {
+     "title": "Moctezuma II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moctezuma_II",
+     "selected": true
+    },
+    {
+     "title": "Tlacaelel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tlacaelel",
+     "selected": true
+    },
+    {
+     "title": "Nezahualcoyotl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nezahualcoyotl",
+     "selected": true
+    },
+    {
+     "title": "Guerre fleurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_fleurie",
+     "selected": true
+    },
+    {
+     "title": "Armée aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Guerrier aigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerrier_aigle",
+     "selected": true
+    },
+    {
+     "title": "Guerrier jaguar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerrier_jaguar",
+     "selected": true
+    },
+    {
+     "title": "Calpulli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calpulli",
+     "selected": true
+    },
+    {
+     "title": "Tlatoani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tlatoani",
+     "selected": true
+    },
+    {
+     "title": "Pochteca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pochteca",
+     "selected": true
+    },
+    {
+     "title": "Société aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Cuisine aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Nahuatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nahuatl",
+     "selected": true
+    },
+    {
+     "title": "Site archéologique de Malinalco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Malinalco",
+     "selected": true
+    },
+    {
+     "title": "Religion aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Religion_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Mythologie aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythologie_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Huitzilopochtli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huitzilopochtli",
+     "selected": true
+    },
+    {
+     "title": "Tlaloc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tlaloc",
+     "selected": true
+    },
+    {
+     "title": "Quetzalcóatl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quetzalc%C3%B3atl",
+     "selected": true
+    },
+    {
+     "title": "Tezcatlipoca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tezcatlipoca",
+     "selected": true
+    },
+    {
+     "title": "Xipe Totec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xipe_Totec",
+     "selected": true
+    },
+    {
+     "title": "Coatlicue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coatlicue",
+     "selected": true
+    },
+    {
+     "title": "Coyolxauhqui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coyolxauhqui",
+     "selected": true
+    },
+    {
+     "title": "Chalchiuhtlicue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chalchiuhtlicue",
+     "selected": true
+    },
+    {
+     "title": "Mictlantecuhtli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mictlantecuhtli",
+     "selected": true
+    },
+    {
+     "title": "Tonatiuh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonatiuh",
+     "selected": true
+    },
+    {
+     "title": "Xochiquetzal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xochiquetzal",
+     "selected": true
+    },
+    {
+     "title": "Légende des soleils",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gende_des_soleils",
+     "selected": true
+    },
+    {
+     "title": "Sacrifice humain chez les Aztèques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacrifice_humain_chez_les_Azt%C3%A8ques",
+     "selected": true
+    },
+    {
+     "title": "Tzompantli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tzompantli",
+     "selected": true
+    },
+    {
+     "title": "Cérémonie du feu nouveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9r%C3%A9monie_du_feu_nouveau",
+     "selected": true
+    },
+    {
+     "title": "Calendrier aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calendrier_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Pierre du Soleil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_du_Soleil",
+     "selected": true
+    },
+    {
+     "title": "Tonalpohualli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonalpohualli",
+     "selected": true
+    },
+    {
+     "title": "Codex aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Codex Mendoza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_Mendoza",
+     "selected": true
+    },
+    {
+     "title": "Codex Borbonicus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_Borbonicus",
+     "selected": true
+    },
+    {
+     "title": "Codex Borgia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_Borgia",
+     "selected": true
+    },
+    {
+     "title": "Codex de Florence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_de_Florence",
+     "selected": true
+    },
+    {
+     "title": "Bernardino de Sahagún",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernardino_de_Sahag%C3%BAn",
+     "selected": true
+    },
+    {
+     "title": "Écriture aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89criture_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Coiffe de Moctezuma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coiffe_de_Moctezuma",
+     "selected": true
+    },
+    {
+     "title": "Musée national d'anthropologie de Mexico",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_d%27anthropologie_de_Mexico",
+     "selected": true
+    },
+    {
+     "title": "Macuahuitl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macuahuitl",
+     "selected": true
+    },
+    {
+     "title": "Utilisation de l'obsidienne en Mésoamérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utilisation_de_l%27obsidienne_en_M%C3%A9soam%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Art aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Civilisations andines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisations_andines",
+     "selected": true
+    },
+    {
+     "title": "Civilisation de Caral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_de_Caral",
+     "selected": true
+    },
+    {
+     "title": "Caral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caral",
+     "selected": true
+    },
+    {
+     "title": "Culture de Valdivia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_de_Valdivia",
+     "selected": true
+    },
+    {
+     "title": "Chavín (culture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chav%C3%ADn_%28culture%29",
+     "selected": true
+    },
+    {
+     "title": "Chavín de Huántar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar",
+     "selected": true
+    },
+    {
+     "title": "Civilisation de Paracas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Civilisation_de_Paracas",
+     "selected": true
+    },
+    {
+     "title": "Nazca (civilisation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nazca_%28civilisation%29",
+     "selected": true
+    },
+    {
+     "title": "Géoglyphes de Nazca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9oglyphes_de_Nazca",
+     "selected": true
+    },
+    {
+     "title": "Moche (culture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moche_%28culture%29",
+     "selected": true
+    },
+    {
+     "title": "Culture Recuay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_Recuay",
+     "selected": true
+    },
+    {
+     "title": "Culture Lima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_Lima",
+     "selected": true
+    },
+    {
+     "title": "Huaca del Sol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huaca_del_Sol",
+     "selected": true
+    },
+    {
+     "title": "Huaca de la Luna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huaca_de_la_Luna",
+     "selected": true
+    },
+    {
+     "title": "Tiwanaku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tiwanaku",
+     "selected": true
+    },
+    {
+     "title": "Culture Tiwanaku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_Tiwanaku",
+     "selected": true
+    },
+    {
+     "title": "Porte du Soleil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte_du_Soleil",
+     "selected": true
+    },
+    {
+     "title": "Lambayeque (culture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lambayeque_%28culture%29",
+     "selected": true
+    },
+    {
+     "title": "Empire Chimú",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_Chim%C3%BA",
+     "selected": true
+    },
+    {
+     "title": "Chan Chan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chan_Chan",
+     "selected": true
+    },
+    {
+     "title": "Chancay (culture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chancay_%28culture%29",
+     "selected": true
+    },
+    {
+     "title": "Chachapoyas (peuple)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chachapoyas_%28peuple%29",
+     "selected": true
+    },
+    {
+     "title": "Kuélap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ku%C3%A9lap",
+     "selected": true
+    },
+    {
+     "title": "Cañaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ca%C3%B1aris",
+     "selected": true
+    },
+    {
+     "title": "Chibchas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chibchas",
+     "selected": true
+    },
+    {
+     "title": "Eldorado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eldorado",
+     "selected": true
+    },
+    {
+     "title": "Taironas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taironas",
+     "selected": true
+    },
+    {
+     "title": "Ciudad Perdida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ciudad_Perdida",
+     "selected": true
+    },
+    {
+     "title": "Parc archéologique de San Agustín",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_arch%C3%A9ologique_de_San_Agust%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Quimbayas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quimbayas",
+     "selected": true
+    },
+    {
+     "title": "Culture Marajoara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_Marajoara",
+     "selected": true
+    },
+    {
+     "title": "Taïnos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ta%C3%AFnos",
+     "selected": true
+    },
+    {
+     "title": "Pomme de terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_de_terre",
+     "selected": true
+    },
+    {
+     "title": "Lama (animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lama_%28animal%29",
+     "selected": true
+    },
+    {
+     "title": "Empire inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_inca",
+     "selected": true
+    },
+    {
+     "title": "Royaume de Cuzco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_de_Cuzco",
+     "selected": true
+    },
+    {
+     "title": "Cuzco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuzco",
+     "selected": true
+    },
+    {
+     "title": "Sapa Inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapa_Inca",
+     "selected": true
+    },
+    {
+     "title": "Manco Cápac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manco_C%C3%A1pac",
+     "selected": true
+    },
+    {
+     "title": "Viracocha Inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viracocha_Inca",
+     "selected": true
+    },
+    {
+     "title": "Pachacutec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachacutec",
+     "selected": true
+    },
+    {
+     "title": "Túpac Yupanqui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%BApac_Yupanqui",
+     "selected": true
+    },
+    {
+     "title": "Huayna Capac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huayna_Capac",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Succession inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Succession_inca",
+     "selected": true
+    },
+    {
+     "title": "Huascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huascar",
+     "selected": true
+    },
+    {
+     "title": "Atahualpa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atahualpa",
+     "selected": true
+    },
+    {
+     "title": "Mitimae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mitimae",
+     "selected": true
+    },
+    {
+     "title": "Mita (Inca)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mita_%28Inca%29",
+     "selected": true
+    },
+    {
+     "title": "Ayllu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ayllu",
+     "selected": true
+    },
+    {
+     "title": "Quipu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quipu",
+     "selected": true
+    },
+    {
+     "title": "Chemins incas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chemins_incas",
+     "selected": true
+    },
+    {
+     "title": "Pont de corde inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_de_corde_inca",
+     "selected": true
+    },
+    {
+     "title": "Chaski",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaski",
+     "selected": true
+    },
+    {
+     "title": "Machu Picchu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machu_Picchu",
+     "selected": true
+    },
+    {
+     "title": "Hiram Bingham III",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hiram_Bingham_III",
+     "selected": true
+    },
+    {
+     "title": "Saqsaywaman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saqsaywaman",
+     "selected": true
+    },
+    {
+     "title": "Ollantaytambo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ollantaytambo",
+     "selected": true
+    },
+    {
+     "title": "Písac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%ADsac",
+     "selected": true
+    },
+    {
+     "title": "Temple du Soleil (Cuzco)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temple_du_Soleil_%28Cuzco%29",
+     "selected": true
+    },
+    {
+     "title": "Choquequirao",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choquequirao",
+     "selected": true
+    },
+    {
+     "title": "Moray (Pérou)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moray_%28P%C3%A9rou%29",
+     "selected": true
+    },
+    {
+     "title": "Tambo (relais inca)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tambo_%28relais_inca%29",
+     "selected": true
+    },
+    {
+     "title": "Inti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inti",
+     "selected": true
+    },
+    {
+     "title": "Pachamama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pachamama",
+     "selected": true
+    },
+    {
+     "title": "Viracocha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viracocha",
+     "selected": true
+    },
+    {
+     "title": "Inti Raymi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inti_Raymi",
+     "selected": true
+    },
+    {
+     "title": "Capacocha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capacocha",
+     "selected": true
+    },
+    {
+     "title": "Llullaillaco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Llullaillaco",
+     "selected": true
+    },
+    {
+     "title": "Enfants du Llullaillaco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enfants_du_Llullaillaco",
+     "selected": true
+    },
+    {
+     "title": "Quechua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quechua",
+     "selected": true
+    },
+    {
+     "title": "Chuño",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chu%C3%B1o",
+     "selected": true
+    },
+    {
+     "title": "Art inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_inca",
+     "selected": true
+    },
+    {
+     "title": "Christophe Colomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
+     "selected": true
+    },
+    {
+     "title": "Colonisation espagnole de l'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_espagnole_de_l%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Hernán Cortés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Chute de l'Empire aztèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chute_de_l%27Empire_azt%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "La Malinche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Malinche",
+     "selected": true
+    },
+    {
+     "title": "Massacre de Cholula",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massacre_de_Cholula",
+     "selected": true
+    },
+    {
+     "title": "Noche Triste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noche_Triste",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Otumba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Otumba",
+     "selected": true
+    },
+    {
+     "title": "Siège de Tenochtitlan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Tenochtitlan",
+     "selected": true
+    },
+    {
+     "title": "Cuauhtémoc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuauht%C3%A9moc",
+     "selected": true
+    },
+    {
+     "title": "Cuitláhuac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuitl%C3%A1huac",
+     "selected": true
+    },
+    {
+     "title": "Pedro de Alvarado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pedro_de_Alvarado",
+     "selected": true
+    },
+    {
+     "title": "Bernal Díaz del Castillo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernal_D%C3%ADaz_del_Castillo",
+     "selected": true
+    },
+    {
+     "title": "Conquête du Guatemala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_du_Guatemala",
+     "selected": true
+    },
+    {
+     "title": "Conquête espagnole du Yucatan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_espagnole_du_Yucatan",
+     "selected": true
+    },
+    {
+     "title": "Tayasal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tayasal",
+     "selected": true
+    },
+    {
+     "title": "Francisco Pizarro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francisco_Pizarro",
+     "selected": true
+    },
+    {
+     "title": "Diego de Almagro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diego_de_Almagro",
+     "selected": true
+    },
+    {
+     "title": "Conquête espagnole de l'Empire inca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_espagnole_de_l%27Empire_inca",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Cajamarca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cajamarca",
+     "selected": true
+    },
+    {
+     "title": "El Cuarto del Rescate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Cuarto_del_Rescate",
+     "selected": true
+    },
+    {
+     "title": "Manco Capac II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manco_Capac_II",
+     "selected": true
+    },
+    {
+     "title": "État néo-inca de Vilcabamba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_n%C3%A9o-inca_de_Vilcabamba",
+     "selected": true
+    },
+    {
+     "title": "Vilcabamba (Pérou)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vilcabamba_%28P%C3%A9rou%29",
+     "selected": true
+    },
+    {
+     "title": "Túpac Amaru",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%BApac_Amaru",
+     "selected": true
+    },
+    {
+     "title": "Inca Garcilaso de la Vega",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inca_Garcilaso_de_la_Vega",
+     "selected": true
+    },
+    {
+     "title": "Felipe Guamán Poma de Ayala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Felipe_Guam%C3%A1n_Poma_de_Ayala",
+     "selected": true
+    },
+    {
+     "title": "Bartolomé de las Casas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas",
+     "selected": true
+    },
+    {
+     "title": "Encomienda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encomienda",
+     "selected": true
+    },
+    {
+     "title": "Échange colombien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89change_colombien",
+     "selected": true
+    },
+    {
+     "title": "Conquistador",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conquistador",
+     "selected": true
+    },
+    {
+     "title": "Túpac Amaru II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%BApac_Amaru_II",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle-Espagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle-Espagne",
+     "selected": true
+    },
+    {
+     "title": "Vice-royauté du Pérou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vice-royaut%C3%A9_du_P%C3%A9rou",
+     "selected": true
+    },
+    {
+     "title": "Jacques Soustelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Soustelle",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les premières cités de Mésoamérique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:civilisations précolombiennes",
+      "fr:title:premier peuplement de l'amérique",
+      "fr:title:mésoamérique",
+      "fr:title:périodisation de la mésoamérique",
+      "fr:title:olmèques",
+      "fr:title:tête colossale olmèque",
+      "fr:title:la venta (mexique)",
+      "fr:title:san lorenzo (veracruz)",
+      "fr:title:tres zapotes",
+      "fr:title:maïs",
+      "fr:title:fève de cacao",
+      "fr:title:civilisation zapotèque",
+      "fr:title:monte albán",
+      "fr:title:mitla",
+      "fr:title:mixtèques",
+      "fr:title:teotihuacan",
+      "fr:title:pyramide du soleil",
+      "fr:title:pyramide de la lune",
+      "fr:title:pyramide du serpent à plumes",
+      "fr:title:el tajín",
+      "fr:title:culture classique de veracruz",
+      "fr:title:toltèques",
+      "fr:title:tula",
+      "fr:title:xochicalco",
+      "fr:title:cacaxtla",
+      "fr:title:grande pyramide de cholula",
+      "fr:title:royaume tarasque",
+      "fr:title:totonaques",
+      "fr:title:huaxtèques",
+      "fr:title:jeu de balle (mésoamérique)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les cités mayas",
+     "level": 1,
+     "article_keys": [
+      "fr:title:civilisation maya",
+      "fr:title:mayas",
+      "fr:title:el mirador",
+      "fr:title:tikal",
+      "fr:title:temple du grand jaguar",
+      "fr:title:calakmul",
+      "fr:title:palenque",
+      "fr:title:k'inich janaab' pakal ier",
+      "fr:title:temple des inscriptions",
+      "fr:title:copán",
+      "fr:title:uaxaclajuun ubʼaah kʼawiil",
+      "fr:title:quiriguá",
+      "fr:title:yaxchilan",
+      "fr:title:bonampak",
+      "fr:title:piedras negras (guatemala)",
+      "fr:title:caracol (belize)",
+      "fr:title:uxmal",
+      "fr:title:puuc",
+      "fr:title:kabah",
+      "fr:title:effondrement de la civilisation maya classique",
+      "fr:title:chichén itzá",
+      "fr:title:pyramide de kukulcán",
+      "fr:title:mayapan",
+      "fr:title:tulum",
+      "fr:title:cobá",
+      "fr:title:dzibilchaltún",
+      "fr:title:edzná",
+      "fr:title:altun ha",
+      "fr:title:lamanai",
+      "fr:title:joya de cerén",
+      "fr:title:kaminaljuyú",
+      "fr:title:iximché",
+      "fr:title:q'umarkaj"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Écriture, calendrier et dieux mayas",
+     "level": 1,
+     "article_keys": [
+      "fr:title:écriture maya",
+      "fr:title:codex maya",
+      "fr:title:codex de dresde",
+      "fr:title:codex tro-cortesianus",
+      "fr:title:codex de paris",
+      "fr:title:popol vuh",
+      "fr:title:chilam balam",
+      "fr:title:calendrier maya",
+      "fr:title:compte long",
+      "fr:title:calendrier tzolk'in",
+      "fr:title:calendrier haab",
+      "fr:title:numération maya",
+      "fr:title:astronomie maya",
+      "fr:title:religion maya",
+      "fr:title:mythologie maya",
+      "fr:title:itzamna",
+      "fr:title:chac",
+      "fr:title:kukulkan",
+      "fr:title:xibalba",
+      "fr:title:hunahpu et ixbalanque",
+      "fr:title:architecture maya",
+      "fr:title:stèle maya",
+      "fr:title:sacrifice humain chez les mayas",
+      "fr:title:textiles mayas",
+      "fr:title:sak k'uk'",
+      "fr:title:diego de landa",
+      "fr:title:youri knorozov",
+      "fr:title:tatiana proskouriakoff",
+      "fr:title:john lloyd stephens",
+      "fr:title:frederick catherwood",
+      "fr:title:alfred maudslay",
+      "fr:title:cénote",
+      "fr:title:art maya"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'empire aztèque",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aztèques",
+      "fr:title:mexicas",
+      "fr:title:aztlan",
+      "fr:title:empire aztèque",
+      "fr:title:mexico-tenochtitlan",
+      "fr:title:templo mayor",
+      "fr:title:tezcoco",
+      "fr:title:tlacopan",
+      "fr:title:lac texcoco",
+      "fr:title:chinampa",
+      "fr:title:acamapichtli",
+      "fr:title:itzcoatl",
+      "fr:title:moctezuma ier",
+      "fr:title:axayacatl",
+      "fr:title:ahuitzotl",
+      "fr:title:moctezuma ii",
+      "fr:title:tlacaelel",
+      "fr:title:nezahualcoyotl",
+      "fr:title:guerre fleurie",
+      "fr:title:armée aztèque",
+      "fr:title:guerrier aigle",
+      "fr:title:guerrier jaguar",
+      "fr:title:calpulli",
+      "fr:title:tlatoani",
+      "fr:title:pochteca",
+      "fr:title:société aztèque",
+      "fr:title:cuisine aztèque",
+      "fr:title:nahuatl",
+      "fr:title:site archéologique de malinalco"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Dieux et calendriers aztèques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:religion aztèque",
+      "fr:title:mythologie aztèque",
+      "fr:title:huitzilopochtli",
+      "fr:title:tlaloc",
+      "fr:title:quetzalcóatl",
+      "fr:title:tezcatlipoca",
+      "fr:title:xipe totec",
+      "fr:title:coatlicue",
+      "fr:title:coyolxauhqui",
+      "fr:title:chalchiuhtlicue",
+      "fr:title:mictlantecuhtli",
+      "fr:title:tonatiuh",
+      "fr:title:xochiquetzal",
+      "fr:title:légende des soleils",
+      "fr:title:sacrifice humain chez les aztèques",
+      "fr:title:tzompantli",
+      "fr:title:cérémonie du feu nouveau",
+      "fr:title:calendrier aztèque",
+      "fr:title:pierre du soleil",
+      "fr:title:tonalpohualli",
+      "fr:title:codex aztèque",
+      "fr:title:codex mendoza",
+      "fr:title:codex borbonicus",
+      "fr:title:codex borgia",
+      "fr:title:codex de florence",
+      "fr:title:bernardino de sahagún",
+      "fr:title:écriture aztèque",
+      "fr:title:coiffe de moctezuma",
+      "fr:title:musée national d'anthropologie de mexico",
+      "fr:title:macuahuitl",
+      "fr:title:utilisation de l'obsidienne en mésoamérique",
+      "fr:title:art aztèque"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les Andes avant les Incas",
+     "level": 1,
+     "article_keys": [
+      "fr:title:civilisations andines",
+      "fr:title:civilisation de caral",
+      "fr:title:caral",
+      "fr:title:culture de valdivia",
+      "fr:title:chavín (culture)",
+      "fr:title:chavín de huántar",
+      "fr:title:civilisation de paracas",
+      "fr:title:nazca (civilisation)",
+      "fr:title:géoglyphes de nazca",
+      "fr:title:moche (culture)",
+      "fr:title:culture recuay",
+      "fr:title:culture lima",
+      "fr:title:huaca del sol",
+      "fr:title:huaca de la luna",
+      "fr:title:tiwanaku",
+      "fr:title:culture tiwanaku",
+      "fr:title:porte du soleil",
+      "fr:title:lambayeque (culture)",
+      "fr:title:empire chimú",
+      "fr:title:chan chan",
+      "fr:title:chancay (culture)",
+      "fr:title:chachapoyas (peuple)",
+      "fr:title:kuélap",
+      "fr:title:cañaris",
+      "fr:title:chibchas",
+      "fr:title:eldorado",
+      "fr:title:taironas",
+      "fr:title:ciudad perdida",
+      "fr:title:parc archéologique de san agustín",
+      "fr:title:quimbayas",
+      "fr:title:culture marajoara",
+      "fr:title:taïnos",
+      "fr:title:pomme de terre",
+      "fr:title:lama (animal)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "L'empire inca",
+     "level": 1,
+     "article_keys": [
+      "fr:title:empire inca",
+      "fr:title:royaume de cuzco",
+      "fr:title:cuzco",
+      "fr:title:sapa inca",
+      "fr:title:manco cápac",
+      "fr:title:viracocha inca",
+      "fr:title:pachacutec",
+      "fr:title:túpac yupanqui",
+      "fr:title:huayna capac",
+      "fr:title:guerre de succession inca",
+      "fr:title:huascar",
+      "fr:title:atahualpa",
+      "fr:title:mitimae",
+      "fr:title:mita (inca)",
+      "fr:title:ayllu",
+      "fr:title:quipu",
+      "fr:title:chemins incas",
+      "fr:title:pont de corde inca",
+      "fr:title:chaski",
+      "fr:title:machu picchu",
+      "fr:title:hiram bingham iii",
+      "fr:title:saqsaywaman",
+      "fr:title:ollantaytambo",
+      "fr:title:písac",
+      "fr:title:temple du soleil (cuzco)",
+      "fr:title:choquequirao",
+      "fr:title:moray (pérou)",
+      "fr:title:tambo (relais inca)",
+      "fr:title:inti",
+      "fr:title:pachamama",
+      "fr:title:viracocha",
+      "fr:title:inti raymi",
+      "fr:title:capacocha",
+      "fr:title:llullaillaco",
+      "fr:title:enfants du llullaillaco",
+      "fr:title:quechua",
+      "fr:title:chuño",
+      "fr:title:art inca"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "La conquête et ses suites",
+     "level": 1,
+     "article_keys": [
+      "fr:title:christophe colomb",
+      "fr:title:colonisation espagnole de l'amérique",
+      "fr:title:hernán cortés",
+      "fr:title:chute de l'empire aztèque",
+      "fr:title:la malinche",
+      "fr:title:massacre de cholula",
+      "fr:title:noche triste",
+      "fr:title:bataille d'otumba",
+      "fr:title:siège de tenochtitlan",
+      "fr:title:cuauhtémoc",
+      "fr:title:cuitláhuac",
+      "fr:title:pedro de alvarado",
+      "fr:title:bernal díaz del castillo",
+      "fr:title:conquête du guatemala",
+      "fr:title:conquête espagnole du yucatan",
+      "fr:title:tayasal",
+      "fr:title:francisco pizarro",
+      "fr:title:diego de almagro",
+      "fr:title:conquête espagnole de l'empire inca",
+      "fr:title:bataille de cajamarca",
+      "fr:title:el cuarto del rescate",
+      "fr:title:manco capac ii",
+      "fr:title:état néo-inca de vilcabamba",
+      "fr:title:vilcabamba (pérou)",
+      "fr:title:túpac amaru",
+      "fr:title:inca garcilaso de la vega",
+      "fr:title:felipe guamán poma de ayala",
+      "fr:title:bartolomé de las casas",
+      "fr:title:encomienda",
+      "fr:title:échange colombien",
+      "fr:title:conquistador",
+      "fr:title:túpac amaru ii",
+      "fr:title:nouvelle-espagne",
+      "fr:title:vice-royauté du pérou",
+      "fr:title:jacques soustelle"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:civilisations précolombiennes",
+    "fr:title:premier peuplement de l'amérique",
+    "fr:title:mésoamérique",
+    "fr:title:périodisation de la mésoamérique",
+    "fr:title:olmèques",
+    "fr:title:tête colossale olmèque",
+    "fr:title:la venta (mexique)",
+    "fr:title:san lorenzo (veracruz)",
+    "fr:title:tres zapotes",
+    "fr:title:maïs",
+    "fr:title:fève de cacao",
+    "fr:title:civilisation zapotèque",
+    "fr:title:monte albán",
+    "fr:title:mitla",
+    "fr:title:mixtèques",
+    "fr:title:teotihuacan",
+    "fr:title:pyramide du soleil",
+    "fr:title:pyramide de la lune",
+    "fr:title:pyramide du serpent à plumes",
+    "fr:title:el tajín",
+    "fr:title:culture classique de veracruz",
+    "fr:title:toltèques",
+    "fr:title:tula",
+    "fr:title:xochicalco",
+    "fr:title:cacaxtla",
+    "fr:title:grande pyramide de cholula",
+    "fr:title:royaume tarasque",
+    "fr:title:totonaques",
+    "fr:title:huaxtèques",
+    "fr:title:jeu de balle (mésoamérique)",
+    "fr:title:civilisation maya",
+    "fr:title:mayas",
+    "fr:title:el mirador",
+    "fr:title:tikal",
+    "fr:title:temple du grand jaguar",
+    "fr:title:calakmul",
+    "fr:title:palenque",
+    "fr:title:k'inich janaab' pakal ier",
+    "fr:title:temple des inscriptions",
+    "fr:title:copán",
+    "fr:title:uaxaclajuun ubʼaah kʼawiil",
+    "fr:title:quiriguá",
+    "fr:title:yaxchilan",
+    "fr:title:bonampak",
+    "fr:title:piedras negras (guatemala)",
+    "fr:title:caracol (belize)",
+    "fr:title:uxmal",
+    "fr:title:puuc",
+    "fr:title:kabah",
+    "fr:title:effondrement de la civilisation maya classique",
+    "fr:title:chichén itzá",
+    "fr:title:pyramide de kukulcán",
+    "fr:title:mayapan",
+    "fr:title:tulum",
+    "fr:title:cobá",
+    "fr:title:dzibilchaltún",
+    "fr:title:edzná",
+    "fr:title:altun ha",
+    "fr:title:lamanai",
+    "fr:title:joya de cerén",
+    "fr:title:kaminaljuyú",
+    "fr:title:iximché",
+    "fr:title:q'umarkaj",
+    "fr:title:écriture maya",
+    "fr:title:codex maya",
+    "fr:title:codex de dresde",
+    "fr:title:codex tro-cortesianus",
+    "fr:title:codex de paris",
+    "fr:title:popol vuh",
+    "fr:title:chilam balam",
+    "fr:title:calendrier maya",
+    "fr:title:compte long",
+    "fr:title:calendrier tzolk'in",
+    "fr:title:calendrier haab",
+    "fr:title:numération maya",
+    "fr:title:astronomie maya",
+    "fr:title:religion maya",
+    "fr:title:mythologie maya",
+    "fr:title:itzamna",
+    "fr:title:chac",
+    "fr:title:kukulkan",
+    "fr:title:xibalba",
+    "fr:title:hunahpu et ixbalanque",
+    "fr:title:architecture maya",
+    "fr:title:stèle maya",
+    "fr:title:sacrifice humain chez les mayas",
+    "fr:title:textiles mayas",
+    "fr:title:sak k'uk'",
+    "fr:title:diego de landa",
+    "fr:title:youri knorozov",
+    "fr:title:tatiana proskouriakoff",
+    "fr:title:john lloyd stephens",
+    "fr:title:frederick catherwood",
+    "fr:title:alfred maudslay",
+    "fr:title:cénote",
+    "fr:title:art maya",
+    "fr:title:aztèques",
+    "fr:title:mexicas",
+    "fr:title:aztlan",
+    "fr:title:empire aztèque",
+    "fr:title:mexico-tenochtitlan",
+    "fr:title:templo mayor",
+    "fr:title:tezcoco",
+    "fr:title:tlacopan",
+    "fr:title:lac texcoco",
+    "fr:title:chinampa",
+    "fr:title:acamapichtli",
+    "fr:title:itzcoatl",
+    "fr:title:moctezuma ier",
+    "fr:title:axayacatl",
+    "fr:title:ahuitzotl",
+    "fr:title:moctezuma ii",
+    "fr:title:tlacaelel",
+    "fr:title:nezahualcoyotl",
+    "fr:title:guerre fleurie",
+    "fr:title:armée aztèque",
+    "fr:title:guerrier aigle",
+    "fr:title:guerrier jaguar",
+    "fr:title:calpulli",
+    "fr:title:tlatoani",
+    "fr:title:pochteca",
+    "fr:title:société aztèque",
+    "fr:title:cuisine aztèque",
+    "fr:title:nahuatl",
+    "fr:title:site archéologique de malinalco",
+    "fr:title:religion aztèque",
+    "fr:title:mythologie aztèque",
+    "fr:title:huitzilopochtli",
+    "fr:title:tlaloc",
+    "fr:title:quetzalcóatl",
+    "fr:title:tezcatlipoca",
+    "fr:title:xipe totec",
+    "fr:title:coatlicue",
+    "fr:title:coyolxauhqui",
+    "fr:title:chalchiuhtlicue",
+    "fr:title:mictlantecuhtli",
+    "fr:title:tonatiuh",
+    "fr:title:xochiquetzal",
+    "fr:title:légende des soleils",
+    "fr:title:sacrifice humain chez les aztèques",
+    "fr:title:tzompantli",
+    "fr:title:cérémonie du feu nouveau",
+    "fr:title:calendrier aztèque",
+    "fr:title:pierre du soleil",
+    "fr:title:tonalpohualli",
+    "fr:title:codex aztèque",
+    "fr:title:codex mendoza",
+    "fr:title:codex borbonicus",
+    "fr:title:codex borgia",
+    "fr:title:codex de florence",
+    "fr:title:bernardino de sahagún",
+    "fr:title:écriture aztèque",
+    "fr:title:coiffe de moctezuma",
+    "fr:title:musée national d'anthropologie de mexico",
+    "fr:title:macuahuitl",
+    "fr:title:utilisation de l'obsidienne en mésoamérique",
+    "fr:title:art aztèque",
+    "fr:title:civilisations andines",
+    "fr:title:civilisation de caral",
+    "fr:title:caral",
+    "fr:title:culture de valdivia",
+    "fr:title:chavín (culture)",
+    "fr:title:chavín de huántar",
+    "fr:title:civilisation de paracas",
+    "fr:title:nazca (civilisation)",
+    "fr:title:géoglyphes de nazca",
+    "fr:title:moche (culture)",
+    "fr:title:culture recuay",
+    "fr:title:culture lima",
+    "fr:title:huaca del sol",
+    "fr:title:huaca de la luna",
+    "fr:title:tiwanaku",
+    "fr:title:culture tiwanaku",
+    "fr:title:porte du soleil",
+    "fr:title:lambayeque (culture)",
+    "fr:title:empire chimú",
+    "fr:title:chan chan",
+    "fr:title:chancay (culture)",
+    "fr:title:chachapoyas (peuple)",
+    "fr:title:kuélap",
+    "fr:title:cañaris",
+    "fr:title:chibchas",
+    "fr:title:eldorado",
+    "fr:title:taironas",
+    "fr:title:ciudad perdida",
+    "fr:title:parc archéologique de san agustín",
+    "fr:title:quimbayas",
+    "fr:title:culture marajoara",
+    "fr:title:taïnos",
+    "fr:title:pomme de terre",
+    "fr:title:lama (animal)",
+    "fr:title:empire inca",
+    "fr:title:royaume de cuzco",
+    "fr:title:cuzco",
+    "fr:title:sapa inca",
+    "fr:title:manco cápac",
+    "fr:title:viracocha inca",
+    "fr:title:pachacutec",
+    "fr:title:túpac yupanqui",
+    "fr:title:huayna capac",
+    "fr:title:guerre de succession inca",
+    "fr:title:huascar",
+    "fr:title:atahualpa",
+    "fr:title:mitimae",
+    "fr:title:mita (inca)",
+    "fr:title:ayllu",
+    "fr:title:quipu",
+    "fr:title:chemins incas",
+    "fr:title:pont de corde inca",
+    "fr:title:chaski",
+    "fr:title:machu picchu",
+    "fr:title:hiram bingham iii",
+    "fr:title:saqsaywaman",
+    "fr:title:ollantaytambo",
+    "fr:title:písac",
+    "fr:title:temple du soleil (cuzco)",
+    "fr:title:choquequirao",
+    "fr:title:moray (pérou)",
+    "fr:title:tambo (relais inca)",
+    "fr:title:inti",
+    "fr:title:pachamama",
+    "fr:title:viracocha",
+    "fr:title:inti raymi",
+    "fr:title:capacocha",
+    "fr:title:llullaillaco",
+    "fr:title:enfants du llullaillaco",
+    "fr:title:quechua",
+    "fr:title:chuño",
+    "fr:title:art inca",
+    "fr:title:christophe colomb",
+    "fr:title:colonisation espagnole de l'amérique",
+    "fr:title:hernán cortés",
+    "fr:title:chute de l'empire aztèque",
+    "fr:title:la malinche",
+    "fr:title:massacre de cholula",
+    "fr:title:noche triste",
+    "fr:title:bataille d'otumba",
+    "fr:title:siège de tenochtitlan",
+    "fr:title:cuauhtémoc",
+    "fr:title:cuitláhuac",
+    "fr:title:pedro de alvarado",
+    "fr:title:bernal díaz del castillo",
+    "fr:title:conquête du guatemala",
+    "fr:title:conquête espagnole du yucatan",
+    "fr:title:tayasal",
+    "fr:title:francisco pizarro",
+    "fr:title:diego de almagro",
+    "fr:title:conquête espagnole de l'empire inca",
+    "fr:title:bataille de cajamarca",
+    "fr:title:el cuarto del rescate",
+    "fr:title:manco capac ii",
+    "fr:title:état néo-inca de vilcabamba",
+    "fr:title:vilcabamba (pérou)",
+    "fr:title:túpac amaru",
+    "fr:title:inca garcilaso de la vega",
+    "fr:title:felipe guamán poma de ayala",
+    "fr:title:bartolomé de las casas",
+    "fr:title:encomienda",
+    "fr:title:échange colombien",
+    "fr:title:conquistador",
+    "fr:title:túpac amaru ii",
+    "fr:title:nouvelle-espagne",
+    "fr:title:vice-royauté du pérou",
+    "fr:title:jacques soustelle"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Machu_Picchu%2C_2023_(012).jpg",
+    "title": "Machu_Picchu,_2023_(012).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chichen_Itza_3.jpg",
+    "title": "Chichen_Itza_3.jpg"
+   }
+  }
+ ]
+}
