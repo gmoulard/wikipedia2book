@@ -1,0 +1,2630 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-miel-et-la-confiserie",
+   "name": "Le miel et la confiserie",
+   "book_title": "Le miel et la confiserie",
+   "book_subtitle": "Sucres, bonbons et douceurs du monde",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "le miel et ses origines, les sucres et les sirops, le travail du confiseur, les spécialités françaises, les douceurs du monde et les marques de bonbons",
+   "introduction": "Comment les articles de ce livre ont été choisis\nLe miel est l'œuvre des abeilles : elles le tirent du nectar des fleurs ou du miellat laissé par des insectes comme le puceron. Le sucre, lui, vient de la canne ou de la betterave, d'où le chimiste Marggraf sut l'extraire en 1747. Entre les deux s'étend le monde des bonbons.\n\nOn commence à la ruche, avec les miels de Provence, d'Alsace ou de Corse, et l'étrange miel fou, tiré des rhododendrons. Le deuxième chapitre passe aux sucres, aux sirops et aux édulcorants. Le troisième montre le travail du confiseur : cuisson, caramel, gélifiants, fruits confits. Viennent les spécialités françaises, du calisson d'Aix à la bêtise de Cambrai, dont deux maisons se disputent l'invention. Le livre voyage ensuite, avec le loukoum, le halva, le konpeitō ou le brigadeiro, et finit par les bonbons de marque.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, du miel versé sur de petits pains ; en dernière page, des nougats en vrac au Salon de l'agriculture, à Paris.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. L'apiculture, les abeilles, le chocolat et la pâtisserie ont leurs propres livres dans la bibliothèque : ils n'ont ici que l'essentiel. Des spécialités locales manquent. Le chapitre des marques n'est pas une publicité, et l'article sur les effets du sucre rappelle que ces douceurs se mangent avec mesure.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Miel — Jean de Bussières\n\nN’est-ce point l’âme des roses,\nDes tulipes et des lys ?\nDe tant de charmes cueillis\nSans doute tu le composes !\nEst-ce des astres lassés\nAprès cent tours repassés\nLa sueur douce et liquide ?\nOu si l’aube à son réveil,\nPar cette rosée humide,\nVeut séduire le soleil ?\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Po%C3%A8tes_de_la_Ripaille/Bussi%C3%A8res/Le_miel",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Miel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel",
+     "selected": true
+    },
+    {
+     "title": "Miellat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miellat",
+     "selected": true
+    },
+    {
+     "title": "Nectar (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nectar_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Flore mellifère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flore_mellif%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Apis mellifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apis_mellifera",
+     "selected": true
+    },
+    {
+     "title": "Apiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apiculture",
+     "selected": true
+    },
+    {
+     "title": "Ruche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruche",
+     "selected": true
+    },
+    {
+     "title": "Alvéole d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alv%C3%A9ole_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Cire d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cire_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Gelée royale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gel%C3%A9e_royale",
+     "selected": true
+    },
+    {
+     "title": "Propolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propolis",
+     "selected": true
+    },
+    {
+     "title": "Pollen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pollen",
+     "selected": true
+    },
+    {
+     "title": "Pain d'abeille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_d%27abeille",
+     "selected": true
+    },
+    {
+     "title": "Chasse au miel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse_au_miel",
+     "selected": true
+    },
+    {
+     "title": "Méliponiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9liponiculture",
+     "selected": true
+    },
+    {
+     "title": "Miel de mélipone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_m%C3%A9lipone",
+     "selected": true
+    },
+    {
+     "title": "Miel fou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_fou",
+     "selected": true
+    },
+    {
+     "title": "Miel de metcalfa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_metcalfa",
+     "selected": true
+    },
+    {
+     "title": "Miel de jujubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_jujubier",
+     "selected": true
+    },
+    {
+     "title": "Miel vert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_vert",
+     "selected": true
+    },
+    {
+     "title": "Miel de sapin des Vosges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_sapin_des_Vosges",
+     "selected": true
+    },
+    {
+     "title": "Miel de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Miel de Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_Provence",
+     "selected": true
+    },
+    {
+     "title": "Miel de Tenerife",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_Tenerife",
+     "selected": true
+    },
+    {
+     "title": "Hydroxyméthylfurfural",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroxym%C3%A9thylfurfural",
+     "selected": true
+    },
+    {
+     "title": "Fraude alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fraude_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Hydromel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydromel",
+     "selected": true
+    },
+    {
+     "title": "Pain d'épices",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_d%27%C3%A9pices",
+     "selected": true
+    },
+    {
+     "title": "Famille Michaud apiculteurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Famille_Michaud_apiculteurs",
+     "selected": true
+    },
+    {
+     "title": "Sirop de palmier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_palmier",
+     "selected": true
+    },
+    {
+     "title": "Vénus avec Cupidon voleur de miel (Londres)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_avec_Cupidon_voleur_de_miel_%28Londres%29",
+     "selected": true
+    },
+    {
+     "title": "Mulsum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mulsum",
+     "selected": true
+    },
+    {
+     "title": "Miel d'Alsace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_d%27Alsace",
+     "selected": true
+    },
+    {
+     "title": "Miel de Sologne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_Sologne",
+     "selected": true
+    },
+    {
+     "title": "Miel de la Lunigiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Miel_de_la_Lunigiana",
+     "selected": true
+    },
+    {
+     "title": "Sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre",
+     "selected": true
+    },
+    {
+     "title": "Saccharose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharose",
+     "selected": true
+    },
+    {
+     "title": "Glucose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glucose",
+     "selected": true
+    },
+    {
+     "title": "Fructose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fructose",
+     "selected": true
+    },
+    {
+     "title": "Canne à sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canne_%C3%A0_sucre",
+     "selected": true
+    },
+    {
+     "title": "Betterave sucrière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Betterave_sucri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Sucre roux de canne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_roux_de_canne",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la culture des plantes sucrières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_culture_des_plantes_sucri%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Raffinage du sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raffinage_du_sucre",
+     "selected": true
+    },
+    {
+     "title": "Sucre candi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_candi",
+     "selected": true
+    },
+    {
+     "title": "Sucre glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_glace",
+     "selected": true
+    },
+    {
+     "title": "Sucre en morceaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_en_morceaux",
+     "selected": true
+    },
+    {
+     "title": "Sucre inverti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_inverti",
+     "selected": true
+    },
+    {
+     "title": "Sucre d'orge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_d%27orge",
+     "selected": true
+    },
+    {
+     "title": "Vergeoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vergeoise",
+     "selected": true
+    },
+    {
+     "title": "Panela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panela",
+     "selected": true
+    },
+    {
+     "title": "Jaggery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jaggery",
+     "selected": true
+    },
+    {
+     "title": "Mélasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lasse",
+     "selected": true
+    },
+    {
+     "title": "Sirop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop",
+     "selected": true
+    },
+    {
+     "title": "Sirop d'érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_d%27%C3%A9rable",
+     "selected": true
+    },
+    {
+     "title": "Sirop de glucose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_glucose",
+     "selected": true
+    },
+    {
+     "title": "Sirop d'agave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_d%27agave",
+     "selected": true
+    },
+    {
+     "title": "Sirop de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Acériculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ac%C3%A9riculture",
+     "selected": true
+    },
+    {
+     "title": "Tire d'érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tire_d%27%C3%A9rable",
+     "selected": true
+    },
+    {
+     "title": "Pince à sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pince_%C3%A0_sucre",
+     "selected": true
+    },
+    {
+     "title": "Édulcorant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89dulcorant",
+     "selected": true
+    },
+    {
+     "title": "Aspartame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aspartame",
+     "selected": true
+    },
+    {
+     "title": "Stevia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stevia",
+     "selected": true
+    },
+    {
+     "title": "Sorbitol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorbitol",
+     "selected": true
+    },
+    {
+     "title": "Polyol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyol",
+     "selected": true
+    },
+    {
+     "title": "Isomalt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isomalt",
+     "selected": true
+    },
+    {
+     "title": "Sirop de Liège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_Li%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Olivier de Serres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier_de_Serres",
+     "selected": true
+    },
+    {
+     "title": "Andreas Sigismund Marggraf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andreas_Sigismund_Marggraf",
+     "selected": true
+    },
+    {
+     "title": "Benjamin Delessert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benjamin_Delessert",
+     "selected": true
+    },
+    {
+     "title": "Sucre d'érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_d%27%C3%A9rable",
+     "selected": true
+    },
+    {
+     "title": "Beurre d'érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurre_d%27%C3%A9rable",
+     "selected": true
+    },
+    {
+     "title": "Sucre muscovado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_muscovado",
+     "selected": true
+    },
+    {
+     "title": "Sucre de coco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_de_coco",
+     "selected": true
+    },
+    {
+     "title": "Sucre perlé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_perl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sucre semoule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_semoule",
+     "selected": true
+    },
+    {
+     "title": "Sucre gélifiant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_g%C3%A9lifiant",
+     "selected": true
+    },
+    {
+     "title": "Sucre pétillant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_p%C3%A9tillant",
+     "selected": true
+    },
+    {
+     "title": "Wasanbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wasanbon",
+     "selected": true
+    },
+    {
+     "title": "Galabé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galab%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pain de sucre (sucre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_de_sucre_%28sucre%29",
+     "selected": true
+    },
+    {
+     "title": "Nabat (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nabat_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Sirop de bouleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_bouleau",
+     "selected": true
+    },
+    {
+     "title": "Sirop de datte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_datte",
+     "selected": true
+    },
+    {
+     "title": "Sirop de betterave sucrière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_de_betterave_sucri%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Golden syrup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golden_syrup",
+     "selected": true
+    },
+    {
+     "title": "Pekmez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pekmez",
+     "selected": true
+    },
+    {
+     "title": "Stevia (édulcorant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stevia_%28%C3%A9dulcorant%29",
+     "selected": true
+    },
+    {
+     "title": "Xylitol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xylitol",
+     "selected": true
+    },
+    {
+     "title": "Sucralose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucralose",
+     "selected": true
+    },
+    {
+     "title": "Saccharine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharine",
+     "selected": true
+    },
+    {
+     "title": "Effets du sucre sur la santé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effets_du_sucre_sur_la_sant%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lait concentré sucré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lait_concentr%C3%A9_sucr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Mizuame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mizuame",
+     "selected": true
+    },
+    {
+     "title": "Confiserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiserie",
+     "selected": true
+    },
+    {
+     "title": "Confiseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiseur",
+     "selected": true
+    },
+    {
+     "title": "Bonbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonbon",
+     "selected": true
+    },
+    {
+     "title": "Caramel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caramel",
+     "selected": true
+    },
+    {
+     "title": "Réaction de Maillard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9action_de_Maillard",
+     "selected": true
+    },
+    {
+     "title": "Caramélisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caram%C3%A9lisation",
+     "selected": true
+    },
+    {
+     "title": "Gélatine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9latine",
+     "selected": true
+    },
+    {
+     "title": "Pectine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pectine",
+     "selected": true
+    },
+    {
+     "title": "Gomme arabique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gomme_arabique",
+     "selected": true
+    },
+    {
+     "title": "Agar-agar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agar-agar",
+     "selected": true
+    },
+    {
+     "title": "Amidon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidon",
+     "selected": true
+    },
+    {
+     "title": "Bonbonnière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonbonni%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Fruit confit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruit_confit",
+     "selected": true
+    },
+    {
+     "title": "Angélique (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ang%C3%A9lique_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Massepain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massepain",
+     "selected": true
+    },
+    {
+     "title": "Praliné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pralin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Nougatine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougatine",
+     "selected": true
+    },
+    {
+     "title": "Pastillage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastillage",
+     "selected": true
+    },
+    {
+     "title": "Piñata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%B1ata",
+     "selected": true
+    },
+    {
+     "title": "Musée du Bonbon à Uzès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Bonbon_%C3%A0_Uz%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Caramel mou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caramel_mou",
+     "selected": true
+    },
+    {
+     "title": "Caramel au beurre salé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caramel_au_beurre_sal%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Colorant caramel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colorant_caramel",
+     "selected": true
+    },
+    {
+     "title": "Praline (amande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Praline_%28amande%29",
+     "selected": true
+    },
+    {
+     "title": "Peinture au sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peinture_au_sucre",
+     "selected": true
+    },
+    {
+     "title": "Nonpareille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nonpareille",
+     "selected": true
+    },
+    {
+     "title": "Confiserie (technique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiserie_%28technique%29",
+     "selected": true
+    },
+    {
+     "title": "Poêlon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Po%C3%AAlon",
+     "selected": true
+    },
+    {
+     "title": "Chewing-gum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chewing-gum",
+     "selected": true
+    },
+    {
+     "title": "Berlingot de Carpentras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berlingot_de_Carpentras",
+     "selected": true
+    },
+    {
+     "title": "Berlingot nantais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berlingot_nantais",
+     "selected": true
+    },
+    {
+     "title": "Bêtise de Cambrai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%AAtise_de_Cambrai",
+     "selected": true
+    },
+    {
+     "title": "Calisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calisson",
+     "selected": true
+    },
+    {
+     "title": "Nougat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat",
+     "selected": true
+    },
+    {
+     "title": "Nougat de Montélimar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat_de_Mont%C3%A9limar",
+     "selected": true
+    },
+    {
+     "title": "Dragée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drag%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Anis de Flavigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anis_de_Flavigny",
+     "selected": true
+    },
+    {
+     "title": "Pastille de Vichy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastille_de_Vichy",
+     "selected": true
+    },
+    {
+     "title": "Violette de Toulouse (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violette_de_Toulouse_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Cachou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cachou",
+     "selected": true
+    },
+    {
+     "title": "Cachou Lajaunie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cachou_Lajaunie",
+     "selected": true
+    },
+    {
+     "title": "Coussin de Lyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coussin_de_Lyon",
+     "selected": true
+    },
+    {
+     "title": "Négus de Nevers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9gus_de_Nevers",
+     "selected": true
+    },
+    {
+     "title": "Réglisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9glisse",
+     "selected": true
+    },
+    {
+     "title": "Pâte de fruits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_de_fruits",
+     "selected": true
+    },
+    {
+     "title": "Cotignac d'Orléans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotignac_d%27Orl%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Guimauve (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guimauve_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Fruits confits d'Apt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fruits_confits_d%27Apt",
+     "selected": true
+    },
+    {
+     "title": "Babelutte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Babelutte",
+     "selected": true
+    },
+    {
+     "title": "Quernon d'ardoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quernon_d%27ardoise",
+     "selected": true
+    },
+    {
+     "title": "Niniche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Niniche",
+     "selected": true
+    },
+    {
+     "title": "Carambar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carambar",
+     "selected": true
+    },
+    {
+     "title": "Sucette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucette",
+     "selected": true
+    },
+    {
+     "title": "Barbe à papa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbe_%C3%A0_papa",
+     "selected": true
+    },
+    {
+     "title": "Pomme d'amour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_d%27amour",
+     "selected": true
+    },
+    {
+     "title": "Nonnette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nonnette",
+     "selected": true
+    },
+    {
+     "title": "Touron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touron",
+     "selected": true
+    },
+    {
+     "title": "Sottise de Valenciennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sottise_de_Valenciennes",
+     "selected": true
+    },
+    {
+     "title": "Chuque du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chuque_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Coucougnette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coucougnette",
+     "selected": true
+    },
+    {
+     "title": "Pastille du mineur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastille_du_mineur",
+     "selected": true
+    },
+    {
+     "title": "Sucre de pomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_de_pomme",
+     "selected": true
+    },
+    {
+     "title": "Bergamottes de Nancy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bergamottes_de_Nancy",
+     "selected": true
+    },
+    {
+     "title": "Boulet de Metz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulet_de_Metz",
+     "selected": true
+    },
+    {
+     "title": "Caramels d'Isigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caramels_d%27Isigny",
+     "selected": true
+    },
+    {
+     "title": "Chardons de Lorraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chardons_de_Lorraine",
+     "selected": true
+    },
+    {
+     "title": "Confiserie des Hautes-Vosges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiserie_des_Hautes-Vosges",
+     "selected": true
+    },
+    {
+     "title": "Cotignac (gelée de coing)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotignac_%28gel%C3%A9e_de_coing%29",
+     "selected": true
+    },
+    {
+     "title": "Crème de marrons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_de_marrons",
+     "selected": true
+    },
+    {
+     "title": "Dragées Faller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drag%C3%A9es_Faller",
+     "selected": true
+    },
+    {
+     "title": "Flocon d'Ariège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flocon_d%27Ari%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Grisettes de Montpellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grisettes_de_Montpellier",
+     "selected": true
+    },
+    {
+     "title": "Levrette (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levrette_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Michelettes du Mont Saint-Michel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michelettes_du_Mont_Saint-Michel",
+     "selected": true
+    },
+    {
+     "title": "Mistral gagnant (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mistral_gagnant_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Noisettine du Médoc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noisettine_du_M%C3%A9doc",
+     "selected": true
+    },
+    {
+     "title": "Nougat de Tours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat_de_Tours",
+     "selected": true
+    },
+    {
+     "title": "Nougat de Sault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat_de_Sault",
+     "selected": true
+    },
+    {
+     "title": "Papillote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papillote",
+     "selected": true
+    },
+    {
+     "title": "Patate de Saint-Malo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patate_de_Saint-Malo",
+     "selected": true
+    },
+    {
+     "title": "Pâte de coing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_de_coing",
+     "selected": true
+    },
+    {
+     "title": "Rigolette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rigolette",
+     "selected": true
+    },
+    {
+     "title": "Roudoudou (bonbon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roudoudou_%28bonbon%29",
+     "selected": true
+    },
+    {
+     "title": "Salidou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salidou",
+     "selected": true
+    },
+    {
+     "title": "Nougat Chabert et Guillot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat_Chabert_et_Guillot",
+     "selected": true
+    },
+    {
+     "title": "Léonard Parli (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_Parli_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Bonbon à la réglisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonbon_%C3%A0_la_r%C3%A9glisse",
+     "selected": true
+    },
+    {
+     "title": "Loukoum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loukoum",
+     "selected": true
+    },
+    {
+     "title": "Halva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halva",
+     "selected": true
+    },
+    {
+     "title": "Tchourtchkhela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tchourtchkhela",
+     "selected": true
+    },
+    {
+     "title": "Gozinaki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gozinaki",
+     "selected": true
+    },
+    {
+     "title": "Gaz (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaz_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Konpeitō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Konpeit%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Wagashi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wagashi",
+     "selected": true
+    },
+    {
+     "title": "Yōkan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Y%C5%8Dkan",
+     "selected": true
+    },
+    {
+     "title": "Barbe de dragon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbe_de_dragon",
+     "selected": true
+    },
+    {
+     "title": "Confiture de lait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiture_de_lait",
+     "selected": true
+    },
+    {
+     "title": "Brigadeiro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brigadeiro",
+     "selected": true
+    },
+    {
+     "title": "Beijinho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beijinho",
+     "selected": true
+    },
+    {
+     "title": "Caramel écossais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caramel_%C3%A9cossais",
+     "selected": true
+    },
+    {
+     "title": "Jelly bean",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jelly_bean",
+     "selected": true
+    },
+    {
+     "title": "Bonbon de maïs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonbon_de_ma%C3%AFs",
+     "selected": true
+    },
+    {
+     "title": "Cuberdon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuberdon",
+     "selected": true
+    },
+    {
+     "title": "Salmiakki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmiakki",
+     "selected": true
+    },
+    {
+     "title": "Lübecker Marzipan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%BCbecker_Marzipan",
+     "selected": true
+    },
+    {
+     "title": "Boule de Mozart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boule_de_Mozart",
+     "selected": true
+    },
+    {
+     "title": "Barfi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barfi",
+     "selected": true
+    },
+    {
+     "title": "Gulab jamun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gulab_jamun",
+     "selected": true
+    },
+    {
+     "title": "Tanghulu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanghulu",
+     "selected": true
+    },
+    {
+     "title": "Alfeñique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfe%C3%B1ique",
+     "selected": true
+    },
+    {
+     "title": "Cocada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cocada",
+     "selected": true
+    },
+    {
+     "title": "White Rabbit (bonbon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/White_Rabbit_%28bonbon%29",
+     "selected": true
+    },
+    {
+     "title": "Sucre à la crème",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_%C3%A0_la_cr%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Gianduja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gianduja",
+     "selected": true
+    },
+    {
+     "title": "Manuka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manuka",
+     "selected": true
+    },
+    {
+     "title": "Hangwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hangwa",
+     "selected": true
+    },
+    {
+     "title": "Jawzia (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jawzia_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Malban",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malban",
+     "selected": true
+    },
+    {
+     "title": "Mantecol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mantecol",
+     "selected": true
+    },
+    {
+     "title": "Ô mai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%94_mai",
+     "selected": true
+    },
+    {
+     "title": "Yemas de Santa Teresa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yemas_de_Santa_Teresa",
+     "selected": true
+    },
+    {
+     "title": "Zlabia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zlabia",
+     "selected": true
+    },
+    {
+     "title": "Shekarpareh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shekarpareh",
+     "selected": true
+    },
+    {
+     "title": "Sohan (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sohan_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Hafiz Sohan Halwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hafiz_Sohan_Halwa",
+     "selected": true
+    },
+    {
+     "title": "Irish potato",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Irish_potato",
+     "selected": true
+    },
+    {
+     "title": "Poivre turc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poivre_turc",
+     "selected": true
+    },
+    {
+     "title": "Toffee éponge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toffee_%C3%A9ponge",
+     "selected": true
+    },
+    {
+     "title": "Colle pistache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colle_pistache",
+     "selected": true
+    },
+    {
+     "title": "Nougat chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nougat_chinois",
+     "selected": true
+    },
+    {
+     "title": "Carbón dulce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carb%C3%B3n_dulce",
+     "selected": true
+    },
+    {
+     "title": "Piñonate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pi%C3%B1onate",
+     "selected": true
+    },
+    {
+     "title": "Pirulín",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pirul%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Mochi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mochi",
+     "selected": true
+    },
+    {
+     "title": "Haribo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haribo",
+     "selected": true
+    },
+    {
+     "title": "Carambar & Co",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carambar_%26_Co",
+     "selected": true
+    },
+    {
+     "title": "Kréma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kr%C3%A9ma",
+     "selected": true
+    },
+    {
+     "title": "Lutti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lutti",
+     "selected": true
+    },
+    {
+     "title": "La Pie qui Chante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Pie_qui_Chante",
+     "selected": true
+    },
+    {
+     "title": "La Vosgienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Vosgienne",
+     "selected": true
+    },
+    {
+     "title": "Ricqlès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ricql%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Mentos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mentos",
+     "selected": true
+    },
+    {
+     "title": "Chupa Chups",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chupa_Chups",
+     "selected": true
+    },
+    {
+     "title": "Pierrot Gourmand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierrot_Gourmand",
+     "selected": true
+    },
+    {
+     "title": "PEZ",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/PEZ",
+     "selected": true
+    },
+    {
+     "title": "Ricola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ricola",
+     "selected": true
+    },
+    {
+     "title": "Fisherman's Friend",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fisherman%27s_Friend",
+     "selected": true
+    },
+    {
+     "title": "M&M's",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%26M%27s",
+     "selected": true
+    },
+    {
+     "title": "Skittles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Skittles",
+     "selected": true
+    },
+    {
+     "title": "Life Savers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Life_Savers",
+     "selected": true
+    },
+    {
+     "title": "Fraise Tagada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fraise_Tagada",
+     "selected": true
+    },
+    {
+     "title": "Gummibärchen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gummib%C3%A4rchen",
+     "selected": true
+    },
+    {
+     "title": "Werther's Original",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Werther%27s_Original",
+     "selected": true
+    },
+    {
+     "title": "Jelly Belly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jelly_Belly",
+     "selected": true
+    },
+    {
+     "title": "Perfetti Van Melle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perfetti_Van_Melle",
+     "selected": true
+    },
+    {
+     "title": "Cadbury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadbury",
+     "selected": true
+    },
+    {
+     "title": "Hans Riegel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_Riegel",
+     "selected": true
+    },
+    {
+     "title": "Enric Bernat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enric_Bernat",
+     "selected": true
+    },
+    {
+     "title": "Stimorol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stimorol",
+     "selected": true
+    },
+    {
+     "title": "Wrigley Company",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wrigley_Company",
+     "selected": true
+    },
+    {
+     "title": "Cémoi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9moi",
+     "selected": true
+    },
+    {
+     "title": "Chocolat Suchard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chocolat_Suchard",
+     "selected": true
+    },
+    {
+     "title": "Sugus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sugus",
+     "selected": true
+    },
+    {
+     "title": "Halls",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halls",
+     "selected": true
+    },
+    {
+     "title": "Altoids",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Altoids",
+     "selected": true
+    },
+    {
+     "title": "Polo (confiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polo_%28confiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Twizzlers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Twizzlers",
+     "selected": true
+    },
+    {
+     "title": "Pop Rocks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pop_Rocks",
+     "selected": true
+    },
+    {
+     "title": "Hollywood (chewing-gum)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hollywood_%28chewing-gum%29",
+     "selected": true
+    },
+    {
+     "title": "Malabar (chewing-gum)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malabar_%28chewing-gum%29",
+     "selected": true
+    },
+    {
+     "title": "Hubba Bubba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hubba_Bubba",
+     "selected": true
+    },
+    {
+     "title": "Têtes brûlées (aliment)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAtes_br%C3%BBl%C3%A9es_%28aliment%29",
+     "selected": true
+    },
+    {
+     "title": "Arcor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arcor",
+     "selected": true
+    },
+    {
+     "title": "Fazer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fazer",
+     "selected": true
+    },
+    {
+     "title": "Roshen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roshen",
+     "selected": true
+    },
+    {
+     "title": "August Storck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/August_Storck",
+     "selected": true
+    },
+    {
+     "title": "Perugina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perugina",
+     "selected": true
+    },
+    {
+     "title": "Lefèvre-Denise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lef%C3%A8vre-Denise",
+     "selected": true
+    },
+    {
+     "title": "Maison Mazet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Mazet",
+     "selected": true
+    },
+    {
+     "title": "Boyer (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boyer_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Clément Faugier (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9ment_Faugier_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Sabaton (Ardèche)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabaton_%28Ard%C3%A8che%29",
+     "selected": true
+    },
+    {
+     "title": "Marrons Imbert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marrons_Imbert",
+     "selected": true
+    },
+    {
+     "title": "Lotte Confectionery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lotte_Confectionery",
+     "selected": true
+    },
+    {
+     "title": "Interdiction du chewing-gum à Singapour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interdiction_du_chewing-gum_%C3%A0_Singapour",
+     "selected": true
+    },
+    {
+     "title": "Katjes International",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katjes_International",
+     "selected": true
+    },
+    {
+     "title": "Zan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zan",
+     "selected": true
+    },
+    {
+     "title": "Red Band",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Red_Band",
+     "selected": true
+    },
+    {
+     "title": "Maison Le Roux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Le_Roux",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le miel et la ruche",
+     "level": 1,
+     "article_keys": [
+      "fr:title:miel",
+      "fr:title:miellat",
+      "fr:title:nectar (botanique)",
+      "fr:title:flore mellifère",
+      "fr:title:apis mellifera",
+      "fr:title:apiculture",
+      "fr:title:ruche",
+      "fr:title:alvéole d'abeille",
+      "fr:title:cire d'abeille",
+      "fr:title:gelée royale",
+      "fr:title:propolis",
+      "fr:title:pollen",
+      "fr:title:pain d'abeille",
+      "fr:title:chasse au miel",
+      "fr:title:méliponiculture",
+      "fr:title:miel de mélipone",
+      "fr:title:miel fou",
+      "fr:title:miel de metcalfa",
+      "fr:title:miel de jujubier",
+      "fr:title:miel vert",
+      "fr:title:miel de sapin des vosges",
+      "fr:title:miel de corse",
+      "fr:title:miel de provence",
+      "fr:title:miel de tenerife",
+      "fr:title:hydroxyméthylfurfural",
+      "fr:title:fraude alimentaire",
+      "fr:title:hydromel",
+      "fr:title:pain d'épices",
+      "fr:title:famille michaud apiculteurs",
+      "fr:title:sirop de palmier",
+      "fr:title:vénus avec cupidon voleur de miel (londres)",
+      "fr:title:mulsum",
+      "fr:title:miel d'alsace",
+      "fr:title:miel de sologne",
+      "fr:title:miel de la lunigiana"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Sucres, sirops et édulcorants",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sucre",
+      "fr:title:saccharose",
+      "fr:title:glucose",
+      "fr:title:fructose",
+      "fr:title:canne à sucre",
+      "fr:title:betterave sucrière",
+      "fr:title:sucre roux de canne",
+      "fr:title:histoire de la culture des plantes sucrières",
+      "fr:title:raffinage du sucre",
+      "fr:title:sucre candi",
+      "fr:title:sucre glace",
+      "fr:title:sucre en morceaux",
+      "fr:title:sucre inverti",
+      "fr:title:sucre d'orge",
+      "fr:title:vergeoise",
+      "fr:title:panela",
+      "fr:title:jaggery",
+      "fr:title:mélasse",
+      "fr:title:sirop",
+      "fr:title:sirop d'érable",
+      "fr:title:sirop de glucose",
+      "fr:title:sirop d'agave",
+      "fr:title:sirop de maïs",
+      "fr:title:acériculture",
+      "fr:title:tire d'érable",
+      "fr:title:pince à sucre",
+      "fr:title:édulcorant",
+      "fr:title:aspartame",
+      "fr:title:stevia",
+      "fr:title:sorbitol",
+      "fr:title:polyol",
+      "fr:title:isomalt",
+      "fr:title:sirop de liège",
+      "fr:title:olivier de serres",
+      "fr:title:andreas sigismund marggraf",
+      "fr:title:benjamin delessert",
+      "fr:title:sucre d'érable",
+      "fr:title:beurre d'érable",
+      "fr:title:sucre muscovado",
+      "fr:title:sucre de coco",
+      "fr:title:sucre perlé",
+      "fr:title:sucre semoule",
+      "fr:title:sucre gélifiant",
+      "fr:title:sucre pétillant",
+      "fr:title:wasanbon",
+      "fr:title:galabé",
+      "fr:title:pain de sucre (sucre)",
+      "fr:title:nabat (aliment)",
+      "fr:title:sirop de bouleau",
+      "fr:title:sirop de datte",
+      "fr:title:sirop de betterave sucrière",
+      "fr:title:golden syrup",
+      "fr:title:pekmez",
+      "fr:title:stevia (édulcorant)",
+      "fr:title:xylitol",
+      "fr:title:sucralose",
+      "fr:title:saccharine",
+      "fr:title:effets du sucre sur la santé",
+      "fr:title:lait concentré sucré",
+      "fr:title:mizuame"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "L'art du confiseur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:confiserie",
+      "fr:title:confiseur",
+      "fr:title:bonbon",
+      "fr:title:caramel",
+      "fr:title:réaction de maillard",
+      "fr:title:caramélisation",
+      "fr:title:gélatine",
+      "fr:title:pectine",
+      "fr:title:gomme arabique",
+      "fr:title:agar-agar",
+      "fr:title:amidon",
+      "fr:title:bonbonnière",
+      "fr:title:fruit confit",
+      "fr:title:angélique (confiserie)",
+      "fr:title:massepain",
+      "fr:title:praliné",
+      "fr:title:nougatine",
+      "fr:title:pastillage",
+      "fr:title:piñata",
+      "fr:title:musée du bonbon à uzès",
+      "fr:title:caramel mou",
+      "fr:title:caramel au beurre salé",
+      "fr:title:colorant caramel",
+      "fr:title:praline (amande)",
+      "fr:title:peinture au sucre",
+      "fr:title:nonpareille",
+      "fr:title:confiserie (technique)",
+      "fr:title:poêlon",
+      "fr:title:chewing-gum"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Spécialités de France",
+     "level": 1,
+     "article_keys": [
+      "fr:title:berlingot de carpentras",
+      "fr:title:berlingot nantais",
+      "fr:title:bêtise de cambrai",
+      "fr:title:calisson",
+      "fr:title:nougat",
+      "fr:title:nougat de montélimar",
+      "fr:title:dragée",
+      "fr:title:anis de flavigny",
+      "fr:title:pastille de vichy",
+      "fr:title:violette de toulouse (confiserie)",
+      "fr:title:cachou",
+      "fr:title:cachou lajaunie",
+      "fr:title:coussin de lyon",
+      "fr:title:négus de nevers",
+      "fr:title:réglisse",
+      "fr:title:pâte de fruits",
+      "fr:title:cotignac d'orléans",
+      "fr:title:guimauve (confiserie)",
+      "fr:title:fruits confits d'apt",
+      "fr:title:babelutte",
+      "fr:title:quernon d'ardoise",
+      "fr:title:niniche",
+      "fr:title:carambar",
+      "fr:title:sucette",
+      "fr:title:barbe à papa",
+      "fr:title:pomme d'amour",
+      "fr:title:nonnette",
+      "fr:title:touron",
+      "fr:title:sottise de valenciennes",
+      "fr:title:chuque du nord",
+      "fr:title:coucougnette",
+      "fr:title:pastille du mineur",
+      "fr:title:sucre de pomme",
+      "fr:title:bergamottes de nancy",
+      "fr:title:boulet de metz",
+      "fr:title:caramels d'isigny",
+      "fr:title:chardons de lorraine",
+      "fr:title:confiserie des hautes-vosges",
+      "fr:title:cotignac (gelée de coing)",
+      "fr:title:crème de marrons",
+      "fr:title:dragées faller",
+      "fr:title:flocon d'ariège",
+      "fr:title:grisettes de montpellier",
+      "fr:title:levrette (confiserie)",
+      "fr:title:michelettes du mont saint-michel",
+      "fr:title:mistral gagnant (confiserie)",
+      "fr:title:noisettine du médoc",
+      "fr:title:nougat de tours",
+      "fr:title:nougat de sault",
+      "fr:title:papillote",
+      "fr:title:patate de saint-malo",
+      "fr:title:pâte de coing",
+      "fr:title:rigolette",
+      "fr:title:roudoudou (bonbon)",
+      "fr:title:salidou",
+      "fr:title:nougat chabert et guillot",
+      "fr:title:léonard parli (confiserie)",
+      "fr:title:bonbon à la réglisse"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Douceurs du monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:loukoum",
+      "fr:title:halva",
+      "fr:title:tchourtchkhela",
+      "fr:title:gozinaki",
+      "fr:title:gaz (confiserie)",
+      "fr:title:konpeitō",
+      "fr:title:wagashi",
+      "fr:title:yōkan",
+      "fr:title:barbe de dragon",
+      "fr:title:confiture de lait",
+      "fr:title:brigadeiro",
+      "fr:title:beijinho",
+      "fr:title:caramel écossais",
+      "fr:title:jelly bean",
+      "fr:title:bonbon de maïs",
+      "fr:title:cuberdon",
+      "fr:title:salmiakki",
+      "fr:title:lübecker marzipan",
+      "fr:title:boule de mozart",
+      "fr:title:barfi",
+      "fr:title:gulab jamun",
+      "fr:title:tanghulu",
+      "fr:title:alfeñique",
+      "fr:title:cocada",
+      "fr:title:white rabbit (bonbon)",
+      "fr:title:sucre à la crème",
+      "fr:title:gianduja",
+      "fr:title:manuka",
+      "fr:title:hangwa",
+      "fr:title:jawzia (confiserie)",
+      "fr:title:malban",
+      "fr:title:mantecol",
+      "fr:title:ô mai",
+      "fr:title:yemas de santa teresa",
+      "fr:title:zlabia",
+      "fr:title:shekarpareh",
+      "fr:title:sohan (confiserie)",
+      "fr:title:hafiz sohan halwa",
+      "fr:title:irish potato",
+      "fr:title:poivre turc",
+      "fr:title:toffee éponge",
+      "fr:title:colle pistache",
+      "fr:title:nougat chinois",
+      "fr:title:carbón dulce",
+      "fr:title:piñonate",
+      "fr:title:pirulín",
+      "fr:title:mochi"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Bonbons et confiseurs célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:haribo",
+      "fr:title:carambar & co",
+      "fr:title:kréma",
+      "fr:title:lutti",
+      "fr:title:la pie qui chante",
+      "fr:title:la vosgienne",
+      "fr:title:ricqlès",
+      "fr:title:mentos",
+      "fr:title:chupa chups",
+      "fr:title:pierrot gourmand",
+      "fr:title:pez",
+      "fr:title:ricola",
+      "fr:title:fisherman's friend",
+      "fr:title:m&m's",
+      "fr:title:skittles",
+      "fr:title:life savers",
+      "fr:title:fraise tagada",
+      "fr:title:gummibärchen",
+      "fr:title:werther's original",
+      "fr:title:jelly belly",
+      "fr:title:perfetti van melle",
+      "fr:title:cadbury",
+      "fr:title:hans riegel",
+      "fr:title:enric bernat",
+      "fr:title:stimorol",
+      "fr:title:wrigley company",
+      "fr:title:cémoi",
+      "fr:title:chocolat suchard",
+      "fr:title:sugus",
+      "fr:title:halls",
+      "fr:title:altoids",
+      "fr:title:polo (confiserie)",
+      "fr:title:twizzlers",
+      "fr:title:pop rocks",
+      "fr:title:hollywood (chewing-gum)",
+      "fr:title:malabar (chewing-gum)",
+      "fr:title:hubba bubba",
+      "fr:title:têtes brûlées (aliment)",
+      "fr:title:arcor",
+      "fr:title:fazer",
+      "fr:title:roshen",
+      "fr:title:august storck",
+      "fr:title:perugina",
+      "fr:title:lefèvre-denise",
+      "fr:title:maison mazet",
+      "fr:title:boyer (entreprise)",
+      "fr:title:clément faugier (entreprise)",
+      "fr:title:sabaton (ardèche)",
+      "fr:title:marrons imbert",
+      "fr:title:lotte confectionery",
+      "fr:title:interdiction du chewing-gum à singapour",
+      "fr:title:katjes international",
+      "fr:title:zan",
+      "fr:title:red band",
+      "fr:title:maison le roux"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:miel",
+    "fr:title:miellat",
+    "fr:title:nectar (botanique)",
+    "fr:title:flore mellifère",
+    "fr:title:apis mellifera",
+    "fr:title:apiculture",
+    "fr:title:ruche",
+    "fr:title:alvéole d'abeille",
+    "fr:title:cire d'abeille",
+    "fr:title:gelée royale",
+    "fr:title:propolis",
+    "fr:title:pollen",
+    "fr:title:pain d'abeille",
+    "fr:title:chasse au miel",
+    "fr:title:méliponiculture",
+    "fr:title:miel de mélipone",
+    "fr:title:miel fou",
+    "fr:title:miel de metcalfa",
+    "fr:title:miel de jujubier",
+    "fr:title:miel vert",
+    "fr:title:miel de sapin des vosges",
+    "fr:title:miel de corse",
+    "fr:title:miel de provence",
+    "fr:title:miel de tenerife",
+    "fr:title:hydroxyméthylfurfural",
+    "fr:title:fraude alimentaire",
+    "fr:title:hydromel",
+    "fr:title:pain d'épices",
+    "fr:title:famille michaud apiculteurs",
+    "fr:title:sirop de palmier",
+    "fr:title:vénus avec cupidon voleur de miel (londres)",
+    "fr:title:mulsum",
+    "fr:title:miel d'alsace",
+    "fr:title:miel de sologne",
+    "fr:title:miel de la lunigiana",
+    "fr:title:sucre",
+    "fr:title:saccharose",
+    "fr:title:glucose",
+    "fr:title:fructose",
+    "fr:title:canne à sucre",
+    "fr:title:betterave sucrière",
+    "fr:title:sucre roux de canne",
+    "fr:title:histoire de la culture des plantes sucrières",
+    "fr:title:raffinage du sucre",
+    "fr:title:sucre candi",
+    "fr:title:sucre glace",
+    "fr:title:sucre en morceaux",
+    "fr:title:sucre inverti",
+    "fr:title:sucre d'orge",
+    "fr:title:vergeoise",
+    "fr:title:panela",
+    "fr:title:jaggery",
+    "fr:title:mélasse",
+    "fr:title:sirop",
+    "fr:title:sirop d'érable",
+    "fr:title:sirop de glucose",
+    "fr:title:sirop d'agave",
+    "fr:title:sirop de maïs",
+    "fr:title:acériculture",
+    "fr:title:tire d'érable",
+    "fr:title:pince à sucre",
+    "fr:title:édulcorant",
+    "fr:title:aspartame",
+    "fr:title:stevia",
+    "fr:title:sorbitol",
+    "fr:title:polyol",
+    "fr:title:isomalt",
+    "fr:title:sirop de liège",
+    "fr:title:olivier de serres",
+    "fr:title:andreas sigismund marggraf",
+    "fr:title:benjamin delessert",
+    "fr:title:sucre d'érable",
+    "fr:title:beurre d'érable",
+    "fr:title:sucre muscovado",
+    "fr:title:sucre de coco",
+    "fr:title:sucre perlé",
+    "fr:title:sucre semoule",
+    "fr:title:sucre gélifiant",
+    "fr:title:sucre pétillant",
+    "fr:title:wasanbon",
+    "fr:title:galabé",
+    "fr:title:pain de sucre (sucre)",
+    "fr:title:nabat (aliment)",
+    "fr:title:sirop de bouleau",
+    "fr:title:sirop de datte",
+    "fr:title:sirop de betterave sucrière",
+    "fr:title:golden syrup",
+    "fr:title:pekmez",
+    "fr:title:stevia (édulcorant)",
+    "fr:title:xylitol",
+    "fr:title:sucralose",
+    "fr:title:saccharine",
+    "fr:title:effets du sucre sur la santé",
+    "fr:title:lait concentré sucré",
+    "fr:title:mizuame",
+    "fr:title:confiserie",
+    "fr:title:confiseur",
+    "fr:title:bonbon",
+    "fr:title:caramel",
+    "fr:title:réaction de maillard",
+    "fr:title:caramélisation",
+    "fr:title:gélatine",
+    "fr:title:pectine",
+    "fr:title:gomme arabique",
+    "fr:title:agar-agar",
+    "fr:title:amidon",
+    "fr:title:bonbonnière",
+    "fr:title:fruit confit",
+    "fr:title:angélique (confiserie)",
+    "fr:title:massepain",
+    "fr:title:praliné",
+    "fr:title:nougatine",
+    "fr:title:pastillage",
+    "fr:title:piñata",
+    "fr:title:musée du bonbon à uzès",
+    "fr:title:caramel mou",
+    "fr:title:caramel au beurre salé",
+    "fr:title:colorant caramel",
+    "fr:title:praline (amande)",
+    "fr:title:peinture au sucre",
+    "fr:title:nonpareille",
+    "fr:title:confiserie (technique)",
+    "fr:title:poêlon",
+    "fr:title:chewing-gum",
+    "fr:title:berlingot de carpentras",
+    "fr:title:berlingot nantais",
+    "fr:title:bêtise de cambrai",
+    "fr:title:calisson",
+    "fr:title:nougat",
+    "fr:title:nougat de montélimar",
+    "fr:title:dragée",
+    "fr:title:anis de flavigny",
+    "fr:title:pastille de vichy",
+    "fr:title:violette de toulouse (confiserie)",
+    "fr:title:cachou",
+    "fr:title:cachou lajaunie",
+    "fr:title:coussin de lyon",
+    "fr:title:négus de nevers",
+    "fr:title:réglisse",
+    "fr:title:pâte de fruits",
+    "fr:title:cotignac d'orléans",
+    "fr:title:guimauve (confiserie)",
+    "fr:title:fruits confits d'apt",
+    "fr:title:babelutte",
+    "fr:title:quernon d'ardoise",
+    "fr:title:niniche",
+    "fr:title:carambar",
+    "fr:title:sucette",
+    "fr:title:barbe à papa",
+    "fr:title:pomme d'amour",
+    "fr:title:nonnette",
+    "fr:title:touron",
+    "fr:title:sottise de valenciennes",
+    "fr:title:chuque du nord",
+    "fr:title:coucougnette",
+    "fr:title:pastille du mineur",
+    "fr:title:sucre de pomme",
+    "fr:title:bergamottes de nancy",
+    "fr:title:boulet de metz",
+    "fr:title:caramels d'isigny",
+    "fr:title:chardons de lorraine",
+    "fr:title:confiserie des hautes-vosges",
+    "fr:title:cotignac (gelée de coing)",
+    "fr:title:crème de marrons",
+    "fr:title:dragées faller",
+    "fr:title:flocon d'ariège",
+    "fr:title:grisettes de montpellier",
+    "fr:title:levrette (confiserie)",
+    "fr:title:michelettes du mont saint-michel",
+    "fr:title:mistral gagnant (confiserie)",
+    "fr:title:noisettine du médoc",
+    "fr:title:nougat de tours",
+    "fr:title:nougat de sault",
+    "fr:title:papillote",
+    "fr:title:patate de saint-malo",
+    "fr:title:pâte de coing",
+    "fr:title:rigolette",
+    "fr:title:roudoudou (bonbon)",
+    "fr:title:salidou",
+    "fr:title:nougat chabert et guillot",
+    "fr:title:léonard parli (confiserie)",
+    "fr:title:bonbon à la réglisse",
+    "fr:title:loukoum",
+    "fr:title:halva",
+    "fr:title:tchourtchkhela",
+    "fr:title:gozinaki",
+    "fr:title:gaz (confiserie)",
+    "fr:title:konpeitō",
+    "fr:title:wagashi",
+    "fr:title:yōkan",
+    "fr:title:barbe de dragon",
+    "fr:title:confiture de lait",
+    "fr:title:brigadeiro",
+    "fr:title:beijinho",
+    "fr:title:caramel écossais",
+    "fr:title:jelly bean",
+    "fr:title:bonbon de maïs",
+    "fr:title:cuberdon",
+    "fr:title:salmiakki",
+    "fr:title:lübecker marzipan",
+    "fr:title:boule de mozart",
+    "fr:title:barfi",
+    "fr:title:gulab jamun",
+    "fr:title:tanghulu",
+    "fr:title:alfeñique",
+    "fr:title:cocada",
+    "fr:title:white rabbit (bonbon)",
+    "fr:title:sucre à la crème",
+    "fr:title:gianduja",
+    "fr:title:manuka",
+    "fr:title:hangwa",
+    "fr:title:jawzia (confiserie)",
+    "fr:title:malban",
+    "fr:title:mantecol",
+    "fr:title:ô mai",
+    "fr:title:yemas de santa teresa",
+    "fr:title:zlabia",
+    "fr:title:shekarpareh",
+    "fr:title:sohan (confiserie)",
+    "fr:title:hafiz sohan halwa",
+    "fr:title:irish potato",
+    "fr:title:poivre turc",
+    "fr:title:toffee éponge",
+    "fr:title:colle pistache",
+    "fr:title:nougat chinois",
+    "fr:title:carbón dulce",
+    "fr:title:piñonate",
+    "fr:title:pirulín",
+    "fr:title:mochi",
+    "fr:title:haribo",
+    "fr:title:carambar & co",
+    "fr:title:kréma",
+    "fr:title:lutti",
+    "fr:title:la pie qui chante",
+    "fr:title:la vosgienne",
+    "fr:title:ricqlès",
+    "fr:title:mentos",
+    "fr:title:chupa chups",
+    "fr:title:pierrot gourmand",
+    "fr:title:pez",
+    "fr:title:ricola",
+    "fr:title:fisherman's friend",
+    "fr:title:m&m's",
+    "fr:title:skittles",
+    "fr:title:life savers",
+    "fr:title:fraise tagada",
+    "fr:title:gummibärchen",
+    "fr:title:werther's original",
+    "fr:title:jelly belly",
+    "fr:title:perfetti van melle",
+    "fr:title:cadbury",
+    "fr:title:hans riegel",
+    "fr:title:enric bernat",
+    "fr:title:stimorol",
+    "fr:title:wrigley company",
+    "fr:title:cémoi",
+    "fr:title:chocolat suchard",
+    "fr:title:sugus",
+    "fr:title:halls",
+    "fr:title:altoids",
+    "fr:title:polo (confiserie)",
+    "fr:title:twizzlers",
+    "fr:title:pop rocks",
+    "fr:title:hollywood (chewing-gum)",
+    "fr:title:malabar (chewing-gum)",
+    "fr:title:hubba bubba",
+    "fr:title:têtes brûlées (aliment)",
+    "fr:title:arcor",
+    "fr:title:fazer",
+    "fr:title:roshen",
+    "fr:title:august storck",
+    "fr:title:perugina",
+    "fr:title:lefèvre-denise",
+    "fr:title:maison mazet",
+    "fr:title:boyer (entreprise)",
+    "fr:title:clément faugier (entreprise)",
+    "fr:title:sabaton (ardèche)",
+    "fr:title:marrons imbert",
+    "fr:title:lotte confectionery",
+    "fr:title:interdiction du chewing-gum à singapour",
+    "fr:title:katjes international",
+    "fr:title:zan",
+    "fr:title:red band",
+    "fr:title:maison le roux"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Runny_hunny.jpg",
+    "title": "Runny_hunny.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Salon_agriculture_2009_Nougats.jpg",
+    "title": "Salon_agriculture_2009_Nougats.jpg"
+   }
+  }
+ ]
+}
