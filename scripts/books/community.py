@@ -81,6 +81,13 @@ TEXTS = {
         "pages": ("쪽",), "source": "원본 문서와 기여자", "open": "열기", "soon": "책이 곧 추가됩니다.", "photos": "사진",
         "books": ("권",), "stats_generated": "자동 생성", "stats_contributors": "사용자 제작", "total": "",
     },
+    "it": {
+        "portal": "books.it.md", "suffix": ".it", "title": "I libri dei contributori", "generated_title": "Libri generati",
+        "generated": "Generato (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("voce", "voci"),
+        "pages": ("pagina", "pagine"), "source": "Pagina originale e autori", "open": "Apri", "soon": "Libri in arrivo.",
+        "photos": "Foto: ", "books": ("libro", "libri"), "stats_generated": "generati", "stats_contributors": "dei contributori",
+        "total": " in totale",
+    },
 }
 PLURALS = {
     "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
