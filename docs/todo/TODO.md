@@ -40,7 +40,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
-- [~] **[TODO-30dec26-00:14-120](item/TODO-30dec26-00h14-120.md)**: Livre « Mécanique bateau » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:14-882](item/TODO-30dec26-00h14-882.md)**: Livre « Mécanique automobile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:14-750](item/TODO-30dec26-00h14-750.md)**: Livre « Mécanique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:14-796](item/TODO-30dec26-00h14-796.md)**: Livre « Guide de navigation à la voile » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
