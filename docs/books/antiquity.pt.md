@@ -33,5 +33,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3ARodrigo_Leite_Valentin%2FLivros%2FAntiga_Mesopot%25C3%25A2mia"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Ruins_from_a_temple_in_Naffur.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Antiga Mesopotâmia</h4><p class="sub">Antiguidade e mitos: Eridu, Nipur, Mari, …</p><p class="note">As cidades-estado da Mesopotâmia, de Eridu a Babilónia.</p><p class="note count">15 artigos</p><p class="note"><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio%28a%29:Rodrigo_Leite_Valentin/Livros/Antiga_Mesopot%C3%A2mia">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3ARodrigo_Leite_Valentin%2FLivros%2FAntiga_Mesopot%25C3%25A2mia">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-mesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>A Mesopotâmia</h4><p class="sub">Suméria, Acádia, Babilónia e Assíria</p><p class="note">Entre o Tigre e o Eufrates nasceram cidades, a escrita, códigos de leis e impérios. Da Suméria à Babilónia, três mil anos de história gravados na argila.</p><p class="note count">179 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fa-mesopotamia.json">Abrir</a><a class="yaml" href="catalogue/pt/a-mesopotamia.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.

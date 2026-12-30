@@ -15,11 +15,16 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 from urllib.parse import unquote
 
-BOOKS = Path(__file__).resolve().parent.parent / "docs" / "books"
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts" / "books"))
+import books
+
+BOOKS = ROOT / "docs" / "books"
 WORDS = {
     "en": ("article", "articles", "volume", "volumes"),
     "fr": ("article", "articles", "volume", "volumes"),
@@ -53,8 +58,11 @@ class BookCardCountsTest(unittest.TestCase):
                         self.assertEqual(sum(map(articles, volumes)), total, whole.name)
                     counts[whole] = total, len(volumes) or 1
                 total, number = counts[whole]
-                one, many, volume, several = WORDS[language]
-                line = f"{total} {many if total > 1 else one} · {number} {several if number > 1 else volume}"
+                if language in WORDS:
+                    one, many, volume, several = WORDS[language]
+                    line = f"{total} {many if total > 1 else one} · {number} {several if number > 1 else volume}"
+                else:
+                    line = re.sub("<.*?>", "", books.count_line(language, total, number))
                 self.assertEqual(re.findall(r'<p class="note count">(.*?)</p>', card), [line], f"{page.name}: {whole.name}")
         self.assertTrue(counts)
 

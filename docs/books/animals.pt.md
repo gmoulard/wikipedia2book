@@ -22,5 +22,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3ALivro%3APRicardoAM%2FLivros%2FZoologia"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Brazilian_butterflies_collection%2C_Zoology_Museum%2C_University_of_S%C3%A3o_Paulo.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Zoologia</h4><p class="sub">Animais: Animalia, Entomologia, Insetos, …</p><p class="note">Insetos, aves, moluscos e o comportamento animal.</p><p class="note count">45 artigos</p><p class="note"><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio%28a%29:Livro:PRicardoAM/Livros/Zoologia">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%2528a%2529%3ALivro%3APRicardoAM%2FLivros%2FZoologia">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fos-grandes-felinos.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>Os grandes felinos</h4><p class="sub">Leões, tigres, leopardos e outras feras</p><p class="note">O leão, o tigre, o leopardo, a onça-pintada, a chita e o puma: as espécies, os antepassados com dentes de sabre, a proteção e o lugar que ocupam na arte e nas histórias.</p><p class="note count">133 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fos-grandes-felinos.json">Abrir</a><a class="yaml" href="catalogue/pt/os-grandes-felinos.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.
