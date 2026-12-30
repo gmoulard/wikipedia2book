@@ -1,0 +1,1386 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-plantes-carnivores",
+   "name": "Les plantes carnivores",
+   "book_title": "Les plantes carnivores",
+   "book_subtitle": "Des adaptations étonnantes : pièges, proies et milieux",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Les plantes qui capturent des proies, classées par type de piège : feuilles à mâchoires, poils collants, urnes, outres, et plantes presque carnivores.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les plantes carnivores et les adaptations étonnantes qui leur permettent de vivre sur des sols pauvres. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nSept chapitres se suivent. Le premier explique la carnivorie des plantes, leurs mouvements et leurs milieux, et rappelle les travaux de Charles Darwin. Les cinq suivants avancent par famille et par piège : les poils collants des droséras et la mâchoire de la dionée, les urnes des népenthès, les feuilles en tube des sarracénies, les feuilles gluantes des grassettes, puis les outres des utriculaires. Le dernier réunit des genres plus isolés et des plantes dont la carnivorie est partielle ou discutée.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une urne de Nepenthes rafflesiana, à Bornéo. La dernière page montre une feuille de Drosera capensis et ses poils couverts de gouttes collantes. La conclusion est le début de « La Mouche » de Marceline Desbordes-Valmore, pris sur Wikisource : la proie, pour une fois, a le beau rôle.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les genres comptent souvent des dizaines d'espèces : ce choix n'en montre qu'une part, et beaucoup d'articles sont courts. Plusieurs espèces sont protégées ; ne les prélevez pas dans la nature.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Mouche (extrait) — Marceline Desbordes-Valmore\n\nVoyageuse de l’air, mouche bleue et gentille,\nQui rafraîchis ton vol sur l’humide roseau,\nN’es-tu pas un petit oiseau ?\nNon ! tu ne chantes pas, légère volatille :\nTu n’as point de plumage, et ton rapide essor\nM’en fait mieux admirer l’invisible ressort.\nTu ris de l’oiseleur, tu fais sauver sa joie ;\nTon piquant aiguillon le distrait de sa proie,\nEt ton bourdonnement moqueur\nLui nomme impunément son agile vainqueur.\nTu montes jusqu’aux cieux les ailes étendues ;\nUn rayon de soleil te guide et te soutient :\nTa famille dansante et s’y joue et s’y tient,\nComme un essaim de fleurs dans les airs répandues.\nQu’il est gai de te voir t’y balancer long-temps !\nDescendre vers la terre, et remonter encore,\nY chercher, renaissante au souffle du printemps,\nSur ta robe de gaze un reflet de l’aurore.\nViolette vivante ! à ce peu qu’il t’a fait,\nLe ciel donna le monde, imprima la pensée,\nLe sentiment, l’amour ! et sans remords blessée,\nPour toi, du moins pour toi, l’amour n’est qu’un bienfait.\nTu le bois en volant dans la pure lumière,\nQui de ta rapide carrière,\nComme un prisme éclairé des feux du diamant,\nForme un riant voyage, un vif enchantement.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Desbordes-Valmore%2C_1822)/La_Mouche",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Plante carnivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_carnivore",
+     "selected": true
+    },
+    {
+     "title": "Plante protocarnivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_protocarnivore",
+     "selected": true
+    },
+    {
+     "title": "Charles Darwin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Darwin",
+     "selected": true
+    },
+    {
+     "title": "Joseph Dalton Hooker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Dalton_Hooker",
+     "selected": true
+    },
+    {
+     "title": "Nectar (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nectar_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Enzyme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enzyme",
+     "selected": true
+    },
+    {
+     "title": "Tourbière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourbi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Sphaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphaigne",
+     "selected": true
+    },
+    {
+     "title": "Thigmonastie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thigmonastie",
+     "selected": true
+    },
+    {
+     "title": "Nastie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nastie",
+     "selected": true
+    },
+    {
+     "title": "Phytotelme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phytotelme",
+     "selected": true
+    },
+    {
+     "title": "Vacherot et Lecoufle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vacherot_et_Lecoufle",
+     "selected": true
+    },
+    {
+     "title": "Convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d%27extinction",
+     "selected": true
+    },
+    {
+     "title": "Droseraceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droseraceae",
+     "selected": true
+    },
+    {
+     "title": "Dionée attrape-mouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dion%C3%A9e_attrape-mouche",
+     "selected": true
+    },
+    {
+     "title": "Aldrovanda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aldrovanda",
+     "selected": true
+    },
+    {
+     "title": "Aldrovanda vesiculosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aldrovanda_vesiculosa",
+     "selected": true
+    },
+    {
+     "title": "Droséra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dros%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Droséra à feuilles rondes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dros%C3%A9ra_%C3%A0_feuilles_rondes",
+     "selected": true
+    },
+    {
+     "title": "Droséra intermédiaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dros%C3%A9ra_interm%C3%A9diaire",
+     "selected": true
+    },
+    {
+     "title": "Droséra blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dros%C3%A9ra_blanc",
+     "selected": true
+    },
+    {
+     "title": "Drosera anglica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_anglica",
+     "selected": true
+    },
+    {
+     "title": "Drosera linearis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_linearis",
+     "selected": true
+    },
+    {
+     "title": "Drosera filiformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_filiformis",
+     "selected": true
+    },
+    {
+     "title": "Drosera brevifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_brevifolia",
+     "selected": true
+    },
+    {
+     "title": "Drosera capillaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_capillaris",
+     "selected": true
+    },
+    {
+     "title": "Drosera capensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_capensis",
+     "selected": true
+    },
+    {
+     "title": "Drosera aliciae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_aliciae",
+     "selected": true
+    },
+    {
+     "title": "Drosera regia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_regia",
+     "selected": true
+    },
+    {
+     "title": "Drosera spatulata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_spatulata",
+     "selected": true
+    },
+    {
+     "title": "Drosera adelae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_adelae",
+     "selected": true
+    },
+    {
+     "title": "Drosera burmanni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_burmanni",
+     "selected": true
+    },
+    {
+     "title": "Drosera indica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_indica",
+     "selected": true
+    },
+    {
+     "title": "Drosera peltata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_peltata",
+     "selected": true
+    },
+    {
+     "title": "Drosera binata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_binata",
+     "selected": true
+    },
+    {
+     "title": "Drosera arcturi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_arcturi",
+     "selected": true
+    },
+    {
+     "title": "Drosera neocaledonica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_neocaledonica",
+     "selected": true
+    },
+    {
+     "title": "Drosera madagascariensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_madagascariensis",
+     "selected": true
+    },
+    {
+     "title": "Drosera magnifica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_magnifica",
+     "selected": true
+    },
+    {
+     "title": "Drosera roraimae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_roraimae",
+     "selected": true
+    },
+    {
+     "title": "Drosera glanduligera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_glanduligera",
+     "selected": true
+    },
+    {
+     "title": "Drosera gigantea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_gigantea",
+     "selected": true
+    },
+    {
+     "title": "Drosera macrantha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_macrantha",
+     "selected": true
+    },
+    {
+     "title": "Drosera hookeri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_hookeri",
+     "selected": true
+    },
+    {
+     "title": "Drosera falconeri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_falconeri",
+     "selected": true
+    },
+    {
+     "title": "Drosera hartmeyerorum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_hartmeyerorum",
+     "selected": true
+    },
+    {
+     "title": "Drosera cistiflora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosera_cistiflora",
+     "selected": true
+    },
+    {
+     "title": "Nepenthaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthaceae",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes alata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_alata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes albomarginata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_albomarginata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes ampullaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_ampullaria",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes aristolochioides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_aristolochioides",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes attenboroughii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_attenboroughii",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes bicalcarata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_bicalcarata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes edwardsiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_edwardsiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes jacquelineae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_jacquelineae",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes khasiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_khasiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes lowii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_lowii",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes madagascariensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_madagascariensis",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes pervillei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_pervillei",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes rafflesiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_rafflesiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes rajah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_rajah",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes reinwardtiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_reinwardtiana",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes sanguinea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_sanguinea",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes truncata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_truncata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes ventricosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_ventricosa",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes vieillardii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_vieillardii",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes villosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_villosa",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes adnata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_adnata",
+     "selected": true
+    },
+    {
+     "title": "Nepenthes gymnanphora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nepenthes_gymnanphora",
+     "selected": true
+    },
+    {
+     "title": "Sarraceniaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarraceniaceae",
+     "selected": true
+    },
+    {
+     "title": "Sarracénie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrac%C3%A9nie",
+     "selected": true
+    },
+    {
+     "title": "Sarracénie pourpre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrac%C3%A9nie_pourpre",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia flava",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_flava",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia leucophylla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_leucophylla",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia alata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_alata",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia minor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_minor",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia oreophila",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_oreophila",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia psittacina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_psittacina",
+     "selected": true
+    },
+    {
+     "title": "Sarracenia rubra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarracenia_rubra",
+     "selected": true
+    },
+    {
+     "title": "Plante cobra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_cobra",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora nutans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_nutans",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora chimantensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_chimantensis",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora ciliata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_ciliata",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora folliculata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_folliculata",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora heterodoxa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_heterodoxa",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora minor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_minor",
+     "selected": true
+    },
+    {
+     "title": "Heliamphora tatei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heliamphora_tatei",
+     "selected": true
+    },
+    {
+     "title": "Cephalotaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cephalotaceae",
+     "selected": true
+    },
+    {
+     "title": "Cephalotus follicularis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cephalotus_follicularis",
+     "selected": true
+    },
+    {
+     "title": "Lentibulariaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lentibulariaceae",
+     "selected": true
+    },
+    {
+     "title": "Grassette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette",
+     "selected": true
+    },
+    {
+     "title": "Grassette commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette_commune",
+     "selected": true
+    },
+    {
+     "title": "Grassette à grandes fleurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette_%C3%A0_grandes_fleurs",
+     "selected": true
+    },
+    {
+     "title": "Grassette des Alpes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette_des_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Grassette du Portugal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette_du_Portugal",
+     "selected": true
+    },
+    {
+     "title": "Grassette d'Arvet-Touvet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette_d%27Arvet-Touvet",
+     "selected": true
+    },
+    {
+     "title": "Grassette à éperon étroit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grassette_%C3%A0_%C3%A9peron_%C3%A9troit",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula corsica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_corsica",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula longifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_longifolia",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula moranensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_moranensis",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula gigantea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_gigantea",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula esseriana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_esseriana",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula planifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_planifolia",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula ramosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_ramosa",
+     "selected": true
+    },
+    {
+     "title": "Pinguicula moctezumae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinguicula_moctezumae",
+     "selected": true
+    },
+    {
+     "title": "Genlisea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Genlisea",
+     "selected": true
+    },
+    {
+     "title": "Utriculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utriculaire",
+     "selected": true
+    },
+    {
+     "title": "Utriculaire cornue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utriculaire_cornue",
+     "selected": true
+    },
+    {
+     "title": "Utriculaire pourpre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utriculaire_pourpre",
+     "selected": true
+    },
+    {
+     "title": "Utricularia vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Utricularia australis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_australis",
+     "selected": true
+    },
+    {
+     "title": "Utricularia minor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_minor",
+     "selected": true
+    },
+    {
+     "title": "Utricularia ochroleuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_ochroleuca",
+     "selected": true
+    },
+    {
+     "title": "Utricularia gibba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_gibba",
+     "selected": true
+    },
+    {
+     "title": "Utricularia inflata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_inflata",
+     "selected": true
+    },
+    {
+     "title": "Utricularia macrorhiza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_macrorhiza",
+     "selected": true
+    },
+    {
+     "title": "Utricularia alpina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_alpina",
+     "selected": true
+    },
+    {
+     "title": "Utricularia humboldtii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_humboldtii",
+     "selected": true
+    },
+    {
+     "title": "Utricularia nelumbifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_nelumbifolia",
+     "selected": true
+    },
+    {
+     "title": "Utricularia quelchii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_quelchii",
+     "selected": true
+    },
+    {
+     "title": "Utricularia multifida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_multifida",
+     "selected": true
+    },
+    {
+     "title": "Utricularia tricolor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utricularia_tricolor",
+     "selected": true
+    },
+    {
+     "title": "Byblidaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Byblidaceae",
+     "selected": true
+    },
+    {
+     "title": "Byblis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Byblis",
+     "selected": true
+    },
+    {
+     "title": "Byblis gigantea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Byblis_gigantea",
+     "selected": true
+    },
+    {
+     "title": "Byblis liniflora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Byblis_liniflora",
+     "selected": true
+    },
+    {
+     "title": "Byblis aquatica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Byblis_aquatica",
+     "selected": true
+    },
+    {
+     "title": "Drosophyllaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosophyllaceae",
+     "selected": true
+    },
+    {
+     "title": "Drosophyllum lusitanicum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drosophyllum_lusitanicum",
+     "selected": true
+    },
+    {
+     "title": "Triphyophyllum peltatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triphyophyllum_peltatum",
+     "selected": true
+    },
+    {
+     "title": "Roridulaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roridulaceae",
+     "selected": true
+    },
+    {
+     "title": "Ibicella lutea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ibicella_lutea",
+     "selected": true
+    },
+    {
+     "title": "Brocchinia (Bromeliaceae)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brocchinia_%28Bromeliaceae%29",
+     "selected": true
+    },
+    {
+     "title": "Brocchinia reducta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brocchinia_reducta",
+     "selected": true
+    },
+    {
+     "title": "Brocchinia hechtioides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brocchinia_hechtioides",
+     "selected": true
+    },
+    {
+     "title": "Catopsis berteroniana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catopsis_berteroniana",
+     "selected": true
+    },
+    {
+     "title": "Paepalanthus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paepalanthus",
+     "selected": true
+    },
+    {
+     "title": "Philcoxia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philcoxia",
+     "selected": true
+    },
+    {
+     "title": "Triantha occidentalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triantha_occidentalis",
+     "selected": true
+    },
+    {
+     "title": "Gobe-mouche (plante)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gobe-mouche_%28plante%29",
+     "selected": true
+    },
+    {
+     "title": "Capsella bursa-pastoris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capsella_bursa-pastoris",
+     "selected": true
+    },
+    {
+     "title": "Dipsacus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dipsacus",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Se nourrir de proies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:plante carnivore",
+      "fr:title:plante protocarnivore",
+      "fr:title:charles darwin",
+      "fr:title:joseph dalton hooker",
+      "fr:title:nectar (botanique)",
+      "fr:title:enzyme",
+      "fr:title:tourbière",
+      "fr:title:sphaigne",
+      "fr:title:thigmonastie",
+      "fr:title:nastie",
+      "fr:title:phytotelme",
+      "fr:title:vacherot et lecoufle",
+      "fr:title:convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Droséras, dionée et aldrovanda",
+     "level": 1,
+     "article_keys": [
+      "fr:title:droseraceae",
+      "fr:title:dionée attrape-mouche",
+      "fr:title:aldrovanda",
+      "fr:title:aldrovanda vesiculosa",
+      "fr:title:droséra",
+      "fr:title:droséra à feuilles rondes",
+      "fr:title:droséra intermédiaire",
+      "fr:title:droséra blanc",
+      "fr:title:drosera anglica",
+      "fr:title:drosera linearis",
+      "fr:title:drosera filiformis",
+      "fr:title:drosera brevifolia",
+      "fr:title:drosera capillaris",
+      "fr:title:drosera capensis",
+      "fr:title:drosera aliciae",
+      "fr:title:drosera regia",
+      "fr:title:drosera spatulata",
+      "fr:title:drosera adelae",
+      "fr:title:drosera burmanni",
+      "fr:title:drosera indica",
+      "fr:title:drosera peltata",
+      "fr:title:drosera binata",
+      "fr:title:drosera arcturi",
+      "fr:title:drosera neocaledonica",
+      "fr:title:drosera madagascariensis",
+      "fr:title:drosera magnifica",
+      "fr:title:drosera roraimae",
+      "fr:title:drosera glanduligera",
+      "fr:title:drosera gigantea",
+      "fr:title:drosera macrantha",
+      "fr:title:drosera hookeri",
+      "fr:title:drosera falconeri",
+      "fr:title:drosera hartmeyerorum",
+      "fr:title:drosera cistiflora"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les népenthès, plantes à urnes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nepenthaceae",
+      "fr:title:nepenthes",
+      "fr:title:nepenthes alata",
+      "fr:title:nepenthes albomarginata",
+      "fr:title:nepenthes ampullaria",
+      "fr:title:nepenthes aristolochioides",
+      "fr:title:nepenthes attenboroughii",
+      "fr:title:nepenthes bicalcarata",
+      "fr:title:nepenthes edwardsiana",
+      "fr:title:nepenthes jacquelineae",
+      "fr:title:nepenthes khasiana",
+      "fr:title:nepenthes lowii",
+      "fr:title:nepenthes madagascariensis",
+      "fr:title:nepenthes pervillei",
+      "fr:title:nepenthes rafflesiana",
+      "fr:title:nepenthes rajah",
+      "fr:title:nepenthes reinwardtiana",
+      "fr:title:nepenthes sanguinea",
+      "fr:title:nepenthes truncata",
+      "fr:title:nepenthes ventricosa",
+      "fr:title:nepenthes vieillardii",
+      "fr:title:nepenthes villosa",
+      "fr:title:nepenthes adnata",
+      "fr:title:nepenthes gymnanphora"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Sarracénies, héliamphoras et céphalote",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sarraceniaceae",
+      "fr:title:sarracénie",
+      "fr:title:sarracénie pourpre",
+      "fr:title:sarracenia flava",
+      "fr:title:sarracenia leucophylla",
+      "fr:title:sarracenia alata",
+      "fr:title:sarracenia minor",
+      "fr:title:sarracenia oreophila",
+      "fr:title:sarracenia psittacina",
+      "fr:title:sarracenia rubra",
+      "fr:title:plante cobra",
+      "fr:title:heliamphora",
+      "fr:title:heliamphora nutans",
+      "fr:title:heliamphora chimantensis",
+      "fr:title:heliamphora ciliata",
+      "fr:title:heliamphora folliculata",
+      "fr:title:heliamphora heterodoxa",
+      "fr:title:heliamphora minor",
+      "fr:title:heliamphora tatei",
+      "fr:title:cephalotaceae",
+      "fr:title:cephalotus follicularis"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les grassettes et Genlisea",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lentibulariaceae",
+      "fr:title:grassette",
+      "fr:title:grassette commune",
+      "fr:title:grassette à grandes fleurs",
+      "fr:title:grassette des alpes",
+      "fr:title:grassette du portugal",
+      "fr:title:grassette d'arvet-touvet",
+      "fr:title:grassette à éperon étroit",
+      "fr:title:pinguicula corsica",
+      "fr:title:pinguicula longifolia",
+      "fr:title:pinguicula moranensis",
+      "fr:title:pinguicula gigantea",
+      "fr:title:pinguicula esseriana",
+      "fr:title:pinguicula planifolia",
+      "fr:title:pinguicula ramosa",
+      "fr:title:pinguicula moctezumae",
+      "fr:title:genlisea"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les utriculaires, pièges à aspiration",
+     "level": 1,
+     "article_keys": [
+      "fr:title:utriculaire",
+      "fr:title:utriculaire cornue",
+      "fr:title:utriculaire pourpre",
+      "fr:title:utricularia vulgaris",
+      "fr:title:utricularia australis",
+      "fr:title:utricularia minor",
+      "fr:title:utricularia ochroleuca",
+      "fr:title:utricularia gibba",
+      "fr:title:utricularia inflata",
+      "fr:title:utricularia macrorhiza",
+      "fr:title:utricularia alpina",
+      "fr:title:utricularia humboldtii",
+      "fr:title:utricularia nelumbifolia",
+      "fr:title:utricularia quelchii",
+      "fr:title:utricularia multifida",
+      "fr:title:utricularia tricolor"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Autres carnivores et cas limites",
+     "level": 1,
+     "article_keys": [
+      "fr:title:byblidaceae",
+      "fr:title:byblis",
+      "fr:title:byblis gigantea",
+      "fr:title:byblis liniflora",
+      "fr:title:byblis aquatica",
+      "fr:title:drosophyllaceae",
+      "fr:title:drosophyllum lusitanicum",
+      "fr:title:triphyophyllum peltatum",
+      "fr:title:roridulaceae",
+      "fr:title:ibicella lutea",
+      "fr:title:brocchinia (bromeliaceae)",
+      "fr:title:brocchinia reducta",
+      "fr:title:brocchinia hechtioides",
+      "fr:title:catopsis berteroniana",
+      "fr:title:paepalanthus",
+      "fr:title:philcoxia",
+      "fr:title:triantha occidentalis",
+      "fr:title:gobe-mouche (plante)",
+      "fr:title:capsella bursa-pastoris",
+      "fr:title:dipsacus"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:plante carnivore",
+    "fr:title:plante protocarnivore",
+    "fr:title:charles darwin",
+    "fr:title:joseph dalton hooker",
+    "fr:title:nectar (botanique)",
+    "fr:title:enzyme",
+    "fr:title:tourbière",
+    "fr:title:sphaigne",
+    "fr:title:thigmonastie",
+    "fr:title:nastie",
+    "fr:title:phytotelme",
+    "fr:title:vacherot et lecoufle",
+    "fr:title:convention sur le commerce international des espèces de faune et de flore sauvages menacées d'extinction",
+    "fr:title:droseraceae",
+    "fr:title:dionée attrape-mouche",
+    "fr:title:aldrovanda",
+    "fr:title:aldrovanda vesiculosa",
+    "fr:title:droséra",
+    "fr:title:droséra à feuilles rondes",
+    "fr:title:droséra intermédiaire",
+    "fr:title:droséra blanc",
+    "fr:title:drosera anglica",
+    "fr:title:drosera linearis",
+    "fr:title:drosera filiformis",
+    "fr:title:drosera brevifolia",
+    "fr:title:drosera capillaris",
+    "fr:title:drosera capensis",
+    "fr:title:drosera aliciae",
+    "fr:title:drosera regia",
+    "fr:title:drosera spatulata",
+    "fr:title:drosera adelae",
+    "fr:title:drosera burmanni",
+    "fr:title:drosera indica",
+    "fr:title:drosera peltata",
+    "fr:title:drosera binata",
+    "fr:title:drosera arcturi",
+    "fr:title:drosera neocaledonica",
+    "fr:title:drosera madagascariensis",
+    "fr:title:drosera magnifica",
+    "fr:title:drosera roraimae",
+    "fr:title:drosera glanduligera",
+    "fr:title:drosera gigantea",
+    "fr:title:drosera macrantha",
+    "fr:title:drosera hookeri",
+    "fr:title:drosera falconeri",
+    "fr:title:drosera hartmeyerorum",
+    "fr:title:drosera cistiflora",
+    "fr:title:nepenthaceae",
+    "fr:title:nepenthes",
+    "fr:title:nepenthes alata",
+    "fr:title:nepenthes albomarginata",
+    "fr:title:nepenthes ampullaria",
+    "fr:title:nepenthes aristolochioides",
+    "fr:title:nepenthes attenboroughii",
+    "fr:title:nepenthes bicalcarata",
+    "fr:title:nepenthes edwardsiana",
+    "fr:title:nepenthes jacquelineae",
+    "fr:title:nepenthes khasiana",
+    "fr:title:nepenthes lowii",
+    "fr:title:nepenthes madagascariensis",
+    "fr:title:nepenthes pervillei",
+    "fr:title:nepenthes rafflesiana",
+    "fr:title:nepenthes rajah",
+    "fr:title:nepenthes reinwardtiana",
+    "fr:title:nepenthes sanguinea",
+    "fr:title:nepenthes truncata",
+    "fr:title:nepenthes ventricosa",
+    "fr:title:nepenthes vieillardii",
+    "fr:title:nepenthes villosa",
+    "fr:title:nepenthes adnata",
+    "fr:title:nepenthes gymnanphora",
+    "fr:title:sarraceniaceae",
+    "fr:title:sarracénie",
+    "fr:title:sarracénie pourpre",
+    "fr:title:sarracenia flava",
+    "fr:title:sarracenia leucophylla",
+    "fr:title:sarracenia alata",
+    "fr:title:sarracenia minor",
+    "fr:title:sarracenia oreophila",
+    "fr:title:sarracenia psittacina",
+    "fr:title:sarracenia rubra",
+    "fr:title:plante cobra",
+    "fr:title:heliamphora",
+    "fr:title:heliamphora nutans",
+    "fr:title:heliamphora chimantensis",
+    "fr:title:heliamphora ciliata",
+    "fr:title:heliamphora folliculata",
+    "fr:title:heliamphora heterodoxa",
+    "fr:title:heliamphora minor",
+    "fr:title:heliamphora tatei",
+    "fr:title:cephalotaceae",
+    "fr:title:cephalotus follicularis",
+    "fr:title:lentibulariaceae",
+    "fr:title:grassette",
+    "fr:title:grassette commune",
+    "fr:title:grassette à grandes fleurs",
+    "fr:title:grassette des alpes",
+    "fr:title:grassette du portugal",
+    "fr:title:grassette d'arvet-touvet",
+    "fr:title:grassette à éperon étroit",
+    "fr:title:pinguicula corsica",
+    "fr:title:pinguicula longifolia",
+    "fr:title:pinguicula moranensis",
+    "fr:title:pinguicula gigantea",
+    "fr:title:pinguicula esseriana",
+    "fr:title:pinguicula planifolia",
+    "fr:title:pinguicula ramosa",
+    "fr:title:pinguicula moctezumae",
+    "fr:title:genlisea",
+    "fr:title:utriculaire",
+    "fr:title:utriculaire cornue",
+    "fr:title:utriculaire pourpre",
+    "fr:title:utricularia vulgaris",
+    "fr:title:utricularia australis",
+    "fr:title:utricularia minor",
+    "fr:title:utricularia ochroleuca",
+    "fr:title:utricularia gibba",
+    "fr:title:utricularia inflata",
+    "fr:title:utricularia macrorhiza",
+    "fr:title:utricularia alpina",
+    "fr:title:utricularia humboldtii",
+    "fr:title:utricularia nelumbifolia",
+    "fr:title:utricularia quelchii",
+    "fr:title:utricularia multifida",
+    "fr:title:utricularia tricolor",
+    "fr:title:byblidaceae",
+    "fr:title:byblis",
+    "fr:title:byblis gigantea",
+    "fr:title:byblis liniflora",
+    "fr:title:byblis aquatica",
+    "fr:title:drosophyllaceae",
+    "fr:title:drosophyllum lusitanicum",
+    "fr:title:triphyophyllum peltatum",
+    "fr:title:roridulaceae",
+    "fr:title:ibicella lutea",
+    "fr:title:brocchinia (bromeliaceae)",
+    "fr:title:brocchinia reducta",
+    "fr:title:brocchinia hechtioides",
+    "fr:title:catopsis berteroniana",
+    "fr:title:paepalanthus",
+    "fr:title:philcoxia",
+    "fr:title:triantha occidentalis",
+    "fr:title:gobe-mouche (plante)",
+    "fr:title:capsella bursa-pastoris",
+    "fr:title:dipsacus"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Nepenthes_rafflesiana_ant.jpg",
+    "title": "Nepenthes_rafflesiana_ant.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Drosera_capensis_Luc_Viatour.jpg",
+    "title": "Drosera_capensis_Luc_Viatour.jpg"
+   }
+  }
+ ]
+}
