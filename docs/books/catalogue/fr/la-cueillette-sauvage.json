@@ -1,0 +1,2626 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-cueillette-sauvage",
+   "name": "La cueillette sauvage",
+   "book_title": "La cueillette sauvage",
+   "book_subtitle": "Plantes comestibles des chemins, des bois et des rivages",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Feuilles, aromates, baies, noix, racines et plantes du littoral, avec les règles de prudence et les plantes toxiques à craindre. Ce n'est pas un outil d'identification.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente des plantes sauvages comestibles et la culture de la cueillette. Il n'est pas un outil d'identification : ne mangez que ce qu'un connaisseur a identifié. En cas de doute, ne goûtez pas ; en cas d'ingestion suspecte, appelez un centre antipoison ou les secours.\n\nHuit chapitres se suivent. Le premier traite de la cueillette, de ses règles et de ses risques. Les cinq suivants avancent par récolte : feuilles, aromates et fleurs, baies, noix et racines, puis plantes du bord de mer et algues. Le septième réunit des plantes toxiques, dont certaines ressemblent à des plantes comestibles. Le dernier parle de cuisine.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une fraise des bois. La dernière page montre des mûres. La conclusion est « Vieille chanson du jeune temps » de Victor Hugo, prise sur Wikisource, où l'on cueille une mûre en forêt.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les articles ont été retenus un par un. Une plante citée ici peut être dangereuse crue, à forte dose ou pour certaines personnes. Les champignons sont laissés au livre « Les champignons ». Respectez les espèces protégées et la propriété d'autrui.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Vieille chanson du jeune temps — Victor Hugo\n\nJe ne songeais pas à Rose ;\nRose au bois vint avec moi ;\nNous parlions de quelque chose,\nMais je ne sais plus de quoi.\n\nJ’étais froid comme les marbres ;\nJe marchais à pas distraits ;\nJe parlais des fleurs, des arbres ;\nSon œil semblait dire : Après ?\n\nLa rosée offrait ses perles,\nLe taillis ses parasols ;\nJ’allais ; j’écoutais les merles,\nEt Rose les rossignols.\n\nMoi, seize ans, et l’air morose.\nElle vingt ; ses yeux brillaient.\nLes rossignols chantaient Rose\nEt les merles me sifflaient.\n\nRose, droite sur ses hanches,\nLeva son beau bras tremblant\nPour prendre une mûre aux branches ;\nJe ne vis pas son bras blanc.\n\nUne eau courait, fraîche et creuse,\nSur les mousses de velours ;\nEt la nature amoureuse\nDormait dans les grands bois sourds.\n\nRose défit sa chaussure,\nEt mit, d’un air ingénu,\nSon petit pied dans l’eau pure ;\nJe ne vis pas son pied nu.\n\nJe ne savais que lui dire ;\nJe la suivais dans le bois,\nLa voyant parfois sourire\nEt soupirer quelquefois.\n\nJe ne vis qu’elle était belle\nQu’en sortant des grands bois sourds.\n— Soit ; n’y pensons plus ! dit-elle.\nDepuis, j’y pense toujours.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Contemplations/Vieille_chanson_du_jeune_temps",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cueillette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cueillette",
+     "selected": true
+    },
+    {
+     "title": "Chasseur-cueilleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasseur-cueilleur",
+     "selected": true
+    },
+    {
+     "title": "Plante alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Ethnobotanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ethnobotanique",
+     "selected": true
+    },
+    {
+     "title": "François Couplan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Couplan",
+     "selected": true
+    },
+    {
+     "title": "Pierre Lieutaghi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Lieutaghi",
+     "selected": true
+    },
+    {
+     "title": "Glanage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glanage",
+     "selected": true
+    },
+    {
+     "title": "Produits forestiers non ligneux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Produits_forestiers_non_ligneux",
+     "selected": true
+    },
+    {
+     "title": "Herboriste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herboriste",
+     "selected": true
+    },
+    {
+     "title": "Clé de détermination",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9_de_d%C3%A9termination",
+     "selected": true
+    },
+    {
+     "title": "Flore (ouvrage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flore_%28ouvrage%29",
+     "selected": true
+    },
+    {
+     "title": "Herbier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herbier",
+     "selected": true
+    },
+    {
+     "title": "Échinococcose alvéolaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chinococcose_alv%C3%A9olaire",
+     "selected": true
+    },
+    {
+     "title": "Tique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tique",
+     "selected": true
+    },
+    {
+     "title": "Maladie de Lyme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_Lyme",
+     "selected": true
+    },
+    {
+     "title": "Plante toxique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plante_toxique",
+     "selected": true
+    },
+    {
+     "title": "Centre antipoison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_antipoison",
+     "selected": true
+    },
+    {
+     "title": "Nitrophyte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nitrophyte",
+     "selected": true
+    },
+    {
+     "title": "Espace rudéral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Espace_rud%C3%A9ral",
+     "selected": true
+    },
+    {
+     "title": "Adventice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adventice",
+     "selected": true
+    },
+    {
+     "title": "Espèce protégée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esp%C3%A8ce_prot%C3%A9g%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Zone de nature sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_de_nature_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Freeganisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Freeganisme",
+     "selected": true
+    },
+    {
+     "title": "Droit d'accès à la nature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_d%27acc%C3%A8s_%C3%A0_la_nature",
+     "selected": true
+    },
+    {
+     "title": "Affouage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affouage",
+     "selected": true
+    },
+    {
+     "title": "Grande ortie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_ortie",
+     "selected": true
+    },
+    {
+     "title": "Ortie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ortie",
+     "selected": true
+    },
+    {
+     "title": "Pissenlit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pissenlit",
+     "selected": true
+    },
+    {
+     "title": "Plantago lanceolata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantago_lanceolata",
+     "selected": true
+    },
+    {
+     "title": "Grand Plantain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Plantain",
+     "selected": true
+    },
+    {
+     "title": "Portulaca oleracea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portulaca_oleracea",
+     "selected": true
+    },
+    {
+     "title": "Chenopodium album",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chenopodium_album",
+     "selected": true
+    },
+    {
+     "title": "Chénopode bon-Henri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A9nopode_bon-Henri",
+     "selected": true
+    },
+    {
+     "title": "Amarante réfléchie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amarante_r%C3%A9fl%C3%A9chie",
+     "selected": true
+    },
+    {
+     "title": "Stellaria media",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stellaria_media",
+     "selected": true
+    },
+    {
+     "title": "Pâquerette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2querette",
+     "selected": true
+    },
+    {
+     "title": "Égopode podagraire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89gopode_podagraire",
+     "selected": true
+    },
+    {
+     "title": "Lierre terrestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lierre_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Alliaire officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alliaire_officinale",
+     "selected": true
+    },
+    {
+     "title": "Bourse à pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourse_%C3%A0_pasteur",
+     "selected": true
+    },
+    {
+     "title": "Cardamine hirsute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardamine_hirsute",
+     "selected": true
+    },
+    {
+     "title": "Cardamine des prés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardamine_des_pr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Barbarea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbarea",
+     "selected": true
+    },
+    {
+     "title": "Cresson de fontaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cresson_de_fontaine",
+     "selected": true
+    },
+    {
+     "title": "Valerianella locusta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valerianella_locusta",
+     "selected": true
+    },
+    {
+     "title": "Rumex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rumex",
+     "selected": true
+    },
+    {
+     "title": "Oseille commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oseille_commune",
+     "selected": true
+    },
+    {
+     "title": "Rumex acetosella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rumex_acetosella",
+     "selected": true
+    },
+    {
+     "title": "Oxalis acetosella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxalis_acetosella",
+     "selected": true
+    },
+    {
+     "title": "Silène enflé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sil%C3%A8ne_enfl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sonchus oleraceus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sonchus_oleraceus",
+     "selected": true
+    },
+    {
+     "title": "Lampsane commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampsane_commune",
+     "selected": true
+    },
+    {
+     "title": "Cichorium intybus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cichorium_intybus",
+     "selected": true
+    },
+    {
+     "title": "Laitue scariole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laitue_scariole",
+     "selected": true
+    },
+    {
+     "title": "Laitue vivace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laitue_vivace",
+     "selected": true
+    },
+    {
+     "title": "Salsifis des prés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salsifis_des_pr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Pimprenelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pimprenelle",
+     "selected": true
+    },
+    {
+     "title": "Grande Mauve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Mauve",
+     "selected": true
+    },
+    {
+     "title": "Malva neglecta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malva_neglecta",
+     "selected": true
+    },
+    {
+     "title": "Coquelicot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coquelicot",
+     "selected": true
+    },
+    {
+     "title": "Heracleum sphondylium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heracleum_sphondylium",
+     "selected": true
+    },
+    {
+     "title": "Gaillet gratteron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaillet_gratteron",
+     "selected": true
+    },
+    {
+     "title": "Lamier blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamier_blanc",
+     "selected": true
+    },
+    {
+     "title": "Lamier pourpre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamier_pourpre",
+     "selected": true
+    },
+    {
+     "title": "Primevère officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Primev%C3%A8re_officinale",
+     "selected": true
+    },
+    {
+     "title": "Violette odorante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violette_odorante",
+     "selected": true
+    },
+    {
+     "title": "Consoude officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consoude_officinale",
+     "selected": true
+    },
+    {
+     "title": "Bourrache",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourrache",
+     "selected": true
+    },
+    {
+     "title": "Moutarde des champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moutarde_des_champs",
+     "selected": true
+    },
+    {
+     "title": "Diplotaxis à feuilles étroites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diplotaxis_%C3%A0_feuilles_%C3%A9troites",
+     "selected": true
+    },
+    {
+     "title": "Houblon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houblon",
+     "selected": true
+    },
+    {
+     "title": "Asparagus acutifolius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asparagus_acutifolius",
+     "selected": true
+    },
+    {
+     "title": "Dioscorea communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioscorea_communis",
+     "selected": true
+    },
+    {
+     "title": "Galinsoga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galinsoga",
+     "selected": true
+    },
+    {
+     "title": "Trèfle des prés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%A8fle_des_pr%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Achillée millefeuille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achill%C3%A9e_millefeuille",
+     "selected": true
+    },
+    {
+     "title": "Épilobe en épi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pilobe_en_%C3%A9pi",
+     "selected": true
+    },
+    {
+     "title": "Orpin blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orpin_blanc",
+     "selected": true
+    },
+    {
+     "title": "Umbilicus rupestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umbilicus_rupestris",
+     "selected": true
+    },
+    {
+     "title": "Laitue des murailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laitue_des_murailles",
+     "selected": true
+    },
+    {
+     "title": "Centranthe rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centranthe_rouge",
+     "selected": true
+    },
+    {
+     "title": "Sisymbre officinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sisymbre_officinal",
+     "selected": true
+    },
+    {
+     "title": "Stellaire holostée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stellaire_holost%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Porcelle enracinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porcelle_enracin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Picris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picris",
+     "selected": true
+    },
+    {
+     "title": "Allium ursinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allium_ursinum",
+     "selected": true
+    },
+    {
+     "title": "Ail des vignes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ail_des_vignes",
+     "selected": true
+    },
+    {
+     "title": "Ail à trois angles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ail_%C3%A0_trois_angles",
+     "selected": true
+    },
+    {
+     "title": "Serpolet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpolet",
+     "selected": true
+    },
+    {
+     "title": "Origan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Origan",
+     "selected": true
+    },
+    {
+     "title": "Romarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romarin",
+     "selected": true
+    },
+    {
+     "title": "Sarriette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarriette",
+     "selected": true
+    },
+    {
+     "title": "Laurus nobilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurus_nobilis",
+     "selected": true
+    },
+    {
+     "title": "Fenouil commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fenouil_commun",
+     "selected": true
+    },
+    {
+     "title": "Carvi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carvi",
+     "selected": true
+    },
+    {
+     "title": "Daucus carota",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daucus_carota",
+     "selected": true
+    },
+    {
+     "title": "Angelica sylvestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Angelica_sylvestris",
+     "selected": true
+    },
+    {
+     "title": "Myrrhis odorata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrrhis_odorata",
+     "selected": true
+    },
+    {
+     "title": "Cerfeuil sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerfeuil_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Panais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panais",
+     "selected": true
+    },
+    {
+     "title": "Bunium bulbocastanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bunium_bulbocastanum",
+     "selected": true
+    },
+    {
+     "title": "Conopodium majus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conopodium_majus",
+     "selected": true
+    },
+    {
+     "title": "Livèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liv%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Benoîte commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beno%C3%AEte_commune",
+     "selected": true
+    },
+    {
+     "title": "Filipendula ulmaria",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filipendula_ulmaria",
+     "selected": true
+    },
+    {
+     "title": "Galium odoratum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galium_odoratum",
+     "selected": true
+    },
+    {
+     "title": "Mélilot officinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lilot_officinal",
+     "selected": true
+    },
+    {
+     "title": "Menthe aquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menthe_aquatique",
+     "selected": true
+    },
+    {
+     "title": "Menthe odorante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menthe_odorante",
+     "selected": true
+    },
+    {
+     "title": "Menthe des champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menthe_des_champs",
+     "selected": true
+    },
+    {
+     "title": "Mélisse officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lisse_officinale",
+     "selected": true
+    },
+    {
+     "title": "Tanaisie commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanaisie_commune",
+     "selected": true
+    },
+    {
+     "title": "Artemisia vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Artemisia_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Juniperus communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juniperus_communis",
+     "selected": true
+    },
+    {
+     "title": "Câprier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A2prier",
+     "selected": true
+    },
+    {
+     "title": "Tilia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilia",
+     "selected": true
+    },
+    {
+     "title": "Tilleul à petites feuilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilleul_%C3%A0_petites_feuilles",
+     "selected": true
+    },
+    {
+     "title": "Sambucus nigra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambucus_nigra",
+     "selected": true
+    },
+    {
+     "title": "Robinia pseudoacacia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robinia_pseudoacacia",
+     "selected": true
+    },
+    {
+     "title": "Aubépine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aub%C3%A9pine",
+     "selected": true
+    },
+    {
+     "title": "Crataegus monogyna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crataegus_monogyna",
+     "selected": true
+    },
+    {
+     "title": "Cyanus segetum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyanus_segetum",
+     "selected": true
+    },
+    {
+     "title": "Épicéa commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pic%C3%A9a_commun",
+     "selected": true
+    },
+    {
+     "title": "Abies alba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abies_alba",
+     "selected": true
+    },
+    {
+     "title": "Allium neapolitanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allium_neapolitanum",
+     "selected": true
+    },
+    {
+     "title": "Fraisier des bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fraisier_des_bois",
+     "selected": true
+    },
+    {
+     "title": "Framboisier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Framboisier",
+     "selected": true
+    },
+    {
+     "title": "Framboise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Framboise",
+     "selected": true
+    },
+    {
+     "title": "Ronce commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ronce_commune",
+     "selected": true
+    },
+    {
+     "title": "Mûre (fruit de la ronce)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BBre_%28fruit_de_la_ronce%29",
+     "selected": true
+    },
+    {
+     "title": "Rubus caesius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rubus_caesius",
+     "selected": true
+    },
+    {
+     "title": "Plaquebière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaquebi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Myrtille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrtille",
+     "selected": true
+    },
+    {
+     "title": "Vaccinium myrtillus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccinium_myrtillus",
+     "selected": true
+    },
+    {
+     "title": "Airelle rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Airelle_rouge",
+     "selected": true
+    },
+    {
+     "title": "Vaccinium oxycoccos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaccinium_oxycoccos",
+     "selected": true
+    },
+    {
+     "title": "Airelle des marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Airelle_des_marais",
+     "selected": true
+    },
+    {
+     "title": "Empetrum nigrum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empetrum_nigrum",
+     "selected": true
+    },
+    {
+     "title": "Arctostaphylos uva-ursi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arctostaphylos_uva-ursi",
+     "selected": true
+    },
+    {
+     "title": "Groseillier à maquereau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groseillier_%C3%A0_maquereau",
+     "selected": true
+    },
+    {
+     "title": "Ribes (genre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ribes_%28genre%29",
+     "selected": true
+    },
+    {
+     "title": "Argousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argousier",
+     "selected": true
+    },
+    {
+     "title": "Rosa canina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rosa_canina",
+     "selected": true
+    },
+    {
+     "title": "Cynorhodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cynorhodon",
+     "selected": true
+    },
+    {
+     "title": "Prunellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunellier",
+     "selected": true
+    },
+    {
+     "title": "Prunelle (fruit)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunelle_%28fruit%29",
+     "selected": true
+    },
+    {
+     "title": "Prunus avium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_avium",
+     "selected": true
+    },
+    {
+     "title": "Prunus padus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_padus",
+     "selected": true
+    },
+    {
+     "title": "Prunus mahaleb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_mahaleb",
+     "selected": true
+    },
+    {
+     "title": "Prunus cerasifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prunus_cerasifera",
+     "selected": true
+    },
+    {
+     "title": "Cornus mas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornus_mas",
+     "selected": true
+    },
+    {
+     "title": "Torminalis glaberrima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torminalis_glaberrima",
+     "selected": true
+    },
+    {
+     "title": "Aria edulis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aria_edulis",
+     "selected": true
+    },
+    {
+     "title": "Sorbus aucuparia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorbus_aucuparia",
+     "selected": true
+    },
+    {
+     "title": "Cormier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cormier",
+     "selected": true
+    },
+    {
+     "title": "Amélanchier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lanchier",
+     "selected": true
+    },
+    {
+     "title": "Amélanchier à feuilles ovales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lanchier_%C3%A0_feuilles_ovales",
+     "selected": true
+    },
+    {
+     "title": "Malus sylvestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malus_sylvestris",
+     "selected": true
+    },
+    {
+     "title": "Pyrus pyraster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyrus_pyraster",
+     "selected": true
+    },
+    {
+     "title": "Épine-vinette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pine-vinette",
+     "selected": true
+    },
+    {
+     "title": "Arbousier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbousier",
+     "selected": true
+    },
+    {
+     "title": "Jujubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jujubier",
+     "selected": true
+    },
+    {
+     "title": "Micocoulier de Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micocoulier_de_Provence",
+     "selected": true
+    },
+    {
+     "title": "Myrtus communis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myrtus_communis",
+     "selected": true
+    },
+    {
+     "title": "Berberis aquifolium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berberis_aquifolium",
+     "selected": true
+    },
+    {
+     "title": "Alkekengi officinarum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alkekengi_officinarum",
+     "selected": true
+    },
+    {
+     "title": "Baies roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baies_roses",
+     "selected": true
+    },
+    {
+     "title": "Confiture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confiture",
+     "selected": true
+    },
+    {
+     "title": "Corylus avellana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corylus_avellana",
+     "selected": true
+    },
+    {
+     "title": "Noisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noisette",
+     "selected": true
+    },
+    {
+     "title": "Castanea sativa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castanea_sativa",
+     "selected": true
+    },
+    {
+     "title": "Châtaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2taigne",
+     "selected": true
+    },
+    {
+     "title": "Noyer commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyer_commun",
+     "selected": true
+    },
+    {
+     "title": "Faîne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fa%C3%AEne",
+     "selected": true
+    },
+    {
+     "title": "Pin parasol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pin_parasol",
+     "selected": true
+    },
+    {
+     "title": "Pignon (pin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pignon_%28pin%29",
+     "selected": true
+    },
+    {
+     "title": "Pinus cembra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinus_cembra",
+     "selected": true
+    },
+    {
+     "title": "Mâcre nageante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A2cre_nageante",
+     "selected": true
+    },
+    {
+     "title": "Eau de bouleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_de_bouleau",
+     "selected": true
+    },
+    {
+     "title": "Bardane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bardane",
+     "selected": true
+    },
+    {
+     "title": "Grande bardane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_bardane",
+     "selected": true
+    },
+    {
+     "title": "Onagre bisannuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onagre_bisannuelle",
+     "selected": true
+    },
+    {
+     "title": "Campanule raiponce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campanule_raiponce",
+     "selected": true
+    },
+    {
+     "title": "Gesse tubéreuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gesse_tub%C3%A9reuse",
+     "selected": true
+    },
+    {
+     "title": "Souchet comestible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souchet_comestible",
+     "selected": true
+    },
+    {
+     "title": "Typha latifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Typha_latifolia",
+     "selected": true
+    },
+    {
+     "title": "Pteridium aquilinum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pteridium_aquilinum",
+     "selected": true
+    },
+    {
+     "title": "Matteuccia struthiopteris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matteuccia_struthiopteris",
+     "selected": true
+    },
+    {
+     "title": "Crosse de fougère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crosse_de_foug%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Polypode commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polypode_commun",
+     "selected": true
+    },
+    {
+     "title": "Gentiane jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gentiane_jaune",
+     "selected": true
+    },
+    {
+     "title": "Roseau commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseau_commun",
+     "selected": true
+    },
+    {
+     "title": "Lis martagon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lis_martagon",
+     "selected": true
+    },
+    {
+     "title": "Asphodèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asphod%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Potentille ansérine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potentille_ans%C3%A9rine",
+     "selected": true
+    },
+    {
+     "title": "Salep",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salep",
+     "selected": true
+    },
+    {
+     "title": "Orchis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orchis",
+     "selected": true
+    },
+    {
+     "title": "Apios americana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apios_americana",
+     "selected": true
+    },
+    {
+     "title": "Salicorne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salicorne",
+     "selected": true
+    },
+    {
+     "title": "Salicorne d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salicorne_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Criste marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Criste_marine",
+     "selected": true
+    },
+    {
+     "title": "Crambe maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crambe_maritime",
+     "selected": true
+    },
+    {
+     "title": "Bette maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bette_maritime",
+     "selected": true
+    },
+    {
+     "title": "Halimione portulacoides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halimione_portulacoides",
+     "selected": true
+    },
+    {
+     "title": "Aster maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aster_maritime",
+     "selected": true
+    },
+    {
+     "title": "Atriplex halimus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atriplex_halimus",
+     "selected": true
+    },
+    {
+     "title": "Soude commune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soude_commune",
+     "selected": true
+    },
+    {
+     "title": "Suaeda maritima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suaeda_maritima",
+     "selected": true
+    },
+    {
+     "title": "Honckenya peploides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honckenya_peploides",
+     "selected": true
+    },
+    {
+     "title": "Cochléaire officinale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochl%C3%A9aire_officinale",
+     "selected": true
+    },
+    {
+     "title": "Roquette de mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roquette_de_mer",
+     "selected": true
+    },
+    {
+     "title": "Maceron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maceron",
+     "selected": true
+    },
+    {
+     "title": "Plantain corne-de-cerf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantain_corne-de-cerf",
+     "selected": true
+    },
+    {
+     "title": "Oyat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oyat",
+     "selected": true
+    },
+    {
+     "title": "Figuier de Barbarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figuier_de_Barbarie",
+     "selected": true
+    },
+    {
+     "title": "Algue alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Algue_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Palmaria palmata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palmaria_palmata",
+     "selected": true
+    },
+    {
+     "title": "Ulva lactuca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulva_lactuca",
+     "selected": true
+    },
+    {
+     "title": "Himanthalia elongata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Himanthalia_elongata",
+     "selected": true
+    },
+    {
+     "title": "Chondrus crispus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chondrus_crispus",
+     "selected": true
+    },
+    {
+     "title": "Saccharina latissima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharina_latissima",
+     "selected": true
+    },
+    {
+     "title": "Pêche à pied",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%C3%A0_pied",
+     "selected": true
+    },
+    {
+     "title": "Estran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estran",
+     "selected": true
+    },
+    {
+     "title": "Marais salant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marais_salant",
+     "selected": true
+    },
+    {
+     "title": "Schorre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schorre",
+     "selected": true
+    },
+    {
+     "title": "Grande ciguë",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_cigu%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Petite ciguë",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petite_cigu%C3%AB",
+     "selected": true
+    },
+    {
+     "title": "Œnanthe safranée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92nanthe_safran%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Ciguë aquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cigu%C3%AB_aquatique",
+     "selected": true
+    },
+    {
+     "title": "Berce du Caucase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berce_du_Caucase",
+     "selected": true
+    },
+    {
+     "title": "Cerfeuil penché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerfeuil_pench%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Colchique d'automne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colchique_d%27automne",
+     "selected": true
+    },
+    {
+     "title": "Muguet de mai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muguet_de_mai",
+     "selected": true
+    },
+    {
+     "title": "Arum maculatum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arum_maculatum",
+     "selected": true
+    },
+    {
+     "title": "Belladone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belladone",
+     "selected": true
+    },
+    {
+     "title": "Morelle noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morelle_noire",
+     "selected": true
+    },
+    {
+     "title": "Douce-amère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douce-am%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Datura stramonium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Datura_stramonium",
+     "selected": true
+    },
+    {
+     "title": "Digitalis purpurea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Digitalis_purpurea",
+     "selected": true
+    },
+    {
+     "title": "Aconit napel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aconit_napel",
+     "selected": true
+    },
+    {
+     "title": "Veratrum album",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veratrum_album",
+     "selected": true
+    },
+    {
+     "title": "If commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/If_commun",
+     "selected": true
+    },
+    {
+     "title": "Bois-joli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois-joli",
+     "selected": true
+    },
+    {
+     "title": "Lonicera xylosteum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lonicera_xylosteum",
+     "selected": true
+    },
+    {
+     "title": "Bryone dioïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bryone_dio%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Sambucus ebulus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sambucus_ebulus",
+     "selected": true
+    },
+    {
+     "title": "Coriaria myrtifolia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coriaria_myrtifolia",
+     "selected": true
+    },
+    {
+     "title": "Mercuriale vivace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mercuriale_vivace",
+     "selected": true
+    },
+    {
+     "title": "Mercuriale annuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mercuriale_annuelle",
+     "selected": true
+    },
+    {
+     "title": "Séneçon commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9ne%C3%A7on_commun",
+     "selected": true
+    },
+    {
+     "title": "Jacobaea vulgaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacobaea_vulgaris",
+     "selected": true
+    },
+    {
+     "title": "Ornithogale en ombelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ornithogale_en_ombelle",
+     "selected": true
+    },
+    {
+     "title": "Sceau-de-Salomon multiflore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sceau-de-Salomon_multiflore",
+     "selected": true
+    },
+    {
+     "title": "Parisette à quatre feuilles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parisette_%C3%A0_quatre_feuilles",
+     "selected": true
+    },
+    {
+     "title": "Renoncule âcre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renoncule_%C3%A2cre",
+     "selected": true
+    },
+    {
+     "title": "Ficaire fausse-renoncule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ficaire_fausse-renoncule",
+     "selected": true
+    },
+    {
+     "title": "Aesculus hippocastanum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aesculus_hippocastanum",
+     "selected": true
+    },
+    {
+     "title": "Acide oxalique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_oxalique",
+     "selected": true
+    },
+    {
+     "title": "Furocoumarine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Furocoumarine",
+     "selected": true
+    },
+    {
+     "title": "Alcaloïde pyrrolizidinique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcalo%C3%AFde_pyrrolizidinique",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Mesclun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mesclun",
+     "selected": true
+    },
+    {
+     "title": "Tisane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tisane",
+     "selected": true
+    },
+    {
+     "title": "Sirop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop",
+     "selected": true
+    },
+    {
+     "title": "Vin de noix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vin_de_noix",
+     "selected": true
+    },
+    {
+     "title": "Crème de cassis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8me_de_cassis",
+     "selected": true
+    },
+    {
+     "title": "Gin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin",
+     "selected": true
+    },
+    {
+     "title": "Sloe gin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sloe_gin",
+     "selected": true
+    },
+    {
+     "title": "Patxaran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patxaran",
+     "selected": true
+    },
+    {
+     "title": "Hydromel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydromel",
+     "selected": true
+    },
+    {
+     "title": "Compote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compote",
+     "selected": true
+    },
+    {
+     "title": "Pemmican",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pemmican",
+     "selected": true
+    },
+    {
+     "title": "Fleur comestible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleur_comestible",
+     "selected": true
+    },
+    {
+     "title": "Fermentation lactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_lactique",
+     "selected": true
+    },
+    {
+     "title": "Cuisine sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Michel Bras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Bras",
+     "selected": true
+    },
+    {
+     "title": "René Redzepi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Redzepi",
+     "selected": true
+    },
+    {
+     "title": "Noma (restaurant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noma_%28restaurant%29",
+     "selected": true
+    },
+    {
+     "title": "Cetraria islandica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cetraria_islandica",
+     "selected": true
+    },
+    {
+     "title": "Sagamité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sagamit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sansai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sansai",
+     "selected": true
+    },
+    {
+     "title": "Nanakusa no sekku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanakusa_no_sekku",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Cueillir : usages, droits et prudence",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cueillette",
+      "fr:title:chasseur-cueilleur",
+      "fr:title:plante alimentaire",
+      "fr:title:ethnobotanique",
+      "fr:title:françois couplan",
+      "fr:title:pierre lieutaghi",
+      "fr:title:glanage",
+      "fr:title:produits forestiers non ligneux",
+      "fr:title:herboriste",
+      "fr:title:clé de détermination",
+      "fr:title:flore (ouvrage)",
+      "fr:title:herbier",
+      "fr:title:échinococcose alvéolaire",
+      "fr:title:tique",
+      "fr:title:maladie de lyme",
+      "fr:title:plante toxique",
+      "fr:title:centre antipoison",
+      "fr:title:nitrophyte",
+      "fr:title:espace rudéral",
+      "fr:title:adventice",
+      "fr:title:espèce protégée",
+      "fr:title:zone de nature sauvage",
+      "fr:title:freeganisme",
+      "fr:title:droit d'accès à la nature",
+      "fr:title:affouage"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Feuilles et jeunes pousses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grande ortie",
+      "fr:title:ortie",
+      "fr:title:pissenlit",
+      "fr:title:plantago lanceolata",
+      "fr:title:grand plantain",
+      "fr:title:portulaca oleracea",
+      "fr:title:chenopodium album",
+      "fr:title:chénopode bon-henri",
+      "fr:title:amarante réfléchie",
+      "fr:title:stellaria media",
+      "fr:title:pâquerette",
+      "fr:title:égopode podagraire",
+      "fr:title:lierre terrestre",
+      "fr:title:alliaire officinale",
+      "fr:title:bourse à pasteur",
+      "fr:title:cardamine hirsute",
+      "fr:title:cardamine des prés",
+      "fr:title:barbarea",
+      "fr:title:cresson de fontaine",
+      "fr:title:valerianella locusta",
+      "fr:title:rumex",
+      "fr:title:oseille commune",
+      "fr:title:rumex acetosella",
+      "fr:title:oxalis acetosella",
+      "fr:title:silène enflé",
+      "fr:title:sonchus oleraceus",
+      "fr:title:lampsane commune",
+      "fr:title:cichorium intybus",
+      "fr:title:laitue scariole",
+      "fr:title:laitue vivace",
+      "fr:title:salsifis des prés",
+      "fr:title:pimprenelle",
+      "fr:title:grande mauve",
+      "fr:title:malva neglecta",
+      "fr:title:coquelicot",
+      "fr:title:heracleum sphondylium",
+      "fr:title:gaillet gratteron",
+      "fr:title:lamier blanc",
+      "fr:title:lamier pourpre",
+      "fr:title:primevère officinale",
+      "fr:title:violette odorante",
+      "fr:title:consoude officinale",
+      "fr:title:bourrache",
+      "fr:title:moutarde des champs",
+      "fr:title:diplotaxis à feuilles étroites",
+      "fr:title:houblon",
+      "fr:title:asparagus acutifolius",
+      "fr:title:dioscorea communis",
+      "fr:title:galinsoga",
+      "fr:title:trèfle des prés",
+      "fr:title:achillée millefeuille",
+      "fr:title:épilobe en épi",
+      "fr:title:orpin blanc",
+      "fr:title:umbilicus rupestris",
+      "fr:title:laitue des murailles",
+      "fr:title:centranthe rouge",
+      "fr:title:sisymbre officinal",
+      "fr:title:stellaire holostée",
+      "fr:title:porcelle enracinée",
+      "fr:title:picris"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Aromates, fleurs et tisanes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:allium ursinum",
+      "fr:title:ail des vignes",
+      "fr:title:ail à trois angles",
+      "fr:title:serpolet",
+      "fr:title:origan",
+      "fr:title:romarin",
+      "fr:title:sarriette",
+      "fr:title:laurus nobilis",
+      "fr:title:fenouil commun",
+      "fr:title:carvi",
+      "fr:title:daucus carota",
+      "fr:title:angelica sylvestris",
+      "fr:title:myrrhis odorata",
+      "fr:title:cerfeuil sauvage",
+      "fr:title:panais",
+      "fr:title:bunium bulbocastanum",
+      "fr:title:conopodium majus",
+      "fr:title:livèche",
+      "fr:title:benoîte commune",
+      "fr:title:filipendula ulmaria",
+      "fr:title:galium odoratum",
+      "fr:title:mélilot officinal",
+      "fr:title:menthe aquatique",
+      "fr:title:menthe odorante",
+      "fr:title:menthe des champs",
+      "fr:title:mélisse officinale",
+      "fr:title:tanaisie commune",
+      "fr:title:artemisia vulgaris",
+      "fr:title:juniperus communis",
+      "fr:title:câprier",
+      "fr:title:tilia",
+      "fr:title:tilleul à petites feuilles",
+      "fr:title:sambucus nigra",
+      "fr:title:robinia pseudoacacia",
+      "fr:title:aubépine",
+      "fr:title:crataegus monogyna",
+      "fr:title:cyanus segetum",
+      "fr:title:épicéa commun",
+      "fr:title:abies alba",
+      "fr:title:allium neapolitanum"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Baies et petits fruits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fraisier des bois",
+      "fr:title:framboisier",
+      "fr:title:framboise",
+      "fr:title:ronce commune",
+      "fr:title:mûre (fruit de la ronce)",
+      "fr:title:rubus caesius",
+      "fr:title:plaquebière",
+      "fr:title:myrtille",
+      "fr:title:vaccinium myrtillus",
+      "fr:title:airelle rouge",
+      "fr:title:vaccinium oxycoccos",
+      "fr:title:airelle des marais",
+      "fr:title:empetrum nigrum",
+      "fr:title:arctostaphylos uva-ursi",
+      "fr:title:groseillier à maquereau",
+      "fr:title:ribes (genre)",
+      "fr:title:argousier",
+      "fr:title:rosa canina",
+      "fr:title:cynorhodon",
+      "fr:title:prunellier",
+      "fr:title:prunelle (fruit)",
+      "fr:title:prunus avium",
+      "fr:title:prunus padus",
+      "fr:title:prunus mahaleb",
+      "fr:title:prunus cerasifera",
+      "fr:title:cornus mas",
+      "fr:title:torminalis glaberrima",
+      "fr:title:aria edulis",
+      "fr:title:sorbus aucuparia",
+      "fr:title:cormier",
+      "fr:title:amélanchier",
+      "fr:title:amélanchier à feuilles ovales",
+      "fr:title:malus sylvestris",
+      "fr:title:pyrus pyraster",
+      "fr:title:épine-vinette",
+      "fr:title:arbousier",
+      "fr:title:jujubier",
+      "fr:title:micocoulier de provence",
+      "fr:title:myrtus communis",
+      "fr:title:berberis aquifolium",
+      "fr:title:alkekengi officinarum",
+      "fr:title:baies roses",
+      "fr:title:confiture"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Noix, sèves et racines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:corylus avellana",
+      "fr:title:noisette",
+      "fr:title:castanea sativa",
+      "fr:title:châtaigne",
+      "fr:title:noyer commun",
+      "fr:title:faîne",
+      "fr:title:pin parasol",
+      "fr:title:pignon (pin)",
+      "fr:title:pinus cembra",
+      "fr:title:mâcre nageante",
+      "fr:title:eau de bouleau",
+      "fr:title:bardane",
+      "fr:title:grande bardane",
+      "fr:title:onagre bisannuelle",
+      "fr:title:campanule raiponce",
+      "fr:title:gesse tubéreuse",
+      "fr:title:souchet comestible",
+      "fr:title:typha latifolia",
+      "fr:title:pteridium aquilinum",
+      "fr:title:matteuccia struthiopteris",
+      "fr:title:crosse de fougère",
+      "fr:title:polypode commun",
+      "fr:title:gentiane jaune",
+      "fr:title:roseau commun",
+      "fr:title:lis martagon",
+      "fr:title:asphodèle",
+      "fr:title:potentille ansérine",
+      "fr:title:salep",
+      "fr:title:orchis",
+      "fr:title:apios americana"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Plantes du littoral et algues",
+     "level": 1,
+     "article_keys": [
+      "fr:title:salicorne",
+      "fr:title:salicorne d'europe",
+      "fr:title:criste marine",
+      "fr:title:crambe maritime",
+      "fr:title:bette maritime",
+      "fr:title:halimione portulacoides",
+      "fr:title:aster maritime",
+      "fr:title:atriplex halimus",
+      "fr:title:soude commune",
+      "fr:title:suaeda maritima",
+      "fr:title:honckenya peploides",
+      "fr:title:cochléaire officinale",
+      "fr:title:roquette de mer",
+      "fr:title:maceron",
+      "fr:title:plantain corne-de-cerf",
+      "fr:title:oyat",
+      "fr:title:figuier de barbarie",
+      "fr:title:algue alimentaire",
+      "fr:title:palmaria palmata",
+      "fr:title:ulva lactuca",
+      "fr:title:himanthalia elongata",
+      "fr:title:chondrus crispus",
+      "fr:title:saccharina latissima",
+      "fr:title:pêche à pied",
+      "fr:title:estran",
+      "fr:title:marais salant",
+      "fr:title:schorre"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Les plantes dangereuses à connaître",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grande ciguë",
+      "fr:title:petite ciguë",
+      "fr:title:œnanthe safranée",
+      "fr:title:ciguë aquatique",
+      "fr:title:berce du caucase",
+      "fr:title:cerfeuil penché",
+      "fr:title:colchique d'automne",
+      "fr:title:muguet de mai",
+      "fr:title:arum maculatum",
+      "fr:title:belladone",
+      "fr:title:morelle noire",
+      "fr:title:douce-amère",
+      "fr:title:datura stramonium",
+      "fr:title:digitalis purpurea",
+      "fr:title:aconit napel",
+      "fr:title:veratrum album",
+      "fr:title:if commun",
+      "fr:title:bois-joli",
+      "fr:title:lonicera xylosteum",
+      "fr:title:bryone dioïque",
+      "fr:title:sambucus ebulus",
+      "fr:title:coriaria myrtifolia",
+      "fr:title:mercuriale vivace",
+      "fr:title:mercuriale annuelle",
+      "fr:title:séneçon commun",
+      "fr:title:jacobaea vulgaris",
+      "fr:title:ornithogale en ombelle",
+      "fr:title:sceau-de-salomon multiflore",
+      "fr:title:parisette à quatre feuilles",
+      "fr:title:renoncule âcre",
+      "fr:title:ficaire fausse-renoncule",
+      "fr:title:aesculus hippocastanum",
+      "fr:title:acide oxalique",
+      "fr:title:furocoumarine",
+      "fr:title:alcaloïde pyrrolizidinique"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "En cuisine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pesto",
+      "fr:title:mesclun",
+      "fr:title:tisane",
+      "fr:title:sirop",
+      "fr:title:vin de noix",
+      "fr:title:crème de cassis",
+      "fr:title:gin",
+      "fr:title:sloe gin",
+      "fr:title:patxaran",
+      "fr:title:hydromel",
+      "fr:title:compote",
+      "fr:title:pemmican",
+      "fr:title:fleur comestible",
+      "fr:title:fermentation lactique",
+      "fr:title:cuisine sauvage",
+      "fr:title:michel bras",
+      "fr:title:rené redzepi",
+      "fr:title:noma (restaurant)",
+      "fr:title:cetraria islandica",
+      "fr:title:sagamité",
+      "fr:title:sansai",
+      "fr:title:nanakusa no sekku"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cueillette",
+    "fr:title:chasseur-cueilleur",
+    "fr:title:plante alimentaire",
+    "fr:title:ethnobotanique",
+    "fr:title:françois couplan",
+    "fr:title:pierre lieutaghi",
+    "fr:title:glanage",
+    "fr:title:produits forestiers non ligneux",
+    "fr:title:herboriste",
+    "fr:title:clé de détermination",
+    "fr:title:flore (ouvrage)",
+    "fr:title:herbier",
+    "fr:title:échinococcose alvéolaire",
+    "fr:title:tique",
+    "fr:title:maladie de lyme",
+    "fr:title:plante toxique",
+    "fr:title:centre antipoison",
+    "fr:title:nitrophyte",
+    "fr:title:espace rudéral",
+    "fr:title:adventice",
+    "fr:title:espèce protégée",
+    "fr:title:zone de nature sauvage",
+    "fr:title:freeganisme",
+    "fr:title:droit d'accès à la nature",
+    "fr:title:affouage",
+    "fr:title:grande ortie",
+    "fr:title:ortie",
+    "fr:title:pissenlit",
+    "fr:title:plantago lanceolata",
+    "fr:title:grand plantain",
+    "fr:title:portulaca oleracea",
+    "fr:title:chenopodium album",
+    "fr:title:chénopode bon-henri",
+    "fr:title:amarante réfléchie",
+    "fr:title:stellaria media",
+    "fr:title:pâquerette",
+    "fr:title:égopode podagraire",
+    "fr:title:lierre terrestre",
+    "fr:title:alliaire officinale",
+    "fr:title:bourse à pasteur",
+    "fr:title:cardamine hirsute",
+    "fr:title:cardamine des prés",
+    "fr:title:barbarea",
+    "fr:title:cresson de fontaine",
+    "fr:title:valerianella locusta",
+    "fr:title:rumex",
+    "fr:title:oseille commune",
+    "fr:title:rumex acetosella",
+    "fr:title:oxalis acetosella",
+    "fr:title:silène enflé",
+    "fr:title:sonchus oleraceus",
+    "fr:title:lampsane commune",
+    "fr:title:cichorium intybus",
+    "fr:title:laitue scariole",
+    "fr:title:laitue vivace",
+    "fr:title:salsifis des prés",
+    "fr:title:pimprenelle",
+    "fr:title:grande mauve",
+    "fr:title:malva neglecta",
+    "fr:title:coquelicot",
+    "fr:title:heracleum sphondylium",
+    "fr:title:gaillet gratteron",
+    "fr:title:lamier blanc",
+    "fr:title:lamier pourpre",
+    "fr:title:primevère officinale",
+    "fr:title:violette odorante",
+    "fr:title:consoude officinale",
+    "fr:title:bourrache",
+    "fr:title:moutarde des champs",
+    "fr:title:diplotaxis à feuilles étroites",
+    "fr:title:houblon",
+    "fr:title:asparagus acutifolius",
+    "fr:title:dioscorea communis",
+    "fr:title:galinsoga",
+    "fr:title:trèfle des prés",
+    "fr:title:achillée millefeuille",
+    "fr:title:épilobe en épi",
+    "fr:title:orpin blanc",
+    "fr:title:umbilicus rupestris",
+    "fr:title:laitue des murailles",
+    "fr:title:centranthe rouge",
+    "fr:title:sisymbre officinal",
+    "fr:title:stellaire holostée",
+    "fr:title:porcelle enracinée",
+    "fr:title:picris",
+    "fr:title:allium ursinum",
+    "fr:title:ail des vignes",
+    "fr:title:ail à trois angles",
+    "fr:title:serpolet",
+    "fr:title:origan",
+    "fr:title:romarin",
+    "fr:title:sarriette",
+    "fr:title:laurus nobilis",
+    "fr:title:fenouil commun",
+    "fr:title:carvi",
+    "fr:title:daucus carota",
+    "fr:title:angelica sylvestris",
+    "fr:title:myrrhis odorata",
+    "fr:title:cerfeuil sauvage",
+    "fr:title:panais",
+    "fr:title:bunium bulbocastanum",
+    "fr:title:conopodium majus",
+    "fr:title:livèche",
+    "fr:title:benoîte commune",
+    "fr:title:filipendula ulmaria",
+    "fr:title:galium odoratum",
+    "fr:title:mélilot officinal",
+    "fr:title:menthe aquatique",
+    "fr:title:menthe odorante",
+    "fr:title:menthe des champs",
+    "fr:title:mélisse officinale",
+    "fr:title:tanaisie commune",
+    "fr:title:artemisia vulgaris",
+    "fr:title:juniperus communis",
+    "fr:title:câprier",
+    "fr:title:tilia",
+    "fr:title:tilleul à petites feuilles",
+    "fr:title:sambucus nigra",
+    "fr:title:robinia pseudoacacia",
+    "fr:title:aubépine",
+    "fr:title:crataegus monogyna",
+    "fr:title:cyanus segetum",
+    "fr:title:épicéa commun",
+    "fr:title:abies alba",
+    "fr:title:allium neapolitanum",
+    "fr:title:fraisier des bois",
+    "fr:title:framboisier",
+    "fr:title:framboise",
+    "fr:title:ronce commune",
+    "fr:title:mûre (fruit de la ronce)",
+    "fr:title:rubus caesius",
+    "fr:title:plaquebière",
+    "fr:title:myrtille",
+    "fr:title:vaccinium myrtillus",
+    "fr:title:airelle rouge",
+    "fr:title:vaccinium oxycoccos",
+    "fr:title:airelle des marais",
+    "fr:title:empetrum nigrum",
+    "fr:title:arctostaphylos uva-ursi",
+    "fr:title:groseillier à maquereau",
+    "fr:title:ribes (genre)",
+    "fr:title:argousier",
+    "fr:title:rosa canina",
+    "fr:title:cynorhodon",
+    "fr:title:prunellier",
+    "fr:title:prunelle (fruit)",
+    "fr:title:prunus avium",
+    "fr:title:prunus padus",
+    "fr:title:prunus mahaleb",
+    "fr:title:prunus cerasifera",
+    "fr:title:cornus mas",
+    "fr:title:torminalis glaberrima",
+    "fr:title:aria edulis",
+    "fr:title:sorbus aucuparia",
+    "fr:title:cormier",
+    "fr:title:amélanchier",
+    "fr:title:amélanchier à feuilles ovales",
+    "fr:title:malus sylvestris",
+    "fr:title:pyrus pyraster",
+    "fr:title:épine-vinette",
+    "fr:title:arbousier",
+    "fr:title:jujubier",
+    "fr:title:micocoulier de provence",
+    "fr:title:myrtus communis",
+    "fr:title:berberis aquifolium",
+    "fr:title:alkekengi officinarum",
+    "fr:title:baies roses",
+    "fr:title:confiture",
+    "fr:title:corylus avellana",
+    "fr:title:noisette",
+    "fr:title:castanea sativa",
+    "fr:title:châtaigne",
+    "fr:title:noyer commun",
+    "fr:title:faîne",
+    "fr:title:pin parasol",
+    "fr:title:pignon (pin)",
+    "fr:title:pinus cembra",
+    "fr:title:mâcre nageante",
+    "fr:title:eau de bouleau",
+    "fr:title:bardane",
+    "fr:title:grande bardane",
+    "fr:title:onagre bisannuelle",
+    "fr:title:campanule raiponce",
+    "fr:title:gesse tubéreuse",
+    "fr:title:souchet comestible",
+    "fr:title:typha latifolia",
+    "fr:title:pteridium aquilinum",
+    "fr:title:matteuccia struthiopteris",
+    "fr:title:crosse de fougère",
+    "fr:title:polypode commun",
+    "fr:title:gentiane jaune",
+    "fr:title:roseau commun",
+    "fr:title:lis martagon",
+    "fr:title:asphodèle",
+    "fr:title:potentille ansérine",
+    "fr:title:salep",
+    "fr:title:orchis",
+    "fr:title:apios americana",
+    "fr:title:salicorne",
+    "fr:title:salicorne d'europe",
+    "fr:title:criste marine",
+    "fr:title:crambe maritime",
+    "fr:title:bette maritime",
+    "fr:title:halimione portulacoides",
+    "fr:title:aster maritime",
+    "fr:title:atriplex halimus",
+    "fr:title:soude commune",
+    "fr:title:suaeda maritima",
+    "fr:title:honckenya peploides",
+    "fr:title:cochléaire officinale",
+    "fr:title:roquette de mer",
+    "fr:title:maceron",
+    "fr:title:plantain corne-de-cerf",
+    "fr:title:oyat",
+    "fr:title:figuier de barbarie",
+    "fr:title:algue alimentaire",
+    "fr:title:palmaria palmata",
+    "fr:title:ulva lactuca",
+    "fr:title:himanthalia elongata",
+    "fr:title:chondrus crispus",
+    "fr:title:saccharina latissima",
+    "fr:title:pêche à pied",
+    "fr:title:estran",
+    "fr:title:marais salant",
+    "fr:title:schorre",
+    "fr:title:grande ciguë",
+    "fr:title:petite ciguë",
+    "fr:title:œnanthe safranée",
+    "fr:title:ciguë aquatique",
+    "fr:title:berce du caucase",
+    "fr:title:cerfeuil penché",
+    "fr:title:colchique d'automne",
+    "fr:title:muguet de mai",
+    "fr:title:arum maculatum",
+    "fr:title:belladone",
+    "fr:title:morelle noire",
+    "fr:title:douce-amère",
+    "fr:title:datura stramonium",
+    "fr:title:digitalis purpurea",
+    "fr:title:aconit napel",
+    "fr:title:veratrum album",
+    "fr:title:if commun",
+    "fr:title:bois-joli",
+    "fr:title:lonicera xylosteum",
+    "fr:title:bryone dioïque",
+    "fr:title:sambucus ebulus",
+    "fr:title:coriaria myrtifolia",
+    "fr:title:mercuriale vivace",
+    "fr:title:mercuriale annuelle",
+    "fr:title:séneçon commun",
+    "fr:title:jacobaea vulgaris",
+    "fr:title:ornithogale en ombelle",
+    "fr:title:sceau-de-salomon multiflore",
+    "fr:title:parisette à quatre feuilles",
+    "fr:title:renoncule âcre",
+    "fr:title:ficaire fausse-renoncule",
+    "fr:title:aesculus hippocastanum",
+    "fr:title:acide oxalique",
+    "fr:title:furocoumarine",
+    "fr:title:alcaloïde pyrrolizidinique",
+    "fr:title:pesto",
+    "fr:title:mesclun",
+    "fr:title:tisane",
+    "fr:title:sirop",
+    "fr:title:vin de noix",
+    "fr:title:crème de cassis",
+    "fr:title:gin",
+    "fr:title:sloe gin",
+    "fr:title:patxaran",
+    "fr:title:hydromel",
+    "fr:title:compote",
+    "fr:title:pemmican",
+    "fr:title:fleur comestible",
+    "fr:title:fermentation lactique",
+    "fr:title:cuisine sauvage",
+    "fr:title:michel bras",
+    "fr:title:rené redzepi",
+    "fr:title:noma (restaurant)",
+    "fr:title:cetraria islandica",
+    "fr:title:sagamité",
+    "fr:title:sansai",
+    "fr:title:nanakusa no sekku"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Fragaria_vesca_fruit_-_Keila.jpg",
+    "title": "Fragaria_vesca_fruit_-_Keila.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Blackberries_(Rubus_fruticosus).jpg",
+    "title": "Blackberries_(Rubus_fruticosus).jpg"
+   }
+  }
+ ]
+}
