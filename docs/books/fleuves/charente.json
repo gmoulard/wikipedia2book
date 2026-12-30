@@ -9,7 +9,7 @@
    "book_subtitle": "De la source à la mer : le cours d'eau et ses 28 affluents",
    "book_author": "Généré par Wikipedia2Book - MCP",
    "description": "Charente et ses affluents : ce livre suit le cours d'eau et les rivières qui le nourrissent (28 affluents réunis ici). Elles dessinent un bassin, ses villes, ses paysages et son histoire.",
-   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre part de l'article de Wikipédia sur « Charente ». Les affluents retenus sont les pages citées dans les parties de cet article consacrées aux affluents, puis vérifiées : leur introduction doit les présenter comme un cours d'eau.\n\n29 articles sont réunis : le cours d'eau principal, puis ses affluents. Un affluent que l'article ne cite pas, ou cite sans lien, n'y figure pas.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel : texte, images, tableaux et références sont ceux de l'encyclopédie au moment où vous générez le livre. Deux générations faites à des dates différentes peuvent donc ne pas être identiques. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLa photo et le poème\nLa première et la dernière page portent deux photos différentes, tirées de Wikipédia ou de Wikimedia Commons. La conclusion reproduit un poème existant, pris sur Wikisource, avec l'adresse de sa source. Il a été choisi de façon largement automatique : son lien avec le sujet peut être lointain, et vous pouvez le remplacer.\n\nLes limites à connaître\nCette sélection n'a pas été relue article par article. Elle peut contenir des pages hors sujet, des doublons de sens, des pages très courtes ou des listes, et elle peut en oublier d'importantes. Wikipédia est écrite par des bénévoles : vérifiez les informations qui comptent pour vous à partir des références citées.\n\nRéutiliser et compléter ce livre\nCe livre est un exemple à adapter. Ouvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, changer le titre, les chapitres, les photos ou le texte, puis générez votre PDF et exportez le fichier JSON pour le conserver. Le fichier YAML de la bibliothèque donne la liste complète des pages. Les textes des articles sont sous licence CC BY-SA 4.0 : vous pouvez les partager et les modifier en citant Wikipédia et en gardant la même licence. Chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre part de l'article de Wikipédia sur « Charente ». Les affluents retenus sont les pages citées dans les parties de cet article consacrées aux affluents, puis vérifiées : leur introduction doit les présenter comme un cours d'eau.\n\n29 articles sont réunis : le cours d'eau principal, puis ses affluents, de la source à l'embouchure. Un affluent que l'article ne cite pas, ou cite sans lien, n'y figure pas.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel : texte, images, tableaux et références sont ceux de l'encyclopédie au moment où vous générez le livre. Deux générations faites à des dates différentes peuvent donc ne pas être identiques. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLa photo et le poème\nLa première et la dernière page portent deux photos différentes, tirées de Wikipédia ou de Wikimedia Commons. La conclusion reproduit un poème existant, pris sur Wikisource, avec l'adresse de sa source. Il a été choisi de façon largement automatique : son lien avec le sujet peut être lointain, et vous pouvez le remplacer.\n\nLes limites à connaître\nCette sélection n'a pas été relue article par article. Elle peut contenir des pages hors sujet, des doublons de sens, des pages très courtes ou des listes, et elle peut en oublier d'importantes. Wikipédia est écrite par des bénévoles : vérifiez les informations qui comptent pour vous à partir des références citées.\n\nRéutiliser et compléter ce livre\nCe livre est un exemple à adapter. Ouvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, changer le titre, les chapitres, les photos ou le texte, puis générez votre PDF et exportez le fichier JSON pour le conserver. Le fichier YAML de la bibliothèque donne la liste complète des pages. Les textes des articles sont sous licence CC BY-SA 4.0 : vous pouvez les partager et les modifier en citant Wikipédia et en gardant la même licence. Chaque photo a sa propre licence, indiquée sur la page de son fichier.",
    "conclusion": "L’Homme et la Mer — Baudelaire\n\nHomme libre, toujours tu chériras la mer !\nLa mer est ton miroir ; tu contemples ton âme\nDans le déroulement infini de sa lame,\nEt ton esprit n’est pas un gouffre moins amer.\nTu te plais à plonger au sein de ton image ;\nTu l’embrasses des yeux et des bras, et ton cœur\nSe distrait quelquefois de sa propre rumeur\nAu bruit de cette plainte indomptable et sauvage.\nVous êtes tous les deux ténébreux et discrets :\nHomme, nul n’a sondé le fond de tes abîmes ;\nÔ mer, nul ne connaît tes richesses intimes,\nTant vous êtes jaloux de garder vos secrets !\nEt cependant voilà des siècles innombrables\nQue vous vous combattez sans pitié ni remord,\nTellement vous aimez le carnage et la mort,\nÔ lutteurs éternels, ô frères implacables !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_%281861%29/L%E2%80%99Homme_et_la_Mer",
    "page_format": "A4",
    "unassigned_first": true,
@@ -22,24 +22,17 @@
      "selected": true
     },
     {
-     "title": "Son-Sonnette",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Son-Sonnette",
-     "selected": true
-    },
-    {
-     "title": "Boutonne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Boutonne",
-     "selected": true
-    },
-    {
      "title": "Moulde",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Moulde",
+     "selected": true
+    },
+    {
+     "title": "Transon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transon",
      "selected": true
     },
     {
@@ -50,10 +43,24 @@
      "selected": true
     },
     {
+     "title": "Péruse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ruse",
+     "selected": true
+    },
+    {
      "title": "Argentor",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Argentor",
+     "selected": true
+    },
+    {
+     "title": "Son-Sonnette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Son-Sonnette",
      "selected": true
     },
     {
@@ -75,6 +82,13 @@
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bandiat",
+     "selected": true
+    },
+    {
+     "title": "Aume (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aume_%28rivi%C3%A8re%29",
      "selected": true
     },
     {
@@ -113,59 +127,17 @@
      "selected": true
     },
     {
-     "title": "Boëme",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Bo%C3%ABme",
-     "selected": true
-    },
-    {
-     "title": "Né",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/N%C3%A9",
-     "selected": true
-    },
-    {
-     "title": "Seugne",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Seugne",
-     "selected": true
-    },
-    {
-     "title": "Arnoult (rivière)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Arnoult_%28rivi%C3%A8re%29",
-     "selected": true
-    },
-    {
-     "title": "Transon",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Transon",
-     "selected": true
-    },
-    {
-     "title": "Péruse",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ruse",
-     "selected": true
-    },
-    {
-     "title": "Aume (rivière)",
-     "language": "fr",
-     "site": "wikipedia",
-     "url": "https://fr.wikipedia.org/wiki/Aume_%28rivi%C3%A8re%29",
-     "selected": true
-    },
-    {
      "title": "Nouère",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Nou%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Boëme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bo%C3%ABme",
      "selected": true
     },
     {
@@ -190,6 +162,13 @@
      "selected": true
     },
     {
+     "title": "Né",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9",
+     "selected": true
+    },
+    {
      "title": "Coran (ruisseau)",
      "language": "fr",
      "site": "wikipedia",
@@ -197,10 +176,31 @@
      "selected": true
     },
     {
+     "title": "Seugne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seugne",
+     "selected": true
+    },
+    {
      "title": "Bramerit",
      "language": "fr",
      "site": "wikipedia",
      "url": "https://fr.wikipedia.org/wiki/Bramerit",
+     "selected": true
+    },
+    {
+     "title": "Boutonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boutonne",
+     "selected": true
+    },
+    {
+     "title": "Arnoult (rivière)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arnoult_%28rivi%C3%A8re%29",
      "selected": true
     },
     {
@@ -229,35 +229,35 @@
     },
     {
      "id": "c2",
-     "title": "Ses affluents",
+     "title": "Ses affluents, de la source à l'embouchure",
      "level": 1,
      "article_keys": [
-      "fr:title:son-sonnette",
-      "fr:title:boutonne",
       "fr:title:moulde",
+      "fr:title:transon",
       "fr:title:lizonne (affluent de la charente)",
+      "fr:title:péruse",
       "fr:title:argentor",
+      "fr:title:son-sonnette",
       "fr:title:bonnieure",
       "fr:title:tardoire",
       "fr:title:bandiat",
+      "fr:title:aume (rivière)",
       "fr:title:argence (charente)",
       "fr:title:touvre (rivière)",
       "fr:title:anguienne",
       "fr:title:eaux claires",
       "fr:title:charreau",
-      "fr:title:boëme",
-      "fr:title:né",
-      "fr:title:seugne",
-      "fr:title:arnoult (rivière)",
-      "fr:title:transon",
-      "fr:title:péruse",
-      "fr:title:aume (rivière)",
       "fr:title:nouère",
+      "fr:title:boëme",
       "fr:title:soloire",
       "fr:title:fossé du roi",
       "fr:title:antenne (rivière)",
+      "fr:title:né",
       "fr:title:coran (ruisseau)",
+      "fr:title:seugne",
       "fr:title:bramerit",
+      "fr:title:boutonne",
+      "fr:title:arnoult (rivière)",
       "fr:title:devise (rivière)",
       "fr:title:gères"
      ]
@@ -265,32 +265,32 @@
    ],
    "article_order": [
     "fr:title:charente (fleuve)",
-    "fr:title:son-sonnette",
-    "fr:title:boutonne",
     "fr:title:moulde",
+    "fr:title:transon",
     "fr:title:lizonne (affluent de la charente)",
+    "fr:title:péruse",
     "fr:title:argentor",
+    "fr:title:son-sonnette",
     "fr:title:bonnieure",
     "fr:title:tardoire",
     "fr:title:bandiat",
+    "fr:title:aume (rivière)",
     "fr:title:argence (charente)",
     "fr:title:touvre (rivière)",
     "fr:title:anguienne",
     "fr:title:eaux claires",
     "fr:title:charreau",
-    "fr:title:boëme",
-    "fr:title:né",
-    "fr:title:seugne",
-    "fr:title:arnoult (rivière)",
-    "fr:title:transon",
-    "fr:title:péruse",
-    "fr:title:aume (rivière)",
     "fr:title:nouère",
+    "fr:title:boëme",
     "fr:title:soloire",
     "fr:title:fossé du roi",
     "fr:title:antenne (rivière)",
+    "fr:title:né",
     "fr:title:coran (ruisseau)",
+    "fr:title:seugne",
     "fr:title:bramerit",
+    "fr:title:boutonne",
+    "fr:title:arnoult (rivière)",
     "fr:title:devise (rivière)",
     "fr:title:gères"
    ],
