@@ -58,7 +58,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] claude/sharp-bell-xprhl5 |
-| LOT-49 | Outils des livres générés : 20 langues et adaptation d'un livre français existant | TODO-30dec26-16:50-975 | aucun | [ ] |
+| LOT-49 | Outils des livres générés : 20 langues et adaptation d'un livre français existant | TODO-30dec26-16:50-975 | aucun | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot49 · claude/zealous-fermi-gzczyj · 2026-12-30 16:51 |
 | LOT-50 | Livres générés (MCP) en portugais : autant qu'en français (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [ ] |
 | LOT-51 | Livres générés (MCP) en néerlandais : autant qu'en français (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [ ] |
 | LOT-52 | Livres générés (MCP) en turc : autant qu'en français (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
