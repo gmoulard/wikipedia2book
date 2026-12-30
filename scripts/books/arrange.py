@@ -23,6 +23,7 @@ from pathlib import Path
 import books
 
 VOLUME_LIMIT = 300
+UNPLACED = "?"
 ORDER_SENTENCES = {
     "fr": (
         r"Les articles principaux viennent en premier, .*? les tranches de l'alphabet\.",
@@ -76,32 +77,50 @@ class ExistingBook:
 def targets(book, wiki):
     titles = book.titles()
     rows = wiki.articles(book.language, set(titles))
-    kept, doubtful = {}, []
+    kept, items, doubtful = {}, {}, []
     for title in titles:
         row = rows[title]
-        kept[title] = title if row["missing"] or row["section"] else row["title"]
-        if row["missing"] or row["section"] or row["disambiguation"]:
+        stays = row["missing"] or row["section"]
+        kept[title] = title if stays else row["title"]
+        items.setdefault(kept[title], None if stays else row["item"])
+        if stays or row["disambiguation"]:
             doubtful.append((title, "absent" if row["missing"] else "homonymie" if row["disambiguation"] else f"section de {row['title']}"))
-    return kept, doubtful
+    return kept, items, doubtful
 
 
-def outline(book, wiki, plan):
-    kept, doubtful = targets(book, wiki)
-    seen, lines = set(), []
-    for chapter, titles in book.chapters():
-        lines.append(f"# {chapter}")
+def current(book, kept):
+    seen, chapters = set(), []
+    for name, titles in book.chapters():
+        chapter = []
         for title in titles:
             if kept[title] not in seen:
                 seen.add(kept[title])
-                lines.append(kept[title])
-    plan.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    titles = book.titles()
-    print(f"{plan} : {len(titles)} articles, {len(titles) - len(seen)} doublon(s) de redirection retiré(s)")
+                chapter.append(kept[title])
+        if chapter:
+            chapters.append((name, chapter))
+    return chapters
+
+
+def write_plan(plan, chapters):
+    plan.write_text("".join(f"# {name}\n" + "".join(title + "\n" for title in titles) for name, titles in chapters), encoding="utf-8")
+
+
+def outline(book, wiki, plan):
+    kept, _, doubtful = targets(book, wiki)
+    chapters = current(book, kept)
+    write_plan(plan, chapters)
+    number = 0
+    for name, titles in chapters:
+        print("#", name)
+        for title in titles:
+            number += 1
+            print(number, title)
+    print(f"{len(kept)} titres, {len(set(kept) - set(kept.values()))} redirection(s) suivie(s), {len(book.titles()) - number} doublon(s) retiré(s)")
     for title, reason in doubtful:
-        print("   ", title, ":", reason)
+        print("douteux :", title, ":", reason)
 
 
-def read_plan(plan):
+def read_plan(plan, order):
     chapters = []
     for line in plan.read_text(encoding="utf-8").splitlines():
         line = line.strip()
@@ -109,11 +128,39 @@ def read_plan(plan):
             chapters.append((line[2:].strip(), []))
         elif line and not chapters:
             raise SystemExit(f"article avant le premier chapitre : {line}")
+        elif line.startswith("@ "):
+            for part in line[2:].split():
+                first, _, last = part.partition("-")
+                if not 1 <= int(first) <= int(last or first) <= len(order):
+                    raise SystemExit(f"numéro hors de la liste : {part}")
+                chapters[-1][1].extend(order[int(first) - 1:int(last or first)])
         elif line:
             chapters[-1][1].append(line)
     if not chapters or not all(titles for _, titles in chapters):
         raise SystemExit("plan vide, ou chapitre sans article")
+    if any(name == UNPLACED for name, _ in chapters):
+        raise SystemExit(f"articles encore à placer sous « # {UNPLACED} »")
     return chapters
+
+
+def translate(book, wiki, plan, model, model_plan):
+    kept, items, _ = targets(book, wiki)
+    order = [title for _, titles in current(book, kept) for title in titles]
+    model_kept, model_items, _ = targets(model, wiki)
+    by_item = {items[title]: title for title in reversed(order) if items[title]}
+    model_order = [title for _, titles in current(model, model_kept) for title in titles]
+    chapters, placed = [], set()
+    for name, titles in read_plan(model_plan, model_order):
+        found = [by_item[model_items[title]] for title in titles if model_items.get(title) in by_item]
+        found = [title for title in dict.fromkeys(found) if title not in placed]
+        placed.update(found)
+        if found:
+            chapters.append((name, found))
+    left = [title for title in order if title not in placed]
+    write_plan(plan, chapters + ([(UNPLACED, left)] if left else []))
+    print(f"{plan} : {len(placed)} articles placés, {len(left)} à placer, titres de chapitre à traduire")
+    for title in left:
+        print(order.index(title) + 1, title)
 
 
 def share(chapters, count):
@@ -146,8 +193,8 @@ def introduction(book, text, old, new):
 
 
 def arrange(book, wiki, plan, text=None):
-    kept, _ = targets(book, wiki)
-    chapters = read_plan(plan)
+    kept, _, _ = targets(book, wiki)
+    chapters = read_plan(plan, [title for _, titles in current(book, kept) for title in titles])
     planned = [title for _, titles in chapters for title in titles]
     wanted = set(kept.values())
     problems = [
@@ -203,14 +250,19 @@ def arrange(book, wiki, plan, text=None):
 
 def main():
     parser = argparse.ArgumentParser(description="Range un livre existant de docs/books selon un plan de lecture, sans doublon.")
-    parser.add_argument("command", choices=("outline", "arrange"))
+    parser.add_argument("command", choices=("outline", "translate", "arrange"))
     parser.add_argument("book", help="fichier YAML du livre")
-    parser.add_argument("plan", type=Path, help="plan de lecture, hors du dépôt : « # chapitre », puis un titre par ligne")
+    parser.add_argument("plan", type=Path, help="plan de lecture, hors du dépôt : « # chapitre », puis un titre par ligne ou « @ 1 4 7-9 »")
     parser.add_argument("--introduction", type=Path, help="fichier de la nouvelle introduction, pour arrange")
+    parser.add_argument("--model", nargs=2, metavar=("YAML", "PLAN"), help="livre déjà rangé dans une autre langue et son plan, pour translate")
     arguments = parser.parse_args()
     book, wiki = ExistingBook(arguments.book), books.Wiki(arguments.plan.resolve().parent / "cache")
     if arguments.command == "outline":
         outline(book, wiki, arguments.plan)
+    elif arguments.command == "translate":
+        if not arguments.model:
+            parser.error("translate demande --model")
+        translate(book, wiki, arguments.plan, ExistingBook(arguments.model[0]), Path(arguments.model[1]))
     else:
         text = arguments.introduction.read_text(encoding="utf-8").strip() if arguments.introduction else None
         arrange(book, wiki, arguments.plan, text)

@@ -151,7 +151,7 @@ class FakeWiki:
         self.moved = dict(moved)
 
     def articles(self, language, titles):
-        return {title: row(self.moved.get(title, title)) for title in titles}
+        return {title: row(self.moved.get(title, title), item=self.moved.get(title, title)) for title in titles}
 
 
 class ArrangeTest(unittest.TestCase):
@@ -181,7 +181,7 @@ class ArrangeTest(unittest.TestCase):
         titles = self.book.titles()
         wiki = FakeWiki({titles[5]: titles[3]})
         self.run_quietly(arrange.outline, self.book, wiki, self.plan)
-        planned = [title for _, chapter in arrange.read_plan(self.plan) for title in chapter]
+        planned = [title for _, chapter in arrange.read_plan(self.plan, []) for title in chapter]
         self.assertEqual(len(planned), len(titles) - 1)
         planned.reverse()
         parts = [planned[:100], planned[100:200], planned[200:]]
@@ -195,6 +195,21 @@ class ArrangeTest(unittest.TestCase):
         self.assertIn(f"{len(planned)} articles", complete["introduction"])
         self.assertNotIn("alphab", complete["introduction"])
         self.assertIn(f'<p class="note count">{len(planned)} articles · 2 volumes</p>', (self.pages / "sea.fr.md").read_text(encoding="utf-8"))
+
+    def test_numbers_and_translation(self):
+        titles = self.book.titles()
+        self.plan.write_text(f"# Fin\n@ {len(titles) - 1}-{len(titles)} 1\n# Reste\n@ 2-{len(titles) - 2}\n", encoding="utf-8")
+        chapters = arrange.read_plan(self.plan, titles)
+        self.assertEqual(chapters[0], ("Fin", [*titles[-2:], titles[0]]))
+        other = arrange.ExistingBook(self.path)
+        other.volumes[-1]["chapters"][-1]["articles"].append({"title": "Titre propre", "url": "x"})
+        copy = self.root / "copy.plan"
+        self.run_quietly(arrange.translate, other, FakeWiki(), copy, self.book, self.plan)
+        text = copy.read_text(encoding="utf-8")
+        self.assertTrue(text.startswith("# Fin\n" + "\n".join(chapters[0][1]) + "\n# Reste\n"))
+        self.assertTrue(text.endswith("# ?\nTitre propre\n"))
+        with self.assertRaisesRegex(SystemExit, "à placer"):
+            arrange.read_plan(copy, [])
 
     def test_plan_must_hold_the_same_articles(self):
         self.run_quietly(arrange.outline, self.book, FakeWiki(), self.plan)
