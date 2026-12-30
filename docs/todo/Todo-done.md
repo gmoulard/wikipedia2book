@@ -31,6 +31,9 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:51-217** Page d'accueil : boutons Bibliothèque, Exemple, FAQ, Ouvrir et pied de page — 1.29.0 ([fiche](item/TODO-30dec26-00h51-217.md))
 - [x] **TODO-22dec26-04:40-940** Étape Édition : sélecteur « Simple » / « Étendu » à côté du titre, tous les réglages étendus affichés — 1.30.0 ([fiche](item/TODO-22dec26-04h40-940.md))
 - [x] **TODO-30dec26-00:14-120** Livre « La mécanique des bateaux » en 5 langues, thème Mer et eau ([fiche](item/TODO-30dec26-00h14-120.md))
+- [x] **TODO-30dec26-00:14-882** Livre « La mécanique automobile » en 5 langues, thème Transports ([fiche](item/TODO-30dec26-00h14-882.md))
+- [x] **TODO-30dec26-00:14-750** Livre « La mécanique » en 5 langues, thème Sciences ([fiche](item/TODO-30dec26-00h14-750.md))
+- [x] **TODO-30dec26-00:14-796** Livre « Guide de navigation à la voile » en 5 langues, thème Mer et eau ([fiche](item/TODO-30dec26-00h14-796.md))
 
 ## 2. Améliorations possibles
 
