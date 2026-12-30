@@ -19,7 +19,7 @@ from pathlib import Path
 
 BOOKS = Path(__file__).resolve().parent.parent / "docs" / "books"
 TOTALS = {
-    "en": "**{n} books** in total.",
+    "en": "**{n} books** generated",
     "fr": "**{n} livres** générés",
     "es": "**{n} libros** en total.",
     "it": "**{n} libri** in totale.",
