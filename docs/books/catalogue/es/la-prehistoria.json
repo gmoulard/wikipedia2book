@@ -1,0 +1,1789 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-la-prehistoria",
+   "name": "La Prehistoria",
+   "book_title": "La Prehistoria",
+   "book_subtitle": "De las primeras herramientas a la escritura",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Durante cerca de tres millones de años, sin una sola palabra escrita, los humanos tallaron la piedra, dominaron el fuego, pintaron cuevas y alzaron megalitos.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro cuenta la Prehistoria, desde las primeras herramientas de piedra hasta los primeros signos escritos. Los artículos se han elegido uno a uno en torno a ese tema, y no mediante una recogida automática de enlaces: cada uno trata de una especie humana, un periodo, un método, una cultura, una herramienta, un yacimiento, una obra o un estudioso.\n\nOcho capítulos siguen más o menos el orden del tiempo. El primero muestra cómo se data y se excava un pasado sin textos. El segundo presenta el linaje humano, de los australopitecos al Homo sapiens. Vienen después los cazadores del Paleolítico y sus herramientas, y luego las cuevas pintadas, las venus y los grabados. El quinto pasa a las aldeas, la agricultura y la cerámica, y el sexto a los menhires y los dólmenes. El séptimo va del cobre al hierro. El último conduce a las tablillas de Mesopotamia y a los jeroglíficos.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa portada muestra un bisonte pintado de Altamira, y la última página, Stonehenge, en Inglaterra. La conclusión es «Lo fatal» de Rubén Darío, tomado de Wikisource: el poema termina con la pregunta que recorre todo el libro, la de no saber adónde vamos ni de dónde venimos.\n\nLímites que conviene conocer\nLa selección no es completa y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe. Las excavaciones cambian a menudo las fechas y los parentescos.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Lo fatal — Darío\n\nDichoso el árbol, que es apenas sensitivo,\ny más la piedra dura porque esa ya no siente,\npues no hay dolor más grande que el dolor de ser vivo,\nni mayor pesadumbre que la vida consciente.\n\nSer y no saber nada, y ser sin rumbo cierto,\ny el temor de haber sido y un futuro terror...\nY el espanto seguro de estar mañana muerto,\ny sufrir por la vida y por la sombra y por\n\nlo que no conocemos y apenas sospechamos,\ny la carne que tienta con sus frescos racimos,\ny la tumba que aguarda con sus fúnebres ramos,\n\n¡y no saber a dónde vamos,\nni de dónde venimos!...\n\nSource : Wikisource, https://es.wikisource.org/wiki/Lo_fatal",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Prehistoria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Prehistoria",
+     "selected": true
+    },
+    {
+     "title": "Tres edades",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tres_edades",
+     "selected": true
+    },
+    {
+     "title": "Edad de Piedra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Edad_de_Piedra",
+     "selected": true
+    },
+    {
+     "title": "Arqueología",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arqueolog%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Paleoantropología",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paleoantropolog%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Estratigrafía arqueológica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estratigraf%C3%ADa_arqueol%C3%B3gica",
+     "selected": true
+    },
+    {
+     "title": "Datación por radiocarbono",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dataci%C3%B3n_por_radiocarbono",
+     "selected": true
+    },
+    {
+     "title": "Dendrocronología",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dendrocronolog%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Palinología",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Palinolog%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Arqueología experimental",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arqueolog%C3%ADa_experimental",
+     "selected": true
+    },
+    {
+     "title": "Zooarqueología",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zooarqueolog%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Christian Jürgensen Thomsen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Christian_J%C3%BCrgensen_Thomsen",
+     "selected": true
+    },
+    {
+     "title": "Jacques Boucher de Perthes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jacques_Boucher_de_Perthes",
+     "selected": true
+    },
+    {
+     "title": "John Lubbock",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/John_Lubbock",
+     "selected": true
+    },
+    {
+     "title": "Gabriel de Mortillet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gabriel_de_Mortillet",
+     "selected": true
+    },
+    {
+     "title": "Marcelino Sanz de Sautuola",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marcelino_Sanz_de_Sautuola",
+     "selected": true
+    },
+    {
+     "title": "Henri Breuil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Henri_Breuil",
+     "selected": true
+    },
+    {
+     "title": "André Leroi-Gourhan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andr%C3%A9_Leroi-Gourhan",
+     "selected": true
+    },
+    {
+     "title": "Louis Leakey",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Louis_Leakey",
+     "selected": true
+    },
+    {
+     "title": "Mary Leakey",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mary_Leakey",
+     "selected": true
+    },
+    {
+     "title": "Marija Gimbutas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marija_Gimbutas",
+     "selected": true
+    },
+    {
+     "title": "Evolución humana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Evoluci%C3%B3n_humana",
+     "selected": true
+    },
+    {
+     "title": "Hominini",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hominini",
+     "selected": true
+    },
+    {
+     "title": "Bipedestación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bipedestaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Ardipithecus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ardipithecus",
+     "selected": true
+    },
+    {
+     "title": "Australopithecus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Australopithecus",
+     "selected": true
+    },
+    {
+     "title": "Australopithecus afarensis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Australopithecus_afarensis",
+     "selected": true
+    },
+    {
+     "title": "Lucy",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lucy",
+     "selected": true
+    },
+    {
+     "title": "Laetoli",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Laetoli",
+     "selected": true
+    },
+    {
+     "title": "Paranthropus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paranthropus",
+     "selected": true
+    },
+    {
+     "title": "Homo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo",
+     "selected": true
+    },
+    {
+     "title": "Homo habilis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_habilis",
+     "selected": true
+    },
+    {
+     "title": "Homo ergaster",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_ergaster",
+     "selected": true
+    },
+    {
+     "title": "Homo erectus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_erectus",
+     "selected": true
+    },
+    {
+     "title": "Niño de Nariokotome",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ni%C3%B1o_de_Nariokotome",
+     "selected": true
+    },
+    {
+     "title": "Homo erectus pekinensis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_erectus_pekinensis",
+     "selected": true
+    },
+    {
+     "title": "Homo antecessor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_antecessor",
+     "selected": true
+    },
+    {
+     "title": "Homo heidelbergensis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_heidelbergensis",
+     "selected": true
+    },
+    {
+     "title": "Homo neanderthalensis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_neanderthalensis",
+     "selected": true
+    },
+    {
+     "title": "Hombre de Denísova",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hombre_de_Den%C3%ADsova",
+     "selected": true
+    },
+    {
+     "title": "Homo floresiensis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_floresiensis",
+     "selected": true
+    },
+    {
+     "title": "Homo naledi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_naledi",
+     "selected": true
+    },
+    {
+     "title": "Hombre de Cromañón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hombre_de_Croma%C3%B1%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Teoría del origen africano reciente de la humanidad",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_del_origen_africano_reciente_de_la_humanidad",
+     "selected": true
+    },
+    {
+     "title": "Homo sapiens",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Homo_sapiens",
+     "selected": true
+    },
+    {
+     "title": "Paleolítico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paleol%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Paleolítico inferior",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paleol%C3%ADtico_inferior",
+     "selected": true
+    },
+    {
+     "title": "Paleolítico medio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paleol%C3%ADtico_medio",
+     "selected": true
+    },
+    {
+     "title": "Paleolítico superior",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paleol%C3%ADtico_superior",
+     "selected": true
+    },
+    {
+     "title": "Sílex",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/S%C3%ADlex",
+     "selected": true
+    },
+    {
+     "title": "Talla lítica experimental",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Talla_l%C3%ADtica_experimental",
+     "selected": true
+    },
+    {
+     "title": "Bifaz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bifaz",
+     "selected": true
+    },
+    {
+     "title": "Método Levallois",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/M%C3%A9todo_Levallois",
+     "selected": true
+    },
+    {
+     "title": "Olduvayense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Olduvayense",
+     "selected": true
+    },
+    {
+     "title": "Achelense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Achelense",
+     "selected": true
+    },
+    {
+     "title": "Musteriense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Musteriense",
+     "selected": true
+    },
+    {
+     "title": "Châtelperroniense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ch%C3%A2telperroniense",
+     "selected": true
+    },
+    {
+     "title": "Auriñaciense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Auri%C3%B1aciense",
+     "selected": true
+    },
+    {
+     "title": "Gravetiense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gravetiense",
+     "selected": true
+    },
+    {
+     "title": "Solutrense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Solutrense",
+     "selected": true
+    },
+    {
+     "title": "Magdaleniense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Magdaleniense",
+     "selected": true
+    },
+    {
+     "title": "Domesticación del fuego",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Domesticaci%C3%B3n_del_fuego",
+     "selected": true
+    },
+    {
+     "title": "Caza y recolección",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Caza_y_recolecci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Propulsor (arma)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Propulsor_%28arma%29",
+     "selected": true
+    },
+    {
+     "title": "Hueso de Ishango",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hueso_de_Ishango",
+     "selected": true
+    },
+    {
+     "title": "Glaciación Würm (Edad de Hielo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Glaciaci%C3%B3n_W%C3%BCrm_%28Edad_de_Hielo%29",
+     "selected": true
+    },
+    {
+     "title": "Último máximo glacial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%9Altimo_m%C3%A1ximo_glacial",
+     "selected": true
+    },
+    {
+     "title": "Mammuthus primigenius",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mammuthus_primigenius",
+     "selected": true
+    },
+    {
+     "title": "Ursus spelaeus",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ursus_spelaeus",
+     "selected": true
+    },
+    {
+     "title": "Garganta de Olduvai",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Garganta_de_Olduvai",
+     "selected": true
+    },
+    {
+     "title": "Sitio arqueológico de Atapuerca",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sitio_arqueol%C3%B3gico_de_Atapuerca",
+     "selected": true
+    },
+    {
+     "title": "Dolní Věstonice (sitio arqueológico)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Doln%C3%AD_V%C4%9Bstonice_%28sitio_arqueol%C3%B3gico%29",
+     "selected": true
+    },
+    {
+     "title": "Religión en el Paleolítico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Religi%C3%B3n_en_el_Paleol%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Industria lítica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Industria_l%C3%ADtica",
+     "selected": true
+    },
+    {
+     "title": "Arte prehistórico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arte_prehist%C3%B3rico",
+     "selected": true
+    },
+    {
+     "title": "Pintura rupestre en cuevas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pintura_rupestre_en_cuevas",
+     "selected": true
+    },
+    {
+     "title": "Petroglifo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Petroglifo",
+     "selected": true
+    },
+    {
+     "title": "Ocre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ocre",
+     "selected": true
+    },
+    {
+     "title": "Cueva de Lascaux",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_Lascaux",
+     "selected": true
+    },
+    {
+     "title": "Cueva de Altamira",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_Altamira",
+     "selected": true
+    },
+    {
+     "title": "Cueva de Chauvet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_Chauvet",
+     "selected": true
+    },
+    {
+     "title": "Gruta Cosquer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gruta_Cosquer",
+     "selected": true
+    },
+    {
+     "title": "Gruta de Pech Merle",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gruta_de_Pech_Merle",
+     "selected": true
+    },
+    {
+     "title": "Cueva de Font-de-Gaume",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_Font-de-Gaume",
+     "selected": true
+    },
+    {
+     "title": "Gruta de Niaux",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gruta_de_Niaux",
+     "selected": true
+    },
+    {
+     "title": "Sitios de arte rupestre prehistórico del valle del Coa y de Siega Verde",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sitios_de_arte_rupestre_prehist%C3%B3rico_del_valle_del_Coa_y_de_Siega_Verde",
+     "selected": true
+    },
+    {
+     "title": "Cueva de Blombos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_Blombos",
+     "selected": true
+    },
+    {
+     "title": "Venus paleolíticas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Venus_paleol%C3%ADticas",
+     "selected": true
+    },
+    {
+     "title": "Venus de Hohle Fels",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Venus_de_Hohle_Fels",
+     "selected": true
+    },
+    {
+     "title": "Venus de Willendorf",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Venus_de_Willendorf",
+     "selected": true
+    },
+    {
+     "title": "Dama de Brassempouy",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dama_de_Brassempouy",
+     "selected": true
+    },
+    {
+     "title": "Venus de Lespugue",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Venus_de_Lespugue",
+     "selected": true
+    },
+    {
+     "title": "Venus de Laussel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Venus_de_Laussel",
+     "selected": true
+    },
+    {
+     "title": "Hombre león",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hombre_le%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Flautas paleolíticas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Flautas_paleol%C3%ADticas",
+     "selected": true
+    },
+    {
+     "title": "Tassili n'Ajjer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tassili_n%27Ajjer",
+     "selected": true
+    },
+    {
+     "title": "Cueva de las Manos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cueva_de_las_Manos",
+     "selected": true
+    },
+    {
+     "title": "Arte rupestre del arco mediterráneo de la península ibérica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arte_rupestre_del_arco_mediterr%C3%A1neo_de_la_pen%C3%ADnsula_ib%C3%A9rica",
+     "selected": true
+    },
+    {
+     "title": "Arte rupestre de Val Camonica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arte_rupestre_de_Val_Camonica",
+     "selected": true
+    },
+    {
+     "title": "Mesolítico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mesol%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Natufiense",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Natufiense",
+     "selected": true
+    },
+    {
+     "title": "Neolítico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Neol%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Revolución neolítica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_neol%C3%ADtica",
+     "selected": true
+    },
+    {
+     "title": "Domesticación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Domesticaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Creciente Fértil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Creciente_F%C3%A9rtil",
+     "selected": true
+    },
+    {
+     "title": "Göbekli Tepe",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+     "selected": true
+    },
+    {
+     "title": "Jericó",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jeric%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Tell es-Sultan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tell_es-Sultan",
+     "selected": true
+    },
+    {
+     "title": "Çatalhöyük",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk",
+     "selected": true
+    },
+    {
+     "title": "Alfarería",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alfarer%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Tejeduría",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tejedur%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Molino de mano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Molino_de_mano",
+     "selected": true
+    },
+    {
+     "title": "Lepenski Vir",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lepenski_Vir",
+     "selected": true
+    },
+    {
+     "title": "Cultura de Vinča",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_Vin%C4%8Da",
+     "selected": true
+    },
+    {
+     "title": "Cerámica cardial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cer%C3%A1mica_cardial",
+     "selected": true
+    },
+    {
+     "title": "Cultura de la cerámica de bandas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_la_cer%C3%A1mica_de_bandas",
+     "selected": true
+    },
+    {
+     "title": "Cultura de Cucuteni",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_Cucuteni",
+     "selected": true
+    },
+    {
+     "title": "Cultura de los vasos de embudo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_los_vasos_de_embudo",
+     "selected": true
+    },
+    {
+     "title": "Doggerland",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Doggerland",
+     "selected": true
+    },
+    {
+     "title": "Palafito",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Palafito",
+     "selected": true
+    },
+    {
+     "title": "Sitios palafíticos prehistóricos de los Alpes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sitios_palaf%C3%ADticos_prehist%C3%B3ricos_de_los_Alpes",
+     "selected": true
+    },
+    {
+     "title": "Skara Brae",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Skara_Brae",
+     "selected": true
+    },
+    {
+     "title": "Mejergar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mejergar",
+     "selected": true
+    },
+    {
+     "title": "Período Jōmon",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_J%C5%8Dmon",
+     "selected": true
+    },
+    {
+     "title": "Cultura de Yangshao",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_Yangshao",
+     "selected": true
+    },
+    {
+     "title": "Megalito",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Megalito",
+     "selected": true
+    },
+    {
+     "title": "Menhir",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Menhir",
+     "selected": true
+    },
+    {
+     "title": "Dolmen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dolmen",
+     "selected": true
+    },
+    {
+     "title": "Cairn",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cairn",
+     "selected": true
+    },
+    {
+     "title": "Túmulo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/T%C3%BAmulo",
+     "selected": true
+    },
+    {
+     "title": "Tumba de corredor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tumba_de_corredor",
+     "selected": true
+    },
+    {
+     "title": "Estatua-menhir",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estatua-menhir",
+     "selected": true
+    },
+    {
+     "title": "Stonehenge",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stonehenge",
+     "selected": true
+    },
+    {
+     "title": "Avebury",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Avebury",
+     "selected": true
+    },
+    {
+     "title": "Colina de Silbury",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Colina_de_Silbury",
+     "selected": true
+    },
+    {
+     "title": "Newgrange",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Newgrange",
+     "selected": true
+    },
+    {
+     "title": "Maeshowe",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Maeshowe",
+     "selected": true
+    },
+    {
+     "title": "Alineamientos de Carnac",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alineamientos_de_Carnac",
+     "selected": true
+    },
+    {
+     "title": "Gavrinis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gavrinis",
+     "selected": true
+    },
+    {
+     "title": "Cairn de Barnenez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cairn_de_Barnenez",
+     "selected": true
+    },
+    {
+     "title": "Menhir partido de Er Grah",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Menhir_partido_de_Er_Grah",
+     "selected": true
+    },
+    {
+     "title": "Templos megalíticos de Malta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Templos_megal%C3%ADticos_de_Malta",
+     "selected": true
+    },
+    {
+     "title": "Hipogeo de Hal Saflieni",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hipogeo_de_Hal_Saflieni",
+     "selected": true
+    },
+    {
+     "title": "Dolmen de Menga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dolmen_de_Menga",
+     "selected": true
+    },
+    {
+     "title": "Nuraga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nuraga",
+     "selected": true
+    },
+    {
+     "title": "Nabta Playa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nabta_Playa",
+     "selected": true
+    },
+    {
+     "title": "Crómlech",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cr%C3%B3mlech",
+     "selected": true
+    },
+    {
+     "title": "Edad del Cobre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Edad_del_Cobre",
+     "selected": true
+    },
+    {
+     "title": "Edad del Bronce",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Edad_del_Bronce",
+     "selected": true
+    },
+    {
+     "title": "Edad del Hierro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Edad_del_Hierro",
+     "selected": true
+    },
+    {
+     "title": "Cobre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cobre",
+     "selected": true
+    },
+    {
+     "title": "Bronce",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bronce",
+     "selected": true
+    },
+    {
+     "title": "Fundición (metalurgia)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fundici%C3%B3n_%28metalurgia%29",
+     "selected": true
+    },
+    {
+     "title": "Ötzi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%96tzi",
+     "selected": true
+    },
+    {
+     "title": "Necrópolis de Varna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Necr%C3%B3polis_de_Varna",
+     "selected": true
+    },
+    {
+     "title": "Los Millares",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Los_Millares",
+     "selected": true
+    },
+    {
+     "title": "Cultura del vaso campaniforme",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_del_vaso_campaniforme",
+     "selected": true
+    },
+    {
+     "title": "Cultura de la cerámica cordada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_la_cer%C3%A1mica_cordada",
+     "selected": true
+    },
+    {
+     "title": "Cultura yamna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_yamna",
+     "selected": true
+    },
+    {
+     "title": "Kurgán (túmulo funerario)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kurg%C3%A1n_%28t%C3%BAmulo_funerario%29",
+     "selected": true
+    },
+    {
+     "title": "Domesticación del caballo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Domesticaci%C3%B3n_del_caballo",
+     "selected": true
+    },
+    {
+     "title": "Rueda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rueda",
+     "selected": true
+    },
+    {
+     "title": "Cultura de Únětice",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_%C3%9An%C4%9Btice",
+     "selected": true
+    },
+    {
+     "title": "Disco celeste de Nebra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Disco_celeste_de_Nebra",
+     "selected": true
+    },
+    {
+     "title": "Carro solar de Trundholm",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carro_solar_de_Trundholm",
+     "selected": true
+    },
+    {
+     "title": "El Argar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/El_Argar",
+     "selected": true
+    },
+    {
+     "title": "Cultura de las Terramaras",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_las_Terramaras",
+     "selected": true
+    },
+    {
+     "title": "Cultura de los túmulos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_los_t%C3%BAmulos",
+     "selected": true
+    },
+    {
+     "title": "Cultura de los campos de urnas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_los_campos_de_urnas",
+     "selected": true
+    },
+    {
+     "title": "Cultura de Hallstatt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cultura_de_Hallstatt",
+     "selected": true
+    },
+    {
+     "title": "Protohistoria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Protohistoria",
+     "selected": true
+    },
+    {
+     "title": "Protoescritura",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Protoescritura",
+     "selected": true
+    },
+    {
+     "title": "Palo tallado",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Palo_tallado",
+     "selected": true
+    },
+    {
+     "title": "Escritura Vinča",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escritura_Vin%C4%8Da",
+     "selected": true
+    },
+    {
+     "title": "Tablas de Tărtăria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tablas_de_T%C4%83rt%C4%83ria",
+     "selected": true
+    },
+    {
+     "title": "Período de Uruk",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Per%C3%ADodo_de_Uruk",
+     "selected": true
+    },
+    {
+     "title": "Uruk",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Uruk",
+     "selected": true
+    },
+    {
+     "title": "Sumeria",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sumeria",
+     "selected": true
+    },
+    {
+     "title": "Tablilla de barro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tablilla_de_barro",
+     "selected": true
+    },
+    {
+     "title": "Tablilla de Kish",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tablilla_de_Kish",
+     "selected": true
+    },
+    {
+     "title": "Protocuneiforme",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Protocuneiforme",
+     "selected": true
+    },
+    {
+     "title": "Escritura cuneiforme",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escritura_cuneiforme",
+     "selected": true
+    },
+    {
+     "title": "Paleta de Narmer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paleta_de_Narmer",
+     "selected": true
+    },
+    {
+     "title": "Jeroglíficos egipcios",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jerogl%C3%ADficos_egipcios",
+     "selected": true
+    },
+    {
+     "title": "Escritura del Indo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escritura_del_Indo",
+     "selected": true
+    },
+    {
+     "title": "Escritura en huesos oraculares",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Escritura_en_huesos_oraculares",
+     "selected": true
+    },
+    {
+     "title": "Lineal A",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lineal_A",
+     "selected": true
+    },
+    {
+     "title": "Alfabeto protosinaítico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alfabeto_protosina%C3%ADtico",
+     "selected": true
+    },
+    {
+     "title": "Historia de la escritura",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Historia_de_la_escritura",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Leer un pasado sin escritura",
+     "level": 1,
+     "article_keys": [
+      "es:title:prehistoria",
+      "es:title:tres edades",
+      "es:title:edad de piedra",
+      "es:title:arqueología",
+      "es:title:paleoantropología",
+      "es:title:estratigrafía arqueológica",
+      "es:title:datación por radiocarbono",
+      "es:title:dendrocronología",
+      "es:title:palinología",
+      "es:title:arqueología experimental",
+      "es:title:zooarqueología",
+      "es:title:christian jürgensen thomsen",
+      "es:title:jacques boucher de perthes",
+      "es:title:john lubbock",
+      "es:title:gabriel de mortillet",
+      "es:title:marcelino sanz de sautuola",
+      "es:title:henri breuil",
+      "es:title:andré leroi-gourhan",
+      "es:title:louis leakey",
+      "es:title:mary leakey",
+      "es:title:marija gimbutas"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "El linaje humano",
+     "level": 1,
+     "article_keys": [
+      "es:title:evolución humana",
+      "es:title:hominini",
+      "es:title:bipedestación",
+      "es:title:ardipithecus",
+      "es:title:australopithecus",
+      "es:title:australopithecus afarensis",
+      "es:title:lucy",
+      "es:title:laetoli",
+      "es:title:paranthropus",
+      "es:title:homo",
+      "es:title:homo habilis",
+      "es:title:homo ergaster",
+      "es:title:homo erectus",
+      "es:title:niño de nariokotome",
+      "es:title:homo erectus pekinensis",
+      "es:title:homo antecessor",
+      "es:title:homo heidelbergensis",
+      "es:title:homo neanderthalensis",
+      "es:title:hombre de denísova",
+      "es:title:homo floresiensis",
+      "es:title:homo naledi",
+      "es:title:hombre de cromañón",
+      "es:title:teoría del origen africano reciente de la humanidad",
+      "es:title:homo sapiens"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "El Paleolítico, la edad de los cazadores",
+     "level": 1,
+     "article_keys": [
+      "es:title:paleolítico",
+      "es:title:paleolítico inferior",
+      "es:title:paleolítico medio",
+      "es:title:paleolítico superior",
+      "es:title:sílex",
+      "es:title:talla lítica experimental",
+      "es:title:bifaz",
+      "es:title:método levallois",
+      "es:title:olduvayense",
+      "es:title:achelense",
+      "es:title:musteriense",
+      "es:title:châtelperroniense",
+      "es:title:auriñaciense",
+      "es:title:gravetiense",
+      "es:title:solutrense",
+      "es:title:magdaleniense",
+      "es:title:domesticación del fuego",
+      "es:title:caza y recolección",
+      "es:title:propulsor (arma)",
+      "es:title:hueso de ishango",
+      "es:title:glaciación würm (edad de hielo)",
+      "es:title:último máximo glacial",
+      "es:title:mammuthus primigenius",
+      "es:title:ursus spelaeus",
+      "es:title:garganta de olduvai",
+      "es:title:sitio arqueológico de atapuerca",
+      "es:title:dolní věstonice (sitio arqueológico)",
+      "es:title:religión en el paleolítico",
+      "es:title:industria lítica"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "El arte de las cuevas y las rocas",
+     "level": 1,
+     "article_keys": [
+      "es:title:arte prehistórico",
+      "es:title:pintura rupestre en cuevas",
+      "es:title:petroglifo",
+      "es:title:ocre",
+      "es:title:cueva de lascaux",
+      "es:title:cueva de altamira",
+      "es:title:cueva de chauvet",
+      "es:title:gruta cosquer",
+      "es:title:gruta de pech merle",
+      "es:title:cueva de font-de-gaume",
+      "es:title:gruta de niaux",
+      "es:title:sitios de arte rupestre prehistórico del valle del coa y de siega verde",
+      "es:title:cueva de blombos",
+      "es:title:venus paleolíticas",
+      "es:title:venus de hohle fels",
+      "es:title:venus de willendorf",
+      "es:title:dama de brassempouy",
+      "es:title:venus de lespugue",
+      "es:title:venus de laussel",
+      "es:title:hombre león",
+      "es:title:flautas paleolíticas",
+      "es:title:tassili n'ajjer",
+      "es:title:cueva de las manos",
+      "es:title:arte rupestre del arco mediterráneo de la península ibérica",
+      "es:title:arte rupestre de val camonica"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Las primeras aldeas",
+     "level": 1,
+     "article_keys": [
+      "es:title:mesolítico",
+      "es:title:natufiense",
+      "es:title:neolítico",
+      "es:title:revolución neolítica",
+      "es:title:domesticación",
+      "es:title:creciente fértil",
+      "es:title:göbekli tepe",
+      "es:title:jericó",
+      "es:title:tell es-sultan",
+      "es:title:çatalhöyük",
+      "es:title:alfarería",
+      "es:title:tejeduría",
+      "es:title:molino de mano",
+      "es:title:lepenski vir",
+      "es:title:cultura de vinča",
+      "es:title:cerámica cardial",
+      "es:title:cultura de la cerámica de bandas",
+      "es:title:cultura de cucuteni",
+      "es:title:cultura de los vasos de embudo",
+      "es:title:doggerland",
+      "es:title:palafito",
+      "es:title:sitios palafíticos prehistóricos de los alpes",
+      "es:title:skara brae",
+      "es:title:mejergar",
+      "es:title:período jōmon",
+      "es:title:cultura de yangshao"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "El tiempo de los megalitos",
+     "level": 1,
+     "article_keys": [
+      "es:title:megalito",
+      "es:title:menhir",
+      "es:title:dolmen",
+      "es:title:cairn",
+      "es:title:túmulo",
+      "es:title:tumba de corredor",
+      "es:title:estatua-menhir",
+      "es:title:stonehenge",
+      "es:title:avebury",
+      "es:title:colina de silbury",
+      "es:title:newgrange",
+      "es:title:maeshowe",
+      "es:title:alineamientos de carnac",
+      "es:title:gavrinis",
+      "es:title:cairn de barnenez",
+      "es:title:menhir partido de er grah",
+      "es:title:templos megalíticos de malta",
+      "es:title:hipogeo de hal saflieni",
+      "es:title:dolmen de menga",
+      "es:title:nuraga",
+      "es:title:nabta playa",
+      "es:title:crómlech"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Del cobre al hierro",
+     "level": 1,
+     "article_keys": [
+      "es:title:edad del cobre",
+      "es:title:edad del bronce",
+      "es:title:edad del hierro",
+      "es:title:cobre",
+      "es:title:bronce",
+      "es:title:fundición (metalurgia)",
+      "es:title:ötzi",
+      "es:title:necrópolis de varna",
+      "es:title:los millares",
+      "es:title:cultura del vaso campaniforme",
+      "es:title:cultura de la cerámica cordada",
+      "es:title:cultura yamna",
+      "es:title:kurgán (túmulo funerario)",
+      "es:title:domesticación del caballo",
+      "es:title:rueda",
+      "es:title:cultura de únětice",
+      "es:title:disco celeste de nebra",
+      "es:title:carro solar de trundholm",
+      "es:title:el argar",
+      "es:title:cultura de las terramaras",
+      "es:title:cultura de los túmulos",
+      "es:title:cultura de los campos de urnas",
+      "es:title:cultura de hallstatt"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Hacia la escritura",
+     "level": 1,
+     "article_keys": [
+      "es:title:protohistoria",
+      "es:title:protoescritura",
+      "es:title:palo tallado",
+      "es:title:escritura vinča",
+      "es:title:tablas de tărtăria",
+      "es:title:período de uruk",
+      "es:title:uruk",
+      "es:title:sumeria",
+      "es:title:tablilla de barro",
+      "es:title:tablilla de kish",
+      "es:title:protocuneiforme",
+      "es:title:escritura cuneiforme",
+      "es:title:paleta de narmer",
+      "es:title:jeroglíficos egipcios",
+      "es:title:escritura del indo",
+      "es:title:escritura en huesos oraculares",
+      "es:title:lineal a",
+      "es:title:alfabeto protosinaítico",
+      "es:title:historia de la escritura"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:prehistoria",
+    "es:title:tres edades",
+    "es:title:edad de piedra",
+    "es:title:arqueología",
+    "es:title:paleoantropología",
+    "es:title:estratigrafía arqueológica",
+    "es:title:datación por radiocarbono",
+    "es:title:dendrocronología",
+    "es:title:palinología",
+    "es:title:arqueología experimental",
+    "es:title:zooarqueología",
+    "es:title:christian jürgensen thomsen",
+    "es:title:jacques boucher de perthes",
+    "es:title:john lubbock",
+    "es:title:gabriel de mortillet",
+    "es:title:marcelino sanz de sautuola",
+    "es:title:henri breuil",
+    "es:title:andré leroi-gourhan",
+    "es:title:louis leakey",
+    "es:title:mary leakey",
+    "es:title:marija gimbutas",
+    "es:title:evolución humana",
+    "es:title:hominini",
+    "es:title:bipedestación",
+    "es:title:ardipithecus",
+    "es:title:australopithecus",
+    "es:title:australopithecus afarensis",
+    "es:title:lucy",
+    "es:title:laetoli",
+    "es:title:paranthropus",
+    "es:title:homo",
+    "es:title:homo habilis",
+    "es:title:homo ergaster",
+    "es:title:homo erectus",
+    "es:title:niño de nariokotome",
+    "es:title:homo erectus pekinensis",
+    "es:title:homo antecessor",
+    "es:title:homo heidelbergensis",
+    "es:title:homo neanderthalensis",
+    "es:title:hombre de denísova",
+    "es:title:homo floresiensis",
+    "es:title:homo naledi",
+    "es:title:hombre de cromañón",
+    "es:title:teoría del origen africano reciente de la humanidad",
+    "es:title:homo sapiens",
+    "es:title:paleolítico",
+    "es:title:paleolítico inferior",
+    "es:title:paleolítico medio",
+    "es:title:paleolítico superior",
+    "es:title:sílex",
+    "es:title:talla lítica experimental",
+    "es:title:bifaz",
+    "es:title:método levallois",
+    "es:title:olduvayense",
+    "es:title:achelense",
+    "es:title:musteriense",
+    "es:title:châtelperroniense",
+    "es:title:auriñaciense",
+    "es:title:gravetiense",
+    "es:title:solutrense",
+    "es:title:magdaleniense",
+    "es:title:domesticación del fuego",
+    "es:title:caza y recolección",
+    "es:title:propulsor (arma)",
+    "es:title:hueso de ishango",
+    "es:title:glaciación würm (edad de hielo)",
+    "es:title:último máximo glacial",
+    "es:title:mammuthus primigenius",
+    "es:title:ursus spelaeus",
+    "es:title:garganta de olduvai",
+    "es:title:sitio arqueológico de atapuerca",
+    "es:title:dolní věstonice (sitio arqueológico)",
+    "es:title:religión en el paleolítico",
+    "es:title:industria lítica",
+    "es:title:arte prehistórico",
+    "es:title:pintura rupestre en cuevas",
+    "es:title:petroglifo",
+    "es:title:ocre",
+    "es:title:cueva de lascaux",
+    "es:title:cueva de altamira",
+    "es:title:cueva de chauvet",
+    "es:title:gruta cosquer",
+    "es:title:gruta de pech merle",
+    "es:title:cueva de font-de-gaume",
+    "es:title:gruta de niaux",
+    "es:title:sitios de arte rupestre prehistórico del valle del coa y de siega verde",
+    "es:title:cueva de blombos",
+    "es:title:venus paleolíticas",
+    "es:title:venus de hohle fels",
+    "es:title:venus de willendorf",
+    "es:title:dama de brassempouy",
+    "es:title:venus de lespugue",
+    "es:title:venus de laussel",
+    "es:title:hombre león",
+    "es:title:flautas paleolíticas",
+    "es:title:tassili n'ajjer",
+    "es:title:cueva de las manos",
+    "es:title:arte rupestre del arco mediterráneo de la península ibérica",
+    "es:title:arte rupestre de val camonica",
+    "es:title:mesolítico",
+    "es:title:natufiense",
+    "es:title:neolítico",
+    "es:title:revolución neolítica",
+    "es:title:domesticación",
+    "es:title:creciente fértil",
+    "es:title:göbekli tepe",
+    "es:title:jericó",
+    "es:title:tell es-sultan",
+    "es:title:çatalhöyük",
+    "es:title:alfarería",
+    "es:title:tejeduría",
+    "es:title:molino de mano",
+    "es:title:lepenski vir",
+    "es:title:cultura de vinča",
+    "es:title:cerámica cardial",
+    "es:title:cultura de la cerámica de bandas",
+    "es:title:cultura de cucuteni",
+    "es:title:cultura de los vasos de embudo",
+    "es:title:doggerland",
+    "es:title:palafito",
+    "es:title:sitios palafíticos prehistóricos de los alpes",
+    "es:title:skara brae",
+    "es:title:mejergar",
+    "es:title:período jōmon",
+    "es:title:cultura de yangshao",
+    "es:title:megalito",
+    "es:title:menhir",
+    "es:title:dolmen",
+    "es:title:cairn",
+    "es:title:túmulo",
+    "es:title:tumba de corredor",
+    "es:title:estatua-menhir",
+    "es:title:stonehenge",
+    "es:title:avebury",
+    "es:title:colina de silbury",
+    "es:title:newgrange",
+    "es:title:maeshowe",
+    "es:title:alineamientos de carnac",
+    "es:title:gavrinis",
+    "es:title:cairn de barnenez",
+    "es:title:menhir partido de er grah",
+    "es:title:templos megalíticos de malta",
+    "es:title:hipogeo de hal saflieni",
+    "es:title:dolmen de menga",
+    "es:title:nuraga",
+    "es:title:nabta playa",
+    "es:title:crómlech",
+    "es:title:edad del cobre",
+    "es:title:edad del bronce",
+    "es:title:edad del hierro",
+    "es:title:cobre",
+    "es:title:bronce",
+    "es:title:fundición (metalurgia)",
+    "es:title:ötzi",
+    "es:title:necrópolis de varna",
+    "es:title:los millares",
+    "es:title:cultura del vaso campaniforme",
+    "es:title:cultura de la cerámica cordada",
+    "es:title:cultura yamna",
+    "es:title:kurgán (túmulo funerario)",
+    "es:title:domesticación del caballo",
+    "es:title:rueda",
+    "es:title:cultura de únětice",
+    "es:title:disco celeste de nebra",
+    "es:title:carro solar de trundholm",
+    "es:title:el argar",
+    "es:title:cultura de las terramaras",
+    "es:title:cultura de los túmulos",
+    "es:title:cultura de los campos de urnas",
+    "es:title:cultura de hallstatt",
+    "es:title:protohistoria",
+    "es:title:protoescritura",
+    "es:title:palo tallado",
+    "es:title:escritura vinča",
+    "es:title:tablas de tărtăria",
+    "es:title:período de uruk",
+    "es:title:uruk",
+    "es:title:sumeria",
+    "es:title:tablilla de barro",
+    "es:title:tablilla de kish",
+    "es:title:protocuneiforme",
+    "es:title:escritura cuneiforme",
+    "es:title:paleta de narmer",
+    "es:title:jeroglíficos egipcios",
+    "es:title:escritura del indo",
+    "es:title:escritura en huesos oraculares",
+    "es:title:lineal a",
+    "es:title:alfabeto protosinaítico",
+    "es:title:historia de la escritura"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+    "title": "9_Bisonte_Magdaleniense_polícromo.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Stonehenge2007_07_30.jpg",
+    "title": "Stonehenge2007_07_30.jpg"
+   }
+  }
+ ]
+}
