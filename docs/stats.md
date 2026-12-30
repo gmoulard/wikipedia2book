@@ -17,15 +17,15 @@ Finished, failed and abandoned generations together, from the same Toolforge log
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
 xychart-beta
-    title "Hourly generations (UTC) 28/12 01h - 30/12 00h"
-    x-axis ["28/12", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12"]
+    title "Hourly generations (UTC) 28/12 02h - 30/12 01h"
+    x-axis ["28/12", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12", "01​"]
     y-axis "Generations" 0 --> 677
-    bar [4, 0, 4, 0, 9, 11, 0, 30, 11, 2, 8, 16, 6, 10, 10, 9, 4, 6, 6, 0, 0, 15, 3, 4, 5, 0, 0, 0, 2, 0, 1, 1, 4, 4, 4, 2, 7, 0, 193, 588, 73, 295, 180, 6, 6, 326, 149, 131]
+    bar [0, 4, 0, 9, 11, 0, 30, 11, 2, 8, 16, 6, 10, 10, 9, 4, 6, 6, 0, 0, 15, 3, 4, 5, 0, 0, 0, 2, 0, 1, 1, 4, 4, 4, 2, 7, 0, 193, 588, 73, 295, 180, 6, 6, 326, 149, 177, 9]
 ```
 
 ### Daily PDF generations (42 days)
 
-Since 2026-11-19: **4772** generations, 4293 finished, 72 with an error, 407 abandoned. A book in volumes counts one generation per volume. Source: Toolforge webservice logs, read like the hourly hits.
+Since 2026-11-19: **4827** generations, 4341 finished, 77 with an error, 409 abandoned. A book in volumes counts one generation per volume. Source: Toolforge webservice logs, read like the hourly hits.
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
@@ -33,7 +33,7 @@ xychart-beta
     title "Daily generations 19/11/2026 - 30/12/2026"
     x-axis ["19/11", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20​", "21​", "22​", "23​", "24​", "25​", "26​", "27​", "28​", "29​", "30​"]
     y-axis "Generations" 0 --> 2128
-    bar [11, 22, 14, 19, 10, 11, 11, 9, 13, 5, 33, 15, 40, 55, 68, 34, 47, 142, 320, 246, 60, 61, 140, 71, 98, 95, 125, 59, 72, 74, 66, 61, 138, 33, 94, 89, 52, 48, 61, 169, 1850, 131]
+    bar [11, 22, 14, 19, 10, 11, 11, 9, 13, 5, 33, 15, 40, 55, 68, 34, 47, 142, 320, 246, 60, 61, 140, 71, 98, 95, 125, 59, 72, 74, 66, 61, 138, 33, 94, 89, 52, 48, 61, 169, 1850, 186]
 ```
 
 ### Monthly PDF generations (2 months)
@@ -43,23 +43,23 @@ xychart-beta
 xychart-beta
     title "Monthly PDF generations"
     x-axis ["2026-11", "2026-12"]
-    y-axis "Generations" 0 --> 5289
-    bar [173, 4599]
+    y-axis "Generations" 0 --> 5353
+    bar [173, 4654]
 ```
 
 ## 2. Languages
 
 ### Pages by language (29 days)
 
-1212195 pages of Wikimedia articles in finished books since 2026-12-02, by language of the article (PDF pages as downloaded, before any change of format). Imported files are not counted. Source: addresses of the downloaded pages in the generation logs of the Toolforge disk, read like the hourly hits.
+1219286 pages of Wikimedia articles in finished books since 2026-12-02, by language of the article (PDF pages as downloaded, before any change of format). Imported files are not counted. Source: addresses of the downloaded pages in the generation logs of the Toolforge disk, read like the hourly hits.
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#e08a1e"}}}}%%
 xychart-beta
     title "Pages by language 02/12/2026 - 30/12/2026"
     x-axis ["fr", "en", "es", "hu", "de", "it", "cs", "zh", "pl", "ja", "nl", "tr", "pt", "mk"]
-    y-axis "Pages" 0 --> 1287365
-    bar [1119447, 58744, 14318, 8052, 4997, 4687, 1091, 275, 249, 106, 79, 61, 59, 30]
+    y-axis "Pages" 0 --> 1292452
+    bar [1123871, 58769, 14325, 8052, 6279, 6040, 1091, 275, 249, 106, 79, 61, 59, 30]
 ```
 
 ### Statistics by language (29 days)
@@ -68,12 +68,12 @@ xychart-beta
 
 | Language | Pages | Share | Last 7 days | Active days | Pages per active day | First day | Last day |
 |---|--:|--:|--:|--:|--:|---|---|
-| fr | 1119447 | 92.3 % | 280892 | 29 | 38602 | 02/12/2026 | 30/12/2026 |
-| en | 58744 | 4.8 % | 22301 | 23 | 2554 | 03/12/2026 | 30/12/2026 |
-| es | 14318 | 1.2 % | 12724 | 11 | 1302 | 11/12/2026 | 30/12/2026 |
+| fr | 1123871 | 92.2 % | 285316 | 29 | 38754 | 02/12/2026 | 30/12/2026 |
+| en | 58769 | 4.8 % | 22326 | 23 | 2555 | 03/12/2026 | 30/12/2026 |
+| es | 14325 | 1.2 % | 12731 | 11 | 1302 | 11/12/2026 | 30/12/2026 |
 | hu | 8052 | 0.7 % | 0 | 2 | 4026 | 13/12/2026 | 19/12/2026 |
-| de | 4997 | 0.4 % | 1730 | 21 | 238 | 03/12/2026 | 30/12/2026 |
-| it | 4687 | 0.4 % | 3047 | 4 | 1172 | 21/12/2026 | 30/12/2026 |
+| de | 6279 | 0.5 % | 3012 | 21 | 299 | 03/12/2026 | 30/12/2026 |
+| it | 6040 | 0.5 % | 4400 | 4 | 1510 | 21/12/2026 | 30/12/2026 |
 | cs | 1091 | 0.1 % | 0 | 1 | 1091 | 14/12/2026 | 14/12/2026 |
 | zh | 275 | < 0.1 % | 187 | 4 | 69 | 07/12/2026 | 28/12/2026 |
 | pl | 249 | < 0.1 % | 0 | 1 | 249 | 03/12/2026 | 03/12/2026 |
@@ -88,10 +88,10 @@ xychart-beta
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#e08a1e"}}}}%%
 xychart-beta
-    title "Pages in generated books per hour (UTC) 28/12 01h - 30/12 00h"
-    x-axis ["28/12", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12"]
+    title "Pages in generated books per hour (UTC) 28/12 02h - 30/12 01h"
+    x-axis ["28/12", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12", "01​"]
     y-axis "Pages" 0 --> 61870
-    bar [1644, 0, 2502, 0, 1425, 3891, 0, 5651, 723, 3710, 2282, 4349, 2781, 3186, 4527, 5035, 432, 2521, 917, 0, 0, 4141, 1941, 2244, 264, 0, 0, 0, 6, 0, 97, 64, 474, 421, 1940, 780, 1258, 0, 10270, 10791, 5047, 7678, 8774, 10866, 1424, 19639, 53800, 7454]
+    bar [0, 2502, 0, 1425, 3891, 0, 5651, 723, 3710, 2282, 4349, 2781, 3186, 4527, 5035, 432, 2521, 917, 0, 0, 4141, 1941, 2244, 264, 0, 0, 0, 6, 0, 97, 64, 474, 421, 1940, 780, 1258, 0, 10270, 10791, 5047, 7678, 8774, 10866, 1424, 19639, 53800, 11116, 3429]
 ```
 
 ### Pages in generated books per day (29 days)
@@ -102,7 +102,7 @@ xychart-beta
     title "Pages in generated books per day 02/12/2026 - 30/12/2026"
     x-axis ["2/12", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
     y-axis "Pages" 0 --> 156213
-    bar [34764, 33440, 19318, 20191, 37133, 61869, 17479, 45375, 24513, 45304, 30555, 52857, 43482, 53783, 29994, 57580, 44417, 60246, 31794, 56369, 14927, 75884, 38264, 38271, 27948, 19799, 53348, 135837, 7454]
+    bar [34764, 33440, 19318, 20191, 37133, 61869, 17479, 45375, 24513, 45304, 30555, 52857, 43482, 53783, 29994, 57580, 44417, 60246, 31794, 56369, 14927, 75884, 38264, 38271, 27948, 19799, 53348, 135837, 14545]
 ```
 
 ### Pages in generated books per month (1 months)
@@ -112,8 +112,8 @@ xychart-beta
 xychart-beta
     title "Pages in generated books per month"
     x-axis ["2026-12"]
-    y-axis "Pages" 0 --> 1394025
-    bar [1212195]
+    y-axis "Pages" 0 --> 1402179
+    bar [1219286]
 ```
 
 ### Pages by language per hour, day and month
@@ -123,7 +123,8 @@ xychart-beta
 
 | Period | Total | fr | en | es | hu | de | it | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30T00 | 7454 | 958 | 4974 | 1064 | 0 | 78 | 380 | 0 |
+| 2026-12-30T01 | 3429 | 3418 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-30T00 | 11116 | 1964 | 4988 | 1071 | 0 | 1360 | 1733 | 0 |
 | 2026-12-29T23 | 53800 | 38398 | 12519 | 1334 | 0 | 850 | 699 | 0 |
 | 2026-12-29T22 | 19639 | 19631 | 8 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-29T21 | 1424 | 1424 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -170,7 +171,6 @@ xychart-beta
 | 2026-12-28T04 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T03 | 2502 | 2502 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T02 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-28T01 | 1644 | 1644 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -179,7 +179,7 @@ xychart-beta
 
 | Period | Total | fr | en | es | hu | de | it | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30 | 7454 | 958 | 4974 | 1064 | 0 | 78 | 380 | 0 |
+| 2026-12-30 | 14545 | 5382 | 4999 | 1071 | 0 | 1360 | 1733 | 0 |
 | 2026-12-29 | 135837 | 108410 | 15907 | 8958 | 0 | 1484 | 1040 | 38 |
 | 2026-12-28 | 53348 | 52819 | 302 | 94 | 0 | 56 | 0 | 77 |
 | 2026-12-27 | 19799 | 18164 | 97 | 1428 | 0 | 0 | 0 | 110 |
@@ -213,29 +213,29 @@ xychart-beta
 
 | Period | Total | fr | en | es | hu | de | it | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12 | 1212195 | 1119447 | 58744 | 14318 | 8052 | 4997 | 4687 | 1950 |
+| 2026-12 | 1219286 | 1123871 | 58769 | 14325 | 8052 | 6279 | 6040 | 1950 |
 
 ### Interface language (29 days)
 
-4070 finished books since 2026-12-02, by language of the interface used to generate them. Pages: articles and documents of those books (Wikimedia, Commons, other sites, imported files), before the cover, table of contents and license. Source: language of each generation in the generation logs of the Toolforge disk.
+4118 finished books since 2026-12-02, by language of the interface used to generate them. Pages: articles and documents of those books (Wikimedia, Commons, other sites, imported files), before the cover, table of contents and license. Source: language of each generation in the generation logs of the Toolforge disk.
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
 xychart-beta
     title "Generations by interface language 02/12/2026 - 30/12/2026"
     x-axis ["fr", "zh", "en", "de", "es", "it", "pt", "cs", "hu", "ja", "ar", "nl", "tr"]
-    y-axis "Generations" 0 --> 4132
-    bar [3593, 276, 109, 36, 36, 7, 4, 2, 2, 2, 1, 1, 1]
+    y-axis "Generations" 0 --> 4184
+    bar [3638, 276, 109, 38, 36, 8, 4, 2, 2, 2, 1, 1, 1]
 ```
 
 | Interface | Generations | Share | Pages of articles and documents | Pages per generation | Active days |
 |---|--:|--:|--:|--:|--:|
-| fr | 3593 | 88.3 % | 1136447 | 316 | 29 |
-| zh | 276 | 6.8 % | 6385 | 23 | 14 |
-| en | 109 | 2.7 % | 53433 | 490 | 25 |
-| de | 36 | 0.9 % | 6409 | 178 | 14 |
+| fr | 3638 | 88.3 % | 1140936 | 314 | 29 |
+| zh | 276 | 6.7 % | 6385 | 23 | 14 |
+| en | 109 | 2.6 % | 53433 | 490 | 25 |
+| de | 38 | 0.9 % | 7666 | 202 | 15 |
 | es | 36 | 0.9 % | 6855 | 190 | 13 |
-| it | 7 | 0.2 % | 3144 | 449 | 3 |
+| it | 8 | 0.2 % | 4489 | 561 | 3 |
 | pt | 4 | 0.1 % | 466 | 116 | 3 |
 | cs | 2 | < 0.1 % | 1091 | 546 | 1 |
 | hu | 2 | < 0.1 % | 7668 | 3834 | 1 |
@@ -251,7 +251,8 @@ xychart-beta
 
 | Period | Total | fr | zh | en | de | es | it | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30T00 | 131 | 125 | 0 | 3 | 0 | 2 | 1 | 0 |
+| 2026-12-30T01 | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-30T00 | 172 | 163 | 0 | 3 | 2 | 2 | 2 | 0 |
 | 2026-12-29T23 | 145 | 119 | 0 | 10 | 5 | 6 | 5 | 0 |
 | 2026-12-29T22 | 323 | 323 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-29T21 | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -298,7 +299,6 @@ xychart-beta
 | 2026-12-28T04 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T03 | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T02 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-28T01 | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -307,7 +307,7 @@ xychart-beta
 
 | Period | Total | fr | zh | en | de | es | it | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30 | 131 | 125 | 0 | 3 | 0 | 2 | 1 | 0 |
+| 2026-12-30 | 179 | 170 | 0 | 3 | 2 | 2 | 2 | 0 |
 | 2026-12-29 | 1841 | 1807 | 0 | 16 | 6 | 7 | 5 | 0 |
 | 2026-12-28 | 143 | 135 | 1 | 5 | 1 | 1 | 0 | 0 |
 | 2026-12-27 | 57 | 52 | 2 | 1 | 0 | 2 | 0 | 0 |
@@ -341,26 +341,26 @@ xychart-beta
 
 | Period | Total | fr | zh | en | de | es | it | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12 | 4070 | 3593 | 276 | 109 | 36 | 36 | 7 | 13 |
+| 2026-12 | 4118 | 3638 | 276 | 109 | 38 | 36 | 8 | 13 |
 
 ### Sources by site (29 days)
 
-144927 URLs used in finished books since 2026-12-02: each Wikimedia article, each document given by its address (Commons or another web site) and each imported file counts once per book. Pages: PDF pages of these sources, before any change of format. Source: addresses of the downloaded pages in the generation logs of the Toolforge disk; only the type of site is kept, never the address.
+145662 URLs used in finished books since 2026-12-02: each Wikimedia article, each document given by its address (Commons or another web site) and each imported file counts once per book. Pages: PDF pages of these sources, before any change of format. Source: addresses of the downloaded pages in the generation logs of the Toolforge disk; only the type of site is kept, never the address.
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#e08a1e"}}}}%%
 xychart-beta
     title "URLs by site 02/12/2026 - 30/12/2026"
     x-axis ["Wikipedia", "Wikibooks", "Wikisource", "Web", "Commons", "Wikiversity", "Wikivoyage", "File"]
-    y-axis "URLs" 0 --> 158174
-    bar [137542, 5109, 1612, 366, 166, 117, 11, 4]
+    y-axis "URLs" 0 --> 158993
+    bar [138254, 5109, 1635, 366, 166, 117, 11, 4]
 ```
 
 | Site | URLs | Share | Pages | Languages |
 |---|--:|--:|--:|--:|
-| Wikipedia | 137542 | 94.9 % | 1189620 | 12 |
+| Wikipedia | 138254 | 94.9 % | 1196645 | 12 |
 | Wikibooks | 5109 | 3.5 % | 17164 | 6 |
-| Wikisource | 1612 | 1.1 % | 5008 | 6 |
+| Wikisource | 1635 | 1.1 % | 5074 | 6 |
 | Web | 366 | 0.3 % | 3970 | - |
 | Commons | 166 | 0.1 % | 5931 | - |
 | Wikiversity | 117 | 0.1 % | 315 | 2 |
@@ -371,25 +371,25 @@ xychart-beta
 
 | Site | Language | URLs | Share | Pages |
 |---|---|--:|--:|--:|
-| Wikipedia | fr | 129444 | 89.3 % | 1106282 |
-| Wikipedia | en | 4960 | 3.4 % | 53841 |
+| Wikipedia | fr | 129814 | 89.1 % | 1110694 |
+| Wikipedia | en | 4961 | 3.4 % | 53852 |
 | Wikibooks | en | 2820 | 1.9 % | 3435 |
 | Wikibooks | fr | 1867 | 1.3 % | 10993 |
 | Wikipedia | es | 1409 | 1.0 % | 14042 |
-| Wikipedia | hu | 654 | 0.5 % | 8052 |
-| Wikisource | en | 642 | 0.4 % | 1297 |
-| Wikisource | fr | 545 | 0.4 % | 2172 |
-| Wikipedia | de | 534 | 0.4 % | 3263 |
+| Wikipedia | de | 707 | 0.5 % | 4520 |
+| Wikipedia | hu | 654 | 0.4 % | 8052 |
+| Wikisource | en | 649 | 0.4 % | 1311 |
+| Wikisource | fr | 549 | 0.4 % | 2184 |
+| Wikipedia | it | 481 | 0.3 % | 3922 |
 | Web | - | 366 | 0.3 % | 3970 |
-| Wikipedia | it | 313 | 0.2 % | 2577 |
-| Wikisource | de | 174 | 0.1 % | 716 |
+| Wikisource | de | 179 | 0.1 % | 741 |
 | Wikipedia | cs | 170 | 0.1 % | 1091 |
 | Commons | - | 166 | 0.1 % | 5931 |
 | Wikibooks | it | 166 | 0.1 % | 1640 |
-| Wikisource | it | 139 | 0.1 % | 470 |
+| Wikisource | it | 142 | 0.1 % | 478 |
 | Wikibooks | pl | 126 | 0.1 % | 249 |
 | Wikibooks | de | 113 | 0.1 % | 786 |
-| Wikisource | es | 108 | 0.1 % | 276 |
+| Wikisource | es | 112 | 0.1 % | 283 |
 | Wikiversity | de | 102 | 0.1 % | 232 |
 | Wikipedia | zh | 19 | < 0.1 % | 198 |
 | Wikibooks | tr | 17 | < 0.1 % | 61 |
@@ -407,10 +407,10 @@ xychart-beta
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#e08a1e"}}}}%%
 xychart-beta
-    title "URLs per hour (UTC) 28/12 01h - 30/12 00h"
-    x-axis ["28/12", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12"]
+    title "URLs per hour (UTC) 28/12 02h - 30/12 01h"
+    x-axis ["28/12", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12", "01​"]
     y-axis "URLs" 0 --> 7843
-    bar [114, 0, 206, 0, 125, 388, 0, 1091, 170, 398, 524, 525, 234, 671, 775, 779, 76, 459, 156, 0, 0, 980, 465, 338, 31, 0, 0, 0, 4, 0, 11, 5, 112, 38, 121, 80, 217, 0, 968, 1264, 545, 1381, 1220, 1150, 303, 1643, 6820, 1036]
+    bar [0, 206, 0, 125, 388, 0, 1091, 170, 398, 524, 525, 234, 671, 775, 779, 76, 459, 156, 0, 0, 980, 465, 338, 31, 0, 0, 0, 4, 0, 11, 5, 112, 38, 121, 80, 217, 0, 968, 1264, 545, 1381, 1220, 1150, 303, 1643, 6820, 1477, 294]
 ```
 
 ### URLs per day (29 days)
@@ -421,7 +421,7 @@ xychart-beta
     title "URLs per day 02/12/2026 - 30/12/2026"
     x-axis ["2/12", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30"]
     y-axis "URLs" 0 --> 18689
-    bar [2924, 4587, 1566, 3000, 3654, 5991, 2276, 4451, 2090, 8875, 3512, 4639, 5694, 6389, 5173, 5432, 4727, 8049, 4739, 5810, 2363, 8937, 3726, 3959, 3911, 2818, 8348, 16251, 1036]
+    bar [2924, 4587, 1566, 3000, 3654, 5991, 2276, 4451, 2090, 8875, 3512, 4639, 5694, 6389, 5173, 5432, 4727, 8049, 4739, 5810, 2363, 8937, 3726, 3959, 3911, 2818, 8348, 16251, 1771]
 ```
 
 ### URLs per month (1 months)
@@ -431,8 +431,8 @@ xychart-beta
 xychart-beta
     title "URLs per month"
     x-axis ["2026-12"]
-    y-axis "URLs" 0 --> 166667
-    bar [144927]
+    y-axis "URLs" 0 --> 167512
+    bar [145662]
 ```
 
 ### URLs by site per hour, day and month
@@ -442,7 +442,8 @@ xychart-beta
 
 | Period | Total | Wikipedia | Wikibooks | Wikisource | Web | Commons | Wikiversity | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30T00 | 87 | 31 | 0 | 55 | 1 | 0 | 0 | 0 |
+| 2026-12-30T01 | 293 | 293 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-30T00 | 258 | 199 | 0 | 58 | 1 | 0 | 0 | 0 |
 | 2026-12-29T23 | 144 | 118 | 14 | 12 | 0 | 0 | 0 | 0 |
 | 2026-12-29T22 | 52 | 3 | 0 | 23 | 26 | 0 | 0 | 0 |
 | 2026-12-29T21 | 303 | 303 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -489,7 +490,6 @@ xychart-beta
 | 2026-12-28T04 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T03 | 206 | 206 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T02 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-28T01 | 114 | 114 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -498,7 +498,7 @@ xychart-beta
 
 | Period | Total | Wikipedia | Wikibooks | Wikisource | Web | Commons | Wikiversity | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30 | 87 | 31 | 0 | 55 | 1 | 0 | 0 | 0 |
+| 2026-12-30 | 551 | 492 | 0 | 58 | 1 | 0 | 0 | 0 |
 | 2026-12-29 | 5448 | 4900 | 186 | 334 | 28 | 0 | 0 | 0 |
 | 2026-12-28 | 7516 | 7125 | 52 | 8 | 331 | 0 | 0 | 0 |
 | 2026-12-27 | 2294 | 2254 | 40 | 0 | 0 | 0 | 0 | 0 |
@@ -532,53 +532,53 @@ xychart-beta
 
 | Period | Total | Wikipedia | Wikibooks | Wikisource | Web | Commons | Wikiversity | other |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12 | 126843 | 123021 | 2588 | 570 | 366 | 166 | 117 | 15 |
+| 2026-12 | 127307 | 123482 | 2588 | 573 | 366 | 166 | 117 | 15 |
 
 ## 3. Books
 
-### Pages per book (4261 books)
+### Pages per book (4309 books)
 
 Finished books since 2026-11-20; a book in volumes counts once per volume. Pages: the whole book (cover, table of contents, chapters, articles, license). Source: generation logs of the Toolforge disk.
 
 | | Books | Median | Mean | Min | Max | Total |
 |---|--:|--:|--:|--:|--:|--:|
-| Pages | 4261 | 47 | 313 | 3 | 4790 | 1333052 |
-| Articles | 4261 | 1 | 36 | 0 | 300 | 153726 |
+| Pages | 4309 | 46 | 311 | 3 | 4790 | 1340304 |
+| Articles | 4309 | 1 | 36 | 0 | 300 | 154461 |
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
 xychart-beta
     title "Books by number of pages 20/11/2026 - 30/12/2026"
     x-axis ["1-50", "51-100", "101-200", "201-500", "501-1000", "1001-2000", "> 2000"]
-    y-axis "Books" 0 --> 2487
-    bar [2162, 261, 329, 616, 469, 318, 106]
+    y-axis "Books" 0 --> 2536
+    bar [2205, 261, 330, 616, 470, 320, 107]
 ```
 
 ### Page format
 
 | Format | Books | Share |
 |---|--:|--:|
-| A4 portrait | 4033 | 99.3 % |
+| A4 portrait | 4081 | 99.3 % |
 | A5 portrait | 19 | 0.5 % |
 | Letter portrait | 4 | 0.1 % |
 | custom portrait | 3 | 0.1 % |
 | A4 landscape | 1 | < 0.1 % |
 
-### Features used (4060 books)
+### Features used (4108 books)
 
-Share of the finished books whose request is kept on the Toolforge disk (4060 of 4261) that use each feature. Only yes/no is read from the request, never a title or a text.
+Share of the finished books whose request is kept on the Toolforge disk (4108 of 4309) that use each feature. Only yes/no is read from the request, never a title or a text.
 
 | Feature | Books | Share |
 |---|--:|--:|
-| Subtitle | 921 | 22.7 % |
-| Chapters | 911 | 22.4 % |
-| Author | 374 | 9.2 % |
-| Introduction | 269 | 6.6 % |
+| Subtitle | 927 | 22.6 % |
+| Chapters | 915 | 22.3 % |
+| Author | 380 | 9.3 % |
+| Introduction | 275 | 6.7 % |
 | Imported documents | 205 | 5.0 % |
-| Documents by address | 202 | 5.0 % |
-| Cover image | 139 | 3.4 % |
-| Back image | 135 | 3.3 % |
-| Conclusion | 113 | 2.8 % |
+| Documents by address | 202 | 4.9 % |
+| Cover image | 152 | 3.7 % |
+| Back image | 141 | 3.4 % |
+| Conclusion | 118 | 2.9 % |
 | Cover color | 29 | 0.7 % |
 | Exploration of linked articles | 25 | 0.6 % |
 | Custom margins | 19 | 0.5 % |
@@ -592,23 +592,23 @@ Share of the finished books whose request is kept on the Toolforge disk (4060 of
 | Sub-chapters | 6 | 0.1 % |
 | Table of contents at the end | 5 | 0.1 % |
 | Custom format | 3 | 0.1 % |
-| Volumes | 2 | < 0.1 % |
+| Volumes | 3 | 0.1 % |
 | Landscape | 1 | < 0.1 % |
 | No page numbers | 1 | < 0.1 % |
 
 ### Features used per month
 
-| Feature | 2026-12 (4060) |
+| Feature | 2026-12 (4108) |
 |---|--:|
-| Subtitle | 921 (22.7 %) |
-| Chapters | 911 (22.4 %) |
-| Author | 374 (9.2 %) |
-| Introduction | 269 (6.6 %) |
+| Subtitle | 927 (22.6 %) |
+| Chapters | 915 (22.3 %) |
+| Author | 380 (9.3 %) |
+| Introduction | 275 (6.7 %) |
 | Imported documents | 205 (5.0 %) |
-| Documents by address | 202 (5.0 %) |
-| Cover image | 139 (3.4 %) |
-| Back image | 135 (3.3 %) |
-| Conclusion | 113 (2.8 %) |
+| Documents by address | 202 (4.9 %) |
+| Cover image | 152 (3.7 %) |
+| Back image | 141 (3.4 %) |
+| Conclusion | 118 (2.9 %) |
 | Cover color | 29 (0.7 %) |
 | Exploration of linked articles | 25 (0.6 %) |
 | Custom margins | 19 (0.5 %) |
@@ -622,11 +622,11 @@ Share of the finished books whose request is kept on the Toolforge disk (4060 of
 | Sub-chapters | 6 (0.1 %) |
 | Table of contents at the end | 5 (0.1 %) |
 | Custom format | 3 (0.1 %) |
-| Volumes | 2 (< 0.1 %) |
+| Volumes | 3 (0.1 %) |
 | Landscape | 1 (< 0.1 %) |
 | No page numbers | 1 (< 0.1 %) |
 
-### Repeated generations (642 of 4060 books)
+### Repeated generations (642 of 4108 books)
 
 Finished books whose request is identical to the one of the previous generation of the same server process, by time between the two starts.
 
@@ -643,10 +643,10 @@ Finished books whose request is identical to the one of the previous generation 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e44"}}}}%%
 xychart-beta
-    title "Pages of finished books per hour (UTC) 28/12 01h - 30/12 00h"
-    x-axis ["28/12", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12"]
+    title "Pages of finished books per hour (UTC) 28/12 02h - 30/12 01h"
+    x-axis ["28/12", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12", "01​"]
     y-axis "Pages" 0 --> 63002
-    bar [1658, 0, 2552, 0, 1442, 3939, 0, 7347, 1262, 3736, 2316, 4968, 2836, 3834, 4626, 5170, 444, 2561, 1240, 0, 0, 4570, 1989, 2288, 282, 0, 0, 0, 12, 0, 108, 67, 502, 450, 1958, 795, 1310, 0, 10789, 12068, 5266, 8325, 9217, 10994, 1459, 20648, 54784, 7791]
+    bar [0, 2552, 0, 1442, 3939, 0, 7347, 1262, 3736, 2316, 4968, 2836, 3834, 4626, 5170, 444, 2561, 1240, 0, 0, 4570, 1989, 2288, 282, 0, 0, 0, 12, 0, 108, 67, 502, 450, 1958, 795, 1310, 0, 10789, 12068, 5266, 8325, 9217, 10994, 1459, 20648, 54784, 11585, 3458]
 ```
 
 ### Pages of finished books per day (41 days)
@@ -657,7 +657,7 @@ xychart-beta
     title "Pages of finished books per day 20/11/2026 - 30/12/2026"
     x-axis ["20/11", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "1/12", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21​", "22​", "23​", "24​", "25​", "26​", "27​", "28​", "29​", "30​"]
     y-axis "Pages" 0 --> 162521
-    bar [435, 780, 1772, 4367, 4665, 3869, 829, 1475, 475, 30606, 2778, 26005, 47497, 33879, 19471, 20418, 37727, 65691, 19396, 45853, 24833, 46596, 31485, 53385, 44501, 54581, 30470, 58373, 45029, 61103, 32362, 57086, 15232, 76483, 38767, 38584, 28359, 20481, 58241, 141322, 7791]
+    bar [435, 780, 1772, 4367, 4665, 3869, 829, 1475, 475, 30606, 2778, 26005, 47497, 33879, 19471, 20418, 37727, 65691, 19396, 45853, 24833, 46596, 31485, 53385, 44501, 54581, 30470, 58373, 45029, 61103, 32362, 57086, 15232, 76483, 38767, 38584, 28359, 20481, 58241, 141322, 15043]
 ```
 
 ### Pages of finished books per month (2 months)
@@ -667,8 +667,8 @@ xychart-beta
 xychart-beta
     title "Pages of finished books per month"
     x-axis ["2026-11", "2026-12"]
-    y-axis "Pages" 0 --> 1473152
-    bar [52051, 1281001]
+    y-axis "Pages" 0 --> 1481491
+    bar [52051, 1288253]
 ```
 
 ### Books per hour, day and month
@@ -678,7 +678,8 @@ xychart-beta
 
 | Period | Books | Pages | Median pages | Mean pages | Max pages | Articles |
 |---|--:|--:|--:|--:|--:|--:|
-| 2026-12-30T00 | 131 | 7791 | 4 | 59 | 2466 | 1035 |
+| 2026-12-30T01 | 7 | 3458 | 13 | 494 | 3370 | 294 |
+| 2026-12-30T00 | 172 | 11585 | 4 | 67 | 2466 | 1476 |
 | 2026-12-29T23 | 145 | 54784 | 4 | 378 | 3136 | 6820 |
 | 2026-12-29T22 | 323 | 20648 | 14 | 64 | 2308 | 1617 |
 | 2026-12-29T21 | 5 | 1459 | 170 | 292 | 854 | 303 |
@@ -725,7 +726,6 @@ xychart-beta
 | 2026-12-28T04 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28T03 | 4 | 2552 | 638 | 638 | 733 | 206 |
 | 2026-12-28T02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2026-12-28T01 | 4 | 1658 | 414 | 414 | 718 | 114 |
 
 </details>
 
@@ -734,7 +734,7 @@ xychart-beta
 
 | Period | Books | Pages | Median pages | Mean pages | Max pages | Articles |
 |---|--:|--:|--:|--:|--:|--:|
-| 2026-12-30 | 131 | 7791 | 4 | 59 | 2466 | 1035 |
+| 2026-12-30 | 179 | 15043 | 4 | 84 | 3370 | 1770 |
 | 2026-12-29 | 1841 | 141322 | 7 | 77 | 3716 | 16223 |
 | 2026-12-28 | 143 | 58241 | 313 | 407 | 1868 | 8017 |
 | 2026-12-27 | 57 | 20481 | 164 | 359 | 2424 | 2818 |
@@ -780,7 +780,7 @@ xychart-beta
 
 | Period | Books | Pages | Median pages | Mean pages | Max pages | Articles |
 |---|--:|--:|--:|--:|--:|--:|
-| 2026-12 | 4122 | 1281001 | 42 | 311 | 4790 | 148801 |
+| 2026-12 | 4170 | 1288253 | 41 | 309 | 4790 | 149536 |
 | 2026-11 | 139 | 52051 | 107 | 374 | 4619 | 4925 |
 
 ## 4. Hits
@@ -793,15 +793,15 @@ Source: [Toolviews](https://toolviews.toolforge.org/), updated daily ([toolviews
 
 Source: Toolforge webservice logs, read every day and just before each deployment, since they are erased at each restart. Every request seen by the application counts, static files included; an hour whose logs were lost before being read shows 0. When the page opens, more recent hours are added live from the application.
 
-<div id="hourly-data" hidden data-hours='{"2026-12-23T00":266,"2026-12-23T01":272,"2026-12-23T02":289,"2026-12-23T03":240,"2026-12-23T04":563,"2026-12-23T05":386,"2026-12-23T06":19,"2026-12-23T17":631,"2026-12-23T18":240,"2026-12-23T19":165,"2026-12-23T20":243,"2026-12-23T21":259,"2026-12-23T22":223,"2026-12-23T23":256,"2026-12-24T00":296,"2026-12-24T01":308,"2026-12-24T02":342,"2026-12-24T03":257,"2026-12-24T04":1041,"2026-12-24T05":609,"2026-12-24T06":473,"2026-12-24T07":837,"2026-12-24T08":544,"2026-12-24T09":489,"2026-12-24T10":388,"2026-12-24T11":276,"2026-12-24T12":459,"2026-12-24T13":422,"2026-12-24T14":389,"2026-12-24T15":302,"2026-12-24T16":333,"2026-12-24T17":1246,"2026-12-24T18":452,"2026-12-24T19":619,"2026-12-24T20":634,"2026-12-24T21":535,"2026-12-24T22":644,"2026-12-24T23":766,"2026-12-25T00":569,"2026-12-25T01":602,"2026-12-25T02":611,"2026-12-25T03":533,"2026-12-25T04":1034,"2026-12-25T05":305,"2026-12-25T06":264,"2026-12-25T07":376,"2026-12-25T08":419,"2026-12-25T09":311,"2026-12-25T10":329,"2026-12-25T11":87,"2026-12-25T12":77,"2026-12-25T13":78,"2026-12-25T14":63,"2026-12-25T15":82,"2026-12-25T16":70,"2026-12-25T17":905,"2026-12-25T18":218,"2026-12-25T19":143,"2026-12-25T20":361,"2026-12-25T21":337,"2026-12-25T22":341,"2026-12-25T23":215,"2026-12-26T00":371,"2026-12-26T01":319,"2026-12-26T02":264,"2026-12-26T03":307,"2026-12-26T04":973,"2026-12-26T05":289,"2026-12-26T06":66,"2026-12-26T17":445,"2026-12-26T18":197,"2026-12-26T19":60,"2026-12-26T20":260,"2026-12-26T21":286,"2026-12-26T22":242,"2026-12-26T23":300,"2026-12-27T00":225,"2026-12-27T01":269,"2026-12-27T02":249,"2026-12-27T03":205,"2026-12-27T04":942,"2026-12-27T05":410,"2026-12-27T06":76,"2026-12-27T07":433,"2026-12-27T08":11,"2026-12-27T09":5,"2026-12-27T10":54,"2026-12-27T11":105,"2026-12-27T12":10,"2026-12-27T13":24,"2026-12-27T14":47,"2026-12-27T15":101,"2026-12-27T16":29,"2026-12-27T17":1104,"2026-12-27T18":176,"2026-12-27T19":60,"2026-12-27T20":566,"2026-12-27T21":221,"2026-12-27T22":246,"2026-12-27T23":250,"2026-12-28T00":265,"2026-12-28T01":234,"2026-12-28T02":245,"2026-12-28T03":233,"2026-12-28T04":58,"2026-12-28T05":188,"2026-12-28T06":77,"2026-12-28T07":236,"2026-12-28T08":318,"2026-12-28T09":295,"2026-12-28T10":226,"2026-12-28T11":208,"2026-12-28T12":157,"2026-12-28T13":17,"2026-12-28T14":69,"2026-12-28T15":18,"2026-12-28T16":22,"2026-12-28T17":615,"2026-12-28T18":179,"2026-12-28T19":248,"2026-12-28T20":207,"2026-12-28T21":199,"2026-12-28T22":445,"2026-12-28T23":178,"2026-12-29T00":74,"2026-12-29T01":163,"2026-12-29T02":42,"2026-12-29T03":389,"2026-12-29T04":686,"2026-12-29T05":987,"2026-12-29T06":421,"2026-12-29T07":184,"2026-12-29T18":832,"2026-12-29T19":6993,"2026-12-29T20":120,"2026-12-29T21":170,"2026-12-29T22":465,"2026-12-29T23":1309,"2026-12-30T00":3614}'></div>
+<div id="hourly-data" hidden data-hours='{"2026-12-23T01":272,"2026-12-23T02":289,"2026-12-23T03":240,"2026-12-23T04":563,"2026-12-23T05":386,"2026-12-23T06":19,"2026-12-23T17":631,"2026-12-23T18":240,"2026-12-23T19":165,"2026-12-23T20":243,"2026-12-23T21":259,"2026-12-23T22":223,"2026-12-23T23":256,"2026-12-24T00":296,"2026-12-24T01":308,"2026-12-24T02":342,"2026-12-24T03":257,"2026-12-24T04":1041,"2026-12-24T05":609,"2026-12-24T06":473,"2026-12-24T07":837,"2026-12-24T08":544,"2026-12-24T09":489,"2026-12-24T10":388,"2026-12-24T11":276,"2026-12-24T12":459,"2026-12-24T13":422,"2026-12-24T14":389,"2026-12-24T15":302,"2026-12-24T16":333,"2026-12-24T17":1246,"2026-12-24T18":452,"2026-12-24T19":619,"2026-12-24T20":634,"2026-12-24T21":535,"2026-12-24T22":644,"2026-12-24T23":766,"2026-12-25T00":569,"2026-12-25T01":602,"2026-12-25T02":611,"2026-12-25T03":533,"2026-12-25T04":1034,"2026-12-25T05":305,"2026-12-25T06":264,"2026-12-25T07":376,"2026-12-25T08":419,"2026-12-25T09":311,"2026-12-25T10":329,"2026-12-25T11":87,"2026-12-25T12":77,"2026-12-25T13":78,"2026-12-25T14":63,"2026-12-25T15":82,"2026-12-25T16":70,"2026-12-25T17":905,"2026-12-25T18":218,"2026-12-25T19":143,"2026-12-25T20":361,"2026-12-25T21":337,"2026-12-25T22":341,"2026-12-25T23":215,"2026-12-26T00":371,"2026-12-26T01":319,"2026-12-26T02":264,"2026-12-26T03":307,"2026-12-26T04":973,"2026-12-26T05":289,"2026-12-26T06":66,"2026-12-26T17":445,"2026-12-26T18":197,"2026-12-26T19":60,"2026-12-26T20":260,"2026-12-26T21":286,"2026-12-26T22":242,"2026-12-26T23":300,"2026-12-27T00":225,"2026-12-27T01":269,"2026-12-27T02":249,"2026-12-27T03":205,"2026-12-27T04":942,"2026-12-27T05":410,"2026-12-27T06":76,"2026-12-27T07":433,"2026-12-27T08":11,"2026-12-27T09":5,"2026-12-27T10":54,"2026-12-27T11":105,"2026-12-27T12":10,"2026-12-27T13":24,"2026-12-27T14":47,"2026-12-27T15":101,"2026-12-27T16":29,"2026-12-27T17":1104,"2026-12-27T18":176,"2026-12-27T19":60,"2026-12-27T20":566,"2026-12-27T21":221,"2026-12-27T22":246,"2026-12-27T23":250,"2026-12-28T00":265,"2026-12-28T01":234,"2026-12-28T02":245,"2026-12-28T03":233,"2026-12-28T04":58,"2026-12-28T05":188,"2026-12-28T06":77,"2026-12-28T07":236,"2026-12-28T08":318,"2026-12-28T09":295,"2026-12-28T10":226,"2026-12-28T11":208,"2026-12-28T12":157,"2026-12-28T13":17,"2026-12-28T14":69,"2026-12-28T15":18,"2026-12-28T16":22,"2026-12-28T17":615,"2026-12-28T18":179,"2026-12-28T19":248,"2026-12-28T20":207,"2026-12-28T21":199,"2026-12-28T22":445,"2026-12-28T23":178,"2026-12-29T00":74,"2026-12-29T01":163,"2026-12-29T02":42,"2026-12-29T03":389,"2026-12-29T04":686,"2026-12-29T05":987,"2026-12-29T06":421,"2026-12-29T07":184,"2026-12-29T18":832,"2026-12-29T19":6993,"2026-12-29T20":120,"2026-12-29T21":170,"2026-12-29T22":465,"2026-12-29T23":1309,"2026-12-30T00":14493,"2026-12-30T01":2518}'></div>
 
 ```mermaid
 %%{init: {"xyChart": {"width": 1000, "showDataLabel": true, "showDataLabelOutsideBar": true}, "themeVariables": {"xyChart": {"plotColorPalette": "#3366cc"}}}}%%
 xychart-beta
-    title "Hourly hits (UTC) 28/12 01h - 30/12 00h"
-    x-axis ["28/12", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02​", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12"]
-    y-axis "Hits" 0 --> 8042
-    bar [234, 245, 233, 58, 188, 77, 236, 318, 295, 226, 208, 157, 17, 69, 18, 22, 615, 179, 248, 207, 199, 445, 178, 74, 163, 42, 389, 686, 987, 421, 184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 832, 6993, 120, 170, 465, 1309, 3614]
+    title "Hourly hits (UTC) 28/12 02h - 30/12 01h"
+    x-axis ["28/12", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "29/12", "01", "02", "03​", "04​", "05​", "06​", "07​", "08​", "09​", "10​", "11​", "12​", "13​", "14​", "15​", "16​", "17​", "18​", "19​", "20​", "21​", "22​", "23​", "30/12", "01​"]
+    y-axis "Hits" 0 --> 16667
+    bar [245, 233, 58, 188, 77, 236, 318, 295, 226, 208, 157, 17, 69, 18, 22, 615, 179, 248, 207, 199, 445, 178, 74, 163, 42, 389, 686, 987, 421, 184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 832, 6993, 120, 170, 465, 1309, 14493, 2518]
 ```
 
 ### Daily hits (58 days)
@@ -828,7 +828,7 @@ xychart-beta
 
 ## 5. AI assistants (MCP)
 
-Since 2026-12-28: **11707** tool calls on the MCP server (`/mcp`), **4** PDF links opened. A PDF link can also come from a direct use of the API. Source: Toolforge webservice logs, read like the hourly hits.
+Since 2026-12-28: **24740** tool calls on the MCP server (`/mcp`), **12** PDF links opened. A PDF link can also come from a direct use of the API. Source: Toolforge webservice logs, read like the hourly hits.
 
 ### Daily MCP tool calls (3 days)
 
@@ -837,8 +837,8 @@ Since 2026-12-28: **11707** tool calls on the MCP server (`/mcp`), **4** PDF lin
 xychart-beta
     title "Daily MCP tool calls 28/12/2026 - 30/12/2026"
     x-axis ["28/12", "29", "30"]
-    y-axis "Calls" 0 --> 9238
-    bar [240, 8033, 3434]
+    y-axis "Calls" 0 --> 18938
+    bar [240, 8033, 16467]
 ```
 
 ### Monthly MCP tool calls (1 months)
@@ -848,8 +848,8 @@ xychart-beta
 xychart-beta
     title "Monthly MCP tool calls"
     x-axis ["2026-12"]
-    y-axis "Calls" 0 --> 13464
-    bar [11707]
+    y-axis "Calls" 0 --> 28451
+    bar [24740]
 ```
 
 ### MCP use per day and month
@@ -859,7 +859,7 @@ xychart-beta
 
 | Period | Tool calls | article_intro | create_pdf_link | explore_project | resolve_source | search_articles | PDF links opened |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12-30 | 3434 | 6 | 0 | 297 | 3072 | 59 | 0 |
+| 2026-12-30 | 16467 | 12639 | 13 | 476 | 3210 | 129 | 8 |
 | 2026-12-29 | 8033 | 777 | 0 | 5813 | 1256 | 187 | 0 |
 | 2026-12-28 | 240 | 0 | 5 | 0 | 100 | 135 | 4 |
 
@@ -867,4 +867,4 @@ xychart-beta
 
 | Period | Tool calls | article_intro | create_pdf_link | explore_project | resolve_source | search_articles | PDF links opened |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| 2026-12 | 11707 | 783 | 5 | 6110 | 4428 | 381 | 4 |
+| 2026-12 | 24740 | 13416 | 18 | 6289 | 4566 | 451 | 12 |
