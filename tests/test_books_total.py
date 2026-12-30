@@ -21,7 +21,7 @@ BOOKS = Path(__file__).resolve().parent.parent / "docs" / "books"
 TOTALS = {
     "en": "**{n} books** generated",
     "fr": "**{n} livres** générés",
-    "es": "**{n} libros** en total.",
+    "es": "**{n} libros** generados",
     "it": "**{n} libri** in totale.",
     "de": "Insgesamt **{n} Bücher**.",
 }

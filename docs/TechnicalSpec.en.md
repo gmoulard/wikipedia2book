@@ -1008,11 +1008,12 @@ The 250 refusals at 500 are HTTP 503 responses from the Toolforge platform, sent
 
 ### 1.15 Library books (`scripts/books/`)
 
-`scripts/books/books.py` builds a `docs/books/` book in the 5 languages from a definition file kept outside the repository (article lists and texts); `scripts/books/browser.js` opens it in Chromium. Usage: `python scripts/books/books.py <command> <definition.py>`, in this order:
+`scripts/books/books.py` builds a `docs/books/` book in the 5 languages from a definition file kept outside the repository (article lists and texts), or a book adapted from French in one of the 15 other interface languages (`adapt`); `scripts/books/browser.js` opens it in Chromium. Usage: `python scripts/books/books.py <command> <definition.py>`, in this order:
 
+* `adapt`: starts from a French book and prepares its definition in another language: `python scripts/books/books.py adapt <definition.py> --source docs/books/catalogue/fr/<book>.yaml --language pt`. The articles are found through Wikidata, 50 at a time, in the order and chapters of the French book; those that are missing, too short or duplicated are left out, and an empty chapter disappears. The definition written holds the titles in that language, the theme, the photos and, for reference, the French texts; the texts in the language remain to be written, then `poem`, `build`, `check` and `open`. The cache next to the definition serves the next languages of the same book. Refused: a language without a `books.<language>.md` portal, a definition or a book of the same name already there (nothing is replaced), more than 300 articles.
 * `resolve`: looks up each English title on Wikipedia, then its article in the other languages through Wikidata; prints the titles left out (missing, disambiguation pages, redirects to a section, under 1,200 bytes). One request at a time per site, answers kept in `cache/` next to the definition, waits on HTTP 429 and 503.
 * `poem` (`--language`): prints the poem read from Wikisource, with each page break marked `§`, to proofread the stanzas. Without `start`, the whole page is printed.
-* `build`: writes the JSON and YAML files, the card of the theme page and the counts of the portal (cards of the theme, total of distinct books). Run again, it replaces the book and its card without duplicating anything. The introduction must be 300 to 350 words long.
+* `build`: writes the JSON and YAML files, the card of the theme page and the counts of the portal (cards of the theme, total of distinct books). Run again, it replaces the book and its card without duplicating anything. Only the pages of the languages in the definition are rewritten. The introduction must be 300 to 350 words long (200 to 350 in an adapted language, 280 to 480 in Vietnamese, 550 to 900 characters in Chinese, 700 to 1,150 in Japanese; `check` makes sure it fits on one page).
 * `check`: `Project` model, titles verified by `resolve`, identical JSON and YAML, no markup in the texts, introduction on a single page (WeasyPrint rendering, only where it is installed).
 * `open`: opens the 5 books through their **Open** button with the local files, without a server; `live`: same check on the published site.
 * `close`: closes the TODO action once `live` has succeeded (`[~]` line and sheet).
@@ -1042,7 +1043,7 @@ BOOK = {
 }
 ```
 
-`chapters` holds the English titles, one text per chapter; `extra`, the titles specific to a language, by chapter number; `drop`, the titles to remove; the 5 languages have the same form as `fr`. A missing or empty language (`{}`) is not built: a book in French only holds just `fr`, its commands leave the other languages alone, and `close` refuses it, its action staying in the TODO as `[!]`. Optional fields of the poem: `end` (text to stop at), `replace` (pairs of corrections), `stanzas` (first words of the stanzas that follow a page break), `stanza_lines` (number of lines per stanza).
+`chapters` holds the English titles (or those of the language given by `titles`, as `adapt` writes it), one text or one list per chapter; `extra`, the titles specific to a language, by chapter number; `drop`, the titles to remove; the 5 languages have the same form as `fr`. A missing or empty language (`{}`) is not built: a book in French only holds just `fr`, its commands leave the other languages alone, and `close` refuses it, its action staying in the TODO as `[!]`. Optional fields of the poem: `end` (text to stop at), `replace` (pairs of corrections), `stanzas` (first words of the stanzas that follow a page break), `stanza_lines` (number of lines per stanza).
 
 ## 2\. Security and robustness
 

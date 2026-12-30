@@ -58,22 +58,21 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] claude/sharp-bell-xprhl5 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] claude/sharp-bell-xprhl5 |
-| LOT-49 | Outils des livres générés : 20 langues et adaptation d'un livre français existant | TODO-30dec26-16:50-975 | aucun | [ ] |
-| LOT-50 | Livres générés (MCP) en portugais : autant qu'en français (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [ ] |
-| LOT-51 | Livres générés (MCP) en néerlandais : autant qu'en français (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [ ] |
-| LOT-52 | Livres générés (MCP) en turc : autant qu'en français (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
-| LOT-53 | Livres générés (MCP) en chinois : autant qu'en français (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [ ] |
-| LOT-54 | Livres générés (MCP) en japonais : autant qu'en français (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [ ] |
-| LOT-55 | Livres générés (MCP) en arabe : autant qu'en français (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [ ] |
-| LOT-56 | Livres générés (MCP) en persan : autant qu'en français (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [ ] |
-| LOT-57 | Livres générés (MCP) en russe : autant qu'en français (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [ ] |
-| LOT-58 | Livres générés (MCP) en polonais : autant qu'en français (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [ ] |
-| LOT-59 | Livres générés (MCP) en indonésien : autant qu'en français (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [ ] |
-| LOT-60 | Livres générés (MCP) en tchèque : autant qu'en français (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [ ] |
-| LOT-61 | Livres générés (MCP) en coréen : autant qu'en français (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [ ] |
-| LOT-62 | Livres générés (MCP) en vietnamien : autant qu'en français (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [ ] |
-| LOT-63 | Livres générés (MCP) en ukrainien : autant qu'en français (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [ ] |
-| LOT-64 | Livres générés (MCP) en hongrois : autant qu'en français (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [ ] |
+| LOT-50 | Livres générés (MCP) en portugais : 10 livres (pt) | TODO-30dec26-16:50-170 | LOT-49, LOT-33 | [ ] |
+| LOT-51 | Livres générés (MCP) en néerlandais : 10 livres (nl) | TODO-30dec26-16:50-583 | LOT-49, LOT-34 | [ ] |
+| LOT-52 | Livres générés (MCP) en turc : 10 livres (tr) | TODO-30dec26-16:50-607 | LOT-49, LOT-35 | [ ] |
+| LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [ ] |
+| LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [ ] |
+| LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [ ] |
+| LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [ ] |
+| LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [ ] |
+| LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [ ] |
+| LOT-59 | Livres générés (MCP) en indonésien : 10 livres (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [ ] |
+| LOT-60 | Livres générés (MCP) en tchèque : 10 livres (cs) | TODO-30dec26-16:50-633 | LOT-49, LOT-43 | [ ] |
+| LOT-61 | Livres générés (MCP) en coréen : 10 livres (ko) | TODO-30dec26-16:50-810 | LOT-49, LOT-44 | [ ] |
+| LOT-62 | Livres générés (MCP) en vietnamien : 10 livres (vi) | TODO-30dec26-16:50-304 | LOT-49, LOT-45 | [ ] |
+| LOT-63 | Livres générés (MCP) en ukrainien : 10 livres (uk) | TODO-30dec26-16:50-44 | LOT-49, LOT-46 | [ ] |
+| LOT-64 | Livres générés (MCP) en hongrois : 10 livres (hu) | TODO-30dec26-16:50-268 | LOT-49, LOT-47 | [ ] |
 
 ## 0. Suivi et statistiques
 
@@ -156,7 +155,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-09:54-994](item/TODO-30dec26-09h54-994.md)**: Bibliothèque en portugais : les livres existants des contributeurs (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-230](item/TODO-30dec26-09h54-230.md)**: Bibliothèque en néerlandais : les livres existants des contributeurs (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-38](item/TODO-30dec26-09h54-38.md)**: Bibliothèque en turc : les livres existants des contributeurs (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
-- [ ] **[TODO-30dec26-09:54-494](item/TODO-30dec26-09h54-494.md)**: Bibliothèque en chinois : les livres existants des contributeurs (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
+- [~] **[TODO-30dec26-09:54-494](item/TODO-30dec26-09h54-494.md)**: Bibliothèque en chinois : les livres existants des contributeurs (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-417](item/TODO-30dec26-09h54-417.md)**: Bibliothèque en japonais : les livres existants des contributeurs (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-928](item/TODO-30dec26-09h54-928.md)**: Bibliothèque en arabe : les livres existants des contributeurs (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-344](item/TODO-30dec26-09h54-344.md)**: Bibliothèque en persan : les livres existants des contributeurs (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
@@ -168,22 +167,21 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-09:54-440](item/TODO-30dec26-09h54-440.md)**: Bibliothèque en vietnamien : les livres existants des contributeurs (vi) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-482](item/TODO-30dec26-09h54-482.md)**: Bibliothèque en ukrainien : les livres existants des contributeurs (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [ ] **[TODO-30dec26-09:54-316](item/TODO-30dec26-09h54-316.md)**: Bibliothèque en hongrois : les livres existants des contributeurs (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
-- [ ] **[TODO-30dec26-16:50-975](item/TODO-30dec26-16h50-975.md)**: Outils des livres générés : 20 langues et adaptation d'un livre français existant (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-16:50-170](item/TODO-30dec26-16h50-170.md)**: Livres générés (MCP) en portugais : autant qu'en français (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-994.
-- [ ] **[TODO-30dec26-16:50-583](item/TODO-30dec26-16h50-583.md)**: Livres générés (MCP) en néerlandais : autant qu'en français (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-230.
-- [ ] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : autant qu'en français (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.
-- [ ] **[TODO-30dec26-16:50-7](item/TODO-30dec26-16h50-7.md)**: Livres générés (MCP) en chinois : autant qu'en français (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-494.
-- [ ] **[TODO-30dec26-16:50-350](item/TODO-30dec26-16h50-350.md)**: Livres générés (MCP) en japonais : autant qu'en français (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-417.
-- [ ] **[TODO-30dec26-16:50-178](item/TODO-30dec26-16h50-178.md)**: Livres générés (MCP) en arabe : autant qu'en français (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-928.
-- [ ] **[TODO-30dec26-16:50-646](item/TODO-30dec26-16h50-646.md)**: Livres générés (MCP) en persan : autant qu'en français (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-344.
-- [ ] **[TODO-30dec26-16:50-624](item/TODO-30dec26-16h50-624.md)**: Livres générés (MCP) en russe : autant qu'en français (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-479.
-- [ ] **[TODO-30dec26-16:50-148](item/TODO-30dec26-16h50-148.md)**: Livres générés (MCP) en polonais : autant qu'en français (pl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-789.
-- [ ] **[TODO-30dec26-16:50-773](item/TODO-30dec26-16h50-773.md)**: Livres générés (MCP) en indonésien : autant qu'en français (id) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-881.
-- [ ] **[TODO-30dec26-16:50-633](item/TODO-30dec26-16h50-633.md)**: Livres générés (MCP) en tchèque : autant qu'en français (cs) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-892.
-- [ ] **[TODO-30dec26-16:50-810](item/TODO-30dec26-16h50-810.md)**: Livres générés (MCP) en coréen : autant qu'en français (ko) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-592.
-- [ ] **[TODO-30dec26-16:50-304](item/TODO-30dec26-16h50-304.md)**: Livres générés (MCP) en vietnamien : autant qu'en français (vi) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-440.
-- [ ] **[TODO-30dec26-16:50-44](item/TODO-30dec26-16h50-44.md)**: Livres générés (MCP) en ukrainien : autant qu'en français (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-482.
-- [ ] **[TODO-30dec26-16:50-268](item/TODO-30dec26-16h50-268.md)**: Livres générés (MCP) en hongrois : autant qu'en français (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-316.
+- [ ] **[TODO-30dec26-16:50-170](item/TODO-30dec26-16h50-170.md)**: Livres générés (MCP) en portugais : 10 livres (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-994.
+- [ ] **[TODO-30dec26-16:50-583](item/TODO-30dec26-16h50-583.md)**: Livres générés (MCP) en néerlandais : 10 livres (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-230.
+- [ ] **[TODO-30dec26-16:50-607](item/TODO-30dec26-16h50-607.md)**: Livres générés (MCP) en turc : 10 livres (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-38.
+- [ ] **[TODO-30dec26-16:50-7](item/TODO-30dec26-16h50-7.md)**: Livres générés (MCP) en chinois : 10 livres (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-494.
+- [ ] **[TODO-30dec26-16:50-350](item/TODO-30dec26-16h50-350.md)**: Livres générés (MCP) en japonais : 10 livres (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-417.
+- [ ] **[TODO-30dec26-16:50-178](item/TODO-30dec26-16h50-178.md)**: Livres générés (MCP) en arabe : 10 livres (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-928.
+- [ ] **[TODO-30dec26-16:50-646](item/TODO-30dec26-16h50-646.md)**: Livres générés (MCP) en persan : 10 livres (fa) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-344.
+- [ ] **[TODO-30dec26-16:50-624](item/TODO-30dec26-16h50-624.md)**: Livres générés (MCP) en russe : 10 livres (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-479.
+- [ ] **[TODO-30dec26-16:50-148](item/TODO-30dec26-16h50-148.md)**: Livres générés (MCP) en polonais : 10 livres (pl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-789.
+- [ ] **[TODO-30dec26-16:50-773](item/TODO-30dec26-16h50-773.md)**: Livres générés (MCP) en indonésien : 10 livres (id) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-881.
+- [ ] **[TODO-30dec26-16:50-633](item/TODO-30dec26-16h50-633.md)**: Livres générés (MCP) en tchèque : 10 livres (cs) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-892.
+- [ ] **[TODO-30dec26-16:50-810](item/TODO-30dec26-16h50-810.md)**: Livres générés (MCP) en coréen : 10 livres (ko) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-592.
+- [ ] **[TODO-30dec26-16:50-304](item/TODO-30dec26-16h50-304.md)**: Livres générés (MCP) en vietnamien : 10 livres (vi) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-440.
+- [ ] **[TODO-30dec26-16:50-44](item/TODO-30dec26-16h50-44.md)**: Livres générés (MCP) en ukrainien : 10 livres (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-482.
+- [ ] **[TODO-30dec26-16:50-268](item/TODO-30dec26-16h50-268.md)**: Livres générés (MCP) en hongrois : 10 livres (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-316.
 
 ## 2. Améliorations possibles
 
