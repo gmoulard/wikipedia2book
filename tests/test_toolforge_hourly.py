@@ -332,6 +332,12 @@ class LanguagesTest(unittest.TestCase):
         workflow = (ROOT / ".github" / "workflows" / "jekyll-gh-pages.yml").read_text(encoding="utf-8")
         self.assertIn(chart, workflow)
 
+    def test_skipped_site_run_never_replaces_a_waiting_publication(self):
+        workflow = (ROOT / ".github" / "workflows" / "jekyll-gh-pages.yml").read_text(encoding="utf-8")
+        condition = " ".join(re.search(r"    if: >-\n(.*?)\n    runs-on", workflow, re.S).group(1).split())
+        group = " ".join(re.search(r"  group: >-\n(.*?)\n  cancel-in-progress", workflow, re.S).group(1).split())
+        self.assertEqual(group, "${{ (" + condition + ") && 'pages' || format('pages-skipped-{0}', github.run_id) }}")
+
     def test_no_language_section_without_data(self):
         self.assertNotIn("Pages by language", toolviews_chart.build_page({"2026-11-01": {"date": "2026-11-01", "hits": "1"}}, {}, {}, {}))
 

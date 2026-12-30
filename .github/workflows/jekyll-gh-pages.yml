@@ -38,10 +38,14 @@ permissions:
   pages: write
   id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
+# NE PAS mettre toutes les exécutions dans le groupe "pages" : une exécution workflow_run dont le job build est sauté
+# y annulerait la publication en attente d'un push. La condition est la même que celle du job build.
 concurrency:
-  group: "pages"
+  group: >-
+    ${{ (github.event_name != 'workflow_run' ||
+    github.event.workflow_run.head_branch == 'production-toolforge' ||
+    (github.event.workflow_run.name == 'Toolviews stats' && github.event.workflow_run.conclusion != 'cancelled'))
+    && 'pages' || format('pages-skipped-{0}', github.run_id) }}
   cancel-in-progress: false
 
 jobs:
