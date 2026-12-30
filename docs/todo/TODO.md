@@ -333,7 +333,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-06:49-504](item/TODO-30dec26-06h49-504.md)**: Plan de lecture en chapitres et doublons des livres du thème « Cuisine et boissons » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-567](item/TODO-30dec26-06h49-567.md)**: Plan de lecture en chapitres et doublons des livres du thème « Mer et eau » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-378](item/TODO-30dec26-06h49-378.md)**: Plan de lecture en chapitres et doublons des livres du thème « Régions de France » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-158](item/TODO-30dec26-06h49-158.md)**: Plan de lecture en chapitres et doublons des livres du thème « Politique et société » (bibliothèque des livres). Dépend de : aucune.
+- [!] **[TODO-30dec26-06:49-158](item/TODO-30dec26-06h49-158.md)**: Plan de lecture en chapitres et doublons des livres du thème « Politique et société » (bibliothèque des livres). Dépend de : aucune. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
 - [~] **[TODO-30dec26-06:49-167](item/TODO-30dec26-06h49-167.md)**: Plan de lecture en chapitres et doublons des livres du thème « Plantes et jardins » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-273](item/TODO-30dec26-06h49-273.md)**: Plan de lecture en chapitres et doublons des livres du thème « Techniques et ingénierie » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-849](item/TODO-30dec26-06h49-849.md)**: Plan de lecture en chapitres et doublons des livres du thème « Transports » (bibliothèque des livres). Dépend de : aucune.
@@ -350,7 +350,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-06:49-485](item/TODO-30dec26-06h49-485.md)**: Plan de lecture en chapitres et doublons des livres du thème « Espace » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-201](item/TODO-30dec26-06h49-201.md)**: Plan de lecture en chapitres et doublons des livres du thème « Sciences » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-42](item/TODO-30dec26-06h49-42.md)**: Plan de lecture en chapitres et doublons des livres du thème « Musique et arts de la scène » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-469](item/TODO-30dec26-06h49-469.md)**: Plan de lecture en chapitres et doublons des livres du thème « Marine de guerre » (bibliothèque des livres). Dépend de : aucune.
+- [!] **[TODO-30dec26-06:49-469](item/TODO-30dec26-06h49-469.md)**: Plan de lecture en chapitres et doublons des livres du thème « Marine de guerre » (bibliothèque des livres). Dépend de : aucune. Bloqué par : livres non français bloqués à la demande de l'utilisateur (30/12/2026).
 - [ ] **[TODO-30dec26-06:49-234](item/TODO-30dec26-06h49-234.md)**: Plan de lecture en chapitres et doublons des livres du thème « Idées et croyances » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-880](item/TODO-30dec26-06h49-880.md)**: Plan de lecture en chapitres et doublons des livres du thème « Inventions, artisanat et métiers » (bibliothèque des livres). Dépend de : aucune.
 
