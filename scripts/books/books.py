@@ -110,6 +110,9 @@ class Book:
         self.root = Path(root)
         self.books = self.root / "docs" / "books"
         self.chapters = [split(chapter) for chapter in self.data["chapters"]]
+        self.languages = [language for language in LANGUAGES if self.data["languages"].get(language)]
+        if not self.languages or set(self.data["languages"]) - set(LANGUAGES):
+            raise SystemExit("languages : au moins une langue parmi " + ", ".join(LANGUAGES))
         self.work = self.path.parent
         self.resolved_path = self.path.with_suffix(".resolved.json")
 
@@ -232,14 +235,14 @@ def resolve(book):
         wanted = extra | {name[language] for name in names.values() if language in name}
         return wiki.articles(language, wanted) if wanted else {}
 
-    others = [language for language in LANGUAGES if language != "en"]
-    with ThreadPoolExecutor(len(others)) as pool:
+    others = [language for language in book.languages if language != "en"]
+    with ThreadPoolExecutor(len(others) or 1) as pool:
         articles = dict(zip(others, pool.map(one, others)))
     articles["en"] = {**english, **one("en")} if book.extra_titles("en") else english
     book.resolved_path.write_text(
         json.dumps({"names": names, "articles": articles}, ensure_ascii=False, indent=1), encoding="utf-8"
     )
-    for language in LANGUAGES:
+    for language in book.languages:
         chapters, refused = select(book, language)
         print(language, sum(map(len, chapters)), [len(chapter) for chapter in chapters])
         for title, reason in refused:
@@ -499,7 +502,7 @@ def set_portal_counts(portal, theme, count, total):
 
 def build(book):
     theme, cover, back = (book.data[key] for key in ("theme", "cover", "back"))
-    for language in LANGUAGES:
+    for language in book.languages:
         text = book.language(language)
         chapters, _ = select(book, language)
         if len(chapters) != len(text["chapters"]) or not all(chapters):
@@ -558,7 +561,7 @@ def check(book):
 
     resolved = book.resolved()["articles"]
     problems = []
-    for language in LANGUAGES:
+    for language in book.languages:
         def verify(condition, message):
             if not condition:
                 problems.append(f"{language} : {message}")
@@ -605,13 +608,15 @@ def browse(book, mode):
             "slug": book.language(language)["slug"],
             "articles": len(json.loads(book.files(language)[0].read_text(encoding="utf-8"))["projects"][0]["main_articles"]),
         }
-        for language in LANGUAGES
+        for language in book.languages
     ]
     script = Path(__file__).with_name("browser.js")
     sys.exit(subprocess.run(["node", str(script), mode, str(book.root), json.dumps(targets)]).returncode)
 
 
 def close(book):
+    if book.languages != list(LANGUAGES):
+        raise SystemExit("livre pas encore dans les 5 langues : l'action reste au TODO en [!]")
     todo = book.root / "docs" / "todo"
     action = book.data["todo"]
     name = action.replace(":", "h")
@@ -638,7 +643,7 @@ def main():
     arguments = parser.parse_args()
     book = Book(arguments.definition, arguments.root)
     if arguments.command == "poem":
-        for language in [arguments.language] if arguments.language else LANGUAGES:
+        for language in [arguments.language] if arguments.language else book.languages:
             print("######", language)
             print(poem(book, language, raw=True))
     elif arguments.command in ("open", "live"):

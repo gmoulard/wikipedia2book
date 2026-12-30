@@ -1041,7 +1041,7 @@ BOOK = {
 }
 ```
 
-`chapters` holds the English titles, one text per chapter; `extra`, the titles specific to a language, by chapter number; `drop`, the titles to remove; the 5 languages have the same form as `fr`. Optional fields of the poem: `end` (text to stop at), `replace` (pairs of corrections), `stanzas` (first words of the stanzas that follow a page break), `stanza_lines` (number of lines per stanza).
+`chapters` holds the English titles, one text per chapter; `extra`, the titles specific to a language, by chapter number; `drop`, the titles to remove; the 5 languages have the same form as `fr`. A missing or empty language (`{}`) is not built: a book in French only holds just `fr`, its commands leave the other languages alone, and `close` refuses it, its action staying in the TODO as `[!]`. Optional fields of the poem: `end` (text to stop at), `replace` (pairs of corrections), `stanzas` (first words of the stanzas that follow a page break), `stanza_lines` (number of lines per stanza).
 
 ## 2\. Security and robustness
 
