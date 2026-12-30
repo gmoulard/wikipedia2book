@@ -454,13 +454,25 @@ def count_line(language, articles, volumes):
     return f'<p class="note count">{text}</p>'
 
 
+WIKIBOOK_LABELS = {"fr": "Wikilivre : ", "en": "Wikibook: ", "es": "Wikilibro: ", "it": "Wikibook: ", "de": "Wikibook: "}
+WIKIBOOKS = Path(__file__).with_name("wikibooks.json")
+
+
+def wikibook_line(language, title):
+    page = json.loads(WIKIBOOKS.read_text(encoding="utf-8")).get(language, {}).get(title)
+    if not page:
+        return ""
+    address = f"https://{language}.wikibooks.org/wiki/" + quote(page.replace(" ", "_"), safe="/()")
+    return f'<p class="note wikibook">{WIKIBOOK_LABELS[language]}<a href="{address}">{html.escape(page)}</a></p>'
+
+
 def card(language, slug, details, cover, open_label, articles):
     app = f"https://wikipedia2book.toolforge.org/app?json={PUBLISHED}{language}%2F{slug}.json"
     photo = "https://fr.wikipedia.org/wiki/Special:FilePath/" + quote(cover.replace(" ", "_"), safe="") + "?width=420"
     title, subtitle, note = (html.escape(details[key]) for key in ("title", "subtitle", "note"))
     return (
         f'<div class="card"><a href="{app}"><img src="{photo}" alt="" loading="lazy"></a><h4>{title}</h4>'
-        f'<p class="sub">{subtitle}</p><p class="note">{note}</p>{count_line(language, articles, 1)}<p class="actions"><a class="open" href="{app}">{open_label}</a>'
+        f'<p class="sub">{subtitle}</p><p class="note">{note}</p>{count_line(language, articles, 1)}{wikibook_line(language, details["title"])}<p class="actions"><a class="open" href="{app}">{open_label}</a>'
         f'<a class="yaml" href="catalogue/{language}/{slug}.yaml">YAML</a></p></div>\n'
     )
 
