@@ -203,7 +203,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-382](item/TODO-30dec26-00h25-382.md)**: Livre « Les premiers secours » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-731](item/TODO-30dec26-00h25-731.md)**: Livre « L'histoire de la chirurgie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-987](item/TODO-30dec26-00h25-987.md)**: Livre « Les cinq sens » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
-- [ ] **[TODO-30dec26-00:25-107](item/TODO-30dec26-00h25-107.md)**: Livre « Le cœur et la circulation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-107](item/TODO-30dec26-00h25-107.md)**: Livre « Le cœur et la circulation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [ ] **[TODO-30dec26-00:25-220](item/TODO-30dec26-00h25-220.md)**: Livre « L'immunologie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-942](item/TODO-30dec26-00h25-942.md)**: Livre « Les médicaments » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-198](item/TODO-30dec26-00h25-198.md)**: Livre « La santé mentale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
