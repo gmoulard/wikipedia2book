@@ -1,0 +1,2725 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-jardins-remarquables",
+   "name": "Les jardins remarquables",
+   "book_title": "Les jardins remarquables",
+   "book_subtitle": "Les styles de jardins à travers le monde, de Babylone à aujourd'hui",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Visite des grands jardins par style et par pays : jardins persans et islamiques, italiens, à la française, à l'anglaise, japonais et chinois, jardins botaniques et créations récentes.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente de grands jardins du monde et les styles qui les ont formés. Les articles ont été retenus un par un, sans collecte automatique de liens.\n\nHuit chapitres se suivent. Le premier explique l'art des jardins et ses éléments, de la pergola à la grotte. Le deuxième part de Babylone et de l'Égypte pour aller vers la Perse, l'Andalousie et l'Inde. Le troisième parcourt l'Italie, l'Espagne et le Portugal. Les deux suivants opposent le jardin régulier à la française et le jardin paysager à l'anglaise. Le sixième visite le Japon, la Chine et d'autres pays d'Asie. Le septième réunit les jardins botaniques. Le dernier présente des créateurs récents.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre les jardins du Généralife, à Grenade. La dernière page montre le pont de la pleine lune du Koishikawa Kōraku-en, à Tokyo. La conclusion est « Après trois ans » de Paul Verlaine, prise sur Wikisource, où un petit jardin est retrouvé intact.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. En France, « jardin remarquable » est aussi un label. Ce livre prend les mots dans leur sens courant : tous les jardins cités n'ont pas ce label, et tous les jardins du label n'y sont pas. Vérifiez les horaires avant une visite.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Après trois ans — Paul Verlaine\n\nAyant poussé la porte étroite qui chancelle,\nJe me suis promené dans le petit jardin\nQu’éclairait doucement le soleil du matin,\nPailletant chaque fleur d’une humide étincelle.\n\nRien n’a changé. J’ai tout revu : l’humble tonnelle\nDe vigne folle avec les chaises de rotin…\nLe jet d’eau fait toujours son murmure argentin\nEt le vieux tremble sa plainte sempiternelle.\n\nLes roses comme avant palpitent ; comme avant,\nLes grands lys orgueilleux se balancent au vent.\nChaque alouette qui va et vient m’est connue.\n\nMême j’ai retrouvé debout la Velléda,\nDont le plâtre s’écaille au bout de l’avenue.\n— Grêle, parmi l’odeur fade du réséda.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens_(1902)/Apr%C3%A8s_trois_ans",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Jardin remarquable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_remarquable",
+     "selected": true
+    },
+    {
+     "title": "Jardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin",
+     "selected": true
+    },
+    {
+     "title": "Art des jardins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_des_jardins",
+     "selected": true
+    },
+    {
+     "title": "Jardin historique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_historique",
+     "selected": true
+    },
+    {
+     "title": "Paysagiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paysagiste",
+     "selected": true
+    },
+    {
+     "title": "Architecture du paysage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_du_paysage",
+     "selected": true
+    },
+    {
+     "title": "Parterre (jardinage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parterre_%28jardinage%29",
+     "selected": true
+    },
+    {
+     "title": "Art topiaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_topiaire",
+     "selected": true
+    },
+    {
+     "title": "Fabrique de jardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabrique_de_jardin",
+     "selected": true
+    },
+    {
+     "title": "Grotte artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Nymphée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nymph%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Gloriette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gloriette",
+     "selected": true
+    },
+    {
+     "title": "Pergola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pergola",
+     "selected": true
+    },
+    {
+     "title": "Orangerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orangerie",
+     "selected": true
+    },
+    {
+     "title": "Bassin (jardinage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassin_%28jardinage%29",
+     "selected": true
+    },
+    {
+     "title": "Ha-ha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ha-ha",
+     "selected": true
+    },
+    {
+     "title": "Jardin d'hiver",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_d%27hiver",
+     "selected": true
+    },
+    {
+     "title": "Jardin alpin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_alpin",
+     "selected": true
+    },
+    {
+     "title": "Arboretum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboretum",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique",
+     "selected": true
+    },
+    {
+     "title": "Roseraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie",
+     "selected": true
+    },
+    {
+     "title": "Jardin médicinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_m%C3%A9dicinal",
+     "selected": true
+    },
+    {
+     "title": "Jardins suspendus de Babylone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_suspendus_de_Babylone",
+     "selected": true
+    },
+    {
+     "title": "Jardin en Égypte antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_en_%C3%89gypte_antique",
+     "selected": true
+    },
+    {
+     "title": "Villa d'Hadrien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_d%27Hadrien",
+     "selected": true
+    },
+    {
+     "title": "Jardin persan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_persan",
+     "selected": true
+    },
+    {
+     "title": "Jardin de Fin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_Fin",
+     "selected": true
+    },
+    {
+     "title": "Jardin d'Eram",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_d%27Eram",
+     "selected": true
+    },
+    {
+     "title": "Jardin islamique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_islamique",
+     "selected": true
+    },
+    {
+     "title": "Généralife",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9ralife",
+     "selected": true
+    },
+    {
+     "title": "Alcazar de Séville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcazar_de_S%C3%A9ville",
+     "selected": true
+    },
+    {
+     "title": "Jardin Majorelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_Majorelle",
+     "selected": true
+    },
+    {
+     "title": "Jardin moghol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_moghol",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Shalimar (Lahore)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_Shalimar_%28Lahore%29",
+     "selected": true
+    },
+    {
+     "title": "Tombe de Humâyûn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombe_de_Hum%C3%A2y%C3%BBn",
+     "selected": true
+    },
+    {
+     "title": "Taj Mahal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taj_Mahal",
+     "selected": true
+    },
+    {
+     "title": "Bagh-e Babur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagh-e_Babur",
+     "selected": true
+    },
+    {
+     "title": "Jardin byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Jardin médiéval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_m%C3%A9di%C3%A9val",
+     "selected": true
+    },
+    {
+     "title": "Hortus conclusus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hortus_conclusus",
+     "selected": true
+    },
+    {
+     "title": "Jardin de curé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_cur%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Alhambra (Grenade)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alhambra_%28Grenade%29",
+     "selected": true
+    },
+    {
+     "title": "Tchehel Sotoun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tchehel_Sotoun",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Shalimar (Cachemire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_Shalimar_%28Cachemire%29",
+     "selected": true
+    },
+    {
+     "title": "Jardins de l'Agdal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_l%27Agdal",
+     "selected": true
+    },
+    {
+     "title": "Ménara (jardin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9nara_%28jardin%29",
+     "selected": true
+    },
+    {
+     "title": "Jardin de la Renaissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_la_Renaissance",
+     "selected": true
+    },
+    {
+     "title": "Jardin à l'italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_%C3%A0_l%27italienne",
+     "selected": true
+    },
+    {
+     "title": "Jardin de la Renaissance italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_la_Renaissance_italienne",
+     "selected": true
+    },
+    {
+     "title": "Villa d'Este",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_d%27Este",
+     "selected": true
+    },
+    {
+     "title": "Jardin de Boboli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_Boboli",
+     "selected": true
+    },
+    {
+     "title": "Villa Lante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Lante",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Bomarzo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_Bomarzo",
+     "selected": true
+    },
+    {
+     "title": "Villa Farnèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Farn%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Villa Aldobrandini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Aldobrandini",
+     "selected": true
+    },
+    {
+     "title": "Isola Madre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isola_Madre",
+     "selected": true
+    },
+    {
+     "title": "Villa Garzoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Garzoni",
+     "selected": true
+    },
+    {
+     "title": "Villa Gamberaia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Gamberaia",
+     "selected": true
+    },
+    {
+     "title": "Villa Carlotta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Carlotta",
+     "selected": true
+    },
+    {
+     "title": "Jardin de Ninfa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_Ninfa",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Padoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Padoue",
+     "selected": true
+    },
+    {
+     "title": "Jardin des Tarots",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_Tarots",
+     "selected": true
+    },
+    {
+     "title": "Palais royal de la Granja de San Ildefonso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_royal_de_la_Granja_de_San_Ildefonso",
+     "selected": true
+    },
+    {
+     "title": "Palais royal d'Aranjuez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_royal_d%27Aranjuez",
+     "selected": true
+    },
+    {
+     "title": "Parc Güell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_G%C3%BCell",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique royal de Madrid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_royal_de_Madrid",
+     "selected": true
+    },
+    {
+     "title": "Palais de Caserte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_Caserte",
+     "selected": true
+    },
+    {
+     "title": "Villa Medicea di Castello",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Medicea_di_Castello",
+     "selected": true
+    },
+    {
+     "title": "Isola Bella",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isola_Bella",
+     "selected": true
+    },
+    {
+     "title": "Villa Pisani (Stra)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Pisani_%28Stra%29",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique Hanbury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_Hanbury",
+     "selected": true
+    },
+    {
+     "title": "Palais royal de Queluz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_royal_de_Queluz",
+     "selected": true
+    },
+    {
+     "title": "Palais national de Pena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_national_de_Pena",
+     "selected": true
+    },
+    {
+     "title": "Parc du Labyrinthe d'Horta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_du_Labyrinthe_d%27Horta",
+     "selected": true
+    },
+    {
+     "title": "Jardin à la française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_%C3%A0_la_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "André Le Nôtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Le_N%C3%B4tre",
+     "selected": true
+    },
+    {
+     "title": "Parc de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Château de Vaux-le-Vicomte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Vaux-le-Vicomte",
+     "selected": true
+    },
+    {
+     "title": "Jardin des Tuileries",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_Tuileries",
+     "selected": true
+    },
+    {
+     "title": "Domaine de Chantilly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_de_Chantilly",
+     "selected": true
+    },
+    {
+     "title": "Parc de Sceaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_Sceaux",
+     "selected": true
+    },
+    {
+     "title": "Domaine national de Saint-Cloud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_national_de_Saint-Cloud",
+     "selected": true
+    },
+    {
+     "title": "Château de Villandry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Villandry",
+     "selected": true
+    },
+    {
+     "title": "Jardins du manoir d'Eyrignac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_du_manoir_d%27Eyrignac",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Marqueyssac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_Marqueyssac",
+     "selected": true
+    },
+    {
+     "title": "Château de Chenonceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Chenonceau",
+     "selected": true
+    },
+    {
+     "title": "Château d'Ambleville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Ambleville",
+     "selected": true
+    },
+    {
+     "title": "Jardin du Luxembourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_du_Luxembourg",
+     "selected": true
+    },
+    {
+     "title": "Jardins de la Renaissance française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_la_Renaissance_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Potager du Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potager_du_Roi",
+     "selected": true
+    },
+    {
+     "title": "Jardins de la Fontaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_la_Fontaine",
+     "selected": true
+    },
+    {
+     "title": "Jacques Boyceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Boyceau",
+     "selected": true
+    },
+    {
+     "title": "Claude Mollet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Mollet",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste de La Quintinie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_de_La_Quintinie",
+     "selected": true
+    },
+    {
+     "title": "Antoine Joseph Dezallier d'Argenville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Joseph_Dezallier_d%27Argenville",
+     "selected": true
+    },
+    {
+     "title": "Palais Het Loo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_Het_Loo",
+     "selected": true
+    },
+    {
+     "title": "Château de Schönbrunn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Sch%C3%B6nbrunn",
+     "selected": true
+    },
+    {
+     "title": "Palais de Peterhof",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_Peterhof",
+     "selected": true
+    },
+    {
+     "title": "Château de Drottningholm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Drottningholm",
+     "selected": true
+    },
+    {
+     "title": "Palais de Sanssouci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_Sanssouci",
+     "selected": true
+    },
+    {
+     "title": "Château de Schwetzingen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Schwetzingen",
+     "selected": true
+    },
+    {
+     "title": "Château de Nymphenburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Nymphenburg",
+     "selected": true
+    },
+    {
+     "title": "Châteaux d'Augustusburg et de Falkenlust",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teaux_d%27Augustusburg_et_de_Falkenlust",
+     "selected": true
+    },
+    {
+     "title": "Jardins d'Annevoie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_d%27Annevoie",
+     "selected": true
+    },
+    {
+     "title": "Château de Belœil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Bel%C5%93il",
+     "selected": true
+    },
+    {
+     "title": "Jardin baroque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_baroque",
+     "selected": true
+    },
+    {
+     "title": "Domaine national de Marly-le-Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_national_de_Marly-le-Roi",
+     "selected": true
+    },
+    {
+     "title": "Château de Courances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Courances",
+     "selected": true
+    },
+    {
+     "title": "Château de la Ballue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_la_Ballue",
+     "selected": true
+    },
+    {
+     "title": "Château de Cormatin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Cormatin",
+     "selected": true
+    },
+    {
+     "title": "Château de Losse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Losse",
+     "selected": true
+    },
+    {
+     "title": "Château du Rivau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Rivau",
+     "selected": true
+    },
+    {
+     "title": "Domaine de Villarceaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_de_Villarceaux",
+     "selected": true
+    },
+    {
+     "title": "Château de Breteuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Breteuil",
+     "selected": true
+    },
+    {
+     "title": "Henri Duchêne (paysagiste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Duch%C3%AAne_%28paysagiste%29",
+     "selected": true
+    },
+    {
+     "title": "Palais du Belvédère (Vienne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_du_Belv%C3%A9d%C3%A8re_%28Vienne%29",
+     "selected": true
+    },
+    {
+     "title": "Jardin à l'anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_%C3%A0_l%27anglaise",
+     "selected": true
+    },
+    {
+     "title": "William Kent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Kent",
+     "selected": true
+    },
+    {
+     "title": "Capability Brown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capability_Brown",
+     "selected": true
+    },
+    {
+     "title": "Humphry Repton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Humphry_Repton",
+     "selected": true
+    },
+    {
+     "title": "Stourhead",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stourhead",
+     "selected": true
+    },
+    {
+     "title": "Rousham House",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rousham_House",
+     "selected": true
+    },
+    {
+     "title": "Palais de Blenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_Blenheim",
+     "selected": true
+    },
+    {
+     "title": "Chatsworth House",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chatsworth_House",
+     "selected": true
+    },
+    {
+     "title": "Parc de Studley Royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_Studley_Royal",
+     "selected": true
+    },
+    {
+     "title": "Jardins botaniques royaux de Kew",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_botaniques_royaux_de_Kew",
+     "selected": true
+    },
+    {
+     "title": "Château de Sissinghurst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Sissinghurst",
+     "selected": true
+    },
+    {
+     "title": "Great Dixter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Great_Dixter",
+     "selected": true
+    },
+    {
+     "title": "Château de Hampton Court",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Hampton_Court",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Jekyll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gertrude_Jekyll",
+     "selected": true
+    },
+    {
+     "title": "Vita Sackville-West",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vita_Sackville-West",
+     "selected": true
+    },
+    {
+     "title": "Joseph Paxton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Paxton",
+     "selected": true
+    },
+    {
+     "title": "Eden Project",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eden_Project",
+     "selected": true
+    },
+    {
+     "title": "Mount Stewart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mount_Stewart",
+     "selected": true
+    },
+    {
+     "title": "Parc Jean-Jacques-Rousseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_Jean-Jacques-Rousseau",
+     "selected": true
+    },
+    {
+     "title": "Désert de Retz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Retz",
+     "selected": true
+    },
+    {
+     "title": "Parc de Bagatelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_Bagatelle",
+     "selected": true
+    },
+    {
+     "title": "Parc Monceau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_Monceau",
+     "selected": true
+    },
+    {
+     "title": "Hameau de la Reine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hameau_de_la_Reine",
+     "selected": true
+    },
+    {
+     "title": "Petit Trianon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_Trianon",
+     "selected": true
+    },
+    {
+     "title": "Royaume des jardins de Dessau-Wörlitz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_des_jardins_de_Dessau-W%C3%B6rlitz",
+     "selected": true
+    },
+    {
+     "title": "Parc de Muskau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_Muskau",
+     "selected": true
+    },
+    {
+     "title": "Englischer Garten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Englischer_Garten",
+     "selected": true
+    },
+    {
+     "title": "Parc Sofiyivsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_Sofiyivsky",
+     "selected": true
+    },
+    {
+     "title": "Stowe House",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stowe_House",
+     "selected": true
+    },
+    {
+     "title": "Abbaye de Fountains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Fountains",
+     "selected": true
+    },
+    {
+     "title": "Propriété Powerscourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propri%C3%A9t%C3%A9_Powerscourt",
+     "selected": true
+    },
+    {
+     "title": "Palais de Pavlovsk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_Pavlovsk",
+     "selected": true
+    },
+    {
+     "title": "Château de Méréville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_M%C3%A9r%C3%A9ville",
+     "selected": true
+    },
+    {
+     "title": "Domaine de Chamarande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_de_Chamarande",
+     "selected": true
+    },
+    {
+     "title": "Charles Bridgeman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Bridgeman",
+     "selected": true
+    },
+    {
+     "title": "John Claudius Loudon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Claudius_Loudon",
+     "selected": true
+    },
+    {
+     "title": "René-Louis de Girardin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9-Louis_de_Girardin",
+     "selected": true
+    },
+    {
+     "title": "Jean-Marie Morel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Marie_Morel",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Thouin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Thouin",
+     "selected": true
+    },
+    {
+     "title": "Peter Joseph Lenné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Joseph_Lenn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Louis-Sulpice Varé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Sulpice_Var%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Parc des Buttes-Chaumont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_des_Buttes-Chaumont",
+     "selected": true
+    },
+    {
+     "title": "Jardin japonais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_japonais",
+     "selected": true
+    },
+    {
+     "title": "Jardin sec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_sec",
+     "selected": true
+    },
+    {
+     "title": "Kenroku-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kenroku-en",
+     "selected": true
+    },
+    {
+     "title": "Kōraku-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C5%8Draku-en",
+     "selected": true
+    },
+    {
+     "title": "Kairaku-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kairaku-en",
+     "selected": true
+    },
+    {
+     "title": "Ryōan-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ry%C5%8Dan-ji",
+     "selected": true
+    },
+    {
+     "title": "Ginkaku-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ginkaku-ji",
+     "selected": true
+    },
+    {
+     "title": "Kinkaku-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kinkaku-ji",
+     "selected": true
+    },
+    {
+     "title": "Saihō-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saih%C5%8D-ji",
+     "selected": true
+    },
+    {
+     "title": "Villa impériale de Katsura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_imp%C3%A9riale_de_Katsura",
+     "selected": true
+    },
+    {
+     "title": "Daitoku-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daitoku-ji",
+     "selected": true
+    },
+    {
+     "title": "Tenryū-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tenry%C5%AB-ji",
+     "selected": true
+    },
+    {
+     "title": "Ritsurin-kōen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ritsurin-k%C5%8Den",
+     "selected": true
+    },
+    {
+     "title": "Rikugi-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rikugi-en",
+     "selected": true
+    },
+    {
+     "title": "Koishikawa Kōraku-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koishikawa_K%C5%8Draku-en",
+     "selected": true
+    },
+    {
+     "title": "Musée d'Art Adachi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Art_Adachi",
+     "selected": true
+    },
+    {
+     "title": "Kobori Enshū",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kobori_Ensh%C5%AB",
+     "selected": true
+    },
+    {
+     "title": "Musō Soseki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C5%8D_Soseki",
+     "selected": true
+    },
+    {
+     "title": "Mirei Shigemori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mirei_Shigemori",
+     "selected": true
+    },
+    {
+     "title": "Sakuteiki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sakuteiki",
+     "selected": true
+    },
+    {
+     "title": "Roji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roji",
+     "selected": true
+    },
+    {
+     "title": "Shishi-odoshi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shishi-odoshi",
+     "selected": true
+    },
+    {
+     "title": "Tsukubai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsukubai",
+     "selected": true
+    },
+    {
+     "title": "Jardin chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_chinois",
+     "selected": true
+    },
+    {
+     "title": "Jardins classiques de Suzhou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_classiques_de_Suzhou",
+     "selected": true
+    },
+    {
+     "title": "Jardin du Maître des filets",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_du_Ma%C3%AEtre_des_filets",
+     "selected": true
+    },
+    {
+     "title": "Jardin de la Forêt du Lion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_la_For%C3%AAt_du_Lion",
+     "selected": true
+    },
+    {
+     "title": "Jardin Yuyuan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_Yuyuan",
+     "selected": true
+    },
+    {
+     "title": "Palais d'Été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_d%27%C3%89t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ancien Palais d'Été",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancien_Palais_d%27%C3%89t%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Résidence de montagne de Chengde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sidence_de_montagne_de_Chengde",
+     "selected": true
+    },
+    {
+     "title": "Changdeokgung",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Changdeokgung",
+     "selected": true
+    },
+    {
+     "title": "Jardin japonais de Portland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_japonais_de_Portland",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Singapour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Singapour",
+     "selected": true
+    },
+    {
+     "title": "Gardens by the Bay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gardens_by_the_Bay",
+     "selected": true
+    },
+    {
+     "title": "Nek Chand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nek_Chand",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Peradeniya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Peradeniya",
+     "selected": true
+    },
+    {
+     "title": "Sigirîya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sigir%C3%AEya",
+     "selected": true
+    },
+    {
+     "title": "Trois jardins les plus célèbres du Japon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois_jardins_les_plus_c%C3%A9l%C3%A8bres_du_Japon",
+     "selected": true
+    },
+    {
+     "title": "Villa impériale Shugakuin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_imp%C3%A9riale_Shugakuin",
+     "selected": true
+    },
+    {
+     "title": "Jardin Hama-rikyū",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_Hama-riky%C5%AB",
+     "selected": true
+    },
+    {
+     "title": "Suizen-ji Jōju-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suizen-ji_J%C5%8Dju-en",
+     "selected": true
+    },
+    {
+     "title": "Sankei-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sankei-en",
+     "selected": true
+    },
+    {
+     "title": "Shukkei-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shukkei-en",
+     "selected": true
+    },
+    {
+     "title": "Jardin Isuien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_Isuien",
+     "selected": true
+    },
+    {
+     "title": "Murin-an",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murin-an",
+     "selected": true
+    },
+    {
+     "title": "Nanzen-ji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanzen-ji",
+     "selected": true
+    },
+    {
+     "title": "Shikina-en",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shikina-en",
+     "selected": true
+    },
+    {
+     "title": "Tsubo-niwa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tsubo-niwa",
+     "selected": true
+    },
+    {
+     "title": "Pont lune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_lune",
+     "selected": true
+    },
+    {
+     "title": "Rock Garden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rock_Garden",
+     "selected": true
+    },
+    {
+     "title": "Jardin des plantes de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_plantes_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Jardin des plantes de Montpellier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_plantes_de_Montpellier",
+     "selected": true
+    },
+    {
+     "title": "Jardin des plantes de Nantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_plantes_de_Nantes",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Lyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Lyon",
+     "selected": true
+    },
+    {
+     "title": "Jardin exotique de Monaco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_exotique_de_Monaco",
+     "selected": true
+    },
+    {
+     "title": "Jardin exotique d'Èze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_exotique_d%27%C3%88ze",
+     "selected": true
+    },
+    {
+     "title": "Jardin exotique et botanique de Roscoff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_exotique_et_botanique_de_Roscoff",
+     "selected": true
+    },
+    {
+     "title": "Jardin d'altitude du Haut Chitelet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_d%27altitude_du_Haut_Chitelet",
+     "selected": true
+    },
+    {
+     "title": "Conservatoire botanique national de Brest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conservatoire_botanique_national_de_Brest",
+     "selected": true
+    },
+    {
+     "title": "Arboretum national des Barres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboretum_national_des_Barres",
+     "selected": true
+    },
+    {
+     "title": "Arboretum de la Vallée-aux-Loups",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboretum_de_la_Vall%C3%A9e-aux-Loups",
+     "selected": true
+    },
+    {
+     "title": "Arboretum de Versailles-Chèvreloup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arboretum_de_Versailles-Ch%C3%A8vreloup",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique national de Kirstenbosch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_national_de_Kirstenbosch",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Rio de Janeiro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Rio_de_Janeiro",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique Sir Seewoosagur Ramgoolam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_Sir_Seewoosagur_Ramgoolam",
+     "selected": true
+    },
+    {
+     "title": "Jardin d'essai du Hamma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_d%27essai_du_Hamma",
+     "selected": true
+    },
+    {
+     "title": "Jardin de Balata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_Balata",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique et musée botanique de Berlin-Dahlem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_et_mus%C3%A9e_botanique_de_Berlin-Dahlem",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Meise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Meise",
+     "selected": true
+    },
+    {
+     "title": "Keukenhof",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Keukenhof",
+     "selected": true
+    },
+    {
+     "title": "Serres royales de Laeken",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serres_royales_de_Laeken",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Brooklyn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Brooklyn",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de New York",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_New_York",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique du Missouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_du_Missouri",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique du désert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_du_d%C3%A9sert",
+     "selected": true
+    },
+    {
+     "title": "Bibliothèque Huntington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_Huntington",
+     "selected": true
+    },
+    {
+     "title": "Bambouseraie en Cévennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bambouseraie_en_C%C3%A9vennes",
+     "selected": true
+    },
+    {
+     "title": "Parc floral de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_floral_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Parc de la Tête-d'Or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_de_la_T%C3%AAte-d%27Or",
+     "selected": true
+    },
+    {
+     "title": "Parc oriental de Maulévrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_oriental_de_Maul%C3%A9vrier",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Bogor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Bogor",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique de Curitiba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_de_Curitiba",
+     "selected": true
+    },
+    {
+     "title": "Histoire des jardins botaniques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_des_jardins_botaniques",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique du Val Rahmeh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_du_Val_Rahmeh",
+     "selected": true
+    },
+    {
+     "title": "Jardin des serres d'Auteuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_des_serres_d%27Auteuil",
+     "selected": true
+    },
+    {
+     "title": "Jardin botanique royal d'Édimbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_botanique_royal_d%27%C3%89dimbourg",
+     "selected": true
+    },
+    {
+     "title": "Jardins botaniques royaux de Sydney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_botaniques_royaux_de_Sydney",
+     "selected": true
+    },
+    {
+     "title": "Mascarin, jardin botanique de La Réunion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mascarin%2C_jardin_botanique_de_La_R%C3%A9union",
+     "selected": true
+    },
+    {
+     "title": "Roseraie du Val-de-Marne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roseraie_du_Val-de-Marne",
+     "selected": true
+    },
+    {
+     "title": "Terra Botanica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terra_Botanica",
+     "selected": true
+    },
+    {
+     "title": "Parc du Thabor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_du_Thabor",
+     "selected": true
+    },
+    {
+     "title": "Bois des Moutiers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois_des_Moutiers",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Kerdalo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_Kerdalo",
+     "selected": true
+    },
+    {
+     "title": "Villa Ephrussi de Rothschild",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Ephrussi_de_Rothschild",
+     "selected": true
+    },
+    {
+     "title": "Villa Noailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Noailles",
+     "selected": true
+    },
+    {
+     "title": "Serre de la Madone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serre_de_la_Madone",
+     "selected": true
+    },
+    {
+     "title": "Domaine du Rayol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_du_Rayol",
+     "selected": true
+    },
+    {
+     "title": "Musée départemental Albert-Kahn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%C3%A9partemental_Albert-Kahn",
+     "selected": true
+    },
+    {
+     "title": "Prieuré d'Orsan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prieur%C3%A9_d%27Orsan",
+     "selected": true
+    },
+    {
+     "title": "Jardins de l'Imaginaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_l%27Imaginaire",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Séricourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_S%C3%A9ricourt",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Valloires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_Valloires",
+     "selected": true
+    },
+    {
+     "title": "Festival international des jardins de Chaumont-sur-Loire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_international_des_jardins_de_Chaumont-sur-Loire",
+     "selected": true
+    },
+    {
+     "title": "Domaine de Chaumont-sur-Loire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domaine_de_Chaumont-sur-Loire",
+     "selected": true
+    },
+    {
+     "title": "Parc André-Citroën",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_Andr%C3%A9-Citro%C3%ABn",
+     "selected": true
+    },
+    {
+     "title": "Gilles Clément",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilles_Cl%C3%A9ment",
+     "selected": true
+    },
+    {
+     "title": "Jardin planétaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_plan%C3%A9taire",
+     "selected": true
+    },
+    {
+     "title": "Jardin en mouvement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_en_mouvement",
+     "selected": true
+    },
+    {
+     "title": "Russell Page",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Russell_Page",
+     "selected": true
+    },
+    {
+     "title": "Achille Duchêne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Achille_Duch%C3%AAne",
+     "selected": true
+    },
+    {
+     "title": "Pascal Cribier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pascal_Cribier",
+     "selected": true
+    },
+    {
+     "title": "Michel Desvigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Desvigne",
+     "selected": true
+    },
+    {
+     "title": "Piet Oudolf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piet_Oudolf",
+     "selected": true
+    },
+    {
+     "title": "High Line",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/High_Line",
+     "selected": true
+    },
+    {
+     "title": "Roberto Burle Marx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roberto_Burle_Marx",
+     "selected": true
+    },
+    {
+     "title": "Beatrix Farrand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beatrix_Farrand",
+     "selected": true
+    },
+    {
+     "title": "Dumbarton Oaks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dumbarton_Oaks",
+     "selected": true
+    },
+    {
+     "title": "Frederick Law Olmsted",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Law_Olmsted",
+     "selected": true
+    },
+    {
+     "title": "Central Park",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Central_Park",
+     "selected": true
+    },
+    {
+     "title": "Jardins Butchart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_Butchart",
+     "selected": true
+    },
+    {
+     "title": "Jardins de Métis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardins_de_M%C3%A9tis",
+     "selected": true
+    },
+    {
+     "title": "Las Pozas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Las_Pozas",
+     "selected": true
+    },
+    {
+     "title": "Villa Vizcaya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villa_Vizcaya",
+     "selected": true
+    },
+    {
+     "title": "Ian Hamilton Finlay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ian_Hamilton_Finlay",
+     "selected": true
+    },
+    {
+     "title": "Charles Jencks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Jencks",
+     "selected": true
+    },
+    {
+     "title": "Derek Jarman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Derek_Jarman",
+     "selected": true
+    },
+    {
+     "title": "Patrick Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patrick_Blanc",
+     "selected": true
+    },
+    {
+     "title": "Xochimilco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xochimilco",
+     "selected": true
+    },
+    {
+     "title": "César Manrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9sar_Manrique",
+     "selected": true
+    },
+    {
+     "title": "Maison et jardins de Claude-Monet - Giverny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_et_jardins_de_Claude-Monet_-_Giverny",
+     "selected": true
+    },
+    {
+     "title": "Jean Claude Nicolas Forestier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Claude_Nicolas_Forestier",
+     "selected": true
+    },
+    {
+     "title": "Institut Inhotim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_Inhotim",
+     "selected": true
+    },
+    {
+     "title": "Jardin zen d'Erik Borja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_zen_d%27Erik_Borja",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'art des jardins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin remarquable",
+      "fr:title:jardin",
+      "fr:title:art des jardins",
+      "fr:title:jardin historique",
+      "fr:title:paysagiste",
+      "fr:title:architecture du paysage",
+      "fr:title:parterre (jardinage)",
+      "fr:title:art topiaire",
+      "fr:title:fabrique de jardin",
+      "fr:title:grotte artificielle",
+      "fr:title:nymphée",
+      "fr:title:gloriette",
+      "fr:title:pergola",
+      "fr:title:orangerie",
+      "fr:title:bassin (jardinage)",
+      "fr:title:ha-ha",
+      "fr:title:jardin d'hiver",
+      "fr:title:jardin alpin",
+      "fr:title:arboretum",
+      "fr:title:jardin botanique",
+      "fr:title:roseraie",
+      "fr:title:jardin médicinal"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Jardins antiques, islamiques et médiévaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardins suspendus de babylone",
+      "fr:title:jardin en égypte antique",
+      "fr:title:villa d'hadrien",
+      "fr:title:jardin persan",
+      "fr:title:jardin de fin",
+      "fr:title:jardin d'eram",
+      "fr:title:jardin islamique",
+      "fr:title:généralife",
+      "fr:title:alcazar de séville",
+      "fr:title:jardin majorelle",
+      "fr:title:jardin moghol",
+      "fr:title:jardins de shalimar (lahore)",
+      "fr:title:tombe de humâyûn",
+      "fr:title:taj mahal",
+      "fr:title:bagh-e babur",
+      "fr:title:jardin byzantin",
+      "fr:title:jardin médiéval",
+      "fr:title:hortus conclusus",
+      "fr:title:jardin de curé",
+      "fr:title:alhambra (grenade)",
+      "fr:title:tchehel sotoun",
+      "fr:title:jardins de shalimar (cachemire)",
+      "fr:title:jardins de l'agdal",
+      "fr:title:ménara (jardin)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Italie, Espagne et Portugal : la Renaissance et après",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin de la renaissance",
+      "fr:title:jardin à l'italienne",
+      "fr:title:jardin de la renaissance italienne",
+      "fr:title:villa d'este",
+      "fr:title:jardin de boboli",
+      "fr:title:villa lante",
+      "fr:title:jardins de bomarzo",
+      "fr:title:villa farnèse",
+      "fr:title:villa aldobrandini",
+      "fr:title:isola madre",
+      "fr:title:villa garzoni",
+      "fr:title:villa gamberaia",
+      "fr:title:villa carlotta",
+      "fr:title:jardin de ninfa",
+      "fr:title:jardin botanique de padoue",
+      "fr:title:jardin des tarots",
+      "fr:title:palais royal de la granja de san ildefonso",
+      "fr:title:palais royal d'aranjuez",
+      "fr:title:parc güell",
+      "fr:title:jardin botanique royal de madrid",
+      "fr:title:palais de caserte",
+      "fr:title:villa medicea di castello",
+      "fr:title:isola bella",
+      "fr:title:villa pisani (stra)",
+      "fr:title:jardin botanique hanbury",
+      "fr:title:palais royal de queluz",
+      "fr:title:palais national de pena",
+      "fr:title:parc du labyrinthe d'horta"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "À la française et le jardin baroque",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin à la française",
+      "fr:title:andré le nôtre",
+      "fr:title:parc de versailles",
+      "fr:title:château de vaux-le-vicomte",
+      "fr:title:jardin des tuileries",
+      "fr:title:domaine de chantilly",
+      "fr:title:parc de sceaux",
+      "fr:title:domaine national de saint-cloud",
+      "fr:title:château de villandry",
+      "fr:title:jardins du manoir d'eyrignac",
+      "fr:title:jardins de marqueyssac",
+      "fr:title:château de chenonceau",
+      "fr:title:château d'ambleville",
+      "fr:title:jardin du luxembourg",
+      "fr:title:jardins de la renaissance française",
+      "fr:title:potager du roi",
+      "fr:title:jardins de la fontaine",
+      "fr:title:jacques boyceau",
+      "fr:title:claude mollet",
+      "fr:title:jean-baptiste de la quintinie",
+      "fr:title:antoine joseph dezallier d'argenville",
+      "fr:title:palais het loo",
+      "fr:title:château de schönbrunn",
+      "fr:title:palais de peterhof",
+      "fr:title:château de drottningholm",
+      "fr:title:palais de sanssouci",
+      "fr:title:château de schwetzingen",
+      "fr:title:château de nymphenburg",
+      "fr:title:châteaux d'augustusburg et de falkenlust",
+      "fr:title:jardins d'annevoie",
+      "fr:title:château de belœil",
+      "fr:title:jardin baroque",
+      "fr:title:domaine national de marly-le-roi",
+      "fr:title:château de courances",
+      "fr:title:château de la ballue",
+      "fr:title:château de cormatin",
+      "fr:title:château de losse",
+      "fr:title:château du rivau",
+      "fr:title:domaine de villarceaux",
+      "fr:title:château de breteuil",
+      "fr:title:henri duchêne (paysagiste)",
+      "fr:title:palais du belvédère (vienne)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "À l'anglaise et le jardin paysager",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin à l'anglaise",
+      "fr:title:william kent",
+      "fr:title:capability brown",
+      "fr:title:humphry repton",
+      "fr:title:stourhead",
+      "fr:title:rousham house",
+      "fr:title:palais de blenheim",
+      "fr:title:chatsworth house",
+      "fr:title:parc de studley royal",
+      "fr:title:jardins botaniques royaux de kew",
+      "fr:title:château de sissinghurst",
+      "fr:title:great dixter",
+      "fr:title:château de hampton court",
+      "fr:title:gertrude jekyll",
+      "fr:title:vita sackville-west",
+      "fr:title:joseph paxton",
+      "fr:title:eden project",
+      "fr:title:mount stewart",
+      "fr:title:parc jean-jacques-rousseau",
+      "fr:title:désert de retz",
+      "fr:title:parc de bagatelle",
+      "fr:title:parc monceau",
+      "fr:title:hameau de la reine",
+      "fr:title:petit trianon",
+      "fr:title:royaume des jardins de dessau-wörlitz",
+      "fr:title:parc de muskau",
+      "fr:title:englischer garten",
+      "fr:title:parc sofiyivsky",
+      "fr:title:stowe house",
+      "fr:title:abbaye de fountains",
+      "fr:title:propriété powerscourt",
+      "fr:title:palais de pavlovsk",
+      "fr:title:château de méréville",
+      "fr:title:domaine de chamarande",
+      "fr:title:charles bridgeman",
+      "fr:title:john claudius loudon",
+      "fr:title:rené-louis de girardin",
+      "fr:title:jean-marie morel",
+      "fr:title:gabriel thouin",
+      "fr:title:peter joseph lenné",
+      "fr:title:louis-sulpice varé",
+      "fr:title:parc des buttes-chaumont"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Japon, Chine et Asie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin japonais",
+      "fr:title:jardin sec",
+      "fr:title:kenroku-en",
+      "fr:title:kōraku-en",
+      "fr:title:kairaku-en",
+      "fr:title:ryōan-ji",
+      "fr:title:ginkaku-ji",
+      "fr:title:kinkaku-ji",
+      "fr:title:saihō-ji",
+      "fr:title:villa impériale de katsura",
+      "fr:title:daitoku-ji",
+      "fr:title:tenryū-ji",
+      "fr:title:ritsurin-kōen",
+      "fr:title:rikugi-en",
+      "fr:title:koishikawa kōraku-en",
+      "fr:title:musée d'art adachi",
+      "fr:title:kobori enshū",
+      "fr:title:musō soseki",
+      "fr:title:mirei shigemori",
+      "fr:title:sakuteiki",
+      "fr:title:roji",
+      "fr:title:shishi-odoshi",
+      "fr:title:tsukubai",
+      "fr:title:jardin chinois",
+      "fr:title:jardins classiques de suzhou",
+      "fr:title:jardin du maître des filets",
+      "fr:title:jardin de la forêt du lion",
+      "fr:title:jardin yuyuan",
+      "fr:title:palais d'été",
+      "fr:title:ancien palais d'été",
+      "fr:title:résidence de montagne de chengde",
+      "fr:title:changdeokgung",
+      "fr:title:jardin japonais de portland",
+      "fr:title:jardin botanique de singapour",
+      "fr:title:gardens by the bay",
+      "fr:title:nek chand",
+      "fr:title:jardin botanique de peradeniya",
+      "fr:title:sigirîya",
+      "fr:title:trois jardins les plus célèbres du japon",
+      "fr:title:villa impériale shugakuin",
+      "fr:title:jardin hama-rikyū",
+      "fr:title:suizen-ji jōju-en",
+      "fr:title:sankei-en",
+      "fr:title:shukkei-en",
+      "fr:title:jardin isuien",
+      "fr:title:murin-an",
+      "fr:title:nanzen-ji",
+      "fr:title:shikina-en",
+      "fr:title:tsubo-niwa",
+      "fr:title:pont lune",
+      "fr:title:rock garden"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Jardins botaniques et exotiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jardin des plantes de paris",
+      "fr:title:jardin des plantes de montpellier",
+      "fr:title:jardin des plantes de nantes",
+      "fr:title:jardin botanique de lyon",
+      "fr:title:jardin exotique de monaco",
+      "fr:title:jardin exotique d'èze",
+      "fr:title:jardin exotique et botanique de roscoff",
+      "fr:title:jardin d'altitude du haut chitelet",
+      "fr:title:conservatoire botanique national de brest",
+      "fr:title:arboretum national des barres",
+      "fr:title:arboretum de la vallée-aux-loups",
+      "fr:title:arboretum de versailles-chèvreloup",
+      "fr:title:jardin botanique de montréal",
+      "fr:title:jardin botanique national de kirstenbosch",
+      "fr:title:jardin botanique de rio de janeiro",
+      "fr:title:jardin botanique sir seewoosagur ramgoolam",
+      "fr:title:jardin d'essai du hamma",
+      "fr:title:jardin de balata",
+      "fr:title:jardin botanique et musée botanique de berlin-dahlem",
+      "fr:title:jardin botanique de meise",
+      "fr:title:keukenhof",
+      "fr:title:serres royales de laeken",
+      "fr:title:jardin botanique de brooklyn",
+      "fr:title:jardin botanique de new york",
+      "fr:title:jardin botanique du missouri",
+      "fr:title:jardin botanique du désert",
+      "fr:title:bibliothèque huntington",
+      "fr:title:bambouseraie en cévennes",
+      "fr:title:parc floral de paris",
+      "fr:title:parc de la tête-d'or",
+      "fr:title:parc oriental de maulévrier",
+      "fr:title:jardin botanique de bogor",
+      "fr:title:jardin botanique de curitiba",
+      "fr:title:histoire des jardins botaniques",
+      "fr:title:jardin botanique du val rahmeh",
+      "fr:title:jardin des serres d'auteuil",
+      "fr:title:jardin botanique royal d'édimbourg",
+      "fr:title:jardins botaniques royaux de sydney",
+      "fr:title:mascarin, jardin botanique de la réunion",
+      "fr:title:roseraie du val-de-marne",
+      "fr:title:terra botanica",
+      "fr:title:parc du thabor"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Créateurs et jardins des XXe et XXIe siècles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bois des moutiers",
+      "fr:title:jardins de kerdalo",
+      "fr:title:villa ephrussi de rothschild",
+      "fr:title:villa noailles",
+      "fr:title:serre de la madone",
+      "fr:title:domaine du rayol",
+      "fr:title:musée départemental albert-kahn",
+      "fr:title:prieuré d'orsan",
+      "fr:title:jardins de l'imaginaire",
+      "fr:title:jardins de séricourt",
+      "fr:title:jardins de valloires",
+      "fr:title:festival international des jardins de chaumont-sur-loire",
+      "fr:title:domaine de chaumont-sur-loire",
+      "fr:title:parc andré-citroën",
+      "fr:title:gilles clément",
+      "fr:title:jardin planétaire",
+      "fr:title:jardin en mouvement",
+      "fr:title:russell page",
+      "fr:title:achille duchêne",
+      "fr:title:pascal cribier",
+      "fr:title:michel desvigne",
+      "fr:title:piet oudolf",
+      "fr:title:high line",
+      "fr:title:roberto burle marx",
+      "fr:title:beatrix farrand",
+      "fr:title:dumbarton oaks",
+      "fr:title:frederick law olmsted",
+      "fr:title:central park",
+      "fr:title:jardins butchart",
+      "fr:title:jardins de métis",
+      "fr:title:las pozas",
+      "fr:title:villa vizcaya",
+      "fr:title:ian hamilton finlay",
+      "fr:title:charles jencks",
+      "fr:title:derek jarman",
+      "fr:title:patrick blanc",
+      "fr:title:xochimilco",
+      "fr:title:césar manrique",
+      "fr:title:maison et jardins de claude-monet - giverny",
+      "fr:title:jean claude nicolas forestier",
+      "fr:title:institut inhotim",
+      "fr:title:jardin zen d'erik borja"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:jardin remarquable",
+    "fr:title:jardin",
+    "fr:title:art des jardins",
+    "fr:title:jardin historique",
+    "fr:title:paysagiste",
+    "fr:title:architecture du paysage",
+    "fr:title:parterre (jardinage)",
+    "fr:title:art topiaire",
+    "fr:title:fabrique de jardin",
+    "fr:title:grotte artificielle",
+    "fr:title:nymphée",
+    "fr:title:gloriette",
+    "fr:title:pergola",
+    "fr:title:orangerie",
+    "fr:title:bassin (jardinage)",
+    "fr:title:ha-ha",
+    "fr:title:jardin d'hiver",
+    "fr:title:jardin alpin",
+    "fr:title:arboretum",
+    "fr:title:jardin botanique",
+    "fr:title:roseraie",
+    "fr:title:jardin médicinal",
+    "fr:title:jardins suspendus de babylone",
+    "fr:title:jardin en égypte antique",
+    "fr:title:villa d'hadrien",
+    "fr:title:jardin persan",
+    "fr:title:jardin de fin",
+    "fr:title:jardin d'eram",
+    "fr:title:jardin islamique",
+    "fr:title:généralife",
+    "fr:title:alcazar de séville",
+    "fr:title:jardin majorelle",
+    "fr:title:jardin moghol",
+    "fr:title:jardins de shalimar (lahore)",
+    "fr:title:tombe de humâyûn",
+    "fr:title:taj mahal",
+    "fr:title:bagh-e babur",
+    "fr:title:jardin byzantin",
+    "fr:title:jardin médiéval",
+    "fr:title:hortus conclusus",
+    "fr:title:jardin de curé",
+    "fr:title:alhambra (grenade)",
+    "fr:title:tchehel sotoun",
+    "fr:title:jardins de shalimar (cachemire)",
+    "fr:title:jardins de l'agdal",
+    "fr:title:ménara (jardin)",
+    "fr:title:jardin de la renaissance",
+    "fr:title:jardin à l'italienne",
+    "fr:title:jardin de la renaissance italienne",
+    "fr:title:villa d'este",
+    "fr:title:jardin de boboli",
+    "fr:title:villa lante",
+    "fr:title:jardins de bomarzo",
+    "fr:title:villa farnèse",
+    "fr:title:villa aldobrandini",
+    "fr:title:isola madre",
+    "fr:title:villa garzoni",
+    "fr:title:villa gamberaia",
+    "fr:title:villa carlotta",
+    "fr:title:jardin de ninfa",
+    "fr:title:jardin botanique de padoue",
+    "fr:title:jardin des tarots",
+    "fr:title:palais royal de la granja de san ildefonso",
+    "fr:title:palais royal d'aranjuez",
+    "fr:title:parc güell",
+    "fr:title:jardin botanique royal de madrid",
+    "fr:title:palais de caserte",
+    "fr:title:villa medicea di castello",
+    "fr:title:isola bella",
+    "fr:title:villa pisani (stra)",
+    "fr:title:jardin botanique hanbury",
+    "fr:title:palais royal de queluz",
+    "fr:title:palais national de pena",
+    "fr:title:parc du labyrinthe d'horta",
+    "fr:title:jardin à la française",
+    "fr:title:andré le nôtre",
+    "fr:title:parc de versailles",
+    "fr:title:château de vaux-le-vicomte",
+    "fr:title:jardin des tuileries",
+    "fr:title:domaine de chantilly",
+    "fr:title:parc de sceaux",
+    "fr:title:domaine national de saint-cloud",
+    "fr:title:château de villandry",
+    "fr:title:jardins du manoir d'eyrignac",
+    "fr:title:jardins de marqueyssac",
+    "fr:title:château de chenonceau",
+    "fr:title:château d'ambleville",
+    "fr:title:jardin du luxembourg",
+    "fr:title:jardins de la renaissance française",
+    "fr:title:potager du roi",
+    "fr:title:jardins de la fontaine",
+    "fr:title:jacques boyceau",
+    "fr:title:claude mollet",
+    "fr:title:jean-baptiste de la quintinie",
+    "fr:title:antoine joseph dezallier d'argenville",
+    "fr:title:palais het loo",
+    "fr:title:château de schönbrunn",
+    "fr:title:palais de peterhof",
+    "fr:title:château de drottningholm",
+    "fr:title:palais de sanssouci",
+    "fr:title:château de schwetzingen",
+    "fr:title:château de nymphenburg",
+    "fr:title:châteaux d'augustusburg et de falkenlust",
+    "fr:title:jardins d'annevoie",
+    "fr:title:château de belœil",
+    "fr:title:jardin baroque",
+    "fr:title:domaine national de marly-le-roi",
+    "fr:title:château de courances",
+    "fr:title:château de la ballue",
+    "fr:title:château de cormatin",
+    "fr:title:château de losse",
+    "fr:title:château du rivau",
+    "fr:title:domaine de villarceaux",
+    "fr:title:château de breteuil",
+    "fr:title:henri duchêne (paysagiste)",
+    "fr:title:palais du belvédère (vienne)",
+    "fr:title:jardin à l'anglaise",
+    "fr:title:william kent",
+    "fr:title:capability brown",
+    "fr:title:humphry repton",
+    "fr:title:stourhead",
+    "fr:title:rousham house",
+    "fr:title:palais de blenheim",
+    "fr:title:chatsworth house",
+    "fr:title:parc de studley royal",
+    "fr:title:jardins botaniques royaux de kew",
+    "fr:title:château de sissinghurst",
+    "fr:title:great dixter",
+    "fr:title:château de hampton court",
+    "fr:title:gertrude jekyll",
+    "fr:title:vita sackville-west",
+    "fr:title:joseph paxton",
+    "fr:title:eden project",
+    "fr:title:mount stewart",
+    "fr:title:parc jean-jacques-rousseau",
+    "fr:title:désert de retz",
+    "fr:title:parc de bagatelle",
+    "fr:title:parc monceau",
+    "fr:title:hameau de la reine",
+    "fr:title:petit trianon",
+    "fr:title:royaume des jardins de dessau-wörlitz",
+    "fr:title:parc de muskau",
+    "fr:title:englischer garten",
+    "fr:title:parc sofiyivsky",
+    "fr:title:stowe house",
+    "fr:title:abbaye de fountains",
+    "fr:title:propriété powerscourt",
+    "fr:title:palais de pavlovsk",
+    "fr:title:château de méréville",
+    "fr:title:domaine de chamarande",
+    "fr:title:charles bridgeman",
+    "fr:title:john claudius loudon",
+    "fr:title:rené-louis de girardin",
+    "fr:title:jean-marie morel",
+    "fr:title:gabriel thouin",
+    "fr:title:peter joseph lenné",
+    "fr:title:louis-sulpice varé",
+    "fr:title:parc des buttes-chaumont",
+    "fr:title:jardin japonais",
+    "fr:title:jardin sec",
+    "fr:title:kenroku-en",
+    "fr:title:kōraku-en",
+    "fr:title:kairaku-en",
+    "fr:title:ryōan-ji",
+    "fr:title:ginkaku-ji",
+    "fr:title:kinkaku-ji",
+    "fr:title:saihō-ji",
+    "fr:title:villa impériale de katsura",
+    "fr:title:daitoku-ji",
+    "fr:title:tenryū-ji",
+    "fr:title:ritsurin-kōen",
+    "fr:title:rikugi-en",
+    "fr:title:koishikawa kōraku-en",
+    "fr:title:musée d'art adachi",
+    "fr:title:kobori enshū",
+    "fr:title:musō soseki",
+    "fr:title:mirei shigemori",
+    "fr:title:sakuteiki",
+    "fr:title:roji",
+    "fr:title:shishi-odoshi",
+    "fr:title:tsukubai",
+    "fr:title:jardin chinois",
+    "fr:title:jardins classiques de suzhou",
+    "fr:title:jardin du maître des filets",
+    "fr:title:jardin de la forêt du lion",
+    "fr:title:jardin yuyuan",
+    "fr:title:palais d'été",
+    "fr:title:ancien palais d'été",
+    "fr:title:résidence de montagne de chengde",
+    "fr:title:changdeokgung",
+    "fr:title:jardin japonais de portland",
+    "fr:title:jardin botanique de singapour",
+    "fr:title:gardens by the bay",
+    "fr:title:nek chand",
+    "fr:title:jardin botanique de peradeniya",
+    "fr:title:sigirîya",
+    "fr:title:trois jardins les plus célèbres du japon",
+    "fr:title:villa impériale shugakuin",
+    "fr:title:jardin hama-rikyū",
+    "fr:title:suizen-ji jōju-en",
+    "fr:title:sankei-en",
+    "fr:title:shukkei-en",
+    "fr:title:jardin isuien",
+    "fr:title:murin-an",
+    "fr:title:nanzen-ji",
+    "fr:title:shikina-en",
+    "fr:title:tsubo-niwa",
+    "fr:title:pont lune",
+    "fr:title:rock garden",
+    "fr:title:jardin des plantes de paris",
+    "fr:title:jardin des plantes de montpellier",
+    "fr:title:jardin des plantes de nantes",
+    "fr:title:jardin botanique de lyon",
+    "fr:title:jardin exotique de monaco",
+    "fr:title:jardin exotique d'èze",
+    "fr:title:jardin exotique et botanique de roscoff",
+    "fr:title:jardin d'altitude du haut chitelet",
+    "fr:title:conservatoire botanique national de brest",
+    "fr:title:arboretum national des barres",
+    "fr:title:arboretum de la vallée-aux-loups",
+    "fr:title:arboretum de versailles-chèvreloup",
+    "fr:title:jardin botanique de montréal",
+    "fr:title:jardin botanique national de kirstenbosch",
+    "fr:title:jardin botanique de rio de janeiro",
+    "fr:title:jardin botanique sir seewoosagur ramgoolam",
+    "fr:title:jardin d'essai du hamma",
+    "fr:title:jardin de balata",
+    "fr:title:jardin botanique et musée botanique de berlin-dahlem",
+    "fr:title:jardin botanique de meise",
+    "fr:title:keukenhof",
+    "fr:title:serres royales de laeken",
+    "fr:title:jardin botanique de brooklyn",
+    "fr:title:jardin botanique de new york",
+    "fr:title:jardin botanique du missouri",
+    "fr:title:jardin botanique du désert",
+    "fr:title:bibliothèque huntington",
+    "fr:title:bambouseraie en cévennes",
+    "fr:title:parc floral de paris",
+    "fr:title:parc de la tête-d'or",
+    "fr:title:parc oriental de maulévrier",
+    "fr:title:jardin botanique de bogor",
+    "fr:title:jardin botanique de curitiba",
+    "fr:title:histoire des jardins botaniques",
+    "fr:title:jardin botanique du val rahmeh",
+    "fr:title:jardin des serres d'auteuil",
+    "fr:title:jardin botanique royal d'édimbourg",
+    "fr:title:jardins botaniques royaux de sydney",
+    "fr:title:mascarin, jardin botanique de la réunion",
+    "fr:title:roseraie du val-de-marne",
+    "fr:title:terra botanica",
+    "fr:title:parc du thabor",
+    "fr:title:bois des moutiers",
+    "fr:title:jardins de kerdalo",
+    "fr:title:villa ephrussi de rothschild",
+    "fr:title:villa noailles",
+    "fr:title:serre de la madone",
+    "fr:title:domaine du rayol",
+    "fr:title:musée départemental albert-kahn",
+    "fr:title:prieuré d'orsan",
+    "fr:title:jardins de l'imaginaire",
+    "fr:title:jardins de séricourt",
+    "fr:title:jardins de valloires",
+    "fr:title:festival international des jardins de chaumont-sur-loire",
+    "fr:title:domaine de chaumont-sur-loire",
+    "fr:title:parc andré-citroën",
+    "fr:title:gilles clément",
+    "fr:title:jardin planétaire",
+    "fr:title:jardin en mouvement",
+    "fr:title:russell page",
+    "fr:title:achille duchêne",
+    "fr:title:pascal cribier",
+    "fr:title:michel desvigne",
+    "fr:title:piet oudolf",
+    "fr:title:high line",
+    "fr:title:roberto burle marx",
+    "fr:title:beatrix farrand",
+    "fr:title:dumbarton oaks",
+    "fr:title:frederick law olmsted",
+    "fr:title:central park",
+    "fr:title:jardins butchart",
+    "fr:title:jardins de métis",
+    "fr:title:las pozas",
+    "fr:title:villa vizcaya",
+    "fr:title:ian hamilton finlay",
+    "fr:title:charles jencks",
+    "fr:title:derek jarman",
+    "fr:title:patrick blanc",
+    "fr:title:xochimilco",
+    "fr:title:césar manrique",
+    "fr:title:maison et jardins de claude-monet - giverny",
+    "fr:title:jean claude nicolas forestier",
+    "fr:title:institut inhotim",
+    "fr:title:jardin zen d'erik borja"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Generalife_Gardens%2C_Granada_(Spain).jpg",
+    "title": "Generalife_Gardens,_Granada_(Spain).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Koishikawa_Korakuen_-_Engetsu-kyo.jpg",
+    "title": "Koishikawa_Korakuen_-_Engetsu-kyo.jpg"
+   }
+  }
+ ]
+}
