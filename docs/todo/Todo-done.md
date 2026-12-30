@@ -9,6 +9,7 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 | LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun |
 | LOT-2 | Livres mécanique et navigation à la voile | TODO-30dec26-00:14-120, TODO-30dec26-00:14-882, TODO-30dec26-00:14-750, TODO-30dec26-00:14-796 | aucun |
 | LOT-3 | Livres : Histoire | TODO-30dec26-00:25-355, TODO-30dec26-00:25-398, TODO-30dec26-00:25-828, TODO-30dec26-00:25-819, TODO-30dec26-00:25-546, TODO-30dec26-00:25-449, TODO-30dec26-00:25-172, TODO-30dec26-00:25-526, TODO-30dec26-00:25-642, TODO-30dec26-00:25-378, TODO-30dec26-00:25-478, TODO-30dec26-00:25-729, TODO-30dec26-00:25-859, TODO-30dec26-00:25-462, TODO-30dec26-00:25-458 | aucun |
+| LOT-23 | Livres : Aviation | TODO-30dec26-00:26-988, TODO-30dec26-00:26-858, TODO-30dec26-00:26-64 | aucun |
 
 ## 0. Suivi et statistiques
 
@@ -51,6 +52,14 @@ Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les
 - [x] **TODO-30dec26-00:25-859** Livre « Les civilisations précolombiennes » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-859.md))
 - [x] **TODO-30dec26-00:25-462** Livre « La Commune de Paris » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-462.md))
 - [x] **TODO-30dec26-00:25-458** Livre « La Résistance » en 5 langues, thème Histoire ([fiche](item/TODO-30dec26-00h25-458.md))
+- [x] **[TODO-30dec26-00:26-988](item/TODO-30dec26-00h26-988.md)**: Livre « L'aviation légère » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-00:26-858](item/TODO-30dec26-00h26-858.md)**: Livre « L'histoire de l'aviation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-00:26-64](item/TODO-30dec26-00h26-64.md)**: Livre « Aviation et littérature » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-00:25-324](item/TODO-30dec26-00h25-324.md)**: Livre « Le basket-ball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-00:25-881](item/TODO-30dec26-00h25-881.md)**: Livre « Le handball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-06:16-203](item/TODO-30dec26-06h16-203.md)**: Livre « Le ski » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-06:16-686](item/TODO-30dec26-06h16-686.md)**: Livre « Le kayak » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [x] **[TODO-30dec26-00:25-738](item/TODO-30dec26-00h25-738.md)**: Livre « Les paquebots » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 
