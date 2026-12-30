@@ -1,0 +1,2329 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-la-guerra-fria",
+   "name": "La Guerra Fría",
+   "book_title": "La Guerra Fría",
+   "book_subtitle": "Dos bloques frente a frente",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "De 1945 a 1991, Estados Unidos y la Unión Soviética se enfrentan sin combatir directamente. Berlín, Cuba, la bomba, los espías, Vietnam y la caída del Muro.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro presenta la Guerra Fría, de la conferencia de Yalta en 1945 al fin de la Unión Soviética en 1991. Los artículos se han elegido uno a uno en torno a ese tema, y no mediante una recogida automática de enlaces: cada uno trata de una crisis, una guerra, una alianza, un dirigente, un arma, un tratado, un espía o una obra.\n\nSon ocho capítulos. El primero cuenta la ruptura entre los aliados, hasta el bloqueo de Berlín. El segundo compara los dos bloques y a quienes no quisieron elegir. El tercero va de la guerra de Corea a la crisis de Cuba. El cuarto trata de la bomba, los misiles y la carrera espacial, y el quinto de los servicios secretos. El sexto reúne Vietnam, la Primavera de Praga y la distensión. El séptimo lleva de Afganistán al fin de la URSS. El último muestra la rivalidad en libros, películas y deporte.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa portada muestra el Muro de Berlín en 1986, y la última página, Checkpoint Charlie en 1963. La conclusión es un extracto de «Proverbios y cantares» de Antonio Machado, tomado de Wikisource: dos Españas enfrentadas, imagen de todo país partido en dos.\n\nLímites que conviene conocer\nLa selección no es completa y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe. Hay archivos aún cerrados: algunos relatos pueden cambiar.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Proverbios y cantares, LIII (extracto) — Machado\n\nYa hay un español que quiere\nvivir y a vivir empieza,\nentre una España que muere\ny otra España que bosteza.\nEspañolito que vienes\nal mundo, te guarde Dios.\nUna de las dos Españas\nha de helarte el corazón.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Guerra Fría",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_Fr%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Orígenes de la Guerra Fría",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Or%C3%ADgenes_de_la_Guerra_Fr%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Conferencia de Yalta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Conferencia_de_Yalta",
+     "selected": true
+    },
+    {
+     "title": "Conferencia de Potsdam",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Conferencia_de_Potsdam",
+     "selected": true
+    },
+    {
+     "title": "Iósif Stalin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/I%C3%B3sif_Stalin",
+     "selected": true
+    },
+    {
+     "title": "Harry S. Truman",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Harry_S._Truman",
+     "selected": true
+    },
+    {
+     "title": "Winston Churchill",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Winston_Churchill",
+     "selected": true
+    },
+    {
+     "title": "Franklin D. Roosevelt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Franklin_D._Roosevelt",
+     "selected": true
+    },
+    {
+     "title": "Bombardeos atómicos de Hiroshima y Nagasaki",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bombardeos_at%C3%B3micos_de_Hiroshima_y_Nagasaki",
+     "selected": true
+    },
+    {
+     "title": "Organización de las Naciones Unidas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_de_las_Naciones_Unidas",
+     "selected": true
+    },
+    {
+     "title": "Consejo de Seguridad de las Naciones Unidas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Consejo_de_Seguridad_de_las_Naciones_Unidas",
+     "selected": true
+    },
+    {
+     "title": "Cortina de Hierro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cortina_de_Hierro",
+     "selected": true
+    },
+    {
+     "title": "Las fuentes del comportamiento soviético",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Las_fuentes_del_comportamiento_sovi%C3%A9tico",
+     "selected": true
+    },
+    {
+     "title": "George F. Kennan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/George_F._Kennan",
+     "selected": true
+    },
+    {
+     "title": "Contención",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Contenci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Doctrina Truman",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Doctrina_Truman",
+     "selected": true
+    },
+    {
+     "title": "Plan Marshall",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Plan_Marshall",
+     "selected": true
+    },
+    {
+     "title": "Kominform",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kominform",
+     "selected": true
+    },
+    {
+     "title": "Guerra civil griega",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_civil_griega",
+     "selected": true
+    },
+    {
+     "title": "Crisis de Irán de 1946",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crisis_de_Ir%C3%A1n_de_1946",
+     "selected": true
+    },
+    {
+     "title": "Golpe de Praga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Golpe_de_Praga",
+     "selected": true
+    },
+    {
+     "title": "Bloqueo de Berlín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bloqueo_de_Berl%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Ocupación aliada de Alemania",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_aliada_de_Alemania",
+     "selected": true
+    },
+    {
+     "title": "Alemania Occidental",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alemania_Occidental",
+     "selected": true
+    },
+    {
+     "title": "República Democrática Alemana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Democr%C3%A1tica_Alemana",
+     "selected": true
+    },
+    {
+     "title": "Konrad Adenauer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Konrad_Adenauer",
+     "selected": true
+    },
+    {
+     "title": "Ruptura Tito-Stalin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ruptura_Tito-Stalin",
+     "selected": true
+    },
+    {
+     "title": "Guerra civil china",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_civil_china",
+     "selected": true
+    },
+    {
+     "title": "Superpotencia internacional",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Superpotencia_internacional",
+     "selected": true
+    },
+    {
+     "title": "Bloque occidental",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bloque_occidental",
+     "selected": true
+    },
+    {
+     "title": "Bloque del Este",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bloque_del_Este",
+     "selected": true
+    },
+    {
+     "title": "OTAN",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/OTAN",
+     "selected": true
+    },
+    {
+     "title": "Pacto de Varsovia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pacto_de_Varsovia",
+     "selected": true
+    },
+    {
+     "title": "COMECON",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/COMECON",
+     "selected": true
+    },
+    {
+     "title": "Comunidad Europea del Carbón y del Acero",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Comunidad_Europea_del_Carb%C3%B3n_y_del_Acero",
+     "selected": true
+    },
+    {
+     "title": "Capitalismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Capitalismo",
+     "selected": true
+    },
+    {
+     "title": "Comunismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Comunismo",
+     "selected": true
+    },
+    {
+     "title": "Unión Soviética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Sovi%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Estados Unidos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estados_Unidos",
+     "selected": true
+    },
+    {
+     "title": "Partido Comunista de la Unión Soviética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Partido_Comunista_de_la_Uni%C3%B3n_Sovi%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Marxismo-leninismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Marxismo-leninismo",
+     "selected": true
+    },
+    {
+     "title": "Economía planificada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Econom%C3%ADa_planificada",
+     "selected": true
+    },
+    {
+     "title": "Estado satélite",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estado_sat%C3%A9lite",
+     "selected": true
+    },
+    {
+     "title": "Democracia popular",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Democracia_popular",
+     "selected": true
+    },
+    {
+     "title": "Gulag",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gulag",
+     "selected": true
+    },
+    {
+     "title": "Macartismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Macartismo",
+     "selected": true
+    },
+    {
+     "title": "Comité de Actividades Antiestadounidenses",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Comit%C3%A9_de_Actividades_Antiestadounidenses",
+     "selected": true
+    },
+    {
+     "title": "Ethel y Julius Rosenberg",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ethel_y_Julius_Rosenberg",
+     "selected": true
+    },
+    {
+     "title": "Teoría del dominó",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_del_domin%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Organización del Tratado del Sureste Asiático",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_del_Tratado_del_Sureste_Asi%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Organización del Tratado Central",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_del_Tratado_Central",
+     "selected": true
+    },
+    {
+     "title": "ANZUS",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/ANZUS",
+     "selected": true
+    },
+    {
+     "title": "Pactos de Madrid de 1953",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pactos_de_Madrid_de_1953",
+     "selected": true
+    },
+    {
+     "title": "Movimiento de Países No Alineados",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Movimiento_de_Pa%C3%ADses_No_Alineados",
+     "selected": true
+    },
+    {
+     "title": "Tercer mundo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tercer_mundo",
+     "selected": true
+    },
+    {
+     "title": "Josip Broz Tito",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Josip_Broz_Tito",
+     "selected": true
+    },
+    {
+     "title": "Jawaharlal Nehru",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jawaharlal_Nehru",
+     "selected": true
+    },
+    {
+     "title": "Gamal Abdel Nasser",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gamal_Abdel_Nasser",
+     "selected": true
+    },
+    {
+     "title": "Finlandización",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Finlandizaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Corea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Corea",
+     "selected": true
+    },
+    {
+     "title": "Zona desmilitarizada de Corea",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zona_desmilitarizada_de_Corea",
+     "selected": true
+    },
+    {
+     "title": "Mao Zedong",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mao_Zedong",
+     "selected": true
+    },
+    {
+     "title": "Kim Il-sung",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kim_Il-sung",
+     "selected": true
+    },
+    {
+     "title": "Douglas MacArthur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Douglas_MacArthur",
+     "selected": true
+    },
+    {
+     "title": "Dwight D. Eisenhower",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dwight_D._Eisenhower",
+     "selected": true
+    },
+    {
+     "title": "Nikita Jrushchov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nikita_Jrushchov",
+     "selected": true
+    },
+    {
+     "title": "Deshielo de Jrushchov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Deshielo_de_Jrushchov",
+     "selected": true
+    },
+    {
+     "title": "Acerca del culto a la personalidad y sus consecuencias",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acerca_del_culto_a_la_personalidad_y_sus_consecuencias",
+     "selected": true
+    },
+    {
+     "title": "Desestalinización",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Desestalinizaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Sublevación en Alemania Oriental de 1953",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sublevaci%C3%B3n_en_Alemania_Oriental_de_1953",
+     "selected": true
+    },
+    {
+     "title": "Revolución húngara de 1956",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_h%C3%BAngara_de_1956",
+     "selected": true
+    },
+    {
+     "title": "Imre Nagy",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imre_Nagy",
+     "selected": true
+    },
+    {
+     "title": "Guerra del Sinaí",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_del_Sina%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Conferencia de Ginebra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Conferencia_de_Ginebra",
+     "selected": true
+    },
+    {
+     "title": "Coexistencia pacífica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Coexistencia_pac%C3%ADfica",
+     "selected": true
+    },
+    {
+     "title": "Incidente del U-2",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Incidente_del_U-2",
+     "selected": true
+    },
+    {
+     "title": "Crisis de Berlín de 1961",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crisis_de_Berl%C3%ADn_de_1961",
+     "selected": true
+    },
+    {
+     "title": "Muro de Berlín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Muro_de_Berl%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Frontera interalemana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Frontera_interalemana",
+     "selected": true
+    },
+    {
+     "title": "Punto de control Charlie",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Punto_de_control_Charlie",
+     "selected": true
+    },
+    {
+     "title": "Walter Ulbricht",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Walter_Ulbricht",
+     "selected": true
+    },
+    {
+     "title": "John F. Kennedy",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/John_F._Kennedy",
+     "selected": true
+    },
+    {
+     "title": "Ich bin ein Berliner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ich_bin_ein_Berliner",
+     "selected": true
+    },
+    {
+     "title": "Revolución cubana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana",
+     "selected": true
+    },
+    {
+     "title": "Fidel Castro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fidel_Castro",
+     "selected": true
+    },
+    {
+     "title": "Che Guevara",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Che_Guevara",
+     "selected": true
+    },
+    {
+     "title": "Invasión de bahía de Cochinos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_de_bah%C3%ADa_de_Cochinos",
+     "selected": true
+    },
+    {
+     "title": "Crisis de los misiles de Cuba",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crisis_de_los_misiles_de_Cuba",
+     "selected": true
+    },
+    {
+     "title": "Teléfono rojo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tel%C3%A9fono_rojo",
+     "selected": true
+    },
+    {
+     "title": "Ruptura sino-soviética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ruptura_sino-sovi%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Carrera armamentista nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carrera_armamentista_nuclear",
+     "selected": true
+    },
+    {
+     "title": "Arma nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arma_nuclear",
+     "selected": true
+    },
+    {
+     "title": "Proyecto Manhattan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Proyecto_Manhattan",
+     "selected": true
+    },
+    {
+     "title": "Programa soviético de armas nucleares",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Programa_sovi%C3%A9tico_de_armas_nucleares",
+     "selected": true
+    },
+    {
+     "title": "Ígor Kurchátov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%8Dgor_Kurch%C3%A1tov",
+     "selected": true
+    },
+    {
+     "title": "Arma termonuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arma_termonuclear",
+     "selected": true
+    },
+    {
+     "title": "Bomba del Zar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_del_Zar",
+     "selected": true
+    },
+    {
+     "title": "Castle Bravo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Castle_Bravo",
+     "selected": true
+    },
+    {
+     "title": "Andréi Sájarov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andr%C3%A9i_S%C3%A1jarov",
+     "selected": true
+    },
+    {
+     "title": "Robert Oppenheimer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Robert_Oppenheimer",
+     "selected": true
+    },
+    {
+     "title": "Destrucción mutua asegurada",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Destrucci%C3%B3n_mutua_asegurada",
+     "selected": true
+    },
+    {
+     "title": "Teoría de la disuasión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_de_la_disuasi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Tríada nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tr%C3%ADada_nuclear",
+     "selected": true
+    },
+    {
+     "title": "Misil balístico intercontinental",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Misil_bal%C3%ADstico_intercontinental",
+     "selected": true
+    },
+    {
+     "title": "Submarino de misiles balísticos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Submarino_de_misiles_bal%C3%ADsticos",
+     "selected": true
+    },
+    {
+     "title": "Boeing B-52 Stratofortress",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+     "selected": true
+    },
+    {
+     "title": "Túpolev Tu-95",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/T%C3%BApolev_Tu-95",
+     "selected": true
+    },
+    {
+     "title": "Lockheed U-2",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lockheed_U-2",
+     "selected": true
+    },
+    {
+     "title": "Comando Aéreo Estratégico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Comando_A%C3%A9reo_Estrat%C3%A9gico",
+     "selected": true
+    },
+    {
+     "title": "Refugio nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Refugio_nuclear",
+     "selected": true
+    },
+    {
+     "title": "Brecha de Fulda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Brecha_de_Fulda",
+     "selected": true
+    },
+    {
+     "title": "Duck and Cover",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Duck_and_Cover",
+     "selected": true
+    },
+    {
+     "title": "Reloj del Apocalipsis",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Reloj_del_Apocalipsis",
+     "selected": true
+    },
+    {
+     "title": "Manifiesto Russell-Einstein",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manifiesto_Russell-Einstein",
+     "selected": true
+    },
+    {
+     "title": "Campaña para el Desarme Nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campa%C3%B1a_para_el_Desarme_Nuclear",
+     "selected": true
+    },
+    {
+     "title": "Tratado de prohibición parcial de ensayos nucleares",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tratado_de_prohibici%C3%B3n_parcial_de_ensayos_nucleares",
+     "selected": true
+    },
+    {
+     "title": "Tratado de No Proliferación Nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tratado_de_No_Proliferaci%C3%B3n_Nuclear",
+     "selected": true
+    },
+    {
+     "title": "Invierno nuclear",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Invierno_nuclear",
+     "selected": true
+    },
+    {
+     "title": "Sputnik 1",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sputnik_1",
+     "selected": true
+    },
+    {
+     "title": "Carrera espacial",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carrera_espacial",
+     "selected": true
+    },
+    {
+     "title": "Yuri Gagarin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Yuri_Gagarin",
+     "selected": true
+    },
+    {
+     "title": "Apolo 11",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Apolo_11",
+     "selected": true
+    },
+    {
+     "title": "Proyecto de pruebas Apolo-Soyuz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Proyecto_de_pruebas_Apolo-Soyuz",
+     "selected": true
+    },
+    {
+     "title": "Carrera armamentista",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carrera_armamentista",
+     "selected": true
+    },
+    {
+     "title": "Espionaje",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Espionaje",
+     "selected": true
+    },
+    {
+     "title": "Agencia Central de Inteligencia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Agencia_Central_de_Inteligencia",
+     "selected": true
+    },
+    {
+     "title": "KGB",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/KGB",
+     "selected": true
+    },
+    {
+     "title": "Stasi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stasi",
+     "selected": true
+    },
+    {
+     "title": "MI6",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/MI6",
+     "selected": true
+    },
+    {
+     "title": "Departamento Central de Inteligencia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Departamento_Central_de_Inteligencia",
+     "selected": true
+    },
+    {
+     "title": "Agencia de Seguridad Nacional",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Agencia_de_Seguridad_Nacional",
+     "selected": true
+    },
+    {
+     "title": "Allen Dulles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Allen_Dulles",
+     "selected": true
+    },
+    {
+     "title": "Kim Philby",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kim_Philby",
+     "selected": true
+    },
+    {
+     "title": "Los cinco de Cambridge",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Los_cinco_de_Cambridge",
+     "selected": true
+    },
+    {
+     "title": "Klaus Fuchs",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Klaus_Fuchs",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Abel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rudolf_Abel",
+     "selected": true
+    },
+    {
+     "title": "Oleg Penkovski",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Oleg_Penkovski",
+     "selected": true
+    },
+    {
+     "title": "Oleg Gordievski",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Oleg_Gordievski",
+     "selected": true
+    },
+    {
+     "title": "Aldrich Ames",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aldrich_Ames",
+     "selected": true
+    },
+    {
+     "title": "Markus Wolf",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Markus_Wolf",
+     "selected": true
+    },
+    {
+     "title": "Günter Guillaume",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/G%C3%BCnter_Guillaume",
+     "selected": true
+    },
+    {
+     "title": "Túnel de Berlín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/T%C3%BAnel_de_Berl%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Puente Glienicke",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Puente_Glienicke",
+     "selected": true
+    },
+    {
+     "title": "Francis Gary Powers",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Francis_Gary_Powers",
+     "selected": true
+    },
+    {
+     "title": "Operación Gladio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Gladio",
+     "selected": true
+    },
+    {
+     "title": "Radio Free Europe/Radio Liberty",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Radio_Free_Europe/Radio_Liberty",
+     "selected": true
+    },
+    {
+     "title": "Voz de América",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Voz_de_Am%C3%A9rica",
+     "selected": true
+    },
+    {
+     "title": "Emisora de números",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Emisora_de_n%C3%BAmeros",
+     "selected": true
+    },
+    {
+     "title": "Golpe de Estado en Irán de 1953",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Ir%C3%A1n_de_1953",
+     "selected": true
+    },
+    {
+     "title": "Golpe de Estado en Guatemala de 1954",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Guatemala_de_1954",
+     "selected": true
+    },
+    {
+     "title": "Guerra psicológica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_psicol%C3%B3gica",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Vietnam",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Vietnam",
+     "selected": true
+    },
+    {
+     "title": "Ho Chi Minh",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ho_Chi_Minh",
+     "selected": true
+    },
+    {
+     "title": "Lyndon B. Johnson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lyndon_B._Johnson",
+     "selected": true
+    },
+    {
+     "title": "Ofensiva del Tet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ofensiva_del_Tet",
+     "selected": true
+    },
+    {
+     "title": "Primavera de Praga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Primavera_de_Praga",
+     "selected": true
+    },
+    {
+     "title": "Alexander Dubček",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alexander_Dub%C4%8Dek",
+     "selected": true
+    },
+    {
+     "title": "Invasión de Checoslovaquia por el Pacto de Varsovia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_de_Checoslovaquia_por_el_Pacto_de_Varsovia",
+     "selected": true
+    },
+    {
+     "title": "Doctrina Brézhnev",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Doctrina_Br%C3%A9zhnev",
+     "selected": true
+    },
+    {
+     "title": "Leonid Brézhnev",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Leonid_Br%C3%A9zhnev",
+     "selected": true
+    },
+    {
+     "title": "Détente",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/D%C3%A9tente",
+     "selected": true
+    },
+    {
+     "title": "Richard Nixon",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Richard_Nixon",
+     "selected": true
+    },
+    {
+     "title": "Henry Kissinger",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Henry_Kissinger",
+     "selected": true
+    },
+    {
+     "title": "Visita de Richard Nixon a la República Popular China en 1972",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Visita_de_Richard_Nixon_a_la_Rep%C3%BAblica_Popular_China_en_1972",
+     "selected": true
+    },
+    {
+     "title": "Acuerdos SALT",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Acuerdos_SALT",
+     "selected": true
+    },
+    {
+     "title": "Tratado sobre Misiles Antibalísticos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tratado_sobre_Misiles_Antibal%C3%ADsticos",
+     "selected": true
+    },
+    {
+     "title": "Willy Brandt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Willy_Brandt",
+     "selected": true
+    },
+    {
+     "title": "Ostpolitik",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ostpolitik",
+     "selected": true
+    },
+    {
+     "title": "Conferencia sobre la Seguridad y la Cooperación en Europa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Conferencia_sobre_la_Seguridad_y_la_Cooperaci%C3%B3n_en_Europa",
+     "selected": true
+    },
+    {
+     "title": "Charles de Gaulle",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Charles_de_Gaulle",
+     "selected": true
+    },
+    {
+     "title": "Guerra de los Seis Días",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Seis_D%C3%ADas",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Yom Kipur",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Yom_Kipur",
+     "selected": true
+    },
+    {
+     "title": "Golpe de Estado en Chile de 1973",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Golpe_de_Estado_en_Chile_de_1973",
+     "selected": true
+    },
+    {
+     "title": "Salvador Allende",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Salvador_Allende",
+     "selected": true
+    },
+    {
+     "title": "Plan Cóndor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Plan_C%C3%B3ndor",
+     "selected": true
+    },
+    {
+     "title": "Guerra civil angoleña",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_civil_angole%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Ogadén",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Ogad%C3%A9n",
+     "selected": true
+    },
+    {
+     "title": "Crisis del Congo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Crisis_del_Congo",
+     "selected": true
+    },
+    {
+     "title": "Masacre en Indonesia de 1965-1966",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Masacre_en_Indonesia_de_1965-1966",
+     "selected": true
+    },
+    {
+     "title": "Revolución de los Claveles",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_Claveles",
+     "selected": true
+    },
+    {
+     "title": "Genocidio camboyano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Genocidio_camboyano",
+     "selected": true
+    },
+    {
+     "title": "Guerra de Afganistán (1978-1989)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Guerra_de_Afganist%C3%A1n_%281978-1989%29",
+     "selected": true
+    },
+    {
+     "title": "Jimmy Carter",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jimmy_Carter",
+     "selected": true
+    },
+    {
+     "title": "Ronald Reagan",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ronald_Reagan",
+     "selected": true
+    },
+    {
+     "title": "Margaret Thatcher",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Margaret_Thatcher",
+     "selected": true
+    },
+    {
+     "title": "Imperio del mal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Imperio_del_mal",
+     "selected": true
+    },
+    {
+     "title": "Iniciativa de Defensa Estratégica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Iniciativa_de_Defensa_Estrat%C3%A9gica",
+     "selected": true
+    },
+    {
+     "title": "RSD-10",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/RSD-10",
+     "selected": true
+    },
+    {
+     "title": "Pershing II",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pershing_II",
+     "selected": true
+    },
+    {
+     "title": "Able Archer 83",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Able_Archer_83",
+     "selected": true
+    },
+    {
+     "title": "Incidente del equinoccio de otoño",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Incidente_del_equinoccio_de_oto%C3%B1o",
+     "selected": true
+    },
+    {
+     "title": "Stanislav Petrov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Stanislav_Petrov",
+     "selected": true
+    },
+    {
+     "title": "Vuelo 007 de Korean Air",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vuelo_007_de_Korean_Air",
+     "selected": true
+    },
+    {
+     "title": "Juan Pablo II",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juan_Pablo_II",
+     "selected": true
+    },
+    {
+     "title": "Solidaridad (Polonia)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Solidaridad_%28Polonia%29",
+     "selected": true
+    },
+    {
+     "title": "Lech Wałęsa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
+     "selected": true
+    },
+    {
+     "title": "Ley marcial en Polonia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ley_marcial_en_Polonia",
+     "selected": true
+    },
+    {
+     "title": "Irán-Contra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ir%C3%A1n-Contra",
+     "selected": true
+    },
+    {
+     "title": "Contras",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Contras",
+     "selected": true
+    },
+    {
+     "title": "Mijaíl Gorbachov",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mija%C3%ADl_Gorbachov",
+     "selected": true
+    },
+    {
+     "title": "Perestroika",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Perestroika",
+     "selected": true
+    },
+    {
+     "title": "Glásnost",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gl%C3%A1snost",
+     "selected": true
+    },
+    {
+     "title": "Accidente de Chernóbil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Accidente_de_Chern%C3%B3bil",
+     "selected": true
+    },
+    {
+     "title": "Cumbre de Reikiavik",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cumbre_de_Reikiavik",
+     "selected": true
+    },
+    {
+     "title": "Tratado sobre Fuerzas Nucleares de Rango Intermedio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tratado_sobre_Fuerzas_Nucleares_de_Rango_Intermedio",
+     "selected": true
+    },
+    {
+     "title": "Tear down this wall",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tear_down_this_wall",
+     "selected": true
+    },
+    {
+     "title": "Pícnic Paneuropeo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/P%C3%ADcnic_Paneuropeo",
+     "selected": true
+    },
+    {
+     "title": "Revoluciones de 1989",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluciones_de_1989",
+     "selected": true
+    },
+    {
+     "title": "Manifestaciones del lunes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manifestaciones_del_lunes",
+     "selected": true
+    },
+    {
+     "title": "Caída del Muro de Berlín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ca%C3%ADda_del_Muro_de_Berl%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Revolución de Terciopelo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Terciopelo",
+     "selected": true
+    },
+    {
+     "title": "Václav Havel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/V%C3%A1clav_Havel",
+     "selected": true
+    },
+    {
+     "title": "Revolución rumana de 1989",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Revoluci%C3%B3n_rumana_de_1989",
+     "selected": true
+    },
+    {
+     "title": "Reunificación alemana",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Reunificaci%C3%B3n_alemana",
+     "selected": true
+    },
+    {
+     "title": "Helmut Kohl",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Helmut_Kohl",
+     "selected": true
+    },
+    {
+     "title": "Cumbre de Malta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cumbre_de_Malta",
+     "selected": true
+    },
+    {
+     "title": "Cadena Báltica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cadena_B%C3%A1ltica",
+     "selected": true
+    },
+    {
+     "title": "Intento de golpe de Estado en la Unión Soviética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Intento_de_golpe_de_Estado_en_la_Uni%C3%B3n_Sovi%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Disolución de la Unión Soviética",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Disoluci%C3%B3n_de_la_Uni%C3%B3n_Sovi%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Borís Yeltsin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bor%C3%ADs_Yeltsin",
+     "selected": true
+    },
+    {
+     "title": "Euromisil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Euromisil",
+     "selected": true
+    },
+    {
+     "title": "Realismo socialista",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Realismo_socialista",
+     "selected": true
+    },
+    {
+     "title": "Congreso por la Libertad de la Cultura",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Congreso_por_la_Libertad_de_la_Cultura",
+     "selected": true
+    },
+    {
+     "title": "Aleksandr Solzhenitsyn",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+     "selected": true
+    },
+    {
+     "title": "Archipiélago Gulag",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Archipi%C3%A9lago_Gulag",
+     "selected": true
+    },
+    {
+     "title": "Borís Pasternak",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bor%C3%ADs_Pasternak",
+     "selected": true
+    },
+    {
+     "title": "Doctor Zhivago",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Doctor_Zhivago",
+     "selected": true
+    },
+    {
+     "title": "1984 (novela)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/1984_%28novela%29",
+     "selected": true
+    },
+    {
+     "title": "El espía que surgió del frío",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/El_esp%C3%ADa_que_surgi%C3%B3_del_fr%C3%ADo",
+     "selected": true
+    },
+    {
+     "title": "John le Carré",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/John_le_Carr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "James Bond (franquicia)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/James_Bond_%28franquicia%29",
+     "selected": true
+    },
+    {
+     "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dr._Strangelove_or%3A_How_I_Learned_to_Stop_Worrying_and_Love_the_Bomb",
+     "selected": true
+    },
+    {
+     "title": "El tercer hombre (película)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/El_tercer_hombre_%28pel%C3%ADcula%29",
+     "selected": true
+    },
+    {
+     "title": "La vida de los otros",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/La_vida_de_los_otros",
+     "selected": true
+    },
+    {
+     "title": "Good Bye, Lenin!",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Good_Bye%2C_Lenin%21",
+     "selected": true
+    },
+    {
+     "title": "The Day After",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/The_Day_After",
+     "selected": true
+    },
+    {
+     "title": "99 Luftballons",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/99_Luftballons",
+     "selected": true
+    },
+    {
+     "title": "Debate de cocina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Debate_de_cocina",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Ajedrez 1972",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Ajedrez_1972",
+     "selected": true
+    },
+    {
+     "title": "Milagro sobre hielo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Milagro_sobre_hielo",
+     "selected": true
+    },
+    {
+     "title": "Boicot a los Juegos Olímpicos de 1980",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Boicot_a_los_Juegos_Ol%C3%ADmpicos_de_1980",
+     "selected": true
+    },
+    {
+     "title": "Boicot a los Juegos Olímpicos de 1984",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Boicot_a_los_Juegos_Ol%C3%ADmpicos_de_1984",
+     "selected": true
+    },
+    {
+     "title": "Samizdat",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Samizdat",
+     "selected": true
+    },
+    {
+     "title": "Palacio de la Cultura y la Ciencia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Palacio_de_la_Cultura_y_la_Ciencia",
+     "selected": true
+    },
+    {
+     "title": "Arquitectura estalinista",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arquitectura_estalinista",
+     "selected": true
+    },
+    {
+     "title": "East Side Gallery",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/East_Side_Gallery",
+     "selected": true
+    },
+    {
+     "title": "Museo de la RDA",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Museo_de_la_RDA",
+     "selected": true
+    },
+    {
+     "title": "El fin de la historia y el último hombre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/El_fin_de_la_historia_y_el_%C3%BAltimo_hombre",
+     "selected": true
+    },
+    {
+     "title": "Nueva Guerra Fría",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Nueva_Guerra_Fr%C3%ADa",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "De Yalta al bloqueo de Berlín",
+     "level": 1,
+     "article_keys": [
+      "es:title:guerra fría",
+      "es:title:orígenes de la guerra fría",
+      "es:title:conferencia de yalta",
+      "es:title:conferencia de potsdam",
+      "es:title:iósif stalin",
+      "es:title:harry s. truman",
+      "es:title:winston churchill",
+      "es:title:franklin d. roosevelt",
+      "es:title:bombardeos atómicos de hiroshima y nagasaki",
+      "es:title:organización de las naciones unidas",
+      "es:title:consejo de seguridad de las naciones unidas",
+      "es:title:cortina de hierro",
+      "es:title:las fuentes del comportamiento soviético",
+      "es:title:george f. kennan",
+      "es:title:contención",
+      "es:title:doctrina truman",
+      "es:title:plan marshall",
+      "es:title:kominform",
+      "es:title:guerra civil griega",
+      "es:title:crisis de irán de 1946",
+      "es:title:golpe de praga",
+      "es:title:bloqueo de berlín",
+      "es:title:ocupación aliada de alemania",
+      "es:title:alemania occidental",
+      "es:title:república democrática alemana",
+      "es:title:konrad adenauer",
+      "es:title:ruptura tito-stalin",
+      "es:title:guerra civil china",
+      "es:title:superpotencia internacional"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Dos bloques, dos sistemas",
+     "level": 1,
+     "article_keys": [
+      "es:title:bloque occidental",
+      "es:title:bloque del este",
+      "es:title:otan",
+      "es:title:pacto de varsovia",
+      "es:title:comecon",
+      "es:title:comunidad europea del carbón y del acero",
+      "es:title:capitalismo",
+      "es:title:comunismo",
+      "es:title:unión soviética",
+      "es:title:estados unidos",
+      "es:title:partido comunista de la unión soviética",
+      "es:title:marxismo-leninismo",
+      "es:title:economía planificada",
+      "es:title:estado satélite",
+      "es:title:democracia popular",
+      "es:title:gulag",
+      "es:title:macartismo",
+      "es:title:comité de actividades antiestadounidenses",
+      "es:title:ethel y julius rosenberg",
+      "es:title:teoría del dominó",
+      "es:title:organización del tratado del sureste asiático",
+      "es:title:organización del tratado central",
+      "es:title:anzus",
+      "es:title:pactos de madrid de 1953",
+      "es:title:movimiento de países no alineados",
+      "es:title:tercer mundo",
+      "es:title:josip broz tito",
+      "es:title:jawaharlal nehru",
+      "es:title:gamal abdel nasser",
+      "es:title:finlandización"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "De Corea a Cuba",
+     "level": 1,
+     "article_keys": [
+      "es:title:guerra de corea",
+      "es:title:zona desmilitarizada de corea",
+      "es:title:mao zedong",
+      "es:title:kim il-sung",
+      "es:title:douglas macarthur",
+      "es:title:dwight d. eisenhower",
+      "es:title:nikita jrushchov",
+      "es:title:deshielo de jrushchov",
+      "es:title:acerca del culto a la personalidad y sus consecuencias",
+      "es:title:desestalinización",
+      "es:title:sublevación en alemania oriental de 1953",
+      "es:title:revolución húngara de 1956",
+      "es:title:imre nagy",
+      "es:title:guerra del sinaí",
+      "es:title:conferencia de ginebra",
+      "es:title:coexistencia pacífica",
+      "es:title:incidente del u-2",
+      "es:title:crisis de berlín de 1961",
+      "es:title:muro de berlín",
+      "es:title:frontera interalemana",
+      "es:title:punto de control charlie",
+      "es:title:walter ulbricht",
+      "es:title:john f. kennedy",
+      "es:title:ich bin ein berliner",
+      "es:title:revolución cubana",
+      "es:title:fidel castro",
+      "es:title:che guevara",
+      "es:title:invasión de bahía de cochinos",
+      "es:title:crisis de los misiles de cuba",
+      "es:title:teléfono rojo",
+      "es:title:ruptura sino-soviética"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La bomba y el espacio",
+     "level": 1,
+     "article_keys": [
+      "es:title:carrera armamentista nuclear",
+      "es:title:arma nuclear",
+      "es:title:proyecto manhattan",
+      "es:title:programa soviético de armas nucleares",
+      "es:title:ígor kurchátov",
+      "es:title:arma termonuclear",
+      "es:title:bomba del zar",
+      "es:title:castle bravo",
+      "es:title:andréi sájarov",
+      "es:title:robert oppenheimer",
+      "es:title:destrucción mutua asegurada",
+      "es:title:teoría de la disuasión",
+      "es:title:tríada nuclear",
+      "es:title:misil balístico intercontinental",
+      "es:title:submarino de misiles balísticos",
+      "es:title:boeing b-52 stratofortress",
+      "es:title:túpolev tu-95",
+      "es:title:lockheed u-2",
+      "es:title:comando aéreo estratégico",
+      "es:title:refugio nuclear",
+      "es:title:brecha de fulda",
+      "es:title:duck and cover",
+      "es:title:reloj del apocalipsis",
+      "es:title:manifiesto russell-einstein",
+      "es:title:campaña para el desarme nuclear",
+      "es:title:tratado de prohibición parcial de ensayos nucleares",
+      "es:title:tratado de no proliferación nuclear",
+      "es:title:invierno nuclear",
+      "es:title:sputnik 1",
+      "es:title:carrera espacial",
+      "es:title:yuri gagarin",
+      "es:title:apolo 11",
+      "es:title:proyecto de pruebas apolo-soyuz",
+      "es:title:carrera armamentista"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Los espías",
+     "level": 1,
+     "article_keys": [
+      "es:title:espionaje",
+      "es:title:agencia central de inteligencia",
+      "es:title:kgb",
+      "es:title:stasi",
+      "es:title:mi6",
+      "es:title:departamento central de inteligencia",
+      "es:title:agencia de seguridad nacional",
+      "es:title:allen dulles",
+      "es:title:kim philby",
+      "es:title:los cinco de cambridge",
+      "es:title:klaus fuchs",
+      "es:title:rudolf abel",
+      "es:title:oleg penkovski",
+      "es:title:oleg gordievski",
+      "es:title:aldrich ames",
+      "es:title:markus wolf",
+      "es:title:günter guillaume",
+      "es:title:túnel de berlín",
+      "es:title:puente glienicke",
+      "es:title:francis gary powers",
+      "es:title:operación gladio",
+      "es:title:radio free europe/radio liberty",
+      "es:title:voz de américa",
+      "es:title:emisora de números",
+      "es:title:golpe de estado en irán de 1953",
+      "es:title:golpe de estado en guatemala de 1954",
+      "es:title:guerra psicológica"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vietnam, Praga y la distensión",
+     "level": 1,
+     "article_keys": [
+      "es:title:guerra de vietnam",
+      "es:title:ho chi minh",
+      "es:title:lyndon b. johnson",
+      "es:title:ofensiva del tet",
+      "es:title:primavera de praga",
+      "es:title:alexander dubček",
+      "es:title:invasión de checoslovaquia por el pacto de varsovia",
+      "es:title:doctrina brézhnev",
+      "es:title:leonid brézhnev",
+      "es:title:détente",
+      "es:title:richard nixon",
+      "es:title:henry kissinger",
+      "es:title:visita de richard nixon a la república popular china en 1972",
+      "es:title:acuerdos salt",
+      "es:title:tratado sobre misiles antibalísticos",
+      "es:title:willy brandt",
+      "es:title:ostpolitik",
+      "es:title:conferencia sobre la seguridad y la cooperación en europa",
+      "es:title:charles de gaulle",
+      "es:title:guerra de los seis días",
+      "es:title:guerra de yom kipur",
+      "es:title:golpe de estado en chile de 1973",
+      "es:title:salvador allende",
+      "es:title:plan cóndor",
+      "es:title:guerra civil angoleña",
+      "es:title:guerra de ogadén",
+      "es:title:crisis del congo",
+      "es:title:masacre en indonesia de 1965-1966",
+      "es:title:revolución de los claveles",
+      "es:title:genocidio camboyano"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "De Afganistán a la caída del Muro",
+     "level": 1,
+     "article_keys": [
+      "es:title:guerra de afganistán (1978-1989)",
+      "es:title:jimmy carter",
+      "es:title:ronald reagan",
+      "es:title:margaret thatcher",
+      "es:title:imperio del mal",
+      "es:title:iniciativa de defensa estratégica",
+      "es:title:rsd-10",
+      "es:title:pershing ii",
+      "es:title:able archer 83",
+      "es:title:incidente del equinoccio de otoño",
+      "es:title:stanislav petrov",
+      "es:title:vuelo 007 de korean air",
+      "es:title:juan pablo ii",
+      "es:title:solidaridad (polonia)",
+      "es:title:lech wałęsa",
+      "es:title:ley marcial en polonia",
+      "es:title:irán-contra",
+      "es:title:contras",
+      "es:title:mijaíl gorbachov",
+      "es:title:perestroika",
+      "es:title:glásnost",
+      "es:title:accidente de chernóbil",
+      "es:title:cumbre de reikiavik",
+      "es:title:tratado sobre fuerzas nucleares de rango intermedio",
+      "es:title:tear down this wall",
+      "es:title:pícnic paneuropeo",
+      "es:title:revoluciones de 1989",
+      "es:title:manifestaciones del lunes",
+      "es:title:caída del muro de berlín",
+      "es:title:revolución de terciopelo",
+      "es:title:václav havel",
+      "es:title:revolución rumana de 1989",
+      "es:title:reunificación alemana",
+      "es:title:helmut kohl",
+      "es:title:cumbre de malta",
+      "es:title:cadena báltica",
+      "es:title:intento de golpe de estado en la unión soviética",
+      "es:title:disolución de la unión soviética",
+      "es:title:borís yeltsin",
+      "es:title:euromisil"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Libros, películas y deporte",
+     "level": 1,
+     "article_keys": [
+      "es:title:realismo socialista",
+      "es:title:congreso por la libertad de la cultura",
+      "es:title:aleksandr solzhenitsyn",
+      "es:title:archipiélago gulag",
+      "es:title:borís pasternak",
+      "es:title:doctor zhivago",
+      "es:title:1984 (novela)",
+      "es:title:el espía que surgió del frío",
+      "es:title:john le carré",
+      "es:title:james bond (franquicia)",
+      "es:title:dr. strangelove or: how i learned to stop worrying and love the bomb",
+      "es:title:el tercer hombre (película)",
+      "es:title:la vida de los otros",
+      "es:title:good bye, lenin!",
+      "es:title:the day after",
+      "es:title:99 luftballons",
+      "es:title:debate de cocina",
+      "es:title:campeonato mundial de ajedrez 1972",
+      "es:title:milagro sobre hielo",
+      "es:title:boicot a los juegos olímpicos de 1980",
+      "es:title:boicot a los juegos olímpicos de 1984",
+      "es:title:samizdat",
+      "es:title:palacio de la cultura y la ciencia",
+      "es:title:arquitectura estalinista",
+      "es:title:east side gallery",
+      "es:title:museo de la rda",
+      "es:title:el fin de la historia y el último hombre",
+      "es:title:nueva guerra fría"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:guerra fría",
+    "es:title:orígenes de la guerra fría",
+    "es:title:conferencia de yalta",
+    "es:title:conferencia de potsdam",
+    "es:title:iósif stalin",
+    "es:title:harry s. truman",
+    "es:title:winston churchill",
+    "es:title:franklin d. roosevelt",
+    "es:title:bombardeos atómicos de hiroshima y nagasaki",
+    "es:title:organización de las naciones unidas",
+    "es:title:consejo de seguridad de las naciones unidas",
+    "es:title:cortina de hierro",
+    "es:title:las fuentes del comportamiento soviético",
+    "es:title:george f. kennan",
+    "es:title:contención",
+    "es:title:doctrina truman",
+    "es:title:plan marshall",
+    "es:title:kominform",
+    "es:title:guerra civil griega",
+    "es:title:crisis de irán de 1946",
+    "es:title:golpe de praga",
+    "es:title:bloqueo de berlín",
+    "es:title:ocupación aliada de alemania",
+    "es:title:alemania occidental",
+    "es:title:república democrática alemana",
+    "es:title:konrad adenauer",
+    "es:title:ruptura tito-stalin",
+    "es:title:guerra civil china",
+    "es:title:superpotencia internacional",
+    "es:title:bloque occidental",
+    "es:title:bloque del este",
+    "es:title:otan",
+    "es:title:pacto de varsovia",
+    "es:title:comecon",
+    "es:title:comunidad europea del carbón y del acero",
+    "es:title:capitalismo",
+    "es:title:comunismo",
+    "es:title:unión soviética",
+    "es:title:estados unidos",
+    "es:title:partido comunista de la unión soviética",
+    "es:title:marxismo-leninismo",
+    "es:title:economía planificada",
+    "es:title:estado satélite",
+    "es:title:democracia popular",
+    "es:title:gulag",
+    "es:title:macartismo",
+    "es:title:comité de actividades antiestadounidenses",
+    "es:title:ethel y julius rosenberg",
+    "es:title:teoría del dominó",
+    "es:title:organización del tratado del sureste asiático",
+    "es:title:organización del tratado central",
+    "es:title:anzus",
+    "es:title:pactos de madrid de 1953",
+    "es:title:movimiento de países no alineados",
+    "es:title:tercer mundo",
+    "es:title:josip broz tito",
+    "es:title:jawaharlal nehru",
+    "es:title:gamal abdel nasser",
+    "es:title:finlandización",
+    "es:title:guerra de corea",
+    "es:title:zona desmilitarizada de corea",
+    "es:title:mao zedong",
+    "es:title:kim il-sung",
+    "es:title:douglas macarthur",
+    "es:title:dwight d. eisenhower",
+    "es:title:nikita jrushchov",
+    "es:title:deshielo de jrushchov",
+    "es:title:acerca del culto a la personalidad y sus consecuencias",
+    "es:title:desestalinización",
+    "es:title:sublevación en alemania oriental de 1953",
+    "es:title:revolución húngara de 1956",
+    "es:title:imre nagy",
+    "es:title:guerra del sinaí",
+    "es:title:conferencia de ginebra",
+    "es:title:coexistencia pacífica",
+    "es:title:incidente del u-2",
+    "es:title:crisis de berlín de 1961",
+    "es:title:muro de berlín",
+    "es:title:frontera interalemana",
+    "es:title:punto de control charlie",
+    "es:title:walter ulbricht",
+    "es:title:john f. kennedy",
+    "es:title:ich bin ein berliner",
+    "es:title:revolución cubana",
+    "es:title:fidel castro",
+    "es:title:che guevara",
+    "es:title:invasión de bahía de cochinos",
+    "es:title:crisis de los misiles de cuba",
+    "es:title:teléfono rojo",
+    "es:title:ruptura sino-soviética",
+    "es:title:carrera armamentista nuclear",
+    "es:title:arma nuclear",
+    "es:title:proyecto manhattan",
+    "es:title:programa soviético de armas nucleares",
+    "es:title:ígor kurchátov",
+    "es:title:arma termonuclear",
+    "es:title:bomba del zar",
+    "es:title:castle bravo",
+    "es:title:andréi sájarov",
+    "es:title:robert oppenheimer",
+    "es:title:destrucción mutua asegurada",
+    "es:title:teoría de la disuasión",
+    "es:title:tríada nuclear",
+    "es:title:misil balístico intercontinental",
+    "es:title:submarino de misiles balísticos",
+    "es:title:boeing b-52 stratofortress",
+    "es:title:túpolev tu-95",
+    "es:title:lockheed u-2",
+    "es:title:comando aéreo estratégico",
+    "es:title:refugio nuclear",
+    "es:title:brecha de fulda",
+    "es:title:duck and cover",
+    "es:title:reloj del apocalipsis",
+    "es:title:manifiesto russell-einstein",
+    "es:title:campaña para el desarme nuclear",
+    "es:title:tratado de prohibición parcial de ensayos nucleares",
+    "es:title:tratado de no proliferación nuclear",
+    "es:title:invierno nuclear",
+    "es:title:sputnik 1",
+    "es:title:carrera espacial",
+    "es:title:yuri gagarin",
+    "es:title:apolo 11",
+    "es:title:proyecto de pruebas apolo-soyuz",
+    "es:title:carrera armamentista",
+    "es:title:espionaje",
+    "es:title:agencia central de inteligencia",
+    "es:title:kgb",
+    "es:title:stasi",
+    "es:title:mi6",
+    "es:title:departamento central de inteligencia",
+    "es:title:agencia de seguridad nacional",
+    "es:title:allen dulles",
+    "es:title:kim philby",
+    "es:title:los cinco de cambridge",
+    "es:title:klaus fuchs",
+    "es:title:rudolf abel",
+    "es:title:oleg penkovski",
+    "es:title:oleg gordievski",
+    "es:title:aldrich ames",
+    "es:title:markus wolf",
+    "es:title:günter guillaume",
+    "es:title:túnel de berlín",
+    "es:title:puente glienicke",
+    "es:title:francis gary powers",
+    "es:title:operación gladio",
+    "es:title:radio free europe/radio liberty",
+    "es:title:voz de américa",
+    "es:title:emisora de números",
+    "es:title:golpe de estado en irán de 1953",
+    "es:title:golpe de estado en guatemala de 1954",
+    "es:title:guerra psicológica",
+    "es:title:guerra de vietnam",
+    "es:title:ho chi minh",
+    "es:title:lyndon b. johnson",
+    "es:title:ofensiva del tet",
+    "es:title:primavera de praga",
+    "es:title:alexander dubček",
+    "es:title:invasión de checoslovaquia por el pacto de varsovia",
+    "es:title:doctrina brézhnev",
+    "es:title:leonid brézhnev",
+    "es:title:détente",
+    "es:title:richard nixon",
+    "es:title:henry kissinger",
+    "es:title:visita de richard nixon a la república popular china en 1972",
+    "es:title:acuerdos salt",
+    "es:title:tratado sobre misiles antibalísticos",
+    "es:title:willy brandt",
+    "es:title:ostpolitik",
+    "es:title:conferencia sobre la seguridad y la cooperación en europa",
+    "es:title:charles de gaulle",
+    "es:title:guerra de los seis días",
+    "es:title:guerra de yom kipur",
+    "es:title:golpe de estado en chile de 1973",
+    "es:title:salvador allende",
+    "es:title:plan cóndor",
+    "es:title:guerra civil angoleña",
+    "es:title:guerra de ogadén",
+    "es:title:crisis del congo",
+    "es:title:masacre en indonesia de 1965-1966",
+    "es:title:revolución de los claveles",
+    "es:title:genocidio camboyano",
+    "es:title:guerra de afganistán (1978-1989)",
+    "es:title:jimmy carter",
+    "es:title:ronald reagan",
+    "es:title:margaret thatcher",
+    "es:title:imperio del mal",
+    "es:title:iniciativa de defensa estratégica",
+    "es:title:rsd-10",
+    "es:title:pershing ii",
+    "es:title:able archer 83",
+    "es:title:incidente del equinoccio de otoño",
+    "es:title:stanislav petrov",
+    "es:title:vuelo 007 de korean air",
+    "es:title:juan pablo ii",
+    "es:title:solidaridad (polonia)",
+    "es:title:lech wałęsa",
+    "es:title:ley marcial en polonia",
+    "es:title:irán-contra",
+    "es:title:contras",
+    "es:title:mijaíl gorbachov",
+    "es:title:perestroika",
+    "es:title:glásnost",
+    "es:title:accidente de chernóbil",
+    "es:title:cumbre de reikiavik",
+    "es:title:tratado sobre fuerzas nucleares de rango intermedio",
+    "es:title:tear down this wall",
+    "es:title:pícnic paneuropeo",
+    "es:title:revoluciones de 1989",
+    "es:title:manifestaciones del lunes",
+    "es:title:caída del muro de berlín",
+    "es:title:revolución de terciopelo",
+    "es:title:václav havel",
+    "es:title:revolución rumana de 1989",
+    "es:title:reunificación alemana",
+    "es:title:helmut kohl",
+    "es:title:cumbre de malta",
+    "es:title:cadena báltica",
+    "es:title:intento de golpe de estado en la unión soviética",
+    "es:title:disolución de la unión soviética",
+    "es:title:borís yeltsin",
+    "es:title:euromisil",
+    "es:title:realismo socialista",
+    "es:title:congreso por la libertad de la cultura",
+    "es:title:aleksandr solzhenitsyn",
+    "es:title:archipiélago gulag",
+    "es:title:borís pasternak",
+    "es:title:doctor zhivago",
+    "es:title:1984 (novela)",
+    "es:title:el espía que surgió del frío",
+    "es:title:john le carré",
+    "es:title:james bond (franquicia)",
+    "es:title:dr. strangelove or: how i learned to stop worrying and love the bomb",
+    "es:title:el tercer hombre (película)",
+    "es:title:la vida de los otros",
+    "es:title:good bye, lenin!",
+    "es:title:the day after",
+    "es:title:99 luftballons",
+    "es:title:debate de cocina",
+    "es:title:campeonato mundial de ajedrez 1972",
+    "es:title:milagro sobre hielo",
+    "es:title:boicot a los juegos olímpicos de 1980",
+    "es:title:boicot a los juegos olímpicos de 1984",
+    "es:title:samizdat",
+    "es:title:palacio de la cultura y la ciencia",
+    "es:title:arquitectura estalinista",
+    "es:title:east side gallery",
+    "es:title:museo de la rda",
+    "es:title:el fin de la historia y el último hombre",
+    "es:title:nueva guerra fría"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berlinermauer.jpg",
+    "title": "Berlinermauer.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berlin_-_Checkpoint_Charlie_1963.jpg",
+    "title": "Berlin_-_Checkpoint_Charlie_1963.jpg"
+   }
+  }
+ ]
+}
