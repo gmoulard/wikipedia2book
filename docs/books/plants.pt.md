@@ -21,5 +21,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%3ANandobilo%2FLivros%2FPlantas_Medicinais_Wikipedia_C"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Anacardium_occidentale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-010.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Plantas medicinais, letra C</h4><p class="sub">Plantas e jardins: Cajueiro, Calendula officinalis, Camomila-romana, …</p><p class="note">Plantas medicinais, do cajueiro à calêndula e à canela.</p><p class="note count">38 artigos</p><p class="note"><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Nandobilo/Livros/Plantas_Medicinais_Wikipedia_C">Página de origem e autores ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FUsu%25C3%25A1rio%3ANandobilo%2FLivros%2FPlantas_Medicinais_Wikipedia_C">Abrir</a></p></div>
 </div>
 
+## Livros gerados
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fas-plantas-carnivoras.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Gerado (MCP)</span><h4>As plantas carnívoras</h4><p class="sub">Armadilhas, presas e solos pobres</p><p class="note">As plantas que capturam presas, arrumadas por tipo de armadilha: folhas que se fecham, pelos pegajosos, jarros e pequenos odres, além de plantas quase carnívoras.</p><p class="note count">46 artigos · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fpt%2Fas-plantas-carnivoras.json">Abrir</a><a class="yaml" href="catalogue/pt/as-plantas-carnivoras.yaml">YAML</a></p></div>
+</div>
+
 Fotos: Wikimedia Commons e Wikipédia; autor e licença na página de cada ficheiro. Textos dos artigos: CC BY-SA 4.0.
