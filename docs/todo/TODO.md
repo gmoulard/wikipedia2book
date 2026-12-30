@@ -43,7 +43,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 ## 1. Nouvelles fonctionnalités
 
 - [~] **[TODO-30dec26-00:25-511](item/TODO-30dec26-00h25-511.md)**: Livre « La Corse » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-450](item/TODO-30dec26-00h25-450.md)**: Livre « La Normandie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-450](item/TODO-30dec26-00h25-450.md)**: Livre « La Normandie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-337](item/TODO-30dec26-00h25-337.md)**: Livre « L'Alsace » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-163](item/TODO-30dec26-00h25-163.md)**: Livre « Le Pays basque » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-159](item/TODO-30dec26-00h25-159.md)**: Livre « La Savoie et le Mont-Blanc » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.

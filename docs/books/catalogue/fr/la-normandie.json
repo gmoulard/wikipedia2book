@@ -1,0 +1,2203 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-normandie",
+   "name": "La Normandie",
+   "book_title": "La Normandie",
+   "book_subtitle": "Bocage, côtes et patrimoine",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Des falaises d'Étretat au Mont-Saint-Michel. Le bocage, Guillaume le Conquérant, la tapisserie de Bayeux, le Débarquement, Monet, Flaubert, le cheval percheron et le camembert.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la Normandie : ses campagnes, ses côtes, son histoire et son patrimoine. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un pays, une ville, un duc, une bataille, un monument, une personne, une œuvre ou un produit liés à la région.\n\nHuit chapitres se suivent. Les deux premiers vont du bocage normand au pays de Caux, puis de Rouen à Honfleur et Granville. Le troisième raconte le duché, de Rollon à Guillaume le Conquérant et à ses héritiers. Le quatrième va de Jeanne d'Arc au Débarquement de 1944 et au Havre reconstruit. Le cinquième visite le Mont-Saint-Michel, les cathédrales et les abbayes. Le sixième réunit Monet, Flaubert, Maupassant et d'autres artistes. Les deux derniers parlent de la langue, des chevaux, de la dentelle, puis des fromages, du cidre et du calvados.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la plage et la falaise d'Étretat, et la dernière page la place de Beuvron-en-Auge. La conclusion est « Paysage normand » d'André Lemoyne, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup de communes et de personnes manquent.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Paysage normand — André Lemoyne\n\nJ’aime à suivre le bord des petites rivières\nQui cheminent sans bruit dans les bas-fonds herbeux.\nA leur fil d’argent clair viennent boire les bœufs,\nEt tournoyer le vol des jaunes lavandières.\n\nJ’en sais qui passent loin des grands fleuves bourbeux,\nDiaphanes miroirs des plantes printanières,\nEt les reines des prés s’y penchent les premières\nEn écoutant jaser cinq ou six flots verbeux.\nMa petite rivière a la mer pour voisine :\nPlus d’un martin-pêcheur vêtu d’algue marine\nCoupe, sans y songer, le vol du goëland ;\n\nEt parfois, ébloui de l’immensité bleue,\nL’oiseau dépaysé, d’un brusque tour de queue,\nVers les saules remonte et va tout droit filant.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Paysage_normand",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normandie",
+     "selected": true
+    },
+    {
+     "title": "Normandie (région administrative)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normandie_%28r%C3%A9gion_administrative%29",
+     "selected": true
+    },
+    {
+     "title": "Calvados (département)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calvados_%28d%C3%A9partement%29",
+     "selected": true
+    },
+    {
+     "title": "Eure (département)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eure_%28d%C3%A9partement%29",
+     "selected": true
+    },
+    {
+     "title": "Manche (département)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manche_%28d%C3%A9partement%29",
+     "selected": true
+    },
+    {
+     "title": "Orne (département)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orne_%28d%C3%A9partement%29",
+     "selected": true
+    },
+    {
+     "title": "Seine-Maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seine-Maritime",
+     "selected": true
+    },
+    {
+     "title": "Cotentin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotentin",
+     "selected": true
+    },
+    {
+     "title": "Pays de Caux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pays_de_Caux",
+     "selected": true
+    },
+    {
+     "title": "Pays de Bray",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pays_de_Bray",
+     "selected": true
+    },
+    {
+     "title": "Pays d'Auge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pays_d%27Auge",
+     "selected": true
+    },
+    {
+     "title": "Perche (province)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perche_%28province%29",
+     "selected": true
+    },
+    {
+     "title": "Bessin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bessin",
+     "selected": true
+    },
+    {
+     "title": "La Hague",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Hague",
+     "selected": true
+    },
+    {
+     "title": "Suisse normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Suisse_normande",
+     "selected": true
+    },
+    {
+     "title": "Seine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seine",
+     "selected": true
+    },
+    {
+     "title": "Touques (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touques_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Baie de Seine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baie_de_Seine",
+     "selected": true
+    },
+    {
+     "title": "Baie du Mont-Saint-Michel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baie_du_Mont-Saint-Michel",
+     "selected": true
+    },
+    {
+     "title": "Côte d'Albâtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4te_d%27Alb%C3%A2tre",
+     "selected": true
+    },
+    {
+     "title": "Côte Fleurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4te_Fleurie",
+     "selected": true
+    },
+    {
+     "title": "Raz Blanchard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raz_Blanchard",
+     "selected": true
+    },
+    {
+     "title": "Îles Chausey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Chausey",
+     "selected": true
+    },
+    {
+     "title": "Tatihou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tatihou",
+     "selected": true
+    },
+    {
+     "title": "Tombelaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombelaine",
+     "selected": true
+    },
+    {
+     "title": "Massif armoricain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massif_armoricain",
+     "selected": true
+    },
+    {
+     "title": "Bocage normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bocage_normand",
+     "selected": true
+    },
+    {
+     "title": "Site d'Étretat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Site_d%27%C3%89tretat",
+     "selected": true
+    },
+    {
+     "title": "Nez de Jobourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nez_de_Jobourg",
+     "selected": true
+    },
+    {
+     "title": "Parc naturel régional des Marais du Cotentin et du Bessin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_des_Marais_du_Cotentin_et_du_Bessin",
+     "selected": true
+    },
+    {
+     "title": "Parc naturel régional des Boucles de la Seine normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional_des_Boucles_de_la_Seine_normande",
+     "selected": true
+    },
+    {
+     "title": "Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rouen",
+     "selected": true
+    },
+    {
+     "title": "Caen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caen",
+     "selected": true
+    },
+    {
+     "title": "Le Havre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Havre",
+     "selected": true
+    },
+    {
+     "title": "Cherbourg-en-Cotentin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cherbourg-en-Cotentin",
+     "selected": true
+    },
+    {
+     "title": "Évreux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89vreux",
+     "selected": true
+    },
+    {
+     "title": "Dieppe (Seine-Maritime)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dieppe_%28Seine-Maritime%29",
+     "selected": true
+    },
+    {
+     "title": "Alençon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alen%C3%A7on",
+     "selected": true
+    },
+    {
+     "title": "Lisieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lisieux",
+     "selected": true
+    },
+    {
+     "title": "Bayeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bayeux",
+     "selected": true
+    },
+    {
+     "title": "Saint-Lô",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-L%C3%B4",
+     "selected": true
+    },
+    {
+     "title": "Honfleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honfleur",
+     "selected": true
+    },
+    {
+     "title": "Deauville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deauville",
+     "selected": true
+    },
+    {
+     "title": "Trouville-sur-Mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouville-sur-Mer",
+     "selected": true
+    },
+    {
+     "title": "Cabourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabourg",
+     "selected": true
+    },
+    {
+     "title": "Étretat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tretat",
+     "selected": true
+    },
+    {
+     "title": "Fécamp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9camp",
+     "selected": true
+    },
+    {
+     "title": "Granville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Granville",
+     "selected": true
+    },
+    {
+     "title": "Avranches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avranches",
+     "selected": true
+    },
+    {
+     "title": "Coutances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coutances",
+     "selected": true
+    },
+    {
+     "title": "Barfleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barfleur",
+     "selected": true
+    },
+    {
+     "title": "Saint-Vaast-la-Hougue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Vaast-la-Hougue",
+     "selected": true
+    },
+    {
+     "title": "Falaise (Calvados)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falaise_%28Calvados%29",
+     "selected": true
+    },
+    {
+     "title": "Vernon (Eure)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vernon_%28Eure%29",
+     "selected": true
+    },
+    {
+     "title": "Giverny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giverny",
+     "selected": true
+    },
+    {
+     "title": "Les Andelys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Andelys",
+     "selected": true
+    },
+    {
+     "title": "Carentan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carentan",
+     "selected": true
+    },
+    {
+     "title": "Arromanches-les-Bains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arromanches-les-Bains",
+     "selected": true
+    },
+    {
+     "title": "Beuvron-en-Auge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beuvron-en-Auge",
+     "selected": true
+    },
+    {
+     "title": "Veules-les-Roses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veules-les-Roses",
+     "selected": true
+    },
+    {
+     "title": "Villedieu-les-Poêles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villedieu-les-Po%C3%AAles",
+     "selected": true
+    },
+    {
+     "title": "Camembert (Orne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camembert_%28Orne%29",
+     "selected": true
+    },
+    {
+     "title": "Sainte-Mère-Église",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sainte-M%C3%A8re-%C3%89glise",
+     "selected": true
+    },
+    {
+     "title": "Traité de Saint-Clair-sur-Epte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Saint-Clair-sur-Epte",
+     "selected": true
+    },
+    {
+     "title": "Vikings",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vikings",
+     "selected": true
+    },
+    {
+     "title": "Rollon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rollon",
+     "selected": true
+    },
+    {
+     "title": "Normands",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normands",
+     "selected": true
+    },
+    {
+     "title": "Duché de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duch%C3%A9_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Liste des ducs de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liste_des_ducs_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Ier de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Ier_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Guillaume le Conquérant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_le_Conqu%C3%A9rant",
+     "selected": true
+    },
+    {
+     "title": "Odon de Bayeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odon_de_Bayeux",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Val-ès-Dunes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Val-%C3%A8s-Dunes",
+     "selected": true
+    },
+    {
+     "title": "Conquête normande de l'Angleterre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_normande_de_l%27Angleterre",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Hastings",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Hastings",
+     "selected": true
+    },
+    {
+     "title": "Tapisserie de Bayeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux",
+     "selected": true
+    },
+    {
+     "title": "Robert Courteheuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Courteheuse",
+     "selected": true
+    },
+    {
+     "title": "Henri Ier (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Ier_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Blanche-Nef",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche-Nef",
+     "selected": true
+    },
+    {
+     "title": "Mathilde l'Emperesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mathilde_l%27Emperesse",
+     "selected": true
+    },
+    {
+     "title": "Henri II (roi d'Angleterre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_II_%28roi_d%27Angleterre%29",
+     "selected": true
+    },
+    {
+     "title": "Richard Cœur de Lion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_C%C5%93ur_de_Lion",
+     "selected": true
+    },
+    {
+     "title": "Jean sans Terre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_sans_Terre",
+     "selected": true
+    },
+    {
+     "title": "Château-Gaillard (Les Andelys)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau-Gaillard_%28Les_Andelys%29",
+     "selected": true
+    },
+    {
+     "title": "Conquête normande de l'Italie du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conqu%C3%AAte_normande_de_l%27Italie_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Robert Guiscard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Guiscard",
+     "selected": true
+    },
+    {
+     "title": "Maison de Hauteville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_de_Hauteville",
+     "selected": true
+    },
+    {
+     "title": "Échiquier de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chiquier_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Coutume de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coutume_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Clameur de haro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clameur_de_haro",
+     "selected": true
+    },
+    {
+     "title": "Îles Anglo-Normandes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Anglo-Normandes",
+     "selected": true
+    },
+    {
+     "title": "Wace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wace",
+     "selected": true
+    },
+    {
+     "title": "Roman de Rou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roman_de_Rou",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Siège de Rouen (1418-1419)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Rouen_%281418-1419%29",
+     "selected": true
+    },
+    {
+     "title": "Jeanne d'Arc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc",
+     "selected": true
+    },
+    {
+     "title": "Jean de Béthencourt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_B%C3%A9thencourt",
+     "selected": true
+    },
+    {
+     "title": "Jacques Cartier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier",
+     "selected": true
+    },
+    {
+     "title": "Jehan Ango",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jehan_Ango",
+     "selected": true
+    },
+    {
+     "title": "Samuel de Champlain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_de_Champlain",
+     "selected": true
+    },
+    {
+     "title": "Révolte des Nu-pieds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_des_Nu-pieds",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Hougue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Hougue",
+     "selected": true
+    },
+    {
+     "title": "Charlotte Corday",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charlotte_Corday",
+     "selected": true
+    },
+    {
+     "title": "La Cité de la Mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cit%C3%A9_de_la_Mer",
+     "selected": true
+    },
+    {
+     "title": "Raid de Dieppe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raid_de_Dieppe",
+     "selected": true
+    },
+    {
+     "title": "Mur de l'Atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mur_de_l%27Atlantique",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Débarquement de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Omaha Beach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omaha_Beach",
+     "selected": true
+    },
+    {
+     "title": "Utah Beach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Utah_Beach",
+     "selected": true
+    },
+    {
+     "title": "Gold Beach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gold_Beach",
+     "selected": true
+    },
+    {
+     "title": "Juno Beach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juno_Beach",
+     "selected": true
+    },
+    {
+     "title": "Sword Beach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sword_Beach",
+     "selected": true
+    },
+    {
+     "title": "Pointe du Hoc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pointe_du_Hoc",
+     "selected": true
+    },
+    {
+     "title": "Pegasus Bridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pegasus_Bridge",
+     "selected": true
+    },
+    {
+     "title": "Port Mulberry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Port_Mulberry",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Caen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Caen",
+     "selected": true
+    },
+    {
+     "title": "Opération Cobra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Cobra",
+     "selected": true
+    },
+    {
+     "title": "Poche de Falaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poche_de_Falaise",
+     "selected": true
+    },
+    {
+     "title": "Batterie d'artillerie de Longues-sur-Mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batterie_d%27artillerie_de_Longues-sur-Mer",
+     "selected": true
+    },
+    {
+     "title": "Cimetière américain de Colleville-sur-Mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_am%C3%A9ricain_de_Colleville-sur-Mer",
+     "selected": true
+    },
+    {
+     "title": "Mémorial de Caen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9morial_de_Caen",
+     "selected": true
+    },
+    {
+     "title": "Tour Jeanne-d'Arc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tour_Jeanne-d%27Arc",
+     "selected": true
+    },
+    {
+     "title": "Parlement de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parlement_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Chouannerie normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouannerie_normande",
+     "selected": true
+    },
+    {
+     "title": "Centre-ville reconstruit du Havre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre-ville_reconstruit_du_Havre",
+     "selected": true
+    },
+    {
+     "title": "Normandie (paquebot)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normandie_%28paquebot%29",
+     "selected": true
+    },
+    {
+     "title": "Le Mont-Saint-Michel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel",
+     "selected": true
+    },
+    {
+     "title": "Abbaye du Mont-Saint-Michel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_du_Mont-Saint-Michel",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Rouen",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Saint-Ouen de Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Ouen_de_Rouen",
+     "selected": true
+    },
+    {
+     "title": "Gros-Horloge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gros-Horloge",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Bayeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Bayeux",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Coutances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Coutances",
+     "selected": true
+    },
+    {
+     "title": "Basilique Sainte-Thérèse de Lisieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Sainte-Th%C3%A9r%C3%A8se_de_Lisieux",
+     "selected": true
+    },
+    {
+     "title": "Abbaye aux Hommes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_aux_Hommes",
+     "selected": true
+    },
+    {
+     "title": "Abbaye aux Dames de Caen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_aux_Dames_de_Caen",
+     "selected": true
+    },
+    {
+     "title": "Château de Caen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Caen",
+     "selected": true
+    },
+    {
+     "title": "Abbaye de Jumièges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Jumi%C3%A8ges",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Saint-Wandrille de Fontenelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Wandrille_de_Fontenelle",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Notre-Dame du Bec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Notre-Dame_du_Bec",
+     "selected": true
+    },
+    {
+     "title": "Abbaye Saint-Georges de Boscherville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Georges_de_Boscherville",
+     "selected": true
+    },
+    {
+     "title": "Abbaye de la Trinité de Fécamp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abbaye_de_la_Trinit%C3%A9_de_F%C3%A9camp",
+     "selected": true
+    },
+    {
+     "title": "Château d'Eu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Eu",
+     "selected": true
+    },
+    {
+     "title": "Château de Balleroy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Balleroy",
+     "selected": true
+    },
+    {
+     "title": "Haras national du Pin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haras_national_du_Pin",
+     "selected": true
+    },
+    {
+     "title": "Architecture romane normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_romane_normande",
+     "selected": true
+    },
+    {
+     "title": "Auguste Perret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Perret",
+     "selected": true
+    },
+    {
+     "title": "Église Saint-Joseph du Havre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Joseph_du_Havre",
+     "selected": true
+    },
+    {
+     "title": "Pont de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Phare de Gatteville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phare_de_Gatteville",
+     "selected": true
+    },
+    {
+     "title": "Musée des Beaux-Arts de Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux-Arts_de_Rouen",
+     "selected": true
+    },
+    {
+     "title": "Chaumière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaumi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Manoir de Coupesarte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manoir_de_Coupesarte",
+     "selected": true
+    },
+    {
+     "title": "Château de Crèvecœur-en-Auge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Cr%C3%A8vec%C5%93ur-en-Auge",
+     "selected": true
+    },
+    {
+     "title": "Aître Saint-Maclou (Rouen)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%AEtre_Saint-Maclou_%28Rouen%29",
+     "selected": true
+    },
+    {
+     "title": "Claude Monet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Monet",
+     "selected": true
+    },
+    {
+     "title": "Eugène Boudin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Boudin",
+     "selected": true
+    },
+    {
+     "title": "Impressionnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impressionnisme",
+     "selected": true
+    },
+    {
+     "title": "Impression, Soleil levant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impression%2C_Soleil_levant",
+     "selected": true
+    },
+    {
+     "title": "Les Nymphéas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as",
+     "selected": true
+    },
+    {
+     "title": "Série des Cathédrales de Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rie_des_Cath%C3%A9drales_de_Rouen",
+     "selected": true
+    },
+    {
+     "title": "Maison et jardins de Claude-Monet - Giverny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_et_jardins_de_Claude-Monet_-_Giverny",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Poussin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Poussin",
+     "selected": true
+    },
+    {
+     "title": "Jean-François Millet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Millet",
+     "selected": true
+    },
+    {
+     "title": "Raoul Dufy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raoul_Dufy",
+     "selected": true
+    },
+    {
+     "title": "École de Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_de_Rouen",
+     "selected": true
+    },
+    {
+     "title": "Pierre Corneille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Corneille",
+     "selected": true
+    },
+    {
+     "title": "Gustave Flaubert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Flaubert",
+     "selected": true
+    },
+    {
+     "title": "Madame Bovary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_Bovary",
+     "selected": true
+    },
+    {
+     "title": "Guy de Maupassant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guy_de_Maupassant",
+     "selected": true
+    },
+    {
+     "title": "Jules Barbey d'Aurevilly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Barbey_d%27Aurevilly",
+     "selected": true
+    },
+    {
+     "title": "Alexis de Tocqueville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexis_de_Tocqueville",
+     "selected": true
+    },
+    {
+     "title": "Maurice Leblanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Leblanc",
+     "selected": true
+    },
+    {
+     "title": "Arsène Lupin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ars%C3%A8ne_Lupin",
+     "selected": true
+    },
+    {
+     "title": "L'Aiguille creuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aiguille_creuse",
+     "selected": true
+    },
+    {
+     "title": "Marcel Proust",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcel_Proust",
+     "selected": true
+    },
+    {
+     "title": "À la recherche du temps perdu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%80_la_recherche_du_temps_perdu",
+     "selected": true
+    },
+    {
+     "title": "Lucie Delarue-Mardrus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucie_Delarue-Mardrus",
+     "selected": true
+    },
+    {
+     "title": "Jacques Prévert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Pr%C3%A9vert",
+     "selected": true
+    },
+    {
+     "title": "Annie Ernaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annie_Ernaux",
+     "selected": true
+    },
+    {
+     "title": "Victor Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Léopoldine Hugo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9opoldine_Hugo",
+     "selected": true
+    },
+    {
+     "title": "Villequier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villequier",
+     "selected": true
+    },
+    {
+     "title": "André Gide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Gide",
+     "selected": true
+    },
+    {
+     "title": "Erik Satie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erik_Satie",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Simon de Laplace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Simon_de_Laplace",
+     "selected": true
+    },
+    {
+     "title": "Christian Dior",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Dior",
+     "selected": true
+    },
+    {
+     "title": "Bourvil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bourvil",
+     "selected": true
+    },
+    {
+     "title": "Les Parapluies de Cherbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Parapluies_de_Cherbourg",
+     "selected": true
+    },
+    {
+     "title": "Festival du cinéma américain de Deauville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_du_cin%C3%A9ma_am%C3%A9ricain_de_Deauville",
+     "selected": true
+    },
+    {
+     "title": "Ferme Saint-Siméon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferme_Saint-Sim%C3%A9on",
+     "selected": true
+    },
+    {
+     "title": "Festival Normandie impressionniste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_Normandie_impressionniste",
+     "selected": true
+    },
+    {
+     "title": "Maisons Satie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maisons_Satie",
+     "selected": true
+    },
+    {
+     "title": "Normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normand",
+     "selected": true
+    },
+    {
+     "title": "Cauchois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cauchois",
+     "selected": true
+    },
+    {
+     "title": "Cotentinais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotentinais",
+     "selected": true
+    },
+    {
+     "title": "Anglo-normand (langue)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anglo-normand_%28langue%29",
+     "selected": true
+    },
+    {
+     "title": "Jersiais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jersiais",
+     "selected": true
+    },
+    {
+     "title": "Toponymie normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toponymie_normande",
+     "selected": true
+    },
+    {
+     "title": "Ma Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Robert le Diable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_le_Diable",
+     "selected": true
+    },
+    {
+     "title": "Cob normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cob_normand",
+     "selected": true
+    },
+    {
+     "title": "Percheron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Percheron",
+     "selected": true
+    },
+    {
+     "title": "Âne du Cotentin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ne_du_Cotentin",
+     "selected": true
+    },
+    {
+     "title": "Normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normande",
+     "selected": true
+    },
+    {
+     "title": "Crèvecœur (poule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8vec%C5%93ur_%28poule%29",
+     "selected": true
+    },
+    {
+     "title": "Dentelle de Bayeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dentelle_de_Bayeux",
+     "selected": true
+    },
+    {
+     "title": "Dentelle d'Alençon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dentelle_d%27Alen%C3%A7on",
+     "selected": true
+    },
+    {
+     "title": "Faïence de Rouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fa%C3%AFence_de_Rouen",
+     "selected": true
+    },
+    {
+     "title": "Le Havre Athletic Club (football)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Havre_Athletic_Club_%28football%29",
+     "selected": true
+    },
+    {
+     "title": "Drapeau normand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_normand",
+     "selected": true
+    },
+    {
+     "title": "Alfred Rossel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Rossel",
+     "selected": true
+    },
+    {
+     "title": "Camembert (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camembert_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Livarot (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Livarot_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Pont-l'évêque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont-l%27%C3%A9v%C3%AAque",
+     "selected": true
+    },
+    {
+     "title": "Neufchâtel (fromage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Neufch%C3%A2tel_%28fromage%29",
+     "selected": true
+    },
+    {
+     "title": "Marie Harel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Harel",
+     "selected": true
+    },
+    {
+     "title": "Teurgoule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teurgoule",
+     "selected": true
+    },
+    {
+     "title": "Calvados (eau-de-vie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calvados_%28eau-de-vie%29",
+     "selected": true
+    },
+    {
+     "title": "Bénédictine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9n%C3%A9dictine",
+     "selected": true
+    },
+    {
+     "title": "Pomme à cidre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_%C3%A0_cidre",
+     "selected": true
+    },
+    {
+     "title": "Tripes à la mode de Caen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tripes_%C3%A0_la_mode_de_Caen",
+     "selected": true
+    },
+    {
+     "title": "Canard au sang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canard_au_sang",
+     "selected": true
+    },
+    {
+     "title": "Viande d'agneau de prés salés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viande_d%27agneau_de_pr%C3%A9s_sal%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Omelette de la mère Poulard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omelette_de_la_m%C3%A8re_Poulard",
+     "selected": true
+    },
+    {
+     "title": "Tarte normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarte_normande",
+     "selected": true
+    },
+    {
+     "title": "Cuisine normande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_normande",
+     "selected": true
+    },
+    {
+     "title": "Beurre d'Isigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beurre_d%27Isigny",
+     "selected": true
+    },
+    {
+     "title": "Pommeau de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pommeau_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Poiré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poir%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cidre de Normandie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cidre_de_Normandie",
+     "selected": true
+    },
+    {
+     "title": "Marmite dieppoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marmite_dieppoise",
+     "selected": true
+    },
+    {
+     "title": "Sucre de pomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sucre_de_pomme",
+     "selected": true
+    },
+    {
+     "title": "Fallue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fallue",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Pays, bocage et côtes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:normandie",
+      "fr:title:normandie (région administrative)",
+      "fr:title:calvados (département)",
+      "fr:title:eure (département)",
+      "fr:title:manche (département)",
+      "fr:title:orne (département)",
+      "fr:title:seine-maritime",
+      "fr:title:cotentin",
+      "fr:title:pays de caux",
+      "fr:title:pays de bray",
+      "fr:title:pays d'auge",
+      "fr:title:perche (province)",
+      "fr:title:bessin",
+      "fr:title:la hague",
+      "fr:title:suisse normande",
+      "fr:title:seine",
+      "fr:title:touques (fleuve)",
+      "fr:title:baie de seine",
+      "fr:title:baie du mont-saint-michel",
+      "fr:title:côte d'albâtre",
+      "fr:title:côte fleurie",
+      "fr:title:raz blanchard",
+      "fr:title:îles chausey",
+      "fr:title:tatihou",
+      "fr:title:tombelaine",
+      "fr:title:massif armoricain",
+      "fr:title:bocage normand",
+      "fr:title:site d'étretat",
+      "fr:title:nez de jobourg",
+      "fr:title:parc naturel régional des marais du cotentin et du bessin",
+      "fr:title:parc naturel régional des boucles de la seine normande"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes, ports et villages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rouen",
+      "fr:title:caen",
+      "fr:title:le havre",
+      "fr:title:cherbourg-en-cotentin",
+      "fr:title:évreux",
+      "fr:title:dieppe (seine-maritime)",
+      "fr:title:alençon",
+      "fr:title:lisieux",
+      "fr:title:bayeux",
+      "fr:title:saint-lô",
+      "fr:title:honfleur",
+      "fr:title:deauville",
+      "fr:title:trouville-sur-mer",
+      "fr:title:cabourg",
+      "fr:title:étretat",
+      "fr:title:fécamp",
+      "fr:title:granville",
+      "fr:title:avranches",
+      "fr:title:coutances",
+      "fr:title:barfleur",
+      "fr:title:saint-vaast-la-hougue",
+      "fr:title:falaise (calvados)",
+      "fr:title:vernon (eure)",
+      "fr:title:giverny",
+      "fr:title:les andelys",
+      "fr:title:carentan",
+      "fr:title:arromanches-les-bains",
+      "fr:title:beuvron-en-auge",
+      "fr:title:veules-les-roses",
+      "fr:title:villedieu-les-poêles",
+      "fr:title:camembert (orne)",
+      "fr:title:sainte-mère-église"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le duché et ses conquêtes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:traité de saint-clair-sur-epte",
+      "fr:title:vikings",
+      "fr:title:rollon",
+      "fr:title:normands",
+      "fr:title:duché de normandie",
+      "fr:title:liste des ducs de normandie",
+      "fr:title:guillaume ier de normandie",
+      "fr:title:guillaume le conquérant",
+      "fr:title:odon de bayeux",
+      "fr:title:bataille de val-ès-dunes",
+      "fr:title:conquête normande de l'angleterre",
+      "fr:title:bataille d'hastings",
+      "fr:title:tapisserie de bayeux",
+      "fr:title:robert courteheuse",
+      "fr:title:henri ier (roi d'angleterre)",
+      "fr:title:blanche-nef",
+      "fr:title:mathilde l'emperesse",
+      "fr:title:henri ii (roi d'angleterre)",
+      "fr:title:richard cœur de lion",
+      "fr:title:jean sans terre",
+      "fr:title:château-gaillard (les andelys)",
+      "fr:title:conquête normande de l'italie du sud",
+      "fr:title:robert guiscard",
+      "fr:title:maison de hauteville",
+      "fr:title:échiquier de normandie",
+      "fr:title:coutume de normandie",
+      "fr:title:clameur de haro",
+      "fr:title:îles anglo-normandes",
+      "fr:title:wace",
+      "fr:title:roman de rou",
+      "fr:title:histoire de la normandie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "De Jeanne d'Arc au Débarquement",
+     "level": 1,
+     "article_keys": [
+      "fr:title:siège de rouen (1418-1419)",
+      "fr:title:jeanne d'arc",
+      "fr:title:jean de béthencourt",
+      "fr:title:jacques cartier",
+      "fr:title:jehan ango",
+      "fr:title:samuel de champlain",
+      "fr:title:révolte des nu-pieds",
+      "fr:title:bataille de la hougue",
+      "fr:title:charlotte corday",
+      "fr:title:la cité de la mer",
+      "fr:title:raid de dieppe",
+      "fr:title:mur de l'atlantique",
+      "fr:title:bataille de normandie",
+      "fr:title:débarquement de normandie",
+      "fr:title:omaha beach",
+      "fr:title:utah beach",
+      "fr:title:gold beach",
+      "fr:title:juno beach",
+      "fr:title:sword beach",
+      "fr:title:pointe du hoc",
+      "fr:title:pegasus bridge",
+      "fr:title:port mulberry",
+      "fr:title:bataille de caen",
+      "fr:title:opération cobra",
+      "fr:title:poche de falaise",
+      "fr:title:batterie d'artillerie de longues-sur-mer",
+      "fr:title:cimetière américain de colleville-sur-mer",
+      "fr:title:mémorial de caen",
+      "fr:title:tour jeanne-d'arc",
+      "fr:title:parlement de normandie",
+      "fr:title:chouannerie normande",
+      "fr:title:centre-ville reconstruit du havre",
+      "fr:title:normandie (paquebot)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Abbayes, cathédrales et châteaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:le mont-saint-michel",
+      "fr:title:abbaye du mont-saint-michel",
+      "fr:title:cathédrale notre-dame de rouen",
+      "fr:title:abbaye saint-ouen de rouen",
+      "fr:title:gros-horloge",
+      "fr:title:cathédrale notre-dame de bayeux",
+      "fr:title:cathédrale notre-dame de coutances",
+      "fr:title:basilique sainte-thérèse de lisieux",
+      "fr:title:abbaye aux hommes",
+      "fr:title:abbaye aux dames de caen",
+      "fr:title:château de caen",
+      "fr:title:abbaye de jumièges",
+      "fr:title:abbaye saint-wandrille de fontenelle",
+      "fr:title:abbaye notre-dame du bec",
+      "fr:title:abbaye saint-georges de boscherville",
+      "fr:title:abbaye de la trinité de fécamp",
+      "fr:title:château d'eu",
+      "fr:title:château de balleroy",
+      "fr:title:haras national du pin",
+      "fr:title:architecture romane normande",
+      "fr:title:auguste perret",
+      "fr:title:église saint-joseph du havre",
+      "fr:title:pont de normandie",
+      "fr:title:phare de gatteville",
+      "fr:title:musée des beaux-arts de rouen",
+      "fr:title:chaumière",
+      "fr:title:manoir de coupesarte",
+      "fr:title:château de crèvecœur-en-auge",
+      "fr:title:aître saint-maclou (rouen)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Peintres, écrivains et musiciens",
+     "level": 1,
+     "article_keys": [
+      "fr:title:claude monet",
+      "fr:title:eugène boudin",
+      "fr:title:impressionnisme",
+      "fr:title:impression, soleil levant",
+      "fr:title:les nymphéas",
+      "fr:title:série des cathédrales de rouen",
+      "fr:title:maison et jardins de claude-monet - giverny",
+      "fr:title:nicolas poussin",
+      "fr:title:jean-françois millet",
+      "fr:title:raoul dufy",
+      "fr:title:école de rouen",
+      "fr:title:pierre corneille",
+      "fr:title:gustave flaubert",
+      "fr:title:madame bovary",
+      "fr:title:guy de maupassant",
+      "fr:title:jules barbey d'aurevilly",
+      "fr:title:alexis de tocqueville",
+      "fr:title:maurice leblanc",
+      "fr:title:arsène lupin",
+      "fr:title:l'aiguille creuse",
+      "fr:title:marcel proust",
+      "fr:title:à la recherche du temps perdu",
+      "fr:title:lucie delarue-mardrus",
+      "fr:title:jacques prévert",
+      "fr:title:annie ernaux",
+      "fr:title:victor hugo",
+      "fr:title:léopoldine hugo",
+      "fr:title:villequier",
+      "fr:title:andré gide",
+      "fr:title:erik satie",
+      "fr:title:pierre-simon de laplace",
+      "fr:title:christian dior",
+      "fr:title:bourvil",
+      "fr:title:les parapluies de cherbourg",
+      "fr:title:festival du cinéma américain de deauville",
+      "fr:title:ferme saint-siméon",
+      "fr:title:festival normandie impressionniste",
+      "fr:title:maisons satie"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Langue, élevage et savoir-faire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:normand",
+      "fr:title:cauchois",
+      "fr:title:cotentinais",
+      "fr:title:anglo-normand (langue)",
+      "fr:title:jersiais",
+      "fr:title:toponymie normande",
+      "fr:title:ma normandie",
+      "fr:title:robert le diable",
+      "fr:title:cob normand",
+      "fr:title:percheron",
+      "fr:title:âne du cotentin",
+      "fr:title:normande",
+      "fr:title:crèvecœur (poule)",
+      "fr:title:dentelle de bayeux",
+      "fr:title:dentelle d'alençon",
+      "fr:title:faïence de rouen",
+      "fr:title:le havre athletic club (football)",
+      "fr:title:drapeau normand",
+      "fr:title:alfred rossel"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "À table",
+     "level": 1,
+     "article_keys": [
+      "fr:title:camembert (fromage)",
+      "fr:title:livarot (fromage)",
+      "fr:title:pont-l'évêque",
+      "fr:title:neufchâtel (fromage)",
+      "fr:title:marie harel",
+      "fr:title:teurgoule",
+      "fr:title:calvados (eau-de-vie)",
+      "fr:title:bénédictine",
+      "fr:title:pomme à cidre",
+      "fr:title:tripes à la mode de caen",
+      "fr:title:canard au sang",
+      "fr:title:viande d'agneau de prés salés",
+      "fr:title:omelette de la mère poulard",
+      "fr:title:tarte normande",
+      "fr:title:cuisine normande",
+      "fr:title:beurre d'isigny",
+      "fr:title:pommeau de normandie",
+      "fr:title:poiré",
+      "fr:title:cidre de normandie",
+      "fr:title:marmite dieppoise",
+      "fr:title:sucre de pomme",
+      "fr:title:fallue"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:normandie",
+    "fr:title:normandie (région administrative)",
+    "fr:title:calvados (département)",
+    "fr:title:eure (département)",
+    "fr:title:manche (département)",
+    "fr:title:orne (département)",
+    "fr:title:seine-maritime",
+    "fr:title:cotentin",
+    "fr:title:pays de caux",
+    "fr:title:pays de bray",
+    "fr:title:pays d'auge",
+    "fr:title:perche (province)",
+    "fr:title:bessin",
+    "fr:title:la hague",
+    "fr:title:suisse normande",
+    "fr:title:seine",
+    "fr:title:touques (fleuve)",
+    "fr:title:baie de seine",
+    "fr:title:baie du mont-saint-michel",
+    "fr:title:côte d'albâtre",
+    "fr:title:côte fleurie",
+    "fr:title:raz blanchard",
+    "fr:title:îles chausey",
+    "fr:title:tatihou",
+    "fr:title:tombelaine",
+    "fr:title:massif armoricain",
+    "fr:title:bocage normand",
+    "fr:title:site d'étretat",
+    "fr:title:nez de jobourg",
+    "fr:title:parc naturel régional des marais du cotentin et du bessin",
+    "fr:title:parc naturel régional des boucles de la seine normande",
+    "fr:title:rouen",
+    "fr:title:caen",
+    "fr:title:le havre",
+    "fr:title:cherbourg-en-cotentin",
+    "fr:title:évreux",
+    "fr:title:dieppe (seine-maritime)",
+    "fr:title:alençon",
+    "fr:title:lisieux",
+    "fr:title:bayeux",
+    "fr:title:saint-lô",
+    "fr:title:honfleur",
+    "fr:title:deauville",
+    "fr:title:trouville-sur-mer",
+    "fr:title:cabourg",
+    "fr:title:étretat",
+    "fr:title:fécamp",
+    "fr:title:granville",
+    "fr:title:avranches",
+    "fr:title:coutances",
+    "fr:title:barfleur",
+    "fr:title:saint-vaast-la-hougue",
+    "fr:title:falaise (calvados)",
+    "fr:title:vernon (eure)",
+    "fr:title:giverny",
+    "fr:title:les andelys",
+    "fr:title:carentan",
+    "fr:title:arromanches-les-bains",
+    "fr:title:beuvron-en-auge",
+    "fr:title:veules-les-roses",
+    "fr:title:villedieu-les-poêles",
+    "fr:title:camembert (orne)",
+    "fr:title:sainte-mère-église",
+    "fr:title:traité de saint-clair-sur-epte",
+    "fr:title:vikings",
+    "fr:title:rollon",
+    "fr:title:normands",
+    "fr:title:duché de normandie",
+    "fr:title:liste des ducs de normandie",
+    "fr:title:guillaume ier de normandie",
+    "fr:title:guillaume le conquérant",
+    "fr:title:odon de bayeux",
+    "fr:title:bataille de val-ès-dunes",
+    "fr:title:conquête normande de l'angleterre",
+    "fr:title:bataille d'hastings",
+    "fr:title:tapisserie de bayeux",
+    "fr:title:robert courteheuse",
+    "fr:title:henri ier (roi d'angleterre)",
+    "fr:title:blanche-nef",
+    "fr:title:mathilde l'emperesse",
+    "fr:title:henri ii (roi d'angleterre)",
+    "fr:title:richard cœur de lion",
+    "fr:title:jean sans terre",
+    "fr:title:château-gaillard (les andelys)",
+    "fr:title:conquête normande de l'italie du sud",
+    "fr:title:robert guiscard",
+    "fr:title:maison de hauteville",
+    "fr:title:échiquier de normandie",
+    "fr:title:coutume de normandie",
+    "fr:title:clameur de haro",
+    "fr:title:îles anglo-normandes",
+    "fr:title:wace",
+    "fr:title:roman de rou",
+    "fr:title:histoire de la normandie",
+    "fr:title:siège de rouen (1418-1419)",
+    "fr:title:jeanne d'arc",
+    "fr:title:jean de béthencourt",
+    "fr:title:jacques cartier",
+    "fr:title:jehan ango",
+    "fr:title:samuel de champlain",
+    "fr:title:révolte des nu-pieds",
+    "fr:title:bataille de la hougue",
+    "fr:title:charlotte corday",
+    "fr:title:la cité de la mer",
+    "fr:title:raid de dieppe",
+    "fr:title:mur de l'atlantique",
+    "fr:title:bataille de normandie",
+    "fr:title:débarquement de normandie",
+    "fr:title:omaha beach",
+    "fr:title:utah beach",
+    "fr:title:gold beach",
+    "fr:title:juno beach",
+    "fr:title:sword beach",
+    "fr:title:pointe du hoc",
+    "fr:title:pegasus bridge",
+    "fr:title:port mulberry",
+    "fr:title:bataille de caen",
+    "fr:title:opération cobra",
+    "fr:title:poche de falaise",
+    "fr:title:batterie d'artillerie de longues-sur-mer",
+    "fr:title:cimetière américain de colleville-sur-mer",
+    "fr:title:mémorial de caen",
+    "fr:title:tour jeanne-d'arc",
+    "fr:title:parlement de normandie",
+    "fr:title:chouannerie normande",
+    "fr:title:centre-ville reconstruit du havre",
+    "fr:title:normandie (paquebot)",
+    "fr:title:le mont-saint-michel",
+    "fr:title:abbaye du mont-saint-michel",
+    "fr:title:cathédrale notre-dame de rouen",
+    "fr:title:abbaye saint-ouen de rouen",
+    "fr:title:gros-horloge",
+    "fr:title:cathédrale notre-dame de bayeux",
+    "fr:title:cathédrale notre-dame de coutances",
+    "fr:title:basilique sainte-thérèse de lisieux",
+    "fr:title:abbaye aux hommes",
+    "fr:title:abbaye aux dames de caen",
+    "fr:title:château de caen",
+    "fr:title:abbaye de jumièges",
+    "fr:title:abbaye saint-wandrille de fontenelle",
+    "fr:title:abbaye notre-dame du bec",
+    "fr:title:abbaye saint-georges de boscherville",
+    "fr:title:abbaye de la trinité de fécamp",
+    "fr:title:château d'eu",
+    "fr:title:château de balleroy",
+    "fr:title:haras national du pin",
+    "fr:title:architecture romane normande",
+    "fr:title:auguste perret",
+    "fr:title:église saint-joseph du havre",
+    "fr:title:pont de normandie",
+    "fr:title:phare de gatteville",
+    "fr:title:musée des beaux-arts de rouen",
+    "fr:title:chaumière",
+    "fr:title:manoir de coupesarte",
+    "fr:title:château de crèvecœur-en-auge",
+    "fr:title:aître saint-maclou (rouen)",
+    "fr:title:claude monet",
+    "fr:title:eugène boudin",
+    "fr:title:impressionnisme",
+    "fr:title:impression, soleil levant",
+    "fr:title:les nymphéas",
+    "fr:title:série des cathédrales de rouen",
+    "fr:title:maison et jardins de claude-monet - giverny",
+    "fr:title:nicolas poussin",
+    "fr:title:jean-françois millet",
+    "fr:title:raoul dufy",
+    "fr:title:école de rouen",
+    "fr:title:pierre corneille",
+    "fr:title:gustave flaubert",
+    "fr:title:madame bovary",
+    "fr:title:guy de maupassant",
+    "fr:title:jules barbey d'aurevilly",
+    "fr:title:alexis de tocqueville",
+    "fr:title:maurice leblanc",
+    "fr:title:arsène lupin",
+    "fr:title:l'aiguille creuse",
+    "fr:title:marcel proust",
+    "fr:title:à la recherche du temps perdu",
+    "fr:title:lucie delarue-mardrus",
+    "fr:title:jacques prévert",
+    "fr:title:annie ernaux",
+    "fr:title:victor hugo",
+    "fr:title:léopoldine hugo",
+    "fr:title:villequier",
+    "fr:title:andré gide",
+    "fr:title:erik satie",
+    "fr:title:pierre-simon de laplace",
+    "fr:title:christian dior",
+    "fr:title:bourvil",
+    "fr:title:les parapluies de cherbourg",
+    "fr:title:festival du cinéma américain de deauville",
+    "fr:title:ferme saint-siméon",
+    "fr:title:festival normandie impressionniste",
+    "fr:title:maisons satie",
+    "fr:title:normand",
+    "fr:title:cauchois",
+    "fr:title:cotentinais",
+    "fr:title:anglo-normand (langue)",
+    "fr:title:jersiais",
+    "fr:title:toponymie normande",
+    "fr:title:ma normandie",
+    "fr:title:robert le diable",
+    "fr:title:cob normand",
+    "fr:title:percheron",
+    "fr:title:âne du cotentin",
+    "fr:title:normande",
+    "fr:title:crèvecœur (poule)",
+    "fr:title:dentelle de bayeux",
+    "fr:title:dentelle d'alençon",
+    "fr:title:faïence de rouen",
+    "fr:title:le havre athletic club (football)",
+    "fr:title:drapeau normand",
+    "fr:title:alfred rossel",
+    "fr:title:camembert (fromage)",
+    "fr:title:livarot (fromage)",
+    "fr:title:pont-l'évêque",
+    "fr:title:neufchâtel (fromage)",
+    "fr:title:marie harel",
+    "fr:title:teurgoule",
+    "fr:title:calvados (eau-de-vie)",
+    "fr:title:bénédictine",
+    "fr:title:pomme à cidre",
+    "fr:title:tripes à la mode de caen",
+    "fr:title:canard au sang",
+    "fr:title:viande d'agneau de prés salés",
+    "fr:title:omelette de la mère poulard",
+    "fr:title:tarte normande",
+    "fr:title:cuisine normande",
+    "fr:title:beurre d'isigny",
+    "fr:title:pommeau de normandie",
+    "fr:title:poiré",
+    "fr:title:cidre de normandie",
+    "fr:title:marmite dieppoise",
+    "fr:title:sucre de pomme",
+    "fr:title:fallue"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Erterat_beach.jpg",
+    "title": "Erterat_beach.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Beuvron-en-Auge_-_Vue_E.jpg",
+    "title": "Beuvron-en-Auge_-_Vue_E.jpg"
+   }
+  }
+ ]
+}
