@@ -12,7 +12,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 |-----|-------|---------|-----------|------|
 | LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [~] |
 | LOT-5 | Livres : Exploration et aventure | TODO-30dec26-00:25-573, TODO-30dec26-00:25-233, TODO-30dec26-00:25-99, TODO-30dec26-00:25-181, TODO-30dec26-00:25-636, TODO-30dec26-00:25-276, TODO-30dec26-00:25-649, TODO-30dec26-00:25-767, TODO-30dec26-00:25-532, TODO-30dec26-00:25-929, TODO-30dec26-00:25-438, TODO-30dec26-00:25-180, TODO-30dec26-00:25-898, TODO-30dec26-00:25-835, TODO-30dec26-00:25-565 | aucun | [ ] |
-| LOT-6 | Livres : Mer et navigation | TODO-30dec26-00:25-633, TODO-30dec26-00:25-988, TODO-30dec26-00:25-174, TODO-30dec26-00:25-591, TODO-30dec26-00:25-634, TODO-30dec26-00:25-569, TODO-30dec26-00:25-519, TODO-30dec26-00:25-738, TODO-30dec26-00:25-216, TODO-30dec26-00:25-652, TODO-30dec26-00:25-103, TODO-30dec26-00:25-187, TODO-30dec26-00:25-928, TODO-30dec26-00:25-719, TODO-30dec26-00:25-944 | aucun | [ ] |
+| LOT-6 | Livres : Mer et navigation | TODO-30dec26-00:25-633, TODO-30dec26-00:25-988, TODO-30dec26-00:25-174, TODO-30dec26-00:25-591, TODO-30dec26-00:25-634, TODO-30dec26-00:25-569, TODO-30dec26-00:25-519, TODO-30dec26-00:25-738, TODO-30dec26-00:25-216, TODO-30dec26-00:25-652, TODO-30dec26-00:25-103, TODO-30dec26-00:25-187, TODO-30dec26-00:25-928, TODO-30dec26-00:25-719, TODO-30dec26-00:25-944 | aucun | [~] |
 | LOT-7 | Livres : Sports | TODO-30dec26-00:25-324, TODO-30dec26-00:25-881, TODO-30dec26-00:25-200, TODO-30dec26-00:25-535, TODO-30dec26-00:25-765, TODO-30dec26-00:25-443, TODO-30dec26-00:25-985, TODO-30dec26-00:25-475, TODO-30dec26-00:25-786, TODO-30dec26-00:25-733, TODO-30dec26-00:25-29, TODO-30dec26-00:25-579, TODO-30dec26-00:25-218, TODO-30dec26-00:25-434, TODO-30dec26-00:25-20, TODO-30dec26-01:28-236, TODO-30dec26-06:16-203, TODO-30dec26-06:16-686 | aucun | [~] |
 | LOT-8 | Livres : Physique et chimie | TODO-30dec26-00:25-137, TODO-30dec26-00:25-967, TODO-30dec26-00:25-562, TODO-30dec26-00:25-196, TODO-30dec26-00:25-127, TODO-30dec26-00:25-104, TODO-30dec26-00:25-354, TODO-30dec26-00:25-517, TODO-30dec26-00:25-958, TODO-30dec26-00:25-886, TODO-30dec26-00:25-515, TODO-30dec26-00:25-281, TODO-30dec26-00:25-244, TODO-30dec26-00:25-152, TODO-30dec26-00:25-326 | aucun | [ ] |
 | LOT-9 | Livres : Terre, roches et climat | TODO-30dec26-00:25-397, TODO-30dec26-00:25-430, TODO-30dec26-00:25-102, TODO-30dec26-00:25-966, TODO-30dec26-00:25-109, TODO-30dec26-00:25-756, TODO-30dec26-00:25-776, TODO-30dec26-00:25-393, TODO-30dec26-00:25-883, TODO-30dec26-00:25-868, TODO-30dec26-00:25-908, TODO-30dec26-00:25-616, TODO-30dec26-00:25-22, TODO-30dec26-00:25-882, TODO-30dec26-00:25-972 | aucun | [ ] |
@@ -29,8 +29,11 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-20 | Livres : Loisirs et collections | TODO-30dec26-00:25-300, TODO-30dec26-00:25-362, TODO-30dec26-00:25-807, TODO-30dec26-00:25-726, TODO-30dec26-00:25-284, TODO-30dec26-00:25-422, TODO-30dec26-00:25-808, TODO-30dec26-00:25-294, TODO-30dec26-00:25-762, TODO-30dec26-00:25-134, TODO-30dec26-00:25-789, TODO-30dec26-00:25-892, TODO-30dec26-00:25-206, TODO-30dec26-00:25-646, TODO-30dec26-00:25-993 | aucun | [ ] |
 | LOT-21 | Livres : Personnages marquants | TODO-30dec26-00:25-666, TODO-30dec26-00:25-568, TODO-30dec26-00:25-474, TODO-30dec26-00:25-758, TODO-30dec26-00:25-396, TODO-30dec26-00:25-53, TODO-30dec26-00:25-273, TODO-30dec26-00:25-413, TODO-30dec26-00:25-186, TODO-30dec26-00:25-949, TODO-30dec26-00:25-188, TODO-30dec26-00:25-371, TODO-30dec26-00:25-217, TODO-30dec26-00:25-184, TODO-30dec26-00:25-207 | aucun | [ ] |
 | LOT-22 | Livres : Métiers et savoir-faire | TODO-30dec26-00:25-523, TODO-30dec26-00:25-844, TODO-30dec26-00:25-357, TODO-30dec26-00:25-999, TODO-30dec26-00:25-558, TODO-30dec26-00:25-387, TODO-30dec26-00:25-915, TODO-30dec26-00:25-873, TODO-30dec26-00:25-117, TODO-30dec26-00:25-442, TODO-30dec26-00:25-446, TODO-30dec26-00:25-667, TODO-30dec26-00:25-108, TODO-30dec26-00:25-76, TODO-30dec26-00:25-74 | aucun | [ ] |
-| LOT-23 | Livres : Aviation | TODO-30dec26-00:26-988, TODO-30dec26-00:26-858, TODO-30dec26-00:26-64 | aucun | [~] |
 | LOT-24 | Livres : Sexualité et érotisme (adultes) | TODO-30dec26-00:26-562, TODO-30dec26-00:26-316, TODO-30dec26-00:26-21 | aucun | [ ] |
+| LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] |
+| LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [ ] |
+| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [ ] |
+| LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
 
@@ -38,9 +41,9 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 
 ## 1. Nouvelles fonctionnalités
 
-- [ ] **[TODO-30dec26-00:25-511](item/TODO-30dec26-00h25-511.md)**: Livre « La Corse » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-450](item/TODO-30dec26-00h25-450.md)**: Livre « La Normandie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-337](item/TODO-30dec26-00h25-337.md)**: Livre « L'Alsace » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-511](item/TODO-30dec26-00h25-511.md)**: Livre « La Corse » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-450](item/TODO-30dec26-00h25-450.md)**: Livre « La Normandie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-337](item/TODO-30dec26-00h25-337.md)**: Livre « L'Alsace » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-163](item/TODO-30dec26-00h25-163.md)**: Livre « Le Pays basque » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-159](item/TODO-30dec26-00h25-159.md)**: Livre « La Savoie et le Mont-Blanc » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-105](item/TODO-30dec26-00h25-105.md)**: Livre « L'Islande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
@@ -75,7 +78,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-634](item/TODO-30dec26-00h25-634.md)**: Livre « Les ports de France » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-569](item/TODO-30dec26-00h25-569.md)**: Livre « La course au large » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-519](item/TODO-30dec26-00h25-519.md)**: Livre « La marine marchande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-738](item/TODO-30dec26-00h25-738.md)**: Livre « Les paquebots » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-216](item/TODO-30dec26-00h25-216.md)**: Livre « La construction navale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-652](item/TODO-30dec26-00h25-652.md)**: Livre « Les vieux gréements » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-103](item/TODO-30dec26-00h25-103.md)**: Livre « Les canaux et la navigation fluviale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
@@ -83,8 +85,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-928](item/TODO-30dec26-00h25-928.md)**: Livre « L'aviron » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-719](item/TODO-30dec26-00h25-719.md)**: Livre « Le sauvetage en mer » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-944](item/TODO-30dec26-00h25-944.md)**: Livre « L'ostréiculture et la conchyliculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-324](item/TODO-30dec26-00h25-324.md)**: Livre « Le basket-ball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-881](item/TODO-30dec26-00h25-881.md)**: Livre « Le handball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-200](item/TODO-30dec26-00h25-200.md)**: Livre « Le volley-ball » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-535](item/TODO-30dec26-00h25-535.md)**: Livre « La natation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-765](item/TODO-30dec26-00h25-765.md)**: Livre « L'athlétisme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
@@ -99,8 +99,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-434](item/TODO-30dec26-00h25-434.md)**: Livre « Le patinage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-20](item/TODO-30dec26-00h25-20.md)**: Livre « Le parapente et le vol libre » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-01:28-236](item/TODO-30dec26-01h28-236.md)**: Livre « Le skateboard » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:16-203](item/TODO-30dec26-06h16-203.md)**: Livre « Le ski » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:16-686](item/TODO-30dec26-06h16-686.md)**: Livre « Le kayak » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-137](item/TODO-30dec26-00h25-137.md)**: Livre « La physique quantique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-967](item/TODO-30dec26-00h25-967.md)**: Livre « La relativité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-562](item/TODO-30dec26-00h25-562.md)**: Livre « La chimie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
@@ -326,16 +324,39 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-108](item/TODO-30dec26-00h25-108.md)**: Livre « La vannerie et les fibres végétales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-76](item/TODO-30dec26-00h25-76.md)**: Livre « Les métiers de la justice » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-74](item/TODO-30dec26-00h25-74.md)**: Livre « Les métiers du spectacle » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:26-988](item/TODO-30dec26-00h26-988.md)**: Livre « L'aviation légère » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:26-858](item/TODO-30dec26-00h26-858.md)**: Livre « L'histoire de l'aviation » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:26-64](item/TODO-30dec26-00h26-64.md)**: Livre « Aviation et littérature » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:26-562](item/TODO-30dec26-00h26-562.md)**: Livre « La sexualité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:26-316](item/TODO-30dec26-00h26-316.md)**: Livre « Le BDSM » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:26-21](item/TODO-30dec26-00h26-21.md)**: Livre « La littérature érotique » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 
 ## 2. Améliorations possibles
 
-Tout est réalisé : voir [Actions réalisées](Todo-done.md).
+- [~] **[TODO-30dec26-06:49-182](item/TODO-30dec26-06h49-182.md)**: Plan de lecture du livre « Le kayak » en anglais, espagnol, italien et allemand, sans doublons (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-850](item/TODO-30dec26-06h49-850.md)**: Plan de lecture et doublons des livres des départements (`docs/books/france/`) et des fleuves (`docs/books/fleuves/`) (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-343](item/TODO-30dec26-06h49-343.md)**: Plan de lecture en chapitres et doublons des livres du thème « Sports et jeux » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-193](item/TODO-30dec26-06h49-193.md)**: Plan de lecture en chapitres et doublons des livres du thème « Histoire » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-504](item/TODO-30dec26-06h49-504.md)**: Plan de lecture en chapitres et doublons des livres du thème « Cuisine et boissons » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-567](item/TODO-30dec26-06h49-567.md)**: Plan de lecture en chapitres et doublons des livres du thème « Mer et eau » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-378](item/TODO-30dec26-06h49-378.md)**: Plan de lecture en chapitres et doublons des livres du thème « Régions de France » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-158](item/TODO-30dec26-06h49-158.md)**: Plan de lecture en chapitres et doublons des livres du thème « Politique et société » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-167](item/TODO-30dec26-06h49-167.md)**: Plan de lecture en chapitres et doublons des livres du thème « Plantes et jardins » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-273](item/TODO-30dec26-06h49-273.md)**: Plan de lecture en chapitres et doublons des livres du thème « Techniques et ingénierie » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-849](item/TODO-30dec26-06h49-849.md)**: Plan de lecture en chapitres et doublons des livres du thème « Transports » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-728](item/TODO-30dec26-06h49-728.md)**: Plan de lecture en chapitres et doublons des livres du thème « Exploration et aventure » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-814](item/TODO-30dec26-06h49-814.md)**: Plan de lecture en chapitres et doublons des livres du thème « Loisirs et collections » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-20](item/TODO-30dec26-06h49-20.md)**: Plan de lecture en chapitres et doublons des livres du thème « Animaux » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-114](item/TODO-30dec26-06h49-114.md)**: Plan de lecture en chapitres et doublons des livres du thème « Monde et peuples » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-177](item/TODO-30dec26-06h49-177.md)**: Plan de lecture en chapitres et doublons des livres du thème « Antiquité et mythes » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-46](item/TODO-30dec26-06h49-46.md)**: Plan de lecture en chapitres et doublons des livres du thème « Arts » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-815](item/TODO-30dec26-06h49-815.md)**: Plan de lecture en chapitres et doublons des livres du thème « Terre et environnement » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-68](item/TODO-30dec26-06h49-68.md)**: Plan de lecture en chapitres et doublons des livres du thème « Littérature et langues » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-963](item/TODO-30dec26-06h49-963.md)**: Plan de lecture en chapitres et doublons des livres du thème « Santé et corps » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-224](item/TODO-30dec26-06h49-224.md)**: Plan de lecture en chapitres et doublons des livres du thème « Numérique et électronique » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-485](item/TODO-30dec26-06h49-485.md)**: Plan de lecture en chapitres et doublons des livres du thème « Espace » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-201](item/TODO-30dec26-06h49-201.md)**: Plan de lecture en chapitres et doublons des livres du thème « Sciences » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-42](item/TODO-30dec26-06h49-42.md)**: Plan de lecture en chapitres et doublons des livres du thème « Musique et arts de la scène » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-469](item/TODO-30dec26-06h49-469.md)**: Plan de lecture en chapitres et doublons des livres du thème « Marine de guerre » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-234](item/TODO-30dec26-06h49-234.md)**: Plan de lecture en chapitres et doublons des livres du thème « Idées et croyances » (bibliothèque des livres). Dépend de : aucune.
+- [ ] **[TODO-30dec26-06:49-880](item/TODO-30dec26-06h49-880.md)**: Plan de lecture en chapitres et doublons des livres du thème « Inventions, artisanat et métiers » (bibliothèque des livres). Dépend de : aucune.
 
 ## 3. Problèmes et bugs
 
