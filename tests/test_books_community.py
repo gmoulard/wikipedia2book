@@ -45,6 +45,13 @@ class ContributorBooksTest(unittest.TestCase):
         self.assertNotIn('class="card contrib"', portal)
         self.assertEqual(community.portal_page(portal, community.contributor_books(), {}), portal)
 
+    def test_contributor_cards_show_an_escaped_subtitle_and_note(self):
+        for book in community.contributor_books():
+            self.assertTrue(book["subtitle"] and book["note"], book["title"])
+        hostile = dict(community.contributor_books()[0], subtitle="<b>{{ a }}", note="{% b %}")
+        card = community.card(hostile)
+        self.assertIn('<p class="sub">&lt;b&gt;&#123;&#123; a }}</p><p class="note">&#123;% b %}</p>', card)
+
     def test_no_source_page_is_listed_twice(self):
         addresses = [book["url"] for book in community.contributor_books()]
         self.assertEqual(len(set(addresses)), len(addresses))
@@ -64,6 +71,21 @@ class ContributorBooksTest(unittest.TestCase):
             for row in path.read_text(encoding="utf-8").split("\n"):
                 if row.startswith('<div class="card') and '<p class="actions">' in row:
                     self.assertEqual(row.count('<span class="badge '), 1, path.name)
+
+    def test_a_theme_tile_is_shown_only_when_its_page_has_a_book(self):
+        for name, suffix in community.PORTALS:
+            portal = (FRENCH / name).read_text(encoding="utf-8")
+            tiles = re.findall(r'<div class="card"([^>]*)><a href="([a-z0-9-]+)\.html">', portal)
+            self.assertTrue(tiles, name)
+            for attributes, theme in tiles:
+                page = (FRENCH / f"{theme}{suffix}.md").read_text(encoding="utf-8")
+                self.assertEqual("display:none" not in attributes, '<div class="card' in page, f"{name}: {theme}")
+
+    def test_a_hidden_tile_comes_back_with_a_book(self):
+        hidden = '<div class="card" style="display:none"><a href="history.html">'
+        self.assertEqual(
+            community.theme_tiles(FRENCH, hidden, ".fr"), '<div class="card"><a href="history.html">'
+        )
 
     def test_pages_are_up_to_date(self):
         for path in FRENCH.glob("*.fr.md"):

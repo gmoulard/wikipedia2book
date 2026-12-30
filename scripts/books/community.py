@@ -24,6 +24,7 @@ from urllib.parse import quote
 BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de")))
 TITLE = "Les livres des contributeurs"
 GENERATED = '<span class="badge gen">Généré (MCP)</span>'
 STYLE = (
@@ -44,6 +45,10 @@ def contributor_books():
     return featured_books() + json.loads(LIBRARY.read_text(encoding="utf-8"))
 
 
+def text(value):
+    return html.escape(value).replace("{", "&#123;")
+
+
 def card(book):
     wikibook = "wikibooks.org" in book["url"]
     badge, site, unit = ("wb", "Wikilivres", "pages") if wikibook else ("wp", "Wikipédia", "articles")
@@ -55,6 +60,7 @@ def card(book):
     return (
         f'<div class="card contrib"><a href="{app}"><img src="{photo}" alt="" loading="lazy"{position}></a>'
         f'<span class="badge {badge}">{site}</span><h4>{html.escape(book["title"])}</h4>'
+        f'<p class="sub">{text(book["subtitle"])}</p><p class="note">{text(book["note"])}</p>'
         f'<p class="note count">{book["count"]} {unit}</p><p class="note"><a href="{book["url"]}">Page d’origine et auteurs ↗</a></p>'
         f'<p class="actions"><a class="open" href="{app}">Ouvrir</a></p></div>\n'
     )
@@ -94,6 +100,21 @@ def portal_page(page, books, counts):
     return add_style(page)
 
 
+def theme_tiles(folder, portal, suffix):
+    def tile(found):
+        page = (folder / f"{found[1]}{suffix}.md").read_text(encoding="utf-8")
+        hidden = "" if '<div class="card' in page else ' style="display:none"'
+        return f'<div class="card"{hidden}><a href="{found[1]}.html">'
+
+    return re.sub(r'<div class="card"(?: style="display:none")?><a href="([a-z0-9-]+)\.html">', tile, portal)
+
+
+def hide_empty_tiles(folder=BOOKS):
+    for name, suffix in PORTALS:
+        path = folder / name
+        path.write_text(theme_tiles(folder, path.read_text(encoding="utf-8"), suffix), encoding="utf-8")
+
+
 def apply(folder=BOOKS):
     books = contributor_books()
     portal = folder / "books.fr.md"
@@ -109,6 +130,7 @@ def apply(folder=BOOKS):
     if missing:
         raise SystemExit(f"thèmes inconnus : {sorted(missing)}")
     portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, counts), encoding="utf-8")
+    hide_empty_tiles(folder)
 
 
 if __name__ == "__main__":
