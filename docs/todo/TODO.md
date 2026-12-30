@@ -35,7 +35,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] |
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [~] |
 | LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] |
-| LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [ ] |
+| LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] |
 
 ## 0. Suivi et statistiques
 
@@ -354,7 +354,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-06:49-42](item/TODO-30dec26-06h49-42.md)**: Plan de lecture en chapitres et doublons des livres du thème « Musique et arts de la scène » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-469](item/TODO-30dec26-06h49-469.md)**: Plan de lecture en chapitres et doublons des livres du thème « Marine de guerre » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-234](item/TODO-30dec26-06h49-234.md)**: Plan de lecture en chapitres et doublons des livres du thème « Idées et croyances » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-880](item/TODO-30dec26-06h49-880.md)**: Plan de lecture en chapitres et doublons des livres du thème « Inventions, artisanat et métiers » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-880](item/TODO-30dec26-06h49-880.md)**: Plan de lecture en chapitres et doublons des livres du thème « Inventions, artisanat et métiers » (bibliothèque des livres). Dépend de : aucune.
 
 ## 3. Problèmes et bugs
 
