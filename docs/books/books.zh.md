@@ -17,7 +17,7 @@ title: 图书
 条目文字采用 CC BY-SA 4.0 许可协议（请注明来源并保留相同的许可协议）；每张照片的许可协议见其文件页面。请选择一个主题。
 
 <div class="stats">
-<div markdown="span">**5 本书** 由 MCP 生成</div>
+<div markdown="span">**6 本书** 由 MCP 生成</div>
 <div markdown="span">**92 本书** 来自贡献者</div>
 </div>
 
@@ -30,7 +30,7 @@ title: 图书
 <div class="card" style="display:none"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>地球与环境</h4></a><p>0 本书</p></div>
 <div class="card" style="display:none"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>太空</h4></a><p>0 本书</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>科学</h4></a><p>20 本书</p></div>
-<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>健康与人体</h4></a><p>11 本书</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>健康与人体</h4></a><p>12 本书</p></div>
 <div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>计算机与电子</h4></a><p>28 本书</p></div>
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>工程与技术</h4></a><p>5 本书</p></div>
 <div class="card" style="display:none"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>交通</h4></a><p>0 本书</p></div>
