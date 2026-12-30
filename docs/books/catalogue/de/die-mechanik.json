@@ -1,0 +1,1188 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-die-mechanik",
+   "name": "Die Mechanik",
+   "book_title": "Die Mechanik",
+   "book_subtitle": "Kräfte, Bewegung, einfache Maschinen und Getriebe",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "description": "Ein Hebel, eine Rolle und drei Gesetze erklären erstaunlich viel. Von Archimedes bis Newton und vom Zahnrad bis zur Festigkeit der Werkstoffe.",
+   "introduction": "Wie die Artikel dieses Buches ausgewählt wurden\nDieses Buch stellt die Mechanik im Allgemeinen vor: warum sich Körper bewegen, im Gleichgewicht bleiben oder verformen und wie Maschinen das nutzen. Die Liste wurde Artikel für Artikel rund um dieses Thema zusammengestellt und nicht automatisch aus Links gesammelt: Jede Seite behandelt einen Begriff, ein Gesetz, eine Person, eine Maschine oder ein Bauteil. Motoren, Boote und Autos haben hier kein Kapitel: Ihnen sind andere Bücher der Bibliothek gewidmet.\n\nSieben Kapitel führen von den Grundlagen zu den Werkstoffen. Das erste stellt die Gebiete der Mechanik vor, das zweite ihre Begründer, von Archimedes bis Coriolis. Das dritte behandelt Kräfte und Bewegung, das vierte Arbeit, Energie und Schwingungen. Das fünfte versammelt die einfachen Maschinen wie Hebel und Rolle. Das sechste zeigt Getriebe und Maschinenteile: Zahnräder, Kurbeln, Federn und Lager. Das letzte erklärt, wie Werkstoffe standhalten, sich biegen oder brechen.\n\nWas jeder Artikel enthält\nJeder Artikel ist das offizielle PDF der Wikipedia, unverändert vom Tag, an dem Sie das Buch erzeugen. Zwei Exemplare von verschiedenen Tagen können sich daher unterscheiden. Das Inhaltsverzeichnis führt zur ersten Seite jedes Artikels, und die Seiten sind nummeriert.\n\nFotos und Gedicht\nDie erste Seite zeigt das Werk einer Armbanduhr, die letzte ein Holzmodell eines Schneckengetriebes. Den Schluss bildet »Leise Maschinen« von Joachim Ringelnatz aus Wikisource: Das Gedicht erzählt von Windmühle, Leuchtturm und Uhr.\n\nGrenzen der Auswahl\nDie Auswahl ist nicht vollständig, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege. Einige Artikel setzen Mathematik auf Hochschulniveau voraus.\n\nDas Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
+   "conclusion": "Leise Maschinen — Ringelnatz\n\nEinsam auf dem Hügel\nKreisen vier Windmühlenflügel,\nMahlen.\nWeit ins Meer führen Steine.\nDort rollt ein Leuchtturm seine\nStrahlen.\n\nDerweilen sich das dreht,\nKämpft irgendwo ein Schiff in Not,\nLallt anderswo ein müdes Gebet\nUm das tägliche Brot.\n\nUnd schweigend wandert zur selben Stund\nDer Zeiger der Uhr im Rund.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Leise_Maschinen",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mechanik",
+     "selected": true
+    },
+    {
+     "title": "Klassische Mechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Klassische_Mechanik",
+     "selected": true
+    },
+    {
+     "title": "Statik starrer Körper",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Statik_starrer_K%C3%B6rper",
+     "selected": true
+    },
+    {
+     "title": "Kinematik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kinematik",
+     "selected": true
+    },
+    {
+     "title": "Dynamik (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dynamik_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Theoretische Mechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Theoretische_Mechanik",
+     "selected": true
+    },
+    {
+     "title": "Kontinuumsmechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kontinuumsmechanik",
+     "selected": true
+    },
+    {
+     "title": "Strömungsmechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Str%C3%B6mungsmechanik",
+     "selected": true
+    },
+    {
+     "title": "Mechanik fester Körper",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mechanik_fester_K%C3%B6rper",
+     "selected": true
+    },
+    {
+     "title": "Maschinenbau",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maschinenbau",
+     "selected": true
+    },
+    {
+     "title": "Lagrange-Formalismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lagrange-Formalismus",
+     "selected": true
+    },
+    {
+     "title": "Hamiltonsche Mechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hamiltonsche_Mechanik",
+     "selected": true
+    },
+    {
+     "title": "Archimedes",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Archimedes",
+     "selected": true
+    },
+    {
+     "title": "Heron von Alexandria",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Heron_von_Alexandria",
+     "selected": true
+    },
+    {
+     "title": "Vitruv",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vitruv",
+     "selected": true
+    },
+    {
+     "title": "Al-Dschazarī",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Al-Dschazar%C4%AB",
+     "selected": true
+    },
+    {
+     "title": "Leonardo da Vinci",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leonardo_da_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Simon Stevin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Simon_Stevin",
+     "selected": true
+    },
+    {
+     "title": "Galileo Galilei",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Galileo_Galilei",
+     "selected": true
+    },
+    {
+     "title": "Christiaan Huygens",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Christiaan_Huygens",
+     "selected": true
+    },
+    {
+     "title": "Robert Hooke",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Robert_Hooke",
+     "selected": true
+    },
+    {
+     "title": "Isaac Newton",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Isaac_Newton",
+     "selected": true
+    },
+    {
+     "title": "Philosophiae Naturalis Principia Mathematica",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Philosophiae_Naturalis_Principia_Mathematica",
+     "selected": true
+    },
+    {
+     "title": "Leonhard Euler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leonhard_Euler",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste le Rond d’Alembert",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean-Baptiste_le_Rond_d%E2%80%99Alembert",
+     "selected": true
+    },
+    {
+     "title": "Joseph-Louis Lagrange",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Joseph-Louis_Lagrange",
+     "selected": true
+    },
+    {
+     "title": "Charles Augustin de Coulomb",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Charles_Augustin_de_Coulomb",
+     "selected": true
+    },
+    {
+     "title": "Gaspard Gustave de Coriolis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gaspard_Gustave_de_Coriolis",
+     "selected": true
+    },
+    {
+     "title": "Kraft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kraft",
+     "selected": true
+    },
+    {
+     "title": "Masse (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Masse_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Gewichtskraft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gewichtskraft",
+     "selected": true
+    },
+    {
+     "title": "Geschwindigkeit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Geschwindigkeit",
+     "selected": true
+    },
+    {
+     "title": "Beschleunigung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Beschleunigung",
+     "selected": true
+    },
+    {
+     "title": "Trägheit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tr%C3%A4gheit",
+     "selected": true
+    },
+    {
+     "title": "Newtonsche Gesetze",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Newtonsche_Gesetze",
+     "selected": true
+    },
+    {
+     "title": "Impuls",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Impuls",
+     "selected": true
+    },
+    {
+     "title": "Drehimpuls",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Drehimpuls",
+     "selected": true
+    },
+    {
+     "title": "Trägheitsmoment",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tr%C3%A4gheitsmoment",
+     "selected": true
+    },
+    {
+     "title": "Drehmoment",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Drehmoment",
+     "selected": true
+    },
+    {
+     "title": "Kräftepaar (Technische Mechanik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kr%C3%A4ftepaar_%28Technische_Mechanik%29",
+     "selected": true
+    },
+    {
+     "title": "Massenmittelpunkt",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Massenmittelpunkt",
+     "selected": true
+    },
+    {
+     "title": "Mechanisches Gleichgewicht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mechanisches_Gleichgewicht",
+     "selected": true
+    },
+    {
+     "title": "Gravitation",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gravitation",
+     "selected": true
+    },
+    {
+     "title": "Newtonsches Gravitationsgesetz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Newtonsches_Gravitationsgesetz",
+     "selected": true
+    },
+    {
+     "title": "Freier Fall",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Freier_Fall",
+     "selected": true
+    },
+    {
+     "title": "Wurfparabel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wurfparabel",
+     "selected": true
+    },
+    {
+     "title": "Gleichförmige Kreisbewegung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gleichf%C3%B6rmige_Kreisbewegung",
+     "selected": true
+    },
+    {
+     "title": "Zentripetalkraft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zentripetalkraft",
+     "selected": true
+    },
+    {
+     "title": "Zentrifugalkraft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zentrifugalkraft",
+     "selected": true
+    },
+    {
+     "title": "Corioliskraft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Corioliskraft",
+     "selected": true
+    },
+    {
+     "title": "Inertialsystem",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Inertialsystem",
+     "selected": true
+    },
+    {
+     "title": "Arbeit (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Arbeit_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Energie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Energie",
+     "selected": true
+    },
+    {
+     "title": "Kinetische Energie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kinetische_Energie",
+     "selected": true
+    },
+    {
+     "title": "Potentielle Energie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Potentielle_Energie",
+     "selected": true
+    },
+    {
+     "title": "Leistung (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leistung_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Energieerhaltungssatz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Energieerhaltungssatz",
+     "selected": true
+    },
+    {
+     "title": "Reibung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Reibung",
+     "selected": true
+    },
+    {
+     "title": "Stoß (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sto%C3%9F_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Rollwiderstand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rollwiderstand",
+     "selected": true
+    },
+    {
+     "title": "Pendel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pendel",
+     "selected": true
+    },
+    {
+     "title": "Harmonischer Oszillator",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Harmonischer_Oszillator",
+     "selected": true
+    },
+    {
+     "title": "Resonanz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Resonanz",
+     "selected": true
+    },
+    {
+     "title": "Perpetuum mobile",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Perpetuum_mobile",
+     "selected": true
+    },
+    {
+     "title": "Wirkungsgrad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wirkungsgrad",
+     "selected": true
+    },
+    {
+     "title": "Einfache Maschine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Einfache_Maschine",
+     "selected": true
+    },
+    {
+     "title": "Hebel (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hebel_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Wellrad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wellrad",
+     "selected": true
+    },
+    {
+     "title": "Rolle (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rolle_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Schiefe Ebene",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schiefe_Ebene",
+     "selected": true
+    },
+    {
+     "title": "Keil",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Keil",
+     "selected": true
+    },
+    {
+     "title": "Schraube",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schraube",
+     "selected": true
+    },
+    {
+     "title": "Archimedische Schraube",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Archimedische_Schraube",
+     "selected": true
+    },
+    {
+     "title": "Flaschenzug",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Flaschenzug",
+     "selected": true
+    },
+    {
+     "title": "Kraftwandler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kraftwandler",
+     "selected": true
+    },
+    {
+     "title": "Kran",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kran",
+     "selected": true
+    },
+    {
+     "title": "Waage",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Waage",
+     "selected": true
+    },
+    {
+     "title": "Rad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rad",
+     "selected": true
+    },
+    {
+     "title": "Maschine",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maschine",
+     "selected": true
+    },
+    {
+     "title": "Zahnrad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zahnrad",
+     "selected": true
+    },
+    {
+     "title": "Umlaufrädergetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Umlaufr%C3%A4dergetriebe",
+     "selected": true
+    },
+    {
+     "title": "Schneckengetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schneckengetriebe",
+     "selected": true
+    },
+    {
+     "title": "Zahnstange",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zahnstange",
+     "selected": true
+    },
+    {
+     "title": "Treibriemen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Treibriemen",
+     "selected": true
+    },
+    {
+     "title": "Kettengetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kettengetriebe",
+     "selected": true
+    },
+    {
+     "title": "Kurvenscheibe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurvenscheibe",
+     "selected": true
+    },
+    {
+     "title": "Kurbel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurbel",
+     "selected": true
+    },
+    {
+     "title": "Gestänge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gest%C3%A4nge",
+     "selected": true
+    },
+    {
+     "title": "Gelenkviereck",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gelenkviereck",
+     "selected": true
+    },
+    {
+     "title": "Sperrklinke",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sperrklinke",
+     "selected": true
+    },
+    {
+     "title": "Hemmung (Uhr)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hemmung_%28Uhr%29",
+     "selected": true
+    },
+    {
+     "title": "Malteserkreuzgetriebe",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Malteserkreuzgetriebe",
+     "selected": true
+    },
+    {
+     "title": "Kreuzgelenk",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kreuzgelenk",
+     "selected": true
+    },
+    {
+     "title": "Schwungrad",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schwungrad",
+     "selected": true
+    },
+    {
+     "title": "Lager (Maschinenelement)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lager_%28Maschinenelement%29",
+     "selected": true
+    },
+    {
+     "title": "Wälzlager",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/W%C3%A4lzlager",
+     "selected": true
+    },
+    {
+     "title": "Gleitlager",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gleitlager",
+     "selected": true
+    },
+    {
+     "title": "Feder (Technik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Feder_%28Technik%29",
+     "selected": true
+    },
+    {
+     "title": "Fliehkraftregler",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fliehkraftregler",
+     "selected": true
+    },
+    {
+     "title": "Mechanismus von Antikythera",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mechanismus_von_Antikythera",
+     "selected": true
+    },
+    {
+     "title": "Hydraulik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hydraulik",
+     "selected": true
+    },
+    {
+     "title": "Pneumatik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pneumatik",
+     "selected": true
+    },
+    {
+     "title": "Kupplung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kupplung",
+     "selected": true
+    },
+    {
+     "title": "Festigkeitslehre",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Festigkeitslehre",
+     "selected": true
+    },
+    {
+     "title": "Mechanische Spannung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mechanische_Spannung",
+     "selected": true
+    },
+    {
+     "title": "Verformung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Verformung",
+     "selected": true
+    },
+    {
+     "title": "Elastizität (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Elastizit%C3%A4t_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Plastizität (Physik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Plastizit%C3%A4t_%28Physik%29",
+     "selected": true
+    },
+    {
+     "title": "Hookesches Gesetz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hookesches_Gesetz",
+     "selected": true
+    },
+    {
+     "title": "Elastizitätsmodul",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Elastizit%C3%A4tsmodul",
+     "selected": true
+    },
+    {
+     "title": "Poissonzahl",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Poissonzahl",
+     "selected": true
+    },
+    {
+     "title": "Biegung (Mechanik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Biegung_%28Mechanik%29",
+     "selected": true
+    },
+    {
+     "title": "Torsion (Mechanik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Torsion_%28Mechanik%29",
+     "selected": true
+    },
+    {
+     "title": "Knicken",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Knicken",
+     "selected": true
+    },
+    {
+     "title": "Materialermüdung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Materialerm%C3%BCdung",
+     "selected": true
+    },
+    {
+     "title": "Bruchmechanik",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bruchmechanik",
+     "selected": true
+    },
+    {
+     "title": "Härte",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/H%C3%A4rte",
+     "selected": true
+    },
+    {
+     "title": "Zugversuch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zugversuch",
+     "selected": true
+    },
+    {
+     "title": "Träger (Statik)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tr%C3%A4ger_%28Statik%29",
+     "selected": true
+    },
+    {
+     "title": "Tribologie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tribologie",
+     "selected": true
+    },
+    {
+     "title": "Schmierung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schmierung",
+     "selected": true
+    },
+    {
+     "title": "Vibration",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vibration",
+     "selected": true
+    },
+    {
+     "title": "Zugkraft",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Zugkraft",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Die Gebiete der Mechanik",
+     "level": 1,
+     "article_keys": [
+      "de:title:mechanik",
+      "de:title:klassische mechanik",
+      "de:title:statik starrer körper",
+      "de:title:kinematik",
+      "de:title:dynamik (physik)",
+      "de:title:theoretische mechanik",
+      "de:title:kontinuumsmechanik",
+      "de:title:strömungsmechanik",
+      "de:title:mechanik fester körper",
+      "de:title:maschinenbau",
+      "de:title:lagrange-formalismus",
+      "de:title:hamiltonsche mechanik"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Die Gelehrten",
+     "level": 1,
+     "article_keys": [
+      "de:title:archimedes",
+      "de:title:heron von alexandria",
+      "de:title:vitruv",
+      "de:title:al-dschazarī",
+      "de:title:leonardo da vinci",
+      "de:title:simon stevin",
+      "de:title:galileo galilei",
+      "de:title:christiaan huygens",
+      "de:title:robert hooke",
+      "de:title:isaac newton",
+      "de:title:philosophiae naturalis principia mathematica",
+      "de:title:leonhard euler",
+      "de:title:jean-baptiste le rond d’alembert",
+      "de:title:joseph-louis lagrange",
+      "de:title:charles augustin de coulomb",
+      "de:title:gaspard gustave de coriolis"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Kräfte und Bewegung",
+     "level": 1,
+     "article_keys": [
+      "de:title:kraft",
+      "de:title:masse (physik)",
+      "de:title:gewichtskraft",
+      "de:title:geschwindigkeit",
+      "de:title:beschleunigung",
+      "de:title:trägheit",
+      "de:title:newtonsche gesetze",
+      "de:title:impuls",
+      "de:title:drehimpuls",
+      "de:title:trägheitsmoment",
+      "de:title:drehmoment",
+      "de:title:kräftepaar (technische mechanik)",
+      "de:title:massenmittelpunkt",
+      "de:title:mechanisches gleichgewicht",
+      "de:title:gravitation",
+      "de:title:newtonsches gravitationsgesetz",
+      "de:title:freier fall",
+      "de:title:wurfparabel",
+      "de:title:gleichförmige kreisbewegung",
+      "de:title:zentripetalkraft",
+      "de:title:zentrifugalkraft",
+      "de:title:corioliskraft",
+      "de:title:inertialsystem"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Arbeit, Energie und Schwingungen",
+     "level": 1,
+     "article_keys": [
+      "de:title:arbeit (physik)",
+      "de:title:energie",
+      "de:title:kinetische energie",
+      "de:title:potentielle energie",
+      "de:title:leistung (physik)",
+      "de:title:energieerhaltungssatz",
+      "de:title:reibung",
+      "de:title:stoß (physik)",
+      "de:title:rollwiderstand",
+      "de:title:pendel",
+      "de:title:harmonischer oszillator",
+      "de:title:resonanz",
+      "de:title:perpetuum mobile",
+      "de:title:wirkungsgrad"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Die einfachen Maschinen",
+     "level": 1,
+     "article_keys": [
+      "de:title:einfache maschine",
+      "de:title:hebel (physik)",
+      "de:title:wellrad",
+      "de:title:rolle (physik)",
+      "de:title:schiefe ebene",
+      "de:title:keil",
+      "de:title:schraube",
+      "de:title:archimedische schraube",
+      "de:title:flaschenzug",
+      "de:title:kraftwandler",
+      "de:title:kran",
+      "de:title:waage",
+      "de:title:rad"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Getriebe und Maschinenteile",
+     "level": 1,
+     "article_keys": [
+      "de:title:maschine",
+      "de:title:zahnrad",
+      "de:title:umlaufrädergetriebe",
+      "de:title:schneckengetriebe",
+      "de:title:zahnstange",
+      "de:title:treibriemen",
+      "de:title:kettengetriebe",
+      "de:title:kurvenscheibe",
+      "de:title:kurbel",
+      "de:title:gestänge",
+      "de:title:gelenkviereck",
+      "de:title:sperrklinke",
+      "de:title:hemmung (uhr)",
+      "de:title:malteserkreuzgetriebe",
+      "de:title:kreuzgelenk",
+      "de:title:schwungrad",
+      "de:title:lager (maschinenelement)",
+      "de:title:wälzlager",
+      "de:title:gleitlager",
+      "de:title:feder (technik)",
+      "de:title:fliehkraftregler",
+      "de:title:mechanismus von antikythera",
+      "de:title:hydraulik",
+      "de:title:pneumatik",
+      "de:title:kupplung"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Die Festigkeit der Werkstoffe",
+     "level": 1,
+     "article_keys": [
+      "de:title:festigkeitslehre",
+      "de:title:mechanische spannung",
+      "de:title:verformung",
+      "de:title:elastizität (physik)",
+      "de:title:plastizität (physik)",
+      "de:title:hookesches gesetz",
+      "de:title:elastizitätsmodul",
+      "de:title:poissonzahl",
+      "de:title:biegung (mechanik)",
+      "de:title:torsion (mechanik)",
+      "de:title:knicken",
+      "de:title:materialermüdung",
+      "de:title:bruchmechanik",
+      "de:title:härte",
+      "de:title:zugversuch",
+      "de:title:träger (statik)",
+      "de:title:tribologie",
+      "de:title:schmierung",
+      "de:title:vibration",
+      "de:title:zugkraft"
+     ]
+    }
+   ],
+   "article_order": [
+    "de:title:mechanik",
+    "de:title:klassische mechanik",
+    "de:title:statik starrer körper",
+    "de:title:kinematik",
+    "de:title:dynamik (physik)",
+    "de:title:theoretische mechanik",
+    "de:title:kontinuumsmechanik",
+    "de:title:strömungsmechanik",
+    "de:title:mechanik fester körper",
+    "de:title:maschinenbau",
+    "de:title:lagrange-formalismus",
+    "de:title:hamiltonsche mechanik",
+    "de:title:archimedes",
+    "de:title:heron von alexandria",
+    "de:title:vitruv",
+    "de:title:al-dschazarī",
+    "de:title:leonardo da vinci",
+    "de:title:simon stevin",
+    "de:title:galileo galilei",
+    "de:title:christiaan huygens",
+    "de:title:robert hooke",
+    "de:title:isaac newton",
+    "de:title:philosophiae naturalis principia mathematica",
+    "de:title:leonhard euler",
+    "de:title:jean-baptiste le rond d’alembert",
+    "de:title:joseph-louis lagrange",
+    "de:title:charles augustin de coulomb",
+    "de:title:gaspard gustave de coriolis",
+    "de:title:kraft",
+    "de:title:masse (physik)",
+    "de:title:gewichtskraft",
+    "de:title:geschwindigkeit",
+    "de:title:beschleunigung",
+    "de:title:trägheit",
+    "de:title:newtonsche gesetze",
+    "de:title:impuls",
+    "de:title:drehimpuls",
+    "de:title:trägheitsmoment",
+    "de:title:drehmoment",
+    "de:title:kräftepaar (technische mechanik)",
+    "de:title:massenmittelpunkt",
+    "de:title:mechanisches gleichgewicht",
+    "de:title:gravitation",
+    "de:title:newtonsches gravitationsgesetz",
+    "de:title:freier fall",
+    "de:title:wurfparabel",
+    "de:title:gleichförmige kreisbewegung",
+    "de:title:zentripetalkraft",
+    "de:title:zentrifugalkraft",
+    "de:title:corioliskraft",
+    "de:title:inertialsystem",
+    "de:title:arbeit (physik)",
+    "de:title:energie",
+    "de:title:kinetische energie",
+    "de:title:potentielle energie",
+    "de:title:leistung (physik)",
+    "de:title:energieerhaltungssatz",
+    "de:title:reibung",
+    "de:title:stoß (physik)",
+    "de:title:rollwiderstand",
+    "de:title:pendel",
+    "de:title:harmonischer oszillator",
+    "de:title:resonanz",
+    "de:title:perpetuum mobile",
+    "de:title:wirkungsgrad",
+    "de:title:einfache maschine",
+    "de:title:hebel (physik)",
+    "de:title:wellrad",
+    "de:title:rolle (physik)",
+    "de:title:schiefe ebene",
+    "de:title:keil",
+    "de:title:schraube",
+    "de:title:archimedische schraube",
+    "de:title:flaschenzug",
+    "de:title:kraftwandler",
+    "de:title:kran",
+    "de:title:waage",
+    "de:title:rad",
+    "de:title:maschine",
+    "de:title:zahnrad",
+    "de:title:umlaufrädergetriebe",
+    "de:title:schneckengetriebe",
+    "de:title:zahnstange",
+    "de:title:treibriemen",
+    "de:title:kettengetriebe",
+    "de:title:kurvenscheibe",
+    "de:title:kurbel",
+    "de:title:gestänge",
+    "de:title:gelenkviereck",
+    "de:title:sperrklinke",
+    "de:title:hemmung (uhr)",
+    "de:title:malteserkreuzgetriebe",
+    "de:title:kreuzgelenk",
+    "de:title:schwungrad",
+    "de:title:lager (maschinenelement)",
+    "de:title:wälzlager",
+    "de:title:gleitlager",
+    "de:title:feder (technik)",
+    "de:title:fliehkraftregler",
+    "de:title:mechanismus von antikythera",
+    "de:title:hydraulik",
+    "de:title:pneumatik",
+    "de:title:kupplung",
+    "de:title:festigkeitslehre",
+    "de:title:mechanische spannung",
+    "de:title:verformung",
+    "de:title:elastizität (physik)",
+    "de:title:plastizität (physik)",
+    "de:title:hookesches gesetz",
+    "de:title:elastizitätsmodul",
+    "de:title:poissonzahl",
+    "de:title:biegung (mechanik)",
+    "de:title:torsion (mechanik)",
+    "de:title:knicken",
+    "de:title:materialermüdung",
+    "de:title:bruchmechanik",
+    "de:title:härte",
+    "de:title:zugversuch",
+    "de:title:träger (statik)",
+    "de:title:tribologie",
+    "de:title:schmierung",
+    "de:title:vibration",
+    "de:title:zugkraft"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Prim_clockwork.jpg",
+    "title": "Prim_clockwork.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Engrenage_%C3%A0_vis_creuse_CNAM-IMG_0602.jpg",
+    "title": "Engrenage_à_vis_creuse_CNAM-IMG_0602.jpg"
+   }
+  }
+ ]
+}

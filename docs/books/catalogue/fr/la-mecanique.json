@@ -1,0 +1,1233 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-mecanique",
+   "name": "La mécanique",
+   "book_title": "La mécanique",
+   "book_subtitle": "Forces, mouvement, machines simples et mécanismes",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Un levier, une poulie et trois lois suffisent à expliquer une foule de choses. D'Archimède à Newton, puis des engrenages à la résistance des matériaux.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la mécanique en général : pourquoi les corps bougent, tiennent en équilibre ou se déforment, et comment les machines en tirent parti. La liste a été établie article par article autour de ce sujet, et non par une collecte automatique de liens : chaque page retenue porte sur une notion, une loi, un savant, une machine ou un mécanisme. Les moteurs, les bateaux et les voitures n'ont pas de chapitre ici : la bibliothèque leur consacre d'autres livres.\n\nSept chapitres vont des principes aux matériaux. Le premier présente les branches de la mécanique, le deuxième ceux qui l'ont faite, d'Archimède à Coriolis. Le troisième traite des forces et du mouvement, le quatrième du travail, de l'énergie et des oscillations. Le cinquième réunit les machines simples, comme le levier et la poulie. Le sixième montre les mécanismes : engrenages, cames, ressorts, horlogerie. Le dernier explique comment les matériaux résistent, plient ou cassent.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre le mouvement d'une montre, la dernière un modèle en bois d'engrenage à vis. La conclusion est « L'Axe du monde » de Sully Prudhomme, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Certains articles utilisent des mathématiques de niveau universitaire.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Axe du monde — Sully Prudhomme\n\nAtlas porte le monde, et, les poings sur les reins,\nSuant, le front plissé, le sang à la narine ;\nIl pleure, et dans le creux de sa grande poitrine\nAppuie en gémissant sa barbe aux rudes crins.\n\n« Debout ! forgez des socs, des leviers et des freins !\nCrie Atlas aux mortels que le travail chagrine ;\nLes bêtes, les forêts, les champs et l’eau marine,\nSubjugués, vous feront rivaux des dieux sereins ;\n\n« C’est moi qu’ils ont chargé de la plus lourde tâche.\nAurez-vous à ce point l’âme inféconde et lâche\nDe rester fainéants quand je peine pour vous ?\n\n« Dressez une montagne ou quelque énorme ville,\nPour égaler les dieux et rendre moins stérile\nLe labeur éternel de mes fermes genoux. »\n\nSource : Wikisource, https://fr.wikisource.org/wiki/L%E2%80%99Axe_du_monde",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mécanique (science)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_%28science%29",
+     "selected": true
+    },
+    {
+     "title": "Mécanique newtonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_newtonienne",
+     "selected": true
+    },
+    {
+     "title": "Statique (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statique_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Cinématique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9matique",
+     "selected": true
+    },
+    {
+     "title": "Dynamique (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynamique_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Mécanique analytique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_analytique",
+     "selected": true
+    },
+    {
+     "title": "Mécanique des milieux continus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_des_milieux_continus",
+     "selected": true
+    },
+    {
+     "title": "Mécanique des fluides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_des_fluides",
+     "selected": true
+    },
+    {
+     "title": "Mécanique des solides déformables",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_des_solides_d%C3%A9formables",
+     "selected": true
+    },
+    {
+     "title": "Génie mécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nie_m%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Équations de Lagrange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quations_de_Lagrange",
+     "selected": true
+    },
+    {
+     "title": "Mécanique hamiltonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_hamiltonienne",
+     "selected": true
+    },
+    {
+     "title": "Archimède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archim%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Héron d'Alexandrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9ron_d%27Alexandrie",
+     "selected": true
+    },
+    {
+     "title": "Vitruve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitruve",
+     "selected": true
+    },
+    {
+     "title": "Al-Jazari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al-Jazari",
+     "selected": true
+    },
+    {
+     "title": "Léonard de Vinci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9onard_de_Vinci",
+     "selected": true
+    },
+    {
+     "title": "Simon Stevin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Simon_Stevin",
+     "selected": true
+    },
+    {
+     "title": "Galilée (savant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galil%C3%A9e_%28savant%29",
+     "selected": true
+    },
+    {
+     "title": "Christian Huygens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Huygens",
+     "selected": true
+    },
+    {
+     "title": "Robert Hooke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Hooke",
+     "selected": true
+    },
+    {
+     "title": "Isaac Newton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isaac_Newton",
+     "selected": true
+    },
+    {
+     "title": "Philosophiæ naturalis principia mathematica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philosophi%C3%A6_naturalis_principia_mathematica",
+     "selected": true
+    },
+    {
+     "title": "Leonhard Euler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leonhard_Euler",
+     "selected": true
+    },
+    {
+     "title": "Jean Le Rond d'Alembert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Le_Rond_d%27Alembert",
+     "selected": true
+    },
+    {
+     "title": "Joseph-Louis Lagrange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph-Louis_Lagrange",
+     "selected": true
+    },
+    {
+     "title": "Charles-Augustin Coulomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles-Augustin_Coulomb",
+     "selected": true
+    },
+    {
+     "title": "Gaspard-Gustave de Coriolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaspard-Gustave_de_Coriolis",
+     "selected": true
+    },
+    {
+     "title": "Force (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Force_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Masse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masse",
+     "selected": true
+    },
+    {
+     "title": "Poids",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poids",
+     "selected": true
+    },
+    {
+     "title": "Vecteur vitesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vecteur_vitesse",
+     "selected": true
+    },
+    {
+     "title": "Accélération",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9ration",
+     "selected": true
+    },
+    {
+     "title": "Inertie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inertie",
+     "selected": true
+    },
+    {
+     "title": "Lois du mouvement de Newton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lois_du_mouvement_de_Newton",
+     "selected": true
+    },
+    {
+     "title": "Quantité de mouvement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quantit%C3%A9_de_mouvement",
+     "selected": true
+    },
+    {
+     "title": "Moment cinétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moment_cin%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Moment d'inertie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moment_d%27inertie",
+     "selected": true
+    },
+    {
+     "title": "Moment d'une force",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moment_d%27une_force",
+     "selected": true
+    },
+    {
+     "title": "Couple (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couple_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Centre d'inertie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centre_d%27inertie",
+     "selected": true
+    },
+    {
+     "title": "Équilibre statique (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quilibre_statique_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Gravitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gravitation",
+     "selected": true
+    },
+    {
+     "title": "Loi universelle de la gravitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_universelle_de_la_gravitation",
+     "selected": true
+    },
+    {
+     "title": "Chute libre (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chute_libre_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Trajectoire d'un projectile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trajectoire_d%27un_projectile",
+     "selected": true
+    },
+    {
+     "title": "Force centripète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Force_centrip%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Force centrifuge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Force_centrifuge",
+     "selected": true
+    },
+    {
+     "title": "Force de Coriolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Force_de_Coriolis",
+     "selected": true
+    },
+    {
+     "title": "Référentiel galiléen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rentiel_galil%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Degré de liberté (génie mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Degr%C3%A9_de_libert%C3%A9_%28g%C3%A9nie_m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Mouvement circulaire uniforme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_circulaire_uniforme",
+     "selected": true
+    },
+    {
+     "title": "Travail d'une force",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travail_d%27une_force",
+     "selected": true
+    },
+    {
+     "title": "Énergie (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Énergie cinétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_cin%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Énergie potentielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_potentielle",
+     "selected": true
+    },
+    {
+     "title": "Énergie mécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_m%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Puissance (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puissance_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Conservation de l'énergie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conservation_de_l%27%C3%A9nergie",
+     "selected": true
+    },
+    {
+     "title": "Frottement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frottement",
+     "selected": true
+    },
+    {
+     "title": "Collision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collision",
+     "selected": true
+    },
+    {
+     "title": "Choc élastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Choc_%C3%A9lastique",
+     "selected": true
+    },
+    {
+     "title": "Résistance au roulement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_au_roulement",
+     "selected": true
+    },
+    {
+     "title": "Pendule (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pendule_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Oscillateur harmonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oscillateur_harmonique",
+     "selected": true
+    },
+    {
+     "title": "Résonance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sonance",
+     "selected": true
+    },
+    {
+     "title": "Mouvement perpétuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_perp%C3%A9tuel",
+     "selected": true
+    },
+    {
+     "title": "Machine simple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_simple",
+     "selected": true
+    },
+    {
+     "title": "Levier (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levier_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Poulie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulie",
+     "selected": true
+    },
+    {
+     "title": "Plan incliné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_inclin%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Coin (machine simple)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coin_%28machine_simple%29",
+     "selected": true
+    },
+    {
+     "title": "Vis de fixation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vis_de_fixation",
+     "selected": true
+    },
+    {
+     "title": "Vis d'Archimède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vis_d%27Archim%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Palan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palan",
+     "selected": true
+    },
+    {
+     "title": "Avantage mécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avantage_m%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Grue (engin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grue_%28engin%29",
+     "selected": true
+    },
+    {
+     "title": "Balance (instrument)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balance_%28instrument%29",
+     "selected": true
+    },
+    {
+     "title": "Roue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roue",
+     "selected": true
+    },
+    {
+     "title": "Treuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Treuil",
+     "selected": true
+    },
+    {
+     "title": "Machine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine",
+     "selected": true
+    },
+    {
+     "title": "Mécanisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canisme",
+     "selected": true
+    },
+    {
+     "title": "Roue dentée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roue_dent%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Engrenage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engrenage",
+     "selected": true
+    },
+    {
+     "title": "Train épicycloïdal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Train_%C3%A9picyclo%C3%AFdal",
+     "selected": true
+    },
+    {
+     "title": "Vis (engrenage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vis_%28engrenage%29",
+     "selected": true
+    },
+    {
+     "title": "Crémaillère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9maill%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Courroie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courroie",
+     "selected": true
+    },
+    {
+     "title": "Entraînement par chaîne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entra%C3%AEnement_par_cha%C3%AEne",
+     "selected": true
+    },
+    {
+     "title": "Came (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Came_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Manivelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manivelle",
+     "selected": true
+    },
+    {
+     "title": "Mécanisme à quatre barres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canisme_%C3%A0_quatre_barres",
+     "selected": true
+    },
+    {
+     "title": "Cliquet (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cliquet_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Échappement (horlogerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chappement_%28horlogerie%29",
+     "selected": true
+    },
+    {
+     "title": "Croix de Malte (mécanisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_de_Malte_%28m%C3%A9canisme%29",
+     "selected": true
+    },
+    {
+     "title": "Joint de Cardan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joint_de_Cardan",
+     "selected": true
+    },
+    {
+     "title": "Volant d'inertie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volant_d%27inertie",
+     "selected": true
+    },
+    {
+     "title": "Palier (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palier_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Roulement mécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roulement_m%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Palier lisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palier_lisse",
+     "selected": true
+    },
+    {
+     "title": "Ressort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ressort",
+     "selected": true
+    },
+    {
+     "title": "Régulateur à boules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gulateur_%C3%A0_boules",
+     "selected": true
+    },
+    {
+     "title": "Automate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Automate",
+     "selected": true
+    },
+    {
+     "title": "Machine d'Anticythère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_d%27Anticyth%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Hydraulique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydraulique",
+     "selected": true
+    },
+    {
+     "title": "Énergie pneumatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_pneumatique",
+     "selected": true
+    },
+    {
+     "title": "Résistance des matériaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9sistance_des_mat%C3%A9riaux",
+     "selected": true
+    },
+    {
+     "title": "Contrainte (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contrainte_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Déformation d'un matériau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9formation_d%27un_mat%C3%A9riau",
+     "selected": true
+    },
+    {
+     "title": "Déformation élastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9formation_%C3%A9lastique",
+     "selected": true
+    },
+    {
+     "title": "Déformation plastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9formation_plastique",
+     "selected": true
+    },
+    {
+     "title": "Loi de Hooke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_de_Hooke",
+     "selected": true
+    },
+    {
+     "title": "Module d'Young",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Module_d%27Young",
+     "selected": true
+    },
+    {
+     "title": "Coefficient de Poisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coefficient_de_Poisson",
+     "selected": true
+    },
+    {
+     "title": "Tension mécanique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tension_m%C3%A9canique",
+     "selected": true
+    },
+    {
+     "title": "Compression (physique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compression_%28physique%29",
+     "selected": true
+    },
+    {
+     "title": "Flexion (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flexion_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Torsion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torsion",
+     "selected": true
+    },
+    {
+     "title": "Contrainte de cisaillement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contrainte_de_cisaillement",
+     "selected": true
+    },
+    {
+     "title": "Flambage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flambage",
+     "selected": true
+    },
+    {
+     "title": "Fatigue (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fatigue_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Mécanique de la rupture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_de_la_rupture",
+     "selected": true
+    },
+    {
+     "title": "Dureté (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duret%C3%A9_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Essai de traction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essai_de_traction",
+     "selected": true
+    },
+    {
+     "title": "Poutre (construction)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poutre_%28construction%29",
+     "selected": true
+    },
+    {
+     "title": "Tribologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tribologie",
+     "selected": true
+    },
+    {
+     "title": "Lubrification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lubrification",
+     "selected": true
+    },
+    {
+     "title": "Vibration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vibration",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les branches de la mécanique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mécanique (science)",
+      "fr:title:mécanique newtonienne",
+      "fr:title:statique (mécanique)",
+      "fr:title:cinématique",
+      "fr:title:dynamique (mécanique)",
+      "fr:title:mécanique analytique",
+      "fr:title:mécanique des milieux continus",
+      "fr:title:mécanique des fluides",
+      "fr:title:mécanique des solides déformables",
+      "fr:title:génie mécanique",
+      "fr:title:équations de lagrange",
+      "fr:title:mécanique hamiltonienne"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les savants",
+     "level": 1,
+     "article_keys": [
+      "fr:title:archimède",
+      "fr:title:héron d'alexandrie",
+      "fr:title:vitruve",
+      "fr:title:al-jazari",
+      "fr:title:léonard de vinci",
+      "fr:title:simon stevin",
+      "fr:title:galilée (savant)",
+      "fr:title:christian huygens",
+      "fr:title:robert hooke",
+      "fr:title:isaac newton",
+      "fr:title:philosophiæ naturalis principia mathematica",
+      "fr:title:leonhard euler",
+      "fr:title:jean le rond d'alembert",
+      "fr:title:joseph-louis lagrange",
+      "fr:title:charles-augustin coulomb",
+      "fr:title:gaspard-gustave de coriolis"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Forces et mouvement",
+     "level": 1,
+     "article_keys": [
+      "fr:title:force (physique)",
+      "fr:title:masse",
+      "fr:title:poids",
+      "fr:title:vecteur vitesse",
+      "fr:title:accélération",
+      "fr:title:inertie",
+      "fr:title:lois du mouvement de newton",
+      "fr:title:quantité de mouvement",
+      "fr:title:moment cinétique",
+      "fr:title:moment d'inertie",
+      "fr:title:moment d'une force",
+      "fr:title:couple (physique)",
+      "fr:title:centre d'inertie",
+      "fr:title:équilibre statique (mécanique)",
+      "fr:title:gravitation",
+      "fr:title:loi universelle de la gravitation",
+      "fr:title:chute libre (physique)",
+      "fr:title:trajectoire d'un projectile",
+      "fr:title:force centripète",
+      "fr:title:force centrifuge",
+      "fr:title:force de coriolis",
+      "fr:title:référentiel galiléen",
+      "fr:title:degré de liberté (génie mécanique)",
+      "fr:title:mouvement circulaire uniforme"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Travail, énergie et oscillations",
+     "level": 1,
+     "article_keys": [
+      "fr:title:travail d'une force",
+      "fr:title:énergie (physique)",
+      "fr:title:énergie cinétique",
+      "fr:title:énergie potentielle",
+      "fr:title:énergie mécanique",
+      "fr:title:puissance (physique)",
+      "fr:title:conservation de l'énergie",
+      "fr:title:frottement",
+      "fr:title:collision",
+      "fr:title:choc élastique",
+      "fr:title:résistance au roulement",
+      "fr:title:pendule (physique)",
+      "fr:title:oscillateur harmonique",
+      "fr:title:résonance",
+      "fr:title:mouvement perpétuel"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les machines simples",
+     "level": 1,
+     "article_keys": [
+      "fr:title:machine simple",
+      "fr:title:levier (mécanique)",
+      "fr:title:poulie",
+      "fr:title:plan incliné",
+      "fr:title:coin (machine simple)",
+      "fr:title:vis de fixation",
+      "fr:title:vis d'archimède",
+      "fr:title:palan",
+      "fr:title:avantage mécanique",
+      "fr:title:grue (engin)",
+      "fr:title:balance (instrument)",
+      "fr:title:roue",
+      "fr:title:treuil"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les mécanismes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:machine",
+      "fr:title:mécanisme",
+      "fr:title:roue dentée",
+      "fr:title:engrenage",
+      "fr:title:train épicycloïdal",
+      "fr:title:vis (engrenage)",
+      "fr:title:crémaillère",
+      "fr:title:courroie",
+      "fr:title:entraînement par chaîne",
+      "fr:title:came (mécanique)",
+      "fr:title:manivelle",
+      "fr:title:mécanisme à quatre barres",
+      "fr:title:cliquet (mécanique)",
+      "fr:title:échappement (horlogerie)",
+      "fr:title:croix de malte (mécanisme)",
+      "fr:title:joint de cardan",
+      "fr:title:volant d'inertie",
+      "fr:title:palier (mécanique)",
+      "fr:title:roulement mécanique",
+      "fr:title:palier lisse",
+      "fr:title:ressort",
+      "fr:title:régulateur à boules",
+      "fr:title:automate",
+      "fr:title:machine d'anticythère",
+      "fr:title:hydraulique",
+      "fr:title:énergie pneumatique"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La résistance des matériaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:résistance des matériaux",
+      "fr:title:contrainte (mécanique)",
+      "fr:title:déformation d'un matériau",
+      "fr:title:déformation élastique",
+      "fr:title:déformation plastique",
+      "fr:title:loi de hooke",
+      "fr:title:module d'young",
+      "fr:title:coefficient de poisson",
+      "fr:title:tension mécanique",
+      "fr:title:compression (physique)",
+      "fr:title:flexion (matériau)",
+      "fr:title:torsion",
+      "fr:title:contrainte de cisaillement",
+      "fr:title:flambage",
+      "fr:title:fatigue (matériau)",
+      "fr:title:mécanique de la rupture",
+      "fr:title:dureté (matériau)",
+      "fr:title:essai de traction",
+      "fr:title:poutre (construction)",
+      "fr:title:tribologie",
+      "fr:title:lubrification",
+      "fr:title:vibration"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:mécanique (science)",
+    "fr:title:mécanique newtonienne",
+    "fr:title:statique (mécanique)",
+    "fr:title:cinématique",
+    "fr:title:dynamique (mécanique)",
+    "fr:title:mécanique analytique",
+    "fr:title:mécanique des milieux continus",
+    "fr:title:mécanique des fluides",
+    "fr:title:mécanique des solides déformables",
+    "fr:title:génie mécanique",
+    "fr:title:équations de lagrange",
+    "fr:title:mécanique hamiltonienne",
+    "fr:title:archimède",
+    "fr:title:héron d'alexandrie",
+    "fr:title:vitruve",
+    "fr:title:al-jazari",
+    "fr:title:léonard de vinci",
+    "fr:title:simon stevin",
+    "fr:title:galilée (savant)",
+    "fr:title:christian huygens",
+    "fr:title:robert hooke",
+    "fr:title:isaac newton",
+    "fr:title:philosophiæ naturalis principia mathematica",
+    "fr:title:leonhard euler",
+    "fr:title:jean le rond d'alembert",
+    "fr:title:joseph-louis lagrange",
+    "fr:title:charles-augustin coulomb",
+    "fr:title:gaspard-gustave de coriolis",
+    "fr:title:force (physique)",
+    "fr:title:masse",
+    "fr:title:poids",
+    "fr:title:vecteur vitesse",
+    "fr:title:accélération",
+    "fr:title:inertie",
+    "fr:title:lois du mouvement de newton",
+    "fr:title:quantité de mouvement",
+    "fr:title:moment cinétique",
+    "fr:title:moment d'inertie",
+    "fr:title:moment d'une force",
+    "fr:title:couple (physique)",
+    "fr:title:centre d'inertie",
+    "fr:title:équilibre statique (mécanique)",
+    "fr:title:gravitation",
+    "fr:title:loi universelle de la gravitation",
+    "fr:title:chute libre (physique)",
+    "fr:title:trajectoire d'un projectile",
+    "fr:title:force centripète",
+    "fr:title:force centrifuge",
+    "fr:title:force de coriolis",
+    "fr:title:référentiel galiléen",
+    "fr:title:degré de liberté (génie mécanique)",
+    "fr:title:mouvement circulaire uniforme",
+    "fr:title:travail d'une force",
+    "fr:title:énergie (physique)",
+    "fr:title:énergie cinétique",
+    "fr:title:énergie potentielle",
+    "fr:title:énergie mécanique",
+    "fr:title:puissance (physique)",
+    "fr:title:conservation de l'énergie",
+    "fr:title:frottement",
+    "fr:title:collision",
+    "fr:title:choc élastique",
+    "fr:title:résistance au roulement",
+    "fr:title:pendule (physique)",
+    "fr:title:oscillateur harmonique",
+    "fr:title:résonance",
+    "fr:title:mouvement perpétuel",
+    "fr:title:machine simple",
+    "fr:title:levier (mécanique)",
+    "fr:title:poulie",
+    "fr:title:plan incliné",
+    "fr:title:coin (machine simple)",
+    "fr:title:vis de fixation",
+    "fr:title:vis d'archimède",
+    "fr:title:palan",
+    "fr:title:avantage mécanique",
+    "fr:title:grue (engin)",
+    "fr:title:balance (instrument)",
+    "fr:title:roue",
+    "fr:title:treuil",
+    "fr:title:machine",
+    "fr:title:mécanisme",
+    "fr:title:roue dentée",
+    "fr:title:engrenage",
+    "fr:title:train épicycloïdal",
+    "fr:title:vis (engrenage)",
+    "fr:title:crémaillère",
+    "fr:title:courroie",
+    "fr:title:entraînement par chaîne",
+    "fr:title:came (mécanique)",
+    "fr:title:manivelle",
+    "fr:title:mécanisme à quatre barres",
+    "fr:title:cliquet (mécanique)",
+    "fr:title:échappement (horlogerie)",
+    "fr:title:croix de malte (mécanisme)",
+    "fr:title:joint de cardan",
+    "fr:title:volant d'inertie",
+    "fr:title:palier (mécanique)",
+    "fr:title:roulement mécanique",
+    "fr:title:palier lisse",
+    "fr:title:ressort",
+    "fr:title:régulateur à boules",
+    "fr:title:automate",
+    "fr:title:machine d'anticythère",
+    "fr:title:hydraulique",
+    "fr:title:énergie pneumatique",
+    "fr:title:résistance des matériaux",
+    "fr:title:contrainte (mécanique)",
+    "fr:title:déformation d'un matériau",
+    "fr:title:déformation élastique",
+    "fr:title:déformation plastique",
+    "fr:title:loi de hooke",
+    "fr:title:module d'young",
+    "fr:title:coefficient de poisson",
+    "fr:title:tension mécanique",
+    "fr:title:compression (physique)",
+    "fr:title:flexion (matériau)",
+    "fr:title:torsion",
+    "fr:title:contrainte de cisaillement",
+    "fr:title:flambage",
+    "fr:title:fatigue (matériau)",
+    "fr:title:mécanique de la rupture",
+    "fr:title:dureté (matériau)",
+    "fr:title:essai de traction",
+    "fr:title:poutre (construction)",
+    "fr:title:tribologie",
+    "fr:title:lubrification",
+    "fr:title:vibration"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Prim_clockwork.jpg",
+    "title": "Prim_clockwork.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Engrenage_%C3%A0_vis_creuse_CNAM-IMG_0602.jpg",
+    "title": "Engrenage_à_vis_creuse_CNAM-IMG_0602.jpg"
+   }
+  }
+ ]
+}
