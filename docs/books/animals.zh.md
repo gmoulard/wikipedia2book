@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← 所有主题</a></p>
 
-图书即将推出。
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdaxing-maoke-dongwu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">生成（MCP）</span><h4>大型猫科动物</h4><p class="sub">动物：狮、虎、豹、美洲豹、猎豹……</p><p class="note">狮、虎、豹、美洲豹、猎豹和美洲狮：它们的亚种、长着剑齿的远亲、面临的威胁，以及在艺术和故事里的身影。</p><p class="note count">128 篇条目 · 1 卷</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fzh%2Fdaxing-maoke-dongwu.json">打开</a><a class="yaml" href="catalogue/zh/daxing-maoke-dongwu.yaml">YAML</a></p></div>
+</div>
 
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
