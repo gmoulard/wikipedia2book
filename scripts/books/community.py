@@ -24,6 +24,7 @@ from urllib.parse import quote
 BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
+USERBOOKS = Path(__file__).with_name("userbooks.json")
 PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de")))
 TITLE = "Les livres des contributeurs"
 GENERATED = '<span class="badge gen">Généré (MCP)</span>'
@@ -42,7 +43,7 @@ def featured_books():
 
 
 def contributor_books():
-    return featured_books() + json.loads(LIBRARY.read_text(encoding="utf-8"))
+    return featured_books() + [book for path in (LIBRARY, USERBOOKS) for book in json.loads(path.read_text(encoding="utf-8"))]
 
 
 def text(value):
