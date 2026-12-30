@@ -1,0 +1,2527 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-guerre-de-secession",
+   "name": "La guerre de Sécession",
+   "book_title": "La guerre de Sécession",
+   "book_subtitle": "Nord contre Sud, 1861-1865",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "De 1861 à 1865, les États-Unis se déchirent autour de l'esclavage. Lincoln, Grant, Lee, Gettysburg, les soldats noirs de l'Union, la reconstruction et la mémoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte la guerre de Sécession, qui oppose les États du Nord et du Sud des États-Unis de 1861 à 1865. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : chacun porte sur une cause, une loi, un chef, une bataille, une arme, un métier, un lieu ou une œuvre liés à ce conflit.\n\nHuit chapitres se suivent. Le premier explique l'esclavage, l'abolitionnisme et les crises qui mènent à la rupture. Le deuxième raconte la sécession et les premiers combats. Les deux suivants séparent les fronts : à l'Est jusqu'à Gettysburg, à l'Ouest jusqu'à Chattanooga. Le cinquième réunit la marine et les armes, le sixième les soldats noirs, les femmes, les prisons et les civils. Le septième mène à Appomattox et à l'assassinat de Lincoln. Le dernier traite de la Reconstruction et de la mémoire.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la bataille de Gettysburg peinte par Thure de Thulstrup, et la dernière page le mémorial de Robert Gould Shaw, à Boston. La conclusion est « Ô Capitaine ! mon Capitaine ! », écrit par Walt Whitman à la mort de Lincoln et traduit par Léon Bazalgette, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les bilans varient selon les sources.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Ô Capitaine ! mon Capitaine ! — Walt Whitman, traduit par Léon Bazalgette\n\nÔ Capitaine ! mon Capitaine ! fini notre effrayant voyage,\nLe bateau a tous écueils franchis, le prix que nous quêtions est gagné,\nProche est le port, j’entends les cloches, tout le monde qui exulte,\nEn suivant des yeux la ferme carène, l’audacieux et farouche navire ;\nMais ô cœur ! cœur ! cœur !\nOh ! les gouttes rouges qui lentement tombent\nSur le pont où gît mon Capitaine,\nÉtendu mort et glacé.\n\nÔ Capitaine ! mon Capitaine ! lève-toi et entends les cloches ;\nLève-toi — c’est pour toi le drapeau hissé — pour toi le clairon vibrant,\nPour toi bouquets et couronnes enrubannés — pour toi les rives noires de monde,\nToi qu’appelle leur masse mouvante aux faces ardentes tournées vers toi ;\nTiens, Capitaine ! père chéri !\nJe passe mon bras sous ta tête !\nC’est quelque rêve que sur le pont,\nTu es étendu mort et glacé.\n\nMon Capitaine ne répond pas, pâles et immobiles sont ses lèvres,\nMon père ne sent pas mon bras, il n’a ni pulsation ni vouloir,\nLe bateau sain et sauf est à l’ancre, sa traversée conclue et finie,\nDe l’effrayant voyage le bateau rentre vainqueur, but gagné ;\nÔ rives, Exultez, et sonnez, ô cloches !\nMais moi d’un pas accablé,\nJe foule le pont où gît mon Capitaine,\nÉtendu mort et glacé.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C3%94_Capitaine_%21_Mon_Capitaine_%21",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "Genèse de la guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gen%C3%A8se_de_la_guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "Esclavage aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Esclavage_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Cotton gin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotton_gin",
+     "selected": true
+    },
+    {
+     "title": "Plantations du Sud des États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plantations_du_Sud_des_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Antiesclavagisme aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antiesclavagisme_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Frederick Douglass",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Douglass",
+     "selected": true
+    },
+    {
+     "title": "William Lloyd Garrison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Lloyd_Garrison",
+     "selected": true
+    },
+    {
+     "title": "Harriet Tubman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harriet_Tubman",
+     "selected": true
+    },
+    {
+     "title": "Chemin de fer clandestin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chemin_de_fer_clandestin",
+     "selected": true
+    },
+    {
+     "title": "Sojourner Truth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sojourner_Truth",
+     "selected": true
+    },
+    {
+     "title": "Révolte de Nat Turner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volte_de_Nat_Turner",
+     "selected": true
+    },
+    {
+     "title": "La Case de l'oncle Tom",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Case_de_l%27oncle_Tom",
+     "selected": true
+    },
+    {
+     "title": "Harriet Beecher Stowe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harriet_Beecher_Stowe",
+     "selected": true
+    },
+    {
+     "title": "Compromis du Missouri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compromis_du_Missouri",
+     "selected": true
+    },
+    {
+     "title": "Guerre américano-mexicaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_am%C3%A9ricano-mexicaine",
+     "selected": true
+    },
+    {
+     "title": "Compromis de 1850",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compromis_de_1850",
+     "selected": true
+    },
+    {
+     "title": "Fugitive Slave Act",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fugitive_Slave_Act",
+     "selected": true
+    },
+    {
+     "title": "Loi Kansas-Nebraska",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_Kansas-Nebraska",
+     "selected": true
+    },
+    {
+     "title": "Bleeding Kansas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bleeding_Kansas",
+     "selected": true
+    },
+    {
+     "title": "Scott v. Sandford",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scott_v._Sandford",
+     "selected": true
+    },
+    {
+     "title": "Débats Lincoln-Douglas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9bats_Lincoln-Douglas",
+     "selected": true
+    },
+    {
+     "title": "Stephen A. Douglas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stephen_A._Douglas",
+     "selected": true
+    },
+    {
+     "title": "John Brown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Brown",
+     "selected": true
+    },
+    {
+     "title": "Raid de John Brown contre Harpers Ferry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raid_de_John_Brown_contre_Harpers_Ferry",
+     "selected": true
+    },
+    {
+     "title": "Parti républicain (États-Unis)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parti_r%C3%A9publicain_%28%C3%89tats-Unis%29",
+     "selected": true
+    },
+    {
+     "title": "John Caldwell Calhoun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Caldwell_Calhoun",
+     "selected": true
+    },
+    {
+     "title": "Crise de la nullification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_de_la_nullification",
+     "selected": true
+    },
+    {
+     "title": "Ligne Mason-Dixon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligne_Mason-Dixon",
+     "selected": true
+    },
+    {
+     "title": "Élection présidentielle américaine de 1860",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1860",
+     "selected": true
+    },
+    {
+     "title": "James Buchanan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Buchanan",
+     "selected": true
+    },
+    {
+     "title": "Parti du sol libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parti_du_sol_libre",
+     "selected": true
+    },
+    {
+     "title": "Preston Brooks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Preston_Brooks",
+     "selected": true
+    },
+    {
+     "title": "États confédérés d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Union (guerre de Sécession)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_%28guerre_de_S%C3%A9cession%29",
+     "selected": true
+    },
+    {
+     "title": "Abraham Lincoln",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abraham_Lincoln",
+     "selected": true
+    },
+    {
+     "title": "Jefferson Davis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jefferson_Davis",
+     "selected": true
+    },
+    {
+     "title": "Alexander Stephens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexander_Stephens",
+     "selected": true
+    },
+    {
+     "title": "Constitution des États confédérés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constitution_des_%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Discours de la pierre angulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discours_de_la_pierre_angulaire",
+     "selected": true
+    },
+    {
+     "title": "Compromis de Crittenden",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compromis_de_Crittenden",
+     "selected": true
+    },
+    {
+     "title": "Fort Sumter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fort_Sumter",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Fort Sumter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fort_Sumter",
+     "selected": true
+    },
+    {
+     "title": "Pierre Gustave Toutant de Beauregard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Gustave_Toutant_de_Beauregard",
+     "selected": true
+    },
+    {
+     "title": "Robert Anderson (officier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Anderson_%28officier%29",
+     "selected": true
+    },
+    {
+     "title": "Edwin Stanton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edwin_Stanton",
+     "selected": true
+    },
+    {
+     "title": "William Henry Seward",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Henry_Seward",
+     "selected": true
+    },
+    {
+     "title": "Judah Benjamin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Judah_Benjamin",
+     "selected": true
+    },
+    {
+     "title": "Salmon P. Chase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmon_P._Chase",
+     "selected": true
+    },
+    {
+     "title": "États limitrophes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tats_limitrophes",
+     "selected": true
+    },
+    {
+     "title": "Virginie-Occidentale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virginie-Occidentale",
+     "selected": true
+    },
+    {
+     "title": "Richmond (Virginie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richmond_%28Virginie%29",
+     "selected": true
+    },
+    {
+     "title": "Montgomery (Alabama)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montgomery_%28Alabama%29",
+     "selected": true
+    },
+    {
+     "title": "Histoire de Washington, D.C. pendant la guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_Washington%2C_D.C._pendant_la_guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "Union Army",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_Army",
+     "selected": true
+    },
+    {
+     "title": "Armée des États confédérés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_des_%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Armée du Potomac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_du_Potomac",
+     "selected": true
+    },
+    {
+     "title": "Armée de Virginie du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_de_Virginie_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Plan Anaconda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_Anaconda",
+     "selected": true
+    },
+    {
+     "title": "Winfield Scott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winfield_Scott",
+     "selected": true
+    },
+    {
+     "title": "Première bataille de Bull Run",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_bataille_de_Bull_Run",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Wilson's Creek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Wilson%27s_Creek",
+     "selected": true
+    },
+    {
+     "title": "Affaire du Trent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affaire_du_Trent",
+     "selected": true
+    },
+    {
+     "title": "Expédition du Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_du_Mexique",
+     "selected": true
+    },
+    {
+     "title": "George McClellan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_McClellan",
+     "selected": true
+    },
+    {
+     "title": "Robert Lee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Lee",
+     "selected": true
+    },
+    {
+     "title": "Thomas Jonathan Jackson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Jonathan_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Joseph E. Johnston",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_E._Johnston",
+     "selected": true
+    },
+    {
+     "title": "James Ewell Brown Stuart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Ewell_Brown_Stuart",
+     "selected": true
+    },
+    {
+     "title": "Campagne de la Péninsule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_la_P%C3%A9ninsule",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Seven Pines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Seven_Pines",
+     "selected": true
+    },
+    {
+     "title": "Bataille des Sept Jours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_des_Sept_Jours",
+     "selected": true
+    },
+    {
+     "title": "Campagne de la vallée de Shenandoah (1862)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_la_vall%C3%A9e_de_Shenandoah_%281862%29",
+     "selected": true
+    },
+    {
+     "title": "Seconde bataille de Bull Run",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seconde_bataille_de_Bull_Run",
+     "selected": true
+    },
+    {
+     "title": "John Pope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Pope",
+     "selected": true
+    },
+    {
+     "title": "Campagne du Maryland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_du_Maryland",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Harpers Ferry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Harpers_Ferry",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Antietam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Antietam",
+     "selected": true
+    },
+    {
+     "title": "Proclamation d'émancipation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proclamation_d%27%C3%A9mancipation",
+     "selected": true
+    },
+    {
+     "title": "Ambrose Burnside",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambrose_Burnside",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Fredericksburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fredericksburg",
+     "selected": true
+    },
+    {
+     "title": "Joseph Hooker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Hooker",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Chancellorsville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Chancellorsville",
+     "selected": true
+    },
+    {
+     "title": "James Longstreet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Longstreet",
+     "selected": true
+    },
+    {
+     "title": "Campagne de Gettysburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_Gettysburg",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Brandy Station",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Brandy_Station",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Gettysburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Gettysburg",
+     "selected": true
+    },
+    {
+     "title": "Little Round Top",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Little_Round_Top",
+     "selected": true
+    },
+    {
+     "title": "Charge de Pickett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charge_de_Pickett",
+     "selected": true
+    },
+    {
+     "title": "George Pickett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Pickett",
+     "selected": true
+    },
+    {
+     "title": "George Meade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Meade",
+     "selected": true
+    },
+    {
+     "title": "Winfield Scott Hancock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winfield_Scott_Hancock",
+     "selected": true
+    },
+    {
+     "title": "Joshua Lawrence Chamberlain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joshua_Lawrence_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "John F. Reynolds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_F._Reynolds",
+     "selected": true
+    },
+    {
+     "title": "Discours de Gettysburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discours_de_Gettysburg",
+     "selected": true
+    },
+    {
+     "title": "Cimetière national de Gettysburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_national_de_Gettysburg",
+     "selected": true
+    },
+    {
+     "title": "Théâtre occidental de la guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_occidental_de_la_guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "Ulysses S. Grant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ulysses_S._Grant",
+     "selected": true
+    },
+    {
+     "title": "Henry Wager Halleck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Wager_Halleck",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Fort Henry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fort_Henry",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Fort Donelson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fort_Donelson",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Shiloh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Shiloh",
+     "selected": true
+    },
+    {
+     "title": "Albert Sidney Johnston",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Sidney_Johnston",
+     "selected": true
+    },
+    {
+     "title": "Première bataille de Corinth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_bataille_de_Corinth",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Island Number Ten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Island_Number_Ten",
+     "selected": true
+    },
+    {
+     "title": "Bataille de La Nouvelle-Orléans (1862)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_La_Nouvelle-Orl%C3%A9ans_%281862%29",
+     "selected": true
+    },
+    {
+     "title": "Benjamin Franklin Butler (homme politique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benjamin_Franklin_Butler_%28homme_politique%29",
+     "selected": true
+    },
+    {
+     "title": "Braxton Bragg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Braxton_Bragg",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Perryville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Perryville",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Stones River",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Stones_River",
+     "selected": true
+    },
+    {
+     "title": "Campagne de Vicksburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_Vicksburg",
+     "selected": true
+    },
+    {
+     "title": "Siège de Vicksburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Vicksburg",
+     "selected": true
+    },
+    {
+     "title": "John C. Pemberton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_C._Pemberton",
+     "selected": true
+    },
+    {
+     "title": "Siège de Port Hudson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Port_Hudson",
+     "selected": true
+    },
+    {
+     "title": "William Starke Rosecrans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Starke_Rosecrans",
+     "selected": true
+    },
+    {
+     "title": "George Henry Thomas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Henry_Thomas",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Chickamauga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Chickamauga",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Lookout Mountain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Lookout_Mountain",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Missionary Ridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Missionary_Ridge",
+     "selected": true
+    },
+    {
+     "title": "Campagne de Chattanooga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_de_Chattanooga",
+     "selected": true
+    },
+    {
+     "title": "Théâtre Trans-Mississippi de la guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Trans-Mississippi_de_la_guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Pea Ridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Pea_Ridge",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Glorieta Pass",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Glorieta_Pass",
+     "selected": true
+    },
+    {
+     "title": "Nathan Bedford Forrest",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nathan_Bedford_Forrest",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Fort Pillow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fort_Pillow",
+     "selected": true
+    },
+    {
+     "title": "William Quantrill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Quantrill",
+     "selected": true
+    },
+    {
+     "title": "Massacre de Lawrence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massacre_de_Lawrence",
+     "selected": true
+    },
+    {
+     "title": "Jesse James",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jesse_James",
+     "selected": true
+    },
+    {
+     "title": "Stand Watie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stand_Watie",
+     "selected": true
+    },
+    {
+     "title": "Blocus de l'Union",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blocus_de_l%27Union",
+     "selected": true
+    },
+    {
+     "title": "Union Navy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_Navy",
+     "selected": true
+    },
+    {
+     "title": "Confederate States Navy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confederate_States_Navy",
+     "selected": true
+    },
+    {
+     "title": "Forceur de blocus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forceur_de_blocus",
+     "selected": true
+    },
+    {
+     "title": "Gideon Welles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gideon_Welles",
+     "selected": true
+    },
+    {
+     "title": "David Farragut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Farragut",
+     "selected": true
+    },
+    {
+     "title": "David Dixon Porter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Dixon_Porter",
+     "selected": true
+    },
+    {
+     "title": "Raphael Semmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raphael_Semmes",
+     "selected": true
+    },
+    {
+     "title": "CSS Alabama",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CSS_Alabama",
+     "selected": true
+    },
+    {
+     "title": "Combat naval à Cherbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combat_naval_%C3%A0_Cherbourg",
+     "selected": true
+    },
+    {
+     "title": "USS Monitor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/USS_Monitor",
+     "selected": true
+    },
+    {
+     "title": "CSS Virginia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CSS_Virginia",
+     "selected": true
+    },
+    {
+     "title": "Combat naval de Hampton Roads",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combat_naval_de_Hampton_Roads",
+     "selected": true
+    },
+    {
+     "title": "John Ericsson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Ericsson",
+     "selected": true
+    },
+    {
+     "title": "Navire cuirassé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navire_cuirass%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Mobile Bay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Mobile_Bay",
+     "selected": true
+    },
+    {
+     "title": "CSS H. L. Hunley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CSS_H._L._Hunley",
+     "selected": true
+    },
+    {
+     "title": "USS Housatonic (1861)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/USS_Housatonic_%281861%29",
+     "selected": true
+    },
+    {
+     "title": "Première bataille de Fort Wagner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8re_bataille_de_Fort_Wagner",
+     "selected": true
+    },
+    {
+     "title": "Seconde bataille de Fort Wagner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seconde_bataille_de_Fort_Wagner",
+     "selected": true
+    },
+    {
+     "title": "Mine marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mine_marine",
+     "selected": true
+    },
+    {
+     "title": "Télégraphe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphe",
+     "selected": true
+    },
+    {
+     "title": "Union Army Balloon Corps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_Army_Balloon_Corps",
+     "selected": true
+    },
+    {
+     "title": "Thaddeus S. C. Lowe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thaddeus_S._C._Lowe",
+     "selected": true
+    },
+    {
+     "title": "Fusil Springfield Model 1861",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fusil_Springfield_Model_1861",
+     "selected": true
+    },
+    {
+     "title": "Enfield Modèle 1853",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enfield_Mod%C3%A8le_1853",
+     "selected": true
+    },
+    {
+     "title": "Balle Minié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balle_Mini%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Spencer (arme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spencer_%28arme%29",
+     "selected": true
+    },
+    {
+     "title": "Fusil Henry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fusil_Henry",
+     "selected": true
+    },
+    {
+     "title": "Mitrailleuse Gatling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mitrailleuse_Gatling",
+     "selected": true
+    },
+    {
+     "title": "Canon Parrott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canon_Parrott",
+     "selected": true
+    },
+    {
+     "title": "Transport ferroviaire aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transport_ferroviaire_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Raid d'Andrews",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raid_d%27Andrews",
+     "selected": true
+    },
+    {
+     "title": "Guerre de tranchées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_tranch%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Histoire militaire des Afro-Américains pendant la guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_militaire_des_Afro-Am%C3%A9ricains_pendant_la_guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "United States Colored Troops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/United_States_Colored_Troops",
+     "selected": true
+    },
+    {
+     "title": "54e régiment d'infanterie du Massachusetts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/54e_r%C3%A9giment_d%27infanterie_du_Massachusetts",
+     "selected": true
+    },
+    {
+     "title": "Robert Gould Shaw",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Gould_Shaw",
+     "selected": true
+    },
+    {
+     "title": "Robert Smalls",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Smalls",
+     "selected": true
+    },
+    {
+     "title": "Loi de confiscation de 1861",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_de_confiscation_de_1861",
+     "selected": true
+    },
+    {
+     "title": "Brigade irlandaise (armée de l'Union)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brigade_irlandaise_%28arm%C3%A9e_de_l%27Union%29",
+     "selected": true
+    },
+    {
+     "title": "Franz Sigel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Sigel",
+     "selected": true
+    },
+    {
+     "title": "Clara Barton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clara_Barton",
+     "selected": true
+    },
+    {
+     "title": "Dorothea Dix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorothea_Dix",
+     "selected": true
+    },
+    {
+     "title": "Walt Whitman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walt_Whitman",
+     "selected": true
+    },
+    {
+     "title": "Organisation sanitaire durant la guerre de Sécession",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_sanitaire_durant_la_guerre_de_S%C3%A9cession",
+     "selected": true
+    },
+    {
+     "title": "United States Sanitary Commission",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/United_States_Sanitary_Commission",
+     "selected": true
+    },
+    {
+     "title": "Mary Edwards Walker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Edwards_Walker",
+     "selected": true
+    },
+    {
+     "title": "Belle Boyd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belle_Boyd",
+     "selected": true
+    },
+    {
+     "title": "Rose O'Neal Greenhow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_O%27Neal_Greenhow",
+     "selected": true
+    },
+    {
+     "title": "Allan Pinkerton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Allan_Pinkerton",
+     "selected": true
+    },
+    {
+     "title": "Camp d'Andersonville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camp_d%27Andersonville",
+     "selected": true
+    },
+    {
+     "title": "Henry Wirz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Wirz",
+     "selected": true
+    },
+    {
+     "title": "Conscription aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conscription_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Draft Riots",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Draft_Riots",
+     "selected": true
+    },
+    {
+     "title": "Copperheads",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Copperheads",
+     "selected": true
+    },
+    {
+     "title": "Greenback (billet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greenback_%28billet%29",
+     "selected": true
+    },
+    {
+     "title": "Dollar des États confédérés d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dollar_des_%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Homestead Act",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homestead_Act",
+     "selected": true
+    },
+    {
+     "title": "Premier chemin de fer transcontinental",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_chemin_de_fer_transcontinental",
+     "selected": true
+    },
+    {
+     "title": "Mathew Brady",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mathew_Brady",
+     "selected": true
+    },
+    {
+     "title": "Alexander Gardner (photographe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexander_Gardner_%28photographe%29",
+     "selected": true
+    },
+    {
+     "title": "Timothy O'Sullivan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Timothy_O%27Sullivan",
+     "selected": true
+    },
+    {
+     "title": "Mary Todd Lincoln",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Todd_Lincoln",
+     "selected": true
+    },
+    {
+     "title": "Régis de Trobriand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gis_de_Trobriand",
+     "selected": true
+    },
+    {
+     "title": "Philippe d'Orléans (1838-1894)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_d%27Orl%C3%A9ans_%281838-1894%29",
+     "selected": true
+    },
+    {
+     "title": "Overland Campaign",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Overland_Campaign",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Wilderness",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Wilderness",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Spotsylvania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Spotsylvania",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Cold Harbor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cold_Harbor",
+     "selected": true
+    },
+    {
+     "title": "Siège de Petersburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Petersburg",
+     "selected": true
+    },
+    {
+     "title": "Bataille du Cratère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_Crat%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Jubal Anderson Early",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jubal_Anderson_Early",
+     "selected": true
+    },
+    {
+     "title": "Philip Sheridan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philip_Sheridan",
+     "selected": true
+    },
+    {
+     "title": "Campagnes de la vallée de Shenandoah (1864)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagnes_de_la_vall%C3%A9e_de_Shenandoah_%281864%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Cedar Creek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cedar_Creek",
+     "selected": true
+    },
+    {
+     "title": "George Armstrong Custer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Armstrong_Custer",
+     "selected": true
+    },
+    {
+     "title": "William Tecumseh Sherman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Tecumseh_Sherman",
+     "selected": true
+    },
+    {
+     "title": "Campagne d'Atlanta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_d%27Atlanta",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Kennesaw Mountain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Kennesaw_Mountain",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Atlanta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Atlanta",
+     "selected": true
+    },
+    {
+     "title": "John Bell Hood",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Bell_Hood",
+     "selected": true
+    },
+    {
+     "title": "Élection présidentielle américaine de 1864",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_am%C3%A9ricaine_de_1864",
+     "selected": true
+    },
+    {
+     "title": "Marche de Sherman vers la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marche_de_Sherman_vers_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Politique de la terre brûlée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_de_la_terre_br%C3%BBl%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Franklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Franklin",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Nashville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Nashville",
+     "selected": true
+    },
+    {
+     "title": "Massacre de Sand Creek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massacre_de_Sand_Creek",
+     "selected": true
+    },
+    {
+     "title": "Seconde bataille de fort Fisher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seconde_bataille_de_fort_Fisher",
+     "selected": true
+    },
+    {
+     "title": "Campagne des Carolines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Campagne_des_Carolines",
+     "selected": true
+    },
+    {
+     "title": "Conférence d'Hampton Roads",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_d%27Hampton_Roads",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Five Forks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Five_Forks",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Sayler's Creek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Sayler%27s_Creek",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Appomattox Court House",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Appomattox_Court_House",
+     "selected": true
+    },
+    {
+     "title": "Reddition de Lee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reddition_de_Lee",
+     "selected": true
+    },
+    {
+     "title": "Bennett Place",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bennett_Place",
+     "selected": true
+    },
+    {
+     "title": "Juneteenth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juneteenth",
+     "selected": true
+    },
+    {
+     "title": "Assassinat d'Abraham Lincoln",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assassinat_d%27Abraham_Lincoln",
+     "selected": true
+    },
+    {
+     "title": "Théâtre Ford",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_Ford",
+     "selected": true
+    },
+    {
+     "title": "John Wilkes Booth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Wilkes_Booth",
+     "selected": true
+    },
+    {
+     "title": "Treizième amendement de la Constitution des États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Treizi%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Reconstruction (États-Unis)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reconstruction_%28%C3%89tats-Unis%29",
+     "selected": true
+    },
+    {
+     "title": "Andrew Johnson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrew_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Quatorzième amendement de la Constitution des États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quatorzi%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Quinzième amendement de la Constitution des États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quinzi%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Bureau des réfugiés, des affranchis et des terres abandonnées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bureau_des_r%C3%A9fugi%C3%A9s%2C_des_affranchis_et_des_terres_abandonn%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Black Codes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Black_Codes",
+     "selected": true
+    },
+    {
+     "title": "Républicain radical",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publicain_radical",
+     "selected": true
+    },
+    {
+     "title": "Thaddeus Stevens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thaddeus_Stevens",
+     "selected": true
+    },
+    {
+     "title": "Charles Sumner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Sumner",
+     "selected": true
+    },
+    {
+     "title": "Carpetbagger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carpetbagger",
+     "selected": true
+    },
+    {
+     "title": "Scalawag",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scalawag",
+     "selected": true
+    },
+    {
+     "title": "Ku Klux Klan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ku_Klux_Klan",
+     "selected": true
+    },
+    {
+     "title": "Compromis de 1877",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compromis_de_1877",
+     "selected": true
+    },
+    {
+     "title": "Lois Jim Crow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lois_Jim_Crow",
+     "selected": true
+    },
+    {
+     "title": "Cause perdue des États confédérés d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cause_perdue_des_%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Grande armée de la république (États-Unis)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_arm%C3%A9e_de_la_r%C3%A9publique_%28%C3%89tats-Unis%29",
+     "selected": true
+    },
+    {
+     "title": "Memorial Day",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Memorial_Day",
+     "selected": true
+    },
+    {
+     "title": "Cimetière national d'Arlington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_national_d%27Arlington",
+     "selected": true
+    },
+    {
+     "title": "Lincoln Memorial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lincoln_Memorial",
+     "selected": true
+    },
+    {
+     "title": "Stone Mountain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stone_Mountain",
+     "selected": true
+    },
+    {
+     "title": "Drapeaux des États confédérés d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeaux_des_%C3%89tats_conf%C3%A9d%C3%A9r%C3%A9s_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "The Battle Hymn of the Republic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Battle_Hymn_of_the_Republic",
+     "selected": true
+    },
+    {
+     "title": "Dixie (chanson)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dixie_%28chanson%29",
+     "selected": true
+    },
+    {
+     "title": "John Brown's Body",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Brown%27s_Body",
+     "selected": true
+    },
+    {
+     "title": "Stephen Crane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stephen_Crane",
+     "selected": true
+    },
+    {
+     "title": "La Conquête du courage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Conqu%C3%AAte_du_courage",
+     "selected": true
+    },
+    {
+     "title": "Ambrose Bierce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambrose_Bierce",
+     "selected": true
+    },
+    {
+     "title": "Ce qui se passa sur le pont de Owl Creek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ce_qui_se_passa_sur_le_pont_de_Owl_Creek",
+     "selected": true
+    },
+    {
+     "title": "Autant en emporte le vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autant_en_emporte_le_vent",
+     "selected": true
+    },
+    {
+     "title": "Autant en emporte le vent (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autant_en_emporte_le_vent_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Naissance d'une nation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naissance_d%27une_nation",
+     "selected": true
+    },
+    {
+     "title": "Glory (film, 1989)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glory_%28film%2C_1989%29",
+     "selected": true
+    },
+    {
+     "title": "Gettysburg (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gettysburg_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Lincoln (film, 2012)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lincoln_%28film%2C_2012%29",
+     "selected": true
+    },
+    {
+     "title": "Le Mécano de la « General »",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_M%C3%A9cano_de_la_%C2%AB_General_%C2%BB",
+     "selected": true
+    },
+    {
+     "title": "La Guerre de Sécession (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Guerre_de_S%C3%A9cession_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Feuilles d'herbe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feuilles_d%27herbe",
+     "selected": true
+    },
+    {
+     "title": "Le Bon, la Brute et le Truand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bon%2C_la_Brute_et_le_Truand",
+     "selected": true
+    },
+    {
+     "title": "Les Tuniques bleues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Tuniques_bleues",
+     "selected": true
+    },
+    {
+     "title": "Nord contre Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nord_contre_Sud",
+     "selected": true
+    },
+    {
+     "title": "Les Forceurs de blocus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Forceurs_de_blocus",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'esclavage et la marche à la guerre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guerre de sécession",
+      "fr:title:genèse de la guerre de sécession",
+      "fr:title:esclavage aux états-unis",
+      "fr:title:cotton gin",
+      "fr:title:plantations du sud des états-unis",
+      "fr:title:antiesclavagisme aux états-unis",
+      "fr:title:frederick douglass",
+      "fr:title:william lloyd garrison",
+      "fr:title:harriet tubman",
+      "fr:title:chemin de fer clandestin",
+      "fr:title:sojourner truth",
+      "fr:title:révolte de nat turner",
+      "fr:title:la case de l'oncle tom",
+      "fr:title:harriet beecher stowe",
+      "fr:title:compromis du missouri",
+      "fr:title:guerre américano-mexicaine",
+      "fr:title:compromis de 1850",
+      "fr:title:fugitive slave act",
+      "fr:title:loi kansas-nebraska",
+      "fr:title:bleeding kansas",
+      "fr:title:scott v. sandford",
+      "fr:title:débats lincoln-douglas",
+      "fr:title:stephen a. douglas",
+      "fr:title:john brown",
+      "fr:title:raid de john brown contre harpers ferry",
+      "fr:title:parti républicain (états-unis)",
+      "fr:title:john caldwell calhoun",
+      "fr:title:crise de la nullification",
+      "fr:title:ligne mason-dixon",
+      "fr:title:élection présidentielle américaine de 1860",
+      "fr:title:james buchanan",
+      "fr:title:parti du sol libre",
+      "fr:title:preston brooks"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La sécession",
+     "level": 1,
+     "article_keys": [
+      "fr:title:états confédérés d'amérique",
+      "fr:title:union (guerre de sécession)",
+      "fr:title:abraham lincoln",
+      "fr:title:jefferson davis",
+      "fr:title:alexander stephens",
+      "fr:title:constitution des états confédérés",
+      "fr:title:discours de la pierre angulaire",
+      "fr:title:compromis de crittenden",
+      "fr:title:fort sumter",
+      "fr:title:bataille de fort sumter",
+      "fr:title:pierre gustave toutant de beauregard",
+      "fr:title:robert anderson (officier)",
+      "fr:title:edwin stanton",
+      "fr:title:william henry seward",
+      "fr:title:judah benjamin",
+      "fr:title:salmon p. chase",
+      "fr:title:états limitrophes",
+      "fr:title:virginie-occidentale",
+      "fr:title:richmond (virginie)",
+      "fr:title:montgomery (alabama)",
+      "fr:title:histoire de washington, d.c. pendant la guerre de sécession",
+      "fr:title:union army",
+      "fr:title:armée des états confédérés",
+      "fr:title:armée du potomac",
+      "fr:title:armée de virginie du nord",
+      "fr:title:plan anaconda",
+      "fr:title:winfield scott",
+      "fr:title:première bataille de bull run",
+      "fr:title:bataille de wilson's creek",
+      "fr:title:affaire du trent",
+      "fr:title:expédition du mexique"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La guerre à l'Est",
+     "level": 1,
+     "article_keys": [
+      "fr:title:george mcclellan",
+      "fr:title:robert lee",
+      "fr:title:thomas jonathan jackson",
+      "fr:title:joseph e. johnston",
+      "fr:title:james ewell brown stuart",
+      "fr:title:campagne de la péninsule",
+      "fr:title:bataille de seven pines",
+      "fr:title:bataille des sept jours",
+      "fr:title:campagne de la vallée de shenandoah (1862)",
+      "fr:title:seconde bataille de bull run",
+      "fr:title:john pope",
+      "fr:title:campagne du maryland",
+      "fr:title:bataille de harpers ferry",
+      "fr:title:bataille d'antietam",
+      "fr:title:proclamation d'émancipation",
+      "fr:title:ambrose burnside",
+      "fr:title:bataille de fredericksburg",
+      "fr:title:joseph hooker",
+      "fr:title:bataille de chancellorsville",
+      "fr:title:james longstreet",
+      "fr:title:campagne de gettysburg",
+      "fr:title:bataille de brandy station",
+      "fr:title:bataille de gettysburg",
+      "fr:title:little round top",
+      "fr:title:charge de pickett",
+      "fr:title:george pickett",
+      "fr:title:george meade",
+      "fr:title:winfield scott hancock",
+      "fr:title:joshua lawrence chamberlain",
+      "fr:title:john f. reynolds",
+      "fr:title:discours de gettysburg",
+      "fr:title:cimetière national de gettysburg"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La guerre à l'Ouest",
+     "level": 1,
+     "article_keys": [
+      "fr:title:théâtre occidental de la guerre de sécession",
+      "fr:title:ulysses s. grant",
+      "fr:title:henry wager halleck",
+      "fr:title:bataille de fort henry",
+      "fr:title:bataille de fort donelson",
+      "fr:title:bataille de shiloh",
+      "fr:title:albert sidney johnston",
+      "fr:title:première bataille de corinth",
+      "fr:title:bataille d'island number ten",
+      "fr:title:bataille de la nouvelle-orléans (1862)",
+      "fr:title:benjamin franklin butler (homme politique)",
+      "fr:title:braxton bragg",
+      "fr:title:bataille de perryville",
+      "fr:title:bataille de la stones river",
+      "fr:title:campagne de vicksburg",
+      "fr:title:siège de vicksburg",
+      "fr:title:john c. pemberton",
+      "fr:title:siège de port hudson",
+      "fr:title:william starke rosecrans",
+      "fr:title:george henry thomas",
+      "fr:title:bataille de chickamauga",
+      "fr:title:bataille de lookout mountain",
+      "fr:title:bataille de missionary ridge",
+      "fr:title:campagne de chattanooga",
+      "fr:title:théâtre trans-mississippi de la guerre de sécession",
+      "fr:title:bataille de pea ridge",
+      "fr:title:bataille de glorieta pass",
+      "fr:title:nathan bedford forrest",
+      "fr:title:bataille de fort pillow",
+      "fr:title:william quantrill",
+      "fr:title:massacre de lawrence",
+      "fr:title:jesse james",
+      "fr:title:stand watie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Navires, armes et techniques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:blocus de l'union",
+      "fr:title:union navy",
+      "fr:title:confederate states navy",
+      "fr:title:forceur de blocus",
+      "fr:title:gideon welles",
+      "fr:title:david farragut",
+      "fr:title:david dixon porter",
+      "fr:title:raphael semmes",
+      "fr:title:css alabama",
+      "fr:title:combat naval à cherbourg",
+      "fr:title:uss monitor",
+      "fr:title:css virginia",
+      "fr:title:combat naval de hampton roads",
+      "fr:title:john ericsson",
+      "fr:title:navire cuirassé",
+      "fr:title:bataille de mobile bay",
+      "fr:title:css h. l. hunley",
+      "fr:title:uss housatonic (1861)",
+      "fr:title:première bataille de fort wagner",
+      "fr:title:seconde bataille de fort wagner",
+      "fr:title:mine marine",
+      "fr:title:télégraphe",
+      "fr:title:union army balloon corps",
+      "fr:title:thaddeus s. c. lowe",
+      "fr:title:fusil springfield model 1861",
+      "fr:title:enfield modèle 1853",
+      "fr:title:balle minié",
+      "fr:title:spencer (arme)",
+      "fr:title:fusil henry",
+      "fr:title:mitrailleuse gatling",
+      "fr:title:canon parrott",
+      "fr:title:transport ferroviaire aux états-unis",
+      "fr:title:raid d'andrews",
+      "fr:title:guerre de tranchées"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Soldats, femmes et civils",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire militaire des afro-américains pendant la guerre de sécession",
+      "fr:title:united states colored troops",
+      "fr:title:54e régiment d'infanterie du massachusetts",
+      "fr:title:robert gould shaw",
+      "fr:title:robert smalls",
+      "fr:title:loi de confiscation de 1861",
+      "fr:title:brigade irlandaise (armée de l'union)",
+      "fr:title:franz sigel",
+      "fr:title:clara barton",
+      "fr:title:dorothea dix",
+      "fr:title:walt whitman",
+      "fr:title:organisation sanitaire durant la guerre de sécession",
+      "fr:title:united states sanitary commission",
+      "fr:title:mary edwards walker",
+      "fr:title:belle boyd",
+      "fr:title:rose o'neal greenhow",
+      "fr:title:allan pinkerton",
+      "fr:title:camp d'andersonville",
+      "fr:title:henry wirz",
+      "fr:title:conscription aux états-unis",
+      "fr:title:draft riots",
+      "fr:title:copperheads",
+      "fr:title:greenback (billet)",
+      "fr:title:dollar des états confédérés d'amérique",
+      "fr:title:homestead act",
+      "fr:title:premier chemin de fer transcontinental",
+      "fr:title:mathew brady",
+      "fr:title:alexander gardner (photographe)",
+      "fr:title:timothy o'sullivan",
+      "fr:title:mary todd lincoln",
+      "fr:title:régis de trobriand",
+      "fr:title:philippe d'orléans (1838-1894)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "De la Wilderness à Appomattox",
+     "level": 1,
+     "article_keys": [
+      "fr:title:overland campaign",
+      "fr:title:bataille de la wilderness",
+      "fr:title:bataille de spotsylvania",
+      "fr:title:bataille de cold harbor",
+      "fr:title:siège de petersburg",
+      "fr:title:bataille du cratère",
+      "fr:title:jubal anderson early",
+      "fr:title:philip sheridan",
+      "fr:title:campagnes de la vallée de shenandoah (1864)",
+      "fr:title:bataille de cedar creek",
+      "fr:title:george armstrong custer",
+      "fr:title:william tecumseh sherman",
+      "fr:title:campagne d'atlanta",
+      "fr:title:bataille de kennesaw mountain",
+      "fr:title:bataille d'atlanta",
+      "fr:title:john bell hood",
+      "fr:title:élection présidentielle américaine de 1864",
+      "fr:title:marche de sherman vers la mer",
+      "fr:title:politique de la terre brûlée",
+      "fr:title:bataille de franklin",
+      "fr:title:bataille de nashville",
+      "fr:title:massacre de sand creek",
+      "fr:title:seconde bataille de fort fisher",
+      "fr:title:campagne des carolines",
+      "fr:title:conférence d'hampton roads",
+      "fr:title:bataille de five forks",
+      "fr:title:bataille de sayler's creek",
+      "fr:title:bataille d'appomattox court house",
+      "fr:title:reddition de lee",
+      "fr:title:bennett place",
+      "fr:title:juneteenth",
+      "fr:title:assassinat d'abraham lincoln",
+      "fr:title:théâtre ford",
+      "fr:title:john wilkes booth"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Reconstruction et mémoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:treizième amendement de la constitution des états-unis",
+      "fr:title:reconstruction (états-unis)",
+      "fr:title:andrew johnson",
+      "fr:title:quatorzième amendement de la constitution des états-unis",
+      "fr:title:quinzième amendement de la constitution des états-unis",
+      "fr:title:bureau des réfugiés, des affranchis et des terres abandonnées",
+      "fr:title:black codes",
+      "fr:title:républicain radical",
+      "fr:title:thaddeus stevens",
+      "fr:title:charles sumner",
+      "fr:title:carpetbagger",
+      "fr:title:scalawag",
+      "fr:title:ku klux klan",
+      "fr:title:compromis de 1877",
+      "fr:title:lois jim crow",
+      "fr:title:cause perdue des états confédérés d'amérique",
+      "fr:title:grande armée de la république (états-unis)",
+      "fr:title:memorial day",
+      "fr:title:cimetière national d'arlington",
+      "fr:title:lincoln memorial",
+      "fr:title:stone mountain",
+      "fr:title:drapeaux des états confédérés d'amérique",
+      "fr:title:the battle hymn of the republic",
+      "fr:title:dixie (chanson)",
+      "fr:title:john brown's body",
+      "fr:title:stephen crane",
+      "fr:title:la conquête du courage",
+      "fr:title:ambrose bierce",
+      "fr:title:ce qui se passa sur le pont de owl creek",
+      "fr:title:autant en emporte le vent",
+      "fr:title:autant en emporte le vent (film)",
+      "fr:title:naissance d'une nation",
+      "fr:title:glory (film, 1989)",
+      "fr:title:gettysburg (film)",
+      "fr:title:lincoln (film, 2012)",
+      "fr:title:le mécano de la « general »",
+      "fr:title:la guerre de sécession (série télévisée)",
+      "fr:title:feuilles d'herbe",
+      "fr:title:le bon, la brute et le truand",
+      "fr:title:les tuniques bleues",
+      "fr:title:nord contre sud",
+      "fr:title:les forceurs de blocus"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:guerre de sécession",
+    "fr:title:genèse de la guerre de sécession",
+    "fr:title:esclavage aux états-unis",
+    "fr:title:cotton gin",
+    "fr:title:plantations du sud des états-unis",
+    "fr:title:antiesclavagisme aux états-unis",
+    "fr:title:frederick douglass",
+    "fr:title:william lloyd garrison",
+    "fr:title:harriet tubman",
+    "fr:title:chemin de fer clandestin",
+    "fr:title:sojourner truth",
+    "fr:title:révolte de nat turner",
+    "fr:title:la case de l'oncle tom",
+    "fr:title:harriet beecher stowe",
+    "fr:title:compromis du missouri",
+    "fr:title:guerre américano-mexicaine",
+    "fr:title:compromis de 1850",
+    "fr:title:fugitive slave act",
+    "fr:title:loi kansas-nebraska",
+    "fr:title:bleeding kansas",
+    "fr:title:scott v. sandford",
+    "fr:title:débats lincoln-douglas",
+    "fr:title:stephen a. douglas",
+    "fr:title:john brown",
+    "fr:title:raid de john brown contre harpers ferry",
+    "fr:title:parti républicain (états-unis)",
+    "fr:title:john caldwell calhoun",
+    "fr:title:crise de la nullification",
+    "fr:title:ligne mason-dixon",
+    "fr:title:élection présidentielle américaine de 1860",
+    "fr:title:james buchanan",
+    "fr:title:parti du sol libre",
+    "fr:title:preston brooks",
+    "fr:title:états confédérés d'amérique",
+    "fr:title:union (guerre de sécession)",
+    "fr:title:abraham lincoln",
+    "fr:title:jefferson davis",
+    "fr:title:alexander stephens",
+    "fr:title:constitution des états confédérés",
+    "fr:title:discours de la pierre angulaire",
+    "fr:title:compromis de crittenden",
+    "fr:title:fort sumter",
+    "fr:title:bataille de fort sumter",
+    "fr:title:pierre gustave toutant de beauregard",
+    "fr:title:robert anderson (officier)",
+    "fr:title:edwin stanton",
+    "fr:title:william henry seward",
+    "fr:title:judah benjamin",
+    "fr:title:salmon p. chase",
+    "fr:title:états limitrophes",
+    "fr:title:virginie-occidentale",
+    "fr:title:richmond (virginie)",
+    "fr:title:montgomery (alabama)",
+    "fr:title:histoire de washington, d.c. pendant la guerre de sécession",
+    "fr:title:union army",
+    "fr:title:armée des états confédérés",
+    "fr:title:armée du potomac",
+    "fr:title:armée de virginie du nord",
+    "fr:title:plan anaconda",
+    "fr:title:winfield scott",
+    "fr:title:première bataille de bull run",
+    "fr:title:bataille de wilson's creek",
+    "fr:title:affaire du trent",
+    "fr:title:expédition du mexique",
+    "fr:title:george mcclellan",
+    "fr:title:robert lee",
+    "fr:title:thomas jonathan jackson",
+    "fr:title:joseph e. johnston",
+    "fr:title:james ewell brown stuart",
+    "fr:title:campagne de la péninsule",
+    "fr:title:bataille de seven pines",
+    "fr:title:bataille des sept jours",
+    "fr:title:campagne de la vallée de shenandoah (1862)",
+    "fr:title:seconde bataille de bull run",
+    "fr:title:john pope",
+    "fr:title:campagne du maryland",
+    "fr:title:bataille de harpers ferry",
+    "fr:title:bataille d'antietam",
+    "fr:title:proclamation d'émancipation",
+    "fr:title:ambrose burnside",
+    "fr:title:bataille de fredericksburg",
+    "fr:title:joseph hooker",
+    "fr:title:bataille de chancellorsville",
+    "fr:title:james longstreet",
+    "fr:title:campagne de gettysburg",
+    "fr:title:bataille de brandy station",
+    "fr:title:bataille de gettysburg",
+    "fr:title:little round top",
+    "fr:title:charge de pickett",
+    "fr:title:george pickett",
+    "fr:title:george meade",
+    "fr:title:winfield scott hancock",
+    "fr:title:joshua lawrence chamberlain",
+    "fr:title:john f. reynolds",
+    "fr:title:discours de gettysburg",
+    "fr:title:cimetière national de gettysburg",
+    "fr:title:théâtre occidental de la guerre de sécession",
+    "fr:title:ulysses s. grant",
+    "fr:title:henry wager halleck",
+    "fr:title:bataille de fort henry",
+    "fr:title:bataille de fort donelson",
+    "fr:title:bataille de shiloh",
+    "fr:title:albert sidney johnston",
+    "fr:title:première bataille de corinth",
+    "fr:title:bataille d'island number ten",
+    "fr:title:bataille de la nouvelle-orléans (1862)",
+    "fr:title:benjamin franklin butler (homme politique)",
+    "fr:title:braxton bragg",
+    "fr:title:bataille de perryville",
+    "fr:title:bataille de la stones river",
+    "fr:title:campagne de vicksburg",
+    "fr:title:siège de vicksburg",
+    "fr:title:john c. pemberton",
+    "fr:title:siège de port hudson",
+    "fr:title:william starke rosecrans",
+    "fr:title:george henry thomas",
+    "fr:title:bataille de chickamauga",
+    "fr:title:bataille de lookout mountain",
+    "fr:title:bataille de missionary ridge",
+    "fr:title:campagne de chattanooga",
+    "fr:title:théâtre trans-mississippi de la guerre de sécession",
+    "fr:title:bataille de pea ridge",
+    "fr:title:bataille de glorieta pass",
+    "fr:title:nathan bedford forrest",
+    "fr:title:bataille de fort pillow",
+    "fr:title:william quantrill",
+    "fr:title:massacre de lawrence",
+    "fr:title:jesse james",
+    "fr:title:stand watie",
+    "fr:title:blocus de l'union",
+    "fr:title:union navy",
+    "fr:title:confederate states navy",
+    "fr:title:forceur de blocus",
+    "fr:title:gideon welles",
+    "fr:title:david farragut",
+    "fr:title:david dixon porter",
+    "fr:title:raphael semmes",
+    "fr:title:css alabama",
+    "fr:title:combat naval à cherbourg",
+    "fr:title:uss monitor",
+    "fr:title:css virginia",
+    "fr:title:combat naval de hampton roads",
+    "fr:title:john ericsson",
+    "fr:title:navire cuirassé",
+    "fr:title:bataille de mobile bay",
+    "fr:title:css h. l. hunley",
+    "fr:title:uss housatonic (1861)",
+    "fr:title:première bataille de fort wagner",
+    "fr:title:seconde bataille de fort wagner",
+    "fr:title:mine marine",
+    "fr:title:télégraphe",
+    "fr:title:union army balloon corps",
+    "fr:title:thaddeus s. c. lowe",
+    "fr:title:fusil springfield model 1861",
+    "fr:title:enfield modèle 1853",
+    "fr:title:balle minié",
+    "fr:title:spencer (arme)",
+    "fr:title:fusil henry",
+    "fr:title:mitrailleuse gatling",
+    "fr:title:canon parrott",
+    "fr:title:transport ferroviaire aux états-unis",
+    "fr:title:raid d'andrews",
+    "fr:title:guerre de tranchées",
+    "fr:title:histoire militaire des afro-américains pendant la guerre de sécession",
+    "fr:title:united states colored troops",
+    "fr:title:54e régiment d'infanterie du massachusetts",
+    "fr:title:robert gould shaw",
+    "fr:title:robert smalls",
+    "fr:title:loi de confiscation de 1861",
+    "fr:title:brigade irlandaise (armée de l'union)",
+    "fr:title:franz sigel",
+    "fr:title:clara barton",
+    "fr:title:dorothea dix",
+    "fr:title:walt whitman",
+    "fr:title:organisation sanitaire durant la guerre de sécession",
+    "fr:title:united states sanitary commission",
+    "fr:title:mary edwards walker",
+    "fr:title:belle boyd",
+    "fr:title:rose o'neal greenhow",
+    "fr:title:allan pinkerton",
+    "fr:title:camp d'andersonville",
+    "fr:title:henry wirz",
+    "fr:title:conscription aux états-unis",
+    "fr:title:draft riots",
+    "fr:title:copperheads",
+    "fr:title:greenback (billet)",
+    "fr:title:dollar des états confédérés d'amérique",
+    "fr:title:homestead act",
+    "fr:title:premier chemin de fer transcontinental",
+    "fr:title:mathew brady",
+    "fr:title:alexander gardner (photographe)",
+    "fr:title:timothy o'sullivan",
+    "fr:title:mary todd lincoln",
+    "fr:title:régis de trobriand",
+    "fr:title:philippe d'orléans (1838-1894)",
+    "fr:title:overland campaign",
+    "fr:title:bataille de la wilderness",
+    "fr:title:bataille de spotsylvania",
+    "fr:title:bataille de cold harbor",
+    "fr:title:siège de petersburg",
+    "fr:title:bataille du cratère",
+    "fr:title:jubal anderson early",
+    "fr:title:philip sheridan",
+    "fr:title:campagnes de la vallée de shenandoah (1864)",
+    "fr:title:bataille de cedar creek",
+    "fr:title:george armstrong custer",
+    "fr:title:william tecumseh sherman",
+    "fr:title:campagne d'atlanta",
+    "fr:title:bataille de kennesaw mountain",
+    "fr:title:bataille d'atlanta",
+    "fr:title:john bell hood",
+    "fr:title:élection présidentielle américaine de 1864",
+    "fr:title:marche de sherman vers la mer",
+    "fr:title:politique de la terre brûlée",
+    "fr:title:bataille de franklin",
+    "fr:title:bataille de nashville",
+    "fr:title:massacre de sand creek",
+    "fr:title:seconde bataille de fort fisher",
+    "fr:title:campagne des carolines",
+    "fr:title:conférence d'hampton roads",
+    "fr:title:bataille de five forks",
+    "fr:title:bataille de sayler's creek",
+    "fr:title:bataille d'appomattox court house",
+    "fr:title:reddition de lee",
+    "fr:title:bennett place",
+    "fr:title:juneteenth",
+    "fr:title:assassinat d'abraham lincoln",
+    "fr:title:théâtre ford",
+    "fr:title:john wilkes booth",
+    "fr:title:treizième amendement de la constitution des états-unis",
+    "fr:title:reconstruction (états-unis)",
+    "fr:title:andrew johnson",
+    "fr:title:quatorzième amendement de la constitution des états-unis",
+    "fr:title:quinzième amendement de la constitution des états-unis",
+    "fr:title:bureau des réfugiés, des affranchis et des terres abandonnées",
+    "fr:title:black codes",
+    "fr:title:républicain radical",
+    "fr:title:thaddeus stevens",
+    "fr:title:charles sumner",
+    "fr:title:carpetbagger",
+    "fr:title:scalawag",
+    "fr:title:ku klux klan",
+    "fr:title:compromis de 1877",
+    "fr:title:lois jim crow",
+    "fr:title:cause perdue des états confédérés d'amérique",
+    "fr:title:grande armée de la république (états-unis)",
+    "fr:title:memorial day",
+    "fr:title:cimetière national d'arlington",
+    "fr:title:lincoln memorial",
+    "fr:title:stone mountain",
+    "fr:title:drapeaux des états confédérés d'amérique",
+    "fr:title:the battle hymn of the republic",
+    "fr:title:dixie (chanson)",
+    "fr:title:john brown's body",
+    "fr:title:stephen crane",
+    "fr:title:la conquête du courage",
+    "fr:title:ambrose bierce",
+    "fr:title:ce qui se passa sur le pont de owl creek",
+    "fr:title:autant en emporte le vent",
+    "fr:title:autant en emporte le vent (film)",
+    "fr:title:naissance d'une nation",
+    "fr:title:glory (film, 1989)",
+    "fr:title:gettysburg (film)",
+    "fr:title:lincoln (film, 2012)",
+    "fr:title:le mécano de la « general »",
+    "fr:title:la guerre de sécession (série télévisée)",
+    "fr:title:feuilles d'herbe",
+    "fr:title:le bon, la brute et le truand",
+    "fr:title:les tuniques bleues",
+    "fr:title:nord contre sud",
+    "fr:title:les forceurs de blocus"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg",
+    "title": "Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Robert_Gould_Shaw_Memorial_(36053).jpg",
+    "title": "Robert_Gould_Shaw_Memorial_(36053).jpg"
+   }
+  }
+ ]
+}
