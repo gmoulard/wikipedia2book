@@ -9,6 +9,8 @@ Feuille de route de Wikipedia2Book (spécifications : [fonctionnelle](../Functio
 > **Livres dans toutes les langues** : le blocage des livres non français du 30/12/2026 (« français seulement ») est levé le 30/12/2026 à la demande de l'utilisateur.
 >
 > **Nombre de livres générés (MCP)** (demande du 30/12/2026) : 10 livres par langue hors français et anglais. L'espagnol, l'italien et l'allemand en ont déjà 301 : ils sont gardés, sans en ajouter ; les livres restants des lots par thème se font en français et en anglais seulement, même si leur fiche cite cinq langues.
+>
+> **Livres dans toutes les langues** : le blocage des livres non français du 30/12/2026 (« français seulement ») est levé le 30/12/2026 à la demande de l'utilisateur. **Livres générés (MCP)** : français et anglais ; dans chaque autre langue, 10 livres seulement (demande du 30/12/2026). L'espagnol, l'italien et l'allemand en ont déjà davantage : ne pas y en ajouter, même si une fiche demande 5 langues. Cette limite ne concerne pas les livres des contributeurs. **Ne supprimer aucun livre déjà généré**, dans aucune langue, même au-delà de cette limite ou en cas de doublon (demande du 30/12/2026).
 
 ## Lots
 
@@ -168,43 +170,43 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-22](item/TODO-30dec26-00h25-22.md)**: Livre « Le littoral » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-882](item/TODO-30dec26-00h25-882.md)**: Livre « Les parcs nationaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-972](item/TODO-30dec26-00h25-972.md)**: Livre « La biodiversité » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-39](item/TODO-30dec26-00h25-39.md)**: Livre « Les chevaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-969](item/TODO-30dec26-00h25-969.md)**: Livre « Les insectes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-40](item/TODO-30dec26-00h25-40.md)**: Livre « Les araignées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-15](item/TODO-30dec26-00h25-15.md)**: Livre « Les serpents » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-921](item/TODO-30dec26-00h25-921.md)**: Livre « Les tortues, lézards et grenouilles » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-826](item/TODO-30dec26-00h25-826.md)**: Livre « Les poissons d'eau douce » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-360](item/TODO-30dec26-00h25-360.md)**: Livre « Les loups » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-618](item/TODO-30dec26-00h25-618.md)**: Livre « Les ours » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-86](item/TODO-30dec26-00h25-86.md)**: Livre « Les grands félins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-889](item/TODO-30dec26-00h25-889.md)**: Livre « Les primates » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-16](item/TODO-30dec26-00h25-16.md)**: Livre « Les éléphants » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-644](item/TODO-30dec26-00h25-644.md)**: Livre « Les rapaces » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-160](item/TODO-30dec26-00h25-160.md)**: Livre « Les animaux de la ferme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-841](item/TODO-30dec26-00h25-841.md)**: Livre « Les fourmis et les termites » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-708](item/TODO-30dec26-00h25-708.md)**: Livre « La vie des abysses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-287](item/TODO-30dec26-00h25-287.md)**: Livre « Les plantes médicinales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-571](item/TODO-30dec26-00h25-571.md)**: Livre « Le potager » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-793](item/TODO-30dec26-00h25-793.md)**: Livre « Les arbres fruitiers » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-463](item/TODO-30dec26-00h25-463.md)**: Livre « Les roses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-931](item/TODO-30dec26-00h25-931.md)**: Livre « Les orchidées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-621](item/TODO-30dec26-00h25-621.md)**: Livre « Les bonsaïs » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-101](item/TODO-30dec26-00h25-101.md)**: Livre « Les plantes carnivores » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-158](item/TODO-30dec26-00h25-158.md)**: Livre « Les fougères et les mousses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-7](item/TODO-30dec26-00h25-7.md)**: Livre « Les plantes toxiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-265](item/TODO-30dec26-00h25-265.md)**: Livre « La permaculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-501](item/TODO-30dec26-00h25-501.md)**: Livre « Les céréales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-332](item/TODO-30dec26-00h25-332.md)**: Livre « Les algues » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-728](item/TODO-30dec26-00h25-728.md)**: Livre « Les jardins remarquables » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-994](item/TODO-30dec26-00h25-994.md)**: Livre « La cueillette sauvage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-552](item/TODO-30dec26-00h25-552.md)**: Livre « L'apiculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-126](item/TODO-30dec26-00h25-126.md)**: Livre « La cuisine italienne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-291](item/TODO-30dec26-00h25-291.md)**: Livre « La cuisine chinoise » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-954](item/TODO-30dec26-00h25-954.md)**: Livre « La cuisine indienne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-782](item/TODO-30dec26-00h25-782.md)**: Livre « La cuisine libanaise » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-150](item/TODO-30dec26-00h25-150.md)**: Livre « La cuisine mexicaine » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-436](item/TODO-30dec26-00h25-436.md)**: Livre « La cuisine végétarienne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-572](item/TODO-30dec26-00h25-572.md)**: Livre « La bière » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-39](item/TODO-30dec26-00h25-39.md)**: Livre « Les chevaux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-969](item/TODO-30dec26-00h25-969.md)**: Livre « Les insectes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-40](item/TODO-30dec26-00h25-40.md)**: Livre « Les araignées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-15](item/TODO-30dec26-00h25-15.md)**: Livre « Les serpents » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-921](item/TODO-30dec26-00h25-921.md)**: Livre « Les tortues, lézards et grenouilles » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-826](item/TODO-30dec26-00h25-826.md)**: Livre « Les poissons d'eau douce » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-360](item/TODO-30dec26-00h25-360.md)**: Livre « Les loups » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-618](item/TODO-30dec26-00h25-618.md)**: Livre « Les ours » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-86](item/TODO-30dec26-00h25-86.md)**: Livre « Les grands félins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-889](item/TODO-30dec26-00h25-889.md)**: Livre « Les primates » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-16](item/TODO-30dec26-00h25-16.md)**: Livre « Les éléphants » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-644](item/TODO-30dec26-00h25-644.md)**: Livre « Les rapaces » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-160](item/TODO-30dec26-00h25-160.md)**: Livre « Les animaux de la ferme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-841](item/TODO-30dec26-00h25-841.md)**: Livre « Les fourmis et les termites » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-708](item/TODO-30dec26-00h25-708.md)**: Livre « La vie des abysses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-287](item/TODO-30dec26-00h25-287.md)**: Livre « Les plantes médicinales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-571](item/TODO-30dec26-00h25-571.md)**: Livre « Le potager » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-793](item/TODO-30dec26-00h25-793.md)**: Livre « Les arbres fruitiers » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-463](item/TODO-30dec26-00h25-463.md)**: Livre « Les roses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-931](item/TODO-30dec26-00h25-931.md)**: Livre « Les orchidées » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-621](item/TODO-30dec26-00h25-621.md)**: Livre « Les bonsaïs » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-101](item/TODO-30dec26-00h25-101.md)**: Livre « Les plantes carnivores » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-158](item/TODO-30dec26-00h25-158.md)**: Livre « Les fougères et les mousses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-7](item/TODO-30dec26-00h25-7.md)**: Livre « Les plantes toxiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-265](item/TODO-30dec26-00h25-265.md)**: Livre « La permaculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-501](item/TODO-30dec26-00h25-501.md)**: Livre « Les céréales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-332](item/TODO-30dec26-00h25-332.md)**: Livre « Les algues » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-728](item/TODO-30dec26-00h25-728.md)**: Livre « Les jardins remarquables » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-994](item/TODO-30dec26-00h25-994.md)**: Livre « La cueillette sauvage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-552](item/TODO-30dec26-00h25-552.md)**: Livre « L'apiculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-126](item/TODO-30dec26-00h25-126.md)**: Livre « La cuisine italienne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-291](item/TODO-30dec26-00h25-291.md)**: Livre « La cuisine chinoise » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-954](item/TODO-30dec26-00h25-954.md)**: Livre « La cuisine indienne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-782](item/TODO-30dec26-00h25-782.md)**: Livre « La cuisine libanaise » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-150](item/TODO-30dec26-00h25-150.md)**: Livre « La cuisine mexicaine » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-436](item/TODO-30dec26-00h25-436.md)**: Livre « La cuisine végétarienne » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-572](item/TODO-30dec26-00h25-572.md)**: Livre « La bière » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [ ] **[TODO-30dec26-00:25-959](item/TODO-30dec26-00h25-959.md)**: Livre « Les spiritueux » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-432](item/TODO-30dec26-00h25-432.md)**: Livre « La charcuterie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-638](item/TODO-30dec26-00h25-638.md)**: Livre « Les poissons et fruits de mer en cuisine » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
@@ -213,11 +215,11 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [ ] **[TODO-30dec26-00:25-509](item/TODO-30dec26-00h25-509.md)**: Livre « Le miel et la confiserie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-770](item/TODO-30dec26-00h25-770.md)**: Livre « L'huile d'olive » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-309](item/TODO-30dec26-00h25-309.md)**: Livre « La gastronomie et les grands chefs » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-505](item/TODO-30dec26-00h25-505.md)**: Livre « Le cerveau et les neurosciences » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-732](item/TODO-30dec26-00h25-732.md)**: Livre « La nutrition » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-133](item/TODO-30dec26-00h25-133.md)**: Livre « Le sommeil » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-114](item/TODO-30dec26-00h25-114.md)**: Livre « Les vaccins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [~] **[TODO-30dec26-00:25-906](item/TODO-30dec26-00h25-906.md)**: Livre « Les épidémies » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-505](item/TODO-30dec26-00h25-505.md)**: Livre « Le cerveau et les neurosciences » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-732](item/TODO-30dec26-00h25-732.md)**: Livre « La nutrition » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-133](item/TODO-30dec26-00h25-133.md)**: Livre « Le sommeil » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-114](item/TODO-30dec26-00h25-114.md)**: Livre « Les vaccins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-906](item/TODO-30dec26-00h25-906.md)**: Livre « Les épidémies » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [ ] **[TODO-30dec26-00:25-382](item/TODO-30dec26-00h25-382.md)**: Livre « Les premiers secours » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-731](item/TODO-30dec26-00h25-731.md)**: Livre « L'histoire de la chirurgie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-987](item/TODO-30dec26-00h25-987.md)**: Livre « Les cinq sens » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
