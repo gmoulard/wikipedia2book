@@ -10,7 +10,6 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 
 | Lot | Titre | Actions | Dépend de | État |
 |-----|-------|---------|-----------|------|
-| LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun | [ ] |
 | LOT-2 | Livres mécanique et navigation à la voile | TODO-30dec26-00:14-120, TODO-30dec26-00:14-882, TODO-30dec26-00:14-750, TODO-30dec26-00:14-796 | aucun | [ ] |
 | LOT-3 | Livres : Histoire | TODO-30dec26-00:25-355, TODO-30dec26-00:25-398, TODO-30dec26-00:25-828, TODO-30dec26-00:25-819, TODO-30dec26-00:25-546, TODO-30dec26-00:25-449, TODO-30dec26-00:25-172, TODO-30dec26-00:25-526, TODO-30dec26-00:25-642, TODO-30dec26-00:25-378, TODO-30dec26-00:25-478, TODO-30dec26-00:25-729, TODO-30dec26-00:25-859, TODO-30dec26-00:25-462, TODO-30dec26-00:25-458 | aucun | [ ] |
 | LOT-4 | Livres : Géographie et destinations | TODO-30dec26-00:25-511, TODO-30dec26-00:25-450, TODO-30dec26-00:25-337, TODO-30dec26-00:25-163, TODO-30dec26-00:25-159, TODO-30dec26-00:25-105, TODO-30dec26-00:25-861, TODO-30dec26-00:25-856, TODO-30dec26-00:25-903, TODO-30dec26-00:25-183, TODO-30dec26-00:25-270, TODO-30dec26-00:25-312, TODO-30dec26-00:25-247, TODO-30dec26-00:25-248, TODO-30dec26-00:25-975 | aucun | [ ] |

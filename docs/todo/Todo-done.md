@@ -2,6 +2,12 @@
 
 Actions de la [feuille de route](TODO.md) réalisées et validées (`[x]`) ; les actions faites dont seul un constat humain reste (`[?]`) sont dans [Actions à valider](Todo-a-valider.md) et arrivent ici une fois le constat fait, retirées du TODO pour le garder lisible. Une action réalisée dont un point reste ouvert reste dans le TODO. Reprises le 2026-12-22 de l'ancien fichier `todo.md`, avec la version ou la date qui les a faites.
 
+## Lots réalisés
+
+| Lot | Titre | Actions | Dépend de |
+|-----|-------|---------|-----------|
+| LOT-1 | Étape Édition : sélecteur de mode | TODO-22dec26-04:40-940 | aucun |
+
 ## 0. Suivi et statistiques
 
 - [x] **Admin : trier les générations** par date de début, de la plus récente à la plus ancienne — déjà en place dans le code (2/12/2026) : `all_generations()` trie par `started`, `admin_summary_payload()` l'inverse, et `admin.js` affiche `data.recent` tel quel ; non vérifié sur la production ni par les tests (WeasyPrint absent de ce poste Windows).
