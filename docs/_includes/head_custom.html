@@ -80,7 +80,7 @@
       let notice;
       if (code !== "en") {
         try {
-          const response = await fetch(`${page}.${code}.html`, { signal: AbortSignal.timeout(10000) });
+          const response = await fetch(`${page}.${code}.html`, { cache: "no-cache", signal: AbortSignal.timeout(10000) });
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           const translated = new DOMParser().parseFromString(await response.text(), "text/html");
           nodes = [...document.importNode(translated.querySelector("main"), true).childNodes];
