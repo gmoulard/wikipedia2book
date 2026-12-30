@@ -111,7 +111,7 @@ class ContributorBooksTest(unittest.TestCase):
                 continue
             portal = (FRENCH / words["portal"]).read_text(encoding="utf-8")
             self.assertEqual(community.portal_page(portal, books, {}, language), portal, language)
-            self.assertIn(f"**{len(books)} {words['books']}** {words['stats_contributors']}", portal)
+            self.assertIn(f"**{community.counted(language, 'books', len(books))}** {words['stats_contributors']}", portal)
             self.assertEqual(len({book["url"] for book in books}), len(books), language)
             for theme in {book["theme"] for book in books}:
                 page = (FRENCH / f"{theme}{words['suffix']}.md").read_text(encoding="utf-8")
@@ -126,6 +126,10 @@ class ContributorBooksTest(unittest.TestCase):
         self.assertIn('<div class="nophoto"></div>', card)
         self.assertIn('<p class="note count">1 page</p>', card)
         self.assertEqual(len(re.findall(r'href="([^"]*)"', card)), 3)
+
+    def test_numbers_choose_the_plural_form_of_the_language(self):
+        self.assertEqual(community.counted("en", "books", 1), "1 book")
+        self.assertEqual(community.counted("en", "books", 0), "0 books")
 
 
 if __name__ == "__main__":
