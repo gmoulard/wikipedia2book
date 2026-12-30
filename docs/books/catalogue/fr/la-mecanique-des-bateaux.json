@@ -1,0 +1,900 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-mecanique-des-bateaux",
+   "name": "La mécanique des bateaux",
+   "book_title": "La mécanique des bateaux",
+   "book_subtitle": "Moteur, hélice, circuits de bord et entretien",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Sous le pont, un moteur, un arbre et une hélice font avancer le bateau. De la vapeur au diesel et à l'électrique, voici ce qui les fait tourner et durer.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre explique comment un bateau à moteur avance et comment sa mécanique est entretenue. La liste a été établie article par article autour de ce sujet, et non par une collecte automatique de liens : chaque page retenue porte sur un moteur, une pièce, un circuit, un inventeur, un constructeur ou une opération d'entretien.\n\nSept chapitres vont de la coque au chantier. Le premier présente le bateau, sa coque et sa propulsion. Le deuxième retrace l'âge de la vapeur, jusqu'à la turbine. Le troisième réunit les moteurs à combustion, leur carburant et quelques fabricants. Le quatrième suit la force du moteur jusqu'à l'eau : arbre, embrayage, hélice, hydrojet. Viennent ensuite la barre, l'ancre et les pompes, puis l'électricité à bord et la propulsion électrique. Le dernier traite du refroidissement, du graissage, de la corrosion et de la mise à sec.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre l'hélice d'un grand navire, la dernière la salle des machines d'un cargo. La conclusion est « Pleine mer » de Victor Hugo, pris sur Wikisource : il décrit l'épave d'un géant à vapeur.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre ne remplace ni le manuel du constructeur ni un mécanicien.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Pleine mer — Hugo\n\nL’abîme ; on ne sait quoi de terrible qui gronde ;\nLe vent ; l’obscurité vaste comme le monde ;\nPartout les flots ; partout où l’œil peut s’enfoncer,\nLa rafale qu’on voit aller, venir, passer ;\nL’onde, linceul ; le ciel, ouverture de tombe ;\nLes ténèbres sans l’arche et l’eau sans la colombe ;\nLes nuages ayant l’aspect d’une forêt.\nUn esprit qui viendrait planer là, ne pourrait\nDire, entre l’eau sans fond et l’espace sans borne,\nLequel est le plus sombre, et si cette horreur morne,\nFaite de cécité, de stupeur et de bruit,\nVient de l’immense mer ou de l’immense nuit.\n\nL’œil distingue, au milieu du gouffre où l’air sanglote,\nQuelque chose d’informe et de hideux qui flotte,\nUn grand cachalot mort à carcasse de fer,\nOn ne sait quel cadavre à vau-l’eau dans la mer ;\nŒuf de titan dont l’homme aurait fait un navire.\nCela vogue, cela nage, cela chavire ;\nCela fut un vaisseau ; l’écume aux blancs amas\nCache et montre à grand bruit les tronçons de sept mâts ;\nLe colosse, échoué sur le ventre, fuit, plonge,\nS’engloutit, reparaît, se meut comme le songe ;\nChaos d’agrès rompus, de poutres, de haubans ;\nLe grand mât vaincu semble un spectre aux bras tombants ;\nL’onde passe à travers ce débris ; l’eau s’engage\nEt déferle en hurlant le long du bastingage,\nEt tourmente des bouts de corde à des crampons\nDans le ruissellement formidable des ponts ;\nLa houle éperdument furieuse saccage\nAux deux flancs du vaisseau les cintres d’une cage\nOù jadis une roue effrayante a tourné ;\nPersonne ; le néant, froid, muet, étonné ;\nD’affreux canons rouillés tendent leurs cous funestes ;\nL’entre-pont a des trous où se dressent les restes\nDe cinq tubes pareils à des clairons géants,\nPleins jadis d’une foudre, et qui, tordus, béants,\nPloyés, éteints, n’ont plus, sur l’eau qui les balance,\nQu’un noir vomissement de nuit et de silence ;\nLe flux et le reflux, comme avec un rabot,\nDénude à chaque coup l’étrave et l’étambot,\nEt dans la lame on voit se débattre l’échine\nD’une mystérieuse et difforme machine.\nCette masse sous l’eau rôde, fantôme obscur.\nDes putréfactions fermentent, à coup sûr,\nDans ce vaisseau perdu sous les vagues sans nombre ;\nDessus, des tourbillons d’oiseaux de mer ; dans l’ombre,\nDessous, des millions de poissons carnassiers.\nTout à l’entour, les flots, ces liquides aciers,\nMêlent leurs tournoiements monstrueux et livides.\nDes espaces déserts sous des espaces vides.\nÔ triste mer ! sépulcre où tout semble vivant !\nCes deux athlètes faits de furie et de vent,\nLe tangage qui bave et le roulis qui fume,\nLuttant sur ce radeau funèbre dans la brume,\nSans trêve, à chaque instant arrachent quelque éclat\nDe la quille ou du pont dans leur noir pugilat ;\nPar moments, au zénith un nuage se troue,\nUn peu de jour lugubre en tombe, et, sur la proue,\nUne lueur, qui tremble au souffle de l’autan,\nBlême, éclaire à demi ce mot : Léviathan.\nPuis l’apparition se perd dans l’eau profonde ;\nTout fuit.\n\nLéviathan ; c’est là tout le vieux monde,\nÂpre et démesuré dans sa fauve laideur ;\nLéviathan, c’est là tout le passé : grandeur,\nHorreur.\n\n*\n\nLe dernier siècle a vu sur la Tamise\nCroître un monstre à qui l’eau sans bornes fut promise,\nEt qui longtemps, Babel des mers, eut Londre entier\nLevant les yeux dans l’ombre au pied de son chantier.\nEffroyable, à sept mâts mêlant cinq cheminées\nQui hennissaient au choc des vagues effrénées,\nEmportant, dans le bruit des aquilons sifflants,\nDix mille hommes, fourmis éparses dans ses flancs,\nCe Titan se rua, joyeux, dans la tempête ;\nDu dôme de Saint-Paul son mât passait le faîte ;\nLe sombre esprit humain, debout sur son tillac,\nStupéfiait la mer qui n’était plus qu’un lac ;\nLe vieillard Océan, qu’effarouche la sonde,\nInquiet, à travers le verre de son onde,\nRegardait le vaisseau de l’homme grossissant ;\nCe vaisseau fut sur l’onde un terrible passant ;\nLes vagues frémissaient de l’avoir sur leurs croupes ;\nSes sabords mugissaient ; en guise de chaloupes,\nDeux navires pendaient à ses portemanteaux ;\nSon armure était faite avec tous les métaux ;\nUn prodigieux câble ourlait sa grande voile ;\nQuand il marchait, fumant, grondant, couvert de toile,\nIl jetait un tel râle à l’air épouvanté\nQue toute l’eau tremblait, et que l’immensité\nComptait parmi ses bruits ce grand frisson sonore ;\nLa nuit, il passait rouge ainsi qu’un météore ;\nSa voilure, où l’oreille entendait le débat\nDes souffles, subissant ce gréement comme un bât,\nSes hunes, ses grelins, ses palans, ses amures,\nÉtaient une prison de vents et de murmures ;\nSon ancre avait le poids d’une tour ; ses parois\nVoulaient les flots, trouvant tous les ports trop étroits ;\nSon ombre humiliait au loin toutes les proues ;\nUn télégraphe était son porte-voix ; ses roues\nForgeaient la sombre mer comme deux grands marteaux ;\nLes flots se le passaient comme des piédestaux\nOù, calme, ondulerait un triomphal colosse ;\nL’abîme s’abrégeait sous sa lourdeur véloce ;\nPas de lointain pays qui pour lui ne fût près ;\nMadère apercevait ses mâts ; trois jours après,\nL’Hékla l’entrevoyait dans la lueur polaire.\nLa bataille montait sur lui dans sa colère.\nLa guerre était sacrée et sainte en ces temps-là ;\nRien n’égalait Nemrod si ce n’est Attila ;\nEt les hommes, depuis les premiers jours du monde,\nSentant peser sur eux la misère inféconde,\nLes pestes, les fléaux lugubres et railleurs,\nCherchant quelque moyen d’amoindrir leurs douleurs,\nPour établir entre eux de justes équilibres,\nPour être plus heureux, meilleurs, plus grands, plus libres,\nPlus dignes du ciel pur qui les daigne éclairer,\nAvaient imaginé de s’entre-dévorer.\nCe sinistre vaisseau les aidait dans leur œuvre.\nLourd comme le dragon, prompt comme la couleuvre,\nIl couvrait l’Océan de ses ailes de feu ;\nLa terre s’effrayait quand sur l’horizon bleu\nRampait l’allongement hideux de sa fumée,\nCar c’était une ville et c’était une armée ;\nSes pavois fourmillaient de mortiers et d’affûts,\nEt d’un hérissement de bataillons confus ;\nSes grappins menaçaient ; et, pour les abordages,\nOn voyait sur ses ponts des rouleaux de cordages\nMonstrueux qui semblaient des boas endormis ;\nInvincible, en ces temps de frères ennemis,\nSeul, de toute une flotte il affrontait l’émeute,\nAinsi qu’un éléphant au milieu d’une meute ;\nLa bordée à ses pieds fumait comme un encens,\nSes flancs engloutissaient les boulets impuissants,\nIl allait broyant tout dans l’obscure mêlée,\nEt, quand, épouvantable, il lâchait sa volée,\nOn voyait flamboyer son colossal beaupré,\nPar deux mille canons brusquement empourpré.\nIl méprisait l’autan, le flux, l’éclair, la brume.\nÀ son avant tournait, dans un chaos d’écume,\nUne espèce de vrille à trouer l’infini ;\nLe Malström s’apaisait sous sa quille aplani.\nSa vie intérieure était un incendie ;\nFlamme au gré du pilote apaisée ou grandie ;\nDans l’antre d’où sortait un vaste mouvement,\nAu fond d’une fournaise on voyait vaguement\nDes êtres ténébreux marcher dans des nuées\nD’étincelles, parmi les braises remuées ;\nEt pour âme il avait dans sa cale un enfer.\nIl voguait, roi du gouffre, et ses vergues de fer\nRessemblaient, sous le ciel redoutable et sublime,\nÀ des sceptres posés en travers de l’abîme ;\nAinsi qu’on voit l’Etna l’on voyait ce steamer ;\nIl était la montagne errante de la mer ;\nMais les heures, les jours, les mois, les ans, ces ondes,\nOnt passé ; l’Océan, vaste, entre les deux mondes,\nA rugi, de brouillard et d’orage obscurci ;\nLa mer a ses écueils cachés, le temps aussi ;\nEt maintenant, parmi les profondeurs farouches,\nSous les vautours, qui sont de l’abîme les mouches,\nSous le nuage, au gré des souffles, dans l’oubli\nDe l’infini, dont l’ombre affreuse est le repli,\nSans que jamais le vent autour d’elle s’endorme,\nAu milieu des flots noirs roule l’épave énorme !\n\n*\n\nL’ancien monde, l’ensemble étrange et surprenant\nDe faits sociaux, morts et pourris maintenant,\nD’où sortit ce navire aujourd’hui sous l’écume,\nL’ancien monde, aussi, lui, plongé dans l’amertume,\nAvait tous les fléaux pour vents et pour typhons.\nConstruction d’airain aux étages profonds,\nSur qui le mal, flot vil, crachait sa bave infâme,\nPlein de fumée, et mû par une hydre de flamme,\nLa Haine, il ressemblait à ce sombre vaisseau.\n\nLe mal l’avait marqué de son funèbre sceau.\n\nCe monde, enveloppé d’une brume éternelle,\nÉtait fatal ; l’Espoir avait plié son aile ;\nPas d’unité ; divorce et joug ; diversité\nDe langue, de raison, de code, de cité ;\nNul lien, nul faisceau ; le progrès solitaire,\nComme un serpent coupé, se tordait sur la terre,\nSans pouvoir réunir les tronçons de l’effort ;\nL’esclavage, parquant les peuples pour la mort,\nLes enfermait au fond d’un cirque de frontières\nOù les gardaient la Guerre et la Nuit, bestiaires ;\nL’Adam slave luttait contre l’Adam germain ;\nUn genre humain en France, un autre genre humain\nEn Amérique, un autre à Londre, un autre à Rome ;\nL’homme au delà d’un pont ne connaissait plus l’homme ;\nLes vivants, d’ignorance et de vice chargés,\nSe traînaient ; en travers de tout, les préjugés ;\nLes superstitions étaient d’âpres enceintes\nTerribles d’autant plus qu’elles étaient plus saintes ;\nQuel créneau soupçonneux et noir qu’un Alcoran !\nUn texte avait le glaive au poing comme un tyran ;\nLa loi d’un peuple était chez l’autre peuple un crime ;\nLire était un fossé, croire était un abîme ;\nLes rois étaient des tours ; les dieux étaient des murs ;\nNul moyen de franchir tant d’obstacles obscurs ;\nSitôt qu’on voulait croître, on rencontrait la barre\nD’une mode sauvage ou d’un dogme barbare ;\nEt, quant à l’avenir, défense d’aller là.\n\n*\n\nLe vent de l’infini sur ce monde souffla.\nIl a sombré. Du fond des cieux inaccessibles,\nLes vivants de l’éther, les êtres invisibles\nConfusément épars sous l’obscur firmament,\nÀ cette heure, pensifs, regardent fixement\nSa disparition dans la nuit redoutable.\nQu’est-ce que le simoun a fait du grain de sable ?\nCela fut. C’est passé ! cela n’est plus ici.\n\n*\n\nCe monde est mort. Mais quoi ! l’homme est-il mort aussi ?\nCette forme de lui disparaissant, l’a-t-elle\nLui-même remporté dans l’énigme éternelle ?\nL’Océan est désert. Pas une voile au loin.\nCe n’est plus que du flot que le flot est témoin.\nPas un esquif vivant sur l’onde où la mouette\nVoit du Léviathan rôder la silhouette.\nEst-ce que l’homme, ainsi qu’un feuillage jauni,\nS’en est allé dans l’ombre ? est-ce que c’est fini ?\nSeul le flux et reflux va, vient, passe et repasse.\nEt l’œil, pour retrouver l’homme absent de l’espace,\nRegarde en vain là-bas. Rien.\nRegardez là-haut.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_L%C3%A9gende_des_si%C3%A8cles/Pleine_mer",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Navire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navire",
+     "selected": true
+    },
+    {
+     "title": "Bateau à moteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateau_%C3%A0_moteur",
+     "selected": true
+    },
+    {
+     "title": "Hors-bord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hors-bord",
+     "selected": true
+    },
+    {
+     "title": "Propulsion (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulsion_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Génie maritime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nie_maritime",
+     "selected": true
+    },
+    {
+     "title": "Architecture navale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_navale",
+     "selected": true
+    },
+    {
+     "title": "Coque (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coque_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Déplacement (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9placement_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Nombre de Froude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nombre_de_Froude",
+     "selected": true
+    },
+    {
+     "title": "Déjaugeage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9jaugeage",
+     "selected": true
+    },
+    {
+     "title": "Salle des machines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salle_des_machines",
+     "selected": true
+    },
+    {
+     "title": "Bateau à vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateau_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Bateau à roues à aubes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateau_%C3%A0_roues_%C3%A0_aubes",
+     "selected": true
+    },
+    {
+     "title": "Machine à vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Turbine à vapeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turbine_%C3%A0_vapeur",
+     "selected": true
+    },
+    {
+     "title": "Chaudière marine écossaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudi%C3%A8re_marine_%C3%A9cossaise",
+     "selected": true
+    },
+    {
+     "title": "Chaudière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaudi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Turbinia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turbinia",
+     "selected": true
+    },
+    {
+     "title": "Charles Algernon Parsons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Algernon_Parsons",
+     "selected": true
+    },
+    {
+     "title": "James Watt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Watt",
+     "selected": true
+    },
+    {
+     "title": "Moteur Diesel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Diesel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rudolf_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Moteur à combustion interne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_combustion_interne",
+     "selected": true
+    },
+    {
+     "title": "Moteur à deux temps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_deux_temps",
+     "selected": true
+    },
+    {
+     "title": "Moteur à quatre temps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_quatre_temps",
+     "selected": true
+    },
+    {
+     "title": "Moteur à allumage commandé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_allumage_command%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Turbine à gaz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turbine_%C3%A0_gaz",
+     "selected": true
+    },
+    {
+     "title": "Moteur à boule chaude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moteur_%C3%A0_boule_chaude",
+     "selected": true
+    },
+    {
+     "title": "Wärtsilä-Sulzer 14RT-flex96C",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4-Sulzer_14RT-flex96C",
+     "selected": true
+    },
+    {
+     "title": "Turbocompresseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turbocompresseur",
+     "selected": true
+    },
+    {
+     "title": "Injection (moteur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Injection_%28moteur%29",
+     "selected": true
+    },
+    {
+     "title": "Fioul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fioul",
+     "selected": true
+    },
+    {
+     "title": "Gazole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gazole",
+     "selected": true
+    },
+    {
+     "title": "Volvo Penta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volvo_Penta",
+     "selected": true
+    },
+    {
+     "title": "Everllence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Everllence",
+     "selected": true
+    },
+    {
+     "title": "Wärtsilä",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4",
+     "selected": true
+    },
+    {
+     "title": "Mercury Marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mercury_Marine",
+     "selected": true
+    },
+    {
+     "title": "Hélice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9lice",
+     "selected": true
+    },
+    {
+     "title": "Joseph Ressel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Ressel",
+     "selected": true
+    },
+    {
+     "title": "Francis Pettit Smith",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Pettit_Smith",
+     "selected": true
+    },
+    {
+     "title": "John Ericsson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Ericsson",
+     "selected": true
+    },
+    {
+     "title": "Hélice à pas variable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9lice_%C3%A0_pas_variable",
+     "selected": true
+    },
+    {
+     "title": "Tuyère Kort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tuy%C3%A8re_Kort",
+     "selected": true
+    },
+    {
+     "title": "Cavitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cavitation",
+     "selected": true
+    },
+    {
+     "title": "Arbre de transmission",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_de_transmission",
+     "selected": true
+    },
+    {
+     "title": "Sterndrive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sterndrive",
+     "selected": true
+    },
+    {
+     "title": "Presse-étoupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Presse-%C3%A9toupe",
+     "selected": true
+    },
+    {
+     "title": "Embrayage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embrayage",
+     "selected": true
+    },
+    {
+     "title": "Hydrojet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrojet",
+     "selected": true
+    },
+    {
+     "title": "Pod (navigation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pod_%28navigation%29",
+     "selected": true
+    },
+    {
+     "title": "Azipod",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azipod",
+     "selected": true
+    },
+    {
+     "title": "Propulseur d'étrave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulseur_d%27%C3%A9trave",
+     "selected": true
+    },
+    {
+     "title": "Propulseur Voith Schneider",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulseur_Voith_Schneider",
+     "selected": true
+    },
+    {
+     "title": "Propulseur azimutal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulseur_azimutal",
+     "selected": true
+    },
+    {
+     "title": "Roue à aubes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roue_%C3%A0_aubes",
+     "selected": true
+    },
+    {
+     "title": "Gouvernail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouvernail",
+     "selected": true
+    },
+    {
+     "title": "Barre (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barre_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Pilote automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pilote_automatique",
+     "selected": true
+    },
+    {
+     "title": "Guindeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guindeau",
+     "selected": true
+    },
+    {
+     "title": "Cabestan (accastillage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabestan_%28accastillage%29",
+     "selected": true
+    },
+    {
+     "title": "Ancre (mouillage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancre_%28mouillage%29",
+     "selected": true
+    },
+    {
+     "title": "Puisard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puisard",
+     "selected": true
+    },
+    {
+     "title": "Pompe de cale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_de_cale",
+     "selected": true
+    },
+    {
+     "title": "Pompe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe",
+     "selected": true
+    },
+    {
+     "title": "Pompe centrifuge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_centrifuge",
+     "selected": true
+    },
+    {
+     "title": "Safran (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Safran_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Batterie au plomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batterie_au_plomb",
+     "selected": true
+    },
+    {
+     "title": "Accumulateur lithium-ion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accumulateur_lithium-ion",
+     "selected": true
+    },
+    {
+     "title": "Générateur électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9rateur_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Démarreur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9marreur",
+     "selected": true
+    },
+    {
+     "title": "Transmission diesel-électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transmission_diesel-%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Propulsion électrique des navires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulsion_%C3%A9lectrique_des_navires",
+     "selected": true
+    },
+    {
+     "title": "Propulsion électrique intégrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Propulsion_%C3%A9lectrique_int%C3%A9gr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Machine électrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_%C3%A9lectrique",
+     "selected": true
+    },
+    {
+     "title": "Pile à combustible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pile_%C3%A0_combustible",
+     "selected": true
+    },
+    {
+     "title": "Échangeur de chaleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89changeur_de_chaleur",
+     "selected": true
+    },
+    {
+     "title": "Réservoir (carburant)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9servoir_%28carburant%29",
+     "selected": true
+    },
+    {
+     "title": "Filtre à huile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filtre_%C3%A0_huile",
+     "selected": true
+    },
+    {
+     "title": "Filtre à carburant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filtre_%C3%A0_carburant",
+     "selected": true
+    },
+    {
+     "title": "Lubrifiant (mécanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lubrifiant_%28m%C3%A9canique%29",
+     "selected": true
+    },
+    {
+     "title": "Huile moteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_moteur",
+     "selected": true
+    },
+    {
+     "title": "Corrosion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corrosion",
+     "selected": true
+    },
+    {
+     "title": "Anode sacrificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anode_sacrificielle",
+     "selected": true
+    },
+    {
+     "title": "Protection cathodique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protection_cathodique",
+     "selected": true
+    },
+    {
+     "title": "Encrassement biologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Encrassement_biologique",
+     "selected": true
+    },
+    {
+     "title": "Antifouling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antifouling",
+     "selected": true
+    },
+    {
+     "title": "Chantier naval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chantier_naval",
+     "selected": true
+    },
+    {
+     "title": "Forme de radoub",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Forme_de_radoub",
+     "selected": true
+    },
+    {
+     "title": "Carénage (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Car%C3%A9nage_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Cale (maritime)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cale_%28maritime%29",
+     "selected": true
+    },
+    {
+     "title": "Construction navale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Construction_navale",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le bateau et sa propulsion",
+     "level": 1,
+     "article_keys": [
+      "fr:title:navire",
+      "fr:title:bateau à moteur",
+      "fr:title:hors-bord",
+      "fr:title:propulsion (navire)",
+      "fr:title:génie maritime",
+      "fr:title:architecture navale",
+      "fr:title:coque (bateau)",
+      "fr:title:déplacement (navire)",
+      "fr:title:nombre de froude",
+      "fr:title:déjaugeage",
+      "fr:title:salle des machines"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "L'âge de la vapeur",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bateau à vapeur",
+      "fr:title:bateau à roues à aubes",
+      "fr:title:machine à vapeur",
+      "fr:title:turbine à vapeur",
+      "fr:title:chaudière marine écossaise",
+      "fr:title:chaudière",
+      "fr:title:turbinia",
+      "fr:title:charles algernon parsons",
+      "fr:title:james watt"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les moteurs et le carburant",
+     "level": 1,
+     "article_keys": [
+      "fr:title:moteur diesel",
+      "fr:title:rudolf diesel",
+      "fr:title:moteur à combustion interne",
+      "fr:title:moteur à deux temps",
+      "fr:title:moteur à quatre temps",
+      "fr:title:moteur à allumage commandé",
+      "fr:title:turbine à gaz",
+      "fr:title:moteur à boule chaude",
+      "fr:title:wärtsilä-sulzer 14rt-flex96c",
+      "fr:title:turbocompresseur",
+      "fr:title:injection (moteur)",
+      "fr:title:fioul",
+      "fr:title:gazole",
+      "fr:title:volvo penta",
+      "fr:title:everllence",
+      "fr:title:wärtsilä",
+      "fr:title:mercury marine"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "De l'arbre à l'hélice",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hélice",
+      "fr:title:joseph ressel",
+      "fr:title:francis pettit smith",
+      "fr:title:john ericsson",
+      "fr:title:hélice à pas variable",
+      "fr:title:tuyère kort",
+      "fr:title:cavitation",
+      "fr:title:arbre de transmission",
+      "fr:title:sterndrive",
+      "fr:title:presse-étoupe",
+      "fr:title:embrayage",
+      "fr:title:hydrojet",
+      "fr:title:pod (navigation)",
+      "fr:title:azipod",
+      "fr:title:propulseur d'étrave",
+      "fr:title:propulseur voith schneider",
+      "fr:title:propulseur azimutal",
+      "fr:title:roue à aubes"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Gouverner, mouiller, pomper",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gouvernail",
+      "fr:title:barre (bateau)",
+      "fr:title:pilote automatique",
+      "fr:title:guindeau",
+      "fr:title:cabestan (accastillage)",
+      "fr:title:ancre (mouillage)",
+      "fr:title:puisard",
+      "fr:title:pompe de cale",
+      "fr:title:pompe",
+      "fr:title:pompe centrifuge",
+      "fr:title:safran (bateau)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "L'électricité à bord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:batterie au plomb",
+      "fr:title:accumulateur lithium-ion",
+      "fr:title:générateur électrique",
+      "fr:title:démarreur",
+      "fr:title:transmission diesel-électrique",
+      "fr:title:propulsion électrique des navires",
+      "fr:title:propulsion électrique intégrée",
+      "fr:title:machine électrique",
+      "fr:title:pile à combustible"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Refroidir, protéger, entretenir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:échangeur de chaleur",
+      "fr:title:réservoir (carburant)",
+      "fr:title:filtre à huile",
+      "fr:title:filtre à carburant",
+      "fr:title:lubrifiant (mécanique)",
+      "fr:title:huile moteur",
+      "fr:title:corrosion",
+      "fr:title:anode sacrificielle",
+      "fr:title:protection cathodique",
+      "fr:title:encrassement biologique",
+      "fr:title:antifouling",
+      "fr:title:chantier naval",
+      "fr:title:forme de radoub",
+      "fr:title:carénage (bateau)",
+      "fr:title:cale (maritime)",
+      "fr:title:construction navale"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:navire",
+    "fr:title:bateau à moteur",
+    "fr:title:hors-bord",
+    "fr:title:propulsion (navire)",
+    "fr:title:génie maritime",
+    "fr:title:architecture navale",
+    "fr:title:coque (bateau)",
+    "fr:title:déplacement (navire)",
+    "fr:title:nombre de froude",
+    "fr:title:déjaugeage",
+    "fr:title:salle des machines",
+    "fr:title:bateau à vapeur",
+    "fr:title:bateau à roues à aubes",
+    "fr:title:machine à vapeur",
+    "fr:title:turbine à vapeur",
+    "fr:title:chaudière marine écossaise",
+    "fr:title:chaudière",
+    "fr:title:turbinia",
+    "fr:title:charles algernon parsons",
+    "fr:title:james watt",
+    "fr:title:moteur diesel",
+    "fr:title:rudolf diesel",
+    "fr:title:moteur à combustion interne",
+    "fr:title:moteur à deux temps",
+    "fr:title:moteur à quatre temps",
+    "fr:title:moteur à allumage commandé",
+    "fr:title:turbine à gaz",
+    "fr:title:moteur à boule chaude",
+    "fr:title:wärtsilä-sulzer 14rt-flex96c",
+    "fr:title:turbocompresseur",
+    "fr:title:injection (moteur)",
+    "fr:title:fioul",
+    "fr:title:gazole",
+    "fr:title:volvo penta",
+    "fr:title:everllence",
+    "fr:title:wärtsilä",
+    "fr:title:mercury marine",
+    "fr:title:hélice",
+    "fr:title:joseph ressel",
+    "fr:title:francis pettit smith",
+    "fr:title:john ericsson",
+    "fr:title:hélice à pas variable",
+    "fr:title:tuyère kort",
+    "fr:title:cavitation",
+    "fr:title:arbre de transmission",
+    "fr:title:sterndrive",
+    "fr:title:presse-étoupe",
+    "fr:title:embrayage",
+    "fr:title:hydrojet",
+    "fr:title:pod (navigation)",
+    "fr:title:azipod",
+    "fr:title:propulseur d'étrave",
+    "fr:title:propulseur voith schneider",
+    "fr:title:propulseur azimutal",
+    "fr:title:roue à aubes",
+    "fr:title:gouvernail",
+    "fr:title:barre (bateau)",
+    "fr:title:pilote automatique",
+    "fr:title:guindeau",
+    "fr:title:cabestan (accastillage)",
+    "fr:title:ancre (mouillage)",
+    "fr:title:puisard",
+    "fr:title:pompe de cale",
+    "fr:title:pompe",
+    "fr:title:pompe centrifuge",
+    "fr:title:safran (bateau)",
+    "fr:title:batterie au plomb",
+    "fr:title:accumulateur lithium-ion",
+    "fr:title:générateur électrique",
+    "fr:title:démarreur",
+    "fr:title:transmission diesel-électrique",
+    "fr:title:propulsion électrique des navires",
+    "fr:title:propulsion électrique intégrée",
+    "fr:title:machine électrique",
+    "fr:title:pile à combustible",
+    "fr:title:échangeur de chaleur",
+    "fr:title:réservoir (carburant)",
+    "fr:title:filtre à huile",
+    "fr:title:filtre à carburant",
+    "fr:title:lubrifiant (mécanique)",
+    "fr:title:huile moteur",
+    "fr:title:corrosion",
+    "fr:title:anode sacrificielle",
+    "fr:title:protection cathodique",
+    "fr:title:encrassement biologique",
+    "fr:title:antifouling",
+    "fr:title:chantier naval",
+    "fr:title:forme de radoub",
+    "fr:title:carénage (bateau)",
+    "fr:title:cale (maritime)",
+    "fr:title:construction navale"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ship-propeller_2000.jpg",
+    "title": "Ship-propeller_2000.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:DSCF0443.JPG",
+    "title": "DSCF0443.JPG"
+   }
+  }
+ ]
+}

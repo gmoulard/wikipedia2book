@@ -16,11 +16,13 @@
 
 import asyncio
 import json
+import re
 import sys
 import types
 import unittest
 from pathlib import Path
 from unittest.mock import AsyncMock, patch
+from urllib.parse import unquote
 
 import httpx
 
@@ -158,12 +160,22 @@ class FromJsonEndpointTest(unittest.TestCase):
 class PublishedBooksTest(unittest.TestCase):
     def test_every_book_of_the_repository_is_valid(self):
         root = Path(__file__).resolve().parent.parent
-        books = [*root.glob("docs/books/*.json"), *root.glob("docs/static/*.json"), root / "app" / "static" / "testPerformanceReference.json"]
+        books = [*root.glob("docs/books/**/*.json"), *root.glob("docs/static/*.json"), root / "app" / "static" / "testPerformanceReference.json"]
         for path in books:
             with self.subTest(book=path.name):
                 for project in json.loads(path.read_text(encoding="utf-8"))["projects"]:
                     Project.model_validate(project)
                     self.assertTrue(project.get("id") and project.get("name"), "the application refuses a book without id or name")
+
+    def test_every_book_card_leads_to_files_of_the_repository(self):
+        docs = Path(__file__).resolve().parent.parent / "docs"
+        for page in docs.glob("books/*.md"):
+            text = page.read_text(encoding="utf-8")
+            files = [unquote(address) for address in re.findall(r"json=https%3A%2F%2Fgmoulard\.github\.io%2Fwikipedia2book%2F([^\"&]+)", text)]
+            files += [f"books/{address}" for address in re.findall(r'class="yaml" href="([^"]+)"', text)]
+            for name in files:
+                with self.subTest(page=page.name, file=name):
+                    self.assertTrue((docs / name).is_file())
 
 
 if __name__ == "__main__":

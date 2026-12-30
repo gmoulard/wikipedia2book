@@ -1,0 +1,837 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-la-mecanica-de-los-barcos",
+   "name": "La mecánica de los barcos",
+   "book_title": "La mecánica de los barcos",
+   "book_subtitle": "Motor, hélice, circuitos de a bordo y mantenimiento",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Bajo la cubierta, un motor, un eje y una hélice hacen avanzar el barco. Del vapor al diésel y a la electricidad, esto es lo que los mueve y los hace durar.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro explica cómo avanza un barco de motor y cómo se cuida su mecánica. La lista se ha preparado artículo por artículo en torno a ese tema, y no mediante una recogida automática de enlaces: cada página trata de un motor, una pieza, un circuito, un inventor, un fabricante o una tarea de mantenimiento.\n\nSiete capítulos van del casco al astillero. El primero presenta el barco, su casco y su propulsión. El segundo vuelve a la era del vapor, hasta la turbina. El tercero reúne los motores de combustión, su combustible y algunos fabricantes. El cuarto sigue la fuerza del motor hasta el agua: eje, embrague, hélice, hidrojet. Vienen después el timón, el ancla y las bombas, y luego la electricidad a bordo. El último trata de la refrigeración, la lubricación, la corrosión y la puesta en seco.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir. El índice lleva a la primera página de cada artículo y las páginas están numeradas.\n\nLas fotos y el poema\nLa primera página muestra la hélice de un gran buque y la última la sala de máquinas de un carguero. La conclusión es «Al vapor», de Clemente Althaus, tomado de Wikisource: canta la fuerza que mueve la nave sin velas y también el tren.\n\nLímites que conviene conocer\nLa selección no es completa y los artículos no se han leído de principio a fin. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe. Este libro no sustituye ni el manual del fabricante ni a un mecánico.\n\nAdaptar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos, genere después su PDF y exporte el archivo JSON para conservarlo. Los textos tienen licencia CC BY-SA 4.0; cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "Al vapor — Althaus\n\nDuerma ya el viento en el marino llano;\nque la nave, desnuda de la vela\nque su soplo impelió, rápida vuela\nsin su socorro vano.\nTú a su gigante mole das una alma,\nun impaciente espíritu de fuego,\nque no se cura del tenaz sosiego\nde la más muerta calma.\nY en vez del ala de turgente lino,\nmoviendo rauda cortadora rueda\ny alzando espuma férvida, remeda\nvasto coche marino.\nNo el noble bruto en largo viaje siga\ncansando el brio de su ardor bizarro,\nque a ti, cautivo en el volante carro,\njamás domó fatiga.\nPor ti la larga encadenada fila,\ncuyo rodar, competidor del vuelo,\ndoble metal angosto y paralelo\nafianza y encarrila,\nsemeja extraño monstruo, inmenso y vivo,\nque, cual la hermana máquina marina,\npor propio impulso y voluntad camina,\nmajestuoso y altivo.\nY el humo denso, que en vagante espira\nsonando sube por el roto viento,\nes el espeso entrecortado aliento\ncon que el monstruo respira.\nDomador de la tierra y océano,\na tu conquista voladora breves,\nque nuevos monstruos en su seno mueves,\nhijos del arte humano;\ndel Austro al Aquilón rápido lleva,\nlleva desde la Aurora al Occidente\nde la verdad la luz resplandeciente\na tantos pueblos nueva.\nY cual del Sol el fulgoroso coche,\nel carro o nave que tu fuerza guía\ndo quier convierta en refulgente día\nlas sombras de la noche.\n\nSource : Wikisource, https://es.wikisource.org/wiki/Al_vapor",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Barco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco",
+     "selected": true
+    },
+    {
+     "title": "Embarcación de motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Embarcaci%C3%B3n_de_motor",
+     "selected": true
+    },
+    {
+     "title": "Motor fueraborda",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_fueraborda",
+     "selected": true
+    },
+    {
+     "title": "Ingeniería naval",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ingenier%C3%ADa_naval",
+     "selected": true
+    },
+    {
+     "title": "Arquitectura naval",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arquitectura_naval",
+     "selected": true
+    },
+    {
+     "title": "Casco (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Casco_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Desplazamiento (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Desplazamiento_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Número de Froude",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/N%C3%BAmero_de_Froude",
+     "selected": true
+    },
+    {
+     "title": "Motor de vapor marino",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_vapor_marino",
+     "selected": true
+    },
+    {
+     "title": "Barco de vapor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco_de_vapor",
+     "selected": true
+    },
+    {
+     "title": "Vapor de ruedas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vapor_de_ruedas",
+     "selected": true
+    },
+    {
+     "title": "Máquina de vapor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/M%C3%A1quina_de_vapor",
+     "selected": true
+    },
+    {
+     "title": "Motor de vapor compuesto",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_vapor_compuesto",
+     "selected": true
+    },
+    {
+     "title": "Turbina de vapor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbina_de_vapor",
+     "selected": true
+    },
+    {
+     "title": "Caldera (máquina)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Caldera_%28m%C3%A1quina%29",
+     "selected": true
+    },
+    {
+     "title": "Turbinia",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbinia",
+     "selected": true
+    },
+    {
+     "title": "Charles Algernon Parsons",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Charles_Algernon_Parsons",
+     "selected": true
+    },
+    {
+     "title": "James Watt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/James_Watt",
+     "selected": true
+    },
+    {
+     "title": "Motor diésel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_di%C3%A9sel",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Diesel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rudolf_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Motor de combustión interna",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_combusti%C3%B3n_interna",
+     "selected": true
+    },
+    {
+     "title": "Motor de dos tiempos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_dos_tiempos",
+     "selected": true
+    },
+    {
+     "title": "Ciclo de cuatro tiempos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ciclo_de_cuatro_tiempos",
+     "selected": true
+    },
+    {
+     "title": "Motor de gasolina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_gasolina",
+     "selected": true
+    },
+    {
+     "title": "Turbina de gas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbina_de_gas",
+     "selected": true
+    },
+    {
+     "title": "Wärtsilä-Sulzer RTA96-C",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4-Sulzer_RTA96-C",
+     "selected": true
+    },
+    {
+     "title": "Turbocompresor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Turbocompresor",
+     "selected": true
+    },
+    {
+     "title": "Inyección de combustible",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Inyecci%C3%B3n_de_combustible",
+     "selected": true
+    },
+    {
+     "title": "Fueloil",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Fueloil",
+     "selected": true
+    },
+    {
+     "title": "Diésel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Di%C3%A9sel",
+     "selected": true
+    },
+    {
+     "title": "Volvo Penta",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Volvo_Penta",
+     "selected": true
+    },
+    {
+     "title": "Wärtsilä",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4",
+     "selected": true
+    },
+    {
+     "title": "Hélice (dispositivo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/H%C3%A9lice_%28dispositivo%29",
+     "selected": true
+    },
+    {
+     "title": "Josef Ressel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Josef_Ressel",
+     "selected": true
+    },
+    {
+     "title": "John Ericsson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/John_Ericsson",
+     "selected": true
+    },
+    {
+     "title": "Hélice de paso variable",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/H%C3%A9lice_de_paso_variable",
+     "selected": true
+    },
+    {
+     "title": "Hélice con tobera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/H%C3%A9lice_con_tobera",
+     "selected": true
+    },
+    {
+     "title": "Cavitación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cavitaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Eje de transmisión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eje_de_transmisi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Embrague",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Embrague",
+     "selected": true
+    },
+    {
+     "title": "Hidrojet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Hidrojet",
+     "selected": true
+    },
+    {
+     "title": "Propulsor azimutal",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Propulsor_azimutal",
+     "selected": true
+    },
+    {
+     "title": "Azipod",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Azipod",
+     "selected": true
+    },
+    {
+     "title": "Hélice de maniobra",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/H%C3%A9lice_de_maniobra",
+     "selected": true
+    },
+    {
+     "title": "Propulsor Voith Schneider",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Propulsor_Voith_Schneider",
+     "selected": true
+    },
+    {
+     "title": "Rueda de paletas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rueda_de_paletas",
+     "selected": true
+    },
+    {
+     "title": "Sistema de sellado por compresión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sistema_de_sellado_por_compresi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Timón (dispositivo)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tim%C3%B3n_%28dispositivo%29",
+     "selected": true
+    },
+    {
+     "title": "Rueda de timón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rueda_de_tim%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Caña del timón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ca%C3%B1a_del_tim%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Piloto automático",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Piloto_autom%C3%A1tico",
+     "selected": true
+    },
+    {
+     "title": "Molinete de ancla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Molinete_de_ancla",
+     "selected": true
+    },
+    {
+     "title": "Cabrestante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cabrestante",
+     "selected": true
+    },
+    {
+     "title": "Ancla",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ancla",
+     "selected": true
+    },
+    {
+     "title": "Sentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sentina",
+     "selected": true
+    },
+    {
+     "title": "Bomba de sentina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_de_sentina",
+     "selected": true
+    },
+    {
+     "title": "Bomba hidráulica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_hidr%C3%A1ulica",
+     "selected": true
+    },
+    {
+     "title": "Bomba centrífuga",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bomba_centr%C3%ADfuga",
+     "selected": true
+    },
+    {
+     "title": "Batería de plomo y ácido",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_plomo_y_%C3%A1cido",
+     "selected": true
+    },
+    {
+     "title": "Batería de ion de litio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bater%C3%ADa_de_ion_de_litio",
+     "selected": true
+    },
+    {
+     "title": "Alternador",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alternador",
+     "selected": true
+    },
+    {
+     "title": "Generador eléctrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Generador_el%C3%A9ctrico",
+     "selected": true
+    },
+    {
+     "title": "Motor de arranque",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_de_arranque",
+     "selected": true
+    },
+    {
+     "title": "Transmisión diésel-eléctrica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Transmisi%C3%B3n_di%C3%A9sel-el%C3%A9ctrica",
+     "selected": true
+    },
+    {
+     "title": "Barco eléctrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco_el%C3%A9ctrico",
+     "selected": true
+    },
+    {
+     "title": "Motor eléctrico",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Motor_el%C3%A9ctrico",
+     "selected": true
+    },
+    {
+     "title": "Pila de combustible",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pila_de_combustible",
+     "selected": true
+    },
+    {
+     "title": "Intercambiador de calor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Intercambiador_de_calor",
+     "selected": true
+    },
+    {
+     "title": "Refrigeración en motores de combustión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Refrigeraci%C3%B3n_en_motores_de_combusti%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Depósito de combustible",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dep%C3%B3sito_de_combustible",
+     "selected": true
+    },
+    {
+     "title": "Filtro de aceite",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Filtro_de_aceite",
+     "selected": true
+    },
+    {
+     "title": "Filtro de combustible",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Filtro_de_combustible",
+     "selected": true
+    },
+    {
+     "title": "Lubricante",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lubricante",
+     "selected": true
+    },
+    {
+     "title": "Aceite de motor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aceite_de_motor",
+     "selected": true
+    },
+    {
+     "title": "Corrosión",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Corrosi%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Corrosión galvánica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Corrosi%C3%B3n_galv%C3%A1nica",
+     "selected": true
+    },
+    {
+     "title": "Ánodo de sacrificio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%81nodo_de_sacrificio",
+     "selected": true
+    },
+    {
+     "title": "Protección catódica",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Protecci%C3%B3n_cat%C3%B3dica",
+     "selected": true
+    },
+    {
+     "title": "Bioincrustación",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bioincrustaci%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Astillero naval",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Astillero_naval",
+     "selected": true
+    },
+    {
+     "title": "Dique seco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Dique_seco",
+     "selected": true
+    },
+    {
+     "title": "Carena (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carena_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Grada (náutica)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Grada_%28n%C3%A1utica%29",
+     "selected": true
+    },
+    {
+     "title": "Carpintería de ribera",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Carpinter%C3%ADa_de_ribera",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "El barco y su propulsión",
+     "level": 1,
+     "article_keys": [
+      "es:title:barco",
+      "es:title:embarcación de motor",
+      "es:title:motor fueraborda",
+      "es:title:ingeniería naval",
+      "es:title:arquitectura naval",
+      "es:title:casco (náutica)",
+      "es:title:desplazamiento (náutica)",
+      "es:title:número de froude"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La era del vapor",
+     "level": 1,
+     "article_keys": [
+      "es:title:motor de vapor marino",
+      "es:title:barco de vapor",
+      "es:title:vapor de ruedas",
+      "es:title:máquina de vapor",
+      "es:title:motor de vapor compuesto",
+      "es:title:turbina de vapor",
+      "es:title:caldera (máquina)",
+      "es:title:turbinia",
+      "es:title:charles algernon parsons",
+      "es:title:james watt"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Los motores y el combustible",
+     "level": 1,
+     "article_keys": [
+      "es:title:motor diésel",
+      "es:title:rudolf diesel",
+      "es:title:motor de combustión interna",
+      "es:title:motor de dos tiempos",
+      "es:title:ciclo de cuatro tiempos",
+      "es:title:motor de gasolina",
+      "es:title:turbina de gas",
+      "es:title:wärtsilä-sulzer rta96-c",
+      "es:title:turbocompresor",
+      "es:title:inyección de combustible",
+      "es:title:fueloil",
+      "es:title:diésel",
+      "es:title:volvo penta",
+      "es:title:wärtsilä"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Del eje a la hélice",
+     "level": 1,
+     "article_keys": [
+      "es:title:hélice (dispositivo)",
+      "es:title:josef ressel",
+      "es:title:john ericsson",
+      "es:title:hélice de paso variable",
+      "es:title:hélice con tobera",
+      "es:title:cavitación",
+      "es:title:eje de transmisión",
+      "es:title:embrague",
+      "es:title:hidrojet",
+      "es:title:propulsor azimutal",
+      "es:title:azipod",
+      "es:title:hélice de maniobra",
+      "es:title:propulsor voith schneider",
+      "es:title:rueda de paletas",
+      "es:title:sistema de sellado por compresión"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Gobernar, fondear, achicar",
+     "level": 1,
+     "article_keys": [
+      "es:title:timón (dispositivo)",
+      "es:title:rueda de timón",
+      "es:title:caña del timón",
+      "es:title:piloto automático",
+      "es:title:molinete de ancla",
+      "es:title:cabrestante",
+      "es:title:ancla",
+      "es:title:sentina",
+      "es:title:bomba de sentina",
+      "es:title:bomba hidráulica",
+      "es:title:bomba centrífuga"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "La electricidad a bordo",
+     "level": 1,
+     "article_keys": [
+      "es:title:batería de plomo y ácido",
+      "es:title:batería de ion de litio",
+      "es:title:alternador",
+      "es:title:generador eléctrico",
+      "es:title:motor de arranque",
+      "es:title:transmisión diésel-eléctrica",
+      "es:title:barco eléctrico",
+      "es:title:motor eléctrico",
+      "es:title:pila de combustible"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Refrigerar, proteger, mantener",
+     "level": 1,
+     "article_keys": [
+      "es:title:intercambiador de calor",
+      "es:title:refrigeración en motores de combustión",
+      "es:title:depósito de combustible",
+      "es:title:filtro de aceite",
+      "es:title:filtro de combustible",
+      "es:title:lubricante",
+      "es:title:aceite de motor",
+      "es:title:corrosión",
+      "es:title:corrosión galvánica",
+      "es:title:ánodo de sacrificio",
+      "es:title:protección catódica",
+      "es:title:bioincrustación",
+      "es:title:astillero naval",
+      "es:title:dique seco",
+      "es:title:carena (náutica)",
+      "es:title:grada (náutica)",
+      "es:title:carpintería de ribera"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:barco",
+    "es:title:embarcación de motor",
+    "es:title:motor fueraborda",
+    "es:title:ingeniería naval",
+    "es:title:arquitectura naval",
+    "es:title:casco (náutica)",
+    "es:title:desplazamiento (náutica)",
+    "es:title:número de froude",
+    "es:title:motor de vapor marino",
+    "es:title:barco de vapor",
+    "es:title:vapor de ruedas",
+    "es:title:máquina de vapor",
+    "es:title:motor de vapor compuesto",
+    "es:title:turbina de vapor",
+    "es:title:caldera (máquina)",
+    "es:title:turbinia",
+    "es:title:charles algernon parsons",
+    "es:title:james watt",
+    "es:title:motor diésel",
+    "es:title:rudolf diesel",
+    "es:title:motor de combustión interna",
+    "es:title:motor de dos tiempos",
+    "es:title:ciclo de cuatro tiempos",
+    "es:title:motor de gasolina",
+    "es:title:turbina de gas",
+    "es:title:wärtsilä-sulzer rta96-c",
+    "es:title:turbocompresor",
+    "es:title:inyección de combustible",
+    "es:title:fueloil",
+    "es:title:diésel",
+    "es:title:volvo penta",
+    "es:title:wärtsilä",
+    "es:title:hélice (dispositivo)",
+    "es:title:josef ressel",
+    "es:title:john ericsson",
+    "es:title:hélice de paso variable",
+    "es:title:hélice con tobera",
+    "es:title:cavitación",
+    "es:title:eje de transmisión",
+    "es:title:embrague",
+    "es:title:hidrojet",
+    "es:title:propulsor azimutal",
+    "es:title:azipod",
+    "es:title:hélice de maniobra",
+    "es:title:propulsor voith schneider",
+    "es:title:rueda de paletas",
+    "es:title:sistema de sellado por compresión",
+    "es:title:timón (dispositivo)",
+    "es:title:rueda de timón",
+    "es:title:caña del timón",
+    "es:title:piloto automático",
+    "es:title:molinete de ancla",
+    "es:title:cabrestante",
+    "es:title:ancla",
+    "es:title:sentina",
+    "es:title:bomba de sentina",
+    "es:title:bomba hidráulica",
+    "es:title:bomba centrífuga",
+    "es:title:batería de plomo y ácido",
+    "es:title:batería de ion de litio",
+    "es:title:alternador",
+    "es:title:generador eléctrico",
+    "es:title:motor de arranque",
+    "es:title:transmisión diésel-eléctrica",
+    "es:title:barco eléctrico",
+    "es:title:motor eléctrico",
+    "es:title:pila de combustible",
+    "es:title:intercambiador de calor",
+    "es:title:refrigeración en motores de combustión",
+    "es:title:depósito de combustible",
+    "es:title:filtro de aceite",
+    "es:title:filtro de combustible",
+    "es:title:lubricante",
+    "es:title:aceite de motor",
+    "es:title:corrosión",
+    "es:title:corrosión galvánica",
+    "es:title:ánodo de sacrificio",
+    "es:title:protección catódica",
+    "es:title:bioincrustación",
+    "es:title:astillero naval",
+    "es:title:dique seco",
+    "es:title:carena (náutica)",
+    "es:title:grada (náutica)",
+    "es:title:carpintería de ribera"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ship-propeller_2000.jpg",
+    "title": "Ship-propeller_2000.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:DSCF0443.JPG",
+    "title": "DSCF0443.JPG"
+   }
+  }
+ ]
+}

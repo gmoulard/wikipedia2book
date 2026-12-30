@@ -1,0 +1,747 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-la-meccanica-delle-barche",
+   "name": "La meccanica delle barche",
+   "book_title": "La meccanica delle barche",
+   "book_subtitle": "Motore, elica, impianti di bordo e manutenzione",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Sotto il ponte, un motore, un albero e un'elica fanno avanzare la barca. Dal vapore al diesel e all'elettrico, ecco che cosa li fa girare e durare.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro spiega come avanza una barca a motore e come si cura la sua meccanica. L'elenco è stato preparato voce per voce attorno a questo tema, e non raccogliendo automaticamente i collegamenti: ogni pagina riguarda un motore, un pezzo, un impianto, un inventore, un costruttore o un lavoro di manutenzione.\n\nSette capitoli vanno dallo scafo al cantiere. Il primo presenta la barca, lo scafo e la propulsione. Il secondo torna all'età del vapore, fino alla turbina. Il terzo riunisce i motori a combustione, il loro carburante e alcuni costruttori. Il quarto segue la forza del motore fino all'acqua: albero, frizione, elica, idrogetto. Vengono poi il timone, l'ancora e le pompe, quindi l'elettricità a bordo e la propulsione elettrica. L'ultimo tratta il raffreddamento, la lubrificazione, la corrosione e la messa in secco.\n\nChe cosa contiene ogni voce\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è il giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\nLa prima pagina mostra l'elica di una grande nave, l'ultima la sala macchine di un mercantile. La conclusione è «A una torpediniera nell'Adriatico» di Gabriele D'Annunzio, tratta da Wikisource: è una poesia di guerra, dedicata a una nave d'acciaio.\n\nLimiti da conoscere\nLa selezione non è completa e le voci non sono state lette per intero. Wikipedia è scritta da volontari: verifica nelle fonti citate le informazioni che ti interessano. Questo libro non sostituisce né il manuale del costruttore né un meccanico.\n\nAdattare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare le voci, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi sono distribuiti con licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del file.",
+   "conclusion": "A una torpediniera nell'Adriatico — D'Annunzio\n\nNaviglio d’acciajo, diritto veloce guizzante\nbello come un’arme nuda,\nvivo palpitante\ncome se il metallo un cuore terribile chiuda;\n\ntu che solo al freddo coraggio dell’uomo t’affili\ncome l’arme su la cote,\ne non soffri i vili\nsu la piastra ardente del ponte che il fremito scote;\n\nmessaggero primo di morte sul mar guerreggiato,\nfranco vèlite del mare,\ntu passi, — e il tuo fato\nio seguo nel flutto guardando la scìa luccicare.\nCrollan dal ciel sommo valanghe di nubi difformi\nfra colonne alte di raggi;\ntrapassano a stormi\na stormi gli uccelli radendo con gridi selvaggi;\n\nsotto la bufera cinereo là verso Ancona\nl’Adriatico s’oscura:\nse di lungi tuona,\nil rombo rimbomba giù giù per la cupa calura.\n\nFa schermo la nube. Ma l’occhio dell’anima scorge\noltremare in lontananza\nla città che sorge\nalta sul suo golfo splendendo a la nostra speranza,\n\nda tutte le torri splendendo nell’unica fede:\n“Sempre a te! Sempre la stessa!„\npoi che ancóra crede,\nla triste sorella domata, a la nostra promessa.\n\nE un’ombra s’allunga, s’aggrava su l’acque (io la scorgo\ncon un brivido interrotto\ncrescere, nel gorgo\nlivido una macchia far come di sangue corrotto);\ns’allunga da Lissa remota a la riva materna.\nEcco, appar Faa di bruno.\n“Sarà dunque eterna\nla vergogna?„ E ascolta. “Nessuno risponde, nessuno?„\n\nTu, tu, o naviglio d’acciajo, veloce guizzante\nbello come un’arma nuda,\nvivo palpitante\ncome se il metallo un cuore terribile chiuda;\n\ntu che solo al freddo coraggio dell’uomo t’affili\ncome l’arme su la cote,\ne non soffri i vili\nsu la piastra ardente del ponte che il fremito scote;\n\nmessaggero primo di morte sul mar guerreggiato,\nfranco vèlite del mare,\noh rispondi! Il fato\nè certo; e a quel Giorno s’accendono i fochi su l’are.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Odi_navali/A_una_torpediniera_nell'Adriatico",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Nave",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Nave",
+     "selected": true
+    },
+    {
+     "title": "Motoscafo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motoscafo",
+     "selected": true
+    },
+    {
+     "title": "Motore fuoribordo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_fuoribordo",
+     "selected": true
+    },
+    {
+     "title": "Motore entrobordo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_entrobordo",
+     "selected": true
+    },
+    {
+     "title": "Ingegneria navale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ingegneria_navale",
+     "selected": true
+    },
+    {
+     "title": "Architettura navale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Architettura_navale",
+     "selected": true
+    },
+    {
+     "title": "Scafo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scafo",
+     "selected": true
+    },
+    {
+     "title": "Dislocamento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dislocamento",
+     "selected": true
+    },
+    {
+     "title": "Numero di Froude",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Numero_di_Froude",
+     "selected": true
+    },
+    {
+     "title": "Sala macchine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sala_macchine",
+     "selected": true
+    },
+    {
+     "title": "Motore marino",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_marino",
+     "selected": true
+    },
+    {
+     "title": "Piroscafo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Piroscafo",
+     "selected": true
+    },
+    {
+     "title": "Motore a vapore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_a_vapore",
+     "selected": true
+    },
+    {
+     "title": "Turbina a vapore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Turbina_a_vapore",
+     "selected": true
+    },
+    {
+     "title": "Turbinia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Turbinia",
+     "selected": true
+    },
+    {
+     "title": "Charles Algernon Parsons",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Algernon_Parsons",
+     "selected": true
+    },
+    {
+     "title": "James Watt",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/James_Watt",
+     "selected": true
+    },
+    {
+     "title": "Motore Diesel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Rudolf Diesel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rudolf_Diesel",
+     "selected": true
+    },
+    {
+     "title": "Motore a combustione interna",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_a_combustione_interna",
+     "selected": true
+    },
+    {
+     "title": "Motore a due tempi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_a_due_tempi",
+     "selected": true
+    },
+    {
+     "title": "Motore a quattro tempi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_a_quattro_tempi",
+     "selected": true
+    },
+    {
+     "title": "Turbina a gas",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Turbina_a_gas",
+     "selected": true
+    },
+    {
+     "title": "Turbocompressore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Turbocompressore",
+     "selected": true
+    },
+    {
+     "title": "Iniezione (motore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Iniezione_%28motore%29",
+     "selected": true
+    },
+    {
+     "title": "Olio combustibile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Olio_combustibile",
+     "selected": true
+    },
+    {
+     "title": "Gasolio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gasolio",
+     "selected": true
+    },
+    {
+     "title": "Volvo Penta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Volvo_Penta",
+     "selected": true
+    },
+    {
+     "title": "MAN Energy Solutions",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/MAN_Energy_Solutions",
+     "selected": true
+    },
+    {
+     "title": "Wärtsilä",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/W%C3%A4rtsil%C3%A4",
+     "selected": true
+    },
+    {
+     "title": "Mercury Marine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mercury_Marine",
+     "selected": true
+    },
+    {
+     "title": "Motore ad accensione comandata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_ad_accensione_comandata",
+     "selected": true
+    },
+    {
+     "title": "Elica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elica",
+     "selected": true
+    },
+    {
+     "title": "Josef Ressel",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Josef_Ressel",
+     "selected": true
+    },
+    {
+     "title": "Francis Pettit Smith",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Francis_Pettit_Smith",
+     "selected": true
+    },
+    {
+     "title": "John Ericsson",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/John_Ericsson",
+     "selected": true
+    },
+    {
+     "title": "Elica a passo variabile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elica_a_passo_variabile",
+     "selected": true
+    },
+    {
+     "title": "Cavitazione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cavitazione",
+     "selected": true
+    },
+    {
+     "title": "Albero di trasmissione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Albero_di_trasmissione",
+     "selected": true
+    },
+    {
+     "title": "Motore entrofuoribordo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_entrofuoribordo",
+     "selected": true
+    },
+    {
+     "title": "Premistoppa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Premistoppa",
+     "selected": true
+    },
+    {
+     "title": "Frizione (meccanica)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Frizione_%28meccanica%29",
+     "selected": true
+    },
+    {
+     "title": "Idrogetto",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Idrogetto",
+     "selected": true
+    },
+    {
+     "title": "Propulsore azimutale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Propulsore_azimutale",
+     "selected": true
+    },
+    {
+     "title": "Azipod",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Azipod",
+     "selected": true
+    },
+    {
+     "title": "Elica di manovra",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Elica_di_manovra",
+     "selected": true
+    },
+    {
+     "title": "Propulsore Voith Schneider",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Propulsore_Voith_Schneider",
+     "selected": true
+    },
+    {
+     "title": "Ruota a pale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ruota_a_pale",
+     "selected": true
+    },
+    {
+     "title": "Timone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Timone",
+     "selected": true
+    },
+    {
+     "title": "Pilota automatico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pilota_automatico",
+     "selected": true
+    },
+    {
+     "title": "Ancora",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ancora",
+     "selected": true
+    },
+    {
+     "title": "Sentina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sentina",
+     "selected": true
+    },
+    {
+     "title": "Pompa di sentina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pompa_di_sentina",
+     "selected": true
+    },
+    {
+     "title": "Pompa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pompa",
+     "selected": true
+    },
+    {
+     "title": "Argano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Argano",
+     "selected": true
+    },
+    {
+     "title": "Pompa fluidodinamica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pompa_fluidodinamica",
+     "selected": true
+    },
+    {
+     "title": "Batteria piombo-acido",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Batteria_piombo-acido",
+     "selected": true
+    },
+    {
+     "title": "Accumulatore agli ioni di litio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Accumulatore_agli_ioni_di_litio",
+     "selected": true
+    },
+    {
+     "title": "Alternatore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alternatore",
+     "selected": true
+    },
+    {
+     "title": "Generatore elettrico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Generatore_elettrico",
+     "selected": true
+    },
+    {
+     "title": "Motorino di avviamento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motorino_di_avviamento",
+     "selected": true
+    },
+    {
+     "title": "Propulsione elettrica integrata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Propulsione_elettrica_integrata",
+     "selected": true
+    },
+    {
+     "title": "Motore elettrico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Motore_elettrico",
+     "selected": true
+    },
+    {
+     "title": "Pila a combustibile",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Pila_a_combustibile",
+     "selected": true
+    },
+    {
+     "title": "Scambiatore di calore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Scambiatore_di_calore",
+     "selected": true
+    },
+    {
+     "title": "Impianto di raffreddamento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impianto_di_raffreddamento",
+     "selected": true
+    },
+    {
+     "title": "Filtro dell'olio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Filtro_dell%27olio",
+     "selected": true
+    },
+    {
+     "title": "Lubrificante",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lubrificante",
+     "selected": true
+    },
+    {
+     "title": "Olio lubrificante",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Olio_lubrificante",
+     "selected": true
+    },
+    {
+     "title": "Corrosione",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corrosione",
+     "selected": true
+    },
+    {
+     "title": "Protezione catodica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Protezione_catodica",
+     "selected": true
+    },
+    {
+     "title": "Cantiere navale",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cantiere_navale",
+     "selected": true
+    },
+    {
+     "title": "Bacino di carenaggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bacino_di_carenaggio",
+     "selected": true
+    },
+    {
+     "title": "Maestro d'ascia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maestro_d%27ascia",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La barca e la sua propulsione",
+     "level": 1,
+     "article_keys": [
+      "it:title:nave",
+      "it:title:motoscafo",
+      "it:title:motore fuoribordo",
+      "it:title:motore entrobordo",
+      "it:title:ingegneria navale",
+      "it:title:architettura navale",
+      "it:title:scafo",
+      "it:title:dislocamento",
+      "it:title:numero di froude",
+      "it:title:sala macchine",
+      "it:title:motore marino"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "L'età del vapore",
+     "level": 1,
+     "article_keys": [
+      "it:title:piroscafo",
+      "it:title:motore a vapore",
+      "it:title:turbina a vapore",
+      "it:title:turbinia",
+      "it:title:charles algernon parsons",
+      "it:title:james watt"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "I motori e il carburante",
+     "level": 1,
+     "article_keys": [
+      "it:title:motore diesel",
+      "it:title:rudolf diesel",
+      "it:title:motore a combustione interna",
+      "it:title:motore a due tempi",
+      "it:title:motore a quattro tempi",
+      "it:title:turbina a gas",
+      "it:title:turbocompressore",
+      "it:title:iniezione (motore)",
+      "it:title:olio combustibile",
+      "it:title:gasolio",
+      "it:title:volvo penta",
+      "it:title:man energy solutions",
+      "it:title:wärtsilä",
+      "it:title:mercury marine",
+      "it:title:motore ad accensione comandata"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Dall'albero all'elica",
+     "level": 1,
+     "article_keys": [
+      "it:title:elica",
+      "it:title:josef ressel",
+      "it:title:francis pettit smith",
+      "it:title:john ericsson",
+      "it:title:elica a passo variabile",
+      "it:title:cavitazione",
+      "it:title:albero di trasmissione",
+      "it:title:motore entrofuoribordo",
+      "it:title:premistoppa",
+      "it:title:frizione (meccanica)",
+      "it:title:idrogetto",
+      "it:title:propulsore azimutale",
+      "it:title:azipod",
+      "it:title:elica di manovra",
+      "it:title:propulsore voith schneider",
+      "it:title:ruota a pale"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Governare, ancorare, pompare",
+     "level": 1,
+     "article_keys": [
+      "it:title:timone",
+      "it:title:pilota automatico",
+      "it:title:ancora",
+      "it:title:sentina",
+      "it:title:pompa di sentina",
+      "it:title:pompa",
+      "it:title:argano",
+      "it:title:pompa fluidodinamica"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "L'elettricità a bordo",
+     "level": 1,
+     "article_keys": [
+      "it:title:batteria piombo-acido",
+      "it:title:accumulatore agli ioni di litio",
+      "it:title:alternatore",
+      "it:title:generatore elettrico",
+      "it:title:motorino di avviamento",
+      "it:title:propulsione elettrica integrata",
+      "it:title:motore elettrico",
+      "it:title:pila a combustibile"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Raffreddare, proteggere, mantenere",
+     "level": 1,
+     "article_keys": [
+      "it:title:scambiatore di calore",
+      "it:title:impianto di raffreddamento",
+      "it:title:filtro dell'olio",
+      "it:title:lubrificante",
+      "it:title:olio lubrificante",
+      "it:title:corrosione",
+      "it:title:protezione catodica",
+      "it:title:cantiere navale",
+      "it:title:bacino di carenaggio",
+      "it:title:maestro d'ascia"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:nave",
+    "it:title:motoscafo",
+    "it:title:motore fuoribordo",
+    "it:title:motore entrobordo",
+    "it:title:ingegneria navale",
+    "it:title:architettura navale",
+    "it:title:scafo",
+    "it:title:dislocamento",
+    "it:title:numero di froude",
+    "it:title:sala macchine",
+    "it:title:motore marino",
+    "it:title:piroscafo",
+    "it:title:motore a vapore",
+    "it:title:turbina a vapore",
+    "it:title:turbinia",
+    "it:title:charles algernon parsons",
+    "it:title:james watt",
+    "it:title:motore diesel",
+    "it:title:rudolf diesel",
+    "it:title:motore a combustione interna",
+    "it:title:motore a due tempi",
+    "it:title:motore a quattro tempi",
+    "it:title:turbina a gas",
+    "it:title:turbocompressore",
+    "it:title:iniezione (motore)",
+    "it:title:olio combustibile",
+    "it:title:gasolio",
+    "it:title:volvo penta",
+    "it:title:man energy solutions",
+    "it:title:wärtsilä",
+    "it:title:mercury marine",
+    "it:title:motore ad accensione comandata",
+    "it:title:elica",
+    "it:title:josef ressel",
+    "it:title:francis pettit smith",
+    "it:title:john ericsson",
+    "it:title:elica a passo variabile",
+    "it:title:cavitazione",
+    "it:title:albero di trasmissione",
+    "it:title:motore entrofuoribordo",
+    "it:title:premistoppa",
+    "it:title:frizione (meccanica)",
+    "it:title:idrogetto",
+    "it:title:propulsore azimutale",
+    "it:title:azipod",
+    "it:title:elica di manovra",
+    "it:title:propulsore voith schneider",
+    "it:title:ruota a pale",
+    "it:title:timone",
+    "it:title:pilota automatico",
+    "it:title:ancora",
+    "it:title:sentina",
+    "it:title:pompa di sentina",
+    "it:title:pompa",
+    "it:title:argano",
+    "it:title:pompa fluidodinamica",
+    "it:title:batteria piombo-acido",
+    "it:title:accumulatore agli ioni di litio",
+    "it:title:alternatore",
+    "it:title:generatore elettrico",
+    "it:title:motorino di avviamento",
+    "it:title:propulsione elettrica integrata",
+    "it:title:motore elettrico",
+    "it:title:pila a combustibile",
+    "it:title:scambiatore di calore",
+    "it:title:impianto di raffreddamento",
+    "it:title:filtro dell'olio",
+    "it:title:lubrificante",
+    "it:title:olio lubrificante",
+    "it:title:corrosione",
+    "it:title:protezione catodica",
+    "it:title:cantiere navale",
+    "it:title:bacino di carenaggio",
+    "it:title:maestro d'ascia"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ship-propeller_2000.jpg",
+    "title": "Ship-propeller_2000.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:DSCF0443.JPG",
+    "title": "DSCF0443.JPG"
+   }
+  }
+ ]
+}
