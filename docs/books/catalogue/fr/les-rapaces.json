@@ -1,0 +1,2784 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-rapaces",
+   "name": "Les rapaces",
+   "book_title": "Les rapaces",
+   "book_subtitle": "Aigles, vautours, faucons, chouettes et hiboux",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Aigles, vautours, buses, faucons, chouettes et hiboux : les espèces de jour et de nuit, la fauconnerie, leur protection et leur place dans les armoiries, les mythes et les fables.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les rapaces, les oiseaux de proie du jour et de la nuit. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur leur corps, une espèce, une façon de chasser, un lieu où les voir, un symbole ou une œuvre.\n\nDix chapitres se suivent. Le premier explique ce qui fait un rapace. Cinq chapitres présentent les espèces : aigles, pygargues et vautours, buses et éperviers, faucons, puis chouettes et hiboux. Le septième est consacré à la fauconnerie, le huitième à la protection et aux lieux d'observation. Les deux derniers réunissent les aigles des armoiries et les oiseaux des mythes, puis les fables, les livres et les films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un aigle royal en vol, en Suisse. La dernière page montre une effraie des clochers sur un piquet, la nuit, aux Pays-Bas. La conclusion est « La Mort de l'Aigle » de José-Maria de Heredia, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Beaucoup d'espèces lointaines manquent, faute d'article assez long. Le livre « Les oiseaux » couvre les autres familles.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Mort de l'Aigle — José-Maria de Heredia\n\nQuand l’aigle a dépassé les neiges éternelles,\nÀ sa vaste envergure il veut chercher plus d’air\nEt le soleil plus proche en un azur plus clair\nPour échauffer l’éclat de ses mornes prunelles.\n\nIl s’enlève. Il aspire un torrent d’étincelles.\nToujours plus haut, enflant son vol tranquille et fier,\nIl monte vers l’orage où l’attire l’éclair ;\nMais la foudre d’un coup a rompu ses deux ailes.\n\nAvec un cri sinistre, il tournoie, emporté\nPar la trombe, et, crispé, buvant d’un trait sublime\nLa flamme éparse, il plonge au fulgurant abîme.\n\nHeureux qui pour la Gloire ou pour la Liberté,\nDans l’orgueil de la force et l’ivresse du rêve,\nMeurt ainsi, d’une mort éblouissante et brève !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/La_Mort_de_L%E2%80%99Aigle",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Rapace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rapace",
+     "selected": true
+    },
+    {
+     "title": "Strigiformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strigiformes",
+     "selected": true
+    },
+    {
+     "title": "Accipitriformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accipitriformes",
+     "selected": true
+    },
+    {
+     "title": "Accipitridae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accipitridae",
+     "selected": true
+    },
+    {
+     "title": "Falconiformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falconiformes",
+     "selected": true
+    },
+    {
+     "title": "Falconidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Falconidae",
+     "selected": true
+    },
+    {
+     "title": "Strigidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strigidae",
+     "selected": true
+    },
+    {
+     "title": "Tytonidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tytonidae",
+     "selected": true
+    },
+    {
+     "title": "Cathartidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cathartidae",
+     "selected": true
+    },
+    {
+     "title": "Bec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bec",
+     "selected": true
+    },
+    {
+     "title": "Pelote de réjection",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pelote_de_r%C3%A9jection",
+     "selected": true
+    },
+    {
+     "title": "Charognard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charognard",
+     "selected": true
+    },
+    {
+     "title": "Crépusculaire (comportement animal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9pusculaire_%28comportement_animal%29",
+     "selected": true
+    },
+    {
+     "title": "Acuité visuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acuit%C3%A9_visuelle",
+     "selected": true
+    },
+    {
+     "title": "Vision des oiseaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vision_des_oiseaux",
+     "selected": true
+    },
+    {
+     "title": "Migration des oiseaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_des_oiseaux",
+     "selected": true
+    },
+    {
+     "title": "Cleptoparasitisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cleptoparasitisme",
+     "selected": true
+    },
+    {
+     "title": "Jabot (oiseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jabot_%28oiseau%29",
+     "selected": true
+    },
+    {
+     "title": "Superprédateur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Superpr%C3%A9dateur",
+     "selected": true
+    },
+    {
+     "title": "Membrane nictitante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Membrane_nictitante",
+     "selected": true
+    },
+    {
+     "title": "Aigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle",
+     "selected": true
+    },
+    {
+     "title": "Aquila (genre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquila_%28genre%29",
+     "selected": true
+    },
+    {
+     "title": "Aquilinae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aquilinae",
+     "selected": true
+    },
+    {
+     "title": "Aigle royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_royal",
+     "selected": true
+    },
+    {
+     "title": "Aigle impérial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_imp%C3%A9rial",
+     "selected": true
+    },
+    {
+     "title": "Aigle ibérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_ib%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Bonelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Bonelli",
+     "selected": true
+    },
+    {
+     "title": "Aigle botté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_bott%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aigle pomarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_pomarin",
+     "selected": true
+    },
+    {
+     "title": "Aigle criard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_criard",
+     "selected": true
+    },
+    {
+     "title": "Aigle des steppes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_des_steppes",
+     "selected": true
+    },
+    {
+     "title": "Aigle ravisseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_ravisseur",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Verreaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Verreaux",
+     "selected": true
+    },
+    {
+     "title": "Aigle d'Australie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_d%27Australie",
+     "selected": true
+    },
+    {
+     "title": "Aigle martial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_martial",
+     "selected": true
+    },
+    {
+     "title": "Aigle couronné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_couronn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aigle huppard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_huppard",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Cassin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Cassin",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Gurney",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Gurney",
+     "selected": true
+    },
+    {
+     "title": "Aigle noir (oiseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_noir_%28oiseau%29",
+     "selected": true
+    },
+    {
+     "title": "Aigle huppé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_hupp%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aigle orné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_orn%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aigle tyran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_tyran",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Wahlberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Wahlberg",
+     "selected": true
+    },
+    {
+     "title": "Aigle des Philippines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_des_Philippines",
+     "selected": true
+    },
+    {
+     "title": "Harpie féroce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpie_f%C3%A9roce",
+     "selected": true
+    },
+    {
+     "title": "Harpie de Nouvelle-Guinée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpie_de_Nouvelle-Guin%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Aigle géant de Haast",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_g%C3%A9ant_de_Haast",
+     "selected": true
+    },
+    {
+     "title": "Bateleur des savanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateleur_des_savanes",
+     "selected": true
+    },
+    {
+     "title": "Circaète Jean-le-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Circa%C3%A8te_Jean-le-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Serpentaire bacha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Serpentaire_bacha",
+     "selected": true
+    },
+    {
+     "title": "Pygargue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue",
+     "selected": true
+    },
+    {
+     "title": "Pygargue à queue blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_%C3%A0_queue_blanche",
+     "selected": true
+    },
+    {
+     "title": "Pygargue à tête blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_%C3%A0_t%C3%AAte_blanche",
+     "selected": true
+    },
+    {
+     "title": "Pygargue empereur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_empereur",
+     "selected": true
+    },
+    {
+     "title": "Pygargue vocifer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_vocifer",
+     "selected": true
+    },
+    {
+     "title": "Pygargue blagre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_blagre",
+     "selected": true
+    },
+    {
+     "title": "Pygargue de Pallas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_de_Pallas",
+     "selected": true
+    },
+    {
+     "title": "Pygargue de Madagascar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pygargue_de_Madagascar",
+     "selected": true
+    },
+    {
+     "title": "Balbuzard pêcheur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Balbuzard_p%C3%AAcheur",
+     "selected": true
+    },
+    {
+     "title": "Vautour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour",
+     "selected": true
+    },
+    {
+     "title": "Vautour fauve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_fauve",
+     "selected": true
+    },
+    {
+     "title": "Vautour moine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_moine",
+     "selected": true
+    },
+    {
+     "title": "Gypaète barbu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gypa%C3%A8te_barbu",
+     "selected": true
+    },
+    {
+     "title": "Vautour percnoptère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_percnopt%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Vautour chassefiente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_chassefiente",
+     "selected": true
+    },
+    {
+     "title": "Vautour africain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_africain",
+     "selected": true
+    },
+    {
+     "title": "Vautour de Rüppell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_de_R%C3%BCppell",
+     "selected": true
+    },
+    {
+     "title": "Vautour oricou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_oricou",
+     "selected": true
+    },
+    {
+     "title": "Vautour charognard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_charognard",
+     "selected": true
+    },
+    {
+     "title": "Vautour à tête blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_%C3%A0_t%C3%AAte_blanche",
+     "selected": true
+    },
+    {
+     "title": "Vautour chaugoun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_chaugoun",
+     "selected": true
+    },
+    {
+     "title": "Vautour à long bec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_%C3%A0_long_bec",
+     "selected": true
+    },
+    {
+     "title": "Vautour royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vautour_royal",
+     "selected": true
+    },
+    {
+     "title": "Palmiste africain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palmiste_africain",
+     "selected": true
+    },
+    {
+     "title": "Quasi-extinction des vautours en Inde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quasi-extinction_des_vautours_en_Inde",
+     "selected": true
+    },
+    {
+     "title": "Condor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Condor",
+     "selected": true
+    },
+    {
+     "title": "Condor des Andes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Condor_des_Andes",
+     "selected": true
+    },
+    {
+     "title": "Condor de Californie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Condor_de_Californie",
+     "selected": true
+    },
+    {
+     "title": "Sarcoramphe roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarcoramphe_roi",
+     "selected": true
+    },
+    {
+     "title": "Urubu à tête rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urubu_%C3%A0_t%C3%AAte_rouge",
+     "selected": true
+    },
+    {
+     "title": "Urubu noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urubu_noir",
+     "selected": true
+    },
+    {
+     "title": "Urubu à tête jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urubu_%C3%A0_t%C3%AAte_jaune",
+     "selected": true
+    },
+    {
+     "title": "Grand Urubu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Urubu",
+     "selected": true
+    },
+    {
+     "title": "Teratornis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teratornis",
+     "selected": true
+    },
+    {
+     "title": "Teratornithidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Teratornithidae",
+     "selected": true
+    },
+    {
+     "title": "Argentavis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Argentavis",
+     "selected": true
+    },
+    {
+     "title": "Messager sagittaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messager_sagittaire",
+     "selected": true
+    },
+    {
+     "title": "Inhumation céleste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inhumation_c%C3%A9leste",
+     "selected": true
+    },
+    {
+     "title": "Tour du silence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tour_du_silence",
+     "selected": true
+    },
+    {
+     "title": "Buse (oiseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_%28oiseau%29",
+     "selected": true
+    },
+    {
+     "title": "Buteo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buteo",
+     "selected": true
+    },
+    {
+     "title": "Buse variable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_variable",
+     "selected": true
+    },
+    {
+     "title": "Buse pattue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_pattue",
+     "selected": true
+    },
+    {
+     "title": "Buse à queue rousse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_%C3%A0_queue_rousse",
+     "selected": true
+    },
+    {
+     "title": "Buse de Harris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_de_Harris",
+     "selected": true
+    },
+    {
+     "title": "Buse à épaulettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_%C3%A0_%C3%A9paulettes",
+     "selected": true
+    },
+    {
+     "title": "Buse noire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_noire",
+     "selected": true
+    },
+    {
+     "title": "Buse à gros bec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_%C3%A0_gros_bec",
+     "selected": true
+    },
+    {
+     "title": "Buse échasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buse_%C3%A9chasse",
+     "selected": true
+    },
+    {
+     "title": "Milan (oiseau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_%28oiseau%29",
+     "selected": true
+    },
+    {
+     "title": "Milan royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_royal",
+     "selected": true
+    },
+    {
+     "title": "Milan noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_noir",
+     "selected": true
+    },
+    {
+     "title": "Milan sacré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_sacr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Milan siffleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_siffleur",
+     "selected": true
+    },
+    {
+     "title": "Milan des marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_des_marais",
+     "selected": true
+    },
+    {
+     "title": "Naucler à queue fourchue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naucler_%C3%A0_queue_fourchue",
+     "selected": true
+    },
+    {
+     "title": "Milan du Mississippi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milan_du_Mississippi",
+     "selected": true
+    },
+    {
+     "title": "Élanion blac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lanion_blac",
+     "selected": true
+    },
+    {
+     "title": "Élanion naucler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lanion_naucler",
+     "selected": true
+    },
+    {
+     "title": "Élanion d'Australie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lanion_d%27Australie",
+     "selected": true
+    },
+    {
+     "title": "Bondrée apivore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bondr%C3%A9e_apivore",
+     "selected": true
+    },
+    {
+     "title": "Bondrée orientale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bondr%C3%A9e_orientale",
+     "selected": true
+    },
+    {
+     "title": "Busard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Busard",
+     "selected": true
+    },
+    {
+     "title": "Busard Saint-Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Busard_Saint-Martin",
+     "selected": true
+    },
+    {
+     "title": "Busard cendré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Busard_cendr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Busard des roseaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Busard_des_roseaux",
+     "selected": true
+    },
+    {
+     "title": "Papangue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papangue",
+     "selected": true
+    },
+    {
+     "title": "Busard tchoug",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Busard_tchoug",
+     "selected": true
+    },
+    {
+     "title": "Autour des palombes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autour_des_palombes",
+     "selected": true
+    },
+    {
+     "title": "Autour d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autour_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Épervier d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pervier_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Épervier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pervier",
+     "selected": true
+    },
+    {
+     "title": "Épervier brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pervier_brun",
+     "selected": true
+    },
+    {
+     "title": "Épervier de Cooper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pervier_de_Cooper",
+     "selected": true
+    },
+    {
+     "title": "Épervier à pieds courts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pervier_%C3%A0_pieds_courts",
+     "selected": true
+    },
+    {
+     "title": "Épervier shikra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pervier_shikra",
+     "selected": true
+    },
+    {
+     "title": "Autour chanteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Autour_chanteur",
+     "selected": true
+    },
+    {
+     "title": "Baza huppard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baza_huppard",
+     "selected": true
+    },
+    {
+     "title": "Gymnogène d'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gymnog%C3%A8ne_d%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "Alcin des chauves-souris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alcin_des_chauves-souris",
+     "selected": true
+    },
+    {
+     "title": "Faucon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon",
+     "selected": true
+    },
+    {
+     "title": "Faucon pèlerin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_p%C3%A8lerin",
+     "selected": true
+    },
+    {
+     "title": "Faucon crécerelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_cr%C3%A9cerelle",
+     "selected": true
+    },
+    {
+     "title": "Faucon crécerellette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_cr%C3%A9cerellette",
+     "selected": true
+    },
+    {
+     "title": "Faucon hobereau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_hobereau",
+     "selected": true
+    },
+    {
+     "title": "Faucon émerillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_%C3%A9merillon",
+     "selected": true
+    },
+    {
+     "title": "Faucon gerfaut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_gerfaut",
+     "selected": true
+    },
+    {
+     "title": "Faucon sacre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_sacre",
+     "selected": true
+    },
+    {
+     "title": "Faucon lanier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_lanier",
+     "selected": true
+    },
+    {
+     "title": "Faucon laggar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_laggar",
+     "selected": true
+    },
+    {
+     "title": "Faucon d'Éléonore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_d%27%C3%89l%C3%A9onore",
+     "selected": true
+    },
+    {
+     "title": "Faucon concolore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_concolore",
+     "selected": true
+    },
+    {
+     "title": "Faucon kobez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_kobez",
+     "selected": true
+    },
+    {
+     "title": "Faucon de l'Amour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_de_l%27Amour",
+     "selected": true
+    },
+    {
+     "title": "Faucon aplomado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_aplomado",
+     "selected": true
+    },
+    {
+     "title": "Faucon bérigora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_b%C3%A9rigora",
+     "selected": true
+    },
+    {
+     "title": "Faucon de Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_de_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Faucon orangé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_orang%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Faucon de Dickinson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faucon_de_Dickinson",
+     "selected": true
+    },
+    {
+     "title": "Crécerelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9cerelle",
+     "selected": true
+    },
+    {
+     "title": "Crécerelle d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9cerelle_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Crécerelle de Maurice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9cerelle_de_Maurice",
+     "selected": true
+    },
+    {
+     "title": "Caracara huppé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caracara_hupp%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Caracara de Guadalupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caracara_de_Guadalupe",
+     "selected": true
+    },
+    {
+     "title": "Caracara chimango",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caracara_chimango",
+     "selected": true
+    },
+    {
+     "title": "Caracara à tête jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caracara_%C3%A0_t%C3%AAte_jaune",
+     "selected": true
+    },
+    {
+     "title": "Caracara noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caracara_noir",
+     "selected": true
+    },
+    {
+     "title": "Micrastur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Micrastur",
+     "selected": true
+    },
+    {
+     "title": "Fauconnet d'Afrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fauconnet_d%27Afrique",
+     "selected": true
+    },
+    {
+     "title": "Chouette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette",
+     "selected": true
+    },
+    {
+     "title": "Hibou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibou",
+     "selected": true
+    },
+    {
+     "title": "Effraie des clochers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effraie_des_clochers",
+     "selected": true
+    },
+    {
+     "title": "Effraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Effraie",
+     "selected": true
+    },
+    {
+     "title": "Phodile calong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phodile_calong",
+     "selected": true
+    },
+    {
+     "title": "Chouette hulotte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_hulotte",
+     "selected": true
+    },
+    {
+     "title": "Chouette de l'Oural",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_de_l%27Oural",
+     "selected": true
+    },
+    {
+     "title": "Chouette lapone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_lapone",
+     "selected": true
+    },
+    {
+     "title": "Chouette rayée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_ray%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Chouette tachetée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_tachet%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Chouette épervière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_%C3%A9pervi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Chouette à lunettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_%C3%A0_lunettes",
+     "selected": true
+    },
+    {
+     "title": "Chouette africaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_africaine",
+     "selected": true
+    },
+    {
+     "title": "Chouette leptogramme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_leptogramme",
+     "selected": true
+    },
+    {
+     "title": "Harfang des neiges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harfang_des_neiges",
+     "selected": true
+    },
+    {
+     "title": "Hibou grand-duc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibou_grand-duc",
+     "selected": true
+    },
+    {
+     "title": "Grand-duc d'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-duc_d%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Grand-duc de Verreaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-duc_de_Verreaux",
+     "selected": true
+    },
+    {
+     "title": "Grand-duc de Blakiston",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-duc_de_Blakiston",
+     "selected": true
+    },
+    {
+     "title": "Grand-duc africain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand-duc_africain",
+     "selected": true
+    },
+    {
+     "title": "Kétoupa malais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%A9toupa_malais",
+     "selected": true
+    },
+    {
+     "title": "Kétoupa brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%A9toupa_brun",
+     "selected": true
+    },
+    {
+     "title": "Chouette-pêcheuse de Pel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette-p%C3%AAcheuse_de_Pel",
+     "selected": true
+    },
+    {
+     "title": "Hibou moyen-duc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibou_moyen-duc",
+     "selected": true
+    },
+    {
+     "title": "Hibou des marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hibou_des_marais",
+     "selected": true
+    },
+    {
+     "title": "Petit-duc scops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit-duc_scops",
+     "selected": true
+    },
+    {
+     "title": "Petit-duc maculé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit-duc_macul%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Petit-duc des montagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit-duc_des_montagnes",
+     "selected": true
+    },
+    {
+     "title": "Petit-duc nain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit-duc_nain",
+     "selected": true
+    },
+    {
+     "title": "Chevêche d'Athéna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAche_d%27Ath%C3%A9na",
+     "selected": true
+    },
+    {
+     "title": "Chevêche des terriers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAche_des_terriers",
+     "selected": true
+    },
+    {
+     "title": "Chevêche forestière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAche_foresti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Athene",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Athene",
+     "selected": true
+    },
+    {
+     "title": "Chevêchette d'Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAchette_d%27Europe",
+     "selected": true
+    },
+    {
+     "title": "Chevêchette naine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAchette_naine",
+     "selected": true
+    },
+    {
+     "title": "Chevêchette des saguaros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAchette_des_saguaros",
+     "selected": true
+    },
+    {
+     "title": "Chevêchette cuculoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chev%C3%AAchette_cuculo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Nyctale de Tengmalm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nyctale_de_Tengmalm",
+     "selected": true
+    },
+    {
+     "title": "Petite Nyctale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petite_Nyctale",
+     "selected": true
+    },
+    {
+     "title": "Ninoxe boubouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ninoxe_boubouk",
+     "selected": true
+    },
+    {
+     "title": "Ninoxe puissante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ninoxe_puissante",
+     "selected": true
+    },
+    {
+     "title": "Ninoxe rieuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ninoxe_rieuse",
+     "selected": true
+    },
+    {
+     "title": "Ornimegalonyx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ornimegalonyx",
+     "selected": true
+    },
+    {
+     "title": "Fauconnerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fauconnerie",
+     "selected": true
+    },
+    {
+     "title": "Vervelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vervelle",
+     "selected": true
+    },
+    {
+     "title": "Grand fauconnier de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_fauconnier_de_France",
+     "selected": true
+    },
+    {
+     "title": "De arte venandi cum avibus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_arte_venandi_cum_avibus",
+     "selected": true
+    },
+    {
+     "title": "Frédéric II (empereur du Saint-Empire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_II_%28empereur_du_Saint-Empire%29",
+     "selected": true
+    },
+    {
+     "title": "Jean de Franchières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Franchi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Tardif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Tardif",
+     "selected": true
+    },
+    {
+     "title": "Berkutchi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berkutchi",
+     "selected": true
+    },
+    {
+     "title": "Volerie des aigles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volerie_des_aigles",
+     "selected": true
+    },
+    {
+     "title": "Rocher des aigles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rocher_des_aigles",
+     "selected": true
+    },
+    {
+     "title": "Le Bal des oiseaux fantômes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bal_des_oiseaux_fant%C3%B4mes",
+     "selected": true
+    },
+    {
+     "title": "Hermann Schlegel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hermann_Schlegel",
+     "selected": true
+    },
+    {
+     "title": "Salburun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salburun",
+     "selected": true
+    },
+    {
+     "title": "Le Faucon déniché",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Faucon_d%C3%A9nich%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Grand fauconnier de Bretagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_fauconnier_de_Bretagne",
+     "selected": true
+    },
+    {
+     "title": "Louis Magaud d'Aubusson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Magaud_d%27Aubusson",
+     "selected": true
+    },
+    {
+     "title": "Élevage avec des marionnettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_avec_des_marionnettes",
+     "selected": true
+    },
+    {
+     "title": "Réserve naturelle nationale de la vallée d'Ossau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_de_la_vall%C3%A9e_d%27Ossau",
+     "selected": true
+    },
+    {
+     "title": "Maison des vautours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_des_vautours",
+     "selected": true
+    },
+    {
+     "title": "Gorges de la Jonte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorges_de_la_Jonte",
+     "selected": true
+    },
+    {
+     "title": "Parc national des Cévennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_des_C%C3%A9vennes",
+     "selected": true
+    },
+    {
+     "title": "Ligue pour la protection des oiseaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_pour_la_protection_des_oiseaux",
+     "selected": true
+    },
+    {
+     "title": "Fonds d'intervention pour les rapaces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonds_d%27intervention_pour_les_rapaces",
+     "selected": true
+    },
+    {
+     "title": "Col d'Organbidexka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Col_d%27Organbidexka",
+     "selected": true
+    },
+    {
+     "title": "Défilé de l'Écluse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fil%C3%A9_de_l%27%C3%89cluse",
+     "selected": true
+    },
+    {
+     "title": "Rachel Carson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rachel_Carson",
+     "selected": true
+    },
+    {
+     "title": "Printemps silencieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Printemps_silencieux",
+     "selected": true
+    },
+    {
+     "title": "Dichlorodiphényltrichloroéthane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dichlorodiph%C3%A9nyltrichloro%C3%A9thane",
+     "selected": true
+    },
+    {
+     "title": "Réhabilitation de la faune sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9habilitation_de_la_faune_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Saturnisme animal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saturnisme_animal",
+     "selected": true
+    },
+    {
+     "title": "J. A. Baker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J._A._Baker",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Monfragüe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Monfrag%C3%BCe",
+     "selected": true
+    },
+    {
+     "title": "Paul Géroudet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_G%C3%A9roudet",
+     "selected": true
+    },
+    {
+     "title": "Roger Tory Peterson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roger_Tory_Peterson",
+     "selected": true
+    },
+    {
+     "title": "Aigle (héraldique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_%28h%C3%A9raldique%29",
+     "selected": true
+    },
+    {
+     "title": "Aigle impériale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_imp%C3%A9riale",
+     "selected": true
+    },
+    {
+     "title": "Aigle lutrin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_lutrin",
+     "selected": true
+    },
+    {
+     "title": "Alérion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Al%C3%A9rion",
+     "selected": true
+    },
+    {
+     "title": "Ganymède et l'Aigle (Vatican)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ganym%C3%A8de_et_l%27Aigle_%28Vatican%29",
+     "selected": true
+    },
+    {
+     "title": "Symbolique de l'aigle chez les Amérindiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symbolique_de_l%27aigle_chez_les_Am%C3%A9rindiens",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Brandebourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Brandebourg",
+     "selected": true
+    },
+    {
+     "title": "Aigle à deux têtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_%C3%A0_deux_t%C3%AAtes",
+     "selected": true
+    },
+    {
+     "title": "Aigle romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_romaine",
+     "selected": true
+    },
+    {
+     "title": "Aigle de drapeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_drapeau",
+     "selected": true
+    },
+    {
+     "title": "Reichsadler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reichsadler",
+     "selected": true
+    },
+    {
+     "title": "Armoiries de l'Allemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armoiries_de_l%27Allemagne",
+     "selected": true
+    },
+    {
+     "title": "Armoiries de la Pologne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armoiries_de_la_Pologne",
+     "selected": true
+    },
+    {
+     "title": "Armoiries de l'Albanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armoiries_de_l%27Albanie",
+     "selected": true
+    },
+    {
+     "title": "Drapeau de l'Albanie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_de_l%27Albanie",
+     "selected": true
+    },
+    {
+     "title": "Drapeau du Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_du_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Emblème du Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embl%C3%A8me_du_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Grand sceau des États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_sceau_des_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Aigle de Saladin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_de_Saladin",
+     "selected": true
+    },
+    {
+     "title": "Horus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horus",
+     "selected": true
+    },
+    {
+     "title": "Nekhbet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nekhbet",
+     "selected": true
+    },
+    {
+     "title": "Stèle des vautours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A8le_des_vautours",
+     "selected": true
+    },
+    {
+     "title": "Aigle du Caucase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_du_Caucase",
+     "selected": true
+    },
+    {
+     "title": "Prométhée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prom%C3%A9th%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Ganymède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ganym%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Garuda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garuda",
+     "selected": true
+    },
+    {
+     "title": "Jatayu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jatayu",
+     "selected": true
+    },
+    {
+     "title": "Anzû",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anz%C3%BB",
+     "selected": true
+    },
+    {
+     "title": "Oiseau-tonnerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oiseau-tonnerre",
+     "selected": true
+    },
+    {
+     "title": "Rokh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rokh",
+     "selected": true
+    },
+    {
+     "title": "Hræsvelg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hr%C3%A6svelg",
+     "selected": true
+    },
+    {
+     "title": "Simorgh (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Simorgh_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Aigle (constellation)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_%28constellation%29",
+     "selected": true
+    },
+    {
+     "title": "Chouette d'Athéna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chouette_d%27Ath%C3%A9na",
+     "selected": true
+    },
+    {
+     "title": "Harpies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpies",
+     "selected": true
+    },
+    {
+     "title": "El cóndor pasa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_c%C3%B3ndor_pasa",
+     "selected": true
+    },
+    {
+     "title": "Turul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turul",
+     "selected": true
+    },
+    {
+     "title": "Aigle (Terre du Milieu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_%28Terre_du_Milieu%29",
+     "selected": true
+    },
+    {
+     "title": "Le Corbeau voulant imiter l'aigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Corbeau_voulant_imiter_l%27aigle",
+     "selected": true
+    },
+    {
+     "title": "L'Aigle et l'Escarbot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aigle_et_l%27Escarbot",
+     "selected": true
+    },
+    {
+     "title": "L'Aigle et le Hibou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aigle_et_le_Hibou",
+     "selected": true
+    },
+    {
+     "title": "L'Aigle, la Laie et la Chatte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aigle%2C_la_Laie_et_la_Chatte",
+     "selected": true
+    },
+    {
+     "title": "L'Aigle et la Pie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aigle_et_la_Pie",
+     "selected": true
+    },
+    {
+     "title": "Le Milan et le Rossignol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Milan_et_le_Rossignol",
+     "selected": true
+    },
+    {
+     "title": "Le Faucon et le Chapon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Faucon_et_le_Chapon",
+     "selected": true
+    },
+    {
+     "title": "Les Vautours et les Pigeons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Vautours_et_les_Pigeons",
+     "selected": true
+    },
+    {
+     "title": "Le Milan, le Roi et le Chasseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Milan%2C_le_Roi_et_le_Chasseur",
+     "selected": true
+    },
+    {
+     "title": "L'Oiseleur, l'Autour et l'Alouette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Oiseleur%2C_l%27Autour_et_l%27Alouette",
+     "selected": true
+    },
+    {
+     "title": "Les Hiboux de Séverac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Hiboux_de_S%C3%A9verac",
+     "selected": true
+    },
+    {
+     "title": "Kes (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kes_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Le Royaume de Ga'hoole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Royaume_de_Ga%27hoole",
+     "selected": true
+    },
+    {
+     "title": "Les Gardiens de Ga'Hoole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Gardiens_de_Ga%27Hoole",
+     "selected": true
+    },
+    {
+     "title": "Archimède (Disney)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Archim%C3%A8de_%28Disney%29",
+     "selected": true
+    },
+    {
+     "title": "Maître Hibou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre_Hibou",
+     "selected": true
+    },
+    {
+     "title": "Gwaihir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gwaihir",
+     "selected": true
+    },
+    {
+     "title": "L'Aigle et l'Enfant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Aigle_et_l%27Enfant",
+     "selected": true
+    },
+    {
+     "title": "Ladyhawke, la femme de la nuit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ladyhawke%2C_la_femme_de_la_nuit",
+     "selected": true
+    },
+    {
+     "title": "Helen Macdonald",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helen_Macdonald",
+     "selected": true
+    },
+    {
+     "title": "L'Enlèvement de Ganymède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Enl%C3%A8vement_de_Ganym%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Blodeuwedd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blodeuwedd",
+     "selected": true
+    },
+    {
+     "title": "La Fillette et le Vautour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Fillette_et_le_Vautour",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Ce qui fait un rapace",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rapace",
+      "fr:title:strigiformes",
+      "fr:title:accipitriformes",
+      "fr:title:accipitridae",
+      "fr:title:falconiformes",
+      "fr:title:falconidae",
+      "fr:title:strigidae",
+      "fr:title:tytonidae",
+      "fr:title:cathartidae",
+      "fr:title:bec",
+      "fr:title:pelote de réjection",
+      "fr:title:charognard",
+      "fr:title:crépusculaire (comportement animal)",
+      "fr:title:acuité visuelle",
+      "fr:title:vision des oiseaux",
+      "fr:title:migration des oiseaux",
+      "fr:title:cleptoparasitisme",
+      "fr:title:jabot (oiseau)",
+      "fr:title:superprédateur",
+      "fr:title:membrane nictitante"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les aigles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aigle",
+      "fr:title:aquila (genre)",
+      "fr:title:aquilinae",
+      "fr:title:aigle royal",
+      "fr:title:aigle impérial",
+      "fr:title:aigle ibérique",
+      "fr:title:aigle de bonelli",
+      "fr:title:aigle botté",
+      "fr:title:aigle pomarin",
+      "fr:title:aigle criard",
+      "fr:title:aigle des steppes",
+      "fr:title:aigle ravisseur",
+      "fr:title:aigle de verreaux",
+      "fr:title:aigle d'australie",
+      "fr:title:aigle martial",
+      "fr:title:aigle couronné",
+      "fr:title:aigle huppard",
+      "fr:title:aigle de cassin",
+      "fr:title:aigle de gurney",
+      "fr:title:aigle noir (oiseau)",
+      "fr:title:aigle huppé",
+      "fr:title:aigle orné",
+      "fr:title:aigle tyran",
+      "fr:title:aigle de wahlberg",
+      "fr:title:aigle des philippines",
+      "fr:title:harpie féroce",
+      "fr:title:harpie de nouvelle-guinée",
+      "fr:title:aigle géant de haast",
+      "fr:title:bateleur des savanes",
+      "fr:title:circaète jean-le-blanc",
+      "fr:title:serpentaire bacha"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pygargues, balbuzards et vautours",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pygargue",
+      "fr:title:pygargue à queue blanche",
+      "fr:title:pygargue à tête blanche",
+      "fr:title:pygargue empereur",
+      "fr:title:pygargue vocifer",
+      "fr:title:pygargue blagre",
+      "fr:title:pygargue de pallas",
+      "fr:title:pygargue de madagascar",
+      "fr:title:balbuzard pêcheur",
+      "fr:title:vautour",
+      "fr:title:vautour fauve",
+      "fr:title:vautour moine",
+      "fr:title:gypaète barbu",
+      "fr:title:vautour percnoptère",
+      "fr:title:vautour chassefiente",
+      "fr:title:vautour africain",
+      "fr:title:vautour de rüppell",
+      "fr:title:vautour oricou",
+      "fr:title:vautour charognard",
+      "fr:title:vautour à tête blanche",
+      "fr:title:vautour chaugoun",
+      "fr:title:vautour à long bec",
+      "fr:title:vautour royal",
+      "fr:title:palmiste africain",
+      "fr:title:quasi-extinction des vautours en inde",
+      "fr:title:condor",
+      "fr:title:condor des andes",
+      "fr:title:condor de californie",
+      "fr:title:sarcoramphe roi",
+      "fr:title:urubu à tête rouge",
+      "fr:title:urubu noir",
+      "fr:title:urubu à tête jaune",
+      "fr:title:grand urubu",
+      "fr:title:teratornis",
+      "fr:title:teratornithidae",
+      "fr:title:argentavis",
+      "fr:title:messager sagittaire",
+      "fr:title:inhumation céleste",
+      "fr:title:tour du silence"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Buses, milans, busards, autours et éperviers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:buse (oiseau)",
+      "fr:title:buteo",
+      "fr:title:buse variable",
+      "fr:title:buse pattue",
+      "fr:title:buse à queue rousse",
+      "fr:title:buse de harris",
+      "fr:title:buse à épaulettes",
+      "fr:title:buse noire",
+      "fr:title:buse à gros bec",
+      "fr:title:buse échasse",
+      "fr:title:milan (oiseau)",
+      "fr:title:milan royal",
+      "fr:title:milan noir",
+      "fr:title:milan sacré",
+      "fr:title:milan siffleur",
+      "fr:title:milan des marais",
+      "fr:title:naucler à queue fourchue",
+      "fr:title:milan du mississippi",
+      "fr:title:élanion blac",
+      "fr:title:élanion naucler",
+      "fr:title:élanion d'australie",
+      "fr:title:bondrée apivore",
+      "fr:title:bondrée orientale",
+      "fr:title:busard",
+      "fr:title:busard saint-martin",
+      "fr:title:busard cendré",
+      "fr:title:busard des roseaux",
+      "fr:title:papangue",
+      "fr:title:busard tchoug",
+      "fr:title:autour des palombes",
+      "fr:title:autour d'amérique",
+      "fr:title:épervier d'europe",
+      "fr:title:épervier",
+      "fr:title:épervier brun",
+      "fr:title:épervier de cooper",
+      "fr:title:épervier à pieds courts",
+      "fr:title:épervier shikra",
+      "fr:title:autour chanteur",
+      "fr:title:baza huppard",
+      "fr:title:gymnogène d'afrique",
+      "fr:title:alcin des chauves-souris"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les faucons et leurs cousins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:faucon",
+      "fr:title:faucon pèlerin",
+      "fr:title:faucon crécerelle",
+      "fr:title:faucon crécerellette",
+      "fr:title:faucon hobereau",
+      "fr:title:faucon émerillon",
+      "fr:title:faucon gerfaut",
+      "fr:title:faucon sacre",
+      "fr:title:faucon lanier",
+      "fr:title:faucon laggar",
+      "fr:title:faucon d'éléonore",
+      "fr:title:faucon concolore",
+      "fr:title:faucon kobez",
+      "fr:title:faucon de l'amour",
+      "fr:title:faucon aplomado",
+      "fr:title:faucon bérigora",
+      "fr:title:faucon de nouvelle-zélande",
+      "fr:title:faucon orangé",
+      "fr:title:faucon de dickinson",
+      "fr:title:crécerelle",
+      "fr:title:crécerelle d'amérique",
+      "fr:title:crécerelle de maurice",
+      "fr:title:caracara huppé",
+      "fr:title:caracara de guadalupe",
+      "fr:title:caracara chimango",
+      "fr:title:caracara à tête jaune",
+      "fr:title:caracara noir",
+      "fr:title:micrastur",
+      "fr:title:fauconnet d'afrique"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les chouettes et les hiboux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chouette",
+      "fr:title:hibou",
+      "fr:title:effraie des clochers",
+      "fr:title:effraie",
+      "fr:title:phodile calong",
+      "fr:title:chouette hulotte",
+      "fr:title:chouette de l'oural",
+      "fr:title:chouette lapone",
+      "fr:title:chouette rayée",
+      "fr:title:chouette tachetée",
+      "fr:title:chouette épervière",
+      "fr:title:chouette à lunettes",
+      "fr:title:chouette africaine",
+      "fr:title:chouette leptogramme",
+      "fr:title:harfang des neiges",
+      "fr:title:hibou grand-duc",
+      "fr:title:grand-duc d'amérique",
+      "fr:title:grand-duc de verreaux",
+      "fr:title:grand-duc de blakiston",
+      "fr:title:grand-duc africain",
+      "fr:title:kétoupa malais",
+      "fr:title:kétoupa brun",
+      "fr:title:chouette-pêcheuse de pel",
+      "fr:title:hibou moyen-duc",
+      "fr:title:hibou des marais",
+      "fr:title:petit-duc scops",
+      "fr:title:petit-duc maculé",
+      "fr:title:petit-duc des montagnes",
+      "fr:title:petit-duc nain",
+      "fr:title:chevêche d'athéna",
+      "fr:title:chevêche des terriers",
+      "fr:title:chevêche forestière",
+      "fr:title:athene",
+      "fr:title:chevêchette d'europe",
+      "fr:title:chevêchette naine",
+      "fr:title:chevêchette des saguaros",
+      "fr:title:chevêchette cuculoïde",
+      "fr:title:nyctale de tengmalm",
+      "fr:title:petite nyctale",
+      "fr:title:ninoxe boubouk",
+      "fr:title:ninoxe puissante",
+      "fr:title:ninoxe rieuse",
+      "fr:title:ornimegalonyx"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La fauconnerie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fauconnerie",
+      "fr:title:vervelle",
+      "fr:title:grand fauconnier de france",
+      "fr:title:de arte venandi cum avibus",
+      "fr:title:frédéric ii (empereur du saint-empire)",
+      "fr:title:jean de franchières",
+      "fr:title:guillaume tardif",
+      "fr:title:berkutchi",
+      "fr:title:volerie des aigles",
+      "fr:title:rocher des aigles",
+      "fr:title:le bal des oiseaux fantômes",
+      "fr:title:hermann schlegel",
+      "fr:title:salburun",
+      "fr:title:le faucon déniché",
+      "fr:title:grand fauconnier de bretagne",
+      "fr:title:louis magaud d'aubusson",
+      "fr:title:élevage avec des marionnettes"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Protéger les rapaces",
+     "level": 1,
+     "article_keys": [
+      "fr:title:réserve naturelle nationale de la vallée d'ossau",
+      "fr:title:maison des vautours",
+      "fr:title:gorges de la jonte",
+      "fr:title:parc national des cévennes",
+      "fr:title:ligue pour la protection des oiseaux",
+      "fr:title:fonds d'intervention pour les rapaces",
+      "fr:title:col d'organbidexka",
+      "fr:title:défilé de l'écluse",
+      "fr:title:rachel carson",
+      "fr:title:printemps silencieux",
+      "fr:title:dichlorodiphényltrichloroéthane",
+      "fr:title:réhabilitation de la faune sauvage",
+      "fr:title:saturnisme animal",
+      "fr:title:j. a. baker",
+      "fr:title:parc national de monfragüe",
+      "fr:title:paul géroudet",
+      "fr:title:roger tory peterson"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Symboles et légendes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aigle (héraldique)",
+      "fr:title:aigle impériale",
+      "fr:title:aigle lutrin",
+      "fr:title:alérion",
+      "fr:title:ganymède et l'aigle (vatican)",
+      "fr:title:symbolique de l'aigle chez les amérindiens",
+      "fr:title:aigle de brandebourg",
+      "fr:title:aigle à deux têtes",
+      "fr:title:aigle romaine",
+      "fr:title:aigle de drapeau",
+      "fr:title:reichsadler",
+      "fr:title:armoiries de l'allemagne",
+      "fr:title:armoiries de la pologne",
+      "fr:title:armoiries de l'albanie",
+      "fr:title:drapeau de l'albanie",
+      "fr:title:drapeau du mexique",
+      "fr:title:emblème du mexique",
+      "fr:title:grand sceau des états-unis",
+      "fr:title:aigle de saladin",
+      "fr:title:horus",
+      "fr:title:nekhbet",
+      "fr:title:stèle des vautours",
+      "fr:title:aigle du caucase",
+      "fr:title:prométhée",
+      "fr:title:ganymède",
+      "fr:title:garuda",
+      "fr:title:jatayu",
+      "fr:title:anzû",
+      "fr:title:oiseau-tonnerre",
+      "fr:title:rokh",
+      "fr:title:hræsvelg",
+      "fr:title:simorgh (mythologie)",
+      "fr:title:aigle (constellation)",
+      "fr:title:chouette d'athéna",
+      "fr:title:harpies",
+      "fr:title:el cóndor pasa",
+      "fr:title:turul"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Livres, tableaux et films",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aigle (terre du milieu)",
+      "fr:title:le corbeau voulant imiter l'aigle",
+      "fr:title:l'aigle et l'escarbot",
+      "fr:title:l'aigle et le hibou",
+      "fr:title:l'aigle, la laie et la chatte",
+      "fr:title:l'aigle et la pie",
+      "fr:title:le milan et le rossignol",
+      "fr:title:le faucon et le chapon",
+      "fr:title:les vautours et les pigeons",
+      "fr:title:le milan, le roi et le chasseur",
+      "fr:title:l'oiseleur, l'autour et l'alouette",
+      "fr:title:les hiboux de séverac",
+      "fr:title:kes (film)",
+      "fr:title:le royaume de ga'hoole",
+      "fr:title:les gardiens de ga'hoole",
+      "fr:title:archimède (disney)",
+      "fr:title:maître hibou",
+      "fr:title:gwaihir",
+      "fr:title:l'aigle et l'enfant",
+      "fr:title:ladyhawke, la femme de la nuit",
+      "fr:title:helen macdonald",
+      "fr:title:l'enlèvement de ganymède",
+      "fr:title:blodeuwedd",
+      "fr:title:la fillette et le vautour"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:rapace",
+    "fr:title:strigiformes",
+    "fr:title:accipitriformes",
+    "fr:title:accipitridae",
+    "fr:title:falconiformes",
+    "fr:title:falconidae",
+    "fr:title:strigidae",
+    "fr:title:tytonidae",
+    "fr:title:cathartidae",
+    "fr:title:bec",
+    "fr:title:pelote de réjection",
+    "fr:title:charognard",
+    "fr:title:crépusculaire (comportement animal)",
+    "fr:title:acuité visuelle",
+    "fr:title:vision des oiseaux",
+    "fr:title:migration des oiseaux",
+    "fr:title:cleptoparasitisme",
+    "fr:title:jabot (oiseau)",
+    "fr:title:superprédateur",
+    "fr:title:membrane nictitante",
+    "fr:title:aigle",
+    "fr:title:aquila (genre)",
+    "fr:title:aquilinae",
+    "fr:title:aigle royal",
+    "fr:title:aigle impérial",
+    "fr:title:aigle ibérique",
+    "fr:title:aigle de bonelli",
+    "fr:title:aigle botté",
+    "fr:title:aigle pomarin",
+    "fr:title:aigle criard",
+    "fr:title:aigle des steppes",
+    "fr:title:aigle ravisseur",
+    "fr:title:aigle de verreaux",
+    "fr:title:aigle d'australie",
+    "fr:title:aigle martial",
+    "fr:title:aigle couronné",
+    "fr:title:aigle huppard",
+    "fr:title:aigle de cassin",
+    "fr:title:aigle de gurney",
+    "fr:title:aigle noir (oiseau)",
+    "fr:title:aigle huppé",
+    "fr:title:aigle orné",
+    "fr:title:aigle tyran",
+    "fr:title:aigle de wahlberg",
+    "fr:title:aigle des philippines",
+    "fr:title:harpie féroce",
+    "fr:title:harpie de nouvelle-guinée",
+    "fr:title:aigle géant de haast",
+    "fr:title:bateleur des savanes",
+    "fr:title:circaète jean-le-blanc",
+    "fr:title:serpentaire bacha",
+    "fr:title:pygargue",
+    "fr:title:pygargue à queue blanche",
+    "fr:title:pygargue à tête blanche",
+    "fr:title:pygargue empereur",
+    "fr:title:pygargue vocifer",
+    "fr:title:pygargue blagre",
+    "fr:title:pygargue de pallas",
+    "fr:title:pygargue de madagascar",
+    "fr:title:balbuzard pêcheur",
+    "fr:title:vautour",
+    "fr:title:vautour fauve",
+    "fr:title:vautour moine",
+    "fr:title:gypaète barbu",
+    "fr:title:vautour percnoptère",
+    "fr:title:vautour chassefiente",
+    "fr:title:vautour africain",
+    "fr:title:vautour de rüppell",
+    "fr:title:vautour oricou",
+    "fr:title:vautour charognard",
+    "fr:title:vautour à tête blanche",
+    "fr:title:vautour chaugoun",
+    "fr:title:vautour à long bec",
+    "fr:title:vautour royal",
+    "fr:title:palmiste africain",
+    "fr:title:quasi-extinction des vautours en inde",
+    "fr:title:condor",
+    "fr:title:condor des andes",
+    "fr:title:condor de californie",
+    "fr:title:sarcoramphe roi",
+    "fr:title:urubu à tête rouge",
+    "fr:title:urubu noir",
+    "fr:title:urubu à tête jaune",
+    "fr:title:grand urubu",
+    "fr:title:teratornis",
+    "fr:title:teratornithidae",
+    "fr:title:argentavis",
+    "fr:title:messager sagittaire",
+    "fr:title:inhumation céleste",
+    "fr:title:tour du silence",
+    "fr:title:buse (oiseau)",
+    "fr:title:buteo",
+    "fr:title:buse variable",
+    "fr:title:buse pattue",
+    "fr:title:buse à queue rousse",
+    "fr:title:buse de harris",
+    "fr:title:buse à épaulettes",
+    "fr:title:buse noire",
+    "fr:title:buse à gros bec",
+    "fr:title:buse échasse",
+    "fr:title:milan (oiseau)",
+    "fr:title:milan royal",
+    "fr:title:milan noir",
+    "fr:title:milan sacré",
+    "fr:title:milan siffleur",
+    "fr:title:milan des marais",
+    "fr:title:naucler à queue fourchue",
+    "fr:title:milan du mississippi",
+    "fr:title:élanion blac",
+    "fr:title:élanion naucler",
+    "fr:title:élanion d'australie",
+    "fr:title:bondrée apivore",
+    "fr:title:bondrée orientale",
+    "fr:title:busard",
+    "fr:title:busard saint-martin",
+    "fr:title:busard cendré",
+    "fr:title:busard des roseaux",
+    "fr:title:papangue",
+    "fr:title:busard tchoug",
+    "fr:title:autour des palombes",
+    "fr:title:autour d'amérique",
+    "fr:title:épervier d'europe",
+    "fr:title:épervier",
+    "fr:title:épervier brun",
+    "fr:title:épervier de cooper",
+    "fr:title:épervier à pieds courts",
+    "fr:title:épervier shikra",
+    "fr:title:autour chanteur",
+    "fr:title:baza huppard",
+    "fr:title:gymnogène d'afrique",
+    "fr:title:alcin des chauves-souris",
+    "fr:title:faucon",
+    "fr:title:faucon pèlerin",
+    "fr:title:faucon crécerelle",
+    "fr:title:faucon crécerellette",
+    "fr:title:faucon hobereau",
+    "fr:title:faucon émerillon",
+    "fr:title:faucon gerfaut",
+    "fr:title:faucon sacre",
+    "fr:title:faucon lanier",
+    "fr:title:faucon laggar",
+    "fr:title:faucon d'éléonore",
+    "fr:title:faucon concolore",
+    "fr:title:faucon kobez",
+    "fr:title:faucon de l'amour",
+    "fr:title:faucon aplomado",
+    "fr:title:faucon bérigora",
+    "fr:title:faucon de nouvelle-zélande",
+    "fr:title:faucon orangé",
+    "fr:title:faucon de dickinson",
+    "fr:title:crécerelle",
+    "fr:title:crécerelle d'amérique",
+    "fr:title:crécerelle de maurice",
+    "fr:title:caracara huppé",
+    "fr:title:caracara de guadalupe",
+    "fr:title:caracara chimango",
+    "fr:title:caracara à tête jaune",
+    "fr:title:caracara noir",
+    "fr:title:micrastur",
+    "fr:title:fauconnet d'afrique",
+    "fr:title:chouette",
+    "fr:title:hibou",
+    "fr:title:effraie des clochers",
+    "fr:title:effraie",
+    "fr:title:phodile calong",
+    "fr:title:chouette hulotte",
+    "fr:title:chouette de l'oural",
+    "fr:title:chouette lapone",
+    "fr:title:chouette rayée",
+    "fr:title:chouette tachetée",
+    "fr:title:chouette épervière",
+    "fr:title:chouette à lunettes",
+    "fr:title:chouette africaine",
+    "fr:title:chouette leptogramme",
+    "fr:title:harfang des neiges",
+    "fr:title:hibou grand-duc",
+    "fr:title:grand-duc d'amérique",
+    "fr:title:grand-duc de verreaux",
+    "fr:title:grand-duc de blakiston",
+    "fr:title:grand-duc africain",
+    "fr:title:kétoupa malais",
+    "fr:title:kétoupa brun",
+    "fr:title:chouette-pêcheuse de pel",
+    "fr:title:hibou moyen-duc",
+    "fr:title:hibou des marais",
+    "fr:title:petit-duc scops",
+    "fr:title:petit-duc maculé",
+    "fr:title:petit-duc des montagnes",
+    "fr:title:petit-duc nain",
+    "fr:title:chevêche d'athéna",
+    "fr:title:chevêche des terriers",
+    "fr:title:chevêche forestière",
+    "fr:title:athene",
+    "fr:title:chevêchette d'europe",
+    "fr:title:chevêchette naine",
+    "fr:title:chevêchette des saguaros",
+    "fr:title:chevêchette cuculoïde",
+    "fr:title:nyctale de tengmalm",
+    "fr:title:petite nyctale",
+    "fr:title:ninoxe boubouk",
+    "fr:title:ninoxe puissante",
+    "fr:title:ninoxe rieuse",
+    "fr:title:ornimegalonyx",
+    "fr:title:fauconnerie",
+    "fr:title:vervelle",
+    "fr:title:grand fauconnier de france",
+    "fr:title:de arte venandi cum avibus",
+    "fr:title:frédéric ii (empereur du saint-empire)",
+    "fr:title:jean de franchières",
+    "fr:title:guillaume tardif",
+    "fr:title:berkutchi",
+    "fr:title:volerie des aigles",
+    "fr:title:rocher des aigles",
+    "fr:title:le bal des oiseaux fantômes",
+    "fr:title:hermann schlegel",
+    "fr:title:salburun",
+    "fr:title:le faucon déniché",
+    "fr:title:grand fauconnier de bretagne",
+    "fr:title:louis magaud d'aubusson",
+    "fr:title:élevage avec des marionnettes",
+    "fr:title:réserve naturelle nationale de la vallée d'ossau",
+    "fr:title:maison des vautours",
+    "fr:title:gorges de la jonte",
+    "fr:title:parc national des cévennes",
+    "fr:title:ligue pour la protection des oiseaux",
+    "fr:title:fonds d'intervention pour les rapaces",
+    "fr:title:col d'organbidexka",
+    "fr:title:défilé de l'écluse",
+    "fr:title:rachel carson",
+    "fr:title:printemps silencieux",
+    "fr:title:dichlorodiphényltrichloroéthane",
+    "fr:title:réhabilitation de la faune sauvage",
+    "fr:title:saturnisme animal",
+    "fr:title:j. a. baker",
+    "fr:title:parc national de monfragüe",
+    "fr:title:paul géroudet",
+    "fr:title:roger tory peterson",
+    "fr:title:aigle (héraldique)",
+    "fr:title:aigle impériale",
+    "fr:title:aigle lutrin",
+    "fr:title:alérion",
+    "fr:title:ganymède et l'aigle (vatican)",
+    "fr:title:symbolique de l'aigle chez les amérindiens",
+    "fr:title:aigle de brandebourg",
+    "fr:title:aigle à deux têtes",
+    "fr:title:aigle romaine",
+    "fr:title:aigle de drapeau",
+    "fr:title:reichsadler",
+    "fr:title:armoiries de l'allemagne",
+    "fr:title:armoiries de la pologne",
+    "fr:title:armoiries de l'albanie",
+    "fr:title:drapeau de l'albanie",
+    "fr:title:drapeau du mexique",
+    "fr:title:emblème du mexique",
+    "fr:title:grand sceau des états-unis",
+    "fr:title:aigle de saladin",
+    "fr:title:horus",
+    "fr:title:nekhbet",
+    "fr:title:stèle des vautours",
+    "fr:title:aigle du caucase",
+    "fr:title:prométhée",
+    "fr:title:ganymède",
+    "fr:title:garuda",
+    "fr:title:jatayu",
+    "fr:title:anzû",
+    "fr:title:oiseau-tonnerre",
+    "fr:title:rokh",
+    "fr:title:hræsvelg",
+    "fr:title:simorgh (mythologie)",
+    "fr:title:aigle (constellation)",
+    "fr:title:chouette d'athéna",
+    "fr:title:harpies",
+    "fr:title:el cóndor pasa",
+    "fr:title:turul",
+    "fr:title:aigle (terre du milieu)",
+    "fr:title:le corbeau voulant imiter l'aigle",
+    "fr:title:l'aigle et l'escarbot",
+    "fr:title:l'aigle et le hibou",
+    "fr:title:l'aigle, la laie et la chatte",
+    "fr:title:l'aigle et la pie",
+    "fr:title:le milan et le rossignol",
+    "fr:title:le faucon et le chapon",
+    "fr:title:les vautours et les pigeons",
+    "fr:title:le milan, le roi et le chasseur",
+    "fr:title:l'oiseleur, l'autour et l'alouette",
+    "fr:title:les hiboux de séverac",
+    "fr:title:kes (film)",
+    "fr:title:le royaume de ga'hoole",
+    "fr:title:les gardiens de ga'hoole",
+    "fr:title:archimède (disney)",
+    "fr:title:maître hibou",
+    "fr:title:gwaihir",
+    "fr:title:l'aigle et l'enfant",
+    "fr:title:ladyhawke, la femme de la nuit",
+    "fr:title:helen macdonald",
+    "fr:title:l'enlèvement de ganymède",
+    "fr:title:blodeuwedd",
+    "fr:title:la fillette et le vautour"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+    "title": "015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:20181203_-_22.11_Kerkuil_(Tyto_alba)_22.jpg",
+    "title": "20181203_-_22.11_Kerkuil_(Tyto_alba)_22.jpg"
+   }
+  }
+ ]
+}
