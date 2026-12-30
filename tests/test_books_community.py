@@ -35,10 +35,15 @@ class ContributorBooksTest(unittest.TestCase):
         for book in books:
             card = community.card(book)
             page = (FRENCH / f"{book['theme']}.fr.md").read_text(encoding="utf-8")
-            self.assertEqual(card in portal, book in community.featured_books(), book["title"])
+            self.assertNotIn(card, portal, book["title"])
             self.assertIn(card, page, book["title"])
             if '<div class="grid">' in page:
                 self.assertLess(page.index(card), page.index('<div class="grid">'), book["title"])
+
+    def test_generator_leaves_the_portal_without_a_row_of_books(self):
+        portal = (FRENCH / "books.fr.md").read_text(encoding="utf-8")
+        self.assertNotIn('class="card contrib"', portal)
+        self.assertEqual(community.portal_page(portal, community.contributor_books(), {}), portal)
 
     def test_no_source_page_is_listed_twice(self):
         addresses = [book["url"] for book in community.contributor_books()]
