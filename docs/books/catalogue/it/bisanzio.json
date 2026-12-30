@@ -1,0 +1,1789 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-it-bisanzio",
+   "name": "Bisanzio",
+   "book_title": "Bisanzio",
+   "book_subtitle": "Mille anni d'impero d'Oriente",
+   "book_author": "Generato da Wikipedia2Book - MCP",
+   "description": "Roma cade nel 476, ma il suo impero sopravvive a Costantinopoli fino al 1453. Imperatori, icone, fuoco greco e cupole d'oro: mille anni di Impero bizantino.",
+   "introduction": "Come sono state scelte le voci di questo libro\nQuesto libro racconta l'Impero bizantino, dalla fondazione di Costantinopoli alla sua conquista da parte degli Ottomani nel 1453. Le voci sono state scelte una per una intorno a questo tema, e non con una raccolta automatica di collegamenti: un imperatore, una guerra, un'istituzione, un monumento, un'opera o uno scrittore.\n\nI capitoli sono otto. Il primo visita la città: mura, palazzi, ippodromo, cisterne. I quattro successivi raccontano la storia in ordine: il secolo di Giustiniano; le guerre contro Persiani e Arabi e la disputa sulle immagini; l'apogeo degli imperatori macedoni; infine i Comneni, i crociati del 1204, i Paleologi e la caduta. Il sesto descrive l'amministrazione, l'esercito, la moneta e la vita quotidiana. Il settimo riunisce la Chiesa, le icone, i mosaici e i monasteri. L'ultimo segue l'eredità, da Venezia a Mosca.\n\nChe cosa contiene ogni voce\nOgni voce è il PDF ufficiale di Wikipedia, ripreso così com'è il giorno in cui generi il libro, quindi due copie di date diverse possono differire. L'indice rimanda alla prima pagina di ogni voce e le pagine sono numerate.\n\nLe foto e la poesia\nLa copertina mostra Santa Sofia, a Istanbul, e l'ultima pagina le mura di Costantinopoli. La conclusione è la lode di Ravenna, estratta dalle «Città del silenzio» di Gabriele D'Annunzio, da Wikisource: Ravenna fu a lungo la sede dei Bizantini in Italia.\n\nLimiti da conoscere\nLa selezione non è completa e le voci non sono state lette per intero. Wikipedia è scritta da volontari: verifica nelle fonti citate le informazioni che ti interessano. Il nome di Impero bizantino è moderno: i suoi abitanti si dicevano Romani.\n\nAdattare questo libro\nAprilo in Wikipedia2Book per togliere, aggiungere o spostare le voci, poi genera il tuo PDF ed esporta il file JSON per conservarlo. I testi sono distribuiti con licenza CC BY-SA 4.0; ogni foto ha la propria licenza, indicata nella pagina del file.",
+   "conclusion": "Le città del silenzio: Ravenna (estratto) — D'Annunzio\n\nRAVENNA, glauca notte rutilante d’oro,\nsepolcro di violenti custodito\nda terribili sguardi,\ncupa carena grave d’un incarco\nimperiale, ferrea, construtta\ndi quel ferro onde il Fato\nè invincibile, spinta dal naufragio\nai confini del mondo,\nsopra la riva estrema!\n\nTi loderò pel funebre tesoro\nove ogni orgoglio lascia un diadema.\nTi loderò pel mistico presagio\nche è nella tua selva quando trema,\nche è nella selvaggia febbre in che tu ardi.\nO prisca, un altro eroe tenderà l’arco\ndal tuo deserto verso l’infinito.\nO testimone, un altro eroe farà di tutta\nla tua sapienza il suo poema.\n\nAscolterà nel tuo profondo\nsepolcro il Mare, cui ’l Tempo rapì quel lito\nche da lui t’allontana; ascolterà il grido\ndello sparviere, e il rombo\ndella procella, ed ogni disperato\ngemito della selva. «È tardi! È tardi!»\nSolo si partirà dal tuo sepolcro\nper vincer solo il furibondo\nMare e il ferreo Fato.\n\nSource : Wikisource, https://it.wikisource.org/wiki/Elettra_(D'Annunzio)/Le_citt%C3%A0_del_silenzio_(I)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Impero bizantino",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impero_bizantino",
+     "selected": true
+    },
+    {
+     "title": "Bisanzio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bisanzio",
+     "selected": true
+    },
+    {
+     "title": "Costantinopoli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantinopoli",
+     "selected": true
+    },
+    {
+     "title": "Costantino I",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantino_I",
+     "selected": true
+    },
+    {
+     "title": "Teodosio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Teodosio",
+     "selected": true
+    },
+    {
+     "title": "Teodosio II",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Teodosio_II",
+     "selected": true
+    },
+    {
+     "title": "Mura di Costantinopoli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mura_di_Costantinopoli",
+     "selected": true
+    },
+    {
+     "title": "Corno d'Oro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corno_d%27Oro",
+     "selected": true
+    },
+    {
+     "title": "Bosforo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bosforo",
+     "selected": true
+    },
+    {
+     "title": "Gran Palazzo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Gran_Palazzo",
+     "selected": true
+    },
+    {
+     "title": "Palazzo del Bucoleone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_del_Bucoleone",
+     "selected": true
+    },
+    {
+     "title": "Palazzo delle Blacherne",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Palazzo_delle_Blacherne",
+     "selected": true
+    },
+    {
+     "title": "Ippodromo di Costantinopoli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Ippodromo_di_Costantinopoli",
+     "selected": true
+    },
+    {
+     "title": "Colonna di Costantino",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Colonna_di_Costantino",
+     "selected": true
+    },
+    {
+     "title": "Obelisco di Teodosio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Obelisco_di_Teodosio",
+     "selected": true
+    },
+    {
+     "title": "Colonna serpentina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Colonna_serpentina",
+     "selected": true
+    },
+    {
+     "title": "Acquedotto di Valente",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Acquedotto_di_Valente",
+     "selected": true
+    },
+    {
+     "title": "Cisterna Basilica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cisterna_Basilica",
+     "selected": true
+    },
+    {
+     "title": "Augustaion",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Augustaion",
+     "selected": true
+    },
+    {
+     "title": "Karaköy",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Karak%C3%B6y",
+     "selected": true
+    },
+    {
+     "title": "Caduta dell'Impero romano d'Occidente",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Caduta_dell%27Impero_romano_d%27Occidente",
+     "selected": true
+    },
+    {
+     "title": "Zenone (imperatore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Zenone_%28imperatore%29",
+     "selected": true
+    },
+    {
+     "title": "Anastasio I Dicoro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anastasio_I_Dicoro",
+     "selected": true
+    },
+    {
+     "title": "Giustino I",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giustino_I",
+     "selected": true
+    },
+    {
+     "title": "Giustiniano I",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giustiniano_I",
+     "selected": true
+    },
+    {
+     "title": "Teodora (moglie di Giustiniano)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Teodora_%28moglie_di_Giustiniano%29",
+     "selected": true
+    },
+    {
+     "title": "Rivolta di Nika",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rivolta_di_Nika",
+     "selected": true
+    },
+    {
+     "title": "Corpus iuris civilis",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Corpus_iuris_civilis",
+     "selected": true
+    },
+    {
+     "title": "Triboniano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Triboniano",
+     "selected": true
+    },
+    {
+     "title": "Procopio di Cesarea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Procopio_di_Cesarea",
+     "selected": true
+    },
+    {
+     "title": "Belisario",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Belisario",
+     "selected": true
+    },
+    {
+     "title": "Narsete",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Narsete",
+     "selected": true
+    },
+    {
+     "title": "Guerra vandalica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_vandalica",
+     "selected": true
+    },
+    {
+     "title": "Guerra gotica (535-553)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_gotica_%28535-553%29",
+     "selected": true
+    },
+    {
+     "title": "Esarcato d'Italia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Esarcato_d%27Italia",
+     "selected": true
+    },
+    {
+     "title": "Esarcato d'Africa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Esarcato_d%27Africa",
+     "selected": true
+    },
+    {
+     "title": "Peste di Giustiniano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Peste_di_Giustiniano",
+     "selected": true
+    },
+    {
+     "title": "Isidoro di Mileto",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Isidoro_di_Mileto",
+     "selected": true
+    },
+    {
+     "title": "Antemio di Tralle",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Antemio_di_Tralle",
+     "selected": true
+    },
+    {
+     "title": "Giustino II",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giustino_II",
+     "selected": true
+    },
+    {
+     "title": "Maurizio (imperatore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maurizio_%28imperatore%29",
+     "selected": true
+    },
+    {
+     "title": "Foca (imperatore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Foca_%28imperatore%29",
+     "selected": true
+    },
+    {
+     "title": "Eraclio I",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eraclio_I",
+     "selected": true
+    },
+    {
+     "title": "Guerra romano-persiana del 602-628",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerra_romano-persiana_del_602-628",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Costantinopoli (626)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Costantinopoli_%28626%29",
+     "selected": true
+    },
+    {
+     "title": "Battaglia dello Yarmuk",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_dello_Yarmuk",
+     "selected": true
+    },
+    {
+     "title": "Guerre arabo-bizantine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guerre_arabo-bizantine",
+     "selected": true
+    },
+    {
+     "title": "Costante II",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costante_II",
+     "selected": true
+    },
+    {
+     "title": "Costantino IV",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantino_IV",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Costantinopoli (674)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Costantinopoli_%28674%29",
+     "selected": true
+    },
+    {
+     "title": "Giustiniano II Rinotmeto",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giustiniano_II_Rinotmeto",
+     "selected": true
+    },
+    {
+     "title": "Leone III Isaurico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Leone_III_Isaurico",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Costantinopoli (717)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Costantinopoli_%28717%29",
+     "selected": true
+    },
+    {
+     "title": "Costantino V",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantino_V",
+     "selected": true
+    },
+    {
+     "title": "Irene d'Atene",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Irene_d%27Atene",
+     "selected": true
+    },
+    {
+     "title": "Concilio di Nicea II",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Concilio_di_Nicea_II",
+     "selected": true
+    },
+    {
+     "title": "Niceforo I il Logoteta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Niceforo_I_il_Logoteta",
+     "selected": true
+    },
+    {
+     "title": "Primo Impero bulgaro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Primo_Impero_bulgaro",
+     "selected": true
+    },
+    {
+     "title": "Krum",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Krum",
+     "selected": true
+    },
+    {
+     "title": "Teofilo (imperatore)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Teofilo_%28imperatore%29",
+     "selected": true
+    },
+    {
+     "title": "Teodora Armena",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Teodora_Armena",
+     "selected": true
+    },
+    {
+     "title": "Michele III",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Michele_III",
+     "selected": true
+    },
+    {
+     "title": "Dinastia macedone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dinastia_macedone",
+     "selected": true
+    },
+    {
+     "title": "Rinascenza macedone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Rinascenza_macedone",
+     "selected": true
+    },
+    {
+     "title": "Basilio I il Macedone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilio_I_il_Macedone",
+     "selected": true
+    },
+    {
+     "title": "Leone VI il Saggio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Leone_VI_il_Saggio",
+     "selected": true
+    },
+    {
+     "title": "Romano I Lecapeno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Romano_I_Lecapeno",
+     "selected": true
+    },
+    {
+     "title": "Costantino VII Porfirogenito",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantino_VII_Porfirogenito",
+     "selected": true
+    },
+    {
+     "title": "Niceforo II Foca",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Niceforo_II_Foca",
+     "selected": true
+    },
+    {
+     "title": "Giovanni I Zimisce",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_I_Zimisce",
+     "selected": true
+    },
+    {
+     "title": "Basilio II Bulgaroctono",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilio_II_Bulgaroctono",
+     "selected": true
+    },
+    {
+     "title": "Simeone I il Grande",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Simeone_I_il_Grande",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Kleidion",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Kleidion",
+     "selected": true
+    },
+    {
+     "title": "Guardia variaga",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Guardia_variaga",
+     "selected": true
+    },
+    {
+     "title": "Fozio di Costantinopoli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fozio_di_Costantinopoli",
+     "selected": true
+    },
+    {
+     "title": "Cirillo e Metodio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cirillo_e_Metodio",
+     "selected": true
+    },
+    {
+     "title": "Cristianizzazione della Rus' di Kiev",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cristianizzazione_della_Rus%27_di_Kiev",
+     "selected": true
+    },
+    {
+     "title": "Anna Porfirogenita",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anna_Porfirogenita",
+     "selected": true
+    },
+    {
+     "title": "Zoe Porfirogenita",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Zoe_Porfirogenita",
+     "selected": true
+    },
+    {
+     "title": "Costantino IX Monomaco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantino_IX_Monomaco",
+     "selected": true
+    },
+    {
+     "title": "Michele Psello",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Michele_Psello",
+     "selected": true
+    },
+    {
+     "title": "Grande Scisma",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Grande_Scisma",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Manzicerta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Manzicerta",
+     "selected": true
+    },
+    {
+     "title": "Romano IV Diogene",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Romano_IV_Diogene",
+     "selected": true
+    },
+    {
+     "title": "Comneni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Comneni",
+     "selected": true
+    },
+    {
+     "title": "Alessio I Comneno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alessio_I_Comneno",
+     "selected": true
+    },
+    {
+     "title": "Anna Comnena",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Anna_Comnena",
+     "selected": true
+    },
+    {
+     "title": "Giovanni II Comneno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_II_Comneno",
+     "selected": true
+    },
+    {
+     "title": "Manuele I Comneno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Manuele_I_Comneno",
+     "selected": true
+    },
+    {
+     "title": "Battaglia di Miriocefalo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Battaglia_di_Miriocefalo",
+     "selected": true
+    },
+    {
+     "title": "Andronico I Comneno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andronico_I_Comneno",
+     "selected": true
+    },
+    {
+     "title": "Isacco II Angelo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Isacco_II_Angelo",
+     "selected": true
+    },
+    {
+     "title": "Quarta crociata",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Quarta_crociata",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Costantinopoli (1204)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Costantinopoli_%281204%29",
+     "selected": true
+    },
+    {
+     "title": "Impero latino di Costantinopoli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impero_latino_di_Costantinopoli",
+     "selected": true
+    },
+    {
+     "title": "Impero di Nicea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impero_di_Nicea",
+     "selected": true
+    },
+    {
+     "title": "Impero di Trebisonda",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Impero_di_Trebisonda",
+     "selected": true
+    },
+    {
+     "title": "Despotato d'Epiro",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Despotato_d%27Epiro",
+     "selected": true
+    },
+    {
+     "title": "Paleologi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paleologi",
+     "selected": true
+    },
+    {
+     "title": "Michele VIII Paleologo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Michele_VIII_Paleologo",
+     "selected": true
+    },
+    {
+     "title": "Andronico II Paleologo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Andronico_II_Paleologo",
+     "selected": true
+    },
+    {
+     "title": "Compagnia Catalana",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Compagnia_Catalana",
+     "selected": true
+    },
+    {
+     "title": "Giovanni VI Cantacuzeno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_VI_Cantacuzeno",
+     "selected": true
+    },
+    {
+     "title": "Manuele II Paleologo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Manuele_II_Paleologo",
+     "selected": true
+    },
+    {
+     "title": "Giovanni VIII Paleologo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_VIII_Paleologo",
+     "selected": true
+    },
+    {
+     "title": "Concilio di Basilea, Ferrara e Firenze",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Concilio_di_Basilea%2C_Ferrara_e_Firenze",
+     "selected": true
+    },
+    {
+     "title": "Despotato di Morea",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Despotato_di_Morea",
+     "selected": true
+    },
+    {
+     "title": "Mistra",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mistra",
+     "selected": true
+    },
+    {
+     "title": "Costantino XI Paleologo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Costantino_XI_Paleologo",
+     "selected": true
+    },
+    {
+     "title": "Maometto II",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Maometto_II",
+     "selected": true
+    },
+    {
+     "title": "Assedio di Costantinopoli (1453)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Assedio_di_Costantinopoli_%281453%29",
+     "selected": true
+    },
+    {
+     "title": "Basileus",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basileus",
+     "selected": true
+    },
+    {
+     "title": "Burocrazia e aristocrazia bizantine",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Burocrazia_e_aristocrazia_bizantine",
+     "selected": true
+    },
+    {
+     "title": "Logoteta",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Logoteta",
+     "selected": true
+    },
+    {
+     "title": "Thema",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Thema",
+     "selected": true
+    },
+    {
+     "title": "Tagma",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Tagma",
+     "selected": true
+    },
+    {
+     "title": "Esercito bizantino",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Esercito_bizantino",
+     "selected": true
+    },
+    {
+     "title": "Catafratto",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Catafratto",
+     "selected": true
+    },
+    {
+     "title": "Strategikon",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Strategikon",
+     "selected": true
+    },
+    {
+     "title": "Marina bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Marina_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Dromone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dromone",
+     "selected": true
+    },
+    {
+     "title": "Fuoco greco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Fuoco_greco",
+     "selected": true
+    },
+    {
+     "title": "Diplomazia bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Diplomazia_bizantina",
+     "selected": true
+    },
+    {
+     "title": "De administrando imperio",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/De_administrando_imperio",
+     "selected": true
+    },
+    {
+     "title": "De ceremoniis",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/De_ceremoniis",
+     "selected": true
+    },
+    {
+     "title": "Economia bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Economia_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Monetazione bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monetazione_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Solido (moneta)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Solido_%28moneta%29",
+     "selected": true
+    },
+    {
+     "title": "Hyperpyron",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hyperpyron",
+     "selected": true
+    },
+    {
+     "title": "Seta bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Seta_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Porpora",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Porpora",
+     "selected": true
+    },
+    {
+     "title": "Abbigliamento bizantino",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Abbigliamento_bizantino",
+     "selected": true
+    },
+    {
+     "title": "Cucina bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cucina_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Romei",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Romei",
+     "selected": true
+    },
+    {
+     "title": "Chiesa ortodossa",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiesa_ortodossa",
+     "selected": true
+    },
+    {
+     "title": "Patriarcato ecumenico di Costantinopoli",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Patriarcato_ecumenico_di_Costantinopoli",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Crisostomo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_Crisostomo",
+     "selected": true
+    },
+    {
+     "title": "Romano il Melode",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Romano_il_Melode",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Damasceno",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giovanni_Damasceno",
+     "selected": true
+    },
+    {
+     "title": "Esicasmo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Esicasmo",
+     "selected": true
+    },
+    {
+     "title": "Monte Athos (rilievo)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monte_Athos_%28rilievo%29",
+     "selected": true
+    },
+    {
+     "title": "Monastero di Studion",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monastero_di_Studion",
+     "selected": true
+    },
+    {
+     "title": "Meteora (Grecia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Meteora_%28Grecia%29",
+     "selected": true
+    },
+    {
+     "title": "Arte bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Arte_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Icona (arte)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Icona_%28arte%29",
+     "selected": true
+    },
+    {
+     "title": "Iconostasi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Iconostasi",
+     "selected": true
+    },
+    {
+     "title": "Cristo Pantocratore",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cristo_Pantocratore",
+     "selected": true
+    },
+    {
+     "title": "Theotókos",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Theot%C3%B3kos",
+     "selected": true
+    },
+    {
+     "title": "Architettura bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Architettura_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Santa Sofia (Istanbul)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Santa_Sofia_%28Istanbul%29",
+     "selected": true
+    },
+    {
+     "title": "Chiesa di Santa Irene",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Irene",
+     "selected": true
+    },
+    {
+     "title": "Chiesa dei Santi Apostoli (Costantinopoli)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Apostoli_%28Costantinopoli%29",
+     "selected": true
+    },
+    {
+     "title": "Chiesa di San Salvatore in Chora",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiesa_di_San_Salvatore_in_Chora",
+     "selected": true
+    },
+    {
+     "title": "Basilica di San Vitale (Ravenna)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Vitale_%28Ravenna%29",
+     "selected": true
+    },
+    {
+     "title": "Basilica di Sant'Apollinare Nuovo",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_Nuovo",
+     "selected": true
+    },
+    {
+     "title": "Basilica di Sant'Apollinare in Classe",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilica_di_Sant%27Apollinare_in_Classe",
+     "selected": true
+    },
+    {
+     "title": "Mausoleo di Galla Placidia",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mausoleo_di_Galla_Placidia",
+     "selected": true
+    },
+    {
+     "title": "Chiesa di San Demetrio (Salonicco)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Chiesa_di_San_Demetrio_%28Salonicco%29",
+     "selected": true
+    },
+    {
+     "title": "Monastero di Ossios Loukas",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monastero_di_Ossios_Loukas",
+     "selected": true
+    },
+    {
+     "title": "Monastero di Daphni",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monastero_di_Daphni",
+     "selected": true
+    },
+    {
+     "title": "Monastero di Santa Caterina (Egitto)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Monastero_di_Santa_Caterina_%28Egitto%29",
+     "selected": true
+    },
+    {
+     "title": "Avorio Barberini",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Avorio_Barberini",
+     "selected": true
+    },
+    {
+     "title": "Salterio di Parigi",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Salterio_di_Parigi",
+     "selected": true
+    },
+    {
+     "title": "Dioscoride di Vienna",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Dioscoride_di_Vienna",
+     "selected": true
+    },
+    {
+     "title": "Musica bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Musica_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Letteratura bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Letteratura_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Lingua greca bizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lingua_greca_bizantina",
+     "selected": true
+    },
+    {
+     "title": "Digenis Akritas",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Digenis_Akritas",
+     "selected": true
+    },
+    {
+     "title": "Suda (enciclopedia)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Suda_%28enciclopedia%29",
+     "selected": true
+    },
+    {
+     "title": "Biblioteca (Fozio)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Biblioteca_%28Fozio%29",
+     "selected": true
+    },
+    {
+     "title": "Alessiade",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alessiade",
+     "selected": true
+    },
+    {
+     "title": "Giorgio Gemisto Pletone",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Giorgio_Gemisto_Pletone",
+     "selected": true
+    },
+    {
+     "title": "Manuele Crisolora",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Manuele_Crisolora",
+     "selected": true
+    },
+    {
+     "title": "Bessarione (cardinale)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bessarione_%28cardinale%29",
+     "selected": true
+    },
+    {
+     "title": "Eruditi bizantini nel Rinascimento",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Eruditi_bizantini_nel_Rinascimento",
+     "selected": true
+    },
+    {
+     "title": "Sofia Paleologa (granduchessa di Mosca)",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Sofia_Paleologa_%28granduchessa_di_Mosca%29",
+     "selected": true
+    },
+    {
+     "title": "Mosca terza Roma",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Mosca_terza_Roma",
+     "selected": true
+    },
+    {
+     "title": "Alfabeto cirillico",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Alfabeto_cirillico",
+     "selected": true
+    },
+    {
+     "title": "Aquila bicipite",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Aquila_bicipite",
+     "selected": true
+    },
+    {
+     "title": "Basilica di San Marco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Marco",
+     "selected": true
+    },
+    {
+     "title": "Cavalli di San Marco",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Cavalli_di_San_Marco",
+     "selected": true
+    },
+    {
+     "title": "Architettura neobizantina",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Architettura_neobizantina",
+     "selected": true
+    },
+    {
+     "title": "Bizantinistica",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Bizantinistica",
+     "selected": true
+    },
+    {
+     "title": "Hieronymus Wolf",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Hieronymus_Wolf",
+     "selected": true
+    },
+    {
+     "title": "Charles du Fresne, sieur du Cange",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_du_Fresne%2C_sieur_du_Cange",
+     "selected": true
+    },
+    {
+     "title": "Storia della decadenza e caduta dell'Impero romano",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Storia_della_decadenza_e_caduta_dell%27Impero_romano",
+     "selected": true
+    },
+    {
+     "title": "Charles Diehl",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Charles_Diehl",
+     "selected": true
+    },
+    {
+     "title": "Georgij Aleksandrovič Ostrogorskij",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Georgij_Aleksandrovi%C4%8D_Ostrogorskij",
+     "selected": true
+    },
+    {
+     "title": "Steven Runciman",
+     "language": "it",
+     "site": "wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Steven_Runciman",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Costantinopoli, la nuova Roma",
+     "level": 1,
+     "article_keys": [
+      "it:title:impero bizantino",
+      "it:title:bisanzio",
+      "it:title:costantinopoli",
+      "it:title:costantino i",
+      "it:title:teodosio",
+      "it:title:teodosio ii",
+      "it:title:mura di costantinopoli",
+      "it:title:corno d'oro",
+      "it:title:bosforo",
+      "it:title:gran palazzo",
+      "it:title:palazzo del bucoleone",
+      "it:title:palazzo delle blacherne",
+      "it:title:ippodromo di costantinopoli",
+      "it:title:colonna di costantino",
+      "it:title:obelisco di teodosio",
+      "it:title:colonna serpentina",
+      "it:title:acquedotto di valente",
+      "it:title:cisterna basilica",
+      "it:title:augustaion",
+      "it:title:karaköy",
+      "it:title:caduta dell'impero romano d'occidente"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Il secolo di Giustiniano",
+     "level": 1,
+     "article_keys": [
+      "it:title:zenone (imperatore)",
+      "it:title:anastasio i dicoro",
+      "it:title:giustino i",
+      "it:title:giustiniano i",
+      "it:title:teodora (moglie di giustiniano)",
+      "it:title:rivolta di nika",
+      "it:title:corpus iuris civilis",
+      "it:title:triboniano",
+      "it:title:procopio di cesarea",
+      "it:title:belisario",
+      "it:title:narsete",
+      "it:title:guerra vandalica",
+      "it:title:guerra gotica (535-553)",
+      "it:title:esarcato d'italia",
+      "it:title:esarcato d'africa",
+      "it:title:peste di giustiniano",
+      "it:title:isidoro di mileto",
+      "it:title:antemio di tralle",
+      "it:title:giustino ii",
+      "it:title:maurizio (imperatore)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "L'impero assediato",
+     "level": 1,
+     "article_keys": [
+      "it:title:foca (imperatore)",
+      "it:title:eraclio i",
+      "it:title:guerra romano-persiana del 602-628",
+      "it:title:assedio di costantinopoli (626)",
+      "it:title:battaglia dello yarmuk",
+      "it:title:guerre arabo-bizantine",
+      "it:title:costante ii",
+      "it:title:costantino iv",
+      "it:title:assedio di costantinopoli (674)",
+      "it:title:giustiniano ii rinotmeto",
+      "it:title:leone iii isaurico",
+      "it:title:assedio di costantinopoli (717)",
+      "it:title:costantino v",
+      "it:title:irene d'atene",
+      "it:title:concilio di nicea ii",
+      "it:title:niceforo i il logoteta",
+      "it:title:primo impero bulgaro",
+      "it:title:krum",
+      "it:title:teofilo (imperatore)",
+      "it:title:teodora armena",
+      "it:title:michele iii"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'apogeo macedone",
+     "level": 1,
+     "article_keys": [
+      "it:title:dinastia macedone",
+      "it:title:rinascenza macedone",
+      "it:title:basilio i il macedone",
+      "it:title:leone vi il saggio",
+      "it:title:romano i lecapeno",
+      "it:title:costantino vii porfirogenito",
+      "it:title:niceforo ii foca",
+      "it:title:giovanni i zimisce",
+      "it:title:basilio ii bulgaroctono",
+      "it:title:simeone i il grande",
+      "it:title:battaglia di kleidion",
+      "it:title:guardia variaga",
+      "it:title:fozio di costantinopoli",
+      "it:title:cirillo e metodio",
+      "it:title:cristianizzazione della rus' di kiev",
+      "it:title:anna porfirogenita",
+      "it:title:zoe porfirogenita",
+      "it:title:costantino ix monomaco",
+      "it:title:michele psello",
+      "it:title:grande scisma"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Dai Comneni alla caduta",
+     "level": 1,
+     "article_keys": [
+      "it:title:battaglia di manzicerta",
+      "it:title:romano iv diogene",
+      "it:title:comneni",
+      "it:title:alessio i comneno",
+      "it:title:anna comnena",
+      "it:title:giovanni ii comneno",
+      "it:title:manuele i comneno",
+      "it:title:battaglia di miriocefalo",
+      "it:title:andronico i comneno",
+      "it:title:isacco ii angelo",
+      "it:title:quarta crociata",
+      "it:title:assedio di costantinopoli (1204)",
+      "it:title:impero latino di costantinopoli",
+      "it:title:impero di nicea",
+      "it:title:impero di trebisonda",
+      "it:title:despotato d'epiro",
+      "it:title:paleologi",
+      "it:title:michele viii paleologo",
+      "it:title:andronico ii paleologo",
+      "it:title:compagnia catalana",
+      "it:title:giovanni vi cantacuzeno",
+      "it:title:manuele ii paleologo",
+      "it:title:giovanni viii paleologo",
+      "it:title:concilio di basilea, ferrara e firenze",
+      "it:title:despotato di morea",
+      "it:title:mistra",
+      "it:title:costantino xi paleologo",
+      "it:title:maometto ii",
+      "it:title:assedio di costantinopoli (1453)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Governare e combattere",
+     "level": 1,
+     "article_keys": [
+      "it:title:basileus",
+      "it:title:burocrazia e aristocrazia bizantine",
+      "it:title:logoteta",
+      "it:title:thema",
+      "it:title:tagma",
+      "it:title:esercito bizantino",
+      "it:title:catafratto",
+      "it:title:strategikon",
+      "it:title:marina bizantina",
+      "it:title:dromone",
+      "it:title:fuoco greco",
+      "it:title:diplomazia bizantina",
+      "it:title:de administrando imperio",
+      "it:title:de ceremoniis",
+      "it:title:economia bizantina",
+      "it:title:monetazione bizantina",
+      "it:title:solido (moneta)",
+      "it:title:hyperpyron",
+      "it:title:seta bizantina",
+      "it:title:porpora",
+      "it:title:abbigliamento bizantino",
+      "it:title:cucina bizantina",
+      "it:title:romei"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La fede e le arti",
+     "level": 1,
+     "article_keys": [
+      "it:title:chiesa ortodossa",
+      "it:title:patriarcato ecumenico di costantinopoli",
+      "it:title:giovanni crisostomo",
+      "it:title:romano il melode",
+      "it:title:giovanni damasceno",
+      "it:title:esicasmo",
+      "it:title:monte athos (rilievo)",
+      "it:title:monastero di studion",
+      "it:title:meteora (grecia)",
+      "it:title:arte bizantina",
+      "it:title:icona (arte)",
+      "it:title:iconostasi",
+      "it:title:cristo pantocratore",
+      "it:title:theotókos",
+      "it:title:architettura bizantina",
+      "it:title:santa sofia (istanbul)",
+      "it:title:chiesa di santa irene",
+      "it:title:chiesa dei santi apostoli (costantinopoli)",
+      "it:title:chiesa di san salvatore in chora",
+      "it:title:basilica di san vitale (ravenna)",
+      "it:title:basilica di sant'apollinare nuovo",
+      "it:title:basilica di sant'apollinare in classe",
+      "it:title:mausoleo di galla placidia",
+      "it:title:chiesa di san demetrio (salonicco)",
+      "it:title:monastero di ossios loukas",
+      "it:title:monastero di daphni",
+      "it:title:monastero di santa caterina (egitto)",
+      "it:title:avorio barberini",
+      "it:title:salterio di parigi",
+      "it:title:dioscoride di vienna",
+      "it:title:musica bizantina"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "L'eredità",
+     "level": 1,
+     "article_keys": [
+      "it:title:letteratura bizantina",
+      "it:title:lingua greca bizantina",
+      "it:title:digenis akritas",
+      "it:title:suda (enciclopedia)",
+      "it:title:biblioteca (fozio)",
+      "it:title:alessiade",
+      "it:title:giorgio gemisto pletone",
+      "it:title:manuele crisolora",
+      "it:title:bessarione (cardinale)",
+      "it:title:eruditi bizantini nel rinascimento",
+      "it:title:sofia paleologa (granduchessa di mosca)",
+      "it:title:mosca terza roma",
+      "it:title:alfabeto cirillico",
+      "it:title:aquila bicipite",
+      "it:title:basilica di san marco",
+      "it:title:cavalli di san marco",
+      "it:title:architettura neobizantina",
+      "it:title:bizantinistica",
+      "it:title:hieronymus wolf",
+      "it:title:charles du fresne, sieur du cange",
+      "it:title:storia della decadenza e caduta dell'impero romano",
+      "it:title:charles diehl",
+      "it:title:georgij aleksandrovič ostrogorskij",
+      "it:title:steven runciman"
+     ]
+    }
+   ],
+   "article_order": [
+    "it:title:impero bizantino",
+    "it:title:bisanzio",
+    "it:title:costantinopoli",
+    "it:title:costantino i",
+    "it:title:teodosio",
+    "it:title:teodosio ii",
+    "it:title:mura di costantinopoli",
+    "it:title:corno d'oro",
+    "it:title:bosforo",
+    "it:title:gran palazzo",
+    "it:title:palazzo del bucoleone",
+    "it:title:palazzo delle blacherne",
+    "it:title:ippodromo di costantinopoli",
+    "it:title:colonna di costantino",
+    "it:title:obelisco di teodosio",
+    "it:title:colonna serpentina",
+    "it:title:acquedotto di valente",
+    "it:title:cisterna basilica",
+    "it:title:augustaion",
+    "it:title:karaköy",
+    "it:title:caduta dell'impero romano d'occidente",
+    "it:title:zenone (imperatore)",
+    "it:title:anastasio i dicoro",
+    "it:title:giustino i",
+    "it:title:giustiniano i",
+    "it:title:teodora (moglie di giustiniano)",
+    "it:title:rivolta di nika",
+    "it:title:corpus iuris civilis",
+    "it:title:triboniano",
+    "it:title:procopio di cesarea",
+    "it:title:belisario",
+    "it:title:narsete",
+    "it:title:guerra vandalica",
+    "it:title:guerra gotica (535-553)",
+    "it:title:esarcato d'italia",
+    "it:title:esarcato d'africa",
+    "it:title:peste di giustiniano",
+    "it:title:isidoro di mileto",
+    "it:title:antemio di tralle",
+    "it:title:giustino ii",
+    "it:title:maurizio (imperatore)",
+    "it:title:foca (imperatore)",
+    "it:title:eraclio i",
+    "it:title:guerra romano-persiana del 602-628",
+    "it:title:assedio di costantinopoli (626)",
+    "it:title:battaglia dello yarmuk",
+    "it:title:guerre arabo-bizantine",
+    "it:title:costante ii",
+    "it:title:costantino iv",
+    "it:title:assedio di costantinopoli (674)",
+    "it:title:giustiniano ii rinotmeto",
+    "it:title:leone iii isaurico",
+    "it:title:assedio di costantinopoli (717)",
+    "it:title:costantino v",
+    "it:title:irene d'atene",
+    "it:title:concilio di nicea ii",
+    "it:title:niceforo i il logoteta",
+    "it:title:primo impero bulgaro",
+    "it:title:krum",
+    "it:title:teofilo (imperatore)",
+    "it:title:teodora armena",
+    "it:title:michele iii",
+    "it:title:dinastia macedone",
+    "it:title:rinascenza macedone",
+    "it:title:basilio i il macedone",
+    "it:title:leone vi il saggio",
+    "it:title:romano i lecapeno",
+    "it:title:costantino vii porfirogenito",
+    "it:title:niceforo ii foca",
+    "it:title:giovanni i zimisce",
+    "it:title:basilio ii bulgaroctono",
+    "it:title:simeone i il grande",
+    "it:title:battaglia di kleidion",
+    "it:title:guardia variaga",
+    "it:title:fozio di costantinopoli",
+    "it:title:cirillo e metodio",
+    "it:title:cristianizzazione della rus' di kiev",
+    "it:title:anna porfirogenita",
+    "it:title:zoe porfirogenita",
+    "it:title:costantino ix monomaco",
+    "it:title:michele psello",
+    "it:title:grande scisma",
+    "it:title:battaglia di manzicerta",
+    "it:title:romano iv diogene",
+    "it:title:comneni",
+    "it:title:alessio i comneno",
+    "it:title:anna comnena",
+    "it:title:giovanni ii comneno",
+    "it:title:manuele i comneno",
+    "it:title:battaglia di miriocefalo",
+    "it:title:andronico i comneno",
+    "it:title:isacco ii angelo",
+    "it:title:quarta crociata",
+    "it:title:assedio di costantinopoli (1204)",
+    "it:title:impero latino di costantinopoli",
+    "it:title:impero di nicea",
+    "it:title:impero di trebisonda",
+    "it:title:despotato d'epiro",
+    "it:title:paleologi",
+    "it:title:michele viii paleologo",
+    "it:title:andronico ii paleologo",
+    "it:title:compagnia catalana",
+    "it:title:giovanni vi cantacuzeno",
+    "it:title:manuele ii paleologo",
+    "it:title:giovanni viii paleologo",
+    "it:title:concilio di basilea, ferrara e firenze",
+    "it:title:despotato di morea",
+    "it:title:mistra",
+    "it:title:costantino xi paleologo",
+    "it:title:maometto ii",
+    "it:title:assedio di costantinopoli (1453)",
+    "it:title:basileus",
+    "it:title:burocrazia e aristocrazia bizantine",
+    "it:title:logoteta",
+    "it:title:thema",
+    "it:title:tagma",
+    "it:title:esercito bizantino",
+    "it:title:catafratto",
+    "it:title:strategikon",
+    "it:title:marina bizantina",
+    "it:title:dromone",
+    "it:title:fuoco greco",
+    "it:title:diplomazia bizantina",
+    "it:title:de administrando imperio",
+    "it:title:de ceremoniis",
+    "it:title:economia bizantina",
+    "it:title:monetazione bizantina",
+    "it:title:solido (moneta)",
+    "it:title:hyperpyron",
+    "it:title:seta bizantina",
+    "it:title:porpora",
+    "it:title:abbigliamento bizantino",
+    "it:title:cucina bizantina",
+    "it:title:romei",
+    "it:title:chiesa ortodossa",
+    "it:title:patriarcato ecumenico di costantinopoli",
+    "it:title:giovanni crisostomo",
+    "it:title:romano il melode",
+    "it:title:giovanni damasceno",
+    "it:title:esicasmo",
+    "it:title:monte athos (rilievo)",
+    "it:title:monastero di studion",
+    "it:title:meteora (grecia)",
+    "it:title:arte bizantina",
+    "it:title:icona (arte)",
+    "it:title:iconostasi",
+    "it:title:cristo pantocratore",
+    "it:title:theotókos",
+    "it:title:architettura bizantina",
+    "it:title:santa sofia (istanbul)",
+    "it:title:chiesa di santa irene",
+    "it:title:chiesa dei santi apostoli (costantinopoli)",
+    "it:title:chiesa di san salvatore in chora",
+    "it:title:basilica di san vitale (ravenna)",
+    "it:title:basilica di sant'apollinare nuovo",
+    "it:title:basilica di sant'apollinare in classe",
+    "it:title:mausoleo di galla placidia",
+    "it:title:chiesa di san demetrio (salonicco)",
+    "it:title:monastero di ossios loukas",
+    "it:title:monastero di daphni",
+    "it:title:monastero di santa caterina (egitto)",
+    "it:title:avorio barberini",
+    "it:title:salterio di parigi",
+    "it:title:dioscoride di vienna",
+    "it:title:musica bizantina",
+    "it:title:letteratura bizantina",
+    "it:title:lingua greca bizantina",
+    "it:title:digenis akritas",
+    "it:title:suda (enciclopedia)",
+    "it:title:biblioteca (fozio)",
+    "it:title:alessiade",
+    "it:title:giorgio gemisto pletone",
+    "it:title:manuele crisolora",
+    "it:title:bessarione (cardinale)",
+    "it:title:eruditi bizantini nel rinascimento",
+    "it:title:sofia paleologa (granduchessa di mosca)",
+    "it:title:mosca terza roma",
+    "it:title:alfabeto cirillico",
+    "it:title:aquila bicipite",
+    "it:title:basilica di san marco",
+    "it:title:cavalli di san marco",
+    "it:title:architettura neobizantina",
+    "it:title:bizantinistica",
+    "it:title:hieronymus wolf",
+    "it:title:charles du fresne, sieur du cange",
+    "it:title:storia della decadenza e caduta dell'impero romano",
+    "it:title:charles diehl",
+    "it:title:georgij aleksandrovič ostrogorskij",
+    "it:title:steven runciman"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hagia_Sophia_(228968325).jpeg",
+    "title": "Hagia_Sophia_(228968325).jpeg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Theodosian_Walls_of_Constantinople.jpg",
+    "title": "Theodosian_Walls_of_Constantinople.jpg"
+   }
+  }
+ ]
+}

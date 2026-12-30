@@ -1,0 +1,1825 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-byzance",
+   "name": "Byzance",
+   "book_title": "Byzance",
+   "book_subtitle": "Mille ans d'empire d'Orient",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Rome tombe en 476, mais son empire survit à Constantinople jusqu'en 1453. Empereurs, icônes, feu grégeois et coupoles d'or : mille ans d'Empire byzantin.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte l'Empire byzantin, de la fondation de Constantinople à sa prise par les Ottomans en 1453. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : un empereur, une guerre, une institution, un monument, une œuvre ou un écrivain.\n\nHuit chapitres se suivent. Le premier fait visiter la ville : murailles, palais, hippodrome, citernes. Les quatre suivants racontent l'histoire dans l'ordre : le siècle de Justinien, puis les guerres contre les Perses et les Arabes et la querelle des images, puis l'apogée des empereurs macédoniens, enfin les Comnènes, les croisés de 1204, les Paléologues et la chute. Le sixième décrit l'administration, l'armée, la monnaie et la vie quotidienne. Le septième réunit l'Église, les icônes, les mosaïques et les monastères. Le dernier suit l'héritage, de Venise à Moscou.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre Sainte-Sophie, à Istanbul, et la dernière page les murailles de Constantinople. La conclusion est « Langueur » de Paul Verlaine, pris sur Wikisource : un empire à la fin de la décadence y regarde passer les Barbares.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le nom d'Empire byzantin est moderne : ses habitants se disaient Romains.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Langueur — Verlaine\n\nJe suis l’Empire à la fin de la décadence,\nQui regarde passer les grands Barbares blancs\nEn composant des acrostiches indolents\nD’un style d’or où la langueur du soleil danse.\n\nL’âme seulette a mal au cœur d’un ennui dense.\nLà-bas on dit qu’il est de longs combats sanglants.\nÔ n’y pouvoir, étant si faible aux vœux si lents,\nÔ n’y vouloir fleurir un peu de cette existence !\n\nÔ n’y vouloir, ô n’y pouvoir mourir un peu !\nAh ! tout est bu ! Bathylle, as-tu fini de rire ?\nAh ! tout est bu, tout est mangé ! Plus rien à dire !\n\nSeul, un poème un peu niais qu’on jette au feu,\nSeul, un esclave un peu coureur qui vous néglige,\nSeul, un ennui d’on ne sait quoi qui vous afflige !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1902)/Langueur",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Empire byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Byzance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Byzance",
+     "selected": true
+    },
+    {
+     "title": "Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Constantin Ier (empereur romain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_Ier_%28empereur_romain%29",
+     "selected": true
+    },
+    {
+     "title": "Théodose Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odose_Ier",
+     "selected": true
+    },
+    {
+     "title": "Théodose II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odose_II",
+     "selected": true
+    },
+    {
+     "title": "Murailles de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Murailles_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Corne d'Or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corne_d%27Or",
+     "selected": true
+    },
+    {
+     "title": "Bosphore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bosphore",
+     "selected": true
+    },
+    {
+     "title": "Grand Palais (Constantinople)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Palais_%28Constantinople%29",
+     "selected": true
+    },
+    {
+     "title": "Palais de Boucoléon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_de_Boucol%C3%A9on",
+     "selected": true
+    },
+    {
+     "title": "Palais des Blachernes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_des_Blachernes",
+     "selected": true
+    },
+    {
+     "title": "Hippodrome de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hippodrome_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Colonne de Constantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonne_de_Constantin",
+     "selected": true
+    },
+    {
+     "title": "Obélisque de Théodose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ob%C3%A9lisque_de_Th%C3%A9odose",
+     "selected": true
+    },
+    {
+     "title": "Colonne serpentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonne_serpentine",
+     "selected": true
+    },
+    {
+     "title": "Aqueduc de Valens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aqueduc_de_Valens",
+     "selected": true
+    },
+    {
+     "title": "Citerne Basilique (Yerebatan Sarnıcı)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citerne_Basilique_%28Yerebatan_Sarn%C4%B1c%C4%B1%29",
+     "selected": true
+    },
+    {
+     "title": "Augustaion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Augustaion",
+     "selected": true
+    },
+    {
+     "title": "Karaköy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karak%C3%B6y",
+     "selected": true
+    },
+    {
+     "title": "Déclin de l'Empire romain d'Occident",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9clin_de_l%27Empire_romain_d%27Occident",
+     "selected": true
+    },
+    {
+     "title": "Zénon (empereur byzantin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9non_%28empereur_byzantin%29",
+     "selected": true
+    },
+    {
+     "title": "Anastase Ier (empereur byzantin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anastase_Ier_%28empereur_byzantin%29",
+     "selected": true
+    },
+    {
+     "title": "Justin Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justin_Ier",
+     "selected": true
+    },
+    {
+     "title": "Justinien Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justinien_Ier",
+     "selected": true
+    },
+    {
+     "title": "Théodora (impératrice, épouse de Justinien Ier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odora_%28imp%C3%A9ratrice%2C_%C3%A9pouse_de_Justinien_Ier%29",
+     "selected": true
+    },
+    {
+     "title": "Sédition Nika",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9dition_Nika",
+     "selected": true
+    },
+    {
+     "title": "Corpus juris civilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corpus_juris_civilis",
+     "selected": true
+    },
+    {
+     "title": "Tribonien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tribonien",
+     "selected": true
+    },
+    {
+     "title": "Procope de Césarée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Procope_de_C%C3%A9sar%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bélisaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9lisaire",
+     "selected": true
+    },
+    {
+     "title": "Narsès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nars%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Vandales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Vandales",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Goths (535-553)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_Goths_%28535-553%29",
+     "selected": true
+    },
+    {
+     "title": "Exarchat de Ravenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exarchat_de_Ravenne",
+     "selected": true
+    },
+    {
+     "title": "Exarchat de Carthage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exarchat_de_Carthage",
+     "selected": true
+    },
+    {
+     "title": "Peste de Justinien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peste_de_Justinien",
+     "selected": true
+    },
+    {
+     "title": "Isidore de Milet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isidore_de_Milet",
+     "selected": true
+    },
+    {
+     "title": "Anthémius de Tralles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anth%C3%A9mius_de_Tralles",
+     "selected": true
+    },
+    {
+     "title": "Justin II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justin_II",
+     "selected": true
+    },
+    {
+     "title": "Maurice (empereur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_%28empereur%29",
+     "selected": true
+    },
+    {
+     "title": "Phocas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phocas",
+     "selected": true
+    },
+    {
+     "title": "Héraclius",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9raclius",
+     "selected": true
+    },
+    {
+     "title": "Guerre perso-byzantine de 602-628",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_perso-byzantine_de_602-628",
+     "selected": true
+    },
+    {
+     "title": "Siège de Constantinople (626)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Constantinople_%28626%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille du Yarmouk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_Yarmouk",
+     "selected": true
+    },
+    {
+     "title": "Guerres arabo-byzantines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_arabo-byzantines",
+     "selected": true
+    },
+    {
+     "title": "Constant II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constant_II",
+     "selected": true
+    },
+    {
+     "title": "Constantin IV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_IV",
+     "selected": true
+    },
+    {
+     "title": "Siège de Constantinople (674-678)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Constantinople_%28674-678%29",
+     "selected": true
+    },
+    {
+     "title": "Justinien II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Justinien_II",
+     "selected": true
+    },
+    {
+     "title": "Léon III l'Isaurien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_III_l%27Isaurien",
+     "selected": true
+    },
+    {
+     "title": "Siège de Constantinople (717-718)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Constantinople_%28717-718%29",
+     "selected": true
+    },
+    {
+     "title": "Constantin V",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_V",
+     "selected": true
+    },
+    {
+     "title": "Irène l'Athénienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_l%27Ath%C3%A9nienne",
+     "selected": true
+    },
+    {
+     "title": "Période iconoclaste de l'Empire byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9riode_iconoclaste_de_l%27Empire_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Deuxième concile de Nicée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_concile_de_Nic%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Nicéphore Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ier",
+     "selected": true
+    },
+    {
+     "title": "Premier Empire bulgare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_Empire_bulgare",
+     "selected": true
+    },
+    {
+     "title": "Kroum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kroum",
+     "selected": true
+    },
+    {
+     "title": "Théophile (empereur byzantin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ophile_%28empereur_byzantin%29",
+     "selected": true
+    },
+    {
+     "title": "Théodora (impératrice, épouse de Théophile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9odora_%28imp%C3%A9ratrice%2C_%C3%A9pouse_de_Th%C3%A9ophile%29",
+     "selected": true
+    },
+    {
+     "title": "Michel III (empereur byzantin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_III_%28empereur_byzantin%29",
+     "selected": true
+    },
+    {
+     "title": "Dynastie macédonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynastie_mac%C3%A9donienne",
+     "selected": true
+    },
+    {
+     "title": "Renaissance macédonienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renaissance_mac%C3%A9donienne",
+     "selected": true
+    },
+    {
+     "title": "Basile Ier le Macédonien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basile_Ier_le_Mac%C3%A9donien",
+     "selected": true
+    },
+    {
+     "title": "Léon VI le Sage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_VI_le_Sage",
+     "selected": true
+    },
+    {
+     "title": "Romain Ier Lécapène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romain_Ier_L%C3%A9cap%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Constantin VII Porphyrogénète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_VII_Porphyrog%C3%A9n%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Nicéphore II Phocas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_II_Phocas",
+     "selected": true
+    },
+    {
+     "title": "Jean Ier Tzimiskès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Ier_Tzimisk%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Basile II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basile_II",
+     "selected": true
+    },
+    {
+     "title": "Siméon Ier le Grand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sim%C3%A9on_Ier_le_Grand",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la passe de Kleidion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_passe_de_Kleidion",
+     "selected": true
+    },
+    {
+     "title": "Garde varangienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garde_varangienne",
+     "selected": true
+    },
+    {
+     "title": "Photios Ier de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photios_Ier_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Cyrille et Méthode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyrille_et_M%C3%A9thode",
+     "selected": true
+    },
+    {
+     "title": "Christianisation de la Rus' de Kiev",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisation_de_la_Rus%27_de_Kiev",
+     "selected": true
+    },
+    {
+     "title": "Anna Porphyrogénète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anna_Porphyrog%C3%A9n%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Zoé Porphyrogénète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zo%C3%A9_Porphyrog%C3%A9n%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Constantin IX Monomaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_IX_Monomaque",
+     "selected": true
+    },
+    {
+     "title": "Michel Psellos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Psellos",
+     "selected": true
+    },
+    {
+     "title": "Séparation des Églises d'Orient et d'Occident",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9paration_des_%C3%89glises_d%27Orient_et_d%27Occident",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Manzikert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Manzikert",
+     "selected": true
+    },
+    {
+     "title": "Romain IV Diogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romain_IV_Diog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Maison Comnène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Comn%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Alexis Ier Comnène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexis_Ier_Comn%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Anne Comnène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Comn%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Jean II Comnène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_II_Comn%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Manuel Ier Comnène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manuel_Ier_Comn%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Myriokephalon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Myriokephalon",
+     "selected": true
+    },
+    {
+     "title": "Andronic Ier Comnène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andronic_Ier_Comn%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Isaac II Ange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isaac_II_Ange",
+     "selected": true
+    },
+    {
+     "title": "Quatrième croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quatri%C3%A8me_croisade",
+     "selected": true
+    },
+    {
+     "title": "Siège de Constantinople (1204)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Constantinople_%281204%29",
+     "selected": true
+    },
+    {
+     "title": "Empire latin de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_latin_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Empire de Nicée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_de_Nic%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Empire de Trébizonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_de_Tr%C3%A9bizonde",
+     "selected": true
+    },
+    {
+     "title": "Despotat d'Épire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Despotat_d%27%C3%89pire",
+     "selected": true
+    },
+    {
+     "title": "Maison Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Michel VIII Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_VIII_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Andronic II Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andronic_II_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Compagnie catalane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_catalane",
+     "selected": true
+    },
+    {
+     "title": "Jean VI Cantacuzène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_VI_Cantacuz%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Manuel II Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manuel_II_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Jean VIII Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_VIII_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Concile de Bâle-Ferrare-Florence-Rome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Concile_de_B%C3%A2le-Ferrare-Florence-Rome",
+     "selected": true
+    },
+    {
+     "title": "Despotat de Morée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Despotat_de_Mor%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Mistra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mistra",
+     "selected": true
+    },
+    {
+     "title": "Constantin XI Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_XI_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Mehmed II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mehmed_II",
+     "selected": true
+    },
+    {
+     "title": "Chute de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chute_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Basileus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basileus",
+     "selected": true
+    },
+    {
+     "title": "Institutions de l'Empire byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institutions_de_l%27Empire_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Logothète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Logoth%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Thème (Empire byzantin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A8me_%28Empire_byzantin%29",
+     "selected": true
+    },
+    {
+     "title": "Tagma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tagma",
+     "selected": true
+    },
+    {
+     "title": "Armée byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Cataphractaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cataphractaire",
+     "selected": true
+    },
+    {
+     "title": "Strategikon (Maurice)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strategikon_%28Maurice%29",
+     "selected": true
+    },
+    {
+     "title": "Marine byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marine_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Dromon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dromon",
+     "selected": true
+    },
+    {
+     "title": "Feu grégeois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_gr%C3%A9geois",
+     "selected": true
+    },
+    {
+     "title": "Diplomatie byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diplomatie_byzantine",
+     "selected": true
+    },
+    {
+     "title": "De administrando Imperio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_administrando_Imperio",
+     "selected": true
+    },
+    {
+     "title": "De ceremoniis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_ceremoniis",
+     "selected": true
+    },
+    {
+     "title": "Livre de l'Éparque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Livre_de_l%27%C3%89parque",
+     "selected": true
+    },
+    {
+     "title": "Économie byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Monnaie byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monnaie_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Solidus (monnaie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solidus_%28monnaie%29",
+     "selected": true
+    },
+    {
+     "title": "Hyperpérion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyperp%C3%A9rion",
+     "selected": true
+    },
+    {
+     "title": "Soie byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soie_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Pourpre de Tyr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pourpre_de_Tyr",
+     "selected": true
+    },
+    {
+     "title": "Vêtement byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%AAtement_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Cuisine byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Médecine dans l'Empire byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_dans_l%27Empire_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Romioi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romioi",
+     "selected": true
+    },
+    {
+     "title": "Église orthodoxe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_orthodoxe",
+     "selected": true
+    },
+    {
+     "title": "Patriarcat œcuménique de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patriarcat_%C5%93cum%C3%A9nique_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Jean Chrysostome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Chrysostome",
+     "selected": true
+    },
+    {
+     "title": "Romain le Mélode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Romain_le_M%C3%A9lode",
+     "selected": true
+    },
+    {
+     "title": "Jean Damascène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Damasc%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Hésychasme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9sychasme",
+     "selected": true
+    },
+    {
+     "title": "Mont Athos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Athos",
+     "selected": true
+    },
+    {
+     "title": "Monastère du Stoudion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_du_Stoudion",
+     "selected": true
+    },
+    {
+     "title": "Météores",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9ores",
+     "selected": true
+    },
+    {
+     "title": "Art byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Icône",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ic%C3%B4ne",
+     "selected": true
+    },
+    {
+     "title": "Iconostase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iconostase",
+     "selected": true
+    },
+    {
+     "title": "Christ pantocrator",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christ_pantocrator",
+     "selected": true
+    },
+    {
+     "title": "Théotokos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9otokos",
+     "selected": true
+    },
+    {
+     "title": "Mosaïque byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mosa%C3%AFque_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Architecture byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Sainte-Sophie (Constantinople)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sainte-Sophie_%28Constantinople%29",
+     "selected": true
+    },
+    {
+     "title": "Église Sainte-Irène (Constantinople)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Sainte-Ir%C3%A8ne_%28Constantinople%29",
+     "selected": true
+    },
+    {
+     "title": "Église des Saints-Apôtres de Constantinople",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89glise_des_Saints-Ap%C3%B4tres_de_Constantinople",
+     "selected": true
+    },
+    {
+     "title": "Saint-Sauveur-in-Chora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Sauveur-in-Chora",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Vital de Ravenne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Vital_de_Ravenne",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Apollinaire-le-Neuf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Apollinaire-le-Neuf",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Apollinaire de Classe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Apollinaire_de_Classe",
+     "selected": true
+    },
+    {
+     "title": "Mausolée de Galla Placidia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_de_Galla_Placidia",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Dimitri de Thessalonique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Dimitri_de_Thessalonique",
+     "selected": true
+    },
+    {
+     "title": "Monastère d'Osios Loukas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_d%27Osios_Loukas",
+     "selected": true
+    },
+    {
+     "title": "Monastère de Daphní",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_de_Daphn%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Monastère Sainte-Catherine du Sinaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_Sainte-Catherine_du_Sina%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Ivoire Barberini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivoire_Barberini",
+     "selected": true
+    },
+    {
+     "title": "Psautier de Paris (Xe siècle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psautier_de_Paris_%28Xe_si%C3%A8cle%29",
+     "selected": true
+    },
+    {
+     "title": "Dioscoride de Vienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dioscoride_de_Vienne",
+     "selected": true
+    },
+    {
+     "title": "Musique byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Littérature byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_byzantine",
+     "selected": true
+    },
+    {
+     "title": "Grec médiéval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grec_m%C3%A9di%C3%A9val",
+     "selected": true
+    },
+    {
+     "title": "Digénis Akritas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dig%C3%A9nis_Akritas",
+     "selected": true
+    },
+    {
+     "title": "Souda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souda",
+     "selected": true
+    },
+    {
+     "title": "Bibliothèque (Photios)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_%28Photios%29",
+     "selected": true
+    },
+    {
+     "title": "Alexiade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexiade",
+     "selected": true
+    },
+    {
+     "title": "Gémiste Pléthon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9miste_Pl%C3%A9thon",
+     "selected": true
+    },
+    {
+     "title": "Manuel Chrysoloras",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manuel_Chrysoloras",
+     "selected": true
+    },
+    {
+     "title": "Bessarion (cardinal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bessarion_%28cardinal%29",
+     "selected": true
+    },
+    {
+     "title": "Apports byzantins à la Renaissance italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apports_byzantins_%C3%A0_la_Renaissance_italienne",
+     "selected": true
+    },
+    {
+     "title": "Sophie Paléologue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Pal%C3%A9ologue",
+     "selected": true
+    },
+    {
+     "title": "Troisième Rome (Moscou)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troisi%C3%A8me_Rome_%28Moscou%29",
+     "selected": true
+    },
+    {
+     "title": "Alphabet cyrillique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alphabet_cyrillique",
+     "selected": true
+    },
+    {
+     "title": "Aigle à deux têtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_%C3%A0_deux_t%C3%AAtes",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Marc de Venise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Marc_de_Venise",
+     "selected": true
+    },
+    {
+     "title": "Chevaux de Saint-Marc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevaux_de_Saint-Marc",
+     "selected": true
+    },
+    {
+     "title": "Architecture néo-byzantine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_n%C3%A9o-byzantine",
+     "selected": true
+    },
+    {
+     "title": "Études byzantines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tudes_byzantines",
+     "selected": true
+    },
+    {
+     "title": "Hieronymus Wolf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hieronymus_Wolf",
+     "selected": true
+    },
+    {
+     "title": "Charles du Fresne du Cange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_du_Fresne_du_Cange",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la décadence et de la chute de l'Empire romain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_d%C3%A9cadence_et_de_la_chute_de_l%27Empire_romain",
+     "selected": true
+    },
+    {
+     "title": "Charles Diehl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Diehl",
+     "selected": true
+    },
+    {
+     "title": "Georg Ostrogorsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georg_Ostrogorsky",
+     "selected": true
+    },
+    {
+     "title": "Steven Runciman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steven_Runciman",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Constantinople, la nouvelle Rome",
+     "level": 1,
+     "article_keys": [
+      "fr:title:empire byzantin",
+      "fr:title:byzance",
+      "fr:title:constantinople",
+      "fr:title:constantin ier (empereur romain)",
+      "fr:title:théodose ier",
+      "fr:title:théodose ii",
+      "fr:title:murailles de constantinople",
+      "fr:title:corne d'or",
+      "fr:title:bosphore",
+      "fr:title:grand palais (constantinople)",
+      "fr:title:palais de boucoléon",
+      "fr:title:palais des blachernes",
+      "fr:title:hippodrome de constantinople",
+      "fr:title:colonne de constantin",
+      "fr:title:obélisque de théodose",
+      "fr:title:colonne serpentine",
+      "fr:title:aqueduc de valens",
+      "fr:title:citerne basilique (yerebatan sarnıcı)",
+      "fr:title:augustaion",
+      "fr:title:karaköy",
+      "fr:title:déclin de l'empire romain d'occident"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le siècle de Justinien",
+     "level": 1,
+     "article_keys": [
+      "fr:title:zénon (empereur byzantin)",
+      "fr:title:anastase ier (empereur byzantin)",
+      "fr:title:justin ier",
+      "fr:title:justinien ier",
+      "fr:title:théodora (impératrice, épouse de justinien ier)",
+      "fr:title:sédition nika",
+      "fr:title:corpus juris civilis",
+      "fr:title:tribonien",
+      "fr:title:procope de césarée",
+      "fr:title:bélisaire",
+      "fr:title:narsès",
+      "fr:title:guerre des vandales",
+      "fr:title:guerre des goths (535-553)",
+      "fr:title:exarchat de ravenne",
+      "fr:title:exarchat de carthage",
+      "fr:title:peste de justinien",
+      "fr:title:isidore de milet",
+      "fr:title:anthémius de tralles",
+      "fr:title:justin ii",
+      "fr:title:maurice (empereur)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "L'empire assiégé",
+     "level": 1,
+     "article_keys": [
+      "fr:title:phocas",
+      "fr:title:héraclius",
+      "fr:title:guerre perso-byzantine de 602-628",
+      "fr:title:siège de constantinople (626)",
+      "fr:title:bataille du yarmouk",
+      "fr:title:guerres arabo-byzantines",
+      "fr:title:constant ii",
+      "fr:title:constantin iv",
+      "fr:title:siège de constantinople (674-678)",
+      "fr:title:justinien ii",
+      "fr:title:léon iii l'isaurien",
+      "fr:title:siège de constantinople (717-718)",
+      "fr:title:constantin v",
+      "fr:title:irène l'athénienne",
+      "fr:title:période iconoclaste de l'empire byzantin",
+      "fr:title:deuxième concile de nicée",
+      "fr:title:nicéphore ier",
+      "fr:title:premier empire bulgare",
+      "fr:title:kroum",
+      "fr:title:théophile (empereur byzantin)",
+      "fr:title:théodora (impératrice, épouse de théophile)",
+      "fr:title:michel iii (empereur byzantin)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'apogée macédonien",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dynastie macédonienne",
+      "fr:title:renaissance macédonienne",
+      "fr:title:basile ier le macédonien",
+      "fr:title:léon vi le sage",
+      "fr:title:romain ier lécapène",
+      "fr:title:constantin vii porphyrogénète",
+      "fr:title:nicéphore ii phocas",
+      "fr:title:jean ier tzimiskès",
+      "fr:title:basile ii",
+      "fr:title:siméon ier le grand",
+      "fr:title:bataille de la passe de kleidion",
+      "fr:title:garde varangienne",
+      "fr:title:photios ier de constantinople",
+      "fr:title:cyrille et méthode",
+      "fr:title:christianisation de la rus' de kiev",
+      "fr:title:anna porphyrogénète",
+      "fr:title:zoé porphyrogénète",
+      "fr:title:constantin ix monomaque",
+      "fr:title:michel psellos",
+      "fr:title:séparation des églises d'orient et d'occident"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Des Comnènes à la chute",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bataille de manzikert",
+      "fr:title:romain iv diogène",
+      "fr:title:maison comnène",
+      "fr:title:alexis ier comnène",
+      "fr:title:anne comnène",
+      "fr:title:jean ii comnène",
+      "fr:title:manuel ier comnène",
+      "fr:title:bataille de myriokephalon",
+      "fr:title:andronic ier comnène",
+      "fr:title:isaac ii ange",
+      "fr:title:quatrième croisade",
+      "fr:title:siège de constantinople (1204)",
+      "fr:title:empire latin de constantinople",
+      "fr:title:empire de nicée",
+      "fr:title:empire de trébizonde",
+      "fr:title:despotat d'épire",
+      "fr:title:maison paléologue",
+      "fr:title:michel viii paléologue",
+      "fr:title:andronic ii paléologue",
+      "fr:title:compagnie catalane",
+      "fr:title:jean vi cantacuzène",
+      "fr:title:manuel ii paléologue",
+      "fr:title:jean viii paléologue",
+      "fr:title:concile de bâle-ferrare-florence-rome",
+      "fr:title:despotat de morée",
+      "fr:title:mistra",
+      "fr:title:constantin xi paléologue",
+      "fr:title:mehmed ii",
+      "fr:title:chute de constantinople"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Gouverner et combattre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:basileus",
+      "fr:title:institutions de l'empire byzantin",
+      "fr:title:logothète",
+      "fr:title:thème (empire byzantin)",
+      "fr:title:tagma",
+      "fr:title:armée byzantine",
+      "fr:title:cataphractaire",
+      "fr:title:strategikon (maurice)",
+      "fr:title:marine byzantine",
+      "fr:title:dromon",
+      "fr:title:feu grégeois",
+      "fr:title:diplomatie byzantine",
+      "fr:title:de administrando imperio",
+      "fr:title:de ceremoniis",
+      "fr:title:livre de l'éparque",
+      "fr:title:économie byzantine",
+      "fr:title:monnaie byzantine",
+      "fr:title:solidus (monnaie)",
+      "fr:title:hyperpérion",
+      "fr:title:soie byzantine",
+      "fr:title:pourpre de tyr",
+      "fr:title:vêtement byzantin",
+      "fr:title:cuisine byzantine",
+      "fr:title:médecine dans l'empire byzantin",
+      "fr:title:romioi"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La foi et les arts",
+     "level": 1,
+     "article_keys": [
+      "fr:title:église orthodoxe",
+      "fr:title:patriarcat œcuménique de constantinople",
+      "fr:title:jean chrysostome",
+      "fr:title:romain le mélode",
+      "fr:title:jean damascène",
+      "fr:title:hésychasme",
+      "fr:title:mont athos",
+      "fr:title:monastère du stoudion",
+      "fr:title:météores",
+      "fr:title:art byzantin",
+      "fr:title:icône",
+      "fr:title:iconostase",
+      "fr:title:christ pantocrator",
+      "fr:title:théotokos",
+      "fr:title:mosaïque byzantine",
+      "fr:title:architecture byzantine",
+      "fr:title:sainte-sophie (constantinople)",
+      "fr:title:église sainte-irène (constantinople)",
+      "fr:title:église des saints-apôtres de constantinople",
+      "fr:title:saint-sauveur-in-chora",
+      "fr:title:basilique saint-vital de ravenne",
+      "fr:title:basilique saint-apollinaire-le-neuf",
+      "fr:title:basilique saint-apollinaire de classe",
+      "fr:title:mausolée de galla placidia",
+      "fr:title:basilique saint-dimitri de thessalonique",
+      "fr:title:monastère d'osios loukas",
+      "fr:title:monastère de daphní",
+      "fr:title:monastère sainte-catherine du sinaï",
+      "fr:title:ivoire barberini",
+      "fr:title:psautier de paris (xe siècle)",
+      "fr:title:dioscoride de vienne",
+      "fr:title:musique byzantine"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "L'héritage",
+     "level": 1,
+     "article_keys": [
+      "fr:title:littérature byzantine",
+      "fr:title:grec médiéval",
+      "fr:title:digénis akritas",
+      "fr:title:souda",
+      "fr:title:bibliothèque (photios)",
+      "fr:title:alexiade",
+      "fr:title:gémiste pléthon",
+      "fr:title:manuel chrysoloras",
+      "fr:title:bessarion (cardinal)",
+      "fr:title:apports byzantins à la renaissance italienne",
+      "fr:title:sophie paléologue",
+      "fr:title:troisième rome (moscou)",
+      "fr:title:alphabet cyrillique",
+      "fr:title:aigle à deux têtes",
+      "fr:title:basilique saint-marc de venise",
+      "fr:title:chevaux de saint-marc",
+      "fr:title:architecture néo-byzantine",
+      "fr:title:études byzantines",
+      "fr:title:hieronymus wolf",
+      "fr:title:charles du fresne du cange",
+      "fr:title:histoire de la décadence et de la chute de l'empire romain",
+      "fr:title:charles diehl",
+      "fr:title:georg ostrogorsky",
+      "fr:title:steven runciman"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:empire byzantin",
+    "fr:title:byzance",
+    "fr:title:constantinople",
+    "fr:title:constantin ier (empereur romain)",
+    "fr:title:théodose ier",
+    "fr:title:théodose ii",
+    "fr:title:murailles de constantinople",
+    "fr:title:corne d'or",
+    "fr:title:bosphore",
+    "fr:title:grand palais (constantinople)",
+    "fr:title:palais de boucoléon",
+    "fr:title:palais des blachernes",
+    "fr:title:hippodrome de constantinople",
+    "fr:title:colonne de constantin",
+    "fr:title:obélisque de théodose",
+    "fr:title:colonne serpentine",
+    "fr:title:aqueduc de valens",
+    "fr:title:citerne basilique (yerebatan sarnıcı)",
+    "fr:title:augustaion",
+    "fr:title:karaköy",
+    "fr:title:déclin de l'empire romain d'occident",
+    "fr:title:zénon (empereur byzantin)",
+    "fr:title:anastase ier (empereur byzantin)",
+    "fr:title:justin ier",
+    "fr:title:justinien ier",
+    "fr:title:théodora (impératrice, épouse de justinien ier)",
+    "fr:title:sédition nika",
+    "fr:title:corpus juris civilis",
+    "fr:title:tribonien",
+    "fr:title:procope de césarée",
+    "fr:title:bélisaire",
+    "fr:title:narsès",
+    "fr:title:guerre des vandales",
+    "fr:title:guerre des goths (535-553)",
+    "fr:title:exarchat de ravenne",
+    "fr:title:exarchat de carthage",
+    "fr:title:peste de justinien",
+    "fr:title:isidore de milet",
+    "fr:title:anthémius de tralles",
+    "fr:title:justin ii",
+    "fr:title:maurice (empereur)",
+    "fr:title:phocas",
+    "fr:title:héraclius",
+    "fr:title:guerre perso-byzantine de 602-628",
+    "fr:title:siège de constantinople (626)",
+    "fr:title:bataille du yarmouk",
+    "fr:title:guerres arabo-byzantines",
+    "fr:title:constant ii",
+    "fr:title:constantin iv",
+    "fr:title:siège de constantinople (674-678)",
+    "fr:title:justinien ii",
+    "fr:title:léon iii l'isaurien",
+    "fr:title:siège de constantinople (717-718)",
+    "fr:title:constantin v",
+    "fr:title:irène l'athénienne",
+    "fr:title:période iconoclaste de l'empire byzantin",
+    "fr:title:deuxième concile de nicée",
+    "fr:title:nicéphore ier",
+    "fr:title:premier empire bulgare",
+    "fr:title:kroum",
+    "fr:title:théophile (empereur byzantin)",
+    "fr:title:théodora (impératrice, épouse de théophile)",
+    "fr:title:michel iii (empereur byzantin)",
+    "fr:title:dynastie macédonienne",
+    "fr:title:renaissance macédonienne",
+    "fr:title:basile ier le macédonien",
+    "fr:title:léon vi le sage",
+    "fr:title:romain ier lécapène",
+    "fr:title:constantin vii porphyrogénète",
+    "fr:title:nicéphore ii phocas",
+    "fr:title:jean ier tzimiskès",
+    "fr:title:basile ii",
+    "fr:title:siméon ier le grand",
+    "fr:title:bataille de la passe de kleidion",
+    "fr:title:garde varangienne",
+    "fr:title:photios ier de constantinople",
+    "fr:title:cyrille et méthode",
+    "fr:title:christianisation de la rus' de kiev",
+    "fr:title:anna porphyrogénète",
+    "fr:title:zoé porphyrogénète",
+    "fr:title:constantin ix monomaque",
+    "fr:title:michel psellos",
+    "fr:title:séparation des églises d'orient et d'occident",
+    "fr:title:bataille de manzikert",
+    "fr:title:romain iv diogène",
+    "fr:title:maison comnène",
+    "fr:title:alexis ier comnène",
+    "fr:title:anne comnène",
+    "fr:title:jean ii comnène",
+    "fr:title:manuel ier comnène",
+    "fr:title:bataille de myriokephalon",
+    "fr:title:andronic ier comnène",
+    "fr:title:isaac ii ange",
+    "fr:title:quatrième croisade",
+    "fr:title:siège de constantinople (1204)",
+    "fr:title:empire latin de constantinople",
+    "fr:title:empire de nicée",
+    "fr:title:empire de trébizonde",
+    "fr:title:despotat d'épire",
+    "fr:title:maison paléologue",
+    "fr:title:michel viii paléologue",
+    "fr:title:andronic ii paléologue",
+    "fr:title:compagnie catalane",
+    "fr:title:jean vi cantacuzène",
+    "fr:title:manuel ii paléologue",
+    "fr:title:jean viii paléologue",
+    "fr:title:concile de bâle-ferrare-florence-rome",
+    "fr:title:despotat de morée",
+    "fr:title:mistra",
+    "fr:title:constantin xi paléologue",
+    "fr:title:mehmed ii",
+    "fr:title:chute de constantinople",
+    "fr:title:basileus",
+    "fr:title:institutions de l'empire byzantin",
+    "fr:title:logothète",
+    "fr:title:thème (empire byzantin)",
+    "fr:title:tagma",
+    "fr:title:armée byzantine",
+    "fr:title:cataphractaire",
+    "fr:title:strategikon (maurice)",
+    "fr:title:marine byzantine",
+    "fr:title:dromon",
+    "fr:title:feu grégeois",
+    "fr:title:diplomatie byzantine",
+    "fr:title:de administrando imperio",
+    "fr:title:de ceremoniis",
+    "fr:title:livre de l'éparque",
+    "fr:title:économie byzantine",
+    "fr:title:monnaie byzantine",
+    "fr:title:solidus (monnaie)",
+    "fr:title:hyperpérion",
+    "fr:title:soie byzantine",
+    "fr:title:pourpre de tyr",
+    "fr:title:vêtement byzantin",
+    "fr:title:cuisine byzantine",
+    "fr:title:médecine dans l'empire byzantin",
+    "fr:title:romioi",
+    "fr:title:église orthodoxe",
+    "fr:title:patriarcat œcuménique de constantinople",
+    "fr:title:jean chrysostome",
+    "fr:title:romain le mélode",
+    "fr:title:jean damascène",
+    "fr:title:hésychasme",
+    "fr:title:mont athos",
+    "fr:title:monastère du stoudion",
+    "fr:title:météores",
+    "fr:title:art byzantin",
+    "fr:title:icône",
+    "fr:title:iconostase",
+    "fr:title:christ pantocrator",
+    "fr:title:théotokos",
+    "fr:title:mosaïque byzantine",
+    "fr:title:architecture byzantine",
+    "fr:title:sainte-sophie (constantinople)",
+    "fr:title:église sainte-irène (constantinople)",
+    "fr:title:église des saints-apôtres de constantinople",
+    "fr:title:saint-sauveur-in-chora",
+    "fr:title:basilique saint-vital de ravenne",
+    "fr:title:basilique saint-apollinaire-le-neuf",
+    "fr:title:basilique saint-apollinaire de classe",
+    "fr:title:mausolée de galla placidia",
+    "fr:title:basilique saint-dimitri de thessalonique",
+    "fr:title:monastère d'osios loukas",
+    "fr:title:monastère de daphní",
+    "fr:title:monastère sainte-catherine du sinaï",
+    "fr:title:ivoire barberini",
+    "fr:title:psautier de paris (xe siècle)",
+    "fr:title:dioscoride de vienne",
+    "fr:title:musique byzantine",
+    "fr:title:littérature byzantine",
+    "fr:title:grec médiéval",
+    "fr:title:digénis akritas",
+    "fr:title:souda",
+    "fr:title:bibliothèque (photios)",
+    "fr:title:alexiade",
+    "fr:title:gémiste pléthon",
+    "fr:title:manuel chrysoloras",
+    "fr:title:bessarion (cardinal)",
+    "fr:title:apports byzantins à la renaissance italienne",
+    "fr:title:sophie paléologue",
+    "fr:title:troisième rome (moscou)",
+    "fr:title:alphabet cyrillique",
+    "fr:title:aigle à deux têtes",
+    "fr:title:basilique saint-marc de venise",
+    "fr:title:chevaux de saint-marc",
+    "fr:title:architecture néo-byzantine",
+    "fr:title:études byzantines",
+    "fr:title:hieronymus wolf",
+    "fr:title:charles du fresne du cange",
+    "fr:title:histoire de la décadence et de la chute de l'empire romain",
+    "fr:title:charles diehl",
+    "fr:title:georg ostrogorsky",
+    "fr:title:steven runciman"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hagia_Sophia_(228968325).jpeg",
+    "title": "Hagia_Sophia_(228968325).jpeg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Theodosian_Walls_of_Constantinople.jpg",
+    "title": "Theodosian_Walls_of_Constantinople.jpg"
+   }
+  }
+ ]
+}
