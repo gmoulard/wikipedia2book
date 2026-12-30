@@ -17,7 +17,7 @@ title: 图书
 条目文字采用 CC BY-SA 4.0 许可协议（请注明来源并保留相同的许可协议）；每张照片的许可协议见其文件页面。请选择一个主题。
 
 <div class="stats">
-<div markdown="span">**3 本书** 由 MCP 生成</div>
+<div markdown="span">**4 本书** 由 MCP 生成</div>
 <div markdown="span">**92 本书** 来自贡献者</div>
 </div>
 
@@ -25,7 +25,7 @@ title: 图书
 
 <div class="grid">
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>动物</h4></a><p>1 本书</p></div>
-<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>植物与园艺</h4></a><p>1 本书</p></div>
+<div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>植物与园艺</h4></a><p>2 本书</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>海洋与水</h4></a><p>0 本书</p></div>
 <div class="card" style="display:none"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>地球与环境</h4></a><p>0 本书</p></div>
 <div class="card" style="display:none"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>太空</h4></a><p>0 本书</p></div>
