@@ -1,0 +1,1275 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-es-el-kayak",
+   "name": "El kayak",
+   "book_title": "El kayak",
+   "book_subtitle": "Deportes y ocio : Kayak, Piragüismo, Kayak de mar, …",
+   "book_author": "Generado por Wikipedia2Book - MCP",
+   "description": "Un casco ligero y una pala doble: el kayak abre ríos, lagos y mar.",
+   "introduction": "Cómo se han elegido los artículos de este libro\nEste libro se ha compuesto a partir de Wikipedia. Parte de un grupo de artículos principales: Kayak, Piragüismo, Kayak de mar, Piragüismo en aguas tranquilas, Piragüismo en eslalon, Kayak polo, Canoa, Rafting, ….\n\nDespués se recogieron los enlaces de esas páginas. Un enlace se conserva cuando su título contiene una palabra del tema, o cuando el comienzo de su introducción habla de este deporte: así se han encontrado deportistas y lugares. Unas reglas excluyen fechas, países, listas, páginas de identificadores, ediciones anuales y homónimos ajenos al tema.\n\nEn total se reúnen 135 artículos. La selección no es exhaustiva: un deportista o un lugar que esas páginas no citan no figura en ella.\n\nQué contiene cada artículo\nCada artículo es el PDF oficial de Wikipedia, tal como está: el texto, las imágenes, las tablas y las referencias son los de la enciclopedia el día en que genera el libro, por lo que dos copias de fechas distintas pueden diferir.\n\nLas fotos y el poema\nLa primera y la última página llevan dos fotos distintas, tomadas de Wikipedia o de Wikimedia Commons. La conclusión reproduce un poema existente de Wikisource, con la dirección de su fuente. Se ha elegido por su relación con el tema, la nieve, la montaña o el agua, y puede sustituirlo.\n\nLímites que conviene conocer\nEsta selección no se ha revisado artículo por artículo. Puede contener páginas ajenas al tema, páginas repetidas en su contenido, páginas muy breves o listas, y puede omitir otras importantes. Wikipedia la escriben voluntarios: compruebe en las referencias citadas la información que le importe.\n\nReutilizar y completar este libro\nÁbralo en Wikipedia2Book para quitar, añadir o mover artículos y para cambiar el título, los capítulos, las fotos o los textos; después genere su PDF y exporte el archivo JSON para conservarlo. Los textos de los artículos tienen licencia CC BY-SA 4.0: puede compartirlos y modificarlos si cita Wikipedia y mantiene la misma licencia. Cada foto tiene su propia licencia, indicada en la página de su archivo.",
+   "conclusion": "En la montaña\n\nArroyo que, en las alturas\ndonde vida y jugo das\na estas verdes espesuras,\nde peña en peña murmuras\nsin decirme adónde vas:\nde tus aguas cristalinas\nni nombre ni origen sé,\nni, entre cerros y colinas,\npor qué vertiente declinas,\nhasta besarles el pie.\nMas tu linfa que, al pasar\na este bosque presta savia,\nsé que al fin ha de pagar\ntributo al Nalón o al Navia,\ny Navia y Nalón al mar.\nSí; que por sotos umbríos\no por selvas seculares\no por desiertos baldíos,\nlas fuentes van a los ríos,\ny los ríos a los mares.\nPor eso, cuando fluir\nte veo para bajar\ny nunca para subir,\nno sé por donde has de ir,\n¡mas sé dónde has de parar!\n¡Parar!... ¿Pararás acaso\ncuando del mar infecundo,\nque te ha de cortar el paso,\npor oriente o por ocaso\nllegues al seno profundo?\nNo; que con saña cruel,\ntus apacibles corrientes,\nperdidas al fin en él,\naumentarán el tropel\nde las olas inclementes,\ny, si el huracán las toca\ncuando sobre ellas se explaya,\ncorrerán con furia loca\nbramando de roca en roca,\ngimiendo de playa en playa.\nY no han de parar tus males\nen esa dura faena,\nni siempre irán tus raudales\nquebrantando sus cristales,\nya en el cantil, ya en la arena:\nno; que en ligeros vapores\ny en lluvia de ellos caída,\ndarán, por montes y alcores,\na otras fuentes y a otras\nflores nuevo curso y nueva vida.\nPero ¡ay!, tristes o rientes,\n¿cuándo volverás a ver\nen tus formas diferentes\na esas flores y a esas fuentes\nque hoy te prestan gala y ser?\n¡Triste destino que alcanza\ncuanto es y será y ha sido!\n¡Siempre la eterna esperanza!\n¡Siempre la eterna mudanza!\n¡Y siempre el eterno olvido!\n\nSource : Wikisource, https://es.wikisource.org/wiki/En_la_monta%C3%B1a",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kayak",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kayak",
+     "selected": true
+    },
+    {
+     "title": "Piragüismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirag%C3%BCismo",
+     "selected": true
+    },
+    {
+     "title": "Kayak de mar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kayak_de_mar",
+     "selected": true
+    },
+    {
+     "title": "Piragüismo en aguas tranquilas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirag%C3%BCismo_en_aguas_tranquilas",
+     "selected": true
+    },
+    {
+     "title": "Piragüismo en eslalon",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirag%C3%BCismo_en_eslalon",
+     "selected": true
+    },
+    {
+     "title": "Kayak polo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kayak_polo",
+     "selected": true
+    },
+    {
+     "title": "Canoa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Canoa",
+     "selected": true
+    },
+    {
+     "title": "Rafting",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rafting",
+     "selected": true
+    },
+    {
+     "title": "Federación Internacional de Piragüismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Internacional_de_Pirag%C3%BCismo",
+     "selected": true
+    },
+    {
+     "title": "Piragüismo en los Juegos Olímpicos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirag%C3%BCismo_en_los_Juegos_Ol%C3%ADmpicos",
+     "selected": true
+    },
+    {
+     "title": "Descenso del Sella",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Descenso_del_Sella",
+     "selected": true
+    },
+    {
+     "title": "Agneta Andersson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Agneta_Andersson",
+     "selected": true
+    },
+    {
+     "title": "Alberto Plaza Sagredo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alberto_Plaza_Sagredo",
+     "selected": true
+    },
+    {
+     "title": "Alexandr Shaparenko",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Alexandr_Shaparenko",
+     "selected": true
+    },
+    {
+     "title": "Álvaro Fernández Fiuza",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C3%81lvaro_Fern%C3%A1ndez_Fiuza",
+     "selected": true
+    },
+    {
+     "title": "Amaia Osaba",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Amaia_Osaba",
+     "selected": true
+    },
+    {
+     "title": "Andreas Dittmer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Andreas_Dittmer",
+     "selected": true
+    },
+    {
+     "title": "Anke von Seck",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Anke_von_Seck",
+     "selected": true
+    },
+    {
+     "title": "Antonina Seredina",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Antonina_Seredina",
+     "selected": true
+    },
+    {
+     "title": "Antonio Rossi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Antonio_Rossi",
+     "selected": true
+    },
+    {
+     "title": "Arantza Toledo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Arantza_Toledo",
+     "selected": true
+    },
+    {
+     "title": "Asociación Europea de Piragüismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Europea_de_Pirag%C3%BCismo",
+     "selected": true
+    },
+    {
+     "title": "Aurora Figueras Palomeras",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Aurora_Figueras_Palomeras",
+     "selected": true
+    },
+    {
+     "title": "Barco dragón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Barco_drag%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Beatriz Gomes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Beatriz_Gomes",
+     "selected": true
+    },
+    {
+     "title": "Beatriz Manchón Portillo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Beatriz_Manch%C3%B3n_Portillo",
+     "selected": true
+    },
+    {
+     "title": "Bernd Olbricht",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Bernd_Olbricht",
+     "selected": true
+    },
+    {
+     "title": "Birgit Fischer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Birgit_Fischer",
+     "selected": true
+    },
+    {
+     "title": "Botond Storcz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Botond_Storcz",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de kayak-polo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_kayak-polo",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Piragüismo de Estilo Libre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Pirag%C3%BCismo_de_Estilo_Libre",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Piragüismo en Aguas Bravas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Pirag%C3%BCismo_en_Aguas_Bravas",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Piragüismo en Aguas Tranquilas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Pirag%C3%BCismo_en_Aguas_Tranquilas",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Piragüismo en Eslalon",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Pirag%C3%BCismo_en_Eslalon",
+     "selected": true
+    },
+    {
+     "title": "Campeonato Mundial de Piragüismo en Maratón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Pirag%C3%BCismo_en_Marat%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Canal Olímpico de Cataluña",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Canal_Ol%C3%ADmpico_de_Catalu%C3%B1a",
+     "selected": true
+    },
+    {
+     "title": "Canoas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Canoas",
+     "selected": true
+    },
+    {
+     "title": "Cayuco",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Cayuco",
+     "selected": true
+    },
+    {
+     "title": "Christie MacKenzie",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Christie_MacKenzie",
+     "selected": true
+    },
+    {
+     "title": "Danuta Kozák",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Danuta_Koz%C3%A1k",
+     "selected": true
+    },
+    {
+     "title": "Descenso de aguas bravas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Descenso_de_aguas_bravas",
+     "selected": true
+    },
+    {
+     "title": "Descenso de ríos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Descenso_de_r%C3%ADos",
+     "selected": true
+    },
+    {
+     "title": "Eirik Verås Larsen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eirik_Ver%C3%A5s_Larsen",
+     "selected": true
+    },
+    {
+     "title": "Elena Kaliská",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Elena_Kalisk%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Emilio Merchán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Emilio_Merch%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Estadio Olímpico de Canotaje Slalom",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_de_Canotaje_Slalom",
+     "selected": true
+    },
+    {
+     "title": "Eva Barrios Marcos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Eva_Barrios_Marcos",
+     "selected": true
+    },
+    {
+     "title": "Federación Asturiana de Piragüismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Asturiana_de_Pirag%C3%BCismo",
+     "selected": true
+    },
+    {
+     "title": "Federación Española de Piragüismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Espa%C3%B1ola_de_Pirag%C3%BCismo",
+     "selected": true
+    },
+    {
+     "title": "Frank Adisson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Frank_Adisson",
+     "selected": true
+    },
+    {
+     "title": "Freya Hoffmeister",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Freya_Hoffmeister",
+     "selected": true
+    },
+    {
+     "title": "Gabriella Szabó",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gabriella_Szab%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Gert Fredriksson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Gert_Fredriksson",
+     "selected": true
+    },
+    {
+     "title": "Herminio Menéndez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Herminio_Men%C3%A9ndez",
+     "selected": true
+    },
+    {
+     "title": "Ian Ferguson (piragüista)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ian_Ferguson_%28pirag%C3%BCista%29",
+     "selected": true
+    },
+    {
+     "title": "Irati Osa",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Irati_Osa",
+     "selected": true
+    },
+    {
+     "title": "Ivan Patzaichin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ivan_Patzaichin",
+     "selected": true
+    },
+    {
+     "title": "Javier Hernanz",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Javier_Hernanz",
+     "selected": true
+    },
+    {
+     "title": "Jennifer Egan-Simmons",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jennifer_Egan-Simmons",
+     "selected": true
+    },
+    {
+     "title": "Jessica Fox (piragüista)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jessica_Fox_%28pirag%C3%BCista%29",
+     "selected": true
+    },
+    {
+     "title": "Jesús Martínez Villaverde",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jes%C3%BAs_Mart%C3%ADnez_Villaverde",
+     "selected": true
+    },
+    {
+     "title": "Jorge Alonso González",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jorge_Alonso_Gonz%C3%A1lez",
+     "selected": true
+    },
+    {
+     "title": "Jörgen Andersen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/J%C3%B6rgen_Andersen",
+     "selected": true
+    },
+    {
+     "title": "José Julián Becerro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Juli%C3%A1n_Becerro",
+     "selected": true
+    },
+    {
+     "title": "José María Esteban Celorrio",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Esteban_Celorrio",
+     "selected": true
+    },
+    {
+     "title": "José Ramalho",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ramalho",
+     "selected": true
+    },
+    {
+     "title": "José Ramón López Díaz-Flor",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ram%C3%B3n_L%C3%B3pez_D%C3%ADaz-Flor",
+     "selected": true
+    },
+    {
+     "title": "Juan José Román",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Rom%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Julio Martínez (piragüista)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Julio_Mart%C3%ADnez_%28pirag%C3%BCista%29",
+     "selected": true
+    },
+    {
+     "title": "Katalin Kovács",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Katalin_Kov%C3%A1cs",
+     "selected": true
+    },
+    {
+     "title": "Katrin Wagner-Augustin",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Katrin_Wagner-Augustin",
+     "selected": true
+    },
+    {
+     "title": "Kay Bluhm",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kay_Bluhm",
+     "selected": true
+    },
+    {
+     "title": "Kayak-polo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kayak-polo",
+     "selected": true
+    },
+    {
+     "title": "Kayak Surf",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kayak_Surf",
+     "selected": true
+    },
+    {
+     "title": "Kayakismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Kayakismo",
+     "selected": true
+    },
+    {
+     "title": "Knut Holmann",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Knut_Holmann",
+     "selected": true
+    },
+    {
+     "title": "Lisa Carrington",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Lisa_Carrington",
+     "selected": true
+    },
+    {
+     "title": "Liudmila Pinayeva",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Liudmila_Pinayeva",
+     "selected": true
+    },
+    {
+     "title": "Luis Gregorio Ramos Misioné",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Luis_Gregorio_Ramos_Mision%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lukáš Pollert",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Luk%C3%A1%C5%A1_Pollert",
+     "selected": true
+    },
+    {
+     "title": "Mads Pedersen (piragüista)",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mads_Pedersen_%28pirag%C3%BCista%29",
+     "selected": true
+    },
+    {
+     "title": "Maialen Chourraut",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Maialen_Chourraut",
+     "selected": true
+    },
+    {
+     "title": "Manuel Busto Fernández",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Manuel_Busto_Fern%C3%A1ndez",
+     "selected": true
+    },
+    {
+     "title": "Mara Santos",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mara_Santos",
+     "selected": true
+    },
+    {
+     "title": "María del Pilar del Villar",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_del_Pilar_del_Villar",
+     "selected": true
+    },
+    {
+     "title": "María Isabel García",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Isabel_Garc%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "María Pérez Piñeiro",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_P%C3%A9rez_Pi%C3%B1eiro",
+     "selected": true
+    },
+    {
+     "title": "Mark Perrow",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Mark_Perrow",
+     "selected": true
+    },
+    {
+     "title": "Matija Ljubek",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Matija_Ljubek",
+     "selected": true
+    },
+    {
+     "title": "Max Rendschmidt",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Max_Rendschmidt",
+     "selected": true
+    },
+    {
+     "title": "Michal Martikán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Michal_Martik%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Miguel Fernández Castañón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Miguel_Fern%C3%A1ndez_Casta%C3%B1%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Miriam Vega",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Miriam_Vega",
+     "selected": true
+    },
+    {
+     "title": "Naiara Gómez",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Naiara_G%C3%B3mez",
+     "selected": true
+    },
+    {
+     "title": "Natasa Dusev-Janics",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Natasa_Dusev-Janics",
+     "selected": true
+    },
+    {
+     "title": "Oscar Chalupsky",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Oscar_Chalupsky",
+     "selected": true
+    },
+    {
+     "title": "Paddle",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paddle",
+     "selected": true
+    },
+    {
+     "title": "Parque Olímpico de Remo-Piragüismo de Shunyi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Parque_Ol%C3%ADmpico_de_Remo-Pirag%C3%BCismo_de_Shunyi",
+     "selected": true
+    },
+    {
+     "title": "Parque Olímpico del Segre",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Parque_Ol%C3%ADmpico_del_Segre",
+     "selected": true
+    },
+    {
+     "title": "Paul MacDonald",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Paul_MacDonald",
+     "selected": true
+    },
+    {
+     "title": "Pavol Hochschorner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pavol_Hochschorner",
+     "selected": true
+    },
+    {
+     "title": "Pedro Vázquez Llenín",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pedro_V%C3%A1zquez_Llen%C3%ADn",
+     "selected": true
+    },
+    {
+     "title": "Peter Hochschorner",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Peter_Hochschorner",
+     "selected": true
+    },
+    {
+     "title": "Pierpaolo Ferrazzi",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pierpaolo_Ferrazzi",
+     "selected": true
+    },
+    {
+     "title": "Piragua",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Piragua",
+     "selected": true
+    },
+    {
+     "title": "Piragüismo en aguas bravas",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirag%C3%BCismo_en_aguas_bravas",
+     "selected": true
+    },
+    {
+     "title": "Piragüismo en maratón",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Pirag%C3%BCismo_en_marat%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Quentin Urban",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Quentin_Urban",
+     "selected": true
+    },
+    {
+     "title": "Rafael Quevedo Torrientes",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rafael_Quevedo_Torrientes",
+     "selected": true
+    },
+    {
+     "title": "Ramon Andersson",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ramon_Andersson",
+     "selected": true
+    },
+    {
+     "title": "Ramona Portwich",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ramona_Portwich",
+     "selected": true
+    },
+    {
+     "title": "Raquel Carbajo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Raquel_Carbajo",
+     "selected": true
+    },
+    {
+     "title": "Real Federación Española de Piragüismo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Real_Federaci%C3%B3n_Espa%C3%B1ola_de_Pirag%C3%BCismo",
+     "selected": true
+    },
+    {
+     "title": "Río Upano",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/R%C3%ADo_Upano",
+     "selected": true
+    },
+    {
+     "title": "Rita Kőbán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Rita_K%C5%91b%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Roberto Martínez Villaverde",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Roberto_Mart%C3%ADnez_Villaverde",
+     "selected": true
+    },
+    {
+     "title": "Rüdiger Helm",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/R%C3%BCdiger_Helm",
+     "selected": true
+    },
+    {
+     "title": "Santiago Guerrero Arroyo",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Santiago_Guerrero_Arroyo",
+     "selected": true
+    },
+    {
+     "title": "Saúl Craviotto",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sa%C3%BAl_Craviotto",
+     "selected": true
+    },
+    {
+     "title": "Sebastian Brendel",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Sebastian_Brendel",
+     "selected": true
+    },
+    {
+     "title": "Serguei Chujrai",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Serguei_Chujrai",
+     "selected": true
+    },
+    {
+     "title": "Steen Lund Hansen",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Steen_Lund_Hansen",
+     "selected": true
+    },
+    {
+     "title": "Štěpánka Hilgertová",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/%C5%A0t%C4%9Bp%C3%A1nka_Hilgertov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Surf ski",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Surf_ski",
+     "selected": true
+    },
+    {
+     "title": "Tania Álvarez Yates",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tania_%C3%81lvarez_Yates",
+     "selected": true
+    },
+    {
+     "title": "Tania Fernández García",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tania_Fern%C3%A1ndez_Garc%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Tom Liebscher",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tom_Liebscher",
+     "selected": true
+    },
+    {
+     "title": "Tony Estanguet",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Tony_Estanguet",
+     "selected": true
+    },
+    {
+     "title": "Torsten Gutsche",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Torsten_Gutsche",
+     "selected": true
+    },
+    {
+     "title": "Ursula Profanter",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Ursula_Profanter",
+     "selected": true
+    },
+    {
+     "title": "Vladimir Parfenovich",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Vladimir_Parfenovich",
+     "selected": true
+    },
+    {
+     "title": "Walter Bouzán",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Walter_Bouz%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Zoltán Kammerer",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zolt%C3%A1n_Kammerer",
+     "selected": true
+    },
+    {
+     "title": "Zsófia Vörös",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zs%C3%B3fia_V%C3%B6r%C3%B6s",
+     "selected": true
+    },
+    {
+     "title": "Zsolt Gyulay",
+     "language": "es",
+     "site": "wikipedia",
+     "url": "https://es.wikipedia.org/wiki/Zsolt_Gyulay",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Lo esencial",
+     "level": 1,
+     "article_keys": [
+      "es:title:kayak",
+      "es:title:piragüismo",
+      "es:title:kayak de mar",
+      "es:title:piragüismo en aguas tranquilas",
+      "es:title:piragüismo en eslalon",
+      "es:title:kayak polo",
+      "es:title:canoa",
+      "es:title:rafting",
+      "es:title:federación internacional de piragüismo",
+      "es:title:piragüismo en los juegos olímpicos",
+      "es:title:descenso del sella"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Para saber más: A – F",
+     "level": 1,
+     "article_keys": [
+      "es:title:agneta andersson",
+      "es:title:alberto plaza sagredo",
+      "es:title:alexandr shaparenko",
+      "es:title:álvaro fernández fiuza",
+      "es:title:amaia osaba",
+      "es:title:andreas dittmer",
+      "es:title:anke von seck",
+      "es:title:antonina seredina",
+      "es:title:antonio rossi",
+      "es:title:arantza toledo",
+      "es:title:asociación europea de piragüismo",
+      "es:title:aurora figueras palomeras",
+      "es:title:barco dragón",
+      "es:title:beatriz gomes",
+      "es:title:beatriz manchón portillo",
+      "es:title:bernd olbricht",
+      "es:title:birgit fischer",
+      "es:title:botond storcz",
+      "es:title:campeonato mundial de kayak-polo",
+      "es:title:campeonato mundial de piragüismo de estilo libre",
+      "es:title:campeonato mundial de piragüismo en aguas bravas",
+      "es:title:campeonato mundial de piragüismo en aguas tranquilas",
+      "es:title:campeonato mundial de piragüismo en eslalon",
+      "es:title:campeonato mundial de piragüismo en maratón",
+      "es:title:canal olímpico de cataluña",
+      "es:title:canoas",
+      "es:title:cayuco",
+      "es:title:christie mackenzie",
+      "es:title:danuta kozák",
+      "es:title:descenso de aguas bravas",
+      "es:title:descenso de ríos",
+      "es:title:eirik verås larsen",
+      "es:title:elena kaliská",
+      "es:title:emilio merchán",
+      "es:title:estadio olímpico de canotaje slalom",
+      "es:title:eva barrios marcos",
+      "es:title:federación asturiana de piragüismo",
+      "es:title:federación española de piragüismo",
+      "es:title:frank adisson",
+      "es:title:freya hoffmeister"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Para saber más: G – M",
+     "level": 1,
+     "article_keys": [
+      "es:title:gabriella szabó",
+      "es:title:gert fredriksson",
+      "es:title:herminio menéndez",
+      "es:title:ian ferguson (piragüista)",
+      "es:title:irati osa",
+      "es:title:ivan patzaichin",
+      "es:title:javier hernanz",
+      "es:title:jennifer egan-simmons",
+      "es:title:jessica fox (piragüista)",
+      "es:title:jesús martínez villaverde",
+      "es:title:jorge alonso gonzález",
+      "es:title:jörgen andersen",
+      "es:title:josé julián becerro",
+      "es:title:josé maría esteban celorrio",
+      "es:title:josé ramalho",
+      "es:title:josé ramón lópez díaz-flor",
+      "es:title:juan josé román",
+      "es:title:julio martínez (piragüista)",
+      "es:title:katalin kovács",
+      "es:title:katrin wagner-augustin",
+      "es:title:kay bluhm",
+      "es:title:kayak-polo",
+      "es:title:kayak surf",
+      "es:title:kayakismo",
+      "es:title:knut holmann",
+      "es:title:lisa carrington",
+      "es:title:liudmila pinayeva",
+      "es:title:luis gregorio ramos misioné",
+      "es:title:lukáš pollert",
+      "es:title:mads pedersen (piragüista)",
+      "es:title:maialen chourraut",
+      "es:title:manuel busto fernández",
+      "es:title:mara santos",
+      "es:title:maría del pilar del villar",
+      "es:title:maría isabel garcía",
+      "es:title:maría pérez piñeiro",
+      "es:title:mark perrow",
+      "es:title:matija ljubek",
+      "es:title:max rendschmidt",
+      "es:title:michal martikán",
+      "es:title:miguel fernández castañón",
+      "es:title:miriam vega"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Para saber más: N – Z",
+     "level": 1,
+     "article_keys": [
+      "es:title:naiara gómez",
+      "es:title:natasa dusev-janics",
+      "es:title:oscar chalupsky",
+      "es:title:paddle",
+      "es:title:parque olímpico de remo-piragüismo de shunyi",
+      "es:title:parque olímpico del segre",
+      "es:title:paul macdonald",
+      "es:title:pavol hochschorner",
+      "es:title:pedro vázquez llenín",
+      "es:title:peter hochschorner",
+      "es:title:pierpaolo ferrazzi",
+      "es:title:piragua",
+      "es:title:piragüismo en aguas bravas",
+      "es:title:piragüismo en maratón",
+      "es:title:quentin urban",
+      "es:title:rafael quevedo torrientes",
+      "es:title:ramon andersson",
+      "es:title:ramona portwich",
+      "es:title:raquel carbajo",
+      "es:title:real federación española de piragüismo",
+      "es:title:río upano",
+      "es:title:rita kőbán",
+      "es:title:roberto martínez villaverde",
+      "es:title:rüdiger helm",
+      "es:title:santiago guerrero arroyo",
+      "es:title:saúl craviotto",
+      "es:title:sebastian brendel",
+      "es:title:serguei chujrai",
+      "es:title:steen lund hansen",
+      "es:title:štěpánka hilgertová",
+      "es:title:surf ski",
+      "es:title:tania álvarez yates",
+      "es:title:tania fernández garcía",
+      "es:title:tom liebscher",
+      "es:title:tony estanguet",
+      "es:title:torsten gutsche",
+      "es:title:ursula profanter",
+      "es:title:vladimir parfenovich",
+      "es:title:walter bouzán",
+      "es:title:zoltán kammerer",
+      "es:title:zsófia vörös",
+      "es:title:zsolt gyulay"
+     ]
+    }
+   ],
+   "article_order": [
+    "es:title:kayak",
+    "es:title:piragüismo",
+    "es:title:kayak de mar",
+    "es:title:piragüismo en aguas tranquilas",
+    "es:title:piragüismo en eslalon",
+    "es:title:kayak polo",
+    "es:title:canoa",
+    "es:title:rafting",
+    "es:title:federación internacional de piragüismo",
+    "es:title:piragüismo en los juegos olímpicos",
+    "es:title:descenso del sella",
+    "es:title:agneta andersson",
+    "es:title:alberto plaza sagredo",
+    "es:title:alexandr shaparenko",
+    "es:title:álvaro fernández fiuza",
+    "es:title:amaia osaba",
+    "es:title:andreas dittmer",
+    "es:title:anke von seck",
+    "es:title:antonina seredina",
+    "es:title:antonio rossi",
+    "es:title:arantza toledo",
+    "es:title:asociación europea de piragüismo",
+    "es:title:aurora figueras palomeras",
+    "es:title:barco dragón",
+    "es:title:beatriz gomes",
+    "es:title:beatriz manchón portillo",
+    "es:title:bernd olbricht",
+    "es:title:birgit fischer",
+    "es:title:botond storcz",
+    "es:title:campeonato mundial de kayak-polo",
+    "es:title:campeonato mundial de piragüismo de estilo libre",
+    "es:title:campeonato mundial de piragüismo en aguas bravas",
+    "es:title:campeonato mundial de piragüismo en aguas tranquilas",
+    "es:title:campeonato mundial de piragüismo en eslalon",
+    "es:title:campeonato mundial de piragüismo en maratón",
+    "es:title:canal olímpico de cataluña",
+    "es:title:canoas",
+    "es:title:cayuco",
+    "es:title:christie mackenzie",
+    "es:title:danuta kozák",
+    "es:title:descenso de aguas bravas",
+    "es:title:descenso de ríos",
+    "es:title:eirik verås larsen",
+    "es:title:elena kaliská",
+    "es:title:emilio merchán",
+    "es:title:estadio olímpico de canotaje slalom",
+    "es:title:eva barrios marcos",
+    "es:title:federación asturiana de piragüismo",
+    "es:title:federación española de piragüismo",
+    "es:title:frank adisson",
+    "es:title:freya hoffmeister",
+    "es:title:gabriella szabó",
+    "es:title:gert fredriksson",
+    "es:title:herminio menéndez",
+    "es:title:ian ferguson (piragüista)",
+    "es:title:irati osa",
+    "es:title:ivan patzaichin",
+    "es:title:javier hernanz",
+    "es:title:jennifer egan-simmons",
+    "es:title:jessica fox (piragüista)",
+    "es:title:jesús martínez villaverde",
+    "es:title:jorge alonso gonzález",
+    "es:title:jörgen andersen",
+    "es:title:josé julián becerro",
+    "es:title:josé maría esteban celorrio",
+    "es:title:josé ramalho",
+    "es:title:josé ramón lópez díaz-flor",
+    "es:title:juan josé román",
+    "es:title:julio martínez (piragüista)",
+    "es:title:katalin kovács",
+    "es:title:katrin wagner-augustin",
+    "es:title:kay bluhm",
+    "es:title:kayak-polo",
+    "es:title:kayak surf",
+    "es:title:kayakismo",
+    "es:title:knut holmann",
+    "es:title:lisa carrington",
+    "es:title:liudmila pinayeva",
+    "es:title:luis gregorio ramos misioné",
+    "es:title:lukáš pollert",
+    "es:title:mads pedersen (piragüista)",
+    "es:title:maialen chourraut",
+    "es:title:manuel busto fernández",
+    "es:title:mara santos",
+    "es:title:maría del pilar del villar",
+    "es:title:maría isabel garcía",
+    "es:title:maría pérez piñeiro",
+    "es:title:mark perrow",
+    "es:title:matija ljubek",
+    "es:title:max rendschmidt",
+    "es:title:michal martikán",
+    "es:title:miguel fernández castañón",
+    "es:title:miriam vega",
+    "es:title:naiara gómez",
+    "es:title:natasa dusev-janics",
+    "es:title:oscar chalupsky",
+    "es:title:paddle",
+    "es:title:parque olímpico de remo-piragüismo de shunyi",
+    "es:title:parque olímpico del segre",
+    "es:title:paul macdonald",
+    "es:title:pavol hochschorner",
+    "es:title:pedro vázquez llenín",
+    "es:title:peter hochschorner",
+    "es:title:pierpaolo ferrazzi",
+    "es:title:piragua",
+    "es:title:piragüismo en aguas bravas",
+    "es:title:piragüismo en maratón",
+    "es:title:quentin urban",
+    "es:title:rafael quevedo torrientes",
+    "es:title:ramon andersson",
+    "es:title:ramona portwich",
+    "es:title:raquel carbajo",
+    "es:title:real federación española de piragüismo",
+    "es:title:río upano",
+    "es:title:rita kőbán",
+    "es:title:roberto martínez villaverde",
+    "es:title:rüdiger helm",
+    "es:title:santiago guerrero arroyo",
+    "es:title:saúl craviotto",
+    "es:title:sebastian brendel",
+    "es:title:serguei chujrai",
+    "es:title:steen lund hansen",
+    "es:title:štěpánka hilgertová",
+    "es:title:surf ski",
+    "es:title:tania álvarez yates",
+    "es:title:tania fernández garcía",
+    "es:title:tom liebscher",
+    "es:title:tony estanguet",
+    "es:title:torsten gutsche",
+    "es:title:ursula profanter",
+    "es:title:vladimir parfenovich",
+    "es:title:walter bouzán",
+    "es:title:zoltán kammerer",
+    "es:title:zsófia vörös",
+    "es:title:zsolt gyulay"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sea_Kayak.JPG",
+    "title": "Sea_Kayak.JPG"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kanuslalom.jpg",
+    "title": "Kanuslalom.jpg"
+   }
+  }
+ ]
+}
