@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← 所有主题</a></p>
 
-图书即将推出。
+<!-- contributeurs -->
+## 贡献者的图书
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E6%25BC%25AB%25E7%2595%25AB%25E5%2589%25B5%25E4%25BD%259C"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Wikipe-tan_manga_page1.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>漫畫創作</h4><p class="sub">从点子到成书</p><p class="note">简短的漫画教程：故事点子、角色设计、分镜、构图、线稿与出版。</p><p class="note count">13 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E6%BC%AB%E7%95%AB%E5%89%B5%E4%BD%9C">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E6%25BC%25AB%25E7%2595%25AB%25E5%2589%25B5%25E4%25BD%259C">打开</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

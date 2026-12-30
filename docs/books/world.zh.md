@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← 所有主题</a></p>
 
-图书即将推出。
+<!-- contributeurs -->
+## 贡献者的图书
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F2019%25E5%25B9%25B4%25E9%259B%2586%25E6%2580%259D%25E5%25BB%25A3%25E6%2586%25B6%25E8%25B3%25BD%25E4%25BA%258B%25E7%2589%25B9%25E5%2588%258A"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Downtown_Tainan%282012%29_%28cropped%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>2019年集思廣憶賽事特刊</h4><p class="sub">爱古迹与记忆故事得奖作品</p><p class="note">台湾一项古迹与记忆征文比赛的得奖作品集，写到原台南水道、万金圣母圣殿等地。</p><p class="note count">48 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/2019%E5%B9%B4%E9%9B%86%E6%80%9D%E5%BB%A3%E6%86%B6%E8%B3%BD%E4%BA%8B%E7%89%B9%E5%88%8A">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F2019%25E5%25B9%25B4%25E9%259B%2586%25E6%2580%259D%25E5%25BB%25A3%25E6%2586%25B6%25E8%25B3%25BD%25E4%25BA%258B%25E7%2589%25B9%25E5%2588%258A">打开</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。

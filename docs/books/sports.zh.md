@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← 所有主题</a></p>
 
-图书即将推出。
+<!-- contributeurs -->
+## 贡献者的图书
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2FMinecraft"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/SNES-Controller-in-Hand.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>Minecraft</h4><p class="sub">生存、世界、方块与红石</p><p class="note">游戏 Minecraft 的入门书：界面与操作、维度、方块与物品、红石和命令。</p><p class="note count">27 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/Minecraft">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2FMinecraft">打开</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E6%2597%25A5%25E6%259C%25AC%25E9%25BA%25BB%25E5%25B0%2587"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Mahjong_game.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">维基教科书</span><h4>日本麻將</h4><p class="sub">规则、役种与点数</p><p class="note">从麻将牌和牌型讲起，介绍日本麻将的役种以及与台湾麻将的不同。</p><p class="note count">19 页</p><p class="note"><a href="https://zh.wikibooks.org/wiki/%E6%97%A5%E6%9C%AC%E9%BA%BB%E5%B0%87">原页面与作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fzh.wikibooks.org%2Fwiki%2F%25E6%2597%25A5%25E6%259C%25AC%25E9%25BA%25BB%25E5%25B0%2587">打开</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 照片：维基共享资源和维基百科；作者和许可协议见各文件页面。条目文字：CC BY-SA 4.0。
