@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+# This file is part of Wikipedia2Book
+# <https://github.com/gmoulard/wikipedia2book>.
+# Copyright (c) 2026 Guillaume Moulard.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, version 3.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+import html
+import json
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
+DATA = Path(__file__).with_name("community.json")
+TITLE = "Les livres des contributeurs"
+GENERATED = '<span class="badge gen">Généré (MCP)</span>'
+STYLE = (
+    '<style class="community">.card .badge{align-self:flex-start;margin:.6rem .7rem 0;font-size:.68rem;font-weight:600;'
+    "border-radius:999px;padding:.1rem .6rem}.card .wp{background:#e3ecfb;color:#1d4a94}.card .wb{background:#fdebd3;"
+    "color:#8a4b08}.card .gen{background:#e4f1ec;color:#1f5c50}.feat{background:#f6f3ea;color:#1d2927;border-radius:14px;"
+    "padding:.2rem 1rem}.feat h2{color:#1d2927}.stats{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0}.stats div{"
+    "border:1px solid #d9dfe0;border-radius:12px;padding:.5rem 1rem}.stats strong{display:block;font-size:1.4rem}</style>\n"
+)
+BLOCK = re.compile(r"<!-- contributeurs -->\n.*?<!-- /contributeurs -->\n", re.S)
+
+
+def contributor_books():
+    return json.loads(DATA.read_text(encoding="utf-8"))
+
+
+def card(book):
+    wikibook = "wikibooks.org" in book["url"]
+    badge, site, unit = ("wb", "Wikilivres", "pages") if wikibook else ("wp", "Wikipédia", "articles")
+    app = "https://wikipedia2book.toolforge.org/app?source=" + quote(book["url"], safe="")
+    photo = f"https://fr.wikipedia.org/wiki/Special:FilePath/{book['image']}?width=420"
+    return (
+        f'<div class="card contrib"><a href="{app}"><img src="{photo}" alt="" loading="lazy"></a>'
+        f'<span class="badge {badge}">{site}</span><h4>{html.escape(book["title"])}</h4>'
+        f'<p class="note count">{book["count"]} {unit}</p><p class="note"><a href="{book["url"]}">Page d’origine et auteurs ↗</a></p>'
+        f'<p class="actions"><a class="open" href="{app}">Ouvrir</a></p></div>\n'
+    )
+
+
+def shelf(books):
+    return '<div class="grid contrib">\n' + "".join(map(card, books)) + "</div>\n"
+
+
+def add_style(page):
+    return page if STYLE in page else page.replace("<style>", STYLE + "\n<style>", 1)
+
+
+def theme_page(page, books):
+    page = BLOCK.sub("", page).replace(GENERATED, "")
+    page = re.sub(r'(?m)^(<div class="card">.*?)<h4>', rf"\1{GENERATED}<h4>", page)
+    if books:
+        block = f"<!-- contributeurs -->\n## {TITLE}\n\n{shelf(books)}\n## Livres générés\n<!-- /contributeurs -->\n"
+        page = page.replace('<div class="grid">\n', block + '<div class="grid">\n', 1)
+    return add_style(page)
+
+
+def portal_page(page, books, counts):
+    page = BLOCK.sub("", page)
+    total = re.search(r"\*\*\d+ livres\*\*", page)[0]
+    stats = (
+        f'<div class="stats">\n<div markdown="span">{total} générés</div>\n'
+        f'<div markdown="span">**{len(books)} livres** de contributeurs</div>\n</div>\n'
+    )
+    featured = (
+        f'<!-- contributeurs -->\n<div class="feat">\n<h2>{TITLE}</h2>\n'
+        "<p>Composés à la main par des utilisateurs de Wikipédia et de Wikilivres.</p>\n"
+        f"{shelf(books)}</div>\n\n## Tous les thèmes\n<!-- /contributeurs -->\n"
+    )
+    page = re.sub(r'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ livres\*\* au total\.\n)\n*', lambda found: f"{stats}\n{featured}\n", page, count=1, flags=re.S)
+    for theme, count in counts.items():
+        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+( )', rf"\g<1>{count}\g<2>", page)
+    return add_style(page)
+
+
+def apply(folder=BOOKS):
+    books = contributor_books()
+    portal = folder / "books.fr.md"
+    themes = re.findall(r'<a href="([a-z0-9-]+)\.html">.*?</a><p>\d+ ', portal.read_text(encoding="utf-8"))
+    counts = {}
+    for theme in themes:
+        path = folder / f"{theme}.fr.md"
+        mine = [book for book in books if book["theme"] == theme]
+        page = theme_page(path.read_text(encoding="utf-8"), mine)
+        path.write_text(page, encoding="utf-8")
+        counts[theme] = page.count('<div class="card">') + len(mine)
+    missing = {book["theme"] for book in books} - set(themes)
+    if missing:
+        raise SystemExit(f"thèmes inconnus : {sorted(missing)}")
+    portal.write_text(portal_page(portal.read_text(encoding="utf-8"), books, counts), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    apply()

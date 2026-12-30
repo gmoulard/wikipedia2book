@@ -32,6 +32,9 @@ from hashlib import sha1
 from pathlib import Path
 from urllib.parse import quote, unquote
 
+sys.path.insert(0, str(Path(__file__).parent))
+import community
+
 ROOT = Path(__file__).resolve().parents[2]
 LANGUAGES = ("fr", "en", "es", "it", "de")
 MIN_LENGTH = 1200
@@ -536,6 +539,7 @@ def build(book):
         portal = set_portal_counts(portal, theme, page.count('<div class="card">'), book_total(book.books, language, portal))
         portal_path.write_text(portal, encoding="utf-8")
         print(language, text["slug"], sum(map(len, chapters)), "articles, introduction de", words, "mots")
+    community.apply(book.books)
 
 
 def check(book):

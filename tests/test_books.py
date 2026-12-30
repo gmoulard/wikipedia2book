@@ -115,7 +115,8 @@ class BooksTest(unittest.TestCase):
             self.assertGreater(len(counts), 20)
             for theme, count in counts:
                 page = (ROOT / "docs" / "books" / f"{theme}{suffix}.md").read_text(encoding="utf-8")
-                self.assertEqual(page.count('<div class="card">'), int(count), (language, theme))
+                shown = page.count('<div class="card">') + page.count('<div class="card contrib">')
+                self.assertEqual(shown, int(count), (language, theme))
             self.assertRegex(portal, rf"\*\*{books.book_total(ROOT / 'docs' / 'books', language, portal)} \w+\*\*")
 
     def test_introduction_length_is_enforced(self):

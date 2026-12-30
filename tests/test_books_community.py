@@ -1,0 +1,68 @@
+# This file is part of Wikipedia2Book
+# <https://github.com/gmoulard/wikipedia2book>.
+# Copyright (c) 2026 Guillaume Moulard.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU Affero General Public License as published
+# by the Free Software Foundation, version 3.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU Affero General Public License for more details.
+#
+# You should have received a copy of the GNU Affero General Public License
+# along with this program.  If not, see <https://www.gnu.org/licenses/>.
+import html
+import importlib.util
+import re
+import unittest
+from pathlib import Path
+from urllib.parse import unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("community", ROOT / "scripts" / "books" / "community.py")
+community = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(community)
+FRENCH = ROOT / "docs" / "books"
+
+
+class ContributorBooksTest(unittest.TestCase):
+    def test_portal_and_theme_pages_show_every_contributor_book(self):
+        books = community.contributor_books()
+        portal = (FRENCH / "books.fr.md").read_text(encoding="utf-8")
+        self.assertIn(f"**{len(books)} livres** de contributeurs", portal)
+        for book in books:
+            card = community.card(book)
+            page = (FRENCH / f"{book['theme']}.fr.md").read_text(encoding="utf-8")
+            self.assertIn(card, portal, book["title"])
+            self.assertIn(card, page, book["title"])
+            self.assertLess(page.index(card), page.index('<div class="grid">'), book["title"])
+
+    def test_contributor_cards_only_open_and_credit_the_source_page(self):
+        for book in community.contributor_books():
+            card = community.card(book)
+            links = re.findall(r'href="([^"]*)"', card)
+            self.assertEqual(len(links), 3, book["title"])
+            self.assertEqual(unquote(links[0].split("?source=", 1)[1]), book["url"])
+            self.assertIn(book["url"], links)
+            self.assertIn(f"<h4>{html.escape(book['title'])}</h4>", card)
+            self.assertNotRegex(card, r"yaml|json")
+
+    def test_every_french_card_has_one_badge(self):
+        for path in FRENCH.glob("*.fr.md"):
+            for row in path.read_text(encoding="utf-8").split("\n"):
+                if row.startswith('<div class="card') and '<p class="actions">' in row:
+                    self.assertEqual(row.count('<span class="badge '), 1, path.name)
+
+    def test_pages_are_up_to_date(self):
+        for path in FRENCH.glob("*.fr.md"):
+            if path.name in ("books.fr.md", "prompts.fr.md"):
+                continue
+            page = path.read_text(encoding="utf-8")
+            mine = [book for book in community.contributor_books() if f"{book['theme']}.fr.md" == path.name]
+            self.assertEqual(community.theme_page(page, mine), page, path.name)
+
+
+if __name__ == "__main__":
+    unittest.main()
