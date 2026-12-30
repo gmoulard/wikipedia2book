@@ -34,7 +34,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-24 | Livres : Sexualité et érotisme (adultes) | TODO-30dec26-00:26-562, TODO-30dec26-00:26-316, TODO-30dec26-00:26-21 | aucun | [!] nouveaux livres bloqués |
 | LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] |
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [~] |
-| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [ ] |
+| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [ ] |
 
 ## 0. Suivi et statistiques
@@ -331,19 +331,19 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-06:49-182](item/TODO-30dec26-06h49-182.md)**: Plan de lecture du livre « Le kayak » en anglais, espagnol, italien et allemand, sans doublons (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-850](item/TODO-30dec26-06h49-850.md)**: Plan de lecture et doublons des livres des départements (`docs/books/france/`) et des fleuves (`docs/books/fleuves/`) (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-343](item/TODO-30dec26-06h49-343.md)**: Plan de lecture en chapitres et doublons des livres du thème « Sports et jeux » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-193](item/TODO-30dec26-06h49-193.md)**: Plan de lecture en chapitres et doublons des livres du thème « Histoire » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-504](item/TODO-30dec26-06h49-504.md)**: Plan de lecture en chapitres et doublons des livres du thème « Cuisine et boissons » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-193](item/TODO-30dec26-06h49-193.md)**: Plan de lecture en chapitres et doublons des livres du thème « Histoire » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-504](item/TODO-30dec26-06h49-504.md)**: Plan de lecture en chapitres et doublons des livres du thème « Cuisine et boissons » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-567](item/TODO-30dec26-06h49-567.md)**: Plan de lecture en chapitres et doublons des livres du thème « Mer et eau » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-378](item/TODO-30dec26-06h49-378.md)**: Plan de lecture en chapitres et doublons des livres du thème « Régions de France » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-158](item/TODO-30dec26-06h49-158.md)**: Plan de lecture en chapitres et doublons des livres du thème « Politique et société » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-167](item/TODO-30dec26-06h49-167.md)**: Plan de lecture en chapitres et doublons des livres du thème « Plantes et jardins » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-273](item/TODO-30dec26-06h49-273.md)**: Plan de lecture en chapitres et doublons des livres du thème « Techniques et ingénierie » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-849](item/TODO-30dec26-06h49-849.md)**: Plan de lecture en chapitres et doublons des livres du thème « Transports » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-273](item/TODO-30dec26-06h49-273.md)**: Plan de lecture en chapitres et doublons des livres du thème « Techniques et ingénierie » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-849](item/TODO-30dec26-06h49-849.md)**: Plan de lecture en chapitres et doublons des livres du thème « Transports » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-728](item/TODO-30dec26-06h49-728.md)**: Plan de lecture en chapitres et doublons des livres du thème « Exploration et aventure » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-814](item/TODO-30dec26-06h49-814.md)**: Plan de lecture en chapitres et doublons des livres du thème « Loisirs et collections » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-20](item/TODO-30dec26-06h49-20.md)**: Plan de lecture en chapitres et doublons des livres du thème « Animaux » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-114](item/TODO-30dec26-06h49-114.md)**: Plan de lecture en chapitres et doublons des livres du thème « Monde et peuples » (bibliothèque des livres). Dépend de : aucune.
-- [ ] **[TODO-30dec26-06:49-177](item/TODO-30dec26-06h49-177.md)**: Plan de lecture en chapitres et doublons des livres du thème « Antiquité et mythes » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-114](item/TODO-30dec26-06h49-114.md)**: Plan de lecture en chapitres et doublons des livres du thème « Monde et peuples » (bibliothèque des livres). Dépend de : aucune.
+- [~] **[TODO-30dec26-06:49-177](item/TODO-30dec26-06h49-177.md)**: Plan de lecture en chapitres et doublons des livres du thème « Antiquité et mythes » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-46](item/TODO-30dec26-06h49-46.md)**: Plan de lecture en chapitres et doublons des livres du thème « Arts » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-815](item/TODO-30dec26-06h49-815.md)**: Plan de lecture en chapitres et doublons des livres du thème « Terre et environnement » (bibliothèque des livres). Dépend de : aucune.
 - [ ] **[TODO-30dec26-06:49-68](item/TODO-30dec26-06h49-68.md)**: Plan de lecture en chapitres et doublons des livres du thème « Littérature et langues » (bibliothèque des livres). Dépend de : aucune.
