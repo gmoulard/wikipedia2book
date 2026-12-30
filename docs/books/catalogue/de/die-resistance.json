@@ -1,0 +1,2428 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-de-die-resistance",
+   "name": "Die Résistance",
+   "book_title": "Die Résistance",
+   "book_subtitle": "Netzwerke, Maquis und Menschen",
+   "book_author": "Erstellt von Wikipedia2Book - MCP",
+   "description": "Von 1940 bis 1944 lehnen sich Frauen und Männer gegen die Besatzung auf. London, Combat, Jean Moulin, die Gruppe Manouchian, der Maquis und der deutsche Widerstand.",
+   "introduction": "Wie die Artikel dieses Buches ausgewählt wurden\nDieses Buch erzählt vom Widerstand im besetzten Frankreich von 1940 bis 1944, mit einem Blick auf Deutschland und das übrige Europa. Die Artikel wurden einzeln zu diesem Thema ausgewählt und nicht automatisch aus Links gesammelt: Jeder behandelt eine Bewegung, ein Netzwerk, einen Menschen, eine Zeitung, einen Ort, ein Lager, ein Buch oder einen Film, der mit dem Widerstand verbunden ist.\n\nDas Buch hat acht Kapitel. Das erste beschreibt Niederlage, Vichy und Besatzung. Das zweite führt nach London, zu General de Gaulle und den Agenten in Frankreich. Das dritte stellt die Bewegungen vor, das vierte die Netzwerke, die Fluchtwege und die Rettung von Juden. Das fünfte folgt Jean Moulin und dem Nationalen Widerstandsrat, das sechste dem Maquis und der Befreiung. Das siebte behandelt Verfolgung, Lager und den Widerstand in Deutschland und Europa. Das letzte gilt Schriftstellern, Filmen und der Erinnerung.\n\nWas jeder Artikel enthält\nJeder Artikel ist das offizielle PDF der Wikipedia, unverändert vom Tag, an dem Sie das Buch erzeugen. Zwei Exemplare von verschiedenen Tagen können sich daher unterscheiden. Das Inhaltsverzeichnis führt zur ersten Seite jedes Artikels, und die Seiten sind nummeriert.\n\nFotos und Gedicht\nDas Titelbild zeigt einen amerikanischen Offizier und einen französischen Widerstandskämpfer im Straßenkampf, die letzte Seite das Denkmal auf dem Plateau des Glières. Den Schluss bildet »Die Gedanken sind frei« aus Wikisource, ein altes Volkslied, dessen dritte Strophe vom Kerker spricht.\n\nGrenzen der Auswahl\nDie Auswahl ist nicht vollständig, und die Artikel wurden nicht von Anfang bis Ende gelesen. Die Wikipedia wird von Freiwilligen geschrieben: Prüfen Sie wichtige Angaben anhand der genannten Belege. Erinnerungen von Beteiligten widersprechen sich mitunter.\n\nDas Buch anpassen\nÖffnen Sie es in Wikipedia2Book, um Artikel zu entfernen, hinzuzufügen oder zu verschieben, erzeugen Sie dann Ihr PDF und exportieren Sie die JSON-Datei. Die Texte stehen unter der Lizenz CC BY-SA 4.0; jedes Foto hat eine eigene Lizenz, angegeben auf seiner Dateiseite.",
+   "conclusion": "Die Gedanken sind frei — Volkslied\n\nDie Gedanken sind frei,\nWer kann sie errathen?\nSie fliegen vorbei\nWie nächtliche Schatten.\nKein Mensch kann sie wissen,\nKein Jäger sie schießen.\nEs bleibet dabei:\nDie Gedanken sind frei.\n\nIch denke was ich will\nUnd was mich beglücket,\nDoch alles in der Still\nUnd wie es sich schicket.\nMein Wunsch und Begehren\nKann niemand verwehren.\nEs bleibet dabei:\nDie Gedanken sind frei.\n\nSperrt man mich gleich ein\nIm finsteren Kerker,\nSo sind es doch nur\nVergebliche Werke;\nDenn meine Gedanken\nZerreißen die Schranken\nUnd Mauern entzwei:\nDie Gedanken sind frei.\n\nJetzt will ich auf immer\nDer Liebe entsagen\nUnd will mich nicht mehr\nMit Grillen so plagen.\nMan kann ja im Herzen\nStets lachen und scherzen\nUnd denken dabei:\nDie Gedanken sind frei.\n\nIch liebe den Wein,\nMein Mädchen vor allen,\nDie thut mir allein\nAm besten gefallen.\nIch bin nicht alleine\nBei meinem Glas Weine,\nMein Mädchen dabei:\nDie Gedanken sind frei.\n\nSource : Wikisource, https://de.wikisource.org/wiki/Die_Gedanken_sind_frei",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Résistance",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/R%C3%A9sistance",
+     "selected": true
+    },
+    {
+     "title": "Westfeldzug",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Westfeldzug",
+     "selected": true
+    },
+    {
+     "title": "Philippe Pétain",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Philippe_P%C3%A9tain",
+     "selected": true
+    },
+    {
+     "title": "Waffenstillstand von Compiègne (1940)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Waffenstillstand_von_Compi%C3%A8gne_%281940%29",
+     "selected": true
+    },
+    {
+     "title": "Vichy-Regime",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vichy-Regime",
+     "selected": true
+    },
+    {
+     "title": "Pierre Laval",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_Laval",
+     "selected": true
+    },
+    {
+     "title": "Deutsche Besetzung Frankreichs im Zweiten Weltkrieg",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Deutsche_Besetzung_Frankreichs_im_Zweiten_Weltkrieg",
+     "selected": true
+    },
+    {
+     "title": "Demarkationslinie (Frankreich)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Demarkationslinie_%28Frankreich%29",
+     "selected": true
+    },
+    {
+     "title": "Milice française",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Milice_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Joseph Darnand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Joseph_Darnand",
+     "selected": true
+    },
+    {
+     "title": "Service du travail obligatoire",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Service_du_travail_obligatoire",
+     "selected": true
+    },
+    {
+     "title": "Rafle du Vélodrome d’Hiver",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rafle_du_V%C3%A9lodrome_d%E2%80%99Hiver",
+     "selected": true
+    },
+    {
+     "title": "Unternehmen Anton",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Unternehmen_Anton",
+     "selected": true
+    },
+    {
+     "title": "Selbstversenkung der Vichy-Flotte",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Selbstversenkung_der_Vichy-Flotte",
+     "selected": true
+    },
+    {
+     "title": "Nationale Revolution",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nationale_Revolution",
+     "selected": true
+    },
+    {
+     "title": "Widerstand gegen den Nationalsozialismus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Widerstand_gegen_den_Nationalsozialismus",
+     "selected": true
+    },
+    {
+     "title": "Prozess von Riom",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Prozess_von_Riom",
+     "selected": true
+    },
+    {
+     "title": "Philippe Henriot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Philippe_Henriot",
+     "selected": true
+    },
+    {
+     "title": "René Bousquet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Bousquet",
+     "selected": true
+    },
+    {
+     "title": "Charles de Gaulle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Charles_de_Gaulle",
+     "selected": true
+    },
+    {
+     "title": "Lothringerkreuz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lothringerkreuz",
+     "selected": true
+    },
+    {
+     "title": "Bureau Central de Renseignements et d’Action",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bureau_Central_de_Renseignements_et_d%E2%80%99Action",
+     "selected": true
+    },
+    {
+     "title": "André Dewavrin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andr%C3%A9_Dewavrin",
+     "selected": true
+    },
+    {
+     "title": "Gilbert Renault",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gilbert_Renault",
+     "selected": true
+    },
+    {
+     "title": "Maurice Schumann",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maurice_Schumann",
+     "selected": true
+    },
+    {
+     "title": "Pierre Dac",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_Dac",
+     "selected": true
+    },
+    {
+     "title": "Special Operations Executive",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Special_Operations_Executive",
+     "selected": true
+    },
+    {
+     "title": "Maurice Buckmaster",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maurice_Buckmaster",
+     "selected": true
+    },
+    {
+     "title": "Vera Atkins",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vera_Atkins",
+     "selected": true
+    },
+    {
+     "title": "Colin Gubbins",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Colin_Gubbins",
+     "selected": true
+    },
+    {
+     "title": "Violette Szabó",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Violette_Szab%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Yvonne Rudellat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Yvonne_Rudellat",
+     "selected": true
+    },
+    {
+     "title": "Andrée Borrel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andr%C3%A9e_Borrel",
+     "selected": true
+    },
+    {
+     "title": "Diana Rowden",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Diana_Rowden",
+     "selected": true
+    },
+    {
+     "title": "Vera Leigh",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vera_Leigh",
+     "selected": true
+    },
+    {
+     "title": "Noor Inayat Khan",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Noor_Inayat_Khan",
+     "selected": true
+    },
+    {
+     "title": "Nancy Wake",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nancy_Wake",
+     "selected": true
+    },
+    {
+     "title": "Pearl Witherington",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pearl_Witherington",
+     "selected": true
+    },
+    {
+     "title": "Odette Sansom",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Odette_Sansom",
+     "selected": true
+    },
+    {
+     "title": "Virginia Hall",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Virginia_Hall",
+     "selected": true
+    },
+    {
+     "title": "Office of Strategic Services",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Office_of_Strategic_Services",
+     "selected": true
+    },
+    {
+     "title": "Westland Lysander",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Westland_Lysander",
+     "selected": true
+    },
+    {
+     "title": "Sten Gun",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sten_Gun",
+     "selected": true
+    },
+    {
+     "title": "Operation Jedburgh",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Operation_Jedburgh",
+     "selected": true
+    },
+    {
+     "title": "Philippe Leclerc de Hauteclocque",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+     "selected": true
+    },
+    {
+     "title": "Pierre Kœnig",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_K%C5%93nig",
+     "selected": true
+    },
+    {
+     "title": "Schlacht von Bir Hakeim",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schlacht_von_Bir_Hakeim",
+     "selected": true
+    },
+    {
+     "title": "Normandie-Njemen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Normandie-Njemen",
+     "selected": true
+    },
+    {
+     "title": "Félix Éboué",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/F%C3%A9lix_%C3%89bou%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pierre Brossolette",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_Brossolette",
+     "selected": true
+    },
+    {
+     "title": "Edward Yeo-Thomas",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Edward_Yeo-Thomas",
+     "selected": true
+    },
+    {
+     "title": "René Cassin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Cassin",
+     "selected": true
+    },
+    {
+     "title": "Winston Churchill",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Winston_Churchill",
+     "selected": true
+    },
+    {
+     "title": "Forces françaises libres",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Forces_fran%C3%A7aises_libres",
+     "selected": true
+    },
+    {
+     "title": "Combat (Résistance)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Combat_%28R%C3%A9sistance%29",
+     "selected": true
+    },
+    {
+     "title": "Henri Frenay",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Henri_Frenay",
+     "selected": true
+    },
+    {
+     "title": "Berty Albrecht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Berty_Albrecht",
+     "selected": true
+    },
+    {
+     "title": "Libération Sud",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lib%C3%A9ration_Sud",
+     "selected": true
+    },
+    {
+     "title": "Emmanuel d’Astier de La Vigerie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Emmanuel_d%E2%80%99Astier_de_La_Vigerie",
+     "selected": true
+    },
+    {
+     "title": "Lucie Aubrac",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lucie_Aubrac",
+     "selected": true
+    },
+    {
+     "title": "Raymond Aubrac",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Raymond_Aubrac",
+     "selected": true
+    },
+    {
+     "title": "Libération Nord",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lib%C3%A9ration_Nord",
+     "selected": true
+    },
+    {
+     "title": "Christian Pineau",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Christian_Pineau",
+     "selected": true
+    },
+    {
+     "title": "Franc-Tireur (Widerstandsbewegung)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Franc-Tireur_%28Widerstandsbewegung%29",
+     "selected": true
+    },
+    {
+     "title": "Marc Bloch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marc_Bloch",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Lévy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean-Pierre_L%C3%A9vy",
+     "selected": true
+    },
+    {
+     "title": "Organisation civile et militaire",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Organisation_civile_et_militaire",
+     "selected": true
+    },
+    {
+     "title": "Front national (Résistance)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Front_national_%28R%C3%A9sistance%29",
+     "selected": true
+    },
+    {
+     "title": "Francs-tireurs et partisans",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Francs-tireurs_et_partisans",
+     "selected": true
+    },
+    {
+     "title": "Pierre Villon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_Villon",
+     "selected": true
+    },
+    {
+     "title": "Henri Rol-Tanguy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Henri_Rol-Tanguy",
+     "selected": true
+    },
+    {
+     "title": "Charles Tillon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Charles_Tillon",
+     "selected": true
+    },
+    {
+     "title": "Pierre Georges",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_Georges",
+     "selected": true
+    },
+    {
+     "title": "Danielle Casanova",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Danielle_Casanova",
+     "selected": true
+    },
+    {
+     "title": "Parti communiste français",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Parti_communiste_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Armée secrète",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Arm%C3%A9e_secr%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Charles Delestraint",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Charles_Delestraint",
+     "selected": true
+    },
+    {
+     "title": "Jacques Bingen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacques_Bingen",
+     "selected": true
+    },
+    {
+     "title": "Mouvements unis de la Résistance",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mouvements_unis_de_la_R%C3%A9sistance",
+     "selected": true
+    },
+    {
+     "title": "Éditions de Minuit",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C3%89ditions_de_Minuit",
+     "selected": true
+    },
+    {
+     "title": "Combat (Zeitung)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Combat_%28Zeitung%29",
+     "selected": true
+    },
+    {
+     "title": "Organisation de résistance de l’armée",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Organisation_de_r%C3%A9sistance_de_l%E2%80%99arm%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Frauen in der Résistance",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Frauen_in_der_R%C3%A9sistance",
+     "selected": true
+    },
+    {
+     "title": "Germaine Tillion",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Germaine_Tillion",
+     "selected": true
+    },
+    {
+     "title": "Musée de l’Homme",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mus%C3%A9e_de_l%E2%80%99Homme",
+     "selected": true
+    },
+    {
+     "title": "Widerstandsgruppe Musée de l’Homme",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Widerstandsgruppe_Mus%C3%A9e_de_l%E2%80%99Homme",
+     "selected": true
+    },
+    {
+     "title": "Boris Vildé",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Boris_Vild%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Agnès Humbert",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Agn%C3%A8s_Humbert",
+     "selected": true
+    },
+    {
+     "title": "Jean Cavaillès",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean_Cavaill%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Marie-Madeleine Fourcade",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marie-Madeleine_Fourcade",
+     "selected": true
+    },
+    {
+     "title": "Henri Honoré d’Estienne d’Orves",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Henri_Honor%C3%A9_d%E2%80%99Estienne_d%E2%80%99Orves",
+     "selected": true
+    },
+    {
+     "title": "Confrérie Notre-Dame",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Confr%C3%A9rie_Notre-Dame",
+     "selected": true
+    },
+    {
+     "title": "Rote Kapelle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rote_Kapelle",
+     "selected": true
+    },
+    {
+     "title": "Leopold Trepper",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Leopold_Trepper",
+     "selected": true
+    },
+    {
+     "title": "Suzanne Spaak",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Suzanne_Spaak",
+     "selected": true
+    },
+    {
+     "title": "Geheime Staatspolizei",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Geheime_Staatspolizei",
+     "selected": true
+    },
+    {
+     "title": "Amt Ausland/Abwehr",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Amt_Ausland/Abwehr",
+     "selected": true
+    },
+    {
+     "title": "Sicherheitsdienst des Reichsführers SS",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sicherheitsdienst_des_Reichsf%C3%BChrers_SS",
+     "selected": true
+    },
+    {
+     "title": "Komet (Fluchtnetzwerk)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Komet_%28Fluchtnetzwerk%29",
+     "selected": true
+    },
+    {
+     "title": "Andrée de Jongh",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andr%C3%A9e_de_Jongh",
+     "selected": true
+    },
+    {
+     "title": "Réseau Pat O’Leary",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/R%C3%A9seau_Pat_O%E2%80%99Leary",
+     "selected": true
+    },
+    {
+     "title": "Varian Fry",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Varian_Fry",
+     "selected": true
+    },
+    {
+     "title": "Le Chambon-sur-Lignon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Le_Chambon-sur-Lignon",
+     "selected": true
+    },
+    {
+     "title": "Œuvre de secours aux enfants",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/%C5%92uvre_de_secours_aux_enfants",
+     "selected": true
+    },
+    {
+     "title": "Georges Loinger",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Georges_Loinger",
+     "selected": true
+    },
+    {
+     "title": "Marianne Cohn",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marianne_Cohn",
+     "selected": true
+    },
+    {
+     "title": "Marcel Marceau",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marcel_Marceau",
+     "selected": true
+    },
+    {
+     "title": "Jüdischer Widerstand im besetzten Europa",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/J%C3%BCdischer_Widerstand_im_besetzten_Europa",
+     "selected": true
+    },
+    {
+     "title": "Armée Juive",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Arm%C3%A9e_Juive",
+     "selected": true
+    },
+    {
+     "title": "Cimade",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Cimade",
+     "selected": true
+    },
+    {
+     "title": "Abbé Pierre",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Abb%C3%A9_Pierre",
+     "selected": true
+    },
+    {
+     "title": "Madeleine Barot",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Madeleine_Barot",
+     "selected": true
+    },
+    {
+     "title": "Gerechter unter den Völkern",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gerechter_unter_den_V%C3%B6lkern",
+     "selected": true
+    },
+    {
+     "title": "Rose Valland",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Rose_Valland",
+     "selected": true
+    },
+    {
+     "title": "Jacques Lusseyran",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacques_Lusseyran",
+     "selected": true
+    },
+    {
+     "title": "Suzanne Buisson",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Suzanne_Buisson",
+     "selected": true
+    },
+    {
+     "title": "Operation Biting",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Operation_Biting",
+     "selected": true
+    },
+    {
+     "title": "Jean Moulin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean_Moulin",
+     "selected": true
+    },
+    {
+     "title": "Conseil national de la Résistance",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Conseil_national_de_la_R%C3%A9sistance",
+     "selected": true
+    },
+    {
+     "title": "Georges Bidault",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Georges_Bidault",
+     "selected": true
+    },
+    {
+     "title": "Daniel Cordier",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Daniel_Cordier",
+     "selected": true
+    },
+    {
+     "title": "René Hardy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Hardy",
+     "selected": true
+    },
+    {
+     "title": "Klaus Barbie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Klaus_Barbie",
+     "selected": true
+    },
+    {
+     "title": "Gefängnis Montluc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gef%C3%A4ngnis_Montluc",
+     "selected": true
+    },
+    {
+     "title": "Jean de Lattre de Tassigny",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean_de_Lattre_de_Tassigny",
+     "selected": true
+    },
+    {
+     "title": "Henri Giraud",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Henri_Giraud",
+     "selected": true
+    },
+    {
+     "title": "Operation Torch",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Operation_Torch",
+     "selected": true
+    },
+    {
+     "title": "Französisches Komitee für die Nationale Befreiung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Franz%C3%B6sisches_Komitee_f%C3%BCr_die_Nationale_Befreiung",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Parodi",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alexandre_Parodi",
+     "selected": true
+    },
+    {
+     "title": "Jacques Chaban-Delmas",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacques_Chaban-Delmas",
+     "selected": true
+    },
+    {
+     "title": "Yvon Morandat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Yvon_Morandat",
+     "selected": true
+    },
+    {
+     "title": "Laure Diebold",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Laure_Diebold",
+     "selected": true
+    },
+    {
+     "title": "Antoinette Sasse",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Antoinette_Sasse",
+     "selected": true
+    },
+    {
+     "title": "Assemblée consultative provisoire",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Assembl%C3%A9e_consultative_provisoire",
+     "selected": true
+    },
+    {
+     "title": "Louis Saillant",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Louis_Saillant",
+     "selected": true
+    },
+    {
+     "title": "André Philip",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andr%C3%A9_Philip",
+     "selected": true
+    },
+    {
+     "title": "Pierre Mendès France",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Pierre_Mend%C3%A8s_France",
+     "selected": true
+    },
+    {
+     "title": "Michel Debré",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Michel_Debr%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "François Mitterrand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand",
+     "selected": true
+    },
+    {
+     "title": "Serge Ravanel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Serge_Ravanel",
+     "selected": true
+    },
+    {
+     "title": "Maquis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Maquis",
+     "selected": true
+    },
+    {
+     "title": "Vassieux-en-Vercors",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vassieux-en-Vercors",
+     "selected": true
+    },
+    {
+     "title": "FTP-MOI",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/FTP-MOI",
+     "selected": true
+    },
+    {
+     "title": "Missak Manouchian",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Missak_Manouchian",
+     "selected": true
+    },
+    {
+     "title": "Affiche rouge",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Affiche_rouge",
+     "selected": true
+    },
+    {
+     "title": "Celestino Alfonso",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Celestino_Alfonso",
+     "selected": true
+    },
+    {
+     "title": "Marcel Rayman",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marcel_Rayman",
+     "selected": true
+    },
+    {
+     "title": "Arsène Tchakarian",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ars%C3%A8ne_Tchakarian",
+     "selected": true
+    },
+    {
+     "title": "Thomas Elek",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Thomas_Elek",
+     "selected": true
+    },
+    {
+     "title": "Olga Bancic",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Olga_Bancic",
+     "selected": true
+    },
+    {
+     "title": "Joseph Epstein (Widerstandskämpfer)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Joseph_Epstein_%28Widerstandsk%C3%A4mpfer%29",
+     "selected": true
+    },
+    {
+     "title": "Forces françaises de l’intérieur",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Forces_fran%C3%A7aises_de_l%E2%80%99int%C3%A9rieur",
+     "selected": true
+    },
+    {
+     "title": "Operation Neptune",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Operation_Neptune",
+     "selected": true
+    },
+    {
+     "title": "Massaker von Tulle",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Massaker_von_Tulle",
+     "selected": true
+    },
+    {
+     "title": "Massaker von Oradour",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Massaker_von_Oradour",
+     "selected": true
+    },
+    {
+     "title": "Befreiung von Paris",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Befreiung_von_Paris",
+     "selected": true
+    },
+    {
+     "title": "Madeleine Riffaud",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Madeleine_Riffaud",
+     "selected": true
+    },
+    {
+     "title": "Dietrich von Choltitz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dietrich_von_Choltitz",
+     "selected": true
+    },
+    {
+     "title": "2e division blindée",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/2e_division_blind%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Operation Dragoon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Operation_Dragoon",
+     "selected": true
+    },
+    {
+     "title": "Commission d’Épuration",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Commission_d%E2%80%99%C3%89puration",
+     "selected": true
+    },
+    {
+     "title": "Raoul Nordling",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Raoul_Nordling",
+     "selected": true
+    },
+    {
+     "title": "Guy Môquet",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Guy_M%C3%B4quet",
+     "selected": true
+    },
+    {
+     "title": "Châteaubriant",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ch%C3%A2teaubriant",
+     "selected": true
+    },
+    {
+     "title": "Nacht-und-Nebel-Erlass",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Nacht-und-Nebel-Erlass",
+     "selected": true
+    },
+    {
+     "title": "Gefängnis Fresnes",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gef%C3%A4ngnis_Fresnes",
+     "selected": true
+    },
+    {
+     "title": "KZ Natzweiler-Struthof",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Natzweiler-Struthof",
+     "selected": true
+    },
+    {
+     "title": "KZ Ravensbrück",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Ravensbr%C3%BCck",
+     "selected": true
+    },
+    {
+     "title": "KZ Buchenwald",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Buchenwald",
+     "selected": true
+    },
+    {
+     "title": "KZ Mauthausen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Mauthausen",
+     "selected": true
+    },
+    {
+     "title": "KZ Neuengamme",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Neuengamme",
+     "selected": true
+    },
+    {
+     "title": "Sammellager Drancy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sammellager_Drancy",
+     "selected": true
+    },
+    {
+     "title": "KZ Royallieu",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/KZ_Royallieu",
+     "selected": true
+    },
+    {
+     "title": "Charlotte Delbo",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Charlotte_Delbo",
+     "selected": true
+    },
+    {
+     "title": "Geneviève de Gaulle-Anthonioz",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Genevi%C3%A8ve_de_Gaulle-Anthonioz",
+     "selected": true
+    },
+    {
+     "title": "Marie-Claude Vaillant-Couturier",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Marie-Claude_Vaillant-Couturier",
+     "selected": true
+    },
+    {
+     "title": "Simone Segouin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Simone_Segouin",
+     "selected": true
+    },
+    {
+     "title": "Simone Michel-Lévy",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Simone_Michel-L%C3%A9vy",
+     "selected": true
+    },
+    {
+     "title": "Jacques Decour",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jacques_Decour",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Péri",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gabriel_P%C3%A9ri",
+     "selected": true
+    },
+    {
+     "title": "Volksbefreiungsarmee (Jugoslawien)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Volksbefreiungsarmee_%28Jugoslawien%29",
+     "selected": true
+    },
+    {
+     "title": "Resistenza",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Resistenza",
+     "selected": true
+    },
+    {
+     "title": "Andartis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andartis",
+     "selected": true
+    },
+    {
+     "title": "Polnischer Untergrundstaat",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Polnischer_Untergrundstaat",
+     "selected": true
+    },
+    {
+     "title": "Polnische Heimatarmee",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Polnische_Heimatarmee",
+     "selected": true
+    },
+    {
+     "title": "Jan Karski",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jan_Karski",
+     "selected": true
+    },
+    {
+     "title": "Warschauer Aufstand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Warschauer_Aufstand",
+     "selected": true
+    },
+    {
+     "title": "Aufstand im Warschauer Ghetto",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Aufstand_im_Warschauer_Ghetto",
+     "selected": true
+    },
+    {
+     "title": "Weiße Rose",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fe_Rose",
+     "selected": true
+    },
+    {
+     "title": "Edelweißpiraten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Edelwei%C3%9Fpiraten",
+     "selected": true
+    },
+    {
+     "title": "Sophie Scholl",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sophie_Scholl",
+     "selected": true
+    },
+    {
+     "title": "Hans Scholl",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Hans_Scholl",
+     "selected": true
+    },
+    {
+     "title": "Georg Elser",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Georg_Elser",
+     "selected": true
+    },
+    {
+     "title": "Attentat vom 20. Juli 1944",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Attentat_vom_20._Juli_1944",
+     "selected": true
+    },
+    {
+     "title": "Claus Schenk Graf von Stauffenberg",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Claus_Schenk_Graf_von_Stauffenberg",
+     "selected": true
+    },
+    {
+     "title": "Kreisauer Kreis",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kreisauer_Kreis",
+     "selected": true
+    },
+    {
+     "title": "Dänischer Widerstand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/D%C3%A4nischer_Widerstand",
+     "selected": true
+    },
+    {
+     "title": "Niederländischer Widerstand 1940–1945",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Niederl%C3%A4ndischer_Widerstand_1940%E2%80%931945",
+     "selected": true
+    },
+    {
+     "title": "Norwegische Schwerwasser-Sabotage",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Norwegische_Schwerwasser-Sabotage",
+     "selected": true
+    },
+    {
+     "title": "Sowjetische Partisanen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Sowjetische_Partisanen",
+     "selected": true
+    },
+    {
+     "title": "Harro Schulze-Boysen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Harro_Schulze-Boysen",
+     "selected": true
+    },
+    {
+     "title": "Mildred Harnack-Fish",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Mildred_Harnack-Fish",
+     "selected": true
+    },
+    {
+     "title": "Dietrich Bonhoeffer",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dietrich_Bonhoeffer",
+     "selected": true
+    },
+    {
+     "title": "Helmuth James Graf von Moltke",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Helmuth_James_Graf_von_Moltke",
+     "selected": true
+    },
+    {
+     "title": "Julius Leber",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Julius_Leber",
+     "selected": true
+    },
+    {
+     "title": "Bekennende Kirche",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Bekennende_Kirche",
+     "selected": true
+    },
+    {
+     "title": "Clemens August Graf von Galen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Clemens_August_Graf_von_Galen",
+     "selected": true
+    },
+    {
+     "title": "Alexander Schmorell",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Alexander_Schmorell",
+     "selected": true
+    },
+    {
+     "title": "Christoph Probst",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Christoph_Probst",
+     "selected": true
+    },
+    {
+     "title": "Willi Graf",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Willi_Graf",
+     "selected": true
+    },
+    {
+     "title": "Kurt Huber",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Kurt_Huber",
+     "selected": true
+    },
+    {
+     "title": "Otto Kühne",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Otto_K%C3%BChne",
+     "selected": true
+    },
+    {
+     "title": "Komitee Freies Deutschland für den Westen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Komitee_Freies_Deutschland_f%C3%BCr_den_Westen",
+     "selected": true
+    },
+    {
+     "title": "Gerhard Leo",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gerhard_Leo",
+     "selected": true
+    },
+    {
+     "title": "Peter Gingold",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Peter_Gingold",
+     "selected": true
+    },
+    {
+     "title": "Dora Schaul",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Dora_Schaul",
+     "selected": true
+    },
+    {
+     "title": "Ordre de la Libération",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ordre_de_la_Lib%C3%A9ration",
+     "selected": true
+    },
+    {
+     "title": "Compagnon de la Libération",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Compagnon_de_la_Lib%C3%A9ration",
+     "selected": true
+    },
+    {
+     "title": "Médaille de la Résistance",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/M%C3%A9daille_de_la_R%C3%A9sistance",
+     "selected": true
+    },
+    {
+     "title": "Panthéon (Paris)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Panth%C3%A9on_%28Paris%29",
+     "selected": true
+    },
+    {
+     "title": "André Malraux",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Andr%C3%A9_Malraux",
+     "selected": true
+    },
+    {
+     "title": "René Char",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Char",
+     "selected": true
+    },
+    {
+     "title": "Louis Aragon",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Louis_Aragon",
+     "selected": true
+    },
+    {
+     "title": "Paul Éluard",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Paul_%C3%89luard",
+     "selected": true
+    },
+    {
+     "title": "Robert Desnos",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Robert_Desnos",
+     "selected": true
+    },
+    {
+     "title": "Vercors (Schriftsteller)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Vercors_%28Schriftsteller%29",
+     "selected": true
+    },
+    {
+     "title": "Das Schweigen des Meeres",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Das_Schweigen_des_Meeres",
+     "selected": true
+    },
+    {
+     "title": "Albert Camus",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Albert_Camus",
+     "selected": true
+    },
+    {
+     "title": "Joseph Kessel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Joseph_Kessel",
+     "selected": true
+    },
+    {
+     "title": "Chant des Partisans",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Chant_des_Partisans",
+     "selected": true
+    },
+    {
+     "title": "Anna Marly",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Anna_Marly",
+     "selected": true
+    },
+    {
+     "title": "Armee im Schatten",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Armee_im_Schatten",
+     "selected": true
+    },
+    {
+     "title": "Un Village Français – Überleben unter deutscher Besatzung",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Un_Village_Fran%C3%A7ais_%E2%80%93_%C3%9Cberleben_unter_deutscher_Besatzung",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Melville",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean-Pierre_Melville",
+     "selected": true
+    },
+    {
+     "title": "Francis Poulenc",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Francis_Poulenc",
+     "selected": true
+    },
+    {
+     "title": "Jean Prévost (Schriftsteller)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jean_Pr%C3%A9vost_%28Schriftsteller%29",
+     "selected": true
+    },
+    {
+     "title": "Romain Gary",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Romain_Gary",
+     "selected": true
+    },
+    {
+     "title": "Samuel Beckett",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Samuel_Beckett",
+     "selected": true
+    },
+    {
+     "title": "Josephine Baker",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Josephine_Baker",
+     "selected": true
+    },
+    {
+     "title": "Antoine de Saint-Exupéry",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+     "selected": true
+    },
+    {
+     "title": "Irène Joliot-Curie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie",
+     "selected": true
+    },
+    {
+     "title": "Frédéric Joliot-Curie",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Joliot-Curie",
+     "selected": true
+    },
+    {
+     "title": "Schienenschlacht",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Schienenschlacht",
+     "selected": true
+    },
+    {
+     "title": "Der Zug (1964)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Der_Zug_%281964%29",
+     "selected": true
+    },
+    {
+     "title": "Brennt Paris?",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Brennt_Paris%3F",
+     "selected": true
+    },
+    {
+     "title": "Ein zum Tode Verurteilter ist entflohen",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Ein_zum_Tode_Verurteilter_ist_entflohen",
+     "selected": true
+    },
+    {
+     "title": "Lacombe, Lucien",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lacombe%2C_Lucien",
+     "selected": true
+    },
+    {
+     "title": "Das Haus nebenan – Chronik einer französischen Stadt im Kriege",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Das_Haus_nebenan_%E2%80%93_Chronik_einer_franz%C3%B6sischen_Stadt_im_Kriege",
+     "selected": true
+    },
+    {
+     "title": "Eva und der Priester",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eva_und_der_Priester",
+     "selected": true
+    },
+    {
+     "title": "Lucie Aubrac (Film)",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Lucie_Aubrac_%28Film%29",
+     "selected": true
+    },
+    {
+     "title": "Tage des Ruhms",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Tage_des_Ruhms",
+     "selected": true
+    },
+    {
+     "title": "Eine Frauensache",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Eine_Frauensache",
+     "selected": true
+    },
+    {
+     "title": "Mémorial de la France combattante",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/M%C3%A9morial_de_la_France_combattante",
+     "selected": true
+    },
+    {
+     "title": "Stéphane Hessel",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/St%C3%A9phane_Hessel",
+     "selected": true
+    },
+    {
+     "title": "Empört Euch!",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Emp%C3%B6rt_Euch%21",
+     "selected": true
+    },
+    {
+     "title": "Edgar Morin",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Edgar_Morin",
+     "selected": true
+    },
+    {
+     "title": "Jorge Semprún",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Jorge_Sempr%C3%BAn",
+     "selected": true
+    },
+    {
+     "title": "Robert Paxton",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Robert_Paxton",
+     "selected": true
+    },
+    {
+     "title": "Gedenkstätte Deutscher Widerstand",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Gedenkst%C3%A4tte_Deutscher_Widerstand",
+     "selected": true
+    },
+    {
+     "title": "Die Gedanken sind frei",
+     "language": "de",
+     "site": "wikipedia",
+     "url": "https://de.wikipedia.org/wiki/Die_Gedanken_sind_frei",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Niederlage und Besatzung",
+     "level": 1,
+     "article_keys": [
+      "de:title:résistance",
+      "de:title:westfeldzug",
+      "de:title:philippe pétain",
+      "de:title:waffenstillstand von compiègne (1940)",
+      "de:title:vichy-regime",
+      "de:title:pierre laval",
+      "de:title:deutsche besetzung frankreichs im zweiten weltkrieg",
+      "de:title:demarkationslinie (frankreich)",
+      "de:title:milice française",
+      "de:title:joseph darnand",
+      "de:title:service du travail obligatoire",
+      "de:title:rafle du vélodrome d’hiver",
+      "de:title:unternehmen anton",
+      "de:title:selbstversenkung der vichy-flotte",
+      "de:title:nationale revolution",
+      "de:title:widerstand gegen den nationalsozialismus",
+      "de:title:prozess von riom",
+      "de:title:philippe henriot",
+      "de:title:rené bousquet"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "London und das Freie Frankreich",
+     "level": 1,
+     "article_keys": [
+      "de:title:charles de gaulle",
+      "de:title:lothringerkreuz",
+      "de:title:bureau central de renseignements et d’action",
+      "de:title:andré dewavrin",
+      "de:title:gilbert renault",
+      "de:title:maurice schumann",
+      "de:title:pierre dac",
+      "de:title:special operations executive",
+      "de:title:maurice buckmaster",
+      "de:title:vera atkins",
+      "de:title:colin gubbins",
+      "de:title:violette szabó",
+      "de:title:yvonne rudellat",
+      "de:title:andrée borrel",
+      "de:title:diana rowden",
+      "de:title:vera leigh",
+      "de:title:noor inayat khan",
+      "de:title:nancy wake",
+      "de:title:pearl witherington",
+      "de:title:odette sansom",
+      "de:title:virginia hall",
+      "de:title:office of strategic services",
+      "de:title:westland lysander",
+      "de:title:sten gun",
+      "de:title:operation jedburgh",
+      "de:title:philippe leclerc de hauteclocque",
+      "de:title:pierre kœnig",
+      "de:title:schlacht von bir hakeim",
+      "de:title:normandie-njemen",
+      "de:title:félix éboué",
+      "de:title:pierre brossolette",
+      "de:title:edward yeo-thomas",
+      "de:title:rené cassin",
+      "de:title:winston churchill",
+      "de:title:forces françaises libres"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Bewegungen und Untergrundpresse",
+     "level": 1,
+     "article_keys": [
+      "de:title:combat (résistance)",
+      "de:title:henri frenay",
+      "de:title:berty albrecht",
+      "de:title:libération sud",
+      "de:title:emmanuel d’astier de la vigerie",
+      "de:title:lucie aubrac",
+      "de:title:raymond aubrac",
+      "de:title:libération nord",
+      "de:title:christian pineau",
+      "de:title:franc-tireur (widerstandsbewegung)",
+      "de:title:marc bloch",
+      "de:title:jean-pierre lévy",
+      "de:title:organisation civile et militaire",
+      "de:title:front national (résistance)",
+      "de:title:francs-tireurs et partisans",
+      "de:title:pierre villon",
+      "de:title:henri rol-tanguy",
+      "de:title:charles tillon",
+      "de:title:pierre georges",
+      "de:title:danielle casanova",
+      "de:title:parti communiste français",
+      "de:title:armée secrète",
+      "de:title:charles delestraint",
+      "de:title:jacques bingen",
+      "de:title:mouvements unis de la résistance",
+      "de:title:éditions de minuit",
+      "de:title:combat (zeitung)",
+      "de:title:organisation de résistance de l’armée",
+      "de:title:frauen in der résistance",
+      "de:title:germaine tillion",
+      "de:title:musée de l’homme",
+      "de:title:widerstandsgruppe musée de l’homme",
+      "de:title:boris vildé",
+      "de:title:agnès humbert",
+      "de:title:jean cavaillès"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Netzwerke, Fluchtwege und Rettung",
+     "level": 1,
+     "article_keys": [
+      "de:title:marie-madeleine fourcade",
+      "de:title:henri honoré d’estienne d’orves",
+      "de:title:confrérie notre-dame",
+      "de:title:rote kapelle",
+      "de:title:leopold trepper",
+      "de:title:suzanne spaak",
+      "de:title:geheime staatspolizei",
+      "de:title:amt ausland/abwehr",
+      "de:title:sicherheitsdienst des reichsführers ss",
+      "de:title:komet (fluchtnetzwerk)",
+      "de:title:andrée de jongh",
+      "de:title:réseau pat o’leary",
+      "de:title:varian fry",
+      "de:title:le chambon-sur-lignon",
+      "de:title:œuvre de secours aux enfants",
+      "de:title:georges loinger",
+      "de:title:marianne cohn",
+      "de:title:marcel marceau",
+      "de:title:jüdischer widerstand im besetzten europa",
+      "de:title:armée juive",
+      "de:title:cimade",
+      "de:title:abbé pierre",
+      "de:title:madeleine barot",
+      "de:title:gerechter unter den völkern",
+      "de:title:rose valland",
+      "de:title:jacques lusseyran",
+      "de:title:suzanne buisson",
+      "de:title:operation biting"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Jean Moulin und die Einigung",
+     "level": 1,
+     "article_keys": [
+      "de:title:jean moulin",
+      "de:title:conseil national de la résistance",
+      "de:title:georges bidault",
+      "de:title:daniel cordier",
+      "de:title:rené hardy",
+      "de:title:klaus barbie",
+      "de:title:gefängnis montluc",
+      "de:title:jean de lattre de tassigny",
+      "de:title:henri giraud",
+      "de:title:operation torch",
+      "de:title:französisches komitee für die nationale befreiung",
+      "de:title:alexandre parodi",
+      "de:title:jacques chaban-delmas",
+      "de:title:yvon morandat",
+      "de:title:laure diebold",
+      "de:title:antoinette sasse",
+      "de:title:assemblée consultative provisoire",
+      "de:title:louis saillant",
+      "de:title:andré philip",
+      "de:title:pierre mendès france",
+      "de:title:michel debré",
+      "de:title:françois mitterrand",
+      "de:title:serge ravanel"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Maquis und Befreiung",
+     "level": 1,
+     "article_keys": [
+      "de:title:maquis",
+      "de:title:vassieux-en-vercors",
+      "de:title:ftp-moi",
+      "de:title:missak manouchian",
+      "de:title:affiche rouge",
+      "de:title:celestino alfonso",
+      "de:title:marcel rayman",
+      "de:title:arsène tchakarian",
+      "de:title:thomas elek",
+      "de:title:olga bancic",
+      "de:title:joseph epstein (widerstandskämpfer)",
+      "de:title:forces françaises de l’intérieur",
+      "de:title:operation neptune",
+      "de:title:massaker von tulle",
+      "de:title:massaker von oradour",
+      "de:title:befreiung von paris",
+      "de:title:madeleine riffaud",
+      "de:title:dietrich von choltitz",
+      "de:title:2e division blindée",
+      "de:title:operation dragoon",
+      "de:title:commission d’épuration",
+      "de:title:raoul nordling"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Verfolgung und Widerstand in Europa",
+     "level": 1,
+     "article_keys": [
+      "de:title:guy môquet",
+      "de:title:châteaubriant",
+      "de:title:nacht-und-nebel-erlass",
+      "de:title:gefängnis fresnes",
+      "de:title:kz natzweiler-struthof",
+      "de:title:kz ravensbrück",
+      "de:title:kz buchenwald",
+      "de:title:kz mauthausen",
+      "de:title:kz neuengamme",
+      "de:title:sammellager drancy",
+      "de:title:kz royallieu",
+      "de:title:charlotte delbo",
+      "de:title:geneviève de gaulle-anthonioz",
+      "de:title:marie-claude vaillant-couturier",
+      "de:title:simone segouin",
+      "de:title:simone michel-lévy",
+      "de:title:jacques decour",
+      "de:title:gabriel péri",
+      "de:title:volksbefreiungsarmee (jugoslawien)",
+      "de:title:resistenza",
+      "de:title:andartis",
+      "de:title:polnischer untergrundstaat",
+      "de:title:polnische heimatarmee",
+      "de:title:jan karski",
+      "de:title:warschauer aufstand",
+      "de:title:aufstand im warschauer ghetto",
+      "de:title:weiße rose",
+      "de:title:edelweißpiraten",
+      "de:title:sophie scholl",
+      "de:title:hans scholl",
+      "de:title:georg elser",
+      "de:title:attentat vom 20. juli 1944",
+      "de:title:claus schenk graf von stauffenberg",
+      "de:title:kreisauer kreis",
+      "de:title:dänischer widerstand",
+      "de:title:niederländischer widerstand 1940–1945",
+      "de:title:norwegische schwerwasser-sabotage",
+      "de:title:sowjetische partisanen",
+      "de:title:harro schulze-boysen",
+      "de:title:mildred harnack-fish",
+      "de:title:dietrich bonhoeffer",
+      "de:title:helmuth james graf von moltke",
+      "de:title:julius leber",
+      "de:title:bekennende kirche",
+      "de:title:clemens august graf von galen",
+      "de:title:alexander schmorell",
+      "de:title:christoph probst",
+      "de:title:willi graf",
+      "de:title:kurt huber",
+      "de:title:otto kühne",
+      "de:title:komitee freies deutschland für den westen",
+      "de:title:gerhard leo",
+      "de:title:peter gingold",
+      "de:title:dora schaul"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Schreiben, filmen, erinnern",
+     "level": 1,
+     "article_keys": [
+      "de:title:ordre de la libération",
+      "de:title:compagnon de la libération",
+      "de:title:médaille de la résistance",
+      "de:title:panthéon (paris)",
+      "de:title:andré malraux",
+      "de:title:rené char",
+      "de:title:louis aragon",
+      "de:title:paul éluard",
+      "de:title:robert desnos",
+      "de:title:vercors (schriftsteller)",
+      "de:title:das schweigen des meeres",
+      "de:title:albert camus",
+      "de:title:joseph kessel",
+      "de:title:chant des partisans",
+      "de:title:anna marly",
+      "de:title:armee im schatten",
+      "de:title:un village français – überleben unter deutscher besatzung",
+      "de:title:jean-pierre melville",
+      "de:title:francis poulenc",
+      "de:title:jean prévost (schriftsteller)",
+      "de:title:romain gary",
+      "de:title:samuel beckett",
+      "de:title:josephine baker",
+      "de:title:antoine de saint-exupéry",
+      "de:title:irène joliot-curie",
+      "de:title:frédéric joliot-curie",
+      "de:title:schienenschlacht",
+      "de:title:der zug (1964)",
+      "de:title:brennt paris?",
+      "de:title:ein zum tode verurteilter ist entflohen",
+      "de:title:lacombe, lucien",
+      "de:title:das haus nebenan – chronik einer französischen stadt im kriege",
+      "de:title:eva und der priester",
+      "de:title:lucie aubrac (film)",
+      "de:title:tage des ruhms",
+      "de:title:eine frauensache",
+      "de:title:mémorial de la france combattante",
+      "de:title:stéphane hessel",
+      "de:title:empört euch!",
+      "de:title:edgar morin",
+      "de:title:jorge semprún",
+      "de:title:robert paxton",
+      "de:title:gedenkstätte deutscher widerstand",
+      "de:title:die gedanken sind frei"
+     ]
+    }
+   ],
+   "article_order": [
+    "de:title:résistance",
+    "de:title:westfeldzug",
+    "de:title:philippe pétain",
+    "de:title:waffenstillstand von compiègne (1940)",
+    "de:title:vichy-regime",
+    "de:title:pierre laval",
+    "de:title:deutsche besetzung frankreichs im zweiten weltkrieg",
+    "de:title:demarkationslinie (frankreich)",
+    "de:title:milice française",
+    "de:title:joseph darnand",
+    "de:title:service du travail obligatoire",
+    "de:title:rafle du vélodrome d’hiver",
+    "de:title:unternehmen anton",
+    "de:title:selbstversenkung der vichy-flotte",
+    "de:title:nationale revolution",
+    "de:title:widerstand gegen den nationalsozialismus",
+    "de:title:prozess von riom",
+    "de:title:philippe henriot",
+    "de:title:rené bousquet",
+    "de:title:charles de gaulle",
+    "de:title:lothringerkreuz",
+    "de:title:bureau central de renseignements et d’action",
+    "de:title:andré dewavrin",
+    "de:title:gilbert renault",
+    "de:title:maurice schumann",
+    "de:title:pierre dac",
+    "de:title:special operations executive",
+    "de:title:maurice buckmaster",
+    "de:title:vera atkins",
+    "de:title:colin gubbins",
+    "de:title:violette szabó",
+    "de:title:yvonne rudellat",
+    "de:title:andrée borrel",
+    "de:title:diana rowden",
+    "de:title:vera leigh",
+    "de:title:noor inayat khan",
+    "de:title:nancy wake",
+    "de:title:pearl witherington",
+    "de:title:odette sansom",
+    "de:title:virginia hall",
+    "de:title:office of strategic services",
+    "de:title:westland lysander",
+    "de:title:sten gun",
+    "de:title:operation jedburgh",
+    "de:title:philippe leclerc de hauteclocque",
+    "de:title:pierre kœnig",
+    "de:title:schlacht von bir hakeim",
+    "de:title:normandie-njemen",
+    "de:title:félix éboué",
+    "de:title:pierre brossolette",
+    "de:title:edward yeo-thomas",
+    "de:title:rené cassin",
+    "de:title:winston churchill",
+    "de:title:forces françaises libres",
+    "de:title:combat (résistance)",
+    "de:title:henri frenay",
+    "de:title:berty albrecht",
+    "de:title:libération sud",
+    "de:title:emmanuel d’astier de la vigerie",
+    "de:title:lucie aubrac",
+    "de:title:raymond aubrac",
+    "de:title:libération nord",
+    "de:title:christian pineau",
+    "de:title:franc-tireur (widerstandsbewegung)",
+    "de:title:marc bloch",
+    "de:title:jean-pierre lévy",
+    "de:title:organisation civile et militaire",
+    "de:title:front national (résistance)",
+    "de:title:francs-tireurs et partisans",
+    "de:title:pierre villon",
+    "de:title:henri rol-tanguy",
+    "de:title:charles tillon",
+    "de:title:pierre georges",
+    "de:title:danielle casanova",
+    "de:title:parti communiste français",
+    "de:title:armée secrète",
+    "de:title:charles delestraint",
+    "de:title:jacques bingen",
+    "de:title:mouvements unis de la résistance",
+    "de:title:éditions de minuit",
+    "de:title:combat (zeitung)",
+    "de:title:organisation de résistance de l’armée",
+    "de:title:frauen in der résistance",
+    "de:title:germaine tillion",
+    "de:title:musée de l’homme",
+    "de:title:widerstandsgruppe musée de l’homme",
+    "de:title:boris vildé",
+    "de:title:agnès humbert",
+    "de:title:jean cavaillès",
+    "de:title:marie-madeleine fourcade",
+    "de:title:henri honoré d’estienne d’orves",
+    "de:title:confrérie notre-dame",
+    "de:title:rote kapelle",
+    "de:title:leopold trepper",
+    "de:title:suzanne spaak",
+    "de:title:geheime staatspolizei",
+    "de:title:amt ausland/abwehr",
+    "de:title:sicherheitsdienst des reichsführers ss",
+    "de:title:komet (fluchtnetzwerk)",
+    "de:title:andrée de jongh",
+    "de:title:réseau pat o’leary",
+    "de:title:varian fry",
+    "de:title:le chambon-sur-lignon",
+    "de:title:œuvre de secours aux enfants",
+    "de:title:georges loinger",
+    "de:title:marianne cohn",
+    "de:title:marcel marceau",
+    "de:title:jüdischer widerstand im besetzten europa",
+    "de:title:armée juive",
+    "de:title:cimade",
+    "de:title:abbé pierre",
+    "de:title:madeleine barot",
+    "de:title:gerechter unter den völkern",
+    "de:title:rose valland",
+    "de:title:jacques lusseyran",
+    "de:title:suzanne buisson",
+    "de:title:operation biting",
+    "de:title:jean moulin",
+    "de:title:conseil national de la résistance",
+    "de:title:georges bidault",
+    "de:title:daniel cordier",
+    "de:title:rené hardy",
+    "de:title:klaus barbie",
+    "de:title:gefängnis montluc",
+    "de:title:jean de lattre de tassigny",
+    "de:title:henri giraud",
+    "de:title:operation torch",
+    "de:title:französisches komitee für die nationale befreiung",
+    "de:title:alexandre parodi",
+    "de:title:jacques chaban-delmas",
+    "de:title:yvon morandat",
+    "de:title:laure diebold",
+    "de:title:antoinette sasse",
+    "de:title:assemblée consultative provisoire",
+    "de:title:louis saillant",
+    "de:title:andré philip",
+    "de:title:pierre mendès france",
+    "de:title:michel debré",
+    "de:title:françois mitterrand",
+    "de:title:serge ravanel",
+    "de:title:maquis",
+    "de:title:vassieux-en-vercors",
+    "de:title:ftp-moi",
+    "de:title:missak manouchian",
+    "de:title:affiche rouge",
+    "de:title:celestino alfonso",
+    "de:title:marcel rayman",
+    "de:title:arsène tchakarian",
+    "de:title:thomas elek",
+    "de:title:olga bancic",
+    "de:title:joseph epstein (widerstandskämpfer)",
+    "de:title:forces françaises de l’intérieur",
+    "de:title:operation neptune",
+    "de:title:massaker von tulle",
+    "de:title:massaker von oradour",
+    "de:title:befreiung von paris",
+    "de:title:madeleine riffaud",
+    "de:title:dietrich von choltitz",
+    "de:title:2e division blindée",
+    "de:title:operation dragoon",
+    "de:title:commission d’épuration",
+    "de:title:raoul nordling",
+    "de:title:guy môquet",
+    "de:title:châteaubriant",
+    "de:title:nacht-und-nebel-erlass",
+    "de:title:gefängnis fresnes",
+    "de:title:kz natzweiler-struthof",
+    "de:title:kz ravensbrück",
+    "de:title:kz buchenwald",
+    "de:title:kz mauthausen",
+    "de:title:kz neuengamme",
+    "de:title:sammellager drancy",
+    "de:title:kz royallieu",
+    "de:title:charlotte delbo",
+    "de:title:geneviève de gaulle-anthonioz",
+    "de:title:marie-claude vaillant-couturier",
+    "de:title:simone segouin",
+    "de:title:simone michel-lévy",
+    "de:title:jacques decour",
+    "de:title:gabriel péri",
+    "de:title:volksbefreiungsarmee (jugoslawien)",
+    "de:title:resistenza",
+    "de:title:andartis",
+    "de:title:polnischer untergrundstaat",
+    "de:title:polnische heimatarmee",
+    "de:title:jan karski",
+    "de:title:warschauer aufstand",
+    "de:title:aufstand im warschauer ghetto",
+    "de:title:weiße rose",
+    "de:title:edelweißpiraten",
+    "de:title:sophie scholl",
+    "de:title:hans scholl",
+    "de:title:georg elser",
+    "de:title:attentat vom 20. juli 1944",
+    "de:title:claus schenk graf von stauffenberg",
+    "de:title:kreisauer kreis",
+    "de:title:dänischer widerstand",
+    "de:title:niederländischer widerstand 1940–1945",
+    "de:title:norwegische schwerwasser-sabotage",
+    "de:title:sowjetische partisanen",
+    "de:title:harro schulze-boysen",
+    "de:title:mildred harnack-fish",
+    "de:title:dietrich bonhoeffer",
+    "de:title:helmuth james graf von moltke",
+    "de:title:julius leber",
+    "de:title:bekennende kirche",
+    "de:title:clemens august graf von galen",
+    "de:title:alexander schmorell",
+    "de:title:christoph probst",
+    "de:title:willi graf",
+    "de:title:kurt huber",
+    "de:title:otto kühne",
+    "de:title:komitee freies deutschland für den westen",
+    "de:title:gerhard leo",
+    "de:title:peter gingold",
+    "de:title:dora schaul",
+    "de:title:ordre de la libération",
+    "de:title:compagnon de la libération",
+    "de:title:médaille de la résistance",
+    "de:title:panthéon (paris)",
+    "de:title:andré malraux",
+    "de:title:rené char",
+    "de:title:louis aragon",
+    "de:title:paul éluard",
+    "de:title:robert desnos",
+    "de:title:vercors (schriftsteller)",
+    "de:title:das schweigen des meeres",
+    "de:title:albert camus",
+    "de:title:joseph kessel",
+    "de:title:chant des partisans",
+    "de:title:anna marly",
+    "de:title:armee im schatten",
+    "de:title:un village français – überleben unter deutscher besatzung",
+    "de:title:jean-pierre melville",
+    "de:title:francis poulenc",
+    "de:title:jean prévost (schriftsteller)",
+    "de:title:romain gary",
+    "de:title:samuel beckett",
+    "de:title:josephine baker",
+    "de:title:antoine de saint-exupéry",
+    "de:title:irène joliot-curie",
+    "de:title:frédéric joliot-curie",
+    "de:title:schienenschlacht",
+    "de:title:der zug (1964)",
+    "de:title:brennt paris?",
+    "de:title:ein zum tode verurteilter ist entflohen",
+    "de:title:lacombe, lucien",
+    "de:title:das haus nebenan – chronik einer französischen stadt im kriege",
+    "de:title:eva und der priester",
+    "de:title:lucie aubrac (film)",
+    "de:title:tage des ruhms",
+    "de:title:eine frauensache",
+    "de:title:mémorial de la france combattante",
+    "de:title:stéphane hessel",
+    "de:title:empört euch!",
+    "de:title:edgar morin",
+    "de:title:jorge semprún",
+    "de:title:robert paxton",
+    "de:title:gedenkstätte deutscher widerstand",
+    "de:title:die gedanken sind frei"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:American_officer_and_French_partisan_crouch_behind_an_auto_during_a_street_fight_in_a_French_city._-_NARA_-_531322_-_restored_by_Buidhe.jpg",
+    "title": "American_officer_and_French_partisan_crouch_behind_an_auto_during_a_street_fight_in_a_French_city._-_NARA_-_531322_-_restored_by_Buidhe.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Monument_des_Gli%C3%A8res2.jpg",
+    "title": "Monument_des_Glières2.jpg"
+   }
+  }
+ ]
+}

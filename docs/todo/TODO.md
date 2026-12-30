@@ -47,7 +47,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-729](item/TODO-30dec26-00h25-729.md)**: Livre « La Chine impériale » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-859](item/TODO-30dec26-00h25-859.md)**: Livre « Les civilisations précolombiennes » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-462](item/TODO-30dec26-00h25-462.md)**: Livre « La Commune de Paris » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
-- [ ] **[TODO-30dec26-00:25-458](item/TODO-30dec26-00h25-458.md)**: Livre « La Résistance » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-458](item/TODO-30dec26-00h25-458.md)**: Livre « La Résistance » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-511](item/TODO-30dec26-00h25-511.md)**: Livre « La Corse » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-450](item/TODO-30dec26-00h25-450.md)**: Livre « La Normandie » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
 - [ ] **[TODO-30dec26-00:25-337](item/TODO-30dec26-00h25-337.md)**: Livre « L'Alsace » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune.
