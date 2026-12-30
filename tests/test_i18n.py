@@ -97,7 +97,14 @@ class HelpPagesTest(unittest.TestCase):
             with self.subTest(name=name):
                 block = re.search(rf"const {name} = \{{(.*?)\}};", head).group(1)
                 self.assertEqual(sorted(re.findall(r"(\w+): \"", block)), sorted(LANGUAGES))
-        self.assertIn('const translations = { helpSearch: Object.keys(names), mcp: Object.keys(names), FunctionalSpec: ["en", "fr"], TechnicalSpec: ["en", "fr"], books: ["en", "fr", "es", "it", "de"], prompts: ["en", "fr", "es", "it", "de"] };', head)
+        translations = re.search(r"const translations = \{(.*?)\};", head).group(1)
+        self.assertIn('helpSearch: Object.keys(names), mcp: Object.keys(names), FunctionalSpec: ["en", "fr"], TechnicalSpec: ["en", "fr"]', translations)
+        library = I18N_PATH.parents[2] / "docs" / "books"
+        for page in ("books", "prompts"):
+            with self.subTest(page=page):
+                listed = re.findall(r'"(\w+)"', re.search(rf"{page}: \[(.*?)\]", translations).group(1))
+                written = [path.name.split(".")[1] for path in library.glob(f"{page}.*.md")]
+                self.assertEqual(sorted(listed), sorted(["en", *written]))
 
     def test_link_follows_the_interface_language(self):
         html = (I18N_PATH.parent / "index.html").read_text(encoding="utf-8")
