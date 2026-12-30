@@ -90,7 +90,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-86](item/TODO-30dec26-00h25-86.md)**: Livre « Les grands félins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-889](item/TODO-30dec26-00h25-889.md)**: Livre « Les primates » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-16](item/TODO-30dec26-00h25-16.md)**: Livre « Les éléphants » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
-- [~] **[TODO-30dec26-00:25-644](item/TODO-30dec26-00h25-644.md)**: Livre « Les rapaces » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-644](item/TODO-30dec26-00h25-644.md)**: Livre « Les rapaces » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-160](item/TODO-30dec26-00h25-160.md)**: Livre « Les animaux de la ferme » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-841](item/TODO-30dec26-00h25-841.md)**: Livre « Les fourmis et les termites » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-708](item/TODO-30dec26-00h25-708.md)**: Livre « La vie des abysses » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
