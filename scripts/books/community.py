@@ -17,6 +17,7 @@
 
 import html
 import json
+import math
 import re
 from pathlib import Path
 from urllib.parse import quote
@@ -100,6 +101,20 @@ STYLE = (
     "padding:.2rem 1rem}.feat h2{color:#1d2927}.stats{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0}.stats div{"
     "border:1px solid #d9dfe0;border-radius:12px;padding:.5rem 1rem}.stats strong{display:block;font-size:1.4rem}</style>\n"
 )
+DONUT_LANGUAGES = (
+    ("fr", "Français", "#2a78d6"), ("en", "Anglais", "#eb6834"), ("de", "Allemand", "#1baf7a"),
+    ("it", "Italien", "#eda100"), ("es", "Espagnol", "#e87ba4"), ("ja", "Japonais", "#008300"),
+    ("ko", "Coréen", "#4a3aa7"), ("zh", "Chinois", "#e34948"), ("pl", "Polonais", "#8a4b08"), ("tr", "Turc", "#6b7775"),
+)
+DONUT_STYLE = (
+    "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
+    ".donut svg{width:15rem;max-width:100%;height:auto;margin:0 auto}.donut svg text{fill:currentColor;text-anchor:middle}"
+    ".main-content .donut ul{list-style:none;margin:0;padding:0;flex:1 1 16rem;max-width:24rem}"
+    ".main-content .donut ul>li{display:grid;grid-template-columns:.8rem 1fr auto 3rem;gap:0 .6rem;align-items:center;margin:.35rem 0}"
+    ".main-content .donut ul>li::before{content:none}.donut i{width:.8rem;height:.8rem;border-radius:3px}"
+    ".donut b,.donut .part{text-align:right;font-variant-numeric:tabular-nums}.donut small{grid-column:2/-1;opacity:.8}</style>"
+)
+DONUT = re.compile(r'<!-- anneau -->\n.*?<!-- /anneau -->\n|<div class="stats">\n.*?\n</div>\n', re.S)
 BLOCK = re.compile(r"<!-- contributeurs -->\n.*?<!-- /contributeurs -->\n", re.S)
 
 
@@ -178,6 +193,10 @@ def theme_page(page, books, language="fr"):
 
 def portal_page(page, books, counts, language="fr"):
     words = TEXTS[language]
+    for theme, count in counts.items():
+        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ [^<]+', rf"\g<1>{counted(language, 'books', count)}", page)
+    if "<!-- anneau -->" in page:
+        return add_style(page)
     generated = int(re.search(r"\*\*(\d+) [^*]+\*\*", page)[1])
     stats = (
         f'<div class="stats">\n<div markdown="span">**{counted(language, "books", generated)}** {words["stats_generated"]}</div>\n'
@@ -185,9 +204,81 @@ def portal_page(page, books, counts, language="fr"):
     )
     pattern = rf'(?:<div class="stats">\n.*?\n</div>\n|\*\*\d+ [^*]+\*\*{words["total"]}\.\n)\n*'
     page = re.sub(pattern, lambda found: f"{stats}\n", page, count=1, flags=re.S)
-    for theme, count in counts.items():
-        page = re.sub(rf'(<a href="{theme}\.html">.*?</a><p>)\d+ [^<]+', rf"\g<1>{counted(language, 'books', count)}", page)
     return add_style(page)
+
+
+def library_books(folder=BOOKS):
+    seen, found = set(), {}
+    for language, _, _ in DONUT_LANGUAGES:
+        suffix = "" if language == "en" else f".{language}"
+        portal = folder / ("README.md" if language == "en" else f"books{suffix}.md")
+        if not portal.exists():
+            continue
+        links = set()
+        for theme in re.findall(r'href="([a-z0-9-]+)\.html"', portal.read_text(encoding="utf-8")):
+            page = (folder / f"{theme}{suffix}.md").read_text(encoding="utf-8")
+            links.update(re.findall(r'class="open" href="([^"]*)"', page))
+        found[language] = links - seen
+        seen |= links
+    return found
+
+
+def french_number(number):
+    return f"{number:,}".replace(",", "\u202f")
+
+
+def donut(found):
+    total = sum(map(len, found.values()))
+    generated = sum("json=" in link for link in found["fr"])
+    ring = 2 * math.pi * 80
+    slices, rows, start = [], [], 0.0
+    for language, name, colour in sorted(DONUT_LANGUAGES, key=lambda entry: -len(found.get(entry[0], ()))):
+        count = len(found.get(language, ()))
+        if not count:
+            continue
+        length = ring * count / total
+        slices.append(
+            f'<circle r="80" cx="100" cy="100" fill="none" stroke="{colour}" stroke-width="35" '
+            f'stroke-dasharray="{max(length - 1.5, 0.5):.2f} {ring:.2f}" stroke-dashoffset="{-start:.2f}" '
+            f'transform="rotate(-90 100 100)"><title>{name} : {french_number(count)} livres</title></circle>'
+        )
+        detail = (
+            f"<small>dont {french_number(generated)} générés et {french_number(count - generated)} de contributeurs</small>"
+            if language == "fr" else ""
+        )
+        rows.append(
+            f'<li><i style="background:{colour}" aria-hidden="true"></i><span>{name}</span><b>{french_number(count)}</b>'
+            f'<span class="part">{round(100 * count / total)}\u00a0%</span>{detail}</li>'
+        )
+        start += length
+    return "\n".join((
+        "<!-- anneau -->",
+        DONUT_STYLE,
+        '<div class="donut">',
+        f'<svg viewBox="0 0 200 200" role="img" aria-label="{french_number(total)} livres au total, toutes langues ; détail par langue dans la liste">',
+        *slices,
+        f'<text x="100" y="100" font-size="30" font-weight="700">{french_number(total)}</text>',
+        '<text x="100" y="118" font-size="12">livres au total</text>',
+        '<text x="100" y="132" font-size="10">toutes langues</text>',
+        "</svg>",
+        '<ul aria-label="Nombre de livres par langue">',
+        *rows,
+        "</ul>",
+        "</div>",
+        "<!-- /anneau -->",
+    )) + "\n"
+
+
+def update_donut(folder=BOOKS):
+    portal = folder / TEXTS["fr"]["portal"]
+    if not portal.exists():
+        return
+    found = library_books(folder)
+    if not found.get("fr"):
+        return
+    block = donut(found)
+    page = DONUT.sub(lambda match: block, portal.read_text(encoding="utf-8"), count=1)
+    portal.write_text(page, encoding="utf-8")
 
 
 def theme_tiles(folder, portal, suffix):
@@ -232,6 +323,7 @@ def apply(folder=BOOKS, languages=None):
         if (not languages or language in languages) and contributor_books(language):
             apply_language(folder, language)
     hide_empty_tiles(folder, languages)
+    update_donut(folder)
 
 
 if __name__ == "__main__":
