@@ -1,0 +1,2320 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-louis-xiv-et-le-grand-siecle",
+   "name": "Louis XIV et le Grand Siècle",
+   "book_title": "Louis XIV et le Grand Siècle",
+   "book_subtitle": "La cour, les guerres et les arts",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Louis XIV règne plus de soixante-douze ans. Versailles et ses jardins, Colbert, Vauban, Molière, les huguenots chassés et l'Europe en guerre : le Grand Siècle en entier.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente Louis XIV et la France de son temps, de la Fronde à la mort du roi en 1715. Les articles ont été retenus un par un autour de ce sujet, et non par une collecte automatique de liens : chacun porte sur un ministre, un membre de la cour, un bâtiment, une guerre, une querelle religieuse, un écrivain, un savant ou un musicien.\n\nHuit chapitres se suivent. Le premier va de Richelieu et Mazarin au mariage du roi. Le deuxième décrit le gouvernement, les finances et les colonies, avec le Code noir. Le troisième visite Versailles et les chantiers de Paris. Le quatrième réunit la famille royale et la cour. Le cinquième raconte les guerres, de la Dévolution à la ligue d'Augsbourg. Suivent la religion, puis lettres, sciences et musique. Le dernier traite de la guerre de Succession d'Espagne et des œuvres sur le règne.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la galerie des Glaces et la dernière page les jardins de Versailles vus du ciel. La conclusion est « Les Obsèques de la Lionne » de La Fontaine, prise sur Wikisource : une fable de son temps sur la cour et ses flatteurs.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La vie des paysans, la grande majorité, y tient peu de place.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Obsèques de la Lionne — La Fontaine\n\nLa femme du lion mourut ;\nAussitôt chacun accourut\nPour s’acquitter envers le prince\nDe certains compliments de consolation,\nQui sont surcroît d’affliction.\nIl fit avertir sa province\nQue les obsèques se feraient\nUn tel jour, en tel lieu ; ses prévôts y seraient\nPour régler la cérémonie,\nEt pour placer la compagnie.\nJugez si chacun s’y trouva.\nLe prince aux cris s’abandonna,\nEt tout son antre en résonna :\nLes lions n’ont point d’autre temple.\nOn entendit, à son exemple,\nRugir en leur patois messieurs les courtisans.\n\nJe définis la cour un pays où les gens,\nTristes, gais, prêts à tout, à tout indifférents,\nSont ce qu’il plaît au prince, ou, s’ils ne peuvent l’être,\nTâchent au moins de le paraître.\nPeuple caméléon, peuple singe du maître ;\nOn dirait qu’un esprit anime mille corps :\nC’est bien là que les gens sont de simples ressorts.\n\nPour revenir à notre affaire,\nLe cerf ne pleura point. Comment l’eût-il pu faire ?\nCette mort le vengeait : la reine avait jadis\nÉtranglé sa femme et son fils.\nBref, il ne pleura point. Un flatteur l’alla dire,\nEt soutint qu’il l’avait vu rire.\nLa colère du roi, comme dit Salomon,\nEst terrible, et surtout celle du roi lion ;\nMais ce cerf n’avait pas accoutumé de lire.\nLe monarque lui dit : Chétif hôte des bois,\nTu ris ! tu ne suis pas ces gémissantes voix !\nNous n’appliquerons point sur tes membres profanes\nNos sacrés ongles ! Venez, loups,\nVengez la reine ; immolez, tous,\nCe traître à ses augustes mânes.\nLe cerf reprit alors : Sire, le temps de pleurs\nEst passé ; la douleur est ici superflue.\nVotre digne moitié, couchée entre des fleurs,\nTout près d’ici m’est apparue ;\nEt je l’ai d’abord reconnue.\nAmi, m’a-t-elle dit, garde que ce convoi,\nQuand je vais chez les dieux, ne t’oblige à des larmes.\nAux champs élysiens j’ai goûté mille charmes,\nConversant avec ceux qui sont saints comme moi.\nLaisse agir quelque temps le désespoir du roi.\nJ’y prends plaisir. À peine on eut ouï la chose,\nQu’on se mit à crier : Miracle ! Apothéose !\nLe cerf eut un présent, bien loin d’être puni.\n\nAmusez les rois par des songes,\nFlattez-les, payez-les d’agréables mensonges :\nQuelque indignation dont leur cœur soit rempli,\nIls goberont l’appât ; vous serez leur ami.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(%C3%A9d._1874)/Les_Obs%C3%A8ques_de_la_Lionne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Louis XIV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_XIV",
+     "selected": true
+    },
+    {
+     "title": "Louis XIII",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_XIII",
+     "selected": true
+    },
+    {
+     "title": "Armand Jean du Plessis de Richelieu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armand_Jean_du_Plessis_de_Richelieu",
+     "selected": true
+    },
+    {
+     "title": "Anne d'Autriche (1601-1666)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anne_d%27Autriche_%281601-1666%29",
+     "selected": true
+    },
+    {
+     "title": "Jules Mazarin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Mazarin",
+     "selected": true
+    },
+    {
+     "title": "Maison de Bourbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_de_Bourbon",
+     "selected": true
+    },
+    {
+     "title": "Ancien Régime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancien_R%C3%A9gime",
+     "selected": true
+    },
+    {
+     "title": "Fronde (histoire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fronde_%28histoire%29",
+     "selected": true
+    },
+    {
+     "title": "Louis II de Bourbon-Condé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_II_de_Bourbon-Cond%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Henri de La Tour d'Auvergne (1611-1675)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_de_La_Tour_d%27Auvergne_%281611-1675%29",
+     "selected": true
+    },
+    {
+     "title": "Gaston de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_de_France",
+     "selected": true
+    },
+    {
+     "title": "Anne-Marie-Louise d'Orléans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anne-Marie-Louise_d%27Orl%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Jean-François Paul de Gondi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Paul_de_Gondi",
+     "selected": true
+    },
+    {
+     "title": "Marie de Rohan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_de_Rohan",
+     "selected": true
+    },
+    {
+     "title": "Pierre Broussel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Broussel",
+     "selected": true
+    },
+    {
+     "title": "Traités de Westphalie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Westphalie",
+     "selected": true
+    },
+    {
+     "title": "Guerre franco-espagnole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_franco-espagnole",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Rocroi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Rocroi",
+     "selected": true
+    },
+    {
+     "title": "Bataille des Dunes (1658)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_des_Dunes_%281658%29",
+     "selected": true
+    },
+    {
+     "title": "Traité des Pyrénées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_des_Pyr%C3%A9n%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Marie Mancini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Mancini",
+     "selected": true
+    },
+    {
+     "title": "Sacre des rois de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sacre_des_rois_de_France",
+     "selected": true
+    },
+    {
+     "title": "Absolutisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Absolutisme",
+     "selected": true
+    },
+    {
+     "title": "Droit divin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_divin",
+     "selected": true
+    },
+    {
+     "title": "Conseil du roi de France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conseil_du_roi_de_France",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Colbert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Colbert",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Fouquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Fouquet",
+     "selected": true
+    },
+    {
+     "title": "Château de Vaux-le-Vicomte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Vaux-le-Vicomte",
+     "selected": true
+    },
+    {
+     "title": "Michel Le Tellier (homme d'État)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Le_Tellier_%28homme_d%27%C3%89tat%29",
+     "selected": true
+    },
+    {
+     "title": "François Michel Le Tellier de Louvois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Michel_Le_Tellier_de_Louvois",
+     "selected": true
+    },
+    {
+     "title": "Hugues de Lionne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugues_de_Lionne",
+     "selected": true
+    },
+    {
+     "title": "Gabriel Nicolas de La Reynie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriel_Nicolas_de_La_Reynie",
+     "selected": true
+    },
+    {
+     "title": "Intendant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intendant",
+     "selected": true
+    },
+    {
+     "title": "Parlement (royaume de France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parlement_%28royaume_de_France%29",
+     "selected": true
+    },
+    {
+     "title": "Lit de justice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lit_de_justice",
+     "selected": true
+    },
+    {
+     "title": "Mercantilisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mercantilisme",
+     "selected": true
+    },
+    {
+     "title": "Compagnie des Indes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_des_Indes",
+     "selected": true
+    },
+    {
+     "title": "Compagnie française des Indes occidentales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_fran%C3%A7aise_des_Indes_occidentales",
+     "selected": true
+    },
+    {
+     "title": "Manufacture des Gobelins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manufacture_des_Gobelins",
+     "selected": true
+    },
+    {
+     "title": "Saint-Gobain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Gobain",
+     "selected": true
+    },
+    {
+     "title": "Canal du Midi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_du_Midi",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Paul Riquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Paul_Riquet",
+     "selected": true
+    },
+    {
+     "title": "Code noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Code_noir",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle-France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle-France",
+     "selected": true
+    },
+    {
+     "title": "Louisiane (Nouvelle-France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louisiane_%28Nouvelle-France%29",
+     "selected": true
+    },
+    {
+     "title": "Saint-Domingue (colonie française)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Domingue_%28colonie_fran%C3%A7aise%29",
+     "selected": true
+    },
+    {
+     "title": "Taille (impôt)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_%28imp%C3%B4t%29",
+     "selected": true
+    },
+    {
+     "title": "Affaire des poisons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affaire_des_poisons",
+     "selected": true
+    },
+    {
+     "title": "Homme au masque de fer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homme_au_masque_de_fer",
+     "selected": true
+    },
+    {
+     "title": "Bastille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bastille",
+     "selected": true
+    },
+    {
+     "title": "Hôtel des Invalides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Invalides",
+     "selected": true
+    },
+    {
+     "title": "Compagnie française des Indes orientales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_fran%C3%A7aise_des_Indes_orientales",
+     "selected": true
+    },
+    {
+     "title": "Manufacture royale de glaces de miroirs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manufacture_royale_de_glaces_de_miroirs",
+     "selected": true
+    },
+    {
+     "title": "Ordonnance criminelle de 1670",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ordonnance_criminelle_de_1670",
+     "selected": true
+    },
+    {
+     "title": "Capitation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capitation",
+     "selected": true
+    },
+    {
+     "title": "Impôt du dixième",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Imp%C3%B4t_du_dixi%C3%A8me",
+     "selected": true
+    },
+    {
+     "title": "Château de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Versailles",
+     "selected": true
+    },
+    {
+     "title": "Galerie des Glaces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galerie_des_Glaces",
+     "selected": true
+    },
+    {
+     "title": "Jardin de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Orangerie du château de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orangerie_du_ch%C3%A2teau_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Grande Écurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_%C3%89curie",
+     "selected": true
+    },
+    {
+     "title": "Grand Trianon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Trianon",
+     "selected": true
+    },
+    {
+     "title": "Château de Marly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Marly",
+     "selected": true
+    },
+    {
+     "title": "Machine de Marly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_de_Marly",
+     "selected": true
+    },
+    {
+     "title": "Chapelle royale de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapelle_royale_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Louis Le Vau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Le_Vau",
+     "selected": true
+    },
+    {
+     "title": "Jules Hardouin-Mansart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Hardouin-Mansart",
+     "selected": true
+    },
+    {
+     "title": "André Le Nôtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Le_N%C3%B4tre",
+     "selected": true
+    },
+    {
+     "title": "Charles Le Brun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Le_Brun",
+     "selected": true
+    },
+    {
+     "title": "André-Charles Boulle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9-Charles_Boulle",
+     "selected": true
+    },
+    {
+     "title": "Antoine Coysevox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Coysevox",
+     "selected": true
+    },
+    {
+     "title": "François Girardon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Girardon",
+     "selected": true
+    },
+    {
+     "title": "Pierre Puget",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Puget",
+     "selected": true
+    },
+    {
+     "title": "Palais du Louvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_du_Louvre",
+     "selected": true
+    },
+    {
+     "title": "Colonnade du Louvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonnade_du_Louvre",
+     "selected": true
+    },
+    {
+     "title": "Claude Perrault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Perrault",
+     "selected": true
+    },
+    {
+     "title": "Palais des Tuileries",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palais_des_Tuileries",
+     "selected": true
+    },
+    {
+     "title": "Place Vendôme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Place_Vend%C3%B4me",
+     "selected": true
+    },
+    {
+     "title": "Place des Victoires",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Place_des_Victoires",
+     "selected": true
+    },
+    {
+     "title": "Porte Saint-Denis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte_Saint-Denis",
+     "selected": true
+    },
+    {
+     "title": "Hôpital d'instruction des armées du Val-de-Grâce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B4pital_d%27instruction_des_arm%C3%A9es_du_Val-de-Gr%C3%A2ce",
+     "selected": true
+    },
+    {
+     "title": "Château de Fontainebleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Fontainebleau",
+     "selected": true
+    },
+    {
+     "title": "Château de Saint-Germain-en-Laye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Saint-Germain-en-Laye",
+     "selected": true
+    },
+    {
+     "title": "Escalier des Ambassadeurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalier_des_Ambassadeurs",
+     "selected": true
+    },
+    {
+     "title": "Style Louis XIV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Style_Louis_XIV",
+     "selected": true
+    },
+    {
+     "title": "Bassin de Neptune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassin_de_Neptune",
+     "selected": true
+    },
+    {
+     "title": "Parterre de Latone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parterre_de_Latone",
+     "selected": true
+    },
+    {
+     "title": "Grotte de Téthys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grotte_de_T%C3%A9thys",
+     "selected": true
+    },
+    {
+     "title": "Ménagerie royale de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9nagerie_royale_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Potager du Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Potager_du_Roi",
+     "selected": true
+    },
+    {
+     "title": "Marie-Thérèse d'Autriche (1638-1683)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Th%C3%A9r%C3%A8se_d%27Autriche_%281638-1683%29",
+     "selected": true
+    },
+    {
+     "title": "Louis de France (1661-1711)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_de_France_%281661-1711%29",
+     "selected": true
+    },
+    {
+     "title": "Louis de France (1682-1712)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_de_France_%281682-1712%29",
+     "selected": true
+    },
+    {
+     "title": "Marie-Adélaïde de Savoie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Ad%C3%A9la%C3%AFde_de_Savoie",
+     "selected": true
+    },
+    {
+     "title": "Philippe d'Orléans (1640-1701)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_d%27Orl%C3%A9ans_%281640-1701%29",
+     "selected": true
+    },
+    {
+     "title": "Henriette d'Angleterre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henriette_d%27Angleterre",
+     "selected": true
+    },
+    {
+     "title": "Élisabeth-Charlotte de Bavière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89lisabeth-Charlotte_de_Bavi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Louise de La Vallière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louise_de_La_Valli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Madame de Montespan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_de_Montespan",
+     "selected": true
+    },
+    {
+     "title": "Madame de Maintenon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_de_Maintenon",
+     "selected": true
+    },
+    {
+     "title": "Maison royale de Saint-Louis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_royale_de_Saint-Louis",
+     "selected": true
+    },
+    {
+     "title": "Louis-Auguste de Bourbon (1670-1736)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Auguste_de_Bourbon_%281670-1736%29",
+     "selected": true
+    },
+    {
+     "title": "Louis-Alexandre de Bourbon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Alexandre_de_Bourbon",
+     "selected": true
+    },
+    {
+     "title": "Philippe d'Orléans (1674-1723)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_d%27Orl%C3%A9ans_%281674-1723%29",
+     "selected": true
+    },
+    {
+     "title": "Louis de Rouvroy de Saint-Simon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_de_Rouvroy_de_Saint-Simon",
+     "selected": true
+    },
+    {
+     "title": "Madame de Sévigné",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_de_S%C3%A9vign%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ninon de Lenclos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ninon_de_Lenclos",
+     "selected": true
+    },
+    {
+     "title": "Philippe de Courcillon de Dangeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_de_Courcillon_de_Dangeau",
+     "selected": true
+    },
+    {
+     "title": "Us et coutumes à la cour de Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Us_et_coutumes_%C3%A0_la_cour_de_Versailles",
+     "selected": true
+    },
+    {
+     "title": "François Vatel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Vatel",
+     "selected": true
+    },
+    {
+     "title": "Style Louis XIII",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Style_Louis_XIII",
+     "selected": true
+    },
+    {
+     "title": "Costume au XVIIe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Costume_au_XVIIe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Perruque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Perruque",
+     "selected": true
+    },
+    {
+     "title": "Ambassade siamoise en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambassade_siamoise_en_France",
+     "selected": true
+    },
+    {
+     "title": "Traité de commerce et d'amitié entre la France et la Perse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_commerce_et_d%27amiti%C3%A9_entre_la_France_et_la_Perse",
+     "selected": true
+    },
+    {
+     "title": "Fêtes à Versailles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%AAtes_%C3%A0_Versailles",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Dévolution",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_D%C3%A9volution",
+     "selected": true
+    },
+    {
+     "title": "Triple-Alliance de La Haye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triple-Alliance_de_La_Haye",
+     "selected": true
+    },
+    {
+     "title": "Traité d'Aix-la-Chapelle (1668)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_d%27Aix-la-Chapelle_%281668%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Hollande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Hollande",
+     "selected": true
+    },
+    {
+     "title": "Rampjaar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rampjaar",
+     "selected": true
+    },
+    {
+     "title": "Guillaume III d'Orange-Nassau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_III_d%27Orange-Nassau",
+     "selected": true
+    },
+    {
+     "title": "Siège de Maastricht (1673)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Maastricht_%281673%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Seneffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Seneffe",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Turckheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Turckheim",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Salzbach",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Salzbach",
+     "selected": true
+    },
+    {
+     "title": "Traités de Nimègue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_de_Nim%C3%A8gue",
+     "selected": true
+    },
+    {
+     "title": "Chambres de réunion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chambres_de_r%C3%A9union",
+     "selected": true
+    },
+    {
+     "title": "Sébastien Le Prestre de Vauban",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9bastien_Le_Prestre_de_Vauban",
+     "selected": true
+    },
+    {
+     "title": "Fortifications de Vauban inscrites à l'Unesco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fortifications_de_Vauban_inscrites_%C3%A0_l%27Unesco",
+     "selected": true
+    },
+    {
+     "title": "Bombardement d'Alger (1682)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombardement_d%27Alger_%281682%29",
+     "selected": true
+    },
+    {
+     "title": "Bombardement de Gênes (1684)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bombardement_de_G%C3%AAnes_%281684%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre des Réunions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_R%C3%A9unions",
+     "selected": true
+    },
+    {
+     "title": "Trêve de Ratisbonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_Ratisbonne",
+     "selected": true
+    },
+    {
+     "title": "Guerre de la Ligue d'Augsbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_la_Ligue_d%27Augsbourg",
+     "selected": true
+    },
+    {
+     "title": "Ligue d'Augsbourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_d%27Augsbourg",
+     "selected": true
+    },
+    {
+     "title": "Ezéchiel de Mélac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ez%C3%A9chiel_de_M%C3%A9lac",
+     "selected": true
+    },
+    {
+     "title": "Château de Heidelberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Heidelberg",
+     "selected": true
+    },
+    {
+     "title": "François-Henri de Montmorency-Luxembourg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Henri_de_Montmorency-Luxembourg",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Fleurus (1690)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Fleurus_%281690%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille du cap Béveziers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_du_cap_B%C3%A9veziers",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Staffarda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Staffarda",
+     "selected": true
+    },
+    {
+     "title": "Bataille de la Hougue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_la_Hougue",
+     "selected": true
+    },
+    {
+     "title": "Siège de Namur (1692)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Namur_%281692%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Steinkerque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Steinkerque",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Neerwinden (1693)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Neerwinden_%281693%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de La Marsaille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_La_Marsaille",
+     "selected": true
+    },
+    {
+     "title": "Nicolas de Catinat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_de_Catinat",
+     "selected": true
+    },
+    {
+     "title": "Traité de Ryswick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Ryswick",
+     "selected": true
+    },
+    {
+     "title": "Marine nationale (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marine_nationale_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Abraham Duquesne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abraham_Duquesne",
+     "selected": true
+    },
+    {
+     "title": "Anne Hilarion de Costentin de Tourville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anne_Hilarion_de_Costentin_de_Tourville",
+     "selected": true
+    },
+    {
+     "title": "Jean Bart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Bart",
+     "selected": true
+    },
+    {
+     "title": "Compagnie des Mousquetaires du Roi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_des_Mousquetaires_du_Roi",
+     "selected": true
+    },
+    {
+     "title": "Passage du Rhin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_du_Rhin",
+     "selected": true
+    },
+    {
+     "title": "Politique des Réunions",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_des_R%C3%A9unions",
+     "selected": true
+    },
+    {
+     "title": "Sac du Palatinat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_du_Palatinat",
+     "selected": true
+    },
+    {
+     "title": "Gallicanisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gallicanisme",
+     "selected": true
+    },
+    {
+     "title": "Déclaration des Quatre articles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_des_Quatre_articles",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Bénigne Bossuet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-B%C3%A9nigne_Bossuet",
+     "selected": true
+    },
+    {
+     "title": "Fénelon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9nelon",
+     "selected": true
+    },
+    {
+     "title": "Quiétisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qui%C3%A9tisme",
+     "selected": true
+    },
+    {
+     "title": "Jansénisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jans%C3%A9nisme",
+     "selected": true
+    },
+    {
+     "title": "Port-Royal des Champs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Port-Royal_des_Champs",
+     "selected": true
+    },
+    {
+     "title": "Antoine Arnauld (1612-1694)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Arnauld_%281612-1694%29",
+     "selected": true
+    },
+    {
+     "title": "Cornelius Jansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cornelius_Jansen",
+     "selected": true
+    },
+    {
+     "title": "Unigenitus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unigenitus",
+     "selected": true
+    },
+    {
+     "title": "Huguenot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huguenot",
+     "selected": true
+    },
+    {
+     "title": "Édit de Nantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes",
+     "selected": true
+    },
+    {
+     "title": "Dragonnades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dragonnades",
+     "selected": true
+    },
+    {
+     "title": "Révocation de l'édit de Nantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l%27%C3%A9dit_de_Nantes",
+     "selected": true
+    },
+    {
+     "title": "Édit de Potsdam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Potsdam",
+     "selected": true
+    },
+    {
+     "title": "Camisard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camisard",
+     "selected": true
+    },
+    {
+     "title": "Jean Cavalier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Cavalier",
+     "selected": true
+    },
+    {
+     "title": "Vincent de Paul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vincent_de_Paul",
+     "selected": true
+    },
+    {
+     "title": "Compagnie du Saint-Sacrement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_du_Saint-Sacrement",
+     "selected": true
+    },
+    {
+     "title": "Classicisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classicisme",
+     "selected": true
+    },
+    {
+     "title": "Littérature française du XVIIe siècle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature_fran%C3%A7aise_du_XVIIe_si%C3%A8cle",
+     "selected": true
+    },
+    {
+     "title": "Pierre Corneille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Corneille",
+     "selected": true
+    },
+    {
+     "title": "Molière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Jean Racine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Racine",
+     "selected": true
+    },
+    {
+     "title": "Jean de La Fontaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Boileau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Boileau",
+     "selected": true
+    },
+    {
+     "title": "Charles Perrault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Perrault",
+     "selected": true
+    },
+    {
+     "title": "Querelle des Anciens et des Modernes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Querelle_des_Anciens_et_des_Modernes",
+     "selected": true
+    },
+    {
+     "title": "François de La Rochefoucauld",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_La_Rochefoucauld",
+     "selected": true
+    },
+    {
+     "title": "Jean de La Bruyère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_La_Bruy%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Madame de La Fayette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Madame_de_La_Fayette",
+     "selected": true
+    },
+    {
+     "title": "La Princesse de Clèves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Princesse_de_Cl%C3%A8ves",
+     "selected": true
+    },
+    {
+     "title": "Le Tartuffe ou l'Imposteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Tartuffe_ou_l%27Imposteur",
+     "selected": true
+    },
+    {
+     "title": "Le Bourgeois gentilhomme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bourgeois_gentilhomme",
+     "selected": true
+    },
+    {
+     "title": "Phèdre (Racine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A8dre_%28Racine%29",
+     "selected": true
+    },
+    {
+     "title": "Comédie-Française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Com%C3%A9die-Fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Blaise Pascal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blaise_Pascal",
+     "selected": true
+    },
+    {
+     "title": "René Descartes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+     "selected": true
+    },
+    {
+     "title": "Académie française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Académie des beaux-arts (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_des_beaux-arts_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Académie des sciences (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_des_sciences_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Observatoire de Paris - PSL",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Observatoire_de_Paris_-_PSL",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Cassini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Dominique_Cassini",
+     "selected": true
+    },
+    {
+     "title": "Christian Huygens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christian_Huygens",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Lully",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Lully",
+     "selected": true
+    },
+    {
+     "title": "Marc-Antoine Charpentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc-Antoine_Charpentier",
+     "selected": true
+    },
+    {
+     "title": "François Couperin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Couperin",
+     "selected": true
+    },
+    {
+     "title": "Marin Marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marin_Marais",
+     "selected": true
+    },
+    {
+     "title": "Michel-Richard de Lalande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel-Richard_de_Lalande",
+     "selected": true
+    },
+    {
+     "title": "Comédie-ballet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Com%C3%A9die-ballet",
+     "selected": true
+    },
+    {
+     "title": "Tragédie lyrique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trag%C3%A9die_lyrique",
+     "selected": true
+    },
+    {
+     "title": "Opéra de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Pierre Beauchamp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Beauchamp",
+     "selected": true
+    },
+    {
+     "title": "Architecture classique en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Architecture_classique_en_France",
+     "selected": true
+    },
+    {
+     "title": "Nicolas Poussin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_Poussin",
+     "selected": true
+    },
+    {
+     "title": "Claude Gellée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Gell%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Philippe de Champaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_de_Champaigne",
+     "selected": true
+    },
+    {
+     "title": "Hyacinthe Rigaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hyacinthe_Rigaud",
+     "selected": true
+    },
+    {
+     "title": "Portrait de Louis XIV en costume de sacre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portrait_de_Louis_XIV_en_costume_de_sacre",
+     "selected": true
+    },
+    {
+     "title": "Pierre Mignard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Mignard",
+     "selected": true
+    },
+    {
+     "title": "Charles II (roi d'Espagne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_II_%28roi_d%27Espagne%29",
+     "selected": true
+    },
+    {
+     "title": "Guerre de Succession d'Espagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_Succession_d%27Espagne",
+     "selected": true
+    },
+    {
+     "title": "Philippe V (roi d'Espagne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_V_%28roi_d%27Espagne%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Höchstädt (1704)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_H%C3%B6chst%C3%A4dt_%281704%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Ramillies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Ramillies",
+     "selected": true
+    },
+    {
+     "title": "Victor-Amédée II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor-Am%C3%A9d%C3%A9e_II",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Turin (1706)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Turin_%281706%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Almansa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Almansa",
+     "selected": true
+    },
+    {
+     "title": "Siège de Lille (1708)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Lille_%281708%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille d'Audenarde (1708)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Audenarde_%281708%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Malplaquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Malplaquet",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Denain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_Denain",
+     "selected": true
+    },
+    {
+     "title": "John Churchill (1er duc de Marlborough)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Churchill_%281er_duc_de_Marlborough%29",
+     "selected": true
+    },
+    {
+     "title": "Eugène de Savoie-Carignan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_de_Savoie-Carignan",
+     "selected": true
+    },
+    {
+     "title": "Claude Louis Hector de Villars",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Louis_Hector_de_Villars",
+     "selected": true
+    },
+    {
+     "title": "Louis-Joseph de Bourbon-Vendôme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Joseph_de_Bourbon-Vend%C3%B4me",
+     "selected": true
+    },
+    {
+     "title": "René Duguay-Trouin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Duguay-Trouin",
+     "selected": true
+    },
+    {
+     "title": "Grand hiver de 1709",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_hiver_de_1709",
+     "selected": true
+    },
+    {
+     "title": "Traités d'Utrecht",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9s_d%27Utrecht",
+     "selected": true
+    },
+    {
+     "title": "Siège de Barcelone (1713-1714)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Barcelone_%281713-1714%29",
+     "selected": true
+    },
+    {
+     "title": "Traité de Rastatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Rastatt",
+     "selected": true
+    },
+    {
+     "title": "Louis XV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_XV",
+     "selected": true
+    },
+    {
+     "title": "Régence (1715-1723)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gence_%281715-1723%29",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Denis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Denis",
+     "selected": true
+    },
+    {
+     "title": "Le Siècle de Louis XIV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Si%C3%A8cle_de_Louis_XIV",
+     "selected": true
+    },
+    {
+     "title": "Voltaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voltaire",
+     "selected": true
+    },
+    {
+     "title": "Le Vicomte de Bragelonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Vicomte_de_Bragelonne",
+     "selected": true
+    },
+    {
+     "title": "La Prise de pouvoir par Louis XIV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Prise_de_pouvoir_par_Louis_XIV",
+     "selected": true
+    },
+    {
+     "title": "Versailles (série télévisée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Versailles_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Grande famine de 1693-1694",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_famine_de_1693-1694",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "De la Fronde au Roi-Soleil",
+     "level": 1,
+     "article_keys": [
+      "fr:title:louis xiv",
+      "fr:title:louis xiii",
+      "fr:title:armand jean du plessis de richelieu",
+      "fr:title:anne d'autriche (1601-1666)",
+      "fr:title:jules mazarin",
+      "fr:title:maison de bourbon",
+      "fr:title:ancien régime",
+      "fr:title:fronde (histoire)",
+      "fr:title:louis ii de bourbon-condé",
+      "fr:title:henri de la tour d'auvergne (1611-1675)",
+      "fr:title:gaston de france",
+      "fr:title:anne-marie-louise d'orléans",
+      "fr:title:jean-françois paul de gondi",
+      "fr:title:marie de rohan",
+      "fr:title:pierre broussel",
+      "fr:title:traités de westphalie",
+      "fr:title:guerre franco-espagnole",
+      "fr:title:bataille de rocroi",
+      "fr:title:bataille des dunes (1658)",
+      "fr:title:traité des pyrénées",
+      "fr:title:marie mancini",
+      "fr:title:sacre des rois de france"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Gouverner le royaume",
+     "level": 1,
+     "article_keys": [
+      "fr:title:absolutisme",
+      "fr:title:droit divin",
+      "fr:title:conseil du roi de france",
+      "fr:title:jean-baptiste colbert",
+      "fr:title:nicolas fouquet",
+      "fr:title:château de vaux-le-vicomte",
+      "fr:title:michel le tellier (homme d'état)",
+      "fr:title:françois michel le tellier de louvois",
+      "fr:title:hugues de lionne",
+      "fr:title:gabriel nicolas de la reynie",
+      "fr:title:intendant",
+      "fr:title:parlement (royaume de france)",
+      "fr:title:lit de justice",
+      "fr:title:mercantilisme",
+      "fr:title:compagnie des indes",
+      "fr:title:compagnie française des indes occidentales",
+      "fr:title:manufacture des gobelins",
+      "fr:title:saint-gobain",
+      "fr:title:canal du midi",
+      "fr:title:pierre-paul riquet",
+      "fr:title:code noir",
+      "fr:title:nouvelle-france",
+      "fr:title:louisiane (nouvelle-france)",
+      "fr:title:saint-domingue (colonie française)",
+      "fr:title:taille (impôt)",
+      "fr:title:affaire des poisons",
+      "fr:title:homme au masque de fer",
+      "fr:title:bastille",
+      "fr:title:hôtel des invalides",
+      "fr:title:compagnie française des indes orientales",
+      "fr:title:manufacture royale de glaces de miroirs",
+      "fr:title:ordonnance criminelle de 1670",
+      "fr:title:capitation",
+      "fr:title:impôt du dixième"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Versailles et Paris",
+     "level": 1,
+     "article_keys": [
+      "fr:title:château de versailles",
+      "fr:title:versailles",
+      "fr:title:galerie des glaces",
+      "fr:title:jardin de versailles",
+      "fr:title:orangerie du château de versailles",
+      "fr:title:grande écurie",
+      "fr:title:grand trianon",
+      "fr:title:château de marly",
+      "fr:title:machine de marly",
+      "fr:title:chapelle royale de versailles",
+      "fr:title:louis le vau",
+      "fr:title:jules hardouin-mansart",
+      "fr:title:andré le nôtre",
+      "fr:title:charles le brun",
+      "fr:title:andré-charles boulle",
+      "fr:title:antoine coysevox",
+      "fr:title:françois girardon",
+      "fr:title:pierre puget",
+      "fr:title:palais du louvre",
+      "fr:title:colonnade du louvre",
+      "fr:title:claude perrault",
+      "fr:title:palais des tuileries",
+      "fr:title:place vendôme",
+      "fr:title:place des victoires",
+      "fr:title:porte saint-denis",
+      "fr:title:hôpital d'instruction des armées du val-de-grâce",
+      "fr:title:château de fontainebleau",
+      "fr:title:château de saint-germain-en-laye",
+      "fr:title:escalier des ambassadeurs",
+      "fr:title:style louis xiv",
+      "fr:title:bassin de neptune",
+      "fr:title:parterre de latone",
+      "fr:title:grotte de téthys",
+      "fr:title:ménagerie royale de versailles",
+      "fr:title:potager du roi"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La cour et la famille royale",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marie-thérèse d'autriche (1638-1683)",
+      "fr:title:louis de france (1661-1711)",
+      "fr:title:louis de france (1682-1712)",
+      "fr:title:marie-adélaïde de savoie",
+      "fr:title:philippe d'orléans (1640-1701)",
+      "fr:title:henriette d'angleterre",
+      "fr:title:élisabeth-charlotte de bavière",
+      "fr:title:louise de la vallière",
+      "fr:title:madame de montespan",
+      "fr:title:madame de maintenon",
+      "fr:title:maison royale de saint-louis",
+      "fr:title:louis-auguste de bourbon (1670-1736)",
+      "fr:title:louis-alexandre de bourbon",
+      "fr:title:philippe d'orléans (1674-1723)",
+      "fr:title:louis de rouvroy de saint-simon",
+      "fr:title:madame de sévigné",
+      "fr:title:ninon de lenclos",
+      "fr:title:philippe de courcillon de dangeau",
+      "fr:title:us et coutumes à la cour de versailles",
+      "fr:title:françois vatel",
+      "fr:title:style louis xiii",
+      "fr:title:costume au xviie siècle",
+      "fr:title:perruque",
+      "fr:title:ambassade siamoise en france",
+      "fr:title:traité de commerce et d'amitié entre la france et la perse",
+      "fr:title:fêtes à versailles"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les guerres du roi",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guerre de dévolution",
+      "fr:title:triple-alliance de la haye",
+      "fr:title:traité d'aix-la-chapelle (1668)",
+      "fr:title:guerre de hollande",
+      "fr:title:rampjaar",
+      "fr:title:guillaume iii d'orange-nassau",
+      "fr:title:siège de maastricht (1673)",
+      "fr:title:bataille de seneffe",
+      "fr:title:bataille de turckheim",
+      "fr:title:bataille de salzbach",
+      "fr:title:traités de nimègue",
+      "fr:title:chambres de réunion",
+      "fr:title:sébastien le prestre de vauban",
+      "fr:title:fortifications de vauban inscrites à l'unesco",
+      "fr:title:bombardement d'alger (1682)",
+      "fr:title:bombardement de gênes (1684)",
+      "fr:title:guerre des réunions",
+      "fr:title:trêve de ratisbonne",
+      "fr:title:guerre de la ligue d'augsbourg",
+      "fr:title:ligue d'augsbourg",
+      "fr:title:ezéchiel de mélac",
+      "fr:title:château de heidelberg",
+      "fr:title:françois-henri de montmorency-luxembourg",
+      "fr:title:bataille de fleurus (1690)",
+      "fr:title:bataille du cap béveziers",
+      "fr:title:bataille de staffarda",
+      "fr:title:bataille de la hougue",
+      "fr:title:siège de namur (1692)",
+      "fr:title:bataille de steinkerque",
+      "fr:title:bataille de neerwinden (1693)",
+      "fr:title:bataille de la marsaille",
+      "fr:title:nicolas de catinat",
+      "fr:title:traité de ryswick",
+      "fr:title:marine nationale (france)",
+      "fr:title:abraham duquesne",
+      "fr:title:anne hilarion de costentin de tourville",
+      "fr:title:jean bart",
+      "fr:title:compagnie des mousquetaires du roi",
+      "fr:title:passage du rhin",
+      "fr:title:politique des réunions",
+      "fr:title:sac du palatinat"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Église, jansénistes et huguenots",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gallicanisme",
+      "fr:title:déclaration des quatre articles",
+      "fr:title:jacques-bénigne bossuet",
+      "fr:title:fénelon",
+      "fr:title:quiétisme",
+      "fr:title:jansénisme",
+      "fr:title:port-royal des champs",
+      "fr:title:antoine arnauld (1612-1694)",
+      "fr:title:cornelius jansen",
+      "fr:title:unigenitus",
+      "fr:title:huguenot",
+      "fr:title:édit de nantes",
+      "fr:title:dragonnades",
+      "fr:title:révocation de l'édit de nantes",
+      "fr:title:édit de potsdam",
+      "fr:title:camisard",
+      "fr:title:jean cavalier",
+      "fr:title:vincent de paul",
+      "fr:title:compagnie du saint-sacrement"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Lettres, sciences et musique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:classicisme",
+      "fr:title:littérature française du xviie siècle",
+      "fr:title:pierre corneille",
+      "fr:title:molière",
+      "fr:title:jean racine",
+      "fr:title:jean de la fontaine",
+      "fr:title:nicolas boileau",
+      "fr:title:charles perrault",
+      "fr:title:querelle des anciens et des modernes",
+      "fr:title:françois de la rochefoucauld",
+      "fr:title:jean de la bruyère",
+      "fr:title:madame de la fayette",
+      "fr:title:la princesse de clèves",
+      "fr:title:le tartuffe ou l'imposteur",
+      "fr:title:le bourgeois gentilhomme",
+      "fr:title:phèdre (racine)",
+      "fr:title:comédie-française",
+      "fr:title:blaise pascal",
+      "fr:title:rené descartes",
+      "fr:title:académie française",
+      "fr:title:académie des beaux-arts (france)",
+      "fr:title:académie des sciences (france)",
+      "fr:title:observatoire de paris - psl",
+      "fr:title:jean-dominique cassini",
+      "fr:title:christian huygens",
+      "fr:title:jean-baptiste lully",
+      "fr:title:marc-antoine charpentier",
+      "fr:title:françois couperin",
+      "fr:title:marin marais",
+      "fr:title:michel-richard de lalande",
+      "fr:title:comédie-ballet",
+      "fr:title:tragédie lyrique",
+      "fr:title:opéra de paris",
+      "fr:title:pierre beauchamp",
+      "fr:title:architecture classique en france",
+      "fr:title:nicolas poussin",
+      "fr:title:claude gellée",
+      "fr:title:philippe de champaigne",
+      "fr:title:hyacinthe rigaud",
+      "fr:title:portrait de louis xiv en costume de sacre",
+      "fr:title:pierre mignard"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "La fin du règne et sa mémoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charles ii (roi d'espagne)",
+      "fr:title:guerre de succession d'espagne",
+      "fr:title:philippe v (roi d'espagne)",
+      "fr:title:bataille de höchstädt (1704)",
+      "fr:title:bataille de ramillies",
+      "fr:title:victor-amédée ii",
+      "fr:title:bataille de turin (1706)",
+      "fr:title:bataille d'almansa",
+      "fr:title:siège de lille (1708)",
+      "fr:title:bataille d'audenarde (1708)",
+      "fr:title:bataille de malplaquet",
+      "fr:title:bataille de denain",
+      "fr:title:john churchill (1er duc de marlborough)",
+      "fr:title:eugène de savoie-carignan",
+      "fr:title:claude louis hector de villars",
+      "fr:title:louis-joseph de bourbon-vendôme",
+      "fr:title:rené duguay-trouin",
+      "fr:title:grand hiver de 1709",
+      "fr:title:traités d'utrecht",
+      "fr:title:siège de barcelone (1713-1714)",
+      "fr:title:traité de rastatt",
+      "fr:title:louis xv",
+      "fr:title:régence (1715-1723)",
+      "fr:title:basilique saint-denis",
+      "fr:title:le siècle de louis xiv",
+      "fr:title:voltaire",
+      "fr:title:le vicomte de bragelonne",
+      "fr:title:la prise de pouvoir par louis xiv",
+      "fr:title:versailles (série télévisée)",
+      "fr:title:grande famine de 1693-1694"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:louis xiv",
+    "fr:title:louis xiii",
+    "fr:title:armand jean du plessis de richelieu",
+    "fr:title:anne d'autriche (1601-1666)",
+    "fr:title:jules mazarin",
+    "fr:title:maison de bourbon",
+    "fr:title:ancien régime",
+    "fr:title:fronde (histoire)",
+    "fr:title:louis ii de bourbon-condé",
+    "fr:title:henri de la tour d'auvergne (1611-1675)",
+    "fr:title:gaston de france",
+    "fr:title:anne-marie-louise d'orléans",
+    "fr:title:jean-françois paul de gondi",
+    "fr:title:marie de rohan",
+    "fr:title:pierre broussel",
+    "fr:title:traités de westphalie",
+    "fr:title:guerre franco-espagnole",
+    "fr:title:bataille de rocroi",
+    "fr:title:bataille des dunes (1658)",
+    "fr:title:traité des pyrénées",
+    "fr:title:marie mancini",
+    "fr:title:sacre des rois de france",
+    "fr:title:absolutisme",
+    "fr:title:droit divin",
+    "fr:title:conseil du roi de france",
+    "fr:title:jean-baptiste colbert",
+    "fr:title:nicolas fouquet",
+    "fr:title:château de vaux-le-vicomte",
+    "fr:title:michel le tellier (homme d'état)",
+    "fr:title:françois michel le tellier de louvois",
+    "fr:title:hugues de lionne",
+    "fr:title:gabriel nicolas de la reynie",
+    "fr:title:intendant",
+    "fr:title:parlement (royaume de france)",
+    "fr:title:lit de justice",
+    "fr:title:mercantilisme",
+    "fr:title:compagnie des indes",
+    "fr:title:compagnie française des indes occidentales",
+    "fr:title:manufacture des gobelins",
+    "fr:title:saint-gobain",
+    "fr:title:canal du midi",
+    "fr:title:pierre-paul riquet",
+    "fr:title:code noir",
+    "fr:title:nouvelle-france",
+    "fr:title:louisiane (nouvelle-france)",
+    "fr:title:saint-domingue (colonie française)",
+    "fr:title:taille (impôt)",
+    "fr:title:affaire des poisons",
+    "fr:title:homme au masque de fer",
+    "fr:title:bastille",
+    "fr:title:hôtel des invalides",
+    "fr:title:compagnie française des indes orientales",
+    "fr:title:manufacture royale de glaces de miroirs",
+    "fr:title:ordonnance criminelle de 1670",
+    "fr:title:capitation",
+    "fr:title:impôt du dixième",
+    "fr:title:château de versailles",
+    "fr:title:versailles",
+    "fr:title:galerie des glaces",
+    "fr:title:jardin de versailles",
+    "fr:title:orangerie du château de versailles",
+    "fr:title:grande écurie",
+    "fr:title:grand trianon",
+    "fr:title:château de marly",
+    "fr:title:machine de marly",
+    "fr:title:chapelle royale de versailles",
+    "fr:title:louis le vau",
+    "fr:title:jules hardouin-mansart",
+    "fr:title:andré le nôtre",
+    "fr:title:charles le brun",
+    "fr:title:andré-charles boulle",
+    "fr:title:antoine coysevox",
+    "fr:title:françois girardon",
+    "fr:title:pierre puget",
+    "fr:title:palais du louvre",
+    "fr:title:colonnade du louvre",
+    "fr:title:claude perrault",
+    "fr:title:palais des tuileries",
+    "fr:title:place vendôme",
+    "fr:title:place des victoires",
+    "fr:title:porte saint-denis",
+    "fr:title:hôpital d'instruction des armées du val-de-grâce",
+    "fr:title:château de fontainebleau",
+    "fr:title:château de saint-germain-en-laye",
+    "fr:title:escalier des ambassadeurs",
+    "fr:title:style louis xiv",
+    "fr:title:bassin de neptune",
+    "fr:title:parterre de latone",
+    "fr:title:grotte de téthys",
+    "fr:title:ménagerie royale de versailles",
+    "fr:title:potager du roi",
+    "fr:title:marie-thérèse d'autriche (1638-1683)",
+    "fr:title:louis de france (1661-1711)",
+    "fr:title:louis de france (1682-1712)",
+    "fr:title:marie-adélaïde de savoie",
+    "fr:title:philippe d'orléans (1640-1701)",
+    "fr:title:henriette d'angleterre",
+    "fr:title:élisabeth-charlotte de bavière",
+    "fr:title:louise de la vallière",
+    "fr:title:madame de montespan",
+    "fr:title:madame de maintenon",
+    "fr:title:maison royale de saint-louis",
+    "fr:title:louis-auguste de bourbon (1670-1736)",
+    "fr:title:louis-alexandre de bourbon",
+    "fr:title:philippe d'orléans (1674-1723)",
+    "fr:title:louis de rouvroy de saint-simon",
+    "fr:title:madame de sévigné",
+    "fr:title:ninon de lenclos",
+    "fr:title:philippe de courcillon de dangeau",
+    "fr:title:us et coutumes à la cour de versailles",
+    "fr:title:françois vatel",
+    "fr:title:style louis xiii",
+    "fr:title:costume au xviie siècle",
+    "fr:title:perruque",
+    "fr:title:ambassade siamoise en france",
+    "fr:title:traité de commerce et d'amitié entre la france et la perse",
+    "fr:title:fêtes à versailles",
+    "fr:title:guerre de dévolution",
+    "fr:title:triple-alliance de la haye",
+    "fr:title:traité d'aix-la-chapelle (1668)",
+    "fr:title:guerre de hollande",
+    "fr:title:rampjaar",
+    "fr:title:guillaume iii d'orange-nassau",
+    "fr:title:siège de maastricht (1673)",
+    "fr:title:bataille de seneffe",
+    "fr:title:bataille de turckheim",
+    "fr:title:bataille de salzbach",
+    "fr:title:traités de nimègue",
+    "fr:title:chambres de réunion",
+    "fr:title:sébastien le prestre de vauban",
+    "fr:title:fortifications de vauban inscrites à l'unesco",
+    "fr:title:bombardement d'alger (1682)",
+    "fr:title:bombardement de gênes (1684)",
+    "fr:title:guerre des réunions",
+    "fr:title:trêve de ratisbonne",
+    "fr:title:guerre de la ligue d'augsbourg",
+    "fr:title:ligue d'augsbourg",
+    "fr:title:ezéchiel de mélac",
+    "fr:title:château de heidelberg",
+    "fr:title:françois-henri de montmorency-luxembourg",
+    "fr:title:bataille de fleurus (1690)",
+    "fr:title:bataille du cap béveziers",
+    "fr:title:bataille de staffarda",
+    "fr:title:bataille de la hougue",
+    "fr:title:siège de namur (1692)",
+    "fr:title:bataille de steinkerque",
+    "fr:title:bataille de neerwinden (1693)",
+    "fr:title:bataille de la marsaille",
+    "fr:title:nicolas de catinat",
+    "fr:title:traité de ryswick",
+    "fr:title:marine nationale (france)",
+    "fr:title:abraham duquesne",
+    "fr:title:anne hilarion de costentin de tourville",
+    "fr:title:jean bart",
+    "fr:title:compagnie des mousquetaires du roi",
+    "fr:title:passage du rhin",
+    "fr:title:politique des réunions",
+    "fr:title:sac du palatinat",
+    "fr:title:gallicanisme",
+    "fr:title:déclaration des quatre articles",
+    "fr:title:jacques-bénigne bossuet",
+    "fr:title:fénelon",
+    "fr:title:quiétisme",
+    "fr:title:jansénisme",
+    "fr:title:port-royal des champs",
+    "fr:title:antoine arnauld (1612-1694)",
+    "fr:title:cornelius jansen",
+    "fr:title:unigenitus",
+    "fr:title:huguenot",
+    "fr:title:édit de nantes",
+    "fr:title:dragonnades",
+    "fr:title:révocation de l'édit de nantes",
+    "fr:title:édit de potsdam",
+    "fr:title:camisard",
+    "fr:title:jean cavalier",
+    "fr:title:vincent de paul",
+    "fr:title:compagnie du saint-sacrement",
+    "fr:title:classicisme",
+    "fr:title:littérature française du xviie siècle",
+    "fr:title:pierre corneille",
+    "fr:title:molière",
+    "fr:title:jean racine",
+    "fr:title:jean de la fontaine",
+    "fr:title:nicolas boileau",
+    "fr:title:charles perrault",
+    "fr:title:querelle des anciens et des modernes",
+    "fr:title:françois de la rochefoucauld",
+    "fr:title:jean de la bruyère",
+    "fr:title:madame de la fayette",
+    "fr:title:la princesse de clèves",
+    "fr:title:le tartuffe ou l'imposteur",
+    "fr:title:le bourgeois gentilhomme",
+    "fr:title:phèdre (racine)",
+    "fr:title:comédie-française",
+    "fr:title:blaise pascal",
+    "fr:title:rené descartes",
+    "fr:title:académie française",
+    "fr:title:académie des beaux-arts (france)",
+    "fr:title:académie des sciences (france)",
+    "fr:title:observatoire de paris - psl",
+    "fr:title:jean-dominique cassini",
+    "fr:title:christian huygens",
+    "fr:title:jean-baptiste lully",
+    "fr:title:marc-antoine charpentier",
+    "fr:title:françois couperin",
+    "fr:title:marin marais",
+    "fr:title:michel-richard de lalande",
+    "fr:title:comédie-ballet",
+    "fr:title:tragédie lyrique",
+    "fr:title:opéra de paris",
+    "fr:title:pierre beauchamp",
+    "fr:title:architecture classique en france",
+    "fr:title:nicolas poussin",
+    "fr:title:claude gellée",
+    "fr:title:philippe de champaigne",
+    "fr:title:hyacinthe rigaud",
+    "fr:title:portrait de louis xiv en costume de sacre",
+    "fr:title:pierre mignard",
+    "fr:title:charles ii (roi d'espagne)",
+    "fr:title:guerre de succession d'espagne",
+    "fr:title:philippe v (roi d'espagne)",
+    "fr:title:bataille de höchstädt (1704)",
+    "fr:title:bataille de ramillies",
+    "fr:title:victor-amédée ii",
+    "fr:title:bataille de turin (1706)",
+    "fr:title:bataille d'almansa",
+    "fr:title:siège de lille (1708)",
+    "fr:title:bataille d'audenarde (1708)",
+    "fr:title:bataille de malplaquet",
+    "fr:title:bataille de denain",
+    "fr:title:john churchill (1er duc de marlborough)",
+    "fr:title:eugène de savoie-carignan",
+    "fr:title:claude louis hector de villars",
+    "fr:title:louis-joseph de bourbon-vendôme",
+    "fr:title:rené duguay-trouin",
+    "fr:title:grand hiver de 1709",
+    "fr:title:traités d'utrecht",
+    "fr:title:siège de barcelone (1713-1714)",
+    "fr:title:traité de rastatt",
+    "fr:title:louis xv",
+    "fr:title:régence (1715-1723)",
+    "fr:title:basilique saint-denis",
+    "fr:title:le siècle de louis xiv",
+    "fr:title:voltaire",
+    "fr:title:le vicomte de bragelonne",
+    "fr:title:la prise de pouvoir par louis xiv",
+    "fr:title:versailles (série télévisée)",
+    "fr:title:grande famine de 1693-1694"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chateau_Versailles_Galerie_des_Glaces.jpg",
+    "title": "Chateau_Versailles_Galerie_des_Glaces.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Vue_a%C3%A9rienne_du_domaine_de_Versailles_le_20_ao%C3%BBt_2014_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_22.jpg",
+    "title": "Vue_aérienne_du_domaine_de_Versailles_le_20_août_2014_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_22.jpg"
+   }
+  }
+ ]
+}
