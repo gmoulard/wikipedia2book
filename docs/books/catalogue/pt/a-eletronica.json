@@ -1,0 +1,1929 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pt-a-eletronica",
+   "name": "A eletrónica",
+   "book_title": "A eletrónica",
+   "book_subtitle": "Do eletrão ao circuito integrado",
+   "book_author": "Gerado por Wikipedia2Book - MCP",
+   "description": "A eletrónica controla a corrente dos eletrões para amplificar, calcular e comunicar. Do transístor ao microprocessador, está em quase todos os objetos que nos rodeiam.",
+   "introduction": "Como foram escolhidos os artigos deste livro\nEste livro apresenta a eletrónica. Parte de um livro em francês da mesma biblioteca, composto automaticamente; aqui ficaram os artigos que existem na Wikipédia em português, e os que só tocavam o tema de longe, como cidades ou o comércio em linha, foram retirados um a um.\n\nO livro tem dez capítulos. Os três primeiros apresentam a disciplina, as bases da eletricidade e os semicondutores. Seguem-se os componentes: resistências, condensadores e bobinas, depois díodos e transístores. O sexto capítulo mostra como se amplifica, filtra e mede um sinal. O sétimo trata dos circuitos integrados e do seu fabrico, o oitavo dos processadores, das memórias e dos computadores. O nono passa à luz, à rádio e aos robôs. O último reúne os inventores do transístor e as empresas do setor.\n\nO que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.\n\nAs fotografias e o poema\nA capa mostra transístores e a última página díodos. A conclusão é o início da «Ode Triunfal», de Álvaro de Campos, heterónimo de Fernando Pessoa, tirado do Wikisource.\n\nLimites a conhecer\nA seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes. A eletrónica muda depressa: a data de cada artigo conta.\n\nAdaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+   "conclusion": "Ode Triunfal, de Álvaro de Campos (início)\n\nÀ dolorosa luz das grandes lâmpadas eléctricas da fábrica\nTenho febre e escrevo.\nEscrevo rangendo os dentes, fera para a beleza disto,\nPara a beleza disto totalmente desconhecida dos antigos.\n\nÓ rodas, ó engrenagens, r-r-r-r-r-r-r eterno!\nForte espasmo retido dos maquinismos em fúria!\nEm fúria fora e dentro de mim,\nPor todos os meus nervos dissecados fora,\nPor todas as papilas fora de tudo com que eu sinto!\nTenho os lábios secos, ó grandes ruídos modernos,\nDe vos ouvir demasiadamente de perto,\nE arde-me a cabeça de vos querer cantar com um excesso\nDe expressão de todas as minhas sensações,\nCom um excesso contemporâneo de vós, ó máquinas!\n\nFonte: Wikisource, https://pt.wikisource.org/wiki/Ode_Triunfal",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Eletrônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletr%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Engenharia eletrônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Engenharia_eletr%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Engenharia elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Engenharia_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Eletrónica digital",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletr%C3%B3nica_digital",
+     "selected": true
+    },
+    {
+     "title": "Microeletrônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Microeletr%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Eletrônica de potência",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletr%C3%B4nica_de_pot%C3%AAncia",
+     "selected": true
+    },
+    {
+     "title": "Optoeletrônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Optoeletr%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Eletrónica de consumo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletr%C3%B3nica_de_consumo",
+     "selected": true
+    },
+    {
+     "title": "Sistema embarcado",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_embarcado",
+     "selected": true
+    },
+    {
+     "title": "Engenharia de controle e automação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Engenharia_de_controle_e_automa%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Dados digitais",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dados_digitais",
+     "selected": true
+    },
+    {
+     "title": "Sinal analógico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sinal_anal%C3%B3gico",
+     "selected": true
+    },
+    {
+     "title": "Eletricidade",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletricidade",
+     "selected": true
+    },
+    {
+     "title": "Corrente elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Corrente_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Tensão elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tens%C3%A3o_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Campo elétrico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Campo_el%C3%A9trico",
+     "selected": true
+    },
+    {
+     "title": "Eletromagnetismo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eletromagnetismo",
+     "selected": true
+    },
+    {
+     "title": "Corrente alternada",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Corrente_alternada",
+     "selected": true
+    },
+    {
+     "title": "Corrente contínua",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Corrente_cont%C3%ADnua",
+     "selected": true
+    },
+    {
+     "title": "Frequência",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Frequ%C3%AAncia",
+     "selected": true
+    },
+    {
+     "title": "Resistência elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Resist%C3%AAncia_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Condutância elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Condut%C3%A2ncia_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Condutividade elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Condutividade_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Condutor elétrico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Condutor_el%C3%A9trico",
+     "selected": true
+    },
+    {
+     "title": "Isolante elétrico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Isolante_el%C3%A9trico",
+     "selected": true
+    },
+    {
+     "title": "Aquecimento Joule",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Aquecimento_Joule",
+     "selected": true
+    },
+    {
+     "title": "Capacitância",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Capacit%C3%A2ncia",
+     "selected": true
+    },
+    {
+     "title": "Impedância elétrica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Imped%C3%A2ncia_el%C3%A9trica",
+     "selected": true
+    },
+    {
+     "title": "Reatância",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Reat%C3%A2ncia",
+     "selected": true
+    },
+    {
+     "title": "Admitância",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Admit%C3%A2ncia",
+     "selected": true
+    },
+    {
+     "title": "Indutância",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Indut%C3%A2ncia",
+     "selected": true
+    },
+    {
+     "title": "Volt",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Volt",
+     "selected": true
+    },
+    {
+     "title": "Hertz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hertz",
+     "selected": true
+    },
+    {
+     "title": "Curto-circuito",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Curto-circuito",
+     "selected": true
+    },
+    {
+     "title": "Elétron",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/El%C3%A9tron",
+     "selected": true
+    },
+    {
+     "title": "Nível eletrônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/N%C3%ADvel_eletr%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Configuração eletrônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Configura%C3%A7%C3%A3o_eletr%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Buraco (semicondutores)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Buraco_%28semicondutores%29",
+     "selected": true
+    },
+    {
+     "title": "Tunelamento quântico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tunelamento_qu%C3%A2ntico",
+     "selected": true
+    },
+    {
+     "title": "Elétrodo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/El%C3%A9trodo",
+     "selected": true
+    },
+    {
+     "title": "Ânodo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/%C3%82nodo",
+     "selected": true
+    },
+    {
+     "title": "Cátodo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A1todo",
+     "selected": true
+    },
+    {
+     "title": "Semicondutor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Semicondutor",
+     "selected": true
+    },
+    {
+     "title": "Dopagem eletrônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dopagem_eletr%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Junção PN",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jun%C3%A7%C3%A3o_PN",
+     "selected": true
+    },
+    {
+     "title": "Região de depleção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Regi%C3%A3o_de_deple%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Silício",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sil%C3%ADcio",
+     "selected": true
+    },
+    {
+     "title": "Germânio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Germ%C3%A2nio",
+     "selected": true
+    },
+    {
+     "title": "Dióxido de silício",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Di%C3%B3xido_de_sil%C3%ADcio",
+     "selected": true
+    },
+    {
+     "title": "Semicondutor orgânico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Semicondutor_org%C3%A2nico",
+     "selected": true
+    },
+    {
+     "title": "Arsenieto de gálio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Arsenieto_de_g%C3%A1lio",
+     "selected": true
+    },
+    {
+     "title": "Nitreto de gálio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nitreto_de_g%C3%A1lio",
+     "selected": true
+    },
+    {
+     "title": "Carbeto de silício",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carbeto_de_sil%C3%ADcio",
+     "selected": true
+    },
+    {
+     "title": "Galena",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Galena",
+     "selected": true
+    },
+    {
+     "title": "Circuito elétrico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_el%C3%A9trico",
+     "selected": true
+    },
+    {
+     "title": "Circuito eletrônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_eletr%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Circuito paralelo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_paralelo",
+     "selected": true
+    },
+    {
+     "title": "Circuito em série",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_em_s%C3%A9rie",
+     "selected": true
+    },
+    {
+     "title": "Circuito RC",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_RC",
+     "selected": true
+    },
+    {
+     "title": "Circuito LC",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_LC",
+     "selected": true
+    },
+    {
+     "title": "Circuito RLC",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_RLC",
+     "selected": true
+    },
+    {
+     "title": "Componente eletrônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Componente_eletr%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Interruptor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Interruptor",
+     "selected": true
+    },
+    {
+     "title": "Resistor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Resistor",
+     "selected": true
+    },
+    {
+     "title": "Tolerância",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Toler%C3%A2ncia",
+     "selected": true
+    },
+    {
+     "title": "Código de cores (Eletrônica)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_cores_%28Eletr%C3%B4nica%29",
+     "selected": true
+    },
+    {
+     "title": "Resistor pull-up",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Resistor_pull-up",
+     "selected": true
+    },
+    {
+     "title": "Potenciômetro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Potenci%C3%B4metro",
+     "selected": true
+    },
+    {
+     "title": "Reostato",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Reostato",
+     "selected": true
+    },
+    {
+     "title": "Termístor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Term%C3%ADstor",
+     "selected": true
+    },
+    {
+     "title": "Capacitor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Capacitor",
+     "selected": true
+    },
+    {
+     "title": "Resistência em série equivalente",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Resist%C3%AAncia_em_s%C3%A9rie_equivalente",
+     "selected": true
+    },
+    {
+     "title": "Supercapacitor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Supercapacitor",
+     "selected": true
+    },
+    {
+     "title": "Indutor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Indutor",
+     "selected": true
+    },
+    {
+     "title": "Dispositivo semicondutor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dispositivo_semicondutor",
+     "selected": true
+    },
+    {
+     "title": "Diodo semicondutor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_semicondutor",
+     "selected": true
+    },
+    {
+     "title": "Diodo Schottky",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_Schottky",
+     "selected": true
+    },
+    {
+     "title": "Diodo Zener",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_Zener",
+     "selected": true
+    },
+    {
+     "title": "Varicap",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Varicap",
+     "selected": true
+    },
+    {
+     "title": "Diodo de avalanche",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_de_avalanche",
+     "selected": true
+    },
+    {
+     "title": "Diodo túnel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_t%C3%BAnel",
+     "selected": true
+    },
+    {
+     "title": "Diodo Gunn",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_Gunn",
+     "selected": true
+    },
+    {
+     "title": "Diodo PIN",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_PIN",
+     "selected": true
+    },
+    {
+     "title": "Transorb",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transorb",
+     "selected": true
+    },
+    {
+     "title": "Transístor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Trans%C3%ADstor",
+     "selected": true
+    },
+    {
+     "title": "Transistor de junção bipolar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transistor_de_jun%C3%A7%C3%A3o_bipolar",
+     "selected": true
+    },
+    {
+     "title": "Transistor de efeito de campo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transistor_de_efeito_de_campo",
+     "selected": true
+    },
+    {
+     "title": "JFET",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/JFET",
+     "selected": true
+    },
+    {
+     "title": "MOSFET",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/MOSFET",
+     "selected": true
+    },
+    {
+     "title": "EOSFET",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/EOSFET",
+     "selected": true
+    },
+    {
+     "title": "Transistor Darlington",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transistor_Darlington",
+     "selected": true
+    },
+    {
+     "title": "Transistor de unijunção",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Transistor_de_unijun%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "IGBT",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/IGBT",
+     "selected": true
+    },
+    {
+     "title": "Tiristor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tiristor",
+     "selected": true
+    },
+    {
+     "title": "TRIAC",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/TRIAC",
+     "selected": true
+    },
+    {
+     "title": "Válvula termiônica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/V%C3%A1lvula_termi%C3%B4nica",
+     "selected": true
+    },
+    {
+     "title": "Díodo termiônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/D%C3%ADodo_termi%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Válvula de arco de mercúrio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/V%C3%A1lvula_de_arco_de_merc%C3%BArio",
+     "selected": true
+    },
+    {
+     "title": "Fonte de alimentação",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fonte_de_alimenta%C3%A7%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Bateria (eletricidade)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bateria_%28eletricidade%29",
+     "selected": true
+    },
+    {
+     "title": "Bateria recarregável",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bateria_recarreg%C3%A1vel",
+     "selected": true
+    },
+    {
+     "title": "Sinal elétrico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sinal_el%C3%A9trico",
+     "selected": true
+    },
+    {
+     "title": "Processamento de sinal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Processamento_de_sinal",
+     "selected": true
+    },
+    {
+     "title": "Amplificador eletrônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Amplificador_eletr%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Amplificador operacional",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Amplificador_operacional",
+     "selected": true
+    },
+    {
+     "title": "Oscilador eletrónico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Oscilador_eletr%C3%B3nico",
+     "selected": true
+    },
+    {
+     "title": "Filtro eletrônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Filtro_eletr%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Ruído branco",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ru%C3%ADdo_branco",
+     "selected": true
+    },
+    {
+     "title": "Conversor analógico-digital",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Conversor_anal%C3%B3gico-digital",
+     "selected": true
+    },
+    {
+     "title": "Conversor digital-analógico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Conversor_digital-anal%C3%B3gico",
+     "selected": true
+    },
+    {
+     "title": "Sensor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sensor",
+     "selected": true
+    },
+    {
+     "title": "Amperímetro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Amper%C3%ADmetro",
+     "selected": true
+    },
+    {
+     "title": "Voltímetro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Volt%C3%ADmetro",
+     "selected": true
+    },
+    {
+     "title": "Ohmímetro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ohm%C3%ADmetro",
+     "selected": true
+    },
+    {
+     "title": "Multímetro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mult%C3%ADmetro",
+     "selected": true
+    },
+    {
+     "title": "Porta lógica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Porta_l%C3%B3gica",
+     "selected": true
+    },
+    {
+     "title": "CMOS",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/CMOS",
+     "selected": true
+    },
+    {
+     "title": "Circuito digital",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_digital",
+     "selected": true
+    },
+    {
+     "title": "Circuito integrado",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_integrado",
+     "selected": true
+    },
+    {
+     "title": "Lei de Moore",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lei_de_Moore",
+     "selected": true
+    },
+    {
+     "title": "Circuito integrado de sinais mistos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_integrado_de_sinais_mistos",
+     "selected": true
+    },
+    {
+     "title": "Circuito integrado de aplicação específica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_integrado_de_aplica%C3%A7%C3%A3o_espec%C3%ADfica",
+     "selected": true
+    },
+    {
+     "title": "Dispositivo lógico programável",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dispositivo_l%C3%B3gico_program%C3%A1vel",
+     "selected": true
+    },
+    {
+     "title": "Sistemas microeletromecânicos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sistemas_microeletromec%C3%A2nicos",
+     "selected": true
+    },
+    {
+     "title": "Software de projeto de circuitos integrados",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Software_de_projeto_de_circuitos_integrados",
+     "selected": true
+    },
+    {
+     "title": "Emulação em circuito",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Emula%C3%A7%C3%A3o_em_circuito",
+     "selected": true
+    },
+    {
+     "title": "Fabricação de dispositivos semicondutores",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fabrica%C3%A7%C3%A3o_de_dispositivos_semicondutores",
+     "selected": true
+    },
+    {
+     "title": "Wafer (eletrônica)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Wafer_%28eletr%C3%B4nica%29",
+     "selected": true
+    },
+    {
+     "title": "Epitaxia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Epitaxia",
+     "selected": true
+    },
+    {
+     "title": "Fotolitografia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fotolitografia",
+     "selected": true
+    },
+    {
+     "title": "Encapsulamento de circuitos integrados",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Encapsulamento_de_circuitos_integrados",
+     "selected": true
+    },
+    {
+     "title": "Dual in-line package",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dual_in-line_package",
+     "selected": true
+    },
+    {
+     "title": "Circuito impresso",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Circuito_impresso",
+     "selected": true
+    },
+    {
+     "title": "Conector elétrico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Conector_el%C3%A9trico",
+     "selected": true
+    },
+    {
+     "title": "Microprocessador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Microprocessador",
+     "selected": true
+    },
+    {
+     "title": "Microcontrolador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Microcontrolador",
+     "selected": true
+    },
+    {
+     "title": "Hardware",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hardware",
+     "selected": true
+    },
+    {
+     "title": "Unidade lógica e aritmética",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Unidade_l%C3%B3gica_e_aritm%C3%A9tica",
+     "selected": true
+    },
+    {
+     "title": "Computação paralela",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Computa%C3%A7%C3%A3o_paralela",
+     "selected": true
+    },
+    {
+     "title": "Multithreading (arquitetura de computadores)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Multithreading_%28arquitetura_de_computadores%29",
+     "selected": true
+    },
+    {
+     "title": "Processador multinúcleo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Processador_multin%C3%BAcleo",
+     "selected": true
+    },
+    {
+     "title": "DSP",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/DSP",
+     "selected": true
+    },
+    {
+     "title": "Unidade de processamento gráfico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Unidade_de_processamento_gr%C3%A1fico",
+     "selected": true
+    },
+    {
+     "title": "Intel 4004",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Intel_4004",
+     "selected": true
+    },
+    {
+     "title": "Intel 80386",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Intel_80386",
+     "selected": true
+    },
+    {
+     "title": "Intel 80486",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Intel_80486",
+     "selected": true
+    },
+    {
+     "title": "Pentium (original)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pentium_%28original%29",
+     "selected": true
+    },
+    {
+     "title": "Pentium 4",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pentium_4",
+     "selected": true
+    },
+    {
+     "title": "Intel Core 2",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Intel_Core_2",
+     "selected": true
+    },
+    {
+     "title": "Athlon",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Athlon",
+     "selected": true
+    },
+    {
+     "title": "SPARC",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/SPARC",
+     "selected": true
+    },
+    {
+     "title": "POWER4",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/POWER4",
+     "selected": true
+    },
+    {
+     "title": "Memória de acesso aleatório",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Mem%C3%B3ria_de_acesso_aleat%C3%B3rio",
+     "selected": true
+    },
+    {
+     "title": "Armazenamento de dados de computador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Armazenamento_de_dados_de_computador",
+     "selected": true
+    },
+    {
+     "title": "Computador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Computador",
+     "selected": true
+    },
+    {
+     "title": "Laptop",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Laptop",
+     "selected": true
+    },
+    {
+     "title": "Periférico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Perif%C3%A9rico",
+     "selected": true
+    },
+    {
+     "title": "Diodo emissor de luz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_emissor_de_luz",
+     "selected": true
+    },
+    {
+     "title": "Lâmpada LED",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/L%C3%A2mpada_LED",
+     "selected": true
+    },
+    {
+     "title": "Diodo orgânico emissor de luz",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diodo_org%C3%A2nico_emissor_de_luz",
+     "selected": true
+    },
+    {
+     "title": "Laser díodo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Laser_d%C3%ADodo",
+     "selected": true
+    },
+    {
+     "title": "Acoplador óptico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Acoplador_%C3%B3ptico",
+     "selected": true
+    },
+    {
+     "title": "Fototubo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fototubo",
+     "selected": true
+    },
+    {
+     "title": "Fotodiodo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fotodiodo",
+     "selected": true
+    },
+    {
+     "title": "Célula solar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A9lula_solar",
+     "selected": true
+    },
+    {
+     "title": "Telecomunicações",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Telecomunica%C3%A7%C3%B5es",
+     "selected": true
+    },
+    {
+     "title": "Rádio",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/R%C3%A1dio",
+     "selected": true
+    },
+    {
+     "title": "Antena",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Antena",
+     "selected": true
+    },
+    {
+     "title": "Smartphone",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Smartphone",
+     "selected": true
+    },
+    {
+     "title": "Robótica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Rob%C3%B3tica",
+     "selected": true
+    },
+    {
+     "title": "Guerra eletrónica",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Guerra_eletr%C3%B3nica",
+     "selected": true
+    },
+    {
+     "title": "Microscópio eletrônico",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Microsc%C3%B3pio_eletr%C3%B4nico",
+     "selected": true
+    },
+    {
+     "title": "Julius Edgar Lilienfeld",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Julius_Edgar_Lilienfeld",
+     "selected": true
+    },
+    {
+     "title": "William Bradford Shockley",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/William_Bradford_Shockley",
+     "selected": true
+    },
+    {
+     "title": "John Bardeen",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/John_Bardeen",
+     "selected": true
+    },
+    {
+     "title": "Walter Houser Brattain",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Walter_Houser_Brattain",
+     "selected": true
+    },
+    {
+     "title": "Jack Kilby",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jack_Kilby",
+     "selected": true
+    },
+    {
+     "title": "Bell Labs",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bell_Labs",
+     "selected": true
+    },
+    {
+     "title": "Fairchild Semiconductor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Fairchild_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "IBM",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/IBM",
+     "selected": true
+    },
+    {
+     "title": "Intel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Intel",
+     "selected": true
+    },
+    {
+     "title": "Advanced Micro Devices",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Advanced_Micro_Devices",
+     "selected": true
+    },
+    {
+     "title": "Atmel",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Atmel",
+     "selected": true
+    },
+    {
+     "title": "Broadcom Corporation",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Broadcom_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Busicom",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Busicom",
+     "selected": true
+    },
+    {
+     "title": "Freescale Semiconductor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Freescale_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Infineon Technologies",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Infineon_Technologies",
+     "selected": true
+    },
+    {
+     "title": "Micron Technology",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Micron_Technology",
+     "selected": true
+    },
+    {
+     "title": "Motorola",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Motorola",
+     "selected": true
+    },
+    {
+     "title": "National Semiconductor",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/National_Semiconductor",
+     "selected": true
+    },
+    {
+     "title": "Nvidia",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nvidia",
+     "selected": true
+    },
+    {
+     "title": "NXP Semiconductors",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/NXP_Semiconductors",
+     "selected": true
+    },
+    {
+     "title": "Onsemi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Onsemi",
+     "selected": true
+    },
+    {
+     "title": "Philips",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Philips",
+     "selected": true
+    },
+    {
+     "title": "Qualcomm",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Qualcomm",
+     "selected": true
+    },
+    {
+     "title": "Renesas Electronics Corporation",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Renesas_Electronics_Corporation",
+     "selected": true
+    },
+    {
+     "title": "Samsung Electronics",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Samsung_Electronics",
+     "selected": true
+    },
+    {
+     "title": "SK Hynix",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/SK_Hynix",
+     "selected": true
+    },
+    {
+     "title": "Sony",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sony",
+     "selected": true
+    },
+    {
+     "title": "STMicroelectronics",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/STMicroelectronics",
+     "selected": true
+    },
+    {
+     "title": "Texas Instruments",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Texas_Instruments",
+     "selected": true
+    },
+    {
+     "title": "Toshiba",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Toshiba",
+     "selected": true
+    },
+    {
+     "title": "Comissão Eletrotécnica Internacional",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Comiss%C3%A3o_Eletrot%C3%A9cnica_Internacional",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Descobrir a eletrónica",
+     "level": 1,
+     "article_keys": [
+      "pt:title:eletrônica",
+      "pt:title:engenharia eletrônica",
+      "pt:title:engenharia elétrica",
+      "pt:title:eletrónica digital",
+      "pt:title:microeletrônica",
+      "pt:title:eletrônica de potência",
+      "pt:title:optoeletrônica",
+      "pt:title:eletrónica de consumo",
+      "pt:title:sistema embarcado",
+      "pt:title:engenharia de controle e automação",
+      "pt:title:dados digitais",
+      "pt:title:sinal analógico"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "As bases da eletricidade",
+     "level": 1,
+     "article_keys": [
+      "pt:title:eletricidade",
+      "pt:title:corrente elétrica",
+      "pt:title:tensão elétrica",
+      "pt:title:campo elétrico",
+      "pt:title:eletromagnetismo",
+      "pt:title:corrente alternada",
+      "pt:title:corrente contínua",
+      "pt:title:frequência",
+      "pt:title:resistência elétrica",
+      "pt:title:condutância elétrica",
+      "pt:title:condutividade elétrica",
+      "pt:title:condutor elétrico",
+      "pt:title:isolante elétrico",
+      "pt:title:aquecimento joule",
+      "pt:title:capacitância",
+      "pt:title:impedância elétrica",
+      "pt:title:reatância",
+      "pt:title:admitância",
+      "pt:title:indutância",
+      "pt:title:volt",
+      "pt:title:hertz",
+      "pt:title:curto-circuito"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Eletrões e semicondutores",
+     "level": 1,
+     "article_keys": [
+      "pt:title:elétron",
+      "pt:title:nível eletrônico",
+      "pt:title:configuração eletrônica",
+      "pt:title:buraco (semicondutores)",
+      "pt:title:tunelamento quântico",
+      "pt:title:elétrodo",
+      "pt:title:ânodo",
+      "pt:title:cátodo",
+      "pt:title:semicondutor",
+      "pt:title:dopagem eletrônica",
+      "pt:title:junção pn",
+      "pt:title:região de depleção",
+      "pt:title:silício",
+      "pt:title:germânio",
+      "pt:title:dióxido de silício",
+      "pt:title:semicondutor orgânico",
+      "pt:title:arsenieto de gálio",
+      "pt:title:nitreto de gálio",
+      "pt:title:carbeto de silício",
+      "pt:title:galena"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Circuitos, resistências e condensadores",
+     "level": 1,
+     "article_keys": [
+      "pt:title:circuito elétrico",
+      "pt:title:circuito eletrônico",
+      "pt:title:circuito paralelo",
+      "pt:title:circuito em série",
+      "pt:title:circuito rc",
+      "pt:title:circuito lc",
+      "pt:title:circuito rlc",
+      "pt:title:componente eletrônico",
+      "pt:title:interruptor",
+      "pt:title:resistor",
+      "pt:title:tolerância",
+      "pt:title:código de cores (eletrônica)",
+      "pt:title:resistor pull-up",
+      "pt:title:potenciômetro",
+      "pt:title:reostato",
+      "pt:title:termístor",
+      "pt:title:capacitor",
+      "pt:title:resistência em série equivalente",
+      "pt:title:supercapacitor",
+      "pt:title:indutor"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Díodos e transístores",
+     "level": 1,
+     "article_keys": [
+      "pt:title:dispositivo semicondutor",
+      "pt:title:diodo semicondutor",
+      "pt:title:diodo schottky",
+      "pt:title:diodo zener",
+      "pt:title:varicap",
+      "pt:title:diodo de avalanche",
+      "pt:title:diodo túnel",
+      "pt:title:diodo gunn",
+      "pt:title:diodo pin",
+      "pt:title:transorb",
+      "pt:title:transístor",
+      "pt:title:transistor de junção bipolar",
+      "pt:title:transistor de efeito de campo",
+      "pt:title:jfet",
+      "pt:title:mosfet",
+      "pt:title:eosfet",
+      "pt:title:transistor darlington",
+      "pt:title:transistor de unijunção",
+      "pt:title:igbt",
+      "pt:title:tiristor",
+      "pt:title:triac"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Amplificar, filtrar e medir",
+     "level": 1,
+     "article_keys": [
+      "pt:title:válvula termiônica",
+      "pt:title:díodo termiônico",
+      "pt:title:válvula de arco de mercúrio",
+      "pt:title:fonte de alimentação",
+      "pt:title:bateria (eletricidade)",
+      "pt:title:bateria recarregável",
+      "pt:title:sinal elétrico",
+      "pt:title:processamento de sinal",
+      "pt:title:amplificador eletrônico",
+      "pt:title:amplificador operacional",
+      "pt:title:oscilador eletrónico",
+      "pt:title:filtro eletrônico",
+      "pt:title:ruído branco",
+      "pt:title:conversor analógico-digital",
+      "pt:title:conversor digital-analógico",
+      "pt:title:sensor",
+      "pt:title:amperímetro",
+      "pt:title:voltímetro",
+      "pt:title:ohmímetro",
+      "pt:title:multímetro"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Os circuitos integrados e o seu fabrico",
+     "level": 1,
+     "article_keys": [
+      "pt:title:porta lógica",
+      "pt:title:cmos",
+      "pt:title:circuito digital",
+      "pt:title:circuito integrado",
+      "pt:title:lei de moore",
+      "pt:title:circuito integrado de sinais mistos",
+      "pt:title:circuito integrado de aplicação específica",
+      "pt:title:dispositivo lógico programável",
+      "pt:title:sistemas microeletromecânicos",
+      "pt:title:software de projeto de circuitos integrados",
+      "pt:title:emulação em circuito",
+      "pt:title:fabricação de dispositivos semicondutores",
+      "pt:title:wafer (eletrônica)",
+      "pt:title:epitaxia",
+      "pt:title:fotolitografia",
+      "pt:title:encapsulamento de circuitos integrados",
+      "pt:title:dual in-line package",
+      "pt:title:circuito impresso",
+      "pt:title:conector elétrico"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Processadores, memórias e computadores",
+     "level": 1,
+     "article_keys": [
+      "pt:title:microprocessador",
+      "pt:title:microcontrolador",
+      "pt:title:hardware",
+      "pt:title:unidade lógica e aritmética",
+      "pt:title:computação paralela",
+      "pt:title:multithreading (arquitetura de computadores)",
+      "pt:title:processador multinúcleo",
+      "pt:title:dsp",
+      "pt:title:unidade de processamento gráfico",
+      "pt:title:intel 4004",
+      "pt:title:intel 80386",
+      "pt:title:intel 80486",
+      "pt:title:pentium (original)",
+      "pt:title:pentium 4",
+      "pt:title:intel core 2",
+      "pt:title:athlon",
+      "pt:title:sparc",
+      "pt:title:power4",
+      "pt:title:memória de acesso aleatório",
+      "pt:title:armazenamento de dados de computador",
+      "pt:title:computador",
+      "pt:title:laptop",
+      "pt:title:periférico"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Luz, rádio e robôs",
+     "level": 1,
+     "article_keys": [
+      "pt:title:diodo emissor de luz",
+      "pt:title:lâmpada led",
+      "pt:title:diodo orgânico emissor de luz",
+      "pt:title:laser díodo",
+      "pt:title:acoplador óptico",
+      "pt:title:fototubo",
+      "pt:title:fotodiodo",
+      "pt:title:célula solar",
+      "pt:title:telecomunicações",
+      "pt:title:rádio",
+      "pt:title:antena",
+      "pt:title:smartphone",
+      "pt:title:robótica",
+      "pt:title:guerra eletrónica",
+      "pt:title:microscópio eletrônico"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Inventores e empresas",
+     "level": 1,
+     "article_keys": [
+      "pt:title:julius edgar lilienfeld",
+      "pt:title:william bradford shockley",
+      "pt:title:john bardeen",
+      "pt:title:walter houser brattain",
+      "pt:title:jack kilby",
+      "pt:title:bell labs",
+      "pt:title:fairchild semiconductor",
+      "pt:title:ibm",
+      "pt:title:intel",
+      "pt:title:advanced micro devices",
+      "pt:title:atmel",
+      "pt:title:broadcom corporation",
+      "pt:title:busicom",
+      "pt:title:freescale semiconductor",
+      "pt:title:infineon technologies",
+      "pt:title:micron technology",
+      "pt:title:motorola",
+      "pt:title:national semiconductor",
+      "pt:title:nvidia",
+      "pt:title:nxp semiconductors",
+      "pt:title:onsemi",
+      "pt:title:philips",
+      "pt:title:qualcomm",
+      "pt:title:renesas electronics corporation",
+      "pt:title:samsung electronics",
+      "pt:title:sk hynix",
+      "pt:title:sony",
+      "pt:title:stmicroelectronics",
+      "pt:title:texas instruments",
+      "pt:title:toshiba",
+      "pt:title:comissão eletrotécnica internacional"
+     ]
+    }
+   ],
+   "article_order": [
+    "pt:title:eletrônica",
+    "pt:title:engenharia eletrônica",
+    "pt:title:engenharia elétrica",
+    "pt:title:eletrónica digital",
+    "pt:title:microeletrônica",
+    "pt:title:eletrônica de potência",
+    "pt:title:optoeletrônica",
+    "pt:title:eletrónica de consumo",
+    "pt:title:sistema embarcado",
+    "pt:title:engenharia de controle e automação",
+    "pt:title:dados digitais",
+    "pt:title:sinal analógico",
+    "pt:title:eletricidade",
+    "pt:title:corrente elétrica",
+    "pt:title:tensão elétrica",
+    "pt:title:campo elétrico",
+    "pt:title:eletromagnetismo",
+    "pt:title:corrente alternada",
+    "pt:title:corrente contínua",
+    "pt:title:frequência",
+    "pt:title:resistência elétrica",
+    "pt:title:condutância elétrica",
+    "pt:title:condutividade elétrica",
+    "pt:title:condutor elétrico",
+    "pt:title:isolante elétrico",
+    "pt:title:aquecimento joule",
+    "pt:title:capacitância",
+    "pt:title:impedância elétrica",
+    "pt:title:reatância",
+    "pt:title:admitância",
+    "pt:title:indutância",
+    "pt:title:volt",
+    "pt:title:hertz",
+    "pt:title:curto-circuito",
+    "pt:title:elétron",
+    "pt:title:nível eletrônico",
+    "pt:title:configuração eletrônica",
+    "pt:title:buraco (semicondutores)",
+    "pt:title:tunelamento quântico",
+    "pt:title:elétrodo",
+    "pt:title:ânodo",
+    "pt:title:cátodo",
+    "pt:title:semicondutor",
+    "pt:title:dopagem eletrônica",
+    "pt:title:junção pn",
+    "pt:title:região de depleção",
+    "pt:title:silício",
+    "pt:title:germânio",
+    "pt:title:dióxido de silício",
+    "pt:title:semicondutor orgânico",
+    "pt:title:arsenieto de gálio",
+    "pt:title:nitreto de gálio",
+    "pt:title:carbeto de silício",
+    "pt:title:galena",
+    "pt:title:circuito elétrico",
+    "pt:title:circuito eletrônico",
+    "pt:title:circuito paralelo",
+    "pt:title:circuito em série",
+    "pt:title:circuito rc",
+    "pt:title:circuito lc",
+    "pt:title:circuito rlc",
+    "pt:title:componente eletrônico",
+    "pt:title:interruptor",
+    "pt:title:resistor",
+    "pt:title:tolerância",
+    "pt:title:código de cores (eletrônica)",
+    "pt:title:resistor pull-up",
+    "pt:title:potenciômetro",
+    "pt:title:reostato",
+    "pt:title:termístor",
+    "pt:title:capacitor",
+    "pt:title:resistência em série equivalente",
+    "pt:title:supercapacitor",
+    "pt:title:indutor",
+    "pt:title:dispositivo semicondutor",
+    "pt:title:diodo semicondutor",
+    "pt:title:diodo schottky",
+    "pt:title:diodo zener",
+    "pt:title:varicap",
+    "pt:title:diodo de avalanche",
+    "pt:title:diodo túnel",
+    "pt:title:diodo gunn",
+    "pt:title:diodo pin",
+    "pt:title:transorb",
+    "pt:title:transístor",
+    "pt:title:transistor de junção bipolar",
+    "pt:title:transistor de efeito de campo",
+    "pt:title:jfet",
+    "pt:title:mosfet",
+    "pt:title:eosfet",
+    "pt:title:transistor darlington",
+    "pt:title:transistor de unijunção",
+    "pt:title:igbt",
+    "pt:title:tiristor",
+    "pt:title:triac",
+    "pt:title:válvula termiônica",
+    "pt:title:díodo termiônico",
+    "pt:title:válvula de arco de mercúrio",
+    "pt:title:fonte de alimentação",
+    "pt:title:bateria (eletricidade)",
+    "pt:title:bateria recarregável",
+    "pt:title:sinal elétrico",
+    "pt:title:processamento de sinal",
+    "pt:title:amplificador eletrônico",
+    "pt:title:amplificador operacional",
+    "pt:title:oscilador eletrónico",
+    "pt:title:filtro eletrônico",
+    "pt:title:ruído branco",
+    "pt:title:conversor analógico-digital",
+    "pt:title:conversor digital-analógico",
+    "pt:title:sensor",
+    "pt:title:amperímetro",
+    "pt:title:voltímetro",
+    "pt:title:ohmímetro",
+    "pt:title:multímetro",
+    "pt:title:porta lógica",
+    "pt:title:cmos",
+    "pt:title:circuito digital",
+    "pt:title:circuito integrado",
+    "pt:title:lei de moore",
+    "pt:title:circuito integrado de sinais mistos",
+    "pt:title:circuito integrado de aplicação específica",
+    "pt:title:dispositivo lógico programável",
+    "pt:title:sistemas microeletromecânicos",
+    "pt:title:software de projeto de circuitos integrados",
+    "pt:title:emulação em circuito",
+    "pt:title:fabricação de dispositivos semicondutores",
+    "pt:title:wafer (eletrônica)",
+    "pt:title:epitaxia",
+    "pt:title:fotolitografia",
+    "pt:title:encapsulamento de circuitos integrados",
+    "pt:title:dual in-line package",
+    "pt:title:circuito impresso",
+    "pt:title:conector elétrico",
+    "pt:title:microprocessador",
+    "pt:title:microcontrolador",
+    "pt:title:hardware",
+    "pt:title:unidade lógica e aritmética",
+    "pt:title:computação paralela",
+    "pt:title:multithreading (arquitetura de computadores)",
+    "pt:title:processador multinúcleo",
+    "pt:title:dsp",
+    "pt:title:unidade de processamento gráfico",
+    "pt:title:intel 4004",
+    "pt:title:intel 80386",
+    "pt:title:intel 80486",
+    "pt:title:pentium (original)",
+    "pt:title:pentium 4",
+    "pt:title:intel core 2",
+    "pt:title:athlon",
+    "pt:title:sparc",
+    "pt:title:power4",
+    "pt:title:memória de acesso aleatório",
+    "pt:title:armazenamento de dados de computador",
+    "pt:title:computador",
+    "pt:title:laptop",
+    "pt:title:periférico",
+    "pt:title:diodo emissor de luz",
+    "pt:title:lâmpada led",
+    "pt:title:diodo orgânico emissor de luz",
+    "pt:title:laser díodo",
+    "pt:title:acoplador óptico",
+    "pt:title:fototubo",
+    "pt:title:fotodiodo",
+    "pt:title:célula solar",
+    "pt:title:telecomunicações",
+    "pt:title:rádio",
+    "pt:title:antena",
+    "pt:title:smartphone",
+    "pt:title:robótica",
+    "pt:title:guerra eletrónica",
+    "pt:title:microscópio eletrônico",
+    "pt:title:julius edgar lilienfeld",
+    "pt:title:william bradford shockley",
+    "pt:title:john bardeen",
+    "pt:title:walter houser brattain",
+    "pt:title:jack kilby",
+    "pt:title:bell labs",
+    "pt:title:fairchild semiconductor",
+    "pt:title:ibm",
+    "pt:title:intel",
+    "pt:title:advanced micro devices",
+    "pt:title:atmel",
+    "pt:title:broadcom corporation",
+    "pt:title:busicom",
+    "pt:title:freescale semiconductor",
+    "pt:title:infineon technologies",
+    "pt:title:micron technology",
+    "pt:title:motorola",
+    "pt:title:national semiconductor",
+    "pt:title:nvidia",
+    "pt:title:nxp semiconductors",
+    "pt:title:onsemi",
+    "pt:title:philips",
+    "pt:title:qualcomm",
+    "pt:title:renesas electronics corporation",
+    "pt:title:samsung electronics",
+    "pt:title:sk hynix",
+    "pt:title:sony",
+    "pt:title:stmicroelectronics",
+    "pt:title:texas instruments",
+    "pt:title:toshiba",
+    "pt:title:comissão eletrotécnica internacional"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}
