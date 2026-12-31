@@ -1,0 +1,2581 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-mozg-i-neyronauki",
+   "name": "Мозг и нейронауки",
+   "book_title": "Мозг и нейронауки",
+   "book_subtitle": "Нейроны, память и открытия",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Строение мозга, нейроны и синапсы, память и сознание, болезни, учёные и знаменитые пациенты: как устроен мозг и как его изучали.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о мозге и о науках, которые его изучают. Это подборка французской книги той же библиотеки, составленной автоматически; русские статьи найдены по ссылкам Викиданных, а в главу об учёных добавлены Сеченов, Павлов, Бехтерев, Анохин и Бехтерева.\n\nВ книге восемь глав. Первая описывает отделы мозга, вторая — нейроны, синапсы и нейромедиаторы, третья — развитие и пластичность. Четвёртая посвящена памяти, вниманию, чувствам и сну. Пятая показывает методы исследования, от электроэнцефалографии до оптогенетики. Шестая описывает болезни и расстройства, седьмая — учёных и пациентов, по которым учились. Последняя разбирает мифы, книги и фильмы.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — клетки Пуркинье, нейроны мозжечка, под микроскопом, на последней странице — Сантьяго Рамон-и-Кахаль. Книгу завершает стихотворение Евгения Боратынского «Всё мысль да мысль!..», взятое из Викитеки.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Книга не заменяет врача: при любых симптомах обращайтесь к специалисту.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "«Всё мысль да мысль!..» — Евгений Боратынский\n\nВсё мысль да мысль! Художник бедный слова!\nО жрец её! тебе забвенья нет;\nВсё тут, да тут и человек, и свет,\nИ смерть, и жизнь, и правда без покрова.\nРезец, орган, кисть! счастлив кто влеком\nК ним чувственным, за грань их не ступая!\nЕсть хмель ему на празднике мирском!\nНо пред тобой, как пред нагим мечом,\nМысль, острый луч! бледнеет жизнь земная.\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%92%D1%81%D1%91_%D0%BC%D1%8B%D1%81%D0%BB%D1%8C_%D0%B4%D0%B0_%D0%BC%D1%8B%D1%81%D0%BB%D1%8C_(%D0%91%D0%BE%D1%80%D0%B0%D1%82%D1%8B%D0%BD%D1%81%D0%BA%D0%B8%D0%B9)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Головной мозг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9_%D0%BC%D0%BE%D0%B7%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Головной мозг человека",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9_%D0%BC%D0%BE%D0%B7%D0%B3_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нервная система",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Центральная нервная система",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D1%80%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кора больших полушарий",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B0_%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D1%85_%D0%BF%D0%BE%D0%BB%D1%83%D1%88%D0%B0%D1%80%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Новая кора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Лобная доля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Теменная доля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Височная доля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Затылочная доля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D1%82%D1%8B%D0%BB%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Префронтальная кора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%84%D1%80%D0%BE%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Моторная кора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Зрительная кора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Островковая доля",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B4%D0%BE%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Гиппокамп",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BF%D0%BE%D0%BA%D0%B0%D0%BC%D0%BF",
+     "selected": true
+    },
+    {
+     "title": "Миндалевидное тело",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B4%D0%B0%D0%BB%D0%B5%D0%B2%D0%B8%D0%B4%D0%BD%D0%BE%D0%B5_%D1%82%D0%B5%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мозолистое тело",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B5_%D1%82%D0%B5%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Таламус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D0%B0%D0%BC%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гипоталамус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BE%D1%82%D0%B0%D0%BB%D0%B0%D0%BC%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Полосатое тело",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%BE%D1%81%D0%B0%D1%82%D0%BE%D0%B5_%D1%82%D0%B5%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Хвостатое ядро",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B2%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BE%D0%B5_%D1%8F%D0%B4%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Чёрная субстанция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D1%81%D1%83%D0%B1%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Прилежащее ядро",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%B6%D0%B0%D1%89%D0%B5%D0%B5_%D1%8F%D0%B4%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мозжечок",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%B6%D0%B5%D1%87%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Мозговой ствол",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D0%B9_%D1%81%D1%82%D0%B2%D0%BE%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Продолговатый мозг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE%D0%B2%D0%B0%D1%82%D1%8B%D0%B9_%D0%BC%D0%BE%D0%B7%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Средний мозг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D0%BC%D0%BE%D0%B7%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Спинной мозг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D0%BD%D0%BD%D0%BE%D0%B9_%D0%BC%D0%BE%D0%B7%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Гипофиз человека",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BE%D1%84%D0%B8%D0%B7_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Шишковидное тело",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B8%D1%88%D0%BA%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D0%BE%D0%B5_%D1%82%D0%B5%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Спинномозговая жидкость",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D0%BD%D0%BD%D0%BE%D0%BC%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B6%D0%B8%D0%B4%D0%BA%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Желудочковая система мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D1%83%D0%B4%D0%BE%D1%87%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гематоэнцефалический барьер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BC%D0%B0%D1%82%D0%BE%D1%8D%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D1%80%D1%8C%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Серое вещество",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%BE%D0%B5_%D0%B2%D0%B5%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Черепные нервы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%BD%D1%8B%D0%B5_%D0%BD%D0%B5%D1%80%D0%B2%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Обонятельная луковица",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BE%D0%BD%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BB%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D1%86%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Центр Брока",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80_%D0%91%D1%80%D0%BE%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Область Вернике",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%92%D0%B5%D1%80%D0%BD%D0%B8%D0%BA%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Цитоархитектонические поля Бродмана",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%82%D0%BE%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D0%BE%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BF%D0%BE%D0%BB%D1%8F_%D0%91%D1%80%D0%BE%D0%B4%D0%BC%D0%B0%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Полушарие головного мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D1%88%D0%B0%D1%80%D0%B8%D0%B5_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Супрахиазматическое ядро",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%BF%D1%80%D0%B0%D1%85%D0%B8%D0%B0%D0%B7%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D1%8F%D0%B4%D1%80%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Голубое пятно",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%B5_%D0%BF%D1%8F%D1%82%D0%BD%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Нейрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Синапс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D0%BF%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Аксон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D1%81%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Дендрит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D0%B4%D1%80%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Дендритный шипик",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D0%B4%D1%80%D0%B8%D1%82%D0%BD%D1%8B%D0%B9_%D1%88%D0%B8%D0%BF%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Миелин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%B5%D0%BB%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Перехваты Ранвье",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%85%D0%B2%D0%B0%D1%82%D1%8B_%D0%A0%D0%B0%D0%BD%D0%B2%D1%8C%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Нейроглия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Астроцит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%BE%D1%86%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Олигодендроциты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%B3%D0%BE%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D1%86%D0%B8%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Микроглия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Шванновские клетки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%BB%D0%B5%D1%82%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Пирамидальный нейрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Клетка Пуркинье",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D1%82%D0%BA%D0%B0_%D0%9F%D1%83%D1%80%D0%BA%D0%B8%D0%BD%D1%8C%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Вставочный нейрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%81%D1%82%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Зеркальные нейроны",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D1%80%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Мотонейрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%82%D0%BE%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Нейроны места",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D1%8B_%D0%BC%D0%B5%D1%81%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нейроны решётки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D1%8B_%D1%80%D0%B5%D1%88%D1%91%D1%82%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Потенциал действия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB_%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Потенциал покоя",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB_%D0%BF%D0%BE%D0%BA%D0%BE%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Постсинаптический потенциал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D1%82%D1%81%D0%B8%D0%BD%D0%B0%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Ионные каналы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Кальциевые каналы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D1%8C%D1%86%D0%B8%D0%B5%D0%B2%D1%8B%D0%B5_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Нейромедиатор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Дофамин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D1%84%D0%B0%D0%BC%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Серотонин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%BE%D1%82%D0%BE%D0%BD%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Глутаминовая кислота",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D1%82%D0%B0%D0%BC%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гамма-аминомасляная кислота",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BC%D0%BC%D0%B0-%D0%B0%D0%BC%D0%B8%D0%BD%D0%BE%D0%BC%D0%B0%D1%81%D0%BB%D1%8F%D0%BD%D0%B0%D1%8F_%D0%BA%D0%B8%D1%81%D0%BB%D0%BE%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ацетилхолин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%86%D0%B5%D1%82%D0%B8%D0%BB%D1%85%D0%BE%D0%BB%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Норадреналин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D0%B0%D0%B4%D1%80%D0%B5%D0%BD%D0%B0%D0%BB%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Эндорфины",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B4%D0%BE%D1%80%D1%84%D0%B8%D0%BD%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Окситоцин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BA%D1%81%D0%B8%D1%82%D0%BE%D1%86%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "NMDA-рецептор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/NMDA-%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Нервно-мышечный синапс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B2%D0%BD%D0%BE-%D0%BC%D1%8B%D1%88%D0%B5%D1%87%D0%BD%D1%8B%D0%B9_%D1%81%D0%B8%D0%BD%D0%B0%D0%BF%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Модель Ходжкина — Хаксли",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%A5%D0%BE%D0%B4%D0%B6%D0%BA%D0%B8%D0%BD%D0%B0_%E2%80%94_%D0%A5%D0%B0%D0%BA%D1%81%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Рефлекс (биология)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D1%84%D0%BB%D0%B5%D0%BA%D1%81_%28%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "BDNF",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/BDNF",
+     "selected": true
+    },
+    {
+     "title": "Нейрогенез",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Нервная трубка",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B2%D0%BD%D0%B0%D1%8F_%D1%82%D1%80%D1%83%D0%B1%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Синаптогенез",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D0%BF%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Синаптический прунинг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D0%BF%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D1%83%D0%BD%D0%B8%D0%BD%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Нейропластичность",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Долговременная потенциация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%B3%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Теория Хебба",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%A5%D0%B5%D0%B1%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Коэффициент энцефализации",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%8D%D1%84%D1%84%D0%B8%D1%86%D0%B8%D0%B5%D0%BD%D1%82_%D1%8D%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Триединый мозг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B5%D0%B4%D0%B8%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D0%B7%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Коннектом",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%BD%D0%B5%D0%BA%D1%82%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Кратковременная память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%82%D0%BA%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Рабочая память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Эпизодическая память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%B8%D0%B7%D0%BE%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Семантическая память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Процедурная память",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Забывание",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B1%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Кривая забывания",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D0%B2%D0%B0%D1%8F_%D0%B7%D0%B0%D0%B1%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Привыкание (психология)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%B2%D1%8B%D0%BA%D0%B0%D0%BD%D0%B8%D0%B5_%28%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Внимание",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BD%D0%B8%D0%BC%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Сознание",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Трудная проблема сознания",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%83%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0_%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Исполнительные функции",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Эмоция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BC%D0%BE%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Система вознаграждения",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D0%B2%D0%BE%D0%B7%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нейролингвистика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BB%D0%B8%D0%BD%D0%B3%D0%B2%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Восприятие",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%81%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Соматосенсорная система",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D1%81%D0%B5%D0%BD%D1%81%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Проприоцепция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D0%BE%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Боль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Ноцицепция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%86%D0%B8%D1%86%D0%B5%D0%BF%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синестезия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B5%D1%81%D1%82%D0%B5%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Латерализация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%82%D0%B5%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Эмпатия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BC%D0%BF%D0%B0%D1%82%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Модель психического состояния человека",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%BF%D1%81%D0%B8%D1%85%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D1%8F_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кортикальный гомункулус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B3%D0%BE%D0%BC%D1%83%D0%BD%D0%BA%D1%83%D0%BB%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Сон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Циркадный ритм",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%80%D0%BA%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9_%D1%80%D0%B8%D1%82%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Сеть пассивного режима работы мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%82%D1%8C_%D0%BF%D0%B0%D1%81%D1%81%D0%B8%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B5%D0%B6%D0%B8%D0%BC%D0%B0_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Фантомная конечность",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Эйдетизм",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B9%D0%B4%D0%B5%D1%82%D0%B8%D0%B7%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Гипермнезия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%B5%D1%80%D0%BC%D0%BD%D0%B5%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Гипертимезия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%BC%D0%B5%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Когнитивная нейробиология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Вычислительная нейробиология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нейронауки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%B0%D1%83%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Неврология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B2%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нейропсихология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Нейровизуализация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B2%D0%B8%D0%B7%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Электроэнцефалография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%8D%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Магнитоэнцефалография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D1%8D%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Магнитно-резонансная томография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BD%D0%BE-%D1%80%D0%B5%D0%B7%D0%BE%D0%BD%D0%B0%D0%BD%D1%81%D0%BD%D0%B0%D1%8F_%D1%82%D0%BE%D0%BC%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Функциональная магнитно-резонансная томография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BD%D0%BE-%D1%80%D0%B5%D0%B7%D0%BE%D0%BD%D0%B0%D0%BD%D1%81%D0%BD%D0%B0%D1%8F_%D1%82%D0%BE%D0%BC%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Диффузионная МРТ",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D1%84%D1%84%D1%83%D0%B7%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%9C%D0%A0%D0%A2",
+     "selected": true
+    },
+    {
+     "title": "Позитронно-эмиссионная томография",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B7%D0%B8%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE-%D1%8D%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%82%D0%BE%D0%BC%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Транскраниальная магнитная стимуляция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D1%80%D0%B0%D0%BD%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Микрополяризация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Глубокая стимуляция мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B8%D0%BC%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D1%8F_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Электрофизиология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%84%D0%B8%D0%B7%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Метод локальной фиксации потенциала",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%BA%D1%81%D0%B0%D1%86%D0%B8%D0%B8_%D0%BF%D0%BE%D1%82%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Оптогенетика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Метод Гольджи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%93%D0%BE%D0%BB%D1%8C%D0%B4%D0%B6%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Тест Вады",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%81%D1%82_%D0%92%D0%B0%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Human Brain Project",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Human_Brain_Project",
+     "selected": true
+    },
+    {
+     "title": "Blue Brain Project",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Blue_Brain_Project",
+     "selected": true
+    },
+    {
+     "title": "Нейрокомпьютерный интерфейс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Кохлеарный имплантат",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%85%D0%BB%D0%B5%D0%B0%D1%80%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BC%D0%BF%D0%BB%D0%B0%D0%BD%D1%82%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Искусственный нейрон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Церебральные органоиды",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%BE%D0%B8%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Нейродегенеративное заболевание",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D0%B4%D0%B5%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B0%D0%B1%D0%BE%D0%BB%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Болезнь Альцгеймера",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C_%D0%90%D0%BB%D1%8C%D1%86%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Болезнь Паркинсона",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C_%D0%9F%D0%B0%D1%80%D0%BA%D0%B8%D0%BD%D1%81%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Болезнь Гентингтона",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C_%D0%93%D0%B5%D0%BD%D1%82%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Рассеянный склероз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%81%D0%B5%D1%8F%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BA%D0%BB%D0%B5%D1%80%D0%BE%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Боковой амиотрофический склероз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B0%D0%BC%D0%B8%D0%BE%D1%82%D1%80%D0%BE%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BA%D0%BB%D0%B5%D1%80%D0%BE%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Инсульт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Эпилепсия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%B8%D0%BB%D0%B5%D0%BF%D1%81%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Мигрень",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%B3%D1%80%D0%B5%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Черепно-мозговая травма",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%BD%D0%BE-%D0%BC%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_%D1%82%D1%80%D0%B0%D0%B2%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Сотрясение мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%82%D1%80%D1%8F%D1%81%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кома",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Синдром запертого человека",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%B7%D0%B0%D0%BF%D0%B5%D1%80%D1%82%D0%BE%D0%B3%D0%BE_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Смерть мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Афазия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%84%D0%B0%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Апраксия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BF%D1%80%D0%B0%D0%BA%D1%81%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Агнозия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Прозопагнозия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B7%D0%BE%D0%BF%D0%B0%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Амнезия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%BD%D0%B5%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Транзиторная глобальная амнезия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D0%BC%D0%BD%D0%B5%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синдром Корсакова",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%9A%D0%BE%D1%80%D1%81%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Деменция",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BC%D0%B5%D0%BD%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Лобно-височная дегенерация",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BD%D0%BE-%D0%B2%D0%B8%D1%81%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Болезнь диффузных телец Леви",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C_%D0%B4%D0%B8%D1%84%D1%84%D1%83%D0%B7%D0%BD%D1%8B%D1%85_%D1%82%D0%B5%D0%BB%D0%B5%D1%86_%D0%9B%D0%B5%D0%B2%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Одностороннее пространственное игнорирование",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%BD%D0%B5%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5_%D0%B8%D0%B3%D0%BD%D0%BE%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Анозогнозия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%BE%D0%B7%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синдром чужой руки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D1%87%D1%83%D0%B6%D0%BE%D0%B9_%D1%80%D1%83%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Атаксия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Эссенциальный тремор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D1%81%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%82%D1%80%D0%B5%D0%BC%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Синдром Туретта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%A2%D1%83%D1%80%D0%B5%D1%82%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Дислексия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D1%81%D0%BB%D0%B5%D0%BA%D1%81%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Синдром дефицита внимания и гиперактивности",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D1%80%D0%BE%D0%BC_%D0%B4%D0%B5%D1%84%D0%B8%D1%86%D0%B8%D1%82%D0%B0_%D0%B2%D0%BD%D0%B8%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B8_%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Расстройства аутистического спектра",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0_%D0%B0%D1%83%D1%82%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Энцефалит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Менингит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Летаргический энцефалит",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%82%D0%B0%D1%80%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%8D%D0%BD%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%B8%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Болезнь Крейтцфельдта — Якоба",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C_%D0%9A%D1%80%D0%B5%D0%B9%D1%82%D1%86%D1%84%D0%B5%D0%BB%D1%8C%D0%B4%D1%82%D0%B0_%E2%80%94_%D0%AF%D0%BA%D0%BE%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Прионы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BE%D0%BD%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Гидроцефалия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D1%86%D0%B5%D1%84%D0%B0%D0%BB%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Опухоль головного мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%83%D1%85%D0%BE%D0%BB%D1%8C_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Глиобластома",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%B8%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Аневризмы сосудов головного мозга",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B5%D0%B2%D1%80%D0%B8%D0%B7%D0%BC%D1%8B_%D1%81%D0%BE%D1%81%D1%83%D0%B4%D0%BE%D0%B2_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нарколепсия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BA%D0%BE%D0%BB%D0%B5%D0%BF%D1%81%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Тау-белок",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83-%D0%B1%D0%B5%D0%BB%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Лоботомия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B1%D0%BE%D1%82%D0%BE%D0%BC%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Рамон-и-Кахаль, Сантьяго",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%BE%D0%BD-%D0%B8-%D0%9A%D0%B0%D1%85%D0%B0%D0%BB%D1%8C%2C_%D0%A1%D0%B0%D0%BD%D1%82%D1%8C%D1%8F%D0%B3%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Гольджи, Камилло",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D1%8C%D0%B4%D0%B6%D0%B8%2C_%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB%D0%BB%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Брока, Поль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BA%D0%B0%2C_%D0%9F%D0%BE%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Вернике, Карл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%2C_%D0%9A%D0%B0%D1%80%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Шарко, Жан Мартен",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%BA%D0%BE%2C_%D0%96%D0%B0%D0%BD_%D0%9C%D0%B0%D1%80%D1%82%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Шеррингтон, Чарльз Скотт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D1%80%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%2C_%D0%A7%D0%B0%D1%80%D0%BB%D1%8C%D0%B7_%D0%A1%D0%BA%D0%BE%D1%82%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Эдриан, Эдгар Дуглас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B4%D1%80%D0%B8%D0%B0%D0%BD%2C_%D0%AD%D0%B4%D0%B3%D0%B0%D1%80_%D0%94%D1%83%D0%B3%D0%BB%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Лёви, Отто",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%91%D0%B2%D0%B8%2C_%D0%9E%D1%82%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Дейл, Генри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B9%D0%BB%2C_%D0%93%D0%B5%D0%BD%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Ходжкин, Алан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B4%D0%B6%D0%BA%D0%B8%D0%BD%2C_%D0%90%D0%BB%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Хаксли, Эндрю Филдинг",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BA%D1%81%D0%BB%D0%B8%2C_%D0%AD%D0%BD%D0%B4%D1%80%D1%8E_%D0%A4%D0%B8%D0%BB%D0%B4%D0%B8%D0%BD%D0%B3",
+     "selected": true
+    },
+    {
+     "title": "Экклс, Джон Кэрью",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BA%D0%BA%D0%BB%D1%81%2C_%D0%94%D0%B6%D0%BE%D0%BD_%D0%9A%D1%8D%D1%80%D1%8C%D1%8E",
+     "selected": true
+    },
+    {
+     "title": "Кац, Бернард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%86%2C_%D0%91%D0%B5%D1%80%D0%BD%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Карлссон, Арвид",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB%D1%81%D1%81%D0%BE%D0%BD%2C_%D0%90%D1%80%D0%B2%D0%B8%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Грингард, Пол",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%BD%D0%B3%D0%B0%D1%80%D0%B4%2C_%D0%9F%D0%BE%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Кандел, Эрик",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B4%D0%B5%D0%BB%2C_%D0%AD%D1%80%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Сперри, Роджер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B5%D1%80%D1%80%D0%B8%2C_%D0%A0%D0%BE%D0%B4%D0%B6%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Хьюбел, Дэвид",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D1%8C%D1%8E%D0%B1%D0%B5%D0%BB%2C_%D0%94%D1%8D%D0%B2%D0%B8%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Визель, Торстен",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B7%D0%B5%D0%BB%D1%8C%2C_%D0%A2%D0%BE%D1%80%D1%81%D1%82%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Пенфилд, Уайлдер Грейвс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D0%BD%D1%84%D0%B8%D0%BB%D0%B4%2C_%D0%A3%D0%B0%D0%B9%D0%BB%D0%B4%D0%B5%D1%80_%D0%93%D1%80%D0%B5%D0%B9%D0%B2%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Милнер, Бренда",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BD%D0%B5%D1%80%2C_%D0%91%D1%80%D0%B5%D0%BD%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Хебб, Дональд",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B5%D0%B1%D0%B1%2C_%D0%94%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Лурия, Александр Романович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D1%80%D0%B8%D1%8F%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Сакс, Оливер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BA%D1%81%2C_%D0%9E%D0%BB%D0%B8%D0%B2%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Дамасио, Антонио",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BC%D0%B0%D1%81%D0%B8%D0%BE%2C_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Газзанига, Майкл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B7%D0%B7%D0%B0%D0%BD%D0%B8%D0%B3%D0%B0%2C_%D0%9C%D0%B0%D0%B9%D0%BA%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Рамачандран, Вилейанур",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%B0%D1%87%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%D0%BD%2C_%D0%92%D0%B8%D0%BB%D0%B5%D0%B9%D0%B0%D0%BD%D1%83%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Шанжё, Жан-Пьер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D0%B6%D1%91%2C_%D0%96%D0%B0%D0%BD-%D0%9F%D1%8C%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Деан, Станислас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B0%D0%BD%2C_%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Жуве, Мишель Марсель",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D1%83%D0%B2%D0%B5%2C_%D0%9C%D0%B8%D1%88%D0%B5%D0%BB%D1%8C_%D0%9C%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Риццолатти, Джакомо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D1%86%D1%86%D0%BE%D0%BB%D0%B0%D1%82%D1%82%D0%B8%2C_%D0%94%D0%B6%D0%B0%D0%BA%D0%BE%D0%BC%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "О’Киф, Джон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%E2%80%99%D0%9A%D0%B8%D1%84%2C_%D0%94%D0%B6%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Мозер, Эдвард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%B5%D1%80%2C_%D0%AD%D0%B4%D0%B2%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Мозер, Мей-Бритт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%B5%D1%80%2C_%D0%9C%D0%B5%D0%B9-%D0%91%D1%80%D0%B8%D1%82%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Леви-Монтальчини, Рита",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B2%D0%B8-%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BD%D0%B8%2C_%D0%A0%D0%B8%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Прузинер, Стенли",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D0%B5%D1%80%2C_%D0%A1%D1%82%D0%B5%D0%BD%D0%BB%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Галль, Франц Йозеф",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D0%BB%D1%8C%2C_%D0%A4%D1%80%D0%B0%D0%BD%D1%86_%D0%99%D0%BE%D0%B7%D0%B5%D1%84",
+     "selected": true
+    },
+    {
+     "title": "Френология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Флуранс, Мари-Жан-Пьер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BB%D1%83%D1%80%D0%B0%D0%BD%D1%81%2C_%D0%9C%D0%B0%D1%80%D0%B8-%D0%96%D0%B0%D0%BD-%D0%9F%D1%8C%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Гальвани, Луиджи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D1%8C%D0%B2%D0%B0%D0%BD%D0%B8%2C_%D0%9B%D1%83%D0%B8%D0%B4%D0%B6%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Гельмгольц, Герман Людвиг Фердинанд",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%BB%D1%8C%D0%BC%D0%B3%D0%BE%D0%BB%D1%8C%D1%86%2C_%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD_%D0%9B%D1%8E%D0%B4%D0%B2%D0%B8%D0%B3_%D0%A4%D0%B5%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D0%BD%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Бродман, Корбиниан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%B4%D0%BC%D0%B0%D0%BD%2C_%D0%9A%D0%BE%D1%80%D0%B1%D0%B8%D0%BD%D0%B8%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ранвье, Луи Антуан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BD%D0%B2%D1%8C%D0%B5%2C_%D0%9B%D1%83%D0%B8_%D0%90%D0%BD%D1%82%D1%83%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Альцгеймер, Алоис",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C%D1%86%D0%B3%D0%B5%D0%B9%D0%BC%D0%B5%D1%80%2C_%D0%90%D0%BB%D0%BE%D0%B8%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Паркинсон, Джеймс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA%D0%B8%D0%BD%D1%81%D0%BE%D0%BD%2C_%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Джексон, Джон Хьюлингс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BA%D1%81%D0%BE%D0%BD%2C_%D0%94%D0%B6%D0%BE%D0%BD_%D0%A5%D1%8C%D1%8E%D0%BB%D0%B8%D0%BD%D0%B3%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Дюшенн, Гийом",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D1%88%D0%B5%D0%BD%D0%BD%2C_%D0%93%D0%B8%D0%B9%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Дежерин, Жюль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B6%D0%B5%D1%80%D0%B8%D0%BD%2C_%D0%96%D1%8E%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Дежерин-Клюмпке, Августа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B6%D0%B5%D1%80%D0%B8%D0%BD-%D0%9A%D0%BB%D1%8E%D0%BC%D0%BF%D0%BA%D0%B5%2C_%D0%90%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Фогт-Мунье, Сесиль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D0%B3%D1%82-%D0%9C%D1%83%D0%BD%D1%8C%D0%B5%2C_%D0%A1%D0%B5%D1%81%D0%B8%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Эгаш Мониш, Антониу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B3%D0%B0%D1%88_%D0%9C%D0%BE%D0%BD%D0%B8%D1%88%2C_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%B8%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Уиллис, Томас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B8%D0%BB%D0%BB%D0%B8%D1%81%2C_%D0%A2%D0%BE%D0%BC%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Везалий, Андреас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B7%D0%B0%D0%BB%D0%B8%D0%B9%2C_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Гален",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%BB%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Герофил",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%BE%D1%84%D0%B8%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Папирус Эдвина Смита",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BF%D0%B8%D1%80%D1%83%D1%81_%D0%AD%D0%B4%D0%B2%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BC%D0%B8%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Гейдж, Финеас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D0%B9%D0%B4%D0%B6%2C_%D0%A4%D0%B8%D0%BD%D0%B5%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Молисон, Генри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%B8%D1%81%D0%BE%D0%BD%2C_%D0%93%D0%B5%D0%BD%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Мозг Альберта Эйнштейна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%B3_%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%B0_%D0%AD%D0%B9%D0%BD%D1%88%D1%82%D0%B5%D0%B9%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пик, Ким",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA%2C_%D0%9A%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Шерешевский, Соломон Вениаминович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%80%D0%B5%D1%88%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D0%BE%D0%BD_%D0%92%D0%B5%D0%BD%D0%B8%D0%B0%D0%BC%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Дюлак, Кэтрин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%8E%D0%BB%D0%B0%D0%BA%2C_%D0%9A%D1%8D%D1%82%D1%80%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Пети, Кристина",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B8%2C_%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Дейссерот, Карл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%B9%D1%81%D1%81%D0%B5%D1%80%D0%BE%D1%82%2C_%D0%9A%D0%B0%D1%80%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Сеченов, Иван Михайлович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%87%D0%B5%D0%BD%D0%BE%D0%B2%2C_%D0%98%D0%B2%D0%B0%D0%BD_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Павлов, Иван Петрович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%2C_%D0%98%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Бехтерев, Владимир Михайлович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%85%D1%82%D0%B5%D1%80%D0%B5%D0%B2%2C_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Анохин, Пётр Кузьмич",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%BE%D1%85%D0%B8%D0%BD%2C_%D0%9F%D1%91%D1%82%D1%80_%D0%9A%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Бехтерева, Наталья Петровна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%85%D1%82%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%2C_%D0%9D%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D1%8F_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Миф об использовании мозга на 10 %",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%84_%D0%BE%D0%B1_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8_%D0%BC%D0%BE%D0%B7%D0%B3%D0%B0_%D0%BD%D0%B0_10_%25",
+     "selected": true
+    },
+    {
+     "title": "Человек, который принял жену за шляпу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%2C_%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9_%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D0%BB_%D0%B6%D0%B5%D0%BD%D1%83_%D0%B7%D0%B0_%D1%88%D0%BB%D1%8F%D0%BF%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Пробуждение (фильм, 1990)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%28%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%2C_1990%29",
+     "selected": true
+    },
+    {
+     "title": "Мозг в колбе",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7%D0%B3_%D0%B2_%D0%BA%D0%BE%D0%BB%D0%B1%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Психофизиологическая проблема",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%81%D0%B8%D1%85%D0%BE%D1%84%D0%B8%D0%B7%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нейроэтика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D1%8D%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Скафандр и бабочка (книга)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D0%B0%D1%84%D0%B0%D0%BD%D0%B4%D1%80_%D0%B8_%D0%B1%D0%B0%D0%B1%D0%BE%D1%87%D0%BA%D0%B0_%28%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Боби, Жан-Доминик",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B1%D0%B8%2C_%D0%96%D0%B0%D0%BD-%D0%94%D0%BE%D0%BC%D0%B8%D0%BD%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Головоломка (мультфильм)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D0%BC%D0%BA%D0%B0_%28%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%29",
+     "selected": true
+    },
+    {
+     "title": "Ноотропы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BE%D1%82%D1%80%D0%BE%D0%BF%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Психохирургия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%81%D0%B8%D1%85%D0%BE%D1%85%D0%B8%D1%80%D1%83%D1%80%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Трепанация черепа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BD%D0%B0%D1%86%D0%B8%D1%8F_%D1%87%D0%B5%D1%80%D0%B5%D0%BF%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Клинический урок в Сальпетриер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%83%D1%80%D0%BE%D0%BA_%D0%B2_%D0%A1%D0%B0%D0%BB%D1%8C%D0%BF%D0%B5%D1%82%D1%80%D0%B8%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Метод локусов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%BB%D0%BE%D0%BA%D1%83%D1%81%D0%BE%D0%B2",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Строение мозга",
+     "level": 1,
+     "article_keys": [
+      "ru:title:головной мозг",
+      "ru:title:головной мозг человека",
+      "ru:title:нервная система",
+      "ru:title:центральная нервная система",
+      "ru:title:кора больших полушарий",
+      "ru:title:новая кора",
+      "ru:title:лобная доля",
+      "ru:title:теменная доля",
+      "ru:title:височная доля",
+      "ru:title:затылочная доля",
+      "ru:title:префронтальная кора",
+      "ru:title:моторная кора",
+      "ru:title:зрительная кора",
+      "ru:title:островковая доля",
+      "ru:title:гиппокамп",
+      "ru:title:миндалевидное тело",
+      "ru:title:мозолистое тело",
+      "ru:title:таламус",
+      "ru:title:гипоталамус",
+      "ru:title:полосатое тело",
+      "ru:title:хвостатое ядро",
+      "ru:title:чёрная субстанция",
+      "ru:title:прилежащее ядро",
+      "ru:title:мозжечок",
+      "ru:title:мозговой ствол",
+      "ru:title:продолговатый мозг",
+      "ru:title:средний мозг",
+      "ru:title:спинной мозг",
+      "ru:title:гипофиз человека",
+      "ru:title:шишковидное тело",
+      "ru:title:спинномозговая жидкость",
+      "ru:title:желудочковая система мозга",
+      "ru:title:гематоэнцефалический барьер",
+      "ru:title:серое вещество",
+      "ru:title:черепные нервы",
+      "ru:title:обонятельная луковица",
+      "ru:title:центр брока",
+      "ru:title:область вернике",
+      "ru:title:цитоархитектонические поля бродмана",
+      "ru:title:полушарие головного мозга",
+      "ru:title:супрахиазматическое ядро",
+      "ru:title:голубое пятно"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Нейроны и их сигналы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:нейрон",
+      "ru:title:синапс",
+      "ru:title:аксон",
+      "ru:title:дендрит",
+      "ru:title:дендритный шипик",
+      "ru:title:миелин",
+      "ru:title:перехваты ранвье",
+      "ru:title:нейроглия",
+      "ru:title:астроцит",
+      "ru:title:олигодендроциты",
+      "ru:title:микроглия",
+      "ru:title:шванновские клетки",
+      "ru:title:пирамидальный нейрон",
+      "ru:title:клетка пуркинье",
+      "ru:title:вставочный нейрон",
+      "ru:title:зеркальные нейроны",
+      "ru:title:мотонейрон",
+      "ru:title:нейроны места",
+      "ru:title:нейроны решётки",
+      "ru:title:потенциал действия",
+      "ru:title:потенциал покоя",
+      "ru:title:постсинаптический потенциал",
+      "ru:title:ионные каналы",
+      "ru:title:кальциевые каналы",
+      "ru:title:нейромедиатор",
+      "ru:title:дофамин",
+      "ru:title:серотонин",
+      "ru:title:глутаминовая кислота",
+      "ru:title:гамма-аминомасляная кислота",
+      "ru:title:ацетилхолин",
+      "ru:title:норадреналин",
+      "ru:title:эндорфины",
+      "ru:title:окситоцин",
+      "ru:title:nmda-рецептор",
+      "ru:title:нервно-мышечный синапс",
+      "ru:title:модель ходжкина — хаксли",
+      "ru:title:рефлекс (биология)",
+      "ru:title:bdnf"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Рождение и развитие нервной системы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:нейрогенез",
+      "ru:title:нервная трубка",
+      "ru:title:синаптогенез",
+      "ru:title:синаптический прунинг",
+      "ru:title:нейропластичность",
+      "ru:title:долговременная потенциация",
+      "ru:title:теория хебба",
+      "ru:title:коэффициент энцефализации",
+      "ru:title:триединый мозг",
+      "ru:title:коннектом"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Память, чувства и мышление",
+     "level": 1,
+     "article_keys": [
+      "ru:title:память",
+      "ru:title:кратковременная память",
+      "ru:title:рабочая память",
+      "ru:title:эпизодическая память",
+      "ru:title:семантическая память",
+      "ru:title:процедурная память",
+      "ru:title:забывание",
+      "ru:title:кривая забывания",
+      "ru:title:привыкание (психология)",
+      "ru:title:внимание",
+      "ru:title:сознание",
+      "ru:title:трудная проблема сознания",
+      "ru:title:исполнительные функции",
+      "ru:title:эмоция",
+      "ru:title:система вознаграждения",
+      "ru:title:нейролингвистика",
+      "ru:title:восприятие",
+      "ru:title:соматосенсорная система",
+      "ru:title:проприоцепция",
+      "ru:title:боль",
+      "ru:title:ноцицепция",
+      "ru:title:синестезия",
+      "ru:title:латерализация",
+      "ru:title:эмпатия",
+      "ru:title:модель психического состояния человека",
+      "ru:title:кортикальный гомункулус",
+      "ru:title:сон",
+      "ru:title:циркадный ритм",
+      "ru:title:сеть пассивного режима работы мозга",
+      "ru:title:фантомная конечность",
+      "ru:title:эйдетизм",
+      "ru:title:гипермнезия",
+      "ru:title:гипертимезия",
+      "ru:title:когнитивная нейробиология",
+      "ru:title:вычислительная нейробиология"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Видеть и измерять мозг",
+     "level": 1,
+     "article_keys": [
+      "ru:title:нейронауки",
+      "ru:title:неврология",
+      "ru:title:нейропсихология",
+      "ru:title:нейровизуализация",
+      "ru:title:электроэнцефалография",
+      "ru:title:магнитоэнцефалография",
+      "ru:title:магнитно-резонансная томография",
+      "ru:title:функциональная магнитно-резонансная томография",
+      "ru:title:диффузионная мрт",
+      "ru:title:позитронно-эмиссионная томография",
+      "ru:title:транскраниальная магнитная стимуляция",
+      "ru:title:микрополяризация",
+      "ru:title:глубокая стимуляция мозга",
+      "ru:title:электрофизиология",
+      "ru:title:метод локальной фиксации потенциала",
+      "ru:title:оптогенетика",
+      "ru:title:метод гольджи",
+      "ru:title:тест вады",
+      "ru:title:human brain project",
+      "ru:title:blue brain project",
+      "ru:title:нейрокомпьютерный интерфейс",
+      "ru:title:кохлеарный имплантат",
+      "ru:title:искусственный нейрон",
+      "ru:title:церебральные органоиды"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Болезни и расстройства",
+     "level": 1,
+     "article_keys": [
+      "ru:title:нейродегенеративное заболевание",
+      "ru:title:болезнь альцгеймера",
+      "ru:title:болезнь паркинсона",
+      "ru:title:болезнь гентингтона",
+      "ru:title:рассеянный склероз",
+      "ru:title:боковой амиотрофический склероз",
+      "ru:title:инсульт",
+      "ru:title:эпилепсия",
+      "ru:title:мигрень",
+      "ru:title:черепно-мозговая травма",
+      "ru:title:сотрясение мозга",
+      "ru:title:кома",
+      "ru:title:синдром запертого человека",
+      "ru:title:смерть мозга",
+      "ru:title:афазия",
+      "ru:title:апраксия",
+      "ru:title:агнозия",
+      "ru:title:прозопагнозия",
+      "ru:title:амнезия",
+      "ru:title:транзиторная глобальная амнезия",
+      "ru:title:синдром корсакова",
+      "ru:title:деменция",
+      "ru:title:лобно-височная дегенерация",
+      "ru:title:болезнь диффузных телец леви",
+      "ru:title:одностороннее пространственное игнорирование",
+      "ru:title:анозогнозия",
+      "ru:title:синдром чужой руки",
+      "ru:title:атаксия",
+      "ru:title:эссенциальный тремор",
+      "ru:title:синдром туретта",
+      "ru:title:дислексия",
+      "ru:title:синдром дефицита внимания и гиперактивности",
+      "ru:title:расстройства аутистического спектра",
+      "ru:title:энцефалит",
+      "ru:title:менингит",
+      "ru:title:летаргический энцефалит",
+      "ru:title:болезнь крейтцфельдта — якоба",
+      "ru:title:прионы",
+      "ru:title:гидроцефалия",
+      "ru:title:опухоль головного мозга",
+      "ru:title:глиобластома",
+      "ru:title:аневризмы сосудов головного мозга",
+      "ru:title:нарколепсия",
+      "ru:title:тау-белок",
+      "ru:title:лоботомия"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Учёные и знаменитые пациенты",
+     "level": 1,
+     "article_keys": [
+      "ru:title:рамон-и-кахаль, сантьяго",
+      "ru:title:гольджи, камилло",
+      "ru:title:брока, поль",
+      "ru:title:вернике, карл",
+      "ru:title:шарко, жан мартен",
+      "ru:title:шеррингтон, чарльз скотт",
+      "ru:title:эдриан, эдгар дуглас",
+      "ru:title:лёви, отто",
+      "ru:title:дейл, генри",
+      "ru:title:ходжкин, алан",
+      "ru:title:хаксли, эндрю филдинг",
+      "ru:title:экклс, джон кэрью",
+      "ru:title:кац, бернард",
+      "ru:title:карлссон, арвид",
+      "ru:title:грингард, пол",
+      "ru:title:кандел, эрик",
+      "ru:title:сперри, роджер",
+      "ru:title:хьюбел, дэвид",
+      "ru:title:визель, торстен",
+      "ru:title:пенфилд, уайлдер грейвс",
+      "ru:title:милнер, бренда",
+      "ru:title:хебб, дональд",
+      "ru:title:лурия, александр романович",
+      "ru:title:сакс, оливер",
+      "ru:title:дамасио, антонио",
+      "ru:title:газзанига, майкл",
+      "ru:title:рамачандран, вилейанур",
+      "ru:title:шанжё, жан-пьер",
+      "ru:title:деан, станислас",
+      "ru:title:жуве, мишель марсель",
+      "ru:title:риццолатти, джакомо",
+      "ru:title:о’киф, джон",
+      "ru:title:мозер, эдвард",
+      "ru:title:мозер, мей-бритт",
+      "ru:title:леви-монтальчини, рита",
+      "ru:title:прузинер, стенли",
+      "ru:title:галль, франц йозеф",
+      "ru:title:френология",
+      "ru:title:флуранс, мари-жан-пьер",
+      "ru:title:гальвани, луиджи",
+      "ru:title:гельмгольц, герман людвиг фердинанд",
+      "ru:title:бродман, корбиниан",
+      "ru:title:ранвье, луи антуан",
+      "ru:title:альцгеймер, алоис",
+      "ru:title:паркинсон, джеймс",
+      "ru:title:джексон, джон хьюлингс",
+      "ru:title:дюшенн, гийом",
+      "ru:title:дежерин, жюль",
+      "ru:title:дежерин-клюмпке, августа",
+      "ru:title:фогт-мунье, сесиль",
+      "ru:title:эгаш мониш, антониу",
+      "ru:title:уиллис, томас",
+      "ru:title:везалий, андреас",
+      "ru:title:гален",
+      "ru:title:герофил",
+      "ru:title:папирус эдвина смита",
+      "ru:title:гейдж, финеас",
+      "ru:title:молисон, генри",
+      "ru:title:мозг альберта эйнштейна",
+      "ru:title:пик, ким",
+      "ru:title:шерешевский, соломон вениаминович",
+      "ru:title:дюлак, кэтрин",
+      "ru:title:пети, кристина",
+      "ru:title:дейссерот, карл",
+      "ru:title:сеченов, иван михайлович",
+      "ru:title:павлов, иван петрович",
+      "ru:title:бехтерев, владимир михайлович",
+      "ru:title:анохин, пётр кузьмич",
+      "ru:title:бехтерева, наталья петровна"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Мифы, книги и фильмы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:миф об использовании мозга на 10 %",
+      "ru:title:человек, который принял жену за шляпу",
+      "ru:title:пробуждение (фильм, 1990)",
+      "ru:title:мозг в колбе",
+      "ru:title:психофизиологическая проблема",
+      "ru:title:нейроэтика",
+      "ru:title:скафандр и бабочка (книга)",
+      "ru:title:боби, жан-доминик",
+      "ru:title:головоломка (мультфильм)",
+      "ru:title:ноотропы",
+      "ru:title:психохирургия",
+      "ru:title:трепанация черепа",
+      "ru:title:клинический урок в сальпетриер",
+      "ru:title:метод локусов"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:головной мозг",
+    "ru:title:головной мозг человека",
+    "ru:title:нервная система",
+    "ru:title:центральная нервная система",
+    "ru:title:кора больших полушарий",
+    "ru:title:новая кора",
+    "ru:title:лобная доля",
+    "ru:title:теменная доля",
+    "ru:title:височная доля",
+    "ru:title:затылочная доля",
+    "ru:title:префронтальная кора",
+    "ru:title:моторная кора",
+    "ru:title:зрительная кора",
+    "ru:title:островковая доля",
+    "ru:title:гиппокамп",
+    "ru:title:миндалевидное тело",
+    "ru:title:мозолистое тело",
+    "ru:title:таламус",
+    "ru:title:гипоталамус",
+    "ru:title:полосатое тело",
+    "ru:title:хвостатое ядро",
+    "ru:title:чёрная субстанция",
+    "ru:title:прилежащее ядро",
+    "ru:title:мозжечок",
+    "ru:title:мозговой ствол",
+    "ru:title:продолговатый мозг",
+    "ru:title:средний мозг",
+    "ru:title:спинной мозг",
+    "ru:title:гипофиз человека",
+    "ru:title:шишковидное тело",
+    "ru:title:спинномозговая жидкость",
+    "ru:title:желудочковая система мозга",
+    "ru:title:гематоэнцефалический барьер",
+    "ru:title:серое вещество",
+    "ru:title:черепные нервы",
+    "ru:title:обонятельная луковица",
+    "ru:title:центр брока",
+    "ru:title:область вернике",
+    "ru:title:цитоархитектонические поля бродмана",
+    "ru:title:полушарие головного мозга",
+    "ru:title:супрахиазматическое ядро",
+    "ru:title:голубое пятно",
+    "ru:title:нейрон",
+    "ru:title:синапс",
+    "ru:title:аксон",
+    "ru:title:дендрит",
+    "ru:title:дендритный шипик",
+    "ru:title:миелин",
+    "ru:title:перехваты ранвье",
+    "ru:title:нейроглия",
+    "ru:title:астроцит",
+    "ru:title:олигодендроциты",
+    "ru:title:микроглия",
+    "ru:title:шванновские клетки",
+    "ru:title:пирамидальный нейрон",
+    "ru:title:клетка пуркинье",
+    "ru:title:вставочный нейрон",
+    "ru:title:зеркальные нейроны",
+    "ru:title:мотонейрон",
+    "ru:title:нейроны места",
+    "ru:title:нейроны решётки",
+    "ru:title:потенциал действия",
+    "ru:title:потенциал покоя",
+    "ru:title:постсинаптический потенциал",
+    "ru:title:ионные каналы",
+    "ru:title:кальциевые каналы",
+    "ru:title:нейромедиатор",
+    "ru:title:дофамин",
+    "ru:title:серотонин",
+    "ru:title:глутаминовая кислота",
+    "ru:title:гамма-аминомасляная кислота",
+    "ru:title:ацетилхолин",
+    "ru:title:норадреналин",
+    "ru:title:эндорфины",
+    "ru:title:окситоцин",
+    "ru:title:nmda-рецептор",
+    "ru:title:нервно-мышечный синапс",
+    "ru:title:модель ходжкина — хаксли",
+    "ru:title:рефлекс (биология)",
+    "ru:title:bdnf",
+    "ru:title:нейрогенез",
+    "ru:title:нервная трубка",
+    "ru:title:синаптогенез",
+    "ru:title:синаптический прунинг",
+    "ru:title:нейропластичность",
+    "ru:title:долговременная потенциация",
+    "ru:title:теория хебба",
+    "ru:title:коэффициент энцефализации",
+    "ru:title:триединый мозг",
+    "ru:title:коннектом",
+    "ru:title:память",
+    "ru:title:кратковременная память",
+    "ru:title:рабочая память",
+    "ru:title:эпизодическая память",
+    "ru:title:семантическая память",
+    "ru:title:процедурная память",
+    "ru:title:забывание",
+    "ru:title:кривая забывания",
+    "ru:title:привыкание (психология)",
+    "ru:title:внимание",
+    "ru:title:сознание",
+    "ru:title:трудная проблема сознания",
+    "ru:title:исполнительные функции",
+    "ru:title:эмоция",
+    "ru:title:система вознаграждения",
+    "ru:title:нейролингвистика",
+    "ru:title:восприятие",
+    "ru:title:соматосенсорная система",
+    "ru:title:проприоцепция",
+    "ru:title:боль",
+    "ru:title:ноцицепция",
+    "ru:title:синестезия",
+    "ru:title:латерализация",
+    "ru:title:эмпатия",
+    "ru:title:модель психического состояния человека",
+    "ru:title:кортикальный гомункулус",
+    "ru:title:сон",
+    "ru:title:циркадный ритм",
+    "ru:title:сеть пассивного режима работы мозга",
+    "ru:title:фантомная конечность",
+    "ru:title:эйдетизм",
+    "ru:title:гипермнезия",
+    "ru:title:гипертимезия",
+    "ru:title:когнитивная нейробиология",
+    "ru:title:вычислительная нейробиология",
+    "ru:title:нейронауки",
+    "ru:title:неврология",
+    "ru:title:нейропсихология",
+    "ru:title:нейровизуализация",
+    "ru:title:электроэнцефалография",
+    "ru:title:магнитоэнцефалография",
+    "ru:title:магнитно-резонансная томография",
+    "ru:title:функциональная магнитно-резонансная томография",
+    "ru:title:диффузионная мрт",
+    "ru:title:позитронно-эмиссионная томография",
+    "ru:title:транскраниальная магнитная стимуляция",
+    "ru:title:микрополяризация",
+    "ru:title:глубокая стимуляция мозга",
+    "ru:title:электрофизиология",
+    "ru:title:метод локальной фиксации потенциала",
+    "ru:title:оптогенетика",
+    "ru:title:метод гольджи",
+    "ru:title:тест вады",
+    "ru:title:human brain project",
+    "ru:title:blue brain project",
+    "ru:title:нейрокомпьютерный интерфейс",
+    "ru:title:кохлеарный имплантат",
+    "ru:title:искусственный нейрон",
+    "ru:title:церебральные органоиды",
+    "ru:title:нейродегенеративное заболевание",
+    "ru:title:болезнь альцгеймера",
+    "ru:title:болезнь паркинсона",
+    "ru:title:болезнь гентингтона",
+    "ru:title:рассеянный склероз",
+    "ru:title:боковой амиотрофический склероз",
+    "ru:title:инсульт",
+    "ru:title:эпилепсия",
+    "ru:title:мигрень",
+    "ru:title:черепно-мозговая травма",
+    "ru:title:сотрясение мозга",
+    "ru:title:кома",
+    "ru:title:синдром запертого человека",
+    "ru:title:смерть мозга",
+    "ru:title:афазия",
+    "ru:title:апраксия",
+    "ru:title:агнозия",
+    "ru:title:прозопагнозия",
+    "ru:title:амнезия",
+    "ru:title:транзиторная глобальная амнезия",
+    "ru:title:синдром корсакова",
+    "ru:title:деменция",
+    "ru:title:лобно-височная дегенерация",
+    "ru:title:болезнь диффузных телец леви",
+    "ru:title:одностороннее пространственное игнорирование",
+    "ru:title:анозогнозия",
+    "ru:title:синдром чужой руки",
+    "ru:title:атаксия",
+    "ru:title:эссенциальный тремор",
+    "ru:title:синдром туретта",
+    "ru:title:дислексия",
+    "ru:title:синдром дефицита внимания и гиперактивности",
+    "ru:title:расстройства аутистического спектра",
+    "ru:title:энцефалит",
+    "ru:title:менингит",
+    "ru:title:летаргический энцефалит",
+    "ru:title:болезнь крейтцфельдта — якоба",
+    "ru:title:прионы",
+    "ru:title:гидроцефалия",
+    "ru:title:опухоль головного мозга",
+    "ru:title:глиобластома",
+    "ru:title:аневризмы сосудов головного мозга",
+    "ru:title:нарколепсия",
+    "ru:title:тау-белок",
+    "ru:title:лоботомия",
+    "ru:title:рамон-и-кахаль, сантьяго",
+    "ru:title:гольджи, камилло",
+    "ru:title:брока, поль",
+    "ru:title:вернике, карл",
+    "ru:title:шарко, жан мартен",
+    "ru:title:шеррингтон, чарльз скотт",
+    "ru:title:эдриан, эдгар дуглас",
+    "ru:title:лёви, отто",
+    "ru:title:дейл, генри",
+    "ru:title:ходжкин, алан",
+    "ru:title:хаксли, эндрю филдинг",
+    "ru:title:экклс, джон кэрью",
+    "ru:title:кац, бернард",
+    "ru:title:карлссон, арвид",
+    "ru:title:грингард, пол",
+    "ru:title:кандел, эрик",
+    "ru:title:сперри, роджер",
+    "ru:title:хьюбел, дэвид",
+    "ru:title:визель, торстен",
+    "ru:title:пенфилд, уайлдер грейвс",
+    "ru:title:милнер, бренда",
+    "ru:title:хебб, дональд",
+    "ru:title:лурия, александр романович",
+    "ru:title:сакс, оливер",
+    "ru:title:дамасио, антонио",
+    "ru:title:газзанига, майкл",
+    "ru:title:рамачандран, вилейанур",
+    "ru:title:шанжё, жан-пьер",
+    "ru:title:деан, станислас",
+    "ru:title:жуве, мишель марсель",
+    "ru:title:риццолатти, джакомо",
+    "ru:title:о’киф, джон",
+    "ru:title:мозер, эдвард",
+    "ru:title:мозер, мей-бритт",
+    "ru:title:леви-монтальчини, рита",
+    "ru:title:прузинер, стенли",
+    "ru:title:галль, франц йозеф",
+    "ru:title:френология",
+    "ru:title:флуранс, мари-жан-пьер",
+    "ru:title:гальвани, луиджи",
+    "ru:title:гельмгольц, герман людвиг фердинанд",
+    "ru:title:бродман, корбиниан",
+    "ru:title:ранвье, луи антуан",
+    "ru:title:альцгеймер, алоис",
+    "ru:title:паркинсон, джеймс",
+    "ru:title:джексон, джон хьюлингс",
+    "ru:title:дюшенн, гийом",
+    "ru:title:дежерин, жюль",
+    "ru:title:дежерин-клюмпке, августа",
+    "ru:title:фогт-мунье, сесиль",
+    "ru:title:эгаш мониш, антониу",
+    "ru:title:уиллис, томас",
+    "ru:title:везалий, андреас",
+    "ru:title:гален",
+    "ru:title:герофил",
+    "ru:title:папирус эдвина смита",
+    "ru:title:гейдж, финеас",
+    "ru:title:молисон, генри",
+    "ru:title:мозг альберта эйнштейна",
+    "ru:title:пик, ким",
+    "ru:title:шерешевский, соломон вениаминович",
+    "ru:title:дюлак, кэтрин",
+    "ru:title:пети, кристина",
+    "ru:title:дейссерот, карл",
+    "ru:title:сеченов, иван михайлович",
+    "ru:title:павлов, иван петрович",
+    "ru:title:бехтерев, владимир михайлович",
+    "ru:title:анохин, пётр кузьмич",
+    "ru:title:бехтерева, наталья петровна",
+    "ru:title:миф об использовании мозга на 10 %",
+    "ru:title:человек, который принял жену за шляпу",
+    "ru:title:пробуждение (фильм, 1990)",
+    "ru:title:мозг в колбе",
+    "ru:title:психофизиологическая проблема",
+    "ru:title:нейроэтика",
+    "ru:title:скафандр и бабочка (книга)",
+    "ru:title:боби, жан-доминик",
+    "ru:title:головоломка (мультфильм)",
+    "ru:title:ноотропы",
+    "ru:title:психохирургия",
+    "ru:title:трепанация черепа",
+    "ru:title:клинический урок в сальпетриер",
+    "ru:title:метод локусов"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}

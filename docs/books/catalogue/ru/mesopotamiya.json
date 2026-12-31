@@ -1,0 +1,1726 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-mesopotamiya",
+   "name": "Месопотамия",
+   "book_title": "Месопотамия",
+   "book_subtitle": "Шумер, Вавилон, Ассирия",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Между Тигром и Евфратом родились города, письменность, своды законов и империи. Три тысячи лет истории, записанной на глине.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о древней Месопотамии, стране между Тигром и Евфратом, на земле нынешнего Ирака и его соседей. Это подборка французской книги той же библиотеки, составленной автоматически; русские статьи найдены по ссылкам Викиданных. В неё входят города, цари, боги, тексты, памятники и исследователи.\n\nВ книге восемь глав. Первая описывает реки, природу и древнейшие культуры. Четыре следующие идут по времени: Шумер и Аккад, Вавилон и его соседи, Ассирия, затем путь от Навуходоносора до Александра Македонского и парфян. Шестая посвящена богам и сказаниям, в том числе эпосу о Гильгамеше. Седьмая — клинописи, счёту, законам и ремёслам. Восьмая рассказывает, как эту цивилизацию открыли заново.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — ворота Иштар, восстановленные в Пергамском музее в Берлине, на последней странице — зиккурат в Уре. Книгу завершает сонет Валерия Брюсова «Ассаргадон», взятый из Викитеки; ассирийскому царю Асархаддону посвящена отдельная статья.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Даты древнейших царствований приблизительны и расходятся от автора к автору.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Ассаргадон — Валерий Брюсов\n\nЯ вождь земных царей и царь — Ассаргадон.\nВладыки и вожди, вам говорю я: горе!\nЕдва я принял власть, на нас восстал Сидон;\nСидон я ниспроверг, и камни бросил в море.\n\nЕгипту речь моя звучала как закон,\nЭлам читал судьбу в моём едином взоре,\nЯ на костях врагов воздвиг свой мощный трон.\nВладыки и вожди, вам говорю я: горе!\n\nКто превзойдёт меня? кто будет равен мне?\nДеянья всех людей — как тень в безумном сне,\nМечта о подвигах — как детская забава.\n\nЯ исчерпал до дна тебя, земная слава!\nИ вот стою один, величьем упоён,\nЯ, вождь земных царей и царь — Ассаргадон.\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%90%D1%81%D1%81%D0%B0%D1%80%D0%B3%D0%B0%D0%B4%D0%BE%D0%BD_(%D0%91%D1%80%D1%8E%D1%81%D0%BE%D0%B2)/Tertia_Vigilia%2C_1900_(%D0%92%D0%A2%3A%D0%81)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Месопотамия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%81%D0%BE%D0%BF%D0%BE%D1%82%D0%B0%D0%BC%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Тигр (река)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D1%80_%28%D1%80%D0%B5%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Евфрат",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%84%D1%80%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Плодородный полумесяц",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%BB%D1%83%D0%BC%D0%B5%D1%81%D1%8F%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Эль-Ахвар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D1%8C-%D0%90%D1%85%D0%B2%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Джазира (плато)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D0%B7%D0%B8%D1%80%D0%B0_%28%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "Древний Ближний Восток",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B9_%D0%91%D0%BB%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%92%D0%BE%D1%81%D1%82%D0%BE%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Орошение",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Телль (археология)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%BB%D1%8C_%28%D0%B0%D1%80%D1%85%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Древняя Месопотамия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%D1%8F_%D0%9C%D0%B5%D1%81%D0%BE%D0%BF%D0%BE%D1%82%D0%B0%D0%BC%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Хассунская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%81%D1%81%D1%83%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Самаррская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Халафская культура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%B0%D1%84%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Убейдский период",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B1%D0%B5%D0%B9%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Урукский период",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%83%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Период Джемдет-Наср",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D0%94%D0%B6%D0%B5%D0%BC%D0%B4%D0%B5%D1%82-%D0%9D%D0%B0%D1%81%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Шумер",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%BC%D0%B5%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Раннединастический период в Месопотамии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BD%D0%BD%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4_%D0%B2_%D0%9C%D0%B5%D1%81%D0%BE%D0%BF%D0%BE%D1%82%D0%B0%D0%BC%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Урук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Эриду",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B8%D0%B4%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Ур",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Лагаш",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B3%D0%B0%D1%88",
+     "selected": true
+    },
+    {
+     "title": "Гирсу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D1%80%D1%81%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Умма (город)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BC%D0%BC%D0%B0_%28%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Ниппур",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BF%D0%BF%D1%83%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Киш (древний город)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%88_%28%D0%B4%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B9_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Шуруппак",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D1%80%D1%83%D0%BF%D0%BF%D0%B0%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Сиппар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BF%D0%BF%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Список царей Шумера и Аккада",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%86%D0%B0%D1%80%D0%B5%D0%B9_%D0%A8%D1%83%D0%BC%D0%B5%D1%80%D0%B0_%D0%B8_%D0%90%D0%BA%D0%BA%D0%B0%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Эаннатум",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B0%D0%BD%D0%BD%D0%B0%D1%82%D1%83%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Стела стервятников",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BB%D0%B0_%D1%81%D1%82%D0%B5%D1%80%D0%B2%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Урукагина",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%83%D0%BA%D0%B0%D0%B3%D0%B8%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Лугальзагеси",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B0%D0%BB%D1%8C%D0%B7%D0%B0%D0%B3%D0%B5%D1%81%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Царское кладбище Ура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5_%D0%A3%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пуаби",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B0%D0%B1%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Штандарт войны и мира",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B_%D0%B8_%D0%BC%D0%B8%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Аккад",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B0%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Аккад (город)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B0%D0%B4_%28%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Саргон Древний",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B3%D0%BE%D0%BD_%D0%94%D1%80%D0%B5%D0%B2%D0%BD%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Энхедуана",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D1%85%D0%B5%D0%B4%D1%83%D0%B0%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нарам-Суэн",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%B0%D0%BC-%D0%A1%D1%83%D1%8D%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Гутии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D1%82%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Гудеа",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D0%B4%D0%B5%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Третья династия Ура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D0%B4%D0%B8%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%8F_%D0%A3%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ур-Намму",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80-%D0%9D%D0%B0%D0%BC%D0%BC%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Шульги",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%BB%D1%8C%D0%B3%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Зиккурат в Уре",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BA%D0%BA%D1%83%D1%80%D0%B0%D1%82_%D0%B2_%D0%A3%D1%80%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Вавилония",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Вавилон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Амореи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%BE%D1%80%D0%B5%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Исин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ларса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D1%80%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Эшнунна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%88%D0%BD%D1%83%D0%BD%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мари (город-государство)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B8_%28%D0%B3%D0%BE%D1%80%D0%BE%D0%B4-%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "Зимри-Лим",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BC%D1%80%D0%B8-%D0%9B%D0%B8%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Хаммурапи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BC%D0%BC%D1%83%D1%80%D0%B0%D0%BF%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Законы Хаммурапи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D1%8B_%D0%A5%D0%B0%D0%BC%D0%BC%D1%83%D1%80%D0%B0%D0%BF%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Самсу-илуна",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%81%D1%83-%D0%B8%D0%BB%D1%83%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Хетты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B5%D1%82%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Касситы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Дур-Куригальзу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D1%80-%D0%9A%D1%83%D1%80%D0%B8%D0%B3%D0%B0%D0%BB%D1%8C%D0%B7%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Кудурру",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D1%83%D1%80%D1%80%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Митанни",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%B0%D0%BD%D0%BD%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Хурриты",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D1%83%D1%80%D1%80%D0%B8%D1%82%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Элам",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B0%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Сузы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B7%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Навуходоносор I",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B2%D1%83%D1%85%D0%BE%D0%B4%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D1%80_I",
+     "selected": true
+    },
+    {
+     "title": "Арамеи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B0%D0%BC%D0%B5%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Халдеи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%B4%D0%B5%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Эбла",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B1%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Амарнский архив",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%B0%D1%80%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D1%80%D1%85%D0%B8%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Ассирия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%81%D0%B8%D1%80%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Ашшур (город)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D1%88%D1%83%D1%80_%28%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%29",
+     "selected": true
+    },
+    {
+     "title": "Каниш",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B8%D1%88",
+     "selected": true
+    },
+    {
+     "title": "Шамши-Адад I",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BC%D1%88%D0%B8-%D0%90%D0%B4%D0%B0%D0%B4_I",
+     "selected": true
+    },
+    {
+     "title": "Среднеассирийское царство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Тукульти-Нинурта I",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D0%B8-%D0%9D%D0%B8%D0%BD%D1%83%D1%80%D1%82%D0%B0_I",
+     "selected": true
+    },
+    {
+     "title": "Тиглатпаласар I",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D0%BB%D0%B0%D1%82%D0%BF%D0%B0%D0%BB%D0%B0%D1%81%D0%B0%D1%80_I",
+     "selected": true
+    },
+    {
+     "title": "Новоассирийское царство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ашшурнацирапал II",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D1%88%D1%83%D1%80%D0%BD%D0%B0%D1%86%D0%B8%D1%80%D0%B0%D0%BF%D0%B0%D0%BB_II",
+     "selected": true
+    },
+    {
+     "title": "Нимруд",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BC%D1%80%D1%83%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Салманасар III",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BB%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D0%B0%D1%80_III",
+     "selected": true
+    },
+    {
+     "title": "Чёрный обелиск Салманасара III",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D0%BE%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA_%D0%A1%D0%B0%D0%BB%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D0%B0%D1%80%D0%B0_III",
+     "selected": true
+    },
+    {
+     "title": "Шаммурамат",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BC%D0%BC%D1%83%D1%80%D0%B0%D0%BC%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Семирамида",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Тиглатпаласар III",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B3%D0%BB%D0%B0%D1%82%D0%BF%D0%B0%D0%BB%D0%B0%D1%81%D0%B0%D1%80_III",
+     "selected": true
+    },
+    {
+     "title": "Саргон II",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B3%D0%BE%D0%BD_II",
+     "selected": true
+    },
+    {
+     "title": "Дур-Шаррукин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D1%80-%D0%A8%D0%B0%D1%80%D1%80%D1%83%D0%BA%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Синаххериб",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B0%D1%85%D1%85%D0%B5%D1%80%D0%B8%D0%B1",
+     "selected": true
+    },
+    {
+     "title": "Ниневия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BD%D0%B5%D0%B2%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Осада Лахиша",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B0%D0%B4%D0%B0_%D0%9B%D0%B0%D1%85%D0%B8%D1%88%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Асархаддон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%B0%D1%80%D1%85%D0%B0%D0%B4%D0%B4%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Ашшурбанапал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D1%88%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%B0%D0%BF%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Библиотека Ашшурбанипала",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0_%D0%90%D1%88%D1%88%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%B8%D0%BF%D0%B0%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Урарту",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D0%B0%D1%80%D1%82%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Мидяне",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%B4%D1%8F%D0%BD%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Нововавилонское царство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%B2%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Набопаласар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B1%D0%BE%D0%BF%D0%B0%D0%BB%D0%B0%D1%81%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Навуходоносор II",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B2%D1%83%D1%85%D0%BE%D0%B4%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D1%80_II",
+     "selected": true
+    },
+    {
+     "title": "Ворота Иштар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_%D0%98%D1%88%D1%82%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Этеменанки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%82%D0%B5%D0%BC%D0%B5%D0%BD%D0%B0%D0%BD%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Эсагила",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D0%B0%D0%B3%D0%B8%D0%BB%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Вавилонская башня",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Висячие сады Семирамиды",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D1%8F%D1%87%D0%B8%D0%B5_%D1%81%D0%B0%D0%B4%D1%8B_%D0%A1%D0%B5%D0%BC%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Вавилонский плен",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D0%B5%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Набонид",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B1%D0%BE%D0%BD%D0%B8%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Валтасар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%82%D0%B0%D1%81%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Падение Вавилона",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Кир II Великий",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80_II_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Манифест Кира",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BD%D0%B8%D1%84%D0%B5%D1%81%D1%82_%D0%9A%D0%B8%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Держава Ахеменидов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B0_%D0%90%D1%85%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Александр Македонский",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Государство Селевкидов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE_%D0%A1%D0%B5%D0%BB%D0%B5%D0%B2%D0%BA%D0%B8%D0%B4%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Селевкия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BB%D0%B5%D0%B2%D0%BA%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Берос",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BE%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Парфянское царство",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%84%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D1%86%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Ктесифон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%82%D0%B5%D1%81%D0%B8%D1%84%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Хатра",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%82%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Ану",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Энлиль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%BB%D0%B8%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Энки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Иштар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%88%D1%82%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Таммуз (мифология)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BC%D0%BC%D1%83%D0%B7_%28%D0%BC%D0%B8%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Син (мифология)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD_%28%D0%BC%D0%B8%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Шамаш (мифология)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BC%D0%B0%D1%88_%28%D0%BC%D0%B8%D1%84%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Мардук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Набу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B1%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Ашшур",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%88%D1%88%D1%83%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Нинурта",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BD%D1%83%D1%80%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нергал",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D0%B3%D0%B0%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Эрешкигаль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B5%D1%88%D0%BA%D0%B8%D0%B3%D0%B0%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Тиамат",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%B0%D0%BC%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Пазузу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B7%D1%83%D0%B7%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Ламашту",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%BC%D0%B0%D1%88%D1%82%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Ануннаки",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%83%D0%BD%D0%BD%D0%B0%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Зиккурат",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BA%D0%BA%D1%83%D1%80%D0%B0%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Акиту",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B8%D1%82%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Энума элиш",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D1%83%D0%BC%D0%B0_%D1%8D%D0%BB%D0%B8%D1%88",
+     "selected": true
+    },
+    {
+     "title": "Гильгамеш",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BB%D1%8C%D0%B3%D0%B0%D0%BC%D0%B5%D1%88",
+     "selected": true
+    },
+    {
+     "title": "Эпос о Гильгамеше",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%BE%D1%81_%D0%BE_%D0%93%D0%B8%D0%BB%D1%8C%D0%B3%D0%B0%D0%BC%D0%B5%D1%88%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Энкиду",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%BA%D0%B8%D0%B4%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Хумбаба",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D1%83%D0%BC%D0%B1%D0%B0%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Зиусудра",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D1%83%D1%81%D1%83%D0%B4%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Этана",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%82%D0%B0%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Клинопись",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Глиняные таблички",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%B8%D0%BD%D1%8F%D0%BD%D1%8B%D0%B5_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Цилиндрическая печать",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Писец",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D1%81%D0%B5%D1%86",
+     "selected": true
+    },
+    {
+     "title": "Шумерский язык",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%BC%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Аккадский язык",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Шумерская литература",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%BC%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Аккадская литература",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%BA%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Вавилонская математика",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Шестидесятеричная система счисления",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D1%81%D1%82%D0%B8%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%B5%D1%80%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D1%81%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Plimpton 322",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/Plimpton_322",
+     "selected": true
+    },
+    {
+     "title": "Вавилонская астрономия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "MUL.APIN",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/MUL.APIN",
+     "selected": true
+    },
+    {
+     "title": "Вавилонская карта мира",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BA%D0%B0%D1%80%D1%82%D0%B0_%D0%BC%D0%B8%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Законы Ур-Намму",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%D1%8B_%D0%A3%D1%80-%D0%9D%D0%B0%D0%BC%D0%BC%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Жалобная табличка к Эа-насиру",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B0%D0%BB%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F_%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%87%D0%BA%D0%B0_%D0%BA_%D0%AD%D0%B0-%D0%BD%D0%B0%D1%81%D0%B8%D1%80%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Саман",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Урские арфы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%81%D0%BA%D0%B8%D0%B5_%D0%B0%D1%80%D1%84%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Царская игра Ура",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%B3%D1%80%D0%B0_%D0%A3%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Нинкаси",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BD%D0%BA%D0%B0%D1%81%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Ассириология",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D1%81%D0%B8%D1%80%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Бехистунская надпись",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%85%D0%B8%D1%81%D1%82%D1%83%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Гротефенд, Георг Фридрих",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D1%82%D0%B5%D1%84%D0%B5%D0%BD%D0%B4%2C_%D0%93%D0%B5%D0%BE%D1%80%D0%B3_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85",
+     "selected": true
+    },
+    {
+     "title": "Роулинсон, Генри Кресвик",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%83%D0%BB%D0%B8%D0%BD%D1%81%D0%BE%D0%BD%2C_%D0%93%D0%B5%D0%BD%D1%80%D0%B8_%D0%9A%D1%80%D0%B5%D1%81%D0%B2%D0%B8%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Хинкс, Эдуард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BD%D0%BA%D1%81%2C_%D0%AD%D0%B4%D1%83%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Опперт, Юлиус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D0%BF%D0%B5%D1%80%D1%82%2C_%D0%AE%D0%BB%D0%B8%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Ботта, Поль-Эмиль",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%82%D1%82%D0%B0%2C_%D0%9F%D0%BE%D0%BB%D1%8C-%D0%AD%D0%BC%D0%B8%D0%BB%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Лейард, Остин Генри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B9%D0%B0%D1%80%D0%B4%2C_%D0%9E%D1%81%D1%82%D0%B8%D0%BD_%D0%93%D0%B5%D0%BD%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Рассам, Ормуз",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%81%D0%B0%D0%BC%2C_%D0%9E%D1%80%D0%BC%D1%83%D0%B7",
+     "selected": true
+    },
+    {
+     "title": "Смит, Джордж (ассириолог)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BC%D0%B8%D1%82%2C_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6_%28%D0%B0%D1%81%D1%81%D0%B8%D1%80%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%29",
+     "selected": true
+    },
+    {
+     "title": "Кольдевей, Роберт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D1%8C%D0%B4%D0%B5%D0%B2%D0%B5%D0%B9%2C_%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Белл, Гертруда",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%BB%2C_%D0%93%D0%B5%D1%80%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Вулли, Леонард",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%83%D0%BB%D0%BB%D0%B8%2C_%D0%9B%D0%B5%D0%BE%D0%BD%D0%B0%D1%80%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Парро, Андре",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%80%D0%BE%2C_%D0%90%D0%BD%D0%B4%D1%80%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Крамер, Сэмюэл",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D0%BC%D0%B5%D1%80%2C_%D0%A1%D1%8D%D0%BC%D1%8E%D1%8D%D0%BB",
+     "selected": true
+    },
+    {
+     "title": "Пергамский музей",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B3%D0%B0%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Национальный музей Ирака",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%98%D1%80%D0%B0%D0%BA%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Уничтожение культурного наследия «Исламским государством»",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B8%D1%87%D1%82%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B8%D1%8F_%C2%AB%D0%98%D1%81%D0%BB%D0%B0%D0%BC%D1%81%D0%BA%D0%B8%D0%BC_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%BE%D0%BC%C2%BB",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Страна между двумя реками",
+     "level": 1,
+     "article_keys": [
+      "ru:title:месопотамия",
+      "ru:title:тигр (река)",
+      "ru:title:евфрат",
+      "ru:title:плодородный полумесяц",
+      "ru:title:эль-ахвар",
+      "ru:title:джазира (плато)",
+      "ru:title:древний ближний восток",
+      "ru:title:орошение",
+      "ru:title:телль (археология)",
+      "ru:title:древняя месопотамия",
+      "ru:title:хассунская культура",
+      "ru:title:самаррская культура",
+      "ru:title:халафская культура",
+      "ru:title:убейдский период",
+      "ru:title:урукский период",
+      "ru:title:период джемдет-наср"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Шумер и Аккад",
+     "level": 1,
+     "article_keys": [
+      "ru:title:шумер",
+      "ru:title:раннединастический период в месопотамии",
+      "ru:title:урук",
+      "ru:title:эриду",
+      "ru:title:ур",
+      "ru:title:лагаш",
+      "ru:title:гирсу",
+      "ru:title:умма (город)",
+      "ru:title:ниппур",
+      "ru:title:киш (древний город)",
+      "ru:title:шуруппак",
+      "ru:title:сиппар",
+      "ru:title:список царей шумера и аккада",
+      "ru:title:эаннатум",
+      "ru:title:стела стервятников",
+      "ru:title:урукагина",
+      "ru:title:лугальзагеси",
+      "ru:title:царское кладбище ура",
+      "ru:title:пуаби",
+      "ru:title:штандарт войны и мира",
+      "ru:title:аккад",
+      "ru:title:аккад (город)",
+      "ru:title:саргон древний",
+      "ru:title:энхедуана",
+      "ru:title:нарам-суэн",
+      "ru:title:гутии",
+      "ru:title:гудеа",
+      "ru:title:третья династия ура",
+      "ru:title:ур-намму",
+      "ru:title:шульги",
+      "ru:title:зиккурат в уре"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Вавилон и его соседи",
+     "level": 1,
+     "article_keys": [
+      "ru:title:вавилония",
+      "ru:title:вавилон",
+      "ru:title:амореи",
+      "ru:title:исин",
+      "ru:title:ларса",
+      "ru:title:эшнунна",
+      "ru:title:мари (город-государство)",
+      "ru:title:зимри-лим",
+      "ru:title:хаммурапи",
+      "ru:title:законы хаммурапи",
+      "ru:title:самсу-илуна",
+      "ru:title:хетты",
+      "ru:title:касситы",
+      "ru:title:дур-куригальзу",
+      "ru:title:кудурру",
+      "ru:title:митанни",
+      "ru:title:хурриты",
+      "ru:title:элам",
+      "ru:title:сузы",
+      "ru:title:навуходоносор i",
+      "ru:title:арамеи",
+      "ru:title:халдеи",
+      "ru:title:эбла",
+      "ru:title:амарнский архив"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Ассирия",
+     "level": 1,
+     "article_keys": [
+      "ru:title:ассирия",
+      "ru:title:ашшур (город)",
+      "ru:title:каниш",
+      "ru:title:шамши-адад i",
+      "ru:title:среднеассирийское царство",
+      "ru:title:тукульти-нинурта i",
+      "ru:title:тиглатпаласар i",
+      "ru:title:новоассирийское царство",
+      "ru:title:ашшурнацирапал ii",
+      "ru:title:нимруд",
+      "ru:title:салманасар iii",
+      "ru:title:чёрный обелиск салманасара iii",
+      "ru:title:шаммурамат",
+      "ru:title:семирамида",
+      "ru:title:тиглатпаласар iii",
+      "ru:title:саргон ii",
+      "ru:title:дур-шаррукин",
+      "ru:title:синаххериб",
+      "ru:title:ниневия",
+      "ru:title:осада лахиша",
+      "ru:title:асархаддон",
+      "ru:title:ашшурбанапал",
+      "ru:title:библиотека ашшурбанипала",
+      "ru:title:урарту",
+      "ru:title:мидяне"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "От Навуходоносора до Александра",
+     "level": 1,
+     "article_keys": [
+      "ru:title:нововавилонское царство",
+      "ru:title:набопаласар",
+      "ru:title:навуходоносор ii",
+      "ru:title:ворота иштар",
+      "ru:title:этеменанки",
+      "ru:title:эсагила",
+      "ru:title:вавилонская башня",
+      "ru:title:висячие сады семирамиды",
+      "ru:title:вавилонский плен",
+      "ru:title:набонид",
+      "ru:title:валтасар",
+      "ru:title:падение вавилона",
+      "ru:title:кир ii великий",
+      "ru:title:манифест кира",
+      "ru:title:держава ахеменидов",
+      "ru:title:александр македонский",
+      "ru:title:государство селевкидов",
+      "ru:title:селевкия",
+      "ru:title:берос",
+      "ru:title:парфянское царство",
+      "ru:title:ктесифон",
+      "ru:title:хатра"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Боги и сказания",
+     "level": 1,
+     "article_keys": [
+      "ru:title:ану",
+      "ru:title:энлиль",
+      "ru:title:энки",
+      "ru:title:иштар",
+      "ru:title:таммуз (мифология)",
+      "ru:title:син (мифология)",
+      "ru:title:шамаш (мифология)",
+      "ru:title:мардук",
+      "ru:title:набу",
+      "ru:title:ашшур",
+      "ru:title:нинурта",
+      "ru:title:нергал",
+      "ru:title:эрешкигаль",
+      "ru:title:тиамат",
+      "ru:title:пазузу",
+      "ru:title:ламашту",
+      "ru:title:ануннаки",
+      "ru:title:зиккурат",
+      "ru:title:акиту",
+      "ru:title:энума элиш",
+      "ru:title:гильгамеш",
+      "ru:title:эпос о гильгамеше",
+      "ru:title:энкиду",
+      "ru:title:хумбаба",
+      "ru:title:зиусудра",
+      "ru:title:этана"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Писать, считать, строить",
+     "level": 1,
+     "article_keys": [
+      "ru:title:клинопись",
+      "ru:title:глиняные таблички",
+      "ru:title:цилиндрическая печать",
+      "ru:title:писец",
+      "ru:title:шумерский язык",
+      "ru:title:аккадский язык",
+      "ru:title:шумерская литература",
+      "ru:title:аккадская литература",
+      "ru:title:вавилонская математика",
+      "ru:title:шестидесятеричная система счисления",
+      "ru:title:plimpton 322",
+      "ru:title:вавилонская астрономия",
+      "ru:title:mul.apin",
+      "ru:title:вавилонская карта мира",
+      "ru:title:законы ур-намму",
+      "ru:title:жалобная табличка к эа-насиру",
+      "ru:title:саман",
+      "ru:title:урские арфы",
+      "ru:title:царская игра ура",
+      "ru:title:нинкаси"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Новое открытие",
+     "level": 1,
+     "article_keys": [
+      "ru:title:ассириология",
+      "ru:title:бехистунская надпись",
+      "ru:title:гротефенд, георг фридрих",
+      "ru:title:роулинсон, генри кресвик",
+      "ru:title:хинкс, эдуард",
+      "ru:title:опперт, юлиус",
+      "ru:title:ботта, поль-эмиль",
+      "ru:title:лейард, остин генри",
+      "ru:title:рассам, ормуз",
+      "ru:title:смит, джордж (ассириолог)",
+      "ru:title:кольдевей, роберт",
+      "ru:title:белл, гертруда",
+      "ru:title:вулли, леонард",
+      "ru:title:парро, андре",
+      "ru:title:крамер, сэмюэл",
+      "ru:title:пергамский музей",
+      "ru:title:национальный музей ирака",
+      "ru:title:уничтожение культурного наследия «исламским государством»"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:месопотамия",
+    "ru:title:тигр (река)",
+    "ru:title:евфрат",
+    "ru:title:плодородный полумесяц",
+    "ru:title:эль-ахвар",
+    "ru:title:джазира (плато)",
+    "ru:title:древний ближний восток",
+    "ru:title:орошение",
+    "ru:title:телль (археология)",
+    "ru:title:древняя месопотамия",
+    "ru:title:хассунская культура",
+    "ru:title:самаррская культура",
+    "ru:title:халафская культура",
+    "ru:title:убейдский период",
+    "ru:title:урукский период",
+    "ru:title:период джемдет-наср",
+    "ru:title:шумер",
+    "ru:title:раннединастический период в месопотамии",
+    "ru:title:урук",
+    "ru:title:эриду",
+    "ru:title:ур",
+    "ru:title:лагаш",
+    "ru:title:гирсу",
+    "ru:title:умма (город)",
+    "ru:title:ниппур",
+    "ru:title:киш (древний город)",
+    "ru:title:шуруппак",
+    "ru:title:сиппар",
+    "ru:title:список царей шумера и аккада",
+    "ru:title:эаннатум",
+    "ru:title:стела стервятников",
+    "ru:title:урукагина",
+    "ru:title:лугальзагеси",
+    "ru:title:царское кладбище ура",
+    "ru:title:пуаби",
+    "ru:title:штандарт войны и мира",
+    "ru:title:аккад",
+    "ru:title:аккад (город)",
+    "ru:title:саргон древний",
+    "ru:title:энхедуана",
+    "ru:title:нарам-суэн",
+    "ru:title:гутии",
+    "ru:title:гудеа",
+    "ru:title:третья династия ура",
+    "ru:title:ур-намму",
+    "ru:title:шульги",
+    "ru:title:зиккурат в уре",
+    "ru:title:вавилония",
+    "ru:title:вавилон",
+    "ru:title:амореи",
+    "ru:title:исин",
+    "ru:title:ларса",
+    "ru:title:эшнунна",
+    "ru:title:мари (город-государство)",
+    "ru:title:зимри-лим",
+    "ru:title:хаммурапи",
+    "ru:title:законы хаммурапи",
+    "ru:title:самсу-илуна",
+    "ru:title:хетты",
+    "ru:title:касситы",
+    "ru:title:дур-куригальзу",
+    "ru:title:кудурру",
+    "ru:title:митанни",
+    "ru:title:хурриты",
+    "ru:title:элам",
+    "ru:title:сузы",
+    "ru:title:навуходоносор i",
+    "ru:title:арамеи",
+    "ru:title:халдеи",
+    "ru:title:эбла",
+    "ru:title:амарнский архив",
+    "ru:title:ассирия",
+    "ru:title:ашшур (город)",
+    "ru:title:каниш",
+    "ru:title:шамши-адад i",
+    "ru:title:среднеассирийское царство",
+    "ru:title:тукульти-нинурта i",
+    "ru:title:тиглатпаласар i",
+    "ru:title:новоассирийское царство",
+    "ru:title:ашшурнацирапал ii",
+    "ru:title:нимруд",
+    "ru:title:салманасар iii",
+    "ru:title:чёрный обелиск салманасара iii",
+    "ru:title:шаммурамат",
+    "ru:title:семирамида",
+    "ru:title:тиглатпаласар iii",
+    "ru:title:саргон ii",
+    "ru:title:дур-шаррукин",
+    "ru:title:синаххериб",
+    "ru:title:ниневия",
+    "ru:title:осада лахиша",
+    "ru:title:асархаддон",
+    "ru:title:ашшурбанапал",
+    "ru:title:библиотека ашшурбанипала",
+    "ru:title:урарту",
+    "ru:title:мидяне",
+    "ru:title:нововавилонское царство",
+    "ru:title:набопаласар",
+    "ru:title:навуходоносор ii",
+    "ru:title:ворота иштар",
+    "ru:title:этеменанки",
+    "ru:title:эсагила",
+    "ru:title:вавилонская башня",
+    "ru:title:висячие сады семирамиды",
+    "ru:title:вавилонский плен",
+    "ru:title:набонид",
+    "ru:title:валтасар",
+    "ru:title:падение вавилона",
+    "ru:title:кир ii великий",
+    "ru:title:манифест кира",
+    "ru:title:держава ахеменидов",
+    "ru:title:александр македонский",
+    "ru:title:государство селевкидов",
+    "ru:title:селевкия",
+    "ru:title:берос",
+    "ru:title:парфянское царство",
+    "ru:title:ктесифон",
+    "ru:title:хатра",
+    "ru:title:ану",
+    "ru:title:энлиль",
+    "ru:title:энки",
+    "ru:title:иштар",
+    "ru:title:таммуз (мифология)",
+    "ru:title:син (мифология)",
+    "ru:title:шамаш (мифология)",
+    "ru:title:мардук",
+    "ru:title:набу",
+    "ru:title:ашшур",
+    "ru:title:нинурта",
+    "ru:title:нергал",
+    "ru:title:эрешкигаль",
+    "ru:title:тиамат",
+    "ru:title:пазузу",
+    "ru:title:ламашту",
+    "ru:title:ануннаки",
+    "ru:title:зиккурат",
+    "ru:title:акиту",
+    "ru:title:энума элиш",
+    "ru:title:гильгамеш",
+    "ru:title:эпос о гильгамеше",
+    "ru:title:энкиду",
+    "ru:title:хумбаба",
+    "ru:title:зиусудра",
+    "ru:title:этана",
+    "ru:title:клинопись",
+    "ru:title:глиняные таблички",
+    "ru:title:цилиндрическая печать",
+    "ru:title:писец",
+    "ru:title:шумерский язык",
+    "ru:title:аккадский язык",
+    "ru:title:шумерская литература",
+    "ru:title:аккадская литература",
+    "ru:title:вавилонская математика",
+    "ru:title:шестидесятеричная система счисления",
+    "ru:title:plimpton 322",
+    "ru:title:вавилонская астрономия",
+    "ru:title:mul.apin",
+    "ru:title:вавилонская карта мира",
+    "ru:title:законы ур-намму",
+    "ru:title:жалобная табличка к эа-насиру",
+    "ru:title:саман",
+    "ru:title:урские арфы",
+    "ru:title:царская игра ура",
+    "ru:title:нинкаси",
+    "ru:title:ассириология",
+    "ru:title:бехистунская надпись",
+    "ru:title:гротефенд, георг фридрих",
+    "ru:title:роулинсон, генри кресвик",
+    "ru:title:хинкс, эдуард",
+    "ru:title:опперт, юлиус",
+    "ru:title:ботта, поль-эмиль",
+    "ru:title:лейард, остин генри",
+    "ru:title:рассам, ормуз",
+    "ru:title:смит, джордж (ассириолог)",
+    "ru:title:кольдевей, роберт",
+    "ru:title:белл, гертруда",
+    "ru:title:вулли, леонард",
+    "ru:title:парро, андре",
+    "ru:title:крамер, сэмюэл",
+    "ru:title:пергамский музей",
+    "ru:title:национальный музей ирака",
+    "ru:title:уничтожение культурного наследия «исламским государством»"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg",
+    "title": "Berlín,_Museo_de_Pérgamo_05.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ziggarat_of_Ur_001.jpg",
+    "title": "Ziggarat_of_Ur_001.jpg"
+   }
+  }
+ ]
+}
