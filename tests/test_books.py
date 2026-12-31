@@ -103,7 +103,7 @@ class BooksTest(unittest.TestCase):
         mine = sum(book["theme"] == "history" for book in books.community.contributor_books("en"))
         self.assertRegex((self.root / "docs/books/README.md").read_text(encoding="utf-8"), rf'<a href="history\.html">.*?</a><p>{before + 1 + mine} ')
         portal = (self.root / "docs/books/books.fr.md").read_text(encoding="utf-8")
-        self.assertIn(f"**{self.total + 1} livres**", portal)
+        self.assertRegex(portal, rf"</i>Français</th><td>[^<]+</td><td>{books.community.french_number(self.total + 1)}</td>")
         project = json.loads(self.book.files("fr")[0].read_text(encoding="utf-8"))["projects"][0]
         self.assertEqual([chapter["article_keys"] for chapter in project["chapters"]], [["fr:title:alpha", "fr:title:beta"], ["fr:title:gamma", "fr:title:ajout"]])
         self.assertTrue(project["conclusion"].startswith("Poème — Auteur\n\nPremier vers\nSecond vers\n\nDernier vers\n\nSource : Wikisource, "))
@@ -133,7 +133,11 @@ class BooksTest(unittest.TestCase):
                 page = (ROOT / "docs" / "books" / f"{theme}{suffix}.md").read_text(encoding="utf-8")
                 shown = page.count('<div class="card">') + page.count('<div class="card contrib">')
                 self.assertEqual(shown, int(count), (language, theme))
-            self.assertRegex(portal, rf"\*\*{books.book_total(ROOT / 'docs' / 'books', language, portal)} \w+\*\*")
+            total = books.book_total(ROOT / "docs" / "books", language, portal)
+            if "<!-- anneau -->" in portal:
+                self.assertRegex(portal, rf"</i>Français</th><td>[^<]+</td><td>{books.community.french_number(total)}</td>")
+            else:
+                self.assertRegex(portal, rf"\*\*{total} \w+\*\*")
 
     def test_introduction_length_is_enforced(self):
         self.book.data["languages"]["fr"]["about"] = "court"

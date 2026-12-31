@@ -13,14 +13,18 @@
 #
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
+import importlib.util
 import re
 import unittest
 from pathlib import Path
 
-BOOKS = Path(__file__).resolve().parent.parent / "docs" / "books"
+ROOT = Path(__file__).resolve().parent.parent
+BOOKS = ROOT / "docs" / "books"
+spec = importlib.util.spec_from_file_location("community", ROOT / "scripts" / "books" / "community.py")
+community = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(community)
 TOTALS = {
     "en": "**{n} books** generated",
-    "fr": "**{n} livres** générés",
     "es": "**{n} libros** en total.",
     "it": "**{n} libri** generati",
     "de": "**{n} Bücher** erzeugt",
@@ -40,6 +44,17 @@ class BooksTotalTest(unittest.TestCase):
                 self.assertEqual(len(found), page.count('class="card"'), f"{theme}{suffix}.md")
                 books.update(found)
             self.assertIn(total.format(n=len(books)), text, portal.name)
+
+    def test_french_portal_donut_is_up_to_date(self):
+        page = (BOOKS / "books.fr.md").read_text(encoding="utf-8")
+        found = community.library_books(BOOKS)
+        self.assertIn(community.donut(found), page)
+        everything = set().union(*found.values())
+        self.assertEqual(sum(map(len, found.values())), len(everything))
+        self.assertNotIn('class="stats"', page)
+        generated = sum("json=" in link for link in everything)
+        row = community.table_row("<strong>Toutes</strong>", len(everything) - generated, generated)
+        self.assertIn(row, page)
 
 
 if __name__ == "__main__":

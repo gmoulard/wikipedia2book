@@ -20,5 +20,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FSexologie"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipédia</span><h4>Sexologie</h4><p class="sub">Adultes : Sexologie, Sexualité humaine, Kamasutra, …</p><p class="note">Guide de la sexualité : aspects sociaux, pratiques, santé, troubles, contraception et histoire de la sexologie. Réservé aux adultes.</p><p class="note count">169 articles</p><p class="note"><a href="https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Livres/Sexologie">Page d’origine et auteurs ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FWikip%25C3%25A9dia%3ALivres%2FSexologie">Ouvrir</a></p></div>
 </div>
 
+## Livres générés
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fla-sexualite.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Généré (MCP)</span><h4>La sexualité</h4><p class="sub">Le corps, la santé, l&#x27;histoire et la société</p><p class="note">Réservé aux adultes. Le corps, le désir, la contraception, les infections, les pionniers de la sexologie, les identités, le couple, le consentement et la loi, d&#x27;après les articles de Wikipédia.</p><p class="note count">217 articles · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffr%2Fla-sexualite.json">Ouvrir</a><a class="yaml" href="catalogue/fr/la-sexualite.yaml">YAML</a></p></div>
+</div>
+
 Photos : Wikimedia Commons et Wikipédia ; auteur et licence sur la page de chaque fichier. Textes des articles : CC BY-SA 4.0.
