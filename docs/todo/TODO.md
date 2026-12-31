@@ -86,7 +86,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-105](item/TODO-30dec26-00h25-105.md)**: Livre « L'Islande » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-861](item/TODO-30dec26-00h25-861.md)**: Livre « La Norvège » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-856](item/TODO-30dec26-00h25-856.md)**: Livre « L'Écosse » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
-- [~] **[TODO-30dec26-00:25-903](item/TODO-30dec26-00h25-903.md)**: Livre « La Grèce d'aujourd'hui » dans la bibliothèque des livres (demande du 30/12/2026) : français fait, anglais à faire. Dépend de : aucune.
+- [~] **[TODO-30dec26-00:25-903](item/TODO-30dec26-00h25-903.md)**: Livre « La Grèce d'aujourd'hui » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-183](item/TODO-30dec26-00h25-183.md)**: Livre « Le Maroc » dans la bibliothèque des livres (demande du 30/12/2026) : français fait, anglais à faire. Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-270](item/TODO-30dec26-00h25-270.md)**: Livre « Le Québec » dans la bibliothèque des livres (demande du 30/12/2026) : français fait, anglais à faire. Dépend de : aucune.
 - [~] **[TODO-30dec26-00:25-312](item/TODO-30dec26-00h25-312.md)**: Livre « Madagascar » dans la bibliothèque des livres (demande du 30/12/2026) : français fait, anglais à faire. Dépend de : aucune.
