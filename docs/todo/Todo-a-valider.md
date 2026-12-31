@@ -25,3 +25,10 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 - [?] **[TODO-30dec26-06:49-728](item/TODO-30dec26-06h49-728.md)**: Plan de lecture en chapitres et doublons des livres du thème « Exploration et aventure » (bibliothèque des livres). Dépend de : aucune.
 - [?] **[TODO-30dec26-06:49-814](item/TODO-30dec26-06h49-814.md)**: Plan de lecture en chapitres et doublons des livres du thème « Loisirs et collections » (bibliothèque des livres). Dépend de : aucune.
 - [?] **[TODO-30dec26-06:49-20](item/TODO-30dec26-06h49-20.md)**: Plan de lecture en chapitres et doublons des livres du thème « Animaux » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-114](item/TODO-30dec26-06h49-114.md)**: Plan de lecture en chapitres et doublons des livres du thème « Monde et peuples » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-177](item/TODO-30dec26-06h49-177.md)**: Plan de lecture en chapitres et doublons des livres du thème « Antiquité et mythes » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-46](item/TODO-30dec26-06h49-46.md)**: Plan de lecture en chapitres et doublons des livres du thème « Arts » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-815](item/TODO-30dec26-06h49-815.md)**: Plan de lecture en chapitres et doublons des livres du thème « Terre et environnement » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-68](item/TODO-30dec26-06h49-68.md)**: Plan de lecture en chapitres et doublons des livres du thème « Littérature et langues » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-963](item/TODO-30dec26-06h49-963.md)**: Plan de lecture en chapitres et doublons des livres du thème « Santé et corps » (bibliothèque des livres). Dépend de : aucune.
+- [?] **[TODO-30dec26-06:49-224](item/TODO-30dec26-06h49-224.md)**: Plan de lecture en chapitres et doublons des livres du thème « Numérique et électronique » (bibliothèque des livres). Dépend de : aucune.

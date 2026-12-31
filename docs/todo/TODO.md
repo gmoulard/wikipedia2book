@@ -56,7 +56,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-24 | Livres : Sexualité et érotisme (adultes) | TODO-30dec26-00:26-562, TODO-30dec26-00:26-316, TODO-30dec26-00:26-21, TODO-30dec26-09:40-200 | aucun | [~] session_014quUWUwgmZkTbHMyLzWDEL-lot24 · claude/dazzling-mayer-6txz2a · 2026-12-30 17:13 |
 | LOT-25 | Livres : plan de lecture et doublons (1/4) | TODO-30dec26-06:49-182, TODO-30dec26-06:49-850, TODO-30dec26-06:49-343, TODO-30dec26-06:49-193, TODO-30dec26-06:49-504, TODO-30dec26-06:49-567, TODO-30dec26-06:49-378 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot25 · claude/sharp-bell-xprhl5 · 2026-12-30 09:38 |
 | LOT-26 | Livres : plan de lecture et doublons (2/4) | TODO-30dec26-06:49-158, TODO-30dec26-06:49-167, TODO-30dec26-06:49-273, TODO-30dec26-06:49-849, TODO-30dec26-06:49-728, TODO-30dec26-06:49-814, TODO-30dec26-06:49-20 | aucun | [?] claude/sharp-bell-xprhl5 |
-| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [~] session_01GwDBoYAWsWtLJZ64Mqwi3X-lot27 · claude/sharp-bell-xprhl5 · 2026-12-31 04:09 |
+| LOT-27 | Livres : plan de lecture et doublons (3/4) | TODO-30dec26-06:49-114, TODO-30dec26-06:49-177, TODO-30dec26-06:49-46, TODO-30dec26-06:49-815, TODO-30dec26-06:49-68, TODO-30dec26-06:49-963, TODO-30dec26-06:49-224 | aucun | [?] claude/sharp-bell-xprhl5 |
 | LOT-28 | Livres : plan de lecture et doublons (4/4) | TODO-30dec26-06:49-485, TODO-30dec26-06:49-201, TODO-30dec26-06:49-42, TODO-30dec26-06:49-469, TODO-30dec26-06:49-234, TODO-30dec26-06:49-880 | aucun | [~] claude/sharp-bell-xprhl5 |
 
 ## 0. Suivi et statistiques
@@ -156,13 +156,6 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 ## 2. Améliorations possibles
 
 - [~] **[TODO-30dec26-06:49-850](item/TODO-30dec26-06h49-850.md)**: Plan de lecture et doublons des livres des départements (`docs/books/france/`) et des fleuves (`docs/books/fleuves/`) (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-114](item/TODO-30dec26-06h49-114.md)**: Plan de lecture en chapitres et doublons des livres du thème « Monde et peuples » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-177](item/TODO-30dec26-06h49-177.md)**: Plan de lecture en chapitres et doublons des livres du thème « Antiquité et mythes » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-46](item/TODO-30dec26-06h49-46.md)**: Plan de lecture en chapitres et doublons des livres du thème « Arts » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-815](item/TODO-30dec26-06h49-815.md)**: Plan de lecture en chapitres et doublons des livres du thème « Terre et environnement » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-68](item/TODO-30dec26-06h49-68.md)**: Plan de lecture en chapitres et doublons des livres du thème « Littérature et langues » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-963](item/TODO-30dec26-06h49-963.md)**: Plan de lecture en chapitres et doublons des livres du thème « Santé et corps » (bibliothèque des livres). Dépend de : aucune.
-- [~] **[TODO-30dec26-06:49-224](item/TODO-30dec26-06h49-224.md)**: Plan de lecture en chapitres et doublons des livres du thème « Numérique et électronique » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-485](item/TODO-30dec26-06h49-485.md)**: Plan de lecture en chapitres et doublons des livres du thème « Espace » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-201](item/TODO-30dec26-06h49-201.md)**: Plan de lecture en chapitres et doublons des livres du thème « Sciences » (bibliothèque des livres). Dépend de : aucune.
 - [~] **[TODO-30dec26-06:49-42](item/TODO-30dec26-06h49-42.md)**: Plan de lecture en chapitres et doublons des livres du thème « Musique et arts de la scène » (bibliothèque des livres). Dépend de : aucune.
