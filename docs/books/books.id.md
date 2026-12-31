@@ -16,7 +16,7 @@ Perpustakaan ini memuat dua jenis buku.
 Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi yang sama); setiap foto memiliki lisensi yang tercantum di halaman berkasnya. Pilih tema.
 
 <div class="stats">
-<div markdown="span">**7 buku** dibuat dengan MCP</div>
+<div markdown="span">**8 buku** dibuat dengan MCP</div>
 <div markdown="span">**333 buku** dari kontributor</div>
 </div>
 
@@ -45,7 +45,7 @@ Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi
 <div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>Sastra dan bahasa</h4></a><p>26 buku</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>Seni</h4></a><p>11 buku</p></div>
 <div class="card"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>Musik dan seni pertunjukan</h4></a><p>4 buku</p></div>
-<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Makanan dan minuman</h4></a><p>4 buku</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>Makanan dan minuman</h4></a><p>5 buku</p></div>
 <div class="card" style="display:none"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Olahraga dan permainan</h4></a><p>0 buku</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Waktu luang dan koleksi</h4></a><p>23 buku</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Penemuan, kriya, dan profesi</h4></a><p>0 buku</p></div>
