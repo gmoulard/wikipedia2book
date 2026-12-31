@@ -17,14 +17,14 @@ title: 本
 記事の本文は CC BY-SA 4.0 で提供されています（出典を明記し、同じライセンスを継承してください）。写真のライセンスは各ファイルのページを参照してください。テーマを選んでください。
 
 <div class="stats">
-<div markdown="span">**2 冊** 自動生成</div>
+<div markdown="span">**3 冊** 自動生成</div>
 <div markdown="span">**64 冊** 投稿者による本</div>
 </div>
 
 ## すべてのテーマ
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>動物</h4></a><p>1 冊</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>動物</h4></a><p>2 冊</p></div>
 <div class="card" style="display:none"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>植物と園芸</h4></a><p>0 冊</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>海と水</h4></a><p>0 冊</p></div>
 <div class="card" style="display:none"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>地球と環境</h4></a><p>0 冊</p></div>

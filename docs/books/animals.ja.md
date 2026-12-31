@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3ARyuichiro_Kasatani%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E6%25B5%25B7%25E3%2581%25AE%25E8%25B2%259D"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/TDpGUipa.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">ウィキペディア</span><h4>海の貝</h4><p class="sub">身近な巻貝と二枚貝</p><p class="note">クボガイやアカニシなど、海辺の貝を紹介する小さな図鑑。</p><p class="note count">8 記事</p><p class="note"><a href="https://ja.wikipedia.org/wiki/%E5%88%A9%E7%94%A8%E8%80%85:Ryuichiro_Kasatani/%E3%83%96%E3%83%83%E3%82%AF/%E6%B5%B7%E3%81%AE%E8%B2%9D">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3ARyuichiro_Kasatani%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E6%25B5%25B7%25E3%2581%25AE%25E8%25B2%259D">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fogata-nekoka-dobutsu.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>大型のネコ科動物</h4><p class="sub">動物：ライオン、トラ、ヒョウ、ジャガー、チーター……</p><p class="note">ライオン、トラ、ヒョウ、ジャガー、チーター、ピューマ。その亜種、絶滅した剣歯の仲間、保護の取り組み、美術や物語に登場する姿を集めました。</p><p class="note count">105 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fogata-nekoka-dobutsu.json">開く</a><a class="yaml" href="catalogue/ja/ogata-nekoka-dobutsu.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。
