@@ -10,3 +10,5 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 
 - [?] **[TODO-30dec26-09:54-494](item/TODO-30dec26-09h54-494.md)**: Bibliothèque en chinois : les livres existants des contributeurs (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [?] **[TODO-30dec26-09:54-994](item/TODO-30dec26-09h54-994.md)**: Bibliothèque en portugais : les livres existants des contributeurs (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
+- [?] **[TODO-30dec26-22:24-958](item/TODO-30dec26-22h24-958.md)**: Livre « Les camps de concentration nazis » (Mauthausen, Melk, Ebensee) en français, thème Histoire (section 1.15 de la spécification technique). Dépend de : aucune.
+- [?] **[TODO-30dec26-16:50-7](item/TODO-30dec26-16h50-7.md)**: Livres générés (MCP) en chinois : 10 livres (zh) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-494.

@@ -1,0 +1,1901 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-huile-d-olive",
+   "name": "L'huile d'olive",
+   "book_title": "L'huile d'olive",
+   "book_subtitle": "L'olivier, le moulin et la table",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "l'olivier et sa culture, les variétés d'olives, le moulin et la composition de l'huile, les appellations, l'histoire et la cuisine méditerranéenne",
+   "introduction": "Comment les articles de ce livre ont été choisis\nL'huile d'olive vierge est un simple jus de fruit : on broie des olives, on sépare l'huile de l'eau et des noyaux, sans aucun produit chimique. L'arbre qui les porte marque les paysages, les croyances et la cuisine de toute la Méditerranée.\n\nLe premier chapitre présente l'olivier, ses pays, ses maladies et le grand gel de février 1956. Le deuxième décrit une trentaine de variétés d'olives, de la picholine à la koronéïki. Au moulin, on apprend comment l'huile est extraite et ce qui distingue une vierge extra. Viennent les huiles et les olives d'appellation, de Nyons aux Baux-de-Provence. Le cinquième chapitre raconte l'histoire, avec le mont Testaccio, une colline de Rome faite de débris d'amphores à huile, puis Athéna, Hanoucca et Van Gogh. On finit à table, avec la tapenade, l'aïoli et le pesto.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nEn couverture, une carafe d'huile d'olive avec des olives et de la tapenade ; en dernière page, des oliviers en terrasses dans le Luberon.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les variétés et les appellations françaises et italiennes sont mieux couvertes que celles d'Espagne, pourtant premier pays producteur, de Grèce ou du Maghreb. Les articles sur la santé et la nutrition ne remplacent pas l'avis d'un médecin.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Oliviers — Renée Vivien\n\nLes oliviers, changeants et frais comme les vagues,\nRecueillent gravement tes murmures légers,\nPsappha, Divinité des temples d’orangers,\nDont le chant surpassa le chant des étrangers…\nLa montagne a des plis musicalement vagues…\n\nTes lèvres ont l’inflexion d’un rire amer.\nLasse d’éloges faux, lasse de calomnies,\nTu te hâtes vers l’ombre aux roses infinies ;\nSous tes doigts doriens pleurent les harmonies ;\nTes regards ont le bleu complexe de la mer.\n\nLes vierges se reflètent, tiédeur parfumée,\nL’une dans l’autre, ainsi qu’en un vivant miroir.\nTu regrettes et tu cherches, parmi l’or noir\nDes yeux et des cheveux assombris par le soir,\nAtthis, la moins fervente, Atthis, la plus aimée…\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_V%C3%A9nus_des_aveugles/Les_Oliviers",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Olea europaea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olea_europaea",
+     "selected": true
+    },
+    {
+     "title": "Olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier",
+     "selected": true
+    },
+    {
+     "title": "Olea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olea",
+     "selected": true
+    },
+    {
+     "title": "Oleaceae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oleaceae",
+     "selected": true
+    },
+    {
+     "title": "Olea europaea subsp. europaea var. sylvestris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olea_europaea_subsp._europaea_var._sylvestris",
+     "selected": true
+    },
+    {
+     "title": "Olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive",
+     "selected": true
+    },
+    {
+     "title": "Oléiculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ol%C3%A9iculture",
+     "selected": true
+    },
+    {
+     "title": "Oliveraie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oliveraie",
+     "selected": true
+    },
+    {
+     "title": "Greffe (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Greffe_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Mouche de l'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouche_de_l%27olive",
+     "selected": true
+    },
+    {
+     "title": "Prays oleae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prays_oleae",
+     "selected": true
+    },
+    {
+     "title": "Cochenille noire de l'olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cochenille_noire_de_l%27olivier",
+     "selected": true
+    },
+    {
+     "title": "Xylella fastidiosa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Xylella_fastidiosa",
+     "selected": true
+    },
+    {
+     "title": "Verticilliose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verticilliose",
+     "selected": true
+    },
+    {
+     "title": "Vague de froid de l'hiver 1956 en Europe et au Maghreb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vague_de_froid_de_l%27hiver_1956_en_Europe_et_au_Maghreb",
+     "selected": true
+    },
+    {
+     "title": "Climat méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climat_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Olivier millénaire de Roquebrune-Cap-Martin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier_mill%C3%A9naire_de_Roquebrune-Cap-Martin",
+     "selected": true
+    },
+    {
+     "title": "Olivier de Voúves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier_de_Vo%C3%BAves",
+     "selected": true
+    },
+    {
+     "title": "Conseil oléicole international",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conseil_ol%C3%A9icole_international",
+     "selected": true
+    },
+    {
+     "title": "Gethsémani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geths%C3%A9mani",
+     "selected": true
+    },
+    {
+     "title": "Oléiculture bio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ol%C3%A9iculture_bio",
+     "selected": true
+    },
+    {
+     "title": "Oliviers palestiniens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oliviers_palestiniens",
+     "selected": true
+    },
+    {
+     "title": "Olivier de Platon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier_de_Platon",
+     "selected": true
+    },
+    {
+     "title": "Oléiculture du Languedoc-Roussillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ol%C3%A9iculture_du_Languedoc-Roussillon",
+     "selected": true
+    },
+    {
+     "title": "Botryosphaeria dothidea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botryosphaeria_dothidea",
+     "selected": true
+    },
+    {
+     "title": "Lasioptera berlesiana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lasioptera_berlesiana",
+     "selected": true
+    },
+    {
+     "title": "Olea cerasiformis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olea_cerasiformis",
+     "selected": true
+    },
+    {
+     "title": "Maladies de l'olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladies_de_l%27olivier",
+     "selected": true
+    },
+    {
+     "title": "Maladie de l'œil de paon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_de_l%27%C5%93il_de_paon",
+     "selected": true
+    },
+    {
+     "title": "Dalmaticose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dalmaticose",
+     "selected": true
+    },
+    {
+     "title": "Pseudomonas savastanoi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudomonas_savastanoi",
+     "selected": true
+    },
+    {
+     "title": "Complexe du dessèchement rapide de l'olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Complexe_du_dess%C3%A8chement_rapide_de_l%27olivier",
+     "selected": true
+    },
+    {
+     "title": "Brunissement de l'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brunissement_de_l%27olive",
+     "selected": true
+    },
+    {
+     "title": "Colletotrichum gloeosporioides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colletotrichum_gloeosporioides",
+     "selected": true
+    },
+    {
+     "title": "Aglandau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aglandau",
+     "selected": true
+    },
+    {
+     "title": "Bouteillan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouteillan",
+     "selected": true
+    },
+    {
+     "title": "Cailletier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cailletier",
+     "selected": true
+    },
+    {
+     "title": "Grossane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grossane",
+     "selected": true
+    },
+    {
+     "title": "Lucques (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucques_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Picholine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picholine",
+     "selected": true
+    },
+    {
+     "title": "Salonenque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salonenque",
+     "selected": true
+    },
+    {
+     "title": "Tanche (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanche_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Verdale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verdale",
+     "selected": true
+    },
+    {
+     "title": "Olivière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Koronéïki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Koron%C3%A9%C3%AFki",
+     "selected": true
+    },
+    {
+     "title": "Olive de Kalamáta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive_de_Kalam%C3%A1ta",
+     "selected": true
+    },
+    {
+     "title": "Picual",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Picual",
+     "selected": true
+    },
+    {
+     "title": "Hojiblanca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hojiblanca",
+     "selected": true
+    },
+    {
+     "title": "Arbequina",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbequina",
+     "selected": true
+    },
+    {
+     "title": "Frantoio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frantoio",
+     "selected": true
+    },
+    {
+     "title": "Leccino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leccino",
+     "selected": true
+    },
+    {
+     "title": "Nocellara del Belice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nocellara_del_Belice",
+     "selected": true
+    },
+    {
+     "title": "Barnea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barnea",
+     "selected": true
+    },
+    {
+     "title": "Belgentiéroise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belgenti%C3%A9roise",
+     "selected": true
+    },
+    {
+     "title": "Amellau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amellau",
+     "selected": true
+    },
+    {
+     "title": "Bella di Cerignola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bella_di_Cerignola",
+     "selected": true
+    },
+    {
+     "title": "Variétés d'olives en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vari%C3%A9t%C3%A9s_d%27olives_en_France",
+     "selected": true
+    },
+    {
+     "title": "Bosana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bosana",
+     "selected": true
+    },
+    {
+     "title": "Cayon (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cayon_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Germaine (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germaine_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Itrana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Itrana",
+     "selected": true
+    },
+    {
+     "title": "Négrette (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9grette_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Oliva ascolana del Piceno",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oliva_ascolana_del_Piceno",
+     "selected": true
+    },
+    {
+     "title": "Petit ribier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Petit_ribier",
+     "selected": true
+    },
+    {
+     "title": "Rosée-du-Mont-d'Or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ros%C3%A9e-du-Mont-d%27Or",
+     "selected": true
+    },
+    {
+     "title": "Rougette (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rougette_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Rougette de Pignan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rougette_de_Pignan",
+     "selected": true
+    },
+    {
+     "title": "Sabine (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabine_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Verdale des Pyrénées-Orientales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verdale_des_Pyr%C3%A9n%C3%A9es-Orientales",
+     "selected": true
+    },
+    {
+     "title": "Verdale-de-l'Hérault (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verdale-de-l%27H%C3%A9rault_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Violette de Montpellier (olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violette_de_Montpellier_%28olive%29",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Moulin à huile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_huile",
+     "selected": true
+    },
+    {
+     "title": "Pressoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pressoir",
+     "selected": true
+    },
+    {
+     "title": "Scourtin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scourtin",
+     "selected": true
+    },
+    {
+     "title": "Margine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Margine",
+     "selected": true
+    },
+    {
+     "title": "Grignon d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grignon_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Centrifugation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Centrifugation",
+     "selected": true
+    },
+    {
+     "title": "Acide oléique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_ol%C3%A9ique",
+     "selected": true
+    },
+    {
+     "title": "Acide palmitique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_palmitique",
+     "selected": true
+    },
+    {
+     "title": "Acide linoléique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acide_linol%C3%A9ique",
+     "selected": true
+    },
+    {
+     "title": "Triglycéride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triglyc%C3%A9ride",
+     "selected": true
+    },
+    {
+     "title": "Polyphénol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyph%C3%A9nol",
+     "selected": true
+    },
+    {
+     "title": "Oleuropéine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oleurop%C3%A9ine",
+     "selected": true
+    },
+    {
+     "title": "Hydroxytyrosol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydroxytyrosol",
+     "selected": true
+    },
+    {
+     "title": "Oléocanthal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ol%C3%A9ocanthal",
+     "selected": true
+    },
+    {
+     "title": "Squalène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Squal%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Vitamine E",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitamine_E",
+     "selected": true
+    },
+    {
+     "title": "Indice de peroxyde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_de_peroxyde",
+     "selected": true
+    },
+    {
+     "title": "Indice d'acide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indice_d%27acide",
+     "selected": true
+    },
+    {
+     "title": "Analyse sensorielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Analyse_sensorielle",
+     "selected": true
+    },
+    {
+     "title": "Point de fumée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_de_fum%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Rancissement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rancissement",
+     "selected": true
+    },
+    {
+     "title": "Huile alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Huile végétale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_v%C3%A9g%C3%A9tale",
+     "selected": true
+    },
+    {
+     "title": "Production d'huile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Production_d%27huile",
+     "selected": true
+    },
+    {
+     "title": "Meule à grains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meule_%C3%A0_grains",
+     "selected": true
+    },
+    {
+     "title": "Extraction de l'huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Extraction_de_l%27huile_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Baricha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baricha",
+     "selected": true
+    },
+    {
+     "title": "Pressoir à huile à Novi Kneževac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pressoir_%C3%A0_huile_%C3%A0_Novi_Kne%C5%BEevac",
+     "selected": true
+    },
+    {
+     "title": "San Pawl Milqi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/San_Pawl_Milqi",
+     "selected": true
+    },
+    {
+     "title": "Trappeto (moulin à huile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trappeto_%28moulin_%C3%A0_huile%29",
+     "selected": true
+    },
+    {
+     "title": "Moulin de l'Olivette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_de_l%27Olivette",
+     "selected": true
+    },
+    {
+     "title": "Moulin des Bouillons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_des_Bouillons",
+     "selected": true
+    },
+    {
+     "title": "Moulin à huile communal du Barroux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_huile_communal_du_Barroux",
+     "selected": true
+    },
+    {
+     "title": "Moulin de la Siagnole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_de_la_Siagnole",
+     "selected": true
+    },
+    {
+     "title": "Musée des Arts et Traditions populaires de Moyenne Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Arts_et_Traditions_populaires_de_Moyenne_Provence",
+     "selected": true
+    },
+    {
+     "title": "Caves du Palais Saint-Firmin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caves_du_Palais_Saint-Firmin",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de Nyons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Nyons",
+     "selected": true
+    },
+    {
+     "title": "Olive noire de Nyons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive_noire_de_Nyons",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de la vallée des Baux-de-Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_la_vall%C3%A9e_des_Baux-de-Provence",
+     "selected": true
+    },
+    {
+     "title": "Olives cassées de la vallée des Baux-de-Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olives_cass%C3%A9es_de_la_vall%C3%A9e_des_Baux-de-Provence",
+     "selected": true
+    },
+    {
+     "title": "Olives noires de la vallée des Baux-de-Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olives_noires_de_la_vall%C3%A9e_des_Baux-de-Provence",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive d'Aix-en-Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_d%27Aix-en-Provence",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de Haute-Provence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Haute-Provence",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de Nice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Nice",
+     "selected": true
+    },
+    {
+     "title": "Olive de Nice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive_de_Nice",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Corse",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de Nîmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_N%C3%AEmes",
+     "selected": true
+    },
+    {
+     "title": "Olive de Nîmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive_de_N%C3%AEmes",
+     "selected": true
+    },
+    {
+     "title": "Terra di Bari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terra_di_Bari",
+     "selected": true
+    },
+    {
+     "title": "Umbria (huile d'olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umbria_%28huile_d%27olive%29",
+     "selected": true
+    },
+    {
+     "title": "Carapelli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carapelli",
+     "selected": true
+    },
+    {
+     "title": "Sabina (huile d'olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabina_%28huile_d%27olive%29",
+     "selected": true
+    },
+    {
+     "title": "Liste des huiles d'olive italiennes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liste_des_huiles_d%27olive_italiennes",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive de Provence AOC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive_de_Provence_AOC",
+     "selected": true
+    },
+    {
+     "title": "Canino (huile d'olive)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canino_%28huile_d%27olive%29",
+     "selected": true
+    },
+    {
+     "title": "Dauna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dauna",
+     "selected": true
+    },
+    {
+     "title": "Riviera Ligure (huile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riviera_Ligure_%28huile%29",
+     "selected": true
+    },
+    {
+     "title": "Valle del Belice",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valle_del_Belice",
+     "selected": true
+    },
+    {
+     "title": "Monte Etna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monte_Etna",
+     "selected": true
+    },
+    {
+     "title": "Lesieur (entreprise)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lesieur_%28entreprise%29",
+     "selected": true
+    },
+    {
+     "title": "Puget (marque)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puget_%28marque%29",
+     "selected": true
+    },
+    {
+     "title": "Terra Delyssa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terra_Delyssa",
+     "selected": true
+    },
+    {
+     "title": "Mont Testaccio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Testaccio",
+     "selected": true
+    },
+    {
+     "title": "Amphore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amphore",
+     "selected": true
+    },
+    {
+     "title": "Lampe à huile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampe_%C3%A0_huile",
+     "selected": true
+    },
+    {
+     "title": "Athéna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9na",
+     "selected": true
+    },
+    {
+     "title": "Cécrops",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9crops",
+     "selected": true
+    },
+    {
+     "title": "Couronne d'olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couronne_d%27olivier",
+     "selected": true
+    },
+    {
+     "title": "Rameau d'olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rameau_d%27olivier",
+     "selected": true
+    },
+    {
+     "title": "Colombe de la paix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colombe_de_la_paix",
+     "selected": true
+    },
+    {
+     "title": "Saint chrême",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint_chr%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "Onction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Onction",
+     "selected": true
+    },
+    {
+     "title": "Huile sainte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_sainte",
+     "selected": true
+    },
+    {
+     "title": "Menorah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menorah",
+     "selected": true
+    },
+    {
+     "title": "Hanoucca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanoucca",
+     "selected": true
+    },
+    {
+     "title": "Panathénées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Panath%C3%A9n%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Amphore panathénaïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amphore_panath%C3%A9na%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Strigile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strigile",
+     "selected": true
+    },
+    {
+     "title": "Savon de Marseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Savon_de_Marseille",
+     "selected": true
+    },
+    {
+     "title": "Savon d'Alep",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Savon_d%27Alep",
+     "selected": true
+    },
+    {
+     "title": "Savon de Castille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Savon_de_Castille",
+     "selected": true
+    },
+    {
+     "title": "Cérat de Galien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9rat_de_Galien",
+     "selected": true
+    },
+    {
+     "title": "Columelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Columelle",
+     "selected": true
+    },
+    {
+     "title": "Aristée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arist%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Lécythe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9cythe",
+     "selected": true
+    },
+    {
+     "title": "Aryballe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aryballe",
+     "selected": true
+    },
+    {
+     "title": "Champ d'oliviers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champ_d%27oliviers",
+     "selected": true
+    },
+    {
+     "title": "Oliviers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oliviers",
+     "selected": true
+    },
+    {
+     "title": "La Cueillette des olives",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cueillette_des_olives",
+     "selected": true
+    },
+    {
+     "title": "Arbre de la paix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arbre_de_la_paix",
+     "selected": true
+    },
+    {
+     "title": "Villages antiques du Nord de la Syrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Villages_antiques_du_Nord_de_la_Syrie",
+     "selected": true
+    },
+    {
+     "title": "Battir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Battir",
+     "selected": true
+    },
+    {
+     "title": "Site archéologique de Volubilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Volubilis",
+     "selected": true
+    },
+    {
+     "title": "Paysage avec un couple qui se promène et un croissant de lune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paysage_avec_un_couple_qui_se_prom%C3%A8ne_et_un_croissant_de_lune",
+     "selected": true
+    },
+    {
+     "title": "Régime méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Olive de table",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olive_de_table",
+     "selected": true
+    },
+    {
+     "title": "Tapenade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapenade",
+     "selected": true
+    },
+    {
+     "title": "Aïoli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%AFoli",
+     "selected": true
+    },
+    {
+     "title": "Pesto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pesto",
+     "selected": true
+    },
+    {
+     "title": "Pistou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pistou",
+     "selected": true
+    },
+    {
+     "title": "Pa amb tomàquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pa_amb_tom%C3%A0quet",
+     "selected": true
+    },
+    {
+     "title": "Bruschetta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bruschetta",
+     "selected": true
+    },
+    {
+     "title": "Focaccia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Focaccia",
+     "selected": true
+    },
+    {
+     "title": "Fougasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fougasse",
+     "selected": true
+    },
+    {
+     "title": "Pissaladière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pissaladi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Anchoïade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ancho%C3%AFade",
+     "selected": true
+    },
+    {
+     "title": "Salade grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_grecque",
+     "selected": true
+    },
+    {
+     "title": "Salade niçoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salade_ni%C3%A7oise",
+     "selected": true
+    },
+    {
+     "title": "Zaatar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zaatar",
+     "selected": true
+    },
+    {
+     "title": "Houmous",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Houmous",
+     "selected": true
+    },
+    {
+     "title": "Baba ganousch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baba_ganousch",
+     "selected": true
+    },
+    {
+     "title": "Caviar d'aubergine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caviar_d%27aubergine",
+     "selected": true
+    },
+    {
+     "title": "Gaspacho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaspacho",
+     "selected": true
+    },
+    {
+     "title": "Salmorejo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salmorejo",
+     "selected": true
+    },
+    {
+     "title": "Confit byaldi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Confit_byaldi",
+     "selected": true
+    },
+    {
+     "title": "Ratatouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ratatouille",
+     "selected": true
+    },
+    {
+     "title": "Friture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Friture",
+     "selected": true
+    },
+    {
+     "title": "Pompe à l'huile (dessert)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompe_%C3%A0_l%27huile_%28dessert%29",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti aglio e olio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spaghetti_aglio_e_olio",
+     "selected": true
+    },
+    {
+     "title": "Fattouche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fattouche",
+     "selected": true
+    },
+    {
+     "title": "Escabèche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escab%C3%A8che",
+     "selected": true
+    },
+    {
+     "title": "Skordaliá",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Skordali%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Antipasti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antipasti",
+     "selected": true
+    },
+    {
+     "title": "Treize desserts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Treize_desserts",
+     "selected": true
+    },
+    {
+     "title": "Martini (cocktail)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Martini_%28cocktail%29",
+     "selected": true
+    },
+    {
+     "title": "Ajoblanco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ajoblanco",
+     "selected": true
+    },
+    {
+     "title": "Bagna cauda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bagna_cauda",
+     "selected": true
+    },
+    {
+     "title": "Porra antequerana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porra_antequerana",
+     "selected": true
+    },
+    {
+     "title": "Cuillère à olives",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuill%C3%A8re_%C3%A0_olives",
+     "selected": true
+    },
+    {
+     "title": "Caponata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caponata",
+     "selected": true
+    },
+    {
+     "title": "Aliments marinés à l'huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aliments_marin%C3%A9s_%C3%A0_l%27huile_d%27olive",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "L'olivier et sa culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:olea europaea",
+      "fr:title:olivier",
+      "fr:title:olea",
+      "fr:title:oleaceae",
+      "fr:title:olea europaea subsp. europaea var. sylvestris",
+      "fr:title:olive",
+      "fr:title:oléiculture",
+      "fr:title:oliveraie",
+      "fr:title:greffe (botanique)",
+      "fr:title:mouche de l'olive",
+      "fr:title:prays oleae",
+      "fr:title:cochenille noire de l'olivier",
+      "fr:title:xylella fastidiosa",
+      "fr:title:verticilliose",
+      "fr:title:vague de froid de l'hiver 1956 en europe et au maghreb",
+      "fr:title:climat méditerranéen",
+      "fr:title:olivier millénaire de roquebrune-cap-martin",
+      "fr:title:olivier de voúves",
+      "fr:title:conseil oléicole international",
+      "fr:title:gethsémani",
+      "fr:title:oléiculture bio",
+      "fr:title:oliviers palestiniens",
+      "fr:title:olivier de platon",
+      "fr:title:oléiculture du languedoc-roussillon",
+      "fr:title:botryosphaeria dothidea",
+      "fr:title:lasioptera berlesiana",
+      "fr:title:olea cerasiformis",
+      "fr:title:maladies de l'olivier",
+      "fr:title:maladie de l'œil de paon",
+      "fr:title:dalmaticose",
+      "fr:title:pseudomonas savastanoi",
+      "fr:title:complexe du dessèchement rapide de l'olivier",
+      "fr:title:brunissement de l'olive",
+      "fr:title:colletotrichum gloeosporioides"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les variétés d'olives",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aglandau",
+      "fr:title:bouteillan",
+      "fr:title:cailletier",
+      "fr:title:grossane",
+      "fr:title:lucques (olive)",
+      "fr:title:picholine",
+      "fr:title:salonenque",
+      "fr:title:tanche (olive)",
+      "fr:title:verdale",
+      "fr:title:olivière",
+      "fr:title:koronéïki",
+      "fr:title:olive de kalamáta",
+      "fr:title:picual",
+      "fr:title:hojiblanca",
+      "fr:title:arbequina",
+      "fr:title:frantoio",
+      "fr:title:leccino",
+      "fr:title:nocellara del belice",
+      "fr:title:barnea",
+      "fr:title:belgentiéroise",
+      "fr:title:amellau",
+      "fr:title:bella di cerignola",
+      "fr:title:variétés d'olives en france",
+      "fr:title:bosana",
+      "fr:title:cayon (olive)",
+      "fr:title:germaine (olive)",
+      "fr:title:itrana",
+      "fr:title:négrette (olive)",
+      "fr:title:oliva ascolana del piceno",
+      "fr:title:petit ribier",
+      "fr:title:rosée-du-mont-d'or",
+      "fr:title:rougette (olive)",
+      "fr:title:rougette de pignan",
+      "fr:title:sabine (olive)",
+      "fr:title:verdale des pyrénées-orientales",
+      "fr:title:verdale-de-l'hérault (olive)",
+      "fr:title:violette de montpellier (olive)"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Du moulin à la bouteille",
+     "level": 1,
+     "article_keys": [
+      "fr:title:huile d'olive",
+      "fr:title:moulin à huile",
+      "fr:title:pressoir",
+      "fr:title:scourtin",
+      "fr:title:margine",
+      "fr:title:grignon d'olive",
+      "fr:title:centrifugation",
+      "fr:title:acide oléique",
+      "fr:title:acide palmitique",
+      "fr:title:acide linoléique",
+      "fr:title:triglycéride",
+      "fr:title:polyphénol",
+      "fr:title:oleuropéine",
+      "fr:title:hydroxytyrosol",
+      "fr:title:oléocanthal",
+      "fr:title:squalène",
+      "fr:title:vitamine e",
+      "fr:title:indice de peroxyde",
+      "fr:title:indice d'acide",
+      "fr:title:analyse sensorielle",
+      "fr:title:point de fumée",
+      "fr:title:rancissement",
+      "fr:title:huile alimentaire",
+      "fr:title:huile végétale",
+      "fr:title:production d'huile",
+      "fr:title:meule à grains",
+      "fr:title:extraction de l'huile d'olive",
+      "fr:title:baricha",
+      "fr:title:pressoir à huile à novi kneževac",
+      "fr:title:san pawl milqi",
+      "fr:title:trappeto (moulin à huile)",
+      "fr:title:moulin de l'olivette",
+      "fr:title:moulin des bouillons",
+      "fr:title:moulin à huile communal du barroux",
+      "fr:title:moulin de la siagnole",
+      "fr:title:musée des arts et traditions populaires de moyenne provence",
+      "fr:title:caves du palais saint-firmin"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Huiles et olives de terroir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:huile d'olive de nyons",
+      "fr:title:olive noire de nyons",
+      "fr:title:huile d'olive de la vallée des baux-de-provence",
+      "fr:title:olives cassées de la vallée des baux-de-provence",
+      "fr:title:olives noires de la vallée des baux-de-provence",
+      "fr:title:huile d'olive d'aix-en-provence",
+      "fr:title:huile d'olive de haute-provence",
+      "fr:title:huile d'olive de nice",
+      "fr:title:olive de nice",
+      "fr:title:huile d'olive de corse",
+      "fr:title:huile d'olive de nîmes",
+      "fr:title:olive de nîmes",
+      "fr:title:terra di bari",
+      "fr:title:umbria (huile d'olive)",
+      "fr:title:carapelli",
+      "fr:title:sabina (huile d'olive)",
+      "fr:title:liste des huiles d'olive italiennes",
+      "fr:title:huile d'olive de provence aoc",
+      "fr:title:canino (huile d'olive)",
+      "fr:title:dauna",
+      "fr:title:riviera ligure (huile)",
+      "fr:title:valle del belice",
+      "fr:title:monte etna",
+      "fr:title:lesieur (entreprise)",
+      "fr:title:puget (marque)",
+      "fr:title:terra delyssa"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Histoire, croyances et arts",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mont testaccio",
+      "fr:title:amphore",
+      "fr:title:lampe à huile",
+      "fr:title:athéna",
+      "fr:title:cécrops",
+      "fr:title:couronne d'olivier",
+      "fr:title:rameau d'olivier",
+      "fr:title:colombe de la paix",
+      "fr:title:saint chrême",
+      "fr:title:onction",
+      "fr:title:huile sainte",
+      "fr:title:menorah",
+      "fr:title:hanoucca",
+      "fr:title:panathénées",
+      "fr:title:amphore panathénaïque",
+      "fr:title:strigile",
+      "fr:title:savon de marseille",
+      "fr:title:savon d'alep",
+      "fr:title:savon de castille",
+      "fr:title:cérat de galien",
+      "fr:title:columelle",
+      "fr:title:aristée",
+      "fr:title:lécythe",
+      "fr:title:aryballe",
+      "fr:title:champ d'oliviers",
+      "fr:title:oliviers",
+      "fr:title:la cueillette des olives",
+      "fr:title:arbre de la paix",
+      "fr:title:villages antiques du nord de la syrie",
+      "fr:title:battir",
+      "fr:title:site archéologique de volubilis",
+      "fr:title:paysage avec un couple qui se promène et un croissant de lune"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "À table autour de la Méditerranée",
+     "level": 1,
+     "article_keys": [
+      "fr:title:régime méditerranéen",
+      "fr:title:olive de table",
+      "fr:title:tapenade",
+      "fr:title:aïoli",
+      "fr:title:pesto",
+      "fr:title:pistou",
+      "fr:title:pa amb tomàquet",
+      "fr:title:bruschetta",
+      "fr:title:focaccia",
+      "fr:title:fougasse",
+      "fr:title:pissaladière",
+      "fr:title:anchoïade",
+      "fr:title:salade grecque",
+      "fr:title:salade niçoise",
+      "fr:title:zaatar",
+      "fr:title:houmous",
+      "fr:title:baba ganousch",
+      "fr:title:caviar d'aubergine",
+      "fr:title:gaspacho",
+      "fr:title:salmorejo",
+      "fr:title:confit byaldi",
+      "fr:title:ratatouille",
+      "fr:title:friture",
+      "fr:title:pompe à l'huile (dessert)",
+      "fr:title:spaghetti aglio e olio",
+      "fr:title:fattouche",
+      "fr:title:escabèche",
+      "fr:title:skordaliá",
+      "fr:title:antipasti",
+      "fr:title:treize desserts",
+      "fr:title:martini (cocktail)",
+      "fr:title:ajoblanco",
+      "fr:title:bagna cauda",
+      "fr:title:porra antequerana",
+      "fr:title:cuillère à olives",
+      "fr:title:caponata",
+      "fr:title:aliments marinés à l'huile d'olive"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:olea europaea",
+    "fr:title:olivier",
+    "fr:title:olea",
+    "fr:title:oleaceae",
+    "fr:title:olea europaea subsp. europaea var. sylvestris",
+    "fr:title:olive",
+    "fr:title:oléiculture",
+    "fr:title:oliveraie",
+    "fr:title:greffe (botanique)",
+    "fr:title:mouche de l'olive",
+    "fr:title:prays oleae",
+    "fr:title:cochenille noire de l'olivier",
+    "fr:title:xylella fastidiosa",
+    "fr:title:verticilliose",
+    "fr:title:vague de froid de l'hiver 1956 en europe et au maghreb",
+    "fr:title:climat méditerranéen",
+    "fr:title:olivier millénaire de roquebrune-cap-martin",
+    "fr:title:olivier de voúves",
+    "fr:title:conseil oléicole international",
+    "fr:title:gethsémani",
+    "fr:title:oléiculture bio",
+    "fr:title:oliviers palestiniens",
+    "fr:title:olivier de platon",
+    "fr:title:oléiculture du languedoc-roussillon",
+    "fr:title:botryosphaeria dothidea",
+    "fr:title:lasioptera berlesiana",
+    "fr:title:olea cerasiformis",
+    "fr:title:maladies de l'olivier",
+    "fr:title:maladie de l'œil de paon",
+    "fr:title:dalmaticose",
+    "fr:title:pseudomonas savastanoi",
+    "fr:title:complexe du dessèchement rapide de l'olivier",
+    "fr:title:brunissement de l'olive",
+    "fr:title:colletotrichum gloeosporioides",
+    "fr:title:aglandau",
+    "fr:title:bouteillan",
+    "fr:title:cailletier",
+    "fr:title:grossane",
+    "fr:title:lucques (olive)",
+    "fr:title:picholine",
+    "fr:title:salonenque",
+    "fr:title:tanche (olive)",
+    "fr:title:verdale",
+    "fr:title:olivière",
+    "fr:title:koronéïki",
+    "fr:title:olive de kalamáta",
+    "fr:title:picual",
+    "fr:title:hojiblanca",
+    "fr:title:arbequina",
+    "fr:title:frantoio",
+    "fr:title:leccino",
+    "fr:title:nocellara del belice",
+    "fr:title:barnea",
+    "fr:title:belgentiéroise",
+    "fr:title:amellau",
+    "fr:title:bella di cerignola",
+    "fr:title:variétés d'olives en france",
+    "fr:title:bosana",
+    "fr:title:cayon (olive)",
+    "fr:title:germaine (olive)",
+    "fr:title:itrana",
+    "fr:title:négrette (olive)",
+    "fr:title:oliva ascolana del piceno",
+    "fr:title:petit ribier",
+    "fr:title:rosée-du-mont-d'or",
+    "fr:title:rougette (olive)",
+    "fr:title:rougette de pignan",
+    "fr:title:sabine (olive)",
+    "fr:title:verdale des pyrénées-orientales",
+    "fr:title:verdale-de-l'hérault (olive)",
+    "fr:title:violette de montpellier (olive)",
+    "fr:title:huile d'olive",
+    "fr:title:moulin à huile",
+    "fr:title:pressoir",
+    "fr:title:scourtin",
+    "fr:title:margine",
+    "fr:title:grignon d'olive",
+    "fr:title:centrifugation",
+    "fr:title:acide oléique",
+    "fr:title:acide palmitique",
+    "fr:title:acide linoléique",
+    "fr:title:triglycéride",
+    "fr:title:polyphénol",
+    "fr:title:oleuropéine",
+    "fr:title:hydroxytyrosol",
+    "fr:title:oléocanthal",
+    "fr:title:squalène",
+    "fr:title:vitamine e",
+    "fr:title:indice de peroxyde",
+    "fr:title:indice d'acide",
+    "fr:title:analyse sensorielle",
+    "fr:title:point de fumée",
+    "fr:title:rancissement",
+    "fr:title:huile alimentaire",
+    "fr:title:huile végétale",
+    "fr:title:production d'huile",
+    "fr:title:meule à grains",
+    "fr:title:extraction de l'huile d'olive",
+    "fr:title:baricha",
+    "fr:title:pressoir à huile à novi kneževac",
+    "fr:title:san pawl milqi",
+    "fr:title:trappeto (moulin à huile)",
+    "fr:title:moulin de l'olivette",
+    "fr:title:moulin des bouillons",
+    "fr:title:moulin à huile communal du barroux",
+    "fr:title:moulin de la siagnole",
+    "fr:title:musée des arts et traditions populaires de moyenne provence",
+    "fr:title:caves du palais saint-firmin",
+    "fr:title:huile d'olive de nyons",
+    "fr:title:olive noire de nyons",
+    "fr:title:huile d'olive de la vallée des baux-de-provence",
+    "fr:title:olives cassées de la vallée des baux-de-provence",
+    "fr:title:olives noires de la vallée des baux-de-provence",
+    "fr:title:huile d'olive d'aix-en-provence",
+    "fr:title:huile d'olive de haute-provence",
+    "fr:title:huile d'olive de nice",
+    "fr:title:olive de nice",
+    "fr:title:huile d'olive de corse",
+    "fr:title:huile d'olive de nîmes",
+    "fr:title:olive de nîmes",
+    "fr:title:terra di bari",
+    "fr:title:umbria (huile d'olive)",
+    "fr:title:carapelli",
+    "fr:title:sabina (huile d'olive)",
+    "fr:title:liste des huiles d'olive italiennes",
+    "fr:title:huile d'olive de provence aoc",
+    "fr:title:canino (huile d'olive)",
+    "fr:title:dauna",
+    "fr:title:riviera ligure (huile)",
+    "fr:title:valle del belice",
+    "fr:title:monte etna",
+    "fr:title:lesieur (entreprise)",
+    "fr:title:puget (marque)",
+    "fr:title:terra delyssa",
+    "fr:title:mont testaccio",
+    "fr:title:amphore",
+    "fr:title:lampe à huile",
+    "fr:title:athéna",
+    "fr:title:cécrops",
+    "fr:title:couronne d'olivier",
+    "fr:title:rameau d'olivier",
+    "fr:title:colombe de la paix",
+    "fr:title:saint chrême",
+    "fr:title:onction",
+    "fr:title:huile sainte",
+    "fr:title:menorah",
+    "fr:title:hanoucca",
+    "fr:title:panathénées",
+    "fr:title:amphore panathénaïque",
+    "fr:title:strigile",
+    "fr:title:savon de marseille",
+    "fr:title:savon d'alep",
+    "fr:title:savon de castille",
+    "fr:title:cérat de galien",
+    "fr:title:columelle",
+    "fr:title:aristée",
+    "fr:title:lécythe",
+    "fr:title:aryballe",
+    "fr:title:champ d'oliviers",
+    "fr:title:oliviers",
+    "fr:title:la cueillette des olives",
+    "fr:title:arbre de la paix",
+    "fr:title:villages antiques du nord de la syrie",
+    "fr:title:battir",
+    "fr:title:site archéologique de volubilis",
+    "fr:title:paysage avec un couple qui se promène et un croissant de lune",
+    "fr:title:régime méditerranéen",
+    "fr:title:olive de table",
+    "fr:title:tapenade",
+    "fr:title:aïoli",
+    "fr:title:pesto",
+    "fr:title:pistou",
+    "fr:title:pa amb tomàquet",
+    "fr:title:bruschetta",
+    "fr:title:focaccia",
+    "fr:title:fougasse",
+    "fr:title:pissaladière",
+    "fr:title:anchoïade",
+    "fr:title:salade grecque",
+    "fr:title:salade niçoise",
+    "fr:title:zaatar",
+    "fr:title:houmous",
+    "fr:title:baba ganousch",
+    "fr:title:caviar d'aubergine",
+    "fr:title:gaspacho",
+    "fr:title:salmorejo",
+    "fr:title:confit byaldi",
+    "fr:title:ratatouille",
+    "fr:title:friture",
+    "fr:title:pompe à l'huile (dessert)",
+    "fr:title:spaghetti aglio e olio",
+    "fr:title:fattouche",
+    "fr:title:escabèche",
+    "fr:title:skordaliá",
+    "fr:title:antipasti",
+    "fr:title:treize desserts",
+    "fr:title:martini (cocktail)",
+    "fr:title:ajoblanco",
+    "fr:title:bagna cauda",
+    "fr:title:porra antequerana",
+    "fr:title:cuillère à olives",
+    "fr:title:caponata",
+    "fr:title:aliments marinés à l'huile d'olive"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Huile_d%27olive_04.jpg",
+    "title": "Huile_d'olive_04.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Oliviers_et_restanques_en_Luberon.JPG",
+    "title": "Oliviers_et_restanques_en_Luberon.JPG"
+   }
+  }
+ ]
+}

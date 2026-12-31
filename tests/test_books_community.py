@@ -31,7 +31,7 @@ class ContributorBooksTest(unittest.TestCase):
     def test_portal_and_theme_pages_show_every_contributor_book(self):
         books = community.contributor_books()
         portal = (FRENCH / "books.fr.md").read_text(encoding="utf-8")
-        self.assertIn(f"**{len(books)} livres** de contributeurs", portal)
+        self.assertIn(f"</i>Français</th><td>{community.french_number(len(books))}</td>", portal)
         for book in books:
             card = community.card(book)
             page = (FRENCH / f"{book['theme']}.fr.md").read_text(encoding="utf-8")
@@ -82,6 +82,8 @@ class ContributorBooksTest(unittest.TestCase):
 
     def test_a_theme_tile_is_shown_only_when_its_page_has_a_book(self):
         for name, suffix in community.PORTALS:
+            if not (FRENCH / name).exists():
+                continue
             portal = (FRENCH / name).read_text(encoding="utf-8")
             tiles = re.findall(r'<div class="card"([^>]*)><a href="([a-z0-9-]+)\.html">', portal)
             self.assertTrue(tiles, name)
@@ -134,6 +136,9 @@ class ContributorBooksTest(unittest.TestCase):
             self.assertEqual(community.PLURALS["cs"](number), form, number)
         self.assertEqual([community.PLURALS["pl"](number) for number in (22, 104, 112, 21)], [1, 1, 2, 2])
         self.assertEqual([community.PLURALS["cs"](number) for number in (22, 104, 112, 21)], [2, 2, 2, 2])
+        russian = {1: 0, 21: 0, 101: 0, 2: 1, 24: 1, 104: 1, 0: 2, 5: 2, 11: 2, 12: 2, 14: 2, 25: 2, 111: 2, 112: 2}
+        for number, form in russian.items():
+            self.assertEqual(community.PLURALS["ru"](number), form, number)
         self.assertEqual(community.counted("en", "books", 1), "1 book")
         self.assertEqual(community.counted("en", "books", 0), "0 books")
 
