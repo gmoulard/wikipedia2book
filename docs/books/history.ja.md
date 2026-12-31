@@ -22,5 +22,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3AJacques1930%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E6%2596%25B0%25E9%2581%25B8%25E7%25B5%2584"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Scene-de-forge-edo-p1000665.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">ウィキペディア</span><h4>新選組</h4><p class="sub">幕末の剣士たちと作品</p><p class="note">新選組の事件と隊士、そして新選組を描いた小説や漫画。</p><p class="note count">15 記事</p><p class="note"><a href="https://ja.wikipedia.org/wiki/%E5%88%A9%E7%94%A8%E8%80%85:Jacques1930/%E3%83%96%E3%83%83%E3%82%AF/%E6%96%B0%E9%81%B8%E7%B5%84">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikipedia.org%2Fwiki%2F%25E5%2588%25A9%25E7%2594%25A8%25E8%2580%2585%3AJacques1930%2F%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%2F%25E6%2596%25B0%25E9%2581%25B8%25E7%25B5%2584">開く</a></p></div>
 </div>
 
+## 自動生成の本
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fsenshi-jidai.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">自動生成（MCP）</span><h4>先史時代</h4><p class="sub">歴史：人類の進化、洞窟壁画、ストーンヘンジ……</p><p class="note">文字のない長い時代に、人類は石を割り、火を使い、洞窟に絵を描き、巨石を立てました。文字が生まれるまでの物語です。</p><p class="note count">145 記事 · 1 巻</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fja%2Fsenshi-jidai.json">開く</a><a class="yaml" href="catalogue/ja/senshi-jidai.yaml">YAML</a></p></div>
+</div>
+
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。
