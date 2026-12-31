@@ -1,0 +1,1477 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ko-hwasan",
+   "name": "화산",
+   "book_title": "화산",
+   "book_subtitle": "자연과 지구: 용암, 칼데라, 베수비오산…",
+   "book_author": "Wikipedia2Book - MCP로 생성",
+   "description": "화산은 땅을 무너뜨리기도 하고 기름지게도 합니다. 마그마와 용암, 판의 움직임, 역사에 남은 큰 분화를 한 권에 모았습니다.",
+   "introduction": "이 책의 문서를 고른 방법\n프랑스어 위키백과로 만든 책을 바탕으로 했습니다. 프랑스어 문서마다 위키데이터에서 같은 주제의 한국어 문서를 찾고, 한국어판이 없거나 너무 짧거나 겹치는 것은 뺐습니다. 주제와 거리가 먼 문서도 뺐습니다. 이렇게 남은 문서는 152개입니다. 장의 순서는 한국어판을 위해 새로 짰습니다.\n\n앞의 세 장에서는 화산의 생김새와 마그마, 분화의 종류, 현무암과 흑요석 같은 암석을 소개합니다. 넷째 장과 다섯째 장은 땅속의 이야기로, 화산이 왜 그 자리에 있는지를 판의 움직임으로 설명합니다. 이어서 베수비오산과 에트나산, 크라카타우산과 사쿠라지마섬, 세인트헬렌스산과 킬라우에아산 등 세계의 화산을 지역별로 찾아갑니다. 아홉째 장에는 서기 79년부터 2022년까지의 큰 분화를 모았고, 끝의 두 장은 예측과 대비, 신화와 영화를 다룹니다. 판의 목록인 다섯째 장은 필요할 때 찾아보셔도 됩니다.\n\n각 문서의 내용\n각 문서는 책을 만든 날의 위키백과 공식 PDF를 그대로 담은 것입니다. 따라서 서로 다른 날짜에 만든 두 권은 내용이 다를 수 있습니다. 차례는 각 문서의 첫 쪽으로 연결되며, 쪽마다 번호가 매겨져 있습니다.\n\n사진과 시\n앞표지는 인도네시아 자와섬의 브로모와 스메루 화산이고, 뒤표지는 우주에서 본 사리체프 화산의 분화입니다. 맺음말로는 김소월의 시 「산유화」를 골랐습니다. 산에 피고 지는 꽃을 노래한 시입니다.\n\n알아 둘 한계\n이 선집은 완전하지 않으며, 문서를 처음부터 끝까지 검토하지 않았습니다. 위키백과는 자원봉사자가 작성합니다. 중요한 정보는 문서에 제시된 출처에서 확인하십시오. 백두산과 한라산은 원래의 책에 없어서 들어 있지 않으니 직접 더해 보십시오. 이 책은 재난 안내서가 아닙니다. 화산 가까이에 갈 때에는 그 지역 당국의 최신 정보를 따르십시오.\n\n이 책 고치기\nWikipedia2Book에서 책을 열어 문서를 빼거나 더하거나 옮긴 뒤 PDF를 만들고, 보관하려면 JSON 파일을 내보내십시오. 문서의 글은 CC BY-SA 4.0 라이선스를 따르며, 사진마다 파일 문서에 표시된 별도의 라이선스가 있습니다.",
+   "conclusion": "산유화 — 김소월\n\n산에는 꽃 피네\n꽃이 피네\n갈 봄 여름없이\n꽃이 피네\n\n산에\n산에\n피는 꽃은\n저만치 혼자서 피어 있네\n\n산에서 우는 작은 새요\n꽃이 좋아\n산에서\n사노라네\n\n산에는 꽃 지네\n꽃이 지네\n갈 봄 여름없이\n꽃이 지네\n\n출처: Wikisource, https://ko.wikisource.org/wiki/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83_(%EC%8B%9C%EC%A7%91)/%EC%82%B0%EC%9C%A0%ED%99%94",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "화산학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "화산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "화산 작용",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0_%EC%9E%91%EC%9A%A9",
+     "selected": true
+    },
+    {
+     "title": "마그마",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%A7%88",
+     "selected": true
+    },
+    {
+     "title": "마그마방",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EA%B7%B8%EB%A7%88%EB%B0%A9",
+     "selected": true
+    },
+    {
+     "title": "용암",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%95%94",
+     "selected": true
+    },
+    {
+     "title": "화구",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EA%B5%AC",
+     "selected": true
+    },
+    {
+     "title": "칼데라",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%8D%B0%EB%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "분기공 (화산학)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%84%EA%B8%B0%EA%B3%B5_%28%ED%99%94%EC%82%B0%ED%95%99%29",
+     "selected": true
+    },
+    {
+     "title": "성층 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%B8%B5_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "순상 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%9C%EC%83%81_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "해저화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%A0%80%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "이화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "탈 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%88_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "화산섬",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EC%84%AC",
+     "selected": true
+    },
+    {
+     "title": "용암 동굴",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%95%94_%EB%8F%99%EA%B5%B4",
+     "selected": true
+    },
+    {
+     "title": "용암호",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EC%95%94%ED%98%B8",
+     "selected": true
+    },
+    {
+     "title": "화산 폭발 지수",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0_%ED%8F%AD%EB%B0%9C_%EC%A7%80%EC%88%98",
+     "selected": true
+    },
+    {
+     "title": "하와이식 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%98%EC%99%80%EC%9D%B4%EC%8B%9D_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "스트롬볼리식 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8A%B8%EB%A1%AC%EB%B3%BC%EB%A6%AC%EC%8B%9D_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "불카노식 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%88%EC%B9%B4%EB%85%B8%EC%8B%9D_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "플리니식 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%8C%EB%A6%AC%EB%8B%88%EC%8B%9D_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "호수 분출",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%98%B8%EC%88%98_%EB%B6%84%EC%B6%9C",
+     "selected": true
+    },
+    {
+     "title": "화산재",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EC%9E%AC",
+     "selected": true
+    },
+    {
+     "title": "화산 가스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0_%EA%B0%80%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "화산력",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EB%A0%A5",
+     "selected": true
+    },
+    {
+     "title": "화산쇄설류",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EC%87%84%EC%84%A4%EB%A5%98",
+     "selected": true
+    },
+    {
+     "title": "토석류",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EC%84%9D%EB%A5%98",
+     "selected": true
+    },
+    {
+     "title": "점성도",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%90%EC%84%B1%EB%8F%84",
+     "selected": true
+    },
+    {
+     "title": "화산암",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EC%95%94",
+     "selected": true
+    },
+    {
+     "title": "현무암",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%98%84%EB%AC%B4%EC%95%94",
+     "selected": true
+    },
+    {
+     "title": "안산암",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%82%B0%EC%95%94",
+     "selected": true
+    },
+    {
+     "title": "유문암",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%AC%B8%EC%95%94",
+     "selected": true
+    },
+    {
+     "title": "흑요석",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9D%91%EC%9A%94%EC%84%9D",
+     "selected": true
+    },
+    {
+     "title": "화산유리",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EC%9C%A0%EB%A6%AC",
+     "selected": true
+    },
+    {
+     "title": "경석",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%84%9D",
+     "selected": true
+    },
+    {
+     "title": "응회암",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%91%ED%9A%8C%EC%95%94",
+     "selected": true
+    },
+    {
+     "title": "이그님브라이트",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EA%B7%B8%EB%8B%98%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%8A%B8",
+     "selected": true
+    },
+    {
+     "title": "감람석",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%90%EB%9E%8C%EC%84%9D",
+     "selected": true
+    },
+    {
+     "title": "이산화 규소",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%82%B0%ED%99%94_%EA%B7%9C%EC%86%8C",
+     "selected": true
+    },
+    {
+     "title": "분별 결정 작용",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%84%EB%B3%84_%EA%B2%B0%EC%A0%95_%EC%9E%91%EC%9A%A9",
+     "selected": true
+    },
+    {
+     "title": "암석",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%94%EC%84%9D",
+     "selected": true
+    },
+    {
+     "title": "지구의 역사",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EA%B5%AC%EC%9D%98_%EC%97%AD%EC%82%AC",
+     "selected": true
+    },
+    {
+     "title": "맨틀 (지질학)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%A8%ED%8B%80_%28%EC%A7%80%EC%A7%88%ED%95%99%29",
+     "selected": true
+    },
+    {
+     "title": "해양 지각",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%96%91_%EC%A7%80%EA%B0%81",
+     "selected": true
+    },
+    {
+     "title": "방사성 붕괴",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%A9%EC%82%AC%EC%84%B1_%EB%B6%95%EA%B4%B4",
+     "selected": true
+    },
+    {
+     "title": "판 구조론",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90_%EA%B5%AC%EC%A1%B0%EB%A1%A0",
+     "selected": true
+    },
+    {
+     "title": "판 (지각)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%90_%28%EC%A7%80%EA%B0%81%29",
+     "selected": true
+    },
+    {
+     "title": "열점",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%B4%EC%A0%90",
+     "selected": true
+    },
+    {
+     "title": "화산호 (지형)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%ED%98%B8_%28%EC%A7%80%ED%98%95%29",
+     "selected": true
+    },
+    {
+     "title": "환태평양 조산대",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91_%EC%A1%B0%EC%82%B0%EB%8C%80",
+     "selected": true
+    },
+    {
+     "title": "대지구대",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%A7%80%EA%B5%AC%EB%8C%80",
+     "selected": true
+    },
+    {
+     "title": "해령",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%A0%B9",
+     "selected": true
+    },
+    {
+     "title": "해구",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EA%B5%AC",
+     "selected": true
+    },
+    {
+     "title": "해저",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%A0%80",
+     "selected": true
+    },
+    {
+     "title": "융기",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%B5%EA%B8%B0",
+     "selected": true
+    },
+    {
+     "title": "지진",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%A7%84",
+     "selected": true
+    },
+    {
+     "title": "지진학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%A7%84%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "유라시아판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%9D%BC%EC%8B%9C%EC%95%84%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "아프리카판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "소말리아판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%86%8C%EB%A7%90%EB%A6%AC%EC%95%84%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "아라비아판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%9D%BC%EB%B9%84%EC%95%84%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "아나톨리아판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%82%98%ED%86%A8%EB%A6%AC%EC%95%84%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "에게해판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EA%B2%8C%ED%95%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "인도판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EB%8F%84%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "오스트레일리아판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%A6%AC%EC%95%84%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "태평양판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%9C%ED%8F%89%EC%96%91%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "북아메리카판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "남아메리카판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "카리브판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%EB%A6%AC%EB%B8%8C%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "코코스판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EC%BD%94%EC%8A%A4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "나스카판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EC%8A%A4%EC%B9%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "후안데푸카판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EC%95%88%EB%8D%B0%ED%91%B8%EC%B9%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "리베라판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%B2%A0%EB%9D%BC%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "스코샤판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%BD%94%EC%83%A4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "필리핀해판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%84%EB%A6%AC%ED%95%80%ED%95%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "아무르판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%AC%B4%EB%A5%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "오호츠크판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%ED%98%B8%EC%B8%A0%ED%81%AC%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "양쯔판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%96%91%EC%AF%94%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "순다판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%9C%EB%8B%A4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "버마판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%A7%88%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "반다해판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%98%EB%8B%A4%ED%95%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "솔로몬해판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%86%94%EB%A1%9C%EB%AA%AC%ED%95%B4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "뉴헤브리디스판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%89%B4%ED%97%A4%EB%B8%8C%EB%A6%AC%EB%94%94%EC%8A%A4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "마리아나판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EB%A6%AC%EC%95%84%EB%82%98%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "갈라파고스 미판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%88%EB%9D%BC%ED%8C%8C%EA%B3%A0%EC%8A%A4_%EB%AF%B8%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "패럴론판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8C%A8%EB%9F%B4%EB%A1%A0%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "쿨라판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BF%A8%EB%9D%BC%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "피닉스판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EB%8B%89%EC%8A%A4%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "이자나기판",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%90%EB%82%98%EA%B8%B0%ED%8C%90",
+     "selected": true
+    },
+    {
+     "title": "베수비오산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%88%98%EB%B9%84%EC%98%A4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "베수비오 국립공원",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EC%88%98%EB%B9%84%EC%98%A4_%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90",
+     "selected": true
+    },
+    {
+     "title": "캄피 플레그레이",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BA%84%ED%94%BC_%ED%94%8C%EB%A0%88%EA%B7%B8%EB%A0%88%EC%9D%B4",
+     "selected": true
+    },
+    {
+     "title": "에트나산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8A%B8%EB%82%98%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "테이데봉",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%85%8C%EC%9D%B4%EB%8D%B0%EB%B4%89",
+     "selected": true
+    },
+    {
+     "title": "그림스뵈튼 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%A6%BC%EC%8A%A4%EB%B5%88%ED%8A%BC_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "에르타 알레산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%A5%B4%ED%83%80_%EC%95%8C%EB%A0%88%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "니라공고산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8B%88%EB%9D%BC%EA%B3%B5%EA%B3%A0%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "피통드라푸르네즈 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%ED%86%B5%EB%93%9C%EB%9D%BC%ED%91%B8%EB%A5%B4%EB%84%A4%EC%A6%88_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "크라카타우산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%9D%BC%EC%B9%B4%ED%83%80%EC%9A%B0%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "탐보라산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%83%90%EB%B3%B4%EB%9D%BC%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "므라피산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%80%EB%9D%BC%ED%94%BC%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "피나투보산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%94%BC%EB%82%98%ED%88%AC%EB%B3%B4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "마욘산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9A%98%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "사쿠라지마섬",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EC%BF%A0%EB%9D%BC%EC%A7%80%EB%A7%88%EC%84%AC",
+     "selected": true
+    },
+    {
+     "title": "운젠산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B4%EC%A0%A0%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "세인트헬렌스산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9D%B8%ED%8A%B8%ED%97%AC%EB%A0%8C%EC%8A%A4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "레이니어산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4%EB%8B%88%EC%96%B4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "라키산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%ED%82%A4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "콜리마 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%9C%EB%A6%AC%EB%A7%88_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "수프리에르힐스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%94%84%EB%A6%AC%EC%97%90%EB%A5%B4%ED%9E%90%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "생피에르 (마르티니크)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%83%9D%ED%94%BC%EC%97%90%EB%A5%B4_%28%EB%A7%88%EB%A5%B4%ED%8B%B0%EB%8B%88%ED%81%AC%29",
+     "selected": true
+    },
+    {
+     "title": "마우나로아산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9A%B0%EB%82%98%EB%A1%9C%EC%95%84%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "마우나케아산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9A%B0%EB%82%98%EC%BC%80%EC%95%84%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "킬라우에아산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%AC%EB%9D%BC%EC%9A%B0%EC%97%90%EC%95%84%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "푸우오오산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%91%B8%EC%9A%B0%EC%98%A4%EC%98%A4%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "79년 베수비오산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/79%EB%85%84_%EB%B2%A0%EC%88%98%EB%B9%84%EC%98%A4%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "1257년 사말라스 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/1257%EB%85%84_%EC%82%AC%EB%A7%90%EB%9D%BC%EC%8A%A4_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "1631년 베수비오산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/1631%EB%85%84_%EB%B2%A0%EC%88%98%EB%B9%84%EC%98%A4%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "1815년 탐보라산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/1815%EB%85%84_%ED%83%90%EB%B3%B4%EB%9D%BC%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "1883년 크라카타우산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/1883%EB%85%84_%ED%81%AC%EB%9D%BC%EC%B9%B4%ED%83%80%EC%9A%B0%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "1906년 베수비오산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/1906%EB%85%84_%EB%B2%A0%EC%88%98%EB%B9%84%EC%98%A4%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "1980년 세인트헬렌스산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/1980%EB%85%84_%EC%84%B8%EC%9D%B8%ED%8A%B8%ED%97%AC%EB%A0%8C%EC%8A%A4%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "아르메로의 비극",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EB%A9%94%EB%A1%9C%EC%9D%98_%EB%B9%84%EA%B7%B9",
+     "selected": true
+    },
+    {
+     "title": "2022년 훙가통가 해저화산 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/2022%EB%85%84_%ED%9B%99%EA%B0%80%ED%86%B5%EA%B0%80_%ED%95%B4%EC%A0%80%ED%99%94%EC%82%B0_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "가장 최근의 토바호 분화",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%9E%A5_%EC%B5%9C%EA%B7%BC%EC%9D%98_%ED%86%A0%EB%B0%94%ED%98%B8_%EB%B6%84%ED%99%94",
+     "selected": true
+    },
+    {
+     "title": "화산 겨울",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0_%EA%B2%A8%EC%9A%B8",
+     "selected": true
+    },
+    {
+     "title": "화산 분화의 예측",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0_%EB%B6%84%ED%99%94%EC%9D%98_%EC%98%88%EC%B8%A1",
+     "selected": true
+    },
+    {
+     "title": "10년 화산",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/10%EB%85%84_%ED%99%94%EC%82%B0",
+     "selected": true
+    },
+    {
+     "title": "화산성 지진",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B0%EC%84%B1_%EC%A7%80%EC%A7%84",
+     "selected": true
+    },
+    {
+     "title": "지진해일",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC",
+     "selected": true
+    },
+    {
+     "title": "산사태",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%82%B0%EC%82%AC%ED%83%9C",
+     "selected": true
+    },
+    {
+     "title": "재난",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%82%9C",
+     "selected": true
+    },
+    {
+     "title": "취약성",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B7%A8%EC%95%BD%EC%84%B1",
+     "selected": true
+    },
+    {
+     "title": "민방위",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%BC%EB%B0%A9%EC%9C%84",
+     "selected": true
+    },
+    {
+     "title": "중력측정",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EB%A0%A5%EC%B8%A1%EC%A0%95",
+     "selected": true
+    },
+    {
+     "title": "지구물리학",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EA%B5%AC%EB%AC%BC%EB%A6%AC%ED%95%99",
+     "selected": true
+    },
+    {
+     "title": "미국 지질조사국",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EA%B5%AD_%EC%A7%80%EC%A7%88%EC%A1%B0%EC%82%AC%EA%B5%AD",
+     "selected": true
+    },
+    {
+     "title": "지질학자",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%A7%88%ED%95%99%EC%9E%90",
+     "selected": true
+    },
+    {
+     "title": "제임스 드와이트 대너",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9E%84%EC%8A%A4_%EB%93%9C%EC%99%80%EC%9D%B4%ED%8A%B8_%EB%8C%80%EB%84%88",
+     "selected": true
+    },
+    {
+     "title": "가이우스 플리니우스 카이킬리우스 세쿤두스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%9D%B4%EC%9A%B0%EC%8A%A4_%ED%94%8C%EB%A6%AC%EB%8B%88%EC%9A%B0%EC%8A%A4_%EC%B9%B4%EC%9D%B4%ED%82%AC%EB%A6%AC%EC%9A%B0%EC%8A%A4_%EC%84%B8%EC%BF%A4%EB%91%90%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "불카누스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B6%88%EC%B9%B4%EB%88%84%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "헤파이스토스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%97%A4%ED%8C%8C%EC%9D%B4%EC%8A%A4%ED%86%A0%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "키클롭스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%ED%82%A4%ED%81%B4%EB%A1%AD%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "기간테스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%EA%B0%84%ED%85%8C%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "가이아",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%9D%B4%EC%95%84",
+     "selected": true
+    },
+    {
+     "title": "우라노스",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%9D%BC%EB%85%B8%EC%8A%A4",
+     "selected": true
+    },
+    {
+     "title": "야누아리오",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%BC%EB%88%84%EC%95%84%EB%A6%AC%EC%98%A4",
+     "selected": true
+    },
+    {
+     "title": "카타니아의 아가타",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B9%B4%ED%83%80%EB%8B%88%EC%95%84%EC%9D%98_%EC%95%84%EA%B0%80%ED%83%80",
+     "selected": true
+    },
+    {
+     "title": "이오의 화산활동",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%98%A4%EC%9D%98_%ED%99%94%EC%82%B0%ED%99%9C%EB%8F%99",
+     "selected": true
+    },
+    {
+     "title": "볼케이노 (1997년 영화)",
+     "language": "ko",
+     "site": "wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B3%BC%EC%BC%80%EC%9D%B4%EB%85%B8_%281997%EB%85%84_%EC%98%81%ED%99%94%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "화산이란 무엇인가",
+     "level": 1,
+     "article_keys": [
+      "ko:title:화산",
+      "ko:title:화산학",
+      "ko:title:화산 분화",
+      "ko:title:화산 작용",
+      "ko:title:마그마",
+      "ko:title:마그마방",
+      "ko:title:용암",
+      "ko:title:화구",
+      "ko:title:칼데라",
+      "ko:title:분기공 (화산학)",
+      "ko:title:성층 화산",
+      "ko:title:순상 화산",
+      "ko:title:해저화산",
+      "ko:title:이화산",
+      "ko:title:탈 화산",
+      "ko:title:화산섬",
+      "ko:title:용암 동굴",
+      "ko:title:용암호"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "분화의 종류와 분출물",
+     "level": 1,
+     "article_keys": [
+      "ko:title:화산 폭발 지수",
+      "ko:title:하와이식 분화",
+      "ko:title:스트롬볼리식 분화",
+      "ko:title:불카노식 분화",
+      "ko:title:플리니식 분화",
+      "ko:title:호수 분출",
+      "ko:title:화산재",
+      "ko:title:화산 가스",
+      "ko:title:화산력",
+      "ko:title:화산쇄설류",
+      "ko:title:토석류",
+      "ko:title:점성도"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "화산의 암석",
+     "level": 1,
+     "article_keys": [
+      "ko:title:화산암",
+      "ko:title:현무암",
+      "ko:title:안산암",
+      "ko:title:유문암",
+      "ko:title:흑요석",
+      "ko:title:화산유리",
+      "ko:title:경석",
+      "ko:title:응회암",
+      "ko:title:이그님브라이트",
+      "ko:title:감람석",
+      "ko:title:이산화 규소",
+      "ko:title:분별 결정 작용",
+      "ko:title:암석"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "지구 속과 움직이는 판",
+     "level": 1,
+     "article_keys": [
+      "ko:title:지구의 역사",
+      "ko:title:맨틀 (지질학)",
+      "ko:title:해양 지각",
+      "ko:title:방사성 붕괴",
+      "ko:title:판 구조론",
+      "ko:title:판 (지각)",
+      "ko:title:열점",
+      "ko:title:화산호 (지형)",
+      "ko:title:환태평양 조산대",
+      "ko:title:대지구대",
+      "ko:title:해령",
+      "ko:title:해구",
+      "ko:title:해저",
+      "ko:title:융기",
+      "ko:title:지진",
+      "ko:title:지진학"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "세계의 판",
+     "level": 1,
+     "article_keys": [
+      "ko:title:유라시아판",
+      "ko:title:아프리카판",
+      "ko:title:소말리아판",
+      "ko:title:아라비아판",
+      "ko:title:아나톨리아판",
+      "ko:title:에게해판",
+      "ko:title:인도판",
+      "ko:title:오스트레일리아판",
+      "ko:title:태평양판",
+      "ko:title:북아메리카판",
+      "ko:title:남아메리카판",
+      "ko:title:카리브판",
+      "ko:title:코코스판",
+      "ko:title:나스카판",
+      "ko:title:후안데푸카판",
+      "ko:title:리베라판",
+      "ko:title:스코샤판",
+      "ko:title:필리핀해판",
+      "ko:title:아무르판",
+      "ko:title:오호츠크판",
+      "ko:title:양쯔판",
+      "ko:title:순다판",
+      "ko:title:버마판",
+      "ko:title:반다해판",
+      "ko:title:솔로몬해판",
+      "ko:title:뉴헤브리디스판",
+      "ko:title:마리아나판",
+      "ko:title:갈라파고스 미판",
+      "ko:title:패럴론판",
+      "ko:title:쿨라판",
+      "ko:title:피닉스판",
+      "ko:title:이자나기판"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "유럽, 아프리카와 인도양의 화산",
+     "level": 1,
+     "article_keys": [
+      "ko:title:베수비오산",
+      "ko:title:베수비오 국립공원",
+      "ko:title:캄피 플레그레이",
+      "ko:title:에트나산",
+      "ko:title:테이데봉",
+      "ko:title:그림스뵈튼 화산",
+      "ko:title:에르타 알레산",
+      "ko:title:니라공고산",
+      "ko:title:피통드라푸르네즈 화산"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "아시아의 화산",
+     "level": 1,
+     "article_keys": [
+      "ko:title:크라카타우산",
+      "ko:title:탐보라산",
+      "ko:title:므라피산",
+      "ko:title:피나투보산",
+      "ko:title:마욘산",
+      "ko:title:사쿠라지마섬",
+      "ko:title:운젠산"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "아메리카와 하와이의 화산",
+     "level": 1,
+     "article_keys": [
+      "ko:title:세인트헬렌스산",
+      "ko:title:레이니어산",
+      "ko:title:라키산",
+      "ko:title:콜리마 화산",
+      "ko:title:수프리에르힐스",
+      "ko:title:생피에르 (마르티니크)",
+      "ko:title:마우나로아산",
+      "ko:title:마우나케아산",
+      "ko:title:킬라우에아산",
+      "ko:title:푸우오오산"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "역사에 남은 분화",
+     "level": 1,
+     "article_keys": [
+      "ko:title:79년 베수비오산 분화",
+      "ko:title:1257년 사말라스 분화",
+      "ko:title:1631년 베수비오산 분화",
+      "ko:title:1815년 탐보라산 분화",
+      "ko:title:1883년 크라카타우산 분화",
+      "ko:title:1906년 베수비오산 분화",
+      "ko:title:1980년 세인트헬렌스산 분화",
+      "ko:title:아르메로의 비극",
+      "ko:title:2022년 훙가통가 해저화산 분화",
+      "ko:title:가장 최근의 토바호 분화",
+      "ko:title:화산 겨울"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "예측과 대비, 연구자",
+     "level": 1,
+     "article_keys": [
+      "ko:title:화산 분화의 예측",
+      "ko:title:10년 화산",
+      "ko:title:화산성 지진",
+      "ko:title:지진해일",
+      "ko:title:산사태",
+      "ko:title:재난",
+      "ko:title:취약성",
+      "ko:title:민방위",
+      "ko:title:중력측정",
+      "ko:title:지구물리학",
+      "ko:title:미국 지질조사국",
+      "ko:title:지질학자",
+      "ko:title:제임스 드와이트 대너",
+      "ko:title:가이우스 플리니우스 카이킬리우스 세쿤두스"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "신화, 신앙, 영화, 다른 천체",
+     "level": 1,
+     "article_keys": [
+      "ko:title:불카누스",
+      "ko:title:헤파이스토스",
+      "ko:title:키클롭스",
+      "ko:title:기간테스",
+      "ko:title:가이아",
+      "ko:title:우라노스",
+      "ko:title:야누아리오",
+      "ko:title:카타니아의 아가타",
+      "ko:title:이오의 화산활동",
+      "ko:title:볼케이노 (1997년 영화)"
+     ]
+    }
+   ],
+   "article_order": [
+    "ko:title:화산",
+    "ko:title:화산학",
+    "ko:title:화산 분화",
+    "ko:title:화산 작용",
+    "ko:title:마그마",
+    "ko:title:마그마방",
+    "ko:title:용암",
+    "ko:title:화구",
+    "ko:title:칼데라",
+    "ko:title:분기공 (화산학)",
+    "ko:title:성층 화산",
+    "ko:title:순상 화산",
+    "ko:title:해저화산",
+    "ko:title:이화산",
+    "ko:title:탈 화산",
+    "ko:title:화산섬",
+    "ko:title:용암 동굴",
+    "ko:title:용암호",
+    "ko:title:화산 폭발 지수",
+    "ko:title:하와이식 분화",
+    "ko:title:스트롬볼리식 분화",
+    "ko:title:불카노식 분화",
+    "ko:title:플리니식 분화",
+    "ko:title:호수 분출",
+    "ko:title:화산재",
+    "ko:title:화산 가스",
+    "ko:title:화산력",
+    "ko:title:화산쇄설류",
+    "ko:title:토석류",
+    "ko:title:점성도",
+    "ko:title:화산암",
+    "ko:title:현무암",
+    "ko:title:안산암",
+    "ko:title:유문암",
+    "ko:title:흑요석",
+    "ko:title:화산유리",
+    "ko:title:경석",
+    "ko:title:응회암",
+    "ko:title:이그님브라이트",
+    "ko:title:감람석",
+    "ko:title:이산화 규소",
+    "ko:title:분별 결정 작용",
+    "ko:title:암석",
+    "ko:title:지구의 역사",
+    "ko:title:맨틀 (지질학)",
+    "ko:title:해양 지각",
+    "ko:title:방사성 붕괴",
+    "ko:title:판 구조론",
+    "ko:title:판 (지각)",
+    "ko:title:열점",
+    "ko:title:화산호 (지형)",
+    "ko:title:환태평양 조산대",
+    "ko:title:대지구대",
+    "ko:title:해령",
+    "ko:title:해구",
+    "ko:title:해저",
+    "ko:title:융기",
+    "ko:title:지진",
+    "ko:title:지진학",
+    "ko:title:유라시아판",
+    "ko:title:아프리카판",
+    "ko:title:소말리아판",
+    "ko:title:아라비아판",
+    "ko:title:아나톨리아판",
+    "ko:title:에게해판",
+    "ko:title:인도판",
+    "ko:title:오스트레일리아판",
+    "ko:title:태평양판",
+    "ko:title:북아메리카판",
+    "ko:title:남아메리카판",
+    "ko:title:카리브판",
+    "ko:title:코코스판",
+    "ko:title:나스카판",
+    "ko:title:후안데푸카판",
+    "ko:title:리베라판",
+    "ko:title:스코샤판",
+    "ko:title:필리핀해판",
+    "ko:title:아무르판",
+    "ko:title:오호츠크판",
+    "ko:title:양쯔판",
+    "ko:title:순다판",
+    "ko:title:버마판",
+    "ko:title:반다해판",
+    "ko:title:솔로몬해판",
+    "ko:title:뉴헤브리디스판",
+    "ko:title:마리아나판",
+    "ko:title:갈라파고스 미판",
+    "ko:title:패럴론판",
+    "ko:title:쿨라판",
+    "ko:title:피닉스판",
+    "ko:title:이자나기판",
+    "ko:title:베수비오산",
+    "ko:title:베수비오 국립공원",
+    "ko:title:캄피 플레그레이",
+    "ko:title:에트나산",
+    "ko:title:테이데봉",
+    "ko:title:그림스뵈튼 화산",
+    "ko:title:에르타 알레산",
+    "ko:title:니라공고산",
+    "ko:title:피통드라푸르네즈 화산",
+    "ko:title:크라카타우산",
+    "ko:title:탐보라산",
+    "ko:title:므라피산",
+    "ko:title:피나투보산",
+    "ko:title:마욘산",
+    "ko:title:사쿠라지마섬",
+    "ko:title:운젠산",
+    "ko:title:세인트헬렌스산",
+    "ko:title:레이니어산",
+    "ko:title:라키산",
+    "ko:title:콜리마 화산",
+    "ko:title:수프리에르힐스",
+    "ko:title:생피에르 (마르티니크)",
+    "ko:title:마우나로아산",
+    "ko:title:마우나케아산",
+    "ko:title:킬라우에아산",
+    "ko:title:푸우오오산",
+    "ko:title:79년 베수비오산 분화",
+    "ko:title:1257년 사말라스 분화",
+    "ko:title:1631년 베수비오산 분화",
+    "ko:title:1815년 탐보라산 분화",
+    "ko:title:1883년 크라카타우산 분화",
+    "ko:title:1906년 베수비오산 분화",
+    "ko:title:1980년 세인트헬렌스산 분화",
+    "ko:title:아르메로의 비극",
+    "ko:title:2022년 훙가통가 해저화산 분화",
+    "ko:title:가장 최근의 토바호 분화",
+    "ko:title:화산 겨울",
+    "ko:title:화산 분화의 예측",
+    "ko:title:10년 화산",
+    "ko:title:화산성 지진",
+    "ko:title:지진해일",
+    "ko:title:산사태",
+    "ko:title:재난",
+    "ko:title:취약성",
+    "ko:title:민방위",
+    "ko:title:중력측정",
+    "ko:title:지구물리학",
+    "ko:title:미국 지질조사국",
+    "ko:title:지질학자",
+    "ko:title:제임스 드와이트 대너",
+    "ko:title:가이우스 플리니우스 카이킬리우스 세쿤두스",
+    "ko:title:불카누스",
+    "ko:title:헤파이스토스",
+    "ko:title:키클롭스",
+    "ko:title:기간테스",
+    "ko:title:가이아",
+    "ko:title:우라노스",
+    "ko:title:야누아리오",
+    "ko:title:카타니아의 아가타",
+    "ko:title:이오의 화산활동",
+    "ko:title:볼케이노 (1997년 영화)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg",
+    "title": "Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sarychev_Peak_Volcano_erupts_on_Matua_Island.jpg",
+    "title": "Sarychev_Peak_Volcano_erupts_on_Matua_Island.jpg"
+   }
+  }
+ ]
+}

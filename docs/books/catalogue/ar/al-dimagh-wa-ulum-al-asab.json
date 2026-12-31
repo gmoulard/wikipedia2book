@@ -1,0 +1,2536 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ar-al-dimagh-wa-ulum-al-asab",
+   "name": "الدماغ وعلوم الأعصاب",
+   "book_title": "الدماغ وعلوم الأعصاب",
+   "book_subtitle": "الصحة والجسم: العصبونات والذاكرة ومرض آلزهايمر…",
+   "book_author": "أُنشئ بواسطة Wikipedia2Book - MCP",
+   "description": "بنية الدماغ، والعصبونات والمشابك، والذاكرة والوعي، والتصوير، والأمراض، والعلماء والمرضى المشهورون: كيف صُنع الدماغ وكيف فهمه الناس.",
+   "introduction": "كيف اختيرت مقالات هذا الكتاب\nيستند هذا الكتاب إلى كتاب أُعِدّ من ويكيبيديا الفرنسية. بُحث في ويكي بيانات عن المقالة العربية المقابلة لكل مقالة فرنسية، ثم استُبعدت الموضوعات التي ليست لها مقالة عربية، والمقالات القصيرة جداً، والمكررة. وعدد المقالات الباقية 272.\n\nتتناول الفصول الثلاثة الأولى أجزاء الدماغ، وطريقة تبادل العصبونات للإشارات، ونشأة الجهاز العصبي وتغيره. ويبحث الرابع في الذاكرة والانتباه والوعي والنوم، والخامس في وسائل فحص الدماغ كالتخطيط الكهربائي والتصوير بالرنين المغناطيسي. ويجمع السادس أهم الأمراض والاضطرابات. وفي السابع علماء من جالينوس إلى رامون إي كاخال وإريك كاندل، ومرضى مثل فينس غيج. ويتوقف الأخير عند أفكار شائعة، منها أسطورة العشرة بالمئة، وعند كتب وأفلام. إن لم تكن متخصصاً فابدأ بالفصل الرابع أو السابع.\n\nمحتوى كل مقالة\nكل مقالة هي ملف PDF الرسمي من ويكيبيديا كما هو في يوم إنشاء الكتاب، ولذلك قد تختلف نسختان أُنشئتا في تاريخين مختلفين. يقود جدول المحتويات إلى الصفحة الأولى من كل مقالة، والصفحات مرقمة.\n\nالصور والقصيدة\nعلى الغلاف خلايا بركينيي في المخيخ أُظهرت بأصباغ متألقة، وعلى الصفحة الأخيرة صورة عالم الأعصاب سانتياغو رامون إي كاخال. واختير للخاتمة بيتان لابن نباتة المصري، يشبّه فيهما العقل بمرآة يصدئها الهوى.\n\nحدود ينبغي معرفتها\nهذه المجموعة ليست كاملة، ولم تُقرأ المقالات من أولها إلى آخرها. يكتب ويكيبيديا متطوعون: تحقق من المعلومات المهمة لك بالرجوع إلى المصادر المذكورة. لا يغني هذا الكتاب عن استشارة الطبيب. وعلوم الأعصاب تتقدم بسرعة، فقد لا تتضمن مقالات الأمراض والعلاج أحدث الأبحاث.\n\nتعديل هذا الكتاب\nافتحه في Wikipedia2Book لحذف مقالات أو إضافتها أو نقلها، ثم أنشئ ملف PDF وصدّر ملف JSON للاحتفاظ به. نصوص المقالات منشورة برخصة CC BY-SA 4.0، ولكل صورة رخصتها الخاصة المبينة في صفحة ملفها.",
+   "conclusion": "مرآتك العقل كل وقت — ابن نباتة المصري\n\nمرآتك العقل كل وقت\nتريك من نفسك الخفايا\n\nفلا تحكم هواك فيها\nإنّ الهوى يصدئ المرايا\n\nالمصدر: Wikisource, https://ar.wikisource.org/wiki/%D9%85%D8%B1%D8%A2%D8%AA%D9%83_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%83%D9%84_%D9%88%D9%82%D8%AA",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "دماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "دماغ بشري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA_%D8%A8%D8%B4%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جهاز عصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جهاز عصبي مركزي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%B9%D8%B5%D8%A8%D9%8A_%D9%85%D8%B1%D9%83%D8%B2%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "قشرة مخية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B4%D8%B1%D8%A9_%D9%85%D8%AE%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قشرة جديدة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B4%D8%B1%D8%A9_%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "فص جبهي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B5_%D8%AC%D8%A8%D9%87%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "فص جداري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B5_%D8%AC%D8%AF%D8%A7%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "فص صدغي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B5_%D8%B5%D8%AF%D8%BA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "فص قذالي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B5_%D9%82%D8%B0%D8%A7%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "قشرة مقدم الجبهي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B4%D8%B1%D8%A9_%D9%85%D9%82%D8%AF%D9%85_%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "قشرة حركية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B4%D8%B1%D8%A9_%D8%AD%D8%B1%D9%83%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قشرة بصرية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B4%D8%B1%D8%A9_%D8%A8%D8%B5%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "فص جزيري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B5_%D8%AC%D8%B2%D9%8A%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "حصين (تشريح)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B5%D9%8A%D9%86_%28%D8%AA%D8%B4%D8%B1%D9%8A%D8%AD%29",
+     "selected": true
+    },
+    {
+     "title": "لوزة دماغية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%B2%D8%A9_%D8%AF%D9%85%D8%A7%D8%BA%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جسم ثفني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D9%85_%D8%AB%D9%81%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مهاد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%87%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "تحت المهاد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D8%AA_%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "جسم مخطط",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B3%D9%85_%D9%85%D8%AE%D8%B7%D8%B7",
+     "selected": true
+    },
+    {
+     "title": "نواة ذنبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%A7%D8%A9_%D8%B0%D9%86%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "المادة السوداء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "نواة متكئة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%A7%D8%A9_%D9%85%D8%AA%D9%83%D8%A6%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "مخيخ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D9%8A%D8%AE",
+     "selected": true
+    },
+    {
+     "title": "جذع الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B0%D8%B9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "نخاع مستطيل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D8%A7%D8%B9_%D9%85%D8%B3%D8%AA%D8%B7%D9%8A%D9%84",
+     "selected": true
+    },
+    {
+     "title": "دماغ متوسط",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA_%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+     "selected": true
+    },
+    {
+     "title": "نخاع شوكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%AE%D8%A7%D8%B9_%D8%B4%D9%88%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "غدة نخامية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%AF%D8%A9_%D9%86%D8%AE%D8%A7%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "غدة صنوبرية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D8%AF%D8%A9_%D8%B5%D9%86%D9%88%D8%A8%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "سحايا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "سائل دماغي شوكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D8%A6%D9%84_%D8%AF%D9%85%D8%A7%D8%BA%D9%8A_%D8%B4%D9%88%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جهاز بطيني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%A8%D8%B7%D9%8A%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "حاجز دموي دماغي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%AC%D8%B2_%D8%AF%D9%85%D9%88%D9%8A_%D8%AF%D9%85%D8%A7%D8%BA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "المادة الرمادية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9_%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "أعصاب قحفية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B9%D8%B5%D8%A7%D8%A8_%D9%82%D8%AD%D9%81%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "بصلة شمية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B5%D9%84%D8%A9_%D8%B4%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "منطقة بروكا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B7%D9%82%D8%A9_%D8%A8%D8%B1%D9%88%D9%83%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "باحة فيرنيكه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AD%D8%A9_%D9%81%D9%8A%D8%B1%D9%86%D9%8A%D9%83%D9%87",
+     "selected": true
+    },
+    {
+     "title": "باحات برودمان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AD%D8%A7%D8%AA_%D8%A8%D8%B1%D9%88%D8%AF%D9%85%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "نصف كرة مخية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B5%D9%81_%D9%83%D8%B1%D8%A9_%D9%85%D8%AE%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نواة فوق التصالبة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%A7%D8%A9_%D9%81%D9%88%D9%82_%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%A8%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "موضع أزرق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B6%D8%B9_%D8%A3%D8%B2%D8%B1%D9%82",
+     "selected": true
+    },
+    {
+     "title": "عصبون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D8%A8%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "مشبك عصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%A8%D9%83_%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "محور عصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D9%88%D8%B1_%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "زائدة شجرية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B2%D8%A7%D8%A6%D8%AF%D8%A9_%D8%B4%D8%AC%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "شوكة تغصنية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B4%D9%88%D9%83%D8%A9_%D8%AA%D8%BA%D8%B5%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ميالين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%A7%D9%84%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "عقد رانفييه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%82%D8%AF_%D8%B1%D8%A7%D9%86%D9%81%D9%8A%D9%8A%D9%87",
+     "selected": true
+    },
+    {
+     "title": "خلية دبقية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%AF%D8%A8%D9%82%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "خلية نجمية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D9%86%D8%AC%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "خلية دبقية قليلة التغصن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%AF%D8%A8%D9%82%D9%8A%D8%A9_%D9%82%D9%84%D9%8A%D9%84%D8%A9_%D8%A7%D9%84%D8%AA%D8%BA%D8%B5%D9%86",
+     "selected": true
+    },
+    {
+     "title": "خلية دبقية صغيرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%AF%D8%A8%D9%82%D9%8A%D8%A9_%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "خلية شوان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%B4%D9%88%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "خلية هرمية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D9%87%D8%B1%D9%85%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "خلية بركينيي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%A8%D8%B1%D9%83%D9%8A%D9%86%D9%8A%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عصبون بيني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D8%A8%D9%88%D9%86_%D8%A8%D9%8A%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "خلية عصبية مرآتية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9_%D9%85%D8%B1%D8%A2%D8%AA%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "عصبون حركي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D8%A8%D9%88%D9%86_%D8%AD%D8%B1%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "خلية المكان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جهد الفعل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%AF_%D8%A7%D9%84%D9%81%D8%B9%D9%84",
+     "selected": true
+    },
+    {
+     "title": "جهد الراحة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%AF_%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جهد بعد مشبكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%AF_%D8%A8%D8%B9%D8%AF_%D9%85%D8%B4%D8%A8%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "قناة أيونية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A3%D9%8A%D9%88%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قناة الكالسيوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D9%83%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "ناقل عصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D9%82%D9%84_%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "دوبامين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D8%A8%D8%A7%D9%85%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "سيروتونين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%B1%D9%88%D8%AA%D9%88%D9%86%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "حمض الجلوتاميك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B6_%D8%A7%D9%84%D8%AC%D9%84%D9%88%D8%AA%D8%A7%D9%85%D9%8A%D9%83",
+     "selected": true
+    },
+    {
+     "title": "حمض الغاما-أمينوبيوتيريك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%85%D8%B6_%D8%A7%D9%84%D8%BA%D8%A7%D9%85%D8%A7-%D8%A3%D9%85%D9%8A%D9%86%D9%88%D8%A8%D9%8A%D9%88%D8%AA%D9%8A%D8%B1%D9%8A%D9%83",
+     "selected": true
+    },
+    {
+     "title": "أسيتيل كولين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D9%8A%D8%AA%D9%8A%D9%84_%D9%83%D9%88%D9%84%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "نورإبينفرين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D8%B1%D8%A5%D8%A8%D9%8A%D9%86%D9%81%D8%B1%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "إندورفين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AF%D9%88%D8%B1%D9%81%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "أكسيتوسين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D9%8A%D8%AA%D9%88%D8%B3%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "مستقبل ن-مثيل-د-أسبارتات",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84_%D9%86-%D9%85%D8%AB%D9%8A%D9%84-%D8%AF-%D8%A3%D8%B3%D8%A8%D8%A7%D8%B1%D8%AA%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "موصل عصبي عضلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B5%D9%84_%D8%B9%D8%B5%D8%A8%D9%8A_%D8%B9%D8%B6%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "نموذج هودجكين-هاكسلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%85%D9%88%D8%B0%D8%AC_%D9%87%D9%88%D8%AF%D8%AC%D9%83%D9%8A%D9%86-%D9%87%D8%A7%D9%83%D8%B3%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "منعكس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B9%D9%83%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "عامل التغذية العصبية المستمد من الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D9%85%D9%84_%D8%A7%D9%84%D8%AA%D8%BA%D8%B0%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%AF_%D9%85%D9%86_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "تخلق النسيج العصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D9%84%D9%82_%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%AC_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "أنبوبة عصبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%A8%D9%88%D8%A8%D8%A9_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تخلق مشبكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D9%84%D9%82_%D9%85%D8%B4%D8%A8%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تقليم مشبكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D9%84%D9%8A%D9%85_%D9%85%D8%B4%D8%A8%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "لدونة عصبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%AF%D9%88%D9%86%D8%A9_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تأييد طويل الأمد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%A3%D9%8A%D9%8A%D8%AF_%D8%B7%D9%88%D9%8A%D9%84_%D8%A7%D9%84%D8%A3%D9%85%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "نظرية هيب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D9%87%D9%8A%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "مخروط النمو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D8%B1%D9%88%D8%B7_%D8%A7%D9%84%D9%86%D9%85%D9%88",
+     "selected": true
+    },
+    {
+     "title": "فترة حرجة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%AA%D8%B1%D8%A9_%D8%AD%D8%B1%D8%AC%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "خلية جذعية عصبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%AC%D8%B0%D8%B9%D9%8A%D8%A9_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تطور الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B7%D9%88%D8%B1_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "دماغ ثلاثي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA_%D8%AB%D9%84%D8%A7%D8%AB%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "كونيكتوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%86%D9%8A%D9%83%D8%AA%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة قصيرة الأمد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D9%82%D8%B5%D9%8A%D8%B1%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة عاملة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%B9%D8%A7%D9%85%D9%84%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة طويلة الأمد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%B7%D9%88%D9%8A%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%85%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة عرضية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%B9%D8%B1%D8%B6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة دلالية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%AF%D9%84%D8%A7%D9%84%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة إجرائية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A5%D8%AC%D8%B1%D8%A7%D8%A6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة مكانية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نسيان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B3%D9%8A%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "منحنى النسيان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AD%D9%86%D9%89_%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "اعتياد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B9%D8%AA%D9%8A%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "انتباه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%86%D8%AA%D8%A8%D8%A7%D9%87",
+     "selected": true
+    },
+    {
+     "title": "وعي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B9%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "معضلة الوعي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B6%D9%84%D8%A9_%D8%A7%D9%84%D9%88%D8%B9%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "وظائف تنفيذية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B8%D8%A7%D8%A6%D9%81_%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "شعور",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B9%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "نظام المكافأة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%81%D8%A3%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "لغويات عصبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D8%BA%D9%88%D9%8A%D8%A7%D8%AA_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "إدراك حسي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D8%B1%D8%A7%D9%83_%D8%AD%D8%B3%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جهاز حسي جسدي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%AD%D8%B3%D9%8A_%D8%AC%D8%B3%D8%AF%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "استقبال الحس العميق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84_%D8%A7%D9%84%D8%AD%D8%B3_%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%82",
+     "selected": true
+    },
+    {
+     "title": "ألم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85",
+     "selected": true
+    },
+    {
+     "title": "حس الألم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B3_%D8%A7%D9%84%D8%A3%D9%84%D9%85",
+     "selected": true
+    },
+    {
+     "title": "حس مرافق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%B3_%D9%85%D8%B1%D8%A7%D9%81%D9%82",
+     "selected": true
+    },
+    {
+     "title": "تفارق وظائف الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%81%D8%A7%D8%B1%D9%82_%D9%88%D8%B8%D8%A7%D8%A6%D9%81_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "دماغ منشطر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA_%D9%85%D9%86%D8%B4%D8%B7%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "تقمص وجداني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D9%85%D8%B5_%D9%88%D8%AC%D8%AF%D8%A7%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "نظرية العقل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D9%82%D9%84",
+     "selected": true
+    },
+    {
+     "title": "أنيسان القشرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D9%8A%D8%B3%D8%A7%D9%86_%D8%A7%D9%84%D9%82%D8%B4%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نوم",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "نظم يوماوي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D8%B8%D9%85_%D9%8A%D9%88%D9%85%D8%A7%D9%88%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "شبكة الوضع الافتراضي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D9%88%D8%B6%D8%B9_%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "فرضية العلامة الجسدية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B6%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A9_%D8%A7%D9%84%D8%AC%D8%B3%D8%AF%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "وهم الأطراف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%87%D9%85_%D8%A7%D9%84%D8%A3%D8%B7%D8%B1%D8%A7%D9%81",
+     "selected": true
+    },
+    {
+     "title": "ذاكرة صورية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%B5%D9%88%D8%B1%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "فرط الذاكرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%B7_%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "علم الأعصاب المعرفي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B9%D8%B5%D8%A7%D8%A8_%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "علم الأعصاب الحوسبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A3%D8%B9%D8%B5%D8%A7%D8%A8_%D8%A7%D9%84%D8%AD%D9%88%D8%B3%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "علوم عصبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%88%D9%85_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "طب الجهاز العصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A8_%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "علم النفس العصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%86%D9%81%D8%B3_%D8%A7%D9%84%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تصوير عصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%88%D9%8A%D8%B1_%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تخطيط كهربية الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7_%D9%83%D9%87%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "تخطيط مغناطيسية الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7_%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A%D8%A9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "تصوير بالرنين المغناطيسي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%88%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D8%B1%D9%86%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تصوير بالرنين المغناطيسي الوظيفي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%88%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D8%B1%D9%86%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A_%D8%A7%D9%84%D9%88%D8%B8%D9%8A%D9%81%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "صورة الانتشار في الرنين المغناطيسي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D9%86%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تصوير مقطعي بالإصدار البوزيتروني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%88%D9%8A%D8%B1_%D9%85%D9%82%D8%B7%D8%B9%D9%8A_%D8%A8%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%D8%A8%D9%88%D8%B2%D9%8A%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تحفيز مغناطيسي عبر الجمجمة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D9%81%D9%8A%D8%B2_%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A_%D8%B9%D8%A8%D8%B1_%D8%A7%D9%84%D8%AC%D9%85%D8%AC%D9%85%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "تنبيه باستخدام تيار مباشر عبر القحف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%A8%D9%8A%D9%87_%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85_%D8%AA%D9%8A%D8%A7%D8%B1_%D9%85%D8%A8%D8%A7%D8%B4%D8%B1_%D8%B9%D8%A8%D8%B1_%D8%A7%D9%84%D9%82%D8%AD%D9%81",
+     "selected": true
+    },
+    {
+     "title": "تحفيز عميق للدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D9%81%D9%8A%D8%B2_%D8%B9%D9%85%D9%8A%D9%82_%D9%84%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "علم الوظائف الكهربائية للأعضاء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81_%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "التقاط رقعي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B7_%D8%B1%D9%82%D8%B9%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "علم البصريات الوراثي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%84%D9%85_%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%88%D8%B1%D8%A7%D8%AB%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تلوين غولجي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%84%D9%88%D9%8A%D9%86_%D8%BA%D9%88%D9%84%D8%AC%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مشروع الكونيكتوم البشري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D9%88%D8%B9_%D8%A7%D9%84%D9%83%D9%88%D9%86%D9%8A%D9%83%D8%AA%D9%88%D9%85_%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مشروع الدماغ البشري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D9%88%D8%B9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA_%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مشروع الدماغ الأزرق",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D8%B1%D9%88%D8%B9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA_%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82",
+     "selected": true
+    },
+    {
+     "title": "واجهة الدماغ والحاسوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA_%D9%88%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "زراعة القوقعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D9%88%D9%82%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "عصب اصطناعي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B5%D8%A8_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عضي مخي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B6%D9%8A_%D9%85%D8%AE%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "تحلل عصبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%AD%D9%84%D9%84_%D8%B9%D8%B5%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مرض آلزهايمر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B6_%D8%A2%D9%84%D8%B2%D9%87%D8%A7%D9%8A%D9%85%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "مرض باركنسون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B6_%D8%A8%D8%A7%D8%B1%D9%83%D9%86%D8%B3%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "داء هنتنغتون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A7%D8%A1_%D9%87%D9%86%D8%AA%D9%86%D8%BA%D8%AA%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "تصلب متعدد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%84%D8%A8_%D9%85%D8%AA%D8%B9%D8%AF%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "تصلب جانبي ضموري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%84%D8%A8_%D8%AC%D8%A7%D9%86%D8%A8%D9%8A_%D8%B6%D9%85%D9%88%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "سكتة دماغية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%83%D8%AA%D8%A9_%D8%AF%D9%85%D8%A7%D8%BA%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "صرع",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B5%D8%B1%D8%B9",
+     "selected": true
+    },
+    {
+     "title": "صداع نصفي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AF%D8%A7%D8%B9_%D9%86%D8%B5%D9%81%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "إصابة دماغية رضية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9_%D8%AF%D9%85%D8%A7%D8%BA%D9%8A%D8%A9_%D8%B1%D8%B6%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "ارتجاج الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B1%D8%AA%D8%AC%D8%A7%D8%AC_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "غيبوبة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D9%8A%D8%A8%D9%88%D8%A8%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "متلازمة المنحبس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D8%AD%D8%A8%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "موت دماغي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%AA_%D8%AF%D9%85%D8%A7%D8%BA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "حبسة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A8%D8%B3%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "عمه حركي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%87_%D8%AD%D8%B1%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عمه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%87",
+     "selected": true
+    },
+    {
+     "title": "عمى تعرف الوجوه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%89_%D8%AA%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%88%D8%AC%D9%88%D9%87",
+     "selected": true
+    },
+    {
+     "title": "فقدان الذاكرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%82%D8%AF%D8%A7%D9%86_%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "فقدان الذاكرة الشامل العابر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%82%D8%AF%D8%A7%D9%86_%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84_%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "متلازمة كورساكوف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9_%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D9%83%D9%88%D9%81",
+     "selected": true
+    },
+    {
+     "title": "خرف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D9%81",
+     "selected": true
+    },
+    {
+     "title": "تنكس فصي جبهي صدغي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D9%83%D8%B3_%D9%81%D8%B5%D9%8A_%D8%AC%D8%A8%D9%87%D9%8A_%D8%B5%D8%AF%D8%BA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "خرف مصحوب بأجسام ليوي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AE%D8%B1%D9%81_%D9%85%D8%B5%D8%AD%D9%88%D8%A8_%D8%A8%D8%A3%D8%AC%D8%B3%D8%A7%D9%85_%D9%84%D9%8A%D9%88%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "إهمال حيزي نصفي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%87%D9%85%D8%A7%D9%84_%D8%AD%D9%8A%D8%B2%D9%8A_%D9%86%D8%B5%D9%81%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "عمه العاهة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D9%87_%D8%A7%D9%84%D8%B9%D8%A7%D9%87%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "متلازمة اليد الغريبة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9_%D8%A7%D9%84%D9%8A%D8%AF_%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "رنح",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%86%D8%AD",
+     "selected": true
+    },
+    {
+     "title": "رعاش مجهول السبب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D8%B9%D8%A7%D8%B4_%D9%85%D8%AC%D9%87%D9%88%D9%84_%D8%A7%D9%84%D8%B3%D8%A8%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "متلازمة توريت",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9_%D8%AA%D9%88%D8%B1%D9%8A%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "عسر القراءة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B3%D8%B1_%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "اضطراب نقص الانتباه مع فرط النشاط",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8_%D9%86%D9%82%D8%B5_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%A8%D8%A7%D9%87_%D9%85%D8%B9_%D9%81%D8%B1%D8%B7_%D8%A7%D9%84%D9%86%D8%B4%D8%A7%D8%B7",
+     "selected": true
+    },
+    {
+     "title": "طيف التوحد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B7%D9%8A%D9%81_%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "التهاب الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "التهاب السحايا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8_%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "التهاب الدماغ النوامي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA_%D8%A7%D9%84%D9%86%D9%88%D8%A7%D9%85%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "مرض كروتزفيلد جاكوب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B1%D8%B6_%D9%83%D8%B1%D9%88%D8%AA%D8%B2%D9%81%D9%8A%D9%84%D8%AF_%D8%AC%D8%A7%D9%83%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "بريون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%8A%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "استسقاء الرأس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D8%B3%D8%AA%D8%B3%D9%82%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%A3%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "ورم الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D9%85_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "ورم أرومي دبقي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D8%B1%D9%85_%D8%A3%D8%B1%D9%88%D9%85%D9%8A_%D8%AF%D8%A8%D9%82%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "أم الدم داخل القحف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85_%D8%A7%D9%84%D8%AF%D9%85_%D8%AF%D8%A7%D8%AE%D9%84_%D8%A7%D9%84%D9%82%D8%AD%D9%81",
+     "selected": true
+    },
+    {
+     "title": "نوم قهري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%88%D9%85_%D9%82%D9%87%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "بروتين تاو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D8%AA%D9%8A%D9%86_%D8%AA%D8%A7%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جراحة فصية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9_%D9%81%D8%B5%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "سانتياغو رامون إي كاخال",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%A7%D9%86%D8%AA%D9%8A%D8%A7%D8%BA%D9%88_%D8%B1%D8%A7%D9%85%D9%88%D9%86_%D8%A5%D9%8A_%D9%83%D8%A7%D8%AE%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "كاميلو غولجي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D9%85%D9%8A%D9%84%D9%88_%D8%BA%D9%88%D9%84%D8%AC%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "بول بروكا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84_%D8%A8%D8%B1%D9%88%D9%83%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "كارل فيرنيك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%B1%D9%84_%D9%81%D9%8A%D8%B1%D9%86%D9%8A%D9%83",
+     "selected": true
+    },
+    {
+     "title": "جان مارتن شاركو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D9%85%D8%A7%D8%B1%D8%AA%D9%86_%D8%B4%D8%A7%D8%B1%D9%83%D9%88",
+     "selected": true
+    },
+    {
+     "title": "تشارلز شرينغتون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D8%B2_%D8%B4%D8%B1%D9%8A%D9%86%D8%BA%D8%AA%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "إدغار أدريان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D8%BA%D8%A7%D8%B1_%D8%A3%D8%AF%D8%B1%D9%8A%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "أوتو لوفي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%AA%D9%88_%D9%84%D9%88%D9%81%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "هنري ديل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%B1%D9%8A_%D8%AF%D9%8A%D9%84",
+     "selected": true
+    },
+    {
+     "title": "آلن لويد هودجكين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A2%D9%84%D9%86_%D9%84%D9%88%D9%8A%D8%AF_%D9%87%D9%88%D8%AF%D8%AC%D9%83%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "أندرو هكسلي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AF%D8%B1%D9%88_%D9%87%D9%83%D8%B3%D9%84%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "جون إيكلس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D8%A5%D9%8A%D9%83%D9%84%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "برنارد كاتس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%86%D8%A7%D8%B1%D8%AF_%D9%83%D8%A7%D8%AA%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "أرفيد كارلسون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D9%81%D9%8A%D8%AF_%D9%83%D8%A7%D8%B1%D9%84%D8%B3%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "بول غرينغارد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84_%D8%BA%D8%B1%D9%8A%D9%86%D8%BA%D8%A7%D8%B1%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "إريك كاندل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B1%D9%8A%D9%83_%D9%83%D8%A7%D9%86%D8%AF%D9%84",
+     "selected": true
+    },
+    {
+     "title": "روجر سبيري",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%AC%D8%B1_%D8%B3%D8%A8%D9%8A%D8%B1%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ديفيد هوبل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%81%D9%8A%D8%AF_%D9%87%D9%88%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "تورستن فيزل",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%B1%D8%B3%D8%AA%D9%86_%D9%81%D9%8A%D8%B2%D9%84",
+     "selected": true
+    },
+    {
+     "title": "ويلدر بنفيلد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%88%D9%8A%D9%84%D8%AF%D8%B1_%D8%A8%D9%86%D9%81%D9%8A%D9%84%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "بريندا ميلنير",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%8A%D9%86%D8%AF%D8%A7_%D9%85%D9%8A%D9%84%D9%86%D9%8A%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "دونالد أولدينغ هيب",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%88%D9%86%D8%A7%D9%84%D8%AF_%D8%A3%D9%88%D9%84%D8%AF%D9%8A%D9%86%D8%BA_%D9%87%D9%8A%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "ألكسندر لوريا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%83%D8%B3%D9%86%D8%AF%D8%B1_%D9%84%D9%88%D8%B1%D9%8A%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "أوليفر ساكس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D9%84%D9%8A%D9%81%D8%B1_%D8%B3%D8%A7%D9%83%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "أنطونيو داماسيو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%B7%D9%88%D9%86%D9%8A%D9%88_%D8%AF%D8%A7%D9%85%D8%A7%D8%B3%D9%8A%D9%88",
+     "selected": true
+    },
+    {
+     "title": "جوزيف إي. ليدو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%B2%D9%8A%D9%81_%D8%A5%D9%8A._%D9%84%D9%8A%D8%AF%D9%88",
+     "selected": true
+    },
+    {
+     "title": "مايكل غازانيغا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D9%84_%D8%BA%D8%A7%D8%B2%D8%A7%D9%86%D9%8A%D8%BA%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "في إس راماشاندران",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A_%D8%A5%D8%B3_%D8%B1%D8%A7%D9%85%D8%A7%D8%B4%D8%A7%D9%86%D8%AF%D8%B1%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جان بيير شانجو",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D8%A8%D9%8A%D9%8A%D8%B1_%D8%B4%D8%A7%D9%86%D8%AC%D9%88",
+     "selected": true
+    },
+    {
+     "title": "ستانيسلاس ديهان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%B3%D9%84%D8%A7%D8%B3_%D8%AF%D9%8A%D9%87%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جون أوكيف",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D8%A3%D9%88%D9%83%D9%8A%D9%81",
+     "selected": true
+    },
+    {
+     "title": "إدوارد موزر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%AF%D9%88%D8%A7%D8%B1%D8%AF_%D9%85%D9%88%D8%B2%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ماي بريت موزر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A_%D8%A8%D8%B1%D9%8A%D8%AA_%D9%85%D9%88%D8%B2%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ريتا ليفي مونتالشيني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%AA%D8%A7_%D9%84%D9%8A%D9%81%D9%8A_%D9%85%D9%88%D9%86%D8%AA%D8%A7%D9%84%D8%B4%D9%8A%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "ستانلي بروسينر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D8%A7%D9%86%D9%84%D9%8A_%D8%A8%D8%B1%D9%88%D8%B3%D9%8A%D9%86%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "فرانز جوزيف غال",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%A7%D9%86%D8%B2_%D8%AC%D9%88%D8%B2%D9%8A%D9%81_%D8%BA%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "فراسة الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D8%A7%D8%B3%D8%A9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "جان بيير فلورنس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D8%A8%D9%8A%D9%8A%D8%B1_%D9%81%D9%84%D9%88%D8%B1%D9%86%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "لويجي غلفاني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%8A%D8%AC%D9%8A_%D8%BA%D9%84%D9%81%D8%A7%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "هرمان فون هلمهولتز",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%B1%D9%85%D8%A7%D9%86_%D9%81%D9%88%D9%86_%D9%87%D9%84%D9%85%D9%87%D9%88%D9%84%D8%AA%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "كوربينيان برودمان",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D8%B1%D8%A8%D9%8A%D9%86%D9%8A%D8%A7%D9%86_%D8%A8%D8%B1%D9%88%D8%AF%D9%85%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "لويس أنطوان رانفييه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D9%8A%D8%B3_%D8%A3%D9%86%D8%B7%D9%88%D8%A7%D9%86_%D8%B1%D8%A7%D9%86%D9%81%D9%8A%D9%8A%D9%87",
+     "selected": true
+    },
+    {
+     "title": "ألويس آلزهايمر",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%88%D9%8A%D8%B3_%D8%A2%D9%84%D8%B2%D9%87%D8%A7%D9%8A%D9%85%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "جيمس باركنسون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D9%85%D8%B3_%D8%A8%D8%A7%D8%B1%D9%83%D9%86%D8%B3%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جون هيولينجز جاكسون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D9%87%D9%8A%D9%88%D9%84%D9%8A%D9%86%D8%AC%D8%B2_%D8%AC%D8%A7%D9%83%D8%B3%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "غيوم دوشن دو بولوني",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%BA%D9%8A%D9%88%D9%85_%D8%AF%D9%88%D8%B4%D9%86_%D8%AF%D9%88_%D8%A8%D9%88%D9%84%D9%88%D9%86%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "أوغوستا ديجيريني-كلومبكي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%BA%D9%88%D8%B3%D8%AA%D8%A7_%D8%AF%D9%8A%D8%AC%D9%8A%D8%B1%D9%8A%D9%86%D9%8A-%D9%83%D9%84%D9%88%D9%85%D8%A8%D9%83%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "سيسيل فوغت مونييه",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%B3%D9%8A%D8%B3%D9%8A%D9%84_%D9%81%D9%88%D8%BA%D8%AA_%D9%85%D9%88%D9%86%D9%8A%D9%8A%D9%87",
+     "selected": true
+    },
+    {
+     "title": "إيغاس مونيز",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%BA%D8%A7%D8%B3_%D9%85%D9%88%D9%86%D9%8A%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "توماس ويليس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%85%D8%A7%D8%B3_%D9%88%D9%8A%D9%84%D9%8A%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "أندرياس فيزاليوس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AF%D8%B1%D9%8A%D8%A7%D8%B3_%D9%81%D9%8A%D8%B2%D8%A7%D9%84%D9%8A%D9%88%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "جالينوس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%84%D9%8A%D9%86%D9%88%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "هيروفيلوس",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%B1%D9%88%D9%81%D9%8A%D9%84%D9%88%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "بردية إدوين سميث",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF%D9%8A%D8%A9_%D8%A5%D8%AF%D9%88%D9%8A%D9%86_%D8%B3%D9%85%D9%8A%D8%AB",
+     "selected": true
+    },
+    {
+     "title": "فينس غيج",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D9%86%D8%B3_%D8%BA%D9%8A%D8%AC",
+     "selected": true
+    },
+    {
+     "title": "هنري مولاسون",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%86%D8%B1%D9%8A_%D9%85%D9%88%D9%84%D8%A7%D8%B3%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "دماغ ألبرت آينشتاين",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA_%D8%A3%D9%84%D8%A8%D8%B1%D8%AA_%D8%A2%D9%8A%D9%86%D8%B4%D8%AA%D8%A7%D9%8A%D9%86",
+     "selected": true
+    },
+    {
+     "title": "كيم بيك",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%85_%D8%A8%D9%8A%D9%83",
+     "selected": true
+    },
+    {
+     "title": "كريستين بيتي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D9%86_%D8%A8%D9%8A%D8%AA%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "كارل ديسيروث",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%A7%D8%B1%D9%84_%D8%AF%D9%8A%D8%B3%D9%8A%D8%B1%D9%88%D8%AB",
+     "selected": true
+    },
+    {
+     "title": "أسطورة العشرة بالمئة من قدرة الدماغ",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%B7%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D8%A9_%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9_%D9%85%D9%86_%D9%82%D8%AF%D8%B1%D8%A9_%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA",
+     "selected": true
+    },
+    {
+     "title": "الرجل الذي حسب زوجته قبعة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B1%D8%AC%D9%84_%D8%A7%D9%84%D8%B0%D9%8A_%D8%AD%D8%B3%D8%A8_%D8%B2%D9%88%D8%AC%D8%AA%D9%87_%D9%82%D8%A8%D8%B9%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "الإيقاظ (فلم)",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%8A%D9%82%D8%A7%D8%B8_%28%D9%81%D9%84%D9%85%29",
+     "selected": true
+    },
+    {
+     "title": "دماغ في وعاء",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AF%D9%85%D8%A7%D8%BA_%D9%81%D9%8A_%D9%88%D8%B9%D8%A7%D8%A1",
+     "selected": true
+    },
+    {
+     "title": "معضلة العقل والجسد",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%B6%D9%84%D8%A9_%D8%A7%D9%84%D8%B9%D9%82%D9%84_%D9%88%D8%A7%D9%84%D8%AC%D8%B3%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "أخلاقيات عصبية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%A3%D8%AE%D9%84%D8%A7%D9%82%D9%8A%D8%A7%D8%AA_%D8%B9%D8%B5%D8%A8%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "جان دومينيك بوبي",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D8%AF%D9%88%D9%85%D9%8A%D9%86%D9%8A%D9%83_%D8%A8%D9%88%D8%A8%D9%8A",
+     "selected": true
+    },
+    {
+     "title": "قلبا وقالبا",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D9%84%D8%A8%D8%A7_%D9%88%D9%82%D8%A7%D9%84%D8%A8%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "منشط الذهن",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%B4%D8%B7_%D8%A7%D9%84%D8%B0%D9%87%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جراحة نفسية",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9_%D9%86%D9%81%D8%B3%D9%8A%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "نقب الجمجمة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%86%D9%82%D8%A8_%D8%A7%D9%84%D8%AC%D9%85%D8%AC%D9%85%D8%A9",
+     "selected": true
+    },
+    {
+     "title": "قصر الذاكرة",
+     "language": "ar",
+     "site": "wikipedia",
+     "url": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D8%B1_%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "بنية الدماغ",
+     "level": 1,
+     "article_keys": [
+      "ar:title:دماغ",
+      "ar:title:دماغ بشري",
+      "ar:title:جهاز عصبي",
+      "ar:title:جهاز عصبي مركزي",
+      "ar:title:قشرة مخية",
+      "ar:title:قشرة جديدة",
+      "ar:title:فص جبهي",
+      "ar:title:فص جداري",
+      "ar:title:فص صدغي",
+      "ar:title:فص قذالي",
+      "ar:title:قشرة مقدم الجبهي",
+      "ar:title:قشرة حركية",
+      "ar:title:قشرة بصرية",
+      "ar:title:فص جزيري",
+      "ar:title:حصين (تشريح)",
+      "ar:title:لوزة دماغية",
+      "ar:title:جسم ثفني",
+      "ar:title:مهاد",
+      "ar:title:تحت المهاد",
+      "ar:title:جسم مخطط",
+      "ar:title:نواة ذنبية",
+      "ar:title:المادة السوداء",
+      "ar:title:نواة متكئة",
+      "ar:title:مخيخ",
+      "ar:title:جذع الدماغ",
+      "ar:title:نخاع مستطيل",
+      "ar:title:دماغ متوسط",
+      "ar:title:نخاع شوكي",
+      "ar:title:غدة نخامية",
+      "ar:title:غدة صنوبرية",
+      "ar:title:سحايا",
+      "ar:title:سائل دماغي شوكي",
+      "ar:title:جهاز بطيني",
+      "ar:title:حاجز دموي دماغي",
+      "ar:title:المادة الرمادية",
+      "ar:title:أعصاب قحفية",
+      "ar:title:بصلة شمية",
+      "ar:title:منطقة بروكا",
+      "ar:title:باحة فيرنيكه",
+      "ar:title:باحات برودمان",
+      "ar:title:نصف كرة مخية",
+      "ar:title:نواة فوق التصالبة",
+      "ar:title:موضع أزرق"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "العصبونات ورسائلها",
+     "level": 1,
+     "article_keys": [
+      "ar:title:عصبون",
+      "ar:title:مشبك عصبي",
+      "ar:title:محور عصبي",
+      "ar:title:زائدة شجرية",
+      "ar:title:شوكة تغصنية",
+      "ar:title:ميالين",
+      "ar:title:عقد رانفييه",
+      "ar:title:خلية دبقية",
+      "ar:title:خلية نجمية",
+      "ar:title:خلية دبقية قليلة التغصن",
+      "ar:title:خلية دبقية صغيرة",
+      "ar:title:خلية شوان",
+      "ar:title:خلية هرمية",
+      "ar:title:خلية بركينيي",
+      "ar:title:عصبون بيني",
+      "ar:title:خلية عصبية مرآتية",
+      "ar:title:عصبون حركي",
+      "ar:title:خلية المكان",
+      "ar:title:جهد الفعل",
+      "ar:title:جهد الراحة",
+      "ar:title:جهد بعد مشبكي",
+      "ar:title:قناة أيونية",
+      "ar:title:قناة الكالسيوم",
+      "ar:title:ناقل عصبي",
+      "ar:title:دوبامين",
+      "ar:title:سيروتونين",
+      "ar:title:حمض الجلوتاميك",
+      "ar:title:حمض الغاما-أمينوبيوتيريك",
+      "ar:title:أسيتيل كولين",
+      "ar:title:نورإبينفرين",
+      "ar:title:إندورفين",
+      "ar:title:أكسيتوسين",
+      "ar:title:مستقبل ن-مثيل-د-أسبارتات",
+      "ar:title:موصل عصبي عضلي",
+      "ar:title:نموذج هودجكين-هاكسلي",
+      "ar:title:منعكس",
+      "ar:title:عامل التغذية العصبية المستمد من الدماغ"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "نشأة الجهاز العصبي وتغيره",
+     "level": 1,
+     "article_keys": [
+      "ar:title:تخلق النسيج العصبي",
+      "ar:title:أنبوبة عصبية",
+      "ar:title:تخلق مشبكي",
+      "ar:title:تقليم مشبكي",
+      "ar:title:لدونة عصبية",
+      "ar:title:تأييد طويل الأمد",
+      "ar:title:نظرية هيب",
+      "ar:title:مخروط النمو",
+      "ar:title:فترة حرجة",
+      "ar:title:خلية جذعية عصبية",
+      "ar:title:تطور الدماغ",
+      "ar:title:دماغ ثلاثي",
+      "ar:title:كونيكتوم"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "الذاكرة والحواس والتفكير",
+     "level": 1,
+     "article_keys": [
+      "ar:title:ذاكرة",
+      "ar:title:ذاكرة قصيرة الأمد",
+      "ar:title:ذاكرة عاملة",
+      "ar:title:ذاكرة طويلة الأمد",
+      "ar:title:ذاكرة عرضية",
+      "ar:title:ذاكرة دلالية",
+      "ar:title:ذاكرة إجرائية",
+      "ar:title:ذاكرة مكانية",
+      "ar:title:نسيان",
+      "ar:title:منحنى النسيان",
+      "ar:title:اعتياد",
+      "ar:title:انتباه",
+      "ar:title:وعي",
+      "ar:title:معضلة الوعي",
+      "ar:title:وظائف تنفيذية",
+      "ar:title:شعور",
+      "ar:title:نظام المكافأة",
+      "ar:title:لغويات عصبية",
+      "ar:title:إدراك حسي",
+      "ar:title:جهاز حسي جسدي",
+      "ar:title:استقبال الحس العميق",
+      "ar:title:ألم",
+      "ar:title:حس الألم",
+      "ar:title:حس مرافق",
+      "ar:title:تفارق وظائف الدماغ",
+      "ar:title:دماغ منشطر",
+      "ar:title:تقمص وجداني",
+      "ar:title:نظرية العقل",
+      "ar:title:أنيسان القشرة",
+      "ar:title:نوم",
+      "ar:title:نظم يوماوي",
+      "ar:title:شبكة الوضع الافتراضي",
+      "ar:title:فرضية العلامة الجسدية",
+      "ar:title:وهم الأطراف",
+      "ar:title:ذاكرة صورية",
+      "ar:title:فرط الذاكرة",
+      "ar:title:علم الأعصاب المعرفي",
+      "ar:title:علم الأعصاب الحوسبي"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "رؤية الدماغ وقياسه",
+     "level": 1,
+     "article_keys": [
+      "ar:title:علوم عصبية",
+      "ar:title:طب الجهاز العصبي",
+      "ar:title:علم النفس العصبي",
+      "ar:title:تصوير عصبي",
+      "ar:title:تخطيط كهربية الدماغ",
+      "ar:title:تخطيط مغناطيسية الدماغ",
+      "ar:title:تصوير بالرنين المغناطيسي",
+      "ar:title:تصوير بالرنين المغناطيسي الوظيفي",
+      "ar:title:صورة الانتشار في الرنين المغناطيسي",
+      "ar:title:تصوير مقطعي بالإصدار البوزيتروني",
+      "ar:title:تحفيز مغناطيسي عبر الجمجمة",
+      "ar:title:تنبيه باستخدام تيار مباشر عبر القحف",
+      "ar:title:تحفيز عميق للدماغ",
+      "ar:title:علم الوظائف الكهربائية للأعضاء",
+      "ar:title:التقاط رقعي",
+      "ar:title:علم البصريات الوراثي",
+      "ar:title:تلوين غولجي",
+      "ar:title:مشروع الكونيكتوم البشري",
+      "ar:title:مشروع الدماغ البشري",
+      "ar:title:مشروع الدماغ الأزرق",
+      "ar:title:واجهة الدماغ والحاسوب",
+      "ar:title:زراعة القوقعة",
+      "ar:title:عصب اصطناعي",
+      "ar:title:عضي مخي"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "الأمراض والاضطرابات",
+     "level": 1,
+     "article_keys": [
+      "ar:title:تحلل عصبي",
+      "ar:title:مرض آلزهايمر",
+      "ar:title:مرض باركنسون",
+      "ar:title:داء هنتنغتون",
+      "ar:title:تصلب متعدد",
+      "ar:title:تصلب جانبي ضموري",
+      "ar:title:سكتة دماغية",
+      "ar:title:صرع",
+      "ar:title:صداع نصفي",
+      "ar:title:إصابة دماغية رضية",
+      "ar:title:ارتجاج الدماغ",
+      "ar:title:غيبوبة",
+      "ar:title:متلازمة المنحبس",
+      "ar:title:موت دماغي",
+      "ar:title:حبسة",
+      "ar:title:عمه حركي",
+      "ar:title:عمه",
+      "ar:title:عمى تعرف الوجوه",
+      "ar:title:فقدان الذاكرة",
+      "ar:title:فقدان الذاكرة الشامل العابر",
+      "ar:title:متلازمة كورساكوف",
+      "ar:title:خرف",
+      "ar:title:تنكس فصي جبهي صدغي",
+      "ar:title:خرف مصحوب بأجسام ليوي",
+      "ar:title:إهمال حيزي نصفي",
+      "ar:title:عمه العاهة",
+      "ar:title:متلازمة اليد الغريبة",
+      "ar:title:رنح",
+      "ar:title:رعاش مجهول السبب",
+      "ar:title:متلازمة توريت",
+      "ar:title:عسر القراءة",
+      "ar:title:اضطراب نقص الانتباه مع فرط النشاط",
+      "ar:title:طيف التوحد",
+      "ar:title:التهاب الدماغ",
+      "ar:title:التهاب السحايا",
+      "ar:title:التهاب الدماغ النوامي",
+      "ar:title:مرض كروتزفيلد جاكوب",
+      "ar:title:بريون",
+      "ar:title:استسقاء الرأس",
+      "ar:title:ورم الدماغ",
+      "ar:title:ورم أرومي دبقي",
+      "ar:title:أم الدم داخل القحف",
+      "ar:title:نوم قهري",
+      "ar:title:بروتين تاو",
+      "ar:title:جراحة فصية"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "علماء ومرضى مشهورون",
+     "level": 1,
+     "article_keys": [
+      "ar:title:سانتياغو رامون إي كاخال",
+      "ar:title:كاميلو غولجي",
+      "ar:title:بول بروكا",
+      "ar:title:كارل فيرنيك",
+      "ar:title:جان مارتن شاركو",
+      "ar:title:تشارلز شرينغتون",
+      "ar:title:إدغار أدريان",
+      "ar:title:أوتو لوفي",
+      "ar:title:هنري ديل",
+      "ar:title:آلن لويد هودجكين",
+      "ar:title:أندرو هكسلي",
+      "ar:title:جون إيكلس",
+      "ar:title:برنارد كاتس",
+      "ar:title:أرفيد كارلسون",
+      "ar:title:بول غرينغارد",
+      "ar:title:إريك كاندل",
+      "ar:title:روجر سبيري",
+      "ar:title:ديفيد هوبل",
+      "ar:title:تورستن فيزل",
+      "ar:title:ويلدر بنفيلد",
+      "ar:title:بريندا ميلنير",
+      "ar:title:دونالد أولدينغ هيب",
+      "ar:title:ألكسندر لوريا",
+      "ar:title:أوليفر ساكس",
+      "ar:title:أنطونيو داماسيو",
+      "ar:title:جوزيف إي. ليدو",
+      "ar:title:مايكل غازانيغا",
+      "ar:title:في إس راماشاندران",
+      "ar:title:جان بيير شانجو",
+      "ar:title:ستانيسلاس ديهان",
+      "ar:title:جون أوكيف",
+      "ar:title:إدوارد موزر",
+      "ar:title:ماي بريت موزر",
+      "ar:title:ريتا ليفي مونتالشيني",
+      "ar:title:ستانلي بروسينر",
+      "ar:title:فرانز جوزيف غال",
+      "ar:title:فراسة الدماغ",
+      "ar:title:جان بيير فلورنس",
+      "ar:title:لويجي غلفاني",
+      "ar:title:هرمان فون هلمهولتز",
+      "ar:title:كوربينيان برودمان",
+      "ar:title:لويس أنطوان رانفييه",
+      "ar:title:ألويس آلزهايمر",
+      "ar:title:جيمس باركنسون",
+      "ar:title:جون هيولينجز جاكسون",
+      "ar:title:غيوم دوشن دو بولوني",
+      "ar:title:أوغوستا ديجيريني-كلومبكي",
+      "ar:title:سيسيل فوغت مونييه",
+      "ar:title:إيغاس مونيز",
+      "ar:title:توماس ويليس",
+      "ar:title:أندرياس فيزاليوس",
+      "ar:title:جالينوس",
+      "ar:title:هيروفيلوس",
+      "ar:title:بردية إدوين سميث",
+      "ar:title:فينس غيج",
+      "ar:title:هنري مولاسون",
+      "ar:title:دماغ ألبرت آينشتاين",
+      "ar:title:كيم بيك",
+      "ar:title:كريستين بيتي",
+      "ar:title:كارل ديسيروث"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "أفكار شائعة وكتب وأفلام",
+     "level": 1,
+     "article_keys": [
+      "ar:title:أسطورة العشرة بالمئة من قدرة الدماغ",
+      "ar:title:الرجل الذي حسب زوجته قبعة",
+      "ar:title:الإيقاظ (فلم)",
+      "ar:title:دماغ في وعاء",
+      "ar:title:معضلة العقل والجسد",
+      "ar:title:أخلاقيات عصبية",
+      "ar:title:جان دومينيك بوبي",
+      "ar:title:قلبا وقالبا",
+      "ar:title:منشط الذهن",
+      "ar:title:جراحة نفسية",
+      "ar:title:نقب الجمجمة",
+      "ar:title:قصر الذاكرة"
+     ]
+    }
+   ],
+   "article_order": [
+    "ar:title:دماغ",
+    "ar:title:دماغ بشري",
+    "ar:title:جهاز عصبي",
+    "ar:title:جهاز عصبي مركزي",
+    "ar:title:قشرة مخية",
+    "ar:title:قشرة جديدة",
+    "ar:title:فص جبهي",
+    "ar:title:فص جداري",
+    "ar:title:فص صدغي",
+    "ar:title:فص قذالي",
+    "ar:title:قشرة مقدم الجبهي",
+    "ar:title:قشرة حركية",
+    "ar:title:قشرة بصرية",
+    "ar:title:فص جزيري",
+    "ar:title:حصين (تشريح)",
+    "ar:title:لوزة دماغية",
+    "ar:title:جسم ثفني",
+    "ar:title:مهاد",
+    "ar:title:تحت المهاد",
+    "ar:title:جسم مخطط",
+    "ar:title:نواة ذنبية",
+    "ar:title:المادة السوداء",
+    "ar:title:نواة متكئة",
+    "ar:title:مخيخ",
+    "ar:title:جذع الدماغ",
+    "ar:title:نخاع مستطيل",
+    "ar:title:دماغ متوسط",
+    "ar:title:نخاع شوكي",
+    "ar:title:غدة نخامية",
+    "ar:title:غدة صنوبرية",
+    "ar:title:سحايا",
+    "ar:title:سائل دماغي شوكي",
+    "ar:title:جهاز بطيني",
+    "ar:title:حاجز دموي دماغي",
+    "ar:title:المادة الرمادية",
+    "ar:title:أعصاب قحفية",
+    "ar:title:بصلة شمية",
+    "ar:title:منطقة بروكا",
+    "ar:title:باحة فيرنيكه",
+    "ar:title:باحات برودمان",
+    "ar:title:نصف كرة مخية",
+    "ar:title:نواة فوق التصالبة",
+    "ar:title:موضع أزرق",
+    "ar:title:عصبون",
+    "ar:title:مشبك عصبي",
+    "ar:title:محور عصبي",
+    "ar:title:زائدة شجرية",
+    "ar:title:شوكة تغصنية",
+    "ar:title:ميالين",
+    "ar:title:عقد رانفييه",
+    "ar:title:خلية دبقية",
+    "ar:title:خلية نجمية",
+    "ar:title:خلية دبقية قليلة التغصن",
+    "ar:title:خلية دبقية صغيرة",
+    "ar:title:خلية شوان",
+    "ar:title:خلية هرمية",
+    "ar:title:خلية بركينيي",
+    "ar:title:عصبون بيني",
+    "ar:title:خلية عصبية مرآتية",
+    "ar:title:عصبون حركي",
+    "ar:title:خلية المكان",
+    "ar:title:جهد الفعل",
+    "ar:title:جهد الراحة",
+    "ar:title:جهد بعد مشبكي",
+    "ar:title:قناة أيونية",
+    "ar:title:قناة الكالسيوم",
+    "ar:title:ناقل عصبي",
+    "ar:title:دوبامين",
+    "ar:title:سيروتونين",
+    "ar:title:حمض الجلوتاميك",
+    "ar:title:حمض الغاما-أمينوبيوتيريك",
+    "ar:title:أسيتيل كولين",
+    "ar:title:نورإبينفرين",
+    "ar:title:إندورفين",
+    "ar:title:أكسيتوسين",
+    "ar:title:مستقبل ن-مثيل-د-أسبارتات",
+    "ar:title:موصل عصبي عضلي",
+    "ar:title:نموذج هودجكين-هاكسلي",
+    "ar:title:منعكس",
+    "ar:title:عامل التغذية العصبية المستمد من الدماغ",
+    "ar:title:تخلق النسيج العصبي",
+    "ar:title:أنبوبة عصبية",
+    "ar:title:تخلق مشبكي",
+    "ar:title:تقليم مشبكي",
+    "ar:title:لدونة عصبية",
+    "ar:title:تأييد طويل الأمد",
+    "ar:title:نظرية هيب",
+    "ar:title:مخروط النمو",
+    "ar:title:فترة حرجة",
+    "ar:title:خلية جذعية عصبية",
+    "ar:title:تطور الدماغ",
+    "ar:title:دماغ ثلاثي",
+    "ar:title:كونيكتوم",
+    "ar:title:ذاكرة",
+    "ar:title:ذاكرة قصيرة الأمد",
+    "ar:title:ذاكرة عاملة",
+    "ar:title:ذاكرة طويلة الأمد",
+    "ar:title:ذاكرة عرضية",
+    "ar:title:ذاكرة دلالية",
+    "ar:title:ذاكرة إجرائية",
+    "ar:title:ذاكرة مكانية",
+    "ar:title:نسيان",
+    "ar:title:منحنى النسيان",
+    "ar:title:اعتياد",
+    "ar:title:انتباه",
+    "ar:title:وعي",
+    "ar:title:معضلة الوعي",
+    "ar:title:وظائف تنفيذية",
+    "ar:title:شعور",
+    "ar:title:نظام المكافأة",
+    "ar:title:لغويات عصبية",
+    "ar:title:إدراك حسي",
+    "ar:title:جهاز حسي جسدي",
+    "ar:title:استقبال الحس العميق",
+    "ar:title:ألم",
+    "ar:title:حس الألم",
+    "ar:title:حس مرافق",
+    "ar:title:تفارق وظائف الدماغ",
+    "ar:title:دماغ منشطر",
+    "ar:title:تقمص وجداني",
+    "ar:title:نظرية العقل",
+    "ar:title:أنيسان القشرة",
+    "ar:title:نوم",
+    "ar:title:نظم يوماوي",
+    "ar:title:شبكة الوضع الافتراضي",
+    "ar:title:فرضية العلامة الجسدية",
+    "ar:title:وهم الأطراف",
+    "ar:title:ذاكرة صورية",
+    "ar:title:فرط الذاكرة",
+    "ar:title:علم الأعصاب المعرفي",
+    "ar:title:علم الأعصاب الحوسبي",
+    "ar:title:علوم عصبية",
+    "ar:title:طب الجهاز العصبي",
+    "ar:title:علم النفس العصبي",
+    "ar:title:تصوير عصبي",
+    "ar:title:تخطيط كهربية الدماغ",
+    "ar:title:تخطيط مغناطيسية الدماغ",
+    "ar:title:تصوير بالرنين المغناطيسي",
+    "ar:title:تصوير بالرنين المغناطيسي الوظيفي",
+    "ar:title:صورة الانتشار في الرنين المغناطيسي",
+    "ar:title:تصوير مقطعي بالإصدار البوزيتروني",
+    "ar:title:تحفيز مغناطيسي عبر الجمجمة",
+    "ar:title:تنبيه باستخدام تيار مباشر عبر القحف",
+    "ar:title:تحفيز عميق للدماغ",
+    "ar:title:علم الوظائف الكهربائية للأعضاء",
+    "ar:title:التقاط رقعي",
+    "ar:title:علم البصريات الوراثي",
+    "ar:title:تلوين غولجي",
+    "ar:title:مشروع الكونيكتوم البشري",
+    "ar:title:مشروع الدماغ البشري",
+    "ar:title:مشروع الدماغ الأزرق",
+    "ar:title:واجهة الدماغ والحاسوب",
+    "ar:title:زراعة القوقعة",
+    "ar:title:عصب اصطناعي",
+    "ar:title:عضي مخي",
+    "ar:title:تحلل عصبي",
+    "ar:title:مرض آلزهايمر",
+    "ar:title:مرض باركنسون",
+    "ar:title:داء هنتنغتون",
+    "ar:title:تصلب متعدد",
+    "ar:title:تصلب جانبي ضموري",
+    "ar:title:سكتة دماغية",
+    "ar:title:صرع",
+    "ar:title:صداع نصفي",
+    "ar:title:إصابة دماغية رضية",
+    "ar:title:ارتجاج الدماغ",
+    "ar:title:غيبوبة",
+    "ar:title:متلازمة المنحبس",
+    "ar:title:موت دماغي",
+    "ar:title:حبسة",
+    "ar:title:عمه حركي",
+    "ar:title:عمه",
+    "ar:title:عمى تعرف الوجوه",
+    "ar:title:فقدان الذاكرة",
+    "ar:title:فقدان الذاكرة الشامل العابر",
+    "ar:title:متلازمة كورساكوف",
+    "ar:title:خرف",
+    "ar:title:تنكس فصي جبهي صدغي",
+    "ar:title:خرف مصحوب بأجسام ليوي",
+    "ar:title:إهمال حيزي نصفي",
+    "ar:title:عمه العاهة",
+    "ar:title:متلازمة اليد الغريبة",
+    "ar:title:رنح",
+    "ar:title:رعاش مجهول السبب",
+    "ar:title:متلازمة توريت",
+    "ar:title:عسر القراءة",
+    "ar:title:اضطراب نقص الانتباه مع فرط النشاط",
+    "ar:title:طيف التوحد",
+    "ar:title:التهاب الدماغ",
+    "ar:title:التهاب السحايا",
+    "ar:title:التهاب الدماغ النوامي",
+    "ar:title:مرض كروتزفيلد جاكوب",
+    "ar:title:بريون",
+    "ar:title:استسقاء الرأس",
+    "ar:title:ورم الدماغ",
+    "ar:title:ورم أرومي دبقي",
+    "ar:title:أم الدم داخل القحف",
+    "ar:title:نوم قهري",
+    "ar:title:بروتين تاو",
+    "ar:title:جراحة فصية",
+    "ar:title:سانتياغو رامون إي كاخال",
+    "ar:title:كاميلو غولجي",
+    "ar:title:بول بروكا",
+    "ar:title:كارل فيرنيك",
+    "ar:title:جان مارتن شاركو",
+    "ar:title:تشارلز شرينغتون",
+    "ar:title:إدغار أدريان",
+    "ar:title:أوتو لوفي",
+    "ar:title:هنري ديل",
+    "ar:title:آلن لويد هودجكين",
+    "ar:title:أندرو هكسلي",
+    "ar:title:جون إيكلس",
+    "ar:title:برنارد كاتس",
+    "ar:title:أرفيد كارلسون",
+    "ar:title:بول غرينغارد",
+    "ar:title:إريك كاندل",
+    "ar:title:روجر سبيري",
+    "ar:title:ديفيد هوبل",
+    "ar:title:تورستن فيزل",
+    "ar:title:ويلدر بنفيلد",
+    "ar:title:بريندا ميلنير",
+    "ar:title:دونالد أولدينغ هيب",
+    "ar:title:ألكسندر لوريا",
+    "ar:title:أوليفر ساكس",
+    "ar:title:أنطونيو داماسيو",
+    "ar:title:جوزيف إي. ليدو",
+    "ar:title:مايكل غازانيغا",
+    "ar:title:في إس راماشاندران",
+    "ar:title:جان بيير شانجو",
+    "ar:title:ستانيسلاس ديهان",
+    "ar:title:جون أوكيف",
+    "ar:title:إدوارد موزر",
+    "ar:title:ماي بريت موزر",
+    "ar:title:ريتا ليفي مونتالشيني",
+    "ar:title:ستانلي بروسينر",
+    "ar:title:فرانز جوزيف غال",
+    "ar:title:فراسة الدماغ",
+    "ar:title:جان بيير فلورنس",
+    "ar:title:لويجي غلفاني",
+    "ar:title:هرمان فون هلمهولتز",
+    "ar:title:كوربينيان برودمان",
+    "ar:title:لويس أنطوان رانفييه",
+    "ar:title:ألويس آلزهايمر",
+    "ar:title:جيمس باركنسون",
+    "ar:title:جون هيولينجز جاكسون",
+    "ar:title:غيوم دوشن دو بولوني",
+    "ar:title:أوغوستا ديجيريني-كلومبكي",
+    "ar:title:سيسيل فوغت مونييه",
+    "ar:title:إيغاس مونيز",
+    "ar:title:توماس ويليس",
+    "ar:title:أندرياس فيزاليوس",
+    "ar:title:جالينوس",
+    "ar:title:هيروفيلوس",
+    "ar:title:بردية إدوين سميث",
+    "ar:title:فينس غيج",
+    "ar:title:هنري مولاسون",
+    "ar:title:دماغ ألبرت آينشتاين",
+    "ar:title:كيم بيك",
+    "ar:title:كريستين بيتي",
+    "ar:title:كارل ديسيروث",
+    "ar:title:أسطورة العشرة بالمئة من قدرة الدماغ",
+    "ar:title:الرجل الذي حسب زوجته قبعة",
+    "ar:title:الإيقاظ (فلم)",
+    "ar:title:دماغ في وعاء",
+    "ar:title:معضلة العقل والجسد",
+    "ar:title:أخلاقيات عصبية",
+    "ar:title:جان دومينيك بوبي",
+    "ar:title:قلبا وقالبا",
+    "ar:title:منشط الذهن",
+    "ar:title:جراحة نفسية",
+    "ar:title:نقب الجمجمة",
+    "ar:title:قصر الذاكرة"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
