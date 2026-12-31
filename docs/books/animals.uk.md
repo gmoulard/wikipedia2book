@@ -10,6 +10,8 @@ nav_exclude: true
 
 <p><a href="./">← Усі теми</a></p>
 
-Книги незабаром з’являться.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fuk%2Fvelyki-kishky.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Згенеровано (MCP)</span><h4>Великі кішки</h4><p class="sub">Леви, тигри, леопарди та інші хижаки</p><p class="note">Лев, тигр, леопард, ягуар, гепард і пума: види, шаблезубі предки, охорона та місце в мистецтві й оповіданнях.</p><p class="note count">126 статей · 1 том</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fuk%2Fvelyki-kishky.json">Відкрити</a><a class="yaml" href="catalogue/uk/velyki-kishky.yaml">YAML</a></p></div>
+</div>
 
 Фото: Wikimedia Commons і Вікіпедія; автори та ліцензії зазначені на сторінці кожного файлу. Тексти статей: CC BY-SA 4.0.

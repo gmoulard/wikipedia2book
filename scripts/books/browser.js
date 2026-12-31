@@ -39,7 +39,7 @@ async function serveLocally(page) {
     if (!file || !fs.existsSync(file)) return route.abort();
     let body = fs.readFileSync(file);
     if (file.endsWith(".md")) body = body.toString().replace(/^---[\s\S]*?---/, "");
-    return route.fulfill({ body, contentType: types[path.extname(file)] || "text/html", headers: { "access-control-allow-origin": "*" } });
+    return route.fulfill({ body, contentType: types[path.extname(file)] || "text/html; charset=utf-8", headers: { "access-control-allow-origin": "*" } });
   });
 }
 
