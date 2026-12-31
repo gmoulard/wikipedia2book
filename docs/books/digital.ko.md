@@ -22,5 +22,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3APcjpcj2%2F%25EC%25B1%2585%2F%25EC%2586%258C%25ED%2594%2584%25ED%258A%25B8%25EC%259B%25A8%25EC%2596%25B4%25EA%25B3%25B5%25ED%2595%2599"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">위키백과</span><h4>소프트웨어공학</h4><p class="sub">소프트웨어 개발 모델</p><p class="note">폭포수 모델에서 애자일까지 개발 방법론을 설명합니다.</p><p class="note count">9 개 문서</p><p class="note"><a href="https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:Pcjpcj2/%EC%B1%85/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3APcjpcj2%2F%25EC%25B1%2585%2F%25EC%2586%258C%25ED%2594%2584%25ED%258A%25B8%25EC%259B%25A8%25EC%2596%25B4%25EA%25B3%25B5%25ED%2595%2599">열기</a></p></div>
 </div>
 
+## 생성된 책
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fjeonja-gonghak.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>전자공학</h4><p class="sub">컴퓨터와 전자: 트랜지스터, 다이오드, 집적 회로…</p><p class="note">전자의 흐름을 다루어 신호를 키우고, 계산하고, 통신하는 기술. 트랜지스터에서 칩까지, 우리 곁의 기기를 움직이는 원리를 모았습니다.</p><p class="note count">213 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fjeonja-gonghak.json">열기</a><a class="yaml" href="catalogue/ko/jeonja-gonghak.yaml">YAML</a></p></div>
+</div>
+
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.
