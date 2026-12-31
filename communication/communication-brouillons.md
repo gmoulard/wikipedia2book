@@ -28,6 +28,7 @@ Pour toutes les publications :
 | Action 5 (it.wikipedia) | toi, compte CapitaineCanette, 18/11 11:09 UTC | Publiée sur [Discussioni aiuto:Libri](https://it.wikipedia.org/w/index.php?diff=153424523), avec logo, conflit d'intérêts et mention de l'ancien compte (bloqué sans limite de durée depuis le 22/08/2026, motif « Nome utente inappropriato », blocage #1029446). | Réponse à suivre. |
 | Action 13a (Wikidata) | moi depuis ton compte, 18/11 12:00 UTC | Élément [Q142203097](https://www.wikidata.org/wiki/Q142203097) créé avec libellés et descriptions fr/en ([diff](https://www.wikidata.org/w/index.php?diff=2571437672)), puis les déclarations ([diff](https://www.wikidata.org/w/index.php?diff=2571437991)) : P31 logiciel libre et application web, P856, P1324, P275 AGPL-3.0-only (Q136759706, d'après `CITATION.cff`), P277 Python, P6138 SWHID de la 1.6.4 (qualificatif P348). Envoyées en une fois, les déclarations avaient déclenché l'avertissement du filtre n° 11 (« badwords »), confirmé par un second envoi (étiquette « possible vandalism ») ; retirées à 12:2x UTC ([diff](https://www.wikidata.org/w/index.php?diff=2571441349)) puis remises une par une, qualificatif compris (révisions 2571441422 à 2571441514) : aucun filtre, aucune étiquette. Ajouté à la fiche Toolhub le même jour. |
 | Action 15 (Phabricator) | moi depuis ton compte, 18/11 11:32 | Commentaire publié sur [T224922](https://phabricator.wikimedia.org/T224922#12575282), texte du brouillon inchangé (en:Template:Saved book ne renvoie pas vers Wikipedia2Book : seul le modèle français est cité), avec mention de l'auteur. | Réponse à suivre. |
+| Action 37 (en.wikipedia, Template:Saved book) | moi depuis ton compte, 31/12 07:20 UTC | [Demande de modification](https://en.wikipedia.org/w/index.php?diff=1394191429) publiée sur Template talk:Saved book : ajouter un lien « Download as PDF », comme cela a été fait sur fr.wikipedia, avec mention du conflit d'intérêts. | Réponse d'un template editor à suivre. |
 | Action 14 (Phabricator, caractères CJK rares) | toi, 18/11 | Tâche [T445303](https://phabricator.wikimedia.org/T445303) déposée (étiquettes Proton et All-and-every-Wikisource, PDF-Rendering étant archivé), brouillon dans [phabricator-cjk-wikisource.md](phabricator-cjk-wikisource.md). | Réponse à suivre. |
 | Action 16 (Toolhub) | toi (connexion), puis moi depuis ton compte par l'API, 18/11 | Fiche [wikipedia2book](https://toolhub.wikimedia.org/tools/wikipedia2book) complétée selon le tableau de l'action 16 (wikis et langues aussi dans les annotations), icône [Wikipedia2book_Logo.png](https://commons.wikimedia.org/wiki/File:Wikipedia2book_Logo.png), espace parasite retirée des champs auteur, e-mail gardé. | Élément Wikidata Q142203097 ajouté le 18/11 (annotations, par l'API). |
 | Action 19 (Diff) | toi, puis moi depuis ton compte, 18/11 | Billet [n° 223381](https://diff.wikimedia.org/?p=223381) : présentation en étapes et captures, puis texte de [story.en.md](story.en.md) ajouté à la suite ; soumis à relecture le 18/11, copie dans [diff-article.md](diff-article.md). Vérifié le 10/12/2026 : **revenu en brouillon** (« draft ») le 20/11 ; Eureka-WMF a changé le titre (« Wikipedia2Book: Compile a book into a printable PDF »), réduit le logo, puis (20/11 10:35) conseillé de retirer complètement le logo pour raisons juridiques et demandé une autre image mise en avant. Le 10/12 : logo déjà absent du billet, nouvelle image mise en avant : illustration des trois étapes de la page d'accueil ([w2B.jpg](https://diff.wikimedia.org/wp-content/uploads/2026/12/w2B.jpg), média 231310), région « Global & Cross-Regional » (exigée par la liste de contrôle), réponse à Eureka-WMF en commentaire éditorial, licence CC BY-SA 4.0 acceptée et **resoumis à relecture** (statut « pending ») le 10/12 à 18:00. | Relecture de l'équipe éditoriale à suivre ; remerciements à ajouter. |
@@ -753,3 +754,24 @@ Merci, ~~~~
 ```
 
 Après réponse favorable seulement : proposer le même gadget que sur fr.wikipedia (action 1 bis, `MediaWiki:Gadget-Wikipedia2Book.js` d'Escargot bleu), qui transmet le livre en cours de Spécial:Livre à l'outil.
+
+## 37. en.wikipedia — Template talk:Saved book — demande de modification
+
+Page : [Template talk:Saved book](https://en.wikipedia.org/wiki/Template_talk:Saved_book), nouvelle section `Edit request: add a PDF download link, as on French Wikipedia`. Le modèle est protégé (template editors). Rendu du lien testé le 31/12 avec l'API de prévisualisation sur `User:Ot/Books/Hannah Arendt (1906-1975)`, livre que Wikipedia2Book lit bien.
+
+```
+{{Edit template-protected|Template:Saved book|answered=no}}
+The book rendering service was withdrawn, and this template no longer offers a one-click PDF download of a saved book. This has been done on French Wikipedia: [[:fr:Modèle:Livre sauvegardé]] now has a "Download as PDF" link on every saved book, made with [[toolforge:wikipedia2book/|Wikipedia2Book]] (see for example [[:fr:Wikipédia:Livres/Épices]]).
+
+Wikipedia2Book is a free (AGPL) tool on Toolforge. It builds a printable PDF from the official PDF of each article in the book, with a cover, a table of contents and page numbers.
+
+Please add the following inside the {{tl|ombox}}, just before the ''Order a printed copy from:'' block:
+
+<syntaxhighlight lang="wikitext">
+<div class="nowrap" style="font-size:larger;">
+''Download as PDF:'' <span title="Download a PDF of this book, built by Wikipedia2Book (cover, table of contents, page numbers). It can take a minute.">[{{fullurl:toolforge:wikipedia2book/api/pdf/from-source|source={{urlencode:{{canonicalurl:{{FULLPAGENAME}}}}}}&language=en}} Wikipedia2Book]</span>{{·}}<span title="Open this book in Wikipedia2Book to reorder it and choose the page format first.">[{{fullurl:toolforge:wikipedia2book/|source={{urlencode:{{canonicalurl:{{FULLPAGENAME}}}}}}}} Customise]</span>
+</div>
+</syntaxhighlight>
+
+Disclosure: I am the author of Wikipedia2Book (conflict of interest), so please adapt or decline as you see fit. ~~~~
+```
