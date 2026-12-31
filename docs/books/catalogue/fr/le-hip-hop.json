@@ -1,0 +1,641 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-hip-hop",
+   "name": "Le hip-hop",
+   "book_title": "Le hip-hop",
+   "book_subtitle": "Rap, danse et culture",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Parti des fêtes de quartier du Bronx dans les années 1970, le hip-hop est devenu une culture mondiale faite de rap, de platines, de danse et de graffiti.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le hip-hop comme un ensemble : une musique, des manières de danser, de peindre et de s'habiller. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier explique les disciplines et les outils. Le deuxième revient aux débuts new-yorkais. Le troisième parcourt le rap des États-Unis, et le quatrième celui de France, qui y a trouvé très tôt un public. Le cinquième est consacré à la danse, le dernier au graffiti, au cinéma, à la mode et au slam.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un graffiti, et la dernière page un danseur de breakdance figé en plein mouvement. La conclusion est « Art poétique », de Paul Verlaine, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le mouvement évolue vite, et les scènes d'Afrique, d'Amérique latine et d'Asie restent hors champ. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins. Vous pouvez aussi n'en garder qu'un chapitre, pour un livre plus court.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Art poétique — Paul Verlaine\n\nDe la musique avant toute chose,\nEt pour cela préfère l’Impair\nPlus vague et plus soluble dans l’air,\nSans rien en lui qui pèse ou qui pose.\n\nIl faut aussi que tu n’ailles point\nChoisir tes mots sans quelque méprise :\nRien de plus cher que la chanson grise\nOù l’Indécis au Précis se joint.\n\nC’est des beaux yeux derrière les voiles,\nC’est le grand jour tremblant de midi,\nC’est, par un ciel d’automne attiédi,\nLe bleu fouillis des claires étoiles !\n\nCar nous voulons la Nuance encor,\nPas la Couleur, rien que la nuance !\nOh ! la nuance seule fiance\nLe rêve au rêve et la flûte au cor !\n\nFuis du plus loin la Pointe assassine,\nL’Esprit cruel et le rire impur,\nQui font pleurer les yeux de l’Azur,\nEt tout cet ail de basse cuisine !\n\nPrends l’éloquence et tords-lui son cou !\nTu feras bien, en train d’énergie,\nDe rendre un peu la Rime assagie.\nSi l’on n’y veille, elle ira jusqu’où ?\n\nÔ qui dira les torts de la Rime !\nQuel enfant sourd ou quel nègre fou\nNous a forgé ce bijou d’un sou\nQui sonne creux et faux sous la lime ?\n\nDe la musique encore et toujours !\nQue ton vers soit la chose envolée\nQu’on sent qui fuit d’une âme en allée\nVers d’autres cieux à d’autres amours.\n\nQue ton vers soit la bonne aventure\nÉparse au vent crispé du matin\nQui va fleurant la menthe et le thym…\nEt tout le reste est littérature.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Jadis_et_nagu%C3%A8re_(1902)/Art_po%C3%A9tique",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Culture hip-hop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_hip-hop",
+     "selected": true
+    },
+    {
+     "title": "Rap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rap",
+     "selected": true
+    },
+    {
+     "title": "Disc jockey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Disc_jockey",
+     "selected": true
+    },
+    {
+     "title": "Maître de cérémonie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre_de_c%C3%A9r%C3%A9monie",
+     "selected": true
+    },
+    {
+     "title": "Scratch (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scratch_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Échantillon (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chantillon_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Boîte à rythmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bo%C3%AEte_%C3%A0_rythmes",
+     "selected": true
+    },
+    {
+     "title": "Beatboxing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beatboxing",
+     "selected": true
+    },
+    {
+     "title": "Rap freestyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rap_freestyle",
+     "selected": true
+    },
+    {
+     "title": "Universal Zulu Nation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universal_Zulu_Nation",
+     "selected": true
+    },
+    {
+     "title": "Bronx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bronx",
+     "selected": true
+    },
+    {
+     "title": "DJ Kool Herc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/DJ_Kool_Herc",
+     "selected": true
+    },
+    {
+     "title": "Afrika Bambaataa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Afrika_Bambaataa",
+     "selected": true
+    },
+    {
+     "title": "Grandmaster Flash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grandmaster_Flash",
+     "selected": true
+    },
+    {
+     "title": "The Sugarhill Gang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Sugarhill_Gang",
+     "selected": true
+    },
+    {
+     "title": "Run–DMC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Run%E2%80%93DMC",
+     "selected": true
+    },
+    {
+     "title": "Beastie Boys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beastie_Boys",
+     "selected": true
+    },
+    {
+     "title": "Def Jam Recordings",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Def_Jam_Recordings",
+     "selected": true
+    },
+    {
+     "title": "LL Cool J",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LL_Cool_J",
+     "selected": true
+    },
+    {
+     "title": "Public Enemy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Public_Enemy",
+     "selected": true
+    },
+    {
+     "title": "N.W.A",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N.W.A",
+     "selected": true
+    },
+    {
+     "title": "Gangsta rap",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gangsta_rap",
+     "selected": true
+    },
+    {
+     "title": "Tupac Shakur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tupac_Shakur",
+     "selected": true
+    },
+    {
+     "title": "The Notorious B.I.G.",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Notorious_B.I.G.",
+     "selected": true
+    },
+    {
+     "title": "Wu-Tang Clan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wu-Tang_Clan",
+     "selected": true
+    },
+    {
+     "title": "Nas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nas",
+     "selected": true
+    },
+    {
+     "title": "Jay-Z",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jay-Z",
+     "selected": true
+    },
+    {
+     "title": "Dr. Dre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr._Dre",
+     "selected": true
+    },
+    {
+     "title": "Snoop Dogg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Snoop_Dogg",
+     "selected": true
+    },
+    {
+     "title": "Eminem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eminem",
+     "selected": true
+    },
+    {
+     "title": "Kanye West",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kanye_West",
+     "selected": true
+    },
+    {
+     "title": "Lauryn Hill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lauryn_Hill",
+     "selected": true
+    },
+    {
+     "title": "Kendrick Lamar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kendrick_Lamar",
+     "selected": true
+    },
+    {
+     "title": "Trap (musique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trap_%28musique%29",
+     "selected": true
+    },
+    {
+     "title": "Rap français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rap_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "MC Solaar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MC_Solaar",
+     "selected": true
+    },
+    {
+     "title": "IAM",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/IAM",
+     "selected": true
+    },
+    {
+     "title": "Suprême NTM",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Supr%C3%AAme_NTM",
+     "selected": true
+    },
+    {
+     "title": "Assassin (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assassin_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Ministère A.M.E.R.",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minist%C3%A8re_A.M.E.R.",
+     "selected": true
+    },
+    {
+     "title": "Fonky Family",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fonky_Family",
+     "selected": true
+    },
+    {
+     "title": "Oxmo Puccino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oxmo_Puccino",
+     "selected": true
+    },
+    {
+     "title": "Booba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Booba",
+     "selected": true
+    },
+    {
+     "title": "Diam's",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diam%27s",
+     "selected": true
+    },
+    {
+     "title": "Kery James",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kery_James",
+     "selected": true
+    },
+    {
+     "title": "Orelsan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orelsan",
+     "selected": true
+    },
+    {
+     "title": "Nekfeu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nekfeu",
+     "selected": true
+    },
+    {
+     "title": "PNL (groupe)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/PNL_%28groupe%29",
+     "selected": true
+    },
+    {
+     "title": "Danse hip-hop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Danse_hip-hop",
+     "selected": true
+    },
+    {
+     "title": "Breakdance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Breakdance",
+     "selected": true
+    },
+    {
+     "title": "Popping",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Popping",
+     "selected": true
+    },
+    {
+     "title": "Locking",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Locking",
+     "selected": true
+    },
+    {
+     "title": "Krump",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krump",
+     "selected": true
+    },
+    {
+     "title": "Battle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Battle",
+     "selected": true
+    },
+    {
+     "title": "Graffiti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graffiti",
+     "selected": true
+    },
+    {
+     "title": "Art urbain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_urbain",
+     "selected": true
+    },
+    {
+     "title": "Jean-Michel Basquiat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Michel_Basquiat",
+     "selected": true
+    },
+    {
+     "title": "Wild Style",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wild_Style",
+     "selected": true
+    },
+    {
+     "title": "La Haine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Haine",
+     "selected": true
+    },
+    {
+     "title": "Streetwear",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Streetwear",
+     "selected": true
+    },
+    {
+     "title": "Sneakers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sneakers",
+     "selected": true
+    },
+    {
+     "title": "Slam (poésie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Slam_%28po%C3%A9sie%29",
+     "selected": true
+    },
+    {
+     "title": "Grand Corps Malade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Corps_Malade",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Une culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:culture hip-hop",
+      "fr:title:rap",
+      "fr:title:disc jockey",
+      "fr:title:maître de cérémonie",
+      "fr:title:scratch (musique)",
+      "fr:title:échantillon (musique)",
+      "fr:title:boîte à rythmes",
+      "fr:title:beatboxing",
+      "fr:title:rap freestyle",
+      "fr:title:universal zulu nation"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La naissance à New York",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bronx",
+      "fr:title:dj kool herc",
+      "fr:title:afrika bambaataa",
+      "fr:title:grandmaster flash",
+      "fr:title:the sugarhill gang",
+      "fr:title:run–dmc",
+      "fr:title:beastie boys",
+      "fr:title:def jam recordings",
+      "fr:title:ll cool j"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La scène américaine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:public enemy",
+      "fr:title:n.w.a",
+      "fr:title:gangsta rap",
+      "fr:title:tupac shakur",
+      "fr:title:the notorious b.i.g.",
+      "fr:title:wu-tang clan",
+      "fr:title:nas",
+      "fr:title:jay-z",
+      "fr:title:dr. dre",
+      "fr:title:snoop dogg",
+      "fr:title:eminem",
+      "fr:title:kanye west",
+      "fr:title:lauryn hill",
+      "fr:title:kendrick lamar",
+      "fr:title:trap (musique)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le rap en France",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rap français",
+      "fr:title:mc solaar",
+      "fr:title:iam",
+      "fr:title:suprême ntm",
+      "fr:title:assassin (groupe)",
+      "fr:title:ministère a.m.e.r.",
+      "fr:title:fonky family",
+      "fr:title:oxmo puccino",
+      "fr:title:booba",
+      "fr:title:diam's",
+      "fr:title:kery james",
+      "fr:title:orelsan",
+      "fr:title:nekfeu",
+      "fr:title:pnl (groupe)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La danse",
+     "level": 1,
+     "article_keys": [
+      "fr:title:danse hip-hop",
+      "fr:title:breakdance",
+      "fr:title:popping",
+      "fr:title:locking",
+      "fr:title:krump",
+      "fr:title:battle"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les arts de la rue et l'image",
+     "level": 1,
+     "article_keys": [
+      "fr:title:graffiti",
+      "fr:title:art urbain",
+      "fr:title:jean-michel basquiat",
+      "fr:title:wild style",
+      "fr:title:la haine",
+      "fr:title:streetwear",
+      "fr:title:sneakers",
+      "fr:title:slam (poésie)",
+      "fr:title:grand corps malade"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:culture hip-hop",
+    "fr:title:rap",
+    "fr:title:disc jockey",
+    "fr:title:maître de cérémonie",
+    "fr:title:scratch (musique)",
+    "fr:title:échantillon (musique)",
+    "fr:title:boîte à rythmes",
+    "fr:title:beatboxing",
+    "fr:title:rap freestyle",
+    "fr:title:universal zulu nation",
+    "fr:title:bronx",
+    "fr:title:dj kool herc",
+    "fr:title:afrika bambaataa",
+    "fr:title:grandmaster flash",
+    "fr:title:the sugarhill gang",
+    "fr:title:run–dmc",
+    "fr:title:beastie boys",
+    "fr:title:def jam recordings",
+    "fr:title:ll cool j",
+    "fr:title:public enemy",
+    "fr:title:n.w.a",
+    "fr:title:gangsta rap",
+    "fr:title:tupac shakur",
+    "fr:title:the notorious b.i.g.",
+    "fr:title:wu-tang clan",
+    "fr:title:nas",
+    "fr:title:jay-z",
+    "fr:title:dr. dre",
+    "fr:title:snoop dogg",
+    "fr:title:eminem",
+    "fr:title:kanye west",
+    "fr:title:lauryn hill",
+    "fr:title:kendrick lamar",
+    "fr:title:trap (musique)",
+    "fr:title:rap français",
+    "fr:title:mc solaar",
+    "fr:title:iam",
+    "fr:title:suprême ntm",
+    "fr:title:assassin (groupe)",
+    "fr:title:ministère a.m.e.r.",
+    "fr:title:fonky family",
+    "fr:title:oxmo puccino",
+    "fr:title:booba",
+    "fr:title:diam's",
+    "fr:title:kery james",
+    "fr:title:orelsan",
+    "fr:title:nekfeu",
+    "fr:title:pnl (groupe)",
+    "fr:title:danse hip-hop",
+    "fr:title:breakdance",
+    "fr:title:popping",
+    "fr:title:locking",
+    "fr:title:krump",
+    "fr:title:battle",
+    "fr:title:graffiti",
+    "fr:title:art urbain",
+    "fr:title:jean-michel basquiat",
+    "fr:title:wild style",
+    "fr:title:la haine",
+    "fr:title:streetwear",
+    "fr:title:sneakers",
+    "fr:title:slam (poésie)",
+    "fr:title:grand corps malade"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Graffiti_hip_hop.jpg",
+    "title": "Graffiti_hip_hop.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:B_Boy_doing_a_freeze.jpg",
+    "title": "B_Boy_doing_a_freeze.jpg"
+   }
+  }
+ ]
+}
