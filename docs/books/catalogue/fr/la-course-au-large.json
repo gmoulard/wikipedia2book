@@ -1,0 +1,553 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-course-au-large",
+   "name": "La course au large",
+   "book_title": "La course au large",
+   "book_subtitle": "Du Vendée Globe à la Route du Rhum",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Seuls ou en équipage, ils traversent les océans à la voile. Les grandes courses, leurs bateaux et les marins qui les ont rendues célèbres.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la course à la voile au grand large. Les articles ont été retenus pour faire comprendre les épreuves, les voiliers et les personnes qui les ont menés.\n\nLe premier chapitre pose la discipline, ses records et ses règles. Le deuxième réunit les grandes courses, en solitaire ou en équipage. Le troisième décrit les classes de bateaux et leurs techniques, des multicoques aux foils. Les deux derniers vont des pionniers du tour du monde aux skippers des dernières décennies.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page montre une arrivée de vainqueur du Vendée Globe, la dernière le ponton des bateaux à Port Olona. La conclusion est le poème « Brise marine » de Stéphane Mallarmé, pris sur Wikisource, qui dit l'appel du départ.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les palmarès évoluent à chaque édition. Les articles viennent de Wikipédia : leur qualité varie d'une page à l'autre et certains sont courts. Chaque page garde son texte, ses images et ses références, ce qui permet de vérifier une information ou de poursuivre la lecture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Brise marine — Stéphane Mallarmé\n\nLa chair est triste, hélas ! et j’ai lu tous les livres.\nFuir ! là-bas fuir ! Je sens que des oiseaux sont ivres\nD’être parmi l’écume inconnue et les cieux !\nRien, ni les vieux jardins reflétés par les yeux,\nNe retiendra ce cœur qui dans la mer se trempe,\nO nuits ! ni la clarté déserte de ma lampe\nSur le vide papier que la blancheur défend,\nEt ni la jeune femme allaitant son enfant.\nJe partirai ! Steamer balançant ta mâture,\nLève l’ancre pour une exotique nature !\nUn Ennui, désolé par les cruels espoirs,\nCroit encore à l’adieu suprême des mouchoirs !\nEt, peut-être, les mâts, invitant les orages,\nSont-ils ceux que le vent penche sur les naufrages\nPerdus, sans mâts, sans mâts, ni fertiles îlots…\nMais, ô mon cœur, entends le chant des matelots !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Parnasse_contemporain/1866/Brise_marine",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Course au large",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Course_au_large",
+     "selected": true
+    },
+    {
+     "title": "Nautisme (voile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nautisme_%28voile%29",
+     "selected": true
+    },
+    {
+     "title": "Nautisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nautisme",
+     "selected": true
+    },
+    {
+     "title": "Règles de course à la voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8gles_de_course_%C3%A0_la_voile",
+     "selected": true
+    },
+    {
+     "title": "Record du tour du monde à la voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Record_du_tour_du_monde_%C3%A0_la_voile",
+     "selected": true
+    },
+    {
+     "title": "Trophée Jules-Verne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troph%C3%A9e_Jules-Verne",
+     "selected": true
+    },
+    {
+     "title": "Routage météorologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Routage_m%C3%A9t%C3%A9orologique",
+     "selected": true
+    },
+    {
+     "title": "Fédération mondiale de voile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_mondiale_de_voile",
+     "selected": true
+    },
+    {
+     "title": "Vendée Globe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
+     "selected": true
+    },
+    {
+     "title": "Route du Rhum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_du_Rhum",
+     "selected": true
+    },
+    {
+     "title": "Transat Café L'Or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transat_Caf%C3%A9_L%27Or",
+     "selected": true
+    },
+    {
+     "title": "Solitaire du Figaro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solitaire_du_Figaro",
+     "selected": true
+    },
+    {
+     "title": "The Ocean Race",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Ocean_Race",
+     "selected": true
+    },
+    {
+     "title": "Transat anglaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transat_anglaise",
+     "selected": true
+    },
+    {
+     "title": "Transat 6.50",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transat_6.50",
+     "selected": true
+    },
+    {
+     "title": "Golden Globe Challenge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golden_Globe_Challenge",
+     "selected": true
+    },
+    {
+     "title": "Fastnet Race",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fastnet_Race",
+     "selected": true
+    },
+    {
+     "title": "Sydney-Hobart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sydney-Hobart",
+     "selected": true
+    },
+    {
+     "title": "Velux 5 Oceans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Velux_5_Oceans",
+     "selected": true
+    },
+    {
+     "title": "Coupe de l'America",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_de_l%27America",
+     "selected": true
+    },
+    {
+     "title": "60 pieds IMOCA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/60_pieds_IMOCA",
+     "selected": true
+    },
+    {
+     "title": "Multicoque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Multicoque",
+     "selected": true
+    },
+    {
+     "title": "Trimaran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trimaran",
+     "selected": true
+    },
+    {
+     "title": "Catamaran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catamaran",
+     "selected": true
+    },
+    {
+     "title": "Figaro Bénéteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figaro_B%C3%A9n%C3%A9teau",
+     "selected": true
+    },
+    {
+     "title": "Classe Mini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classe_Mini",
+     "selected": true
+    },
+    {
+     "title": "Class40",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Class40",
+     "selected": true
+    },
+    {
+     "title": "Classe Ultim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classe_Ultim",
+     "selected": true
+    },
+    {
+     "title": "Hydroptère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydropt%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Quille (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quille_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Ballast (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballast_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "Éric Tabarly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Tabarly",
+     "selected": true
+    },
+    {
+     "title": "Alain Colas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Colas",
+     "selected": true
+    },
+    {
+     "title": "Bernard Moitessier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bernard_Moitessier",
+     "selected": true
+    },
+    {
+     "title": "Robin Knox-Johnston",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robin_Knox-Johnston",
+     "selected": true
+    },
+    {
+     "title": "Francis Chichester",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Chichester",
+     "selected": true
+    },
+    {
+     "title": "Florence Arthaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Florence_Arthaud",
+     "selected": true
+    },
+    {
+     "title": "Philippe Poupon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Philippe_Poupon",
+     "selected": true
+    },
+    {
+     "title": "Titouan Lamazou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titouan_Lamazou",
+     "selected": true
+    },
+    {
+     "title": "Alain Gerbault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Gerbault",
+     "selected": true
+    },
+    {
+     "title": "Joshua Slocum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joshua_Slocum",
+     "selected": true
+    },
+    {
+     "title": "Michel Desjoyeaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Desjoyeaux",
+     "selected": true
+    },
+    {
+     "title": "François Gabart",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Gabart",
+     "selected": true
+    },
+    {
+     "title": "Armel Le Cléac'h",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armel_Le_Cl%C3%A9ac%27h",
+     "selected": true
+    },
+    {
+     "title": "Franck Cammas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franck_Cammas",
+     "selected": true
+    },
+    {
+     "title": "Thomas Coville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_Coville",
+     "selected": true
+    },
+    {
+     "title": "Francis Joyon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Joyon",
+     "selected": true
+    },
+    {
+     "title": "Ellen MacArthur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ellen_MacArthur",
+     "selected": true
+    },
+    {
+     "title": "Loïck Peyron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lo%C3%AFck_Peyron",
+     "selected": true
+    },
+    {
+     "title": "Jean Le Cam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Le_Cam",
+     "selected": true
+    },
+    {
+     "title": "Charlie Dalin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charlie_Dalin",
+     "selected": true
+    },
+    {
+     "title": "Clarisse Crémer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clarisse_Cr%C3%A9mer",
+     "selected": true
+    },
+    {
+     "title": "Yannick Bestaven",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yannick_Bestaven",
+     "selected": true
+    },
+    {
+     "title": "Isabelle Autissier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isabelle_Autissier",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La course au large",
+     "level": 1,
+     "article_keys": [
+      "fr:title:course au large",
+      "fr:title:nautisme (voile)",
+      "fr:title:nautisme",
+      "fr:title:règles de course à la voile",
+      "fr:title:record du tour du monde à la voile",
+      "fr:title:trophée jules-verne",
+      "fr:title:routage météorologique",
+      "fr:title:fédération mondiale de voile"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les grandes courses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vendée globe",
+      "fr:title:route du rhum",
+      "fr:title:transat café l'or",
+      "fr:title:solitaire du figaro",
+      "fr:title:the ocean race",
+      "fr:title:transat anglaise",
+      "fr:title:transat 6.50",
+      "fr:title:golden globe challenge",
+      "fr:title:fastnet race",
+      "fr:title:sydney-hobart",
+      "fr:title:velux 5 oceans",
+      "fr:title:coupe de l'america"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les bateaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:60 pieds imoca",
+      "fr:title:multicoque",
+      "fr:title:trimaran",
+      "fr:title:catamaran",
+      "fr:title:figaro bénéteau",
+      "fr:title:classe mini",
+      "fr:title:class40",
+      "fr:title:classe ultim",
+      "fr:title:hydroptère",
+      "fr:title:quille (bateau)",
+      "fr:title:ballast (marine)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les pionniers",
+     "level": 1,
+     "article_keys": [
+      "fr:title:éric tabarly",
+      "fr:title:alain colas",
+      "fr:title:bernard moitessier",
+      "fr:title:robin knox-johnston",
+      "fr:title:francis chichester",
+      "fr:title:florence arthaud",
+      "fr:title:philippe poupon",
+      "fr:title:titouan lamazou",
+      "fr:title:alain gerbault",
+      "fr:title:joshua slocum"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les skippers d'aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:michel desjoyeaux",
+      "fr:title:françois gabart",
+      "fr:title:armel le cléac'h",
+      "fr:title:franck cammas",
+      "fr:title:thomas coville",
+      "fr:title:francis joyon",
+      "fr:title:ellen macarthur",
+      "fr:title:loïck peyron",
+      "fr:title:jean le cam",
+      "fr:title:charlie dalin",
+      "fr:title:clarisse crémer",
+      "fr:title:yannick bestaven",
+      "fr:title:isabelle autissier"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:course au large",
+    "fr:title:nautisme (voile)",
+    "fr:title:nautisme",
+    "fr:title:règles de course à la voile",
+    "fr:title:record du tour du monde à la voile",
+    "fr:title:trophée jules-verne",
+    "fr:title:routage météorologique",
+    "fr:title:fédération mondiale de voile",
+    "fr:title:vendée globe",
+    "fr:title:route du rhum",
+    "fr:title:transat café l'or",
+    "fr:title:solitaire du figaro",
+    "fr:title:the ocean race",
+    "fr:title:transat anglaise",
+    "fr:title:transat 6.50",
+    "fr:title:golden globe challenge",
+    "fr:title:fastnet race",
+    "fr:title:sydney-hobart",
+    "fr:title:velux 5 oceans",
+    "fr:title:coupe de l'america",
+    "fr:title:60 pieds imoca",
+    "fr:title:multicoque",
+    "fr:title:trimaran",
+    "fr:title:catamaran",
+    "fr:title:figaro bénéteau",
+    "fr:title:classe mini",
+    "fr:title:class40",
+    "fr:title:classe ultim",
+    "fr:title:hydroptère",
+    "fr:title:quille (bateau)",
+    "fr:title:ballast (marine)",
+    "fr:title:éric tabarly",
+    "fr:title:alain colas",
+    "fr:title:bernard moitessier",
+    "fr:title:robin knox-johnston",
+    "fr:title:francis chichester",
+    "fr:title:florence arthaud",
+    "fr:title:philippe poupon",
+    "fr:title:titouan lamazou",
+    "fr:title:alain gerbault",
+    "fr:title:joshua slocum",
+    "fr:title:michel desjoyeaux",
+    "fr:title:françois gabart",
+    "fr:title:armel le cléac'h",
+    "fr:title:franck cammas",
+    "fr:title:thomas coville",
+    "fr:title:francis joyon",
+    "fr:title:ellen macarthur",
+    "fr:title:loïck peyron",
+    "fr:title:jean le cam",
+    "fr:title:charlie dalin",
+    "fr:title:clarisse crémer",
+    "fr:title:yannick bestaven",
+    "fr:title:isabelle autissier"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Arriv%C3%A9e_du_vainqueur_du_Vend%C3%A9e_Globe.jpg",
+    "title": "Arrivée_du_vainqueur_du_Vendée_Globe.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ponton_du_Vend%C3%A9e_Globe_%C3%A0_Port_Olona%2C_emplacement_des_IMOCA.jpg",
+    "title": "Ponton_du_Vendée_Globe_à_Port_Olona,_emplacement_des_IMOCA.jpg"
+   }
+  }
+ ]
+}

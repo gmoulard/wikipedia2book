@@ -1,0 +1,866 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-nouvelle-zelande",
+   "name": "La Nouvelle-Zélande",
+   "book_title": "La Nouvelle-Zélande",
+   "book_subtitle": "Aotearoa, entre volcans et océan",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Deux grandes îles aux antipodes. Volcans et fjords, Auckland et Wellington, les Maoris, le traité de Waitangi, le kiwi, le kakapo, le haka et le rugby.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la Nouvelle-Zélande : sa nature, son histoire et ses cultures. Les articles ont été retenus un par un autour de ce pays, sans collecte automatique de liens : chacun porte sur un lieu, un événement, une personne, une tradition māorie, un animal ou une plante de l'archipel.\n\nSix chapitres se suivent. Le premier parcourt les deux îles, leurs volcans, leurs glaciers et leurs fjords. Le deuxième visite les villes. Le troisième raconte l'histoire, des navigateurs polynésiens à nos jours. La culture māorie, la littérature, le cinéma et la musique forment le quatrième. La faune et la flore occupent le cinquième, la société et le sport le dernier.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le fjord de Milford Sound, et la dernière page l'Aoraki, ou mont Cook. La conclusion est le début du « Dernier des Maourys » de Leconte de Lisle, pris sur Wikisource, un poème du XIXe siècle qui reflète les idées de son temps.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La nature et la culture māorie y tiennent plus de place que l'économie et la politique.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Dernier des Maourys (extrait)\n\nC’était un soir du monde austral océanique.\nÉcarlate, à demi baigné des flots dormants,\nLe soleil flagellait de ses rayonnements\nLes longues houles d’or de la Mer Pacifique.\n\nLes lames, tour à tour, et près de s’assoupir,\nÀ travers le corail des récifs séculaires,\nS’en venaient, le marbrant de leurs écumes claires,\nS’éteindre sur le sable en un grave soupir.\n\nOr, ce soir-là, tandis que, rose sur les cimes,\nLa lumière laissait la nuit, par bonds croissants,\nEscalader les monts de versants en versants,\nSur le soc qui longeait la mer nous nous assîmes.\n\nLe ciel, dans le silence et dans la majesté,\nPlanait sur le désert de l’Océan paisible,\nEt déjà la lueur de la lune invisible\nTremblait à l’Orient vaguement argenté.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Derniers_Po%C3%A8mes_de_Leconte_de_Lisle/Derniers_Po%C3%A8mes/Le_Dernier_des_Maourys",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Géographie de la Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_la_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Île du Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_du_Nord",
+     "selected": true
+    },
+    {
+     "title": "Île du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Île Stewart (Nouvelle-Zélande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Stewart_%28Nouvelle-Z%C3%A9lande%29",
+     "selected": true
+    },
+    {
+     "title": "Îles Chatham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Chatham",
+     "selected": true
+    },
+    {
+     "title": "Détroit de Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Cook",
+     "selected": true
+    },
+    {
+     "title": "Aoraki/Mont Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aoraki/Mont_Cook",
+     "selected": true
+    },
+    {
+     "title": "Mont Ruapehu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Ruapehu",
+     "selected": true
+    },
+    {
+     "title": "Mont Tongariro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Tongariro",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Tongariro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Tongariro",
+     "selected": true
+    },
+    {
+     "title": "Taranaki Maunga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taranaki_Maunga",
+     "selected": true
+    },
+    {
+     "title": "Whakaari/White Island",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Whakaari/White_Island",
+     "selected": true
+    },
+    {
+     "title": "Lac Taupo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Taupo",
+     "selected": true
+    },
+    {
+     "title": "Rotorua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rotorua",
+     "selected": true
+    },
+    {
+     "title": "Waikato (fleuve)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waikato_%28fleuve%29",
+     "selected": true
+    },
+    {
+     "title": "Glacier Franz Josef/Kā Roimata o Hine Hukatere",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glacier_Franz_Josef/K%C4%81_Roimata_o_Hine_Hukatere",
+     "selected": true
+    },
+    {
+     "title": "Glacier Fox/Te Moeka o Tuawe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glacier_Fox/Te_Moeka_o_Tuawe",
+     "selected": true
+    },
+    {
+     "title": "Fiordland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fiordland",
+     "selected": true
+    },
+    {
+     "title": "Milford Sound",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milford_Sound",
+     "selected": true
+    },
+    {
+     "title": "Lac Wakatipu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Wakatipu",
+     "selected": true
+    },
+    {
+     "title": "Parc national Abel Tasman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_Abel_Tasman",
+     "selected": true
+    },
+    {
+     "title": "Ceinture de feu du Pacifique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ceinture_de_feu_du_Pacifique",
+     "selected": true
+    },
+    {
+     "title": "Auckland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auckland",
+     "selected": true
+    },
+    {
+     "title": "Wellington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wellington",
+     "selected": true
+    },
+    {
+     "title": "Christchurch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christchurch",
+     "selected": true
+    },
+    {
+     "title": "Hamilton (Nouvelle-Zélande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamilton_%28Nouvelle-Z%C3%A9lande%29",
+     "selected": true
+    },
+    {
+     "title": "Tauranga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tauranga",
+     "selected": true
+    },
+    {
+     "title": "Dunedin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dunedin",
+     "selected": true
+    },
+    {
+     "title": "Nelson (Nouvelle-Zélande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nelson_%28Nouvelle-Z%C3%A9lande%29",
+     "selected": true
+    },
+    {
+     "title": "Queenstown",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queenstown",
+     "selected": true
+    },
+    {
+     "title": "Invercargill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Invercargill",
+     "selected": true
+    },
+    {
+     "title": "Sky Tower",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sky_Tower",
+     "selected": true
+    },
+    {
+     "title": "Séisme de 2011 en Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2011_en_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Polynésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyn%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Maoris (Nouvelle-Zélande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maoris_%28Nouvelle-Z%C3%A9lande%29",
+     "selected": true
+    },
+    {
+     "title": "Abel Tasman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abel_Tasman",
+     "selected": true
+    },
+    {
+     "title": "James Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Cook",
+     "selected": true
+    },
+    {
+     "title": "Traité de Waitangi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Waitangi",
+     "selected": true
+    },
+    {
+     "title": "Guerres de Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_de_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Kate Sheppard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kate_Sheppard",
+     "selected": true
+    },
+    {
+     "title": "Droit de vote des femmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_de_vote_des_femmes",
+     "selected": true
+    },
+    {
+     "title": "Corps d'armée australien et néo-zélandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corps_d%27arm%C3%A9e_australien_et_n%C3%A9o-z%C3%A9landais",
+     "selected": true
+    },
+    {
+     "title": "Edmund Hillary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmund_Hillary",
+     "selected": true
+    },
+    {
+     "title": "Affaire du Rainbow Warrior",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Affaire_du_Rainbow_Warrior",
+     "selected": true
+    },
+    {
+     "title": "Jacinda Ardern",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacinda_Ardern",
+     "selected": true
+    },
+    {
+     "title": "Attentats de Christchurch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attentats_de_Christchurch",
+     "selected": true
+    },
+    {
+     "title": "Maori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maori",
+     "selected": true
+    },
+    {
+     "title": "Marae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marae",
+     "selected": true
+    },
+    {
+     "title": "Haka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haka",
+     "selected": true
+    },
+    {
+     "title": "Hongi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hongi",
+     "selected": true
+    },
+    {
+     "title": "Tā moko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C4%81_moko",
+     "selected": true
+    },
+    {
+     "title": "Waka (Nouvelle-Zélande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Waka_%28Nouvelle-Z%C3%A9lande%29",
+     "selected": true
+    },
+    {
+     "title": "Hei-tiki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hei-tiki",
+     "selected": true
+    },
+    {
+     "title": "Katherine Mansfield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katherine_Mansfield",
+     "selected": true
+    },
+    {
+     "title": "Janet Frame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Janet_Frame",
+     "selected": true
+    },
+    {
+     "title": "Keri Hulme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Keri_Hulme",
+     "selected": true
+    },
+    {
+     "title": "Eleanor Catton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eleanor_Catton",
+     "selected": true
+    },
+    {
+     "title": "Jane Campion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jane_Campion",
+     "selected": true
+    },
+    {
+     "title": "Peter Jackson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Le Seigneur des anneaux (série de films)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux_%28s%C3%A9rie_de_films%29",
+     "selected": true
+    },
+    {
+     "title": "Kiri Te Kanawa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiri_Te_Kanawa",
+     "selected": true
+    },
+    {
+     "title": "Lorde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lorde",
+     "selected": true
+    },
+    {
+     "title": "Apterygiformes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apterygiformes",
+     "selected": true
+    },
+    {
+     "title": "Strigops kakapo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strigops_kakapo",
+     "selected": true
+    },
+    {
+     "title": "Nestor kéa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nestor_k%C3%A9a",
+     "selected": true
+    },
+    {
+     "title": "Méliphage tui",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9liphage_tui",
+     "selected": true
+    },
+    {
+     "title": "Takahé du Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Takah%C3%A9_du_Sud",
+     "selected": true
+    },
+    {
+     "title": "Aigle géant de Haast",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aigle_g%C3%A9ant_de_Haast",
+     "selected": true
+    },
+    {
+     "title": "Sphenodon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphenodon",
+     "selected": true
+    },
+    {
+     "title": "Weta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Weta",
+     "selected": true
+    },
+    {
+     "title": "Agathis australis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agathis_australis",
+     "selected": true
+    },
+    {
+     "title": "Cyathea dealbata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyathea_dealbata",
+     "selected": true
+    },
+    {
+     "title": "Albatros royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albatros_royal",
+     "selected": true
+    },
+    {
+     "title": "Manchot antipode",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manchot_antipode",
+     "selected": true
+    },
+    {
+     "title": "Dauphin d'Hector",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dauphin_d%27Hector",
+     "selected": true
+    },
+    {
+     "title": "Zealandia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zealandia",
+     "selected": true
+    },
+    {
+     "title": "Politique en Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_en_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Parlement de Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parlement_de_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Économie de la Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Kiwi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kiwi",
+     "selected": true
+    },
+    {
+     "title": "Mouton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton",
+     "selected": true
+    },
+    {
+     "title": "Équipe de Nouvelle-Zélande de rugby à XV",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Nouvelle-Z%C3%A9lande_de_rugby_%C3%A0_XV",
+     "selected": true
+    },
+    {
+     "title": "Coupe de l'America",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_de_l%27America",
+     "selected": true
+    },
+    {
+     "title": "Saut à l'élastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saut_%C3%A0_l%27%C3%A9lastique",
+     "selected": true
+    },
+    {
+     "title": "Drapeau de la Nouvelle-Zélande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_de_la_Nouvelle-Z%C3%A9lande",
+     "selected": true
+    },
+    {
+     "title": "Dollar néo-zélandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dollar_n%C3%A9o-z%C3%A9landais",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Deux îles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nouvelle-zélande",
+      "fr:title:géographie de la nouvelle-zélande",
+      "fr:title:île du nord",
+      "fr:title:île du sud",
+      "fr:title:île stewart (nouvelle-zélande)",
+      "fr:title:îles chatham",
+      "fr:title:détroit de cook",
+      "fr:title:aoraki/mont cook",
+      "fr:title:mont ruapehu",
+      "fr:title:mont tongariro",
+      "fr:title:parc national de tongariro",
+      "fr:title:taranaki maunga",
+      "fr:title:whakaari/white island",
+      "fr:title:lac taupo",
+      "fr:title:rotorua",
+      "fr:title:waikato (fleuve)",
+      "fr:title:glacier franz josef/kā roimata o hine hukatere",
+      "fr:title:glacier fox/te moeka o tuawe",
+      "fr:title:fiordland",
+      "fr:title:milford sound",
+      "fr:title:lac wakatipu",
+      "fr:title:parc national abel tasman",
+      "fr:title:ceinture de feu du pacifique"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:auckland",
+      "fr:title:wellington",
+      "fr:title:christchurch",
+      "fr:title:hamilton (nouvelle-zélande)",
+      "fr:title:tauranga",
+      "fr:title:dunedin",
+      "fr:title:nelson (nouvelle-zélande)",
+      "fr:title:queenstown",
+      "fr:title:invercargill",
+      "fr:title:sky tower",
+      "fr:title:séisme de 2011 en nouvelle-zélande"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Des premiers Polynésiens au dominion",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la nouvelle-zélande",
+      "fr:title:polynésie",
+      "fr:title:maoris (nouvelle-zélande)",
+      "fr:title:abel tasman",
+      "fr:title:james cook",
+      "fr:title:traité de waitangi",
+      "fr:title:guerres de nouvelle-zélande",
+      "fr:title:kate sheppard",
+      "fr:title:droit de vote des femmes",
+      "fr:title:corps d'armée australien et néo-zélandais",
+      "fr:title:edmund hillary",
+      "fr:title:affaire du rainbow warrior",
+      "fr:title:jacinda ardern",
+      "fr:title:attentats de christchurch"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Culture māorie et arts",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maori",
+      "fr:title:marae",
+      "fr:title:haka",
+      "fr:title:hongi",
+      "fr:title:tā moko",
+      "fr:title:waka (nouvelle-zélande)",
+      "fr:title:hei-tiki",
+      "fr:title:katherine mansfield",
+      "fr:title:janet frame",
+      "fr:title:keri hulme",
+      "fr:title:eleanor catton",
+      "fr:title:jane campion",
+      "fr:title:peter jackson",
+      "fr:title:le seigneur des anneaux (série de films)",
+      "fr:title:kiri te kanawa",
+      "fr:title:lorde"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Une nature à part",
+     "level": 1,
+     "article_keys": [
+      "fr:title:apterygiformes",
+      "fr:title:strigops kakapo",
+      "fr:title:nestor kéa",
+      "fr:title:méliphage tui",
+      "fr:title:takahé du sud",
+      "fr:title:aigle géant de haast",
+      "fr:title:sphenodon",
+      "fr:title:weta",
+      "fr:title:agathis australis",
+      "fr:title:cyathea dealbata",
+      "fr:title:albatros royal",
+      "fr:title:manchot antipode",
+      "fr:title:dauphin d'hector",
+      "fr:title:zealandia"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Société et sport",
+     "level": 1,
+     "article_keys": [
+      "fr:title:politique en nouvelle-zélande",
+      "fr:title:parlement de nouvelle-zélande",
+      "fr:title:économie de la nouvelle-zélande",
+      "fr:title:kiwi",
+      "fr:title:mouton",
+      "fr:title:équipe de nouvelle-zélande de rugby à xv",
+      "fr:title:coupe de l'america",
+      "fr:title:saut à l'élastique",
+      "fr:title:drapeau de la nouvelle-zélande",
+      "fr:title:dollar néo-zélandais"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:nouvelle-zélande",
+    "fr:title:géographie de la nouvelle-zélande",
+    "fr:title:île du nord",
+    "fr:title:île du sud",
+    "fr:title:île stewart (nouvelle-zélande)",
+    "fr:title:îles chatham",
+    "fr:title:détroit de cook",
+    "fr:title:aoraki/mont cook",
+    "fr:title:mont ruapehu",
+    "fr:title:mont tongariro",
+    "fr:title:parc national de tongariro",
+    "fr:title:taranaki maunga",
+    "fr:title:whakaari/white island",
+    "fr:title:lac taupo",
+    "fr:title:rotorua",
+    "fr:title:waikato (fleuve)",
+    "fr:title:glacier franz josef/kā roimata o hine hukatere",
+    "fr:title:glacier fox/te moeka o tuawe",
+    "fr:title:fiordland",
+    "fr:title:milford sound",
+    "fr:title:lac wakatipu",
+    "fr:title:parc national abel tasman",
+    "fr:title:ceinture de feu du pacifique",
+    "fr:title:auckland",
+    "fr:title:wellington",
+    "fr:title:christchurch",
+    "fr:title:hamilton (nouvelle-zélande)",
+    "fr:title:tauranga",
+    "fr:title:dunedin",
+    "fr:title:nelson (nouvelle-zélande)",
+    "fr:title:queenstown",
+    "fr:title:invercargill",
+    "fr:title:sky tower",
+    "fr:title:séisme de 2011 en nouvelle-zélande",
+    "fr:title:histoire de la nouvelle-zélande",
+    "fr:title:polynésie",
+    "fr:title:maoris (nouvelle-zélande)",
+    "fr:title:abel tasman",
+    "fr:title:james cook",
+    "fr:title:traité de waitangi",
+    "fr:title:guerres de nouvelle-zélande",
+    "fr:title:kate sheppard",
+    "fr:title:droit de vote des femmes",
+    "fr:title:corps d'armée australien et néo-zélandais",
+    "fr:title:edmund hillary",
+    "fr:title:affaire du rainbow warrior",
+    "fr:title:jacinda ardern",
+    "fr:title:attentats de christchurch",
+    "fr:title:maori",
+    "fr:title:marae",
+    "fr:title:haka",
+    "fr:title:hongi",
+    "fr:title:tā moko",
+    "fr:title:waka (nouvelle-zélande)",
+    "fr:title:hei-tiki",
+    "fr:title:katherine mansfield",
+    "fr:title:janet frame",
+    "fr:title:keri hulme",
+    "fr:title:eleanor catton",
+    "fr:title:jane campion",
+    "fr:title:peter jackson",
+    "fr:title:le seigneur des anneaux (série de films)",
+    "fr:title:kiri te kanawa",
+    "fr:title:lorde",
+    "fr:title:apterygiformes",
+    "fr:title:strigops kakapo",
+    "fr:title:nestor kéa",
+    "fr:title:méliphage tui",
+    "fr:title:takahé du sud",
+    "fr:title:aigle géant de haast",
+    "fr:title:sphenodon",
+    "fr:title:weta",
+    "fr:title:agathis australis",
+    "fr:title:cyathea dealbata",
+    "fr:title:albatros royal",
+    "fr:title:manchot antipode",
+    "fr:title:dauphin d'hector",
+    "fr:title:zealandia",
+    "fr:title:politique en nouvelle-zélande",
+    "fr:title:parlement de nouvelle-zélande",
+    "fr:title:économie de la nouvelle-zélande",
+    "fr:title:kiwi",
+    "fr:title:mouton",
+    "fr:title:équipe de nouvelle-zélande de rugby à xv",
+    "fr:title:coupe de l'america",
+    "fr:title:saut à l'élastique",
+    "fr:title:drapeau de la nouvelle-zélande",
+    "fr:title:dollar néo-zélandais"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Milford_Sound_New_Zealand_2016.jpg",
+    "title": "Milford_Sound_New_Zealand_2016.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Aoraki-Mount_Cook_from_Hooker_Valley.jpg",
+    "title": "Aoraki-Mount_Cook_from_Hooker_Valley.jpg"
+   }
+  }
+ ]
+}
