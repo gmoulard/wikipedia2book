@@ -1,0 +1,1132 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ru-mosty",
+   "name": "Мосты",
+   "book_title": "Мосты",
+   "book_subtitle": "Арки, тросы и великие переправы",
+   "book_author": "Создано с помощью Wikipedia2Book - MCP",
+   "description": "Как строят мост, кто их придумывал и какие из них самые знаменитые: от римского акведука до вантовых рекордов, с главой о мостах России.",
+   "introduction": "Как отобраны статьи этой книги\nКнига рассказывает о мостах. За основу взята французская книга той же библиотеки, составленная автоматически; здесь статьи отобраны заново: убраны те, что касались темы лишь издали, и добавлены мосты России, а также инженеры Кулибин, Белелюбский, Шухов и Патон.\n\nВ книге восемь глав. Первая различает виды мостов: арочные, висячие, вантовые, разводные, понтонные. Вторая описывает материалы, части моста и действующие на него силы, от балки до резонанса. Третья представляет инженеров и архитекторов. Четвёртая ведёт по старинным мостам Европы, пятая — по мостам Москвы, Петербурга и Владивостока. Три последние собирают большие переправы Европы, Северной Америки и Азии.\n\nЧто содержит каждая статья\nКаждая статья — это официальный PDF Википедии без изменений, в том виде, какой она имеет в день создания книги, поэтому два экземпляра с разными датами могут различаться. Оглавление ведёт на первую страницу каждой статьи, страницы пронумерованы.\n\nФотографии и стихотворение\nНа обложке — эстакада метро в Нидерландах, на последней странице — Пон-дю-Гар во Франции. Книгу завершает отрывок из стихотворения Владимира Маяковского «Бруклинский мост», взятого из Викитеки; самому мосту посвящена отдельная статья.\n\nЧто следует учитывать\nПодборка неполна, и статьи не были прочитаны от начала до конца. Википедию пишут добровольцы: проверяйте важные для вас сведения по указанным источникам. Рекорды длины и высоты быстро устаревают.\n\nКак изменить эту книгу\nОткройте её в Wikipedia2Book, чтобы удалить, добавить или переместить статьи, затем создайте PDF и экспортируйте файл JSON, чтобы её сохранить. Тексты статей распространяются по лицензии CC BY-SA 4.0; у каждой фотографии своя лицензия, указанная на странице файла.",
+   "conclusion": "Бруклинский мост (отрывок) — Владимир Маяковский\n\nКак глупый художник\nв мадонну музея\n\nвонзает глаз свой,\nвлюблён и остр,\n\nтак я,\nс поднебесья,\nв звёзды усеян,\n\nсмотрю\nна Нью-Йорк\nсквозь Бруклинский мост.\n\nНью-Йорк\nдо вечера тяжек\nи душен,\n\nзабыл,\nчто тяжко ему\nи высо́ко,\n\nи только одни\nдомовьи души\n\nвстают\nв прозрачном свечении о́кон.\n\nЗдесь\nеле зудит\nэлевейтеров зуд.\n\nИ только\nпо этому\nтихому зуду\n\nпоймёшь —\nпоезда́\nс дребезжаньем ползут,\n\nкак будто\nв буфет убирают посуду.\n\nКогда ж,\nказалось, с-под речки на́чатой\n\nразвозит\nс фабрики\nсахар лавочник, —\n\nто\nпод мостом проходящие мачты\n\nразмером\nне больше размеров булавочных.\n\nЯ горд\nвот этой\nстальною милей,\n\nживьём в ней\nмои видения встали —\n\nборьба\nза конструкции\nвместо стилей,\n\nрасчёт суровый\nгаек\nи стали.\n\nИсточник: Wikisource, https://ru.wikisource.org/wiki/%D0%91%D1%80%D1%83%D0%BA%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_(%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Виадук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Пешеходный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%88%D0%B5%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Арочный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Висячий мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D1%8F%D1%87%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Вантовый мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BD%D1%82%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Разводной мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B7%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Железнодорожный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Автодорожный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Крытый мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D1%82%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Раскрывающийся мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%D1%81%D1%8F_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Поворотный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Понтонный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D1%82%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Летающий паром",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Механизированный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Водный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Акведук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B2%D0%B5%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Мосты инков",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82%D1%8B_%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Бетон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%82%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Цемент",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BC%D0%B5%D0%BD%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Железобетон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE%D0%B1%D0%B5%D1%82%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Коррозия",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D1%80%D0%BE%D0%B7%D0%B8%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Балка (техника)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%28%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Балка Виренделя",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D0%BA%D0%B0_%D0%92%D0%B8%D1%80%D0%B5%D0%BD%D0%B4%D0%B5%D0%BB%D1%8F",
+     "selected": true
+    },
+    {
+     "title": "Ферма (конструкция)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%BC%D0%B0_%28%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F%29",
+     "selected": true
+    },
+    {
+     "title": "Вуссуар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%83%D1%81%D1%81%D1%83%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Ортотропная плита",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D1%82%D0%BE%D1%82%D1%80%D0%BE%D0%BF%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%B8%D1%82%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Пролётное строение",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BB%D1%91%D1%82%D0%BD%D0%BE%D0%B5_%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Оттяжка (строительство)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D1%82%D1%8F%D0%B6%D0%BA%D0%B0_%28%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%29",
+     "selected": true
+    },
+    {
+     "title": "Строительные леса",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%BB%D0%B5%D1%81%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Резонанс",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B7%D0%BE%D0%BD%D0%B0%D0%BD%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Аэродинамическая труба",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%82%D1%80%D1%83%D0%B1%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Такомский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Вранчич, Фауст",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%87%2C_%D0%A4%D0%B0%D1%83%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Кулибин, Иван Петрович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B8%D0%B1%D0%B8%D0%BD%2C_%D0%98%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Телфорд, Томас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D1%84%D0%BE%D1%80%D0%B4%2C_%D0%A2%D0%BE%D0%BC%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Навье, Анри",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B2%D1%8C%D0%B5%2C_%D0%90%D0%BD%D1%80%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Вика, Луи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B0%2C_%D0%9B%D1%83%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Рёблинг, Джон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%91%D0%B1%D0%BB%D0%B8%D0%BD%D0%B3%2C_%D0%94%D0%B6%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Эйфель, Гюстав",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B9%D1%84%D0%B5%D0%BB%D1%8C%2C_%D0%93%D1%8E%D1%81%D1%82%D0%B0%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Белелюбский, Николай Аполлонович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%B5%D0%BB%D1%8E%D0%B1%D1%81%D0%BA%D0%B8%D0%B9%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BF%D0%BE%D0%BB%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Шухов, Владимир Григорьевич",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D1%85%D0%BE%D0%B2%2C_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Патон, Евгений Оскарович",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D0%BE%D0%BD%2C_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9E%D1%81%D0%BA%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87",
+     "selected": true
+    },
+    {
+     "title": "Калатрава, Сантьяго",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B0%D1%82%D1%80%D0%B0%D0%B2%D0%B0%2C_%D0%A1%D0%B0%D0%BD%D1%82%D1%8C%D1%8F%D0%B3%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Пон-дю-Гар",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD-%D0%B4%D1%8E-%D0%93%D0%B0%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Мост Валантре",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%92%D0%B0%D0%BB%D0%B0%D0%BD%D1%82%D1%80%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Карлов мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D0%B2_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Понте-Веккьо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD%D1%82%D0%B5-%D0%92%D0%B5%D0%BA%D0%BA%D1%8C%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Старый мост (Мостар)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%28%D0%9C%D0%BE%D1%81%D1%82%D0%B0%D1%80%29",
+     "selected": true
+    },
+    {
+     "title": "Пон-Нёф",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BD-%D0%9D%D1%91%D1%84",
+     "selected": true
+    },
+    {
+     "title": "Мост Риальто",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A0%D0%B8%D0%B0%D0%BB%D1%8C%D1%82%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мост Вздохов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%92%D0%B7%D0%B4%D0%BE%D1%85%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Большеохтинский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%D0%BE%D1%85%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Троицкий мост (Санкт-Петербург)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%29",
+     "selected": true
+    },
+    {
+     "title": "Дворцовый мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D1%86%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Бородинский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Крымский мост (Москва)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+     "selected": true
+    },
+    {
+     "title": "Живописный мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Русский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Аустерлицкий виадук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%83%D1%81%D1%82%D0%B5%D1%80%D0%BB%D0%B8%D1%86%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Шомонский виадук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BC%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Виадук Сиз-Болозон",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B0%D0%B4%D1%83%D0%BA_%D0%A1%D0%B8%D0%B7-%D0%91%D0%BE%D0%BB%D0%BE%D0%B7%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Виадук Гараби",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B0%D0%B4%D1%83%D0%BA_%D0%93%D0%B0%D1%80%D0%B0%D0%B1%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Виадук Вьор",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B0%D0%B4%D1%83%D0%BA_%D0%92%D1%8C%D0%BE%D1%80",
+     "selected": true
+    },
+    {
+     "title": "Виадук Фад",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B0%D0%B4%D1%83%D0%BA_%D0%A4%D0%B0%D0%B4",
+     "selected": true
+    },
+    {
+     "title": "Виадук Мийо",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%B0%D0%B4%D1%83%D0%BA_%D0%9C%D0%B8%D0%B9%D0%BE",
+     "selected": true
+    },
+    {
+     "title": "Мост Дебийи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%94%D0%B5%D0%B1%D0%B8%D0%B9%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Мост Леопольда Седара Сенгора",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%9B%D0%B5%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D0%B4%D0%B0_%D0%A1%D0%B5%D0%B4%D0%B0%D1%80%D0%B0_%D0%A1%D0%B5%D0%BD%D0%B3%D0%BE%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мост Трёх Стран",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A2%D1%80%D1%91%D1%85_%D0%A1%D1%82%D1%80%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Бротоннский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D1%82%D0%BE%D0%BD%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Олеронский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B5%D1%80%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мост Иль-де-Ре",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%98%D0%BB%D1%8C-%D0%B4%D0%B5-%D0%A0%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Мост Нормандии",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%9D%D0%BE%D1%80%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Висячий мост через Менай",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D1%8F%D1%87%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%9C%D0%B5%D0%BD%D0%B0%D0%B9",
+     "selected": true
+    },
+    {
+     "title": "Висячий мост Конуи",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D1%8F%D1%87%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_%D0%9A%D0%BE%D0%BD%D1%83%D0%B8",
+     "selected": true
+    },
+    {
+     "title": "Форт-Бридж",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D1%82-%D0%91%D1%80%D0%B8%D0%B4%D0%B6",
+     "selected": true
+    },
+    {
+     "title": "Тауэрский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83%D1%8D%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мост Пегас",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%9F%D0%B5%D0%B3%D0%B0%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Хамбер (мост)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BC%D0%B1%D0%B5%D1%80_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Мост Большой Бельт",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%91%D0%B5%D0%BB%D1%8C%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Эресуннский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%80%D0%B5%D1%81%D1%83%D0%BD%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Рион — Андирион",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%BE%D0%BD_%E2%80%94_%D0%90%D0%BD%D0%B4%D0%B8%D1%80%D0%B8%D0%BE%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Бруклинский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D1%83%D0%BA%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Квебекский мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B2%D0%B5%D0%B1%D0%B5%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мост между Сан-Франциско и Оклендом",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83_%D0%A1%D0%B0%D0%BD-%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%81%D0%BA%D0%BE_%D0%B8_%D0%9E%D0%BA%D0%BB%D0%B5%D0%BD%D0%B4%D0%BE%D0%BC",
+     "selected": true
+    },
+    {
+     "title": "Нью-Ривер-Гордж (мост)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9D%D1%8C%D1%8E-%D0%A0%D0%B8%D0%B2%D0%B5%D1%80-%D0%93%D0%BE%D1%80%D0%B4%D0%B6_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Мост Джорджа Вашингтона",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%94%D0%B6%D0%BE%D1%80%D0%B4%D0%B6%D0%B0_%D0%92%D0%B0%D1%88%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Веррацано-Нарроус",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%80%D1%80%D0%B0%D1%86%D0%B0%D0%BD%D0%BE-%D0%9D%D0%B0%D1%80%D1%80%D0%BE%D1%83%D1%81",
+     "selected": true
+    },
+    {
+     "title": "Мост Балуарте",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%91%D0%B0%D0%BB%D1%83%D0%B0%D1%80%D1%82%D0%B5",
+     "selected": true
+    },
+    {
+     "title": "Золотые Ворота (мост)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D1%8B%D0%B5_%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Золотые Ворота (пролив)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D1%8B%D0%B5_%D0%92%D0%BE%D1%80%D0%BE%D1%82%D0%B0_%28%D0%BF%D1%80%D0%BE%D0%BB%D0%B8%D0%B2%29",
+     "selected": true
+    },
+    {
+     "title": "Акаси-Кайкё",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D1%81%D0%B8-%D0%9A%D0%B0%D0%B9%D0%BA%D1%91",
+     "selected": true
+    },
+    {
+     "title": "Мост Татара",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мост Ли Сунсин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%9B%D0%B8_%D0%A1%D1%83%D0%BD%D1%81%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Инчхон (мост)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%87%D1%85%D0%BE%D0%BD_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Мост Султана Селима Явуза",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A1%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D0%B0_%D0%A1%D0%B5%D0%BB%D0%B8%D0%BC%D0%B0_%D0%AF%D0%B2%D1%83%D0%B7%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Мост Чанаккале 1915 года",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A7%D0%B0%D0%BD%D0%B0%D0%BA%D0%BA%D0%B0%D0%BB%D0%B5_1915_%D0%B3%D0%BE%D0%B4%D0%B0",
+     "selected": true
+    },
+    {
+     "title": "Цинма (мост)",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BD%D0%BC%D0%B0_%28%D0%BC%D0%BE%D1%81%D1%82%29",
+     "selected": true
+    },
+    {
+     "title": "Мост Каменотёсов",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D1%82%D1%91%D1%81%D0%BE%D0%B2",
+     "selected": true
+    },
+    {
+     "title": "Мост Цзянъинь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A6%D0%B7%D1%8F%D0%BD%D1%8A%D0%B8%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Жуньянский висячий мост",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%96%D1%83%D0%BD%D1%8C%D1%8F%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D1%81%D1%8F%D1%87%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82",
+     "selected": true
+    },
+    {
+     "title": "Мост Лупу",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%9B%D1%83%D0%BF%D1%83",
+     "selected": true
+    },
+    {
+     "title": "Сутун",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%82%D1%83%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Мост Сихоумэнь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A1%D0%B8%D1%85%D0%BE%D1%83%D0%BC%D1%8D%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Мост через Сыдухэ",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%A1%D1%8B%D0%B4%D1%83%D1%85%D1%8D",
+     "selected": true
+    },
+    {
+     "title": "Мост Ваньсянь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%92%D0%B0%D0%BD%D1%8C%D1%81%D1%8F%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Мост через Чжицзинхэ",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%A7%D0%B6%D0%B8%D1%86%D0%B7%D0%B8%D0%BD%D1%85%D1%8D",
+     "selected": true
+    },
+    {
+     "title": "Чаотяньмэнь",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D0%BE%D1%82%D1%8F%D0%BD%D1%8C%D0%BC%D1%8D%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Мост Синуан",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A1%D0%B8%D0%BD%D1%83%D0%B0%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Мост Ушань",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A3%D1%88%D0%B0%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Шанхайские мост и тоннель через Янцзы",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%BD%D1%85%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%BC%D0%BE%D1%81%D1%82_%D0%B8_%D1%82%D0%BE%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%AF%D0%BD%D1%86%D0%B7%D1%8B",
+     "selected": true
+    },
+    {
+     "title": "Мост через залив Ханчжоувань",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2_%D0%A5%D0%B0%D0%BD%D1%87%D0%B6%D0%BE%D1%83%D0%B2%D0%B0%D0%BD%D1%8C",
+     "selected": true
+    },
+    {
+     "title": "Мост Цзясин — Шаосин",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D0%A6%D0%B7%D1%8F%D1%81%D0%B8%D0%BD_%E2%80%94_%D0%A8%D0%B0%D0%BE%D1%81%D0%B8%D0%BD",
+     "selected": true
+    },
+    {
+     "title": "Даньян-Куньшаньский виадук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%D1%8C%D1%8F%D0%BD-%D0%9A%D1%83%D0%BD%D1%8C%D1%88%D0%B0%D0%BD%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Тяньцзиньский виадук",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A2%D1%8F%D0%BD%D1%8C%D1%86%D0%B7%D0%B8%D0%BD%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B0%D0%B4%D1%83%D0%BA",
+     "selected": true
+    },
+    {
+     "title": "Мост через Вэй",
+     "language": "ru",
+     "site": "wikipedia",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D1%82_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%92%D1%8D%D0%B9",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Виды мостов",
+     "level": 1,
+     "article_keys": [
+      "ru:title:мост",
+      "ru:title:виадук",
+      "ru:title:пешеходный мост",
+      "ru:title:арочный мост",
+      "ru:title:висячий мост",
+      "ru:title:вантовый мост",
+      "ru:title:разводной мост",
+      "ru:title:железнодорожный мост",
+      "ru:title:автодорожный мост",
+      "ru:title:крытый мост",
+      "ru:title:раскрывающийся мост",
+      "ru:title:поворотный мост",
+      "ru:title:понтонный мост",
+      "ru:title:летающий паром",
+      "ru:title:механизированный мост",
+      "ru:title:водный мост",
+      "ru:title:акведук",
+      "ru:title:мосты инков"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Материалы, элементы и силы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:бетон",
+      "ru:title:цемент",
+      "ru:title:железобетон",
+      "ru:title:коррозия",
+      "ru:title:балка (техника)",
+      "ru:title:балка виренделя",
+      "ru:title:ферма (конструкция)",
+      "ru:title:вуссуар",
+      "ru:title:ортотропная плита",
+      "ru:title:пролётное строение",
+      "ru:title:оттяжка (строительство)",
+      "ru:title:строительные леса",
+      "ru:title:резонанс",
+      "ru:title:аэродинамическая труба",
+      "ru:title:такомский мост"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Инженеры и архитекторы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:вранчич, фауст",
+      "ru:title:кулибин, иван петрович",
+      "ru:title:телфорд, томас",
+      "ru:title:навье, анри",
+      "ru:title:вика, луи",
+      "ru:title:рёблинг, джон",
+      "ru:title:эйфель, гюстав",
+      "ru:title:белелюбский, николай аполлонович",
+      "ru:title:шухов, владимир григорьевич",
+      "ru:title:патон, евгений оскарович",
+      "ru:title:калатрава, сантьяго"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Старинные мосты Европы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:пон-дю-гар",
+      "ru:title:мост валантре",
+      "ru:title:карлов мост",
+      "ru:title:понте-веккьо",
+      "ru:title:старый мост (мостар)",
+      "ru:title:пон-нёф",
+      "ru:title:мост риальто",
+      "ru:title:мост вздохов"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Мосты России",
+     "level": 1,
+     "article_keys": [
+      "ru:title:большеохтинский мост",
+      "ru:title:троицкий мост (санкт-петербург)",
+      "ru:title:дворцовый мост",
+      "ru:title:бородинский мост",
+      "ru:title:крымский мост (москва)",
+      "ru:title:живописный мост",
+      "ru:title:русский мост"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Большие мосты и виадуки Европы",
+     "level": 1,
+     "article_keys": [
+      "ru:title:аустерлицкий виадук",
+      "ru:title:шомонский виадук",
+      "ru:title:виадук сиз-болозон",
+      "ru:title:виадук гараби",
+      "ru:title:виадук вьор",
+      "ru:title:виадук фад",
+      "ru:title:виадук мийо",
+      "ru:title:мост дебийи",
+      "ru:title:мост леопольда седара сенгора",
+      "ru:title:мост трёх стран",
+      "ru:title:бротоннский мост",
+      "ru:title:олеронский мост",
+      "ru:title:мост иль-де-ре",
+      "ru:title:мост нормандии",
+      "ru:title:висячий мост через менай",
+      "ru:title:висячий мост конуи",
+      "ru:title:форт-бридж",
+      "ru:title:тауэрский мост",
+      "ru:title:мост пегас",
+      "ru:title:хамбер (мост)",
+      "ru:title:мост большой бельт",
+      "ru:title:эресуннский мост",
+      "ru:title:рион — андирион"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Мосты Северной Америки",
+     "level": 1,
+     "article_keys": [
+      "ru:title:бруклинский мост",
+      "ru:title:квебекский мост",
+      "ru:title:мост между сан-франциско и оклендом",
+      "ru:title:нью-ривер-гордж (мост)",
+      "ru:title:мост джорджа вашингтона",
+      "ru:title:веррацано-нарроус",
+      "ru:title:мост балуарте",
+      "ru:title:золотые ворота (мост)",
+      "ru:title:золотые ворота (пролив)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Мосты Азии",
+     "level": 1,
+     "article_keys": [
+      "ru:title:акаси-кайкё",
+      "ru:title:мост татара",
+      "ru:title:мост ли сунсин",
+      "ru:title:инчхон (мост)",
+      "ru:title:мост султана селима явуза",
+      "ru:title:мост чанаккале 1915 года",
+      "ru:title:цинма (мост)",
+      "ru:title:мост каменотёсов",
+      "ru:title:мост цзянъинь",
+      "ru:title:жуньянский висячий мост",
+      "ru:title:мост лупу",
+      "ru:title:сутун",
+      "ru:title:мост сихоумэнь",
+      "ru:title:мост через сыдухэ",
+      "ru:title:мост ваньсянь",
+      "ru:title:мост через чжицзинхэ",
+      "ru:title:чаотяньмэнь",
+      "ru:title:мост синуан",
+      "ru:title:мост ушань",
+      "ru:title:шанхайские мост и тоннель через янцзы",
+      "ru:title:мост через залив ханчжоувань",
+      "ru:title:мост цзясин — шаосин",
+      "ru:title:даньян-куньшаньский виадук",
+      "ru:title:тяньцзиньский виадук",
+      "ru:title:мост через вэй"
+     ]
+    }
+   ],
+   "article_order": [
+    "ru:title:мост",
+    "ru:title:виадук",
+    "ru:title:пешеходный мост",
+    "ru:title:арочный мост",
+    "ru:title:висячий мост",
+    "ru:title:вантовый мост",
+    "ru:title:разводной мост",
+    "ru:title:железнодорожный мост",
+    "ru:title:автодорожный мост",
+    "ru:title:крытый мост",
+    "ru:title:раскрывающийся мост",
+    "ru:title:поворотный мост",
+    "ru:title:понтонный мост",
+    "ru:title:летающий паром",
+    "ru:title:механизированный мост",
+    "ru:title:водный мост",
+    "ru:title:акведук",
+    "ru:title:мосты инков",
+    "ru:title:бетон",
+    "ru:title:цемент",
+    "ru:title:железобетон",
+    "ru:title:коррозия",
+    "ru:title:балка (техника)",
+    "ru:title:балка виренделя",
+    "ru:title:ферма (конструкция)",
+    "ru:title:вуссуар",
+    "ru:title:ортотропная плита",
+    "ru:title:пролётное строение",
+    "ru:title:оттяжка (строительство)",
+    "ru:title:строительные леса",
+    "ru:title:резонанс",
+    "ru:title:аэродинамическая труба",
+    "ru:title:такомский мост",
+    "ru:title:вранчич, фауст",
+    "ru:title:кулибин, иван петрович",
+    "ru:title:телфорд, томас",
+    "ru:title:навье, анри",
+    "ru:title:вика, луи",
+    "ru:title:рёблинг, джон",
+    "ru:title:эйфель, гюстав",
+    "ru:title:белелюбский, николай аполлонович",
+    "ru:title:шухов, владимир григорьевич",
+    "ru:title:патон, евгений оскарович",
+    "ru:title:калатрава, сантьяго",
+    "ru:title:пон-дю-гар",
+    "ru:title:мост валантре",
+    "ru:title:карлов мост",
+    "ru:title:понте-веккьо",
+    "ru:title:старый мост (мостар)",
+    "ru:title:пон-нёф",
+    "ru:title:мост риальто",
+    "ru:title:мост вздохов",
+    "ru:title:большеохтинский мост",
+    "ru:title:троицкий мост (санкт-петербург)",
+    "ru:title:дворцовый мост",
+    "ru:title:бородинский мост",
+    "ru:title:крымский мост (москва)",
+    "ru:title:живописный мост",
+    "ru:title:русский мост",
+    "ru:title:аустерлицкий виадук",
+    "ru:title:шомонский виадук",
+    "ru:title:виадук сиз-болозон",
+    "ru:title:виадук гараби",
+    "ru:title:виадук вьор",
+    "ru:title:виадук фад",
+    "ru:title:виадук мийо",
+    "ru:title:мост дебийи",
+    "ru:title:мост леопольда седара сенгора",
+    "ru:title:мост трёх стран",
+    "ru:title:бротоннский мост",
+    "ru:title:олеронский мост",
+    "ru:title:мост иль-де-ре",
+    "ru:title:мост нормандии",
+    "ru:title:висячий мост через менай",
+    "ru:title:висячий мост конуи",
+    "ru:title:форт-бридж",
+    "ru:title:тауэрский мост",
+    "ru:title:мост пегас",
+    "ru:title:хамбер (мост)",
+    "ru:title:мост большой бельт",
+    "ru:title:эресуннский мост",
+    "ru:title:рион — андирион",
+    "ru:title:бруклинский мост",
+    "ru:title:квебекский мост",
+    "ru:title:мост между сан-франциско и оклендом",
+    "ru:title:нью-ривер-гордж (мост)",
+    "ru:title:мост джорджа вашингтона",
+    "ru:title:веррацано-нарроус",
+    "ru:title:мост балуарте",
+    "ru:title:золотые ворота (мост)",
+    "ru:title:золотые ворота (пролив)",
+    "ru:title:акаси-кайкё",
+    "ru:title:мост татара",
+    "ru:title:мост ли сунсин",
+    "ru:title:инчхон (мост)",
+    "ru:title:мост султана селима явуза",
+    "ru:title:мост чанаккале 1915 года",
+    "ru:title:цинма (мост)",
+    "ru:title:мост каменотёсов",
+    "ru:title:мост цзянъинь",
+    "ru:title:жуньянский висячий мост",
+    "ru:title:мост лупу",
+    "ru:title:сутун",
+    "ru:title:мост сихоумэнь",
+    "ru:title:мост через сыдухэ",
+    "ru:title:мост ваньсянь",
+    "ru:title:мост через чжицзинхэ",
+    "ru:title:чаотяньмэнь",
+    "ru:title:мост синуан",
+    "ru:title:мост ушань",
+    "ru:title:шанхайские мост и тоннель через янцзы",
+    "ru:title:мост через залив ханчжоувань",
+    "ru:title:мост цзясин — шаосин",
+    "ru:title:даньян-куньшаньский виадук",
+    "ru:title:тяньцзиньский виадук",
+    "ru:title:мост через вэй"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Metrobaan_Duikerlaan_-_panoramio.jpg",
+    "title": "Metrobaan_Duikerlaan_-_panoramio.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pont_du_Gard_BLS.jpg",
+    "title": "Pont_du_Gard_BLS.jpg"
+   }
+  }
+ ]
+}
