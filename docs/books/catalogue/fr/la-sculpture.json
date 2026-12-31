@@ -1,0 +1,2386 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-sculpture",
+   "name": "La sculpture",
+   "book_title": "La sculpture",
+   "book_subtitle": "De Phidias à Rodin, des œuvres et des ateliers",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Tailler, modeler, fondre : trois gestes pour donner un corps à la pierre, à l'argile ou au bronze. Les chefs-d'œuvre et leurs auteurs, du Parthénon à La Porte de l'Enfer, avec un détour par d'autres continents.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit la sculpture, surtout européenne, de l'Antiquité au début du XXe siècle. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun porte sur une technique, une époque, un sculpteur ou une œuvre que l'on peut encore voir, en vrai ou par des copies.\n\nOnze chapitres se suivent. Le premier explique les matières et les gestes du métier. Le deuxième remonte à la préhistoire, à la Mésopotamie et à l'Égypte. Les deux suivants sont consacrés à la Grèce, avant et après Phidias, puis viennent les Étrusques et les Romains. Du Moyen Âge au XIXe siècle, chaque chapitre associe les artistes à leurs œuvres. Le dixième est réservé à Rodin, à Camille Claudel et à leurs élèves ou voisins. Le dernier ouvre sur l'Asie, l'Afrique, l'Amérique et l'Océanie.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la Victoire de Samothrace, au musée du Louvre, et la dernière page Le Penseur de Rodin. La conclusion est « L'Art » de Théophile Gautier, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La sculpture du XXe siècle est presque absente, et celle des autres continents mériterait plusieurs livres.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Art — Théophile Gautier\n\nOui, l’œuvre sort plus belle\nD’une forme au travail\nRebelle,\nVers, marbre, onyx, émail.\n\nPoint de contraintes fausses !\nMais que pour marcher droit\nTu chausses,\nMuse, un cothurne étroit !\n\nFi du rythme commode,\nComme un soulier trop grand,\nDu mode\nQue tout pied quitte et prend !\n\nStatuaire, repousse\nL’argile que pétrit\nLe pouce\nQuand flotte ailleurs l’esprit ;\n\nLutte avec le carrare,\nAvec le paros dur\nEt rare,\nGardiens du contour pur ;\n\nEmprunte à Syracuse\nSon bronze où fermement\nS’accuse\nLe trait fier et charmant ;\n\nD’une main délicate\nPoursuis dans un filon\nD’agate\nLe profil d’Apollon.\n\nPeintre, fuis l’aquarelle,\nEt fixe la couleur\nTrop frêle\nAu four de l’émailleur ;\n\nFais les sirènes bleues,\nTordant de cent façons\nLeurs queues,\nLes monstres des blasons ;\n\nDans son nimbe trilobe\nLa Vierge et son Jésus,\nLe globe\nAvec la croix dessus.\n\nTout passe. — L’art robuste\nSeul a l’éternité :\nLe buste\nSurvit à la cité,\n\nEt la médaille austère\nQue trouve un laboureur\nSous terre\nRévèle un empereur.\n\nLes dieux eux-mêmes meurent.\nMais les vers souverains\nDemeurent\nPlus forts que les airains.\n\nSculpte, lime, cisèle ;\nQue ton rêve flottant\nSe scelle\nDans le bloc résistant !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C3%89maux_et_Cam%C3%A9es/L%E2%80%99Art",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sculpture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture",
+     "selected": true
+    },
+    {
+     "title": "Statue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue",
+     "selected": true
+    },
+    {
+     "title": "Relief (sculpture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relief_%28sculpture%29",
+     "selected": true
+    },
+    {
+     "title": "Buste (sculpture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buste_%28sculpture%29",
+     "selected": true
+    },
+    {
+     "title": "Statue équestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_%C3%A9questre",
+     "selected": true
+    },
+    {
+     "title": "Figurine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Figurine",
+     "selected": true
+    },
+    {
+     "title": "Contrapposto",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contrapposto",
+     "selected": true
+    },
+    {
+     "title": "Sculpture du marbre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_du_marbre",
+     "selected": true
+    },
+    {
+     "title": "Marbre de Carrare",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marbre_de_Carrare",
+     "selected": true
+    },
+    {
+     "title": "Sculpture en bronze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_en_bronze",
+     "selected": true
+    },
+    {
+     "title": "Cire perdue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cire_perdue",
+     "selected": true
+    },
+    {
+     "title": "Terre cuite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_cuite",
+     "selected": true
+    },
+    {
+     "title": "Sculpture sur bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_sur_bois",
+     "selected": true
+    },
+    {
+     "title": "Sculpture sur pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_sur_pierre",
+     "selected": true
+    },
+    {
+     "title": "Ivoire (sculpture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivoire_%28sculpture%29",
+     "selected": true
+    },
+    {
+     "title": "Chryséléphantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chrys%C3%A9l%C3%A9phantin",
+     "selected": true
+    },
+    {
+     "title": "Moulage en plâtre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulage_en_pl%C3%A2tre",
+     "selected": true
+    },
+    {
+     "title": "Repoussé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Repouss%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cariatide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cariatide",
+     "selected": true
+    },
+    {
+     "title": "Atlante (architecture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atlante_%28architecture%29",
+     "selected": true
+    },
+    {
+     "title": "Art funéraire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_fun%C3%A9raire",
+     "selected": true
+    },
+    {
+     "title": "Vénus de Willendorf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Willendorf",
+     "selected": true
+    },
+    {
+     "title": "Vénus de Hohle Fels",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Hohle_Fels",
+     "selected": true
+    },
+    {
+     "title": "Dame de Brassempouy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dame_de_Brassempouy",
+     "selected": true
+    },
+    {
+     "title": "Art cycladique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_cycladique",
+     "selected": true
+    },
+    {
+     "title": "Stèle de victoire du roi Naram-Sin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A8le_de_victoire_du_roi_Naram-Sin",
+     "selected": true
+    },
+    {
+     "title": "Lamassu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lamassu",
+     "selected": true
+    },
+    {
+     "title": "Art de l'Égypte antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_de_l%27%C3%89gypte_antique",
+     "selected": true
+    },
+    {
+     "title": "Palette de Narmer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palette_de_Narmer",
+     "selected": true
+    },
+    {
+     "title": "Sphinx de Gizeh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sphinx_de_Gizeh",
+     "selected": true
+    },
+    {
+     "title": "Le Scribe accroupi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Scribe_accroupi",
+     "selected": true
+    },
+    {
+     "title": "Buste de Néfertiti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buste_de_N%C3%A9fertiti",
+     "selected": true
+    },
+    {
+     "title": "Colosses de Memnon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colosses_de_Memnon",
+     "selected": true
+    },
+    {
+     "title": "Temples d'Abou Simbel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Temples_d%27Abou_Simbel",
+     "selected": true
+    },
+    {
+     "title": "Masque funéraire de Toutânkhamon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Masque_fun%C3%A9raire_de_Tout%C3%A2nkhamon",
+     "selected": true
+    },
+    {
+     "title": "Homme-lion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homme-lion",
+     "selected": true
+    },
+    {
+     "title": "Gudea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gudea",
+     "selected": true
+    },
+    {
+     "title": "Sculpture grecque antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_grecque_antique",
+     "selected": true
+    },
+    {
+     "title": "Kouros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kouros",
+     "selected": true
+    },
+    {
+     "title": "Korè (sculpture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kor%C3%A8_%28sculpture%29",
+     "selected": true
+    },
+    {
+     "title": "Sourire archaïque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sourire_archa%C3%AFque",
+     "selected": true
+    },
+    {
+     "title": "Dame d'Auxerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dame_d%27Auxerre",
+     "selected": true
+    },
+    {
+     "title": "Moschophore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moschophore",
+     "selected": true
+    },
+    {
+     "title": "Sculpture grecque classique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_grecque_classique",
+     "selected": true
+    },
+    {
+     "title": "Aurige de Delphes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aurige_de_Delphes",
+     "selected": true
+    },
+    {
+     "title": "Dieu de l'Artémision",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dieu_de_l%27Art%C3%A9mision",
+     "selected": true
+    },
+    {
+     "title": "Bronzes de Riace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bronzes_de_Riace",
+     "selected": true
+    },
+    {
+     "title": "Myron (sculpteur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Myron_%28sculpteur%29",
+     "selected": true
+    },
+    {
+     "title": "Discobole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Discobole",
+     "selected": true
+    },
+    {
+     "title": "Polyclète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polycl%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Doryphore (Polyclète)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doryphore_%28Polycl%C3%A8te%29",
+     "selected": true
+    },
+    {
+     "title": "Diadumène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diadum%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Phidias",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phidias",
+     "selected": true
+    },
+    {
+     "title": "Parthénon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parth%C3%A9non",
+     "selected": true
+    },
+    {
+     "title": "Frise du Parthénon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frise_du_Parth%C3%A9non",
+     "selected": true
+    },
+    {
+     "title": "Métopes du Parthénon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9topes_du_Parth%C3%A9non",
+     "selected": true
+    },
+    {
+     "title": "Frontons du Parthénon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frontons_du_Parth%C3%A9non",
+     "selected": true
+    },
+    {
+     "title": "Marbres d'Elgin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marbres_d%27Elgin",
+     "selected": true
+    },
+    {
+     "title": "Athéna Parthénos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9na_Parth%C3%A9nos",
+     "selected": true
+    },
+    {
+     "title": "Statue chryséléphantine de Zeus à Olympie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_chrys%C3%A9l%C3%A9phantine_de_Zeus_%C3%A0_Olympie",
+     "selected": true
+    },
+    {
+     "title": "Crésilas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9silas",
+     "selected": true
+    },
+    {
+     "title": "Tyrannoctones",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tyrannoctones",
+     "selected": true
+    },
+    {
+     "title": "Praxitèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Praxit%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Aphrodite de Cnide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphrodite_de_Cnide",
+     "selected": true
+    },
+    {
+     "title": "Hermès portant Dionysos enfant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herm%C3%A8s_portant_Dionysos_enfant",
+     "selected": true
+    },
+    {
+     "title": "Scopas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scopas",
+     "selected": true
+    },
+    {
+     "title": "Mausolée d'Halicarnasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_d%27Halicarnasse",
+     "selected": true
+    },
+    {
+     "title": "Lysippe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lysippe",
+     "selected": true
+    },
+    {
+     "title": "Apoxyomène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apoxyom%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Léocharès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9ochar%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Apollon du Belvédère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apollon_du_Belv%C3%A9d%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Hercule Farnèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hercule_Farn%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Art hellénistique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_hell%C3%A9nistique",
+     "selected": true
+    },
+    {
+     "title": "Colosse de Rhodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colosse_de_Rhodes",
+     "selected": true
+    },
+    {
+     "title": "Galate mourant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galate_mourant",
+     "selected": true
+    },
+    {
+     "title": "Grand Autel de Pergame",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Autel_de_Pergame",
+     "selected": true
+    },
+    {
+     "title": "Victoire de Samothrace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victoire_de_Samothrace",
+     "selected": true
+    },
+    {
+     "title": "Vénus de Milo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Milo",
+     "selected": true
+    },
+    {
+     "title": "Groupe du Laocoon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_du_Laocoon",
+     "selected": true
+    },
+    {
+     "title": "Taureau Farnèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taureau_Farn%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Torse du Belvédère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Torse_du_Belv%C3%A9d%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Faune Barberini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faune_Barberini",
+     "selected": true
+    },
+    {
+     "title": "Pugiliste des Thermes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pugiliste_des_Thermes",
+     "selected": true
+    },
+    {
+     "title": "Gladiateur Borghèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gladiateur_Borgh%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Hermaphrodite Borghèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hermaphrodite_Borgh%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Vénus accroupie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_accroupie",
+     "selected": true
+    },
+    {
+     "title": "Tanagra (statuette)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanagra_%28statuette%29",
+     "selected": true
+    },
+    {
+     "title": "Art étrusque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_%C3%A9trusque",
+     "selected": true
+    },
+    {
+     "title": "Sarcophage des Époux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarcophage_des_%C3%89poux",
+     "selected": true
+    },
+    {
+     "title": "Apollon de Véies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apollon_de_V%C3%A9ies",
+     "selected": true
+    },
+    {
+     "title": "Chimère d'Arezzo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chim%C3%A8re_d%27Arezzo",
+     "selected": true
+    },
+    {
+     "title": "Louve capitoline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louve_capitoline",
+     "selected": true
+    },
+    {
+     "title": "Sculpture romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_romaine",
+     "selected": true
+    },
+    {
+     "title": "Portraiture romaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Portraiture_romaine",
+     "selected": true
+    },
+    {
+     "title": "Auguste de Prima Porta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_de_Prima_Porta",
+     "selected": true
+    },
+    {
+     "title": "Ara Pacis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ara_Pacis",
+     "selected": true
+    },
+    {
+     "title": "Colonne Trajane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonne_Trajane",
+     "selected": true
+    },
+    {
+     "title": "Colonne de Marc-Aurèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonne_de_Marc-Aur%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Statue équestre de Marc Aurèle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_%C3%A9questre_de_Marc_Aur%C3%A8le",
+     "selected": true
+    },
+    {
+     "title": "Sarcophage de Portonaccio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarcophage_de_Portonaccio",
+     "selected": true
+    },
+    {
+     "title": "Statue des quatre tétrarques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_des_quatre_t%C3%A9trarques",
+     "selected": true
+    },
+    {
+     "title": "Colosse de Constantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colosse_de_Constantin",
+     "selected": true
+    },
+    {
+     "title": "Sarcophage de Junius Bassus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarcophage_de_Junius_Bassus",
+     "selected": true
+    },
+    {
+     "title": "Art roman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_roman",
+     "selected": true
+    },
+    {
+     "title": "Art gothique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_gothique",
+     "selected": true
+    },
+    {
+     "title": "Tympan (architecture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tympan_%28architecture%29",
+     "selected": true
+    },
+    {
+     "title": "Chapiteau (architecture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chapiteau_%28architecture%29",
+     "selected": true
+    },
+    {
+     "title": "Gislebert (sculpteur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gislebert_%28sculpteur%29",
+     "selected": true
+    },
+    {
+     "title": "Croix de Gero",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croix_de_Gero",
+     "selected": true
+    },
+    {
+     "title": "Haute croix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haute_croix",
+     "selected": true
+    },
+    {
+     "title": "L'Ange au Sourire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Ange_au_Sourire",
+     "selected": true
+    },
+    {
+     "title": "Le Cavalier de Bamberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cavalier_de_Bamberg",
+     "selected": true
+    },
+    {
+     "title": "Maître de Naumburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ma%C3%AEtre_de_Naumburg",
+     "selected": true
+    },
+    {
+     "title": "Nicola Pisano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicola_Pisano",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Pisano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giovanni_Pisano",
+     "selected": true
+    },
+    {
+     "title": "Arnolfo di Cambio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arnolfo_di_Cambio",
+     "selected": true
+    },
+    {
+     "title": "Claus Sluter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claus_Sluter",
+     "selected": true
+    },
+    {
+     "title": "Puits de Moïse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puits_de_Mo%C3%AFse",
+     "selected": true
+    },
+    {
+     "title": "Pietà",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piet%C3%A0",
+     "selected": true
+    },
+    {
+     "title": "Gargouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gargouille",
+     "selected": true
+    },
+    {
+     "title": "Miséricorde (stalle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mis%C3%A9ricorde_%28stalle%29",
+     "selected": true
+    },
+    {
+     "title": "Veit Stoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Veit_Stoss",
+     "selected": true
+    },
+    {
+     "title": "Tilman Riemenschneider",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tilman_Riemenschneider",
+     "selected": true
+    },
+    {
+     "title": "Adam Kraft",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adam_Kraft",
+     "selected": true
+    },
+    {
+     "title": "Lorenzo Ghiberti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lorenzo_Ghiberti",
+     "selected": true
+    },
+    {
+     "title": "Baptistère Saint-Jean de Florence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baptist%C3%A8re_Saint-Jean_de_Florence",
+     "selected": true
+    },
+    {
+     "title": "Donatello",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Donatello",
+     "selected": true
+    },
+    {
+     "title": "Monument équestre à Gattamelata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monument_%C3%A9questre_%C3%A0_Gattamelata",
+     "selected": true
+    },
+    {
+     "title": "Luca della Robbia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luca_della_Robbia",
+     "selected": true
+    },
+    {
+     "title": "Desiderio da Settignano",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Desiderio_da_Settignano",
+     "selected": true
+    },
+    {
+     "title": "Andrea del Verrocchio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrea_del_Verrocchio",
+     "selected": true
+    },
+    {
+     "title": "Statue du Colleone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_du_Colleone",
+     "selected": true
+    },
+    {
+     "title": "Michel-Ange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel-Ange",
+     "selected": true
+    },
+    {
+     "title": "Pietà (Michel-Ange)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piet%C3%A0_%28Michel-Ange%29",
+     "selected": true
+    },
+    {
+     "title": "David (Michel-Ange)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_%28Michel-Ange%29",
+     "selected": true
+    },
+    {
+     "title": "Moïse (Michel-Ange)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mo%C3%AFse_%28Michel-Ange%29",
+     "selected": true
+    },
+    {
+     "title": "L'Esclave mourant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Esclave_mourant",
+     "selected": true
+    },
+    {
+     "title": "Tombeau de Jules II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tombeau_de_Jules_II",
+     "selected": true
+    },
+    {
+     "title": "Properzia de’ Rossi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Properzia_de%E2%80%99_Rossi",
+     "selected": true
+    },
+    {
+     "title": "Jacopo Sansovino",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacopo_Sansovino",
+     "selected": true
+    },
+    {
+     "title": "Benvenuto Cellini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Benvenuto_Cellini",
+     "selected": true
+    },
+    {
+     "title": "Persée tenant la tête de Méduse (Cellini)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pers%C3%A9e_tenant_la_t%C3%AAte_de_M%C3%A9duse_%28Cellini%29",
+     "selected": true
+    },
+    {
+     "title": "Salière de Cellini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sali%C3%A8re_de_Cellini",
+     "selected": true
+    },
+    {
+     "title": "Jean Bologne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Bologne",
+     "selected": true
+    },
+    {
+     "title": "L'Enlèvement des Sabines (Giambologna)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Enl%C3%A8vement_des_Sabines_%28Giambologna%29",
+     "selected": true
+    },
+    {
+     "title": "Leone Leoni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leone_Leoni",
+     "selected": true
+    },
+    {
+     "title": "Alonso Berruguete",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alonso_Berruguete",
+     "selected": true
+    },
+    {
+     "title": "Michel Colombe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Colombe",
+     "selected": true
+    },
+    {
+     "title": "Jean Goujon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Goujon",
+     "selected": true
+    },
+    {
+     "title": "Germain Pilon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germain_Pilon",
+     "selected": true
+    },
+    {
+     "title": "Ligier Richier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligier_Richier",
+     "selected": true
+    },
+    {
+     "title": "Transi de René de Chalon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transi_de_Ren%C3%A9_de_Chalon",
+     "selected": true
+    },
+    {
+     "title": "Sculpture de la Renaissance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_de_la_Renaissance",
+     "selected": true
+    },
+    {
+     "title": "David (Donatello)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_%28Donatello%29",
+     "selected": true
+    },
+    {
+     "title": "Sculpture baroque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_baroque",
+     "selected": true
+    },
+    {
+     "title": "Le Bernin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bernin",
+     "selected": true
+    },
+    {
+     "title": "Apollon et Daphné (Le Bernin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apollon_et_Daphn%C3%A9_%28Le_Bernin%29",
+     "selected": true
+    },
+    {
+     "title": "L'Enlèvement de Proserpine (Le Bernin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Enl%C3%A8vement_de_Proserpine_%28Le_Bernin%29",
+     "selected": true
+    },
+    {
+     "title": "David (Le Bernin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_%28Le_Bernin%29",
+     "selected": true
+    },
+    {
+     "title": "L'Extase de sainte Thérèse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Extase_de_sainte_Th%C3%A9r%C3%A8se",
+     "selected": true
+    },
+    {
+     "title": "Fontaine des Quatre-Fleuves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontaine_des_Quatre-Fleuves",
+     "selected": true
+    },
+    {
+     "title": "Stefano Maderno",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stefano_Maderno",
+     "selected": true
+    },
+    {
+     "title": "Alessandro Algardi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alessandro_Algardi",
+     "selected": true
+    },
+    {
+     "title": "François Duquesnoy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Duquesnoy",
+     "selected": true
+    },
+    {
+     "title": "Pierre Puget",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Puget",
+     "selected": true
+    },
+    {
+     "title": "François Girardon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Girardon",
+     "selected": true
+    },
+    {
+     "title": "Antoine Coysevox",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Coysevox",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Coustou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Coustou",
+     "selected": true
+    },
+    {
+     "title": "Chevaux de Marly",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chevaux_de_Marly",
+     "selected": true
+    },
+    {
+     "title": "Juan Martínez Montañés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Gregorio Fernández",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gregorio_Fern%C3%A1ndez",
+     "selected": true
+    },
+    {
+     "title": "Pedro de Mena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pedro_de_Mena",
+     "selected": true
+    },
+    {
+     "title": "Luisa Roldán",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luisa_Rold%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Andreas Schlüter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andreas_Schl%C3%BCter",
+     "selected": true
+    },
+    {
+     "title": "Grinling Gibbons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grinling_Gibbons",
+     "selected": true
+    },
+    {
+     "title": "Aleijadinho",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aleijadinho",
+     "selected": true
+    },
+    {
+     "title": "Fontaine de Trevi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontaine_de_Trevi",
+     "selected": true
+    },
+    {
+     "title": "Le Christ voilé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Christ_voil%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Edme Bouchardon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edme_Bouchardon",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Pigalle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Pigalle",
+     "selected": true
+    },
+    {
+     "title": "Étienne Maurice Falconet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tienne_Maurice_Falconet",
+     "selected": true
+    },
+    {
+     "title": "Le Cavalier de bronze (Falconet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cavalier_de_bronze_%28Falconet%29",
+     "selected": true
+    },
+    {
+     "title": "Franz Xaver Messerschmidt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Xaver_Messerschmidt",
+     "selected": true
+    },
+    {
+     "title": "Milon de Crotone (Puget)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Milon_de_Crotone_%28Puget%29",
+     "selected": true
+    },
+    {
+     "title": "Néo-classicisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9o-classicisme",
+     "selected": true
+    },
+    {
+     "title": "Jean-Antoine Houdon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Antoine_Houdon",
+     "selected": true
+    },
+    {
+     "title": "Augustin Pajou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Augustin_Pajou",
+     "selected": true
+    },
+    {
+     "title": "Antonio Canova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antonio_Canova",
+     "selected": true
+    },
+    {
+     "title": "Psyché ranimée par le baiser de l'Amour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour",
+     "selected": true
+    },
+    {
+     "title": "Vénus Victrix (Canova)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_Victrix_%28Canova%29",
+     "selected": true
+    },
+    {
+     "title": "Bertel Thorvaldsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bertel_Thorvaldsen",
+     "selected": true
+    },
+    {
+     "title": "Lion de Lucerne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lion_de_Lucerne",
+     "selected": true
+    },
+    {
+     "title": "John Flaxman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Flaxman",
+     "selected": true
+    },
+    {
+     "title": "Johann Gottfried Schadow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johann_Gottfried_Schadow",
+     "selected": true
+    },
+    {
+     "title": "François Rude",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Rude",
+     "selected": true
+    },
+    {
+     "title": "Pierre-Jean David d'Angers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre-Jean_David_d%27Angers",
+     "selected": true
+    },
+    {
+     "title": "James Pradier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Pradier",
+     "selected": true
+    },
+    {
+     "title": "Antoine-Louis Barye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine-Louis_Barye",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Carpeaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Carpeaux",
+     "selected": true
+    },
+    {
+     "title": "Hiram Powers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hiram_Powers",
+     "selected": true
+    },
+    {
+     "title": "L'Esclave grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Esclave_grecque",
+     "selected": true
+    },
+    {
+     "title": "Harriet Hosmer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harriet_Hosmer",
+     "selected": true
+    },
+    {
+     "title": "Edmonia Lewis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmonia_Lewis",
+     "selected": true
+    },
+    {
+     "title": "Auguste Bartholdi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Bartholdi",
+     "selected": true
+    },
+    {
+     "title": "Statue de la Liberté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lion de Belfort",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lion_de_Belfort",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Falguière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Falgui%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Jules Dalou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Dalou",
+     "selected": true
+    },
+    {
+     "title": "Emmanuel Frémiet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emmanuel_Fr%C3%A9miet",
+     "selected": true
+    },
+    {
+     "title": "Constantin Meunier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_Meunier",
+     "selected": true
+    },
+    {
+     "title": "Augustus Saint-Gaudens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Augustus_Saint-Gaudens",
+     "selected": true
+    },
+    {
+     "title": "Daniel Chester French",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Chester_French",
+     "selected": true
+    },
+    {
+     "title": "Medardo Rosso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Medardo_Rosso",
+     "selected": true
+    },
+    {
+     "title": "La Petite Danseuse de quatorze ans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Petite_Danseuse_de_quatorze_ans",
+     "selected": true
+    },
+    {
+     "title": "Les Trois Grâces (Canova)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trois_Gr%C3%A2ces_%28Canova%29",
+     "selected": true
+    },
+    {
+     "title": "Auguste Rodin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Rodin",
+     "selected": true
+    },
+    {
+     "title": "L'Âge d'airain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%82ge_d%27airain",
+     "selected": true
+    },
+    {
+     "title": "Prédication de Jean-Baptiste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9dication_de_Jean-Baptiste",
+     "selected": true
+    },
+    {
+     "title": "La Porte de l'Enfer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Porte_de_l%27Enfer",
+     "selected": true
+    },
+    {
+     "title": "Le Penseur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Penseur",
+     "selected": true
+    },
+    {
+     "title": "Le Baiser (Rodin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Baiser_%28Rodin%29",
+     "selected": true
+    },
+    {
+     "title": "Les Bourgeois de Calais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Bourgeois_de_Calais",
+     "selected": true
+    },
+    {
+     "title": "Monument à Balzac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monument_%C3%A0_Balzac",
+     "selected": true
+    },
+    {
+     "title": "La Cathédrale (Rodin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cath%C3%A9drale_%28Rodin%29",
+     "selected": true
+    },
+    {
+     "title": "Rose Beuret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_Beuret",
+     "selected": true
+    },
+    {
+     "title": "Musée Rodin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Rodin",
+     "selected": true
+    },
+    {
+     "title": "Rodin Museum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rodin_Museum",
+     "selected": true
+    },
+    {
+     "title": "Camille Claudel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camille_Claudel",
+     "selected": true
+    },
+    {
+     "title": "L'Âge mûr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%82ge_m%C3%BBr",
+     "selected": true
+    },
+    {
+     "title": "La Valse (Camille Claudel)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Valse_%28Camille_Claudel%29",
+     "selected": true
+    },
+    {
+     "title": "Musée Camille-Claudel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Camille-Claudel",
+     "selected": true
+    },
+    {
+     "title": "Antoine Bourdelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Bourdelle",
+     "selected": true
+    },
+    {
+     "title": "Héraklès archer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9rakl%C3%A8s_archer",
+     "selected": true
+    },
+    {
+     "title": "Aristide Maillol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aristide_Maillol",
+     "selected": true
+    },
+    {
+     "title": "Musée Bourdelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Bourdelle",
+     "selected": true
+    },
+    {
+     "title": "Gustav Vigeland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustav_Vigeland",
+     "selected": true
+    },
+    {
+     "title": "Armée de terre cuite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_de_terre_cuite",
+     "selected": true
+    },
+    {
+     "title": "Grottes de Longmen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grottes_de_Longmen",
+     "selected": true
+    },
+    {
+     "title": "Grand Bouddha de Leshan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Bouddha_de_Leshan",
+     "selected": true
+    },
+    {
+     "title": "Art gréco-bouddhique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_gr%C3%A9co-bouddhique",
+     "selected": true
+    },
+    {
+     "title": "Bouddhas de Bâmiyân",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouddhas_de_B%C3%A2miy%C3%A2n",
+     "selected": true
+    },
+    {
+     "title": "Nataraja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nataraja",
+     "selected": true
+    },
+    {
+     "title": "Ellorâ",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ellor%C3%A2",
+     "selected": true
+    },
+    {
+     "title": "Unkei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unkei",
+     "selected": true
+    },
+    {
+     "title": "Netsuke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Netsuke",
+     "selected": true
+    },
+    {
+     "title": "Tête colossale olmèque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAte_colossale_olm%C3%A8que",
+     "selected": true
+    },
+    {
+     "title": "Chac Mool",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chac_Mool",
+     "selected": true
+    },
+    {
+     "title": "Moaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moa%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Art africain traditionnel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_africain_traditionnel",
+     "selected": true
+    },
+    {
+     "title": "Nok (culture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nok_%28culture%29",
+     "selected": true
+    },
+    {
+     "title": "Tête d'Ife",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%AAte_d%27Ife",
+     "selected": true
+    },
+    {
+     "title": "Bronzes du Bénin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bronzes_du_B%C3%A9nin",
+     "selected": true
+    },
+    {
+     "title": "Mât totémique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A2t_tot%C3%A9mique",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Matières, techniques et formes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sculpture",
+      "fr:title:statue",
+      "fr:title:relief (sculpture)",
+      "fr:title:buste (sculpture)",
+      "fr:title:statue équestre",
+      "fr:title:figurine",
+      "fr:title:contrapposto",
+      "fr:title:sculpture du marbre",
+      "fr:title:marbre de carrare",
+      "fr:title:sculpture en bronze",
+      "fr:title:cire perdue",
+      "fr:title:terre cuite",
+      "fr:title:sculpture sur bois",
+      "fr:title:sculpture sur pierre",
+      "fr:title:ivoire (sculpture)",
+      "fr:title:chryséléphantin",
+      "fr:title:moulage en plâtre",
+      "fr:title:repoussé",
+      "fr:title:cariatide",
+      "fr:title:atlante (architecture)",
+      "fr:title:art funéraire"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Avant les Grecs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vénus de willendorf",
+      "fr:title:vénus de hohle fels",
+      "fr:title:dame de brassempouy",
+      "fr:title:art cycladique",
+      "fr:title:stèle de victoire du roi naram-sin",
+      "fr:title:lamassu",
+      "fr:title:art de l'égypte antique",
+      "fr:title:palette de narmer",
+      "fr:title:sphinx de gizeh",
+      "fr:title:le scribe accroupi",
+      "fr:title:buste de néfertiti",
+      "fr:title:colosses de memnon",
+      "fr:title:temples d'abou simbel",
+      "fr:title:masque funéraire de toutânkhamon",
+      "fr:title:homme-lion",
+      "fr:title:gudea"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La Grèce jusqu'à Phidias",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sculpture grecque antique",
+      "fr:title:kouros",
+      "fr:title:korè (sculpture)",
+      "fr:title:sourire archaïque",
+      "fr:title:dame d'auxerre",
+      "fr:title:moschophore",
+      "fr:title:sculpture grecque classique",
+      "fr:title:aurige de delphes",
+      "fr:title:dieu de l'artémision",
+      "fr:title:bronzes de riace",
+      "fr:title:myron (sculpteur)",
+      "fr:title:discobole",
+      "fr:title:polyclète",
+      "fr:title:doryphore (polyclète)",
+      "fr:title:diadumène",
+      "fr:title:phidias",
+      "fr:title:parthénon",
+      "fr:title:frise du parthénon",
+      "fr:title:métopes du parthénon",
+      "fr:title:frontons du parthénon",
+      "fr:title:marbres d'elgin",
+      "fr:title:athéna parthénos",
+      "fr:title:statue chryséléphantine de zeus à olympie",
+      "fr:title:crésilas",
+      "fr:title:tyrannoctones"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "De Praxitèle à l'époque hellénistique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:praxitèle",
+      "fr:title:aphrodite de cnide",
+      "fr:title:hermès portant dionysos enfant",
+      "fr:title:scopas",
+      "fr:title:mausolée d'halicarnasse",
+      "fr:title:lysippe",
+      "fr:title:apoxyomène",
+      "fr:title:léocharès",
+      "fr:title:apollon du belvédère",
+      "fr:title:hercule farnèse",
+      "fr:title:art hellénistique",
+      "fr:title:colosse de rhodes",
+      "fr:title:galate mourant",
+      "fr:title:grand autel de pergame",
+      "fr:title:victoire de samothrace",
+      "fr:title:vénus de milo",
+      "fr:title:groupe du laocoon",
+      "fr:title:taureau farnèse",
+      "fr:title:torse du belvédère",
+      "fr:title:faune barberini",
+      "fr:title:pugiliste des thermes",
+      "fr:title:gladiateur borghèse",
+      "fr:title:hermaphrodite borghèse",
+      "fr:title:vénus accroupie",
+      "fr:title:tanagra (statuette)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Étrusques et Romains",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art étrusque",
+      "fr:title:sarcophage des époux",
+      "fr:title:apollon de véies",
+      "fr:title:chimère d'arezzo",
+      "fr:title:louve capitoline",
+      "fr:title:sculpture romaine",
+      "fr:title:portraiture romaine",
+      "fr:title:auguste de prima porta",
+      "fr:title:ara pacis",
+      "fr:title:colonne trajane",
+      "fr:title:colonne de marc-aurèle",
+      "fr:title:statue équestre de marc aurèle",
+      "fr:title:sarcophage de portonaccio",
+      "fr:title:statue des quatre tétrarques",
+      "fr:title:colosse de constantin",
+      "fr:title:sarcophage de junius bassus"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Le Moyen Âge",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art roman",
+      "fr:title:art gothique",
+      "fr:title:tympan (architecture)",
+      "fr:title:chapiteau (architecture)",
+      "fr:title:gislebert (sculpteur)",
+      "fr:title:croix de gero",
+      "fr:title:haute croix",
+      "fr:title:l'ange au sourire",
+      "fr:title:le cavalier de bamberg",
+      "fr:title:maître de naumburg",
+      "fr:title:nicola pisano",
+      "fr:title:giovanni pisano",
+      "fr:title:arnolfo di cambio",
+      "fr:title:claus sluter",
+      "fr:title:puits de moïse",
+      "fr:title:pietà",
+      "fr:title:gargouille",
+      "fr:title:miséricorde (stalle)",
+      "fr:title:veit stoss",
+      "fr:title:tilman riemenschneider",
+      "fr:title:adam kraft"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "La Renaissance",
+     "level": 1,
+     "article_keys": [
+      "fr:title:lorenzo ghiberti",
+      "fr:title:baptistère saint-jean de florence",
+      "fr:title:donatello",
+      "fr:title:monument équestre à gattamelata",
+      "fr:title:luca della robbia",
+      "fr:title:desiderio da settignano",
+      "fr:title:andrea del verrocchio",
+      "fr:title:statue du colleone",
+      "fr:title:michel-ange",
+      "fr:title:pietà (michel-ange)",
+      "fr:title:david (michel-ange)",
+      "fr:title:moïse (michel-ange)",
+      "fr:title:l'esclave mourant",
+      "fr:title:tombeau de jules ii",
+      "fr:title:properzia de’ rossi",
+      "fr:title:jacopo sansovino",
+      "fr:title:benvenuto cellini",
+      "fr:title:persée tenant la tête de méduse (cellini)",
+      "fr:title:salière de cellini",
+      "fr:title:jean bologne",
+      "fr:title:l'enlèvement des sabines (giambologna)",
+      "fr:title:leone leoni",
+      "fr:title:alonso berruguete",
+      "fr:title:michel colombe",
+      "fr:title:jean goujon",
+      "fr:title:germain pilon",
+      "fr:title:ligier richier",
+      "fr:title:transi de rené de chalon",
+      "fr:title:sculpture de la renaissance",
+      "fr:title:david (donatello)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Baroque et rococo",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sculpture baroque",
+      "fr:title:le bernin",
+      "fr:title:apollon et daphné (le bernin)",
+      "fr:title:l'enlèvement de proserpine (le bernin)",
+      "fr:title:david (le bernin)",
+      "fr:title:l'extase de sainte thérèse",
+      "fr:title:fontaine des quatre-fleuves",
+      "fr:title:stefano maderno",
+      "fr:title:alessandro algardi",
+      "fr:title:françois duquesnoy",
+      "fr:title:pierre puget",
+      "fr:title:françois girardon",
+      "fr:title:antoine coysevox",
+      "fr:title:guillaume coustou",
+      "fr:title:chevaux de marly",
+      "fr:title:juan martínez montañés",
+      "fr:title:gregorio fernández",
+      "fr:title:pedro de mena",
+      "fr:title:luisa roldán",
+      "fr:title:andreas schlüter",
+      "fr:title:grinling gibbons",
+      "fr:title:aleijadinho",
+      "fr:title:fontaine de trevi",
+      "fr:title:le christ voilé",
+      "fr:title:edme bouchardon",
+      "fr:title:jean-baptiste pigalle",
+      "fr:title:étienne maurice falconet",
+      "fr:title:le cavalier de bronze (falconet)",
+      "fr:title:franz xaver messerschmidt",
+      "fr:title:milon de crotone (puget)"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Du néoclassicisme au réalisme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:néo-classicisme",
+      "fr:title:jean-antoine houdon",
+      "fr:title:augustin pajou",
+      "fr:title:antonio canova",
+      "fr:title:psyché ranimée par le baiser de l'amour",
+      "fr:title:vénus victrix (canova)",
+      "fr:title:bertel thorvaldsen",
+      "fr:title:lion de lucerne",
+      "fr:title:john flaxman",
+      "fr:title:johann gottfried schadow",
+      "fr:title:françois rude",
+      "fr:title:pierre-jean david d'angers",
+      "fr:title:james pradier",
+      "fr:title:antoine-louis barye",
+      "fr:title:jean-baptiste carpeaux",
+      "fr:title:hiram powers",
+      "fr:title:l'esclave grecque",
+      "fr:title:harriet hosmer",
+      "fr:title:edmonia lewis",
+      "fr:title:auguste bartholdi",
+      "fr:title:statue de la liberté",
+      "fr:title:lion de belfort",
+      "fr:title:alexandre falguière",
+      "fr:title:jules dalou",
+      "fr:title:emmanuel frémiet",
+      "fr:title:constantin meunier",
+      "fr:title:augustus saint-gaudens",
+      "fr:title:daniel chester french",
+      "fr:title:medardo rosso",
+      "fr:title:la petite danseuse de quatorze ans",
+      "fr:title:les trois grâces (canova)"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Rodin et son temps",
+     "level": 1,
+     "article_keys": [
+      "fr:title:auguste rodin",
+      "fr:title:l'âge d'airain",
+      "fr:title:prédication de jean-baptiste",
+      "fr:title:la porte de l'enfer",
+      "fr:title:le penseur",
+      "fr:title:le baiser (rodin)",
+      "fr:title:les bourgeois de calais",
+      "fr:title:monument à balzac",
+      "fr:title:la cathédrale (rodin)",
+      "fr:title:rose beuret",
+      "fr:title:musée rodin",
+      "fr:title:rodin museum",
+      "fr:title:camille claudel",
+      "fr:title:l'âge mûr",
+      "fr:title:la valse (camille claudel)",
+      "fr:title:musée camille-claudel",
+      "fr:title:antoine bourdelle",
+      "fr:title:héraklès archer",
+      "fr:title:aristide maillol",
+      "fr:title:musée bourdelle",
+      "fr:title:gustav vigeland"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "Ailleurs dans le monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:armée de terre cuite",
+      "fr:title:grottes de longmen",
+      "fr:title:grand bouddha de leshan",
+      "fr:title:art gréco-bouddhique",
+      "fr:title:bouddhas de bâmiyân",
+      "fr:title:nataraja",
+      "fr:title:ellorâ",
+      "fr:title:unkei",
+      "fr:title:netsuke",
+      "fr:title:tête colossale olmèque",
+      "fr:title:chac mool",
+      "fr:title:moaï",
+      "fr:title:art africain traditionnel",
+      "fr:title:nok (culture)",
+      "fr:title:tête d'ife",
+      "fr:title:bronzes du bénin",
+      "fr:title:mât totémique"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sculpture",
+    "fr:title:statue",
+    "fr:title:relief (sculpture)",
+    "fr:title:buste (sculpture)",
+    "fr:title:statue équestre",
+    "fr:title:figurine",
+    "fr:title:contrapposto",
+    "fr:title:sculpture du marbre",
+    "fr:title:marbre de carrare",
+    "fr:title:sculpture en bronze",
+    "fr:title:cire perdue",
+    "fr:title:terre cuite",
+    "fr:title:sculpture sur bois",
+    "fr:title:sculpture sur pierre",
+    "fr:title:ivoire (sculpture)",
+    "fr:title:chryséléphantin",
+    "fr:title:moulage en plâtre",
+    "fr:title:repoussé",
+    "fr:title:cariatide",
+    "fr:title:atlante (architecture)",
+    "fr:title:art funéraire",
+    "fr:title:vénus de willendorf",
+    "fr:title:vénus de hohle fels",
+    "fr:title:dame de brassempouy",
+    "fr:title:art cycladique",
+    "fr:title:stèle de victoire du roi naram-sin",
+    "fr:title:lamassu",
+    "fr:title:art de l'égypte antique",
+    "fr:title:palette de narmer",
+    "fr:title:sphinx de gizeh",
+    "fr:title:le scribe accroupi",
+    "fr:title:buste de néfertiti",
+    "fr:title:colosses de memnon",
+    "fr:title:temples d'abou simbel",
+    "fr:title:masque funéraire de toutânkhamon",
+    "fr:title:homme-lion",
+    "fr:title:gudea",
+    "fr:title:sculpture grecque antique",
+    "fr:title:kouros",
+    "fr:title:korè (sculpture)",
+    "fr:title:sourire archaïque",
+    "fr:title:dame d'auxerre",
+    "fr:title:moschophore",
+    "fr:title:sculpture grecque classique",
+    "fr:title:aurige de delphes",
+    "fr:title:dieu de l'artémision",
+    "fr:title:bronzes de riace",
+    "fr:title:myron (sculpteur)",
+    "fr:title:discobole",
+    "fr:title:polyclète",
+    "fr:title:doryphore (polyclète)",
+    "fr:title:diadumène",
+    "fr:title:phidias",
+    "fr:title:parthénon",
+    "fr:title:frise du parthénon",
+    "fr:title:métopes du parthénon",
+    "fr:title:frontons du parthénon",
+    "fr:title:marbres d'elgin",
+    "fr:title:athéna parthénos",
+    "fr:title:statue chryséléphantine de zeus à olympie",
+    "fr:title:crésilas",
+    "fr:title:tyrannoctones",
+    "fr:title:praxitèle",
+    "fr:title:aphrodite de cnide",
+    "fr:title:hermès portant dionysos enfant",
+    "fr:title:scopas",
+    "fr:title:mausolée d'halicarnasse",
+    "fr:title:lysippe",
+    "fr:title:apoxyomène",
+    "fr:title:léocharès",
+    "fr:title:apollon du belvédère",
+    "fr:title:hercule farnèse",
+    "fr:title:art hellénistique",
+    "fr:title:colosse de rhodes",
+    "fr:title:galate mourant",
+    "fr:title:grand autel de pergame",
+    "fr:title:victoire de samothrace",
+    "fr:title:vénus de milo",
+    "fr:title:groupe du laocoon",
+    "fr:title:taureau farnèse",
+    "fr:title:torse du belvédère",
+    "fr:title:faune barberini",
+    "fr:title:pugiliste des thermes",
+    "fr:title:gladiateur borghèse",
+    "fr:title:hermaphrodite borghèse",
+    "fr:title:vénus accroupie",
+    "fr:title:tanagra (statuette)",
+    "fr:title:art étrusque",
+    "fr:title:sarcophage des époux",
+    "fr:title:apollon de véies",
+    "fr:title:chimère d'arezzo",
+    "fr:title:louve capitoline",
+    "fr:title:sculpture romaine",
+    "fr:title:portraiture romaine",
+    "fr:title:auguste de prima porta",
+    "fr:title:ara pacis",
+    "fr:title:colonne trajane",
+    "fr:title:colonne de marc-aurèle",
+    "fr:title:statue équestre de marc aurèle",
+    "fr:title:sarcophage de portonaccio",
+    "fr:title:statue des quatre tétrarques",
+    "fr:title:colosse de constantin",
+    "fr:title:sarcophage de junius bassus",
+    "fr:title:art roman",
+    "fr:title:art gothique",
+    "fr:title:tympan (architecture)",
+    "fr:title:chapiteau (architecture)",
+    "fr:title:gislebert (sculpteur)",
+    "fr:title:croix de gero",
+    "fr:title:haute croix",
+    "fr:title:l'ange au sourire",
+    "fr:title:le cavalier de bamberg",
+    "fr:title:maître de naumburg",
+    "fr:title:nicola pisano",
+    "fr:title:giovanni pisano",
+    "fr:title:arnolfo di cambio",
+    "fr:title:claus sluter",
+    "fr:title:puits de moïse",
+    "fr:title:pietà",
+    "fr:title:gargouille",
+    "fr:title:miséricorde (stalle)",
+    "fr:title:veit stoss",
+    "fr:title:tilman riemenschneider",
+    "fr:title:adam kraft",
+    "fr:title:lorenzo ghiberti",
+    "fr:title:baptistère saint-jean de florence",
+    "fr:title:donatello",
+    "fr:title:monument équestre à gattamelata",
+    "fr:title:luca della robbia",
+    "fr:title:desiderio da settignano",
+    "fr:title:andrea del verrocchio",
+    "fr:title:statue du colleone",
+    "fr:title:michel-ange",
+    "fr:title:pietà (michel-ange)",
+    "fr:title:david (michel-ange)",
+    "fr:title:moïse (michel-ange)",
+    "fr:title:l'esclave mourant",
+    "fr:title:tombeau de jules ii",
+    "fr:title:properzia de’ rossi",
+    "fr:title:jacopo sansovino",
+    "fr:title:benvenuto cellini",
+    "fr:title:persée tenant la tête de méduse (cellini)",
+    "fr:title:salière de cellini",
+    "fr:title:jean bologne",
+    "fr:title:l'enlèvement des sabines (giambologna)",
+    "fr:title:leone leoni",
+    "fr:title:alonso berruguete",
+    "fr:title:michel colombe",
+    "fr:title:jean goujon",
+    "fr:title:germain pilon",
+    "fr:title:ligier richier",
+    "fr:title:transi de rené de chalon",
+    "fr:title:sculpture de la renaissance",
+    "fr:title:david (donatello)",
+    "fr:title:sculpture baroque",
+    "fr:title:le bernin",
+    "fr:title:apollon et daphné (le bernin)",
+    "fr:title:l'enlèvement de proserpine (le bernin)",
+    "fr:title:david (le bernin)",
+    "fr:title:l'extase de sainte thérèse",
+    "fr:title:fontaine des quatre-fleuves",
+    "fr:title:stefano maderno",
+    "fr:title:alessandro algardi",
+    "fr:title:françois duquesnoy",
+    "fr:title:pierre puget",
+    "fr:title:françois girardon",
+    "fr:title:antoine coysevox",
+    "fr:title:guillaume coustou",
+    "fr:title:chevaux de marly",
+    "fr:title:juan martínez montañés",
+    "fr:title:gregorio fernández",
+    "fr:title:pedro de mena",
+    "fr:title:luisa roldán",
+    "fr:title:andreas schlüter",
+    "fr:title:grinling gibbons",
+    "fr:title:aleijadinho",
+    "fr:title:fontaine de trevi",
+    "fr:title:le christ voilé",
+    "fr:title:edme bouchardon",
+    "fr:title:jean-baptiste pigalle",
+    "fr:title:étienne maurice falconet",
+    "fr:title:le cavalier de bronze (falconet)",
+    "fr:title:franz xaver messerschmidt",
+    "fr:title:milon de crotone (puget)",
+    "fr:title:néo-classicisme",
+    "fr:title:jean-antoine houdon",
+    "fr:title:augustin pajou",
+    "fr:title:antonio canova",
+    "fr:title:psyché ranimée par le baiser de l'amour",
+    "fr:title:vénus victrix (canova)",
+    "fr:title:bertel thorvaldsen",
+    "fr:title:lion de lucerne",
+    "fr:title:john flaxman",
+    "fr:title:johann gottfried schadow",
+    "fr:title:françois rude",
+    "fr:title:pierre-jean david d'angers",
+    "fr:title:james pradier",
+    "fr:title:antoine-louis barye",
+    "fr:title:jean-baptiste carpeaux",
+    "fr:title:hiram powers",
+    "fr:title:l'esclave grecque",
+    "fr:title:harriet hosmer",
+    "fr:title:edmonia lewis",
+    "fr:title:auguste bartholdi",
+    "fr:title:statue de la liberté",
+    "fr:title:lion de belfort",
+    "fr:title:alexandre falguière",
+    "fr:title:jules dalou",
+    "fr:title:emmanuel frémiet",
+    "fr:title:constantin meunier",
+    "fr:title:augustus saint-gaudens",
+    "fr:title:daniel chester french",
+    "fr:title:medardo rosso",
+    "fr:title:la petite danseuse de quatorze ans",
+    "fr:title:les trois grâces (canova)",
+    "fr:title:auguste rodin",
+    "fr:title:l'âge d'airain",
+    "fr:title:prédication de jean-baptiste",
+    "fr:title:la porte de l'enfer",
+    "fr:title:le penseur",
+    "fr:title:le baiser (rodin)",
+    "fr:title:les bourgeois de calais",
+    "fr:title:monument à balzac",
+    "fr:title:la cathédrale (rodin)",
+    "fr:title:rose beuret",
+    "fr:title:musée rodin",
+    "fr:title:rodin museum",
+    "fr:title:camille claudel",
+    "fr:title:l'âge mûr",
+    "fr:title:la valse (camille claudel)",
+    "fr:title:musée camille-claudel",
+    "fr:title:antoine bourdelle",
+    "fr:title:héraklès archer",
+    "fr:title:aristide maillol",
+    "fr:title:musée bourdelle",
+    "fr:title:gustav vigeland",
+    "fr:title:armée de terre cuite",
+    "fr:title:grottes de longmen",
+    "fr:title:grand bouddha de leshan",
+    "fr:title:art gréco-bouddhique",
+    "fr:title:bouddhas de bâmiyân",
+    "fr:title:nataraja",
+    "fr:title:ellorâ",
+    "fr:title:unkei",
+    "fr:title:netsuke",
+    "fr:title:tête colossale olmèque",
+    "fr:title:chac mool",
+    "fr:title:moaï",
+    "fr:title:art africain traditionnel",
+    "fr:title:nok (culture)",
+    "fr:title:tête d'ife",
+    "fr:title:bronzes du bénin",
+    "fr:title:mât totémique"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg",
+    "title": "Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:The_Thinker%2C_Rodin.jpg",
+    "title": "The_Thinker,_Rodin.jpg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1632 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-jeux-de-cartes",
+   "name": "Les jeux de cartes",
+   "book_title": "Les jeux de cartes",
+   "book_subtitle": "Tarot, belote, bridge et bien d'autres",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Un paquet de cartes tient dans la poche et contient des centaines de jeux. Les cartes et leurs figures, les jeux de levées, de casino, de famille ou en solitaire, puis les jeux à collectionner et les tours de magie.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre fait le tour des jeux de cartes, de leur matériel et de leurs joueurs. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun présente un jeu, une carte, une règle, une personne ou une œuvre où l'on joue.\n\nDix chapitres se suivent. Le premier décrit les cartes, leurs couleurs et leurs figures selon les pays. Les quatre suivants sont consacrés aux jeux de levées : le tarot, la belote et ses parents, le whist et le bridge, puis des jeux anciens que l'on ne joue presque plus. Viennent ensuite le poker et les jeux de casino, les jeux de famille, puis les patiences pour une personne seule. Le neuvième présente les jeux d'auteur et les cartes à collectionner. Le dernier parle de magiciens, de tricheurs, de tableaux et de films.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une toile de Paul Cézanne, « Les Joueurs de cartes ». La dernière page montre une main de bridge. La conclusion est « Le Château de cartes » de Florian, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les règles varient d'une région et d'une table à l'autre : mettez-vous d'accord avant de jouer. Les jeux d'argent peuvent créer une dépendance.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Château de cartes — Jean-Pierre Claris de Florian\n\nUn bon mari, sa femme et deux jolis enfants,\nCoulaient en paix leurs jours dans le simple ermitage\nOù, paisibles comme eux, vécurent leurs parents.\nCes époux, partageant les doux soins du ménage,\nCultivaient leur jardin, recueillaient leurs moissons ;\nEt le soir, dans l’été, soupant sous le feuillage,\nDans l’hiver devant leurs tisons,\nIls prêchaient à leurs fils la vertu, la sagesse,\nLeur parlaient du bonheur qu’ils procurent toujours ;\nLe père par un conte égayait ses discours,\nLa mère par une caresse.\nL’aîné de ces enfants, né grave, studieux,\nLisait et méditait sans cesse ;\nLe cadet, vif, léger, mais plein de gentillesse,\nSautait, riait toujours, ne se plaisait qu’aux jeux.\nUn soir, selon l’usage, à côté de leur père,\nAssis près d’une table où s’appuyait la mère,\nL’aîné lisait Rollin : le cadet peu soigneux\nD’apprendre les hauts faits des Romains ou des Parthes,\nEmployait tout son art, toutes ses facultés\nÀ joindre, à soutenir par les quatre côtés\nUn fragile château de cartes.\nIl n’en respirait pas d’attention, de peur.\nTout à coup voici le lecteur\nQui s’interrompt : Papa, dit-il, daigne m’instruire\nPourquoi certains guerriers sont nommés conquérants,\nEt d’autres fondateurs d’empire :\nCes deux noms sont-ils différents ?\nLe père méditait une réponse sage,\nLorsque son fils cadet, transporté de plaisir,\nAprès tant de travail, d’avoir pu parvenir\nÀ placer son second étage,\nS’écrie : Il est fini ! Son frère murmurant\nSe fâche, et d’un seul coup détruit son long ouvrage ;\nEt voilà le cadet pleurant.\nMon fils, répond alors le père,\nLe fondateur c’est votre frère,\nEt vous êtes le conquérant.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Fables_de_Florian_(1838)/2/Le_Ch%C3%A2teau_de_cartes",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Jeu de cartes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes",
+     "selected": true
+    },
+    {
+     "title": "Carte à jouer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_%C3%A0_jouer",
+     "selected": true
+    },
+    {
+     "title": "Enseigne (carte à jouer)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Enseigne_%28carte_%C3%A0_jouer%29",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes allemand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_allemand",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_suisse",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes italien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_italien",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes espagnol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_espagnol",
+     "selected": true
+    },
+    {
+     "title": "Ganjifa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ganjifa",
+     "selected": true
+    },
+    {
+     "title": "Hanafuda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanafuda",
+     "selected": true
+    },
+    {
+     "title": "Karuta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karuta",
+     "selected": true
+    },
+    {
+     "title": "As (carte à jouer)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/As_%28carte_%C3%A0_jouer%29",
+     "selected": true
+    },
+    {
+     "title": "As de pique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/As_de_pique",
+     "selected": true
+    },
+    {
+     "title": "Roi (carte à jouer)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roi_%28carte_%C3%A0_jouer%29",
+     "selected": true
+    },
+    {
+     "title": "Dame (carte à jouer)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dame_%28carte_%C3%A0_jouer%29",
+     "selected": true
+    },
+    {
+     "title": "Valet (carte à jouer)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valet_%28carte_%C3%A0_jouer%29",
+     "selected": true
+    },
+    {
+     "title": "Joker (carte à jouer)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joker_%28carte_%C3%A0_jouer%29",
+     "selected": true
+    },
+    {
+     "title": "Jeu de levées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_lev%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Atout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atout",
+     "selected": true
+    },
+    {
+     "title": "Edmond Hoyle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edmond_Hoyle",
+     "selected": true
+    },
+    {
+     "title": "David Parlett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Parlett",
+     "selected": true
+    },
+    {
+     "title": "Michael Dummett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michael_Dummett",
+     "selected": true
+    },
+    {
+     "title": "Bicycle (cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bicycle_%28cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Musée français de la carte à jouer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_fran%C3%A7ais_de_la_carte_%C3%A0_jouer",
+     "selected": true
+    },
+    {
+     "title": "Tarot (carte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot_%28carte%29",
+     "selected": true
+    },
+    {
+     "title": "Tarot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot",
+     "selected": true
+    },
+    {
+     "title": "Tarot français",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot_fran%C3%A7ais",
+     "selected": true
+    },
+    {
+     "title": "Tarot nouveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot_nouveau",
+     "selected": true
+    },
+    {
+     "title": "Tarot de Marseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot_de_Marseille",
+     "selected": true
+    },
+    {
+     "title": "Tarot Visconti-Sforza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot_Visconti-Sforza",
+     "selected": true
+    },
+    {
+     "title": "Minchiate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Minchiate",
+     "selected": true
+    },
+    {
+     "title": "Le Mat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Mat",
+     "selected": true
+    },
+    {
+     "title": "Skat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Skat",
+     "selected": true
+    },
+    {
+     "title": "Doppelkopf",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doppelkopf",
+     "selected": true
+    },
+    {
+     "title": "Cartomancie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cartomancie",
+     "selected": true
+    },
+    {
+     "title": "Tarot Rider-Waite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarot_Rider-Waite",
+     "selected": true
+    },
+    {
+     "title": "Belote",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belote",
+     "selected": true
+    },
+    {
+     "title": "Coinche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coinche",
+     "selected": true
+    },
+    {
+     "title": "Jass",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jass",
+     "selected": true
+    },
+    {
+     "title": "Piquet (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piquet_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Bésigue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9sigue",
+     "selected": true
+    },
+    {
+     "title": "Soixante-six (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soixante-six_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Schnapsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Schnapsen",
+     "selected": true
+    },
+    {
+     "title": "Manille (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manille_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Euchre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Euchre",
+     "selected": true
+    },
+    {
+     "title": "Tute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tute",
+     "selected": true
+    },
+    {
+     "title": "Briscola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Briscola",
+     "selected": true
+    },
+    {
+     "title": "Mus (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Aluette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aluette",
+     "selected": true
+    },
+    {
+     "title": "Whist",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Whist",
+     "selected": true
+    },
+    {
+     "title": "Boston (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boston_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Bridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bridge",
+     "selected": true
+    },
+    {
+     "title": "Bridge de compétition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bridge_de_comp%C3%A9tition",
+     "selected": true
+    },
+    {
+     "title": "Marque du bridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marque_du_bridge",
+     "selected": true
+    },
+    {
+     "title": "Enchère (bridge)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ench%C3%A8re_%28bridge%29",
+     "selected": true
+    },
+    {
+     "title": "Stayman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stayman",
+     "selected": true
+    },
+    {
+     "title": "Blackwood (bridge)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blackwood_%28bridge%29",
+     "selected": true
+    },
+    {
+     "title": "Texas (bridge)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Texas_%28bridge%29",
+     "selected": true
+    },
+    {
+     "title": "Acol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acol",
+     "selected": true
+    },
+    {
+     "title": "SAYC",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SAYC",
+     "selected": true
+    },
+    {
+     "title": "Impasse (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Impasse_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Harold Stirling Vanderbilt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harold_Stirling_Vanderbilt",
+     "selected": true
+    },
+    {
+     "title": "Ely Culbertson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ely_Culbertson",
+     "selected": true
+    },
+    {
+     "title": "Pierre Albarran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Albarran",
+     "selected": true
+    },
+    {
+     "title": "Omar Sharif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omar_Sharif",
+     "selected": true
+    },
+    {
+     "title": "Fédération mondiale de bridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_mondiale_de_bridge",
+     "selected": true
+    },
+    {
+     "title": "Championnat du monde de bridge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnat_du_monde_de_bridge",
+     "selected": true
+    },
+    {
+     "title": "Atout Pique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Atout_Pique",
+     "selected": true
+    },
+    {
+     "title": "Ascenseur (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascenseur_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Barbu (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbu_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Dame de pique (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dame_de_pique_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Triomphe (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triomphe_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Prime (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prime_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Lansquenet (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lansquenet_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Bassette (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassette_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Pharaon (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pharaon_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Hombre (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hombre_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Quadrille (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quadrille_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Écarté (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cart%C3%A9_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Brelan (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brelan_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Bouillotte (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillotte_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Trente et quarante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trente_et_quarante",
+     "selected": true
+    },
+    {
+     "title": "Nain jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nain_jaune",
+     "selected": true
+    },
+    {
+     "title": "Cribbage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cribbage",
+     "selected": true
+    },
+    {
+     "title": "Speculation (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Speculation_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Poker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poker",
+     "selected": true
+    },
+    {
+     "title": "Main au poker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Main_au_poker",
+     "selected": true
+    },
+    {
+     "title": "Texas hold'em",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Texas_hold%27em",
+     "selected": true
+    },
+    {
+     "title": "Omaha (poker)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Omaha_%28poker%29",
+     "selected": true
+    },
+    {
+     "title": "Stud à sept cartes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stud_%C3%A0_sept_cartes",
+     "selected": true
+    },
+    {
+     "title": "Poker fermé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poker_ferm%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Bluff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bluff",
+     "selected": true
+    },
+    {
+     "title": "World Series of Poker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/World_Series_of_Poker",
+     "selected": true
+    },
+    {
+     "title": "Doyle Brunson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doyle_Brunson",
+     "selected": true
+    },
+    {
+     "title": "Poker en ligne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poker_en_ligne",
+     "selected": true
+    },
+    {
+     "title": "Vidéo poker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vid%C3%A9o_poker",
+     "selected": true
+    },
+    {
+     "title": "Blackjack (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blackjack_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "MIT Blackjack Team",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MIT_Blackjack_Team",
+     "selected": true
+    },
+    {
+     "title": "Edward O. Thorp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_O._Thorp",
+     "selected": true
+    },
+    {
+     "title": "Baccara (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baccara_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Casino (lieu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casino_%28lieu%29",
+     "selected": true
+    },
+    {
+     "title": "Rami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rami",
+     "selected": true
+    },
+    {
+     "title": "Gin rami",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gin_rami",
+     "selected": true
+    },
+    {
+     "title": "Canasta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canasta",
+     "selected": true
+    },
+    {
+     "title": "Scopa (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scopa_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Godori",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Godori",
+     "selected": true
+    },
+    {
+     "title": "8 américain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/8_am%C3%A9ricain",
+     "selected": true
+    },
+    {
+     "title": "Uno",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Uno",
+     "selected": true
+    },
+    {
+     "title": "Trou du cul (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trou_du_cul_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Big two",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Big_two",
+     "selected": true
+    },
+    {
+     "title": "Dourak",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dourak",
+     "selected": true
+    },
+    {
+     "title": "Menteur (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menteur_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Pêche (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "7 familles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/7_familles",
+     "selected": true
+    },
+    {
+     "title": "Bataille (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Bataille corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_corse",
+     "selected": true
+    },
+    {
+     "title": "1000 Bornes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/1000_Bornes",
+     "selected": true
+    },
+    {
+     "title": "Skip-Bo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Skip-Bo",
+     "selected": true
+    },
+    {
+     "title": "Kem's",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kem%27s",
+     "selected": true
+    },
+    {
+     "title": "Crapette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crapette",
+     "selected": true
+    },
+    {
+     "title": "Flip (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flip_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Patience (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patience_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Solitaire (patience)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solitaire_%28patience%29",
+     "selected": true
+    },
+    {
+     "title": "FreeCell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/FreeCell",
+     "selected": true
+    },
+    {
+     "title": "Spider (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spider_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Pyramide (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pyramide_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "4 As (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/4_As_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Solitaire (Windows)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Solitaire_%28Windows%29",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes à collectionner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_%C3%A0_collectionner",
+     "selected": true
+    },
+    {
+     "title": "Richard Garfield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Garfield",
+     "selected": true
+    },
+    {
+     "title": "Magic : L'Assemblée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magic_%3A_L%27Assembl%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Jeu de cartes à collectionner Pokémon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_cartes_%C3%A0_collectionner_Pok%C3%A9mon",
+     "selected": true
+    },
+    {
+     "title": "Yu-Gi-Oh! (jeu de cartes à collectionner)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yu-Gi-Oh%21_%28jeu_de_cartes_%C3%A0_collectionner%29",
+     "selected": true
+    },
+    {
+     "title": "Netrunner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Netrunner",
+     "selected": true
+    },
+    {
+     "title": "Hearthstone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hearthstone",
+     "selected": true
+    },
+    {
+     "title": "Gwent: The Witcher Card Game",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gwent%3A_The_Witcher_Card_Game",
+     "selected": true
+    },
+    {
+     "title": "Jeu de deck-building",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeu_de_deck-building",
+     "selected": true
+    },
+    {
+     "title": "Dominion (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dominion_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Race for the Galaxy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Race_for_the_Galaxy",
+     "selected": true
+    },
+    {
+     "title": "7 Wonders",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/7_Wonders",
+     "selected": true
+    },
+    {
+     "title": "Citadelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Citadelles",
+     "selected": true
+    },
+    {
+     "title": "Bohnanza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bohnanza",
+     "selected": true
+    },
+    {
+     "title": "Reiner Knizia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reiner_Knizia",
+     "selected": true
+    },
+    {
+     "title": "6 qui prend !",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/6_qui_prend_%21",
+     "selected": true
+    },
+    {
+     "title": "Bang! (jeu de cartes)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bang%21_%28jeu_de_cartes%29",
+     "selected": true
+    },
+    {
+     "title": "Munchkin (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Munchkin_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Hanabi (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanabi_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Love Letter (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Love_Letter_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Set!",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Set%21",
+     "selected": true
+    },
+    {
+     "title": "Dixit (jeu)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dixit_%28jeu%29",
+     "selected": true
+    },
+    {
+     "title": "Dobble",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dobble",
+     "selected": true
+    },
+    {
+     "title": "Jungle Speed",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jungle_Speed",
+     "selected": true
+    },
+    {
+     "title": "The Crew : en quête de la neuvième planète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Crew_%3A_en_qu%C3%AAte_de_la_neuvi%C3%A8me_plan%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Exploding Kittens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exploding_Kittens",
+     "selected": true
+    },
+    {
+     "title": "Cartomagie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cartomagie",
+     "selected": true
+    },
+    {
+     "title": "Cardistry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cardistry",
+     "selected": true
+    },
+    {
+     "title": "Bonneteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonneteau",
+     "selected": true
+    },
+    {
+     "title": "Dai Vernon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dai_Vernon",
+     "selected": true
+    },
+    {
+     "title": "Ricky Jay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ricky_Jay",
+     "selected": true
+    },
+    {
+     "title": "Expert à la table de jeux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expert_%C3%A0_la_table_de_jeux",
+     "selected": true
+    },
+    {
+     "title": "Château de cartes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_cartes",
+     "selected": true
+    },
+    {
+     "title": "Les Tricheurs (Le Caravage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Tricheurs_%28Le_Caravage%29",
+     "selected": true
+    },
+    {
+     "title": "Les Joueurs de cartes (Cézanne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Joueurs_de_cartes_%28C%C3%A9zanne%29",
+     "selected": true
+    },
+    {
+     "title": "Chiens jouant au poker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chiens_jouant_au_poker",
+     "selected": true
+    },
+    {
+     "title": "La Dame de pique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Dame_de_pique",
+     "selected": true
+    },
+    {
+     "title": "Reine de cœur (Alice au pays des merveilles)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reine_de_c%C5%93ur_%28Alice_au_pays_des_merveilles%29",
+     "selected": true
+    },
+    {
+     "title": "Dead man's hand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dead_man%27s_hand",
+     "selected": true
+    },
+    {
+     "title": "Le Kid de Cincinnati",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Kid_de_Cincinnati",
+     "selected": true
+    },
+    {
+     "title": "Les Joueurs (film, 1998)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Joueurs_%28film%2C_1998%29",
+     "selected": true
+    },
+    {
+     "title": "Le Tricheur à l'as de carreau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Tricheur_%C3%A0_l%27as_de_carreau",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les cartes et leurs enseignes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jeu de cartes",
+      "fr:title:carte à jouer",
+      "fr:title:enseigne (carte à jouer)",
+      "fr:title:jeu de cartes français",
+      "fr:title:jeu de cartes allemand",
+      "fr:title:jeu de cartes suisse",
+      "fr:title:jeu de cartes italien",
+      "fr:title:jeu de cartes espagnol",
+      "fr:title:ganjifa",
+      "fr:title:hanafuda",
+      "fr:title:karuta",
+      "fr:title:as (carte à jouer)",
+      "fr:title:as de pique",
+      "fr:title:roi (carte à jouer)",
+      "fr:title:dame (carte à jouer)",
+      "fr:title:valet (carte à jouer)",
+      "fr:title:joker (carte à jouer)",
+      "fr:title:jeu de levées",
+      "fr:title:atout",
+      "fr:title:edmond hoyle",
+      "fr:title:david parlett",
+      "fr:title:michael dummett",
+      "fr:title:bicycle (cartes)",
+      "fr:title:musée français de la carte à jouer"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le tarot et ses cousins",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tarot (carte)",
+      "fr:title:tarot",
+      "fr:title:tarot français",
+      "fr:title:tarot nouveau",
+      "fr:title:tarot de marseille",
+      "fr:title:tarot visconti-sforza",
+      "fr:title:minchiate",
+      "fr:title:le mat",
+      "fr:title:skat",
+      "fr:title:doppelkopf",
+      "fr:title:cartomancie",
+      "fr:title:tarot rider-waite"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Belote, jass et jeux d'Europe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:belote",
+      "fr:title:coinche",
+      "fr:title:jass",
+      "fr:title:piquet (jeu de cartes)",
+      "fr:title:bésigue",
+      "fr:title:soixante-six (jeu de cartes)",
+      "fr:title:schnapsen",
+      "fr:title:manille (jeu)",
+      "fr:title:euchre",
+      "fr:title:tute",
+      "fr:title:briscola",
+      "fr:title:mus (jeu)",
+      "fr:title:aluette"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le whist et le bridge",
+     "level": 1,
+     "article_keys": [
+      "fr:title:whist",
+      "fr:title:boston (jeu)",
+      "fr:title:bridge",
+      "fr:title:bridge de compétition",
+      "fr:title:marque du bridge",
+      "fr:title:enchère (bridge)",
+      "fr:title:stayman",
+      "fr:title:blackwood (bridge)",
+      "fr:title:texas (bridge)",
+      "fr:title:acol",
+      "fr:title:sayc",
+      "fr:title:impasse (jeu)",
+      "fr:title:harold stirling vanderbilt",
+      "fr:title:ely culbertson",
+      "fr:title:pierre albarran",
+      "fr:title:omar sharif",
+      "fr:title:fédération mondiale de bridge",
+      "fr:title:championnat du monde de bridge",
+      "fr:title:atout pique",
+      "fr:title:ascenseur (jeu de cartes)",
+      "fr:title:barbu (jeu)",
+      "fr:title:dame de pique (jeu)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les jeux d'autrefois",
+     "level": 1,
+     "article_keys": [
+      "fr:title:triomphe (jeu de cartes)",
+      "fr:title:prime (jeu de cartes)",
+      "fr:title:lansquenet (jeu)",
+      "fr:title:bassette (jeu)",
+      "fr:title:pharaon (jeu)",
+      "fr:title:hombre (jeu)",
+      "fr:title:quadrille (jeu de cartes)",
+      "fr:title:écarté (jeu)",
+      "fr:title:brelan (jeu de cartes)",
+      "fr:title:bouillotte (jeu de cartes)",
+      "fr:title:trente et quarante",
+      "fr:title:nain jaune",
+      "fr:title:cribbage",
+      "fr:title:speculation (jeu de cartes)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Poker et jeux de casino",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poker",
+      "fr:title:main au poker",
+      "fr:title:texas hold'em",
+      "fr:title:omaha (poker)",
+      "fr:title:stud à sept cartes",
+      "fr:title:poker fermé",
+      "fr:title:bluff",
+      "fr:title:world series of poker",
+      "fr:title:doyle brunson",
+      "fr:title:poker en ligne",
+      "fr:title:vidéo poker",
+      "fr:title:blackjack (jeu)",
+      "fr:title:mit blackjack team",
+      "fr:title:edward o. thorp",
+      "fr:title:baccara (jeu)",
+      "fr:title:casino (lieu)"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Rami, pêche et jeux de famille",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rami",
+      "fr:title:gin rami",
+      "fr:title:canasta",
+      "fr:title:scopa (jeu de cartes)",
+      "fr:title:godori",
+      "fr:title:8 américain",
+      "fr:title:uno",
+      "fr:title:trou du cul (jeu)",
+      "fr:title:big two",
+      "fr:title:dourak",
+      "fr:title:menteur (jeu)",
+      "fr:title:pêche (jeu de cartes)",
+      "fr:title:7 familles",
+      "fr:title:bataille (jeu)",
+      "fr:title:bataille corse",
+      "fr:title:1000 bornes",
+      "fr:title:skip-bo",
+      "fr:title:kem's",
+      "fr:title:crapette",
+      "fr:title:flip (jeu)"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Patiences et réussites",
+     "level": 1,
+     "article_keys": [
+      "fr:title:patience (jeu)",
+      "fr:title:solitaire (patience)",
+      "fr:title:freecell",
+      "fr:title:spider (jeu)",
+      "fr:title:pyramide (jeu)",
+      "fr:title:4 as (jeu)",
+      "fr:title:solitaire (windows)"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Les jeux de cartes modernes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:jeu de cartes à collectionner",
+      "fr:title:richard garfield",
+      "fr:title:magic : l'assemblée",
+      "fr:title:jeu de cartes à collectionner pokémon",
+      "fr:title:yu-gi-oh! (jeu de cartes à collectionner)",
+      "fr:title:netrunner",
+      "fr:title:hearthstone",
+      "fr:title:gwent: the witcher card game",
+      "fr:title:jeu de deck-building",
+      "fr:title:dominion (jeu)",
+      "fr:title:race for the galaxy",
+      "fr:title:7 wonders",
+      "fr:title:citadelles",
+      "fr:title:bohnanza",
+      "fr:title:reiner knizia",
+      "fr:title:6 qui prend !",
+      "fr:title:bang! (jeu de cartes)",
+      "fr:title:munchkin (jeu)",
+      "fr:title:hanabi (jeu)",
+      "fr:title:love letter (jeu)",
+      "fr:title:set!",
+      "fr:title:dixit (jeu)",
+      "fr:title:dobble",
+      "fr:title:jungle speed",
+      "fr:title:the crew : en quête de la neuvième planète",
+      "fr:title:exploding kittens"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Magie, triche et œuvres d'art",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cartomagie",
+      "fr:title:cardistry",
+      "fr:title:bonneteau",
+      "fr:title:dai vernon",
+      "fr:title:ricky jay",
+      "fr:title:expert à la table de jeux",
+      "fr:title:château de cartes",
+      "fr:title:les tricheurs (le caravage)",
+      "fr:title:les joueurs de cartes (cézanne)",
+      "fr:title:chiens jouant au poker",
+      "fr:title:la dame de pique",
+      "fr:title:reine de cœur (alice au pays des merveilles)",
+      "fr:title:dead man's hand",
+      "fr:title:le kid de cincinnati",
+      "fr:title:les joueurs (film, 1998)",
+      "fr:title:le tricheur à l'as de carreau"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:jeu de cartes",
+    "fr:title:carte à jouer",
+    "fr:title:enseigne (carte à jouer)",
+    "fr:title:jeu de cartes français",
+    "fr:title:jeu de cartes allemand",
+    "fr:title:jeu de cartes suisse",
+    "fr:title:jeu de cartes italien",
+    "fr:title:jeu de cartes espagnol",
+    "fr:title:ganjifa",
+    "fr:title:hanafuda",
+    "fr:title:karuta",
+    "fr:title:as (carte à jouer)",
+    "fr:title:as de pique",
+    "fr:title:roi (carte à jouer)",
+    "fr:title:dame (carte à jouer)",
+    "fr:title:valet (carte à jouer)",
+    "fr:title:joker (carte à jouer)",
+    "fr:title:jeu de levées",
+    "fr:title:atout",
+    "fr:title:edmond hoyle",
+    "fr:title:david parlett",
+    "fr:title:michael dummett",
+    "fr:title:bicycle (cartes)",
+    "fr:title:musée français de la carte à jouer",
+    "fr:title:tarot (carte)",
+    "fr:title:tarot",
+    "fr:title:tarot français",
+    "fr:title:tarot nouveau",
+    "fr:title:tarot de marseille",
+    "fr:title:tarot visconti-sforza",
+    "fr:title:minchiate",
+    "fr:title:le mat",
+    "fr:title:skat",
+    "fr:title:doppelkopf",
+    "fr:title:cartomancie",
+    "fr:title:tarot rider-waite",
+    "fr:title:belote",
+    "fr:title:coinche",
+    "fr:title:jass",
+    "fr:title:piquet (jeu de cartes)",
+    "fr:title:bésigue",
+    "fr:title:soixante-six (jeu de cartes)",
+    "fr:title:schnapsen",
+    "fr:title:manille (jeu)",
+    "fr:title:euchre",
+    "fr:title:tute",
+    "fr:title:briscola",
+    "fr:title:mus (jeu)",
+    "fr:title:aluette",
+    "fr:title:whist",
+    "fr:title:boston (jeu)",
+    "fr:title:bridge",
+    "fr:title:bridge de compétition",
+    "fr:title:marque du bridge",
+    "fr:title:enchère (bridge)",
+    "fr:title:stayman",
+    "fr:title:blackwood (bridge)",
+    "fr:title:texas (bridge)",
+    "fr:title:acol",
+    "fr:title:sayc",
+    "fr:title:impasse (jeu)",
+    "fr:title:harold stirling vanderbilt",
+    "fr:title:ely culbertson",
+    "fr:title:pierre albarran",
+    "fr:title:omar sharif",
+    "fr:title:fédération mondiale de bridge",
+    "fr:title:championnat du monde de bridge",
+    "fr:title:atout pique",
+    "fr:title:ascenseur (jeu de cartes)",
+    "fr:title:barbu (jeu)",
+    "fr:title:dame de pique (jeu)",
+    "fr:title:triomphe (jeu de cartes)",
+    "fr:title:prime (jeu de cartes)",
+    "fr:title:lansquenet (jeu)",
+    "fr:title:bassette (jeu)",
+    "fr:title:pharaon (jeu)",
+    "fr:title:hombre (jeu)",
+    "fr:title:quadrille (jeu de cartes)",
+    "fr:title:écarté (jeu)",
+    "fr:title:brelan (jeu de cartes)",
+    "fr:title:bouillotte (jeu de cartes)",
+    "fr:title:trente et quarante",
+    "fr:title:nain jaune",
+    "fr:title:cribbage",
+    "fr:title:speculation (jeu de cartes)",
+    "fr:title:poker",
+    "fr:title:main au poker",
+    "fr:title:texas hold'em",
+    "fr:title:omaha (poker)",
+    "fr:title:stud à sept cartes",
+    "fr:title:poker fermé",
+    "fr:title:bluff",
+    "fr:title:world series of poker",
+    "fr:title:doyle brunson",
+    "fr:title:poker en ligne",
+    "fr:title:vidéo poker",
+    "fr:title:blackjack (jeu)",
+    "fr:title:mit blackjack team",
+    "fr:title:edward o. thorp",
+    "fr:title:baccara (jeu)",
+    "fr:title:casino (lieu)",
+    "fr:title:rami",
+    "fr:title:gin rami",
+    "fr:title:canasta",
+    "fr:title:scopa (jeu de cartes)",
+    "fr:title:godori",
+    "fr:title:8 américain",
+    "fr:title:uno",
+    "fr:title:trou du cul (jeu)",
+    "fr:title:big two",
+    "fr:title:dourak",
+    "fr:title:menteur (jeu)",
+    "fr:title:pêche (jeu de cartes)",
+    "fr:title:7 familles",
+    "fr:title:bataille (jeu)",
+    "fr:title:bataille corse",
+    "fr:title:1000 bornes",
+    "fr:title:skip-bo",
+    "fr:title:kem's",
+    "fr:title:crapette",
+    "fr:title:flip (jeu)",
+    "fr:title:patience (jeu)",
+    "fr:title:solitaire (patience)",
+    "fr:title:freecell",
+    "fr:title:spider (jeu)",
+    "fr:title:pyramide (jeu)",
+    "fr:title:4 as (jeu)",
+    "fr:title:solitaire (windows)",
+    "fr:title:jeu de cartes à collectionner",
+    "fr:title:richard garfield",
+    "fr:title:magic : l'assemblée",
+    "fr:title:jeu de cartes à collectionner pokémon",
+    "fr:title:yu-gi-oh! (jeu de cartes à collectionner)",
+    "fr:title:netrunner",
+    "fr:title:hearthstone",
+    "fr:title:gwent: the witcher card game",
+    "fr:title:jeu de deck-building",
+    "fr:title:dominion (jeu)",
+    "fr:title:race for the galaxy",
+    "fr:title:7 wonders",
+    "fr:title:citadelles",
+    "fr:title:bohnanza",
+    "fr:title:reiner knizia",
+    "fr:title:6 qui prend !",
+    "fr:title:bang! (jeu de cartes)",
+    "fr:title:munchkin (jeu)",
+    "fr:title:hanabi (jeu)",
+    "fr:title:love letter (jeu)",
+    "fr:title:set!",
+    "fr:title:dixit (jeu)",
+    "fr:title:dobble",
+    "fr:title:jungle speed",
+    "fr:title:the crew : en quête de la neuvième planète",
+    "fr:title:exploding kittens",
+    "fr:title:cartomagie",
+    "fr:title:cardistry",
+    "fr:title:bonneteau",
+    "fr:title:dai vernon",
+    "fr:title:ricky jay",
+    "fr:title:expert à la table de jeux",
+    "fr:title:château de cartes",
+    "fr:title:les tricheurs (le caravage)",
+    "fr:title:les joueurs de cartes (cézanne)",
+    "fr:title:chiens jouant au poker",
+    "fr:title:la dame de pique",
+    "fr:title:reine de cœur (alice au pays des merveilles)",
+    "fr:title:dead man's hand",
+    "fr:title:le kid de cincinnati",
+    "fr:title:les joueurs (film, 1998)",
+    "fr:title:le tricheur à l'as de carreau"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg",
+    "title": "Les_Joueurs_de_cartes,_par_Paul_Cézanne.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Bridge-Gro%C3%9Fschlemm.JPG",
+    "title": "Bridge-Großschlemm.JPG"
+   }
+  }
+ ]
+}

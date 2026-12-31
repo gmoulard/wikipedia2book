@@ -1,0 +1,1821 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-migrations-humaines",
+   "name": "Les migrations humaines",
+   "book_title": "Les migrations humaines",
+   "book_subtitle": "Des premiers peuplements à aujourd'hui",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "À pied, en pirogue, en paquebot ou en avion, par choix ou par contrainte : les humains se déplacent depuis la préhistoire. Les grands mouvements, les mots pour en parler, les lois et la mémoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les déplacements de populations, depuis la sortie d'Afrique jusqu'à nos jours. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun décrit une notion, un mouvement, un événement, un texte de droit, un lieu ou une œuvre. Le livre décrit et ne défend aucune politique.\n\nDix chapitres se suivent. Le premier définit les mots. Les cinq suivants avancent dans le temps : peuplement de la Terre, mouvements de l'Antiquité tardive et du Moyen Âge, colonisation et traites, grands départs du XIXe siècle, exils et déplacements forcés du XXe. Le septième porte sur le travail et sur quelques pays d'accueil. Le huitième réunit les conventions, les règles et les organisations. Le neuvième traite des situations récentes, le dernier des musées, des photos, des films et des romans.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre « The Last of England » de Ford Madox Brown, un couple d'émigrants quittant l'Angleterre, et la dernière page la pirogue polynésienne Hōkūleʻa. La conclusion est le début du « Départ » d'Émile Verhaeren, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le sujet est discuté, et certains articles portent sur des faits débattus ou en cours : leur contenu peut changer, et les chiffres varient selon les sources.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Départ (extrait) — Émile Verhaeren\n\nAvec leur chat, avec leur chien,\nAvec, pour vivre, quel moyen ?\nS’en vont, le soir, par la grand’route,\nLes gens d’ici, buveurs de pluie,\nLécheurs de vent, fumeurs de brume\n\nLes gens d’ici n’ont rien de rien,\nRien devers eux\nQue l’infini, ce soir, de la grand’route.\n\nChacun porte au bout d’une gaule,\nEn un mouchoir à carreaux bleus,\nChacun porte dans un mouchoir,\nChangeant de main, changeant d’épaule,\nChacun porte\nLe linge usé de son espoir.\n\nLes gens s’en vont, les gens d’ici,\nPar la grand’route à l’infini.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_D%C3%A9part_(Verhaeren)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Migration humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_humaine",
+     "selected": true
+    },
+    {
+     "title": "Émigration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89migration",
+     "selected": true
+    },
+    {
+     "title": "Immigration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration",
+     "selected": true
+    },
+    {
+     "title": "Diaspora",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora",
+     "selected": true
+    },
+    {
+     "title": "Réfugié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9fugi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Demandeur d'asile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demandeur_d%27asile",
+     "selected": true
+    },
+    {
+     "title": "Déplacés internes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9plac%C3%A9s_internes",
+     "selected": true
+    },
+    {
+     "title": "Migration forcée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_forc%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Apatride",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Apatride",
+     "selected": true
+    },
+    {
+     "title": "Exode rural",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exode_rural",
+     "selected": true
+    },
+    {
+     "title": "Fuite des cerveaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fuite_des_cerveaux",
+     "selected": true
+    },
+    {
+     "title": "Envois de fonds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Envois_de_fonds",
+     "selected": true
+    },
+    {
+     "title": "Réfugié écologique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9fugi%C3%A9_%C3%A9cologique",
+     "selected": true
+    },
+    {
+     "title": "Regroupement familial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Regroupement_familial",
+     "selected": true
+    },
+    {
+     "title": "Immigration illégale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_ill%C3%A9gale",
+     "selected": true
+    },
+    {
+     "title": "Nomadisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nomadisme",
+     "selected": true
+    },
+    {
+     "title": "Transhumance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transhumance",
+     "selected": true
+    },
+    {
+     "title": "Démographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mographie",
+     "selected": true
+    },
+    {
+     "title": "Migration de travail",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migration_de_travail",
+     "selected": true
+    },
+    {
+     "title": "Expansion planétaire de l'Homme moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expansion_plan%C3%A9taire_de_l%27Homme_moderne",
+     "selected": true
+    },
+    {
+     "title": "Origine africaine de l'Homme moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Origine_africaine_de_l%27Homme_moderne",
+     "selected": true
+    },
+    {
+     "title": "Premier peuplement de l'Amérique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_peuplement_de_l%27Am%C3%A9rique",
+     "selected": true
+    },
+    {
+     "title": "Béringie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9ringie",
+     "selected": true
+    },
+    {
+     "title": "Révolution néolithique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_n%C3%A9olithique",
+     "selected": true
+    },
+    {
+     "title": "Expansion bantoue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expansion_bantoue",
+     "selected": true
+    },
+    {
+     "title": "Austronésiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Austron%C3%A9siens",
+     "selected": true
+    },
+    {
+     "title": "Culture Lapita",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_Lapita",
+     "selected": true
+    },
+    {
+     "title": "Navigation polynésienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_polyn%C3%A9sienne",
+     "selected": true
+    },
+    {
+     "title": "Maoris (Nouvelle-Zélande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maoris_%28Nouvelle-Z%C3%A9lande%29",
+     "selected": true
+    },
+    {
+     "title": "Peuples de la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peuples_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Colonisation grecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_grecque",
+     "selected": true
+    },
+    {
+     "title": "Phéniciens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9niciens",
+     "selected": true
+    },
+    {
+     "title": "Exil à Babylone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exil_%C3%A0_Babylone",
+     "selected": true
+    },
+    {
+     "title": "Diaspora juive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_juive",
+     "selected": true
+    },
+    {
+     "title": "Indo-Européens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indo-Europ%C3%A9ens",
+     "selected": true
+    },
+    {
+     "title": "Invasions barbares",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Invasions_barbares",
+     "selected": true
+    },
+    {
+     "title": "Huns",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huns",
+     "selected": true
+    },
+    {
+     "title": "Goths",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Goths",
+     "selected": true
+    },
+    {
+     "title": "Wisigoths",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wisigoths",
+     "selected": true
+    },
+    {
+     "title": "Ostrogoths",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ostrogoths",
+     "selected": true
+    },
+    {
+     "title": "Vandales",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vandales",
+     "selected": true
+    },
+    {
+     "title": "Burgondes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Burgondes",
+     "selected": true
+    },
+    {
+     "title": "Francs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francs",
+     "selected": true
+    },
+    {
+     "title": "Colonisation de la Grande-Bretagne par les Anglo-Saxons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_de_la_Grande-Bretagne_par_les_Anglo-Saxons",
+     "selected": true
+    },
+    {
+     "title": "Lombards",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lombards",
+     "selected": true
+    },
+    {
+     "title": "Migrations slaves dans les Balkans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migrations_slaves_dans_les_Balkans",
+     "selected": true
+    },
+    {
+     "title": "Honfoglalás",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Honfoglal%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "Hilaliens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hilaliens",
+     "selected": true
+    },
+    {
+     "title": "Expansion viking",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expansion_viking",
+     "selected": true
+    },
+    {
+     "title": "Colonisation de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Normands",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Normands",
+     "selected": true
+    },
+    {
+     "title": "Culture de Thulé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_de_Thul%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Colonisation germanique de l'Europe orientale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_germanique_de_l%27Europe_orientale",
+     "selected": true
+    },
+    {
+     "title": "Walser (peuple)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walser_%28peuple%29",
+     "selected": true
+    },
+    {
+     "title": "Roms",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roms",
+     "selected": true
+    },
+    {
+     "title": "Décret de l'Alhambra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9cret_de_l%27Alhambra",
+     "selected": true
+    },
+    {
+     "title": "Séfarades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9farades",
+     "selected": true
+    },
+    {
+     "title": "Expulsion des morisques d'Espagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expulsion_des_morisques_d%27Espagne",
+     "selected": true
+    },
+    {
+     "title": "Huguenot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huguenot",
+     "selected": true
+    },
+    {
+     "title": "Révocation de l'édit de Nantes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9vocation_de_l%27%C3%A9dit_de_Nantes",
+     "selected": true
+    },
+    {
+     "title": "Colonisation européenne des Amériques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_europ%C3%A9enne_des_Am%C3%A9riques",
+     "selected": true
+    },
+    {
+     "title": "Passage du milieu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passage_du_milieu",
+     "selected": true
+    },
+    {
+     "title": "Commerce triangulaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Commerce_triangulaire",
+     "selected": true
+    },
+    {
+     "title": "Diaspora africaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_africaine",
+     "selected": true
+    },
+    {
+     "title": "Marronnage (esclavage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marronnage_%28esclavage%29",
+     "selected": true
+    },
+    {
+     "title": "Traite négrière dans le sud-ouest de l'océan Indien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traite_n%C3%A9gri%C3%A8re_dans_le_sud-ouest_de_l%27oc%C3%A9an_Indien",
+     "selected": true
+    },
+    {
+     "title": "Engagisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Engagisme",
+     "selected": true
+    },
+    {
+     "title": "Pères pèlerins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8res_p%C3%A8lerins",
+     "selected": true
+    },
+    {
+     "title": "Mayflower",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mayflower",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle-France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle-France",
+     "selected": true
+    },
+    {
+     "title": "Filles du Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filles_du_Roy",
+     "selected": true
+    },
+    {
+     "title": "Déportation des Acadiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9portation_des_Acadiens",
+     "selected": true
+    },
+    {
+     "title": "Cadiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadiens",
+     "selected": true
+    },
+    {
+     "title": "Déportation pénale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9portation_p%C3%A9nale",
+     "selected": true
+    },
+    {
+     "title": "First Fleet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/First_Fleet",
+     "selected": true
+    },
+    {
+     "title": "Highland Clearances",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Highland_Clearances",
+     "selected": true
+    },
+    {
+     "title": "Piste des larmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piste_des_larmes",
+     "selected": true
+    },
+    {
+     "title": "Grand Trek",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_Trek",
+     "selected": true
+    },
+    {
+     "title": "Liberia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liberia",
+     "selected": true
+    },
+    {
+     "title": "Traite orientale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traite_orientale",
+     "selected": true
+    },
+    {
+     "title": "Grande famine irlandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_famine_irlandaise",
+     "selected": true
+    },
+    {
+     "title": "Diaspora irlandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_irlandaise",
+     "selected": true
+    },
+    {
+     "title": "Émigration italienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89migration_italienne",
+     "selected": true
+    },
+    {
+     "title": "Émigration suédoise aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89migration_su%C3%A9doise_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Germano-Américains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Germano-Am%C3%A9ricains",
+     "selected": true
+    },
+    {
+     "title": "Diaspora libanaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_libanaise",
+     "selected": true
+    },
+    {
+     "title": "Diaspora arménienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_arm%C3%A9nienne",
+     "selected": true
+    },
+    {
+     "title": "Diaspora basque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_basque",
+     "selected": true
+    },
+    {
+     "title": "Diaspora chinoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_chinoise",
+     "selected": true
+    },
+    {
+     "title": "Coolie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coolie",
+     "selected": true
+    },
+    {
+     "title": "Diaspora indienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_indienne",
+     "selected": true
+    },
+    {
+     "title": "Diaspora japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Ruée vers l'or en Californie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ru%C3%A9e_vers_l%27or_en_Californie",
+     "selected": true
+    },
+    {
+     "title": "Piste de l'Oregon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piste_de_l%27Oregon",
+     "selected": true
+    },
+    {
+     "title": "Loi d'exclusion des Chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_d%27exclusion_des_Chinois",
+     "selected": true
+    },
+    {
+     "title": "Ellis Island",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ellis_Island",
+     "selected": true
+    },
+    {
+     "title": "Paquebot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paquebot",
+     "selected": true
+    },
+    {
+     "title": "Immigration en Argentine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_Argentine",
+     "selected": true
+    },
+    {
+     "title": "Génocide arménien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9nocide_arm%C3%A9nien",
+     "selected": true
+    },
+    {
+     "title": "Russes blancs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Russes_blancs",
+     "selected": true
+    },
+    {
+     "title": "Passeport Nansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passeport_Nansen",
+     "selected": true
+    },
+    {
+     "title": "Fridtjof Nansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fridtjof_Nansen",
+     "selected": true
+    },
+    {
+     "title": "Grande Catastrophe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_Catastrophe",
+     "selected": true
+    },
+    {
+     "title": "Grande migration afro-américaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_migration_afro-am%C3%A9ricaine",
+     "selected": true
+    },
+    {
+     "title": "Dust Bowl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dust_Bowl",
+     "selected": true
+    },
+    {
+     "title": "Kindertransport",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kindertransport",
+     "selected": true
+    },
+    {
+     "title": "MS St. Louis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/MS_St._Louis",
+     "selected": true
+    },
+    {
+     "title": "Retirada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Retirada",
+     "selected": true
+    },
+    {
+     "title": "Déportation des peuples en URSS",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9portation_des_peuples_en_URSS",
+     "selected": true
+    },
+    {
+     "title": "Camps de personnes déplacées en Europe après la Seconde Guerre mondiale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camps_de_personnes_d%C3%A9plac%C3%A9es_en_Europe_apr%C3%A8s_la_Seconde_Guerre_mondiale",
+     "selected": true
+    },
+    {
+     "title": "Fuite et expulsion des Allemands entre 1944 et 1950",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fuite_et_expulsion_des_Allemands_entre_1944_et_1950",
+     "selected": true
+    },
+    {
+     "title": "Partition des Indes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Partition_des_Indes",
+     "selected": true
+    },
+    {
+     "title": "Exode palestinien de 1948",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exode_palestinien_de_1948",
+     "selected": true
+    },
+    {
+     "title": "Exode des Juifs des pays arabes et musulmans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exode_des_Juifs_des_pays_arabes_et_musulmans",
+     "selected": true
+    },
+    {
+     "title": "Alya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alya",
+     "selected": true
+    },
+    {
+     "title": "Révolution hongroise de 1956",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_hongroise_de_1956",
+     "selected": true
+    },
+    {
+     "title": "Pieds-noirs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pieds-noirs",
+     "selected": true
+    },
+    {
+     "title": "Harki",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harki",
+     "selected": true
+    },
+    {
+     "title": "Boat-people",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boat-people",
+     "selected": true
+    },
+    {
+     "title": "HMT Empire Windrush",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/HMT_Empire_Windrush",
+     "selected": true
+    },
+    {
+     "title": "Exode de Mariel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exode_de_Mariel",
+     "selected": true
+    },
+    {
+     "title": "Crise des réfugiés en Afrique des Grands Lacs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_des_r%C3%A9fugi%C3%A9s_en_Afrique_des_Grands_Lacs",
+     "selected": true
+    },
+    {
+     "title": "Programme Bracero",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Programme_Bracero",
+     "selected": true
+    },
+    {
+     "title": "Travailleur étranger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Travailleur_%C3%A9tranger",
+     "selected": true
+    },
+    {
+     "title": "Turcs d'Allemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Turcs_d%27Allemagne",
+     "selected": true
+    },
+    {
+     "title": "Immigration en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_France",
+     "selected": true
+    },
+    {
+     "title": "Immigration algérienne en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_alg%C3%A9rienne_en_France",
+     "selected": true
+    },
+    {
+     "title": "Immigration en Allemagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_Allemagne",
+     "selected": true
+    },
+    {
+     "title": "Immigration aux États-Unis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_aux_%C3%89tats-Unis",
+     "selected": true
+    },
+    {
+     "title": "Mexicano-Américains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mexicano-Am%C3%A9ricains",
+     "selected": true
+    },
+    {
+     "title": "Immigration au Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_au_Canada",
+     "selected": true
+    },
+    {
+     "title": "Immigration en Australie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_Australie",
+     "selected": true
+    },
+    {
+     "title": "Immigration en Italie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_Italie",
+     "selected": true
+    },
+    {
+     "title": "Immigration en Espagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_Espagne",
+     "selected": true
+    },
+    {
+     "title": "Quartier chinois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Quartier_chinois",
+     "selected": true
+    },
+    {
+     "title": "Huji",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huji",
+     "selected": true
+    },
+    {
+     "title": "Immigration italienne en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_italienne_en_France",
+     "selected": true
+    },
+    {
+     "title": "Diaspora polonaise en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_polonaise_en_France",
+     "selected": true
+    },
+    {
+     "title": "Immigration portugaise en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_portugaise_en_France",
+     "selected": true
+    },
+    {
+     "title": "Immigration en Belgique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Immigration_en_Belgique",
+     "selected": true
+    },
+    {
+     "title": "Droit d'asile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droit_d%27asile",
+     "selected": true
+    },
+    {
+     "title": "Convention relative au statut des réfugiés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_relative_au_statut_des_r%C3%A9fugi%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Non-refoulement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Non-refoulement",
+     "selected": true
+    },
+    {
+     "title": "Protection subsidiaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protection_subsidiaire",
+     "selected": true
+    },
+    {
+     "title": "Haut Commissariat des Nations unies pour les réfugiés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haut_Commissariat_des_Nations_unies_pour_les_r%C3%A9fugi%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Organisation internationale pour les migrations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Organisation_internationale_pour_les_migrations",
+     "selected": true
+    },
+    {
+     "title": "Office de secours et de travaux des Nations unies pour les réfugiés de Palestine dans le Proche-Orient",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_de_secours_et_de_travaux_des_Nations_unies_pour_les_r%C3%A9fugi%C3%A9s_de_Palestine_dans_le_Proche-Orient",
+     "selected": true
+    },
+    {
+     "title": "Convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_internationale_sur_la_protection_des_droits_de_tous_les_travailleurs_migrants_et_des_membres_de_leur_famille",
+     "selected": true
+    },
+    {
+     "title": "Pacte mondial sur les migrations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pacte_mondial_sur_les_migrations",
+     "selected": true
+    },
+    {
+     "title": "Journée mondiale des réfugiés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_mondiale_des_r%C3%A9fugi%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Passeport",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Passeport",
+     "selected": true
+    },
+    {
+     "title": "Visa (document)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Visa_%28document%29",
+     "selected": true
+    },
+    {
+     "title": "Titre de séjour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titre_de_s%C3%A9jour",
+     "selected": true
+    },
+    {
+     "title": "Naturalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naturalisation",
+     "selected": true
+    },
+    {
+     "title": "Liberté de circulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libert%C3%A9_de_circulation",
+     "selected": true
+    },
+    {
+     "title": "Espace Schengen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Espace_Schengen",
+     "selected": true
+    },
+    {
+     "title": "Règlement Dublin III",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_Dublin_III",
+     "selected": true
+    },
+    {
+     "title": "Agence européenne de garde-frontières et de garde-côtes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agence_europ%C3%A9enne_de_garde-fronti%C3%A8res_et_de_garde-c%C3%B4tes",
+     "selected": true
+    },
+    {
+     "title": "Contrôle frontalier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contr%C3%B4le_frontalier",
+     "selected": true
+    },
+    {
+     "title": "Titre de voyage pour réfugiés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titre_de_voyage_pour_r%C3%A9fugi%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Office français de protection des réfugiés et apatrides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_fran%C3%A7ais_de_protection_des_r%C3%A9fugi%C3%A9s_et_apatrides",
+     "selected": true
+    },
+    {
+     "title": "Crise migratoire en Europe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_migratoire_en_Europe",
+     "selected": true
+    },
+    {
+     "title": "Réfugiés de la guerre civile syrienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9fugi%C3%A9s_de_la_guerre_civile_syrienne",
+     "selected": true
+    },
+    {
+     "title": "Réfugiés afghans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9fugi%C3%A9s_afghans",
+     "selected": true
+    },
+    {
+     "title": "Crise des réfugiés ukrainiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_des_r%C3%A9fugi%C3%A9s_ukrainiens",
+     "selected": true
+    },
+    {
+     "title": "Crise des réfugiés vénézuéliens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_des_r%C3%A9fugi%C3%A9s_v%C3%A9n%C3%A9zu%C3%A9liens",
+     "selected": true
+    },
+    {
+     "title": "Kutupalong",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kutupalong",
+     "selected": true
+    },
+    {
+     "title": "Camp de réfugiés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camp_de_r%C3%A9fugi%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Camp de Zaatari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camp_de_Zaatari",
+     "selected": true
+    },
+    {
+     "title": "Dadaab",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dadaab",
+     "selected": true
+    },
+    {
+     "title": "Lampedusa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampedusa",
+     "selected": true
+    },
+    {
+     "title": "Jungle de Calais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jungle_de_Calais",
+     "selected": true
+    },
+    {
+     "title": "Région du Darién",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gion_du_Dari%C3%A9n",
+     "selected": true
+    },
+    {
+     "title": "Frontière entre les États-Unis et le Mexique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fronti%C3%A8re_entre_les_%C3%89tats-Unis_et_le_Mexique",
+     "selected": true
+    },
+    {
+     "title": "Migrations environnementales et climatiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Migrations_environnementales_et_climatiques",
+     "selected": true
+    },
+    {
+     "title": "Mineur non accompagné en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mineur_non_accompagn%C3%A9_en_France",
+     "selected": true
+    },
+    {
+     "title": "Traite des êtres humains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traite_des_%C3%AAtres_humains",
+     "selected": true
+    },
+    {
+     "title": "Diaspora syrienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaspora_syrienne",
+     "selected": true
+    },
+    {
+     "title": "Rohingya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rohingya",
+     "selected": true
+    },
+    {
+     "title": "Musée de l'Histoire de l'immigration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Histoire_de_l%27immigration",
+     "selected": true
+    },
+    {
+     "title": "Maison allemande de l'émigration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maison_allemande_de_l%27%C3%A9migration",
+     "selected": true
+    },
+    {
+     "title": "Musée canadien de l'immigration du Quai 21",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_canadien_de_l%27immigration_du_Quai_21",
+     "selected": true
+    },
+    {
+     "title": "L'Émigrant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27%C3%89migrant",
+     "selected": true
+    },
+    {
+     "title": "L'Entrepont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Entrepont",
+     "selected": true
+    },
+    {
+     "title": "Mère migrante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A8re_migrante",
+     "selected": true
+    },
+    {
+     "title": "Les Raisins de la colère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Raisins_de_la_col%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "La Saga des émigrants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Saga_des_%C3%A9migrants",
+     "selected": true
+    },
+    {
+     "title": "America, America (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/America%2C_America_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Là où vont nos pères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A0_o%C3%B9_vont_nos_p%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Camp de Rivesaltes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camp_de_Rivesaltes",
+     "selected": true
+    },
+    {
+     "title": "Red Star Line",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Red_Star_Line",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Notions et vocabulaire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:migration humaine",
+      "fr:title:émigration",
+      "fr:title:immigration",
+      "fr:title:diaspora",
+      "fr:title:réfugié",
+      "fr:title:demandeur d'asile",
+      "fr:title:déplacés internes",
+      "fr:title:migration forcée",
+      "fr:title:apatride",
+      "fr:title:exode rural",
+      "fr:title:fuite des cerveaux",
+      "fr:title:envois de fonds",
+      "fr:title:réfugié écologique",
+      "fr:title:regroupement familial",
+      "fr:title:immigration illégale",
+      "fr:title:nomadisme",
+      "fr:title:transhumance",
+      "fr:title:démographie",
+      "fr:title:migration de travail"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les premiers peuplements",
+     "level": 1,
+     "article_keys": [
+      "fr:title:expansion planétaire de l'homme moderne",
+      "fr:title:origine africaine de l'homme moderne",
+      "fr:title:premier peuplement de l'amérique",
+      "fr:title:béringie",
+      "fr:title:révolution néolithique",
+      "fr:title:expansion bantoue",
+      "fr:title:austronésiens",
+      "fr:title:culture lapita",
+      "fr:title:navigation polynésienne",
+      "fr:title:maoris (nouvelle-zélande)",
+      "fr:title:peuples de la mer",
+      "fr:title:colonisation grecque",
+      "fr:title:phéniciens",
+      "fr:title:exil à babylone",
+      "fr:title:diaspora juive",
+      "fr:title:indo-européens"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "De l'Antiquité tardive à l'époque moderne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:invasions barbares",
+      "fr:title:huns",
+      "fr:title:goths",
+      "fr:title:wisigoths",
+      "fr:title:ostrogoths",
+      "fr:title:vandales",
+      "fr:title:burgondes",
+      "fr:title:francs",
+      "fr:title:colonisation de la grande-bretagne par les anglo-saxons",
+      "fr:title:lombards",
+      "fr:title:migrations slaves dans les balkans",
+      "fr:title:honfoglalás",
+      "fr:title:hilaliens",
+      "fr:title:expansion viking",
+      "fr:title:colonisation de l'islande",
+      "fr:title:normands",
+      "fr:title:culture de thulé",
+      "fr:title:colonisation germanique de l'europe orientale",
+      "fr:title:walser (peuple)",
+      "fr:title:roms",
+      "fr:title:décret de l'alhambra",
+      "fr:title:séfarades",
+      "fr:title:expulsion des morisques d'espagne",
+      "fr:title:huguenot",
+      "fr:title:révocation de l'édit de nantes"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Colonies, traites et déportations",
+     "level": 1,
+     "article_keys": [
+      "fr:title:colonisation européenne des amériques",
+      "fr:title:passage du milieu",
+      "fr:title:commerce triangulaire",
+      "fr:title:diaspora africaine",
+      "fr:title:marronnage (esclavage)",
+      "fr:title:traite négrière dans le sud-ouest de l'océan indien",
+      "fr:title:engagisme",
+      "fr:title:pères pèlerins",
+      "fr:title:mayflower",
+      "fr:title:nouvelle-france",
+      "fr:title:filles du roy",
+      "fr:title:déportation des acadiens",
+      "fr:title:cadiens",
+      "fr:title:déportation pénale",
+      "fr:title:first fleet",
+      "fr:title:highland clearances",
+      "fr:title:piste des larmes",
+      "fr:title:grand trek",
+      "fr:title:liberia",
+      "fr:title:traite orientale"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les grands départs du XIXe siècle",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grande famine irlandaise",
+      "fr:title:diaspora irlandaise",
+      "fr:title:émigration italienne",
+      "fr:title:émigration suédoise aux états-unis",
+      "fr:title:germano-américains",
+      "fr:title:diaspora libanaise",
+      "fr:title:diaspora arménienne",
+      "fr:title:diaspora basque",
+      "fr:title:diaspora chinoise",
+      "fr:title:coolie",
+      "fr:title:diaspora indienne",
+      "fr:title:diaspora japonaise",
+      "fr:title:ruée vers l'or en californie",
+      "fr:title:piste de l'oregon",
+      "fr:title:loi d'exclusion des chinois",
+      "fr:title:ellis island",
+      "fr:title:paquebot",
+      "fr:title:immigration en argentine"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Exils et déplacements du XXe siècle",
+     "level": 1,
+     "article_keys": [
+      "fr:title:génocide arménien",
+      "fr:title:russes blancs",
+      "fr:title:passeport nansen",
+      "fr:title:fridtjof nansen",
+      "fr:title:grande catastrophe",
+      "fr:title:grande migration afro-américaine",
+      "fr:title:dust bowl",
+      "fr:title:kindertransport",
+      "fr:title:ms st. louis",
+      "fr:title:retirada",
+      "fr:title:déportation des peuples en urss",
+      "fr:title:camps de personnes déplacées en europe après la seconde guerre mondiale",
+      "fr:title:fuite et expulsion des allemands entre 1944 et 1950",
+      "fr:title:partition des indes",
+      "fr:title:exode palestinien de 1948",
+      "fr:title:exode des juifs des pays arabes et musulmans",
+      "fr:title:alya",
+      "fr:title:révolution hongroise de 1956",
+      "fr:title:pieds-noirs",
+      "fr:title:harki",
+      "fr:title:boat-people",
+      "fr:title:hmt empire windrush",
+      "fr:title:exode de mariel",
+      "fr:title:crise des réfugiés en afrique des grands lacs"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Travailler et s'installer ailleurs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:programme bracero",
+      "fr:title:travailleur étranger",
+      "fr:title:turcs d'allemagne",
+      "fr:title:immigration en france",
+      "fr:title:immigration algérienne en france",
+      "fr:title:immigration en allemagne",
+      "fr:title:immigration aux états-unis",
+      "fr:title:mexicano-américains",
+      "fr:title:immigration au canada",
+      "fr:title:immigration en australie",
+      "fr:title:immigration en italie",
+      "fr:title:immigration en espagne",
+      "fr:title:quartier chinois",
+      "fr:title:huji",
+      "fr:title:immigration italienne en france",
+      "fr:title:diaspora polonaise en france",
+      "fr:title:immigration portugaise en france",
+      "fr:title:immigration en belgique"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Droit, frontières et institutions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:droit d'asile",
+      "fr:title:convention relative au statut des réfugiés",
+      "fr:title:non-refoulement",
+      "fr:title:protection subsidiaire",
+      "fr:title:haut commissariat des nations unies pour les réfugiés",
+      "fr:title:organisation internationale pour les migrations",
+      "fr:title:office de secours et de travaux des nations unies pour les réfugiés de palestine dans le proche-orient",
+      "fr:title:convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille",
+      "fr:title:pacte mondial sur les migrations",
+      "fr:title:journée mondiale des réfugiés",
+      "fr:title:passeport",
+      "fr:title:visa (document)",
+      "fr:title:titre de séjour",
+      "fr:title:naturalisation",
+      "fr:title:liberté de circulation",
+      "fr:title:espace schengen",
+      "fr:title:règlement dublin iii",
+      "fr:title:agence européenne de garde-frontières et de garde-côtes",
+      "fr:title:contrôle frontalier",
+      "fr:title:titre de voyage pour réfugiés",
+      "fr:title:office français de protection des réfugiés et apatrides"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Le XXIe siècle",
+     "level": 1,
+     "article_keys": [
+      "fr:title:crise migratoire en europe",
+      "fr:title:réfugiés de la guerre civile syrienne",
+      "fr:title:réfugiés afghans",
+      "fr:title:crise des réfugiés ukrainiens",
+      "fr:title:crise des réfugiés vénézuéliens",
+      "fr:title:kutupalong",
+      "fr:title:camp de réfugiés",
+      "fr:title:camp de zaatari",
+      "fr:title:dadaab",
+      "fr:title:lampedusa",
+      "fr:title:jungle de calais",
+      "fr:title:région du darién",
+      "fr:title:frontière entre les états-unis et le mexique",
+      "fr:title:migrations environnementales et climatiques",
+      "fr:title:mineur non accompagné en france",
+      "fr:title:traite des êtres humains",
+      "fr:title:diaspora syrienne",
+      "fr:title:rohingya"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Mémoire, musées et œuvres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:musée de l'histoire de l'immigration",
+      "fr:title:maison allemande de l'émigration",
+      "fr:title:musée canadien de l'immigration du quai 21",
+      "fr:title:l'émigrant",
+      "fr:title:l'entrepont",
+      "fr:title:mère migrante",
+      "fr:title:les raisins de la colère",
+      "fr:title:la saga des émigrants",
+      "fr:title:america, america (film)",
+      "fr:title:là où vont nos pères",
+      "fr:title:camp de rivesaltes",
+      "fr:title:red star line"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:migration humaine",
+    "fr:title:émigration",
+    "fr:title:immigration",
+    "fr:title:diaspora",
+    "fr:title:réfugié",
+    "fr:title:demandeur d'asile",
+    "fr:title:déplacés internes",
+    "fr:title:migration forcée",
+    "fr:title:apatride",
+    "fr:title:exode rural",
+    "fr:title:fuite des cerveaux",
+    "fr:title:envois de fonds",
+    "fr:title:réfugié écologique",
+    "fr:title:regroupement familial",
+    "fr:title:immigration illégale",
+    "fr:title:nomadisme",
+    "fr:title:transhumance",
+    "fr:title:démographie",
+    "fr:title:migration de travail",
+    "fr:title:expansion planétaire de l'homme moderne",
+    "fr:title:origine africaine de l'homme moderne",
+    "fr:title:premier peuplement de l'amérique",
+    "fr:title:béringie",
+    "fr:title:révolution néolithique",
+    "fr:title:expansion bantoue",
+    "fr:title:austronésiens",
+    "fr:title:culture lapita",
+    "fr:title:navigation polynésienne",
+    "fr:title:maoris (nouvelle-zélande)",
+    "fr:title:peuples de la mer",
+    "fr:title:colonisation grecque",
+    "fr:title:phéniciens",
+    "fr:title:exil à babylone",
+    "fr:title:diaspora juive",
+    "fr:title:indo-européens",
+    "fr:title:invasions barbares",
+    "fr:title:huns",
+    "fr:title:goths",
+    "fr:title:wisigoths",
+    "fr:title:ostrogoths",
+    "fr:title:vandales",
+    "fr:title:burgondes",
+    "fr:title:francs",
+    "fr:title:colonisation de la grande-bretagne par les anglo-saxons",
+    "fr:title:lombards",
+    "fr:title:migrations slaves dans les balkans",
+    "fr:title:honfoglalás",
+    "fr:title:hilaliens",
+    "fr:title:expansion viking",
+    "fr:title:colonisation de l'islande",
+    "fr:title:normands",
+    "fr:title:culture de thulé",
+    "fr:title:colonisation germanique de l'europe orientale",
+    "fr:title:walser (peuple)",
+    "fr:title:roms",
+    "fr:title:décret de l'alhambra",
+    "fr:title:séfarades",
+    "fr:title:expulsion des morisques d'espagne",
+    "fr:title:huguenot",
+    "fr:title:révocation de l'édit de nantes",
+    "fr:title:colonisation européenne des amériques",
+    "fr:title:passage du milieu",
+    "fr:title:commerce triangulaire",
+    "fr:title:diaspora africaine",
+    "fr:title:marronnage (esclavage)",
+    "fr:title:traite négrière dans le sud-ouest de l'océan indien",
+    "fr:title:engagisme",
+    "fr:title:pères pèlerins",
+    "fr:title:mayflower",
+    "fr:title:nouvelle-france",
+    "fr:title:filles du roy",
+    "fr:title:déportation des acadiens",
+    "fr:title:cadiens",
+    "fr:title:déportation pénale",
+    "fr:title:first fleet",
+    "fr:title:highland clearances",
+    "fr:title:piste des larmes",
+    "fr:title:grand trek",
+    "fr:title:liberia",
+    "fr:title:traite orientale",
+    "fr:title:grande famine irlandaise",
+    "fr:title:diaspora irlandaise",
+    "fr:title:émigration italienne",
+    "fr:title:émigration suédoise aux états-unis",
+    "fr:title:germano-américains",
+    "fr:title:diaspora libanaise",
+    "fr:title:diaspora arménienne",
+    "fr:title:diaspora basque",
+    "fr:title:diaspora chinoise",
+    "fr:title:coolie",
+    "fr:title:diaspora indienne",
+    "fr:title:diaspora japonaise",
+    "fr:title:ruée vers l'or en californie",
+    "fr:title:piste de l'oregon",
+    "fr:title:loi d'exclusion des chinois",
+    "fr:title:ellis island",
+    "fr:title:paquebot",
+    "fr:title:immigration en argentine",
+    "fr:title:génocide arménien",
+    "fr:title:russes blancs",
+    "fr:title:passeport nansen",
+    "fr:title:fridtjof nansen",
+    "fr:title:grande catastrophe",
+    "fr:title:grande migration afro-américaine",
+    "fr:title:dust bowl",
+    "fr:title:kindertransport",
+    "fr:title:ms st. louis",
+    "fr:title:retirada",
+    "fr:title:déportation des peuples en urss",
+    "fr:title:camps de personnes déplacées en europe après la seconde guerre mondiale",
+    "fr:title:fuite et expulsion des allemands entre 1944 et 1950",
+    "fr:title:partition des indes",
+    "fr:title:exode palestinien de 1948",
+    "fr:title:exode des juifs des pays arabes et musulmans",
+    "fr:title:alya",
+    "fr:title:révolution hongroise de 1956",
+    "fr:title:pieds-noirs",
+    "fr:title:harki",
+    "fr:title:boat-people",
+    "fr:title:hmt empire windrush",
+    "fr:title:exode de mariel",
+    "fr:title:crise des réfugiés en afrique des grands lacs",
+    "fr:title:programme bracero",
+    "fr:title:travailleur étranger",
+    "fr:title:turcs d'allemagne",
+    "fr:title:immigration en france",
+    "fr:title:immigration algérienne en france",
+    "fr:title:immigration en allemagne",
+    "fr:title:immigration aux états-unis",
+    "fr:title:mexicano-américains",
+    "fr:title:immigration au canada",
+    "fr:title:immigration en australie",
+    "fr:title:immigration en italie",
+    "fr:title:immigration en espagne",
+    "fr:title:quartier chinois",
+    "fr:title:huji",
+    "fr:title:immigration italienne en france",
+    "fr:title:diaspora polonaise en france",
+    "fr:title:immigration portugaise en france",
+    "fr:title:immigration en belgique",
+    "fr:title:droit d'asile",
+    "fr:title:convention relative au statut des réfugiés",
+    "fr:title:non-refoulement",
+    "fr:title:protection subsidiaire",
+    "fr:title:haut commissariat des nations unies pour les réfugiés",
+    "fr:title:organisation internationale pour les migrations",
+    "fr:title:office de secours et de travaux des nations unies pour les réfugiés de palestine dans le proche-orient",
+    "fr:title:convention internationale sur la protection des droits de tous les travailleurs migrants et des membres de leur famille",
+    "fr:title:pacte mondial sur les migrations",
+    "fr:title:journée mondiale des réfugiés",
+    "fr:title:passeport",
+    "fr:title:visa (document)",
+    "fr:title:titre de séjour",
+    "fr:title:naturalisation",
+    "fr:title:liberté de circulation",
+    "fr:title:espace schengen",
+    "fr:title:règlement dublin iii",
+    "fr:title:agence européenne de garde-frontières et de garde-côtes",
+    "fr:title:contrôle frontalier",
+    "fr:title:titre de voyage pour réfugiés",
+    "fr:title:office français de protection des réfugiés et apatrides",
+    "fr:title:crise migratoire en europe",
+    "fr:title:réfugiés de la guerre civile syrienne",
+    "fr:title:réfugiés afghans",
+    "fr:title:crise des réfugiés ukrainiens",
+    "fr:title:crise des réfugiés vénézuéliens",
+    "fr:title:kutupalong",
+    "fr:title:camp de réfugiés",
+    "fr:title:camp de zaatari",
+    "fr:title:dadaab",
+    "fr:title:lampedusa",
+    "fr:title:jungle de calais",
+    "fr:title:région du darién",
+    "fr:title:frontière entre les états-unis et le mexique",
+    "fr:title:migrations environnementales et climatiques",
+    "fr:title:mineur non accompagné en france",
+    "fr:title:traite des êtres humains",
+    "fr:title:diaspora syrienne",
+    "fr:title:rohingya",
+    "fr:title:musée de l'histoire de l'immigration",
+    "fr:title:maison allemande de l'émigration",
+    "fr:title:musée canadien de l'immigration du quai 21",
+    "fr:title:l'émigrant",
+    "fr:title:l'entrepont",
+    "fr:title:mère migrante",
+    "fr:title:les raisins de la colère",
+    "fr:title:la saga des émigrants",
+    "fr:title:america, america (film)",
+    "fr:title:là où vont nos pères",
+    "fr:title:camp de rivesaltes",
+    "fr:title:red star line"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg",
+    "title": "Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hokule%27a.jpg",
+    "title": "Hokule'a.jpg"
+   }
+  }
+ ]
+}

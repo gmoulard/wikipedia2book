@@ -11,8 +11,6 @@ nav_exclude: true
 
 <p><a href="./">← All themes</a></p>
 
-Books coming soon.
-
 <!-- contributeurs -->
 ## Books by contributors
 
@@ -23,5 +21,10 @@ Books coming soon.
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FUser%3AMichael_J%2FBooks%2Fpresidents"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Presidents of the United States</h4><p class="sub">The office and those who held it</p><p class="note">An introduction to the presidency and the presidents.</p><p class="note count">56 articles</p><p class="note"><a href="https://en.wikipedia.org/wiki/User:Michael_J/Books/presidents">Original page and authors ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FUser%3AMichael_J%2FBooks%2Fpresidents">Open</a></p></div>
 </div>
 
+## Generated books
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fen%2Fwomen-in-science.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Marie_Curie_c._1920s.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generated (MCP)</span><h4>Women in Science</h4><p class="sub">Lives of discovery, from Hypatia to today</p><p class="note">They computed orbits, sorted stars, found elements and treated the sick, often without a post or any credit. Portraits from every continent, one field at a time.</p><p class="note count">249 articles · 1 volume</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fen%2Fwomen-in-science.json">Open</a><a class="yaml" href="catalogue/en/women-in-science.yaml">YAML</a></p></div>
+</div>
+
 Photos: Wikimedia Commons and Wikipedia; author and licence on the page of each file. Article texts: CC BY-SA 4.0.

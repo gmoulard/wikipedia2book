@@ -1,0 +1,2235 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-art-moderne",
+   "name": "L'art moderne",
+   "book_title": "L'art moderne",
+   "book_subtitle": "Cubisme, surréalisme et abstraction, de Cézanne à Pollock",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "En un demi-siècle, des peintres et des sculpteurs ont cassé la perspective, libéré la couleur, peint leurs rêves, puis renoncé à montrer quoi que ce soit. Leurs mouvements, leurs vies et leurs œuvres, de Paris à Moscou et de Mexico à New York.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre raconte l'art moderne, des héritiers de l'impressionnisme aux années 1950. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun porte sur un mouvement, un artiste, une œuvre, une idée ou un musée.\n\nDix chapitres se suivent, à peu près dans l'ordre des dates. Les premiers vont de Cézanne et des fauves aux expressionnistes, puis au cubisme de Picasso et de Braque. Viennent ensuite les futuristes et les avant-gardes russes, l'abstraction, dada et le surréalisme. Le huitième chapitre traverse l'Atlantique, du Mexique au Canada. Le neuvième s'ouvre sur l'art dit « dégénéré » par les nazis et mène à l'expressionnisme abstrait. Le dernier présente ceux qui ont acheté et montré ces œuvres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le portrait de Pablo Picasso peint par Juan Gris, tout en facettes, et la dernière page « Composition VII » de Vassily Kandinsky. La conclusion est « Les Fenêtres » de Guillaume Apollinaire, ami de Picasso et de Delaunay, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. L'impressionnisme a son propre livre dans la bibliothèque, tandis que le pop art et l'art contemporain restent en dehors.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Fenêtres — Guillaume Apollinaire\n\nDu rouge au vert tout le jaune se meurt\nQuand chantent les aras dans les forêts natales\nAbatis de pihis\nIl y a un poème à faire sur l’oiseau qui n’a qu’une aile\nNous l’enverrons en message téléphonique\nTraumatisme géant\nIl fait couler les yeux\nVoilà une jolie jeune fille parmi les jeunes Turinaises\n\nLe pauvre jeune homme se mouchait dans sa cravate blanche\n\nTu soulèveras le rideau\nEt maintenant voilà que s’ouvre la fenêtre\nAraignées quand les mains tissaient la lumière\nBeauté pâleur insondables violets\nNous tenterons en vain de prendre du repos\nOn commencera à minuit\nQuand on a le temps on a la liberté\n\nBigorneaux Lotte multiples Soleils et l’Oursin du couchant\n\nUne vieille paire de chaussures jaunes devant la fenêtre\nTours\nLes Tours ce sont les rues\nPuits\nPuits ce sont les places\nPuits\nArbres creux qui abritent les Câpresses vagabondes\nLes Chabins chantent des airs à mourir\nAux Chabines maronnes\nEt l’oie oua-oua trompette au nord\nOù les chasseurs de ratons\nRaclent les pelleteries\nÉtincelant diamant\nVancouver\n\nOù le train blanc de neige et de feux nocturnes fuit l’hiver\n\nÔ Paris\nDu rouge au vert tout le jaune se meurt\n\nParis Vancouver Hyères Maintenon New-York et les Antilles\n\nLa fenêtre s’ouvre comme une orange\nLe beau fruit de la lumière\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Calligrammes/Les_Fen%C3%AAtres_(Apollinaire)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Art moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_moderne",
+     "selected": true
+    },
+    {
+     "title": "Avant-garde (art)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avant-garde_%28art%29",
+     "selected": true
+    },
+    {
+     "title": "Postimpressionnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Postimpressionnisme",
+     "selected": true
+    },
+    {
+     "title": "Paul Cézanne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+     "selected": true
+    },
+    {
+     "title": "Vincent van Gogh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh",
+     "selected": true
+    },
+    {
+     "title": "Paul Gauguin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Gauguin",
+     "selected": true
+    },
+    {
+     "title": "Les Nabis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Nabis",
+     "selected": true
+    },
+    {
+     "title": "Henri Rousseau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Rousseau",
+     "selected": true
+    },
+    {
+     "title": "Société des artistes indépendants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_des_artistes_ind%C3%A9pendants",
+     "selected": true
+    },
+    {
+     "title": "Salon d'Automne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salon_d%27Automne",
+     "selected": true
+    },
+    {
+     "title": "Fauvisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fauvisme",
+     "selected": true
+    },
+    {
+     "title": "Henri Matisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Matisse",
+     "selected": true
+    },
+    {
+     "title": "Femme au chapeau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Femme_au_chapeau",
+     "selected": true
+    },
+    {
+     "title": "La Joie de vivre (Matisse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Joie_de_vivre_%28Matisse%29",
+     "selected": true
+    },
+    {
+     "title": "L'Atelier rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Atelier_rouge",
+     "selected": true
+    },
+    {
+     "title": "André Derain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Derain",
+     "selected": true
+    },
+    {
+     "title": "Maurice de Vlaminck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_de_Vlaminck",
+     "selected": true
+    },
+    {
+     "title": "Raoul Dufy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raoul_Dufy",
+     "selected": true
+    },
+    {
+     "title": "Georges Rouault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Rouault",
+     "selected": true
+    },
+    {
+     "title": "Kees van Dongen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kees_van_Dongen",
+     "selected": true
+    },
+    {
+     "title": "Primitivisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Primitivisme",
+     "selected": true
+    },
+    {
+     "title": "Expressionnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expressionnisme",
+     "selected": true
+    },
+    {
+     "title": "Edvard Munch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edvard_Munch",
+     "selected": true
+    },
+    {
+     "title": "Le Cri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cri",
+     "selected": true
+    },
+    {
+     "title": "James Ensor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Ensor",
+     "selected": true
+    },
+    {
+     "title": "Die Brücke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Die_Br%C3%BCcke",
+     "selected": true
+    },
+    {
+     "title": "Ernst Ludwig Kirchner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernst_Ludwig_Kirchner",
+     "selected": true
+    },
+    {
+     "title": "Emil Nolde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emil_Nolde",
+     "selected": true
+    },
+    {
+     "title": "Erich Heckel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erich_Heckel",
+     "selected": true
+    },
+    {
+     "title": "Karl Schmidt-Rottluff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_Schmidt-Rottluff",
+     "selected": true
+    },
+    {
+     "title": "Le Cavalier bleu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cavalier_bleu",
+     "selected": true
+    },
+    {
+     "title": "Franz Marc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Marc",
+     "selected": true
+    },
+    {
+     "title": "August Macke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/August_Macke",
+     "selected": true
+    },
+    {
+     "title": "Gabriele Münter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabriele_M%C3%BCnter",
+     "selected": true
+    },
+    {
+     "title": "Sécession viennoise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9cession_viennoise",
+     "selected": true
+    },
+    {
+     "title": "Gustav Klimt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustav_Klimt",
+     "selected": true
+    },
+    {
+     "title": "Egon Schiele",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Egon_Schiele",
+     "selected": true
+    },
+    {
+     "title": "Oskar Kokoschka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oskar_Kokoschka",
+     "selected": true
+    },
+    {
+     "title": "Paula Modersohn-Becker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paula_Modersohn-Becker",
+     "selected": true
+    },
+    {
+     "title": "Käthe Kollwitz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%A4the_Kollwitz",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle objectivité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle_objectivit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Otto Dix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Otto_Dix",
+     "selected": true
+    },
+    {
+     "title": "George Grosz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Grosz",
+     "selected": true
+    },
+    {
+     "title": "Max Beckmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Max_Beckmann",
+     "selected": true
+    },
+    {
+     "title": "École de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89cole_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Amedeo Modigliani",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amedeo_Modigliani",
+     "selected": true
+    },
+    {
+     "title": "Chaïm Soutine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha%C3%AFm_Soutine",
+     "selected": true
+    },
+    {
+     "title": "Marc Chagall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marc_Chagall",
+     "selected": true
+    },
+    {
+     "title": "Cubisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cubisme",
+     "selected": true
+    },
+    {
+     "title": "Pablo Picasso",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+     "selected": true
+    },
+    {
+     "title": "Les Demoiselles d'Avignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
+     "selected": true
+    },
+    {
+     "title": "Bateau-Lavoir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bateau-Lavoir",
+     "selected": true
+    },
+    {
+     "title": "Georges Braque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georges_Braque",
+     "selected": true
+    },
+    {
+     "title": "Juan Gris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juan_Gris",
+     "selected": true
+    },
+    {
+     "title": "Fernand Léger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fernand_L%C3%A9ger",
+     "selected": true
+    },
+    {
+     "title": "Jean Metzinger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Metzinger",
+     "selected": true
+    },
+    {
+     "title": "Albert Gleizes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albert_Gleizes",
+     "selected": true
+    },
+    {
+     "title": "Groupe de Puteaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_de_Puteaux",
+     "selected": true
+    },
+    {
+     "title": "Jacques Villon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Villon",
+     "selected": true
+    },
+    {
+     "title": "Raymond Duchamp-Villon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raymond_Duchamp-Villon",
+     "selected": true
+    },
+    {
+     "title": "Marie Laurencin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Laurencin",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Archipenko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Archipenko",
+     "selected": true
+    },
+    {
+     "title": "Papiers collés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papiers_coll%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Collage (art)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collage_%28art%29",
+     "selected": true
+    },
+    {
+     "title": "Guernica (Picasso)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guernica_%28Picasso%29",
+     "selected": true
+    },
+    {
+     "title": "Orphisme (art)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orphisme_%28art%29",
+     "selected": true
+    },
+    {
+     "title": "Robert Delaunay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Delaunay",
+     "selected": true
+    },
+    {
+     "title": "Sonia Delaunay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sonia_Delaunay",
+     "selected": true
+    },
+    {
+     "title": "Purisme (art)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Purisme_%28art%29",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Apollinaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Apollinaire",
+     "selected": true
+    },
+    {
+     "title": "Daniel-Henry Kahnweiler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel-Henry_Kahnweiler",
+     "selected": true
+    },
+    {
+     "title": "Futurisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Futurisme",
+     "selected": true
+    },
+    {
+     "title": "Manifeste du futurisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manifeste_du_futurisme",
+     "selected": true
+    },
+    {
+     "title": "Filippo Tommaso Marinetti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filippo_Tommaso_Marinetti",
+     "selected": true
+    },
+    {
+     "title": "Umberto Boccioni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umberto_Boccioni",
+     "selected": true
+    },
+    {
+     "title": "L'Homme en mouvement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Homme_en_mouvement",
+     "selected": true
+    },
+    {
+     "title": "Giacomo Balla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giacomo_Balla",
+     "selected": true
+    },
+    {
+     "title": "Dynamisme d'un chien en laisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dynamisme_d%27un_chien_en_laisse",
+     "selected": true
+    },
+    {
+     "title": "Gino Severini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gino_Severini",
+     "selected": true
+    },
+    {
+     "title": "Carlo Carrà",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carlo_Carr%C3%A0",
+     "selected": true
+    },
+    {
+     "title": "Luigi Russolo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Luigi_Russolo",
+     "selected": true
+    },
+    {
+     "title": "Vorticisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vorticisme",
+     "selected": true
+    },
+    {
+     "title": "Wyndham Lewis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wyndham_Lewis",
+     "selected": true
+    },
+    {
+     "title": "Avant-garde russe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avant-garde_russe",
+     "selected": true
+    },
+    {
+     "title": "Rayonnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rayonnisme",
+     "selected": true
+    },
+    {
+     "title": "Nathalie Gontcharova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nathalie_Gontcharova",
+     "selected": true
+    },
+    {
+     "title": "Michel Larionov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Larionov",
+     "selected": true
+    },
+    {
+     "title": "Suprématisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Supr%C3%A9matisme",
+     "selected": true
+    },
+    {
+     "title": "Kasimir Malevitch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kasimir_Malevitch",
+     "selected": true
+    },
+    {
+     "title": "Carré noir sur fond blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carr%C3%A9_noir_sur_fond_blanc",
+     "selected": true
+    },
+    {
+     "title": "Carré blanc sur fond blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carr%C3%A9_blanc_sur_fond_blanc",
+     "selected": true
+    },
+    {
+     "title": "Constructivisme russe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constructivisme_russe",
+     "selected": true
+    },
+    {
+     "title": "Vladimir Tatline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vladimir_Tatline",
+     "selected": true
+    },
+    {
+     "title": "Monument à la Troisième-Internationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monument_%C3%A0_la_Troisi%C3%A8me-Internationale",
+     "selected": true
+    },
+    {
+     "title": "Lazar Lissitzky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lazar_Lissitzky",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Rodtchenko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Rodtchenko",
+     "selected": true
+    },
+    {
+     "title": "Lioubov Popova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lioubov_Popova",
+     "selected": true
+    },
+    {
+     "title": "Varvara Stepanova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Varvara_Stepanova",
+     "selected": true
+    },
+    {
+     "title": "Art abstrait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_abstrait",
+     "selected": true
+    },
+    {
+     "title": "Vassily Kandinsky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vassily_Kandinsky",
+     "selected": true
+    },
+    {
+     "title": "Composition VII",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Composition_VII",
+     "selected": true
+    },
+    {
+     "title": "Hilma af Klint",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hilma_af_Klint",
+     "selected": true
+    },
+    {
+     "title": "František Kupka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franti%C5%A1ek_Kupka",
+     "selected": true
+    },
+    {
+     "title": "De Stijl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/De_Stijl",
+     "selected": true
+    },
+    {
+     "title": "Piet Mondrian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piet_Mondrian",
+     "selected": true
+    },
+    {
+     "title": "Composition II en rouge, bleu et jaune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Composition_II_en_rouge%2C_bleu_et_jaune",
+     "selected": true
+    },
+    {
+     "title": "Broadway Boogie-Woogie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Broadway_Boogie-Woogie",
+     "selected": true
+    },
+    {
+     "title": "Theo van Doesburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theo_van_Doesburg",
+     "selected": true
+    },
+    {
+     "title": "Bauhaus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bauhaus",
+     "selected": true
+    },
+    {
+     "title": "Paul Klee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Klee",
+     "selected": true
+    },
+    {
+     "title": "Josef Albers",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Josef_Albers",
+     "selected": true
+    },
+    {
+     "title": "László Moholy-Nagy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Moholy-Nagy",
+     "selected": true
+    },
+    {
+     "title": "Sophie Taeuber-Arp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Taeuber-Arp",
+     "selected": true
+    },
+    {
+     "title": "Abstraction-Création",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abstraction-Cr%C3%A9ation",
+     "selected": true
+    },
+    {
+     "title": "Art concret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_concret",
+     "selected": true
+    },
+    {
+     "title": "Constantin Brâncuși",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Constantin_Br%C3%A2ncu%C8%99i",
+     "selected": true
+    },
+    {
+     "title": "Oiseau dans l'espace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oiseau_dans_l%27espace",
+     "selected": true
+    },
+    {
+     "title": "Ensemble sculptural de Constantin Brâncuși à Târgu Jiu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ensemble_sculptural_de_Constantin_Br%C3%A2ncu%C8%99i_%C3%A0_T%C3%A2rgu_Jiu",
+     "selected": true
+    },
+    {
+     "title": "Alexander Calder",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexander_Calder",
+     "selected": true
+    },
+    {
+     "title": "Barbara Hepworth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbara_Hepworth",
+     "selected": true
+    },
+    {
+     "title": "Henry Moore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henry_Moore",
+     "selected": true
+    },
+    {
+     "title": "Dada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dada",
+     "selected": true
+    },
+    {
+     "title": "Cabaret Voltaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabaret_Voltaire",
+     "selected": true
+    },
+    {
+     "title": "Hugo Ball",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hugo_Ball",
+     "selected": true
+    },
+    {
+     "title": "Tristan Tzara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tristan_Tzara",
+     "selected": true
+    },
+    {
+     "title": "Jean Arp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Arp",
+     "selected": true
+    },
+    {
+     "title": "Marcel Duchamp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marcel_Duchamp",
+     "selected": true
+    },
+    {
+     "title": "Nu descendant un escalier (N°2)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nu_descendant_un_escalier_%28N%C2%B02%29",
+     "selected": true
+    },
+    {
+     "title": "Fontaine (Duchamp)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fontaine_%28Duchamp%29",
+     "selected": true
+    },
+    {
+     "title": "L.H.O.O.Q.",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L.H.O.O.Q.",
+     "selected": true
+    },
+    {
+     "title": "Le Grand Verre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Grand_Verre",
+     "selected": true
+    },
+    {
+     "title": "Francis Picabia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Picabia",
+     "selected": true
+    },
+    {
+     "title": "Man Ray",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Man_Ray",
+     "selected": true
+    },
+    {
+     "title": "Raoul Hausmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raoul_Hausmann",
+     "selected": true
+    },
+    {
+     "title": "Hannah Höch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hannah_H%C3%B6ch",
+     "selected": true
+    },
+    {
+     "title": "John Heartfield",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Heartfield",
+     "selected": true
+    },
+    {
+     "title": "Photomontage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Photomontage",
+     "selected": true
+    },
+    {
+     "title": "Kurt Schwitters",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kurt_Schwitters",
+     "selected": true
+    },
+    {
+     "title": "Peinture métaphysique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peinture_m%C3%A9taphysique",
+     "selected": true
+    },
+    {
+     "title": "Giorgio de Chirico",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giorgio_de_Chirico",
+     "selected": true
+    },
+    {
+     "title": "Ready-made",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ready-made",
+     "selected": true
+    },
+    {
+     "title": "Surréalisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surr%C3%A9alisme",
+     "selected": true
+    },
+    {
+     "title": "André Breton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Breton",
+     "selected": true
+    },
+    {
+     "title": "Manifeste du surréalisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manifeste_du_surr%C3%A9alisme",
+     "selected": true
+    },
+    {
+     "title": "Cadavre exquis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cadavre_exquis",
+     "selected": true
+    },
+    {
+     "title": "Max Ernst",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Max_Ernst",
+     "selected": true
+    },
+    {
+     "title": "Salvador Dalí",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "La Persistance de la mémoire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Persistance_de_la_m%C3%A9moire",
+     "selected": true
+    },
+    {
+     "title": "René Magritte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_Magritte",
+     "selected": true
+    },
+    {
+     "title": "La Trahison des images",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Trahison_des_images",
+     "selected": true
+    },
+    {
+     "title": "Joan Miró",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joan_Mir%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "André Masson (artiste)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Masson_%28artiste%29",
+     "selected": true
+    },
+    {
+     "title": "Yves Tanguy (peintre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yves_Tanguy_%28peintre%29",
+     "selected": true
+    },
+    {
+     "title": "Paul Delvaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Delvaux",
+     "selected": true
+    },
+    {
+     "title": "Victor Brauner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Brauner",
+     "selected": true
+    },
+    {
+     "title": "Wifredo Lam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wifredo_Lam",
+     "selected": true
+    },
+    {
+     "title": "Roberto Matta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roberto_Matta",
+     "selected": true
+    },
+    {
+     "title": "Leonora Carrington",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leonora_Carrington",
+     "selected": true
+    },
+    {
+     "title": "Remedios Varo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Remedios_Varo",
+     "selected": true
+    },
+    {
+     "title": "Dorothea Tanning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorothea_Tanning",
+     "selected": true
+    },
+    {
+     "title": "Toyen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toyen",
+     "selected": true
+    },
+    {
+     "title": "Meret Oppenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meret_Oppenheim",
+     "selected": true
+    },
+    {
+     "title": "Dora Maar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dora_Maar",
+     "selected": true
+    },
+    {
+     "title": "Claude Cahun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Claude_Cahun",
+     "selected": true
+    },
+    {
+     "title": "Frida Kahlo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo",
+     "selected": true
+    },
+    {
+     "title": "Alberto Giacometti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alberto_Giacometti",
+     "selected": true
+    },
+    {
+     "title": "Hans Bellmer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_Bellmer",
+     "selected": true
+    },
+    {
+     "title": "Écriture automatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89criture_automatique",
+     "selected": true
+    },
+    {
+     "title": "Armory Show",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armory_Show",
+     "selected": true
+    },
+    {
+     "title": "Alfred Stieglitz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alfred_Stieglitz",
+     "selected": true
+    },
+    {
+     "title": "Georgia O'Keeffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Georgia_O%27Keeffe",
+     "selected": true
+    },
+    {
+     "title": "Marsden Hartley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marsden_Hartley",
+     "selected": true
+    },
+    {
+     "title": "Arthur Dove",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthur_Dove",
+     "selected": true
+    },
+    {
+     "title": "Précisionnisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9cisionnisme",
+     "selected": true
+    },
+    {
+     "title": "Charles Demuth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Demuth",
+     "selected": true
+    },
+    {
+     "title": "Charles Sheeler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Sheeler",
+     "selected": true
+    },
+    {
+     "title": "Edward Hopper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Hopper",
+     "selected": true
+    },
+    {
+     "title": "Nighthawks",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nighthawks",
+     "selected": true
+    },
+    {
+     "title": "American Gothic (Wood)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/American_Gothic_%28Wood%29",
+     "selected": true
+    },
+    {
+     "title": "Renaissance de Harlem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renaissance_de_Harlem",
+     "selected": true
+    },
+    {
+     "title": "Jacob Lawrence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacob_Lawrence",
+     "selected": true
+    },
+    {
+     "title": "Muralisme mexicain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Muralisme_mexicain",
+     "selected": true
+    },
+    {
+     "title": "Diego Rivera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diego_Rivera",
+     "selected": true
+    },
+    {
+     "title": "José Clemente Orozco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Clemente_Orozco",
+     "selected": true
+    },
+    {
+     "title": "David Alfaro Siqueiros",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/David_Alfaro_Siqueiros",
+     "selected": true
+    },
+    {
+     "title": "Semaine d'art moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semaine_d%27art_moderne",
+     "selected": true
+    },
+    {
+     "title": "Tarsila do Amaral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarsila_do_Amaral",
+     "selected": true
+    },
+    {
+     "title": "Abaporu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abaporu",
+     "selected": true
+    },
+    {
+     "title": "Joaquín Torres García",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joaqu%C3%ADn_Torres_Garc%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Groupe des sept (peinture)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_des_sept_%28peinture%29",
+     "selected": true
+    },
+    {
+     "title": "Emily Carr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Emily_Carr",
+     "selected": true
+    },
+    {
+     "title": "Art dégénéré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_d%C3%A9g%C3%A9n%C3%A9r%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Exposition d'art dégénéré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exposition_d%27art_d%C3%A9g%C3%A9n%C3%A9r%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Expressionnisme abstrait",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Expressionnisme_abstrait",
+     "selected": true
+    },
+    {
+     "title": "Action painting",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Action_painting",
+     "selected": true
+    },
+    {
+     "title": "Color Field painting",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Color_Field_painting",
+     "selected": true
+    },
+    {
+     "title": "Arshile Gorky",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arshile_Gorky",
+     "selected": true
+    },
+    {
+     "title": "Jackson Pollock",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jackson_Pollock",
+     "selected": true
+    },
+    {
+     "title": "Lee Krasner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lee_Krasner",
+     "selected": true
+    },
+    {
+     "title": "Willem de Kooning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Willem_de_Kooning",
+     "selected": true
+    },
+    {
+     "title": "Mark Rothko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mark_Rothko",
+     "selected": true
+    },
+    {
+     "title": "Barnett Newman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barnett_Newman",
+     "selected": true
+    },
+    {
+     "title": "Franz Kline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franz_Kline",
+     "selected": true
+    },
+    {
+     "title": "Clyfford Still",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clyfford_Still",
+     "selected": true
+    },
+    {
+     "title": "Robert Motherwell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Motherwell",
+     "selected": true
+    },
+    {
+     "title": "Helen Frankenthaler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helen_Frankenthaler",
+     "selected": true
+    },
+    {
+     "title": "Joan Mitchell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joan_Mitchell",
+     "selected": true
+    },
+    {
+     "title": "Art informel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_informel",
+     "selected": true
+    },
+    {
+     "title": "Tachisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tachisme",
+     "selected": true
+    },
+    {
+     "title": "Jean Fautrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Fautrier",
+     "selected": true
+    },
+    {
+     "title": "Nicolas de Staël",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nicolas_de_Sta%C3%ABl",
+     "selected": true
+    },
+    {
+     "title": "Pierre Soulages",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Soulages",
+     "selected": true
+    },
+    {
+     "title": "Maria Helena Vieira da Silva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maria_Helena_Vieira_da_Silva",
+     "selected": true
+    },
+    {
+     "title": "Jean Dubuffet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Dubuffet",
+     "selected": true
+    },
+    {
+     "title": "Cobra (mouvement)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cobra_%28mouvement%29",
+     "selected": true
+    },
+    {
+     "title": "Francis Bacon (peintre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Bacon_%28peintre%29",
+     "selected": true
+    },
+    {
+     "title": "Victor Vasarely",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Victor_Vasarely",
+     "selected": true
+    },
+    {
+     "title": "Ambroise Vollard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ambroise_Vollard",
+     "selected": true
+    },
+    {
+     "title": "Sergueï Chtchoukine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Chtchoukine",
+     "selected": true
+    },
+    {
+     "title": "Gertrude Stein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gertrude_Stein",
+     "selected": true
+    },
+    {
+     "title": "Peggy Guggenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peggy_Guggenheim",
+     "selected": true
+    },
+    {
+     "title": "Clement Greenberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clement_Greenberg",
+     "selected": true
+    },
+    {
+     "title": "Museum of Modern Art",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Museum_of_Modern_Art",
+     "selected": true
+    },
+    {
+     "title": "Musée Solomon R. Guggenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Solomon_R._Guggenheim",
+     "selected": true
+    },
+    {
+     "title": "Fondation Barnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondation_Barnes",
+     "selected": true
+    },
+    {
+     "title": "Art Institute of Chicago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_Institute_of_Chicago",
+     "selected": true
+    },
+    {
+     "title": "Musée national d'Art moderne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_d%27Art_moderne",
+     "selected": true
+    },
+    {
+     "title": "Musée Picasso (Paris)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Picasso_%28Paris%29",
+     "selected": true
+    },
+    {
+     "title": "Musée national centre d'art Reina Sofía",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_centre_d%27art_Reina_Sof%C3%ADa",
+     "selected": true
+    },
+    {
+     "title": "Fondation Joan-Miró",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fondation_Joan-Mir%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Collection Peggy-Guggenheim",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Collection_Peggy-Guggenheim",
+     "selected": true
+    },
+    {
+     "title": "Tate Modern",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tate_Modern",
+     "selected": true
+    },
+    {
+     "title": "Stedelijk Museum Amsterdam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stedelijk_Museum_Amsterdam",
+     "selected": true
+    },
+    {
+     "title": "Kunstmuseum (Bâle)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kunstmuseum_%28B%C3%A2le%29",
+     "selected": true
+    },
+    {
+     "title": "Musée Kröller-Müller",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Kr%C3%B6ller-M%C3%BCller",
+     "selected": true
+    },
+    {
+     "title": "Lenbachhaus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lenbachhaus",
+     "selected": true
+    },
+    {
+     "title": "Documenta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Documenta",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Rompre avec la tradition",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art moderne",
+      "fr:title:avant-garde (art)",
+      "fr:title:postimpressionnisme",
+      "fr:title:paul cézanne",
+      "fr:title:vincent van gogh",
+      "fr:title:paul gauguin",
+      "fr:title:les nabis",
+      "fr:title:henri rousseau",
+      "fr:title:société des artistes indépendants",
+      "fr:title:salon d'automne",
+      "fr:title:fauvisme",
+      "fr:title:henri matisse",
+      "fr:title:femme au chapeau",
+      "fr:title:la joie de vivre (matisse)",
+      "fr:title:l'atelier rouge",
+      "fr:title:andré derain",
+      "fr:title:maurice de vlaminck",
+      "fr:title:raoul dufy",
+      "fr:title:georges rouault",
+      "fr:title:kees van dongen",
+      "fr:title:primitivisme"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "L'expressionnisme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:expressionnisme",
+      "fr:title:edvard munch",
+      "fr:title:le cri",
+      "fr:title:james ensor",
+      "fr:title:die brücke",
+      "fr:title:ernst ludwig kirchner",
+      "fr:title:emil nolde",
+      "fr:title:erich heckel",
+      "fr:title:karl schmidt-rottluff",
+      "fr:title:le cavalier bleu",
+      "fr:title:franz marc",
+      "fr:title:august macke",
+      "fr:title:gabriele münter",
+      "fr:title:sécession viennoise",
+      "fr:title:gustav klimt",
+      "fr:title:egon schiele",
+      "fr:title:oskar kokoschka",
+      "fr:title:paula modersohn-becker",
+      "fr:title:käthe kollwitz",
+      "fr:title:nouvelle objectivité",
+      "fr:title:otto dix",
+      "fr:title:george grosz",
+      "fr:title:max beckmann",
+      "fr:title:école de paris",
+      "fr:title:amedeo modigliani",
+      "fr:title:chaïm soutine",
+      "fr:title:marc chagall"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le cubisme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cubisme",
+      "fr:title:pablo picasso",
+      "fr:title:les demoiselles d'avignon",
+      "fr:title:bateau-lavoir",
+      "fr:title:georges braque",
+      "fr:title:juan gris",
+      "fr:title:fernand léger",
+      "fr:title:jean metzinger",
+      "fr:title:albert gleizes",
+      "fr:title:groupe de puteaux",
+      "fr:title:jacques villon",
+      "fr:title:raymond duchamp-villon",
+      "fr:title:marie laurencin",
+      "fr:title:alexandre archipenko",
+      "fr:title:papiers collés",
+      "fr:title:collage (art)",
+      "fr:title:guernica (picasso)",
+      "fr:title:orphisme (art)",
+      "fr:title:robert delaunay",
+      "fr:title:sonia delaunay",
+      "fr:title:purisme (art)",
+      "fr:title:guillaume apollinaire",
+      "fr:title:daniel-henry kahnweiler"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Futurisme et avant-gardes russes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:futurisme",
+      "fr:title:manifeste du futurisme",
+      "fr:title:filippo tommaso marinetti",
+      "fr:title:umberto boccioni",
+      "fr:title:l'homme en mouvement",
+      "fr:title:giacomo balla",
+      "fr:title:dynamisme d'un chien en laisse",
+      "fr:title:gino severini",
+      "fr:title:carlo carrà",
+      "fr:title:luigi russolo",
+      "fr:title:vorticisme",
+      "fr:title:wyndham lewis",
+      "fr:title:avant-garde russe",
+      "fr:title:rayonnisme",
+      "fr:title:nathalie gontcharova",
+      "fr:title:michel larionov",
+      "fr:title:suprématisme",
+      "fr:title:kasimir malevitch",
+      "fr:title:carré noir sur fond blanc",
+      "fr:title:carré blanc sur fond blanc",
+      "fr:title:constructivisme russe",
+      "fr:title:vladimir tatline",
+      "fr:title:monument à la troisième-internationale",
+      "fr:title:lazar lissitzky",
+      "fr:title:alexandre rodtchenko",
+      "fr:title:lioubov popova",
+      "fr:title:varvara stepanova"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "L'abstraction",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art abstrait",
+      "fr:title:vassily kandinsky",
+      "fr:title:composition vii",
+      "fr:title:hilma af klint",
+      "fr:title:františek kupka",
+      "fr:title:de stijl",
+      "fr:title:piet mondrian",
+      "fr:title:composition ii en rouge, bleu et jaune",
+      "fr:title:broadway boogie-woogie",
+      "fr:title:theo van doesburg",
+      "fr:title:bauhaus",
+      "fr:title:paul klee",
+      "fr:title:josef albers",
+      "fr:title:lászló moholy-nagy",
+      "fr:title:sophie taeuber-arp",
+      "fr:title:abstraction-création",
+      "fr:title:art concret",
+      "fr:title:constantin brâncuși",
+      "fr:title:oiseau dans l'espace",
+      "fr:title:ensemble sculptural de constantin brâncuși à târgu jiu",
+      "fr:title:alexander calder",
+      "fr:title:barbara hepworth",
+      "fr:title:henry moore"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Dada",
+     "level": 1,
+     "article_keys": [
+      "fr:title:dada",
+      "fr:title:cabaret voltaire",
+      "fr:title:hugo ball",
+      "fr:title:tristan tzara",
+      "fr:title:jean arp",
+      "fr:title:marcel duchamp",
+      "fr:title:nu descendant un escalier (n°2)",
+      "fr:title:fontaine (duchamp)",
+      "fr:title:l.h.o.o.q.",
+      "fr:title:le grand verre",
+      "fr:title:francis picabia",
+      "fr:title:man ray",
+      "fr:title:raoul hausmann",
+      "fr:title:hannah höch",
+      "fr:title:john heartfield",
+      "fr:title:photomontage",
+      "fr:title:kurt schwitters",
+      "fr:title:peinture métaphysique",
+      "fr:title:giorgio de chirico",
+      "fr:title:ready-made"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Le surréalisme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:surréalisme",
+      "fr:title:andré breton",
+      "fr:title:manifeste du surréalisme",
+      "fr:title:cadavre exquis",
+      "fr:title:max ernst",
+      "fr:title:salvador dalí",
+      "fr:title:la persistance de la mémoire",
+      "fr:title:rené magritte",
+      "fr:title:la trahison des images",
+      "fr:title:joan miró",
+      "fr:title:andré masson (artiste)",
+      "fr:title:yves tanguy (peintre)",
+      "fr:title:paul delvaux",
+      "fr:title:victor brauner",
+      "fr:title:wifredo lam",
+      "fr:title:roberto matta",
+      "fr:title:leonora carrington",
+      "fr:title:remedios varo",
+      "fr:title:dorothea tanning",
+      "fr:title:toyen",
+      "fr:title:meret oppenheim",
+      "fr:title:dora maar",
+      "fr:title:claude cahun",
+      "fr:title:frida kahlo",
+      "fr:title:alberto giacometti",
+      "fr:title:hans bellmer",
+      "fr:title:écriture automatique"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Les Amériques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:armory show",
+      "fr:title:alfred stieglitz",
+      "fr:title:georgia o'keeffe",
+      "fr:title:marsden hartley",
+      "fr:title:arthur dove",
+      "fr:title:précisionnisme",
+      "fr:title:charles demuth",
+      "fr:title:charles sheeler",
+      "fr:title:edward hopper",
+      "fr:title:nighthawks",
+      "fr:title:american gothic (wood)",
+      "fr:title:renaissance de harlem",
+      "fr:title:jacob lawrence",
+      "fr:title:muralisme mexicain",
+      "fr:title:diego rivera",
+      "fr:title:josé clemente orozco",
+      "fr:title:david alfaro siqueiros",
+      "fr:title:semaine d'art moderne",
+      "fr:title:tarsila do amaral",
+      "fr:title:abaporu",
+      "fr:title:joaquín torres garcía",
+      "fr:title:groupe des sept (peinture)",
+      "fr:title:emily carr"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Après la guerre",
+     "level": 1,
+     "article_keys": [
+      "fr:title:art dégénéré",
+      "fr:title:exposition d'art dégénéré",
+      "fr:title:expressionnisme abstrait",
+      "fr:title:action painting",
+      "fr:title:color field painting",
+      "fr:title:arshile gorky",
+      "fr:title:jackson pollock",
+      "fr:title:lee krasner",
+      "fr:title:willem de kooning",
+      "fr:title:mark rothko",
+      "fr:title:barnett newman",
+      "fr:title:franz kline",
+      "fr:title:clyfford still",
+      "fr:title:robert motherwell",
+      "fr:title:helen frankenthaler",
+      "fr:title:joan mitchell",
+      "fr:title:art informel",
+      "fr:title:tachisme",
+      "fr:title:jean fautrier",
+      "fr:title:nicolas de staël",
+      "fr:title:pierre soulages",
+      "fr:title:maria helena vieira da silva",
+      "fr:title:jean dubuffet",
+      "fr:title:cobra (mouvement)",
+      "fr:title:francis bacon (peintre)",
+      "fr:title:victor vasarely"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Marchands, collectionneurs et musées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ambroise vollard",
+      "fr:title:sergueï chtchoukine",
+      "fr:title:gertrude stein",
+      "fr:title:peggy guggenheim",
+      "fr:title:clement greenberg",
+      "fr:title:museum of modern art",
+      "fr:title:musée solomon r. guggenheim",
+      "fr:title:fondation barnes",
+      "fr:title:art institute of chicago",
+      "fr:title:musée national d'art moderne",
+      "fr:title:musée picasso (paris)",
+      "fr:title:musée national centre d'art reina sofía",
+      "fr:title:fondation joan-miró",
+      "fr:title:collection peggy-guggenheim",
+      "fr:title:tate modern",
+      "fr:title:stedelijk museum amsterdam",
+      "fr:title:kunstmuseum (bâle)",
+      "fr:title:musée kröller-müller",
+      "fr:title:lenbachhaus",
+      "fr:title:documenta"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:art moderne",
+    "fr:title:avant-garde (art)",
+    "fr:title:postimpressionnisme",
+    "fr:title:paul cézanne",
+    "fr:title:vincent van gogh",
+    "fr:title:paul gauguin",
+    "fr:title:les nabis",
+    "fr:title:henri rousseau",
+    "fr:title:société des artistes indépendants",
+    "fr:title:salon d'automne",
+    "fr:title:fauvisme",
+    "fr:title:henri matisse",
+    "fr:title:femme au chapeau",
+    "fr:title:la joie de vivre (matisse)",
+    "fr:title:l'atelier rouge",
+    "fr:title:andré derain",
+    "fr:title:maurice de vlaminck",
+    "fr:title:raoul dufy",
+    "fr:title:georges rouault",
+    "fr:title:kees van dongen",
+    "fr:title:primitivisme",
+    "fr:title:expressionnisme",
+    "fr:title:edvard munch",
+    "fr:title:le cri",
+    "fr:title:james ensor",
+    "fr:title:die brücke",
+    "fr:title:ernst ludwig kirchner",
+    "fr:title:emil nolde",
+    "fr:title:erich heckel",
+    "fr:title:karl schmidt-rottluff",
+    "fr:title:le cavalier bleu",
+    "fr:title:franz marc",
+    "fr:title:august macke",
+    "fr:title:gabriele münter",
+    "fr:title:sécession viennoise",
+    "fr:title:gustav klimt",
+    "fr:title:egon schiele",
+    "fr:title:oskar kokoschka",
+    "fr:title:paula modersohn-becker",
+    "fr:title:käthe kollwitz",
+    "fr:title:nouvelle objectivité",
+    "fr:title:otto dix",
+    "fr:title:george grosz",
+    "fr:title:max beckmann",
+    "fr:title:école de paris",
+    "fr:title:amedeo modigliani",
+    "fr:title:chaïm soutine",
+    "fr:title:marc chagall",
+    "fr:title:cubisme",
+    "fr:title:pablo picasso",
+    "fr:title:les demoiselles d'avignon",
+    "fr:title:bateau-lavoir",
+    "fr:title:georges braque",
+    "fr:title:juan gris",
+    "fr:title:fernand léger",
+    "fr:title:jean metzinger",
+    "fr:title:albert gleizes",
+    "fr:title:groupe de puteaux",
+    "fr:title:jacques villon",
+    "fr:title:raymond duchamp-villon",
+    "fr:title:marie laurencin",
+    "fr:title:alexandre archipenko",
+    "fr:title:papiers collés",
+    "fr:title:collage (art)",
+    "fr:title:guernica (picasso)",
+    "fr:title:orphisme (art)",
+    "fr:title:robert delaunay",
+    "fr:title:sonia delaunay",
+    "fr:title:purisme (art)",
+    "fr:title:guillaume apollinaire",
+    "fr:title:daniel-henry kahnweiler",
+    "fr:title:futurisme",
+    "fr:title:manifeste du futurisme",
+    "fr:title:filippo tommaso marinetti",
+    "fr:title:umberto boccioni",
+    "fr:title:l'homme en mouvement",
+    "fr:title:giacomo balla",
+    "fr:title:dynamisme d'un chien en laisse",
+    "fr:title:gino severini",
+    "fr:title:carlo carrà",
+    "fr:title:luigi russolo",
+    "fr:title:vorticisme",
+    "fr:title:wyndham lewis",
+    "fr:title:avant-garde russe",
+    "fr:title:rayonnisme",
+    "fr:title:nathalie gontcharova",
+    "fr:title:michel larionov",
+    "fr:title:suprématisme",
+    "fr:title:kasimir malevitch",
+    "fr:title:carré noir sur fond blanc",
+    "fr:title:carré blanc sur fond blanc",
+    "fr:title:constructivisme russe",
+    "fr:title:vladimir tatline",
+    "fr:title:monument à la troisième-internationale",
+    "fr:title:lazar lissitzky",
+    "fr:title:alexandre rodtchenko",
+    "fr:title:lioubov popova",
+    "fr:title:varvara stepanova",
+    "fr:title:art abstrait",
+    "fr:title:vassily kandinsky",
+    "fr:title:composition vii",
+    "fr:title:hilma af klint",
+    "fr:title:františek kupka",
+    "fr:title:de stijl",
+    "fr:title:piet mondrian",
+    "fr:title:composition ii en rouge, bleu et jaune",
+    "fr:title:broadway boogie-woogie",
+    "fr:title:theo van doesburg",
+    "fr:title:bauhaus",
+    "fr:title:paul klee",
+    "fr:title:josef albers",
+    "fr:title:lászló moholy-nagy",
+    "fr:title:sophie taeuber-arp",
+    "fr:title:abstraction-création",
+    "fr:title:art concret",
+    "fr:title:constantin brâncuși",
+    "fr:title:oiseau dans l'espace",
+    "fr:title:ensemble sculptural de constantin brâncuși à târgu jiu",
+    "fr:title:alexander calder",
+    "fr:title:barbara hepworth",
+    "fr:title:henry moore",
+    "fr:title:dada",
+    "fr:title:cabaret voltaire",
+    "fr:title:hugo ball",
+    "fr:title:tristan tzara",
+    "fr:title:jean arp",
+    "fr:title:marcel duchamp",
+    "fr:title:nu descendant un escalier (n°2)",
+    "fr:title:fontaine (duchamp)",
+    "fr:title:l.h.o.o.q.",
+    "fr:title:le grand verre",
+    "fr:title:francis picabia",
+    "fr:title:man ray",
+    "fr:title:raoul hausmann",
+    "fr:title:hannah höch",
+    "fr:title:john heartfield",
+    "fr:title:photomontage",
+    "fr:title:kurt schwitters",
+    "fr:title:peinture métaphysique",
+    "fr:title:giorgio de chirico",
+    "fr:title:ready-made",
+    "fr:title:surréalisme",
+    "fr:title:andré breton",
+    "fr:title:manifeste du surréalisme",
+    "fr:title:cadavre exquis",
+    "fr:title:max ernst",
+    "fr:title:salvador dalí",
+    "fr:title:la persistance de la mémoire",
+    "fr:title:rené magritte",
+    "fr:title:la trahison des images",
+    "fr:title:joan miró",
+    "fr:title:andré masson (artiste)",
+    "fr:title:yves tanguy (peintre)",
+    "fr:title:paul delvaux",
+    "fr:title:victor brauner",
+    "fr:title:wifredo lam",
+    "fr:title:roberto matta",
+    "fr:title:leonora carrington",
+    "fr:title:remedios varo",
+    "fr:title:dorothea tanning",
+    "fr:title:toyen",
+    "fr:title:meret oppenheim",
+    "fr:title:dora maar",
+    "fr:title:claude cahun",
+    "fr:title:frida kahlo",
+    "fr:title:alberto giacometti",
+    "fr:title:hans bellmer",
+    "fr:title:écriture automatique",
+    "fr:title:armory show",
+    "fr:title:alfred stieglitz",
+    "fr:title:georgia o'keeffe",
+    "fr:title:marsden hartley",
+    "fr:title:arthur dove",
+    "fr:title:précisionnisme",
+    "fr:title:charles demuth",
+    "fr:title:charles sheeler",
+    "fr:title:edward hopper",
+    "fr:title:nighthawks",
+    "fr:title:american gothic (wood)",
+    "fr:title:renaissance de harlem",
+    "fr:title:jacob lawrence",
+    "fr:title:muralisme mexicain",
+    "fr:title:diego rivera",
+    "fr:title:josé clemente orozco",
+    "fr:title:david alfaro siqueiros",
+    "fr:title:semaine d'art moderne",
+    "fr:title:tarsila do amaral",
+    "fr:title:abaporu",
+    "fr:title:joaquín torres garcía",
+    "fr:title:groupe des sept (peinture)",
+    "fr:title:emily carr",
+    "fr:title:art dégénéré",
+    "fr:title:exposition d'art dégénéré",
+    "fr:title:expressionnisme abstrait",
+    "fr:title:action painting",
+    "fr:title:color field painting",
+    "fr:title:arshile gorky",
+    "fr:title:jackson pollock",
+    "fr:title:lee krasner",
+    "fr:title:willem de kooning",
+    "fr:title:mark rothko",
+    "fr:title:barnett newman",
+    "fr:title:franz kline",
+    "fr:title:clyfford still",
+    "fr:title:robert motherwell",
+    "fr:title:helen frankenthaler",
+    "fr:title:joan mitchell",
+    "fr:title:art informel",
+    "fr:title:tachisme",
+    "fr:title:jean fautrier",
+    "fr:title:nicolas de staël",
+    "fr:title:pierre soulages",
+    "fr:title:maria helena vieira da silva",
+    "fr:title:jean dubuffet",
+    "fr:title:cobra (mouvement)",
+    "fr:title:francis bacon (peintre)",
+    "fr:title:victor vasarely",
+    "fr:title:ambroise vollard",
+    "fr:title:sergueï chtchoukine",
+    "fr:title:gertrude stein",
+    "fr:title:peggy guggenheim",
+    "fr:title:clement greenberg",
+    "fr:title:museum of modern art",
+    "fr:title:musée solomon r. guggenheim",
+    "fr:title:fondation barnes",
+    "fr:title:art institute of chicago",
+    "fr:title:musée national d'art moderne",
+    "fr:title:musée picasso (paris)",
+    "fr:title:musée national centre d'art reina sofía",
+    "fr:title:fondation joan-miró",
+    "fr:title:collection peggy-guggenheim",
+    "fr:title:tate modern",
+    "fr:title:stedelijk museum amsterdam",
+    "fr:title:kunstmuseum (bâle)",
+    "fr:title:musée kröller-müller",
+    "fr:title:lenbachhaus",
+    "fr:title:documenta"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+    "title": "Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Composition_VII_-_Wassily_Kandinsky%2C_GAC.jpg",
+    "title": "Composition_VII_-_Wassily_Kandinsky,_GAC.jpg"
+   }
+  }
+ ]
+}
