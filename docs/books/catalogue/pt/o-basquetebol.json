@@ -1,0 +1,920 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-pt-o-basquetebol",
+   "name": "O basquetebol",
+   "book_title": "O basquetebol",
+   "book_subtitle": "Regras, equipas e grandes jogadores",
+   "book_author": "Gerado por Wikipedia2Book - MCP",
+   "description": "Nascido em 1891 num ginásio americano, o basquetebol tornou-se um desporto mundial. As regras, a NBA, os grandes jogadores, as competições e os basquetes de Portugal e do Brasil.",
+   "introduction": "Como foram escolhidos os artigos deste livro\nEste livro apresenta o basquetebol. Parte de um livro em francês da mesma biblioteca, cujos artigos foram escolhidos um a um; aqui ficaram os que existem na Wikipédia em português. O capítulo sobre a França deu lugar a um capítulo sobre o Brasil, Portugal e Angola.\n\nO livro tem seis capítulos. O primeiro lembra James Naismith, o inventor do jogo, e explica a bola, o drible, o lance livre e as posições. O segundo apresenta a NBA, as suas finais e algumas das suas equipas. O terceiro reúne grandes jogadores e treinadores, de George Mikan a Victor Wembanyama. O quarto é dedicado às seleções, às ligas e aos jogadores do Brasil, de Portugal e de Angola, com Oscar Schmidt, Hortência, Carlos Lisboa e Ticha Penicheiro. O quinto trata das competições internacionais. O último mostra outras formas de jogar: a liga feminina americana, o três contra três, a cadeira de rodas e a rua.\n\nO que contém cada artigo\nCada artigo é o PDF oficial da Wikipédia, tal como está no dia em que o livro é gerado; duas cópias de datas diferentes podem, portanto, ser diferentes. O sumário leva à primeira página de cada artigo e as páginas são numeradas.\n\nAs fotografias e o poema\nA capa mostra Michael Jordan e a última página James Naismith com uma bola na mão. A conclusão é «A Boneca», de Olavo Bilac, tirada do Wikisource: duas meninas largam a bola por causa de uma boneca, e acabam por voltar a ela.\n\nLimites a conhecer\nA seleção não é completa e os artigos não foram lidos do princípio ao fim. A Wikipédia é escrita por voluntários: confira nas referências citadas as informações importantes. Os resultados e os plantéis mudam em cada época: a data de cada artigo conta.\n\nAdaptar este livro\nAbra-o no Wikipedia2Book para retirar, acrescentar ou mover artigos, depois gere o PDF e exporte o ficheiro JSON para o conservar. Os textos estão sob a licença CC BY-SA 4.0; cada fotografia tem a sua própria licença, indicada na página do seu ficheiro.",
+   "conclusion": "A Boneca, de Olavo Bilac\n\nDeixando a bola e a peteca,\nCom que inda há pouco brincavam,\nPor causa de uma boneca,\nDuas meninas brigavam.\n\nDizia a primeira : “É minha!”\n— “É minha!” a outra gritava;\nE nenhuma se continha,\nNem a boneca largava.\n\nQuem mais sofria (coitada!)\nEra a boneca. Já tinha\nToda a roupa estraçalhada,\nE amarrotada a carinha.\n\nTanto puxavam por ela,\nQue a pobre rasgou-se ao meio,\nPerdendo a estopa amarela\nQue lhe formava o recheio.\n\nE, ao fim de tanta fadiga,\nVoltando à bola e à peteca,\nAmbas, por causa da briga,\nFicaram sem a boneca ...\n\nFonte: Wikisource, https://pt.wikisource.org/wiki/A_Boneca_(Olavo_Bilac)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Basquetebol",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Basquetebol",
+     "selected": true
+    },
+    {
+     "title": "James Naismith",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/James_Naismith",
+     "selected": true
+    },
+    {
+     "title": "Bola de basquete",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bola_de_basquete",
+     "selected": true
+    },
+    {
+     "title": "Cesto",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Cesto",
+     "selected": true
+    },
+    {
+     "title": "Drible",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Drible",
+     "selected": true
+    },
+    {
+     "title": "Lance livre",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lance_livre",
+     "selected": true
+    },
+    {
+     "title": "Linha dos três pontos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Linha_dos_tr%C3%AAs_pontos",
+     "selected": true
+    },
+    {
+     "title": "Posições no basquetebol",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Posi%C3%A7%C3%B5es_no_basquetebol",
+     "selected": true
+    },
+    {
+     "title": "Armador (basquete)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Armador_%28basquete%29",
+     "selected": true
+    },
+    {
+     "title": "Ala-armador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ala-armador",
+     "selected": true
+    },
+    {
+     "title": "Ala (basquete)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ala_%28basquete%29",
+     "selected": true
+    },
+    {
+     "title": "Ala-pivô",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ala-piv%C3%B4",
+     "selected": true
+    },
+    {
+     "title": "Pivô (basquete)",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Piv%C3%B4_%28basquete%29",
+     "selected": true
+    },
+    {
+     "title": "Treinador",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Treinador",
+     "selected": true
+    },
+    {
+     "title": "National Basketball Association",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Draft da NBA",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Draft_da_NBA",
+     "selected": true
+    },
+    {
+     "title": "Finais da NBA",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Finais_da_NBA",
+     "selected": true
+    },
+    {
+     "title": "NBA All-Star Game",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/NBA_All-Star_Game",
+     "selected": true
+    },
+    {
+     "title": "Prêmio de MVP da NBA",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pr%C3%AAmio_de_MVP_da_NBA",
+     "selected": true
+    },
+    {
+     "title": "Boston Celtics",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Boston_Celtics",
+     "selected": true
+    },
+    {
+     "title": "Los Angeles Lakers",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Los_Angeles_Lakers",
+     "selected": true
+    },
+    {
+     "title": "Rivalidade entre Celtics e Lakers",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Rivalidade_entre_Celtics_e_Lakers",
+     "selected": true
+    },
+    {
+     "title": "Chicago Bulls",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Chicago_Bulls",
+     "selected": true
+    },
+    {
+     "title": "Golden State Warriors",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Golden_State_Warriors",
+     "selected": true
+    },
+    {
+     "title": "San Antonio Spurs",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/San_Antonio_Spurs",
+     "selected": true
+    },
+    {
+     "title": "New York Knicks",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/New_York_Knicks",
+     "selected": true
+    },
+    {
+     "title": "Miami Heat",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Miami_Heat",
+     "selected": true
+    },
+    {
+     "title": "George Mikan",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/George_Mikan",
+     "selected": true
+    },
+    {
+     "title": "Bill Russell",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Bill_Russell",
+     "selected": true
+    },
+    {
+     "title": "Wilt Chamberlain",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Wilt_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "Jerry West",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Jerry_West",
+     "selected": true
+    },
+    {
+     "title": "Oscar Robertson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Oscar_Robertson",
+     "selected": true
+    },
+    {
+     "title": "Kareem Abdul-Jabbar",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+     "selected": true
+    },
+    {
+     "title": "Julius Erving",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Julius_Erving",
+     "selected": true
+    },
+    {
+     "title": "Magic Johnson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Magic_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Larry Bird",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Larry_Bird",
+     "selected": true
+    },
+    {
+     "title": "Michael Jordan",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Michael_Jordan",
+     "selected": true
+    },
+    {
+     "title": "Scottie Pippen",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Scottie_Pippen",
+     "selected": true
+    },
+    {
+     "title": "Charles Barkley",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Charles_Barkley",
+     "selected": true
+    },
+    {
+     "title": "Karl Malone",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Karl_Malone",
+     "selected": true
+    },
+    {
+     "title": "John Stockton",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/John_Stockton",
+     "selected": true
+    },
+    {
+     "title": "Hakeem Olajuwon",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hakeem_Olajuwon",
+     "selected": true
+    },
+    {
+     "title": "David Robinson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/David_Robinson",
+     "selected": true
+    },
+    {
+     "title": "Shaquille O'Neal",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Shaquille_O%27Neal",
+     "selected": true
+    },
+    {
+     "title": "Allen Iverson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Allen_Iverson",
+     "selected": true
+    },
+    {
+     "title": "Tim Duncan",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tim_Duncan",
+     "selected": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Kobe_Bryant",
+     "selected": true
+    },
+    {
+     "title": "Dirk Nowitzki",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Dirk_Nowitzki",
+     "selected": true
+    },
+    {
+     "title": "Tony Parker",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tony_Parker",
+     "selected": true
+    },
+    {
+     "title": "LeBron James",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/LeBron_James",
+     "selected": true
+    },
+    {
+     "title": "Kevin Durant",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Kevin_Durant",
+     "selected": true
+    },
+    {
+     "title": "Stephen Curry",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Stephen_Curry",
+     "selected": true
+    },
+    {
+     "title": "Giannis Antetokounmpo",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Giannis_Antetokounmpo",
+     "selected": true
+    },
+    {
+     "title": "Nikola Jokić",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nikola_Joki%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Victor Wembanyama",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Victor_Wembanyama",
+     "selected": true
+    },
+    {
+     "title": "Red Auerbach",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Red_Auerbach",
+     "selected": true
+    },
+    {
+     "title": "Pat Riley",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Pat_Riley",
+     "selected": true
+    },
+    {
+     "title": "Phil Jackson",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Phil_Jackson",
+     "selected": true
+    },
+    {
+     "title": "Seleção Brasileira de Basquetebol Masculino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Brasileira_de_Basquetebol_Masculino",
+     "selected": true
+    },
+    {
+     "title": "Seleção Brasileira de Basquetebol Feminino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Brasileira_de_Basquetebol_Feminino",
+     "selected": true
+    },
+    {
+     "title": "Novo Basquete Brasil",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Novo_Basquete_Brasil",
+     "selected": true
+    },
+    {
+     "title": "Amaury Pasos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Amaury_Pasos",
+     "selected": true
+    },
+    {
+     "title": "Wlamir Marques",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Wlamir_Marques",
+     "selected": true
+    },
+    {
+     "title": "Oscar Schmidt",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Oscar_Schmidt",
+     "selected": true
+    },
+    {
+     "title": "Hortência Marcari",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Hort%C3%AAncia_Marcari",
+     "selected": true
+    },
+    {
+     "title": "Magic Paula",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Magic_Paula",
+     "selected": true
+    },
+    {
+     "title": "Janeth Arcain",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Janeth_Arcain",
+     "selected": true
+    },
+    {
+     "title": "Nenê Hilário",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_Hil%C3%A1rio",
+     "selected": true
+    },
+    {
+     "title": "Leandro Barbosa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Leandro_Barbosa",
+     "selected": true
+    },
+    {
+     "title": "Anderson Varejão",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Anderson_Varej%C3%A3o",
+     "selected": true
+    },
+    {
+     "title": "Tiago Splitter",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Tiago_Splitter",
+     "selected": true
+    },
+    {
+     "title": "Seleção Portuguesa de Basquetebol",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Portuguesa_de_Basquetebol",
+     "selected": true
+    },
+    {
+     "title": "Liga Portuguesa de Basquetebol",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Liga_Portuguesa_de_Basquetebol",
+     "selected": true
+    },
+    {
+     "title": "Carlos Lisboa",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Carlos_Lisboa",
+     "selected": true
+    },
+    {
+     "title": "Ticha Penicheiro",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Ticha_Penicheiro",
+     "selected": true
+    },
+    {
+     "title": "Neemias Queta",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Neemias_Queta",
+     "selected": true
+    },
+    {
+     "title": "Seleção Angolana de Basquetebol Masculino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Angolana_de_Basquetebol_Masculino",
+     "selected": true
+    },
+    {
+     "title": "Federação Internacional de Basquetebol",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Federa%C3%A7%C3%A3o_Internacional_de_Basquetebol",
+     "selected": true
+    },
+    {
+     "title": "Copa do Mundo de Basquetebol Masculino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Copa_do_Mundo_de_Basquetebol_Masculino",
+     "selected": true
+    },
+    {
+     "title": "Copa do Mundo de Basquetebol Feminino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Copa_do_Mundo_de_Basquetebol_Feminino",
+     "selected": true
+    },
+    {
+     "title": "Basquetebol nos Jogos Olímpicos",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Basquetebol_nos_Jogos_Ol%C3%ADmpicos",
+     "selected": true
+    },
+    {
+     "title": "Basquetebol nos Jogos Olímpicos de Verão de 1992",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Basquetebol_nos_Jogos_Ol%C3%ADmpicos_de_Ver%C3%A3o_de_1992",
+     "selected": true
+    },
+    {
+     "title": "Seleção dos Estados Unidos de Basquetebol Masculino",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_dos_Estados_Unidos_de_Basquetebol_Masculino",
+     "selected": true
+    },
+    {
+     "title": "EuroBasket",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/EuroBasket",
+     "selected": true
+    },
+    {
+     "title": "Euroliga",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Euroliga",
+     "selected": true
+    },
+    {
+     "title": "Eurocopa de Basquetebol",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Eurocopa_de_Basquetebol",
+     "selected": true
+    },
+    {
+     "title": "Campeonato de Basquetebol Masculino da NCAA - Divisão I",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Campeonato_de_Basquetebol_Masculino_da_NCAA_-_Divis%C3%A3o_I",
+     "selected": true
+    },
+    {
+     "title": "Women's National Basketball Association",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Women%27s_National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Lisa Leslie",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Lisa_Leslie",
+     "selected": true
+    },
+    {
+     "title": "Diana Taurasi",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Diana_Taurasi",
+     "selected": true
+    },
+    {
+     "title": "Basquetebol 3x3",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Basquetebol_3x3",
+     "selected": true
+    },
+    {
+     "title": "Basquetebol em cadeira de rodas",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Basquetebol_em_cadeira_de_rodas",
+     "selected": true
+    },
+    {
+     "title": "Streetball",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Streetball",
+     "selected": true
+    },
+    {
+     "title": "Harlem Globetrotters",
+     "language": "pt",
+     "site": "wikipedia",
+     "url": "https://pt.wikipedia.org/wiki/Harlem_Globetrotters",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "O jogo e as suas regras",
+     "level": 1,
+     "article_keys": [
+      "pt:title:basquetebol",
+      "pt:title:james naismith",
+      "pt:title:bola de basquete",
+      "pt:title:cesto",
+      "pt:title:drible",
+      "pt:title:lance livre",
+      "pt:title:linha dos três pontos",
+      "pt:title:posições no basquetebol",
+      "pt:title:armador (basquete)",
+      "pt:title:ala-armador",
+      "pt:title:ala (basquete)",
+      "pt:title:ala-pivô",
+      "pt:title:pivô (basquete)",
+      "pt:title:treinador"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "A NBA",
+     "level": 1,
+     "article_keys": [
+      "pt:title:national basketball association",
+      "pt:title:draft da nba",
+      "pt:title:finais da nba",
+      "pt:title:nba all-star game",
+      "pt:title:prêmio de mvp da nba",
+      "pt:title:boston celtics",
+      "pt:title:los angeles lakers",
+      "pt:title:rivalidade entre celtics e lakers",
+      "pt:title:chicago bulls",
+      "pt:title:golden state warriors",
+      "pt:title:san antonio spurs",
+      "pt:title:new york knicks",
+      "pt:title:miami heat"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Os grandes jogadores e treinadores",
+     "level": 1,
+     "article_keys": [
+      "pt:title:george mikan",
+      "pt:title:bill russell",
+      "pt:title:wilt chamberlain",
+      "pt:title:jerry west",
+      "pt:title:oscar robertson",
+      "pt:title:kareem abdul-jabbar",
+      "pt:title:julius erving",
+      "pt:title:magic johnson",
+      "pt:title:larry bird",
+      "pt:title:michael jordan",
+      "pt:title:scottie pippen",
+      "pt:title:charles barkley",
+      "pt:title:karl malone",
+      "pt:title:john stockton",
+      "pt:title:hakeem olajuwon",
+      "pt:title:david robinson",
+      "pt:title:shaquille o'neal",
+      "pt:title:allen iverson",
+      "pt:title:tim duncan",
+      "pt:title:kobe bryant",
+      "pt:title:dirk nowitzki",
+      "pt:title:tony parker",
+      "pt:title:lebron james",
+      "pt:title:kevin durant",
+      "pt:title:stephen curry",
+      "pt:title:giannis antetokounmpo",
+      "pt:title:nikola jokić",
+      "pt:title:victor wembanyama",
+      "pt:title:red auerbach",
+      "pt:title:pat riley",
+      "pt:title:phil jackson"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Brasil, Portugal e Angola",
+     "level": 1,
+     "article_keys": [
+      "pt:title:seleção brasileira de basquetebol masculino",
+      "pt:title:seleção brasileira de basquetebol feminino",
+      "pt:title:novo basquete brasil",
+      "pt:title:amaury pasos",
+      "pt:title:wlamir marques",
+      "pt:title:oscar schmidt",
+      "pt:title:hortência marcari",
+      "pt:title:magic paula",
+      "pt:title:janeth arcain",
+      "pt:title:nenê hilário",
+      "pt:title:leandro barbosa",
+      "pt:title:anderson varejão",
+      "pt:title:tiago splitter",
+      "pt:title:seleção portuguesa de basquetebol",
+      "pt:title:liga portuguesa de basquetebol",
+      "pt:title:carlos lisboa",
+      "pt:title:ticha penicheiro",
+      "pt:title:neemias queta",
+      "pt:title:seleção angolana de basquetebol masculino"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "As competições internacionais",
+     "level": 1,
+     "article_keys": [
+      "pt:title:federação internacional de basquetebol",
+      "pt:title:copa do mundo de basquetebol masculino",
+      "pt:title:copa do mundo de basquetebol feminino",
+      "pt:title:basquetebol nos jogos olímpicos",
+      "pt:title:basquetebol nos jogos olímpicos de verão de 1992",
+      "pt:title:seleção dos estados unidos de basquetebol masculino",
+      "pt:title:eurobasket",
+      "pt:title:euroliga",
+      "pt:title:eurocopa de basquetebol",
+      "pt:title:campeonato de basquetebol masculino da ncaa - divisão i"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Outras formas de jogar",
+     "level": 1,
+     "article_keys": [
+      "pt:title:women's national basketball association",
+      "pt:title:lisa leslie",
+      "pt:title:diana taurasi",
+      "pt:title:basquetebol 3x3",
+      "pt:title:basquetebol em cadeira de rodas",
+      "pt:title:streetball",
+      "pt:title:harlem globetrotters"
+     ]
+    }
+   ],
+   "article_order": [
+    "pt:title:basquetebol",
+    "pt:title:james naismith",
+    "pt:title:bola de basquete",
+    "pt:title:cesto",
+    "pt:title:drible",
+    "pt:title:lance livre",
+    "pt:title:linha dos três pontos",
+    "pt:title:posições no basquetebol",
+    "pt:title:armador (basquete)",
+    "pt:title:ala-armador",
+    "pt:title:ala (basquete)",
+    "pt:title:ala-pivô",
+    "pt:title:pivô (basquete)",
+    "pt:title:treinador",
+    "pt:title:national basketball association",
+    "pt:title:draft da nba",
+    "pt:title:finais da nba",
+    "pt:title:nba all-star game",
+    "pt:title:prêmio de mvp da nba",
+    "pt:title:boston celtics",
+    "pt:title:los angeles lakers",
+    "pt:title:rivalidade entre celtics e lakers",
+    "pt:title:chicago bulls",
+    "pt:title:golden state warriors",
+    "pt:title:san antonio spurs",
+    "pt:title:new york knicks",
+    "pt:title:miami heat",
+    "pt:title:george mikan",
+    "pt:title:bill russell",
+    "pt:title:wilt chamberlain",
+    "pt:title:jerry west",
+    "pt:title:oscar robertson",
+    "pt:title:kareem abdul-jabbar",
+    "pt:title:julius erving",
+    "pt:title:magic johnson",
+    "pt:title:larry bird",
+    "pt:title:michael jordan",
+    "pt:title:scottie pippen",
+    "pt:title:charles barkley",
+    "pt:title:karl malone",
+    "pt:title:john stockton",
+    "pt:title:hakeem olajuwon",
+    "pt:title:david robinson",
+    "pt:title:shaquille o'neal",
+    "pt:title:allen iverson",
+    "pt:title:tim duncan",
+    "pt:title:kobe bryant",
+    "pt:title:dirk nowitzki",
+    "pt:title:tony parker",
+    "pt:title:lebron james",
+    "pt:title:kevin durant",
+    "pt:title:stephen curry",
+    "pt:title:giannis antetokounmpo",
+    "pt:title:nikola jokić",
+    "pt:title:victor wembanyama",
+    "pt:title:red auerbach",
+    "pt:title:pat riley",
+    "pt:title:phil jackson",
+    "pt:title:seleção brasileira de basquetebol masculino",
+    "pt:title:seleção brasileira de basquetebol feminino",
+    "pt:title:novo basquete brasil",
+    "pt:title:amaury pasos",
+    "pt:title:wlamir marques",
+    "pt:title:oscar schmidt",
+    "pt:title:hortência marcari",
+    "pt:title:magic paula",
+    "pt:title:janeth arcain",
+    "pt:title:nenê hilário",
+    "pt:title:leandro barbosa",
+    "pt:title:anderson varejão",
+    "pt:title:tiago splitter",
+    "pt:title:seleção portuguesa de basquetebol",
+    "pt:title:liga portuguesa de basquetebol",
+    "pt:title:carlos lisboa",
+    "pt:title:ticha penicheiro",
+    "pt:title:neemias queta",
+    "pt:title:seleção angolana de basquetebol masculino",
+    "pt:title:federação internacional de basquetebol",
+    "pt:title:copa do mundo de basquetebol masculino",
+    "pt:title:copa do mundo de basquetebol feminino",
+    "pt:title:basquetebol nos jogos olímpicos",
+    "pt:title:basquetebol nos jogos olímpicos de verão de 1992",
+    "pt:title:seleção dos estados unidos de basquetebol masculino",
+    "pt:title:eurobasket",
+    "pt:title:euroliga",
+    "pt:title:eurocopa de basquetebol",
+    "pt:title:campeonato de basquetebol masculino da ncaa - divisão i",
+    "pt:title:women's national basketball association",
+    "pt:title:lisa leslie",
+    "pt:title:diana taurasi",
+    "pt:title:basquetebol 3x3",
+    "pt:title:basquetebol em cadeira de rodas",
+    "pt:title:streetball",
+    "pt:title:harlem globetrotters"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}
