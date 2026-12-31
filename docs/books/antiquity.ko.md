@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3AMemgod%2F%25EC%25B1%2585%2F%25EC%2584%25B8%25EA%25B3%2584%25EC%2582%25AC"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">위키백과</span><h4>세계사</h4><p class="sub">고대에서 중세까지의 장면들</p><p class="note">페르시아와 마케도니아, 카르타고, 십자군을 다룹니다.</p><p class="note count">10 개 문서</p><p class="note"><a href="https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:Memgod/%EC%B1%85/%EC%84%B8%EA%B3%84%EC%82%AC">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3AMemgod%2F%25EC%25B1%2585%2F%25EC%2584%25B8%25EA%25B3%2584%25EC%2582%25AC">열기</a></p></div>
 </div>
 
+## 생성된 책
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fmesopotamia.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>메소포타미아</h4><p class="sub">고대와 신화: 수메르, 바빌론, 아시리아…</p><p class="note">티그리스강과 유프라테스강 사이에서 도시와 문자, 법전과 제국이 태어났습니다. 점토에 새겨진 역사를 따라갑니다.</p><p class="note count">142 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fmesopotamia.json">열기</a><a class="yaml" href="catalogue/ko/mesopotamia.yaml">YAML</a></p></div>
+</div>
+
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.
