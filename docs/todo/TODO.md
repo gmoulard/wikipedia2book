@@ -26,7 +26,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-37 | Bibliothèque des livres existants : japonais (ja) | TODO-30dec26-09:54-417 | LOT-29 | [~] agent-ja-lot37 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
 | LOT-38 | Bibliothèque des livres existants : arabe (ar) | TODO-30dec26-09:54-928 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-39 | Bibliothèque des livres existants : persan (fa) | TODO-30dec26-09:54-344 | LOT-29 | [~] claude/pensive-cray-1zau6l |
-| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot40 · claude/zealous-fermi-gzczyj · 2026-12-30 16:39 |
+| LOT-40 | Bibliothèque des livres existants : russe (ru) | TODO-30dec26-09:54-479 | LOT-29 | [?] claude/zealous-fermi-gzczyj |
 | LOT-41 | Bibliothèque des livres existants : polonais (pl) | TODO-30dec26-09:54-789 | LOT-29 | [~] agent-lot41-pl-7c3 · claude/pensive-cray-1zau6l · 2026-12-30 17:10 |
 | LOT-42 | Bibliothèque des livres existants : indonésien (id) | TODO-30dec26-09:54-881 | LOT-29 | [~] claude/pensive-cray-1zau6l |
 | LOT-43 | Bibliothèque des livres existants : tchèque (cs) | TODO-30dec26-09:54-892 | LOT-29 | [~] claude/pensive-cray-1zau6l |
@@ -64,7 +64,7 @@ Groupes d'actions cohérents, réalisés chacun par le sous-agent `todo` (une ac
 | LOT-53 | Livres générés (MCP) en chinois : 10 livres (zh) | TODO-30dec26-16:50-7 | LOT-49, LOT-36 | [?] claude/zealous-fermi-gzczyj |
 | LOT-54 | Livres générés (MCP) en japonais : 10 livres (ja) | TODO-30dec26-16:50-350 | LOT-49, LOT-37 | [?] claude/zealous-fermi-gzczyj |
 | LOT-55 | Livres générés (MCP) en arabe : 10 livres (ar) | TODO-30dec26-16:50-178 | LOT-49, LOT-38 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot55 · claude/zealous-fermi-gzczyj · 2026-12-31 12:05 |
-| LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [ ] |
+| LOT-56 | Livres générés (MCP) en persan : 10 livres (fa) | TODO-30dec26-16:50-646 | LOT-49, LOT-39 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot56 · claude/zealous-fermi-gzczyj · 2026-12-31 12:06 |
 | LOT-57 | Livres générés (MCP) en russe : 10 livres (ru) | TODO-30dec26-16:50-624 | LOT-49, LOT-40 | [?] claude/zealous-fermi-gzczyj |
 | LOT-58 | Livres générés (MCP) en polonais : 10 livres (pl) | TODO-30dec26-16:50-148 | LOT-49, LOT-41 | [ ] |
 | LOT-59 | Livres générés (MCP) en indonésien : 10 livres (id) | TODO-30dec26-16:50-773 | LOT-49, LOT-42 | [~] session_014quUWVnwgU6ejBMbjU1EPP-lot59 · claude/zealous-fermi-gzczyj · 2026-12-31 07:00 |
