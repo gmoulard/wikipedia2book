@@ -30,5 +30,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3ARyuch%2F%25EC%25B1%2585%2F%25EA%25B0%2595%25EA%25B1%25B4%25EC%2584%25B1%25EC%2584%25B8"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/The_Great_Wall_of_China_at_Jinshanling-edit.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">위키백과</span><h4>강건성세</h4><p class="sub">청나라의 전성기 세 황제</p><p class="note">강희제, 옹정제, 건륭제 세 황제를 다룬 짧은 책입니다.</p><p class="note count">3 개 문서</p><p class="note"><a href="https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:Ryuch/%EC%B1%85/%EA%B0%95%EA%B1%B4%EC%84%B1%EC%84%B8">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikipedia.org%2Fwiki%2F%25EC%2582%25AC%25EC%259A%25A9%25EC%259E%2590%3ARyuch%2F%25EC%25B1%2585%2F%25EA%25B0%2595%25EA%25B1%25B4%25EC%2584%25B1%25EC%2584%25B8">열기</a></p></div>
 </div>
 
+## 생성된 책
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fseonsa-sidae.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>선사 시대</h4><p class="sub">역사: 인류의 진화, 동굴벽화, 고인돌…</p><p class="note">글자가 없던 긴 세월 동안 사람은 돌을 깨고, 불을 쓰고, 동굴에 그림을 그리고, 큰 돌을 세웠습니다. 문자가 태어나기 전까지의 이야기입니다.</p><p class="note count">129 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fseonsa-sidae.json">열기</a><a class="yaml" href="catalogue/ko/seonsa-sidae.yaml">YAML</a></p></div>
+</div>
+
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.
