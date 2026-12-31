@@ -1,0 +1,1055 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-quebec",
+   "name": "Le Québec",
+   "book_title": "Le Québec",
+   "book_subtitle": "Au fil du Saint-Laurent",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Le fleuve, les grands espaces et les villes. La Nouvelle-France, la Révolution tranquille, les référendums, la langue, Vigneault, le hockey et le sirop d'érable.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le Québec : son territoire, son histoire et sa culture. Les articles ont été retenus un par un autour de cette province, sans collecte automatique de liens : chacun porte sur un lieu, un peuple, un événement, un artiste, un animal ou une institution du Québec.\n\nSix chapitres se suivent. Le premier parcourt le territoire, du Saint-Laurent au Nunavik. Le deuxième visite les villes et leurs monuments. Le troisième va des Premières Nations et de la Nouvelle-France à la Révolution tranquille et aux référendums. Le quatrième parle de la langue et de la culture. La nature, le sport et la table suivent, puis les institutions et l'économie.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le Château Frontenac, à Québec, et la dernière page le rocher Percé, en Gaspésie. La conclusion est « Le Canada » d'Octave Crémazie, pris sur Wikisource, où le poète célèbre le Saint-Laurent.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La culture de langue française y tient plus de place que celle des autres communautés.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Canada\n\nIl est sous le soleil un sol unique au monde,\nOù le ciel a versé ses dons les plus brillants,\nOù, répandant ses biens la nature féconde\nÀ ses vastes forêts mêle ses lacs géants.\n\nSur ces bords enchantés, notre mère, la France,\nA laissé de sa gloire un immortel sillon ;\nPrécipitant ses flots vers l’Océan immense,\nLe noble Saint-Laurent redit encor son nom.\n\nHeureux qui le connaît, plus heureux qui l’habite,\nEt, ne quittant jamais pour chercher d’autres cieux\nLes rives du grand fleuve où le bonheur l’invite,\nSait vivre et sait mourir où dorment ses aïeux !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_(Cr%C3%A9mazie)/Le_Canada",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Géographie du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Fleuve Saint-Laurent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fleuve_Saint-Laurent",
+     "selected": true
+    },
+    {
+     "title": "Golfe du Saint-Laurent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golfe_du_Saint-Laurent",
+     "selected": true
+    },
+    {
+     "title": "Estuaire du Saint-Laurent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Estuaire_du_Saint-Laurent",
+     "selected": true
+    },
+    {
+     "title": "Bouclier canadien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouclier_canadien",
+     "selected": true
+    },
+    {
+     "title": "Laurentides (région administrative)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laurentides_%28r%C3%A9gion_administrative%29",
+     "selected": true
+    },
+    {
+     "title": "Appalaches",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appalaches",
+     "selected": true
+    },
+    {
+     "title": "Gaspésie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gasp%C3%A9sie",
+     "selected": true
+    },
+    {
+     "title": "Rocher Percé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rocher_Perc%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Côte-Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%B4te-Nord",
+     "selected": true
+    },
+    {
+     "title": "Saguenay–Lac-Saint-Jean",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saguenay%E2%80%93Lac-Saint-Jean",
+     "selected": true
+    },
+    {
+     "title": "Parc national du Fjord-du-Saguenay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Fjord-du-Saguenay",
+     "selected": true
+    },
+    {
+     "title": "Lac Saint-Jean",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Saint-Jean",
+     "selected": true
+    },
+    {
+     "title": "Charlevoix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charlevoix",
+     "selected": true
+    },
+    {
+     "title": "Cantons-de-l'Est (Québec)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cantons-de-l%27Est_%28Qu%C3%A9bec%29",
+     "selected": true
+    },
+    {
+     "title": "Abitibi-Témiscamingue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abitibi-T%C3%A9miscamingue",
+     "selected": true
+    },
+    {
+     "title": "Nord-du-Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nord-du-Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Nunavik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nunavik",
+     "selected": true
+    },
+    {
+     "title": "Île d'Anticosti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_d%27Anticosti",
+     "selected": true
+    },
+    {
+     "title": "Îles de la Madeleine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_de_la_Madeleine",
+     "selected": true
+    },
+    {
+     "title": "Île d'Orléans",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_d%27Orl%C3%A9ans",
+     "selected": true
+    },
+    {
+     "title": "Chute Montmorency",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chute_Montmorency",
+     "selected": true
+    },
+    {
+     "title": "Mont Royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Royal",
+     "selected": true
+    },
+    {
+     "title": "Parc national de la Jacques-Cartier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_la_Jacques-Cartier",
+     "selected": true
+    },
+    {
+     "title": "Baie James",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baie_James",
+     "selected": true
+    },
+    {
+     "title": "Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Québec (ville)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec_%28ville%29",
+     "selected": true
+    },
+    {
+     "title": "Laval (Québec)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Laval_%28Qu%C3%A9bec%29",
+     "selected": true
+    },
+    {
+     "title": "Gatineau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gatineau",
+     "selected": true
+    },
+    {
+     "title": "Longueuil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Longueuil",
+     "selected": true
+    },
+    {
+     "title": "Sherbrooke",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sherbrooke",
+     "selected": true
+    },
+    {
+     "title": "Trois-Rivières",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trois-Rivi%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Saguenay (ville)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saguenay_%28ville%29",
+     "selected": true
+    },
+    {
+     "title": "Rimouski",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rimouski",
+     "selected": true
+    },
+    {
+     "title": "Tadoussac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tadoussac",
+     "selected": true
+    },
+    {
+     "title": "Vieux-Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vieux-Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Château Frontenac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_Frontenac",
+     "selected": true
+    },
+    {
+     "title": "Basilique Notre-Dame de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Oratoire Saint-Joseph du Mont-Royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oratoire_Saint-Joseph_du_Mont-Royal",
+     "selected": true
+    },
+    {
+     "title": "Pont de Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pont_de_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Métro de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Histoire du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Premières Nations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premi%C3%A8res_Nations",
+     "selected": true
+    },
+    {
+     "title": "Innus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Innus",
+     "selected": true
+    },
+    {
+     "title": "Cris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cris",
+     "selected": true
+    },
+    {
+     "title": "Inuits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inuits",
+     "selected": true
+    },
+    {
+     "title": "Jacques Cartier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier",
+     "selected": true
+    },
+    {
+     "title": "Samuel de Champlain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Samuel_de_Champlain",
+     "selected": true
+    },
+    {
+     "title": "Nouvelle-France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nouvelle-France",
+     "selected": true
+    },
+    {
+     "title": "Filles du Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Filles_du_Roy",
+     "selected": true
+    },
+    {
+     "title": "Coureur des bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coureur_des_bois",
+     "selected": true
+    },
+    {
+     "title": "Jean Talon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Talon",
+     "selected": true
+    },
+    {
+     "title": "Bataille des Plaines d'Abraham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_des_Plaines_d%27Abraham",
+     "selected": true
+    },
+    {
+     "title": "Acte de Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Acte_de_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Rébellions de 1837 et 1838 au Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9bellions_de_1837_et_1838_au_Canada",
+     "selected": true
+    },
+    {
+     "title": "Louis-Joseph Papineau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Joseph_Papineau",
+     "selected": true
+    },
+    {
+     "title": "Confédération canadienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9d%C3%A9ration_canadienne",
+     "selected": true
+    },
+    {
+     "title": "Maurice Duplessis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Duplessis",
+     "selected": true
+    },
+    {
+     "title": "Révolution tranquille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_tranquille",
+     "selected": true
+    },
+    {
+     "title": "Jean Lesage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_Lesage",
+     "selected": true
+    },
+    {
+     "title": "René Lévesque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ren%C3%A9_L%C3%A9vesque",
+     "selected": true
+    },
+    {
+     "title": "Crise d'Octobre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_d%27Octobre",
+     "selected": true
+    },
+    {
+     "title": "Référendum québécois de 1980",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_qu%C3%A9b%C3%A9cois_de_1980",
+     "selected": true
+    },
+    {
+     "title": "Référendum québécois de 1995",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9f%C3%A9rendum_qu%C3%A9b%C3%A9cois_de_1995",
+     "selected": true
+    },
+    {
+     "title": "Charte de la langue française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charte_de_la_langue_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Français québécois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ais_qu%C3%A9b%C3%A9cois",
+     "selected": true
+    },
+    {
+     "title": "Joual",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joual",
+     "selected": true
+    },
+    {
+     "title": "Octave Crémazie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Octave_Cr%C3%A9mazie",
+     "selected": true
+    },
+    {
+     "title": "Louis-Honoré Fréchette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Honor%C3%A9_Fr%C3%A9chette",
+     "selected": true
+    },
+    {
+     "title": "Émile Nelligan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Nelligan",
+     "selected": true
+    },
+    {
+     "title": "Maria Chapdelaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maria_Chapdelaine",
+     "selected": true
+    },
+    {
+     "title": "Gabrielle Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabrielle_Roy",
+     "selected": true
+    },
+    {
+     "title": "Michel Tremblay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Tremblay",
+     "selected": true
+    },
+    {
+     "title": "Les Belles-sœurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Belles-s%C5%93urs",
+     "selected": true
+    },
+    {
+     "title": "Félix Leclerc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Leclerc",
+     "selected": true
+    },
+    {
+     "title": "Gilles Vigneault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gilles_Vigneault",
+     "selected": true
+    },
+    {
+     "title": "Robert Charlebois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Charlebois",
+     "selected": true
+    },
+    {
+     "title": "Céline Dion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9line_Dion",
+     "selected": true
+    },
+    {
+     "title": "Cirque du Soleil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cirque_du_Soleil",
+     "selected": true
+    },
+    {
+     "title": "Denys Arcand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Denys_Arcand",
+     "selected": true
+    },
+    {
+     "title": "Denis Villeneuve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Denis_Villeneuve",
+     "selected": true
+    },
+    {
+     "title": "Fête nationale du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_nationale_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Carnaval de Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carnaval_de_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Festival international de jazz de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Festival_international_de_jazz_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Érable à sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rable_%C3%A0_sucre",
+     "selected": true
+    },
+    {
+     "title": "Sirop d'érable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirop_d%27%C3%A9rable",
+     "selected": true
+    },
+    {
+     "title": "Cabane à sucre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabane_%C3%A0_sucre",
+     "selected": true
+    },
+    {
+     "title": "Poutine (plat)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poutine_%28plat%29",
+     "selected": true
+    },
+    {
+     "title": "Tourtière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Alces americanus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alces_americanus",
+     "selected": true
+    },
+    {
+     "title": "Castor du Canada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castor_du_Canada",
+     "selected": true
+    },
+    {
+     "title": "Caribou des bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caribou_des_bois",
+     "selected": true
+    },
+    {
+     "title": "Delphinapterus leucas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Delphinapterus_leucas",
+     "selected": true
+    },
+    {
+     "title": "Harfang des neiges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harfang_des_neiges",
+     "selected": true
+    },
+    {
+     "title": "Hockey sur glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hockey_sur_glace",
+     "selected": true
+    },
+    {
+     "title": "Canadiens de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canadiens_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Maurice Richard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Richard",
+     "selected": true
+    },
+    {
+     "title": "Motoneige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motoneige",
+     "selected": true
+    },
+    {
+     "title": "Assemblée nationale (Québec)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assembl%C3%A9e_nationale_%28Qu%C3%A9bec%29",
+     "selected": true
+    },
+    {
+     "title": "Premier ministre du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Premier_ministre_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Drapeau du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Hydro-Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydro-Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Projet de la Baie-James",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_de_la_Baie-James",
+     "selected": true
+    },
+    {
+     "title": "Voie maritime du Saint-Laurent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voie_maritime_du_Saint-Laurent",
+     "selected": true
+    },
+    {
+     "title": "Économie du Québec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_du_Qu%C3%A9bec",
+     "selected": true
+    },
+    {
+     "title": "Université Laval",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Laval",
+     "selected": true
+    },
+    {
+     "title": "Université McGill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_McGill",
+     "selected": true
+    },
+    {
+     "title": "Exposition universelle de 1967",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exposition_universelle_de_1967",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Territoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:québec",
+      "fr:title:géographie du québec",
+      "fr:title:fleuve saint-laurent",
+      "fr:title:golfe du saint-laurent",
+      "fr:title:estuaire du saint-laurent",
+      "fr:title:bouclier canadien",
+      "fr:title:laurentides (région administrative)",
+      "fr:title:appalaches",
+      "fr:title:gaspésie",
+      "fr:title:rocher percé",
+      "fr:title:côte-nord",
+      "fr:title:saguenay–lac-saint-jean",
+      "fr:title:parc national du fjord-du-saguenay",
+      "fr:title:lac saint-jean",
+      "fr:title:charlevoix",
+      "fr:title:cantons-de-l'est (québec)",
+      "fr:title:abitibi-témiscamingue",
+      "fr:title:nord-du-québec",
+      "fr:title:nunavik",
+      "fr:title:île d'anticosti",
+      "fr:title:îles de la madeleine",
+      "fr:title:île d'orléans",
+      "fr:title:chute montmorency",
+      "fr:title:mont royal",
+      "fr:title:parc national de la jacques-cartier",
+      "fr:title:baie james"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:montréal",
+      "fr:title:québec (ville)",
+      "fr:title:laval (québec)",
+      "fr:title:gatineau",
+      "fr:title:longueuil",
+      "fr:title:sherbrooke",
+      "fr:title:trois-rivières",
+      "fr:title:saguenay (ville)",
+      "fr:title:rimouski",
+      "fr:title:tadoussac",
+      "fr:title:vieux-québec",
+      "fr:title:château frontenac",
+      "fr:title:basilique notre-dame de montréal",
+      "fr:title:oratoire saint-joseph du mont-royal",
+      "fr:title:pont de québec",
+      "fr:title:métro de montréal"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "De la Nouvelle-France à la Révolution tranquille",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire du québec",
+      "fr:title:premières nations",
+      "fr:title:innus",
+      "fr:title:cris",
+      "fr:title:inuits",
+      "fr:title:jacques cartier",
+      "fr:title:samuel de champlain",
+      "fr:title:nouvelle-france",
+      "fr:title:filles du roy",
+      "fr:title:coureur des bois",
+      "fr:title:jean talon",
+      "fr:title:bataille des plaines d'abraham",
+      "fr:title:acte de québec",
+      "fr:title:rébellions de 1837 et 1838 au canada",
+      "fr:title:louis-joseph papineau",
+      "fr:title:confédération canadienne",
+      "fr:title:maurice duplessis",
+      "fr:title:révolution tranquille",
+      "fr:title:jean lesage",
+      "fr:title:rené lévesque",
+      "fr:title:crise d'octobre",
+      "fr:title:référendum québécois de 1980",
+      "fr:title:référendum québécois de 1995",
+      "fr:title:charte de la langue française"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Langue et culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:français québécois",
+      "fr:title:joual",
+      "fr:title:octave crémazie",
+      "fr:title:louis-honoré fréchette",
+      "fr:title:émile nelligan",
+      "fr:title:maria chapdelaine",
+      "fr:title:gabrielle roy",
+      "fr:title:michel tremblay",
+      "fr:title:les belles-sœurs",
+      "fr:title:félix leclerc",
+      "fr:title:gilles vigneault",
+      "fr:title:robert charlebois",
+      "fr:title:céline dion",
+      "fr:title:cirque du soleil",
+      "fr:title:denys arcand",
+      "fr:title:denis villeneuve",
+      "fr:title:fête nationale du québec",
+      "fr:title:carnaval de québec",
+      "fr:title:festival international de jazz de montréal"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Nature, sport et table",
+     "level": 1,
+     "article_keys": [
+      "fr:title:érable à sucre",
+      "fr:title:sirop d'érable",
+      "fr:title:cabane à sucre",
+      "fr:title:poutine (plat)",
+      "fr:title:tourtière",
+      "fr:title:alces americanus",
+      "fr:title:castor du canada",
+      "fr:title:caribou des bois",
+      "fr:title:delphinapterus leucas",
+      "fr:title:harfang des neiges",
+      "fr:title:hockey sur glace",
+      "fr:title:canadiens de montréal",
+      "fr:title:maurice richard",
+      "fr:title:motoneige"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Institutions et économie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:assemblée nationale (québec)",
+      "fr:title:premier ministre du québec",
+      "fr:title:drapeau du québec",
+      "fr:title:hydro-québec",
+      "fr:title:projet de la baie-james",
+      "fr:title:voie maritime du saint-laurent",
+      "fr:title:économie du québec",
+      "fr:title:université laval",
+      "fr:title:université mcgill",
+      "fr:title:exposition universelle de 1967"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:québec",
+    "fr:title:géographie du québec",
+    "fr:title:fleuve saint-laurent",
+    "fr:title:golfe du saint-laurent",
+    "fr:title:estuaire du saint-laurent",
+    "fr:title:bouclier canadien",
+    "fr:title:laurentides (région administrative)",
+    "fr:title:appalaches",
+    "fr:title:gaspésie",
+    "fr:title:rocher percé",
+    "fr:title:côte-nord",
+    "fr:title:saguenay–lac-saint-jean",
+    "fr:title:parc national du fjord-du-saguenay",
+    "fr:title:lac saint-jean",
+    "fr:title:charlevoix",
+    "fr:title:cantons-de-l'est (québec)",
+    "fr:title:abitibi-témiscamingue",
+    "fr:title:nord-du-québec",
+    "fr:title:nunavik",
+    "fr:title:île d'anticosti",
+    "fr:title:îles de la madeleine",
+    "fr:title:île d'orléans",
+    "fr:title:chute montmorency",
+    "fr:title:mont royal",
+    "fr:title:parc national de la jacques-cartier",
+    "fr:title:baie james",
+    "fr:title:montréal",
+    "fr:title:québec (ville)",
+    "fr:title:laval (québec)",
+    "fr:title:gatineau",
+    "fr:title:longueuil",
+    "fr:title:sherbrooke",
+    "fr:title:trois-rivières",
+    "fr:title:saguenay (ville)",
+    "fr:title:rimouski",
+    "fr:title:tadoussac",
+    "fr:title:vieux-québec",
+    "fr:title:château frontenac",
+    "fr:title:basilique notre-dame de montréal",
+    "fr:title:oratoire saint-joseph du mont-royal",
+    "fr:title:pont de québec",
+    "fr:title:métro de montréal",
+    "fr:title:histoire du québec",
+    "fr:title:premières nations",
+    "fr:title:innus",
+    "fr:title:cris",
+    "fr:title:inuits",
+    "fr:title:jacques cartier",
+    "fr:title:samuel de champlain",
+    "fr:title:nouvelle-france",
+    "fr:title:filles du roy",
+    "fr:title:coureur des bois",
+    "fr:title:jean talon",
+    "fr:title:bataille des plaines d'abraham",
+    "fr:title:acte de québec",
+    "fr:title:rébellions de 1837 et 1838 au canada",
+    "fr:title:louis-joseph papineau",
+    "fr:title:confédération canadienne",
+    "fr:title:maurice duplessis",
+    "fr:title:révolution tranquille",
+    "fr:title:jean lesage",
+    "fr:title:rené lévesque",
+    "fr:title:crise d'octobre",
+    "fr:title:référendum québécois de 1980",
+    "fr:title:référendum québécois de 1995",
+    "fr:title:charte de la langue française",
+    "fr:title:français québécois",
+    "fr:title:joual",
+    "fr:title:octave crémazie",
+    "fr:title:louis-honoré fréchette",
+    "fr:title:émile nelligan",
+    "fr:title:maria chapdelaine",
+    "fr:title:gabrielle roy",
+    "fr:title:michel tremblay",
+    "fr:title:les belles-sœurs",
+    "fr:title:félix leclerc",
+    "fr:title:gilles vigneault",
+    "fr:title:robert charlebois",
+    "fr:title:céline dion",
+    "fr:title:cirque du soleil",
+    "fr:title:denys arcand",
+    "fr:title:denis villeneuve",
+    "fr:title:fête nationale du québec",
+    "fr:title:carnaval de québec",
+    "fr:title:festival international de jazz de montréal",
+    "fr:title:érable à sucre",
+    "fr:title:sirop d'érable",
+    "fr:title:cabane à sucre",
+    "fr:title:poutine (plat)",
+    "fr:title:tourtière",
+    "fr:title:alces americanus",
+    "fr:title:castor du canada",
+    "fr:title:caribou des bois",
+    "fr:title:delphinapterus leucas",
+    "fr:title:harfang des neiges",
+    "fr:title:hockey sur glace",
+    "fr:title:canadiens de montréal",
+    "fr:title:maurice richard",
+    "fr:title:motoneige",
+    "fr:title:assemblée nationale (québec)",
+    "fr:title:premier ministre du québec",
+    "fr:title:drapeau du québec",
+    "fr:title:hydro-québec",
+    "fr:title:projet de la baie-james",
+    "fr:title:voie maritime du saint-laurent",
+    "fr:title:économie du québec",
+    "fr:title:université laval",
+    "fr:title:université mcgill",
+    "fr:title:exposition universelle de 1967"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ch%C3%A2teau_Frontenac.jpg",
+    "title": "Château_Frontenac.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Rocher_Perc%C3%A9.JPG",
+    "title": "Rocher_Percé.JPG"
+   }
+  }
+ ]
+}

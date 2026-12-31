@@ -1,0 +1,1001 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-maroc",
+   "name": "Le Maroc",
+   "book_title": "Le Maroc",
+   "book_subtitle": "De l'Atlas à l'océan",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Montagnes, désert et villes impériales. Fès, Marrakech, Rabat, les Berbères, les dynasties, le protectorat, l'indépendance, le zellige, le couscous et le thé.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente le Maroc : sa géographie, son histoire et ses manières de vivre. Les articles ont été retenus un par un autour de ce pays, sans collecte automatique de liens : chacun porte sur un lieu, une ville, une dynastie, un personnage, un art ou un plat marocain.\n\nSix chapitres se suivent. Le premier va de l'Atlas et du Rif au Sahara. Le deuxième visite les villes impériales et les médinas. Le troisième raconte l'histoire, des Berbères et des grandes dynasties au règne de Mohammed VI. Le quatrième parle des langues et de la société. L'artisanat, l'architecture et la musique forment le cinquième, la cuisine le dernier.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le ksar d'Aït-ben-Haddou, et la dernière page la médina de Chefchaouen. La conclusion est « Le Désert » de Leconte de Lisle, pris sur Wikisource ; le poème se passe en Orient et non au Maroc, mais il chante la vie au désert.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. L'histoire et les villes y sont plus développées que l'économie et la vie politique actuelles.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Désert\n\nQuand le Bédouin qui va de l’Horeb en Syrie\nLie au tronc du dattier sa cavale amaigrie,\nEt, sous l’ombre poudreuse où sèche le fruit mort,\nDans son rude manteau s’enveloppe et s’endort,\nRevoit-il, faisant trêve aux ardentes fatigues,\nLa lointaine oasis où rougissent les figues,\nEt l’étroite vallée où campe sa tribu,\nEt la source courante où ses lèvres ont bu,\nEt les brebis bêlant, et les bœufs à leurs crèches,\nEt les femmes causant près des citernes fraîches,\nOu, sur le sable, en rond, les chameliers assis,\nAux lueurs de la lune écoutant les récits ?\nNon, par delà le cours des heures éphémères,\nSon âme est en voyage au pays des chimères.\nIl rêve qu’Alborak, le cheval glorieux,\nL’emporte en hennissant dans la hauteur des cieux ;\nIl tressaille, et croit voir, par les nuits enflammées,\nLes filles de Djennet à ses côtés pâmées.\nDe leurs cheveux plus noirs que la nuit de l’enfer\nMonte un âcre parfum qui lui brûle la chair ;\nIl crie, il veut saisir, presser sur sa poitrine,\nEntre ses bras tendus, sa vision divine.\nMais sur la dune au loin le chacal a hurlé,\nSa cavale piétine, et son rêve est troublé ;\nPlus de Djennet, partout la flamme et le silence,\nEt le grand ciel cuivré sur l’étendue immense !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_D%C3%A9sert_(Leconte_de_Lisle)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maroc",
+     "selected": true
+    },
+    {
+     "title": "Géographie du Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_du_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Haut Atlas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Haut_Atlas",
+     "selected": true
+    },
+    {
+     "title": "Moyen Atlas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moyen_Atlas",
+     "selected": true
+    },
+    {
+     "title": "Anti-Atlas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anti-Atlas",
+     "selected": true
+    },
+    {
+     "title": "Rif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rif",
+     "selected": true
+    },
+    {
+     "title": "Djebel Toubkal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Djebel_Toubkal",
+     "selected": true
+    },
+    {
+     "title": "Sahara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sahara",
+     "selected": true
+    },
+    {
+     "title": "Erg Chebbi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Erg_Chebbi",
+     "selected": true
+    },
+    {
+     "title": "Drâa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dr%C3%A2a",
+     "selected": true
+    },
+    {
+     "title": "Gorges du Dadès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorges_du_Dad%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Gorges du Toudra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorges_du_Toudra",
+     "selected": true
+    },
+    {
+     "title": "Cascades d'Ouzoud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cascades_d%27Ouzoud",
+     "selected": true
+    },
+    {
+     "title": "Oum Errabiâ",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oum_Errabi%C3%A2",
+     "selected": true
+    },
+    {
+     "title": "Sebou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sebou",
+     "selected": true
+    },
+    {
+     "title": "Détroit de Gibraltar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar",
+     "selected": true
+    },
+    {
+     "title": "Merzouga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merzouga",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Toubkal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Toubkal",
+     "selected": true
+    },
+    {
+     "title": "Parc national de Souss-Massa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Souss-Massa",
+     "selected": true
+    },
+    {
+     "title": "Arganier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arganier",
+     "selected": true
+    },
+    {
+     "title": "Cedrus atlantica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cedrus_atlantica",
+     "selected": true
+    },
+    {
+     "title": "Macaque de Barbarie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macaque_de_Barbarie",
+     "selected": true
+    },
+    {
+     "title": "Rabat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rabat",
+     "selected": true
+    },
+    {
+     "title": "Fès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Meknès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mekn%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Marrakech",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marrakech",
+     "selected": true
+    },
+    {
+     "title": "Casablanca",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casablanca",
+     "selected": true
+    },
+    {
+     "title": "Tanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanger",
+     "selected": true
+    },
+    {
+     "title": "Tétouan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/T%C3%A9touan",
+     "selected": true
+    },
+    {
+     "title": "Chefchaouen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chefchaouen",
+     "selected": true
+    },
+    {
+     "title": "Essaouira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Essaouira",
+     "selected": true
+    },
+    {
+     "title": "Agadir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agadir",
+     "selected": true
+    },
+    {
+     "title": "Ouarzazate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ouarzazate",
+     "selected": true
+    },
+    {
+     "title": "Safi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Safi",
+     "selected": true
+    },
+    {
+     "title": "El Jadida",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Jadida",
+     "selected": true
+    },
+    {
+     "title": "Oujda",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oujda",
+     "selected": true
+    },
+    {
+     "title": "Laâyoune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La%C3%A2youne",
+     "selected": true
+    },
+    {
+     "title": "Médina de Fès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9dina_de_F%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Place Jemaa el-Fna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Place_Jemaa_el-Fna",
+     "selected": true
+    },
+    {
+     "title": "Jardin Majorelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jardin_Majorelle",
+     "selected": true
+    },
+    {
+     "title": "Mosquée Hassan-II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Hassan-II",
+     "selected": true
+    },
+    {
+     "title": "Tour Hassan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tour_Hassan",
+     "selected": true
+    },
+    {
+     "title": "Mosquée Koutoubia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Koutoubia",
+     "selected": true
+    },
+    {
+     "title": "Université Al Quaraouiyine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Al_Quaraouiyine",
+     "selected": true
+    },
+    {
+     "title": "Volubilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volubilis",
+     "selected": true
+    },
+    {
+     "title": "Ksar d'Aït-ben-Haddou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ksar_d%27A%C3%AFt-ben-Haddou",
+     "selected": true
+    },
+    {
+     "title": "Bab Mansour el Aleuj",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bab_Mansour_el_Aleuj",
+     "selected": true
+    },
+    {
+     "title": "Histoire du Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Berbères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Berb%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Maurétanie tingitane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maur%C3%A9tanie_tingitane",
+     "selected": true
+    },
+    {
+     "title": "Idris Ier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Idris_Ier",
+     "selected": true
+    },
+    {
+     "title": "Idrissides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Idrissides",
+     "selected": true
+    },
+    {
+     "title": "Almoravides",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Almoravides",
+     "selected": true
+    },
+    {
+     "title": "Almohades",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Almohades",
+     "selected": true
+    },
+    {
+     "title": "Sultanat mérinide",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sultanat_m%C3%A9rinide",
+     "selected": true
+    },
+    {
+     "title": "Saadiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saadiens",
+     "selected": true
+    },
+    {
+     "title": "Bataille des Trois Rois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_des_Trois_Rois",
+     "selected": true
+    },
+    {
+     "title": "Ahmed al-Mansour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ahmed_al-Mansour",
+     "selected": true
+    },
+    {
+     "title": "Alaouites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alaouites",
+     "selected": true
+    },
+    {
+     "title": "Ismaïl ben Chérif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isma%C3%AFl_ben_Ch%C3%A9rif",
+     "selected": true
+    },
+    {
+     "title": "Ibn Battûta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ibn_Batt%C3%BBta",
+     "selected": true
+    },
+    {
+     "title": "Protectorat français au Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protectorat_fran%C3%A7ais_au_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Guerre du Rif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_du_Rif",
+     "selected": true
+    },
+    {
+     "title": "Abdelkrim el-Khattabi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abdelkrim_el-Khattabi",
+     "selected": true
+    },
+    {
+     "title": "Mohammed V (roi du Maroc)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mohammed_V_%28roi_du_Maroc%29",
+     "selected": true
+    },
+    {
+     "title": "Hassan II",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hassan_II",
+     "selected": true
+    },
+    {
+     "title": "Mohammed VI",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mohammed_VI",
+     "selected": true
+    },
+    {
+     "title": "Marche verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marche_verte",
+     "selected": true
+    },
+    {
+     "title": "Arabe marocain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arabe_marocain",
+     "selected": true
+    },
+    {
+     "title": "Langues berbères",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langues_berb%C3%A8res",
+     "selected": true
+    },
+    {
+     "title": "Tifinagh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tifinagh",
+     "selected": true
+    },
+    {
+     "title": "Islam au Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islam_au_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Histoire des Juifs au Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_des_Juifs_au_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Démographie du Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mographie_du_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Économie du Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_du_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Phosphate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phosphate",
+     "selected": true
+    },
+    {
+     "title": "Tanger Med",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanger_Med",
+     "selected": true
+    },
+    {
+     "title": "Politique au Maroc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_au_Maroc",
+     "selected": true
+    },
+    {
+     "title": "Souk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Souk",
+     "selected": true
+    },
+    {
+     "title": "Riad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riad",
+     "selected": true
+    },
+    {
+     "title": "Zellige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zellige",
+     "selected": true
+    },
+    {
+     "title": "Tadelakt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tadelakt",
+     "selected": true
+    },
+    {
+     "title": "Ksar (fortification)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ksar_%28fortification%29",
+     "selected": true
+    },
+    {
+     "title": "Kasbah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kasbah",
+     "selected": true
+    },
+    {
+     "title": "Tapis berbère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapis_berb%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Djellaba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Djellaba",
+     "selected": true
+    },
+    {
+     "title": "Caftan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caftan",
+     "selected": true
+    },
+    {
+     "title": "Hammam",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hammam",
+     "selected": true
+    },
+    {
+     "title": "Fantasia (cavalerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fantasia_%28cavalerie%29",
+     "selected": true
+    },
+    {
+     "title": "Gnaoua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gnaoua",
+     "selected": true
+    },
+    {
+     "title": "Musique marocaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_marocaine",
+     "selected": true
+    },
+    {
+     "title": "Nass El Ghiwane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nass_El_Ghiwane",
+     "selected": true
+    },
+    {
+     "title": "Tahar Ben Jelloun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tahar_Ben_Jelloun",
+     "selected": true
+    },
+    {
+     "title": "Cuisine marocaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_marocaine",
+     "selected": true
+    },
+    {
+     "title": "Couscous",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couscous",
+     "selected": true
+    },
+    {
+     "title": "Tajine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tajine",
+     "selected": true
+    },
+    {
+     "title": "Pastilla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pastilla",
+     "selected": true
+    },
+    {
+     "title": "Harira",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harira",
+     "selected": true
+    },
+    {
+     "title": "Huile d'argan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27argan",
+     "selected": true
+    },
+    {
+     "title": "Thé à la menthe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9_%C3%A0_la_menthe",
+     "selected": true
+    },
+    {
+     "title": "Ras el-hanout",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ras_el-hanout",
+     "selected": true
+    },
+    {
+     "title": "Safran (épice)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Safran_%28%C3%A9pice%29",
+     "selected": true
+    },
+    {
+     "title": "Phoenix dactylifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoenix_dactylifera",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Montagnes, côtes et désert",
+     "level": 1,
+     "article_keys": [
+      "fr:title:maroc",
+      "fr:title:géographie du maroc",
+      "fr:title:haut atlas",
+      "fr:title:moyen atlas",
+      "fr:title:anti-atlas",
+      "fr:title:rif",
+      "fr:title:djebel toubkal",
+      "fr:title:sahara",
+      "fr:title:erg chebbi",
+      "fr:title:drâa",
+      "fr:title:gorges du dadès",
+      "fr:title:gorges du toudra",
+      "fr:title:cascades d'ouzoud",
+      "fr:title:oum errabiâ",
+      "fr:title:sebou",
+      "fr:title:détroit de gibraltar",
+      "fr:title:merzouga",
+      "fr:title:parc national de toubkal",
+      "fr:title:parc national de souss-massa",
+      "fr:title:arganier",
+      "fr:title:cedrus atlantica",
+      "fr:title:macaque de barbarie"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Villes impériales et médinas",
+     "level": 1,
+     "article_keys": [
+      "fr:title:rabat",
+      "fr:title:fès",
+      "fr:title:meknès",
+      "fr:title:marrakech",
+      "fr:title:casablanca",
+      "fr:title:tanger",
+      "fr:title:tétouan",
+      "fr:title:chefchaouen",
+      "fr:title:essaouira",
+      "fr:title:agadir",
+      "fr:title:ouarzazate",
+      "fr:title:safi",
+      "fr:title:el jadida",
+      "fr:title:oujda",
+      "fr:title:laâyoune",
+      "fr:title:médina de fès",
+      "fr:title:place jemaa el-fna",
+      "fr:title:jardin majorelle",
+      "fr:title:mosquée hassan-ii",
+      "fr:title:tour hassan",
+      "fr:title:mosquée koutoubia",
+      "fr:title:université al quaraouiyine",
+      "fr:title:volubilis",
+      "fr:title:ksar d'aït-ben-haddou",
+      "fr:title:bab mansour el aleuj"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Des Berbères aux dynasties",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire du maroc",
+      "fr:title:berbères",
+      "fr:title:maurétanie tingitane",
+      "fr:title:idris ier",
+      "fr:title:idrissides",
+      "fr:title:almoravides",
+      "fr:title:almohades",
+      "fr:title:sultanat mérinide",
+      "fr:title:saadiens",
+      "fr:title:bataille des trois rois",
+      "fr:title:ahmed al-mansour",
+      "fr:title:alaouites",
+      "fr:title:ismaïl ben chérif",
+      "fr:title:ibn battûta",
+      "fr:title:protectorat français au maroc",
+      "fr:title:guerre du rif",
+      "fr:title:abdelkrim el-khattabi",
+      "fr:title:mohammed v (roi du maroc)",
+      "fr:title:hassan ii",
+      "fr:title:mohammed vi",
+      "fr:title:marche verte"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Langues et société",
+     "level": 1,
+     "article_keys": [
+      "fr:title:arabe marocain",
+      "fr:title:langues berbères",
+      "fr:title:tifinagh",
+      "fr:title:islam au maroc",
+      "fr:title:histoire des juifs au maroc",
+      "fr:title:démographie du maroc",
+      "fr:title:économie du maroc",
+      "fr:title:phosphate",
+      "fr:title:tanger med",
+      "fr:title:politique au maroc",
+      "fr:title:souk"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Artisanat et architecture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:riad",
+      "fr:title:zellige",
+      "fr:title:tadelakt",
+      "fr:title:ksar (fortification)",
+      "fr:title:kasbah",
+      "fr:title:tapis berbère",
+      "fr:title:djellaba",
+      "fr:title:caftan",
+      "fr:title:hammam",
+      "fr:title:fantasia (cavalerie)",
+      "fr:title:gnaoua",
+      "fr:title:musique marocaine",
+      "fr:title:nass el ghiwane",
+      "fr:title:tahar ben jelloun"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Cuisine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cuisine marocaine",
+      "fr:title:couscous",
+      "fr:title:tajine",
+      "fr:title:pastilla",
+      "fr:title:harira",
+      "fr:title:huile d'argan",
+      "fr:title:thé à la menthe",
+      "fr:title:ras el-hanout",
+      "fr:title:safran (épice)",
+      "fr:title:phoenix dactylifera"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:maroc",
+    "fr:title:géographie du maroc",
+    "fr:title:haut atlas",
+    "fr:title:moyen atlas",
+    "fr:title:anti-atlas",
+    "fr:title:rif",
+    "fr:title:djebel toubkal",
+    "fr:title:sahara",
+    "fr:title:erg chebbi",
+    "fr:title:drâa",
+    "fr:title:gorges du dadès",
+    "fr:title:gorges du toudra",
+    "fr:title:cascades d'ouzoud",
+    "fr:title:oum errabiâ",
+    "fr:title:sebou",
+    "fr:title:détroit de gibraltar",
+    "fr:title:merzouga",
+    "fr:title:parc national de toubkal",
+    "fr:title:parc national de souss-massa",
+    "fr:title:arganier",
+    "fr:title:cedrus atlantica",
+    "fr:title:macaque de barbarie",
+    "fr:title:rabat",
+    "fr:title:fès",
+    "fr:title:meknès",
+    "fr:title:marrakech",
+    "fr:title:casablanca",
+    "fr:title:tanger",
+    "fr:title:tétouan",
+    "fr:title:chefchaouen",
+    "fr:title:essaouira",
+    "fr:title:agadir",
+    "fr:title:ouarzazate",
+    "fr:title:safi",
+    "fr:title:el jadida",
+    "fr:title:oujda",
+    "fr:title:laâyoune",
+    "fr:title:médina de fès",
+    "fr:title:place jemaa el-fna",
+    "fr:title:jardin majorelle",
+    "fr:title:mosquée hassan-ii",
+    "fr:title:tour hassan",
+    "fr:title:mosquée koutoubia",
+    "fr:title:université al quaraouiyine",
+    "fr:title:volubilis",
+    "fr:title:ksar d'aït-ben-haddou",
+    "fr:title:bab mansour el aleuj",
+    "fr:title:histoire du maroc",
+    "fr:title:berbères",
+    "fr:title:maurétanie tingitane",
+    "fr:title:idris ier",
+    "fr:title:idrissides",
+    "fr:title:almoravides",
+    "fr:title:almohades",
+    "fr:title:sultanat mérinide",
+    "fr:title:saadiens",
+    "fr:title:bataille des trois rois",
+    "fr:title:ahmed al-mansour",
+    "fr:title:alaouites",
+    "fr:title:ismaïl ben chérif",
+    "fr:title:ibn battûta",
+    "fr:title:protectorat français au maroc",
+    "fr:title:guerre du rif",
+    "fr:title:abdelkrim el-khattabi",
+    "fr:title:mohammed v (roi du maroc)",
+    "fr:title:hassan ii",
+    "fr:title:mohammed vi",
+    "fr:title:marche verte",
+    "fr:title:arabe marocain",
+    "fr:title:langues berbères",
+    "fr:title:tifinagh",
+    "fr:title:islam au maroc",
+    "fr:title:histoire des juifs au maroc",
+    "fr:title:démographie du maroc",
+    "fr:title:économie du maroc",
+    "fr:title:phosphate",
+    "fr:title:tanger med",
+    "fr:title:politique au maroc",
+    "fr:title:souk",
+    "fr:title:riad",
+    "fr:title:zellige",
+    "fr:title:tadelakt",
+    "fr:title:ksar (fortification)",
+    "fr:title:kasbah",
+    "fr:title:tapis berbère",
+    "fr:title:djellaba",
+    "fr:title:caftan",
+    "fr:title:hammam",
+    "fr:title:fantasia (cavalerie)",
+    "fr:title:gnaoua",
+    "fr:title:musique marocaine",
+    "fr:title:nass el ghiwane",
+    "fr:title:tahar ben jelloun",
+    "fr:title:cuisine marocaine",
+    "fr:title:couscous",
+    "fr:title:tajine",
+    "fr:title:pastilla",
+    "fr:title:harira",
+    "fr:title:huile d'argan",
+    "fr:title:thé à la menthe",
+    "fr:title:ras el-hanout",
+    "fr:title:safran (épice)",
+    "fr:title:phoenix dactylifera"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Ait_Benhaddou.jpg",
+    "title": "Ait_Benhaddou.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chefchaouen_medina.jpg",
+    "title": "Chefchaouen_medina.jpg"
+   }
+  }
+ ]
+}

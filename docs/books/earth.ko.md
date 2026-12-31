@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← 모든 주제</a></p>
 
-책이 곧 추가됩니다.
+<!-- contributeurs -->
+## 사용자가 만든 책
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikibooks.org%2Fwiki%2F%25EA%25B3%25B5%25ED%2586%25B5_%25EC%25A7%2580%25EA%25B5%25AC_%25EA%25B3%25BC%25ED%2595%2599"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">위키책</span><h4>공통 지구 과학</h4><p class="sub">암석에서 시작하는 지구 과학</p><p class="note">지구 과학의 뜻과 암석의 종류를 배우는 교재입니다.</p><p class="note count">18 쪽</p><p class="note"><a href="https://ko.wikibooks.org/wiki/%EA%B3%B5%ED%86%B5_%EC%A7%80%EA%B5%AC_%EA%B3%BC%ED%95%99">원본 문서와 기여자 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fko.wikibooks.org%2Fwiki%2F%25EA%25B3%25B5%25ED%2586%25B5_%25EC%25A7%2580%25EA%25B5%25AC_%25EA%25B3%25BC%25ED%2595%2599">열기</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.
