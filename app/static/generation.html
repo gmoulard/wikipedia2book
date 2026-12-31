@@ -1,0 +1,56 @@
+<!doctype html>
+<!--
+  This file is part of Wikipedia2Book
+  <https://github.com/gmoulard/wikipedia2book>.
+  Copyright (c) 2026 Guillaume Moulard.
+
+  This program is free software: you can redistribute it and/or modify
+  it under the terms of the GNU Affero General Public License as published
+  by the Free Software Foundation, version 3.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU Affero General Public License for more details.
+
+  You should have received a copy of the GNU Affero General Public License
+  along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex">
+  <title>Wikipedia2Book · PDF</title>
+  <link rel="icon" href="/static/Wikipedia2bookLogo.png">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/home.css">
+  <script src="/static/i18n.js" defer></script>
+  <script src="/static/pdf-progress.js" defer></script>
+  <script src="/static/generation.js" defer></script>
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <a class="brand" href="/" data-i18n-aria-label="home.brandAria" aria-label="Wikipedia2Book, accueil">
+      <img class="brand-logo" src="/static/Wikipedia2bookLogo.png" width="28" height="28" alt="" aria-hidden="true">
+      <span>Wikipedia<span class="brand-light">2Book</span></span>
+    </a>
+  </header>
+  <main class="home-main generation-main">
+    <div id="pdfProgress" class="pdf-progress-card" role="status" aria-live="polite">
+      <p class="dialog-kicker" data-i18n="progress.title">GÉNÉRATION DU PDF</p>
+      <p class="pdf-progress-step" id="pdfProgressStep"></p>
+      <p class="pdf-progress-label" id="pdfProgressLabel" data-i18n="progress.starting">Préparation de la génération…</p>
+      <p class="pdf-progress-wait" id="pdfProgressWait" role="status" hidden></p>
+      <p class="pdf-progress-wait" id="pdfProgressRetry" role="status" hidden></p>
+      <div class="pdf-progress-bar"><span id="pdfProgressFill"></span></div>
+      <div class="generation-actions" id="pdfActions" hidden>
+        <a class="button button-dark" id="pdfOpen" target="_blank" data-i18n="topbar.open" hidden>Ouvrir</a>
+        <a class="button button-dark" id="pdfSave" data-i18n="topbar.save">Enregistrer</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
