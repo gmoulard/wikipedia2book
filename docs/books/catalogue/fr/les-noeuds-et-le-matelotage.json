@@ -1,0 +1,515 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-noeuds-et-le-matelotage",
+   "name": "Les nœuds et le matelotage",
+   "book_title": "Les nœuds et le matelotage",
+   "book_subtitle": "Cordages et usages",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Nouer, épisser, amarrer : les gestes du matelot, les cordages, les nœuds les plus utiles et le matériel qui les accompagne.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit le savoir des cordes sur un bateau. Les pages ont été choisies une à une parmi les nœuds, les matières, le matériel de pont et les auteurs qui ont étudié le matelotage.\n\nLe premier chapitre présente le cordage et ses fibres. Viennent ensuite les nœuds d'arrêt et les boucles, les amarrages, les épissures et les ouvrages décoratifs. Les deux derniers décrivent l'accastillage qui travaille avec la corde, puis la théorie mathématique des nœuds et quelques figures de leur histoire.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa première page reprend une planche de nœuds du Larousse, la dernière des gabiers au travail sur le Götheborg à Brest. La conclusion est le poème « Les Cordiers » d'Émile Verhaeren, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Un article ne suffit pas pour apprendre un geste : un nœud s'essaie à la main avant de lui confier sa sécurité. Les articles viennent de Wikipédia : leur qualité varie d'une page à l'autre et certains sont courts. Chaque page garde son texte, ses images et ses références, ce qui permet de vérifier une information ou de poursuivre la lecture.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Cordiers — Émile Verhaeren\n\nDans son village, au pied des digues,\nQui l’entourent de leurs fatigues\nDe lignes et de courbes vers la mer,\nLe blanc cordier visionnaire\nÀ reculons, sur le chemin,\nCombine, avec prudence, entre ses mains,\nLe jeu tournant de fils lointains\nVenant vers lui de l’infini.\n\nLà-bas,\nEn ces heures de soir ardent et las,\nUn ronflement de roue encor s’écoute.\nQuelqu’un la meut qu’on ne voit pas ;\nMais parallèlement, sur des râteaux,\nQui jalonnent, à points égaux,\nDe l’un à l’autre bout la route.\nLes chanvres clairs tendent leurs chaînes\nContinuement, durant des jours et des semaines.\n\nAvec ses pauvres doigts qui sont prestes encor,\nAyant crainte parfois de casser le peu d’or\nQue mêle à son travail la glissante lumière,\nAu long des clos et des maisons,\nLe blanc cordier visionnaire,\nDu fond du soir tourbillonnaire,\nAttire à lui les horizons.\n\nLes horizons ? ils sont là-bas :\n\nRegrets, fureurs, haines, combats,\nPleurs de terreurs, sanglots de voix,\nLes horizons des autrefois,\nSereins ou convulsés :\nTels les gestes dans le passé.\n\nJadis — c’était la vie errante et somnambule,\nÀ travers les matins et les soirs fabuleux,\nQuand la droite de Dieu, vers les Chanaans bleus,\nTraçait la route en or, au fond des crépuscules.\n\nJadis — c’était la vie énorme, exaspérée,\nSauvagement pendue aux crins des étalons,\nSoudaine, avec de grands éclairs à ses talons\nEt vers l’espace immense, immensément cabrée.\n\nJadis — c’était la vie ardente, évocatoire ;\nLa Croix blanche de ciel, la Croix rouge d’enfer\nMarchaient, à la clarté des armures de fer,\nChacune à travers sang, vers son ciel de victoire.\n\nJadis — c’était la vie écumante et livide,\nVécue et morte, à coups de crime et de tocsin,\nBataille entre eux, de proscripteurs et d’assassins,\nAvec, au-dessus d’eux, la mort folle et splendide.\n\nEntre des champs de lins et d’osiers rouges,\nSur le chemin où rien ne bouge,\nAu long des clos et des maisons,\nLe blanc cordier visionnaire,\nDu fond du soir tourbillonnaire,\nAttire à lui les horizons.\n\nLes horizons ? ils sont là-bas\nTravail, science, ardeurs, combats ;\nLes horizons ? ils sont passants\nAvec, en leurs miroirs de soirs,\nL’image en deuil des temps présents.\n\nVoici — c’est un amas de feux qui se démènent\nOù des sages, ligués en un effort géant,\nPrécipitent les Dieux pour changer le néant\nVers où tendra l’élan de la science humaine.\n\nVoici — c’est une chambre où la pensée avère\nQu’on la mesure et qu’on la pèse, exactement,\nQue seul l’inane éther bombe le firmament\n\nEt que la mort s’éduque en des cornets de verre.\n\nVoici — c’est une usine ; et la matière intense\nEt rouge y roule et vibre, en des caveaux,\nOù se forgent d’ahan les miracles nouveaux\nQui absorbent la nuit, le temps et la distance.\n\nVoici — c’est un palais de lasse architecture\nPloyé sous les cent ans dont il soutient le poids,\nEt d’où sortent, avec terreur, de larges voix\nInvoquant le tonnerre en vol vers l’aventure.\n\nSur la route muette et régulière,\nLes yeux fixés vers la lumière\nQui frôle, en se couchant, les clos et les maisons,\nLe blanc cordier visionnaire,\nDu fond du soir tourbillonnaire,\nAttire à lui les horizons.\n\nLes horizons ? — ils sont là-bas :\nLueurs, éveils, espoirs, combats,\nLes horizons qu’il voit se définir,\nEn espérances d’avenir,\nPar au delà des plages,\nQue dessinent les soirs, dans les nuages.\n\nLà-haut — parmi les loins sereins et harmoniques,\nUn double escalier d’or suspend ses degrés bleus,\nLe rêve et le savoir le gravissent tous deux,\nSéparément partis vers un palier unique.\n\nLà-haut — l’éclair s’éteint des chocs et des contraires.\nLe poing morne du doute entr’ouvre enfin ses doigts.\nL’œil regarde s’unir, dans l’essence, les lois\nQui fragmentaient leurs feux en doctrines horaires.\n\nLà-haut — l’esprit plus fin darde sa violence\nPlus loin que l’apparence et que la mort. Le cœur\nSe tranquillise et l’on dirait que la douceur\nTient, en sa main, les clefs du colossal silence.\n\nLà-haut — le Dieu qu’est toute âme humaine se crée\nS’épanouit, se livre et se retrouve en tous\nCeux-là, qui sont tombés, parfois, à deux genoux,\nDevant l’humble tendresse et la douleur sacrée.\n\nEt c’est la paix ardente et vive, avec ses urnes\nDe régulier bonheur sur ces pays de soir,\nOù s’allument, ainsi que des charbons d’espoir,\nDans la cendre de l’air, les grands astres nocturnes.\n\nDans son village, au pied des digues\nQui l’entourent de leurs fatigues\nSinueuses, vers les lointains tourbillonnaires,\nLe blanc cordier visionnaire,\nAu long des clos et des maisons,\nAbsorbe, en lui, les horizons.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Cordiers_(Verhaeren)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Cordage (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cordage_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Corde (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corde_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Corderie royale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corderie_royale",
+     "selected": true
+    },
+    {
+     "title": "Matelotage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matelotage",
+     "selected": true
+    },
+    {
+     "title": "Chanvre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chanvre",
+     "selected": true
+    },
+    {
+     "title": "Agave sisalana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agave_sisalana",
+     "selected": true
+    },
+    {
+     "title": "Polyester",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyester",
+     "selected": true
+    },
+    {
+     "title": "Nylon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nylon",
+     "selected": true
+    },
+    {
+     "title": "Aussière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aussi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Nœud (lien)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_%28lien%29",
+     "selected": true
+    },
+    {
+     "title": "Nœud en huit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_en_huit",
+     "selected": true
+    },
+    {
+     "title": "Nœud de chaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_chaise",
+     "selected": true
+    },
+    {
+     "title": "Nœud d'arrêt de Ashley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_d%27arr%C3%AAt_de_Ashley",
+     "selected": true
+    },
+    {
+     "title": "Nœud plat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_plat",
+     "selected": true
+    },
+    {
+     "title": "Nœud de pêcheur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_p%C3%AAcheur",
+     "selected": true
+    },
+    {
+     "title": "Nœud coulant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_coulant",
+     "selected": true
+    },
+    {
+     "title": "Demi-nœud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demi-n%C5%93ud",
+     "selected": true
+    },
+    {
+     "title": "Nœud de cabestan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_cabestan",
+     "selected": true
+    },
+    {
+     "title": "Tour mort et deux demi-clefs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tour_mort_et_deux_demi-clefs",
+     "selected": true
+    },
+    {
+     "title": "Nœud de taquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_taquet",
+     "selected": true
+    },
+    {
+     "title": "Nœud d'écoute",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_d%27%C3%A9coute",
+     "selected": true
+    },
+    {
+     "title": "Nœud de grappin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_grappin",
+     "selected": true
+    },
+    {
+     "title": "Nœud de bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_bois",
+     "selected": true
+    },
+    {
+     "title": "Amarrage (maritime)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amarrage_%28maritime%29",
+     "selected": true
+    },
+    {
+     "title": "Épissure (marine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pissure_%28marine%29",
+     "selected": true
+    },
+    {
+     "title": "Surliure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surliure",
+     "selected": true
+    },
+    {
+     "title": "Pomme de touline",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pomme_de_touline",
+     "selected": true
+    },
+    {
+     "title": "Bonnet turc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bonnet_turc",
+     "selected": true
+    },
+    {
+     "title": "Macramé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macram%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Ficelle (corde)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ficelle_%28corde%29",
+     "selected": true
+    },
+    {
+     "title": "Nœud de Carrick",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_de_Carrick",
+     "selected": true
+    },
+    {
+     "title": "Poulie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poulie",
+     "selected": true
+    },
+    {
+     "title": "Palan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palan",
+     "selected": true
+    },
+    {
+     "title": "Winch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Winch",
+     "selected": true
+    },
+    {
+     "title": "Cabestan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabestan",
+     "selected": true
+    },
+    {
+     "title": "Taquet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taquet",
+     "selected": true
+    },
+    {
+     "title": "Bollard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bollard",
+     "selected": true
+    },
+    {
+     "title": "Manille (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manille_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Mousqueton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mousqueton",
+     "selected": true
+    },
+    {
+     "title": "Accastillage (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accastillage_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Gréement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A9ement",
+     "selected": true
+    },
+    {
+     "title": "Drisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drisse",
+     "selected": true
+    },
+    {
+     "title": "Écoute (cordage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89coute_%28cordage%29",
+     "selected": true
+    },
+    {
+     "title": "Théorie des nœuds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_n%C5%93uds",
+     "selected": true
+    },
+    {
+     "title": "The Ashley Book of Knots",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Ashley_Book_of_Knots",
+     "selected": true
+    },
+    {
+     "title": "Clifford Warren Ashley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clifford_Warren_Ashley",
+     "selected": true
+    },
+    {
+     "title": "Gabier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gabier",
+     "selected": true
+    },
+    {
+     "title": "Nœud (unité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_%28unit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Loch (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loch_%28bateau%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le cordage",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cordage (bateau)",
+      "fr:title:corde (outil)",
+      "fr:title:corderie royale",
+      "fr:title:matelotage",
+      "fr:title:chanvre",
+      "fr:title:agave sisalana",
+      "fr:title:polyester",
+      "fr:title:nylon",
+      "fr:title:aussière"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les nœuds d'arrêt et les boucles",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nœud (lien)",
+      "fr:title:nœud en huit",
+      "fr:title:nœud de chaise",
+      "fr:title:nœud d'arrêt de ashley",
+      "fr:title:nœud plat",
+      "fr:title:nœud de pêcheur",
+      "fr:title:nœud coulant"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les amarrages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:demi-nœud",
+      "fr:title:nœud de cabestan",
+      "fr:title:tour mort et deux demi-clefs",
+      "fr:title:nœud de taquet",
+      "fr:title:nœud d'écoute",
+      "fr:title:nœud de grappin",
+      "fr:title:nœud de bois",
+      "fr:title:amarrage (maritime)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Épissures et ouvrages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:épissure (marine)",
+      "fr:title:surliure",
+      "fr:title:pomme de touline",
+      "fr:title:bonnet turc",
+      "fr:title:macramé",
+      "fr:title:ficelle (corde)",
+      "fr:title:nœud de carrick"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le matériel de bord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:poulie",
+      "fr:title:palan",
+      "fr:title:winch",
+      "fr:title:cabestan",
+      "fr:title:taquet",
+      "fr:title:bollard",
+      "fr:title:manille (outil)",
+      "fr:title:mousqueton",
+      "fr:title:accastillage (navire)",
+      "fr:title:gréement",
+      "fr:title:drisse",
+      "fr:title:écoute (cordage)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Science et histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:théorie des nœuds",
+      "fr:title:the ashley book of knots",
+      "fr:title:clifford warren ashley",
+      "fr:title:gabier",
+      "fr:title:nœud (unité)",
+      "fr:title:loch (bateau)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:cordage (bateau)",
+    "fr:title:corde (outil)",
+    "fr:title:corderie royale",
+    "fr:title:matelotage",
+    "fr:title:chanvre",
+    "fr:title:agave sisalana",
+    "fr:title:polyester",
+    "fr:title:nylon",
+    "fr:title:aussière",
+    "fr:title:nœud (lien)",
+    "fr:title:nœud en huit",
+    "fr:title:nœud de chaise",
+    "fr:title:nœud d'arrêt de ashley",
+    "fr:title:nœud plat",
+    "fr:title:nœud de pêcheur",
+    "fr:title:nœud coulant",
+    "fr:title:demi-nœud",
+    "fr:title:nœud de cabestan",
+    "fr:title:tour mort et deux demi-clefs",
+    "fr:title:nœud de taquet",
+    "fr:title:nœud d'écoute",
+    "fr:title:nœud de grappin",
+    "fr:title:nœud de bois",
+    "fr:title:amarrage (maritime)",
+    "fr:title:épissure (marine)",
+    "fr:title:surliure",
+    "fr:title:pomme de touline",
+    "fr:title:bonnet turc",
+    "fr:title:macramé",
+    "fr:title:ficelle (corde)",
+    "fr:title:nœud de carrick",
+    "fr:title:poulie",
+    "fr:title:palan",
+    "fr:title:winch",
+    "fr:title:cabestan",
+    "fr:title:taquet",
+    "fr:title:bollard",
+    "fr:title:manille (outil)",
+    "fr:title:mousqueton",
+    "fr:title:accastillage (navire)",
+    "fr:title:gréement",
+    "fr:title:drisse",
+    "fr:title:écoute (cordage)",
+    "fr:title:théorie des nœuds",
+    "fr:title:the ashley book of knots",
+    "fr:title:clifford warren ashley",
+    "fr:title:gabier",
+    "fr:title:nœud (unité)",
+    "fr:title:loch (bateau)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Knots_Larousse.jpg",
+    "title": "Knots_Larousse.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Brest_2012-G%C3%B6theborg-travaux_2.JPG",
+    "title": "Brest_2012-Götheborg-travaux_2.JPG"
+   }
+  }
+ ]
+}

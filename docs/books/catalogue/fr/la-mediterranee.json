@@ -1,0 +1,947 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-mediterranee",
+   "name": "La Méditerranée",
+   "book_title": "La Méditerranée",
+   "book_subtitle": "Une mer entre trois continents",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "La mer, ses îles et ses ports. Phéniciens, Grecs, Romains, Venise et Ottomans, l'olivier, le thon, les dauphins, la pollution et la cuisine.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente la Méditerranée : la mer elle-même, les peuples de ses rivages et la vie qu'elle porte. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens : chacun porte sur un détroit, une île, un peuple, un port, une espèce ou une façon de vivre.\n\nSix chapitres se suivent. Le premier décrit la mer, ses bassins, ses détroits et ses vents. Le deuxième aborde les îles et les volcans. Le troisième traverse l'histoire, des Phéniciens aux Ottomans. Les ports et les cités viennent ensuite. Le cinquième est consacré aux plantes, aux animaux et à leur protection, le dernier à la cuisine, à la navigation et aux échanges d'aujourd'hui.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre Dubrovnik au bord de l'Adriatique, et la dernière page la calanque de Morgiou, à Marseille. La conclusion est « Adieux à la mer » de Lamartine, pris sur Wikisource et daté de Naples.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La rive nord y est plus présente que les rives du sud et de l'est, qui mériteraient d'autres livres.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Adieux à la mer\n\nMurmure autour de ma nacelle,\nDouce mer dont les flots chéris,\nAinsi qu’une amante fidèle,\nJettent une plainte éternelle\nSur ces poétiques débris !\n\nQue j’aime à flotter sur ton onde,\nÀ l’heure où du haut du rocher\nL’oranger, la vigne féconde,\nVersent sur ta vague profonde\nUne ombre propice au nocher !\n\nSouvent, dans ma barque sans rame,\nMe confiant à ton amour,\nComme pour assoupir mon âme,\nJe ferme au branle de ta lame\nMes regards fatigués du jour.\n\nComme un coursier souple et docile\nDont on laisse flotter le mors,\nToujours, vers quelque frais asile,\nTu pousses ma barque fragile\nAvec l’écume de tes bords.\n\nAh ! berce, berce, berce encore,\nBerce pour la dernière fois,\nBerce cet enfant qui t’adore,\nEt qui depuis sa tendre aurore\nN’a rêvé que l’onde et les bois !\n\nLe Dieu qui décora le monde\nDe ton élément gracieux,\nAfin qu’ici tout se réponde,\nFit les cieux pour briller sur l’onde,\nL’onde pour réfléchir les cieux.\n\nAussi pur que dans ma paupière,\nLe jour pénètre ton flot pur ;\nEt dans ta brillante carrière\nTu sembles rouler la lumière\nAvec tes flots d’or et d’azur.\n\nAussi libre que la pensée,\nTu brises le vaisseau des rois,\nEt dans ta colère insensée,\nFidèle au Dieu qui t’a lancée,\nTu ne t’arrêtes qu’à sa voix.\n\nDe l’infini sublime image,\nDe flots en flots l’œil emporté\nTe suit en vain de plage en plage ;\nL’esprit cherche en vain ton rivage,\nComme ceux de l’éternité.\n\nTa voix majestueuse et douce\nFait trembler l’écho de tes bords ;\nOu sur l’herbe qui te repousse,\nComme le zéphyr dans la mousse,\nMurmure de mourants accords.\n\nQue je t’aime, ô vague assouplie,\nQuand, sous mon timide vaisseau,\nComme un géant qui s’humilie,\nSous ce vain poids l’onde qui plie\nMe creuse un liquide berceau !\n\nQue je t’aime quand ; le zéphire\nEndormi dans tes antres frais,\nTon rivage semble sourire\nDe voir, dans ton sein qu’il admire,\nFlotter l’ombre de ses forêts !\n\nQue je t’aime quand, sur ma poupe,\nDes festons de mille couleurs,\nPendant au vent qui les découpe,\nTe couronnent comme une coupe\nDont les bords sont voilés de fleurs !\n\nQu’il est doux, quand le vent caresse\nTon sein mollement agité,\nDe voir, sous ma main qui la presse,\nTa vague qui s’enfle et s’abaisse\nComme le sein de la beauté !\n\nViens à ma barque fugitive,\nViens donner le baiser d’adieux ;\nRoule autour une voix plaintive,\nEt de l’écume de ta rive\nMouille encore mon front et mes yeux.\n\nLaisse sur ta plaine mobile\nFlotter ma nacelle à son gré\nEt sous l’antre de la Sibylle,\nOu sur le tombeau de Virgile :\nChacun de tes flots m’est sacré.\n\nPartout sur ta rive chérie,\nOù l’amour éveilla mon cœur,\nMon âme, à sa vue attendrie,\nTrouve un asile, une patrie,\nEt des débris de son bonheur.\n\nFlotte au hasard : sur quelque plage\nQue tu me fasses dériver,\nChaque flot m’apporte une image ;\nChaque rocher de ton rivage\nMe fait souvenir ou rêver !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Lamartine_(1860)/Tome_1/Adieux_%C3%A0_la_mer",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mer Méditerranée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_M%C3%A9diterran%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bassin méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassin_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Détroit de Gibraltar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar",
+     "selected": true
+    },
+    {
+     "title": "Canal de Suez",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canal_de_Suez",
+     "selected": true
+    },
+    {
+     "title": "Bosphore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bosphore",
+     "selected": true
+    },
+    {
+     "title": "Dardanelles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dardanelles",
+     "selected": true
+    },
+    {
+     "title": "Mer Adriatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_Adriatique",
+     "selected": true
+    },
+    {
+     "title": "Mer Égée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_%C3%89g%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Mer Tyrrhénienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_Tyrrh%C3%A9nienne",
+     "selected": true
+    },
+    {
+     "title": "Mer Ionienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_Ionienne",
+     "selected": true
+    },
+    {
+     "title": "Mer de Ligurie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_de_Ligurie",
+     "selected": true
+    },
+    {
+     "title": "Mer d'Alboran",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_d%27Alboran",
+     "selected": true
+    },
+    {
+     "title": "Golfe du Lion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golfe_du_Lion",
+     "selected": true
+    },
+    {
+     "title": "Golfe de Gabès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golfe_de_Gab%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Messinien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Messinien",
+     "selected": true
+    },
+    {
+     "title": "Crise de salinité messinienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_de_salinit%C3%A9_messinienne",
+     "selected": true
+    },
+    {
+     "title": "Climat méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climat_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Mistral (vent)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mistral_%28vent%29",
+     "selected": true
+    },
+    {
+     "title": "Sirocco",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sirocco",
+     "selected": true
+    },
+    {
+     "title": "Tramontane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tramontane",
+     "selected": true
+    },
+    {
+     "title": "Sicile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sicile",
+     "selected": true
+    },
+    {
+     "title": "Sardaigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sardaigne",
+     "selected": true
+    },
+    {
+     "title": "Chypre (pays)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chypre_%28pays%29",
+     "selected": true
+    },
+    {
+     "title": "Corse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corse",
+     "selected": true
+    },
+    {
+     "title": "Crète",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%A8te",
+     "selected": true
+    },
+    {
+     "title": "Majorque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Majorque",
+     "selected": true
+    },
+    {
+     "title": "Malte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Malte",
+     "selected": true
+    },
+    {
+     "title": "Djerba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Djerba",
+     "selected": true
+    },
+    {
+     "title": "Rhodes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rhodes",
+     "selected": true
+    },
+    {
+     "title": "Santorin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Santorin",
+     "selected": true
+    },
+    {
+     "title": "Capri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Capri",
+     "selected": true
+    },
+    {
+     "title": "Stromboli",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stromboli",
+     "selected": true
+    },
+    {
+     "title": "Etna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Etna",
+     "selected": true
+    },
+    {
+     "title": "Vésuve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9suve",
+     "selected": true
+    },
+    {
+     "title": "Éruption du Vésuve en 79",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_V%C3%A9suve_en_79",
+     "selected": true
+    },
+    {
+     "title": "Phéniciens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ph%C3%A9niciens",
+     "selected": true
+    },
+    {
+     "title": "Carthage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carthage",
+     "selected": true
+    },
+    {
+     "title": "Grèce antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%A8ce_antique",
+     "selected": true
+    },
+    {
+     "title": "Égypte antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89gypte_antique",
+     "selected": true
+    },
+    {
+     "title": "Rome antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rome_antique",
+     "selected": true
+    },
+    {
+     "title": "Mare nostrum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mare_nostrum",
+     "selected": true
+    },
+    {
+     "title": "Guerres puniques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerres_puniques",
+     "selected": true
+    },
+    {
+     "title": "Empire byzantin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_byzantin",
+     "selected": true
+    },
+    {
+     "title": "Califat omeyyade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Califat_omeyyade",
+     "selected": true
+    },
+    {
+     "title": "République de Venise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_de_Venise",
+     "selected": true
+    },
+    {
+     "title": "République de Gênes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_de_G%C3%AAnes",
+     "selected": true
+    },
+    {
+     "title": "Empire ottoman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Empire_ottoman",
+     "selected": true
+    },
+    {
+     "title": "Croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade",
+     "selected": true
+    },
+    {
+     "title": "Bataille de Lépante",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataille_de_L%C3%A9pante",
+     "selected": true
+    },
+    {
+     "title": "Barbaresques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbaresques",
+     "selected": true
+    },
+    {
+     "title": "Odyssée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Odyss%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Périple",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9riple",
+     "selected": true
+    },
+    {
+     "title": "Fernand Braudel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fernand_Braudel",
+     "selected": true
+    },
+    {
+     "title": "Marseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marseille",
+     "selected": true
+    },
+    {
+     "title": "Barcelone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barcelone",
+     "selected": true
+    },
+    {
+     "title": "Valence (Espagne)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valence_%28Espagne%29",
+     "selected": true
+    },
+    {
+     "title": "Gênes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%AAnes",
+     "selected": true
+    },
+    {
+     "title": "Naples",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naples",
+     "selected": true
+    },
+    {
+     "title": "Venise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Venise",
+     "selected": true
+    },
+    {
+     "title": "Trieste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trieste",
+     "selected": true
+    },
+    {
+     "title": "Dubrovnik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dubrovnik",
+     "selected": true
+    },
+    {
+     "title": "Split",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Split",
+     "selected": true
+    },
+    {
+     "title": "Athènes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ath%C3%A8nes",
+     "selected": true
+    },
+    {
+     "title": "Istanbul",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Istanbul",
+     "selected": true
+    },
+    {
+     "title": "Beyrouth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Beyrouth",
+     "selected": true
+    },
+    {
+     "title": "Alexandrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandrie",
+     "selected": true
+    },
+    {
+     "title": "Tunis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tunis",
+     "selected": true
+    },
+    {
+     "title": "Alger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alger",
+     "selected": true
+    },
+    {
+     "title": "Tanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tanger",
+     "selected": true
+    },
+    {
+     "title": "La Valette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Valette",
+     "selected": true
+    },
+    {
+     "title": "Tel Aviv-Jaffa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "selected": true
+    },
+    {
+     "title": "Phare d'Alexandrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phare_d%27Alexandrie",
+     "selected": true
+    },
+    {
+     "title": "Posidonia oceanica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Posidonia_oceanica",
+     "selected": true
+    },
+    {
+     "title": "Garrigue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Garrigue",
+     "selected": true
+    },
+    {
+     "title": "Olivier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olivier",
+     "selected": true
+    },
+    {
+     "title": "Vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vigne",
+     "selected": true
+    },
+    {
+     "title": "Pinus halepensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinus_halepensis",
+     "selected": true
+    },
+    {
+     "title": "Chêne-liège",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne-li%C3%A8ge",
+     "selected": true
+    },
+    {
+     "title": "Thunnus thynnus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thunnus_thynnus",
+     "selected": true
+    },
+    {
+     "title": "Epinephelus marginatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Epinephelus_marginatus",
+     "selected": true
+    },
+    {
+     "title": "Caretta caretta",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caretta_caretta",
+     "selected": true
+    },
+    {
+     "title": "Monachus monachus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monachus_monachus",
+     "selected": true
+    },
+    {
+     "title": "Tursiops truncatus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tursiops_truncatus",
+     "selected": true
+    },
+    {
+     "title": "Rorqual commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rorqual_commun",
+     "selected": true
+    },
+    {
+     "title": "Corail rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Corail_rouge",
+     "selected": true
+    },
+    {
+     "title": "Flamant rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flamant_rose",
+     "selected": true
+    },
+    {
+     "title": "Convention de Barcelone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_de_Barcelone",
+     "selected": true
+    },
+    {
+     "title": "Sanctuaire Pelagos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanctuaire_Pelagos",
+     "selected": true
+    },
+    {
+     "title": "Plan d'action pour la Méditerranée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plan_d%27action_pour_la_M%C3%A9diterran%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Régime méditerranéen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en",
+     "selected": true
+    },
+    {
+     "title": "Huile d'olive",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huile_d%27olive",
+     "selected": true
+    },
+    {
+     "title": "Bouillabaisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillabaisse",
+     "selected": true
+    },
+    {
+     "title": "Pêche (halieutique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_%28halieutique%29",
+     "selected": true
+    },
+    {
+     "title": "Felouque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Felouque",
+     "selected": true
+    },
+    {
+     "title": "Voile latine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Voile_latine",
+     "selected": true
+    },
+    {
+     "title": "Union pour la Méditerranée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_pour_la_M%C3%A9diterran%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Tourisme balnéaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourisme_baln%C3%A9aire",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Une mer entre trois continents",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mer méditerranée",
+      "fr:title:bassin méditerranéen",
+      "fr:title:détroit de gibraltar",
+      "fr:title:canal de suez",
+      "fr:title:bosphore",
+      "fr:title:dardanelles",
+      "fr:title:mer adriatique",
+      "fr:title:mer égée",
+      "fr:title:mer tyrrhénienne",
+      "fr:title:mer ionienne",
+      "fr:title:mer de ligurie",
+      "fr:title:mer d'alboran",
+      "fr:title:golfe du lion",
+      "fr:title:golfe de gabès",
+      "fr:title:messinien",
+      "fr:title:crise de salinité messinienne",
+      "fr:title:climat méditerranéen",
+      "fr:title:mistral (vent)",
+      "fr:title:sirocco",
+      "fr:title:tramontane"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Îles et volcans",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sicile",
+      "fr:title:sardaigne",
+      "fr:title:chypre (pays)",
+      "fr:title:corse",
+      "fr:title:crète",
+      "fr:title:majorque",
+      "fr:title:malte",
+      "fr:title:djerba",
+      "fr:title:rhodes",
+      "fr:title:santorin",
+      "fr:title:capri",
+      "fr:title:stromboli",
+      "fr:title:etna",
+      "fr:title:vésuve",
+      "fr:title:éruption du vésuve en 79"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Des peuples et des empires",
+     "level": 1,
+     "article_keys": [
+      "fr:title:phéniciens",
+      "fr:title:carthage",
+      "fr:title:grèce antique",
+      "fr:title:égypte antique",
+      "fr:title:rome antique",
+      "fr:title:mare nostrum",
+      "fr:title:guerres puniques",
+      "fr:title:empire byzantin",
+      "fr:title:califat omeyyade",
+      "fr:title:république de venise",
+      "fr:title:république de gênes",
+      "fr:title:empire ottoman",
+      "fr:title:croisade",
+      "fr:title:bataille de lépante",
+      "fr:title:barbaresques",
+      "fr:title:odyssée",
+      "fr:title:périple",
+      "fr:title:fernand braudel"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Ports et cités",
+     "level": 1,
+     "article_keys": [
+      "fr:title:marseille",
+      "fr:title:barcelone",
+      "fr:title:valence (espagne)",
+      "fr:title:gênes",
+      "fr:title:naples",
+      "fr:title:venise",
+      "fr:title:trieste",
+      "fr:title:dubrovnik",
+      "fr:title:split",
+      "fr:title:athènes",
+      "fr:title:istanbul",
+      "fr:title:beyrouth",
+      "fr:title:alexandrie",
+      "fr:title:tunis",
+      "fr:title:alger",
+      "fr:title:tanger",
+      "fr:title:la valette",
+      "fr:title:tel aviv-jaffa",
+      "fr:title:phare d'alexandrie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La vie de la mer et des rivages",
+     "level": 1,
+     "article_keys": [
+      "fr:title:posidonia oceanica",
+      "fr:title:garrigue",
+      "fr:title:olivier",
+      "fr:title:vigne",
+      "fr:title:pinus halepensis",
+      "fr:title:chêne-liège",
+      "fr:title:thunnus thynnus",
+      "fr:title:epinephelus marginatus",
+      "fr:title:caretta caretta",
+      "fr:title:monachus monachus",
+      "fr:title:tursiops truncatus",
+      "fr:title:rorqual commun",
+      "fr:title:corail rouge",
+      "fr:title:flamant rose",
+      "fr:title:convention de barcelone",
+      "fr:title:sanctuaire pelagos",
+      "fr:title:plan d'action pour la méditerranée"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Vivre au bord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:régime méditerranéen",
+      "fr:title:huile d'olive",
+      "fr:title:bouillabaisse",
+      "fr:title:pêche (halieutique)",
+      "fr:title:felouque",
+      "fr:title:voile latine",
+      "fr:title:union pour la méditerranée",
+      "fr:title:tourisme balnéaire"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:mer méditerranée",
+    "fr:title:bassin méditerranéen",
+    "fr:title:détroit de gibraltar",
+    "fr:title:canal de suez",
+    "fr:title:bosphore",
+    "fr:title:dardanelles",
+    "fr:title:mer adriatique",
+    "fr:title:mer égée",
+    "fr:title:mer tyrrhénienne",
+    "fr:title:mer ionienne",
+    "fr:title:mer de ligurie",
+    "fr:title:mer d'alboran",
+    "fr:title:golfe du lion",
+    "fr:title:golfe de gabès",
+    "fr:title:messinien",
+    "fr:title:crise de salinité messinienne",
+    "fr:title:climat méditerranéen",
+    "fr:title:mistral (vent)",
+    "fr:title:sirocco",
+    "fr:title:tramontane",
+    "fr:title:sicile",
+    "fr:title:sardaigne",
+    "fr:title:chypre (pays)",
+    "fr:title:corse",
+    "fr:title:crète",
+    "fr:title:majorque",
+    "fr:title:malte",
+    "fr:title:djerba",
+    "fr:title:rhodes",
+    "fr:title:santorin",
+    "fr:title:capri",
+    "fr:title:stromboli",
+    "fr:title:etna",
+    "fr:title:vésuve",
+    "fr:title:éruption du vésuve en 79",
+    "fr:title:phéniciens",
+    "fr:title:carthage",
+    "fr:title:grèce antique",
+    "fr:title:égypte antique",
+    "fr:title:rome antique",
+    "fr:title:mare nostrum",
+    "fr:title:guerres puniques",
+    "fr:title:empire byzantin",
+    "fr:title:califat omeyyade",
+    "fr:title:république de venise",
+    "fr:title:république de gênes",
+    "fr:title:empire ottoman",
+    "fr:title:croisade",
+    "fr:title:bataille de lépante",
+    "fr:title:barbaresques",
+    "fr:title:odyssée",
+    "fr:title:périple",
+    "fr:title:fernand braudel",
+    "fr:title:marseille",
+    "fr:title:barcelone",
+    "fr:title:valence (espagne)",
+    "fr:title:gênes",
+    "fr:title:naples",
+    "fr:title:venise",
+    "fr:title:trieste",
+    "fr:title:dubrovnik",
+    "fr:title:split",
+    "fr:title:athènes",
+    "fr:title:istanbul",
+    "fr:title:beyrouth",
+    "fr:title:alexandrie",
+    "fr:title:tunis",
+    "fr:title:alger",
+    "fr:title:tanger",
+    "fr:title:la valette",
+    "fr:title:tel aviv-jaffa",
+    "fr:title:phare d'alexandrie",
+    "fr:title:posidonia oceanica",
+    "fr:title:garrigue",
+    "fr:title:olivier",
+    "fr:title:vigne",
+    "fr:title:pinus halepensis",
+    "fr:title:chêne-liège",
+    "fr:title:thunnus thynnus",
+    "fr:title:epinephelus marginatus",
+    "fr:title:caretta caretta",
+    "fr:title:monachus monachus",
+    "fr:title:tursiops truncatus",
+    "fr:title:rorqual commun",
+    "fr:title:corail rouge",
+    "fr:title:flamant rose",
+    "fr:title:convention de barcelone",
+    "fr:title:sanctuaire pelagos",
+    "fr:title:plan d'action pour la méditerranée",
+    "fr:title:régime méditerranéen",
+    "fr:title:huile d'olive",
+    "fr:title:bouillabaisse",
+    "fr:title:pêche (halieutique)",
+    "fr:title:felouque",
+    "fr:title:voile latine",
+    "fr:title:union pour la méditerranée",
+    "fr:title:tourisme balnéaire"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dubrovnik_in_2014.jpg",
+    "title": "Dubrovnik_in_2014.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:La_calanque_de_Morgiou_(Marseille)_(14229035965).jpg",
+    "title": "La_calanque_de_Morgiou_(Marseille)_(14229035965).jpg"
+   }
+  }
+ ]
+}

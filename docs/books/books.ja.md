@@ -53,6 +53,16 @@ title: 本
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>成人向け（18歳以上）：性と官能文学</h4></a><p>0 冊</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## 他の本を探す
+
+- [ヘルプ：ウィキペディアのブック](https://ja.wikipedia.org/wiki/Help:%E3%83%96%E3%83%83%E3%82%AF)
+- [ウィキペディアのブックのカテゴリ](https://ja.wikipedia.org/wiki/Category:Wikipedia_%E3%83%96%E3%83%83%E3%82%AF)
+- [ウィキペディアのブックのページ](https://ja.wikipedia.org/wiki/Wikipedia:%E3%83%96%E3%83%83%E3%82%AF)
+- [プロジェクトのブック一覧](https://ja.wikipedia.org/wiki/Special:PrefixIndex/Wikipedia:%E3%83%96%E3%83%83%E3%82%AF/)
+- [利用者が作ったブックを検索](https://ja.wikipedia.org/wiki/Special:Search?search=intitle%3A%22%E3%83%96%E3%83%83%E3%82%AF%22&ns2=1&fulltext=1)
+<!-- /plus-de-livres -->
+
 自分の本を作る：[コピーして使えるプロンプト](prompts.md)。
 
 写真：ウィキメディア・コモンズおよびウィキペディア。

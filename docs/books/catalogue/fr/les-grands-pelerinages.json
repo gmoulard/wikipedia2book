@@ -1,0 +1,614 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-grands-pelerinages",
+   "name": "Les grands pèlerinages",
+   "book_title": "Les grands pèlerinages",
+   "book_subtitle": "Compostelle et autres chemins",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "On marche vers Compostelle, Rome ou Jérusalem, on fait le tour du mont Kailash, on se rassemble à La Mecque : partout, des foules prennent la route vers un lieu qui compte.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit de grands pèlerinages de plusieurs religions, leurs chemins, leurs sanctuaires et leurs récits. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier définit le pèlerinage et ce qui attire les fidèles. Le deuxième suit les chemins de Compostelle, du Puy-en-Velay à la Galice. Le troisième va vers Rome, Jérusalem, Lourdes et d'autres sanctuaires chrétiens. Le quatrième présente le hajj et des rassemblements de l'islam, ainsi qu'un haut lieu du judaïsme. Le cinquième gagne l'Inde, le Tibet et le Japon. Le dernier rassemble des guides et des récits de pèlerins.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la cathédrale de Saint-Jacques-de-Compostelle, et la dernière page le Mont-Saint-Michel. La conclusion est « Présentation de la Beauce à Notre Dame de Chartres (extrait) », de Charles Péguy, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Le choix ne dit rien de la valeur des croyances, et beaucoup de pèlerinages locaux n'y figurent pas.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Présentation de la Beauce à Notre Dame de Chartres (extrait) — Charles Péguy\n\nÉtoile de la mer voici la lourde nappe\nEt la profonde houle et l’océan des blés\nEt la mouvante écume et nos greniers comblés,\nVoici votre regard sur cette immense chape\n\nEt voici votre voix sur cette lourde plaine\nEt nos amis absents et nos cœurs dépeuplés,\nVoici le long de nous nos poings désassemblés\nEt notre lassitude et notre force pleine.\n\nÉtoile du matin, inaccessible reine,\nVoici que nous marchons vers votre illustre cour,\nEt voici le plateau de notre pauvre amour,\nEt voici l’océan de notre immense peine.\n\nUn sanglot rôde et court par delà l’horizon.\nÀ peine quelques toits font comme un archipel.\nDu vieux clocher retombe une sorte d’appel.\nL’épaisse église semble une basse maison.\n\nAinsi nous naviguons vers votre cathédrale.\nDe loin en loin surnage un chapelet de meules,\nRondes comme des tours, opulentes et seules\nComme un rang de châteaux sur la barque amirale.\n\nDeux mille ans de labeur ont fait de cette terre\nUn réservoir sans fin pour les âges nouveaux.\nMille ans de votre grâce ont fait de ces travaux\nUn reposoir sans fin pour l’âme solitaire.\n\nVous nous voyez marcher sur cette route droite,\nTout poudreux, tout crottés, la pluie entre les dents.\nSur ce large éventail ouvert à tous les vents\nLa route nationale est notre porte étroite.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Pr%C3%A9sentation_de_la_Beauce_%C3%A0_Notre_Dame_de_Chartres",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Pèlerinage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage",
+     "selected": true
+    },
+    {
+     "title": "Pèlerin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerin",
+     "selected": true
+    },
+    {
+     "title": "Relique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relique",
+     "selected": true
+    },
+    {
+     "title": "Sanctuaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanctuaire",
+     "selected": true
+    },
+    {
+     "title": "Tourisme religieux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourisme_religieux",
+     "selected": true
+    },
+    {
+     "title": "Indulgence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Indulgence",
+     "selected": true
+    },
+    {
+     "title": "Croisade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croisade",
+     "selected": true
+    },
+    {
+     "title": "Pèlerinage de Saint-Jacques-de-Compostelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage_de_Saint-Jacques-de-Compostelle",
+     "selected": true
+    },
+    {
+     "title": "Saint-Jacques-de-Compostelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Jacques-de-Compostelle",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale de Saint-Jacques-de-Compostelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_de_Saint-Jacques-de-Compostelle",
+     "selected": true
+    },
+    {
+     "title": "Jacques de Zébédée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_de_Z%C3%A9b%C3%A9d%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Chemins de Saint-Jacques-de-Compostelle en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chemins_de_Saint-Jacques-de-Compostelle_en_France",
+     "selected": true
+    },
+    {
+     "title": "Via Podiensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_Podiensis",
+     "selected": true
+    },
+    {
+     "title": "Via Turonensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_Turonensis",
+     "selected": true
+    },
+    {
+     "title": "Via Lemovicensis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_Lemovicensis",
+     "selected": true
+    },
+    {
+     "title": "Via Tolosana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_Tolosana",
+     "selected": true
+    },
+    {
+     "title": "Camino francés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camino_franc%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Coquille Saint-Jacques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coquille_Saint-Jacques",
+     "selected": true
+    },
+    {
+     "title": "Le Puy-en-Velay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Puy-en-Velay",
+     "selected": true
+    },
+    {
+     "title": "Conques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conques",
+     "selected": true
+    },
+    {
+     "title": "Vézelay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9zelay",
+     "selected": true
+    },
+    {
+     "title": "Roncevaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roncevaux",
+     "selected": true
+    },
+    {
+     "title": "Via Francigena",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_Francigena",
+     "selected": true
+    },
+    {
+     "title": "Rome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rome",
+     "selected": true
+    },
+    {
+     "title": "Basilique Saint-Pierre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Saint-Pierre",
+     "selected": true
+    },
+    {
+     "title": "Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Saint-Sépulcre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-S%C3%A9pulcre",
+     "selected": true
+    },
+    {
+     "title": "Canterbury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canterbury",
+     "selected": true
+    },
+    {
+     "title": "Lourdes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lourdes",
+     "selected": true
+    },
+    {
+     "title": "Sanctuaire de Notre-Dame de Fatima",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sanctuaire_de_Notre-Dame_de_Fatima",
+     "selected": true
+    },
+    {
+     "title": "Basilique Notre-Dame-de-Guadalupe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Basilique_Notre-Dame-de-Guadalupe",
+     "selected": true
+    },
+    {
+     "title": "Częstochowa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cz%C4%99stochowa",
+     "selected": true
+    },
+    {
+     "title": "Le Mont-Saint-Michel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Mont-Saint-Michel",
+     "selected": true
+    },
+    {
+     "title": "Tro Breiz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tro_Breiz",
+     "selected": true
+    },
+    {
+     "title": "Rocamadour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rocamadour",
+     "selected": true
+    },
+    {
+     "title": "Cathédrale Notre-Dame de Chartres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame_de_Chartres",
+     "selected": true
+    },
+    {
+     "title": "Hajj",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hajj",
+     "selected": true
+    },
+    {
+     "title": "La Mecque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Mecque",
+     "selected": true
+    },
+    {
+     "title": "Kaaba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kaaba",
+     "selected": true
+    },
+    {
+     "title": "Oumra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oumra",
+     "selected": true
+    },
+    {
+     "title": "Médine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9dine",
+     "selected": true
+    },
+    {
+     "title": "Arbaïn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arba%C3%AFn",
+     "selected": true
+    },
+    {
+     "title": "Kerbala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kerbala",
+     "selected": true
+    },
+    {
+     "title": "Touba (Sénégal)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Touba_%28S%C3%A9n%C3%A9gal%29",
+     "selected": true
+    },
+    {
+     "title": "Magal de Touba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magal_de_Touba",
+     "selected": true
+    },
+    {
+     "title": "Mur des Lamentations",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mur_des_Lamentations",
+     "selected": true
+    },
+    {
+     "title": "Kumbh Mela",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kumbh_Mela",
+     "selected": true
+    },
+    {
+     "title": "Bénarès",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A9nar%C3%A8s",
+     "selected": true
+    },
+    {
+     "title": "Gange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gange",
+     "selected": true
+    },
+    {
+     "title": "Kedarnath",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kedarnath",
+     "selected": true
+    },
+    {
+     "title": "Mont Kailash",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Kailash",
+     "selected": true
+    },
+    {
+     "title": "Bodhgaya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bodhgaya",
+     "selected": true
+    },
+    {
+     "title": "Lumbini",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lumbini",
+     "selected": true
+    },
+    {
+     "title": "Pèlerinage de Shikoku",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A8lerinage_de_Shikoku",
+     "selected": true
+    },
+    {
+     "title": "Sites sacrés et chemins de pèlerinage dans les monts Kii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sites_sacr%C3%A9s_et_chemins_de_p%C3%A8lerinage_dans_les_monts_Kii",
+     "selected": true
+    },
+    {
+     "title": "Amritsar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amritsar",
+     "selected": true
+    },
+    {
+     "title": "Codex Calixtinus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Codex_Calixtinus",
+     "selected": true
+    },
+    {
+     "title": "Les Contes de Canterbury",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Contes_de_Canterbury",
+     "selected": true
+    },
+    {
+     "title": "Itinéraire de Paris à Jérusalem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Itin%C3%A9raire_de_Paris_%C3%A0_J%C3%A9rusalem",
+     "selected": true
+    },
+    {
+     "title": "Égérie (pèlerine)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89g%C3%A9rie_%28p%C3%A8lerine%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le pèlerinage",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pèlerinage",
+      "fr:title:pèlerin",
+      "fr:title:relique",
+      "fr:title:sanctuaire",
+      "fr:title:tourisme religieux",
+      "fr:title:indulgence",
+      "fr:title:croisade"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Vers Compostelle",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pèlerinage de saint-jacques-de-compostelle",
+      "fr:title:saint-jacques-de-compostelle",
+      "fr:title:cathédrale de saint-jacques-de-compostelle",
+      "fr:title:jacques de zébédée",
+      "fr:title:chemins de saint-jacques-de-compostelle en france",
+      "fr:title:via podiensis",
+      "fr:title:via turonensis",
+      "fr:title:via lemovicensis",
+      "fr:title:via tolosana",
+      "fr:title:camino francés",
+      "fr:title:coquille saint-jacques",
+      "fr:title:le puy-en-velay",
+      "fr:title:conques",
+      "fr:title:vézelay",
+      "fr:title:roncevaux"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Autres chemins chrétiens",
+     "level": 1,
+     "article_keys": [
+      "fr:title:via francigena",
+      "fr:title:rome",
+      "fr:title:basilique saint-pierre",
+      "fr:title:jérusalem",
+      "fr:title:saint-sépulcre",
+      "fr:title:canterbury",
+      "fr:title:lourdes",
+      "fr:title:sanctuaire de notre-dame de fatima",
+      "fr:title:basilique notre-dame-de-guadalupe",
+      "fr:title:częstochowa",
+      "fr:title:le mont-saint-michel",
+      "fr:title:tro breiz",
+      "fr:title:rocamadour",
+      "fr:title:cathédrale notre-dame de chartres"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Islam et judaïsme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hajj",
+      "fr:title:la mecque",
+      "fr:title:kaaba",
+      "fr:title:oumra",
+      "fr:title:médine",
+      "fr:title:arbaïn",
+      "fr:title:kerbala",
+      "fr:title:touba (sénégal)",
+      "fr:title:magal de touba",
+      "fr:title:mur des lamentations"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "En Asie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:kumbh mela",
+      "fr:title:bénarès",
+      "fr:title:gange",
+      "fr:title:kedarnath",
+      "fr:title:mont kailash",
+      "fr:title:bodhgaya",
+      "fr:title:lumbini",
+      "fr:title:pèlerinage de shikoku",
+      "fr:title:sites sacrés et chemins de pèlerinage dans les monts kii",
+      "fr:title:amritsar"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Récits",
+     "level": 1,
+     "article_keys": [
+      "fr:title:codex calixtinus",
+      "fr:title:les contes de canterbury",
+      "fr:title:itinéraire de paris à jérusalem",
+      "fr:title:égérie (pèlerine)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:pèlerinage",
+    "fr:title:pèlerin",
+    "fr:title:relique",
+    "fr:title:sanctuaire",
+    "fr:title:tourisme religieux",
+    "fr:title:indulgence",
+    "fr:title:croisade",
+    "fr:title:pèlerinage de saint-jacques-de-compostelle",
+    "fr:title:saint-jacques-de-compostelle",
+    "fr:title:cathédrale de saint-jacques-de-compostelle",
+    "fr:title:jacques de zébédée",
+    "fr:title:chemins de saint-jacques-de-compostelle en france",
+    "fr:title:via podiensis",
+    "fr:title:via turonensis",
+    "fr:title:via lemovicensis",
+    "fr:title:via tolosana",
+    "fr:title:camino francés",
+    "fr:title:coquille saint-jacques",
+    "fr:title:le puy-en-velay",
+    "fr:title:conques",
+    "fr:title:vézelay",
+    "fr:title:roncevaux",
+    "fr:title:via francigena",
+    "fr:title:rome",
+    "fr:title:basilique saint-pierre",
+    "fr:title:jérusalem",
+    "fr:title:saint-sépulcre",
+    "fr:title:canterbury",
+    "fr:title:lourdes",
+    "fr:title:sanctuaire de notre-dame de fatima",
+    "fr:title:basilique notre-dame-de-guadalupe",
+    "fr:title:częstochowa",
+    "fr:title:le mont-saint-michel",
+    "fr:title:tro breiz",
+    "fr:title:rocamadour",
+    "fr:title:cathédrale notre-dame de chartres",
+    "fr:title:hajj",
+    "fr:title:la mecque",
+    "fr:title:kaaba",
+    "fr:title:oumra",
+    "fr:title:médine",
+    "fr:title:arbaïn",
+    "fr:title:kerbala",
+    "fr:title:touba (sénégal)",
+    "fr:title:magal de touba",
+    "fr:title:mur des lamentations",
+    "fr:title:kumbh mela",
+    "fr:title:bénarès",
+    "fr:title:gange",
+    "fr:title:kedarnath",
+    "fr:title:mont kailash",
+    "fr:title:bodhgaya",
+    "fr:title:lumbini",
+    "fr:title:pèlerinage de shikoku",
+    "fr:title:sites sacrés et chemins de pèlerinage dans les monts kii",
+    "fr:title:amritsar",
+    "fr:title:codex calixtinus",
+    "fr:title:les contes de canterbury",
+    "fr:title:itinéraire de paris à jérusalem",
+    "fr:title:égérie (pèlerine)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_cathedral_2021.jpg",
+    "title": "Santiago_cathedral_2021.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mont_St_Michel_in_the_afternoon.jpg",
+    "title": "Mont_St_Michel_in_the_afternoon.jpg"
+   }
+  }
+ ]
+}

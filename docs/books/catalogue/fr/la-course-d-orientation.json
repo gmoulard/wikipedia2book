@@ -1,0 +1,488 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-course-d-orientation",
+   "name": "La course d'orientation",
+   "book_title": "La course d'orientation",
+   "book_subtitle": "Carte, boussole et terrain",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Trouver dans l'ordre des balises cachées en forêt, avec une carte et une boussole : la course d'orientation fait courir les jambes et la tête à la fois.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente un sport où l'on court avec une carte à la main, et tout ce qui aide à la lire. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier décrit la course d'orientation, ses fédérations et ses variantes. Le deuxième apprend ce que montre une carte : échelle, relief et légende. Le troisième explique la boussole, les nords et les autres façons de se situer. Le quatrième parle de la course en terrain naturel et de l'effort. Le cinquième réunit des championnes et des champions. Le dernier nomme les formes du terrain que l'on rencontre entre deux balises.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des boussoles de course d'orientation, et la dernière page une boussole. La conclusion est « Sensation », de Arthur Rimbaud, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les règlements des compétitions évoluent, et les champions français et scandinaves sont les mieux représentés. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Sensation — Arthur Rimbaud\n\nPar les soirs bleus d’été, j’irai dans les sentiers,\nPicoté par les blés, fouler l’herbe menue :\nRêveur, j’en sentirai la fraîcheur à mes pieds.\nJe laisserai le vent baigner ma tête nue !\n\nJe ne parlerai pas, je ne penserai rien :\nMais l’amour infini me montera dans l’âme,\nEt j’irai loin, bien loin, comme un bohémien\nPar la Nature, — heureux comme avec une femme.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Rimbaud)/%C3%A9d._Vanier%2C_1895/Sensation",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Course d'orientation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Course_d%27orientation",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de course d'orientation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_course_d%27orientation",
+     "selected": true
+    },
+    {
+     "title": "Fédération internationale de course d'orientation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_internationale_de_course_d%27orientation",
+     "selected": true
+    },
+    {
+     "title": "Championnats du monde de course d'orientation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnats_du_monde_de_course_d%27orientation",
+     "selected": true
+    },
+    {
+     "title": "Ski d'orientation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ski_d%27orientation",
+     "selected": true
+    },
+    {
+     "title": "Raid nature",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raid_nature",
+     "selected": true
+    },
+    {
+     "title": "Rogaine (sport)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rogaine_%28sport%29",
+     "selected": true
+    },
+    {
+     "title": "Géocaching",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ocaching",
+     "selected": true
+    },
+    {
+     "title": "Cartographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cartographie",
+     "selected": true
+    },
+    {
+     "title": "Carte topographique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carte_topographique",
+     "selected": true
+    },
+    {
+     "title": "Échelle (proportion)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_%28proportion%29",
+     "selected": true
+    },
+    {
+     "title": "Courbe de niveau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Courbe_de_niveau",
+     "selected": true
+    },
+    {
+     "title": "Légende (cartographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gende_%28cartographie%29",
+     "selected": true
+    },
+    {
+     "title": "Relief (géomorphologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relief_%28g%C3%A9omorphologie%29",
+     "selected": true
+    },
+    {
+     "title": "Institut national de l'information géographique et forestière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_national_de_l%27information_g%C3%A9ographique_et_foresti%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Lidar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lidar",
+     "selected": true
+    },
+    {
+     "title": "Azimut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Azimut",
+     "selected": true
+    },
+    {
+     "title": "Boussole",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boussole",
+     "selected": true
+    },
+    {
+     "title": "Champ magnétique terrestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Champ_magn%C3%A9tique_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Pôle Nord magnétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Nord_magn%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Déclinaison magnétique terrestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9clinaison_magn%C3%A9tique_terrestre",
+     "selected": true
+    },
+    {
+     "title": "Point cardinal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_cardinal",
+     "selected": true
+    },
+    {
+     "title": "Rose des vents",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rose_des_vents",
+     "selected": true
+    },
+    {
+     "title": "Orientation (géographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orientation_%28g%C3%A9ographie%29",
+     "selected": true
+    },
+    {
+     "title": "Triangulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triangulation",
+     "selected": true
+    },
+    {
+     "title": "Navigation à l'estime",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Navigation_%C3%A0_l%27estime",
+     "selected": true
+    },
+    {
+     "title": "Global Positioning System",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Global_Positioning_System",
+     "selected": true
+    },
+    {
+     "title": "Course à pied",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Course_%C3%A0_pied",
+     "selected": true
+    },
+    {
+     "title": "Trail (course à pied)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trail_%28course_%C3%A0_pied%29",
+     "selected": true
+    },
+    {
+     "title": "Cross-country",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cross-country",
+     "selected": true
+    },
+    {
+     "title": "Randonnée pédestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Randonn%C3%A9e_p%C3%A9destre",
+     "selected": true
+    },
+    {
+     "title": "Endurance cardiovasculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endurance_cardiovasculaire",
+     "selected": true
+    },
+    {
+     "title": "Entorse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Entorse",
+     "selected": true
+    },
+    {
+     "title": "Thierry Gueorgiou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thierry_Gueorgiou",
+     "selected": true
+    },
+    {
+     "title": "Simone Niggli-Luder",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Simone_Niggli-Luder",
+     "selected": true
+    },
+    {
+     "title": "Daniel Hubmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Daniel_Hubmann",
+     "selected": true
+    },
+    {
+     "title": "Tove Alexandersson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tove_Alexandersson",
+     "selected": true
+    },
+    {
+     "title": "Olav Lundanes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Olav_Lundanes",
+     "selected": true
+    },
+    {
+     "title": "Annichen Kringstad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annichen_Kringstad",
+     "selected": true
+    },
+    {
+     "title": "Forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Crête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cr%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Vallée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Col (topographie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Col_%28topographie%29",
+     "selected": true
+    },
+    {
+     "title": "Talweg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Talweg",
+     "selected": true
+    },
+    {
+     "title": "Marais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marais",
+     "selected": true
+    },
+    {
+     "title": "Forêt de Fontainebleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_Fontainebleau",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La discipline",
+     "level": 1,
+     "article_keys": [
+      "fr:title:course d'orientation",
+      "fr:title:fédération française de course d'orientation",
+      "fr:title:fédération internationale de course d'orientation",
+      "fr:title:championnats du monde de course d'orientation",
+      "fr:title:ski d'orientation",
+      "fr:title:raid nature",
+      "fr:title:rogaine (sport)",
+      "fr:title:géocaching"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La carte",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cartographie",
+      "fr:title:carte topographique",
+      "fr:title:échelle (proportion)",
+      "fr:title:courbe de niveau",
+      "fr:title:légende (cartographie)",
+      "fr:title:relief (géomorphologie)",
+      "fr:title:institut national de l'information géographique et forestière",
+      "fr:title:lidar",
+      "fr:title:azimut"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La boussole et le nord",
+     "level": 1,
+     "article_keys": [
+      "fr:title:boussole",
+      "fr:title:champ magnétique terrestre",
+      "fr:title:pôle nord magnétique",
+      "fr:title:déclinaison magnétique terrestre",
+      "fr:title:point cardinal",
+      "fr:title:rose des vents",
+      "fr:title:orientation (géographie)",
+      "fr:title:triangulation",
+      "fr:title:navigation à l'estime",
+      "fr:title:global positioning system"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Courir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:course à pied",
+      "fr:title:trail (course à pied)",
+      "fr:title:cross-country",
+      "fr:title:randonnée pédestre",
+      "fr:title:endurance cardiovasculaire",
+      "fr:title:entorse"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les champions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:thierry gueorgiou",
+      "fr:title:simone niggli-luder",
+      "fr:title:daniel hubmann",
+      "fr:title:tove alexandersson",
+      "fr:title:olav lundanes",
+      "fr:title:annichen kringstad"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Le terrain",
+     "level": 1,
+     "article_keys": [
+      "fr:title:forêt",
+      "fr:title:crête",
+      "fr:title:vallée",
+      "fr:title:col (topographie)",
+      "fr:title:talweg",
+      "fr:title:marais",
+      "fr:title:forêt de fontainebleau"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:course d'orientation",
+    "fr:title:fédération française de course d'orientation",
+    "fr:title:fédération internationale de course d'orientation",
+    "fr:title:championnats du monde de course d'orientation",
+    "fr:title:ski d'orientation",
+    "fr:title:raid nature",
+    "fr:title:rogaine (sport)",
+    "fr:title:géocaching",
+    "fr:title:cartographie",
+    "fr:title:carte topographique",
+    "fr:title:échelle (proportion)",
+    "fr:title:courbe de niveau",
+    "fr:title:légende (cartographie)",
+    "fr:title:relief (géomorphologie)",
+    "fr:title:institut national de l'information géographique et forestière",
+    "fr:title:lidar",
+    "fr:title:azimut",
+    "fr:title:boussole",
+    "fr:title:champ magnétique terrestre",
+    "fr:title:pôle nord magnétique",
+    "fr:title:déclinaison magnétique terrestre",
+    "fr:title:point cardinal",
+    "fr:title:rose des vents",
+    "fr:title:orientation (géographie)",
+    "fr:title:triangulation",
+    "fr:title:navigation à l'estime",
+    "fr:title:global positioning system",
+    "fr:title:course à pied",
+    "fr:title:trail (course à pied)",
+    "fr:title:cross-country",
+    "fr:title:randonnée pédestre",
+    "fr:title:endurance cardiovasculaire",
+    "fr:title:entorse",
+    "fr:title:thierry gueorgiou",
+    "fr:title:simone niggli-luder",
+    "fr:title:daniel hubmann",
+    "fr:title:tove alexandersson",
+    "fr:title:olav lundanes",
+    "fr:title:annichen kringstad",
+    "fr:title:forêt",
+    "fr:title:crête",
+    "fr:title:vallée",
+    "fr:title:col (topographie)",
+    "fr:title:talweg",
+    "fr:title:marais",
+    "fr:title:forêt de fontainebleau"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Compasses_orienteering.jpg",
+    "title": "Compasses_orienteering.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Br%C3%BAjula_01.jpg",
+    "title": "Brújula_01.jpg"
+   }
+  }
+ ]
+}

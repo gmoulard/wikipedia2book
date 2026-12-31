@@ -47,6 +47,15 @@ De teksten van de artikelen vallen onder CC BY-SA 4.0 (vermeld de bron en behoud
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Volwassenen (18+): seksualiteit en erotische literatuur</h4></a><p>0 boeken</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Meer boeken vinden
+
+- [Help: boeken op Wikipedia](https://nl.wikipedia.org/wiki/Help:Boeken)
+- [Categorie met Wikipedia-boeken](https://nl.wikipedia.org/wiki/Categorie:Wikipedia:Boeken)
+- [Boeken van gebruikers zoeken](https://nl.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Boeken%22&ns2=1&fulltext=1)
+- [Wikibooks](https://nl.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Maak je eigen boek: [prompts om te kopiëren](prompts.md).
 
 Foto’s: Wikimedia Commons en Wikipedia; auteur en licentie op de pagina van elk bestand. Teksten van de artikelen: CC BY-SA 4.0.

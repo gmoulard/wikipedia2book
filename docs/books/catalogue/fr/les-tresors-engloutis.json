@@ -1,0 +1,560 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-tresors-engloutis",
+   "name": "Les trésors engloutis",
+   "book_title": "Les trésors engloutis",
+   "book_subtitle": "Épaves et archéologie sous-marine",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Galions chargés d'argent, navires antiques pleins d'amphores, cités avalées par la mer : sous l'eau dorment des trésors qui sont d'abord des pages d'histoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre plonge vers les épaves et les sites noyés, et montre comment on les fouille sans les piller. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente l'archéologie sous-marine, ses outils et ses figures. Le deuxième remonte à l'Antiquité, avec Anticythère et Uluburun. Le troisième visite des ports et des villes engloutis. Le quatrième suit des navires, de la Mary Rose aux galions espagnols et à La Pérouse. Le cinquième réunit des épaves plus récentes, dont le Titanic. Le dernier parle de la conservation, des musées et du droit.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre une amphore couverte de corail, venue d'une épave de Levanzo, et la dernière page la coque de la Mary Rose en cours de conservation. La conclusion est « Le Récif de corail », de José-Maria de Heredia, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. De très nombreuses épaves restent hors de ce choix, en particulier en Asie.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Récif de corail — José-Maria de Heredia\n\nLe soleil sous la mer, mystérieuse aurore,\nÉclaire la forêt des coraux abyssins\nQui mêle, aux profondeurs de ses tièdes bassins,\nLa bête épanouie et la vivante flore.\n\nEt tout ce que le sel ou l’iode colore,\nMousse, algue chevelue, anémones, oursins,\nCouvre de pourpre sombre, en somptueux dessins,\nLe fond vermiculé du pâle madrépore.\n\nDe sa splendide écaille éteignant les émaux,\nUn grand poisson navigue à travers les rameaux ;\nDans l’ombre transparente indolemment il rôde ;\n\nEt, brusquement, d’un coup de sa nageoire en feu,\nIl fait, par le cristal morne, immobile et bleu,\nCourir un frisson d’or, de nacre et d’émeraude.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Troph%C3%A9es/Le_R%C3%A9cif_de_corail",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Archéologie sous-marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9ologie_sous-marine",
+     "selected": true
+    },
+    {
+     "title": "Archéologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arch%C3%A9ologie",
+     "selected": true
+    },
+    {
+     "title": "Épave",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pave",
+     "selected": true
+    },
+    {
+     "title": "Département des recherches archéologiques subaquatiques et sous-marines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9partement_des_recherches_arch%C3%A9ologiques_subaquatiques_et_sous-marines",
+     "selected": true
+    },
+    {
+     "title": "André Malraux (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9_Malraux_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Convention sur la protection du patrimoine culturel subaquatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Convention_sur_la_protection_du_patrimoine_culturel_subaquatique",
+     "selected": true
+    },
+    {
+     "title": "Scaphandre autonome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scaphandre_autonome",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Yves Cousteau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau",
+     "selected": true
+    },
+    {
+     "title": "Henri Delauze",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Delauze",
+     "selected": true
+    },
+    {
+     "title": "Franck Goddio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Franck_Goddio",
+     "selected": true
+    },
+    {
+     "title": "Robert Ballard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Ballard",
+     "selected": true
+    },
+    {
+     "title": "Sonar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sonar",
+     "selected": true
+    },
+    {
+     "title": "Chasse au trésor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse_au_tr%C3%A9sor",
+     "selected": true
+    },
+    {
+     "title": "Machine d'Anticythère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Machine_d%27Anticyth%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Épave d'Anticythère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pave_d%27Anticyth%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Épave d'Uluburun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pave_d%27Uluburun",
+     "selected": true
+    },
+    {
+     "title": "Amphore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amphore",
+     "selected": true
+    },
+    {
+     "title": "Bronzes de Riace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bronzes_de_Riace",
+     "selected": true
+    },
+    {
+     "title": "Épave de Mahdia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pave_de_Mahdia",
+     "selected": true
+    },
+    {
+     "title": "Arles-Rhône 3",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arles-Rh%C3%B4ne_3",
+     "selected": true
+    },
+    {
+     "title": "Buste d'Arles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buste_d%27Arles",
+     "selected": true
+    },
+    {
+     "title": "Thônis-Héracléion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%B4nis-H%C3%A9racl%C3%A9ion",
+     "selected": true
+    },
+    {
+     "title": "Alexandrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandrie",
+     "selected": true
+    },
+    {
+     "title": "Phare d'Alexandrie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phare_d%27Alexandrie",
+     "selected": true
+    },
+    {
+     "title": "Baïes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ba%C3%AFes",
+     "selected": true
+    },
+    {
+     "title": "Pavlopetri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pavlopetri",
+     "selected": true
+    },
+    {
+     "title": "Port Royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Port_Royal",
+     "selected": true
+    },
+    {
+     "title": "Ys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ys",
+     "selected": true
+    },
+    {
+     "title": "Mary Rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Rose",
+     "selected": true
+    },
+    {
+     "title": "Vasa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vasa",
+     "selected": true
+    },
+    {
+     "title": "Batavia (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Batavia_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Galion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galion",
+     "selected": true
+    },
+    {
+     "title": "Galion de Manille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Galion_de_Manille",
+     "selected": true
+    },
+    {
+     "title": "San José (galion)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/San_Jos%C3%A9_%28galion%29",
+     "selected": true
+    },
+    {
+     "title": "Nuestra Señora de Atocha",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nuestra_Se%C3%B1ora_de_Atocha",
+     "selected": true
+    },
+    {
+     "title": "Belle (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Belle_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Méduse (navire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9duse_%28navire%29",
+     "selected": true
+    },
+    {
+     "title": "Queen Anne's Revenge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Queen_Anne%27s_Revenge",
+     "selected": true
+    },
+    {
+     "title": "Expédition de La Pérouse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_de_La_P%C3%A9rouse",
+     "selected": true
+    },
+    {
+     "title": "Astrolabe (frégate)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Astrolabe_%28fr%C3%A9gate%29",
+     "selected": true
+    },
+    {
+     "title": "L'Orient (1791)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Orient_%281791%29",
+     "selected": true
+    },
+    {
+     "title": "Titanic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Titanic",
+     "selected": true
+    },
+    {
+     "title": "Épave du Titanic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pave_du_Titanic",
+     "selected": true
+    },
+    {
+     "title": "RMS Lusitania",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/RMS_Lusitania",
+     "selected": true
+    },
+    {
+     "title": "Britannic",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Britannic",
+     "selected": true
+    },
+    {
+     "title": "SS Central America",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/SS_Central_America",
+     "selected": true
+    },
+    {
+     "title": "CSS H. L. Hunley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/CSS_H._L._Hunley",
+     "selected": true
+    },
+    {
+     "title": "Endurance (bateau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endurance_%28bateau%29",
+     "selected": true
+    },
+    {
+     "title": "Doctrines et techniques de conservation - restauration",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Doctrines_et_techniques_de_conservation_-_restauration",
+     "selected": true
+    },
+    {
+     "title": "Lyophilisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lyophilisation",
+     "selected": true
+    },
+    {
+     "title": "Musée Vasa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_Vasa",
+     "selected": true
+    },
+    {
+     "title": "Musée de l'Arles antique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Arles_antique",
+     "selected": true
+    },
+    {
+     "title": "Trésor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tr%C3%A9sor",
+     "selected": true
+    },
+    {
+     "title": "Épave (maritime)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pave_%28maritime%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Fouiller sous la mer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:archéologie sous-marine",
+      "fr:title:archéologie",
+      "fr:title:épave",
+      "fr:title:département des recherches archéologiques subaquatiques et sous-marines",
+      "fr:title:andré malraux (bateau)",
+      "fr:title:convention sur la protection du patrimoine culturel subaquatique",
+      "fr:title:scaphandre autonome",
+      "fr:title:jacques-yves cousteau",
+      "fr:title:henri delauze",
+      "fr:title:franck goddio",
+      "fr:title:robert ballard",
+      "fr:title:sonar",
+      "fr:title:chasse au trésor"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Épaves antiques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:machine d'anticythère",
+      "fr:title:épave d'anticythère",
+      "fr:title:épave d'uluburun",
+      "fr:title:amphore",
+      "fr:title:bronzes de riace",
+      "fr:title:épave de mahdia",
+      "fr:title:arles-rhône 3",
+      "fr:title:buste d'arles"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Cités englouties",
+     "level": 1,
+     "article_keys": [
+      "fr:title:thônis-héracléion",
+      "fr:title:alexandrie",
+      "fr:title:phare d'alexandrie",
+      "fr:title:baïes",
+      "fr:title:pavlopetri",
+      "fr:title:port royal",
+      "fr:title:ys"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Navires du Moyen Âge et de la marine à voile",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mary rose",
+      "fr:title:vasa",
+      "fr:title:batavia (bateau)",
+      "fr:title:galion",
+      "fr:title:galion de manille",
+      "fr:title:san josé (galion)",
+      "fr:title:nuestra señora de atocha",
+      "fr:title:belle (navire)",
+      "fr:title:méduse (navire)",
+      "fr:title:queen anne's revenge",
+      "fr:title:expédition de la pérouse",
+      "fr:title:astrolabe (frégate)",
+      "fr:title:l'orient (1791)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Des épaves célèbres",
+     "level": 1,
+     "article_keys": [
+      "fr:title:titanic",
+      "fr:title:épave du titanic",
+      "fr:title:rms lusitania",
+      "fr:title:britannic",
+      "fr:title:ss central america",
+      "fr:title:css h. l. hunley",
+      "fr:title:endurance (bateau)"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Conserver et montrer",
+     "level": 1,
+     "article_keys": [
+      "fr:title:doctrines et techniques de conservation - restauration",
+      "fr:title:lyophilisation",
+      "fr:title:musée vasa",
+      "fr:title:musée de l'arles antique",
+      "fr:title:trésor",
+      "fr:title:épave (maritime)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:archéologie sous-marine",
+    "fr:title:archéologie",
+    "fr:title:épave",
+    "fr:title:département des recherches archéologiques subaquatiques et sous-marines",
+    "fr:title:andré malraux (bateau)",
+    "fr:title:convention sur la protection du patrimoine culturel subaquatique",
+    "fr:title:scaphandre autonome",
+    "fr:title:jacques-yves cousteau",
+    "fr:title:henri delauze",
+    "fr:title:franck goddio",
+    "fr:title:robert ballard",
+    "fr:title:sonar",
+    "fr:title:chasse au trésor",
+    "fr:title:machine d'anticythère",
+    "fr:title:épave d'anticythère",
+    "fr:title:épave d'uluburun",
+    "fr:title:amphore",
+    "fr:title:bronzes de riace",
+    "fr:title:épave de mahdia",
+    "fr:title:arles-rhône 3",
+    "fr:title:buste d'arles",
+    "fr:title:thônis-héracléion",
+    "fr:title:alexandrie",
+    "fr:title:phare d'alexandrie",
+    "fr:title:baïes",
+    "fr:title:pavlopetri",
+    "fr:title:port royal",
+    "fr:title:ys",
+    "fr:title:mary rose",
+    "fr:title:vasa",
+    "fr:title:batavia (bateau)",
+    "fr:title:galion",
+    "fr:title:galion de manille",
+    "fr:title:san josé (galion)",
+    "fr:title:nuestra señora de atocha",
+    "fr:title:belle (navire)",
+    "fr:title:méduse (navire)",
+    "fr:title:queen anne's revenge",
+    "fr:title:expédition de la pérouse",
+    "fr:title:astrolabe (frégate)",
+    "fr:title:l'orient (1791)",
+    "fr:title:titanic",
+    "fr:title:épave du titanic",
+    "fr:title:rms lusitania",
+    "fr:title:britannic",
+    "fr:title:ss central america",
+    "fr:title:css h. l. hunley",
+    "fr:title:endurance (bateau)",
+    "fr:title:doctrines et techniques de conservation - restauration",
+    "fr:title:lyophilisation",
+    "fr:title:musée vasa",
+    "fr:title:musée de l'arles antique",
+    "fr:title:trésor",
+    "fr:title:épave (maritime)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Amphora_with_coral_Levanzo_I_shipwreck_n1.jpg",
+    "title": "Amphora_with_coral_Levanzo_I_shipwreck_n1.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:MaryRose-conservation1.jpg",
+    "title": "MaryRose-conservation1.jpg"
+   }
+  }
+ ]
+}

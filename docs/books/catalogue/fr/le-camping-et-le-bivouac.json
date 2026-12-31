@@ -1,0 +1,497 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-le-camping-et-le-bivouac",
+   "name": "Le camping et le bivouac",
+   "book_title": "Le camping et le bivouac",
+   "book_subtitle": "Matériel et pratiques pour dormir dehors",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Une toile, un sac de couchage et un réchaud suffisent pour passer la nuit dehors. Du terrain aménagé au bivouac en montagne, voici le matériel et les usages.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre réunit ce qu'il faut pour comprendre le camping sous toutes ses formes, du terrain aménagé à la nuit en montagne. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les manières de camper et les loisirs qui les accompagnent. Le deuxième passe en revue les abris, de la tente à la yourte. Le troisième monte sur roues, avec la caravane et le camping-car. Le quatrième remplit le sac à dos : réchaud, lampe, vêtements et chaussures. Le cinquième parle du feu, des repas et de l'eau. Le dernier rappelle les espaces protégés et les précautions à prendre.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un campement près d'une plage, et la dernière page une yourte dans la steppe de Mongolie. La conclusion est « Ma Bohême », de Arthur Rimbaud, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les règles du bivouac changent d'un lieu à l'autre : renseignez-vous sur place avant de planter la tente.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Ma Bohême — Arthur Rimbaud\n\nJe m’en allais, les poings dans mes poches crevées ;\nMon paletot aussi devenait idéal ;\nJ’allais sous le ciel, Muse ! et j’étais ton féal ;\nOh ! là là ! que d’amours splendides j’ai rêvées !\n\nMon unique culotte avait un large trou.\n— Petit Poucet rêveur, j’égrenais dans ma course\nDes rimes. Mon auberge était à la Grande-Ourse ;\n— Mes étoiles au ciel avaient un doux frou-frou.\n\nEt je les écoutais, assis au bord des routes,\nCes bons soirs de septembre où je sentais des gouttes\nDe rosée à mon front, comme un vin de vigueur ;\n\nOù, rimant au milieu des ombres fantastiques,\nComme des lyres, je tirais les élastiques\nDe mes souliers blessés, un pied près de mon cœur !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Rimbaud)/%C3%A9d._Vanier%2C_1895/Ma_Boh%C3%AAme",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Camping",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camping",
+     "selected": true
+    },
+    {
+     "title": "Bivouac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bivouac",
+     "selected": true
+    },
+    {
+     "title": "Camping sauvage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camping_sauvage",
+     "selected": true
+    },
+    {
+     "title": "Terrain de camping",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terrain_de_camping",
+     "selected": true
+    },
+    {
+     "title": "Glamping",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glamping",
+     "selected": true
+    },
+    {
+     "title": "Randonnée pédestre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Randonn%C3%A9e_p%C3%A9destre",
+     "selected": true
+    },
+    {
+     "title": "Cyclotourisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cyclotourisme",
+     "selected": true
+    },
+    {
+     "title": "Scoutisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scoutisme",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de camping et de caravaning",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_camping_et_de_caravaning",
+     "selected": true
+    },
+    {
+     "title": "Tente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tente",
+     "selected": true
+    },
+    {
+     "title": "Bâche (abri)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2che_%28abri%29",
+     "selected": true
+    },
+    {
+     "title": "Hamac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hamac",
+     "selected": true
+    },
+    {
+     "title": "Sac de couchage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_de_couchage",
+     "selected": true
+    },
+    {
+     "title": "Matelas gonflable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matelas_gonflable",
+     "selected": true
+    },
+    {
+     "title": "Refuge de montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refuge_de_montagne",
+     "selected": true
+    },
+    {
+     "title": "Tipi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tipi",
+     "selected": true
+    },
+    {
+     "title": "Yourte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yourte",
+     "selected": true
+    },
+    {
+     "title": "Caravane (véhicule)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caravane_%28v%C3%A9hicule%29",
+     "selected": true
+    },
+    {
+     "title": "Camping-car",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camping-car",
+     "selected": true
+    },
+    {
+     "title": "Vanlife",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vanlife",
+     "selected": true
+    },
+    {
+     "title": "Mobile home",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mobile_home",
+     "selected": true
+    },
+    {
+     "title": "Sac à dos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sac_%C3%A0_dos",
+     "selected": true
+    },
+    {
+     "title": "Réchaud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9chaud",
+     "selected": true
+    },
+    {
+     "title": "Gaz de pétrole liquéfié",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaz_de_p%C3%A9trole_liqu%C3%A9fi%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Gourde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gourde",
+     "selected": true
+    },
+    {
+     "title": "Lampe frontale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lampe_frontale",
+     "selected": true
+    },
+    {
+     "title": "Couteau suisse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couteau_suisse",
+     "selected": true
+    },
+    {
+     "title": "Polaire (textile)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polaire_%28textile%29",
+     "selected": true
+    },
+    {
+     "title": "Gore-Tex",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gore-Tex",
+     "selected": true
+    },
+    {
+     "title": "Duvet (plumage)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duvet_%28plumage%29",
+     "selected": true
+    },
+    {
+     "title": "Chaussure de marche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaussure_de_marche",
+     "selected": true
+    },
+    {
+     "title": "Bâton de marche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%A2ton_de_marche",
+     "selected": true
+    },
+    {
+     "title": "Glacière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glaci%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Feu de camp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_de_camp",
+     "selected": true
+    },
+    {
+     "title": "Barbecue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbecue",
+     "selected": true
+    },
+    {
+     "title": "Lyophilisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lyophilisation",
+     "selected": true
+    },
+    {
+     "title": "Traitement de l'eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Traitement_de_l%27eau",
+     "selected": true
+    },
+    {
+     "title": "Eau potable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eau_potable",
+     "selected": true
+    },
+    {
+     "title": "Parc national (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Parc naturel régional",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_naturel_r%C3%A9gional",
+     "selected": true
+    },
+    {
+     "title": "Sentier de grande randonnée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sentier_de_grande_randonn%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Feu de forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_de_for%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Orage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orage",
+     "selected": true
+    },
+    {
+     "title": "Hypothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hypothermie",
+     "selected": true
+    },
+    {
+     "title": "Moustique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moustique",
+     "selected": true
+    },
+    {
+     "title": "Tique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tique",
+     "selected": true
+    },
+    {
+     "title": "Abandon de détritus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abandon_de_d%C3%A9tritus",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Camper",
+     "level": 1,
+     "article_keys": [
+      "fr:title:camping",
+      "fr:title:bivouac",
+      "fr:title:camping sauvage",
+      "fr:title:terrain de camping",
+      "fr:title:glamping",
+      "fr:title:randonnée pédestre",
+      "fr:title:cyclotourisme",
+      "fr:title:scoutisme",
+      "fr:title:fédération française de camping et de caravaning"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Dormir à l'abri",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tente",
+      "fr:title:bâche (abri)",
+      "fr:title:hamac",
+      "fr:title:sac de couchage",
+      "fr:title:matelas gonflable",
+      "fr:title:refuge de montagne",
+      "fr:title:tipi",
+      "fr:title:yourte"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Sur roues",
+     "level": 1,
+     "article_keys": [
+      "fr:title:caravane (véhicule)",
+      "fr:title:camping-car",
+      "fr:title:vanlife",
+      "fr:title:mobile home"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Équiper son sac",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sac à dos",
+      "fr:title:réchaud",
+      "fr:title:gaz de pétrole liquéfié",
+      "fr:title:gourde",
+      "fr:title:lampe frontale",
+      "fr:title:couteau suisse",
+      "fr:title:polaire (textile)",
+      "fr:title:gore-tex",
+      "fr:title:duvet (plumage)",
+      "fr:title:chaussure de marche",
+      "fr:title:bâton de marche",
+      "fr:title:glacière"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Feu, cuisine et eau",
+     "level": 1,
+     "article_keys": [
+      "fr:title:feu de camp",
+      "fr:title:barbecue",
+      "fr:title:lyophilisation",
+      "fr:title:traitement de l'eau",
+      "fr:title:eau potable"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Nature et précautions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:parc national (france)",
+      "fr:title:parc naturel régional",
+      "fr:title:sentier de grande randonnée",
+      "fr:title:feu de forêt",
+      "fr:title:orage",
+      "fr:title:hypothermie",
+      "fr:title:moustique",
+      "fr:title:tique",
+      "fr:title:abandon de détritus"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:camping",
+    "fr:title:bivouac",
+    "fr:title:camping sauvage",
+    "fr:title:terrain de camping",
+    "fr:title:glamping",
+    "fr:title:randonnée pédestre",
+    "fr:title:cyclotourisme",
+    "fr:title:scoutisme",
+    "fr:title:fédération française de camping et de caravaning",
+    "fr:title:tente",
+    "fr:title:bâche (abri)",
+    "fr:title:hamac",
+    "fr:title:sac de couchage",
+    "fr:title:matelas gonflable",
+    "fr:title:refuge de montagne",
+    "fr:title:tipi",
+    "fr:title:yourte",
+    "fr:title:caravane (véhicule)",
+    "fr:title:camping-car",
+    "fr:title:vanlife",
+    "fr:title:mobile home",
+    "fr:title:sac à dos",
+    "fr:title:réchaud",
+    "fr:title:gaz de pétrole liquéfié",
+    "fr:title:gourde",
+    "fr:title:lampe frontale",
+    "fr:title:couteau suisse",
+    "fr:title:polaire (textile)",
+    "fr:title:gore-tex",
+    "fr:title:duvet (plumage)",
+    "fr:title:chaussure de marche",
+    "fr:title:bâton de marche",
+    "fr:title:glacière",
+    "fr:title:feu de camp",
+    "fr:title:barbecue",
+    "fr:title:lyophilisation",
+    "fr:title:traitement de l'eau",
+    "fr:title:eau potable",
+    "fr:title:parc national (france)",
+    "fr:title:parc naturel régional",
+    "fr:title:sentier de grande randonnée",
+    "fr:title:feu de forêt",
+    "fr:title:orage",
+    "fr:title:hypothermie",
+    "fr:title:moustique",
+    "fr:title:tique",
+    "fr:title:abandon de détritus"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:CampingNearTheBeach.jpeg",
+    "title": "CampingNearTheBeach.jpeg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mongolian_yurt_in_steppe.jpg",
+    "title": "Mongolian_yurt_in_steppe.jpg"
+   }
+  }
+ ]
+}

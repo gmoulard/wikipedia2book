@@ -53,6 +53,14 @@ Văn bản bài viết theo giấy phép CC BY-SA 4.0 (ghi nguồn và giữ ngu
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Người lớn (18+): tình dục và văn học khiêu dâm</h4></a><p>0 cuốn sách</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Tìm thêm sách
+
+- [Trợ giúp: sách trên Wikipedia](https://vi.wikipedia.org/wiki/Tr%E1%BB%A3_gi%C3%BAp:S%C3%A1ch)
+- [Thể loại sách Wikipedia](https://vi.wikipedia.org/wiki/Th%E1%BB%83_lo%E1%BA%A1i:Wikipedia:S%C3%A1ch)
+- [Tìm sách do thành viên tạo](https://vi.wikipedia.org/wiki/Special:Search?search=intitle%3A%22S%C3%A1ch%22&ns2=1&fulltext=1)
+<!-- /plus-de-livres -->
+
 Tự làm sách của bạn: [các câu lệnh mẫu để sao chép](prompts.md).
 
 Ảnh: Wikimedia Commons và Wikipedia.
