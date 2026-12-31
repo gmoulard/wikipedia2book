@@ -25,5 +25,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FF%25C5%25B1szerek"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Spice%21_%2845645850944%29.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikikönyvek</span><h4>Fűszerek</h4><p class="sub">Fűszeres ismeretek</p><p class="note">Fűszerek, keverékek, olajok, sók és ecetek.</p><p class="note count">12 oldal</p><p class="note"><a href="https://hu.wikibooks.org/wiki/F%C5%B1szerek">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FF%25C5%25B1szerek">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Faz-olasz-konyha.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Eq_it-na_pizza-margherita_sep2005_sml.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Az olasz konyha</h4><p class="sub">Tészták, pizzák, sajtok és borok</p><p class="note">Apicius receptjeitől a mai asztalig: tészták és szószok, pizza, sajtok és sonkák, édességek, borok és likőrök.</p><p class="note count">55 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Faz-olasz-konyha.json">Megnyitás</a><a class="yaml" href="catalogue/hu/az-olasz-konyha.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.
