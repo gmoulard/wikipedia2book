@@ -34,5 +34,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FRodina_ve_star%25C3%25A9m_%25C5%2598%25C3%25ADm%25C4%259B"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/SesostrisI-AltesMuseum-Berlin.png?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Rodina ve starém Římě</h4><p class="sub">Život Římanů</p><p class="note">Manželství, děti a domácnost.</p><p class="note count">12 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/Rodina_ve_star%C3%A9m_%C5%98%C3%ADm%C4%9B">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FRodina_ve_star%25C3%25A9m_%25C5%2598%25C3%25ADm%25C4%259B">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmezopotamie.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Berl%C3%ADn%2C_Museo_de_P%C3%A9rgamo_05.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Mezopotámie</h4><p class="sub">Sumer, Babylonie a Asýrie</p><p class="note">Mezi Eufratem a Tigridem vznikla města, klínové písmo, zákoníky i říše. Dějiny, bohové a příběhy zapsané do hlíny.</p><p class="note count">151 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fmezopotamie.json">Otevřít</a><a class="yaml" href="catalogue/cs/mezopotamie.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

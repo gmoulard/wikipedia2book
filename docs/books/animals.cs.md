@@ -33,5 +33,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FZv%25C3%25AD%25C5%2599ec%25C3%25AD_abeceda"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>Zvířecí abeceda</h4><p class="sub">Zvířata od A do Z</p><p class="note">Knížka o zvířatech podle abecedy.</p><p class="note count">31 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/Zv%C3%AD%C5%99ec%C3%AD_abeceda">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2FZv%25C3%25AD%25C5%2599ec%25C3%25AD_abeceda">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fvelke-kockovite-selmy.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/011_The_lion_king_Tryggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Velké kočkovité šelmy</h4><p class="sub">Lvi, tygři, levharti, jaguáři a gepardi</p><p class="note">Jak žijí velké kočky od afrických savan po asijské hory, odkud pocházejí a jaké místo mají v mýtech, umění a knihách.</p><p class="note count">114 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fvelke-kockovite-selmy.json">Otevřít</a><a class="yaml" href="catalogue/cs/velke-kockovite-selmy.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.

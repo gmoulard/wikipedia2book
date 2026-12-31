@@ -1,0 +1,2158 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fa-elektronik",
+   "name": "الکترونیک",
+   "book_title": "الکترونیک",
+   "book_subtitle": "رایانه و الکترونیک: ترانزیستور، دیود، مدار مجتمع…",
+   "book_author": "ساخته‌شده با Wikipedia2Book - MCP",
+   "description": "مهار جریان الکترون‌ها برای تقویت، محاسبه و ارتباط. از ترانزیستور تا تراشه، آنچه دستگاه‌های پیرامون ما را به کار می‌اندازد.",
+   "introduction": "مقاله‌های این کتاب چگونه انتخاب شده‌اند\nاین کتاب از روی کتابی ساخته شده است که از ویکی‌پدیای فرانسوی فراهم آمده بود. برای هر مقالهٔ فرانسوی، مقالهٔ فارسی متناظر در ویکی‌داده جست‌وجو شد؛ سپس موضوع‌های بدون مقالهٔ فارسی، مقاله‌های بسیار کوتاه و مقاله‌های تکراری کنار گذاشته شدند. مقاله‌های دور از موضوع، مانند شهرها و خدمات اینترنتی، نیز حذف شدند. 223 مقاله باقی مانده است.\n\nپنج فصل نخست پایه‌ها را می‌آموزند: مفاهیم الکتریسیته، اتم و الکترون، نیم‌رساناها و مدارها. چهار فصل بعد قطعه‌ها را یک‌به‌یک معرفی می‌کنند: مقاومت و خازن، دیود، ترانزیستور، تریستور و لامپ خلأ. سپس نوبت تقویت و اندازه‌گیری، دروازه‌های منطقی و مدارهای مجتمع، ساخت تراشه و پردازنده و حافظه است. فصل‌های پایانی دربارهٔ نور و رادیو، کاربردها، مخترعان و شرکت‌هاست. نوآموزان بهتر است به ترتیب بخوانند و کسانی که پایه‌ها را می‌دانند از فصل‌های قطعه‌ها آغاز کنند.\n\nمحتوای هر مقاله\nهر مقاله همان فایل رسمی PDF ویکی‌پدیا در روز ساخت کتاب است؛ بنابراین دو نسخه با تاریخ‌های متفاوت ممکن است با هم فرق داشته باشند. فهرست مطالب به صفحهٔ نخست هر مقاله می‌رسد و صفحه‌ها شماره‌گذاری شده‌اند.\n\nعکس‌ها و شعر\nروی جلد، ترانزیستورهایی با شکل‌های گوناگون دیده می‌شوند و در صفحهٔ آخر، دیودهای نیم‌رسانا. شعر پایانی غزلی از حافظ است که در آن برقی از منزل لیلی می‌درخشد و خرمن مجنون را می‌سوزاند.\n\nمحدودیت‌هایی که باید بدانید\nاین گزیده کامل نیست و مقاله‌ها از آغاز تا پایان خوانده نشده‌اند. ویکی‌پدیا را داوطلبان می‌نویسند: اطلاعاتی را که برایتان مهم است با منابع ذکرشده بسنجید. این کتاب مجموعه‌ای از مقاله‌هاست، نه درس طراحی مدار، و دستور کار آزمایش ندارد. برق خانگی خطرناک است و خطر برق‌گرفتگی دارد. وضع شرکت‌ها و محصولات زود تغییر می‌کند؛ تازه‌ترین نسخهٔ مقاله‌ها را ببینید.\n\nتغییر دادن این کتاب\nآن را در Wikipedia2Book باز کنید تا مقاله‌ها را حذف، اضافه یا جابه‌جا کنید؛ سپس PDF خود را بسازید و برای نگهداری، فایل JSON را برون‌بری کنید. متن مقاله‌ها با مجوز CC BY-SA 4.0 منتشر شده است و هر عکس مجوز خود را دارد که در صفحهٔ پرونده‌اش آمده است.",
+   "conclusion": "دیدی ای دل که غم عشق دگر بار چه کرد — حافظ\n\nدیدی ای دل که غم عشق دگر بار چه کرد\nچون بشد دلبر و با یار وفادار چه کرد\n\nآه از آن نرگس جادو که چه بازی انگیخت\nآه از آن مست که با مردم هشیار چه کرد\n\nاشک من رنگ شفق یافت ز بی‌مهری یار\nطالع بی‌شفقت بین که در این کار چه کرد\n\nبرقی از منزل لیلی بدرخشید سحر\nوه که با خرمن مجنون دل‌افگار چه کرد\n\nساقیا جام میم ده که نگارندهٔ غیب\nنیست معلوم که در پردهٔ اسرار چه کرد\n\nآنکه پرنقش زد این دایرهٔ مینائی\nکس ندانست که در گردش پرگار چه کرد\n\nفکر عشق آتش غم در دل حافظ زد و سوخت\nیار دیرینه ببینید که با یار چه کرد\n\nمنبع: Wikisource, https://fa.wikisource.org/wiki/%D8%AF%DB%8C%D9%88%D8%A7%D9%86_%D8%AD%D8%A7%D9%81%D8%B8/%D8%AF%DB%8C%D8%AF%DB%8C_%D8%A7%DB%8C_%D8%AF%D9%84_%DA%A9%D9%87_%D8%BA%D9%85_%D8%B9%D8%B4%D9%82_%D8%AF%DA%AF%D8%B1_%D8%A8%D8%A7%D8%B1_%DA%86%D9%87_%DA%A9%D8%B1%D8%AF",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "الکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "مهندسی الکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "مهندسی برق",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%A8%D8%B1%D9%82",
+     "selected": true
+    },
+    {
+     "title": "الکترونیک آنالوگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9_%D8%A2%D9%86%D8%A7%D9%84%D9%88%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "الکترونیک دیجیتال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9_%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "ریزالکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%DB%8C%D8%B2%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "الکترونیک قدرت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9_%D9%82%D8%AF%D8%B1%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "اپتوالکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%BE%D8%AA%D9%88%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "لوازم الکترونیکی مصرفی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D9%88%D8%A7%D8%B2%D9%85_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C_%D9%85%D8%B5%D8%B1%D9%81%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "سامانه تعبیه‌شده",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D8%AA%D8%B9%D8%A8%DB%8C%D9%87%E2%80%8C%D8%B4%D8%AF%D9%87",
+     "selected": true
+    },
+    {
+     "title": "مهندسی کنترل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%DA%A9%D9%86%D8%AA%D8%B1%D9%84",
+     "selected": true
+    },
+    {
+     "title": "علوم رایانه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B9%D9%84%D9%88%D9%85_%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "داده دیجیتال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D8%AF%D9%87_%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "سیگنال آنالوگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84_%D8%A2%D9%86%D8%A7%D9%84%D9%88%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "الکتریسیته",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%D8%B3%DB%8C%D8%AA%D9%87",
+     "selected": true
+    },
+    {
+     "title": "تاریخچه الکترومغناطیس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DA%86%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%85%D8%BA%D9%86%D8%A7%D8%B7%DB%8C%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "جریان الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ولتاژ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D9%84%D8%AA%D8%A7%DA%98",
+     "selected": true
+    },
+    {
+     "title": "میدان الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%DB%8C%D8%AF%D8%A7%D9%86_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "الکترومغناطیس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%85%D8%BA%D9%86%D8%A7%D8%B7%DB%8C%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "جریان متناوب",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86_%D9%85%D8%AA%D9%86%D8%A7%D9%88%D8%A8",
+     "selected": true
+    },
+    {
+     "title": "جریان مستقیم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%B1%DB%8C%D8%A7%D9%86_%D9%85%D8%B3%D8%AA%D9%82%DB%8C%D9%85",
+     "selected": true
+    },
+    {
+     "title": "بسامد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B3%D8%A7%D9%85%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "رسانای الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%B3%D8%A7%D9%86%D8%A7%DB%8C_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "عایق الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B9%D8%A7%DB%8C%D9%82_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "گرمایش ژول",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%B1%D9%85%D8%A7%DB%8C%D8%B4_%DA%98%D9%88%D9%84",
+     "selected": true
+    },
+    {
+     "title": "ظرفیت خازنی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA_%D8%AE%D8%A7%D8%B2%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "امپدانس الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D9%BE%D8%AF%D8%A7%D9%86%D8%B3_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "راکتانس الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%DA%A9%D8%AA%D8%A7%D9%86%D8%B3_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ادمیتانس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AF%D9%85%DB%8C%D8%AA%D8%A7%D9%86%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "ضریب خودالقایی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B6%D8%B1%DB%8C%D8%A8_%D8%AE%D9%88%D8%AF%D8%A7%D9%84%D9%82%D8%A7%DB%8C%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ولت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D9%84%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "هرتز",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%B1%D8%AA%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "اتصال کوتاه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84_%DA%A9%D9%88%D8%AA%D8%A7%D9%87",
+     "selected": true
+    },
+    {
+     "title": "الکترون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "لایه الکترونی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%DB%8C%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آرایش الکترونی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B1%D8%A7%DB%8C%D8%B4_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "نماد الکترونیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D9%85%D8%A7%D8%AF_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "الکترون‌خواهی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%E2%80%8C%D8%AE%D9%88%D8%A7%D9%87%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "حفره الکترونی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AD%D9%81%D8%B1%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "تونل‌زنی کوانتومی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D9%84%E2%80%8C%D8%B2%D9%86%DB%8C_%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مکانیک کوانتومی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9_%DA%A9%D9%88%D8%A7%D9%86%D8%AA%D9%88%D9%85%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "فلز",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D9%84%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "مواد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%A7%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "الکتروشیمی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D8%B4%DB%8C%D9%85%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "الکترود",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "آند (شیمی)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AF_%28%D8%B4%DB%8C%D9%85%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "کاتد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D8%A7%D8%AA%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "نیم‌رسانا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%85%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "نیم‌رسانای ذاتی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%85%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86%D8%A7%DB%8C_%D8%B0%D8%A7%D8%AA%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آلایش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%84%D8%A7%DB%8C%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "پیوند پی–ان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%DB%8C%D9%88%D9%86%D8%AF_%D9%BE%DB%8C%E2%80%93%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ناحیه تخلیه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%A7%D8%AD%DB%8C%D9%87_%D8%AA%D8%AE%D9%84%DB%8C%D9%87",
+     "selected": true
+    },
+    {
+     "title": "سیلیسیم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%84%DB%8C%D8%B3%DB%8C%D9%85",
+     "selected": true
+    },
+    {
+     "title": "ژرمانیم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%98%D8%B1%D9%85%D8%A7%D9%86%DB%8C%D9%85",
+     "selected": true
+    },
+    {
+     "title": "سیلیکون-ژرمانیوم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D9%88%D9%86-%DA%98%D8%B1%D9%85%D8%A7%D9%86%DB%8C%D9%88%D9%85",
+     "selected": true
+    },
+    {
+     "title": "سیلیسیم دی‌اکسید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%84%DB%8C%D8%B3%DB%8C%D9%85_%D8%AF%DB%8C%E2%80%8C%D8%A7%DA%A9%D8%B3%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "نیم‌رسانا با شکاف‌باند پهن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%85%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86%D8%A7_%D8%A8%D8%A7_%D8%B4%DA%A9%D8%A7%D9%81%E2%80%8C%D8%A8%D8%A7%D9%86%D8%AF_%D9%BE%D9%87%D9%86",
+     "selected": true
+    },
+    {
+     "title": "نیم‌رسانای آلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D9%85%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86%D8%A7%DB%8C_%D8%A2%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "گالیم آرسنید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%A7%D9%84%DB%8C%D9%85_%D8%A2%D8%B1%D8%B3%D9%86%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "نیترید گالیم",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%DB%8C%D8%AA%D8%B1%DB%8C%D8%AF_%DA%AF%D8%A7%D9%84%DB%8C%D9%85",
+     "selected": true
+    },
+    {
+     "title": "سیلیسیم کاربید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%84%DB%8C%D8%B3%DB%8C%D9%85_%DA%A9%D8%A7%D8%B1%D8%A8%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "مولیبدن دی‌سولفید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%84%DB%8C%D8%A8%D8%AF%D9%86_%D8%AF%DB%8C%E2%80%8C%D8%B3%D9%88%D9%84%D9%81%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "گالن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%AF%D8%A7%D9%84%D9%86",
+     "selected": true
+    },
+    {
+     "title": "مدار الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مدار الکترونیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مدار آسنکرون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A2%D8%B3%D9%86%DA%A9%D8%B1%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "مدار بولی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A8%D9%88%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مدار آرسی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A2%D8%B1%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مدار ال‌سی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A7%D9%84%E2%80%8C%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مدار آرال‌سی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D8%A2%D8%B1%D8%A7%D9%84%E2%80%8C%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "قطعه الکترونیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%B7%D8%B9%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "قطعات نیم‌رسانا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%B7%D8%B9%D8%A7%D8%AA_%D9%86%DB%8C%D9%85%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "کلید (مدار)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%DB%8C%D8%AF_%28%D9%85%D8%AF%D8%A7%D8%B1%29",
+     "selected": true
+    },
+    {
+     "title": "ماشین الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D8%B4%DB%8C%D9%86_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مقاومت (قطعه الکتریکی)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA_%28%D9%82%D8%B7%D8%B9%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "کد رنگی الکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D8%AF_%D8%B1%D9%86%DA%AF%DB%8C_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "مقاومت بالاکش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA_%D8%A8%D8%A7%D9%84%D8%A7%DA%A9%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "شنت (الکتریکی)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D9%86%D8%AA_%28%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C%29",
+     "selected": true
+    },
+    {
+     "title": "پتانسیومتر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%AA%D8%A7%D9%86%D8%B3%DB%8C%D9%88%D9%85%D8%AA%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ترمیستور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D9%85%DB%8C%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "مقاومت حرارتی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA_%D8%AD%D8%B1%D8%A7%D8%B1%D8%AA%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "خازن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D8%A7%D8%B2%D9%86",
+     "selected": true
+    },
+    {
+     "title": "مقاومت سری معادل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA_%D8%B3%D8%B1%DB%8C_%D9%85%D8%B9%D8%A7%D8%AF%D9%84",
+     "selected": true
+    },
+    {
+     "title": "خازن دکوپلاژ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D8%A7%D8%B2%D9%86_%D8%AF%DA%A9%D9%88%D9%BE%D9%84%D8%A7%DA%98",
+     "selected": true
+    },
+    {
+     "title": "ابرخازن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%A8%D8%B1%D8%AE%D8%A7%D8%B2%D9%86",
+     "selected": true
+    },
+    {
+     "title": "القاگر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%D9%82%D8%A7%DA%AF%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "دیود",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "پل دیود",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%84_%D8%AF%DB%8C%D9%88%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "دیود شاتکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%D8%B4%D8%A7%D8%AA%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "دیود زنر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%D8%B2%D9%86%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "دیودخازنی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF%D8%AE%D8%A7%D8%B2%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "دیود بهمنی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%D8%A8%D9%87%D9%85%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "دیود تونلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%D8%AA%D9%88%D9%86%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "دیود خنثی‌ساز ولتاژ گذرا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%D8%AE%D9%86%D8%AB%DB%8C%E2%80%8C%D8%B3%D8%A7%D8%B2_%D9%88%D9%84%D8%AA%D8%A7%DA%98_%DA%AF%D8%B0%D8%B1%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "مدارهای مجتمع با کاربرد خاص",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1%D9%87%D8%A7%DB%8C_%D9%85%D8%AC%D8%AA%D9%85%D8%B9_%D8%A8%D8%A7_%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF_%D8%AE%D8%A7%D8%B5",
+     "selected": true
+    },
+    {
+     "title": "دیود گان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%DA%AF%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "پین دیود",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%DB%8C%D9%86_%D8%AF%DB%8C%D9%88%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "ترانزیستور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ترانزیستور پیوندی دوقطبی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%B3%D8%AA%D9%88%D8%B1_%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C_%D8%AF%D9%88%D9%82%D8%B7%D8%A8%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ترانزیستور اثر میدان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%B3%D8%AA%D9%88%D8%B1_%D8%A7%D8%AB%D8%B1_%D9%85%DB%8C%D8%AF%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ترانزیستور پیوندی اثر میدان",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%B3%D8%AA%D9%88%D8%B1_%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C_%D8%A7%D8%AB%D8%B1_%D9%85%DB%8C%D8%AF%D8%A7%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ماسفت",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A7%D8%B3%D9%81%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "زوج دارلینگتون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%D9%88%D8%AC_%D8%AF%D8%A7%D8%B1%D9%84%DB%8C%D9%86%DA%AF%D8%AA%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "ترانزیستور تک‌پیوندی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%B3%D8%AA%D9%88%D8%B1_%D8%AA%DA%A9%E2%80%8C%D9%BE%DB%8C%D9%88%D9%86%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آی‌جی‌بی‌تی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%DB%8C%E2%80%8C%D8%AC%DB%8C%E2%80%8C%D8%A8%DB%8C%E2%80%8C%D8%AA%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ویلیام شاکلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%DB%8C%D9%84%DB%8C%D8%A7%D9%85_%D8%B4%D8%A7%DA%A9%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "تریستور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%DB%8C%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "ترایاک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%DB%8C%D8%A7%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "منبع تغذیه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%86%D8%A8%D8%B9_%D8%AA%D8%BA%D8%B0%DB%8C%D9%87",
+     "selected": true
+    },
+    {
+     "title": "باتری قابل شارژ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C_%D9%82%D8%A7%D8%A8%D9%84_%D8%B4%D8%A7%D8%B1%DA%98",
+     "selected": true
+    },
+    {
+     "title": "باتری پک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C_%D9%BE%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "باتری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AA%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "لامپ خلأ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%D9%85%D9%BE_%D8%AE%D9%84%D8%A3",
+     "selected": true
+    },
+    {
+     "title": "تقویت‌کننده الکترونیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%82%D9%88%DB%8C%D8%AA%E2%80%8C%DA%A9%D9%86%D9%86%D8%AF%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "تقویت‌کننده عملیاتی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%82%D9%88%DB%8C%D8%AA%E2%80%8C%DA%A9%D9%86%D9%86%D8%AF%D9%87_%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "تقویت‌کننده‌های تفاضلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%82%D9%88%DB%8C%D8%AA%E2%80%8C%DA%A9%D9%86%D9%86%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%AA%D9%81%D8%A7%D8%B6%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "نوسان‌ساز",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D9%88%D8%B3%D8%A7%D9%86%E2%80%8C%D8%B3%D8%A7%D8%B2",
+     "selected": true
+    },
+    {
+     "title": "آشکارساز پوش",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B4%DA%A9%D8%A7%D8%B1%D8%B3%D8%A7%D8%B2_%D9%BE%D9%88%D8%B4",
+     "selected": true
+    },
+    {
+     "title": "سیگنال (مهندسی برق)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84_%28%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C_%D8%A8%D8%B1%D9%82%29",
+     "selected": true
+    },
+    {
+     "title": "پردازش سیگنال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4_%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "نویز سفید",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D9%88%DB%8C%D8%B2_%D8%B3%D9%81%DB%8C%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "مبدل آنالوگ به دیجیتال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A8%D8%AF%D9%84_%D8%A2%D9%86%D8%A7%D9%84%D9%88%DA%AF_%D8%A8%D9%87_%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "مبدل دیجیتال به آنالوگ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%A8%D8%AF%D9%84_%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84_%D8%A8%D9%87_%D8%A2%D9%86%D8%A7%D9%84%D9%88%DA%AF",
+     "selected": true
+    },
+    {
+     "title": "حسگر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AD%D8%B3%DA%AF%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "آمپرسنج",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%85%D9%BE%D8%B1%D8%B3%D9%86%D8%AC",
+     "selected": true
+    },
+    {
+     "title": "ولت‌سنج",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D9%84%D8%AA%E2%80%8C%D8%B3%D9%86%D8%AC",
+     "selected": true
+    },
+    {
+     "title": "اهم‌سنج",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%87%D9%85%E2%80%8C%D8%B3%D9%86%D8%AC",
+     "selected": true
+    },
+    {
+     "title": "مولتی‌متر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D9%84%D8%AA%DB%8C%E2%80%8C%D9%85%D8%AA%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "آمپرمتر انبری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%85%D9%BE%D8%B1%D9%85%D8%AA%D8%B1_%D8%A7%D9%86%D8%A8%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "وات‌متر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%D8%AA%E2%80%8C%D9%85%D8%AA%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "دروازه منطقی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87_%D9%85%D9%86%D8%B7%D9%82%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "منطق دیود-ترانزیستور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%86%D8%B7%D9%82_%D8%AF%DB%8C%D9%88%D8%AF-%D8%AA%D8%B1%D8%A7%D9%86%D8%B2%DB%8C%D8%B3%D8%AA%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "سیماس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D9%85%D8%A7%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "آی‌سی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%DB%8C%E2%80%8C%D8%B3%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "قانون مور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%85%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "مدار مجتمع سیگنال آمیخته",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D9%85%D8%AC%D8%AA%D9%85%D8%B9_%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84_%D8%A2%D9%85%DB%8C%D8%AE%D8%AA%D9%87",
+     "selected": true
+    },
+    {
+     "title": "مدار مجتمع ریزموج یکپارچه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AF%D8%A7%D8%B1_%D9%85%D8%AC%D8%AA%D9%85%D8%B9_%D8%B1%DB%8C%D8%B2%D9%85%D9%88%D8%AC_%DB%8C%DA%A9%D9%BE%D8%A7%D8%B1%DA%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "قطعه منطقی قابل‌برنامه‌ریزی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%B7%D8%B9%D9%87_%D9%85%D9%86%D8%B7%D9%82%DB%8C_%D9%82%D8%A7%D8%A8%D9%84%E2%80%8C%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D8%B1%DB%8C%D8%B2%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آرایه آنالوگ قابل‌برنامه‌ریزی-میدانی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B1%D8%A7%DB%8C%D9%87_%D8%A2%D9%86%D8%A7%D9%84%D9%88%DA%AF_%D9%82%D8%A7%D8%A8%D9%84%E2%80%8C%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D8%B1%DB%8C%D8%B2%DB%8C-%D9%85%DB%8C%D8%AF%D8%A7%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "سامانه میکرو الکترومکانیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%DB%8C%DA%A9%D8%B1%D9%88_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%85%DA%A9%D8%A7%D9%86%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "خودکارسازی طراحی الکترونیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C_%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "شبیه‌ساز-اشکال‌زدای درون‌مداری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%A8%DB%8C%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2-%D8%A7%D8%B4%DA%A9%D8%A7%D9%84%E2%80%8C%D8%B2%D8%AF%D8%A7%DB%8C_%D8%AF%D8%B1%D9%88%D9%86%E2%80%8C%D9%85%D8%AF%D8%A7%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ساخت ادوات نیم‌رسانا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D8%AE%D8%AA_%D8%A7%D8%AF%D9%88%D8%A7%D8%AA_%D9%86%DB%8C%D9%85%E2%80%8C%D8%B1%D8%B3%D8%A7%D9%86%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "ویفر (الکترونیک)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%DB%8C%D9%81%D8%B1_%28%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%29",
+     "selected": true
+    },
+    {
+     "title": "برآرایی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B1%D8%A2%D8%B1%D8%A7%DB%8C%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "طرح‌نگاری نوری",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B7%D8%B1%D8%AD%E2%80%8C%D9%86%DA%AF%D8%A7%D8%B1%DB%8C_%D9%86%D9%88%D8%B1%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "زدایش (ریزساخت)",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B2%D8%AF%D8%A7%DB%8C%D8%B4_%28%D8%B1%DB%8C%D8%B2%D8%B3%D8%A7%D8%AE%D8%AA%29",
+     "selected": true
+    },
+    {
+     "title": "دیپ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%BE",
+     "selected": true
+    },
+    {
+     "title": "برد مدار چاپی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B1%D8%AF_%D9%85%D8%AF%D8%A7%D8%B1_%DA%86%D8%A7%D9%BE%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اتصال‌‌دهنده الکتریکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%E2%80%8C%E2%80%8C%D8%AF%D9%87%D9%86%D8%AF%D9%87_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "قطعات الکترونیکی چاپی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%B7%D8%B9%D8%A7%D8%AA_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%DB%8C_%DA%86%D8%A7%D9%BE%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ریزپردازنده",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%DB%8C%D8%B2%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D9%86%D8%AF%D9%87",
+     "selected": true
+    },
+    {
+     "title": "ریزکنترل‌گر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%DB%8C%D8%B2%DA%A9%D9%86%D8%AA%D8%B1%D9%84%E2%80%8C%DA%AF%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "مجموعه دستورالعمل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D9%85%D9%84",
+     "selected": true
+    },
+    {
+     "title": "سخت‌افزار رایانه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%AE%D8%AA%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1_%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "واحد محاسبه و منطق",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%D8%AD%D8%AF_%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%87_%D9%88_%D9%85%D9%86%D8%B7%D9%82",
+     "selected": true
+    },
+    {
+     "title": "رایانش موازی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D8%B4_%D9%85%D9%88%D8%A7%D8%B2%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "چندریسمانی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%86%D9%86%D8%AF%D8%B1%DB%8C%D8%B3%D9%85%D8%A7%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "چندپردازشگر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%86%D9%86%D8%AF%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4%DA%AF%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "پردازنده چندهسته‌ای",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D9%86%D8%AF%D9%87_%DA%86%D9%86%D8%AF%D9%87%D8%B3%D8%AA%D9%87%E2%80%8C%D8%A7%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "رایانش توزیع‌شده",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D8%B4_%D8%AA%D9%88%D8%B2%DB%8C%D8%B9%E2%80%8C%D8%B4%D8%AF%D9%87",
+     "selected": true
+    },
+    {
+     "title": "پردازنده سیگنال دیجیتال",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D9%86%D8%AF%D9%87_%D8%B3%DB%8C%DA%AF%D9%86%D8%A7%D9%84_%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
+     "selected": true
+    },
+    {
+     "title": "واحد پردازش گرافیکی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%D8%AD%D8%AF_%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4_%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اینتل ۴۰۰۴",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%AA%D9%84_%DB%B4%DB%B0%DB%B0%DB%B4",
+     "selected": true
+    },
+    {
+     "title": "اینتل ۸۰۳۸۶",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%AA%D9%84_%DB%B8%DB%B0%DB%B3%DB%B8%DB%B6",
+     "selected": true
+    },
+    {
+     "title": "پنتیوم ۴",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%BE%D9%86%D8%AA%DB%8C%D9%88%D9%85_%DB%B4",
+     "selected": true
+    },
+    {
+     "title": "اینتل کور ۲",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%AA%D9%84_%DA%A9%D9%88%D8%B1_%DB%B2",
+     "selected": true
+    },
+    {
+     "title": "اسپارک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%BE%D8%A7%D8%B1%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "ذخیره‌سازی داده رایانه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B0%D8%AE%DB%8C%D8%B1%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C_%D8%AF%D8%A7%D8%AF%D9%87_%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "حافظه دسترسی تصادفی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AD%D8%A7%D9%81%D8%B8%D9%87_%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C_%D8%AA%D8%B5%D8%A7%D8%AF%D9%81%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "رایانه",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%DB%8C%D8%A7%D9%86%D9%87",
+     "selected": true
+    },
+    {
+     "title": "لپ‌تاپ",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D9%BE%E2%80%8C%D8%AA%D8%A7%D9%BE",
+     "selected": true
+    },
+    {
+     "title": "دستگاه جانبی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87_%D8%AC%D8%A7%D9%86%D8%A8%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ال‌ئی‌دی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%E2%80%8C%D8%A6%DB%8C%E2%80%8C%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "لامپ ال‌ئی‌دی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%D9%85%D9%BE_%D8%A7%D9%84%E2%80%8C%D8%A6%DB%8C%E2%80%8C%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "دیود نورگسیل ارگانیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AF%DB%8C%D9%88%D8%AF_%D9%86%D9%88%D8%B1%DA%AF%D8%B3%DB%8C%D9%84_%D8%A7%D8%B1%DA%AF%D8%A7%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "لیزر دیودی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%DB%8C%D8%B2%D8%B1_%D8%AF%DB%8C%D9%88%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اپتوکوپلر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%BE%D8%AA%D9%88%DA%A9%D9%88%D9%BE%D9%84%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "لامپ نور",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%84%D8%A7%D9%85%D9%BE_%D9%86%D9%88%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "فوتودیود",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D9%88%D8%AA%D9%88%D8%AF%DB%8C%D9%88%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "سلول خورشیدی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%84%D9%88%D9%84_%D8%AE%D9%88%D8%B1%D8%B4%DB%8C%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "مخابرات",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA",
+     "selected": true
+    },
+    {
+     "title": "رادیو",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%D8%AF%DB%8C%D9%88",
+     "selected": true
+    },
+    {
+     "title": "آنتن",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86%D8%AA%D9%86",
+     "selected": true
+    },
+    {
+     "title": "تلفن هوشمند",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%84%D9%81%D9%86_%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "موسیقی الکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "رباتیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D8%A8%D8%A7%D8%AA%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "جنگ الکترونیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D9%86%DA%AF_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "الکترونیک آلی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9_%D8%A2%D9%84%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "میکروسکوپ الکترونی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%DB%8C%DA%A9%D8%B1%D9%88%D8%B3%DA%A9%D9%88%D9%BE_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "ژولیوس ادگار لیلینفلد",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%98%D9%88%D9%84%DB%8C%D9%88%D8%B3_%D8%A7%D8%AF%DA%AF%D8%A7%D8%B1_%D9%84%DB%8C%D9%84%DB%8C%D9%86%D9%81%D9%84%D8%AF",
+     "selected": true
+    },
+    {
+     "title": "هربرت ماتاره",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%87%D8%B1%D8%A8%D8%B1%D8%AA_%D9%85%D8%A7%D8%AA%D8%A7%D8%B1%D9%87",
+     "selected": true
+    },
+    {
+     "title": "جان باردین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D8%A8%D8%A7%D8%B1%D8%AF%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "والتر هاوسر براتین",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%D9%84%D8%AA%D8%B1_%D9%87%D8%A7%D9%88%D8%B3%D8%B1_%D8%A8%D8%B1%D8%A7%D8%AA%DB%8C%D9%86",
+     "selected": true
+    },
+    {
+     "title": "جک کیلبی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%DA%A9_%DA%A9%DB%8C%D9%84%D8%A8%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آزمایشگاه‌های بل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C_%D8%A8%D9%84",
+     "selected": true
+    },
+    {
+     "title": "فرچایلد سمیکانداکتر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%DA%86%D8%A7%DB%8C%D9%84%D8%AF_%D8%B3%D9%85%DB%8C%DA%A9%D8%A7%D9%86%D8%AF%D8%A7%DA%A9%D8%AA%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "آی‌بی‌ام",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%DB%8C%E2%80%8C%D8%A8%DB%8C%E2%80%8C%D8%A7%D9%85",
+     "selected": true
+    },
+    {
+     "title": "اینتل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%AA%D9%84",
+     "selected": true
+    },
+    {
+     "title": "ای‌ام‌دی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%E2%80%8C%D8%A7%D9%85%E2%80%8C%D8%AF%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اتمل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%AA%D9%85%D9%84",
+     "selected": true
+    },
+    {
+     "title": "برودکام",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D8%AF%DA%A9%D8%A7%D9%85",
+     "selected": true
+    },
+    {
+     "title": "فری‌اسکیل",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%D8%B1%DB%8C%E2%80%8C%D8%A7%D8%B3%DA%A9%DB%8C%D9%84",
+     "selected": true
+    },
+    {
+     "title": "اینفینئون",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D9%81%DB%8C%D9%86%D8%A6%D9%88%D9%86",
+     "selected": true
+    },
+    {
+     "title": "میکرون تکنولوژی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%DB%8C%DA%A9%D8%B1%D9%88%D9%86_%D8%AA%DA%A9%D9%86%D9%88%D9%84%D9%88%DA%98%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "موتورولا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%AA%D9%88%D8%B1%D9%88%D9%84%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "نشنال سمی‌کنداکتر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%86%D8%B4%D9%86%D8%A7%D9%84_%D8%B3%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF%D8%A7%DA%A9%D8%AA%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "انویدیا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%D9%88%DB%8C%D8%AF%DB%8C%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "ان‌ایکس‌پی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%86%E2%80%8C%D8%A7%DB%8C%DA%A9%D8%B3%E2%80%8C%D9%BE%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "آن سمیکانداکتر",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A2%D9%86_%D8%B3%D9%85%DB%8C%DA%A9%D8%A7%D9%86%D8%AF%D8%A7%DA%A9%D8%AA%D8%B1",
+     "selected": true
+    },
+    {
+     "title": "فیلیپس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D9%81%DB%8C%D9%84%DB%8C%D9%BE%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "کوالکام",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%88%D8%A7%D9%84%DA%A9%D8%A7%D9%85",
+     "selected": true
+    },
+    {
+     "title": "رونساس الکترونیکس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B1%D9%88%D9%86%D8%B3%D8%A7%D8%B3_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "سامسونگ الکترونیکس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%DA%AF_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "اس‌کی هاینیکس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%E2%80%8C%DA%A9%DB%8C_%D9%87%D8%A7%DB%8C%D9%86%DB%8C%DA%A9%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "سویتک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%88%DB%8C%D8%AA%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "سونی",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%B3%D9%88%D9%86%DB%8C",
+     "selected": true
+    },
+    {
+     "title": "اس‌تی‌میکروالکترونیکس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%E2%80%8C%D8%AA%DB%8C%E2%80%8C%D9%85%DB%8C%DA%A9%D8%B1%D9%88%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D9%86%DB%8C%DA%A9%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "تگزاس اینسترومنتس",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%DA%AF%D8%B2%D8%A7%D8%B3_%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%B1%D9%88%D9%85%D9%86%D8%AA%D8%B3",
+     "selected": true
+    },
+    {
+     "title": "توشیبا",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AA%D9%88%D8%B4%DB%8C%D8%A8%D8%A7",
+     "selected": true
+    },
+    {
+     "title": "کمیسیون بین‌المللی الکتروتکنیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86_%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%D9%88%D8%AA%DA%A9%D9%86%DB%8C%DA%A9",
+     "selected": true
+    },
+    {
+     "title": "جایزه نوبل فیزیک",
+     "language": "fa",
+     "site": "wikipedia",
+     "url": "https://fa.wikipedia.org/wiki/%D8%AC%D8%A7%DB%8C%D8%B2%D9%87_%D9%86%D9%88%D8%A8%D9%84_%D9%81%DB%8C%D8%B2%DB%8C%DA%A9",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "الکترونیک چیست؟",
+     "level": 1,
+     "article_keys": [
+      "fa:title:الکترونیک",
+      "fa:title:مهندسی الکترونیک",
+      "fa:title:مهندسی برق",
+      "fa:title:الکترونیک آنالوگ",
+      "fa:title:الکترونیک دیجیتال",
+      "fa:title:ریزالکترونیک",
+      "fa:title:الکترونیک قدرت",
+      "fa:title:اپتوالکترونیک",
+      "fa:title:لوازم الکترونیکی مصرفی",
+      "fa:title:سامانه تعبیه‌شده",
+      "fa:title:مهندسی کنترل",
+      "fa:title:علوم رایانه",
+      "fa:title:داده دیجیتال",
+      "fa:title:سیگنال آنالوگ"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "پایه‌های الکتریسیته",
+     "level": 1,
+     "article_keys": [
+      "fa:title:الکتریسیته",
+      "fa:title:تاریخچه الکترومغناطیس",
+      "fa:title:جریان الکتریکی",
+      "fa:title:ولتاژ",
+      "fa:title:میدان الکتریکی",
+      "fa:title:الکترومغناطیس",
+      "fa:title:جریان متناوب",
+      "fa:title:جریان مستقیم",
+      "fa:title:بسامد",
+      "fa:title:رسانای الکتریکی",
+      "fa:title:عایق الکتریکی",
+      "fa:title:گرمایش ژول",
+      "fa:title:ظرفیت خازنی",
+      "fa:title:امپدانس الکتریکی",
+      "fa:title:راکتانس الکتریکی",
+      "fa:title:ادمیتانس",
+      "fa:title:ضریب خودالقایی",
+      "fa:title:ولت",
+      "fa:title:هرتز",
+      "fa:title:اتصال کوتاه"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "اتم‌ها، الکترون‌ها و بلورها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:الکترون",
+      "fa:title:لایه الکترونی",
+      "fa:title:آرایش الکترونی",
+      "fa:title:نماد الکترونیکی",
+      "fa:title:الکترون‌خواهی",
+      "fa:title:حفره الکترونی",
+      "fa:title:تونل‌زنی کوانتومی",
+      "fa:title:مکانیک کوانتومی",
+      "fa:title:فلز",
+      "fa:title:مواد",
+      "fa:title:الکتروشیمی",
+      "fa:title:الکترود",
+      "fa:title:آند (شیمی)",
+      "fa:title:کاتد"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "نیم‌رساناها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:نیم‌رسانا",
+      "fa:title:نیم‌رسانای ذاتی",
+      "fa:title:آلایش",
+      "fa:title:پیوند پی–ان",
+      "fa:title:ناحیه تخلیه",
+      "fa:title:سیلیسیم",
+      "fa:title:ژرمانیم",
+      "fa:title:سیلیکون-ژرمانیوم",
+      "fa:title:سیلیسیم دی‌اکسید",
+      "fa:title:نیم‌رسانا با شکاف‌باند پهن",
+      "fa:title:نیم‌رسانای آلی",
+      "fa:title:گالیم آرسنید",
+      "fa:title:نیترید گالیم",
+      "fa:title:سیلیسیم کاربید",
+      "fa:title:مولیبدن دی‌سولفید",
+      "fa:title:گالن"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "مدارها و قطعه‌ها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:مدار الکتریکی",
+      "fa:title:مدار الکترونیکی",
+      "fa:title:مدار آسنکرون",
+      "fa:title:مدار بولی",
+      "fa:title:مدار آرسی",
+      "fa:title:مدار ال‌سی",
+      "fa:title:مدار آرال‌سی",
+      "fa:title:قطعه الکترونیکی",
+      "fa:title:قطعات نیم‌رسانا",
+      "fa:title:کلید (مدار)",
+      "fa:title:ماشین الکتریکی"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "مقاومت، خازن و القاگر",
+     "level": 1,
+     "article_keys": [
+      "fa:title:مقاومت (قطعه الکتریکی)",
+      "fa:title:کد رنگی الکترونیک",
+      "fa:title:مقاومت بالاکش",
+      "fa:title:شنت (الکتریکی)",
+      "fa:title:پتانسیومتر",
+      "fa:title:ترمیستور",
+      "fa:title:مقاومت حرارتی",
+      "fa:title:خازن",
+      "fa:title:مقاومت سری معادل",
+      "fa:title:خازن دکوپلاژ",
+      "fa:title:ابرخازن",
+      "fa:title:القاگر"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "دیودها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:دیود",
+      "fa:title:پل دیود",
+      "fa:title:دیود شاتکی",
+      "fa:title:دیود زنر",
+      "fa:title:دیودخازنی",
+      "fa:title:دیود بهمنی",
+      "fa:title:دیود تونلی",
+      "fa:title:دیود خنثی‌ساز ولتاژ گذرا",
+      "fa:title:مدارهای مجتمع با کاربرد خاص",
+      "fa:title:دیود گان",
+      "fa:title:پین دیود"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "ترانزیستورها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:ترانزیستور",
+      "fa:title:ترانزیستور پیوندی دوقطبی",
+      "fa:title:ترانزیستور اثر میدان",
+      "fa:title:ترانزیستور پیوندی اثر میدان",
+      "fa:title:ماسفت",
+      "fa:title:زوج دارلینگتون",
+      "fa:title:ترانزیستور تک‌پیوندی",
+      "fa:title:آی‌جی‌بی‌تی",
+      "fa:title:ویلیام شاکلی"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "تغذیه، تریستور و لامپ خلأ",
+     "level": 1,
+     "article_keys": [
+      "fa:title:تریستور",
+      "fa:title:ترایاک",
+      "fa:title:منبع تغذیه",
+      "fa:title:باتری قابل شارژ",
+      "fa:title:باتری پک",
+      "fa:title:باتری",
+      "fa:title:لامپ خلأ"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "تقویت، نوسان و سیگنال",
+     "level": 1,
+     "article_keys": [
+      "fa:title:تقویت‌کننده الکترونیکی",
+      "fa:title:تقویت‌کننده عملیاتی",
+      "fa:title:تقویت‌کننده‌های تفاضلی",
+      "fa:title:نوسان‌ساز",
+      "fa:title:آشکارساز پوش",
+      "fa:title:سیگنال (مهندسی برق)",
+      "fa:title:پردازش سیگنال",
+      "fa:title:نویز سفید"
+     ]
+    },
+    {
+     "id": "c11",
+     "title": "تبدیل و اندازه‌گیری",
+     "level": 1,
+     "article_keys": [
+      "fa:title:مبدل آنالوگ به دیجیتال",
+      "fa:title:مبدل دیجیتال به آنالوگ",
+      "fa:title:حسگر",
+      "fa:title:آمپرسنج",
+      "fa:title:ولت‌سنج",
+      "fa:title:اهم‌سنج",
+      "fa:title:مولتی‌متر",
+      "fa:title:آمپرمتر انبری",
+      "fa:title:وات‌متر"
+     ]
+    },
+    {
+     "id": "c12",
+     "title": "منطق و مدارهای مجتمع",
+     "level": 1,
+     "article_keys": [
+      "fa:title:دروازه منطقی",
+      "fa:title:منطق دیود-ترانزیستور",
+      "fa:title:سیماس",
+      "fa:title:آی‌سی",
+      "fa:title:قانون مور",
+      "fa:title:مدار مجتمع سیگنال آمیخته",
+      "fa:title:مدار مجتمع ریزموج یکپارچه",
+      "fa:title:قطعه منطقی قابل‌برنامه‌ریزی",
+      "fa:title:آرایه آنالوگ قابل‌برنامه‌ریزی-میدانی",
+      "fa:title:سامانه میکرو الکترومکانیکی",
+      "fa:title:خودکارسازی طراحی الکترونیکی",
+      "fa:title:شبیه‌ساز-اشکال‌زدای درون‌مداری"
+     ]
+    },
+    {
+     "id": "c13",
+     "title": "ساخت تراشه و برد",
+     "level": 1,
+     "article_keys": [
+      "fa:title:ساخت ادوات نیم‌رسانا",
+      "fa:title:ویفر (الکترونیک)",
+      "fa:title:برآرایی",
+      "fa:title:طرح‌نگاری نوری",
+      "fa:title:زدایش (ریزساخت)",
+      "fa:title:دیپ",
+      "fa:title:برد مدار چاپی",
+      "fa:title:اتصال‌‌دهنده الکتریکی",
+      "fa:title:قطعات الکترونیکی چاپی"
+     ]
+    },
+    {
+     "id": "c14",
+     "title": "پردازنده، حافظه و رایانه",
+     "level": 1,
+     "article_keys": [
+      "fa:title:ریزپردازنده",
+      "fa:title:ریزکنترل‌گر",
+      "fa:title:مجموعه دستورالعمل",
+      "fa:title:سخت‌افزار رایانه",
+      "fa:title:واحد محاسبه و منطق",
+      "fa:title:رایانش موازی",
+      "fa:title:چندریسمانی",
+      "fa:title:چندپردازشگر",
+      "fa:title:پردازنده چندهسته‌ای",
+      "fa:title:رایانش توزیع‌شده",
+      "fa:title:پردازنده سیگنال دیجیتال",
+      "fa:title:واحد پردازش گرافیکی",
+      "fa:title:اینتل ۴۰۰۴",
+      "fa:title:اینتل ۸۰۳۸۶",
+      "fa:title:پنتیوم ۴",
+      "fa:title:اینتل کور ۲",
+      "fa:title:اسپارک",
+      "fa:title:ذخیره‌سازی داده رایانه",
+      "fa:title:حافظه دسترسی تصادفی",
+      "fa:title:رایانه",
+      "fa:title:لپ‌تاپ",
+      "fa:title:دستگاه جانبی"
+     ]
+    },
+    {
+     "id": "c15",
+     "title": "نور، رادیو و صدا",
+     "level": 1,
+     "article_keys": [
+      "fa:title:ال‌ئی‌دی",
+      "fa:title:لامپ ال‌ئی‌دی",
+      "fa:title:دیود نورگسیل ارگانیک",
+      "fa:title:لیزر دیودی",
+      "fa:title:اپتوکوپلر",
+      "fa:title:لامپ نور",
+      "fa:title:فوتودیود",
+      "fa:title:سلول خورشیدی",
+      "fa:title:مخابرات",
+      "fa:title:رادیو",
+      "fa:title:آنتن",
+      "fa:title:تلفن هوشمند",
+      "fa:title:موسیقی الکترونیک"
+     ]
+    },
+    {
+     "id": "c16",
+     "title": "کاربردهای الکترونیک",
+     "level": 1,
+     "article_keys": [
+      "fa:title:رباتیک",
+      "fa:title:جنگ الکترونیک",
+      "fa:title:الکترونیک آلی",
+      "fa:title:میکروسکوپ الکترونی"
+     ]
+    },
+    {
+     "id": "c17",
+     "title": "مخترعان، شرکت‌ها و نهادها",
+     "level": 1,
+     "article_keys": [
+      "fa:title:ژولیوس ادگار لیلینفلد",
+      "fa:title:هربرت ماتاره",
+      "fa:title:جان باردین",
+      "fa:title:والتر هاوسر براتین",
+      "fa:title:جک کیلبی",
+      "fa:title:آزمایشگاه‌های بل",
+      "fa:title:فرچایلد سمیکانداکتر",
+      "fa:title:آی‌بی‌ام",
+      "fa:title:اینتل",
+      "fa:title:ای‌ام‌دی",
+      "fa:title:اتمل",
+      "fa:title:برودکام",
+      "fa:title:فری‌اسکیل",
+      "fa:title:اینفینئون",
+      "fa:title:میکرون تکنولوژی",
+      "fa:title:موتورولا",
+      "fa:title:نشنال سمی‌کنداکتر",
+      "fa:title:انویدیا",
+      "fa:title:ان‌ایکس‌پی",
+      "fa:title:آن سمیکانداکتر",
+      "fa:title:فیلیپس",
+      "fa:title:کوالکام",
+      "fa:title:رونساس الکترونیکس",
+      "fa:title:سامسونگ الکترونیکس",
+      "fa:title:اس‌کی هاینیکس",
+      "fa:title:سویتک",
+      "fa:title:سونی",
+      "fa:title:اس‌تی‌میکروالکترونیکس",
+      "fa:title:تگزاس اینسترومنتس",
+      "fa:title:توشیبا",
+      "fa:title:کمیسیون بین‌المللی الکتروتکنیک",
+      "fa:title:جایزه نوبل فیزیک"
+     ]
+    }
+   ],
+   "article_order": [
+    "fa:title:الکترونیک",
+    "fa:title:مهندسی الکترونیک",
+    "fa:title:مهندسی برق",
+    "fa:title:الکترونیک آنالوگ",
+    "fa:title:الکترونیک دیجیتال",
+    "fa:title:ریزالکترونیک",
+    "fa:title:الکترونیک قدرت",
+    "fa:title:اپتوالکترونیک",
+    "fa:title:لوازم الکترونیکی مصرفی",
+    "fa:title:سامانه تعبیه‌شده",
+    "fa:title:مهندسی کنترل",
+    "fa:title:علوم رایانه",
+    "fa:title:داده دیجیتال",
+    "fa:title:سیگنال آنالوگ",
+    "fa:title:الکتریسیته",
+    "fa:title:تاریخچه الکترومغناطیس",
+    "fa:title:جریان الکتریکی",
+    "fa:title:ولتاژ",
+    "fa:title:میدان الکتریکی",
+    "fa:title:الکترومغناطیس",
+    "fa:title:جریان متناوب",
+    "fa:title:جریان مستقیم",
+    "fa:title:بسامد",
+    "fa:title:رسانای الکتریکی",
+    "fa:title:عایق الکتریکی",
+    "fa:title:گرمایش ژول",
+    "fa:title:ظرفیت خازنی",
+    "fa:title:امپدانس الکتریکی",
+    "fa:title:راکتانس الکتریکی",
+    "fa:title:ادمیتانس",
+    "fa:title:ضریب خودالقایی",
+    "fa:title:ولت",
+    "fa:title:هرتز",
+    "fa:title:اتصال کوتاه",
+    "fa:title:الکترون",
+    "fa:title:لایه الکترونی",
+    "fa:title:آرایش الکترونی",
+    "fa:title:نماد الکترونیکی",
+    "fa:title:الکترون‌خواهی",
+    "fa:title:حفره الکترونی",
+    "fa:title:تونل‌زنی کوانتومی",
+    "fa:title:مکانیک کوانتومی",
+    "fa:title:فلز",
+    "fa:title:مواد",
+    "fa:title:الکتروشیمی",
+    "fa:title:الکترود",
+    "fa:title:آند (شیمی)",
+    "fa:title:کاتد",
+    "fa:title:نیم‌رسانا",
+    "fa:title:نیم‌رسانای ذاتی",
+    "fa:title:آلایش",
+    "fa:title:پیوند پی–ان",
+    "fa:title:ناحیه تخلیه",
+    "fa:title:سیلیسیم",
+    "fa:title:ژرمانیم",
+    "fa:title:سیلیکون-ژرمانیوم",
+    "fa:title:سیلیسیم دی‌اکسید",
+    "fa:title:نیم‌رسانا با شکاف‌باند پهن",
+    "fa:title:نیم‌رسانای آلی",
+    "fa:title:گالیم آرسنید",
+    "fa:title:نیترید گالیم",
+    "fa:title:سیلیسیم کاربید",
+    "fa:title:مولیبدن دی‌سولفید",
+    "fa:title:گالن",
+    "fa:title:مدار الکتریکی",
+    "fa:title:مدار الکترونیکی",
+    "fa:title:مدار آسنکرون",
+    "fa:title:مدار بولی",
+    "fa:title:مدار آرسی",
+    "fa:title:مدار ال‌سی",
+    "fa:title:مدار آرال‌سی",
+    "fa:title:قطعه الکترونیکی",
+    "fa:title:قطعات نیم‌رسانا",
+    "fa:title:کلید (مدار)",
+    "fa:title:ماشین الکتریکی",
+    "fa:title:مقاومت (قطعه الکتریکی)",
+    "fa:title:کد رنگی الکترونیک",
+    "fa:title:مقاومت بالاکش",
+    "fa:title:شنت (الکتریکی)",
+    "fa:title:پتانسیومتر",
+    "fa:title:ترمیستور",
+    "fa:title:مقاومت حرارتی",
+    "fa:title:خازن",
+    "fa:title:مقاومت سری معادل",
+    "fa:title:خازن دکوپلاژ",
+    "fa:title:ابرخازن",
+    "fa:title:القاگر",
+    "fa:title:دیود",
+    "fa:title:پل دیود",
+    "fa:title:دیود شاتکی",
+    "fa:title:دیود زنر",
+    "fa:title:دیودخازنی",
+    "fa:title:دیود بهمنی",
+    "fa:title:دیود تونلی",
+    "fa:title:دیود خنثی‌ساز ولتاژ گذرا",
+    "fa:title:مدارهای مجتمع با کاربرد خاص",
+    "fa:title:دیود گان",
+    "fa:title:پین دیود",
+    "fa:title:ترانزیستور",
+    "fa:title:ترانزیستور پیوندی دوقطبی",
+    "fa:title:ترانزیستور اثر میدان",
+    "fa:title:ترانزیستور پیوندی اثر میدان",
+    "fa:title:ماسفت",
+    "fa:title:زوج دارلینگتون",
+    "fa:title:ترانزیستور تک‌پیوندی",
+    "fa:title:آی‌جی‌بی‌تی",
+    "fa:title:ویلیام شاکلی",
+    "fa:title:تریستور",
+    "fa:title:ترایاک",
+    "fa:title:منبع تغذیه",
+    "fa:title:باتری قابل شارژ",
+    "fa:title:باتری پک",
+    "fa:title:باتری",
+    "fa:title:لامپ خلأ",
+    "fa:title:تقویت‌کننده الکترونیکی",
+    "fa:title:تقویت‌کننده عملیاتی",
+    "fa:title:تقویت‌کننده‌های تفاضلی",
+    "fa:title:نوسان‌ساز",
+    "fa:title:آشکارساز پوش",
+    "fa:title:سیگنال (مهندسی برق)",
+    "fa:title:پردازش سیگنال",
+    "fa:title:نویز سفید",
+    "fa:title:مبدل آنالوگ به دیجیتال",
+    "fa:title:مبدل دیجیتال به آنالوگ",
+    "fa:title:حسگر",
+    "fa:title:آمپرسنج",
+    "fa:title:ولت‌سنج",
+    "fa:title:اهم‌سنج",
+    "fa:title:مولتی‌متر",
+    "fa:title:آمپرمتر انبری",
+    "fa:title:وات‌متر",
+    "fa:title:دروازه منطقی",
+    "fa:title:منطق دیود-ترانزیستور",
+    "fa:title:سیماس",
+    "fa:title:آی‌سی",
+    "fa:title:قانون مور",
+    "fa:title:مدار مجتمع سیگنال آمیخته",
+    "fa:title:مدار مجتمع ریزموج یکپارچه",
+    "fa:title:قطعه منطقی قابل‌برنامه‌ریزی",
+    "fa:title:آرایه آنالوگ قابل‌برنامه‌ریزی-میدانی",
+    "fa:title:سامانه میکرو الکترومکانیکی",
+    "fa:title:خودکارسازی طراحی الکترونیکی",
+    "fa:title:شبیه‌ساز-اشکال‌زدای درون‌مداری",
+    "fa:title:ساخت ادوات نیم‌رسانا",
+    "fa:title:ویفر (الکترونیک)",
+    "fa:title:برآرایی",
+    "fa:title:طرح‌نگاری نوری",
+    "fa:title:زدایش (ریزساخت)",
+    "fa:title:دیپ",
+    "fa:title:برد مدار چاپی",
+    "fa:title:اتصال‌‌دهنده الکتریکی",
+    "fa:title:قطعات الکترونیکی چاپی",
+    "fa:title:ریزپردازنده",
+    "fa:title:ریزکنترل‌گر",
+    "fa:title:مجموعه دستورالعمل",
+    "fa:title:سخت‌افزار رایانه",
+    "fa:title:واحد محاسبه و منطق",
+    "fa:title:رایانش موازی",
+    "fa:title:چندریسمانی",
+    "fa:title:چندپردازشگر",
+    "fa:title:پردازنده چندهسته‌ای",
+    "fa:title:رایانش توزیع‌شده",
+    "fa:title:پردازنده سیگنال دیجیتال",
+    "fa:title:واحد پردازش گرافیکی",
+    "fa:title:اینتل ۴۰۰۴",
+    "fa:title:اینتل ۸۰۳۸۶",
+    "fa:title:پنتیوم ۴",
+    "fa:title:اینتل کور ۲",
+    "fa:title:اسپارک",
+    "fa:title:ذخیره‌سازی داده رایانه",
+    "fa:title:حافظه دسترسی تصادفی",
+    "fa:title:رایانه",
+    "fa:title:لپ‌تاپ",
+    "fa:title:دستگاه جانبی",
+    "fa:title:ال‌ئی‌دی",
+    "fa:title:لامپ ال‌ئی‌دی",
+    "fa:title:دیود نورگسیل ارگانیک",
+    "fa:title:لیزر دیودی",
+    "fa:title:اپتوکوپلر",
+    "fa:title:لامپ نور",
+    "fa:title:فوتودیود",
+    "fa:title:سلول خورشیدی",
+    "fa:title:مخابرات",
+    "fa:title:رادیو",
+    "fa:title:آنتن",
+    "fa:title:تلفن هوشمند",
+    "fa:title:موسیقی الکترونیک",
+    "fa:title:رباتیک",
+    "fa:title:جنگ الکترونیک",
+    "fa:title:الکترونیک آلی",
+    "fa:title:میکروسکوپ الکترونی",
+    "fa:title:ژولیوس ادگار لیلینفلد",
+    "fa:title:هربرت ماتاره",
+    "fa:title:جان باردین",
+    "fa:title:والتر هاوسر براتین",
+    "fa:title:جک کیلبی",
+    "fa:title:آزمایشگاه‌های بل",
+    "fa:title:فرچایلد سمیکانداکتر",
+    "fa:title:آی‌بی‌ام",
+    "fa:title:اینتل",
+    "fa:title:ای‌ام‌دی",
+    "fa:title:اتمل",
+    "fa:title:برودکام",
+    "fa:title:فری‌اسکیل",
+    "fa:title:اینفینئون",
+    "fa:title:میکرون تکنولوژی",
+    "fa:title:موتورولا",
+    "fa:title:نشنال سمی‌کنداکتر",
+    "fa:title:انویدیا",
+    "fa:title:ان‌ایکس‌پی",
+    "fa:title:آن سمیکانداکتر",
+    "fa:title:فیلیپس",
+    "fa:title:کوالکام",
+    "fa:title:رونساس الکترونیکس",
+    "fa:title:سامسونگ الکترونیکس",
+    "fa:title:اس‌کی هاینیکس",
+    "fa:title:سویتک",
+    "fa:title:سونی",
+    "fa:title:اس‌تی‌میکروالکترونیکس",
+    "fa:title:تگزاس اینسترومنتس",
+    "fa:title:توشیبا",
+    "fa:title:کمیسیون بین‌المللی الکتروتکنیک",
+    "fa:title:جایزه نوبل فیزیک"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Transistors.agr.jpg",
+    "title": "Transistors.agr.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Dioden2.jpg",
+    "title": "Dioden2.jpg"
+   }
+  }
+ ]
+}
