@@ -1,0 +1,2271 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-contes-et-legendes",
+   "name": "Les contes et légendes",
+   "book_title": "Les contes et légendes",
+   "book_subtitle": "De Perrault et Grimm aux récits du monde entier",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Une pantoufle oubliée, une forêt trop sombre, un génie dans une lampe : d'où viennent ces histoires et qui les a écrites ? Les contes, leurs auteurs et les légendes, de la Bretagne au Japon.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre rassemble des contes merveilleux et des légendes, avec ceux qui les ont recueillis ou inventés. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun porte sur un récit, un personnage, un auteur, un recueil ou une adaptation.\n\nDix chapitres se suivent. Le premier présente le conte, son étude et ses personnages habituels, de la fée à l'ogre. Les trois suivants vont des recueils de Perrault et des frères Grimm aux contes signés par des écrivains, dont Andersen. Viennent ensuite les récits de Scandinavie et de Russie, puis ceux des îles Britanniques, avec le roi Arthur. Le septième parcourt les légendes de France et des pays voisins. Les deux suivants mènent en Asie, en Afrique, en Amérique et en Océanie. Le dernier montre ce que la scène et l'écran en ont fait.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le Petit Chaperon rouge de Jessie Willcox Smith, et la dernière page Vassilissa dans la forêt, par Ivan Bilibine. La conclusion est « Une fée » de Victor Hugo, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les grandes mythologies ont leur propre livre dans la bibliothèque. Un même conte existe souvent en plusieurs versions, dont certaines sont cruelles.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Une fée — Victor Hugo\n\nQue ce soit Urgèle ou Morgane,\nJ’aime, en un rêve sans effroi,\nQu’une fée, au corps diaphane,\nAinsi qu’une fleur qui se fane,\nVienne pencher son front sur moi.\n\nC’est elle dont le luth d’ivoire\nMe redit, sur un mâle accord,\nVos contes, qu’on n’oserait croire,\nBons paladins, si votre histoire\nN’était plus merveilleuse encor.\n\nC’est elle, aux choses qu’on révère\nQui m’ordonne de m’allier,\nEt qui veut que ma main sévère\nJoigne la harpe du trouvère\nAu gantelet du chevalier.\n\nDans le désert qui me réclame,\nCachée en tout ce que je vois,\nC’est elle qui fait, pour mon âme,\nDe chaque rayon une flamme,\nEt de chaque bruit une voix ;\n\nElle, — qui dans l’onde agitée\nMurmure en sortant du rocher,\nEt, de me plaire tourmentée,\nSuspend la cigogne argentée\nAu faîte aigu du noir clocher ;\n\nQuand, l’hiver, mon foyer pétille,\nC’est elle qui vient s’y tapir,\nEt me montre, au ciel qui scintille,\nL’étoile qui s’éteint et brille,\nComme un œil prêt à s’assoupir ;\n\nQui, lorsqu’en des manoirs sauvages\nJ’erre, cherchant nos vieux berceaux,\nM’environnant de mille images,\nComme un bruit du torrent des âges,\nFait mugir l’air sous les arceaux ;\n\nElle, — qui, la nuit, quand je veille,\nM’apporte de confus abois,\nEt, pour endormir mon oreille,\nDans le calme du soir, éveille\nUn cor lointain au fond des bois.\n\nQue ce soit Urgèle ou Morgane,\nJ’aime, en un rêve sans effroi,\nQu’une fée, au corps diaphane,\nAinsi qu’une fleur qui se fane,\nVienne pencher son front sur moi !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Odes_et_Ballades/Une_f%C3%A9e",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Conte merveilleux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conte_merveilleux",
+     "selected": true
+    },
+    {
+     "title": "Folklore",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Folklore",
+     "selected": true
+    },
+    {
+     "title": "Tradition orale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tradition_orale",
+     "selected": true
+    },
+    {
+     "title": "Légende",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gende",
+     "selected": true
+    },
+    {
+     "title": "Fable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fable",
+     "selected": true
+    },
+    {
+     "title": "Folkloristique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Folkloristique",
+     "selected": true
+    },
+    {
+     "title": "Classification Aarne-Thompson-Uther",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classification_Aarne-Thompson-Uther",
+     "selected": true
+    },
+    {
+     "title": "Vladimir Propp",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vladimir_Propp",
+     "selected": true
+    },
+    {
+     "title": "Psychanalyse des contes de fées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psychanalyse_des_contes_de_f%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Il était une fois (expression)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Il_%C3%A9tait_une_fois_%28expression%29",
+     "selected": true
+    },
+    {
+     "title": "Fripon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fripon",
+     "selected": true
+    },
+    {
+     "title": "Fée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Fée marraine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9e_marraine",
+     "selected": true
+    },
+    {
+     "title": "Sorcellerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sorcellerie",
+     "selected": true
+    },
+    {
+     "title": "Ogre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ogre",
+     "selected": true
+    },
+    {
+     "title": "Géant (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ant_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Nain (créature fantastique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nain_%28cr%C3%A9ature_fantastique%29",
+     "selected": true
+    },
+    {
+     "title": "Elfe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elfe",
+     "selected": true
+    },
+    {
+     "title": "Gobelin (folklore)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gobelin_%28folklore%29",
+     "selected": true
+    },
+    {
+     "title": "Dragon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dragon",
+     "selected": true
+    },
+    {
+     "title": "Prince charmant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prince_charmant",
+     "selected": true
+    },
+    {
+     "title": "Bottes de sept lieues",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bottes_de_sept_lieues",
+     "selected": true
+    },
+    {
+     "title": "Tapis volant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tapis_volant",
+     "selected": true
+    },
+    {
+     "title": "Charles Perrault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Perrault",
+     "selected": true
+    },
+    {
+     "title": "Les Contes de ma mère l'Oye",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Contes_de_ma_m%C3%A8re_l%27Oye",
+     "selected": true
+    },
+    {
+     "title": "Le Petit Chaperon rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Petit_Chaperon_rouge",
+     "selected": true
+    },
+    {
+     "title": "Cendrillon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cendrillon",
+     "selected": true
+    },
+    {
+     "title": "La Belle au bois dormant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant",
+     "selected": true
+    },
+    {
+     "title": "Le Maître chat ou le Chat botté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Ma%C3%AEtre_chat_ou_le_Chat_bott%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "La Barbe bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Barbe_bleue",
+     "selected": true
+    },
+    {
+     "title": "Le Petit Poucet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Petit_Poucet",
+     "selected": true
+    },
+    {
+     "title": "Les Fées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_F%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Riquet à la houppe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riquet_%C3%A0_la_houppe",
+     "selected": true
+    },
+    {
+     "title": "Peau d'Âne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peau_d%27%C3%82ne",
+     "selected": true
+    },
+    {
+     "title": "Griselda (folklore)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Griselda_%28folklore%29",
+     "selected": true
+    },
+    {
+     "title": "Les Souhaits ridicules",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Souhaits_ridicules",
+     "selected": true
+    },
+    {
+     "title": "Marie-Catherine d'Aulnoy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Catherine_d%27Aulnoy",
+     "selected": true
+    },
+    {
+     "title": "L'Oiseau bleu (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Oiseau_bleu_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "La Chatte blanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Chatte_blanche",
+     "selected": true
+    },
+    {
+     "title": "Le Nain jaune (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Nain_jaune_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "Finette Cendron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Finette_Cendron",
+     "selected": true
+    },
+    {
+     "title": "Henriette-Julie de Castelnau de Murat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henriette-Julie_de_Castelnau_de_Murat",
+     "selected": true
+    },
+    {
+     "title": "Marie-Jeanne L'Héritier de Villandon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Jeanne_L%27H%C3%A9ritier_de_Villandon",
+     "selected": true
+    },
+    {
+     "title": "Jeanne-Marie Leprince de Beaumont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeanne-Marie_Leprince_de_Beaumont",
+     "selected": true
+    },
+    {
+     "title": "La Belle et la Bête",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte",
+     "selected": true
+    },
+    {
+     "title": "Gustave Doré",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gustave_Dor%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Le Cabinet des fées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Cabinet_des_f%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Frères Grimm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A8res_Grimm",
+     "selected": true
+    },
+    {
+     "title": "Contes de l'enfance et du foyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contes_de_l%27enfance_et_du_foyer",
+     "selected": true
+    },
+    {
+     "title": "Dorothea Viehmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorothea_Viehmann",
+     "selected": true
+    },
+    {
+     "title": "Blanche-Neige",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche-Neige",
+     "selected": true
+    },
+    {
+     "title": "Hansel et Gretel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hansel_et_Gretel",
+     "selected": true
+    },
+    {
+     "title": "Raiponce (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Raiponce_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "Nain Tracassin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nain_Tracassin",
+     "selected": true
+    },
+    {
+     "title": "Le Roi Grenouille ou Henri de Fer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Roi_Grenouille_ou_Henri_de_Fer",
+     "selected": true
+    },
+    {
+     "title": "Le Loup et les Sept Chevreaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Loup_et_les_Sept_Chevreaux",
+     "selected": true
+    },
+    {
+     "title": "Les Musiciens de Brême",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Musiciens_de_Br%C3%AAme",
+     "selected": true
+    },
+    {
+     "title": "Le Vaillant Petit Tailleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Vaillant_Petit_Tailleur",
+     "selected": true
+    },
+    {
+     "title": "La Petite Gardeuse d'oies",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Petite_Gardeuse_d%27oies",
+     "selected": true
+    },
+    {
+     "title": "Dame Holle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dame_Holle",
+     "selected": true
+    },
+    {
+     "title": "Le Pêcheur et sa femme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_P%C3%AAcheur_et_sa_femme",
+     "selected": true
+    },
+    {
+     "title": "Le Bal des douze princesses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bal_des_douze_princesses",
+     "selected": true
+    },
+    {
+     "title": "Le Roi Barbabec",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Roi_Barbabec",
+     "selected": true
+    },
+    {
+     "title": "Blanche-Neige et Rose-Rouge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_Rose-Rouge",
+     "selected": true
+    },
+    {
+     "title": "Les Lutins (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Lutins_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "Toutes-Fourrures",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Toutes-Fourrures",
+     "selected": true
+    },
+    {
+     "title": "Les Six Cygnes (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Six_Cygnes_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "Les Sept Corbeaux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Sept_Corbeaux",
+     "selected": true
+    },
+    {
+     "title": "Frérot et Sœurette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9rot_et_S%C5%93urette",
+     "selected": true
+    },
+    {
+     "title": "Le Conte du genévrier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Conte_du_gen%C3%A9vrier",
+     "selected": true
+    },
+    {
+     "title": "Jean de Fer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_Fer",
+     "selected": true
+    },
+    {
+     "title": "L'Oiseau d'or",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%27Oiseau_d%27or",
+     "selected": true
+    },
+    {
+     "title": "Jean le Chanceux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_le_Chanceux",
+     "selected": true
+    },
+    {
+     "title": "Les Trois Cheveux d'or du Diable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trois_Cheveux_d%27or_du_Diable",
+     "selected": true
+    },
+    {
+     "title": "Giovanni Francesco Straparola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giovanni_Francesco_Straparola",
+     "selected": true
+    },
+    {
+     "title": "Giambattista Basile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Giambattista_Basile",
+     "selected": true
+    },
+    {
+     "title": "Pentamerone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pentamerone",
+     "selected": true
+    },
+    {
+     "title": "Soleil, Lune et Thalie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Soleil%2C_Lune_et_Thalie",
+     "selected": true
+    },
+    {
+     "title": "Carlo Gozzi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carlo_Gozzi",
+     "selected": true
+    },
+    {
+     "title": "Ernst Theodor Amadeus Hoffmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernst_Theodor_Amadeus_Hoffmann",
+     "selected": true
+    },
+    {
+     "title": "Casse-Noisette et le Roi des souris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casse-Noisette_et_le_Roi_des_souris",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Hauff",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilhelm_Hauff",
+     "selected": true
+    },
+    {
+     "title": "Hans Christian Andersen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hans_Christian_Andersen",
+     "selected": true
+    },
+    {
+     "title": "La Princesse au petit pois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Princesse_au_petit_pois",
+     "selected": true
+    },
+    {
+     "title": "Le Briquet (Andersen)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Briquet_%28Andersen%29",
+     "selected": true
+    },
+    {
+     "title": "Poucette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Poucette",
+     "selected": true
+    },
+    {
+     "title": "La Petite Sirène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Petite_Sir%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Les Habits neufs de l'empereur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Habits_neufs_de_l%27empereur",
+     "selected": true
+    },
+    {
+     "title": "Le Stoïque Soldat de plomb",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Sto%C3%AFque_Soldat_de_plomb",
+     "selected": true
+    },
+    {
+     "title": "Les Cygnes sauvages (Andersen)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Cygnes_sauvages_%28Andersen%29",
+     "selected": true
+    },
+    {
+     "title": "Le Vilain Petit Canard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Vilain_Petit_Canard",
+     "selected": true
+    },
+    {
+     "title": "Le Rossignol et l'Empereur de Chine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Rossignol_et_l%27Empereur_de_Chine",
+     "selected": true
+    },
+    {
+     "title": "La Reine des neiges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Reine_des_neiges",
+     "selected": true
+    },
+    {
+     "title": "Les Chaussons rouges (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Chaussons_rouges_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "La Petite Fille aux allumettes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Petite_Fille_aux_allumettes",
+     "selected": true
+    },
+    {
+     "title": "Le Prince heureux et autres contes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Prince_heureux_et_autres_contes",
+     "selected": true
+    },
+    {
+     "title": "Les Aventures de Pinocchio",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Pinocchio",
+     "selected": true
+    },
+    {
+     "title": "Le Conte du tsar Saltan (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Conte_du_tsar_Saltan_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "Le Coq d'or (conte)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Coq_d%27or_%28conte%29",
+     "selected": true
+    },
+    {
+     "title": "Le Merveilleux Voyage de Nils Holgersson à travers la Suède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Merveilleux_Voyage_de_Nils_Holgersson_%C3%A0_travers_la_Su%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Peter Christen Asbjørnsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peter_Christen_Asbj%C3%B8rnsen",
+     "selected": true
+    },
+    {
+     "title": "Contes populaires norvégiens",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contes_populaires_norv%C3%A9giens",
+     "selected": true
+    },
+    {
+     "title": "À l'est du soleil et à l'ouest de la lune",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%80_l%27est_du_soleil_et_%C3%A0_l%27ouest_de_la_lune",
+     "selected": true
+    },
+    {
+     "title": "Les Trois Boucs bourrus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trois_Boucs_bourrus",
+     "selected": true
+    },
+    {
+     "title": "Troll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troll",
+     "selected": true
+    },
+    {
+     "title": "Nisse (folklore)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nisse_%28folklore%29",
+     "selected": true
+    },
+    {
+     "title": "Huldres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Huldres",
+     "selected": true
+    },
+    {
+     "title": "Kalevala",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kalevala",
+     "selected": true
+    },
+    {
+     "title": "Elias Lönnrot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elias_L%C3%B6nnrot",
+     "selected": true
+    },
+    {
+     "title": "Alexandre Afanassiev",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandre_Afanassiev",
+     "selected": true
+    },
+    {
+     "title": "Contes populaires russes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contes_populaires_russes",
+     "selected": true
+    },
+    {
+     "title": "Ivan Bilibine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivan_Bilibine",
+     "selected": true
+    },
+    {
+     "title": "Baba Yaga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baba_Yaga",
+     "selected": true
+    },
+    {
+     "title": "Vassilissa-la-très-belle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vassilissa-la-tr%C3%A8s-belle",
+     "selected": true
+    },
+    {
+     "title": "Kochtcheï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kochtche%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Oiseau de feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oiseau_de_feu",
+     "selected": true
+    },
+    {
+     "title": "La Princesse-Grenouille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Princesse-Grenouille",
+     "selected": true
+    },
+    {
+     "title": "Morozko",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morozko",
+     "selected": true
+    },
+    {
+     "title": "Snegourotchka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Snegourotchka",
+     "selected": true
+    },
+    {
+     "title": "Kolobok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kolobok",
+     "selected": true
+    },
+    {
+     "title": "Domovoï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Domovo%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Roussalka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roussalka",
+     "selected": true
+    },
+    {
+     "title": "Božena Němcová",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bo%C5%BEena_N%C4%9Bmcov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Golem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Golem",
+     "selected": true
+    },
+    {
+     "title": "Joseph Jacobs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Jacobs",
+     "selected": true
+    },
+    {
+     "title": "Andrew Lang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrew_Lang",
+     "selected": true
+    },
+    {
+     "title": "Fairy Books des Langs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fairy_Books_des_Langs",
+     "selected": true
+    },
+    {
+     "title": "Jack et le Haricot magique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jack_et_le_Haricot_magique",
+     "selected": true
+    },
+    {
+     "title": "Jack le tueur de géants",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jack_le_tueur_de_g%C3%A9ants",
+     "selected": true
+    },
+    {
+     "title": "Tom Pouce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tom_Pouce",
+     "selected": true
+    },
+    {
+     "title": "Les Trois Petits Cochons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Trois_Petits_Cochons",
+     "selected": true
+    },
+    {
+     "title": "Boucle d'or et les Trois Ours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boucle_d%27or_et_les_Trois_Ours",
+     "selected": true
+    },
+    {
+     "title": "Tam Lin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tam_Lin",
+     "selected": true
+    },
+    {
+     "title": "Thomas le Rhymer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Thomas_le_Rhymer",
+     "selected": true
+    },
+    {
+     "title": "Leprechaun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Leprechaun",
+     "selected": true
+    },
+    {
+     "title": "Banshee",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banshee",
+     "selected": true
+    },
+    {
+     "title": "Changeling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Changeling",
+     "selected": true
+    },
+    {
+     "title": "Selkie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selkie",
+     "selected": true
+    },
+    {
+     "title": "Puck (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Puck_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Oidheadh Chloinne Lir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oidheadh_Chloinne_Lir",
+     "selected": true
+    },
+    {
+     "title": "Fionn Mac Cumhaill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fionn_Mac_Cumhaill",
+     "selected": true
+    },
+    {
+     "title": "Mabinogion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mabinogion",
+     "selected": true
+    },
+    {
+     "title": "Roi Arthur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roi_Arthur",
+     "selected": true
+    },
+    {
+     "title": "Merlin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merlin",
+     "selected": true
+    },
+    {
+     "title": "Graal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Graal",
+     "selected": true
+    },
+    {
+     "title": "Excalibur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Excalibur",
+     "selected": true
+    },
+    {
+     "title": "Fée Viviane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9e_Viviane",
+     "selected": true
+    },
+    {
+     "title": "Robin des Bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robin_des_Bois",
+     "selected": true
+    },
+    {
+     "title": "Godiva",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Godiva",
+     "selected": true
+    },
+    {
+     "title": "Monstre du loch Ness",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monstre_du_loch_Ness",
+     "selected": true
+    },
+    {
+     "title": "Mélusine (fée)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9lusine_%28f%C3%A9e%29",
+     "selected": true
+    },
+    {
+     "title": "Ys",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ys",
+     "selected": true
+    },
+    {
+     "title": "Ankou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ankou",
+     "selected": true
+    },
+    {
+     "title": "Korrigan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Korrigan",
+     "selected": true
+    },
+    {
+     "title": "Tarasque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tarasque",
+     "selected": true
+    },
+    {
+     "title": "Bête du Gévaudan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan",
+     "selected": true
+    },
+    {
+     "title": "Dahu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dahu",
+     "selected": true
+    },
+    {
+     "title": "Bayard (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bayard_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Croque-mitaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croque-mitaine",
+     "selected": true
+    },
+    {
+     "title": "Dame blanche (légende)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dame_blanche_%28l%C3%A9gende%29",
+     "selected": true
+    },
+    {
+     "title": "Chasse fantastique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse_fantastique",
+     "selected": true
+    },
+    {
+     "title": "Feu follet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_follet",
+     "selected": true
+    },
+    {
+     "title": "Lycanthrope",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lycanthrope",
+     "selected": true
+    },
+    {
+     "title": "Hollandais volant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hollandais_volant",
+     "selected": true
+    },
+    {
+     "title": "Juif errant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Juif_errant",
+     "selected": true
+    },
+    {
+     "title": "Lorelei",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lorelei",
+     "selected": true
+    },
+    {
+     "title": "Le Joueur de flûte de Hamelin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Joueur_de_fl%C3%BBte_de_Hamelin",
+     "selected": true
+    },
+    {
+     "title": "Till l'Espiègle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Till_l%27Espi%C3%A8gle",
+     "selected": true
+    },
+    {
+     "title": "Faust",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Faust",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Tell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guillaume_Tell",
+     "selected": true
+    },
+    {
+     "title": "Krampus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krampus",
+     "selected": true
+    },
+    {
+     "title": "Saint Georges et le Dragon (légende)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint_Georges_et_le_Dragon_%28l%C3%A9gende%29",
+     "selected": true
+    },
+    {
+     "title": "Royaume du prêtre Jean",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_du_pr%C3%AAtre_Jean",
+     "selected": true
+    },
+    {
+     "title": "Geneviève de Brabant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_de_Brabant",
+     "selected": true
+    },
+    {
+     "title": "Vouivre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vouivre",
+     "selected": true
+    },
+    {
+     "title": "Jean de l'Ours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean_de_l%27Ours",
+     "selected": true
+    },
+    {
+     "title": "Les Mille et Une Nuits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Mille_et_Une_Nuits",
+     "selected": true
+    },
+    {
+     "title": "Shéhérazade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sh%C3%A9h%C3%A9razade",
+     "selected": true
+    },
+    {
+     "title": "Antoine Galland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Galland",
+     "selected": true
+    },
+    {
+     "title": "Aladin ou la Lampe merveilleuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aladin_ou_la_Lampe_merveilleuse",
+     "selected": true
+    },
+    {
+     "title": "Ali Baba et les Quarante Voleurs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ali_Baba_et_les_Quarante_Voleurs",
+     "selected": true
+    },
+    {
+     "title": "Sinbad le marin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sinbad_le_marin",
+     "selected": true
+    },
+    {
+     "title": "Djinn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Djinn",
+     "selected": true
+    },
+    {
+     "title": "Rokh",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rokh",
+     "selected": true
+    },
+    {
+     "title": "Nasr Eddin Hodja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nasr_Eddin_Hodja",
+     "selected": true
+    },
+    {
+     "title": "Pañchatantra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pa%C3%B1chatantra",
+     "selected": true
+    },
+    {
+     "title": "Kalila et Dimna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kalila_et_Dimna",
+     "selected": true
+    },
+    {
+     "title": "Jātaka",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C4%81taka",
+     "selected": true
+    },
+    {
+     "title": "Kathâsaritsâgara",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kath%C3%A2sarits%C3%A2gara",
+     "selected": true
+    },
+    {
+     "title": "Les Contes du vampire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Contes_du_vampire",
+     "selected": true
+    },
+    {
+     "title": "Le Bouvier et la Tisserande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Bouvier_et_la_Tisserande",
+     "selected": true
+    },
+    {
+     "title": "Légende du serpent blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/L%C3%A9gende_du_serpent_blanc",
+     "selected": true
+    },
+    {
+     "title": "La Romance de Liang Shanbo et Zhu Yingtai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Romance_de_Liang_Shanbo_et_Zhu_Yingtai",
+     "selected": true
+    },
+    {
+     "title": "Hua Mulan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hua_Mulan",
+     "selected": true
+    },
+    {
+     "title": "Yexian",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Yexian",
+     "selected": true
+    },
+    {
+     "title": "Taketori monogatari",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taketori_monogatari",
+     "selected": true
+    },
+    {
+     "title": "Urashima Tarō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urashima_Tar%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Momotarō",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Momotar%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Issun-bōshi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Issun-b%C5%8Dshi",
+     "selected": true
+    },
+    {
+     "title": "Hanasaka Jiisan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hanasaka_Jiisan",
+     "selected": true
+    },
+    {
+     "title": "Shita-kiri suzume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shita-kiri_suzume",
+     "selected": true
+    },
+    {
+     "title": "Renard dans la culture japonaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renard_dans_la_culture_japonaise",
+     "selected": true
+    },
+    {
+     "title": "Yōkai",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Y%C5%8Dkai",
+     "selected": true
+    },
+    {
+     "title": "Lafcadio Hearn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lafcadio_Hearn",
+     "selected": true
+    },
+    {
+     "title": "Chunhyangga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chunhyangga",
+     "selected": true
+    },
+    {
+     "title": "Griot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Griot",
+     "selected": true
+    },
+    {
+     "title": "Anansi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anansi",
+     "selected": true
+    },
+    {
+     "title": "Mami Wata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mami_Wata",
+     "selected": true
+    },
+    {
+     "title": "Birago Diop",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Birago_Diop",
+     "selected": true
+    },
+    {
+     "title": "Amadou Hampâté Bâ",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amadou_Hamp%C3%A2t%C3%A9_B%C3%A2",
+     "selected": true
+    },
+    {
+     "title": "Les Contes de l'oncle Rémus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Contes_de_l%27oncle_R%C3%A9mus",
+     "selected": true
+    },
+    {
+     "title": "Coyote (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coyote_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Wendigo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wendigo",
+     "selected": true
+    },
+    {
+     "title": "Oiseau-tonnerre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oiseau-tonnerre",
+     "selected": true
+    },
+    {
+     "title": "Chasse-galerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chasse-galerie",
+     "selected": true
+    },
+    {
+     "title": "Paul Bunyan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Bunyan",
+     "selected": true
+    },
+    {
+     "title": "John Henry (folklore)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Henry_%28folklore%29",
+     "selected": true
+    },
+    {
+     "title": "Johnny Appleseed",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Johnny_Appleseed",
+     "selected": true
+    },
+    {
+     "title": "Rip Van Winkle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rip_Van_Winkle",
+     "selected": true
+    },
+    {
+     "title": "La Légende de Sleepy Hollow",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_L%C3%A9gende_de_Sleepy_Hollow",
+     "selected": true
+    },
+    {
+     "title": "La Llorona",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Llorona",
+     "selected": true
+    },
+    {
+     "title": "Eldorado",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eldorado",
+     "selected": true
+    },
+    {
+     "title": "Saci",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saci",
+     "selected": true
+    },
+    {
+     "title": "Maui (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maui_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Compère Lapin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comp%C3%A8re_Lapin",
+     "selected": true
+    },
+    {
+     "title": "Arthur Rackham",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arthur_Rackham",
+     "selected": true
+    },
+    {
+     "title": "La Cenerentola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Cenerentola",
+     "selected": true
+    },
+    {
+     "title": "La Belle au bois dormant (ballet)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_au_bois_dormant_%28ballet%29",
+     "selected": true
+    },
+    {
+     "title": "Casse-Noisette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casse-Noisette",
+     "selected": true
+    },
+    {
+     "title": "Hänsel und Gretel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A4nsel_und_Gretel",
+     "selected": true
+    },
+    {
+     "title": "Le Château de Barbe-Bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Ch%C3%A2teau_de_Barbe-Bleue",
+     "selected": true
+    },
+    {
+     "title": "Blanche-Neige et les Sept Nains",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blanche-Neige_et_les_Sept_Nains",
+     "selected": true
+    },
+    {
+     "title": "La Belle et la Bête (film, 1946)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte_%28film%2C_1946%29",
+     "selected": true
+    },
+    {
+     "title": "Peau d'Âne (film, 1970)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peau_d%27%C3%82ne_%28film%2C_1970%29",
+     "selected": true
+    },
+    {
+     "title": "Kirikou et la Sorcière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kirikou_et_la_Sorci%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Contes italiens (recueil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contes_italiens_%28recueil%29",
+     "selected": true
+    },
+    {
+     "title": "Paul Sébillot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_S%C3%A9billot",
+     "selected": true
+    },
+    {
+     "title": "Into the Woods (comédie musicale)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Into_the_Woods_%28com%C3%A9die_musicale%29",
+     "selected": true
+    },
+    {
+     "title": "Shrek (film)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shrek_%28film%29",
+     "selected": true
+    },
+    {
+     "title": "Paul Delarue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul_Delarue",
+     "selected": true
+    },
+    {
+     "title": "Henri Pourrat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Pourrat",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Qu'est-ce qu'un conte ?",
+     "level": 1,
+     "article_keys": [
+      "fr:title:conte merveilleux",
+      "fr:title:folklore",
+      "fr:title:tradition orale",
+      "fr:title:légende",
+      "fr:title:fable",
+      "fr:title:folkloristique",
+      "fr:title:classification aarne-thompson-uther",
+      "fr:title:vladimir propp",
+      "fr:title:psychanalyse des contes de fées",
+      "fr:title:il était une fois (expression)",
+      "fr:title:fripon",
+      "fr:title:fée",
+      "fr:title:fée marraine",
+      "fr:title:sorcellerie",
+      "fr:title:ogre",
+      "fr:title:géant (mythologie)",
+      "fr:title:nain (créature fantastique)",
+      "fr:title:elfe",
+      "fr:title:gobelin (folklore)",
+      "fr:title:dragon",
+      "fr:title:prince charmant",
+      "fr:title:bottes de sept lieues",
+      "fr:title:tapis volant"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Perrault et les contes de fées français",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charles perrault",
+      "fr:title:les contes de ma mère l'oye",
+      "fr:title:le petit chaperon rouge",
+      "fr:title:cendrillon",
+      "fr:title:la belle au bois dormant",
+      "fr:title:le maître chat ou le chat botté",
+      "fr:title:la barbe bleue",
+      "fr:title:le petit poucet",
+      "fr:title:les fées",
+      "fr:title:riquet à la houppe",
+      "fr:title:peau d'âne",
+      "fr:title:griselda (folklore)",
+      "fr:title:les souhaits ridicules",
+      "fr:title:marie-catherine d'aulnoy",
+      "fr:title:l'oiseau bleu (conte)",
+      "fr:title:la chatte blanche",
+      "fr:title:le nain jaune (conte)",
+      "fr:title:finette cendron",
+      "fr:title:henriette-julie de castelnau de murat",
+      "fr:title:marie-jeanne l'héritier de villandon",
+      "fr:title:jeanne-marie leprince de beaumont",
+      "fr:title:la belle et la bête",
+      "fr:title:gustave doré",
+      "fr:title:le cabinet des fées"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les contes de Grimm",
+     "level": 1,
+     "article_keys": [
+      "fr:title:frères grimm",
+      "fr:title:contes de l'enfance et du foyer",
+      "fr:title:dorothea viehmann",
+      "fr:title:blanche-neige",
+      "fr:title:hansel et gretel",
+      "fr:title:raiponce (conte)",
+      "fr:title:nain tracassin",
+      "fr:title:le roi grenouille ou henri de fer",
+      "fr:title:le loup et les sept chevreaux",
+      "fr:title:les musiciens de brême",
+      "fr:title:le vaillant petit tailleur",
+      "fr:title:la petite gardeuse d'oies",
+      "fr:title:dame holle",
+      "fr:title:le pêcheur et sa femme",
+      "fr:title:le bal des douze princesses",
+      "fr:title:le roi barbabec",
+      "fr:title:blanche-neige et rose-rouge",
+      "fr:title:les lutins (conte)",
+      "fr:title:toutes-fourrures",
+      "fr:title:les six cygnes (conte)",
+      "fr:title:les sept corbeaux",
+      "fr:title:frérot et sœurette",
+      "fr:title:le conte du genévrier",
+      "fr:title:jean de fer",
+      "fr:title:l'oiseau d'or",
+      "fr:title:jean le chanceux",
+      "fr:title:les trois cheveux d'or du diable"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Basile, Andersen et les conteurs écrivains",
+     "level": 1,
+     "article_keys": [
+      "fr:title:giovanni francesco straparola",
+      "fr:title:giambattista basile",
+      "fr:title:pentamerone",
+      "fr:title:soleil, lune et thalie",
+      "fr:title:carlo gozzi",
+      "fr:title:ernst theodor amadeus hoffmann",
+      "fr:title:casse-noisette et le roi des souris",
+      "fr:title:wilhelm hauff",
+      "fr:title:hans christian andersen",
+      "fr:title:la princesse au petit pois",
+      "fr:title:le briquet (andersen)",
+      "fr:title:poucette",
+      "fr:title:la petite sirène",
+      "fr:title:les habits neufs de l'empereur",
+      "fr:title:le stoïque soldat de plomb",
+      "fr:title:les cygnes sauvages (andersen)",
+      "fr:title:le vilain petit canard",
+      "fr:title:le rossignol et l'empereur de chine",
+      "fr:title:la reine des neiges",
+      "fr:title:les chaussons rouges (conte)",
+      "fr:title:la petite fille aux allumettes",
+      "fr:title:le prince heureux et autres contes",
+      "fr:title:les aventures de pinocchio",
+      "fr:title:le conte du tsar saltan (conte)",
+      "fr:title:le coq d'or (conte)",
+      "fr:title:le merveilleux voyage de nils holgersson à travers la suède"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Contes du Nord et de l'Est",
+     "level": 1,
+     "article_keys": [
+      "fr:title:peter christen asbjørnsen",
+      "fr:title:contes populaires norvégiens",
+      "fr:title:à l'est du soleil et à l'ouest de la lune",
+      "fr:title:les trois boucs bourrus",
+      "fr:title:troll",
+      "fr:title:nisse (folklore)",
+      "fr:title:huldres",
+      "fr:title:kalevala",
+      "fr:title:elias lönnrot",
+      "fr:title:alexandre afanassiev",
+      "fr:title:contes populaires russes",
+      "fr:title:ivan bilibine",
+      "fr:title:baba yaga",
+      "fr:title:vassilissa-la-très-belle",
+      "fr:title:kochtcheï",
+      "fr:title:oiseau de feu",
+      "fr:title:la princesse-grenouille",
+      "fr:title:morozko",
+      "fr:title:snegourotchka",
+      "fr:title:kolobok",
+      "fr:title:domovoï",
+      "fr:title:roussalka",
+      "fr:title:božena němcová",
+      "fr:title:golem"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les îles Britanniques",
+     "level": 1,
+     "article_keys": [
+      "fr:title:joseph jacobs",
+      "fr:title:andrew lang",
+      "fr:title:fairy books des langs",
+      "fr:title:jack et le haricot magique",
+      "fr:title:jack le tueur de géants",
+      "fr:title:tom pouce",
+      "fr:title:les trois petits cochons",
+      "fr:title:boucle d'or et les trois ours",
+      "fr:title:tam lin",
+      "fr:title:thomas le rhymer",
+      "fr:title:leprechaun",
+      "fr:title:banshee",
+      "fr:title:changeling",
+      "fr:title:selkie",
+      "fr:title:puck (mythologie)",
+      "fr:title:oidheadh chloinne lir",
+      "fr:title:fionn mac cumhaill",
+      "fr:title:mabinogion",
+      "fr:title:roi arthur",
+      "fr:title:merlin",
+      "fr:title:graal",
+      "fr:title:excalibur",
+      "fr:title:fée viviane",
+      "fr:title:robin des bois",
+      "fr:title:godiva",
+      "fr:title:monstre du loch ness"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Légendes de France et d'Europe",
+     "level": 1,
+     "article_keys": [
+      "fr:title:mélusine (fée)",
+      "fr:title:ys",
+      "fr:title:ankou",
+      "fr:title:korrigan",
+      "fr:title:tarasque",
+      "fr:title:bête du gévaudan",
+      "fr:title:dahu",
+      "fr:title:bayard (cheval)",
+      "fr:title:croque-mitaine",
+      "fr:title:dame blanche (légende)",
+      "fr:title:chasse fantastique",
+      "fr:title:feu follet",
+      "fr:title:lycanthrope",
+      "fr:title:hollandais volant",
+      "fr:title:juif errant",
+      "fr:title:lorelei",
+      "fr:title:le joueur de flûte de hamelin",
+      "fr:title:till l'espiègle",
+      "fr:title:faust",
+      "fr:title:guillaume tell",
+      "fr:title:krampus",
+      "fr:title:saint georges et le dragon (légende)",
+      "fr:title:royaume du prêtre jean",
+      "fr:title:geneviève de brabant",
+      "fr:title:vouivre",
+      "fr:title:jean de l'ours"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "De Bagdad au Japon",
+     "level": 1,
+     "article_keys": [
+      "fr:title:les mille et une nuits",
+      "fr:title:shéhérazade",
+      "fr:title:antoine galland",
+      "fr:title:aladin ou la lampe merveilleuse",
+      "fr:title:ali baba et les quarante voleurs",
+      "fr:title:sinbad le marin",
+      "fr:title:djinn",
+      "fr:title:rokh",
+      "fr:title:nasr eddin hodja",
+      "fr:title:pañchatantra",
+      "fr:title:kalila et dimna",
+      "fr:title:jātaka",
+      "fr:title:kathâsaritsâgara",
+      "fr:title:les contes du vampire",
+      "fr:title:le bouvier et la tisserande",
+      "fr:title:légende du serpent blanc",
+      "fr:title:la romance de liang shanbo et zhu yingtai",
+      "fr:title:hua mulan",
+      "fr:title:yexian",
+      "fr:title:taketori monogatari",
+      "fr:title:urashima tarō",
+      "fr:title:momotarō",
+      "fr:title:issun-bōshi",
+      "fr:title:hanasaka jiisan",
+      "fr:title:shita-kiri suzume",
+      "fr:title:renard dans la culture japonaise",
+      "fr:title:yōkai",
+      "fr:title:lafcadio hearn",
+      "fr:title:chunhyangga"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Afrique, Amériques et Océanie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:griot",
+      "fr:title:anansi",
+      "fr:title:mami wata",
+      "fr:title:birago diop",
+      "fr:title:amadou hampâté bâ",
+      "fr:title:les contes de l'oncle rémus",
+      "fr:title:coyote (mythologie)",
+      "fr:title:wendigo",
+      "fr:title:oiseau-tonnerre",
+      "fr:title:chasse-galerie",
+      "fr:title:paul bunyan",
+      "fr:title:john henry (folklore)",
+      "fr:title:johnny appleseed",
+      "fr:title:rip van winkle",
+      "fr:title:la légende de sleepy hollow",
+      "fr:title:la llorona",
+      "fr:title:eldorado",
+      "fr:title:saci",
+      "fr:title:maui (mythologie)",
+      "fr:title:compère lapin"
+     ]
+    },
+    {
+     "id": "c10",
+     "title": "Les contes aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:arthur rackham",
+      "fr:title:la cenerentola",
+      "fr:title:la belle au bois dormant (ballet)",
+      "fr:title:casse-noisette",
+      "fr:title:hänsel und gretel",
+      "fr:title:le château de barbe-bleue",
+      "fr:title:blanche-neige et les sept nains",
+      "fr:title:la belle et la bête (film, 1946)",
+      "fr:title:peau d'âne (film, 1970)",
+      "fr:title:kirikou et la sorcière",
+      "fr:title:contes italiens (recueil)",
+      "fr:title:paul sébillot",
+      "fr:title:into the woods (comédie musicale)",
+      "fr:title:shrek (film)",
+      "fr:title:paul delarue",
+      "fr:title:henri pourrat"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:conte merveilleux",
+    "fr:title:folklore",
+    "fr:title:tradition orale",
+    "fr:title:légende",
+    "fr:title:fable",
+    "fr:title:folkloristique",
+    "fr:title:classification aarne-thompson-uther",
+    "fr:title:vladimir propp",
+    "fr:title:psychanalyse des contes de fées",
+    "fr:title:il était une fois (expression)",
+    "fr:title:fripon",
+    "fr:title:fée",
+    "fr:title:fée marraine",
+    "fr:title:sorcellerie",
+    "fr:title:ogre",
+    "fr:title:géant (mythologie)",
+    "fr:title:nain (créature fantastique)",
+    "fr:title:elfe",
+    "fr:title:gobelin (folklore)",
+    "fr:title:dragon",
+    "fr:title:prince charmant",
+    "fr:title:bottes de sept lieues",
+    "fr:title:tapis volant",
+    "fr:title:charles perrault",
+    "fr:title:les contes de ma mère l'oye",
+    "fr:title:le petit chaperon rouge",
+    "fr:title:cendrillon",
+    "fr:title:la belle au bois dormant",
+    "fr:title:le maître chat ou le chat botté",
+    "fr:title:la barbe bleue",
+    "fr:title:le petit poucet",
+    "fr:title:les fées",
+    "fr:title:riquet à la houppe",
+    "fr:title:peau d'âne",
+    "fr:title:griselda (folklore)",
+    "fr:title:les souhaits ridicules",
+    "fr:title:marie-catherine d'aulnoy",
+    "fr:title:l'oiseau bleu (conte)",
+    "fr:title:la chatte blanche",
+    "fr:title:le nain jaune (conte)",
+    "fr:title:finette cendron",
+    "fr:title:henriette-julie de castelnau de murat",
+    "fr:title:marie-jeanne l'héritier de villandon",
+    "fr:title:jeanne-marie leprince de beaumont",
+    "fr:title:la belle et la bête",
+    "fr:title:gustave doré",
+    "fr:title:le cabinet des fées",
+    "fr:title:frères grimm",
+    "fr:title:contes de l'enfance et du foyer",
+    "fr:title:dorothea viehmann",
+    "fr:title:blanche-neige",
+    "fr:title:hansel et gretel",
+    "fr:title:raiponce (conte)",
+    "fr:title:nain tracassin",
+    "fr:title:le roi grenouille ou henri de fer",
+    "fr:title:le loup et les sept chevreaux",
+    "fr:title:les musiciens de brême",
+    "fr:title:le vaillant petit tailleur",
+    "fr:title:la petite gardeuse d'oies",
+    "fr:title:dame holle",
+    "fr:title:le pêcheur et sa femme",
+    "fr:title:le bal des douze princesses",
+    "fr:title:le roi barbabec",
+    "fr:title:blanche-neige et rose-rouge",
+    "fr:title:les lutins (conte)",
+    "fr:title:toutes-fourrures",
+    "fr:title:les six cygnes (conte)",
+    "fr:title:les sept corbeaux",
+    "fr:title:frérot et sœurette",
+    "fr:title:le conte du genévrier",
+    "fr:title:jean de fer",
+    "fr:title:l'oiseau d'or",
+    "fr:title:jean le chanceux",
+    "fr:title:les trois cheveux d'or du diable",
+    "fr:title:giovanni francesco straparola",
+    "fr:title:giambattista basile",
+    "fr:title:pentamerone",
+    "fr:title:soleil, lune et thalie",
+    "fr:title:carlo gozzi",
+    "fr:title:ernst theodor amadeus hoffmann",
+    "fr:title:casse-noisette et le roi des souris",
+    "fr:title:wilhelm hauff",
+    "fr:title:hans christian andersen",
+    "fr:title:la princesse au petit pois",
+    "fr:title:le briquet (andersen)",
+    "fr:title:poucette",
+    "fr:title:la petite sirène",
+    "fr:title:les habits neufs de l'empereur",
+    "fr:title:le stoïque soldat de plomb",
+    "fr:title:les cygnes sauvages (andersen)",
+    "fr:title:le vilain petit canard",
+    "fr:title:le rossignol et l'empereur de chine",
+    "fr:title:la reine des neiges",
+    "fr:title:les chaussons rouges (conte)",
+    "fr:title:la petite fille aux allumettes",
+    "fr:title:le prince heureux et autres contes",
+    "fr:title:les aventures de pinocchio",
+    "fr:title:le conte du tsar saltan (conte)",
+    "fr:title:le coq d'or (conte)",
+    "fr:title:le merveilleux voyage de nils holgersson à travers la suède",
+    "fr:title:peter christen asbjørnsen",
+    "fr:title:contes populaires norvégiens",
+    "fr:title:à l'est du soleil et à l'ouest de la lune",
+    "fr:title:les trois boucs bourrus",
+    "fr:title:troll",
+    "fr:title:nisse (folklore)",
+    "fr:title:huldres",
+    "fr:title:kalevala",
+    "fr:title:elias lönnrot",
+    "fr:title:alexandre afanassiev",
+    "fr:title:contes populaires russes",
+    "fr:title:ivan bilibine",
+    "fr:title:baba yaga",
+    "fr:title:vassilissa-la-très-belle",
+    "fr:title:kochtcheï",
+    "fr:title:oiseau de feu",
+    "fr:title:la princesse-grenouille",
+    "fr:title:morozko",
+    "fr:title:snegourotchka",
+    "fr:title:kolobok",
+    "fr:title:domovoï",
+    "fr:title:roussalka",
+    "fr:title:božena němcová",
+    "fr:title:golem",
+    "fr:title:joseph jacobs",
+    "fr:title:andrew lang",
+    "fr:title:fairy books des langs",
+    "fr:title:jack et le haricot magique",
+    "fr:title:jack le tueur de géants",
+    "fr:title:tom pouce",
+    "fr:title:les trois petits cochons",
+    "fr:title:boucle d'or et les trois ours",
+    "fr:title:tam lin",
+    "fr:title:thomas le rhymer",
+    "fr:title:leprechaun",
+    "fr:title:banshee",
+    "fr:title:changeling",
+    "fr:title:selkie",
+    "fr:title:puck (mythologie)",
+    "fr:title:oidheadh chloinne lir",
+    "fr:title:fionn mac cumhaill",
+    "fr:title:mabinogion",
+    "fr:title:roi arthur",
+    "fr:title:merlin",
+    "fr:title:graal",
+    "fr:title:excalibur",
+    "fr:title:fée viviane",
+    "fr:title:robin des bois",
+    "fr:title:godiva",
+    "fr:title:monstre du loch ness",
+    "fr:title:mélusine (fée)",
+    "fr:title:ys",
+    "fr:title:ankou",
+    "fr:title:korrigan",
+    "fr:title:tarasque",
+    "fr:title:bête du gévaudan",
+    "fr:title:dahu",
+    "fr:title:bayard (cheval)",
+    "fr:title:croque-mitaine",
+    "fr:title:dame blanche (légende)",
+    "fr:title:chasse fantastique",
+    "fr:title:feu follet",
+    "fr:title:lycanthrope",
+    "fr:title:hollandais volant",
+    "fr:title:juif errant",
+    "fr:title:lorelei",
+    "fr:title:le joueur de flûte de hamelin",
+    "fr:title:till l'espiègle",
+    "fr:title:faust",
+    "fr:title:guillaume tell",
+    "fr:title:krampus",
+    "fr:title:saint georges et le dragon (légende)",
+    "fr:title:royaume du prêtre jean",
+    "fr:title:geneviève de brabant",
+    "fr:title:vouivre",
+    "fr:title:jean de l'ours",
+    "fr:title:les mille et une nuits",
+    "fr:title:shéhérazade",
+    "fr:title:antoine galland",
+    "fr:title:aladin ou la lampe merveilleuse",
+    "fr:title:ali baba et les quarante voleurs",
+    "fr:title:sinbad le marin",
+    "fr:title:djinn",
+    "fr:title:rokh",
+    "fr:title:nasr eddin hodja",
+    "fr:title:pañchatantra",
+    "fr:title:kalila et dimna",
+    "fr:title:jātaka",
+    "fr:title:kathâsaritsâgara",
+    "fr:title:les contes du vampire",
+    "fr:title:le bouvier et la tisserande",
+    "fr:title:légende du serpent blanc",
+    "fr:title:la romance de liang shanbo et zhu yingtai",
+    "fr:title:hua mulan",
+    "fr:title:yexian",
+    "fr:title:taketori monogatari",
+    "fr:title:urashima tarō",
+    "fr:title:momotarō",
+    "fr:title:issun-bōshi",
+    "fr:title:hanasaka jiisan",
+    "fr:title:shita-kiri suzume",
+    "fr:title:renard dans la culture japonaise",
+    "fr:title:yōkai",
+    "fr:title:lafcadio hearn",
+    "fr:title:chunhyangga",
+    "fr:title:griot",
+    "fr:title:anansi",
+    "fr:title:mami wata",
+    "fr:title:birago diop",
+    "fr:title:amadou hampâté bâ",
+    "fr:title:les contes de l'oncle rémus",
+    "fr:title:coyote (mythologie)",
+    "fr:title:wendigo",
+    "fr:title:oiseau-tonnerre",
+    "fr:title:chasse-galerie",
+    "fr:title:paul bunyan",
+    "fr:title:john henry (folklore)",
+    "fr:title:johnny appleseed",
+    "fr:title:rip van winkle",
+    "fr:title:la légende de sleepy hollow",
+    "fr:title:la llorona",
+    "fr:title:eldorado",
+    "fr:title:saci",
+    "fr:title:maui (mythologie)",
+    "fr:title:compère lapin",
+    "fr:title:arthur rackham",
+    "fr:title:la cenerentola",
+    "fr:title:la belle au bois dormant (ballet)",
+    "fr:title:casse-noisette",
+    "fr:title:hänsel und gretel",
+    "fr:title:le château de barbe-bleue",
+    "fr:title:blanche-neige et les sept nains",
+    "fr:title:la belle et la bête (film, 1946)",
+    "fr:title:peau d'âne (film, 1970)",
+    "fr:title:kirikou et la sorcière",
+    "fr:title:contes italiens (recueil)",
+    "fr:title:paul sébillot",
+    "fr:title:into the woods (comédie musicale)",
+    "fr:title:shrek (film)",
+    "fr:title:paul delarue",
+    "fr:title:henri pourrat"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Little_Red_Riding_Hood_-_J._W._Smith.jpg",
+    "title": "Little_Red_Riding_Hood_-_J._W._Smith.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Russian_Wonder_Tales_081.jpg",
+    "title": "Russian_Wonder_Tales_081.jpg"
+   }
+  }
+ ]
+}
