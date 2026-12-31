@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -124,6 +124,13 @@ TEXTS = {
         "photos": "Foto", "books": ("buku",), "stats_generated": "dibuat dengan MCP",
         "stats_contributors": "dari kontributor", "total": "",
     },
+    "hu": {
+        "portal": "books.hu.md", "suffix": ".hu", "title": "A közreműködők könyvei", "generated_title": "Generált könyvek",
+        "generated": "Generált (MCP)", "wikibooks": "Wikikönyvek", "wikipedia": "Wikipédia", "articles": ("szócikk",),
+        "pages": ("oldal",), "source": "Eredeti oldal és szerzők", "open": "Megnyitás",
+        "soon": "Hamarosan érkeznek a könyvek.", "photos": "Fotók", "books": ("könyv",), "stats_generated": "generált",
+        "stats_contributors": "a közreműködőktől", "total": " összesen",
+    },
 }
 PLURALS = {
     "ar": lambda count: 1 if 3 <= count % 100 <= 10 else 2 if count % 100 >= 11 else 0,
@@ -146,6 +153,7 @@ DONUT_LANGUAGES = (
     ("fa", "Persan", "#7a1f5c"),
     ("cs", "Tchèque", "#b0413e"),
     ("id", "Indonésien", "#c2410c"),
+    ("hu", "Hongrois", "#5b6b1f"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
