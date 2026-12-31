@@ -49,7 +49,7 @@ Article texts are under CC BY-SA 4.0 (credit the source and keep the same licenc
 <div class="card"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>Sports and games</h4></a><p>27 books</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>Leisure and collections</h4></a><p>21 books</p></div>
 <div class="card"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>Inventions, crafts and trades</h4></a><p>8 books</p></div>
-<div class="card"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adults (18+): sexuality and erotic literature</h4></a><p>3 books</p></div>
+<div class="card"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Adults (18+): sexuality and erotic literature</h4></a><p>4 books</p></div>
 </div>
 
 Each generated book is built from Wikipedia and Wikisource: **Open** loads it in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), where you can generate the PDF; **YAML** lists its contents.
