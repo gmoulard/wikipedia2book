@@ -17,7 +17,7 @@ Kitaplıkta iki tür kitap bulunur.
 Madde metinleri CC BY-SA 4.0 lisansı altındadır (kaynağı belirtin ve aynı lisansı koruyun); her fotoğrafın lisansı dosya sayfasında yazar. Bir konu seçin.
 
 <div class="stats">
-<div markdown="span">**3 kitap** MCP ile üretilen</div>
+<div markdown="span">**4 kitap** MCP ile üretilen</div>
 <div markdown="span">**204 kitap** katkıcılardan</div>
 </div>
 
@@ -35,7 +35,7 @@ Madde metinleri CC BY-SA 4.0 lisansı altındadır (kaynağı belirtin ve aynı 
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Mühendislik ve teknikler</h4></a><p>4 kitap</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Ulaşım</h4></a><p>3 kitap</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Donanma</h4></a><p>0 kitap</p></div>
-<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Antik Çağ ve mitler</h4></a><p>12 kitap</p></div>
+<div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Antik Çağ ve mitler</h4></a><p>13 kitap</p></div>
 <div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Tarih</h4></a><p>47 kitap</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Tanınmış kişiler</h4></a><p>3 kitap</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Fransa bölgeleri</h4></a><p>0 kitap</p></div>
