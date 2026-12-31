@@ -9,7 +9,7 @@ title: Knihy
 <style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem;margin:1rem 0 2rem}.card{display:flex;flex-direction:column;border:1px solid #d9dfe0;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08);background:#fff;color:#1d2927}.card img,.card .nophoto{width:100%;height:130px;flex:none;object-fit:cover;display:block;background:#cfdedb}.card h4{margin:.6rem .7rem .3rem;font-size:.95rem;line-height:1.3;color:#1d2927}.card p{margin:.3rem .7rem .6rem;font-size:.8rem}.card p.sub{margin:0 .7rem .35rem;font-size:.75rem;line-height:1.35;font-style:italic;color:#4a5856}.card p.note{margin:0 .7rem .5rem;font-size:.7rem;line-height:1.4;color:#6b7775}.card p.actions{display:flex;align-items:center;gap:.7rem;margin:auto .7rem .6rem}.card p.actions a{min-width:3.2rem;text-align:center;font-size:.8rem;line-height:1.6;border:1px solid #2b6c62;border-radius:999px;padding:0 .7rem;background:#2b6c62;color:#fff}</style>
 
 <div class="stats">
-<div markdown="span">**4 knihy** generovaných</div>
+<div markdown="span">**5 knih** generovaných</div>
 <div markdown="span">**373 knih** od přispěvatelů</div>
 </div>
 
@@ -34,7 +34,7 @@ Texty článků mají licenci CC BY-SA 4.0 (uveďte zdroj a zachovejte stejnou l
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Doprava</h4></a><p>11 knih</p></div>
 <div class="card"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Vojenství a námořnictvo</h4></a><p>4 knihy</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>Starověk a mýty</h4></a><p>18 knih</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Dějiny</h4></a><p>44 knih</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>Dějiny</h4></a><p>45 knih</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>Osobnosti</h4></a><p>6 knih</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>Francouzské regiony</h4></a><p>0 knih</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>Svět a národy</h4></a><p>37 knih</p></div>

@@ -61,5 +61,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2F%25C4%258Cesk%25C3%25A9_d%25C4%259Bjiny"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikiknihy</span><h4>České dějiny</h4><p class="sub">Dějiny českých zemí</p><p class="note">Učebnice českých dějin.</p><p class="note count">39 stran</p><p class="note"><a href="https://cs.wikibooks.org/wiki/%C4%8Cesk%C3%A9_d%C4%9Bjiny">Původní stránka a autoři ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fcs.wikibooks.org%2Fwiki%2F%25C4%258Cesk%25C3%25A9_d%25C4%259Bjiny">Otevřít</a></p></div>
 </div>
 
+## Generované knihy
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fpravek.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generováno (MCP)</span><h4>Pravěk</h4><p class="sub">Od prvních nástrojů k písmu</p><p class="note">Miliony let bez písma: předkové člověka, lovci mamutů, jeskynní malby, první vesnice, megality a kovy, i s nálezy z Moravy.</p><p class="note count">157 článků · 1 svazek</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fcs%2Fpravek.json">Otevřít</a><a class="yaml" href="catalogue/cs/pravek.yaml">YAML</a></p></div>
+</div>
+
 Obrázky: Wikimedia Commons a Wikipedie; autor a licence jsou na stránce každého souboru. Texty článků: CC BY-SA 4.0.
