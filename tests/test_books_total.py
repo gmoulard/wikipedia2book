@@ -25,7 +25,7 @@ community = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(community)
 TOTALS = {
     "en": "**{n} books** generated",
-    "es": "**{n} libros** en total.",
+    "es": "**{n} libros** generados",
     "it": "**{n} libri** generati",
     "de": "**{n} Bücher** erzeugt",
 }
