@@ -64,5 +64,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FVikipedi%3AKitaplar%2FGenel_Tarih"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Hazarlar.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Genel Tarih</h4><p class="sub">Hunlardan Plevne’ye</p><p class="note">Türk devletleri, Selçuklular ve Osmanlı muharebeleri.</p><p class="note count">40 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Vikipedi:Kitaplar/Genel_Tarih">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FVikipedi%3AKitaplar%2FGenel_Tarih">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Ftarih-oncesi.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Tarih Öncesi</h4><p class="sub">İlk taş aletlerden yazıya</p><p class="note">İnsanlar tek bir sözcük yazmadan taşı yonttu, ateşi denetledi, mağaraları boyadı, Göbeklitepe’yi ve Stonehenge’i dikti.</p><p class="note count">160 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Ftarih-oncesi.json">Aç</a><a class="yaml" href="catalogue/tr/tarih-oncesi.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.
