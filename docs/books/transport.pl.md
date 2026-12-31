@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FAutobusy_MAN"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Starachowice_p%C4%99tla_Bugaj_03.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Autobusy MAN</h4><p class="sub">Według wielkości i chronologii</p><p class="note">Przegląd autobusów MAN: klasy MIDI, MAXI i MEGA.</p><p class="note count">24 artykuły</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Autobusy_MAN">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FAutobusy_MAN">Otwórz</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ABurtek%2FKsi%25C4%2585%25C5%25BCki%2FKolejnictwo"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Mi%C4%99dzyrzec_Podlaski_~21mjwbtr.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Kolejnictwo</h4><p class="sub">Sygnalizacja kolejowa w Polsce</p><p class="note">Semafory, sygnały, wskaźniki i systemy sterowania ruchem.</p><p class="note count">24 artykuły</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Burtek/Ksi%C4%85%C5%BCki/Kolejnictwo">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ABurtek%2FKsi%25C4%2585%25C5%25BCki%2FKolejnictwo">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

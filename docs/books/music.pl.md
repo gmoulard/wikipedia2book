@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FIron_Maiden"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/IronMaidencollage2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Iron Maiden</h4><p class="sub">Dziedzictwo Bestii</p><p class="note">Zespół i jego trasy koncertowe.</p><p class="note count">32 artykuły</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Iron_Maiden">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FIron_Maiden">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

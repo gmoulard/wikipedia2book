@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FMniejszo%25C5%259Bci_narodowe_i_etniczne_w_Polsce"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/POL_Kaszuby_flag.svg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Mniejszości w Polsce</h4><p class="sub">Mniejszości narodowe i etniczne</p><p class="note">Pojęcia, poszczególne mniejszości i gminy dwujęzyczne.</p><p class="note count">24 artykuły</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Mniejszo%C5%9Bci_narodowe_i_etniczne_w_Polsce">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FMniejszo%25C5%259Bci_narodowe_i_etniczne_w_Polsce">Otwórz</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3AEriccolo%2FKsi%25C4%2585%25C5%25BCki%2FZakon_Malta%25C5%2584ski"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Malteserkreuz.svg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Zakon Maltański</h4><p class="sub">Podręcznik wolontariusza</p><p class="note">Zakony joannickie, ich symbole i status w prawie międzynarodowym.</p><p class="note count">27 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Ericcolo/Ksi%C4%85%C5%BCki/Zakon_Malta%C5%84ski">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3AEriccolo%2FKsi%25C4%2585%25C5%25BCki%2FZakon_Malta%25C5%2584ski">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3AGrawiton%2FKsi%25C4%2585%25C5%25BCki%2FUk%25C5%2582ad_S%25C5%2582oneczny"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Mercury_in_true_color.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Układ Słoneczny</h4><p class="sub">Planety, księżyce, pierścienie</p><p class="note">Ciała krążące wokół Słońca i pojęcia potrzebne, by je poznać.</p><p class="note count">38 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Grawiton/Ksi%C4%85%C5%BCki/Uk%C5%82ad_S%C5%82oneczny">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3AGrawiton%2FKsi%25C4%2585%25C5%25BCki%2FUk%25C5%2582ad_S%25C5%2582oneczny">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

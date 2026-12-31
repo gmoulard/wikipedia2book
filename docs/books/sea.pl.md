@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FEncyklopedia_Rzeki_Wis%25C5%2582y"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Wis%C5%82a_w_Nowym_Dworze_Mazowieckim,_uj%C5%9Bcie_Narwi.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Encyklopedia rzeki Wisły</h4><p class="sub">Od Karpat po Bałtyk</p><p class="note">Źródła, bieg, delta i ujście największej rzeki Polski.</p><p class="note count">21 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedia:Ksi%C4%85%C5%BCki/Encyklopedia_Rzeki_Wis%C5%82y">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedia%3AKsi%25C4%2585%25C5%25BCki%2FEncyklopedia_Rzeki_Wis%25C5%2582y">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.

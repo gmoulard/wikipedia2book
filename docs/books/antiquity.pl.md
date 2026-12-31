@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Wszystkie tematy</a></p>
 
-Książki pojawią się wkrótce.
+<!-- contributeurs -->
+## Książki autorstwa użytkowników
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ABogmis%2FKsi%25C4%2585%25C5%25BCki%2FPocz%25C4%2585tki_cywilizacji"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Kerloas_menhir.JPG?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Początki cywilizacji</h4><p class="sub">Przegląd chronologiczny i ludzie</p><p class="note">Kolejne tysiąclecia przed naszą erą, kultury i zabytki pradziejów.</p><p class="note count">45 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Bogmis/Ksi%C4%85%C5%BCki/Pocz%C4%85tki_cywilizacji">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ABogmis%2FKsi%25C4%2585%25C5%25BCki%2FPocz%25C4%2585tki_cywilizacji">Otwórz</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADurski%2FKsi%25C4%2585%25C5%25BCki%2FPompeje"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roman_fresco_Villa_dei_Misteri_Pompeii_003.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Wikipedia</span><h4>Pompeje</h4><p class="sub">Materiały z Wikipedii</p><p class="note">Świątynie, domy, amfiteatr i malarstwo zasypanego miasta.</p><p class="note count">15 artykułów</p><p class="note"><a href="https://pl.wikipedia.org/wiki/Wikipedysta:Durski/Ksi%C4%85%C5%BCki/Pompeje">Strona oryginalna i autorzy ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fpl.wikipedia.org%2Fwiki%2FWikipedysta%3ADurski%2FKsi%25C4%2585%25C5%25BCki%2FPompeje">Otwórz</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Zdjęcia: Wikimedia Commons i Wikipedia; autor i licencja na stronie każdego pliku. Teksty artykułów: CC BY-SA 4.0.
