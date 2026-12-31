@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← すべてのテーマ</a></p>
 
-本は近日公開予定です。
+<!-- contributeurs -->
+## 投稿者による本
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E9%25AB%2598%25E7%25AD%2589%25E5%25AD%25A6%25E6%25A0%25A1_%25E5%259C%25B0%25E5%25AD%25A6"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ウィキブックス</span><h4>高等学校 地学</h4><p class="sub">地球と宇宙を学ぶ</p><p class="note">地球の内部、プレート、気候、太陽系までを扱う教科書。</p><p class="note count">15 ページ</p><p class="note"><a href="https://ja.wikibooks.org/wiki/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1_%E5%9C%B0%E5%AD%A6">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2F%25E9%25AB%2598%25E7%25AD%2589%25E5%25AD%25A6%25E6%25A0%25A1_%25E5%259C%25B0%25E5%25AD%25A6">開く</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。
