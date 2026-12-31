@@ -24,5 +24,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25DA%25A9%25D9%2588%25D9%2587%25D9%2586%25D9%2588%25D8%25B1%25D8%25AF%25DB%258C"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ویکی‌کتاب</span><h4>کوهنوردی</h4><p class="sub">راهنمای کوهنوردی</p><p class="note">فنون، تجهیزات و ایمنی کوهنوردی.</p><p class="note count">29 صفحه</p><p class="note"><a href="https://fa.wikibooks.org/wiki/%DA%A9%D9%88%D9%87%D9%86%D9%88%D8%B1%D8%AF%DB%8C">صفحهٔ اصلی و نویسندگان ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ffa.wikibooks.org%2Fwiki%2F%25DA%25A9%25D9%2588%25D9%2587%25D9%2586%25D9%2588%25D8%25B1%25D8%25AF%25DB%258C">گشودن</a></p></div>
 </div>
 
+## کتاب‌های تولیدشده
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Fbasketbal.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Jordan_by_Lipofsky_16577.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">تولیدشده (MCP)</span><h4>بسکتبال</h4><p class="sub">ورزش و بازی: پست‌ها، ان‌بی‌ای، اسطوره‌ها…</p><p class="note">در سال ۱۸۹۱ در یک سالن ورزشی آمریکایی زاده شد و جهان را گرفت. پایه‌های بازی، ان‌بی‌ای، بازیکنان بزرگ و رقابت‌های بین‌المللی.</p><p class="note count">78 مقاله · 1 جلد</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ffa%2Fbasketbal.json">گشودن</a><a class="yaml" href="catalogue/fa/basketbal.yaml">YAML</a></p></div>
+</div>
+
 عکس‌ها: ویکی‌انبار و ویکی‌پدیا؛ نام پدیدآور و پروانه در صفحهٔ هر فایل آمده است. متن مقاله‌ها: CC BY-SA 4.0.
