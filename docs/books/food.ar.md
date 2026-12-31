@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">→ كل الموضوعات</a></p>
 
-الكتب قادمة قريباً.
+<!-- contributeurs -->
+## كتب المساهمين
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D9%2583%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25A7%25D9%2584%25D8%25B7%25D8%25A8%25D8%25AE"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ويكي الكتب</span><h4>كتاب الطبخ</h4><p class="sub">وصفات عربية ومتنوعة</p><p class="note">وصفات من الحلويات والأطباق الرئيسية والمخللات.</p><p class="note count">59 صفحةً</p><p class="note"><a href="https://ar.wikibooks.org/wiki/%D9%83%D8%AA%D8%A7%D8%A8_%D8%A7%D9%84%D8%B7%D8%A8%D8%AE">الصفحة الأصلية والمؤلفون ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D9%2583%25D8%25AA%25D8%25A7%25D8%25A8_%25D8%25A7%25D9%2584%25D8%25B7%25D8%25A8%25D8%25AE">فتح</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 الصور: ويكيميديا كومنز وويكيبيديا؛ راجع صفحة كل ملف لمعرفة المؤلف والترخيص. نصوص المقالات: CC BY-SA 4.0.

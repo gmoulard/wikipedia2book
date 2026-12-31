@@ -9,7 +9,7 @@ title: الكتب
 
 تضم هذه المكتبة نوعين من الكتب.
 
-**كتب المساهمين** جمعها مستخدمو ويكيبيديا. زر «فتح» يحمّلها من صفحتها الأصلية في [Wikipedia2Book](https://wikipedia2book.toolforge.org/)، و«الصفحة الأصلية والمؤلفون» يقود إليها. لم تُراجَع محتوياتها، فتحقق منها بنفسك.
+**كتب المساهمين** جمعها أو كتبها مستخدمو ويكيبيديا وويكي الكتب. زر «فتح» يحمّلها من صفحتها الأصلية في [Wikipedia2Book](https://wikipedia2book.toolforge.org/)، و«الصفحة الأصلية والمؤلفون» يقود إليها. لم تُراجَع محتوياتها، فتحقق منها بنفسك.
 
 **الكتب المولَّدة (MCP)** أمثلة أُنشئت آلياً، ولا يوجد منها بالعربية حتى الآن.
 
@@ -17,7 +17,7 @@ title: الكتب
 
 <div class="stats">
 <div markdown="span">**0 كتاب** مولَّداً</div>
-<div markdown="span">**36 كتابًا** من المساهمين</div>
+<div markdown="span">**84 كتابًا** من المساهمين</div>
 </div>
 
 ## كل الموضوعات
@@ -26,26 +26,26 @@ title: الكتب
 <div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>الحيوانات</h4></a><p>2 كتاب</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>النباتات والحدائق</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>البحر والمياه</h4></a><p>0 كتاب</p></div>
-<div class="card" style="display:none"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>الأرض والبيئة</h4></a><p>0 كتاب</p></div>
-<div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>الفضاء</h4></a><p>4 كتب</p></div>
-<div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>العلوم</h4></a><p>1 كتاب</p></div>
-<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>الصحة والجسم</h4></a><p>1 كتاب</p></div>
-<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>الحاسوب والإلكترونيات</h4></a><p>4 كتب</p></div>
-<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>الهندسة والتقنية</h4></a><p>1 كتاب</p></div>
+<div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>الأرض والبيئة</h4></a><p>1 كتاب</p></div>
+<div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>الفضاء</h4></a><p>7 كتب</p></div>
+<div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>العلوم</h4></a><p>11 كتابًا</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>الصحة والجسم</h4></a><p>4 كتب</p></div>
+<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>الحاسوب والإلكترونيات</h4></a><p>11 كتابًا</p></div>
+<div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>الهندسة والتقنية</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>النقل</h4></a><p>0 كتاب</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>البحرية</h4></a><p>0 كتاب</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>العصور القديمة والأساطير</h4></a><p>2 كتاب</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>التاريخ</h4></a><p>3 كتب</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>التاريخ</h4></a><p>6 كتب</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>الشخصيات</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>مناطق فرنسا</h4></a><p>0 كتاب</p></div>
-<div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>العالم والشعوب</h4></a><p>5 كتب</p></div>
+<div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>العالم والشعوب</h4></a><p>6 كتب</p></div>
 <div class="card" style="display:none"><a href="exploration.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Silk_route.jpg?width=420" alt="" loading="lazy"><h4>الاستكشاف والمغامرة</h4></a><p>0 كتاب</p></div>
-<div class="card"><a href="society.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"><h4>السياسة والمجتمع</h4></a><p>3 كتب</p></div>
-<div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>الفكر والعقائد</h4></a><p>2 كتاب</p></div>
-<div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>الأدب واللغات</h4></a><p>1 كتاب</p></div>
+<div class="card"><a href="society.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Parlementaires_du_Rh%C3%B4ne_le_18_novembre_2024_%C3%A0_Lyon.jpg?width=420" alt="" loading="lazy"><h4>السياسة والمجتمع</h4></a><p>10 كتب</p></div>
+<div class="card"><a href="ideas.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Le_Penseur_by_Rodin_%28Kunsthalle_Bielefeld%29_2014-04-10.JPG?width=420" alt="" loading="lazy"><h4>الفكر والعقائد</h4></a><p>4 كتب</p></div>
+<div class="card"><a href="literature.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"><h4>الأدب واللغات</h4></a><p>10 كتب</p></div>
 <div class="card"><a href="arts.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Debrie_Parvo_35mm_Movie_Camera.jpg?width=420" alt="" loading="lazy"><h4>الفنون</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="music.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Duke_Ellington_Aventure_du_Jazz.jpg?width=420" alt="" loading="lazy"><h4>الموسيقى والعروض</h4></a><p>0 كتاب</p></div>
-<div class="card" style="display:none"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>الأطعمة والمشروبات</h4></a><p>0 كتاب</p></div>
+<div class="card"><a href="food.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Pot-au-feu2.jpg?width=420" alt="" loading="lazy"><h4>الأطعمة والمشروبات</h4></a><p>1 كتاب</p></div>
 <div class="card" style="display:none"><a href="sports.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?width=420" alt="" loading="lazy"><h4>الرياضة والألعاب</h4></a><p>0 كتاب</p></div>
 <div class="card"><a href="leisure.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Interbay_P-Patch_gardeners_04.jpg?width=420" alt="" loading="lazy"><h4>الترفيه والهوايات</h4></a><p>1 كتاب</p></div>
 <div class="card" style="display:none"><a href="inventions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Roue.jpg?width=420" alt="" loading="lazy"><h4>الاختراعات والحرف والمهن</h4></a><p>0 كتاب</p></div>

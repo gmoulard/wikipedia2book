@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">→ كل الموضوعات</a></p>
 
-الكتب قادمة قريباً.
+<!-- contributeurs -->
+## كتب المساهمين
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D8%25A7%25D9%2584%25D8%25AD%25D9%2581%25D8%25A7%25D8%25B8_%25D8%25B9%25D9%2584%25D9%2589_%25D8%25A7%25D9%2584%25D8%25A8%25D9%258A%25D8%25A6%25D8%25A9%3A_%25D9%2585%25D8%25B3%25D8%25A4%25D9%2588%25D9%2584%25D9%258A%25D8%25A9_%25D8%25A7%25D9%2584%25D8%25A5%25D9%2586%25D8%25B3%25D8%25A7%25D9%2586_%25D8%25AA%25D8%25AC%25D8%25A7%25D9%2587_%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B1%25D8%25B6"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ويكي الكتب</span><h4>الحفاظ على البيئة: مسؤولية الإنسان تجاه الأرض</h4><p class="sub">حماية البيئة</p><p class="note">مشكلات البيئة ودور الإنسان والجهود الدولية.</p><p class="note count">7 صفحات</p><p class="note"><a href="https://ar.wikibooks.org/wiki/%D8%A7%D9%84%D8%AD%D9%81%D8%A7%D8%B8_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9:_%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86_%D8%AA%D8%AC%D8%A7%D9%87_%D8%A7%D9%84%D8%A3%D8%B1%D8%B6">الصفحة الأصلية والمؤلفون ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Far.wikibooks.org%2Fwiki%2F%25D8%25A7%25D9%2584%25D8%25AD%25D9%2581%25D8%25A7%25D8%25B8_%25D8%25B9%25D9%2584%25D9%2589_%25D8%25A7%25D9%2584%25D8%25A8%25D9%258A%25D8%25A6%25D8%25A9%3A_%25D9%2585%25D8%25B3%25D8%25A4%25D9%2588%25D9%2584%25D9%258A%25D8%25A9_%25D8%25A7%25D9%2584%25D8%25A5%25D9%2586%25D8%25B3%25D8%25A7%25D9%2586_%25D8%25AA%25D8%25AC%25D8%25A7%25D9%2587_%25D8%25A7%25D9%2584%25D8%25A3%25D8%25B1%25D8%25B6">فتح</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 الصور: ويكيميديا كومنز وويكيبيديا؛ راجع صفحة كل ملف لمعرفة المؤلف والترخيص. نصوص المقالات: CC BY-SA 4.0.
