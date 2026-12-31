@@ -34,6 +34,9 @@ relative_links:
   enabled: true
   collections: false
 
+# NE PAS construire le site sans scripts/pages_front_matter.py (workflow Pages) : pour un chemin avec une étoile, Jekyll 3.10
+# relit le dossier à chaque recherche de valeur par défaut (plus de 2 h de construction au lieu d'une minute).
+# Une portée avec une étoile tient sur ces deux lignes, sinon le script ne la voit pas.
 defaults:
   - scope: { path: "helpSearch.*.md" }
     values: { layout: translation, nav_exclude: true, search_exclude: true }

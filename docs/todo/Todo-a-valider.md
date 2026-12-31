@@ -8,6 +8,7 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 
 ## 1. Nouvelles fonctionnalités
 
+- [?] **[TODO-31dec26-17:45-412](item/TODO-31dec26-17h45-412.md)**: Construction du site GitHub Pages ramenée de 2 h 30 à quelques minutes. Dépend de : aucune.
 - [?] **[TODO-30dec26-09:54-789](item/TODO-30dec26-09h54-789.md)**: Bibliothèque en polonais : les livres existants des contributeurs (pl) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [?] **[TODO-30dec26-09:54-38](item/TODO-30dec26-09h54-38.md)**: Bibliothèque en turc : les livres existants des contributeurs (tr) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
 - [?] **[TODO-30dec26-09:54-928](item/TODO-30dec26-09h54-928.md)**: Bibliothèque en arabe : les livres existants des contributeurs (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.
