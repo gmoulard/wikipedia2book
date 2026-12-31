@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar")))
 TEXTS = {
     "fr": {
         "portal": "books.fr.md", "suffix": ".fr", "title": "Les livres des contributeurs", "generated_title": "Livres générés",
@@ -82,6 +82,13 @@ TEXTS = {
         "pages": ("쪽",), "source": "원본 문서와 기여자", "open": "열기", "soon": "책이 곧 추가됩니다.", "photos": "사진",
         "books": ("권",), "stats_generated": "자동 생성", "stats_contributors": "사용자 제작", "total": "",
     },
+    "ar": {
+        "portal": "books.ar.md", "suffix": ".ar", "title": "كتب المساهمين", "generated_title": "الكتب المولَّدة",
+        "generated": "مولَّد (MCP)", "wikibooks": "ويكي الكتب", "wikipedia": "ويكيبيديا",
+        "articles": ("مقالة", "مقالات", "مقالةً"), "pages": ("صفحة", "صفحات", "صفحةً"), "source": "الصفحة الأصلية والمؤلفون",
+        "open": "فتح", "soon": "الكتب قادمة قريباً.", "photos": "الصور", "books": ("كتاب", "كتب", "كتابًا"),
+        "stats_generated": "مولَّداً", "stats_contributors": "من المساهمين", "total": "",
+    },
     "it": {
         "portal": "books.it.md", "suffix": ".it", "title": "I libri dei contributori", "generated_title": "Libri generati",
         "generated": "Generato (MCP)", "wikibooks": "Wikibooks", "wikipedia": "Wikipedia", "articles": ("voce", "voci"),
@@ -98,6 +105,7 @@ TEXTS = {
     },
 }
 PLURALS = {
+    "ar": lambda count: 1 if 3 <= count % 100 <= 10 else 2 if count % 100 >= 11 else 0,
     "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
     "cs": lambda count: 0 if count == 1 else 1 if count in (2, 3, 4) else 2,
 }
@@ -113,6 +121,7 @@ DONUT_LANGUAGES = (
     ("it", "Italien", "#eda100"), ("es", "Espagnol", "#e87ba4"), ("ja", "Japonais", "#008300"),
     ("ko", "Coréen", "#4a3aa7"), ("zh", "Chinois", "#e34948"), ("pl", "Polonais", "#8a4b08"), ("tr", "Turc", "#6b7775"),
     ("nl", "Néerlandais", "#0f7f8c"),
+    ("ar", "Arabe", "#0b7285"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
