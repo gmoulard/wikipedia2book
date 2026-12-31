@@ -17,17 +17,17 @@ Kitaplıkta iki tür kitap bulunur.
 Madde metinleri CC BY-SA 4.0 lisansı altındadır (kaynağı belirtin ve aynı lisansı koruyun); her fotoğrafın lisansı dosya sayfasında yazar. Bir konu seçin.
 
 <div class="stats">
-<div markdown="span">**1 kitap** MCP ile üretilen</div>
+<div markdown="span">**3 kitap** MCP ile üretilen</div>
 <div markdown="span">**204 kitap** katkıcılardan</div>
 </div>
 
 ## Tüm konular
 
 <div class="grid">
-<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Hayvanlar</h4></a><p>1 kitap</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Hayvanlar</h4></a><p>2 kitap</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Bitkiler ve bahçeler</h4></a><p>1 kitap</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Deniz ve su</h4></a><p>0 kitap</p></div>
-<div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Dünya ve çevre</h4></a><p>1 kitap</p></div>
+<div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Dünya ve çevre</h4></a><p>2 kitap</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Uzay</h4></a><p>5 kitap</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Bilim</h4></a><p>19 kitap</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Sağlık ve vücut</h4></a><p>6 kitap</p></div>

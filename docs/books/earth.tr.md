@@ -18,5 +18,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AMeteronom%2FKitaplar%2FK%25C3%25BCresel_Is%25C4%25B1nma"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Coal.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Küresel Isınma</h4><p class="sub">Küresel ısınmanın sebepleri</p><p class="note">Fosil yakıtlar, sera gazları ve güneş enerjisi.</p><p class="note count">30 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Meteronom/Kitaplar/K%C3%BCresel_Is%C4%B1nma">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AMeteronom%2FKitaplar%2FK%25C3%25BCresel_Is%25C4%25B1nma">Aç</a></p></div>
 </div>
 
+## Üretilen kitaplar
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fyanardaglar.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Üretildi (MCP)</span><h4>Yanardağlar</h4><p class="sub">Lav, patlamalar ve ateş dağları</p><p class="note">Yanardağlar yıkar, ama toprağı da besler. Magmadan Vezüv’e, Ağrı ve Erciyes’ten Karakatau’ya ve Mars’taki Olympus Mons’a.</p><p class="note count">153 madde · 1 cilt</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Ftr%2Fyanardaglar.json">Aç</a><a class="yaml" href="catalogue/tr/yanardaglar.yaml">YAML</a></p></div>
+</div>
+
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

@@ -1,0 +1,1472 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-tr-yanardaglar",
+   "name": "Yanardağlar",
+   "book_title": "Yanardağlar",
+   "book_subtitle": "Lav, patlamalar ve ateş dağları",
+   "book_author": "Wikipedia2Book - MCP tarafından oluşturuldu",
+   "description": "Yanardağlar yıkar, ama toprağı da besler. Magmadan Vezüv’e, Ağrı ve Erciyes’ten Karakatau’ya ve Mars’taki Olympus Mons’a.",
+   "introduction": "Bu kitabın maddeleri nasıl seçildi\nBu kitap yanardağları anlatır. Kitap, aynı kitaplığın otomatik olarak hazırlanmış Fransızca kitabına dayanır; maddeler burada yeniden seçildi: konuyla uzaktan ilgili olanlar çıkarıldı; Ağrı, Erciyes ve Nemrut dağları, Kapadokya ve Kula-Salihli Jeoparkı ile Türkiye’nin volkanik yerleri eklendi.\n\nKitap dokuz bölümden oluşur. Birinci bölüm yanardağların nasıl çalıştığını ve biçimlerini, ikincisi patlamaları ve tehlikeleri açıklar. Üçüncü bölüm kayaçları, dördüncüsü levhaları tanıtır. Beşinci bölüm Türkiye’nin yanardağlarına ayrılmıştır. Altıncısı Vezüv, Etna ve Santorini’den İzlanda’ya gider. Sonraki iki bölüm Amerika ile Hawaii’yi, ardından Asya’yı, Pasifik’i ve Afrika’yı dolaşır. Son bölüm mitleri, bir belgeseli ve başka gök cisimlerindeki yanardağları bir araya getirir.\n\nHer maddenin içeriği\nHer madde, kitabı oluşturduğunuz gündeki hâliyle Vikipedi'nin resmî PDF dosyasıdır; bu nedenle farklı tarihlerde oluşturulan iki kitap birbirinden farklı olabilir. İçindekiler tablosu her maddenin ilk sayfasına götürür ve sayfalar numaralıdır.\n\nFotoğraflar ve şiir\nKapakta Endonezya’nın Cava adasındaki Bromo çevresi, son sayfada Kuril Adaları’ndaki Sarıçev’in patlaması görülür. Vikikaynak’ta yanardağlar üzerine bir şiir bulamadık; kitap Karacaoğlan’ın “Dağı Taşı Yandırır” şiiriyle biter: burada dağı taşı yakan, âşığın ahıdır.\n\nBilinmesi gereken sınırlar\nSeçki eksiksiz değildir ve maddeler baştan sona okunmamıştır. Vikipedi gönüllüler tarafından yazılır: sizin için önemli olan bilgileri belirtilen kaynaklardan doğrulayın. Etkin yanardağların durumu hızla değişir: yola çıkmadan önce yerel makamların duyurularını izleyin.\n\nBu kitabı uyarlamak\nMadde çıkarmak, eklemek veya taşımak için kitabı Wikipedia2Book'ta açın, ardından PDF'nizi oluşturun ve saklamak için JSON dosyasını dışa aktarın. Metinler CC BY-SA 4.0 lisansı altındadır; her fotoğrafın kendi lisansı vardır ve dosya sayfasında belirtilir.",
+   "conclusion": "Dağı Taşı Yandırır — Karacaoğlan\n\nHey Ağalar Bir Od Düştü Serime\nBir Ah Çeksem Dağı Taşı Yandırır\nGarip Bülbül Konar Gül Budağına\nBülbülün Feryadı Bağı Yandırır\n\nSabahtan Uğradım Yarin Sesine\nSaçları Dökülmüş Ağ Sinesine\nNe Pusunursun Bağın Gölgesine\nYüzünün Şulesi Bağı Yandır\n\nKaracaoğlan Derki Gençlik Çağımda\nArzuhalim Kaldı Göğsün Ağında\nSeyrana Çıkmıştık Sevda Bağında\nYolunu Yitirir Bağı Yandırır\n\nKaynak: Wikisource, https://tr.wikisource.org/wiki/Da%C4%9F%C4%B1_Ta%C5%9F%C4%B1_Yand%C4%B1r%C4%B1r",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Yanardağ",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yanarda%C4%9F",
+     "selected": true
+    },
+    {
+     "title": "Volkanizma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanizma",
+     "selected": true
+    },
+    {
+     "title": "Volkanoloji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanoloji",
+     "selected": true
+    },
+    {
+     "title": "Magma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Magma",
+     "selected": true
+    },
+    {
+     "title": "Magma odası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Magma_odas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Viskozite",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Viskozite",
+     "selected": true
+    },
+    {
+     "title": "Lav",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lav",
+     "selected": true
+    },
+    {
+     "title": "Lav domları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lav_domlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Yastık lav",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yast%C4%B1k_lav",
+     "selected": true
+    },
+    {
+     "title": "Lav tüpü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lav_t%C3%BCp%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Kaldera",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kaldera",
+     "selected": true
+    },
+    {
+     "title": "Krater gölü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Krater_g%C3%B6l%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Maar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Maar",
+     "selected": true
+    },
+    {
+     "title": "Fümerol",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/F%C3%BCmerol",
+     "selected": true
+    },
+    {
+     "title": "Gayzer",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gayzer",
+     "selected": true
+    },
+    {
+     "title": "Stratovolkan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Stratovolkan",
+     "selected": true
+    },
+    {
+     "title": "Kalkan volkan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kalkan_volkan",
+     "selected": true
+    },
+    {
+     "title": "Çamur volkanı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C3%87amur_volkan%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Deniz altı volkanları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Deniz_alt%C4%B1_volkanlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Süper yanardağ",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCper_yanarda%C4%9F",
+     "selected": true
+    },
+    {
+     "title": "Jeotermal enerji",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Jeotermal_enerji",
+     "selected": true
+    },
+    {
+     "title": "Volkanik kül",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanik_k%C3%BCl",
+     "selected": true
+    },
+    {
+     "title": "Volkan bombası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkan_bombas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Piroklastik akıntı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Piroklastik_ak%C4%B1nt%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Lahar",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Lahar",
+     "selected": true
+    },
+    {
+     "title": "Enkaz Akışı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Enkaz_Ak%C4%B1%C5%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Heyelan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Heyelan",
+     "selected": true
+    },
+    {
+     "title": "Freatomagmatik patlama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Freatomagmatik_patlama",
+     "selected": true
+    },
+    {
+     "title": "Plinius tipi patlama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Plinius_tipi_patlama",
+     "selected": true
+    },
+    {
+     "title": "Vulkaniyen tipi patlama",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vulkaniyen_tipi_patlama",
+     "selected": true
+    },
+    {
+     "title": "Volkanik patlayıcılık indeksi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanik_patlay%C4%B1c%C4%B1l%C4%B1k_indeksi",
+     "selected": true
+    },
+    {
+     "title": "Volkanik kış",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanik_k%C4%B1%C5%9F",
+     "selected": true
+    },
+    {
+     "title": "Volkanik deprem",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanik_deprem",
+     "selected": true
+    },
+    {
+     "title": "Deprem",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Deprem",
+     "selected": true
+    },
+    {
+     "title": "Tsunami",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tsunami",
+     "selected": true
+    },
+    {
+     "title": "Onyılların Volkanları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ony%C4%B1llar%C4%B1n_Volkanlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Haroun Tazieff",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Haroun_Tazieff",
+     "selected": true
+    },
+    {
+     "title": "Amerika Birleşik Devletleri Jeoloji Araştırmaları Kurumu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri_Jeoloji_Ara%C5%9Ft%C4%B1rmalar%C4%B1_Kurumu",
+     "selected": true
+    },
+    {
+     "title": "Kayaç",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kaya%C3%A7",
+     "selected": true
+    },
+    {
+     "title": "Magmatik kayaç",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Magmatik_kaya%C3%A7",
+     "selected": true
+    },
+    {
+     "title": "Piroklastik kayaç",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Piroklastik_kaya%C3%A7",
+     "selected": true
+    },
+    {
+     "title": "Bazalt",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Bazalt",
+     "selected": true
+    },
+    {
+     "title": "Andezit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Andezit",
+     "selected": true
+    },
+    {
+     "title": "Riyolit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Riyolit",
+     "selected": true
+    },
+    {
+     "title": "Obsidyen",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Obsidyen",
+     "selected": true
+    },
+    {
+     "title": "Ponza taşı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ponza_ta%C5%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pozzolana",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pozzolana",
+     "selected": true
+    },
+    {
+     "title": "Tüf",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/T%C3%BCf",
+     "selected": true
+    },
+    {
+     "title": "İgnimbirit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0gnimbirit",
+     "selected": true
+    },
+    {
+     "title": "Karbonatit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Karbonatit",
+     "selected": true
+    },
+    {
+     "title": "Olivin",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Olivin",
+     "selected": true
+    },
+    {
+     "title": "Silisyum dioksit",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Silisyum_dioksit",
+     "selected": true
+    },
+    {
+     "title": "Levha tektoniği",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Levha_tektoni%C4%9Fi",
+     "selected": true
+    },
+    {
+     "title": "Yitim zonu",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yitim_zonu",
+     "selected": true
+    },
+    {
+     "title": "Volkanik yay",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Volkanik_yay",
+     "selected": true
+    },
+    {
+     "title": "Okyanus ortası sırtı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Okyanus_ortas%C4%B1_s%C4%B1rt%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Okyanus çukurlukları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Okyanus_%C3%A7ukurluklar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Okyanusal kabuk",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Okyanusal_kabuk",
+     "selected": true
+    },
+    {
+     "title": "Manto (jeoloji)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Manto_%28jeoloji%29",
+     "selected": true
+    },
+    {
+     "title": "Manto yükselmesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Manto_y%C3%BCkselmesi",
+     "selected": true
+    },
+    {
+     "title": "Sıcak nokta",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C4%B1cak_nokta",
+     "selected": true
+    },
+    {
+     "title": "Kıtasal çarpışma",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/K%C4%B1tasal_%C3%A7arp%C4%B1%C5%9Fma",
+     "selected": true
+    },
+    {
+     "title": "Pasifik ateş çemberi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pasifik_ate%C5%9F_%C3%A7emberi",
+     "selected": true
+    },
+    {
+     "title": "Büyük Rift Vadisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Rift_Vadisi",
+     "selected": true
+    },
+    {
+     "title": "Anadolu levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Anadolu_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Ege Denizi levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ege_Denizi_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Avrasya levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Avrasya_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Afrika levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Afrika_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Adriyatik levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Adriyatik_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Hindistan levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hindistan_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Avustralya levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Avustralya_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Antarktika levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Antarktika_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pasifik levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pasifik_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kuzey Amerika levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kuzey_Amerika_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Karayip levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Karayip_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Cocos levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cocos_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Kermadec levhası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kermadec_levhas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Ağrı Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/A%C4%9Fr%C4%B1_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Süphan Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/S%C3%BCphan_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Nemrut Dağı (Bitlis)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nemrut_Da%C4%9F%C4%B1_%28Bitlis%29",
+     "selected": true
+    },
+    {
+     "title": "Tendürek Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tend%C3%BCrek_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Erciyes",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Erciyes",
+     "selected": true
+    },
+    {
+     "title": "Hasandağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hasanda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Göllü Dağ",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/G%C3%B6ll%C3%BC_Da%C4%9F",
+     "selected": true
+    },
+    {
+     "title": "Kapadokya",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kapadokya",
+     "selected": true
+    },
+    {
+     "title": "Peribacası",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Peribacas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Meke Krater Gölü",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Meke_Krater_G%C3%B6l%C3%BC",
+     "selected": true
+    },
+    {
+     "title": "Kula-Salihli Jeoparkı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kula-Salihli_Jeopark%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Vezüv Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vez%C3%BCv_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "MS 79 Vezüv Yanardağı patlaması",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/MS_79_Vez%C3%BCv_Yanarda%C4%9F%C4%B1_patlamas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Pompeii",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pompeii",
+     "selected": true
+    },
+    {
+     "title": "Herkulaneum",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Herkulaneum",
+     "selected": true
+    },
+    {
+     "title": "Gaius Plinius Secundus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gaius_Plinius_Secundus",
+     "selected": true
+    },
+    {
+     "title": "Gaius Plinius Caecilius Secundus",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gaius_Plinius_Caecilius_Secundus",
+     "selected": true
+    },
+    {
+     "title": "1631 Vezüv Yanardağı Patlaması",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/1631_Vez%C3%BCv_Yanarda%C4%9F%C4%B1_Patlamas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Vesuvius Millî Parkı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vesuvius_Mill%C3%AE_Park%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Flegreyen Alanları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Flegreyen_Alanlar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Etna Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Etna_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Eolie Adaları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eolie_Adalar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Stromboli",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Stromboli",
+     "selected": true
+    },
+    {
+     "title": "Vulcano",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vulcano",
+     "selected": true
+    },
+    {
+     "title": "Santorini",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Santorini",
+     "selected": true
+    },
+    {
+     "title": "Minos Patlaması",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Minos_Patlamas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Teide Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Teide_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "İzlanda",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0zlanda",
+     "selected": true
+    },
+    {
+     "title": "Hekla",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hekla",
+     "selected": true
+    },
+    {
+     "title": "Eyjafjallajökull",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Eyjafjallaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Vatnajökull",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vatnaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Surtsey",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Surtsey",
+     "selected": true
+    },
+    {
+     "title": "Pelée Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pel%C3%A9e_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Saint-Pierre, Martinik",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Saint-Pierre%2C_Martinik",
+     "selected": true
+    },
+    {
+     "title": "Carbet Dağları",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Carbet_Da%C4%9Flar%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Nevado del Ruiz",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Nevado_del_Ruiz",
+     "selected": true
+    },
+    {
+     "title": "Galeras",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Galeras",
+     "selected": true
+    },
+    {
+     "title": "Cotopaxi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cotopaxi",
+     "selected": true
+    },
+    {
+     "title": "Popocatépetl",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Popocat%C3%A9petl",
+     "selected": true
+    },
+    {
+     "title": "Rainier Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Rainier_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "St. Helens Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/St._Helens_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "St. Helens Yanardağı 1980 patlaması",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/St._Helens_Yanarda%C4%9F%C4%B1_1980_patlamas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Yellowstone Millî Parkı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yellowstone_Mill%C3%AE_Park%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Hawaii",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hawaii",
+     "selected": true
+    },
+    {
+     "title": "Kilauea Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kilauea_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Puʻu ʻŌʻō",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pu%CA%BBu_%CA%BB%C5%8C%CA%BB%C5%8D",
+     "selected": true
+    },
+    {
+     "title": "Mauna Kea",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mauna_Kea",
+     "selected": true
+    },
+    {
+     "title": "Mauna Loa Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Mauna_Loa_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Demavend Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Demavend_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Elbruz Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Elbruz_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Fuji Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Fuji_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sakurajima",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sakurajima",
+     "selected": true
+    },
+    {
+     "title": "Unzen Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Unzen_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Koryak Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Koryak_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Avaça Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Ava%C3%A7a_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sarıçev Zirvesi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sar%C4%B1%C3%A7ev_Zirvesi",
+     "selected": true
+    },
+    {
+     "title": "Pinatubo Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Pinatubo_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Taal Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Taal_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Karakatau",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Karakatau",
+     "selected": true
+    },
+    {
+     "title": "Tambora Dağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Tambora_Da%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "1815 Tambora Dağı patlaması",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/1815_Tambora_Da%C4%9F%C4%B1_patlamas%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "Sumbawa",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Sumbawa",
+     "selected": true
+    },
+    {
+     "title": "Merapi Yanardağı",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Merapi_Yanarda%C4%9F%C4%B1",
+     "selected": true
+    },
+    {
+     "title": "2022 Hunga Tonga yanardağ patlaması ve tsunamisi",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/2022_Hunga_Tonga_yanarda%C4%9F_patlamas%C4%B1_ve_tsunamisi",
+     "selected": true
+    },
+    {
+     "title": "Erta Ale",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Erta_Ale",
+     "selected": true
+    },
+    {
+     "title": "Kilimanjaro",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kilimanjaro",
+     "selected": true
+    },
+    {
+     "title": "Hefaistos",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Hefaistos",
+     "selected": true
+    },
+    {
+     "title": "Vulcan",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Vulcan",
+     "selected": true
+    },
+    {
+     "title": "Kiklop",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kiklop",
+     "selected": true
+    },
+    {
+     "title": "Gigant",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gigant",
+     "selected": true
+    },
+    {
+     "title": "Gaia",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Gaia",
+     "selected": true
+    },
+    {
+     "title": "Yanartaş",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Yanarta%C5%9F",
+     "selected": true
+    },
+    {
+     "title": "Kimera",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Kimera",
+     "selected": true
+    },
+    {
+     "title": "Cehennemden Daha Sıcak",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Cehennemden_Daha_S%C4%B1cak",
+     "selected": true
+    },
+    {
+     "title": "Olympus Mons",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/Olympus_Mons",
+     "selected": true
+    },
+    {
+     "title": "İo (uydu)",
+     "language": "tr",
+     "site": "wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/%C4%B0o_%28uydu%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Yanardağ nasıl çalışır?",
+     "level": 1,
+     "article_keys": [
+      "tr:title:yanardağ",
+      "tr:title:volkanizma",
+      "tr:title:volkanoloji",
+      "tr:title:magma",
+      "tr:title:magma odası",
+      "tr:title:viskozite",
+      "tr:title:lav",
+      "tr:title:lav domları",
+      "tr:title:yastık lav",
+      "tr:title:lav tüpü",
+      "tr:title:kaldera",
+      "tr:title:krater gölü",
+      "tr:title:maar",
+      "tr:title:fümerol",
+      "tr:title:gayzer",
+      "tr:title:stratovolkan",
+      "tr:title:kalkan volkan",
+      "tr:title:çamur volkanı",
+      "tr:title:deniz altı volkanları",
+      "tr:title:süper yanardağ",
+      "tr:title:jeotermal enerji"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Patlamalar ve tehlikeler",
+     "level": 1,
+     "article_keys": [
+      "tr:title:volkanik kül",
+      "tr:title:volkan bombası",
+      "tr:title:piroklastik akıntı",
+      "tr:title:lahar",
+      "tr:title:enkaz akışı",
+      "tr:title:heyelan",
+      "tr:title:freatomagmatik patlama",
+      "tr:title:plinius tipi patlama",
+      "tr:title:vulkaniyen tipi patlama",
+      "tr:title:volkanik patlayıcılık indeksi",
+      "tr:title:volkanik kış",
+      "tr:title:volkanik deprem",
+      "tr:title:deprem",
+      "tr:title:tsunami",
+      "tr:title:onyılların volkanları",
+      "tr:title:haroun tazieff",
+      "tr:title:amerika birleşik devletleri jeoloji araştırmaları kurumu"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Volkanik kayaçlar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:kayaç",
+      "tr:title:magmatik kayaç",
+      "tr:title:piroklastik kayaç",
+      "tr:title:bazalt",
+      "tr:title:andezit",
+      "tr:title:riyolit",
+      "tr:title:obsidyen",
+      "tr:title:ponza taşı",
+      "tr:title:pozzolana",
+      "tr:title:tüf",
+      "tr:title:i̇gnimbirit",
+      "tr:title:karbonatit",
+      "tr:title:olivin",
+      "tr:title:silisyum dioksit"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Hareket eden levhalar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:levha tektoniği",
+      "tr:title:yitim zonu",
+      "tr:title:volkanik yay",
+      "tr:title:okyanus ortası sırtı",
+      "tr:title:okyanus çukurlukları",
+      "tr:title:okyanusal kabuk",
+      "tr:title:manto (jeoloji)",
+      "tr:title:manto yükselmesi",
+      "tr:title:sıcak nokta",
+      "tr:title:kıtasal çarpışma",
+      "tr:title:pasifik ateş çemberi",
+      "tr:title:büyük rift vadisi",
+      "tr:title:anadolu levhası",
+      "tr:title:ege denizi levhası",
+      "tr:title:avrasya levhası",
+      "tr:title:afrika levhası",
+      "tr:title:adriyatik levhası",
+      "tr:title:hindistan levhası",
+      "tr:title:avustralya levhası",
+      "tr:title:antarktika levhası",
+      "tr:title:pasifik levhası",
+      "tr:title:kuzey amerika levhası",
+      "tr:title:karayip levhası",
+      "tr:title:cocos levhası",
+      "tr:title:kermadec levhası"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Türkiye’nin yanardağları",
+     "level": 1,
+     "article_keys": [
+      "tr:title:ağrı dağı",
+      "tr:title:süphan dağı",
+      "tr:title:nemrut dağı (bitlis)",
+      "tr:title:tendürek dağı",
+      "tr:title:erciyes",
+      "tr:title:hasandağı",
+      "tr:title:göllü dağ",
+      "tr:title:kapadokya",
+      "tr:title:peribacası",
+      "tr:title:meke krater gölü",
+      "tr:title:kula-salihli jeoparkı"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Akdeniz’den İzlanda’ya",
+     "level": 1,
+     "article_keys": [
+      "tr:title:vezüv yanardağı",
+      "tr:title:ms 79 vezüv yanardağı patlaması",
+      "tr:title:pompeii",
+      "tr:title:herkulaneum",
+      "tr:title:gaius plinius secundus",
+      "tr:title:gaius plinius caecilius secundus",
+      "tr:title:1631 vezüv yanardağı patlaması",
+      "tr:title:vesuvius millî parkı",
+      "tr:title:flegreyen alanları",
+      "tr:title:etna yanardağı",
+      "tr:title:eolie adaları",
+      "tr:title:stromboli",
+      "tr:title:vulcano",
+      "tr:title:santorini",
+      "tr:title:minos patlaması",
+      "tr:title:teide yanardağı",
+      "tr:title:i̇zlanda",
+      "tr:title:hekla",
+      "tr:title:eyjafjallajökull",
+      "tr:title:vatnajökull",
+      "tr:title:surtsey"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Amerika ve Hawaii",
+     "level": 1,
+     "article_keys": [
+      "tr:title:pelée dağı",
+      "tr:title:saint-pierre, martinik",
+      "tr:title:carbet dağları",
+      "tr:title:nevado del ruiz",
+      "tr:title:galeras",
+      "tr:title:cotopaxi",
+      "tr:title:popocatépetl",
+      "tr:title:rainier dağı",
+      "tr:title:st. helens yanardağı",
+      "tr:title:st. helens yanardağı 1980 patlaması",
+      "tr:title:yellowstone millî parkı",
+      "tr:title:hawaii",
+      "tr:title:kilauea dağı",
+      "tr:title:puʻu ʻōʻō",
+      "tr:title:mauna kea",
+      "tr:title:mauna loa dağı"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Asya, Pasifik ve Afrika",
+     "level": 1,
+     "article_keys": [
+      "tr:title:demavend dağı",
+      "tr:title:elbruz dağı",
+      "tr:title:fuji dağı",
+      "tr:title:sakurajima",
+      "tr:title:unzen dağı",
+      "tr:title:koryak dağı",
+      "tr:title:avaça dağı",
+      "tr:title:sarıçev zirvesi",
+      "tr:title:pinatubo yanardağı",
+      "tr:title:taal yanardağı",
+      "tr:title:karakatau",
+      "tr:title:tambora dağı",
+      "tr:title:1815 tambora dağı patlaması",
+      "tr:title:sumbawa",
+      "tr:title:merapi yanardağı",
+      "tr:title:2022 hunga tonga yanardağ patlaması ve tsunamisi",
+      "tr:title:erta ale",
+      "tr:title:kilimanjaro"
+     ]
+    },
+    {
+     "id": "c9",
+     "title": "Mitler, sinema ve başka dünyalar",
+     "level": 1,
+     "article_keys": [
+      "tr:title:hefaistos",
+      "tr:title:vulcan",
+      "tr:title:kiklop",
+      "tr:title:gigant",
+      "tr:title:gaia",
+      "tr:title:yanartaş",
+      "tr:title:kimera",
+      "tr:title:cehennemden daha sıcak",
+      "tr:title:olympus mons",
+      "tr:title:i̇o (uydu)"
+     ]
+    }
+   ],
+   "article_order": [
+    "tr:title:yanardağ",
+    "tr:title:volkanizma",
+    "tr:title:volkanoloji",
+    "tr:title:magma",
+    "tr:title:magma odası",
+    "tr:title:viskozite",
+    "tr:title:lav",
+    "tr:title:lav domları",
+    "tr:title:yastık lav",
+    "tr:title:lav tüpü",
+    "tr:title:kaldera",
+    "tr:title:krater gölü",
+    "tr:title:maar",
+    "tr:title:fümerol",
+    "tr:title:gayzer",
+    "tr:title:stratovolkan",
+    "tr:title:kalkan volkan",
+    "tr:title:çamur volkanı",
+    "tr:title:deniz altı volkanları",
+    "tr:title:süper yanardağ",
+    "tr:title:jeotermal enerji",
+    "tr:title:volkanik kül",
+    "tr:title:volkan bombası",
+    "tr:title:piroklastik akıntı",
+    "tr:title:lahar",
+    "tr:title:enkaz akışı",
+    "tr:title:heyelan",
+    "tr:title:freatomagmatik patlama",
+    "tr:title:plinius tipi patlama",
+    "tr:title:vulkaniyen tipi patlama",
+    "tr:title:volkanik patlayıcılık indeksi",
+    "tr:title:volkanik kış",
+    "tr:title:volkanik deprem",
+    "tr:title:deprem",
+    "tr:title:tsunami",
+    "tr:title:onyılların volkanları",
+    "tr:title:haroun tazieff",
+    "tr:title:amerika birleşik devletleri jeoloji araştırmaları kurumu",
+    "tr:title:kayaç",
+    "tr:title:magmatik kayaç",
+    "tr:title:piroklastik kayaç",
+    "tr:title:bazalt",
+    "tr:title:andezit",
+    "tr:title:riyolit",
+    "tr:title:obsidyen",
+    "tr:title:ponza taşı",
+    "tr:title:pozzolana",
+    "tr:title:tüf",
+    "tr:title:i̇gnimbirit",
+    "tr:title:karbonatit",
+    "tr:title:olivin",
+    "tr:title:silisyum dioksit",
+    "tr:title:levha tektoniği",
+    "tr:title:yitim zonu",
+    "tr:title:volkanik yay",
+    "tr:title:okyanus ortası sırtı",
+    "tr:title:okyanus çukurlukları",
+    "tr:title:okyanusal kabuk",
+    "tr:title:manto (jeoloji)",
+    "tr:title:manto yükselmesi",
+    "tr:title:sıcak nokta",
+    "tr:title:kıtasal çarpışma",
+    "tr:title:pasifik ateş çemberi",
+    "tr:title:büyük rift vadisi",
+    "tr:title:anadolu levhası",
+    "tr:title:ege denizi levhası",
+    "tr:title:avrasya levhası",
+    "tr:title:afrika levhası",
+    "tr:title:adriyatik levhası",
+    "tr:title:hindistan levhası",
+    "tr:title:avustralya levhası",
+    "tr:title:antarktika levhası",
+    "tr:title:pasifik levhası",
+    "tr:title:kuzey amerika levhası",
+    "tr:title:karayip levhası",
+    "tr:title:cocos levhası",
+    "tr:title:kermadec levhası",
+    "tr:title:ağrı dağı",
+    "tr:title:süphan dağı",
+    "tr:title:nemrut dağı (bitlis)",
+    "tr:title:tendürek dağı",
+    "tr:title:erciyes",
+    "tr:title:hasandağı",
+    "tr:title:göllü dağ",
+    "tr:title:kapadokya",
+    "tr:title:peribacası",
+    "tr:title:meke krater gölü",
+    "tr:title:kula-salihli jeoparkı",
+    "tr:title:vezüv yanardağı",
+    "tr:title:ms 79 vezüv yanardağı patlaması",
+    "tr:title:pompeii",
+    "tr:title:herkulaneum",
+    "tr:title:gaius plinius secundus",
+    "tr:title:gaius plinius caecilius secundus",
+    "tr:title:1631 vezüv yanardağı patlaması",
+    "tr:title:vesuvius millî parkı",
+    "tr:title:flegreyen alanları",
+    "tr:title:etna yanardağı",
+    "tr:title:eolie adaları",
+    "tr:title:stromboli",
+    "tr:title:vulcano",
+    "tr:title:santorini",
+    "tr:title:minos patlaması",
+    "tr:title:teide yanardağı",
+    "tr:title:i̇zlanda",
+    "tr:title:hekla",
+    "tr:title:eyjafjallajökull",
+    "tr:title:vatnajökull",
+    "tr:title:surtsey",
+    "tr:title:pelée dağı",
+    "tr:title:saint-pierre, martinik",
+    "tr:title:carbet dağları",
+    "tr:title:nevado del ruiz",
+    "tr:title:galeras",
+    "tr:title:cotopaxi",
+    "tr:title:popocatépetl",
+    "tr:title:rainier dağı",
+    "tr:title:st. helens yanardağı",
+    "tr:title:st. helens yanardağı 1980 patlaması",
+    "tr:title:yellowstone millî parkı",
+    "tr:title:hawaii",
+    "tr:title:kilauea dağı",
+    "tr:title:puʻu ʻōʻō",
+    "tr:title:mauna kea",
+    "tr:title:mauna loa dağı",
+    "tr:title:demavend dağı",
+    "tr:title:elbruz dağı",
+    "tr:title:fuji dağı",
+    "tr:title:sakurajima",
+    "tr:title:unzen dağı",
+    "tr:title:koryak dağı",
+    "tr:title:avaça dağı",
+    "tr:title:sarıçev zirvesi",
+    "tr:title:pinatubo yanardağı",
+    "tr:title:taal yanardağı",
+    "tr:title:karakatau",
+    "tr:title:tambora dağı",
+    "tr:title:1815 tambora dağı patlaması",
+    "tr:title:sumbawa",
+    "tr:title:merapi yanardağı",
+    "tr:title:2022 hunga tonga yanardağ patlaması ve tsunamisi",
+    "tr:title:erta ale",
+    "tr:title:kilimanjaro",
+    "tr:title:hefaistos",
+    "tr:title:vulcan",
+    "tr:title:kiklop",
+    "tr:title:gigant",
+    "tr:title:gaia",
+    "tr:title:yanartaş",
+    "tr:title:kimera",
+    "tr:title:cehennemden daha sıcak",
+    "tr:title:olympus mons",
+    "tr:title:i̇o (uydu)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg",
+    "title": "Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Sarychev_Peak_Volcano_erupts_on_Matua_Island.jpg",
+    "title": "Sarychev_Peak_Volcano_erupts_on_Matua_Island.jpg"
+   }
+  }
+ ]
+}
