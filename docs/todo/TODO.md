@@ -105,7 +105,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-7](item/TODO-30dec26-00h25-7.md)**: Livre « Les plantes toxiques » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-265](item/TODO-30dec26-00h25-265.md)**: Livre « La permaculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-501](item/TODO-30dec26-00h25-501.md)**: Livre « Les céréales » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
-- [~] **[TODO-30dec26-00:25-332](item/TODO-30dec26-00h25-332.md)**: Livre « Les algues » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-332](item/TODO-30dec26-00h25-332.md)**: Livre « Les algues » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-728](item/TODO-30dec26-00h25-728.md)**: Livre « Les jardins remarquables » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-994](item/TODO-30dec26-00h25-994.md)**: Livre « La cueillette sauvage » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-552](item/TODO-30dec26-00h25-552.md)**: Livre « L'apiculture » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
