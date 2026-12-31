@@ -1,0 +1,668 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-alpinisme",
+   "name": "L'alpinisme",
+   "book_title": "L'alpinisme",
+   "book_subtitle": "Grandes voies, cordées et sommets",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Du mont Blanc en 1786 aux faces les plus raides du monde, des cordées ont appris à monter là où rien ne pousse. Voici leurs sommets, leurs gestes et leurs risques.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit l'alpinisme depuis les premières ascensions des Alpes jusqu'aux grandes parois du monde entier. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier raconte les débuts, avec Balmat, Paccard, Saussure et Whymper. Le deuxième présente les grandes faces des Alpes, le troisième des sommets d'Asie, d'Afrique et d'Amérique. Le quatrième réunit des alpinistes qui ont marqué leur époque. Le cinquième détaille le matériel, la cordée et le métier de guide. Le dernier parle des refuges, des dangers de la glace et du secours en montagne.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre le Cervin vu de Zermatt, et la dernière page le mont Blanc vu de Valmorel. La conclusion est « Dans la Sierra », de Théophile Gautier, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Toutes les grandes voies et tous les grands noms ne peuvent pas y figurer, en particulier hors d'Europe. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Dans la Sierra — Théophile Gautier\n\nJ’aime d’un fol amour les monts fiers et sublimes !\nLes plantes n’aiment pas poser leurs pieds frileux\nSur le linceul d’argent qui recouvre leurs cimes ;\nLe soc s’émousserait à leurs pics anguleux ;\n\nNi vigne aux bras lascifs, ni blés dorés, ni seigles ;\nRien qui rappelle l’homme et le travail maudit.\nDans leur air libre et pur nagent des essaims d’aigles,\nEt l’écho du rocher siffle l’air du bandit.\n\nIls ne rapportent rien et ne sont pas utiles ;\nIls n’ont que leur beauté, je le sais, c’est bien peu ;\nMais, moi, je les préfère aux champs gras et fertiles,\nQui sont si loin du ciel qu’on n’y voit jamais Dieu !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Espa%C3%B1a/Dans_la_Sierra",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Alpinisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpinisme",
+     "selected": true
+    },
+    {
+     "title": "Mont Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Blanc",
+     "selected": true
+    },
+    {
+     "title": "Jacques Balmat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Balmat",
+     "selected": true
+    },
+    {
+     "title": "Michel Paccard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Michel_Paccard",
+     "selected": true
+    },
+    {
+     "title": "Horace Bénédict de Saussure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Horace_B%C3%A9n%C3%A9dict_de_Saussure",
+     "selected": true
+    },
+    {
+     "title": "Marie Paradis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Paradis",
+     "selected": true
+    },
+    {
+     "title": "Henriette d'Angeville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henriette_d%27Angeville",
+     "selected": true
+    },
+    {
+     "title": "Edward Whymper",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edward_Whymper",
+     "selected": true
+    },
+    {
+     "title": "Cervin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cervin",
+     "selected": true
+    },
+    {
+     "title": "Alpine Club",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alpine_Club",
+     "selected": true
+    },
+    {
+     "title": "Fédération française des clubs alpins et de montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_des_clubs_alpins_et_de_montagne",
+     "selected": true
+    },
+    {
+     "title": "Eiger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eiger",
+     "selected": true
+    },
+    {
+     "title": "Face nord de l'Eiger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Face_nord_de_l%27Eiger",
+     "selected": true
+    },
+    {
+     "title": "Grandes Jorasses",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grandes_Jorasses",
+     "selected": true
+    },
+    {
+     "title": "Les Drus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Drus",
+     "selected": true
+    },
+    {
+     "title": "Aiguille du Midi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aiguille_du_Midi",
+     "selected": true
+    },
+    {
+     "title": "Aiguille Verte",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aiguille_Verte",
+     "selected": true
+    },
+    {
+     "title": "La Meije",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Meije",
+     "selected": true
+    },
+    {
+     "title": "Barre des Écrins",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barre_des_%C3%89crins",
+     "selected": true
+    },
+    {
+     "title": "Jungfrau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jungfrau",
+     "selected": true
+    },
+    {
+     "title": "Mont Rose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Rose",
+     "selected": true
+    },
+    {
+     "title": "K2",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K2",
+     "selected": true
+    },
+    {
+     "title": "Annapurna",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Annapurna",
+     "selected": true
+    },
+    {
+     "title": "Nanga Parbat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nanga_Parbat",
+     "selected": true
+    },
+    {
+     "title": "Kangchenjunga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kangchenjunga",
+     "selected": true
+    },
+    {
+     "title": "Makalu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Makalu",
+     "selected": true
+    },
+    {
+     "title": "Aconcagua",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aconcagua",
+     "selected": true
+    },
+    {
+     "title": "Mont McKinley",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_McKinley",
+     "selected": true
+    },
+    {
+     "title": "Kilimandjaro",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kilimandjaro",
+     "selected": true
+    },
+    {
+     "title": "Mont Kenya",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Kenya",
+     "selected": true
+    },
+    {
+     "title": "Elbrouz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elbrouz",
+     "selected": true
+    },
+    {
+     "title": "Cerro Torre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerro_Torre",
+     "selected": true
+    },
+    {
+     "title": "Fitz Roy",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fitz_Roy",
+     "selected": true
+    },
+    {
+     "title": "Gaston Rébuffat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_R%C3%A9buffat",
+     "selected": true
+    },
+    {
+     "title": "Lionel Terray",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lionel_Terray",
+     "selected": true
+    },
+    {
+     "title": "Louis Lachenal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Lachenal",
+     "selected": true
+    },
+    {
+     "title": "Maurice Herzog",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maurice_Herzog",
+     "selected": true
+    },
+    {
+     "title": "Walter Bonatti",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walter_Bonatti",
+     "selected": true
+    },
+    {
+     "title": "Riccardo Cassin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riccardo_Cassin",
+     "selected": true
+    },
+    {
+     "title": "Hermann Buhl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hermann_Buhl",
+     "selected": true
+    },
+    {
+     "title": "Heinrich Harrer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heinrich_Harrer",
+     "selected": true
+    },
+    {
+     "title": "Roger Frison-Roche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roger_Frison-Roche",
+     "selected": true
+    },
+    {
+     "title": "Armand Charlet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Armand_Charlet",
+     "selected": true
+    },
+    {
+     "title": "Catherine Destivelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catherine_Destivelle",
+     "selected": true
+    },
+    {
+     "title": "Reinhold Messner",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reinhold_Messner",
+     "selected": true
+    },
+    {
+     "title": "Ueli Steck",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ueli_Steck",
+     "selected": true
+    },
+    {
+     "title": "Christophe Profit",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christophe_Profit",
+     "selected": true
+    },
+    {
+     "title": "Assurage (alpinisme et escalade)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assurage_%28alpinisme_et_escalade%29",
+     "selected": true
+    },
+    {
+     "title": "Piolet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piolet",
+     "selected": true
+    },
+    {
+     "title": "Crampon (alpinisme)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crampon_%28alpinisme%29",
+     "selected": true
+    },
+    {
+     "title": "Piton à expansion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Piton_%C3%A0_expansion",
+     "selected": true
+    },
+    {
+     "title": "Mousqueton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mousqueton",
+     "selected": true
+    },
+    {
+     "title": "Baudrier (sécurité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baudrier_%28s%C3%A9curit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Ascension hivernale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ascension_hivernale",
+     "selected": true
+    },
+    {
+     "title": "Via ferrata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_ferrata",
+     "selected": true
+    },
+    {
+     "title": "Guide de haute montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guide_de_haute_montagne",
+     "selected": true
+    },
+    {
+     "title": "Compagnie des guides de Chamonix",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnie_des_guides_de_Chamonix",
+     "selected": true
+    },
+    {
+     "title": "Refuge de montagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refuge_de_montagne",
+     "selected": true
+    },
+    {
+     "title": "Refuge du Goûter",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Refuge_du_Go%C3%BBter",
+     "selected": true
+    },
+    {
+     "title": "Crevasse (glaciologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crevasse_%28glaciologie%29",
+     "selected": true
+    },
+    {
+     "title": "Sérac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9rac",
+     "selected": true
+    },
+    {
+     "title": "Avalanche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Avalanche",
+     "selected": true
+    },
+    {
+     "title": "Mal aigu des montagnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mal_aigu_des_montagnes",
+     "selected": true
+    },
+    {
+     "title": "Unités de montagne de la Gendarmerie nationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9s_de_montagne_de_la_Gendarmerie_nationale",
+     "selected": true
+    },
+    {
+     "title": "Chamonix-Mont-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chamonix-Mont-Blanc",
+     "selected": true
+    },
+    {
+     "title": "Zermatt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zermatt",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La naissance de l'alpinisme",
+     "level": 1,
+     "article_keys": [
+      "fr:title:alpinisme",
+      "fr:title:mont blanc",
+      "fr:title:jacques balmat",
+      "fr:title:michel paccard",
+      "fr:title:horace bénédict de saussure",
+      "fr:title:marie paradis",
+      "fr:title:henriette d'angeville",
+      "fr:title:edward whymper",
+      "fr:title:cervin",
+      "fr:title:alpine club",
+      "fr:title:fédération française des clubs alpins et de montagne"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les grandes faces",
+     "level": 1,
+     "article_keys": [
+      "fr:title:eiger",
+      "fr:title:face nord de l'eiger",
+      "fr:title:grandes jorasses",
+      "fr:title:les drus",
+      "fr:title:aiguille du midi",
+      "fr:title:aiguille verte",
+      "fr:title:la meije",
+      "fr:title:barre des écrins",
+      "fr:title:jungfrau",
+      "fr:title:mont rose"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les grands sommets du monde",
+     "level": 1,
+     "article_keys": [
+      "fr:title:k2",
+      "fr:title:annapurna",
+      "fr:title:nanga parbat",
+      "fr:title:kangchenjunga",
+      "fr:title:makalu",
+      "fr:title:aconcagua",
+      "fr:title:mont mckinley",
+      "fr:title:kilimandjaro",
+      "fr:title:mont kenya",
+      "fr:title:elbrouz",
+      "fr:title:cerro torre",
+      "fr:title:fitz roy"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les grands noms",
+     "level": 1,
+     "article_keys": [
+      "fr:title:gaston rébuffat",
+      "fr:title:lionel terray",
+      "fr:title:louis lachenal",
+      "fr:title:maurice herzog",
+      "fr:title:walter bonatti",
+      "fr:title:riccardo cassin",
+      "fr:title:hermann buhl",
+      "fr:title:heinrich harrer",
+      "fr:title:roger frison-roche",
+      "fr:title:armand charlet",
+      "fr:title:catherine destivelle",
+      "fr:title:reinhold messner",
+      "fr:title:ueli steck",
+      "fr:title:christophe profit"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Le matériel et la technique",
+     "level": 1,
+     "article_keys": [
+      "fr:title:assurage (alpinisme et escalade)",
+      "fr:title:piolet",
+      "fr:title:crampon (alpinisme)",
+      "fr:title:piton à expansion",
+      "fr:title:mousqueton",
+      "fr:title:baudrier (sécurité)",
+      "fr:title:ascension hivernale",
+      "fr:title:via ferrata",
+      "fr:title:guide de haute montagne",
+      "fr:title:compagnie des guides de chamonix"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Dangers, refuges et secours",
+     "level": 1,
+     "article_keys": [
+      "fr:title:refuge de montagne",
+      "fr:title:refuge du goûter",
+      "fr:title:crevasse (glaciologie)",
+      "fr:title:sérac",
+      "fr:title:avalanche",
+      "fr:title:mal aigu des montagnes",
+      "fr:title:unités de montagne de la gendarmerie nationale",
+      "fr:title:chamonix-mont-blanc",
+      "fr:title:zermatt"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:alpinisme",
+    "fr:title:mont blanc",
+    "fr:title:jacques balmat",
+    "fr:title:michel paccard",
+    "fr:title:horace bénédict de saussure",
+    "fr:title:marie paradis",
+    "fr:title:henriette d'angeville",
+    "fr:title:edward whymper",
+    "fr:title:cervin",
+    "fr:title:alpine club",
+    "fr:title:fédération française des clubs alpins et de montagne",
+    "fr:title:eiger",
+    "fr:title:face nord de l'eiger",
+    "fr:title:grandes jorasses",
+    "fr:title:les drus",
+    "fr:title:aiguille du midi",
+    "fr:title:aiguille verte",
+    "fr:title:la meije",
+    "fr:title:barre des écrins",
+    "fr:title:jungfrau",
+    "fr:title:mont rose",
+    "fr:title:k2",
+    "fr:title:annapurna",
+    "fr:title:nanga parbat",
+    "fr:title:kangchenjunga",
+    "fr:title:makalu",
+    "fr:title:aconcagua",
+    "fr:title:mont mckinley",
+    "fr:title:kilimandjaro",
+    "fr:title:mont kenya",
+    "fr:title:elbrouz",
+    "fr:title:cerro torre",
+    "fr:title:fitz roy",
+    "fr:title:gaston rébuffat",
+    "fr:title:lionel terray",
+    "fr:title:louis lachenal",
+    "fr:title:maurice herzog",
+    "fr:title:walter bonatti",
+    "fr:title:riccardo cassin",
+    "fr:title:hermann buhl",
+    "fr:title:heinrich harrer",
+    "fr:title:roger frison-roche",
+    "fr:title:armand charlet",
+    "fr:title:catherine destivelle",
+    "fr:title:reinhold messner",
+    "fr:title:ueli steck",
+    "fr:title:christophe profit",
+    "fr:title:assurage (alpinisme et escalade)",
+    "fr:title:piolet",
+    "fr:title:crampon (alpinisme)",
+    "fr:title:piton à expansion",
+    "fr:title:mousqueton",
+    "fr:title:baudrier (sécurité)",
+    "fr:title:ascension hivernale",
+    "fr:title:via ferrata",
+    "fr:title:guide de haute montagne",
+    "fr:title:compagnie des guides de chamonix",
+    "fr:title:refuge de montagne",
+    "fr:title:refuge du goûter",
+    "fr:title:crevasse (glaciologie)",
+    "fr:title:sérac",
+    "fr:title:avalanche",
+    "fr:title:mal aigu des montagnes",
+    "fr:title:unités de montagne de la gendarmerie nationale",
+    "fr:title:chamonix-mont-blanc",
+    "fr:title:zermatt"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Matterhorn_as_seen_from_Zermatt%2C_Wallis%2C_Switzerland%2C_2012_August.jpg",
+    "title": "Matterhorn_as_seen_from_Zermatt,_Wallis,_Switzerland,_2012_August.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mont_Blanc_depuis_Valmorel_2.jpg",
+    "title": "Mont_Blanc_depuis_Valmorel_2.jpg"
+   }
+  }
+ ]
+}
