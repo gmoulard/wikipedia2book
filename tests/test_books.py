@@ -283,6 +283,25 @@ class AdaptTest(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, "existe déjà"):
             self.adapt()
 
+    def test_redirect_to_a_section_does_not_hide_the_article(self):
+        kept, moved = [title for title in arrange.ExistingBook(self.source).titles() if title != "Kayak de mer" and "requin" not in title][:2]
+
+        class RedirectWiki(LinkedWiki):
+            def articles(self, language, titles):
+                found = super().articles(language, titles)
+                if language == "pt":
+                    section = found.pop(f"pt {moved}")
+                    found[f"pt {moved}"] = {**section, "title": f"pt {kept}", "section": "História"}
+                return found
+
+        books.Wiki = RedirectWiki
+        self.open_portal()
+        self.assertIn(f"pt {moved} (redirection vers une section de pt {kept})", self.adapt())
+        book = books.Book(self.path, self.root)
+        chapters, refused = books.select(book, "pt")
+        self.assertIn(f"pt {kept}", chapters[0])
+        self.assertEqual((chapters, refused), (book.chapters, []))
+
     def test_every_language_has_its_words(self):
         for language in books.ALL_LANGUAGES:
             self.assertEqual(set(books.FRAME[language]) | {"source"}, set(books.FRAME["pt"]), language)

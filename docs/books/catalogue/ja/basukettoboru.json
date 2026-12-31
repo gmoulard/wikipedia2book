@@ -1,0 +1,785 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-basukettoboru",
+   "name": "バスケットボール",
+   "book_title": "バスケットボール",
+   "book_subtitle": "スポーツとゲーム：ポジション、NBA、伝説の選手……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "1891年にアメリカの体育館で生まれ、世界に広まったスポーツ。競技のきほん、NBA、名選手、国際大会を紹介します。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。残った記事は79本です。\n\n第1章は、考案者ジェームズ・ネイスミスから始まり、ポジションと、ダンクやリバウンドなどのプレーを紹介します。第2章ではNBAのしくみと主なチーム、第3章ではジョージ・マイカンやビル・ラッセルからマイケル・ジョーダン、レブロン・ジェームズまでの名選手と監督を取り上げます。つづいて、ワールドカップ、オリンピック、ヨーロッパの大会、フランスのリーグと選手へ進みます。最後の章では、3x3、車いすバスケットボール、ストリートボールと、女子の名選手に触れます。見始めたばかりの方は第1章から、好きな選手がいる方は第3章からどうぞ。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙はシカゴ・ブルズのユニフォームで跳び上がるマイケル・ジョーダン、最後のページはボールを手にしたネイスミスです。結びには、宮沢賢治の「雨ニモマケズ」を選びました。丈夫な体と静かな心を願う詩です。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 もとの本がフランス語のため、フランスに1章を当てています。日本のリーグや選手の記事は入っていないので、必要に応じて加えてください。現役選手の記録やチームの成績は変わりやすい情報です。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "雨ニモマケズ — 宮沢賢治\n\n雨ニモマケズ\n風ニモマケズ\n雪ニモ夏ノ暑サニモマケヌ\n丈夫ナカラダヲモチ\n慾ハナク\n決シテ瞋ラズ\nイツモシヅカニワラッテヰル\n一日ニ玄米四合ト\n味噌ト少シノ野菜ヲタベ\nアラユルコトヲ\nジブンヲカンジョウニ入レズニ\nヨクミキキシワカリ\nソシテワスレズ\n野原ノ松ノ林ノ䕃ノ\n小サナ萱ブキノ小屋ニヰテ\n東ニ病気ノコドモアレバ\n行ッテ看病シテヤリ\n西ニツカレタ母アレバ\n行ッテソノ稲ノ束ヲ負ヒ\n南ニ死ニサウナ人アレバ\n行ッテコハガラナクテモイヽトイヒ\n北ニケンクヮヤソショウガアレバ\nツマラナイカラヤメロトイヒ\nヒデリノトキハナミダヲナガシ\nサムサノナツハオロオロアルキ\nミンナニデクノボートヨバレ\nホメラレモセズ\nクニモサレズ\nサウイフモノニ\nワタシハナリタイ\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E9%9B%A8%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "バスケットボール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ジェームズ・ネイスミス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%8D%E3%82%A4%E3%82%B9%E3%83%9F%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "バスケットボール (ボール)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB_%28%E3%83%9C%E3%83%BC%E3%83%AB%29",
+     "selected": true
+    },
+    {
+     "title": "ポイントガード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%AC%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "シューティングガード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "スモールフォワード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A9%E3%83%AF%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "パワーフォワード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AF%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AF%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "センター (バスケットボール)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC_%28%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%29",
+     "selected": true
+    },
+    {
+     "title": "スラムダンク (バスケットボール)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%A9%E3%83%A0%E3%83%80%E3%83%B3%E3%82%AF_%28%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%29",
+     "selected": true
+    },
+    {
+     "title": "スリーポイントフィールドゴール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B4%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "リバウンド (バスケットボール)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%90%E3%82%A6%E3%83%B3%E3%83%89_%28%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%29",
+     "selected": true
+    },
+    {
+     "title": "アシスト (バスケットボール)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B7%E3%82%B9%E3%83%88_%28%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%29",
+     "selected": true
+    },
+    {
+     "title": "ブロックショット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "スティール (バスケットボール)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%AB_%28%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%29",
+     "selected": true
+    },
+    {
+     "title": "コーチ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%81",
+     "selected": true
+    },
+    {
+     "title": "NBA",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NBA",
+     "selected": true
+    },
+    {
+     "title": "NBAドラフト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NBA%E3%83%89%E3%83%A9%E3%83%95%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "NBAプレーオフ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NBA%E3%83%97%E3%83%AC%E3%83%BC%E3%82%AA%E3%83%95",
+     "selected": true
+    },
+    {
+     "title": "NBAファイナル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NBA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "NBAオールスターゲーム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NBA%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "NBA最優秀選手賞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NBA%E6%9C%80%E5%84%AA%E7%A7%80%E9%81%B8%E6%89%8B%E8%B3%9E",
+     "selected": true
+    },
+    {
+     "title": "アメリカン・バスケットボール・アソシエーション (1967-1976年)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%BB%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%A2%E3%82%BD%E3%82%B7%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3_%281967-1976%E5%B9%B4%29",
+     "selected": true
+    },
+    {
+     "title": "ボストン・セルティックス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%82%B9%E3%83%88%E3%83%B3%E3%83%BB%E3%82%BB%E3%83%AB%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ロサンゼルス・レイカーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B5%E3%83%B3%E3%82%BC%E3%83%AB%E3%82%B9%E3%83%BB%E3%83%AC%E3%82%A4%E3%82%AB%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "シカゴ・ブルズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%AB%E3%82%B4%E3%83%BB%E3%83%96%E3%83%AB%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "ゴールデンステート・ウォリアーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3%E3%82%B9%E3%83%86%E3%83%BC%E3%83%88%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%AA%E3%82%A2%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "サンアントニオ・スパーズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%A2%E3%83%B3%E3%83%88%E3%83%8B%E3%82%AA%E3%83%BB%E3%82%B9%E3%83%91%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "ニューヨーク・ニックス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "マイアミ・ヒート",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%A2%E3%83%9F%E3%83%BB%E3%83%92%E3%83%BC%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ジョージ・マイカン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%83%9E%E3%82%A4%E3%82%AB%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ビル・ラッセル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%AB%E3%83%BB%E3%83%A9%E3%83%83%E3%82%BB%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ウィルト・チェンバレン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AB%E3%83%88%E3%83%BB%E3%83%81%E3%82%A7%E3%83%B3%E3%83%90%E3%83%AC%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ジェリー・ウェスト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A7%E3%82%B9%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "オスカー・ロバートソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%BB%E3%83%AD%E3%83%90%E3%83%BC%E3%83%88%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "カリーム・アブドゥル＝ジャバー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%BB%E3%82%A2%E3%83%96%E3%83%89%E3%82%A5%E3%83%AB%EF%BC%9D%E3%82%B8%E3%83%A3%E3%83%90%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ジュリアス・アービング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A5%E3%83%AA%E3%82%A2%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%93%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "マジック・ジョンソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ラリー・バード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "マイケル・ジョーダン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%80%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "アキーム・オラジュワン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AD%E3%83%BC%E3%83%A0%E3%83%BB%E3%82%AA%E3%83%A9%E3%82%B8%E3%83%A5%E3%83%AF%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "シャキール・オニール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%82%AD%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%AA%E3%83%8B%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ティム・ダンカン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A3%E3%83%A0%E3%83%BB%E3%83%80%E3%83%B3%E3%82%AB%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "コービー・ブライアント",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%93%E3%83%BC%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "レブロン・ジェームズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%96%E3%83%AD%E3%83%B3%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "ステフィン・カリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%83%95%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%AB%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ケビン・デュラント",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%93%E3%83%B3%E3%83%BB%E3%83%87%E3%83%A5%E3%83%A9%E3%83%B3%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ダーク・ノヴィツキー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%8E%E3%83%B4%E3%82%A3%E3%83%84%E3%82%AD%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ヤニス・アデトクンボ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%8B%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%87%E3%83%88%E3%82%AF%E3%83%B3%E3%83%9C",
+     "selected": true
+    },
+    {
+     "title": "ニコラ・ヨキッチ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%A9%E3%83%BB%E3%83%A8%E3%82%AD%E3%83%83%E3%83%81",
+     "selected": true
+    },
+    {
+     "title": "パット・ライリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%83%88%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "フィル・ジャクソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AB%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%AF%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "レッド・アワーバック",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%BB%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "国際バスケットボール連盟",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E9%80%A3%E7%9B%9F",
+     "selected": true
+    },
+    {
+     "title": "FIBAバスケットボール・ワールドカップ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/FIBA%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "FIBA女子バスケットボール・ワールドカップ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/FIBA%E5%A5%B3%E5%AD%90%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "オリンピックのバスケットボール競技",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E3%81%AE%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E7%AB%B6%E6%8A%80",
+     "selected": true
+    },
+    {
+     "title": "バスケットボール欧州選手権",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E6%AC%A7%E5%B7%9E%E9%81%B8%E6%89%8B%E6%A8%A9",
+     "selected": true
+    },
+    {
+     "title": "ユーロリーグ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%BC%E3%83%AD%E3%83%AA%E3%83%BC%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "ULEBユーロカップ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/ULEB%E3%83%A6%E3%83%BC%E3%83%AD%E3%82%AB%E3%83%83%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "NCAA男子バスケットボールトーナメント",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NCAA%E7%94%B7%E5%AD%90%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%88%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "バスケットボール男子アメリカ合衆国代表",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E7%94%B7%E5%AD%90%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%90%88%E8%A1%86%E5%9B%BD%E4%BB%A3%E8%A1%A8",
+     "selected": true
+    },
+    {
+     "title": "1992年バルセロナオリンピックのバスケットボール競技",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/1992%E5%B9%B4%E3%83%90%E3%83%AB%E3%82%BB%E3%83%AD%E3%83%8A%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF%E3%81%AE%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E7%AB%B6%E6%8A%80",
+     "selected": true
+    },
+    {
+     "title": "リーグ・ナショナル・バスケットボール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%BC%E3%82%B0%E3%83%BB%E3%83%8A%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "バスケットボール女子フランス代表",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E5%A5%B3%E5%AD%90%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E4%BB%A3%E8%A1%A8",
+     "selected": true
+    },
+    {
+     "title": "トニー・パーカー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%8B%E3%83%BC%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AB%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ボリス・ディアウ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%AA%E3%82%B9%E3%83%BB%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A6",
+     "selected": true
+    },
+    {
+     "title": "ニコラ・バトゥーム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%82%B3%E3%83%A9%E3%83%BB%E3%83%90%E3%83%88%E3%82%A5%E3%83%BC%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ルディ・ゴベア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%87%E3%82%A3%E3%83%BB%E3%82%B4%E3%83%99%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "ビクター・ウェンバンヤマ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%B3%E3%83%90%E3%83%B3%E3%83%A4%E3%83%9E",
+     "selected": true
+    },
+    {
+     "title": "アスヴェル・バスケット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%BB%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "ÉBポー・オルテッズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%C3%89B%E3%83%9D%E3%83%BC%E3%83%BB%E3%82%AA%E3%83%AB%E3%83%86%E3%83%83%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "WNBA",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/WNBA",
+     "selected": true
+    },
+    {
+     "title": "3x3",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/3x3",
+     "selected": true
+    },
+    {
+     "title": "車いすバスケットボール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%BB%8A%E3%81%84%E3%81%99%E3%83%90%E3%82%B9%E3%82%B1%E3%83%83%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ストリートボール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ハーレム・グローブトロッターズ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%A0%E3%83%BB%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96%E3%83%88%E3%83%AD%E3%83%83%E3%82%BF%E3%83%BC%E3%82%BA",
+     "selected": true
+    },
+    {
+     "title": "シェリル・スウープス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%AB%E3%83%BB%E3%82%B9%E3%82%A6%E3%83%BC%E3%83%97%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "リサ・レスリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%B5%E3%83%BB%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ダイアナ・トーラジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%82%A2%E3%83%8A%E3%83%BB%E3%83%88%E3%83%BC%E3%83%A9%E3%82%B8",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "競技とルール",
+     "level": 1,
+     "article_keys": [
+      "ja:title:バスケットボール",
+      "ja:title:ジェームズ・ネイスミス",
+      "ja:title:バスケットボール (ボール)",
+      "ja:title:ポイントガード",
+      "ja:title:シューティングガード",
+      "ja:title:スモールフォワード",
+      "ja:title:パワーフォワード",
+      "ja:title:センター (バスケットボール)",
+      "ja:title:スラムダンク (バスケットボール)",
+      "ja:title:スリーポイントフィールドゴール",
+      "ja:title:リバウンド (バスケットボール)",
+      "ja:title:アシスト (バスケットボール)",
+      "ja:title:ブロックショット",
+      "ja:title:スティール (バスケットボール)",
+      "ja:title:コーチ"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "NBA",
+     "level": 1,
+     "article_keys": [
+      "ja:title:nba",
+      "ja:title:nbaドラフト",
+      "ja:title:nbaプレーオフ",
+      "ja:title:nbaファイナル",
+      "ja:title:nbaオールスターゲーム",
+      "ja:title:nba最優秀選手賞",
+      "ja:title:アメリカン・バスケットボール・アソシエーション (1967-1976年)",
+      "ja:title:ボストン・セルティックス",
+      "ja:title:ロサンゼルス・レイカーズ",
+      "ja:title:シカゴ・ブルズ",
+      "ja:title:ゴールデンステート・ウォリアーズ",
+      "ja:title:サンアントニオ・スパーズ",
+      "ja:title:ニューヨーク・ニックス",
+      "ja:title:マイアミ・ヒート"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "伝説の選手と監督",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ジョージ・マイカン",
+      "ja:title:ビル・ラッセル",
+      "ja:title:ウィルト・チェンバレン",
+      "ja:title:ジェリー・ウェスト",
+      "ja:title:オスカー・ロバートソン",
+      "ja:title:カリーム・アブドゥル＝ジャバー",
+      "ja:title:ジュリアス・アービング",
+      "ja:title:マジック・ジョンソン",
+      "ja:title:ラリー・バード",
+      "ja:title:マイケル・ジョーダン",
+      "ja:title:アキーム・オラジュワン",
+      "ja:title:シャキール・オニール",
+      "ja:title:ティム・ダンカン",
+      "ja:title:コービー・ブライアント",
+      "ja:title:レブロン・ジェームズ",
+      "ja:title:ステフィン・カリー",
+      "ja:title:ケビン・デュラント",
+      "ja:title:ダーク・ノヴィツキー",
+      "ja:title:ヤニス・アデトクンボ",
+      "ja:title:ニコラ・ヨキッチ",
+      "ja:title:パット・ライリー",
+      "ja:title:フィル・ジャクソン",
+      "ja:title:レッド・アワーバック"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "国際大会",
+     "level": 1,
+     "article_keys": [
+      "ja:title:国際バスケットボール連盟",
+      "ja:title:fibaバスケットボール・ワールドカップ",
+      "ja:title:fiba女子バスケットボール・ワールドカップ",
+      "ja:title:オリンピックのバスケットボール競技",
+      "ja:title:バスケットボール欧州選手権",
+      "ja:title:ユーロリーグ",
+      "ja:title:ulebユーロカップ",
+      "ja:title:ncaa男子バスケットボールトーナメント",
+      "ja:title:バスケットボール男子アメリカ合衆国代表",
+      "ja:title:1992年バルセロナオリンピックのバスケットボール競技"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "フランスのバスケットボール",
+     "level": 1,
+     "article_keys": [
+      "ja:title:リーグ・ナショナル・バスケットボール",
+      "ja:title:バスケットボール女子フランス代表",
+      "ja:title:トニー・パーカー",
+      "ja:title:ボリス・ディアウ",
+      "ja:title:ニコラ・バトゥーム",
+      "ja:title:ルディ・ゴベア",
+      "ja:title:ビクター・ウェンバンヤマ",
+      "ja:title:アスヴェル・バスケット",
+      "ja:title:ébポー・オルテッズ"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "さまざまな楽しみ方と女子選手",
+     "level": 1,
+     "article_keys": [
+      "ja:title:wnba",
+      "ja:title:3x3",
+      "ja:title:車いすバスケットボール",
+      "ja:title:ストリートボール",
+      "ja:title:ハーレム・グローブトロッターズ",
+      "ja:title:シェリル・スウープス",
+      "ja:title:リサ・レスリー",
+      "ja:title:ダイアナ・トーラジ"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:バスケットボール",
+    "ja:title:ジェームズ・ネイスミス",
+    "ja:title:バスケットボール (ボール)",
+    "ja:title:ポイントガード",
+    "ja:title:シューティングガード",
+    "ja:title:スモールフォワード",
+    "ja:title:パワーフォワード",
+    "ja:title:センター (バスケットボール)",
+    "ja:title:スラムダンク (バスケットボール)",
+    "ja:title:スリーポイントフィールドゴール",
+    "ja:title:リバウンド (バスケットボール)",
+    "ja:title:アシスト (バスケットボール)",
+    "ja:title:ブロックショット",
+    "ja:title:スティール (バスケットボール)",
+    "ja:title:コーチ",
+    "ja:title:nba",
+    "ja:title:nbaドラフト",
+    "ja:title:nbaプレーオフ",
+    "ja:title:nbaファイナル",
+    "ja:title:nbaオールスターゲーム",
+    "ja:title:nba最優秀選手賞",
+    "ja:title:アメリカン・バスケットボール・アソシエーション (1967-1976年)",
+    "ja:title:ボストン・セルティックス",
+    "ja:title:ロサンゼルス・レイカーズ",
+    "ja:title:シカゴ・ブルズ",
+    "ja:title:ゴールデンステート・ウォリアーズ",
+    "ja:title:サンアントニオ・スパーズ",
+    "ja:title:ニューヨーク・ニックス",
+    "ja:title:マイアミ・ヒート",
+    "ja:title:ジョージ・マイカン",
+    "ja:title:ビル・ラッセル",
+    "ja:title:ウィルト・チェンバレン",
+    "ja:title:ジェリー・ウェスト",
+    "ja:title:オスカー・ロバートソン",
+    "ja:title:カリーム・アブドゥル＝ジャバー",
+    "ja:title:ジュリアス・アービング",
+    "ja:title:マジック・ジョンソン",
+    "ja:title:ラリー・バード",
+    "ja:title:マイケル・ジョーダン",
+    "ja:title:アキーム・オラジュワン",
+    "ja:title:シャキール・オニール",
+    "ja:title:ティム・ダンカン",
+    "ja:title:コービー・ブライアント",
+    "ja:title:レブロン・ジェームズ",
+    "ja:title:ステフィン・カリー",
+    "ja:title:ケビン・デュラント",
+    "ja:title:ダーク・ノヴィツキー",
+    "ja:title:ヤニス・アデトクンボ",
+    "ja:title:ニコラ・ヨキッチ",
+    "ja:title:パット・ライリー",
+    "ja:title:フィル・ジャクソン",
+    "ja:title:レッド・アワーバック",
+    "ja:title:国際バスケットボール連盟",
+    "ja:title:fibaバスケットボール・ワールドカップ",
+    "ja:title:fiba女子バスケットボール・ワールドカップ",
+    "ja:title:オリンピックのバスケットボール競技",
+    "ja:title:バスケットボール欧州選手権",
+    "ja:title:ユーロリーグ",
+    "ja:title:ulebユーロカップ",
+    "ja:title:ncaa男子バスケットボールトーナメント",
+    "ja:title:バスケットボール男子アメリカ合衆国代表",
+    "ja:title:1992年バルセロナオリンピックのバスケットボール競技",
+    "ja:title:リーグ・ナショナル・バスケットボール",
+    "ja:title:バスケットボール女子フランス代表",
+    "ja:title:トニー・パーカー",
+    "ja:title:ボリス・ディアウ",
+    "ja:title:ニコラ・バトゥーム",
+    "ja:title:ルディ・ゴベア",
+    "ja:title:ビクター・ウェンバンヤマ",
+    "ja:title:アスヴェル・バスケット",
+    "ja:title:ébポー・オルテッズ",
+    "ja:title:wnba",
+    "ja:title:3x3",
+    "ja:title:車いすバスケットボール",
+    "ja:title:ストリートボール",
+    "ja:title:ハーレム・グローブトロッターズ",
+    "ja:title:シェリル・スウープス",
+    "ja:title:リサ・レスリー",
+    "ja:title:ダイアナ・トーラジ"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}

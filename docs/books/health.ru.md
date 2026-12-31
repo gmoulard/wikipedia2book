@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← Все темы</a></p>
 
-Книги скоро появятся.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fru%2Fmozg-i-neyronauki.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/All_that_glitters_in_the_brain.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Создано (MCP)</span><h4>Мозг и нейронауки</h4><p class="sub">Нейроны, память и открытия</p><p class="note">Строение мозга, нейроны и синапсы, память и сознание, болезни, учёные и знаменитые пациенты: как устроен мозг и как его изучали.</p><p class="note count">277 статей · 1 том</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fru%2Fmozg-i-neyronauki.json">Открыть</a><a class="yaml" href="catalogue/ru/mozg-i-neyronauki.yaml">YAML</a></p></div>
+</div>
 
 Фотографии: Викисклад и Википедия; автор и лицензия указаны на странице каждого файла. Тексты статей: CC BY-SA 4.0.

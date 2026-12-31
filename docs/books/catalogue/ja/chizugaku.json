@@ -1,0 +1,817 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-chizugaku",
+   "name": "地図学",
+   "book_title": "地図学",
+   "book_subtitle": "歴史：地図、緯度と経度、投影法、GPS……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "地図をつくることは、自分のいる場所を知ること。プトレマイオスから GPS まで、丸い地球を平らな紙に写す工夫をたどります。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。さらに主題と関係の薄い記事を外し、81本にまとめました。もとの本で記事が少なくなった章は、近い内容の章と合わせています。\n\n第1章では、地図、地図帳、地球儀、方位といった基本を紹介します。第2章は歴史の章で、プトレマイオス、中世のTO図、羅針儀海図、メルカトルが登場します。第3章と第4章では、経度の測り方から衛星による測位まで、位置を知る方法を取り上げます。つづく2章は投影法の話です。球の表面は、ゆがみなしに平面へ広げることができないため、目的に応じて多くの図法が考えられました。最後の2章では、地形図や海図や天気図などの地図と、今日のデジタル地図を見ていきます。数学が苦手な方は、投影法の2章を飛ばしてもかまいません。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙は衛星画像から作られたメルカトル図法の世界地図、最後のページは中国の「大明混一図」です。結びには、島崎藤村の「椰子の実」を選びました。名も知らない遠い島から流れ着いた椰子の実をうたう詩です。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 もとの本はヨーロッパの地図の歴史が中心で、伊能忠敬など日本の地図づくりの記事は入っていません。必要に応じて加えてください。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "椰子の実 — 島崎藤村\n\n名も知らぬ遠き島より\n流れ寄る椰子の実一つ\n\n故郷の岸を離れて\n汝はそも波に幾月\n\n旧の樹は生ひや茂れる\n枝はなほ影をやなせる\n\nわれもまた渚を枕\n孤身の浮寝の旅ぞ\n\n実をとりて胸にあつれば\n新なり流離の憂\n\n海の日の沈むを見れば\n激り落つ異郷の涙\n\n思ひやる八重の汐々\nいづれの日にか国に帰らん\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E6%A4%B0%E5%AD%90%E3%81%AE%E5%AE%9F",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "地図学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%9B%B3%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "地図帳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%9B%B3%E5%B8%B3",
+     "selected": true
+    },
+    {
+     "title": "地球儀",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%84%80",
+     "selected": true
+    },
+    {
+     "title": "世界地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "羅針図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%85%E9%87%9D%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "北",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8C%97",
+     "selected": true
+    },
+    {
+     "title": "南",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%97",
+     "selected": true
+    },
+    {
+     "title": "西半球",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%8D%8A%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "地理学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "TO図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/TO%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "イドリースィー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%89%E3%83%AA%E3%83%BC%E3%82%B9%E3%82%A3%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "羅針儀海図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%BE%85%E9%87%9D%E5%84%80%E6%B5%B7%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "エウドクソス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A6%E3%83%89%E3%82%AF%E3%82%BD%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "マリノス (古代の地理学者)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%8E%E3%82%B9_%28%E5%8F%A4%E4%BB%A3%E3%81%AE%E5%9C%B0%E7%90%86%E5%AD%A6%E8%80%85%29",
+     "selected": true
+    },
+    {
+     "title": "地球平面説",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%B9%B3%E9%9D%A2%E8%AA%AC",
+     "selected": true
+    },
+    {
+     "title": "クラウディオス・プトレマイオス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%87%E3%82%A3%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%97%E3%83%88%E3%83%AC%E3%83%9E%E3%82%A4%E3%82%AA%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ゲラルドゥス・メルカトル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%A9%E3%83%AB%E3%83%89%E3%82%A5%E3%82%B9%E3%83%BB%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%88%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "地理座標系",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E5%BA%A7%E6%A8%99%E7%B3%BB",
+     "selected": true
+    },
+    {
+     "title": "緯度",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B7%AF%E5%BA%A6",
+     "selected": true
+    },
+    {
+     "title": "緯線",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B7%AF%E7%B7%9A",
+     "selected": true
+    },
+    {
+     "title": "経度",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%8C%E5%BA%A6",
+     "selected": true
+    },
+    {
+     "title": "経度の歴史",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%8C%E5%BA%A6%E3%81%AE%E6%AD%B4%E5%8F%B2",
+     "selected": true
+    },
+    {
+     "title": "子午線",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AD%90%E5%8D%88%E7%B7%9A",
+     "selected": true
+    },
+    {
+     "title": "地理極",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E6%A5%B5",
+     "selected": true
+    },
+    {
+     "title": "グリニッジ子午線",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%8B%E3%83%83%E3%82%B8%E5%AD%90%E5%8D%88%E7%B7%9A",
+     "selected": true
+    },
+    {
+     "title": "南極点",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%A5%B5%E7%82%B9",
+     "selected": true
+    },
+    {
+     "title": "経度賞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%8C%E5%BA%A6%E8%B3%9E",
+     "selected": true
+    },
+    {
+     "title": "大円",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%86",
+     "selected": true
+    },
+    {
+     "title": "大圏コース",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9C%8F%E3%82%B3%E3%83%BC%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "等角航路",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%89%E8%A7%92%E8%88%AA%E8%B7%AF",
+     "selected": true
+    },
+    {
+     "title": "時計",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%99%82%E8%A8%88",
+     "selected": true
+    },
+    {
+     "title": "グローバル・ポジショニング・システム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%BB%E3%83%9D%E3%82%B8%E3%82%B7%E3%83%A7%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "韓国測位システム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9F%93%E5%9B%BD%E6%B8%AC%E4%BD%8D%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ハンドヘルドGPS",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%89%E3%83%98%E3%83%AB%E3%83%89GPS",
+     "selected": true
+    },
+    {
+     "title": "SLAM",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/SLAM",
+     "selected": true
+    },
+    {
+     "title": "投影法 (地図)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%8A%95%E5%BD%B1%E6%B3%95_%28%E5%9C%B0%E5%9B%B3%29",
+     "selected": true
+    },
+    {
+     "title": "正射図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%B0%84%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "メルカトル図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%88%E3%83%AB%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ユニバーサル横メルカトル図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB%E6%A8%AA%E3%83%A1%E3%83%AB%E3%82%AB%E3%83%88%E3%83%AB%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ランベルト正積円筒図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E6%AD%A3%E7%A9%8D%E5%86%86%E7%AD%92%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "正距円筒図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E8%B7%9D%E5%86%86%E7%AD%92%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "カッシーニ図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%82%B7%E3%83%BC%E3%83%8B%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ミラー図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A9%E3%83%BC%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "アルベルス正積円錐図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%82%B9%E6%AD%A3%E7%A9%8D%E5%86%86%E9%8C%90%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ランベルト正角円錐図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E6%AD%A3%E8%A7%92%E5%86%86%E9%8C%90%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ボンヌ図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%B3%E3%83%8C%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ヴェルナー図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%AB%E3%83%8A%E3%83%BC%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ステレオ投影",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA%E6%8A%95%E5%BD%B1",
+     "selected": true
+    },
+    {
+     "title": "正距方位図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E8%B7%9D%E6%96%B9%E4%BD%8D%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ランベルト正積方位図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%99%E3%83%AB%E3%83%88%E6%AD%A3%E7%A9%8D%E6%96%B9%E4%BD%8D%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "心射図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%83%E5%B0%84%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ロビンソン図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%93%E3%83%B3%E3%82%BD%E3%83%B3%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "モルワイデ図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%AB%E3%83%AF%E3%82%A4%E3%83%87%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "サンソン図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%82%BD%E3%83%B3%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "グード図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%BC%E3%83%89%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "エイトフ図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A4%E3%83%88%E3%83%95%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "イコールアース図法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B3%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%BC%E3%82%B9%E5%9B%B3%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "ダイマクション地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%9E%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "オーサグラフ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%82%B5%E3%82%B0%E3%83%A9%E3%83%95",
+     "selected": true
+    },
+    {
+     "title": "地形図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E5%BD%A2%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "地質図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E8%B3%AA%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "海図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "道路地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E8%B7%AF%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "主題図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%BB%E9%A1%8C%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "カルトグラム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%88%E3%82%B0%E3%83%A9%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ハザードマップ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%B6%E3%83%BC%E3%83%89%E3%83%9E%E3%83%83%E3%83%97",
+     "selected": true
+    },
+    {
+     "title": "言語地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A8%80%E8%AA%9E%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "天気図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%B0%97%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "地球地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "絵地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%B5%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "天体暦",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E4%BD%93%E6%9A%A6",
+     "selected": true
+    },
+    {
+     "title": "マーズ・グローバル・サーベイヤー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%BC%E3%82%BA%E3%83%BB%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%99%E3%82%A4%E3%83%A4%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "地理情報システム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E6%83%85%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ジオマチック",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%AA%E3%83%9E%E3%83%81%E3%83%83%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "ウェブマッピング",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%83%96%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "Bing Maps",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Bing_Maps",
+     "selected": true
+    },
+    {
+     "title": "Google Earth",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Google_Earth",
+     "selected": true
+    },
+    {
+     "title": "ランドサット",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B5%E3%83%83%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "全球降水観測計画",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E7%90%83%E9%99%8D%E6%B0%B4%E8%A6%B3%E6%B8%AC%E8%A8%88%E7%94%BB",
+     "selected": true
+    },
+    {
+     "title": "アメリカ国家地理空間情報局",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E7%A9%BA%E9%96%93%E6%83%85%E5%A0%B1%E5%B1%80",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "地図とは何か",
+     "level": 1,
+     "article_keys": [
+      "ja:title:地図学",
+      "ja:title:地図",
+      "ja:title:地図帳",
+      "ja:title:地球儀",
+      "ja:title:世界地図",
+      "ja:title:羅針図",
+      "ja:title:北",
+      "ja:title:南",
+      "ja:title:西半球",
+      "ja:title:地理学"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "古代の地図からメルカトルまで",
+     "level": 1,
+     "article_keys": [
+      "ja:title:to図",
+      "ja:title:イドリースィー",
+      "ja:title:羅針儀海図",
+      "ja:title:エウドクソス",
+      "ja:title:マリノス (古代の地理学者)",
+      "ja:title:地球平面説",
+      "ja:title:クラウディオス・プトレマイオス",
+      "ja:title:ゲラルドゥス・メルカトル"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "緯度、経度、座標",
+     "level": 1,
+     "article_keys": [
+      "ja:title:地理座標系",
+      "ja:title:緯度",
+      "ja:title:緯線",
+      "ja:title:経度",
+      "ja:title:経度の歴史",
+      "ja:title:子午線",
+      "ja:title:地理極",
+      "ja:title:グリニッジ子午線",
+      "ja:title:南極点",
+      "ja:title:経度賞",
+      "ja:title:大円",
+      "ja:title:大圏コース",
+      "ja:title:等角航路",
+      "ja:title:時計"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "衛星による測位",
+     "level": 1,
+     "article_keys": [
+      "ja:title:グローバル・ポジショニング・システム",
+      "ja:title:韓国測位システム",
+      "ja:title:ハンドヘルドgps",
+      "ja:title:slam"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "メルカトル図法と円筒図法",
+     "level": 1,
+     "article_keys": [
+      "ja:title:投影法 (地図)",
+      "ja:title:正射図法",
+      "ja:title:メルカトル図法",
+      "ja:title:ユニバーサル横メルカトル図法",
+      "ja:title:ランベルト正積円筒図法",
+      "ja:title:正距円筒図法",
+      "ja:title:カッシーニ図法",
+      "ja:title:ミラー図法"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "そのほかの投影法",
+     "level": 1,
+     "article_keys": [
+      "ja:title:アルベルス正積円錐図法",
+      "ja:title:ランベルト正角円錐図法",
+      "ja:title:ボンヌ図法",
+      "ja:title:ヴェルナー図法",
+      "ja:title:ステレオ投影",
+      "ja:title:正距方位図法",
+      "ja:title:ランベルト正積方位図法",
+      "ja:title:心射図法",
+      "ja:title:ロビンソン図法",
+      "ja:title:モルワイデ図法",
+      "ja:title:サンソン図法",
+      "ja:title:グード図法",
+      "ja:title:エイトフ図法",
+      "ja:title:イコールアース図法",
+      "ja:title:ダイマクション地図",
+      "ja:title:オーサグラフ"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "目的に合わせた地図",
+     "level": 1,
+     "article_keys": [
+      "ja:title:地形図",
+      "ja:title:地質図",
+      "ja:title:海図",
+      "ja:title:道路地図",
+      "ja:title:主題図",
+      "ja:title:カルトグラム",
+      "ja:title:ハザードマップ",
+      "ja:title:言語地図",
+      "ja:title:天気図",
+      "ja:title:地球地図",
+      "ja:title:絵地図"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "デジタル地図と地理情報",
+     "level": 1,
+     "article_keys": [
+      "ja:title:天体暦",
+      "ja:title:マーズ・グローバル・サーベイヤー",
+      "ja:title:地理情報システム",
+      "ja:title:ジオマチック",
+      "ja:title:ウェブマッピング",
+      "ja:title:bing maps",
+      "ja:title:google earth",
+      "ja:title:ランドサット",
+      "ja:title:全球降水観測計画",
+      "ja:title:アメリカ国家地理空間情報局"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:地図学",
+    "ja:title:地図",
+    "ja:title:地図帳",
+    "ja:title:地球儀",
+    "ja:title:世界地図",
+    "ja:title:羅針図",
+    "ja:title:北",
+    "ja:title:南",
+    "ja:title:西半球",
+    "ja:title:地理学",
+    "ja:title:to図",
+    "ja:title:イドリースィー",
+    "ja:title:羅針儀海図",
+    "ja:title:エウドクソス",
+    "ja:title:マリノス (古代の地理学者)",
+    "ja:title:地球平面説",
+    "ja:title:クラウディオス・プトレマイオス",
+    "ja:title:ゲラルドゥス・メルカトル",
+    "ja:title:地理座標系",
+    "ja:title:緯度",
+    "ja:title:緯線",
+    "ja:title:経度",
+    "ja:title:経度の歴史",
+    "ja:title:子午線",
+    "ja:title:地理極",
+    "ja:title:グリニッジ子午線",
+    "ja:title:南極点",
+    "ja:title:経度賞",
+    "ja:title:大円",
+    "ja:title:大圏コース",
+    "ja:title:等角航路",
+    "ja:title:時計",
+    "ja:title:グローバル・ポジショニング・システム",
+    "ja:title:韓国測位システム",
+    "ja:title:ハンドヘルドgps",
+    "ja:title:slam",
+    "ja:title:投影法 (地図)",
+    "ja:title:正射図法",
+    "ja:title:メルカトル図法",
+    "ja:title:ユニバーサル横メルカトル図法",
+    "ja:title:ランベルト正積円筒図法",
+    "ja:title:正距円筒図法",
+    "ja:title:カッシーニ図法",
+    "ja:title:ミラー図法",
+    "ja:title:アルベルス正積円錐図法",
+    "ja:title:ランベルト正角円錐図法",
+    "ja:title:ボンヌ図法",
+    "ja:title:ヴェルナー図法",
+    "ja:title:ステレオ投影",
+    "ja:title:正距方位図法",
+    "ja:title:ランベルト正積方位図法",
+    "ja:title:心射図法",
+    "ja:title:ロビンソン図法",
+    "ja:title:モルワイデ図法",
+    "ja:title:サンソン図法",
+    "ja:title:グード図法",
+    "ja:title:エイトフ図法",
+    "ja:title:イコールアース図法",
+    "ja:title:ダイマクション地図",
+    "ja:title:オーサグラフ",
+    "ja:title:地形図",
+    "ja:title:地質図",
+    "ja:title:海図",
+    "ja:title:道路地図",
+    "ja:title:主題図",
+    "ja:title:カルトグラム",
+    "ja:title:ハザードマップ",
+    "ja:title:言語地図",
+    "ja:title:天気図",
+    "ja:title:地球地図",
+    "ja:title:絵地図",
+    "ja:title:天体暦",
+    "ja:title:マーズ・グローバル・サーベイヤー",
+    "ja:title:地理情報システム",
+    "ja:title:ジオマチック",
+    "ja:title:ウェブマッピング",
+    "ja:title:bing maps",
+    "ja:title:google earth",
+    "ja:title:ランドサット",
+    "ja:title:全球降水観測計画",
+    "ja:title:アメリカ国家地理空間情報局"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Mercator-projection.jpg",
+    "title": "Mercator-projection.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Da-ming-hun-yi-tu.jpg",
+    "title": "Da-ming-hun-yi-tu.jpg"
+   }
+  }
+ ]
+}
