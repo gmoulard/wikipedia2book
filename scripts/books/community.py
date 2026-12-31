@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "uk")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "uk", "ru")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -139,8 +139,17 @@ TEXTS = {
         "books": ("книга", "книги", "книг"), "stats_generated": "створено за допомогою MCP",
         "stats_contributors": "від учасників", "total": "",
     },
+    "ru": {
+        "portal": "books.ru.md", "suffix": ".ru", "title": "Книги участников", "generated_title": "Созданные книги",
+        "generated": "Создано (MCP)", "wikibooks": "Викиучебник", "wikipedia": "Википедия",
+        "articles": ("статья", "статьи", "статей"), "pages": ("страница", "страницы", "страниц"),
+        "source": "Исходная страница и авторы", "open": "Открыть", "soon": "Книги скоро появятся.", "photos": "Фотографии",
+        "books": ("книга", "книги", "книг"), "stats_generated": "создано (MCP)", "stats_contributors": "от участников",
+        "total": " всего",
+    },
 }
 PLURALS = {
+    "ru": lambda count: 0 if count % 10 == 1 and count % 100 != 11 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
     "uk": lambda count: 0 if count % 10 == 1 and count % 100 != 11 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
     "ar": lambda count: 1 if 3 <= count % 100 <= 10 else 2 if count % 100 >= 11 else 0,
     "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
@@ -164,6 +173,7 @@ DONUT_LANGUAGES = (
     ("id", "Indonésien", "#c2410c"),
     ("hu", "Hongrois", "#5b6b1f"),
     ("uk", "Ukrainien", "#1d5fb4"),
+    ("ru", "Russe", "#9d174d"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
