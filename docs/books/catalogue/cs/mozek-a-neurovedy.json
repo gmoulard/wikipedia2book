@@ -1,0 +1,1861 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-cs-mozek-a-neurovedy",
+   "name": "Mozek a neurovědy",
+   "book_title": "Mozek a neurovědy",
+   "book_subtitle": "Neurony, paměť, nemoci a objevy",
+   "book_author": "Vytvořeno pomocí Wikipedia2Book - MCP",
+   "description": "Z čeho se mozek skládá, jak si neurony předávají zprávy, co víme o paměti a vědomí a kdo to zjistil.",
+   "introduction": "Jak byly vybrány články této knihy\nKniha představuje mozek a jeho výzkum na 197 článcích české Wikipedie. Vychází z francouzské knihy téže knihovny, která byla sestavena automaticky; české články byly dohledány přes odkazy Wikidat.\n\nZačíná stavbou mozku a pokračuje neurony, synapsemi a látkami, které mezi nimi přenášejí zprávy. Krátká třetí kapitola se týká vývoje a proměnlivosti nervové soustavy, čtvrtá paměti, spánku, vnímání a vědomí. Pak přicházejí zobrazovací metody a nemoci. Nejdelší kapitola je věnována vědcům a pacientům, na nichž se medicína učila. Poslední se zabývá rozšířenými omyly, knihami a filmy.\n\nCo obsahuje každý článek\nKaždý článek je oficiální PDF Wikipedie beze změn, v podobě ze dne, kdy knihu vytvoříte, takže dva výtisky z různých dnů se mohou lišit. Obsah odkazuje na první stranu každého článku a strany jsou číslované.\n\nFotografie a báseň\nNa obálce jsou Purkyňovy buňky mozečku pod konfokálním mikroskopem, na poslední straně portrét Santiaga Ramóna y Cajala. Knihu uzavírá krátká báseň Toly Dorianové Myšlénka v překladu Jaroslava Vrchlického.\n\nNa co pamatovat\nVýběr není úplný a články nebyly přečteny od začátku do konce. Wikipedii píší dobrovolníci: důležité informace si ověřte v uvedených zdrojích. Kniha nenahrazuje lékařskou radu.\n\nJak knihu upravit\nOtevřete ji ve Wikipedia2Book, kde můžete články odebrat, přidat nebo přesunout, poté vytvořte PDF a exportujte soubor JSON, abyste si knihu uchovali. Texty článků jsou dostupné pod licencí CC BY-SA 4.0; každá fotografie má vlastní licenci, uvedenou na stránce souboru.",
+   "conclusion": "Myšlénka — Tola Dorian, přeložil Jaroslav Vrchlický\n\nMyšlénka hvězda je a hoří osaměle,\nje pohled planoucí nad pouští země ztmělé;\nnad ducha pochmurným se mořem skvěje\na oheň přináší. Tak velký trojstěžeň,\njenž hoří se všech stran, co jemu blesk se směje,\nštván vichrem uhání v šílenství prohlubeň.\n\nZdroj: Wikisource, https://cs.wikisource.org/wiki/Modern%C3%AD_b%C3%A1sn%C3%ADci_francouz%C5%A1t%C3%AD/My%C5%A1l%C3%A9nka_(Dorian)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Mozek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozek",
+     "selected": true
+    },
+    {
+     "title": "Lidský mozek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lidsk%C3%BD_mozek",
+     "selected": true
+    },
+    {
+     "title": "Nervová soustava",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nervov%C3%A1_soustava",
+     "selected": true
+    },
+    {
+     "title": "Centrální nervová soustava",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Centr%C3%A1ln%C3%AD_nervov%C3%A1_soustava",
+     "selected": true
+    },
+    {
+     "title": "Mozková kůra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkov%C3%A1_k%C5%AFra",
+     "selected": true
+    },
+    {
+     "title": "Čelní lalok",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Celn%C3%AD_lalok",
+     "selected": true
+    },
+    {
+     "title": "Spánkový lalok",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sp%C3%A1nkov%C3%BD_lalok",
+     "selected": true
+    },
+    {
+     "title": "Insulární kortex",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Insul%C3%A1rn%C3%AD_kortex",
+     "selected": true
+    },
+    {
+     "title": "Hipokampus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hipokampus",
+     "selected": true
+    },
+    {
+     "title": "Amygdala",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Amygdala",
+     "selected": true
+    },
+    {
+     "title": "Kalózní těleso",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kal%C3%B3zn%C3%AD_t%C4%9Bleso",
+     "selected": true
+    },
+    {
+     "title": "Thalamus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Thalamus",
+     "selected": true
+    },
+    {
+     "title": "Hypothalamus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hypothalamus",
+     "selected": true
+    },
+    {
+     "title": "Striatum",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Striatum",
+     "selected": true
+    },
+    {
+     "title": "Substantia nigra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Substantia_nigra",
+     "selected": true
+    },
+    {
+     "title": "Nucleus accumbens",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nucleus_accumbens",
+     "selected": true
+    },
+    {
+     "title": "Mozeček",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Moze%C4%8Dek",
+     "selected": true
+    },
+    {
+     "title": "Mozkový kmen",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkov%C3%BD_kmen",
+     "selected": true
+    },
+    {
+     "title": "Prodloužená mícha",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Prodlou%C5%BEen%C3%A1_m%C3%ADcha",
+     "selected": true
+    },
+    {
+     "title": "Střední mozek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/St%C5%99edn%C3%AD_mozek",
+     "selected": true
+    },
+    {
+     "title": "Mícha",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/M%C3%ADcha",
+     "selected": true
+    },
+    {
+     "title": "Hypofýza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hypof%C3%BDza",
+     "selected": true
+    },
+    {
+     "title": "Šišinka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0i%C5%A1inka",
+     "selected": true
+    },
+    {
+     "title": "Mozková plena",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkov%C3%A1_plena",
+     "selected": true
+    },
+    {
+     "title": "Mozkomíšní mok",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkom%C3%AD%C5%A1n%C3%AD_mok",
+     "selected": true
+    },
+    {
+     "title": "Mozková komora",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkov%C3%A1_komora",
+     "selected": true
+    },
+    {
+     "title": "Hematoencefalická bariéra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hematoencefalick%C3%A1_bari%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Šedá hmota",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C5%A0ed%C3%A1_hmota",
+     "selected": true
+    },
+    {
+     "title": "Hlavové nervy",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hlavov%C3%A9_nervy",
+     "selected": true
+    },
+    {
+     "title": "Čichový bulbus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Cichov%C3%BD_bulbus",
+     "selected": true
+    },
+    {
+     "title": "Brodmannova area",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Brodmannova_area",
+     "selected": true
+    },
+    {
+     "title": "Mozková hemisféra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkov%C3%A1_hemisf%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Neuron",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neuron",
+     "selected": true
+    },
+    {
+     "title": "Synapse",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Synapse",
+     "selected": true
+    },
+    {
+     "title": "Axon",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Axon",
+     "selected": true
+    },
+    {
+     "title": "Dendrit",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dendrit",
+     "selected": true
+    },
+    {
+     "title": "Myelin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Myelin",
+     "selected": true
+    },
+    {
+     "title": "Neuroglie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neuroglie",
+     "selected": true
+    },
+    {
+     "title": "Astrocyt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Astrocyt",
+     "selected": true
+    },
+    {
+     "title": "Mikroglie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mikroglie",
+     "selected": true
+    },
+    {
+     "title": "Schwannova buňka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Schwannova_bu%C5%88ka",
+     "selected": true
+    },
+    {
+     "title": "Pyramidový neuron",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pyramidov%C3%BD_neuron",
+     "selected": true
+    },
+    {
+     "title": "Purkyňova buňka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Purky%C5%88ova_bu%C5%88ka",
+     "selected": true
+    },
+    {
+     "title": "Interneuron",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Interneuron",
+     "selected": true
+    },
+    {
+     "title": "Zrcadlový neuron",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Zrcadlov%C3%BD_neuron",
+     "selected": true
+    },
+    {
+     "title": "Akční potenciál",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ak%C4%8Dn%C3%AD_potenci%C3%A1l",
+     "selected": true
+    },
+    {
+     "title": "Klidový membránový potenciál",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Klidov%C3%BD_membr%C3%A1nov%C3%BD_potenci%C3%A1l",
+     "selected": true
+    },
+    {
+     "title": "Iontový kanál",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Iontov%C3%BD_kan%C3%A1l",
+     "selected": true
+    },
+    {
+     "title": "Vápníkový kanál",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V%C3%A1pn%C3%ADkov%C3%BD_kan%C3%A1l",
+     "selected": true
+    },
+    {
+     "title": "Neurotransmiter",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neurotransmiter",
+     "selected": true
+    },
+    {
+     "title": "Dopamin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dopamin",
+     "selected": true
+    },
+    {
+     "title": "Serotonin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Serotonin",
+     "selected": true
+    },
+    {
+     "title": "Kyselina glutamová",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kyselina_glutamov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Kyselina gama-aminomáselná",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kyselina_gama-aminom%C3%A1seln%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Acetylcholin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Acetylcholin",
+     "selected": true
+    },
+    {
+     "title": "Noradrenalin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Noradrenalin",
+     "selected": true
+    },
+    {
+     "title": "Endorfin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Endorfin",
+     "selected": true
+    },
+    {
+     "title": "Oxytocin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Oxytocin",
+     "selected": true
+    },
+    {
+     "title": "NMDA receptor",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/NMDA_receptor",
+     "selected": true
+    },
+    {
+     "title": "Nervosvalová ploténka",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nervosvalov%C3%A1_plot%C3%A9nka",
+     "selected": true
+    },
+    {
+     "title": "Reflex",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Reflex",
+     "selected": true
+    },
+    {
+     "title": "Neurální trubice",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neur%C3%A1ln%C3%AD_trubice",
+     "selected": true
+    },
+    {
+     "title": "Neuroplasticita",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neuroplasticita",
+     "selected": true
+    },
+    {
+     "title": "Dlouhodobá potenciace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dlouhodob%C3%A1_potenciace",
+     "selected": true
+    },
+    {
+     "title": "Kritická perioda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kritick%C3%A1_perioda",
+     "selected": true
+    },
+    {
+     "title": "Encefalizační kvocient",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Encefaliza%C4%8Dn%C3%AD_kvocient",
+     "selected": true
+    },
+    {
+     "title": "Paměť",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pam%C4%9B%C5%A5",
+     "selected": true
+    },
+    {
+     "title": "Křivka zapomínání",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/K%C5%99ivka_zapom%C3%ADn%C3%A1n%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Pozornost",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pozornost",
+     "selected": true
+    },
+    {
+     "title": "Vědomí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V%C4%9Bdom%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Obtížný problém vědomí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Obt%C3%AD%C5%BEn%C3%BD_probl%C3%A9m_v%C4%9Bdom%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Emoce",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Emoce",
+     "selected": true
+    },
+    {
+     "title": "Neurolingvistika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neurolingvistika",
+     "selected": true
+    },
+    {
+     "title": "Vnímání",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vn%C3%ADm%C3%A1n%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Bolest",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bolest",
+     "selected": true
+    },
+    {
+     "title": "Synestezie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Synestezie",
+     "selected": true
+    },
+    {
+     "title": "Lateralizace mozkových funkcí",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lateralizace_mozkov%C3%BDch_funkc%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Syndrom oddělených hemisfér",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Syndrom_odd%C4%9Blen%C3%BDch_hemisf%C3%A9r",
+     "selected": true
+    },
+    {
+     "title": "Empatie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Empatie",
+     "selected": true
+    },
+    {
+     "title": "Spánek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Sp%C3%A1nek",
+     "selected": true
+    },
+    {
+     "title": "Cirkadiánní rytmus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Cirkadi%C3%A1nn%C3%AD_rytmus",
+     "selected": true
+    },
+    {
+     "title": "Hypotéza somatických markerů",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hypot%C3%A9za_somatick%C3%BDch_marker%C5%AF",
+     "selected": true
+    },
+    {
+     "title": "Fantomová končetina",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fantomov%C3%A1_kon%C4%8Detina",
+     "selected": true
+    },
+    {
+     "title": "Fotografická paměť",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Fotografick%C3%A1_pam%C4%9B%C5%A5",
+     "selected": true
+    },
+    {
+     "title": "Hyperthymesie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hyperthymesie",
+     "selected": true
+    },
+    {
+     "title": "Neurověda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neurov%C4%9Bda",
+     "selected": true
+    },
+    {
+     "title": "Neurologie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neurologie",
+     "selected": true
+    },
+    {
+     "title": "Neuropsychologie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neuropsychologie",
+     "selected": true
+    },
+    {
+     "title": "Neurozobrazování",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neurozobrazov%C3%A1n%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Elektroencefalografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Elektroencefalografie",
+     "selected": true
+    },
+    {
+     "title": "Magnetoencefalografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Magnetoencefalografie",
+     "selected": true
+    },
+    {
+     "title": "Magnetická rezonance",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Magnetick%C3%A1_rezonance",
+     "selected": true
+    },
+    {
+     "title": "Funkční magnetická rezonance",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Funk%C4%8Dn%C3%AD_magnetick%C3%A1_rezonance",
+     "selected": true
+    },
+    {
+     "title": "Pozitronová emisní tomografie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pozitronov%C3%A1_emisn%C3%AD_tomografie",
+     "selected": true
+    },
+    {
+     "title": "Transkraniální stimulace stejnosměrným proudem",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Transkrani%C3%A1ln%C3%AD_stimulace_stejnosm%C4%9Brn%C3%BDm_proudem",
+     "selected": true
+    },
+    {
+     "title": "Hloubková mozková stimulace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hloubkov%C3%A1_mozkov%C3%A1_stimulace",
+     "selected": true
+    },
+    {
+     "title": "Optogenetika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Optogenetika",
+     "selected": true
+    },
+    {
+     "title": "Blue Brain Project",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Blue_Brain_Project",
+     "selected": true
+    },
+    {
+     "title": "Institut du cerveau et de la moelle épinière",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Institut_du_cerveau_et_de_la_moelle_%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Brain-computer interface",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Brain-computer_interface",
+     "selected": true
+    },
+    {
+     "title": "Kochleární implantát",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kochle%C3%A1rn%C3%AD_implant%C3%A1t",
+     "selected": true
+    },
+    {
+     "title": "Alzheimerova choroba",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Alzheimerova_choroba",
+     "selected": true
+    },
+    {
+     "title": "Parkinsonova nemoc",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Parkinsonova_nemoc",
+     "selected": true
+    },
+    {
+     "title": "Huntingtonova choroba",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Huntingtonova_choroba",
+     "selected": true
+    },
+    {
+     "title": "Roztroušená skleróza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Roztrou%C5%A1en%C3%A1_skler%C3%B3za",
+     "selected": true
+    },
+    {
+     "title": "Amyotrofická laterální skleróza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Amyotrofick%C3%A1_later%C3%A1ln%C3%AD_skler%C3%B3za",
+     "selected": true
+    },
+    {
+     "title": "Cévní mozková příhoda",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/C%C3%A9vn%C3%AD_mozkov%C3%A1_p%C5%99%C3%ADhoda",
+     "selected": true
+    },
+    {
+     "title": "Epilepsie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Epilepsie",
+     "selected": true
+    },
+    {
+     "title": "Migréna",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Migr%C3%A9na",
+     "selected": true
+    },
+    {
+     "title": "Traumatické poranění mozku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Traumatick%C3%A9_poran%C4%9Bn%C3%AD_mozku",
+     "selected": true
+    },
+    {
+     "title": "Otřes mozku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ot%C5%99es_mozku",
+     "selected": true
+    },
+    {
+     "title": "Kóma",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/K%C3%B3ma",
+     "selected": true
+    },
+    {
+     "title": "Syndrom uzamčení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Syndrom_uzam%C4%8Den%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Afázie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Af%C3%A1zie",
+     "selected": true
+    },
+    {
+     "title": "Apraxie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Apraxie",
+     "selected": true
+    },
+    {
+     "title": "Agnózie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Agn%C3%B3zie",
+     "selected": true
+    },
+    {
+     "title": "Prosopagnosie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Prosopagnosie",
+     "selected": true
+    },
+    {
+     "title": "Amnézie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Amn%C3%A9zie",
+     "selected": true
+    },
+    {
+     "title": "Korsakovova psychóza",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Korsakovova_psych%C3%B3za",
+     "selected": true
+    },
+    {
+     "title": "Demence",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Demence",
+     "selected": true
+    },
+    {
+     "title": "Hemineglekt",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hemineglekt",
+     "selected": true
+    },
+    {
+     "title": "Syndrom cizí ruky",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Syndrom_ciz%C3%AD_ruky",
+     "selected": true
+    },
+    {
+     "title": "Touretteův syndrom",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tourette%C5%AFv_syndrom",
+     "selected": true
+    },
+    {
+     "title": "Dyslexie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Dyslexie",
+     "selected": true
+    },
+    {
+     "title": "ADHD",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/ADHD",
+     "selected": true
+    },
+    {
+     "title": "Poruchy autistického spektra",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Poruchy_autistick%C3%A9ho_spektra",
+     "selected": true
+    },
+    {
+     "title": "Encefalitida",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Encefalitida",
+     "selected": true
+    },
+    {
+     "title": "Meningitida",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Meningitida",
+     "selected": true
+    },
+    {
+     "title": "Encephalitis lethargica",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Encephalitis_lethargica",
+     "selected": true
+    },
+    {
+     "title": "Creutzfeldtova–Jakobova nemoc",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Creutzfeldtova%E2%80%93Jakobova_nemoc",
+     "selected": true
+    },
+    {
+     "title": "Prion",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Prion",
+     "selected": true
+    },
+    {
+     "title": "Hydrocephalus",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hydrocephalus",
+     "selected": true
+    },
+    {
+     "title": "Nádory mozku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/N%C3%A1dory_mozku",
+     "selected": true
+    },
+    {
+     "title": "Glioblastoma multiforme",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Glioblastoma_multiforme",
+     "selected": true
+    },
+    {
+     "title": "Mozková výduť",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Mozkov%C3%A1_v%C3%BDdu%C5%A5",
+     "selected": true
+    },
+    {
+     "title": "Narkolepsie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Narkolepsie",
+     "selected": true
+    },
+    {
+     "title": "Tau (protein)",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Tau_%28protein%29",
+     "selected": true
+    },
+    {
+     "title": "Lobotomie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Lobotomie",
+     "selected": true
+    },
+    {
+     "title": "Santiago Ramón y Cajal",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+     "selected": true
+    },
+    {
+     "title": "Camillo Golgi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Camillo_Golgi",
+     "selected": true
+    },
+    {
+     "title": "Paul Broca",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Paul_Broca",
+     "selected": true
+    },
+    {
+     "title": "Carl Wernicke",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Carl_Wernicke",
+     "selected": true
+    },
+    {
+     "title": "Jean-Martin Charcot",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jean-Martin_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Charles Scott Sherrington",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Charles_Scott_Sherrington",
+     "selected": true
+    },
+    {
+     "title": "Edgar Douglas Adrian",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Edgar_Douglas_Adrian",
+     "selected": true
+    },
+    {
+     "title": "Otto Loewi",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Otto_Loewi",
+     "selected": true
+    },
+    {
+     "title": "Henry Hallett Dale",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Henry_Hallett_Dale",
+     "selected": true
+    },
+    {
+     "title": "Alan Lloyd Hodgkin",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Alan_Lloyd_Hodgkin",
+     "selected": true
+    },
+    {
+     "title": "Andrew Fielding Huxley",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Andrew_Fielding_Huxley",
+     "selected": true
+    },
+    {
+     "title": "John Carew Eccles",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/John_Carew_Eccles",
+     "selected": true
+    },
+    {
+     "title": "Bernard Katz",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Bernard_Katz",
+     "selected": true
+    },
+    {
+     "title": "Arvid Carlsson",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Arvid_Carlsson",
+     "selected": true
+    },
+    {
+     "title": "Paul Greengard",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Paul_Greengard",
+     "selected": true
+    },
+    {
+     "title": "Eric Kandel",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Eric_Kandel",
+     "selected": true
+    },
+    {
+     "title": "Roger W. Sperry",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Roger_W._Sperry",
+     "selected": true
+    },
+    {
+     "title": "David H. Hubel",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/David_H._Hubel",
+     "selected": true
+    },
+    {
+     "title": "Torsten Wiesel",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Torsten_Wiesel",
+     "selected": true
+    },
+    {
+     "title": "Donald Hebb",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Donald_Hebb",
+     "selected": true
+    },
+    {
+     "title": "Alexandr Romanovič Lurija",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Alexandr_Romanovi%C4%8D_Lurija",
+     "selected": true
+    },
+    {
+     "title": "Oliver Sacks",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Oliver_Sacks",
+     "selected": true
+    },
+    {
+     "title": "António Damásio",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ant%C3%B3nio_Dam%C3%A1sio",
+     "selected": true
+    },
+    {
+     "title": "Michael Gazzaniga",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Michael_Gazzaniga",
+     "selected": true
+    },
+    {
+     "title": "Vilayanur Subramanian Ramachandran",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Vilayanur_Subramanian_Ramachandran",
+     "selected": true
+    },
+    {
+     "title": "Stanislas Dehaene",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Stanislas_Dehaene",
+     "selected": true
+    },
+    {
+     "title": "John O'Keefe",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/John_O%27Keefe",
+     "selected": true
+    },
+    {
+     "title": "Edvard Moser",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Edvard_Moser",
+     "selected": true
+    },
+    {
+     "title": "May-Britt Moserová",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/May-Britt_Moserov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Rita Leviová-Montalciniová",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Rita_Leviov%C3%A1-Montalciniov%C3%A1",
+     "selected": true
+    },
+    {
+     "title": "Stanley B. Prusiner",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Stanley_B._Prusiner",
+     "selected": true
+    },
+    {
+     "title": "Franz Joseph Gall",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Franz_Joseph_Gall",
+     "selected": true
+    },
+    {
+     "title": "Frenologie",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Frenologie",
+     "selected": true
+    },
+    {
+     "title": "Luigi Galvani",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Luigi_Galvani",
+     "selected": true
+    },
+    {
+     "title": "Hermann von Helmholtz",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Hermann_von_Helmholtz",
+     "selected": true
+    },
+    {
+     "title": "Korbinian Brodmann",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Korbinian_Brodmann",
+     "selected": true
+    },
+    {
+     "title": "Alois Alzheimer",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Alois_Alzheimer",
+     "selected": true
+    },
+    {
+     "title": "James Parkinson",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/James_Parkinson",
+     "selected": true
+    },
+    {
+     "title": "Guillaume Duchenne de Boulogne",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Guillaume_Duchenne_de_Boulogne",
+     "selected": true
+    },
+    {
+     "title": "António Egas Moniz",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Ant%C3%B3nio_Egas_Moniz",
+     "selected": true
+    },
+    {
+     "title": "Thomas Willis",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Thomas_Willis",
+     "selected": true
+    },
+    {
+     "title": "Andreas Vesalius",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Andreas_Vesalius",
+     "selected": true
+    },
+    {
+     "title": "Galén",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Gal%C3%A9n",
+     "selected": true
+    },
+    {
+     "title": "Hérofilos",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/H%C3%A9rofilos",
+     "selected": true
+    },
+    {
+     "title": "Papyrus Edwina Smithe",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Papyrus_Edwina_Smithe",
+     "selected": true
+    },
+    {
+     "title": "Phineas Gage",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Phineas_Gage",
+     "selected": true
+    },
+    {
+     "title": "Henry Molaison",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Henry_Molaison",
+     "selected": true
+    },
+    {
+     "title": "Kim Peek",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Kim_Peek",
+     "selected": true
+    },
+    {
+     "title": "Karl Deisseroth",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Karl_Deisseroth",
+     "selected": true
+    },
+    {
+     "title": "Představa o využití pouhých 10 % mozku",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/P%C5%99edstava_o_vyu%C5%BEit%C3%AD_pouh%C3%BDch_10_%25_mozku",
+     "selected": true
+    },
+    {
+     "title": "Čas probuzení",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/%C4%8Cas_probuzen%C3%AD",
+     "selected": true
+    },
+    {
+     "title": "Problém mysli a těla",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Probl%C3%A9m_mysli_a_t%C4%9Bla",
+     "selected": true
+    },
+    {
+     "title": "Neuroetika",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Neuroetika",
+     "selected": true
+    },
+    {
+     "title": "Skafandr a motýl",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Skafandr_a_mot%C3%BDl",
+     "selected": true
+    },
+    {
+     "title": "Jean-Dominique Bauby",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Jean-Dominique_Bauby",
+     "selected": true
+    },
+    {
+     "title": "V hlavě",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/V_hlav%C4%9B",
+     "selected": true
+    },
+    {
+     "title": "Nootropikum",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Nootropikum",
+     "selected": true
+    },
+    {
+     "title": "Trepanace",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Trepanace",
+     "selected": true
+    },
+    {
+     "title": "Paměťový palác",
+     "language": "cs",
+     "site": "wikipedia",
+     "url": "https://cs.wikipedia.org/wiki/Pam%C4%9B%C5%A5ov%C3%BD_pal%C3%A1c",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Anatomie mozku",
+     "level": 1,
+     "article_keys": [
+      "cs:title:mozek",
+      "cs:title:lidský mozek",
+      "cs:title:nervová soustava",
+      "cs:title:centrální nervová soustava",
+      "cs:title:mozková kůra",
+      "cs:title:čelní lalok",
+      "cs:title:spánkový lalok",
+      "cs:title:insulární kortex",
+      "cs:title:hipokampus",
+      "cs:title:amygdala",
+      "cs:title:kalózní těleso",
+      "cs:title:thalamus",
+      "cs:title:hypothalamus",
+      "cs:title:striatum",
+      "cs:title:substantia nigra",
+      "cs:title:nucleus accumbens",
+      "cs:title:mozeček",
+      "cs:title:mozkový kmen",
+      "cs:title:prodloužená mícha",
+      "cs:title:střední mozek",
+      "cs:title:mícha",
+      "cs:title:hypofýza",
+      "cs:title:šišinka",
+      "cs:title:mozková plena",
+      "cs:title:mozkomíšní mok",
+      "cs:title:mozková komora",
+      "cs:title:hematoencefalická bariéra",
+      "cs:title:šedá hmota",
+      "cs:title:hlavové nervy",
+      "cs:title:čichový bulbus",
+      "cs:title:brodmannova area",
+      "cs:title:mozková hemisféra"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Neurony a jejich zprávy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:neuron",
+      "cs:title:synapse",
+      "cs:title:axon",
+      "cs:title:dendrit",
+      "cs:title:myelin",
+      "cs:title:neuroglie",
+      "cs:title:astrocyt",
+      "cs:title:mikroglie",
+      "cs:title:schwannova buňka",
+      "cs:title:pyramidový neuron",
+      "cs:title:purkyňova buňka",
+      "cs:title:interneuron",
+      "cs:title:zrcadlový neuron",
+      "cs:title:akční potenciál",
+      "cs:title:klidový membránový potenciál",
+      "cs:title:iontový kanál",
+      "cs:title:vápníkový kanál",
+      "cs:title:neurotransmiter",
+      "cs:title:dopamin",
+      "cs:title:serotonin",
+      "cs:title:kyselina glutamová",
+      "cs:title:kyselina gama-aminomáselná",
+      "cs:title:acetylcholin",
+      "cs:title:noradrenalin",
+      "cs:title:endorfin",
+      "cs:title:oxytocin",
+      "cs:title:nmda receptor",
+      "cs:title:nervosvalová ploténka",
+      "cs:title:reflex"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Vznik a vývoj nervové soustavy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:neurální trubice",
+      "cs:title:neuroplasticita",
+      "cs:title:dlouhodobá potenciace",
+      "cs:title:kritická perioda",
+      "cs:title:encefalizační kvocient"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Paměť, smysly a myšlení",
+     "level": 1,
+     "article_keys": [
+      "cs:title:paměť",
+      "cs:title:křivka zapomínání",
+      "cs:title:pozornost",
+      "cs:title:vědomí",
+      "cs:title:obtížný problém vědomí",
+      "cs:title:emoce",
+      "cs:title:neurolingvistika",
+      "cs:title:vnímání",
+      "cs:title:bolest",
+      "cs:title:synestezie",
+      "cs:title:lateralizace mozkových funkcí",
+      "cs:title:syndrom oddělených hemisfér",
+      "cs:title:empatie",
+      "cs:title:spánek",
+      "cs:title:cirkadiánní rytmus",
+      "cs:title:hypotéza somatických markerů",
+      "cs:title:fantomová končetina",
+      "cs:title:fotografická paměť",
+      "cs:title:hyperthymesie"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Jak se mozek zkoumá a měří",
+     "level": 1,
+     "article_keys": [
+      "cs:title:neurověda",
+      "cs:title:neurologie",
+      "cs:title:neuropsychologie",
+      "cs:title:neurozobrazování",
+      "cs:title:elektroencefalografie",
+      "cs:title:magnetoencefalografie",
+      "cs:title:magnetická rezonance",
+      "cs:title:funkční magnetická rezonance",
+      "cs:title:pozitronová emisní tomografie",
+      "cs:title:transkraniální stimulace stejnosměrným proudem",
+      "cs:title:hloubková mozková stimulace",
+      "cs:title:optogenetika",
+      "cs:title:blue brain project",
+      "cs:title:institut du cerveau et de la moelle épinière",
+      "cs:title:brain-computer interface",
+      "cs:title:kochleární implantát"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Nemoci a poruchy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:alzheimerova choroba",
+      "cs:title:parkinsonova nemoc",
+      "cs:title:huntingtonova choroba",
+      "cs:title:roztroušená skleróza",
+      "cs:title:amyotrofická laterální skleróza",
+      "cs:title:cévní mozková příhoda",
+      "cs:title:epilepsie",
+      "cs:title:migréna",
+      "cs:title:traumatické poranění mozku",
+      "cs:title:otřes mozku",
+      "cs:title:kóma",
+      "cs:title:syndrom uzamčení",
+      "cs:title:afázie",
+      "cs:title:apraxie",
+      "cs:title:agnózie",
+      "cs:title:prosopagnosie",
+      "cs:title:amnézie",
+      "cs:title:korsakovova psychóza",
+      "cs:title:demence",
+      "cs:title:hemineglekt",
+      "cs:title:syndrom cizí ruky",
+      "cs:title:touretteův syndrom",
+      "cs:title:dyslexie",
+      "cs:title:adhd",
+      "cs:title:poruchy autistického spektra",
+      "cs:title:encefalitida",
+      "cs:title:meningitida",
+      "cs:title:encephalitis lethargica",
+      "cs:title:creutzfeldtova–jakobova nemoc",
+      "cs:title:prion",
+      "cs:title:hydrocephalus",
+      "cs:title:nádory mozku",
+      "cs:title:glioblastoma multiforme",
+      "cs:title:mozková výduť",
+      "cs:title:narkolepsie",
+      "cs:title:tau (protein)",
+      "cs:title:lobotomie"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Vědci a slavní pacienti",
+     "level": 1,
+     "article_keys": [
+      "cs:title:santiago ramón y cajal",
+      "cs:title:camillo golgi",
+      "cs:title:paul broca",
+      "cs:title:carl wernicke",
+      "cs:title:jean-martin charcot",
+      "cs:title:charles scott sherrington",
+      "cs:title:edgar douglas adrian",
+      "cs:title:otto loewi",
+      "cs:title:henry hallett dale",
+      "cs:title:alan lloyd hodgkin",
+      "cs:title:andrew fielding huxley",
+      "cs:title:john carew eccles",
+      "cs:title:bernard katz",
+      "cs:title:arvid carlsson",
+      "cs:title:paul greengard",
+      "cs:title:eric kandel",
+      "cs:title:roger w. sperry",
+      "cs:title:david h. hubel",
+      "cs:title:torsten wiesel",
+      "cs:title:donald hebb",
+      "cs:title:alexandr romanovič lurija",
+      "cs:title:oliver sacks",
+      "cs:title:antónio damásio",
+      "cs:title:michael gazzaniga",
+      "cs:title:vilayanur subramanian ramachandran",
+      "cs:title:stanislas dehaene",
+      "cs:title:john o'keefe",
+      "cs:title:edvard moser",
+      "cs:title:may-britt moserová",
+      "cs:title:rita leviová-montalciniová",
+      "cs:title:stanley b. prusiner",
+      "cs:title:franz joseph gall",
+      "cs:title:frenologie",
+      "cs:title:luigi galvani",
+      "cs:title:hermann von helmholtz",
+      "cs:title:korbinian brodmann",
+      "cs:title:alois alzheimer",
+      "cs:title:james parkinson",
+      "cs:title:guillaume duchenne de boulogne",
+      "cs:title:antónio egas moniz",
+      "cs:title:thomas willis",
+      "cs:title:andreas vesalius",
+      "cs:title:galén",
+      "cs:title:hérofilos",
+      "cs:title:papyrus edwina smithe",
+      "cs:title:phineas gage",
+      "cs:title:henry molaison",
+      "cs:title:kim peek",
+      "cs:title:karl deisseroth"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Mýty, knihy a filmy",
+     "level": 1,
+     "article_keys": [
+      "cs:title:představa o využití pouhých 10 % mozku",
+      "cs:title:čas probuzení",
+      "cs:title:problém mysli a těla",
+      "cs:title:neuroetika",
+      "cs:title:skafandr a motýl",
+      "cs:title:jean-dominique bauby",
+      "cs:title:v hlavě",
+      "cs:title:nootropikum",
+      "cs:title:trepanace",
+      "cs:title:paměťový palác"
+     ]
+    }
+   ],
+   "article_order": [
+    "cs:title:mozek",
+    "cs:title:lidský mozek",
+    "cs:title:nervová soustava",
+    "cs:title:centrální nervová soustava",
+    "cs:title:mozková kůra",
+    "cs:title:čelní lalok",
+    "cs:title:spánkový lalok",
+    "cs:title:insulární kortex",
+    "cs:title:hipokampus",
+    "cs:title:amygdala",
+    "cs:title:kalózní těleso",
+    "cs:title:thalamus",
+    "cs:title:hypothalamus",
+    "cs:title:striatum",
+    "cs:title:substantia nigra",
+    "cs:title:nucleus accumbens",
+    "cs:title:mozeček",
+    "cs:title:mozkový kmen",
+    "cs:title:prodloužená mícha",
+    "cs:title:střední mozek",
+    "cs:title:mícha",
+    "cs:title:hypofýza",
+    "cs:title:šišinka",
+    "cs:title:mozková plena",
+    "cs:title:mozkomíšní mok",
+    "cs:title:mozková komora",
+    "cs:title:hematoencefalická bariéra",
+    "cs:title:šedá hmota",
+    "cs:title:hlavové nervy",
+    "cs:title:čichový bulbus",
+    "cs:title:brodmannova area",
+    "cs:title:mozková hemisféra",
+    "cs:title:neuron",
+    "cs:title:synapse",
+    "cs:title:axon",
+    "cs:title:dendrit",
+    "cs:title:myelin",
+    "cs:title:neuroglie",
+    "cs:title:astrocyt",
+    "cs:title:mikroglie",
+    "cs:title:schwannova buňka",
+    "cs:title:pyramidový neuron",
+    "cs:title:purkyňova buňka",
+    "cs:title:interneuron",
+    "cs:title:zrcadlový neuron",
+    "cs:title:akční potenciál",
+    "cs:title:klidový membránový potenciál",
+    "cs:title:iontový kanál",
+    "cs:title:vápníkový kanál",
+    "cs:title:neurotransmiter",
+    "cs:title:dopamin",
+    "cs:title:serotonin",
+    "cs:title:kyselina glutamová",
+    "cs:title:kyselina gama-aminomáselná",
+    "cs:title:acetylcholin",
+    "cs:title:noradrenalin",
+    "cs:title:endorfin",
+    "cs:title:oxytocin",
+    "cs:title:nmda receptor",
+    "cs:title:nervosvalová ploténka",
+    "cs:title:reflex",
+    "cs:title:neurální trubice",
+    "cs:title:neuroplasticita",
+    "cs:title:dlouhodobá potenciace",
+    "cs:title:kritická perioda",
+    "cs:title:encefalizační kvocient",
+    "cs:title:paměť",
+    "cs:title:křivka zapomínání",
+    "cs:title:pozornost",
+    "cs:title:vědomí",
+    "cs:title:obtížný problém vědomí",
+    "cs:title:emoce",
+    "cs:title:neurolingvistika",
+    "cs:title:vnímání",
+    "cs:title:bolest",
+    "cs:title:synestezie",
+    "cs:title:lateralizace mozkových funkcí",
+    "cs:title:syndrom oddělených hemisfér",
+    "cs:title:empatie",
+    "cs:title:spánek",
+    "cs:title:cirkadiánní rytmus",
+    "cs:title:hypotéza somatických markerů",
+    "cs:title:fantomová končetina",
+    "cs:title:fotografická paměť",
+    "cs:title:hyperthymesie",
+    "cs:title:neurověda",
+    "cs:title:neurologie",
+    "cs:title:neuropsychologie",
+    "cs:title:neurozobrazování",
+    "cs:title:elektroencefalografie",
+    "cs:title:magnetoencefalografie",
+    "cs:title:magnetická rezonance",
+    "cs:title:funkční magnetická rezonance",
+    "cs:title:pozitronová emisní tomografie",
+    "cs:title:transkraniální stimulace stejnosměrným proudem",
+    "cs:title:hloubková mozková stimulace",
+    "cs:title:optogenetika",
+    "cs:title:blue brain project",
+    "cs:title:institut du cerveau et de la moelle épinière",
+    "cs:title:brain-computer interface",
+    "cs:title:kochleární implantát",
+    "cs:title:alzheimerova choroba",
+    "cs:title:parkinsonova nemoc",
+    "cs:title:huntingtonova choroba",
+    "cs:title:roztroušená skleróza",
+    "cs:title:amyotrofická laterální skleróza",
+    "cs:title:cévní mozková příhoda",
+    "cs:title:epilepsie",
+    "cs:title:migréna",
+    "cs:title:traumatické poranění mozku",
+    "cs:title:otřes mozku",
+    "cs:title:kóma",
+    "cs:title:syndrom uzamčení",
+    "cs:title:afázie",
+    "cs:title:apraxie",
+    "cs:title:agnózie",
+    "cs:title:prosopagnosie",
+    "cs:title:amnézie",
+    "cs:title:korsakovova psychóza",
+    "cs:title:demence",
+    "cs:title:hemineglekt",
+    "cs:title:syndrom cizí ruky",
+    "cs:title:touretteův syndrom",
+    "cs:title:dyslexie",
+    "cs:title:adhd",
+    "cs:title:poruchy autistického spektra",
+    "cs:title:encefalitida",
+    "cs:title:meningitida",
+    "cs:title:encephalitis lethargica",
+    "cs:title:creutzfeldtova–jakobova nemoc",
+    "cs:title:prion",
+    "cs:title:hydrocephalus",
+    "cs:title:nádory mozku",
+    "cs:title:glioblastoma multiforme",
+    "cs:title:mozková výduť",
+    "cs:title:narkolepsie",
+    "cs:title:tau (protein)",
+    "cs:title:lobotomie",
+    "cs:title:santiago ramón y cajal",
+    "cs:title:camillo golgi",
+    "cs:title:paul broca",
+    "cs:title:carl wernicke",
+    "cs:title:jean-martin charcot",
+    "cs:title:charles scott sherrington",
+    "cs:title:edgar douglas adrian",
+    "cs:title:otto loewi",
+    "cs:title:henry hallett dale",
+    "cs:title:alan lloyd hodgkin",
+    "cs:title:andrew fielding huxley",
+    "cs:title:john carew eccles",
+    "cs:title:bernard katz",
+    "cs:title:arvid carlsson",
+    "cs:title:paul greengard",
+    "cs:title:eric kandel",
+    "cs:title:roger w. sperry",
+    "cs:title:david h. hubel",
+    "cs:title:torsten wiesel",
+    "cs:title:donald hebb",
+    "cs:title:alexandr romanovič lurija",
+    "cs:title:oliver sacks",
+    "cs:title:antónio damásio",
+    "cs:title:michael gazzaniga",
+    "cs:title:vilayanur subramanian ramachandran",
+    "cs:title:stanislas dehaene",
+    "cs:title:john o'keefe",
+    "cs:title:edvard moser",
+    "cs:title:may-britt moserová",
+    "cs:title:rita leviová-montalciniová",
+    "cs:title:stanley b. prusiner",
+    "cs:title:franz joseph gall",
+    "cs:title:frenologie",
+    "cs:title:luigi galvani",
+    "cs:title:hermann von helmholtz",
+    "cs:title:korbinian brodmann",
+    "cs:title:alois alzheimer",
+    "cs:title:james parkinson",
+    "cs:title:guillaume duchenne de boulogne",
+    "cs:title:antónio egas moniz",
+    "cs:title:thomas willis",
+    "cs:title:andreas vesalius",
+    "cs:title:galén",
+    "cs:title:hérofilos",
+    "cs:title:papyrus edwina smithe",
+    "cs:title:phineas gage",
+    "cs:title:henry molaison",
+    "cs:title:kim peek",
+    "cs:title:karl deisseroth",
+    "cs:title:představa o využití pouhých 10 % mozku",
+    "cs:title:čas probuzení",
+    "cs:title:problém mysli a těla",
+    "cs:title:neuroetika",
+    "cs:title:skafandr a motýl",
+    "cs:title:jean-dominique bauby",
+    "cs:title:v hlavě",
+    "cs:title:nootropikum",
+    "cs:title:trepanace",
+    "cs:title:paměťový palác"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
