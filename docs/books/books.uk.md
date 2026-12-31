@@ -16,7 +16,7 @@ title: Книги
 Тексти статей поширюються за ліцензією CC BY-SA 4.0 (вказуйте джерело та зберігайте ту саму ліцензію); кожна фотографія має ліцензію, зазначену на сторінці її файлу. Оберіть тему.
 
 <div class="stats">
-<div markdown="span">**6 книг** створено за допомогою MCP</div>
+<div markdown="span">**7 книг** створено за допомогою MCP</div>
 <div markdown="span">**139 книг** від учасників</div>
 </div>
 
@@ -30,7 +30,7 @@ title: Книги
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>Космос</h4></a><p>4 книги</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>Науки</h4></a><p>12 книг</p></div>
 <div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>Здоров’я і тіло</h4></a><p>3 книги</p></div>
-<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Комп’ютери та електроніка</h4></a><p>32 книги</p></div>
+<div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>Комп’ютери та електроніка</h4></a><p>33 книги</p></div>
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>Техніка та інженерія</h4></a><p>5 книг</p></div>
 <div class="card" style="display:none"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>Транспорт</h4></a><p>0 книг</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>Військовий флот</h4></a><p>0 книг</p></div>
