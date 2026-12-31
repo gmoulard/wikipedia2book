@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "uk", "vi")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs", "id", "hu", "pt", "uk", "vi", "ru")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -48,6 +48,20 @@ TEXTS = {
         "pages": ("page", "pages"), "source": "Original page and authors", "open": "Open", "soon": "Books are coming soon.",
         "photos": "Photos", "books": ("book", "books"), "stats_generated": "generated", "stats_contributors": "by contributors",
         "total": " in total",
+    },
+    "es": {
+        "portal": "books.es.md", "suffix": ".es", "title": "Los libros de los colaboradores", "generated_title": "Libros generados",
+        "generated": "Generado (MCP)", "wikibooks": "Wikilibros", "wikipedia": "Wikipedia", "articles": ("artículo", "artículos"),
+        "pages": ("página", "páginas"), "source": "Página de origen y autores", "open": "Abrir", "soon": "Pronto habrá libros.",
+        "photos": "Fotos", "books": ("libro", "libros"), "stats_generated": "generados", "stats_contributors": "de colaboradores",
+        "total": " en total",
+    },
+    "pt": {
+        "portal": "books.pt.md", "suffix": ".pt", "title": "Livros dos contribuidores", "generated_title": "Livros gerados",
+        "generated": "Gerado (MCP)", "wikibooks": "Wikilivros", "wikipedia": "Wikipédia", "articles": ("artigo", "artigos"),
+        "pages": ("página", "páginas"), "source": "Página de origem e autores", "open": "Abrir",
+        "soon": "Em breve haverá livros.", "photos": "Fotos:", "books": ("livro", "livros"),
+        "stats_generated": "gerados (MCP)", "stats_contributors": "de contribuidores", "total": "",
     },
     "de": {
         "portal": "books.de.md", "suffix": ".de", "title": "Bücher von Mitwirkenden", "generated_title": "Erzeugte Bücher",
@@ -146,8 +160,17 @@ TEXTS = {
         "photos": "Ảnh", "books": ("cuốn sách",), "stats_generated": "được tạo",
         "stats_contributors": "của người đóng góp", "total": "",
     },
+    "ru": {
+        "portal": "books.ru.md", "suffix": ".ru", "title": "Книги участников", "generated_title": "Созданные книги",
+        "generated": "Создано (MCP)", "wikibooks": "Викиучебник", "wikipedia": "Википедия",
+        "articles": ("статья", "статьи", "статей"), "pages": ("страница", "страницы", "страниц"),
+        "source": "Исходная страница и авторы", "open": "Открыть", "soon": "Книги скоро появятся.", "photos": "Фотографии",
+        "books": ("книга", "книги", "книг"), "stats_generated": "создано (MCP)", "stats_contributors": "от участников",
+        "total": " всего",
+    },
 }
 PLURALS = {
+    "ru": lambda count: 0 if count % 10 == 1 and count % 100 != 11 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
     "uk": lambda count: 0 if count % 10 == 1 and count % 100 != 11 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
     "ar": lambda count: 1 if 3 <= count % 100 <= 10 else 2 if count % 100 >= 11 else 0,
     "pl": lambda count: 0 if count == 1 else 1 if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 2,
@@ -170,8 +193,10 @@ DONUT_LANGUAGES = (
     ("cs", "Tchèque", "#b0413e"),
     ("id", "Indonésien", "#c2410c"),
     ("hu", "Hongrois", "#5b6b1f"),
+    ("pt", "Portugais", "#5c7cfa"),
     ("uk", "Ukrainien", "#1d5fb4"),
     ("vi", "Vietnamien", "#9d174d"),
+    ("ru", "Russe", "#6d4c9f"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
