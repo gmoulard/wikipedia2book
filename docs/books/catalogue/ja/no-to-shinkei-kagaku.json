@@ -1,0 +1,2221 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-ja-no-to-shinkei-kagaku",
+   "name": "脳と神経科学",
+   "book_title": "脳と神経科学",
+   "book_subtitle": "健康と身体：神経細胞、記憶、アルツハイマー病……",
+   "book_author": "Wikipedia2Book - MCP により作成",
+   "description": "脳のつくり、神経細胞とシナプス、記憶と意識、画像検査、病気、研究者と有名な症例。脳のすがたと、それを知ろうとした歩みを集めました。",
+   "introduction": "この本の記事の選び方\nフランス語のウィキペディアの本をもとにしています。フランス語の各記事に対応する日本語の記事をウィキデータで探し、日本語版のないもの、短すぎるもの、重複するものを除きました。残った記事は239本です。\n\n第1章から第3章では、脳の各部分、神経細胞が信号を伝えるしくみ、神経系の発生と変化を取り上げます。第4章は記憶、注意、意識、睡眠などのはたらき、第5章は脳波や磁気共鳴画像など、脳を調べる方法です。第6章には、主な病気と障害を集めました。第7章は人物の章で、ガレノスからカハール、カンデルまでの研究者と、フィニアス・ゲージのような有名な症例が登場します。最後の章では、広まっている思い込みと、本や映画に触れます。専門の知識がない方は、第4章か第7章から始めるとよいでしょう。\n\n各記事の内容\n各記事はウィキペディアの公式 PDF で、本を作成した日の内容をそのまま収めています。そのため、作成日が異なる本では内容が異なることがあります。目次は各記事の最初のページにつながり、ページには番号が付いています。\n\n写真と詩\n表紙は光る色素で見えるようにした小脳のプルキンエ細胞、最後のページは神経科学者サンティアゴ・ラモン・イ・カハールの肖像です。結びには、萩原朔太郎の詩「夢」を選びました。眠る人のそばで、その人の見る夢を思う詩です。\n\n知っておきたい限界\n記事の選択は網羅的ではなく、全文を通して確認したものでもありません。ウィキペディアはボランティアが執筆しています。大切な情報は、記事に示された出典で確かめてください。 この本は、医師の診断や助言に代わるものではありません。神経科学の進歩は速く、病気や治療についての記事が最新の研究に追いついていないことがあります。\n\nこの本を編集する\nWikipedia2Book で開くと、記事の削除、追加、移動ができます。その後 PDF を作成し、保存用に JSON ファイルを書き出してください。記事の文章は CC BY-SA 4.0 ライセンスで提供されています。写真にはそれぞれ独自のライセンスがあり、ファイルのページに記載されています。",
+   "conclusion": "夢 — 萩原朔太郎\n\nあかるい屏風のかげにすわつて\nあなたのしづかな寢息をきく。\n香爐のかなしいけむりのやうに\nそこはかとたちまよふ\n女性のやさしい匂ひをかんずる。\nかみの毛ながきあなたのそばに\n睡魔のしぜんな言葉をきく\nあなたはふかい眠りにおち\nわたしはあなたの夢をかんがふ\nこのふしぎなる情緒\n影なきふかい想ひはどこへ行くのか。\n\n薄暮のほの白いうれひのやうに\nはるかに幽かな湖水をながめ\nはるばるさみしい麓をたどつて\n見しらぬ遠見の山の峠に\nあなたはひとり道にまよふ　道にまよふ。\n\nああ　なににあこがれもとめて\nあなたはいづこへ行かうとするか\nいづこへ　いづこへ　行かうとするか\nあなたの感傷は夢魔に饐えて\n白菊の花のくさつたやうに\nほのかに神祕なにほひをたたふ。\n\n出典：Wikisource, https://ja.wikisource.org/wiki/%E9%9D%92%E7%8C%AB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "ヒトの脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%88%E3%81%AE%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "神経系",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%B3%BB",
+     "selected": true
+    },
+    {
+     "title": "中枢神経系",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9E%A2%E7%A5%9E%E7%B5%8C%E7%B3%BB",
+     "selected": true
+    },
+    {
+     "title": "大脳皮質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%84%B3%E7%9A%AE%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "大脳新皮質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%84%B3%E6%96%B0%E7%9A%AE%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "前頭葉",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E9%A0%AD%E8%91%89",
+     "selected": true
+    },
+    {
+     "title": "頭頂葉",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E9%A0%82%E8%91%89",
+     "selected": true
+    },
+    {
+     "title": "側頭葉",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%81%B4%E9%A0%AD%E8%91%89",
+     "selected": true
+    },
+    {
+     "title": "後頭葉",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E9%A0%AD%E8%91%89",
+     "selected": true
+    },
+    {
+     "title": "前頭前皮質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E9%A0%AD%E5%89%8D%E7%9A%AE%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "視覚野",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A6%96%E8%A6%9A%E9%87%8E",
+     "selected": true
+    },
+    {
+     "title": "島皮質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%9A%AE%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "海馬 (脳)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%A6%AC_%28%E8%84%B3%29",
+     "selected": true
+    },
+    {
+     "title": "扁桃体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%89%81%E6%A1%83%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "脳梁",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E6%A2%81",
+     "selected": true
+    },
+    {
+     "title": "視床",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A6%96%E5%BA%8A",
+     "selected": true
+    },
+    {
+     "title": "視床下部",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A6%96%E5%BA%8A%E4%B8%8B%E9%83%A8",
+     "selected": true
+    },
+    {
+     "title": "線条体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B7%9A%E6%9D%A1%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "尾状核",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E7%8A%B6%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "黒質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "側坐核",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%81%B4%E5%9D%90%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "小脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "脳幹",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E5%B9%B9",
+     "selected": true
+    },
+    {
+     "title": "延髄",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E9%AB%84",
+     "selected": true
+    },
+    {
+     "title": "中脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "脊髄",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%8A%E9%AB%84",
+     "selected": true
+    },
+    {
+     "title": "脳下垂体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E4%B8%8B%E5%9E%82%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "松果体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9E%9C%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "髄膜",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%84%E8%86%9C",
+     "selected": true
+    },
+    {
+     "title": "脳脊髄液",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E8%84%8A%E9%AB%84%E6%B6%B2",
+     "selected": true
+    },
+    {
+     "title": "血液脳関門",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A1%80%E6%B6%B2%E8%84%B3%E9%96%A2%E9%96%80",
+     "selected": true
+    },
+    {
+     "title": "灰白質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%81%B0%E7%99%BD%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "脳神経",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E7%A5%9E%E7%B5%8C",
+     "selected": true
+    },
+    {
+     "title": "嗅球",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%97%85%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "ブローカ野",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB%E9%87%8E",
+     "selected": true
+    },
+    {
+     "title": "ウェルニッケ野",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%83%E3%82%B1%E9%87%8E",
+     "selected": true
+    },
+    {
+     "title": "ブロードマンの脳地図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3%E3%81%AE%E8%84%B3%E5%9C%B0%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "大脳半球",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%84%B3%E5%8D%8A%E7%90%83",
+     "selected": true
+    },
+    {
+     "title": "視交叉上核",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A6%96%E4%BA%A4%E5%8F%89%E4%B8%8A%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "青斑核",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%96%91%E6%A0%B8",
+     "selected": true
+    },
+    {
+     "title": "神経細胞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "シナプス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%8A%E3%83%97%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "神経繊維",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%B9%8A%E7%B6%AD",
+     "selected": true
+    },
+    {
+     "title": "樹状突起",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A8%B9%E7%8A%B6%E7%AA%81%E8%B5%B7",
+     "selected": true
+    },
+    {
+     "title": "樹状突起スパイン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A8%B9%E7%8A%B6%E7%AA%81%E8%B5%B7%E3%82%B9%E3%83%91%E3%82%A4%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ランヴィエの絞輪",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%83%B4%E3%82%A3%E3%82%A8%E3%81%AE%E7%B5%9E%E8%BC%AA",
+     "selected": true
+    },
+    {
+     "title": "グリア細胞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%82%A2%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "アストロサイト",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%88%E3%83%AD%E3%82%B5%E3%82%A4%E3%83%88",
+     "selected": true
+    },
+    {
+     "title": "小膠細胞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%86%A0%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "錐体細胞 (神経細胞)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%8C%90%E4%BD%93%E7%B4%B0%E8%83%9E_%28%E7%A5%9E%E7%B5%8C%E7%B4%B0%E8%83%9E%29",
+     "selected": true
+    },
+    {
+     "title": "プルキンエ細胞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AB%E3%82%AD%E3%83%B3%E3%82%A8%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "介在ニューロン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BB%8B%E5%9C%A8%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ミラーニューロン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%A9%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "運動ニューロン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%8B%E5%8B%95%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "場所細胞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A0%B4%E6%89%80%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "活動電位",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B4%BB%E5%8B%95%E9%9B%BB%E4%BD%8D",
+     "selected": true
+    },
+    {
+     "title": "イオンチャネル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "カルシウムチャネル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%82%B7%E3%82%A6%E3%83%A0%E3%83%81%E3%83%A3%E3%83%8D%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "神経伝達物質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E4%BC%9D%E9%81%94%E7%89%A9%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "ドーパミン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%BC%E3%83%91%E3%83%9F%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "セロトニン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AD%E3%83%88%E3%83%8B%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "グルタミン酸",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AB%E3%82%BF%E3%83%9F%E3%83%B3%E9%85%B8",
+     "selected": true
+    },
+    {
+     "title": "Γ-アミノ酪酸",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%CE%93-%E3%82%A2%E3%83%9F%E3%83%8E%E9%85%AA%E9%85%B8",
+     "selected": true
+    },
+    {
+     "title": "アセチルコリン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%BB%E3%83%81%E3%83%AB%E3%82%B3%E3%83%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ノルアドレナリン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%83%8A%E3%83%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "エンドルフィン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%83%89%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "オキシトシン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AD%E3%82%B7%E3%83%88%E3%82%B7%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "NMDA型グルタミン酸受容体",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/NMDA%E5%9E%8B%E3%82%B0%E3%83%AB%E3%82%BF%E3%83%9F%E3%83%B3%E9%85%B8%E5%8F%97%E5%AE%B9%E4%BD%93",
+     "selected": true
+    },
+    {
+     "title": "反射 (生物学)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8F%8D%E5%B0%84_%28%E7%94%9F%E7%89%A9%E5%AD%A6%29",
+     "selected": true
+    },
+    {
+     "title": "脳由来神経栄養因子",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E7%94%B1%E6%9D%A5%E7%A5%9E%E7%B5%8C%E6%A0%84%E9%A4%8A%E5%9B%A0%E5%AD%90",
+     "selected": true
+    },
+    {
+     "title": "神経発生",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%99%BA%E7%94%9F",
+     "selected": true
+    },
+    {
+     "title": "神経管",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%AE%A1",
+     "selected": true
+    },
+    {
+     "title": "シナプス形成",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%8A%E3%83%97%E3%82%B9%E5%BD%A2%E6%88%90",
+     "selected": true
+    },
+    {
+     "title": "神経可塑性",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E5%8F%AF%E5%A1%91%E6%80%A7",
+     "selected": true
+    },
+    {
+     "title": "長期増強",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%9C%9F%E5%A2%97%E5%BC%B7",
+     "selected": true
+    },
+    {
+     "title": "ヘッブの法則",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%83%E3%83%96%E3%81%AE%E6%B3%95%E5%89%87",
+     "selected": true
+    },
+    {
+     "title": "成長円錐",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%88%90%E9%95%B7%E5%86%86%E9%8C%90",
+     "selected": true
+    },
+    {
+     "title": "神経幹細胞",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E5%B9%B9%E7%B4%B0%E8%83%9E",
+     "selected": true
+    },
+    {
+     "title": "脳化指数",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E5%8C%96%E6%8C%87%E6%95%B0",
+     "selected": true
+    },
+    {
+     "title": "脳の三位一体論",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E3%81%AE%E4%B8%89%E4%BD%8D%E4%B8%80%E4%BD%93%E8%AB%96",
+     "selected": true
+    },
+    {
+     "title": "コネクトーム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%8D%E3%82%AF%E3%83%88%E3%83%BC%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "ワーキングメモリ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%A1%E3%83%A2%E3%83%AA",
+     "selected": true
+    },
+    {
+     "title": "エピソード記憶",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%94%E3%82%BD%E3%83%BC%E3%83%89%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "手続き記憶",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E7%B6%9A%E3%81%8D%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "宣言的記憶",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%A3%E8%A8%80%E7%9A%84%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "空間記憶",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A9%BA%E9%96%93%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "忘却",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%98%E5%8D%B4",
+     "selected": true
+    },
+    {
+     "title": "忘却曲線",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%98%E5%8D%B4%E6%9B%B2%E7%B7%9A",
+     "selected": true
+    },
+    {
+     "title": "馴化",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A6%B4%E5%8C%96",
+     "selected": true
+    },
+    {
+     "title": "注意",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%A8%E6%84%8F",
+     "selected": true
+    },
+    {
+     "title": "意識",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E8%AD%98",
+     "selected": true
+    },
+    {
+     "title": "意識のハード・プロブレム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%84%8F%E8%AD%98%E3%81%AE%E3%83%8F%E3%83%BC%E3%83%89%E3%83%BB%E3%83%97%E3%83%AD%E3%83%96%E3%83%AC%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "感情",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%84%9F%E6%83%85",
+     "selected": true
+    },
+    {
+     "title": "報酬系",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A0%B1%E9%85%AC%E7%B3%BB",
+     "selected": true
+    },
+    {
+     "title": "神経言語学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E8%A8%80%E8%AA%9E%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "知覚",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E8%A6%9A",
+     "selected": true
+    },
+    {
+     "title": "体性感覚",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%93%E6%80%A7%E6%84%9F%E8%A6%9A",
+     "selected": true
+    },
+    {
+     "title": "深部感覚",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E9%83%A8%E6%84%9F%E8%A6%9A",
+     "selected": true
+    },
+    {
+     "title": "痛み",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%97%9B%E3%81%BF",
+     "selected": true
+    },
+    {
+     "title": "共感覚",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%B1%E6%84%9F%E8%A6%9A",
+     "selected": true
+    },
+    {
+     "title": "脳機能局在論",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E6%A9%9F%E8%83%BD%E5%B1%80%E5%9C%A8%E8%AB%96",
+     "selected": true
+    },
+    {
+     "title": "分離脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%86%E9%9B%A2%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "共感",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%B1%E6%84%9F",
+     "selected": true
+    },
+    {
+     "title": "心の理論",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%83%E3%81%AE%E7%90%86%E8%AB%96",
+     "selected": true
+    },
+    {
+     "title": "睡眠",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9D%A1%E7%9C%A0",
+     "selected": true
+    },
+    {
+     "title": "概日リズム",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A6%82%E6%97%A5%E3%83%AA%E3%82%BA%E3%83%A0",
+     "selected": true
+    },
+    {
+     "title": "幻肢",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%BB%E8%82%A2",
+     "selected": true
+    },
+    {
+     "title": "映像記憶",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%A0%E5%83%8F%E8%A8%98%E6%86%B6",
+     "selected": true
+    },
+    {
+     "title": "認知神経科学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AA%8D%E7%9F%A5%E7%A5%9E%E7%B5%8C%E7%A7%91%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "計算論的神経科学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A8%88%E7%AE%97%E8%AB%96%E7%9A%84%E7%A5%9E%E7%B5%8C%E7%A7%91%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "神経科学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%A7%91%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "神経学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "脳波",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E6%B3%A2",
+     "selected": true
+    },
+    {
+     "title": "脳磁図",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E7%A3%81%E5%9B%B3",
+     "selected": true
+    },
+    {
+     "title": "核磁気共鳴画像法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A0%B8%E7%A3%81%E6%B0%97%E5%85%B1%E9%B3%B4%E7%94%BB%E5%83%8F%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "FMRI",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/FMRI",
+     "selected": true
+    },
+    {
+     "title": "拡散強調画像",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%8B%A1%E6%95%A3%E5%BC%B7%E8%AA%BF%E7%94%BB%E5%83%8F",
+     "selected": true
+    },
+    {
+     "title": "ポジトロン断層法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AD%E3%83%B3%E6%96%AD%E5%B1%A4%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "経頭蓋磁気刺激法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B5%8C%E9%A0%AD%E8%93%8B%E7%A3%81%E6%B0%97%E5%88%BA%E6%BF%80%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "脳深部刺激療法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E6%B7%B1%E9%83%A8%E5%88%BA%E6%BF%80%E7%99%82%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "電気生理学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E7%94%9F%E7%90%86%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "パッチクランプ法",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%83%E3%83%81%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%97%E6%B3%95",
+     "selected": true
+    },
+    {
+     "title": "光遺伝学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E9%81%BA%E4%BC%9D%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "ゴルジ染色",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%83%AB%E3%82%B8%E6%9F%93%E8%89%B2",
+     "selected": true
+    },
+    {
+     "title": "Blue Brain",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/Blue_Brain",
+     "selected": true
+    },
+    {
+     "title": "ブレイン・マシン・インタフェース",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%BB%E3%83%9E%E3%82%B7%E3%83%B3%E3%83%BB%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "人工内耳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E5%86%85%E8%80%B3",
+     "selected": true
+    },
+    {
+     "title": "人工神経",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E7%A5%9E%E7%B5%8C",
+     "selected": true
+    },
+    {
+     "title": "脳オルガノイド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E3%82%AA%E3%83%AB%E3%82%AC%E3%83%8E%E3%82%A4%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "神経変性疾患",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E5%A4%89%E6%80%A7%E7%96%BE%E6%82%A3",
+     "selected": true
+    },
+    {
+     "title": "アルツハイマー病",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%84%E3%83%8F%E3%82%A4%E3%83%9E%E3%83%BC%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "パーキンソン病",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%BD%E3%83%B3%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "ハンチントン病",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%B3%E3%83%81%E3%83%B3%E3%83%88%E3%83%B3%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "多発性硬化症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%99%BA%E6%80%A7%E7%A1%AC%E5%8C%96%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "筋萎縮性側索硬化症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AD%8B%E8%90%8E%E7%B8%AE%E6%80%A7%E5%81%B4%E7%B4%A2%E7%A1%AC%E5%8C%96%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "脳卒中",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E5%8D%92%E4%B8%AD",
+     "selected": true
+    },
+    {
+     "title": "てんかん",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%A6%E3%82%93%E3%81%8B%E3%82%93",
+     "selected": true
+    },
+    {
+     "title": "片頭痛",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%89%87%E9%A0%AD%E7%97%9B",
+     "selected": true
+    },
+    {
+     "title": "外傷性脳損傷",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E5%82%B7%E6%80%A7%E8%84%B3%E6%90%8D%E5%82%B7",
+     "selected": true
+    },
+    {
+     "title": "脳震盪",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E9%9C%87%E7%9B%AA",
+     "selected": true
+    },
+    {
+     "title": "昏睡",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%8F%E7%9D%A1",
+     "selected": true
+    },
+    {
+     "title": "閉じ込め症候群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%96%89%E3%81%98%E8%BE%BC%E3%82%81%E7%97%87%E5%80%99%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "脳死",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E6%AD%BB",
+     "selected": true
+    },
+    {
+     "title": "失語症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%B1%E8%AA%9E%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "失行",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%B1%E8%A1%8C",
+     "selected": true
+    },
+    {
+     "title": "失認",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%B1%E8%AA%8D",
+     "selected": true
+    },
+    {
+     "title": "相貌失認",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E8%B2%8C%E5%A4%B1%E8%AA%8D",
+     "selected": true
+    },
+    {
+     "title": "健忘",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%81%A5%E5%BF%98",
+     "selected": true
+    },
+    {
+     "title": "一過性全健忘",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E9%81%8E%E6%80%A7%E5%85%A8%E5%81%A5%E5%BF%98",
+     "selected": true
+    },
+    {
+     "title": "コルサコフ症候群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AB%E3%82%B5%E3%82%B3%E3%83%95%E7%97%87%E5%80%99%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "認知症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%AA%8D%E7%9F%A5%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "前頭側頭葉変性症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E9%A0%AD%E5%81%B4%E9%A0%AD%E8%91%89%E5%A4%89%E6%80%A7%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "レビー小体型認知症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%93%E3%83%BC%E5%B0%8F%E4%BD%93%E5%9E%8B%E8%AA%8D%E7%9F%A5%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "半側空間無視",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E5%81%B4%E7%A9%BA%E9%96%93%E7%84%A1%E8%A6%96",
+     "selected": true
+    },
+    {
+     "title": "エイリアンハンド症候群",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%8F%E3%83%B3%E3%83%89%E7%97%87%E5%80%99%E7%BE%A4",
+     "selected": true
+    },
+    {
+     "title": "失調",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%B1%E8%AA%BF",
+     "selected": true
+    },
+    {
+     "title": "本態性振戦",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E6%85%8B%E6%80%A7%E6%8C%AF%E6%88%A6",
+     "selected": true
+    },
+    {
+     "title": "トゥレット障害",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A5%E3%83%AC%E3%83%83%E3%83%88%E9%9A%9C%E5%AE%B3",
+     "selected": true
+    },
+    {
+     "title": "ディスレクシア",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A3%E3%82%B9%E3%83%AC%E3%82%AF%E3%82%B7%E3%82%A2",
+     "selected": true
+    },
+    {
+     "title": "注意欠如多動症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B3%A8%E6%84%8F%E6%AC%A0%E5%A6%82%E5%A4%9A%E5%8B%95%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "自閉スペクトラム症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%87%AA%E9%96%89%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%88%E3%83%A9%E3%83%A0%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "脳炎",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E7%82%8E",
+     "selected": true
+    },
+    {
+     "title": "髄膜炎",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%84%E8%86%9C%E7%82%8E",
+     "selected": true
+    },
+    {
+     "title": "嗜眠性脳炎",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%97%9C%E7%9C%A0%E6%80%A7%E8%84%B3%E7%82%8E",
+     "selected": true
+    },
+    {
+     "title": "クロイツフェルト・ヤコブ病",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%82%A4%E3%83%84%E3%83%95%E3%82%A7%E3%83%AB%E3%83%88%E3%83%BB%E3%83%A4%E3%82%B3%E3%83%96%E7%97%85",
+     "selected": true
+    },
+    {
+     "title": "プリオン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%82%AA%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "水頭症",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%A0%AD%E7%97%87",
+     "selected": true
+    },
+    {
+     "title": "脳腫瘍",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E8%85%AB%E7%98%8D",
+     "selected": true
+    },
+    {
+     "title": "膠芽腫",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%86%A0%E8%8A%BD%E8%85%AB",
+     "selected": true
+    },
+    {
+     "title": "脳動脈瘤",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E5%8B%95%E8%84%88%E7%98%A4",
+     "selected": true
+    },
+    {
+     "title": "ナルコレプシー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%AB%E3%82%B3%E3%83%AC%E3%83%97%E3%82%B7%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "タウタンパク質",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A6%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA",
+     "selected": true
+    },
+    {
+     "title": "サンティアゴ・ラモン・イ・カハール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E3%82%B4%E3%83%BB%E3%83%A9%E3%83%A2%E3%83%B3%E3%83%BB%E3%82%A4%E3%83%BB%E3%82%AB%E3%83%8F%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "カミッロ・ゴルジ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%9F%E3%83%83%E3%83%AD%E3%83%BB%E3%82%B4%E3%83%AB%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "ピエール・ポール・ブローカ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A8%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%9D%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%96%E3%83%AD%E3%83%BC%E3%82%AB",
+     "selected": true
+    },
+    {
+     "title": "カール・ウェルニッケ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%83%E3%82%B1",
+     "selected": true
+    },
+    {
+     "title": "ジャン＝マルタン・シャルコー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%83%9E%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%B3%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "チャールズ・シェリントン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%BB%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%B3%E3%83%88%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "エドガー・エイドリアン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%AC%E3%83%BC%E3%83%BB%E3%82%A8%E3%82%A4%E3%83%89%E3%83%AA%E3%82%A2%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "オットー・レーヴィ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%83%E3%83%88%E3%83%BC%E3%83%BB%E3%83%AC%E3%83%BC%E3%83%B4%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "ヘンリー・ハレット・デール",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%8F%E3%83%AC%E3%83%83%E3%83%88%E3%83%BB%E3%83%87%E3%83%BC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "アラン・ロイド・ホジキン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%AD%E3%82%A4%E3%83%89%E3%83%BB%E3%83%9B%E3%82%B8%E3%82%AD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "アンドリュー・フィールディング・ハクスリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%8F%E3%82%AF%E3%82%B9%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ジョン・C・エックルス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BBC%E3%83%BB%E3%82%A8%E3%83%83%E3%82%AF%E3%83%AB%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ベルンハルト・カッツ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%AB%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88%E3%83%BB%E3%82%AB%E3%83%83%E3%83%84",
+     "selected": true
+    },
+    {
+     "title": "アルビド・カールソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%93%E3%83%89%E3%83%BB%E3%82%AB%E3%83%BC%E3%83%AB%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ポール・グリーンガード",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9D%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%AC%E3%83%BC%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "エリック・カンデル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AB%E3%83%B3%E3%83%87%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ロジャー・スペリー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%BB%E3%82%B9%E3%83%9A%E3%83%AA%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "デイヴィッド・ヒューベル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%83%E3%83%89%E3%83%BB%E3%83%92%E3%83%A5%E3%83%BC%E3%83%99%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "トルステン・ウィーセル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%82%B9%E3%83%86%E3%83%B3%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%BB%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "ワイルダー・ペンフィールド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%80%E3%83%BC%E3%83%BB%E3%83%9A%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "ブレンダ・ミルナー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BB%E3%83%9F%E3%83%AB%E3%83%8A%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ドナルド・ヘッブ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%8A%E3%83%AB%E3%83%89%E3%83%BB%E3%83%98%E3%83%83%E3%83%96",
+     "selected": true
+    },
+    {
+     "title": "アレクサンドル・ルリヤ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AB%E3%83%BB%E3%83%AB%E3%83%AA%E3%83%A4",
+     "selected": true
+    },
+    {
+     "title": "オリバー・サックス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%83%E3%82%AF%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "アントニオ・ダマシオ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%88%E3%83%8B%E3%82%AA%E3%83%BB%E3%83%80%E3%83%9E%E3%82%B7%E3%82%AA",
+     "selected": true
+    },
+    {
+     "title": "ジョゼフ・ルドゥー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%82%BC%E3%83%95%E3%83%BB%E3%83%AB%E3%83%89%E3%82%A5%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "マイケル・S・ガザニガ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%82%B1%E3%83%AB%E3%83%BBS%E3%83%BB%E3%82%AC%E3%82%B6%E3%83%8B%E3%82%AC",
+     "selected": true
+    },
+    {
+     "title": "ヴィラヤヌル・S・ラマチャンドラン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%A9%E3%83%A4%E3%83%8C%E3%83%AB%E3%83%BBS%E3%83%BB%E3%83%A9%E3%83%9E%E3%83%81%E3%83%A3%E3%83%B3%E3%83%89%E3%83%A9%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "ジャン＝ピエール・シャンジュー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%83%94%E3%82%A8%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ジャコモ・リッツォラッティ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%B3%E3%83%A2%E3%83%BB%E3%83%AA%E3%83%83%E3%83%84%E3%82%A9%E3%83%A9%E3%83%83%E3%83%86%E3%82%A3",
+     "selected": true
+    },
+    {
+     "title": "ジョン・オキーフ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%AA%E3%82%AD%E3%83%BC%E3%83%95",
+     "selected": true
+    },
+    {
+     "title": "エドバルド・モーセル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%83%90%E3%83%AB%E3%83%89%E3%83%BB%E3%83%A2%E3%83%BC%E3%82%BB%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "マイブリット・モーセル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%83%96%E3%83%AA%E3%83%83%E3%83%88%E3%83%BB%E3%83%A2%E3%83%BC%E3%82%BB%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "リータ・レーヴィ＝モンタルチーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%BC%E3%82%BF%E3%83%BB%E3%83%AC%E3%83%BC%E3%83%B4%E3%82%A3%EF%BC%9D%E3%83%A2%E3%83%B3%E3%82%BF%E3%83%AB%E3%83%81%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "スタンリー・B・プルシナー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%AA%E3%83%BC%E3%83%BBB%E3%83%BB%E3%83%97%E3%83%AB%E3%82%B7%E3%83%8A%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "フランツ・ヨーゼフ・ガル",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%84%E3%83%BB%E3%83%A8%E3%83%BC%E3%82%BC%E3%83%95%E3%83%BB%E3%82%AC%E3%83%AB",
+     "selected": true
+    },
+    {
+     "title": "骨相学",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AA%A8%E7%9B%B8%E5%AD%A6",
+     "selected": true
+    },
+    {
+     "title": "ルイージ・ガルヴァーニ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%AC%E3%83%AB%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%8B",
+     "selected": true
+    },
+    {
+     "title": "ヘルマン・フォン・ヘルムホルツ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%AB%E3%83%9E%E3%83%B3%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%BB%E3%83%98%E3%83%AB%E3%83%A0%E3%83%9B%E3%83%AB%E3%83%84",
+     "selected": true
+    },
+    {
+     "title": "アロイス・アルツハイマー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AD%E3%82%A4%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%AB%E3%83%84%E3%83%8F%E3%82%A4%E3%83%9E%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "ジェームズ・パーキンソン",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%BD%E3%83%B3",
+     "selected": true
+    },
+    {
+     "title": "エガス・モニス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%AC%E3%82%B9%E3%83%BB%E3%83%A2%E3%83%8B%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "トーマス・ウィリス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "アンドレアス・ヴェサリウス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AC%E3%82%A2%E3%82%B9%E3%83%BB%E3%83%B4%E3%82%A7%E3%82%B5%E3%83%AA%E3%82%A6%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ガレノス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%AC%E3%83%8E%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "ヘロフィロス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%98%E3%83%AD%E3%83%95%E3%82%A3%E3%83%AD%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "エドウィン・スミス・パピルス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%89%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%B9%E3%83%9F%E3%82%B9%E3%83%BB%E3%83%91%E3%83%94%E3%83%AB%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "フィニアス・ゲージ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%8B%E3%82%A2%E3%82%B9%E3%83%BB%E3%82%B2%E3%83%BC%E3%82%B8",
+     "selected": true
+    },
+    {
+     "title": "HM (患者)",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/HM_%28%E6%82%A3%E8%80%85%29",
+     "selected": true
+    },
+    {
+     "title": "アルベルト・アインシュタインの脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88%E3%83%BB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3%E3%81%AE%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "キム・ピーク",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A0%E3%83%BB%E3%83%94%E3%83%BC%E3%82%AF",
+     "selected": true
+    },
+    {
+     "title": "ソロモン・シェレシェフスキー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AD%E3%83%A2%E3%83%B3%E3%83%BB%E3%82%B7%E3%82%A7%E3%83%AC%E3%82%B7%E3%82%A7%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "カール・ダイセロス",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%80%E3%82%A4%E3%82%BB%E3%83%AD%E3%82%B9",
+     "selected": true
+    },
+    {
+     "title": "神経神話",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%B5%8C%E7%A5%9E%E8%A9%B1",
+     "selected": true
+    },
+    {
+     "title": "脳の10パーセント神話",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E3%81%AE10%E3%83%91%E3%83%BC%E3%82%BB%E3%83%B3%E3%83%88%E7%A5%9E%E8%A9%B1",
+     "selected": true
+    },
+    {
+     "title": "レナードの朝",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%8A%E3%83%BC%E3%83%89%E3%81%AE%E6%9C%9D",
+     "selected": true
+    },
+    {
+     "title": "水槽の中の脳",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%A7%BD%E3%81%AE%E4%B8%AD%E3%81%AE%E8%84%B3",
+     "selected": true
+    },
+    {
+     "title": "心身問題",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%83%E8%BA%AB%E5%95%8F%E9%A1%8C",
+     "selected": true
+    },
+    {
+     "title": "脳神経倫理",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%84%B3%E7%A5%9E%E7%B5%8C%E5%80%AB%E7%90%86",
+     "selected": true
+    },
+    {
+     "title": "ジャン＝ドミニック・ボービー",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%EF%BC%9D%E3%83%89%E3%83%9F%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9C%E3%83%BC%E3%83%93%E3%83%BC",
+     "selected": true
+    },
+    {
+     "title": "インサイド・ヘッド",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%89%E3%83%BB%E3%83%98%E3%83%83%E3%83%89",
+     "selected": true
+    },
+    {
+     "title": "スマートドラッグ",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%83%E3%82%B0",
+     "selected": true
+    },
+    {
+     "title": "穿頭",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A9%BF%E9%A0%AD",
+     "selected": true
+    },
+    {
+     "title": "記憶の宮殿",
+     "language": "ja",
+     "site": "wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A8%98%E6%86%B6%E3%81%AE%E5%AE%AE%E6%AE%BF",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "脳のつくり",
+     "level": 1,
+     "article_keys": [
+      "ja:title:脳",
+      "ja:title:ヒトの脳",
+      "ja:title:神経系",
+      "ja:title:中枢神経系",
+      "ja:title:大脳皮質",
+      "ja:title:大脳新皮質",
+      "ja:title:前頭葉",
+      "ja:title:頭頂葉",
+      "ja:title:側頭葉",
+      "ja:title:後頭葉",
+      "ja:title:前頭前皮質",
+      "ja:title:視覚野",
+      "ja:title:島皮質",
+      "ja:title:海馬 (脳)",
+      "ja:title:扁桃体",
+      "ja:title:脳梁",
+      "ja:title:視床",
+      "ja:title:視床下部",
+      "ja:title:線条体",
+      "ja:title:尾状核",
+      "ja:title:黒質",
+      "ja:title:側坐核",
+      "ja:title:小脳",
+      "ja:title:脳幹",
+      "ja:title:延髄",
+      "ja:title:中脳",
+      "ja:title:脊髄",
+      "ja:title:脳下垂体",
+      "ja:title:松果体",
+      "ja:title:髄膜",
+      "ja:title:脳脊髄液",
+      "ja:title:血液脳関門",
+      "ja:title:灰白質",
+      "ja:title:脳神経",
+      "ja:title:嗅球",
+      "ja:title:ブローカ野",
+      "ja:title:ウェルニッケ野",
+      "ja:title:ブロードマンの脳地図",
+      "ja:title:大脳半球",
+      "ja:title:視交叉上核",
+      "ja:title:青斑核"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "神経細胞と信号",
+     "level": 1,
+     "article_keys": [
+      "ja:title:神経細胞",
+      "ja:title:シナプス",
+      "ja:title:神経繊維",
+      "ja:title:樹状突起",
+      "ja:title:樹状突起スパイン",
+      "ja:title:ランヴィエの絞輪",
+      "ja:title:グリア細胞",
+      "ja:title:アストロサイト",
+      "ja:title:小膠細胞",
+      "ja:title:錐体細胞 (神経細胞)",
+      "ja:title:プルキンエ細胞",
+      "ja:title:介在ニューロン",
+      "ja:title:ミラーニューロン",
+      "ja:title:運動ニューロン",
+      "ja:title:場所細胞",
+      "ja:title:活動電位",
+      "ja:title:イオンチャネル",
+      "ja:title:カルシウムチャネル",
+      "ja:title:神経伝達物質",
+      "ja:title:ドーパミン",
+      "ja:title:セロトニン",
+      "ja:title:グルタミン酸",
+      "ja:title:γ-アミノ酪酸",
+      "ja:title:アセチルコリン",
+      "ja:title:ノルアドレナリン",
+      "ja:title:エンドルフィン",
+      "ja:title:オキシトシン",
+      "ja:title:nmda型グルタミン酸受容体",
+      "ja:title:反射 (生物学)",
+      "ja:title:脳由来神経栄養因子"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "神経系の発生と変化",
+     "level": 1,
+     "article_keys": [
+      "ja:title:神経発生",
+      "ja:title:神経管",
+      "ja:title:シナプス形成",
+      "ja:title:神経可塑性",
+      "ja:title:長期増強",
+      "ja:title:ヘッブの法則",
+      "ja:title:成長円錐",
+      "ja:title:神経幹細胞",
+      "ja:title:脳化指数",
+      "ja:title:脳の三位一体論",
+      "ja:title:コネクトーム"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "記憶、感覚、思考",
+     "level": 1,
+     "article_keys": [
+      "ja:title:ワーキングメモリ",
+      "ja:title:エピソード記憶",
+      "ja:title:手続き記憶",
+      "ja:title:宣言的記憶",
+      "ja:title:空間記憶",
+      "ja:title:忘却",
+      "ja:title:忘却曲線",
+      "ja:title:馴化",
+      "ja:title:注意",
+      "ja:title:意識",
+      "ja:title:意識のハード・プロブレム",
+      "ja:title:感情",
+      "ja:title:報酬系",
+      "ja:title:神経言語学",
+      "ja:title:知覚",
+      "ja:title:体性感覚",
+      "ja:title:深部感覚",
+      "ja:title:痛み",
+      "ja:title:共感覚",
+      "ja:title:脳機能局在論",
+      "ja:title:分離脳",
+      "ja:title:共感",
+      "ja:title:心の理論",
+      "ja:title:睡眠",
+      "ja:title:概日リズム",
+      "ja:title:幻肢",
+      "ja:title:映像記憶",
+      "ja:title:認知神経科学",
+      "ja:title:計算論的神経科学"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "脳を見る、測る",
+     "level": 1,
+     "article_keys": [
+      "ja:title:神経科学",
+      "ja:title:神経学",
+      "ja:title:脳波",
+      "ja:title:脳磁図",
+      "ja:title:核磁気共鳴画像法",
+      "ja:title:fmri",
+      "ja:title:拡散強調画像",
+      "ja:title:ポジトロン断層法",
+      "ja:title:経頭蓋磁気刺激法",
+      "ja:title:脳深部刺激療法",
+      "ja:title:電気生理学",
+      "ja:title:パッチクランプ法",
+      "ja:title:光遺伝学",
+      "ja:title:ゴルジ染色",
+      "ja:title:blue brain",
+      "ja:title:ブレイン・マシン・インタフェース",
+      "ja:title:人工内耳",
+      "ja:title:人工神経",
+      "ja:title:脳オルガノイド"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "病気と障害",
+     "level": 1,
+     "article_keys": [
+      "ja:title:神経変性疾患",
+      "ja:title:アルツハイマー病",
+      "ja:title:パーキンソン病",
+      "ja:title:ハンチントン病",
+      "ja:title:多発性硬化症",
+      "ja:title:筋萎縮性側索硬化症",
+      "ja:title:脳卒中",
+      "ja:title:てんかん",
+      "ja:title:片頭痛",
+      "ja:title:外傷性脳損傷",
+      "ja:title:脳震盪",
+      "ja:title:昏睡",
+      "ja:title:閉じ込め症候群",
+      "ja:title:脳死",
+      "ja:title:失語症",
+      "ja:title:失行",
+      "ja:title:失認",
+      "ja:title:相貌失認",
+      "ja:title:健忘",
+      "ja:title:一過性全健忘",
+      "ja:title:コルサコフ症候群",
+      "ja:title:認知症",
+      "ja:title:前頭側頭葉変性症",
+      "ja:title:レビー小体型認知症",
+      "ja:title:半側空間無視",
+      "ja:title:エイリアンハンド症候群",
+      "ja:title:失調",
+      "ja:title:本態性振戦",
+      "ja:title:トゥレット障害",
+      "ja:title:ディスレクシア",
+      "ja:title:注意欠如多動症",
+      "ja:title:自閉スペクトラム症",
+      "ja:title:脳炎",
+      "ja:title:髄膜炎",
+      "ja:title:嗜眠性脳炎",
+      "ja:title:クロイツフェルト・ヤコブ病",
+      "ja:title:プリオン",
+      "ja:title:水頭症",
+      "ja:title:脳腫瘍",
+      "ja:title:膠芽腫",
+      "ja:title:脳動脈瘤",
+      "ja:title:ナルコレプシー",
+      "ja:title:タウタンパク質"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "研究者と有名な症例",
+     "level": 1,
+     "article_keys": [
+      "ja:title:サンティアゴ・ラモン・イ・カハール",
+      "ja:title:カミッロ・ゴルジ",
+      "ja:title:ピエール・ポール・ブローカ",
+      "ja:title:カール・ウェルニッケ",
+      "ja:title:ジャン＝マルタン・シャルコー",
+      "ja:title:チャールズ・シェリントン",
+      "ja:title:エドガー・エイドリアン",
+      "ja:title:オットー・レーヴィ",
+      "ja:title:ヘンリー・ハレット・デール",
+      "ja:title:アラン・ロイド・ホジキン",
+      "ja:title:アンドリュー・フィールディング・ハクスリー",
+      "ja:title:ジョン・c・エックルス",
+      "ja:title:ベルンハルト・カッツ",
+      "ja:title:アルビド・カールソン",
+      "ja:title:ポール・グリーンガード",
+      "ja:title:エリック・カンデル",
+      "ja:title:ロジャー・スペリー",
+      "ja:title:デイヴィッド・ヒューベル",
+      "ja:title:トルステン・ウィーセル",
+      "ja:title:ワイルダー・ペンフィールド",
+      "ja:title:ブレンダ・ミルナー",
+      "ja:title:ドナルド・ヘッブ",
+      "ja:title:アレクサンドル・ルリヤ",
+      "ja:title:オリバー・サックス",
+      "ja:title:アントニオ・ダマシオ",
+      "ja:title:ジョゼフ・ルドゥー",
+      "ja:title:マイケル・s・ガザニガ",
+      "ja:title:ヴィラヤヌル・s・ラマチャンドラン",
+      "ja:title:ジャン＝ピエール・シャンジュー",
+      "ja:title:ジャコモ・リッツォラッティ",
+      "ja:title:ジョン・オキーフ",
+      "ja:title:エドバルド・モーセル",
+      "ja:title:マイブリット・モーセル",
+      "ja:title:リータ・レーヴィ＝モンタルチーニ",
+      "ja:title:スタンリー・b・プルシナー",
+      "ja:title:フランツ・ヨーゼフ・ガル",
+      "ja:title:骨相学",
+      "ja:title:ルイージ・ガルヴァーニ",
+      "ja:title:ヘルマン・フォン・ヘルムホルツ",
+      "ja:title:アロイス・アルツハイマー",
+      "ja:title:ジェームズ・パーキンソン",
+      "ja:title:エガス・モニス",
+      "ja:title:トーマス・ウィリス",
+      "ja:title:アンドレアス・ヴェサリウス",
+      "ja:title:ガレノス",
+      "ja:title:ヘロフィロス",
+      "ja:title:エドウィン・スミス・パピルス",
+      "ja:title:フィニアス・ゲージ",
+      "ja:title:hm (患者)",
+      "ja:title:アルベルト・アインシュタインの脳",
+      "ja:title:キム・ピーク",
+      "ja:title:ソロモン・シェレシェフスキー",
+      "ja:title:カール・ダイセロス"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "思い込み、本、映画",
+     "level": 1,
+     "article_keys": [
+      "ja:title:神経神話",
+      "ja:title:脳の10パーセント神話",
+      "ja:title:レナードの朝",
+      "ja:title:水槽の中の脳",
+      "ja:title:心身問題",
+      "ja:title:脳神経倫理",
+      "ja:title:ジャン＝ドミニック・ボービー",
+      "ja:title:インサイド・ヘッド",
+      "ja:title:スマートドラッグ",
+      "ja:title:穿頭",
+      "ja:title:記憶の宮殿"
+     ]
+    }
+   ],
+   "article_order": [
+    "ja:title:脳",
+    "ja:title:ヒトの脳",
+    "ja:title:神経系",
+    "ja:title:中枢神経系",
+    "ja:title:大脳皮質",
+    "ja:title:大脳新皮質",
+    "ja:title:前頭葉",
+    "ja:title:頭頂葉",
+    "ja:title:側頭葉",
+    "ja:title:後頭葉",
+    "ja:title:前頭前皮質",
+    "ja:title:視覚野",
+    "ja:title:島皮質",
+    "ja:title:海馬 (脳)",
+    "ja:title:扁桃体",
+    "ja:title:脳梁",
+    "ja:title:視床",
+    "ja:title:視床下部",
+    "ja:title:線条体",
+    "ja:title:尾状核",
+    "ja:title:黒質",
+    "ja:title:側坐核",
+    "ja:title:小脳",
+    "ja:title:脳幹",
+    "ja:title:延髄",
+    "ja:title:中脳",
+    "ja:title:脊髄",
+    "ja:title:脳下垂体",
+    "ja:title:松果体",
+    "ja:title:髄膜",
+    "ja:title:脳脊髄液",
+    "ja:title:血液脳関門",
+    "ja:title:灰白質",
+    "ja:title:脳神経",
+    "ja:title:嗅球",
+    "ja:title:ブローカ野",
+    "ja:title:ウェルニッケ野",
+    "ja:title:ブロードマンの脳地図",
+    "ja:title:大脳半球",
+    "ja:title:視交叉上核",
+    "ja:title:青斑核",
+    "ja:title:神経細胞",
+    "ja:title:シナプス",
+    "ja:title:神経繊維",
+    "ja:title:樹状突起",
+    "ja:title:樹状突起スパイン",
+    "ja:title:ランヴィエの絞輪",
+    "ja:title:グリア細胞",
+    "ja:title:アストロサイト",
+    "ja:title:小膠細胞",
+    "ja:title:錐体細胞 (神経細胞)",
+    "ja:title:プルキンエ細胞",
+    "ja:title:介在ニューロン",
+    "ja:title:ミラーニューロン",
+    "ja:title:運動ニューロン",
+    "ja:title:場所細胞",
+    "ja:title:活動電位",
+    "ja:title:イオンチャネル",
+    "ja:title:カルシウムチャネル",
+    "ja:title:神経伝達物質",
+    "ja:title:ドーパミン",
+    "ja:title:セロトニン",
+    "ja:title:グルタミン酸",
+    "ja:title:γ-アミノ酪酸",
+    "ja:title:アセチルコリン",
+    "ja:title:ノルアドレナリン",
+    "ja:title:エンドルフィン",
+    "ja:title:オキシトシン",
+    "ja:title:nmda型グルタミン酸受容体",
+    "ja:title:反射 (生物学)",
+    "ja:title:脳由来神経栄養因子",
+    "ja:title:神経発生",
+    "ja:title:神経管",
+    "ja:title:シナプス形成",
+    "ja:title:神経可塑性",
+    "ja:title:長期増強",
+    "ja:title:ヘッブの法則",
+    "ja:title:成長円錐",
+    "ja:title:神経幹細胞",
+    "ja:title:脳化指数",
+    "ja:title:脳の三位一体論",
+    "ja:title:コネクトーム",
+    "ja:title:ワーキングメモリ",
+    "ja:title:エピソード記憶",
+    "ja:title:手続き記憶",
+    "ja:title:宣言的記憶",
+    "ja:title:空間記憶",
+    "ja:title:忘却",
+    "ja:title:忘却曲線",
+    "ja:title:馴化",
+    "ja:title:注意",
+    "ja:title:意識",
+    "ja:title:意識のハード・プロブレム",
+    "ja:title:感情",
+    "ja:title:報酬系",
+    "ja:title:神経言語学",
+    "ja:title:知覚",
+    "ja:title:体性感覚",
+    "ja:title:深部感覚",
+    "ja:title:痛み",
+    "ja:title:共感覚",
+    "ja:title:脳機能局在論",
+    "ja:title:分離脳",
+    "ja:title:共感",
+    "ja:title:心の理論",
+    "ja:title:睡眠",
+    "ja:title:概日リズム",
+    "ja:title:幻肢",
+    "ja:title:映像記憶",
+    "ja:title:認知神経科学",
+    "ja:title:計算論的神経科学",
+    "ja:title:神経科学",
+    "ja:title:神経学",
+    "ja:title:脳波",
+    "ja:title:脳磁図",
+    "ja:title:核磁気共鳴画像法",
+    "ja:title:fmri",
+    "ja:title:拡散強調画像",
+    "ja:title:ポジトロン断層法",
+    "ja:title:経頭蓋磁気刺激法",
+    "ja:title:脳深部刺激療法",
+    "ja:title:電気生理学",
+    "ja:title:パッチクランプ法",
+    "ja:title:光遺伝学",
+    "ja:title:ゴルジ染色",
+    "ja:title:blue brain",
+    "ja:title:ブレイン・マシン・インタフェース",
+    "ja:title:人工内耳",
+    "ja:title:人工神経",
+    "ja:title:脳オルガノイド",
+    "ja:title:神経変性疾患",
+    "ja:title:アルツハイマー病",
+    "ja:title:パーキンソン病",
+    "ja:title:ハンチントン病",
+    "ja:title:多発性硬化症",
+    "ja:title:筋萎縮性側索硬化症",
+    "ja:title:脳卒中",
+    "ja:title:てんかん",
+    "ja:title:片頭痛",
+    "ja:title:外傷性脳損傷",
+    "ja:title:脳震盪",
+    "ja:title:昏睡",
+    "ja:title:閉じ込め症候群",
+    "ja:title:脳死",
+    "ja:title:失語症",
+    "ja:title:失行",
+    "ja:title:失認",
+    "ja:title:相貌失認",
+    "ja:title:健忘",
+    "ja:title:一過性全健忘",
+    "ja:title:コルサコフ症候群",
+    "ja:title:認知症",
+    "ja:title:前頭側頭葉変性症",
+    "ja:title:レビー小体型認知症",
+    "ja:title:半側空間無視",
+    "ja:title:エイリアンハンド症候群",
+    "ja:title:失調",
+    "ja:title:本態性振戦",
+    "ja:title:トゥレット障害",
+    "ja:title:ディスレクシア",
+    "ja:title:注意欠如多動症",
+    "ja:title:自閉スペクトラム症",
+    "ja:title:脳炎",
+    "ja:title:髄膜炎",
+    "ja:title:嗜眠性脳炎",
+    "ja:title:クロイツフェルト・ヤコブ病",
+    "ja:title:プリオン",
+    "ja:title:水頭症",
+    "ja:title:脳腫瘍",
+    "ja:title:膠芽腫",
+    "ja:title:脳動脈瘤",
+    "ja:title:ナルコレプシー",
+    "ja:title:タウタンパク質",
+    "ja:title:サンティアゴ・ラモン・イ・カハール",
+    "ja:title:カミッロ・ゴルジ",
+    "ja:title:ピエール・ポール・ブローカ",
+    "ja:title:カール・ウェルニッケ",
+    "ja:title:ジャン＝マルタン・シャルコー",
+    "ja:title:チャールズ・シェリントン",
+    "ja:title:エドガー・エイドリアン",
+    "ja:title:オットー・レーヴィ",
+    "ja:title:ヘンリー・ハレット・デール",
+    "ja:title:アラン・ロイド・ホジキン",
+    "ja:title:アンドリュー・フィールディング・ハクスリー",
+    "ja:title:ジョン・c・エックルス",
+    "ja:title:ベルンハルト・カッツ",
+    "ja:title:アルビド・カールソン",
+    "ja:title:ポール・グリーンガード",
+    "ja:title:エリック・カンデル",
+    "ja:title:ロジャー・スペリー",
+    "ja:title:デイヴィッド・ヒューベル",
+    "ja:title:トルステン・ウィーセル",
+    "ja:title:ワイルダー・ペンフィールド",
+    "ja:title:ブレンダ・ミルナー",
+    "ja:title:ドナルド・ヘッブ",
+    "ja:title:アレクサンドル・ルリヤ",
+    "ja:title:オリバー・サックス",
+    "ja:title:アントニオ・ダマシオ",
+    "ja:title:ジョゼフ・ルドゥー",
+    "ja:title:マイケル・s・ガザニガ",
+    "ja:title:ヴィラヤヌル・s・ラマチャンドラン",
+    "ja:title:ジャン＝ピエール・シャンジュー",
+    "ja:title:ジャコモ・リッツォラッティ",
+    "ja:title:ジョン・オキーフ",
+    "ja:title:エドバルド・モーセル",
+    "ja:title:マイブリット・モーセル",
+    "ja:title:リータ・レーヴィ＝モンタルチーニ",
+    "ja:title:スタンリー・b・プルシナー",
+    "ja:title:フランツ・ヨーゼフ・ガル",
+    "ja:title:骨相学",
+    "ja:title:ルイージ・ガルヴァーニ",
+    "ja:title:ヘルマン・フォン・ヘルムホルツ",
+    "ja:title:アロイス・アルツハイマー",
+    "ja:title:ジェームズ・パーキンソン",
+    "ja:title:エガス・モニス",
+    "ja:title:トーマス・ウィリス",
+    "ja:title:アンドレアス・ヴェサリウス",
+    "ja:title:ガレノス",
+    "ja:title:ヘロフィロス",
+    "ja:title:エドウィン・スミス・パピルス",
+    "ja:title:フィニアス・ゲージ",
+    "ja:title:hm (患者)",
+    "ja:title:アルベルト・アインシュタインの脳",
+    "ja:title:キム・ピーク",
+    "ja:title:ソロモン・シェレシェフスキー",
+    "ja:title:カール・ダイセロス",
+    "ja:title:神経神話",
+    "ja:title:脳の10パーセント神話",
+    "ja:title:レナードの朝",
+    "ja:title:水槽の中の脳",
+    "ja:title:心身問題",
+    "ja:title:脳神経倫理",
+    "ja:title:ジャン＝ドミニック・ボービー",
+    "ja:title:インサイド・ヘッド",
+    "ja:title:スマートドラッグ",
+    "ja:title:穿頭",
+    "ja:title:記憶の宮殿"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:All_that_glitters_in_the_brain.jpg",
+    "title": "All_that_glitters_in_the_brain.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg",
+    "title": "Santiago_Ramón_y_Cajal_(1852-1934)_portrait_(restored).jpg"
+   }
+  }
+ ]
+}
