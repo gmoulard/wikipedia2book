@@ -49,6 +49,7 @@ cat <<'LOG'
 2026-11-15T08:00:30.1Z {"mcp": "create_pdf_link"}
 2026-11-15T08:00:40.1Z INFO:     10.0.0.4:0 - "GET /api/pdf/from-link HTTP/1.1" 200 OK
 2026-11-15T08:00:50.1Z INFO:     10.0.0.4:0 - "GET /api/pdf/from-link HTTP/1.1" 429 Too Many Requests
+2026-11-15T08:00:55.1Z INFO:     10.0.0.4:0 - "GET /api/pdf/from-link?progress=1 HTTP/1.1" 200 OK
 2026-11-15T08:01:00.1Z INFO:     10.0.0.3:0 - "GET /?q={\"generation\": 4, \"status\": \"done\"} HTTP/1.1" 200 OK
 LOG
 """
@@ -103,7 +104,7 @@ class RemoteScriptTest(unittest.TestCase):
             kubectl.chmod(kubectl.stat().st_mode | stat.S_IEXEC)
             env = {**os.environ, "PATH": f"{tmp}{os.pathsep}{os.environ['PATH']}", "GENERATIONS_DIR": str(Path(tmp) / "absent")}
             result = subprocess.run(["bash", str(ROOT / "scripts" / "toolforge-hourly.sh")], capture_output=True, text=True, env=env, check=True)
-            self.assertEqual(toolforge_hourly.parse(result.stdout), {("2026-11-15T06", POD): 1, ("2026-11-15T07", POD): 2, ("2026-11-15T08", POD): 2})
+            self.assertEqual(toolforge_hourly.parse(result.stdout), {("2026-11-15T06", POD): 1, ("2026-11-15T07", POD): 2, ("2026-11-15T08", POD): 3})
             self.assertEqual(
                 toolforge_hourly.parse_mcp(result.stdout),
                 {("2026-11-15T08", POD, "resolve_source"): 2, ("2026-11-15T08", POD, "create_pdf_link"): 1, ("2026-11-15T08", POD, "pdf_link_opened"): 1},

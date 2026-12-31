@@ -50,6 +50,14 @@ GENERATION_PATHS = {
     ("GET", "/api/books/generate-from-wikipedia-book"),
     ("POST", "/api/books/generate-from-wikipedia-book"),
 }
+PROGRESS_QUERY = "progress=1"
+
+
+# NE PAS répondre par le PDF à un navigateur qui ouvre un lien : il n'affiche rien (page blanche, écran de démarrage de l'application Android) pendant toute la génération.
+def asks_for_progress_page(method: str, path: str, query: str, accept: str) -> bool:
+    return method == "GET" and (method, path) in GENERATION_PATHS and "text/html" in accept and PROGRESS_QUERY not in query.split("&")
+
+
 REFUSALS = {
     "client_concurrent": "Trop de générations en cours pour ce client ({limit} au plus) : réessayez dans {retry} s.",
     "client_per_minute": "Trop de générations demandées par ce client ({limit} par minute au plus) : réessayez dans {retry} s.",
@@ -246,7 +254,8 @@ class RequestGuard:
             return
         if limit:
             receive = self._bounded(receive, limit, scope["path"])
-        if (scope["method"], scope["path"]) not in GENERATION_PATHS:
+        page = asks_for_progress_page(scope["method"], scope["path"], scope.get("query_string", b"").decode("latin-1"), headers.get("accept", ""))
+        if page or (scope["method"], scope["path"]) not in GENERATION_PATHS:
             await self.app(scope, receive, send)
             return
         try:
