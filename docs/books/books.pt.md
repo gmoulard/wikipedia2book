@@ -17,6 +17,16 @@ A biblioteca reúne dois tipos de livros.
 
 Os **livros dos contribuidores** foram compostos por utilizadores da Wikipédia e dos Wikilivros: **Abrir** carrega-os no [Wikipedia2Book](https://wikipedia2book.toolforge.org/) a partir da página de origem, e «Página de origem e autores» leva a essa página. O conteúdo não foi revisto: verifique-o.
 
+<!-- plus-de-livres -->
+## Encontrar mais livros
+
+- [Ajuda: livros na Wikipédia](https://pt.wikipedia.org/wiki/Ajuda:Livros)
+- [Categoria de livros da Wikipédia](https://pt.wikipedia.org/wiki/Categoria:%21Livros)
+- [Índice dos livros](https://pt.wikipedia.org/wiki/Special:PrefixIndex/Livro:)
+- [Pesquisar livros dos usuários](https://pt.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Livros%22&ns2=1&fulltext=1)
+- [Wikilivros](https://pt.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Os **livros gerados (MCP)** são exemplos compostos automaticamente: verifique-os e complete-os. Também pode pedir um ao seu assistente de IA, com as [instruções para copiar](prompts.md).
 
 Os textos dos artigos têm a licença CC BY-SA 4.0 (cite a fonte e mantenha a mesma licença); cada foto tem a licença indicada na página do seu ficheiro. Escolha um tema.

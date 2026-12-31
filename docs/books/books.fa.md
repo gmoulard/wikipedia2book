@@ -47,6 +47,15 @@ title: کتاب‌ها
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>بزرگسالان (۱۸+): جنسیت و ادبیات اروتیک</h4></a><p>0 کتاب</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## یافتن کتاب‌های بیشتر
+
+- [راهنما: کتاب‌ها در ویکی‌پدیا](https://fa.wikipedia.org/wiki/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7:%DA%A9%D8%AA%D8%A7%D8%A8%E2%80%8C%D9%87%D8%A7)
+- [صفحهٔ کتاب‌های ویکی‌پدیا](https://fa.wikipedia.org/wiki/%D9%88%DB%8C%DA%A9%DB%8C%E2%80%8C%D9%BE%D8%AF%DB%8C%D8%A7:%DA%A9%D8%AA%D8%A7%D8%A8%E2%80%8C%D9%87%D8%A7)
+- [جست‌وجوی کتاب‌های کاربران](https://fa.wikipedia.org/wiki/Special:Search?search=intitle%3A%22%DA%A9%D8%AA%D8%A7%D8%A8%E2%80%8C%D9%87%D8%A7%22&ns2=1&fulltext=1)
+- [ویکی‌کتاب](https://fa.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 کتاب خودتان را بسازید: [دستورهای آمادهٔ رونوشت](prompts.md).
 
 عکس‌ها: ویکی‌انبار و ویکی‌پدیا؛ نام پدیدآور و پروانه در صفحهٔ هر فایل آمده است. متن مقاله‌ها: CC BY-SA 4.0.

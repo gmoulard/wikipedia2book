@@ -53,6 +53,16 @@ title: Книги
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Для взрослых (18+): сексуальность и эротическая литература</h4></a><p>0 книг</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Найти больше книг
+
+- [Справка: книги в Википедии](https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F:%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8/%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B0)
+- [Категория книг Википедии](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F:%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8)
+- [Страница книг Википедии](https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F:%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8)
+- [Поиск книг участников](https://ru.wikipedia.org/wiki/Special:Search?search=intitle%3A%22%D0%9A%D0%BD%D0%B8%D0%B3%D0%B8%22&ns2=1&fulltext=1)
+- [Викиучебник](https://ru.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Создайте собственную книгу: [запросы для копирования](prompts.md).
 
 Фотографии: Викисклад и Википедия.
