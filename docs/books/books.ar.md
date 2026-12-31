@@ -16,7 +16,7 @@ title: الكتب
 نصوص المقالات متاحة برخصة CC BY-SA 4.0 (مع نسبة العمل والمشاركة بالمثل). ولترخيص الصور راجع صفحة كل ملف. اختر موضوعاً.
 
 <div class="stats">
-<div markdown="span">**1 كتاب** من توليد MCP</div>
+<div markdown="span">**2 كتاب** من توليد MCP</div>
 <div markdown="span">**84 كتابًا** من المساهمين</div>
 </div>
 
@@ -35,7 +35,7 @@ title: الكتب
 <div class="card" style="display:none"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>النقل</h4></a><p>0 كتاب</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>البحرية</h4></a><p>0 كتاب</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>العصور القديمة والأساطير</h4></a><p>2 كتاب</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>التاريخ</h4></a><p>6 كتب</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>التاريخ</h4></a><p>7 كتب</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>الشخصيات</h4></a><p>2 كتاب</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>مناطق فرنسا</h4></a><p>0 كتاب</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>العالم والشعوب</h4></a><p>6 كتب</p></div>
