@@ -1,0 +1,569 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-az-olasz-konyha",
+   "name": "Az olasz konyha",
+   "book_title": "Az olasz konyha",
+   "book_subtitle": "Tészták, pizzák, sajtok és borok",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "Apicius receptjeitől a mai asztalig: tészták és szószok, pizza, sajtok és sonkák, édességek, borok és likőrök.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv Itália konyháját mutatja be: ételeket, alapanyagokat, italokat és szakácskönyvek szerzőit. A könyv ugyanennek a könyvtárnak az automatikusan összeállított francia kötetén alapul; a magyar szócikkeket a Wikidata hivatkozásai alapján kerestük meg. Sok olasz ételről még nincs magyar szócikk, ezért ez a kötet jóval rövidebb a franciánál.\n\nA könyv hat fejezetből áll. Az első a történetről szól, Apiciustól Pellegrino Artusiig, és röviden a tájakról. A második a tésztákat, a szószokat és a recepteket, a harmadik a pizzát, a focacciát és a kenyeret írja le. A negyedik a rizs, a levesek, a hús és a zöldségek fejezete. Az ötödik a sajtokat, a sonkákat és az ízesítőket gyűjti össze. Az utolsó édességeket, borokat és likőröket kínál.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón egy nápolyi pizza margherita látható, az utolsó oldalon házi készítésű tészta. Olasz ételekről szóló verset a Wikiforrásban nem találtunk, ezért a könyvet Dsida Jenő „Vidám kínálgatás keresztényi lakomán” című versének részlete zárja, amely barátokat hív bőséges asztalhoz.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. Ez nem receptgyűjtemény: a szócikkek leírják az ételeket, de nem mindig adják meg az arányokat. A túlzott alkoholfogyasztás árt az egészségnek.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "Vidám kínálgatás keresztényi lakomán (részlet) — Dsida Jenő\n\nVegyetek s egyetek,\ndrága barátaim,\negyetek jól, ha van mit,\nvegyetek s egyetek,\nkövérek legyetek,\nkössetek tiszta kendőt\na nyakatokba bogra\ns kigömbölyült vidám\narccal, szép pirosan\negyétek a levest,\ngyúrjátok lefelé\naz ízes pecsenyéket,\nzsíros falat zamatját\nélvezzétek, ropogva\nharapjátok a hízott\ngyümölcsök drága húsát,\ntöltsetek bort, a szőlő\nsűrü aranylevét\ncsurrantsátok csobogva\na kristályos pohárba\nés igyatok örömmel\nés egyetek sokat\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/Vid%C3%A1m_k%C3%ADn%C3%A1lgat%C3%A1s_kereszt%C3%A9nyi_lakom%C3%A1n",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Olasz konyhaművészet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Olasz_konyham%C5%B1v%C3%A9szet",
+     "selected": true
+    },
+    {
+     "title": "Bartholomaeus Platina",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bartholomaeus_Platina",
+     "selected": true
+    },
+    {
+     "title": "Pellegrino Artusi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pellegrino_Artusi",
+     "selected": true
+    },
+    {
+     "title": "Marcus Apicius Gavius",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Marcus_Apicius_Gavius",
+     "selected": true
+    },
+    {
+     "title": "Calabriai konyhaművészet",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Calabriai_konyham%C5%B1v%C3%A9szet",
+     "selected": true
+    },
+    {
+     "title": "Gragnano",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gragnano",
+     "selected": true
+    },
+    {
+     "title": "Pasta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pasta",
+     "selected": true
+    },
+    {
+     "title": "Al dente",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Al_dente",
+     "selected": true
+    },
+    {
+     "title": "Spagetti",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Spagetti",
+     "selected": true
+    },
+    {
+     "title": "Tagliatelle",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tagliatelle",
+     "selected": true
+    },
+    {
+     "title": "Cannelloni",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cannelloni",
+     "selected": true
+    },
+    {
+     "title": "Lasagne",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Lasagne",
+     "selected": true
+    },
+    {
+     "title": "Carbonara",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Carbonara",
+     "selected": true
+    },
+    {
+     "title": "Pasta alla gricia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pasta_alla_gricia",
+     "selected": true
+    },
+    {
+     "title": "Cacio e pepe",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cacio_e_pepe",
+     "selected": true
+    },
+    {
+     "title": "Amatriciana",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amatriciana",
+     "selected": true
+    },
+    {
+     "title": "Spaghetti aglio e olio",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Spaghetti_aglio_e_olio",
+     "selected": true
+    },
+    {
+     "title": "Pesztó",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Peszt%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Pizza",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pizza",
+     "selected": true
+    },
+    {
+     "title": "Nápolyi pizza",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/N%C3%A1polyi_pizza",
+     "selected": true
+    },
+    {
+     "title": "Focaccia",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Focaccia",
+     "selected": true
+    },
+    {
+     "title": "Ciabatta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ciabatta",
+     "selected": true
+    },
+    {
+     "title": "Bruschetta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bruschetta",
+     "selected": true
+    },
+    {
+     "title": "Panini (szendvics)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Panini_%28szendvics%29",
+     "selected": true
+    },
+    {
+     "title": "Rizottó",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rizott%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Arancini",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Arancini",
+     "selected": true
+    },
+    {
+     "title": "Minestrone",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Minestrone",
+     "selected": true
+    },
+    {
+     "title": "Carpaccio",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Carpaccio",
+     "selected": true
+    },
+    {
+     "title": "Vörös cikória",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6s_cik%C3%B3ria",
+     "selected": true
+    },
+    {
+     "title": "Rizibizi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rizibizi",
+     "selected": true
+    },
+    {
+     "title": "Pani ca meusa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pani_ca_meusa",
+     "selected": true
+    },
+    {
+     "title": "Bazsalikom",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bazsalikom",
+     "selected": true
+    },
+    {
+     "title": "Parmezán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Parmez%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Mozzarella",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Mozzarella",
+     "selected": true
+    },
+    {
+     "title": "Pecorino romano",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Pecorino_romano",
+     "selected": true
+    },
+    {
+     "title": "Taleggio (Lombardia)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Taleggio_%28Lombardia%29",
+     "selected": true
+    },
+    {
+     "title": "Castelmagno",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Castelmagno",
+     "selected": true
+    },
+    {
+     "title": "Pármai sonka",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/P%C3%A1rmai_sonka",
+     "selected": true
+    },
+    {
+     "title": "Szalámi",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szal%C3%A1mi",
+     "selected": true
+    },
+    {
+     "title": "Olívaolaj",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ol%C3%ADvaolaj",
+     "selected": true
+    },
+    {
+     "title": "Gorgonzola",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Gorgonzola",
+     "selected": true
+    },
+    {
+     "title": "Tiramisu",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tiramisu",
+     "selected": true
+    },
+    {
+     "title": "Panna cotta",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Panna_cotta",
+     "selected": true
+    },
+    {
+     "title": "Cannolo",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Cannolo",
+     "selected": true
+    },
+    {
+     "title": "Sfogliatelle",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sfogliatelle",
+     "selected": true
+    },
+    {
+     "title": "Turrón",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Turr%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Nutella",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nutella",
+     "selected": true
+    },
+    {
+     "title": "Limoncello",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Limoncello",
+     "selected": true
+    },
+    {
+     "title": "Grappa",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Grappa",
+     "selected": true
+    },
+    {
+     "title": "Vermut",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vermut",
+     "selected": true
+    },
+    {
+     "title": "Sambuca",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sambuca",
+     "selected": true
+    },
+    {
+     "title": "Prosecco",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Prosecco",
+     "selected": true
+    },
+    {
+     "title": "Modicai csokoládé",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Modicai_csokol%C3%A1d%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Chianti",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Chianti",
+     "selected": true
+    },
+    {
+     "title": "Campari",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Campari",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Történet, könyvek és tájak",
+     "level": 1,
+     "article_keys": [
+      "hu:title:olasz konyhaművészet",
+      "hu:title:bartholomaeus platina",
+      "hu:title:pellegrino artusi",
+      "hu:title:marcus apicius gavius",
+      "hu:title:calabriai konyhaművészet",
+      "hu:title:gragnano"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Tészták, szószok és receptek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:pasta",
+      "hu:title:al dente",
+      "hu:title:spagetti",
+      "hu:title:tagliatelle",
+      "hu:title:cannelloni",
+      "hu:title:lasagne",
+      "hu:title:carbonara",
+      "hu:title:pasta alla gricia",
+      "hu:title:cacio e pepe",
+      "hu:title:amatriciana",
+      "hu:title:spaghetti aglio e olio",
+      "hu:title:pesztó"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Pizza, focaccia és kenyér",
+     "level": 1,
+     "article_keys": [
+      "hu:title:pizza",
+      "hu:title:nápolyi pizza",
+      "hu:title:focaccia",
+      "hu:title:ciabatta",
+      "hu:title:bruschetta",
+      "hu:title:panini (szendvics)"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Rizs, levesek, hús és zöldség",
+     "level": 1,
+     "article_keys": [
+      "hu:title:rizottó",
+      "hu:title:arancini",
+      "hu:title:minestrone",
+      "hu:title:carpaccio",
+      "hu:title:vörös cikória",
+      "hu:title:rizibizi",
+      "hu:title:pani ca meusa",
+      "hu:title:bazsalikom"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Sajtok, sonkák és fűszerek",
+     "level": 1,
+     "article_keys": [
+      "hu:title:parmezán",
+      "hu:title:mozzarella",
+      "hu:title:pecorino romano",
+      "hu:title:taleggio (lombardia)",
+      "hu:title:castelmagno",
+      "hu:title:pármai sonka",
+      "hu:title:szalámi",
+      "hu:title:olívaolaj",
+      "hu:title:gorgonzola"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Édességek, borok és likőrök",
+     "level": 1,
+     "article_keys": [
+      "hu:title:tiramisu",
+      "hu:title:panna cotta",
+      "hu:title:cannolo",
+      "hu:title:sfogliatelle",
+      "hu:title:turrón",
+      "hu:title:nutella",
+      "hu:title:limoncello",
+      "hu:title:grappa",
+      "hu:title:vermut",
+      "hu:title:sambuca",
+      "hu:title:prosecco",
+      "hu:title:modicai csokoládé",
+      "hu:title:chianti",
+      "hu:title:campari"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:olasz konyhaművészet",
+    "hu:title:bartholomaeus platina",
+    "hu:title:pellegrino artusi",
+    "hu:title:marcus apicius gavius",
+    "hu:title:calabriai konyhaművészet",
+    "hu:title:gragnano",
+    "hu:title:pasta",
+    "hu:title:al dente",
+    "hu:title:spagetti",
+    "hu:title:tagliatelle",
+    "hu:title:cannelloni",
+    "hu:title:lasagne",
+    "hu:title:carbonara",
+    "hu:title:pasta alla gricia",
+    "hu:title:cacio e pepe",
+    "hu:title:amatriciana",
+    "hu:title:spaghetti aglio e olio",
+    "hu:title:pesztó",
+    "hu:title:pizza",
+    "hu:title:nápolyi pizza",
+    "hu:title:focaccia",
+    "hu:title:ciabatta",
+    "hu:title:bruschetta",
+    "hu:title:panini (szendvics)",
+    "hu:title:rizottó",
+    "hu:title:arancini",
+    "hu:title:minestrone",
+    "hu:title:carpaccio",
+    "hu:title:vörös cikória",
+    "hu:title:rizibizi",
+    "hu:title:pani ca meusa",
+    "hu:title:bazsalikom",
+    "hu:title:parmezán",
+    "hu:title:mozzarella",
+    "hu:title:pecorino romano",
+    "hu:title:taleggio (lombardia)",
+    "hu:title:castelmagno",
+    "hu:title:pármai sonka",
+    "hu:title:szalámi",
+    "hu:title:olívaolaj",
+    "hu:title:gorgonzola",
+    "hu:title:tiramisu",
+    "hu:title:panna cotta",
+    "hu:title:cannolo",
+    "hu:title:sfogliatelle",
+    "hu:title:turrón",
+    "hu:title:nutella",
+    "hu:title:limoncello",
+    "hu:title:grappa",
+    "hu:title:vermut",
+    "hu:title:sambuca",
+    "hu:title:prosecco",
+    "hu:title:modicai csokoládé",
+    "hu:title:chianti",
+    "hu:title:campari"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+    "title": "Eq_it-na_pizza-margherita_sep2005_sml.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Making_a_better_homemade_pasta_-_16670047286.jpg",
+    "title": "Making_a_better_homemade_pasta_-_16670047286.jpg"
+   }
+  }
+ ]
+}
