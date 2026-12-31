@@ -16,14 +16,14 @@ title: Книги
 Тексти статей поширюються за ліцензією CC BY-SA 4.0 (вказуйте джерело та зберігайте ту саму ліцензію); кожна фотографія має ліцензію, зазначену на сторінці її файлу. Оберіть тему.
 
 <div class="stats">
-<div markdown="span">**1 книга** створено за допомогою MCP</div>
+<div markdown="span">**2 книги** створено за допомогою MCP</div>
 <div markdown="span">**139 книг** від учасників</div>
 </div>
 
 ## Усі теми
 
 <div class="grid">
-<div class="card" style="display:none"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Тварини</h4></a><p>0 книг</p></div>
+<div class="card"><a href="animals.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Deyrolle_948417.jpg?width=420" alt="" loading="lazy"><h4>Тварини</h4></a><p>1 книга</p></div>
 <div class="card"><a href="plants.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"><h4>Рослини та сад</h4></a><p>1 книга</p></div>
 <div class="card" style="display:none"><a href="sea.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Boelge_stor.jpg?width=420" alt="" loading="lazy"><h4>Море і вода</h4></a><p>0 книг</p></div>
 <div class="card"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>Земля та довкілля</h4></a><p>4 книги</p></div>
