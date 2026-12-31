@@ -16,7 +16,7 @@ title: 책
 문서 본문은 CC BY-SA 4.0으로 제공됩니다(출처를 밝히고 같은 라이선스를 유지해야 합니다). 사진의 라이선스는 각 파일 문서를 참고하십시오. 주제를 고르십시오.
 
 <div class="stats">
-<div markdown="span">**4 권** 자동 생성</div>
+<div markdown="span">**5 권** 자동 생성</div>
 <div markdown="span">**54 권** 사용자 제작</div>
 </div>
 
@@ -29,7 +29,7 @@ title: 책
 <div class="card" style="display:none"><a href="earth.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"><h4>지구와 환경</h4></a><p>0 권</p></div>
 <div class="card"><a href="space.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"><h4>우주</h4></a><p>1 권</p></div>
 <div class="card"><a href="science.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Euklid2.jpg?width=420" alt="" loading="lazy"><h4>과학</h4></a><p>10 권</p></div>
-<div class="card" style="display:none"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>건강과 몸</h4></a><p>0 권</p></div>
+<div class="card"><a href="health.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Tapir_heart_%28Tapirus_terrestris%29.jpg?width=420" alt="" loading="lazy"><h4>건강과 몸</h4></a><p>1 권</p></div>
 <div class="card"><a href="digital.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Salle_informatique_de_la_biblioth%C3%A8que_d%27Art_et_d%27Arch%C3%A9ologie_de_Gen%C3%A8ve.jpg?width=420" alt="" loading="lazy"><h4>컴퓨터와 전자</h4></a><p>5 권</p></div>
 <div class="card"><a href="engineering.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Metrobaan_Duikerlaan_-_panoramio.jpg?width=420" alt="" loading="lazy"><h4>공학과 기술</h4></a><p>3 권</p></div>
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>교통</h4></a><p>4 권</p></div>
