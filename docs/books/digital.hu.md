@@ -32,5 +32,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FELTE_IK_specik"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Students_using_a_computer_laptop.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikikönyvek</span><h4>ELTE IK specik</h4><p class="sub">Speciális előadások</p><p class="note">Informatikai választható tárgyak leírásai.</p><p class="note count">5 oldal</p><p class="note"><a href="https://hu.wikibooks.org/wiki/ELTE_IK_specik">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FELTE_IK_specik">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Felektronika.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Transistors.agr.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Elektronika</h4><p class="sub">Az elektrontól az integrált áramkörig</p><p class="note">Az elektronika az elektronok áramát irányítja, hogy erősítsen, számoljon és kapcsolatot teremtsen. Az elektroncsőtől és a tranzisztortól az integrált áramkörig.</p><p class="note count">144 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Felektronika.json">Megnyitás</a><a class="yaml" href="catalogue/hu/elektronika.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.
