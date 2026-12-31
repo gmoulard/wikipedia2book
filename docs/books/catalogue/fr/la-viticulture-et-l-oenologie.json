@@ -1,0 +1,488 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-viticulture-et-l-oenologie",
+   "name": "La viticulture et l'œnologie",
+   "book_title": "La viticulture et l'œnologie",
+   "book_subtitle": "De la vigne à la cave",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Tailler, attendre, vendanger, presser, élever : le vigneron travaille une liane pendant toute l'année, et l'œnologue veille sur ce qu'elle devient en cuve.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit le raisin du cep à la bouteille, avec les gestes du vigneron et la science de l'œnologue. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente la plante, les cépages et le terroir. Le deuxième suit les travaux d'une année jusqu'aux vendanges. Le troisième nomme les maladies et les ravageurs. Le quatrième entre au chai et détaille la vinification. Le cinquième parle de l'élevage, de la mise en bouteille, des métiers de la dégustation et des appellations. Le dernier revient sur l'histoire et quelques cépages célèbres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un vignoble et la dernière page une scène de vendange. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « L'Âme du vin » de Charles Baudelaire, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les vignobles français servent surtout d'exemple. L'abus d'alcool est dangereux pour la santé.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Âme du vin — Charles Baudelaire\n\nUn soir, l’âme du vin chantait dans les bouteilles :\n« Homme, vers toi je pousse, ô cher déshérité,\nSous ma prison de verre et mes cires vermeilles,\nUn chant plein de lumière et de fraternité !\n\nJe sais combien il faut, sur la colline en flamme,\nDe peine, de sueur et de soleil cuisant\nPour engendrer ma vie et pour me donner l’âme ;\nMais je ne serai point ingrat ni malfaisant,\n\nCar j’éprouve une joie immense quand je tombe\nDans le gosier d’un homme usé par ses travaux,\nEt sa chaude poitrine est une douce tombe\nOù je me plais bien mieux que dans mes froids caveaux.\n\nEntends-tu retentir les refrains des dimanches\nEt l’espoir qui gazouille en mon sein palpitant ?\nLes coudes sur la table et retroussant tes manches,\nTu me glorifieras et tu seras content ;\n\nJ’allumerai les yeux de ta femme ravie ;\nÀ ton fils je rendrai sa force et ses couleurs\nEt serai pour ce frêle athlète de la vie\nL’huile qui raffermit les muscles des lutteurs.\n\nEn toi je tomberai, végétale ambroisie,\nGrain précieux jeté par l’éternel Semeur,\nPour que de notre amour naisse la poésie\nQui jaillira vers Dieu comme une rare fleur ! »\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L%E2%80%99%C3%82me_du_vin",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vigne",
+     "selected": true
+    },
+    {
+     "title": "Vitis vinifera",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vitis_vinifera",
+     "selected": true
+    },
+    {
+     "title": "Viticulture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viticulture",
+     "selected": true
+    },
+    {
+     "title": "Cépage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9page",
+     "selected": true
+    },
+    {
+     "title": "Ampélographie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amp%C3%A9lographie",
+     "selected": true
+    },
+    {
+     "title": "Porte-greffe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Porte-greffe",
+     "selected": true
+    },
+    {
+     "title": "Terroir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terroir",
+     "selected": true
+    },
+    {
+     "title": "Vignoble",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vignoble",
+     "selected": true
+    },
+    {
+     "title": "Taille de la vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taille_de_la_vigne",
+     "selected": true
+    },
+    {
+     "title": "Palissage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Palissage",
+     "selected": true
+    },
+    {
+     "title": "Débourrement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9bourrement",
+     "selected": true
+    },
+    {
+     "title": "Véraison",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9raison",
+     "selected": true
+    },
+    {
+     "title": "Vendange",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vendange",
+     "selected": true
+    },
+    {
+     "title": "Pourriture noble",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pourriture_noble",
+     "selected": true
+    },
+    {
+     "title": "Phylloxéra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phyllox%C3%A9ra",
+     "selected": true
+    },
+    {
+     "title": "Plasmopara viticola",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plasmopara_viticola",
+     "selected": true
+    },
+    {
+     "title": "Oïdium de la vigne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/O%C3%AFdium_de_la_vigne",
+     "selected": true
+    },
+    {
+     "title": "Botrytis cinerea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Botrytis_cinerea",
+     "selected": true
+    },
+    {
+     "title": "Flavescence dorée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flavescence_dor%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Bouillie bordelaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouillie_bordelaise",
+     "selected": true
+    },
+    {
+     "title": "Vinification",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vinification",
+     "selected": true
+    },
+    {
+     "title": "Foulage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foulage",
+     "selected": true
+    },
+    {
+     "title": "Pressurage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pressurage",
+     "selected": true
+    },
+    {
+     "title": "Moût",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mo%C3%BBt",
+     "selected": true
+    },
+    {
+     "title": "Fermentation alcoolique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_alcoolique",
+     "selected": true
+    },
+    {
+     "title": "Fermentation malolactique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_malolactique",
+     "selected": true
+    },
+    {
+     "title": "Macération pelliculaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mac%C3%A9ration_pelliculaire",
+     "selected": true
+    },
+    {
+     "title": "Élevage du vin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89levage_du_vin",
+     "selected": true
+    },
+    {
+     "title": "Chaptalisation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chaptalisation",
+     "selected": true
+    },
+    {
+     "title": "Assemblage (alcools)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assemblage_%28alcools%29",
+     "selected": true
+    },
+    {
+     "title": "Cave à vin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cave_%C3%A0_vin",
+     "selected": true
+    },
+    {
+     "title": "Tonneau (récipient)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonneau_%28r%C3%A9cipient%29",
+     "selected": true
+    },
+    {
+     "title": "Bouteille de vin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouteille_de_vin",
+     "selected": true
+    },
+    {
+     "title": "Bouchon de bouteille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bouchon_de_bouteille",
+     "selected": true
+    },
+    {
+     "title": "Œnologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92nologie",
+     "selected": true
+    },
+    {
+     "title": "Sommelier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sommelier",
+     "selected": true
+    },
+    {
+     "title": "Dégustation du vin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9gustation_du_vin",
+     "selected": true
+    },
+    {
+     "title": "Appellation d'origine contrôlée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appellation_d%27origine_contr%C3%B4l%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la vigne et du vin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_vigne_et_du_vin",
+     "selected": true
+    },
+    {
+     "title": "Louis Pasteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+     "selected": true
+    },
+    {
+     "title": "Chardonnay",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chardonnay",
+     "selected": true
+    },
+    {
+     "title": "Pinot noir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinot_noir",
+     "selected": true
+    },
+    {
+     "title": "Cabernet sauvignon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cabernet_sauvignon",
+     "selected": true
+    },
+    {
+     "title": "Merlot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Merlot",
+     "selected": true
+    },
+    {
+     "title": "Riesling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Riesling",
+     "selected": true
+    },
+    {
+     "title": "Syrah",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syrah",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La vigne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vigne",
+      "fr:title:vitis vinifera",
+      "fr:title:viticulture",
+      "fr:title:cépage",
+      "fr:title:ampélographie",
+      "fr:title:porte-greffe",
+      "fr:title:terroir",
+      "fr:title:vignoble"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les travaux de l'année",
+     "level": 1,
+     "article_keys": [
+      "fr:title:taille de la vigne",
+      "fr:title:palissage",
+      "fr:title:débourrement",
+      "fr:title:véraison",
+      "fr:title:vendange",
+      "fr:title:pourriture noble"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les ennemis de la vigne",
+     "level": 1,
+     "article_keys": [
+      "fr:title:phylloxéra",
+      "fr:title:plasmopara viticola",
+      "fr:title:oïdium de la vigne",
+      "fr:title:botrytis cinerea",
+      "fr:title:flavescence dorée",
+      "fr:title:bouillie bordelaise"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La vinification",
+     "level": 1,
+     "article_keys": [
+      "fr:title:vinification",
+      "fr:title:foulage",
+      "fr:title:pressurage",
+      "fr:title:moût",
+      "fr:title:fermentation alcoolique",
+      "fr:title:fermentation malolactique",
+      "fr:title:macération pelliculaire",
+      "fr:title:élevage du vin",
+      "fr:title:chaptalisation",
+      "fr:title:assemblage (alcools)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La cave et la dégustation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cave à vin",
+      "fr:title:tonneau (récipient)",
+      "fr:title:bouteille de vin",
+      "fr:title:bouchon de bouteille",
+      "fr:title:œnologie",
+      "fr:title:sommelier",
+      "fr:title:dégustation du vin",
+      "fr:title:appellation d'origine contrôlée"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Cépages et histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la vigne et du vin",
+      "fr:title:louis pasteur",
+      "fr:title:chardonnay",
+      "fr:title:pinot noir",
+      "fr:title:cabernet sauvignon",
+      "fr:title:merlot",
+      "fr:title:riesling",
+      "fr:title:syrah"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:vigne",
+    "fr:title:vitis vinifera",
+    "fr:title:viticulture",
+    "fr:title:cépage",
+    "fr:title:ampélographie",
+    "fr:title:porte-greffe",
+    "fr:title:terroir",
+    "fr:title:vignoble",
+    "fr:title:taille de la vigne",
+    "fr:title:palissage",
+    "fr:title:débourrement",
+    "fr:title:véraison",
+    "fr:title:vendange",
+    "fr:title:pourriture noble",
+    "fr:title:phylloxéra",
+    "fr:title:plasmopara viticola",
+    "fr:title:oïdium de la vigne",
+    "fr:title:botrytis cinerea",
+    "fr:title:flavescence dorée",
+    "fr:title:bouillie bordelaise",
+    "fr:title:vinification",
+    "fr:title:foulage",
+    "fr:title:pressurage",
+    "fr:title:moût",
+    "fr:title:fermentation alcoolique",
+    "fr:title:fermentation malolactique",
+    "fr:title:macération pelliculaire",
+    "fr:title:élevage du vin",
+    "fr:title:chaptalisation",
+    "fr:title:assemblage (alcools)",
+    "fr:title:cave à vin",
+    "fr:title:tonneau (récipient)",
+    "fr:title:bouteille de vin",
+    "fr:title:bouchon de bouteille",
+    "fr:title:œnologie",
+    "fr:title:sommelier",
+    "fr:title:dégustation du vin",
+    "fr:title:appellation d'origine contrôlée",
+    "fr:title:histoire de la vigne et du vin",
+    "fr:title:louis pasteur",
+    "fr:title:chardonnay",
+    "fr:title:pinot noir",
+    "fr:title:cabernet sauvignon",
+    "fr:title:merlot",
+    "fr:title:riesling",
+    "fr:title:syrah"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Vineyard_in_Montone.jpg",
+    "title": "Vineyard_in_Montone.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Grape_gathering.jpg",
+    "title": "Grape_gathering.jpg"
+   }
+  }
+ ]
+}

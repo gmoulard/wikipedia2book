@@ -1,0 +1,533 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-sylviculture-et-les-metiers-du-bois",
+   "name": "La sylviculture et les métiers du bois",
+   "book_title": "La sylviculture et les métiers du bois",
+   "book_subtitle": "De la forêt à l'établi",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Une forêt se cultive sur des générations. Forestiers, bûcherons, scieurs, charpentiers et ébénistes se relaient pour transformer un arbre en charpente, en meuble ou en tonneau.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit le bois depuis la graine jusqu'à l'ouvrage fini, en passant par tous ceux qui le font pousser, l'abattent et le travaillent. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier explique comment on conduit une forêt. Le deuxième présente de grandes essences. Le troisième suit la récolte et le transport jusqu'à la scierie. Le quatrième étudie la matière et ses usages. Le cinquième rencontre les artisans, du charpentier au marqueteur. Le dernier ouvre la boîte à outils et détaille quelques assemblages.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des travaux forestiers et la dernière page un intérieur meublé de bois. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez la première partie de « La Mort d'un chêne » de Victor de Laprade, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les forêts tropicales et l'industrie du bois à grande échelle sont peu traitées.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Mort d’un chêne (première partie) — Victor de Laprade\n\nQuand l’homme te frappa de sa lâche cognée,\nÔ roi qu’hier le mont portait avec orgueil,\nMon âme, au premier coup, retentit indignée,\nEt dans la forêt sainte il se fit un grand deuil.\n\nUn murmure éclata sous ses ombres paisibles ;\nJ’entendis des sanglots et des bruits menaçants ;\nJe vis errer des bois les hôtes invisibles,\nPour te défendre, hélas ! contre l’homme impuissants.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/La_Mort_d%E2%80%99un_ch%C3%AAne",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sylviculture",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sylviculture",
+     "selected": true
+    },
+    {
+     "title": "Forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Foresterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Foresterie",
+     "selected": true
+    },
+    {
+     "title": "Aménagement forestier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Am%C3%A9nagement_forestier",
+     "selected": true
+    },
+    {
+     "title": "Futaie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Futaie",
+     "selected": true
+    },
+    {
+     "title": "Taillis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taillis",
+     "selected": true
+    },
+    {
+     "title": "Taillis sous futaie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Taillis_sous_futaie",
+     "selected": true
+    },
+    {
+     "title": "Pépinière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9pini%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Coupe rase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_rase",
+     "selected": true
+    },
+    {
+     "title": "Office national des forêts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Office_national_des_for%C3%AAts",
+     "selected": true
+    },
+    {
+     "title": "Gestion durable des forêts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gestion_durable_des_for%C3%AAts",
+     "selected": true
+    },
+    {
+     "title": "Chêne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ch%C3%AAne",
+     "selected": true
+    },
+    {
+     "title": "Hêtre commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%AAtre_commun",
+     "selected": true
+    },
+    {
+     "title": "Abies alba",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abies_alba",
+     "selected": true
+    },
+    {
+     "title": "Épicéa commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89pic%C3%A9a_commun",
+     "selected": true
+    },
+    {
+     "title": "Pinus pinaster",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pinus_pinaster",
+     "selected": true
+    },
+    {
+     "title": "Pseudotsuga menziesii",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pseudotsuga_menziesii",
+     "selected": true
+    },
+    {
+     "title": "Castanea",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Castanea",
+     "selected": true
+    },
+    {
+     "title": "Peuplier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Peuplier",
+     "selected": true
+    },
+    {
+     "title": "Noyer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Noyer",
+     "selected": true
+    },
+    {
+     "title": "Bûcheron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%BBcheron",
+     "selected": true
+    },
+    {
+     "title": "Abattage (arbre)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abattage_%28arbre%29",
+     "selected": true
+    },
+    {
+     "title": "Tronçonneuse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tron%C3%A7onneuse",
+     "selected": true
+    },
+    {
+     "title": "Débardage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9bardage",
+     "selected": true
+    },
+    {
+     "title": "Grume",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grume",
+     "selected": true
+    },
+    {
+     "title": "Flottage du bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Flottage_du_bois",
+     "selected": true
+    },
+    {
+     "title": "Scierie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scierie",
+     "selected": true
+    },
+    {
+     "title": "Bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois",
+     "selected": true
+    },
+    {
+     "title": "Aubier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aubier",
+     "selected": true
+    },
+    {
+     "title": "Duramen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Duramen",
+     "selected": true
+    },
+    {
+     "title": "Cerne (botanique)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cerne_%28botanique%29",
+     "selected": true
+    },
+    {
+     "title": "Séchage du bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9chage_du_bois",
+     "selected": true
+    },
+    {
+     "title": "Bois énergie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bois_%C3%A9nergie",
+     "selected": true
+    },
+    {
+     "title": "Charbon de bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charbon_de_bois",
+     "selected": true
+    },
+    {
+     "title": "Contreplaqué",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contreplaqu%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Pâte à papier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A2te_%C3%A0_papier",
+     "selected": true
+    },
+    {
+     "title": "Liège (matériau)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Li%C3%A8ge_%28mat%C3%A9riau%29",
+     "selected": true
+    },
+    {
+     "title": "Charpentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charpentier",
+     "selected": true
+    },
+    {
+     "title": "Charpente",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charpente",
+     "selected": true
+    },
+    {
+     "title": "Menuisier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menuisier",
+     "selected": true
+    },
+    {
+     "title": "Ébéniste",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89b%C3%A9niste",
+     "selected": true
+    },
+    {
+     "title": "Tonnelier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tonnelier",
+     "selected": true
+    },
+    {
+     "title": "Charron",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charron",
+     "selected": true
+    },
+    {
+     "title": "Sabotier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sabotier",
+     "selected": true
+    },
+    {
+     "title": "Tournage sur bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tournage_sur_bois",
+     "selected": true
+    },
+    {
+     "title": "Sculpture sur bois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sculpture_sur_bois",
+     "selected": true
+    },
+    {
+     "title": "Marqueterie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marqueterie",
+     "selected": true
+    },
+    {
+     "title": "Tenon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tenon",
+     "selected": true
+    },
+    {
+     "title": "Rabot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rabot",
+     "selected": true
+    },
+    {
+     "title": "Scie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scie",
+     "selected": true
+    },
+    {
+     "title": "Gouge (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gouge_%28outil%29",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "La forêt cultivée",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sylviculture",
+      "fr:title:forêt",
+      "fr:title:foresterie",
+      "fr:title:aménagement forestier",
+      "fr:title:futaie",
+      "fr:title:taillis",
+      "fr:title:taillis sous futaie",
+      "fr:title:pépinière",
+      "fr:title:coupe rase",
+      "fr:title:office national des forêts",
+      "fr:title:gestion durable des forêts"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les essences",
+     "level": 1,
+     "article_keys": [
+      "fr:title:chêne",
+      "fr:title:hêtre commun",
+      "fr:title:abies alba",
+      "fr:title:épicéa commun",
+      "fr:title:pinus pinaster",
+      "fr:title:pseudotsuga menziesii",
+      "fr:title:castanea",
+      "fr:title:peuplier",
+      "fr:title:noyer"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Récolter",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bûcheron",
+      "fr:title:abattage (arbre)",
+      "fr:title:tronçonneuse",
+      "fr:title:débardage",
+      "fr:title:grume",
+      "fr:title:flottage du bois",
+      "fr:title:scierie"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La matière bois",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bois",
+      "fr:title:aubier",
+      "fr:title:duramen",
+      "fr:title:cerne (botanique)",
+      "fr:title:séchage du bois",
+      "fr:title:bois énergie",
+      "fr:title:charbon de bois",
+      "fr:title:contreplaqué",
+      "fr:title:pâte à papier",
+      "fr:title:liège (matériau)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les métiers du bois",
+     "level": 1,
+     "article_keys": [
+      "fr:title:charpentier",
+      "fr:title:charpente",
+      "fr:title:menuisier",
+      "fr:title:ébéniste",
+      "fr:title:tonnelier",
+      "fr:title:charron",
+      "fr:title:sabotier",
+      "fr:title:tournage sur bois",
+      "fr:title:sculpture sur bois",
+      "fr:title:marqueterie"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Assembler et façonner",
+     "level": 1,
+     "article_keys": [
+      "fr:title:tenon",
+      "fr:title:rabot",
+      "fr:title:scie",
+      "fr:title:gouge (outil)"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sylviculture",
+    "fr:title:forêt",
+    "fr:title:foresterie",
+    "fr:title:aménagement forestier",
+    "fr:title:futaie",
+    "fr:title:taillis",
+    "fr:title:taillis sous futaie",
+    "fr:title:pépinière",
+    "fr:title:coupe rase",
+    "fr:title:office national des forêts",
+    "fr:title:gestion durable des forêts",
+    "fr:title:chêne",
+    "fr:title:hêtre commun",
+    "fr:title:abies alba",
+    "fr:title:épicéa commun",
+    "fr:title:pinus pinaster",
+    "fr:title:pseudotsuga menziesii",
+    "fr:title:castanea",
+    "fr:title:peuplier",
+    "fr:title:noyer",
+    "fr:title:bûcheron",
+    "fr:title:abattage (arbre)",
+    "fr:title:tronçonneuse",
+    "fr:title:débardage",
+    "fr:title:grume",
+    "fr:title:flottage du bois",
+    "fr:title:scierie",
+    "fr:title:bois",
+    "fr:title:aubier",
+    "fr:title:duramen",
+    "fr:title:cerne (botanique)",
+    "fr:title:séchage du bois",
+    "fr:title:bois énergie",
+    "fr:title:charbon de bois",
+    "fr:title:contreplaqué",
+    "fr:title:pâte à papier",
+    "fr:title:liège (matériau)",
+    "fr:title:charpentier",
+    "fr:title:charpente",
+    "fr:title:menuisier",
+    "fr:title:ébéniste",
+    "fr:title:tonnelier",
+    "fr:title:charron",
+    "fr:title:sabotier",
+    "fr:title:tournage sur bois",
+    "fr:title:sculpture sur bois",
+    "fr:title:marqueterie",
+    "fr:title:tenon",
+    "fr:title:rabot",
+    "fr:title:scie",
+    "fr:title:gouge (outil)"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Forstarbeiten_im_Harz.jpg",
+    "title": "Forstarbeiten_im_Harz.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Interieur_Sierkunst.JPG",
+    "title": "Interieur_Sierkunst.JPG"
+   }
+  }
+ ]
+}

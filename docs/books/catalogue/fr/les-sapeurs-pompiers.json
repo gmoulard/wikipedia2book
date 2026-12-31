@@ -1,0 +1,479 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-sapeurs-pompiers",
+   "name": "Les sapeurs-pompiers",
+   "book_title": "Les sapeurs-pompiers",
+   "book_subtitle": "Secours, feux et matériel",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Ils partent quand les autres s'éloignent. Incendies, accidents, inondations et malaises : voici les femmes et les hommes du secours, leurs engins et leur histoire.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente les sapeurs-pompiers : leur histoire, leur organisation, leur adversaire principal, leurs engins et leurs gestes de secours. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier raconte la naissance du métier et la place des volontaires. Le deuxième décrit les corps et les numéros d'urgence. Le troisième explique comment un feu naît et se propage. Le quatrième passe en revue les véhicules et l'équipement. Le cinquième concerne les victimes, des premiers gestes au sauvetage en milieu difficile. Le dernier revient sur quelques incendies qui ont changé les règles.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre un pompier dans la fumée et la dernière page un fourgon des pompiers de Paris. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « Les Meules qui brûlent » d'Émile Verhaeren, une nuit d'incendie à la campagne, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. L'organisation française y sert de repère, et ce livre n'est pas une formation au secourisme.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Meules qui brûlent — Émile Verhaeren\n\nLa plaine, au fond des soirs, s’est allumée,\nEt les tocsins cassent leurs bonds de sons,\nAux quatre murs de l’horizon.\n\n— Une meule qui brûle ! —\n\nPar les sillages des chemins, la foule,\nPar les sillages des villages, la foule houle\nEt dans les cours, les chiens de garde ululent\n\n— Une meule qui brûle ! —\n\nLa flamme ronfle et casse et broie,\nS’arrache des haillons qu’elle déploie,\nOu sinueuse et virgulante\nS’enroule en chevelure ardente ou lente\nPuis s’apaise soudain et se détache\nEt ruse et se dérobe — ou rebondit encor :\nEt voici, clairs, de la boue et de l’or,\nDans le ciel noir qui s’empanache.\n\n— Quand brusquement une autre meule au loin s’allume ! —\n\nElle est immense — et comme un trousseau rouge\nQu’on agite de sulfureux serpents,\nLes feux — ils sont passants sur les arpents\nEt les fermes et les hameaux, où bouge,\nDe vitre à vitre, un caillot rouge.\n\n— Une meule qui brûle !\n\nLes champs ? ils s’illimitent en frayeurs ;\nDes frondaisons de bois se lèvent en lueurs,\nSur les marais et les labours ;\nDes étalons cabrés, vers la terreur hennissent ;\nD’énormes vols d’oiseaux s’appesantissent\nEt choient, dans les brasiers — et des cris sourds\nSortent du sol ; et c’est la mort,\nToute la mort brandie\nEt ressurgie, aux poings en l’air de l’incendie.\n\nEt le silence après la peur — quand, tout à coup, là-bas,\nFormidable, dans le soir las,\nUn feu nouveau remplit les fonds du crépuscule ?\n\n— Une meule qui brûle ! —\n\nAux carrefours, des gens hagards\nFont des gestes hallucinés,\nLes enfants crient et les vieillards\nLèvent leurs bras déracinés\nVers les flammes en étendards.\nTandis qu’au loin, obstinément silencieux,\nDes fous, avec de la stupeur aux yeux — regardent.\n\n— Une meule qui brûle ! —\n\nL’air est rouge, le firmament\nOn le dirait défunt, sinistrement,\nSous les yeux clos de ses étoiles.\nLe vent chasse des cailloux d’or,\nDans un déchirement de voiles.\nLe feu devient clameur hurlée en flamme\nVers les échos, vers les là-bas,\nSur l’autre bord, où brusquement les au-delà\nDu fleuve s’éclairent comme un songe :\nToute la plaine ? elle est de braise, de mensonge,\nDe sang et d’or — et la tourmente\nEmporte avec un tel élan,\nLa mort passagère du firmament,\nQue vers les fins de l’épouvante,\nLe ciel entier semble partir.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Meules_qui_br%C3%BBlent_(Verhaeren)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Pompier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompier",
+     "selected": true
+    },
+    {
+     "title": "Sapeurs-pompiers (France)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sapeurs-pompiers_%28France%29",
+     "selected": true
+    },
+    {
+     "title": "Pompier volontaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pompier_volontaire",
+     "selected": true
+    },
+    {
+     "title": "Barbe d'Héliopolis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Barbe_d%27H%C3%A9liopolis",
+     "selected": true
+    },
+    {
+     "title": "Casernes des vigiles de Rome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casernes_des_vigiles_de_Rome",
+     "selected": true
+    },
+    {
+     "title": "Brigade de sapeurs-pompiers de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brigade_de_sapeurs-pompiers_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Bataillon de marins-pompiers de Marseille",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bataillon_de_marins-pompiers_de_Marseille",
+     "selected": true
+    },
+    {
+     "title": "Service départemental d'incendie et de secours",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Service_d%C3%A9partemental_d%27incendie_et_de_secours",
+     "selected": true
+    },
+    {
+     "title": "Sécurité civile en France",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_civile_en_France",
+     "selected": true
+    },
+    {
+     "title": "Numéro d'appel d'urgence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Num%C3%A9ro_d%27appel_d%27urgence",
+     "selected": true
+    },
+    {
+     "title": "112 (numéro d'appel d'urgence)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/112_%28num%C3%A9ro_d%27appel_d%27urgence%29",
+     "selected": true
+    },
+    {
+     "title": "Jeune sapeur-pompier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jeune_sapeur-pompier",
+     "selected": true
+    },
+    {
+     "title": "Incendie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incendie",
+     "selected": true
+    },
+    {
+     "title": "Combustion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Combustion",
+     "selected": true
+    },
+    {
+     "title": "Triangle du feu",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Triangle_du_feu",
+     "selected": true
+    },
+    {
+     "title": "Embrasement généralisé éclair",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Embrasement_g%C3%A9n%C3%A9ralis%C3%A9_%C3%A9clair",
+     "selected": true
+    },
+    {
+     "title": "Explosion de fumées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Explosion_de_fum%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Feu de forêt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Feu_de_for%C3%AAt",
+     "selected": true
+    },
+    {
+     "title": "Classe de feux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Classe_de_feux",
+     "selected": true
+    },
+    {
+     "title": "Fumée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fum%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Fourgon pompe-tonne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourgon_pompe-tonne",
+     "selected": true
+    },
+    {
+     "title": "Grande échelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grande_%C3%A9chelle",
+     "selected": true
+    },
+    {
+     "title": "Fourgon d'incendie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fourgon_d%27incendie",
+     "selected": true
+    },
+    {
+     "title": "Camion-citerne feux de forêts",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Camion-citerne_feux_de_for%C3%AAts",
+     "selected": true
+    },
+    {
+     "title": "Lance à incendie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lance_%C3%A0_incendie",
+     "selected": true
+    },
+    {
+     "title": "Borne à incendie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Borne_%C3%A0_incendie",
+     "selected": true
+    },
+    {
+     "title": "Extincteur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Extincteur",
+     "selected": true
+    },
+    {
+     "title": "Appareil respiratoire isolant",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_respiratoire_isolant",
+     "selected": true
+    },
+    {
+     "title": "Casque F1",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Casque_F1",
+     "selected": true
+    },
+    {
+     "title": "Motopompe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Motopompe",
+     "selected": true
+    },
+    {
+     "title": "Canadair CL-415",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Canadair_CL-415",
+     "selected": true
+    },
+    {
+     "title": "Secourisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Secourisme",
+     "selected": true
+    },
+    {
+     "title": "Véhicule de secours et d'assistance aux victimes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_de_secours_et_d%27assistance_aux_victimes",
+     "selected": true
+    },
+    {
+     "title": "Réanimation cardiopulmonaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9animation_cardiopulmonaire",
+     "selected": true
+    },
+    {
+     "title": "Défibrillateur automatisé externe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9fibrillateur_automatis%C3%A9_externe",
+     "selected": true
+    },
+    {
+     "title": "Désincarcération",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sincarc%C3%A9ration",
+     "selected": true
+    },
+    {
+     "title": "Sauvetage-déblaiement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sauvetage-d%C3%A9blaiement",
+     "selected": true
+    },
+    {
+     "title": "Plongée sous-marine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plong%C3%A9e_sous-marine",
+     "selected": true
+    },
+    {
+     "title": "Groupe de reconnaissance et d'intervention en milieu périlleux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groupe_de_reconnaissance_et_d%27intervention_en_milieu_p%C3%A9rilleux",
+     "selected": true
+    },
+    {
+     "title": "Grand incendie de Rome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Rome",
+     "selected": true
+    },
+    {
+     "title": "Grand incendie de Londres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Londres",
+     "selected": true
+    },
+    {
+     "title": "Grand incendie de Chicago",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Chicago",
+     "selected": true
+    },
+    {
+     "title": "Bazar de la Charité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bazar_de_la_Charit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Incendie de Notre-Dame de Paris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris",
+     "selected": true
+    },
+    {
+     "title": "Incendie du tunnel du Mont-Blanc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Incendie_du_tunnel_du_Mont-Blanc",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Un métier et son histoire",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pompier",
+      "fr:title:sapeurs-pompiers (france)",
+      "fr:title:pompier volontaire",
+      "fr:title:barbe d'héliopolis",
+      "fr:title:casernes des vigiles de rome"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les corps et l'organisation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:brigade de sapeurs-pompiers de paris",
+      "fr:title:bataillon de marins-pompiers de marseille",
+      "fr:title:service départemental d'incendie et de secours",
+      "fr:title:sécurité civile en france",
+      "fr:title:numéro d'appel d'urgence",
+      "fr:title:112 (numéro d'appel d'urgence)",
+      "fr:title:jeune sapeur-pompier"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le feu",
+     "level": 1,
+     "article_keys": [
+      "fr:title:incendie",
+      "fr:title:combustion",
+      "fr:title:triangle du feu",
+      "fr:title:embrasement généralisé éclair",
+      "fr:title:explosion de fumées",
+      "fr:title:feu de forêt",
+      "fr:title:classe de feux",
+      "fr:title:fumée"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les engins et le matériel",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fourgon pompe-tonne",
+      "fr:title:grande échelle",
+      "fr:title:fourgon d'incendie",
+      "fr:title:camion-citerne feux de forêts",
+      "fr:title:lance à incendie",
+      "fr:title:borne à incendie",
+      "fr:title:extincteur",
+      "fr:title:appareil respiratoire isolant",
+      "fr:title:casque f1",
+      "fr:title:motopompe",
+      "fr:title:canadair cl-415"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Secourir",
+     "level": 1,
+     "article_keys": [
+      "fr:title:secourisme",
+      "fr:title:véhicule de secours et d'assistance aux victimes",
+      "fr:title:réanimation cardiopulmonaire",
+      "fr:title:défibrillateur automatisé externe",
+      "fr:title:désincarcération",
+      "fr:title:sauvetage-déblaiement",
+      "fr:title:plongée sous-marine",
+      "fr:title:groupe de reconnaissance et d'intervention en milieu périlleux"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "De grands incendies",
+     "level": 1,
+     "article_keys": [
+      "fr:title:grand incendie de rome",
+      "fr:title:grand incendie de londres",
+      "fr:title:grand incendie de chicago",
+      "fr:title:bazar de la charité",
+      "fr:title:incendie de notre-dame de paris",
+      "fr:title:incendie du tunnel du mont-blanc"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:pompier",
+    "fr:title:sapeurs-pompiers (france)",
+    "fr:title:pompier volontaire",
+    "fr:title:barbe d'héliopolis",
+    "fr:title:casernes des vigiles de rome",
+    "fr:title:brigade de sapeurs-pompiers de paris",
+    "fr:title:bataillon de marins-pompiers de marseille",
+    "fr:title:service départemental d'incendie et de secours",
+    "fr:title:sécurité civile en france",
+    "fr:title:numéro d'appel d'urgence",
+    "fr:title:112 (numéro d'appel d'urgence)",
+    "fr:title:jeune sapeur-pompier",
+    "fr:title:incendie",
+    "fr:title:combustion",
+    "fr:title:triangle du feu",
+    "fr:title:embrasement généralisé éclair",
+    "fr:title:explosion de fumées",
+    "fr:title:feu de forêt",
+    "fr:title:classe de feux",
+    "fr:title:fumée",
+    "fr:title:fourgon pompe-tonne",
+    "fr:title:grande échelle",
+    "fr:title:fourgon d'incendie",
+    "fr:title:camion-citerne feux de forêts",
+    "fr:title:lance à incendie",
+    "fr:title:borne à incendie",
+    "fr:title:extincteur",
+    "fr:title:appareil respiratoire isolant",
+    "fr:title:casque f1",
+    "fr:title:motopompe",
+    "fr:title:canadair cl-415",
+    "fr:title:secourisme",
+    "fr:title:véhicule de secours et d'assistance aux victimes",
+    "fr:title:réanimation cardiopulmonaire",
+    "fr:title:défibrillateur automatisé externe",
+    "fr:title:désincarcération",
+    "fr:title:sauvetage-déblaiement",
+    "fr:title:plongée sous-marine",
+    "fr:title:groupe de reconnaissance et d'intervention en milieu périlleux",
+    "fr:title:grand incendie de rome",
+    "fr:title:grand incendie de londres",
+    "fr:title:grand incendie de chicago",
+    "fr:title:bazar de la charité",
+    "fr:title:incendie de notre-dame de paris",
+    "fr:title:incendie du tunnel du mont-blanc"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pompier_dans_les_fum%C3%A9es.jpg",
+    "title": "Pompier_dans_les_fumées.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:French_fire_engine_parading_DSC00870.jpg",
+    "title": "French_fire_engine_parading_DSC00870.jpg"
+   }
+  }
+ ]
+}

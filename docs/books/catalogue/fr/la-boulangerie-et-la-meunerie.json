@@ -1,0 +1,497 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-boulangerie-et-la-meunerie",
+   "name": "La boulangerie et la meunerie",
+   "book_title": "La boulangerie et la meunerie",
+   "book_subtitle": "Du grain au fournil",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Un grain de blé, une meule, de l'eau, du levain et un four : derrière le pain du matin se tiennent deux métiers très anciens, le meunier et le boulanger.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit le grain depuis le champ jusqu'à la miche : la mouture, la pâte, la cuisson et les gens qui en font leur métier. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier présente les céréales. Le deuxième entre dans le moulin, des meules de pierre au blutage. Le troisième explique le levain, la levure et le pétrissage. Le quatrième gagne le fournil et raconte le métier, du four banal à l'artisan d'aujourd'hui. Le cinquième goûte des pains et des viennoiseries. Le dernier revient sur les disettes, la santé et la fête.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la mise au four et la dernière page des pains. Les deux images viennent de Wikimedia Commons, chacune avec sa propre licence, indiquée sur la page de son fichier. En conclusion, vous lirez « Les Effarés » d'Arthur Rimbaud, où des enfants regardent le boulanger, reproduit depuis Wikisource avec l'adresse de la page source.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La tradition française y domine, et la minoterie industrielle comme la boulangerie des autres continents restent peu présentes.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Les Effarés — Arthur Rimbaud\n\nNoirs dans la neige et dans la brume,\nAu grand soupirail qui s’allume,\nLeurs culs en rond,\n\nÀ genoux, cinq petits, — misère ! —\nRegardent le boulanger faire\nLe lourd pain blond…\n\nIls voient le fort bras blanc qui tourne\nLa pâte grise, et qui l’enfourne\nDans un trou clair.\n\nIls écoutent le bon pain cuire.\nLe boulanger au gras sourire\nChante un vieil air.\n\nIls sont blottis, pas un ne bouge,\nAu souffle du soupirail rouge,\nChaud comme un sein.\n\nEt quand, pendant que minuit sonne,\nFaçonné, pétillant et jaune,\nOn sort le pain ;\n\nQuand, sous les poutres enfumées,\nChantent les croûtes parfumées,\nEt les grillons ;\n\nQuand ce trou chaud souffle la vie ;\nIls ont leur âme si ravie\nSous leurs haillons,\n\nIls se ressentent si bien vivre,\nLes pauvres petits pleins de givre !\n— Qu’ils sont là, tous,\n\nCollant leurs petits museaux roses\nAu grillage, chantant des choses,\nEntre les trous,\n\nMais bien bas, — comme une prière…\nRepliés vers cette lumière\nDu ciel rouvert,\n\n— Si fort, qu’ils crèvent leur culotte,\n— Et que leur lange blanc tremblotte\nAu vent d’hiver…\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Po%C3%A9sies_(Rimbaud)/%C3%A9d._Vanier%2C_1895/Les_Effar%C3%A9s",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Blé tendre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bl%C3%A9_tendre",
+     "selected": true
+    },
+    {
+     "title": "Seigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seigle",
+     "selected": true
+    },
+    {
+     "title": "Épeautre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89peautre",
+     "selected": true
+    },
+    {
+     "title": "Sarrasin commun",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sarrasin_commun",
+     "selected": true
+    },
+    {
+     "title": "Grain de blé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grain_de_bl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Moisson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moisson",
+     "selected": true
+    },
+    {
+     "title": "Meunerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meunerie",
+     "selected": true
+    },
+    {
+     "title": "Moulin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin",
+     "selected": true
+    },
+    {
+     "title": "Moulin à eau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_eau",
+     "selected": true
+    },
+    {
+     "title": "Moulin à vent",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Moulin_%C3%A0_vent",
+     "selected": true
+    },
+    {
+     "title": "Meule (outil)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Meule_%28outil%29",
+     "selected": true
+    },
+    {
+     "title": "Farine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Farine",
+     "selected": true
+    },
+    {
+     "title": "Son (meunerie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Son_%28meunerie%29",
+     "selected": true
+    },
+    {
+     "title": "Blutage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Blutage",
+     "selected": true
+    },
+    {
+     "title": "Semoule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Semoule",
+     "selected": true
+    },
+    {
+     "title": "Gluten",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gluten",
+     "selected": true
+    },
+    {
+     "title": "Amidon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amidon",
+     "selected": true
+    },
+    {
+     "title": "Levain panaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Levain_panaire",
+     "selected": true
+    },
+    {
+     "title": "Saccharomyces cerevisiae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saccharomyces_cerevisiae",
+     "selected": true
+    },
+    {
+     "title": "Fermentation alcoolique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fermentation_alcoolique",
+     "selected": true
+    },
+    {
+     "title": "Pétrissage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9trissage",
+     "selected": true
+    },
+    {
+     "title": "Pétrin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9trin",
+     "selected": true
+    },
+    {
+     "title": "Amylase",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amylase",
+     "selected": true
+    },
+    {
+     "title": "Sel alimentaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sel_alimentaire",
+     "selected": true
+    },
+    {
+     "title": "Boulangerie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulangerie",
+     "selected": true
+    },
+    {
+     "title": "Boulanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Boulanger",
+     "selected": true
+    },
+    {
+     "title": "Fournil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fournil",
+     "selected": true
+    },
+    {
+     "title": "Four à bois (alimentaire)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Four_%C3%A0_bois_%28alimentaire%29",
+     "selected": true
+    },
+    {
+     "title": "Four banal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Four_banal",
+     "selected": true
+    },
+    {
+     "title": "Banalité (droit seigneurial)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banalit%C3%A9_%28droit_seigneurial%29",
+     "selected": true
+    },
+    {
+     "title": "Compagnonnage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Compagnonnage",
+     "selected": true
+    },
+    {
+     "title": "Confédération nationale de la boulangerie-pâtisserie française",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9d%C3%A9ration_nationale_de_la_boulangerie-p%C3%A2tisserie_fran%C3%A7aise",
+     "selected": true
+    },
+    {
+     "title": "Pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain",
+     "selected": true
+    },
+    {
+     "title": "Histoire du pain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_du_pain",
+     "selected": true
+    },
+    {
+     "title": "Baguette (pain)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baguette_%28pain%29",
+     "selected": true
+    },
+    {
+     "title": "Pain de campagne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_de_campagne",
+     "selected": true
+    },
+    {
+     "title": "Pain complet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_complet",
+     "selected": true
+    },
+    {
+     "title": "Pain de seigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pain_de_seigle",
+     "selected": true
+    },
+    {
+     "title": "Brioche",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brioche",
+     "selected": true
+    },
+    {
+     "title": "Croissant (viennoiserie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Croissant_%28viennoiserie%29",
+     "selected": true
+    },
+    {
+     "title": "Viennoiserie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viennoiserie",
+     "selected": true
+    },
+    {
+     "title": "Fougasse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fougasse",
+     "selected": true
+    },
+    {
+     "title": "Guerre des farines",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_des_farines",
+     "selected": true
+    },
+    {
+     "title": "Antoine Parmentier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antoine_Parmentier",
+     "selected": true
+    },
+    {
+     "title": "Ergot du seigle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ergot_du_seigle",
+     "selected": true
+    },
+    {
+     "title": "Maladie cœliaque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Maladie_c%C5%93liaque",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les grains",
+     "level": 1,
+     "article_keys": [
+      "fr:title:blé",
+      "fr:title:blé tendre",
+      "fr:title:seigle",
+      "fr:title:épeautre",
+      "fr:title:sarrasin commun",
+      "fr:title:grain de blé",
+      "fr:title:moisson"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La meunerie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:meunerie",
+      "fr:title:moulin",
+      "fr:title:moulin à eau",
+      "fr:title:moulin à vent",
+      "fr:title:meule (outil)",
+      "fr:title:farine",
+      "fr:title:son (meunerie)",
+      "fr:title:blutage",
+      "fr:title:semoule",
+      "fr:title:gluten",
+      "fr:title:amidon"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La pâte et la fermentation",
+     "level": 1,
+     "article_keys": [
+      "fr:title:levain panaire",
+      "fr:title:saccharomyces cerevisiae",
+      "fr:title:fermentation alcoolique",
+      "fr:title:pétrissage",
+      "fr:title:pétrin",
+      "fr:title:amylase",
+      "fr:title:sel alimentaire"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Le four et le métier",
+     "level": 1,
+     "article_keys": [
+      "fr:title:boulangerie",
+      "fr:title:boulanger",
+      "fr:title:fournil",
+      "fr:title:four à bois (alimentaire)",
+      "fr:title:four banal",
+      "fr:title:banalité (droit seigneurial)",
+      "fr:title:compagnonnage",
+      "fr:title:confédération nationale de la boulangerie-pâtisserie française"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Pains et viennoiseries",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pain",
+      "fr:title:histoire du pain",
+      "fr:title:baguette (pain)",
+      "fr:title:pain de campagne",
+      "fr:title:pain complet",
+      "fr:title:pain de seigle",
+      "fr:title:brioche",
+      "fr:title:croissant (viennoiserie)",
+      "fr:title:viennoiserie",
+      "fr:title:fougasse"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Histoire et société",
+     "level": 1,
+     "article_keys": [
+      "fr:title:guerre des farines",
+      "fr:title:antoine parmentier",
+      "fr:title:ergot du seigle",
+      "fr:title:maladie cœliaque"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:blé",
+    "fr:title:blé tendre",
+    "fr:title:seigle",
+    "fr:title:épeautre",
+    "fr:title:sarrasin commun",
+    "fr:title:grain de blé",
+    "fr:title:moisson",
+    "fr:title:meunerie",
+    "fr:title:moulin",
+    "fr:title:moulin à eau",
+    "fr:title:moulin à vent",
+    "fr:title:meule (outil)",
+    "fr:title:farine",
+    "fr:title:son (meunerie)",
+    "fr:title:blutage",
+    "fr:title:semoule",
+    "fr:title:gluten",
+    "fr:title:amidon",
+    "fr:title:levain panaire",
+    "fr:title:saccharomyces cerevisiae",
+    "fr:title:fermentation alcoolique",
+    "fr:title:pétrissage",
+    "fr:title:pétrin",
+    "fr:title:amylase",
+    "fr:title:sel alimentaire",
+    "fr:title:boulangerie",
+    "fr:title:boulanger",
+    "fr:title:fournil",
+    "fr:title:four à bois (alimentaire)",
+    "fr:title:four banal",
+    "fr:title:banalité (droit seigneurial)",
+    "fr:title:compagnonnage",
+    "fr:title:confédération nationale de la boulangerie-pâtisserie française",
+    "fr:title:pain",
+    "fr:title:histoire du pain",
+    "fr:title:baguette (pain)",
+    "fr:title:pain de campagne",
+    "fr:title:pain complet",
+    "fr:title:pain de seigle",
+    "fr:title:brioche",
+    "fr:title:croissant (viennoiserie)",
+    "fr:title:viennoiserie",
+    "fr:title:fougasse",
+    "fr:title:guerre des farines",
+    "fr:title:antoine parmentier",
+    "fr:title:ergot du seigle",
+    "fr:title:maladie cœliaque"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Into_the_oven_(5959002295).jpg",
+    "title": "Into_the_oven_(5959002295).jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Pain_000.JPG",
+    "title": "Pain_000.JPG"
+   }
+  }
+ ]
+}
