@@ -118,7 +118,7 @@ Tout est réalisé : voir [Actions réalisées](Todo-done.md).
 - [~] **[TODO-30dec26-00:25-572](item/TODO-30dec26-00h25-572.md)**: Livre « La bière » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-770](item/TODO-30dec26-00h25-770.md)**: Livre « L'huile d'olive » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-505](item/TODO-30dec26-00h25-505.md)**: Livre « Le cerveau et les neurosciences » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
-- [~] **[TODO-30dec26-00:25-732](item/TODO-30dec26-00h25-732.md)**: Livre « La nutrition » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
+- [~] **[TODO-30dec26-00:25-732](item/TODO-30dec26-00h25-732.md)**: Livre « La nutrition » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : ouverture depuis le site publié.
 - [~] **[TODO-30dec26-00:25-133](item/TODO-30dec26-00h25-133.md)**: Livre « Le sommeil » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-114](item/TODO-30dec26-00h25-114.md)**: Livre « Les vaccins » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
 - [~] **[TODO-30dec26-00:25-906](item/TODO-30dec26-00h25-906.md)**: Livre « Les épidémies » dans la bibliothèque des livres (demande du 30/12/2026). Dépend de : aucune. Reste : anglais (français fait).
