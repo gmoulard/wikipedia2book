@@ -67,7 +67,7 @@ jobs:
         run: echo "day=$(date -u +%F)" >> "$GITHUB_OUTPUT"
       - name: Example PDF of the day (cache)
         id: example-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: example-pdf
           key: example-pdf-${{ steps.day.outputs.day }}-${{ hashFiles('docs/static/Wrecks-of-Saint-Pierre-harbor.json') }}
