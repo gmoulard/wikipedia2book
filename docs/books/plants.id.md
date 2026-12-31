@@ -19,5 +19,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FRahasia_Tanaman_Obat_Keluarga%3A_Khasiat_Alami_untuk_Kehidupan_Sehari-hari"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Contre-jour-feuille.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikibuku</span><h4>Rahasia Tanaman Obat Keluarga: Khasiat Alami untuk Kehidupan Sehari-hari</h4><p class="sub">Tanaman obat keluarga</p><p class="note">Khasiat tanaman obat untuk sehari-hari.</p><p class="note count">10 halaman</p><p class="note"><a href="https://id.wikibooks.org/wiki/Rahasia_Tanaman_Obat_Keluarga:_Khasiat_Alami_untuk_Kehidupan_Sehari-hari">Halaman asli dan penulis ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fid.wikibooks.org%2Fwiki%2FRahasia_Tanaman_Obat_Keluarga%3A_Khasiat_Alami_untuk_Kehidupan_Sehari-hari">Buka</a></p></div>
 </div>
 
+## Buku buatan
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Ftumbuhan-karnivora.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Nepenthes_rafflesiana_ant.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Dibuat (MCP)</span><h4>Tumbuhan Karnivora</h4><p class="sub">Kantong semar, Drosera, dan perangkap lainnya</p><p class="note">Tumbuhan yang menangkap mangsa dengan daun lengket, daun yang mengatup, kantong, atau gelembung pengisap, termasuk banyak kantong semar.</p><p class="note count">68 artikel · 1 jilid</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fid%2Ftumbuhan-karnivora.json">Buka</a><a class="yaml" href="catalogue/id/tumbuhan-karnivora.yaml">YAML</a></p></div>
+</div>
+
 Foto: Wikimedia Commons dan Wikipedia; penulis dan lisensi tercantum di halaman setiap berkas. Teks artikel: CC BY-SA 4.0.
