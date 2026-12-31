@@ -26,7 +26,7 @@ BOOKS = Path(__file__).resolve().parents[2] / "docs" / "books"
 DATA = Path(__file__).with_name("community.json")
 LIBRARY = Path(__file__).with_name("library.json")
 USERBOOKS = Path(__file__).with_name("userbooks.json")
-PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa")))
+PORTALS = (("README.md", ""), *((f"books.{language}.md", f".{language}") for language in ("fr", "es", "it", "de", "zh", "pl", "ja", "tr", "ko", "nl", "ar", "fa", "cs")))
 TEXTS = {
     "fa": {
         "portal": "books.fa.md", "suffix": ".fa", "title": "کتاب‌های کاربران", "generated_title": "کتاب‌های تولیدشده",
@@ -110,6 +110,13 @@ TEXTS = {
         "soon": "Binnenkort komen hier boeken.", "photos": "Foto’s: ", "books": ("boek", "boeken"),
         "stats_generated": "gegenereerd", "stats_contributors": "van gebruikers", "total": " in totaal",
     },
+    "cs": {
+        "portal": "books.cs.md", "suffix": ".cs", "title": "Knihy od přispěvatelů", "generated_title": "Generované knihy",
+        "generated": "Generováno (MCP)", "wikibooks": "Wikiknihy", "wikipedia": "Wikipedie", "articles": ("článek", "články", "článků"),
+        "pages": ("strana", "strany", "stran"), "source": "Původní stránka a autoři", "open": "Otevřít",
+        "soon": "Knihy se teprve připravují.", "photos": "Obrázky: ", "books": ("kniha", "knihy", "knih"),
+        "stats_generated": "generovaných", "stats_contributors": "od přispěvatelů", "total": " celkem",
+    },
 }
 PLURALS = {
     "ar": lambda count: 1 if 3 <= count % 100 <= 10 else 2 if count % 100 >= 11 else 0,
@@ -130,6 +137,7 @@ DONUT_LANGUAGES = (
     ("nl", "Néerlandais", "#0f7f8c"),
     ("ar", "Arabe", "#0b7285"),
     ("fa", "Persan", "#7a1f5c"),
+    ("cs", "Tchèque", "#b0413e"),
 )
 DONUT_STYLE = (
     "<style>.donut{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem;margin:1.5rem 0 2rem}"
