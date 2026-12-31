@@ -22,3 +22,4 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 - [?] **[TODO-30dec26-16:50-44](item/TODO-30dec26-16h50-44.md)**: Livres générés (MCP) en ukrainien : 10 livres (uk) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-482.
 - [?] **[TODO-30dec26-16:50-583](item/TODO-30dec26-16h50-583.md)**: Livres générés (MCP) en néerlandais : 10 livres (nl) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-230.
 - [?] **[TODO-30dec26-16:50-268](item/TODO-30dec26-16h50-268.md)**: Livres générés (MCP) en hongrois : 10 livres (hu) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-316.
+- [?] **[TODO-30dec26-16:50-178](item/TODO-30dec26-16h50-178.md)**: Livres générés (MCP) en arabe : 10 livres (ar) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-928.
