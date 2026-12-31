@@ -16,7 +16,7 @@ title: 책
 문서 본문은 CC BY-SA 4.0으로 제공됩니다(출처를 밝히고 같은 라이선스를 유지해야 합니다). 사진의 라이선스는 각 파일 문서를 참고하십시오. 주제를 고르십시오.
 
 <div class="stats">
-<div markdown="span">**7 권** 자동 생성</div>
+<div markdown="span">**8 권** 자동 생성</div>
 <div markdown="span">**54 권** 사용자 제작</div>
 </div>
 
@@ -35,7 +35,7 @@ title: 책
 <div class="card"><a href="transport.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Aviation_-_collage.jpg?width=420" alt="" loading="lazy"><h4>교통</h4></a><p>4 권</p></div>
 <div class="card" style="display:none"><a href="navy.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/BB61_USS_Iowa_BB61_broadside_USN.jpg?width=420" alt="" loading="lazy"><h4>해군</h4></a><p>0 권</p></div>
 <div class="card"><a href="antiquity.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Egypt.Giza.Sphinx.02.jpg?width=420" alt="" loading="lazy"><h4>고대와 신화</h4></a><p>2 권</p></div>
-<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>역사</h4></a><p>14 권</p></div>
+<div class="card"><a href="history.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Friedrich-barbarossa-und-soehne-welfenchronik_1-1000x1540.jpg?width=420" alt="" loading="lazy"><h4>역사</h4></a><p>15 권</p></div>
 <div class="card"><a href="people.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=420" alt="" loading="lazy"><h4>인물</h4></a><p>1 권</p></div>
 <div class="card" style="display:none"><a href="regions.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Menez_Dregan01.JPG?width=420" alt="" loading="lazy"><h4>프랑스의 지역</h4></a><p>0 권</p></div>
 <div class="card"><a href="world.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Takezaki_suenaga_ekotoba3.jpg?width=420" alt="" loading="lazy"><h4>세계와 민족</h4></a><p>5 권</p></div>
