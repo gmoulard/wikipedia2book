@@ -1,0 +1,731 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-hu-kosarlabda",
+   "name": "Kosárlabda",
+   "book_title": "Kosárlabda",
+   "book_subtitle": "A szabályoktól az NBA-ig és a nagy tornákig",
+   "book_author": "Készült a Wikipedia2Book - MCP segítségével",
+   "description": "A kosárlabda 1891-ben született egy amerikai tornateremben, és világsporttá vált. A játék, az NBA, a nagy játékosok, a tornák és a magyar kosárlabda.",
+   "introduction": "Hogyan választottuk ki a könyv szócikkeit\nEz a könyv a kosárlabdáról szól, James Naismith első szabályaitól a mai tornákig. A könyv ugyanennek a könyvtárnak az automatikusan összeállított francia kötetén alapul; a magyar szócikkeket a Wikidata hivatkozásai alapján kerestük meg, majd egy fejezetet adtunk hozzá a magyar kosárlabdáról.\n\nA könyv hat fejezetből áll. Az első a játékot és a posztokat magyarázza el. A második az NBA-t és csapatait, a harmadik a nagy játékosokat mutatja be. A negyedik a világ- és Európa-bajnokságokról, az olimpiai játékokról és az Euroligáról szól. Az ötödik a magyar válogatottakat, bajnokságokat, klubokat és játékosokat ismerteti. Az utolsó a női profi ligáról, a 3x3-as játékról, a streetballról és a Harlem Globetrotters csapatáról szól.\n\nMit tartalmaznak a szócikkek\nMinden szócikk a Wikipédia hivatalos PDF-je, változtatás nélkül, a könyv elkészítésének napján érvényes állapotban, ezért két különböző napon készült példány eltérhet egymástól. A tartalomjegyzék az egyes szócikkek első oldalára mutat, az oldalak számozottak.\n\nA fényképek és a vers\nA borítón Michael Jordan, az utolsó oldalon James Naismith látható egy labdával. A könyvet Rainer Maria Rilke „A labda” című verse zárja Kosztolányi Dezső fordításában, a Wikiforrásból: a labda két kéz melegét viszi tovább, és száll, míg egy kézbe nem hull.\n\nAmit érdemes tudni\nA válogatás nem teljes, és a szócikkeket nem olvasták végig. A Wikipédiát önkéntesek írják: a fontos adatokat ellenőrizze a megadott forrásokban. A keretek, rekordok és címek idényről idényre változnak.\n\nA könyv átalakítása\nNyissa meg a Wikipedia2Bookban, ahol szócikkeket törölhet, adhat hozzá vagy helyezhet át, majd készítse el a PDF-et, és a megőrzéshez exportálja a JSON-fájlt. A szövegek a CC BY-SA 4.0 licenc alatt állnak; minden fényképnek saját licence van, amely a fájl oldalán olvasható.",
+   "conclusion": "A labda — Rainer Maria Rilke, Kosztolányi Dezső fordítása\n\nTe Gömbölyű, mely két kéz melegét\ntovább adod, röpülve, untalan,\nmint a sajátod; az suhant beléd,\nmi illanó s a tárgyba súlytalan,\n\nmég nem dolog, de már elég dolog,\nhogy innen, a formákba öltözött\nföldből a testbe át nem párolog:\nte röpülés és leesés között\n\nmég tétovázó, ami, hogyha száll,\nmint hogyha vinné ernyedetlenül,\nföl, a dobást — s ha hullik és ha áll,\n\na játszóknak helyet mutat felül\ns egyszerre ő lesz a csoport urává,\nmely átalakul új táncfigurává,\n\nmajd várva, vágyva olthatatlanul,\na röpte hirtelen elül\ns magas kezek mély csészéjébe hull.\n\nForrás: Wikisource, https://hu.wikisource.org/wiki/A_labda",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Kosárlabda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kos%C3%A1rlabda",
+     "selected": true
+    },
+    {
+     "title": "Posztok a kosárlabdában",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Posztok_a_kos%C3%A1rlabd%C3%A1ban",
+     "selected": true
+    },
+    {
+     "title": "Irányító (kosárlabda)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Ir%C3%A1ny%C3%ADt%C3%B3_%28kos%C3%A1rlabda%29",
+     "selected": true
+    },
+    {
+     "title": "Dobóhátvéd",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dob%C3%B3h%C3%A1tv%C3%A9d",
+     "selected": true
+    },
+    {
+     "title": "Alacsonybedobó",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alacsonybedob%C3%B3",
+     "selected": true
+    },
+    {
+     "title": "Erőcsatár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Er%C5%91csat%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Center (kosárlabda)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Center_%28kos%C3%A1rlabda%29",
+     "selected": true
+    },
+    {
+     "title": "Edző",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Edz%C5%91",
+     "selected": true
+    },
+    {
+     "title": "National Basketball Association",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "NBA-draft",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/NBA-draft",
+     "selected": true
+    },
+    {
+     "title": "NBA-rájátszás",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/NBA-r%C3%A1j%C3%A1tsz%C3%A1s",
+     "selected": true
+    },
+    {
+     "title": "NBA-döntő",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/NBA-d%C3%B6nt%C5%91",
+     "selected": true
+    },
+    {
+     "title": "NBA All Star-gála",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/NBA_All_Star-g%C3%A1la",
+     "selected": true
+    },
+    {
+     "title": "NBA Most Valuable Player",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/NBA_Most_Valuable_Player",
+     "selected": true
+    },
+    {
+     "title": "American Basketball Association",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/American_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "Boston Celtics",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Boston_Celtics",
+     "selected": true
+    },
+    {
+     "title": "Los Angeles Lakers",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Los_Angeles_Lakers",
+     "selected": true
+    },
+    {
+     "title": "Chicago Bulls",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Chicago_Bulls",
+     "selected": true
+    },
+    {
+     "title": "Golden State Warriors",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Golden_State_Warriors",
+     "selected": true
+    },
+    {
+     "title": "San Antonio Spurs",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/San_Antonio_Spurs",
+     "selected": true
+    },
+    {
+     "title": "New York Knicks",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/New_York_Knicks",
+     "selected": true
+    },
+    {
+     "title": "Miami Heat",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Miami_Heat",
+     "selected": true
+    },
+    {
+     "title": "Bill Russell",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Bill_Russell",
+     "selected": true
+    },
+    {
+     "title": "Wilt Chamberlain",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Wilt_Chamberlain",
+     "selected": true
+    },
+    {
+     "title": "Kareem Abdul-Jabbar",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+     "selected": true
+    },
+    {
+     "title": "Magic Johnson",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magic_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Larry Bird",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Larry_Bird",
+     "selected": true
+    },
+    {
+     "title": "Michael Jordan",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Michael_Jordan",
+     "selected": true
+    },
+    {
+     "title": "Hakeem Olajuwon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hakeem_Olajuwon",
+     "selected": true
+    },
+    {
+     "title": "Shaquille O’Neal",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Shaquille_O%E2%80%99Neal",
+     "selected": true
+    },
+    {
+     "title": "Tim Duncan",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tim_Duncan",
+     "selected": true
+    },
+    {
+     "title": "Kobe Bryant",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kobe_Bryant",
+     "selected": true
+    },
+    {
+     "title": "LeBron James",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/LeBron_James",
+     "selected": true
+    },
+    {
+     "title": "Stephen Curry (kosárlabdázó)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Stephen_Curry_%28kos%C3%A1rlabd%C3%A1z%C3%B3%29",
+     "selected": true
+    },
+    {
+     "title": "Kevin Durant",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kevin_Durant",
+     "selected": true
+    },
+    {
+     "title": "Dirk Nowitzki",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Dirk_Nowitzki",
+     "selected": true
+    },
+    {
+     "title": "Jánisz Antetokúnmpo",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/J%C3%A1nisz_Antetok%C3%BAnmpo",
+     "selected": true
+    },
+    {
+     "title": "Nikola Jokić",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nikola_Joki%C4%87",
+     "selected": true
+    },
+    {
+     "title": "Tony Parker",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Tony_Parker",
+     "selected": true
+    },
+    {
+     "title": "Rudy Gobert",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Rudy_Gobert",
+     "selected": true
+    },
+    {
+     "title": "Victor Wembanyama",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Victor_Wembanyama",
+     "selected": true
+    },
+    {
+     "title": "Nemzetközi Kosárlabda-szövetség",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Nemzetk%C3%B6zi_Kos%C3%A1rlabda-sz%C3%B6vets%C3%A9g",
+     "selected": true
+    },
+    {
+     "title": "Férfi kosárlabda-világbajnokság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%A9rfi_kos%C3%A1rlabda-vil%C3%A1gbajnoks%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Női kosárlabda-világbajnokság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/N%C5%91i_kos%C3%A1rlabda-vil%C3%A1gbajnoks%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Kosárlabda a nyári olimpiai játékokon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kos%C3%A1rlabda_a_ny%C3%A1ri_olimpiai_j%C3%A1t%C3%A9kokon",
+     "selected": true
+    },
+    {
+     "title": "Férfi kosárlabda-Európa-bajnokság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/F%C3%A9rfi_kos%C3%A1rlabda-Eur%C3%B3pa-bajnoks%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Euroliga",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Euroliga",
+     "selected": true
+    },
+    {
+     "title": "Amerikai férfi kosárlabda-válogatott",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Amerikai_f%C3%A9rfi_kos%C3%A1rlabda-v%C3%A1logatott",
+     "selected": true
+    },
+    {
+     "title": "Kosárlabda az 1992. évi nyári olimpiai játékokon",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Kos%C3%A1rlabda_az_1992._%C3%A9vi_ny%C3%A1ri_olimpiai_j%C3%A1t%C3%A9kokon",
+     "selected": true
+    },
+    {
+     "title": "Női kosárlabda-Európa-bajnokság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/N%C5%91i_kos%C3%A1rlabda-Eur%C3%B3pa-bajnoks%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Magyar Kosárlabdázók Országos Szövetsége",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magyar_Kos%C3%A1rlabd%C3%A1z%C3%B3k_Orsz%C3%A1gos_Sz%C3%B6vets%C3%A9ge",
+     "selected": true
+    },
+    {
+     "title": "Magyar férfi kosárlabda-válogatott",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magyar_f%C3%A9rfi_kos%C3%A1rlabda-v%C3%A1logatott",
+     "selected": true
+    },
+    {
+     "title": "Magyar női kosárlabda-válogatott",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magyar_n%C5%91i_kos%C3%A1rlabda-v%C3%A1logatott",
+     "selected": true
+    },
+    {
+     "title": "1955-ös férfi kosárlabda-Európa-bajnokság",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/1955-%C3%B6s_f%C3%A9rfi_kos%C3%A1rlabda-Eur%C3%B3pa-bajnoks%C3%A1g",
+     "selected": true
+    },
+    {
+     "title": "Magyar férfi kosárlabda-bajnokság (első osztály)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magyar_f%C3%A9rfi_kos%C3%A1rlabda-bajnoks%C3%A1g_%28els%C5%91_oszt%C3%A1ly%29",
+     "selected": true
+    },
+    {
+     "title": "Magyar női kosárlabda-bajnokság (első osztály)",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Magyar_n%C5%91i_kos%C3%A1rlabda-bajnoks%C3%A1g_%28els%C5%91_oszt%C3%A1ly%29",
+     "selected": true
+    },
+    {
+     "title": "Falco KC Szombathely",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Falco_KC_Szombathely",
+     "selected": true
+    },
+    {
+     "title": "Szolnoki Olajbányász KK",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Szolnoki_Olajb%C3%A1ny%C3%A1sz_KK",
+     "selected": true
+    },
+    {
+     "title": "Alba Fehérvár",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Alba_Feh%C3%A9rv%C3%A1r",
+     "selected": true
+    },
+    {
+     "title": "Egis Körmend",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Egis_K%C3%B6rmend",
+     "selected": true
+    },
+    {
+     "title": "ZTE KK",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/ZTE_KK",
+     "selected": true
+    },
+    {
+     "title": "Sopron Basket",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Sopron_Basket",
+     "selected": true
+    },
+    {
+     "title": "Soproni KC",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Soproni_KC",
+     "selected": true
+    },
+    {
+     "title": "Jászberényi KSE",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/J%C3%A1szber%C3%A9nyi_KSE",
+     "selected": true
+    },
+    {
+     "title": "Dávid Kornél",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/D%C3%A1vid_Korn%C3%A9l",
+     "selected": true
+    },
+    {
+     "title": "Iványi Dalma",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Iv%C3%A1nyi_Dalma",
+     "selected": true
+    },
+    {
+     "title": "Hanga Ádám",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Hanga_%C3%81d%C3%A1m",
+     "selected": true
+    },
+    {
+     "title": "Vojvoda Dávid",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Vojvoda_D%C3%A1vid",
+     "selected": true
+    },
+    {
+     "title": "Perl Zoltán",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Perl_Zolt%C3%A1n",
+     "selected": true
+    },
+    {
+     "title": "Women’s National Basketball Association",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Women%E2%80%99s_National_Basketball_Association",
+     "selected": true
+    },
+    {
+     "title": "3x3 kosárlabda",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/3x3_kos%C3%A1rlabda",
+     "selected": true
+    },
+    {
+     "title": "Streetball",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Streetball",
+     "selected": true
+    },
+    {
+     "title": "Harlem Globetrotters",
+     "language": "hu",
+     "site": "wikipedia",
+     "url": "https://hu.wikipedia.org/wiki/Harlem_Globetrotters",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A játék és a posztok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:kosárlabda",
+      "hu:title:posztok a kosárlabdában",
+      "hu:title:irányító (kosárlabda)",
+      "hu:title:dobóhátvéd",
+      "hu:title:alacsonybedobó",
+      "hu:title:erőcsatár",
+      "hu:title:center (kosárlabda)",
+      "hu:title:edző"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Az NBA",
+     "level": 1,
+     "article_keys": [
+      "hu:title:national basketball association",
+      "hu:title:nba-draft",
+      "hu:title:nba-rájátszás",
+      "hu:title:nba-döntő",
+      "hu:title:nba all star-gála",
+      "hu:title:nba most valuable player",
+      "hu:title:american basketball association",
+      "hu:title:boston celtics",
+      "hu:title:los angeles lakers",
+      "hu:title:chicago bulls",
+      "hu:title:golden state warriors",
+      "hu:title:san antonio spurs",
+      "hu:title:new york knicks",
+      "hu:title:miami heat"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Legendák és mai sztárok",
+     "level": 1,
+     "article_keys": [
+      "hu:title:bill russell",
+      "hu:title:wilt chamberlain",
+      "hu:title:kareem abdul-jabbar",
+      "hu:title:magic johnson",
+      "hu:title:larry bird",
+      "hu:title:michael jordan",
+      "hu:title:hakeem olajuwon",
+      "hu:title:shaquille o’neal",
+      "hu:title:tim duncan",
+      "hu:title:kobe bryant",
+      "hu:title:lebron james",
+      "hu:title:stephen curry (kosárlabdázó)",
+      "hu:title:kevin durant",
+      "hu:title:dirk nowitzki",
+      "hu:title:jánisz antetokúnmpo",
+      "hu:title:nikola jokić",
+      "hu:title:tony parker",
+      "hu:title:rudy gobert",
+      "hu:title:victor wembanyama"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Nemzetközi tornák",
+     "level": 1,
+     "article_keys": [
+      "hu:title:nemzetközi kosárlabda-szövetség",
+      "hu:title:férfi kosárlabda-világbajnokság",
+      "hu:title:női kosárlabda-világbajnokság",
+      "hu:title:kosárlabda a nyári olimpiai játékokon",
+      "hu:title:férfi kosárlabda-európa-bajnokság",
+      "hu:title:euroliga",
+      "hu:title:amerikai férfi kosárlabda-válogatott",
+      "hu:title:kosárlabda az 1992. évi nyári olimpiai játékokon",
+      "hu:title:női kosárlabda-európa-bajnokság"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Kosárlabda Magyarországon",
+     "level": 1,
+     "article_keys": [
+      "hu:title:magyar kosárlabdázók országos szövetsége",
+      "hu:title:magyar férfi kosárlabda-válogatott",
+      "hu:title:magyar női kosárlabda-válogatott",
+      "hu:title:1955-ös férfi kosárlabda-európa-bajnokság",
+      "hu:title:magyar férfi kosárlabda-bajnokság (első osztály)",
+      "hu:title:magyar női kosárlabda-bajnokság (első osztály)",
+      "hu:title:falco kc szombathely",
+      "hu:title:szolnoki olajbányász kk",
+      "hu:title:alba fehérvár",
+      "hu:title:egis körmend",
+      "hu:title:zte kk",
+      "hu:title:sopron basket",
+      "hu:title:soproni kc",
+      "hu:title:jászberényi kse",
+      "hu:title:dávid kornél",
+      "hu:title:iványi dalma",
+      "hu:title:hanga ádám",
+      "hu:title:vojvoda dávid",
+      "hu:title:perl zoltán"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "A játék más formái",
+     "level": 1,
+     "article_keys": [
+      "hu:title:women’s national basketball association",
+      "hu:title:3x3 kosárlabda",
+      "hu:title:streetball",
+      "hu:title:harlem globetrotters"
+     ]
+    }
+   ],
+   "article_order": [
+    "hu:title:kosárlabda",
+    "hu:title:posztok a kosárlabdában",
+    "hu:title:irányító (kosárlabda)",
+    "hu:title:dobóhátvéd",
+    "hu:title:alacsonybedobó",
+    "hu:title:erőcsatár",
+    "hu:title:center (kosárlabda)",
+    "hu:title:edző",
+    "hu:title:national basketball association",
+    "hu:title:nba-draft",
+    "hu:title:nba-rájátszás",
+    "hu:title:nba-döntő",
+    "hu:title:nba all star-gála",
+    "hu:title:nba most valuable player",
+    "hu:title:american basketball association",
+    "hu:title:boston celtics",
+    "hu:title:los angeles lakers",
+    "hu:title:chicago bulls",
+    "hu:title:golden state warriors",
+    "hu:title:san antonio spurs",
+    "hu:title:new york knicks",
+    "hu:title:miami heat",
+    "hu:title:bill russell",
+    "hu:title:wilt chamberlain",
+    "hu:title:kareem abdul-jabbar",
+    "hu:title:magic johnson",
+    "hu:title:larry bird",
+    "hu:title:michael jordan",
+    "hu:title:hakeem olajuwon",
+    "hu:title:shaquille o’neal",
+    "hu:title:tim duncan",
+    "hu:title:kobe bryant",
+    "hu:title:lebron james",
+    "hu:title:stephen curry (kosárlabdázó)",
+    "hu:title:kevin durant",
+    "hu:title:dirk nowitzki",
+    "hu:title:jánisz antetokúnmpo",
+    "hu:title:nikola jokić",
+    "hu:title:tony parker",
+    "hu:title:rudy gobert",
+    "hu:title:victor wembanyama",
+    "hu:title:nemzetközi kosárlabda-szövetség",
+    "hu:title:férfi kosárlabda-világbajnokság",
+    "hu:title:női kosárlabda-világbajnokság",
+    "hu:title:kosárlabda a nyári olimpiai játékokon",
+    "hu:title:férfi kosárlabda-európa-bajnokság",
+    "hu:title:euroliga",
+    "hu:title:amerikai férfi kosárlabda-válogatott",
+    "hu:title:kosárlabda az 1992. évi nyári olimpiai játékokon",
+    "hu:title:női kosárlabda-európa-bajnokság",
+    "hu:title:magyar kosárlabdázók országos szövetsége",
+    "hu:title:magyar férfi kosárlabda-válogatott",
+    "hu:title:magyar női kosárlabda-válogatott",
+    "hu:title:1955-ös férfi kosárlabda-európa-bajnokság",
+    "hu:title:magyar férfi kosárlabda-bajnokság (első osztály)",
+    "hu:title:magyar női kosárlabda-bajnokság (első osztály)",
+    "hu:title:falco kc szombathely",
+    "hu:title:szolnoki olajbányász kk",
+    "hu:title:alba fehérvár",
+    "hu:title:egis körmend",
+    "hu:title:zte kk",
+    "hu:title:sopron basket",
+    "hu:title:soproni kc",
+    "hu:title:jászberényi kse",
+    "hu:title:dávid kornél",
+    "hu:title:iványi dalma",
+    "hu:title:hanga ádám",
+    "hu:title:vojvoda dávid",
+    "hu:title:perl zoltán",
+    "hu:title:women’s national basketball association",
+    "hu:title:3x3 kosárlabda",
+    "hu:title:streetball",
+    "hu:title:harlem globetrotters"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Jordan_by_Lipofsky_16577.jpg",
+    "title": "Jordan_by_Lipofsky_16577.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:James_Naismith_with_a_basketball.jpg",
+    "title": "James_Naismith_with_a_basketball.jpg"
+   }
+  }
+ ]
+}
