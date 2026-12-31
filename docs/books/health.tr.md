@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAlestaOsborn%2FKitaplar%2FRuh_Hastal%25C4%25B1klar%25C4%25B1_Ve_Psikoloji"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/AlfredAdler.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Ruh Hastalıkları ve Psikoloji</h4><p class="sub">Kavramlar, bozukluklar, kuramcılar</p><p class="note">Alfabetik sırayla psikoloji ve psikiyatrinin temel kavramları.</p><p class="note count">133 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:AlestaOsborn/Kitaplar/Ruh_Hastal%C4%B1klar%C4%B1_Ve_Psikoloji">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAlestaOsborn%2FKitaplar%2FRuh_Hastal%25C4%25B1klar%25C4%25B1_Ve_Psikoloji">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

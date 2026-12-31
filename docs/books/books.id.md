@@ -52,6 +52,16 @@ Teks artikel berlisensi CC BY-SA 4.0 (sebutkan sumbernya dan pertahankan lisensi
 <div class="card" style="display:none"><a href="adults.html"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Flower_poster_2.jpg?width=420" alt="" loading="lazy"><h4>Dewasa (18+): seksualitas dan sastra erotis</h4></a><p>0 buku</p></div>
 </div>
 
+<!-- plus-de-livres -->
+## Cari lebih banyak buku
+
+- [Bantuan: buku di Wikipedia](https://id.wikipedia.org/wiki/Bantuan:Buku)
+- [Kategori buku Wikipedia](https://id.wikipedia.org/wiki/Kategori:Wikipedia:Buku)
+- [Indeks buku proyek](https://id.wikipedia.org/wiki/Special:PrefixIndex/Wikipedia:Buku/)
+- [Cari buku buatan pengguna](https://id.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Buku%22&ns2=1&fulltext=1)
+- [Wikibuku](https://id.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Buat buku Anda sendiri: [perintah untuk disalin](prompts.md).
 
 Foto: Wikimedia Commons dan Wikipedia.

@@ -11,6 +11,13 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABetelgeuSeginus%2FKitaplar%2FG%25C3%25BCne%25C5%259F_sistemi"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/The_Sun_in_white_light.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Güneş Sistemi</h4><p class="sub">Güneş ve gezegenleri</p><p class="note">Güneş’in yapısından gezegenlere ve küçük gök cisimlerine.</p><p class="note count">39 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:BetelgeuSeginus/Kitaplar/G%C3%BCne%C5%9F_sistemi">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABetelgeuSeginus%2FKitaplar%2FG%25C3%25BCne%25C5%259F_sistemi">Aç</a></p></div>
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABetelgeuSeginus%2FKitaplar%2FUzay_2"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Galactic_treasure_chest_RXC_J0142.9%2B4438.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Uzay</h4><p class="sub">Evren, galaksiler ve gök bilimi</p><p class="note">Büyük Patlama, Samanyolu, astrofizik ve astrobiyoloji.</p><p class="note count">27 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:BetelgeuSeginus/Kitaplar/Uzay_2">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3ABetelgeuSeginus%2FKitaplar%2FUzay_2">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

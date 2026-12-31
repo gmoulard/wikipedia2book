@@ -1,0 +1,490 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-les-montgolfieres-et-dirigeables",
+   "name": "Les montgolfières et dirigeables",
+   "book_title": "Les montgolfières et dirigeables",
+   "book_subtitle": "Les plus légers que l'air",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Avant l'avion, l'homme s'est élevé dans un sac d'air chaud ou de gaz. Des frères Montgolfier aux grands zeppelins, voici les ballons, leurs exploits et leurs drames.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre retrace l'histoire des ballons et des dirigeables, qui volent parce qu'ils sont plus légers que l'air qu'ils déplacent. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nCinq chapitres se suivent. Le premier explique les principes, l'air chaud et les gaz. Le deuxième raconte les premiers vols, avec les Montgolfier, Jacques Charles et Pilâtre de Rozier. Le troisième suit les ballons du siècle de Nadar, du siège de Paris à la stratosphère. Le quatrième va de Giffard aux géants allemands, britanniques et français, jusqu'à la catastrophe du Hindenburg. Le dernier présente les records récents et les rassemblements d'aujourd'hui.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des montgolfières à Chambley, et la dernière page le dirigeable Hindenburg à Lakehurst. La conclusion est « Le Zénith (extrait) », de Sully Prudhomme, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les ballons militaires et scientifiques ne sont qu'effleurés. Avant d'imprimer, parcourez la table des matières et retirez les articles qui vous intéressent moins.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Zénith (extrait) — Sully Prudhomme\n\nL’espérance a volé sur vos sublimes traces,\nEnfants perdus, lancés en éclaireurs des races\nDans l’air supérieur, à nos songes trop cher,\nVous de qui la poitrine obstinément fidèle,\nDéfiant l’inconnu d’un immense coup d’aile,\nBrava jusqu’à la mort l’irrespirable éther !\n\nMais quelle mort ! la chair, misérable martyre,\nRetourne par son poids où la cendre l’attire,\nVos corps sont revenus demander des linceuls ;\nVous les avez jetés, dernier lest, à la terre,\nEt, laissant retomber le voile du mystère,\nVous avez achevé l’ascension tout seuls !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Z%C3%A9nith_(Prudhomme_1878)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Aérostat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9rostat",
+     "selected": true
+    },
+    {
+     "title": "Aérostation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9rostation",
+     "selected": true
+    },
+    {
+     "title": "Montgolfière",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montgolfi%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Ballon à gaz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_%C3%A0_gaz",
+     "selected": true
+    },
+    {
+     "title": "Ballon dirigeable",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_dirigeable",
+     "selected": true
+    },
+    {
+     "title": "Poussée d'Archimède",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pouss%C3%A9e_d%27Archim%C3%A8de",
+     "selected": true
+    },
+    {
+     "title": "Dihydrogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dihydrog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Hélium",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9lium",
+     "selected": true
+    },
+    {
+     "title": "Ballon captif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_captif",
+     "selected": true
+    },
+    {
+     "title": "Ballon-sonde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon-sonde",
+     "selected": true
+    },
+    {
+     "title": "Joseph de Montgolfier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_de_Montgolfier",
+     "selected": true
+    },
+    {
+     "title": "Jacques-Étienne Montgolfier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques-%C3%89tienne_Montgolfier",
+     "selected": true
+    },
+    {
+     "title": "Jacques Charles",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jacques_Charles",
+     "selected": true
+    },
+    {
+     "title": "Jean-François Pilâtre de Rozier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Pil%C3%A2tre_de_Rozier",
+     "selected": true
+    },
+    {
+     "title": "François Laurent d'Arlandes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Laurent_d%27Arlandes",
+     "selected": true
+    },
+    {
+     "title": "Jean-Pierre Blanchard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Blanchard",
+     "selected": true
+    },
+    {
+     "title": "Sophie Blanchard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sophie_Blanchard",
+     "selected": true
+    },
+    {
+     "title": "André-Jacques Garnerin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin",
+     "selected": true
+    },
+    {
+     "title": "Louis Joseph Gay-Lussac",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis_Joseph_Gay-Lussac",
+     "selected": true
+    },
+    {
+     "title": "Nadar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nadar",
+     "selected": true
+    },
+    {
+     "title": "Ballon monté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ballon_mont%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Siège de Paris (1870-1871)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Paris_%281870-1871%29",
+     "selected": true
+    },
+    {
+     "title": "Zénith (ballon)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Z%C3%A9nith_%28ballon%29",
+     "selected": true
+    },
+    {
+     "title": "Gaston Tissandier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gaston_Tissandier",
+     "selected": true
+    },
+    {
+     "title": "Salomon August Andrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Salomon_August_Andr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Auguste Piccard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Piccard",
+     "selected": true
+    },
+    {
+     "title": "Stratosphère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Stratosph%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Joseph Kittinger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Joseph_Kittinger",
+     "selected": true
+    },
+    {
+     "title": "Henri Giffard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Henri_Giffard",
+     "selected": true
+    },
+    {
+     "title": "La France (ballon dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_France_%28ballon_dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Alberto Santos-Dumont",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alberto_Santos-Dumont",
+     "selected": true
+    },
+    {
+     "title": "Ferdinand von Zeppelin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ferdinand_von_Zeppelin",
+     "selected": true
+    },
+    {
+     "title": "LZ 127 Graf Zeppelin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LZ_127_Graf_Zeppelin",
+     "selected": true
+    },
+    {
+     "title": "LZ 129 Hindenburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/LZ_129_Hindenburg",
+     "selected": true
+    },
+    {
+     "title": "Accident du Hindenburg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Accident_du_Hindenburg",
+     "selected": true
+    },
+    {
+     "title": "R101",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R101",
+     "selected": true
+    },
+    {
+     "title": "USS Akron (ZRS-4)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/USS_Akron_%28ZRS-4%29",
+     "selected": true
+    },
+    {
+     "title": "Norge (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norge_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Italia (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Italia_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Dixmude (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dixmude_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Bertrand Piccard",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bertrand_Piccard",
+     "selected": true
+    },
+    {
+     "title": "Brian Jones (aérostier)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Brian_Jones_%28a%C3%A9rostier%29",
+     "selected": true
+    },
+    {
+     "title": "Steve Fossett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Steve_Fossett",
+     "selected": true
+    },
+    {
+     "title": "Zeppelin NT",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zeppelin_NT",
+     "selected": true
+    },
+    {
+     "title": "Coupe aéronautique Gordon Bennett",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_a%C3%A9ronautique_Gordon_Bennett",
+     "selected": true
+    },
+    {
+     "title": "Mondial Air Ballons",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mondial_Air_Ballons",
+     "selected": true
+    },
+    {
+     "title": "Musée de l'Air et de l'Espace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Air_et_de_l%27Espace",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les principes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:aérostat",
+      "fr:title:aérostation",
+      "fr:title:montgolfière",
+      "fr:title:ballon à gaz",
+      "fr:title:ballon dirigeable",
+      "fr:title:poussée d'archimède",
+      "fr:title:dihydrogène",
+      "fr:title:hélium",
+      "fr:title:ballon captif",
+      "fr:title:ballon-sonde"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les débuts",
+     "level": 1,
+     "article_keys": [
+      "fr:title:joseph de montgolfier",
+      "fr:title:jacques-étienne montgolfier",
+      "fr:title:jacques charles",
+      "fr:title:jean-françois pilâtre de rozier",
+      "fr:title:françois laurent d'arlandes",
+      "fr:title:jean-pierre blanchard",
+      "fr:title:sophie blanchard",
+      "fr:title:andré-jacques garnerin",
+      "fr:title:louis joseph gay-lussac"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Le siècle des ballons",
+     "level": 1,
+     "article_keys": [
+      "fr:title:nadar",
+      "fr:title:ballon monté",
+      "fr:title:siège de paris (1870-1871)",
+      "fr:title:zénith (ballon)",
+      "fr:title:gaston tissandier",
+      "fr:title:salomon august andrée",
+      "fr:title:auguste piccard",
+      "fr:title:stratosphère",
+      "fr:title:joseph kittinger"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'âge des dirigeables",
+     "level": 1,
+     "article_keys": [
+      "fr:title:henri giffard",
+      "fr:title:la france (ballon dirigeable)",
+      "fr:title:alberto santos-dumont",
+      "fr:title:ferdinand von zeppelin",
+      "fr:title:lz 127 graf zeppelin",
+      "fr:title:lz 129 hindenburg",
+      "fr:title:accident du hindenburg",
+      "fr:title:r101",
+      "fr:title:uss akron (zrs-4)",
+      "fr:title:norge (dirigeable)",
+      "fr:title:italia (dirigeable)",
+      "fr:title:dixmude (dirigeable)"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Aujourd'hui",
+     "level": 1,
+     "article_keys": [
+      "fr:title:bertrand piccard",
+      "fr:title:brian jones (aérostier)",
+      "fr:title:steve fossett",
+      "fr:title:zeppelin nt",
+      "fr:title:coupe aéronautique gordon bennett",
+      "fr:title:mondial air ballons",
+      "fr:title:musée de l'air et de l'espace"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:aérostat",
+    "fr:title:aérostation",
+    "fr:title:montgolfière",
+    "fr:title:ballon à gaz",
+    "fr:title:ballon dirigeable",
+    "fr:title:poussée d'archimède",
+    "fr:title:dihydrogène",
+    "fr:title:hélium",
+    "fr:title:ballon captif",
+    "fr:title:ballon-sonde",
+    "fr:title:joseph de montgolfier",
+    "fr:title:jacques-étienne montgolfier",
+    "fr:title:jacques charles",
+    "fr:title:jean-françois pilâtre de rozier",
+    "fr:title:françois laurent d'arlandes",
+    "fr:title:jean-pierre blanchard",
+    "fr:title:sophie blanchard",
+    "fr:title:andré-jacques garnerin",
+    "fr:title:louis joseph gay-lussac",
+    "fr:title:nadar",
+    "fr:title:ballon monté",
+    "fr:title:siège de paris (1870-1871)",
+    "fr:title:zénith (ballon)",
+    "fr:title:gaston tissandier",
+    "fr:title:salomon august andrée",
+    "fr:title:auguste piccard",
+    "fr:title:stratosphère",
+    "fr:title:joseph kittinger",
+    "fr:title:henri giffard",
+    "fr:title:la france (ballon dirigeable)",
+    "fr:title:alberto santos-dumont",
+    "fr:title:ferdinand von zeppelin",
+    "fr:title:lz 127 graf zeppelin",
+    "fr:title:lz 129 hindenburg",
+    "fr:title:accident du hindenburg",
+    "fr:title:r101",
+    "fr:title:uss akron (zrs-4)",
+    "fr:title:norge (dirigeable)",
+    "fr:title:italia (dirigeable)",
+    "fr:title:dixmude (dirigeable)",
+    "fr:title:bertrand piccard",
+    "fr:title:brian jones (aérostier)",
+    "fr:title:steve fossett",
+    "fr:title:zeppelin nt",
+    "fr:title:coupe aéronautique gordon bennett",
+    "fr:title:mondial air ballons",
+    "fr:title:musée de l'air et de l'espace"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Chambley_hot_air_balloons.jpg",
+    "title": "Chambley_hot_air_balloons.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Hindenburg_at_lakehurst.jpg",
+    "title": "Hindenburg_at_lakehurst.jpg"
+   }
+  }
+ ]
+}

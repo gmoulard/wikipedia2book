@@ -1,0 +1,875 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-antarctique",
+   "name": "L'Antarctique",
+   "book_title": "L'Antarctique",
+   "book_subtitle": "Le continent de glace",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Le dernier continent exploré. Scott, Amundsen et Shackleton, les bases scientifiques et le traité, les manchots et les baleines, la glace et le climat.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente l'Antarctique : le continent, sa découverte, sa vie et les recherches qu'on y mène. Les articles ont été retenus un par un, sans collecte automatique de liens : chacun porte sur un lieu, une expédition, un explorateur, une base, un animal ou une question de science.\n\nSix chapitres se suivent. Le premier décrit le continent, ses montagnes, ses glaces et les mers qui l'entourent. Le deuxième raconte la découverte et l'âge héroïque de l'exploration. Le troisième présente le traité et les bases. La vie dans le froid occupe le quatrième, des manchots au krill. Le cinquième explique ce que la glace dit du climat. Quelques récits et films ferment le livre.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre des manchots empereurs, et la dernière page une arche dans un iceberg. La conclusion est « L'Albatros » de Leconte de Lisle, pris sur Wikisource, où l'oiseau traverse la tempête des mers australes.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les explorations anciennes y sont plus développées que les programmes scientifiques les plus récents.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "L’Albatros\n\nDans l’immense largeur du Capricorne au Pôle\nLe vent beugle, rugit, siffle, râle et miaule,\nEt bondit à travers l’Atlantique tout blanc\nDe bave furieuse. Il se rue, éraflant\nL’eau blême qu’il pourchasse et dissipe en buées ;\nIl mord, déchire, arrache et tranche les nuées\nPar tronçons convulsifs où saigne un brusque éclair ;\nIl saisit, enveloppe et culbute dans l’air\nUn tournoiement confus d’aigres cris et de plumes\nQu’il secoue et qu’il traîne aux crêtes des écumes,\nEt, martelant le front massif des cachalots,\nMêle à ses hurlements leurs monstrueux sanglots.\nSeul, le Roi de l’espace et des mers sans rivages\nVole contre l’assaut des rafales sauvages.\nD’un trait puissant et sûr, sans hâte ni retard,\nL’œil dardé par delà le livide brouillard,\nDe ses ailes de fer rigidement tendues\nIl fend le tourbillon des rauques étendues,\nEt, tranquille au milieu de l’épouvantement,\nVient, passe, et disparaît majestueusement.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/L%E2%80%99Albatros_(Po%C3%A8mes_tragiques)",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Géographie de l'Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_l%27Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Inlandsis de l'Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inlandsis_de_l%27Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Chaîne Transantarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_Transantarctique",
+     "selected": true
+    },
+    {
+     "title": "Massif Vinson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Massif_Vinson",
+     "selected": true
+    },
+    {
+     "title": "Mont Erebus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mont_Erebus",
+     "selected": true
+    },
+    {
+     "title": "Lac Vostok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lac_Vostok",
+     "selected": true
+    },
+    {
+     "title": "Péninsule Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9ninsule_Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Terre Adélie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_Ad%C3%A9lie",
+     "selected": true
+    },
+    {
+     "title": "Terre de la Reine-Maud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_de_la_Reine-Maud",
+     "selected": true
+    },
+    {
+     "title": "Mer de Ross",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_de_Ross",
+     "selected": true
+    },
+    {
+     "title": "Mer de Weddell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mer_de_Weddell",
+     "selected": true
+    },
+    {
+     "title": "Plateforme de glace de Ross",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plateforme_de_glace_de_Ross",
+     "selected": true
+    },
+    {
+     "title": "Océan Austral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Austral",
+     "selected": true
+    },
+    {
+     "title": "Pôle Sud",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Sud",
+     "selected": true
+    },
+    {
+     "title": "Pôle Sud magnétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Sud_magn%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Pôle d'inaccessibilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_d%27inaccessibilit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Cercle antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cercle_antarctique",
+     "selected": true
+    },
+    {
+     "title": "Vallées sèches de McMurdo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9es_s%C3%A8ches_de_McMurdo",
+     "selected": true
+    },
+    {
+     "title": "Iceberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iceberg",
+     "selected": true
+    },
+    {
+     "title": "Banquise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banquise",
+     "selected": true
+    },
+    {
+     "title": "Vent catabatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vent_catabatique",
+     "selected": true
+    },
+    {
+     "title": "Climat de l'Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climat_de_l%27Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Terra Australis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terra_Australis",
+     "selected": true
+    },
+    {
+     "title": "James Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Cook",
+     "selected": true
+    },
+    {
+     "title": "Fabian Gottlieb von Bellingshausen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen",
+     "selected": true
+    },
+    {
+     "title": "Jules Dumont d'Urville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jules_Dumont_d%27Urville",
+     "selected": true
+    },
+    {
+     "title": "James Clark Ross",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/James_Clark_Ross",
+     "selected": true
+    },
+    {
+     "title": "Expédition antarctique belge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_antarctique_belge",
+     "selected": true
+    },
+    {
+     "title": "Adrien de Gerlache de Gomery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adrien_de_Gerlache_de_Gomery",
+     "selected": true
+    },
+    {
+     "title": "Expédition Discovery",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Discovery",
+     "selected": true
+    },
+    {
+     "title": "Robert Falcon Scott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Falcon_Scott",
+     "selected": true
+    },
+    {
+     "title": "Ernest Shackleton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernest_Shackleton",
+     "selected": true
+    },
+    {
+     "title": "Expédition Endurance",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Endurance",
+     "selected": true
+    },
+    {
+     "title": "Roald Amundsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
+     "selected": true
+    },
+    {
+     "title": "Expédition Amundsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Amundsen",
+     "selected": true
+    },
+    {
+     "title": "Expédition Terra Nova",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Terra_Nova",
+     "selected": true
+    },
+    {
+     "title": "Douglas Mawson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Douglas_Mawson",
+     "selected": true
+    },
+    {
+     "title": "Jean-Baptiste Charcot",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Charcot",
+     "selected": true
+    },
+    {
+     "title": "Richard Byrd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Byrd",
+     "selected": true
+    },
+    {
+     "title": "Paul-Émile Victor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paul-%C3%89mile_Victor",
+     "selected": true
+    },
+    {
+     "title": "Âge héroïque de l'exploration en Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ge_h%C3%A9ro%C3%AFque_de_l%27exploration_en_Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Traité sur l'Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l%27Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Protocole de Madrid",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protocole_de_Madrid",
+     "selected": true
+    },
+    {
+     "title": "Année géophysique internationale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_g%C3%A9ophysique_internationale",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique Dumont-d'Urville",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_Dumont-d%27Urville",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique Concordia",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_Concordia",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique McMurdo",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_McMurdo",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique Amundsen-Scott",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_Amundsen-Scott",
+     "selected": true
+    },
+    {
+     "title": "Base antarctique Vostok",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Base_antarctique_Vostok",
+     "selected": true
+    },
+    {
+     "title": "Institut polaire français Paul-Émile-Victor",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_polaire_fran%C3%A7ais_Paul-%C3%89mile-Victor",
+     "selected": true
+    },
+    {
+     "title": "Revendications territoriales en Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Revendications_territoriales_en_Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Terres australes et antarctiques françaises",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terres_australes_et_antarctiques_fran%C3%A7aises",
+     "selected": true
+    },
+    {
+     "title": "Tourisme en Antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tourisme_en_Antarctique",
+     "selected": true
+    },
+    {
+     "title": "Manchot empereur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manchot_empereur",
+     "selected": true
+    },
+    {
+     "title": "Manchot Adélie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manchot_Ad%C3%A9lie",
+     "selected": true
+    },
+    {
+     "title": "Manchot royal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manchot_royal",
+     "selected": true
+    },
+    {
+     "title": "Albatros hurleur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Albatros_hurleur",
+     "selected": true
+    },
+    {
+     "title": "Pétrel des neiges",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9trel_des_neiges",
+     "selected": true
+    },
+    {
+     "title": "Labbe antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Labbe_antarctique",
+     "selected": true
+    },
+    {
+     "title": "Phoque de Weddell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoque_de_Weddell",
+     "selected": true
+    },
+    {
+     "title": "Hydrurga leptonyx",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hydrurga_leptonyx",
+     "selected": true
+    },
+    {
+     "title": "Phoque crabier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Phoque_crabier",
+     "selected": true
+    },
+    {
+     "title": "Orque",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orque",
+     "selected": true
+    },
+    {
+     "title": "Baleine à bosse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bosse",
+     "selected": true
+    },
+    {
+     "title": "Baleine bleue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baleine_bleue",
+     "selected": true
+    },
+    {
+     "title": "Krill antarctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krill_antarctique",
+     "selected": true
+    },
+    {
+     "title": "Channichthyidae",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Channichthyidae",
+     "selected": true
+    },
+    {
+     "title": "Calmar colossal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calmar_colossal",
+     "selected": true
+    },
+    {
+     "title": "Deschampsia antarctica",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Deschampsia_antarctica",
+     "selected": true
+    },
+    {
+     "title": "Lichen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lichen",
+     "selected": true
+    },
+    {
+     "title": "Tardigrada",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tardigrada",
+     "selected": true
+    },
+    {
+     "title": "Carotte de glace",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Carotte_de_glace",
+     "selected": true
+    },
+    {
+     "title": "Projet EPICA",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Projet_EPICA",
+     "selected": true
+    },
+    {
+     "title": "Destruction de la couche d'ozone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Destruction_de_la_couche_d%27ozone",
+     "selected": true
+    },
+    {
+     "title": "Protocole de Montréal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al",
+     "selected": true
+    },
+    {
+     "title": "Changement climatique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Changement_climatique",
+     "selected": true
+    },
+    {
+     "title": "Élévation du niveau de la mer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9vation_du_niveau_de_la_mer",
+     "selected": true
+    },
+    {
+     "title": "Paléoclimatologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pal%C3%A9oclimatologie",
+     "selected": true
+    },
+    {
+     "title": "Météorite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9orite",
+     "selected": true
+    },
+    {
+     "title": "Gondwana",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gondwana",
+     "selected": true
+    },
+    {
+     "title": "Glacier Thwaites",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glacier_Thwaites",
+     "selected": true
+    },
+    {
+     "title": "Glacier de l'Île-du-Pin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glacier_de_l%27%C3%8Ele-du-Pin",
+     "selected": true
+    },
+    {
+     "title": "The Thing (film, 1982)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/The_Thing_%28film%2C_1982%29",
+     "selected": true
+    },
+    {
+     "title": "Les Montagnes hallucinées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Montagnes_hallucin%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Le Sphinx des glaces",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Sphinx_des_glaces",
+     "selected": true
+    },
+    {
+     "title": "Les Aventures d'Arthur Gordon Pym",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Les_Aventures_d%27Arthur_Gordon_Pym",
+     "selected": true
+    },
+    {
+     "title": "La Marche de l'empereur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/La_Marche_de_l%27empereur",
+     "selected": true
+    },
+    {
+     "title": "Happy Feet",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Happy_Feet",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Un continent de glace",
+     "level": 1,
+     "article_keys": [
+      "fr:title:antarctique",
+      "fr:title:géographie de l'antarctique",
+      "fr:title:inlandsis de l'antarctique",
+      "fr:title:chaîne transantarctique",
+      "fr:title:massif vinson",
+      "fr:title:mont erebus",
+      "fr:title:lac vostok",
+      "fr:title:péninsule antarctique",
+      "fr:title:terre adélie",
+      "fr:title:terre de la reine-maud",
+      "fr:title:mer de ross",
+      "fr:title:mer de weddell",
+      "fr:title:plateforme de glace de ross",
+      "fr:title:océan austral",
+      "fr:title:pôle sud",
+      "fr:title:pôle sud magnétique",
+      "fr:title:pôle d'inaccessibilité",
+      "fr:title:cercle antarctique",
+      "fr:title:vallées sèches de mcmurdo",
+      "fr:title:iceberg",
+      "fr:title:banquise",
+      "fr:title:vent catabatique",
+      "fr:title:climat de l'antarctique"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "La découverte",
+     "level": 1,
+     "article_keys": [
+      "fr:title:terra australis",
+      "fr:title:james cook",
+      "fr:title:fabian gottlieb von bellingshausen",
+      "fr:title:jules dumont d'urville",
+      "fr:title:james clark ross",
+      "fr:title:expédition antarctique belge",
+      "fr:title:adrien de gerlache de gomery",
+      "fr:title:expédition discovery",
+      "fr:title:robert falcon scott",
+      "fr:title:ernest shackleton",
+      "fr:title:expédition endurance",
+      "fr:title:roald amundsen",
+      "fr:title:expédition amundsen",
+      "fr:title:expédition terra nova",
+      "fr:title:douglas mawson",
+      "fr:title:jean-baptiste charcot",
+      "fr:title:richard byrd",
+      "fr:title:paul-émile victor",
+      "fr:title:âge héroïque de l'exploration en antarctique"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Bases et traité",
+     "level": 1,
+     "article_keys": [
+      "fr:title:traité sur l'antarctique",
+      "fr:title:protocole de madrid",
+      "fr:title:année géophysique internationale",
+      "fr:title:base antarctique dumont-d'urville",
+      "fr:title:base antarctique concordia",
+      "fr:title:base antarctique mcmurdo",
+      "fr:title:base antarctique amundsen-scott",
+      "fr:title:base antarctique vostok",
+      "fr:title:institut polaire français paul-émile-victor",
+      "fr:title:revendications territoriales en antarctique",
+      "fr:title:terres australes et antarctiques françaises",
+      "fr:title:tourisme en antarctique"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La vie au froid",
+     "level": 1,
+     "article_keys": [
+      "fr:title:manchot empereur",
+      "fr:title:manchot adélie",
+      "fr:title:manchot royal",
+      "fr:title:albatros hurleur",
+      "fr:title:pétrel des neiges",
+      "fr:title:labbe antarctique",
+      "fr:title:phoque de weddell",
+      "fr:title:hydrurga leptonyx",
+      "fr:title:phoque crabier",
+      "fr:title:orque",
+      "fr:title:baleine à bosse",
+      "fr:title:baleine bleue",
+      "fr:title:krill antarctique",
+      "fr:title:channichthyidae",
+      "fr:title:calmar colossal",
+      "fr:title:deschampsia antarctica",
+      "fr:title:lichen",
+      "fr:title:tardigrada"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La science du climat",
+     "level": 1,
+     "article_keys": [
+      "fr:title:carotte de glace",
+      "fr:title:projet epica",
+      "fr:title:destruction de la couche d'ozone",
+      "fr:title:protocole de montréal",
+      "fr:title:changement climatique",
+      "fr:title:élévation du niveau de la mer",
+      "fr:title:paléoclimatologie",
+      "fr:title:météorite",
+      "fr:title:gondwana",
+      "fr:title:glacier thwaites",
+      "fr:title:glacier de l'île-du-pin"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Récits et fictions",
+     "level": 1,
+     "article_keys": [
+      "fr:title:the thing (film, 1982)",
+      "fr:title:les montagnes hallucinées",
+      "fr:title:le sphinx des glaces",
+      "fr:title:les aventures d'arthur gordon pym",
+      "fr:title:la marche de l'empereur",
+      "fr:title:happy feet"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:antarctique",
+    "fr:title:géographie de l'antarctique",
+    "fr:title:inlandsis de l'antarctique",
+    "fr:title:chaîne transantarctique",
+    "fr:title:massif vinson",
+    "fr:title:mont erebus",
+    "fr:title:lac vostok",
+    "fr:title:péninsule antarctique",
+    "fr:title:terre adélie",
+    "fr:title:terre de la reine-maud",
+    "fr:title:mer de ross",
+    "fr:title:mer de weddell",
+    "fr:title:plateforme de glace de ross",
+    "fr:title:océan austral",
+    "fr:title:pôle sud",
+    "fr:title:pôle sud magnétique",
+    "fr:title:pôle d'inaccessibilité",
+    "fr:title:cercle antarctique",
+    "fr:title:vallées sèches de mcmurdo",
+    "fr:title:iceberg",
+    "fr:title:banquise",
+    "fr:title:vent catabatique",
+    "fr:title:climat de l'antarctique",
+    "fr:title:terra australis",
+    "fr:title:james cook",
+    "fr:title:fabian gottlieb von bellingshausen",
+    "fr:title:jules dumont d'urville",
+    "fr:title:james clark ross",
+    "fr:title:expédition antarctique belge",
+    "fr:title:adrien de gerlache de gomery",
+    "fr:title:expédition discovery",
+    "fr:title:robert falcon scott",
+    "fr:title:ernest shackleton",
+    "fr:title:expédition endurance",
+    "fr:title:roald amundsen",
+    "fr:title:expédition amundsen",
+    "fr:title:expédition terra nova",
+    "fr:title:douglas mawson",
+    "fr:title:jean-baptiste charcot",
+    "fr:title:richard byrd",
+    "fr:title:paul-émile victor",
+    "fr:title:âge héroïque de l'exploration en antarctique",
+    "fr:title:traité sur l'antarctique",
+    "fr:title:protocole de madrid",
+    "fr:title:année géophysique internationale",
+    "fr:title:base antarctique dumont-d'urville",
+    "fr:title:base antarctique concordia",
+    "fr:title:base antarctique mcmurdo",
+    "fr:title:base antarctique amundsen-scott",
+    "fr:title:base antarctique vostok",
+    "fr:title:institut polaire français paul-émile-victor",
+    "fr:title:revendications territoriales en antarctique",
+    "fr:title:terres australes et antarctiques françaises",
+    "fr:title:tourisme en antarctique",
+    "fr:title:manchot empereur",
+    "fr:title:manchot adélie",
+    "fr:title:manchot royal",
+    "fr:title:albatros hurleur",
+    "fr:title:pétrel des neiges",
+    "fr:title:labbe antarctique",
+    "fr:title:phoque de weddell",
+    "fr:title:hydrurga leptonyx",
+    "fr:title:phoque crabier",
+    "fr:title:orque",
+    "fr:title:baleine à bosse",
+    "fr:title:baleine bleue",
+    "fr:title:krill antarctique",
+    "fr:title:channichthyidae",
+    "fr:title:calmar colossal",
+    "fr:title:deschampsia antarctica",
+    "fr:title:lichen",
+    "fr:title:tardigrada",
+    "fr:title:carotte de glace",
+    "fr:title:projet epica",
+    "fr:title:destruction de la couche d'ozone",
+    "fr:title:protocole de montréal",
+    "fr:title:changement climatique",
+    "fr:title:élévation du niveau de la mer",
+    "fr:title:paléoclimatologie",
+    "fr:title:météorite",
+    "fr:title:gondwana",
+    "fr:title:glacier thwaites",
+    "fr:title:glacier de l'île-du-pin",
+    "fr:title:the thing (film, 1982)",
+    "fr:title:les montagnes hallucinées",
+    "fr:title:le sphinx des glaces",
+    "fr:title:les aventures d'arthur gordon pym",
+    "fr:title:la marche de l'empereur",
+    "fr:title:happy feet"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Emperor_penguins_in_Antarctica.jpg",
+    "title": "Emperor_penguins_in_Antarctica.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Iceberg_arch_-_antarctica_peninsula_-_2000.jpg",
+    "title": "Iceberg_arch_-_antarctica_peninsula_-_2000.jpg"
+   }
+  }
+ ]
+}

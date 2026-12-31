@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← Tüm konular</a></p>
 
-Kitaplar yakında eklenecek.
+<!-- contributeurs -->
+## Katkıcıların kitapları
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAsmaca%2FKitaplar%2FT%25C3%25BCrk_Edebiyat%25C3%25A7%25C4%25B1lar%25C4%25B1_-_Tanzimat_D%25C3%25B6nemi_%25C3%2596nemli_Sanat%25C3%25A7%25C4%25B1lar%25C4%25B1"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Gudea_of_Lagash_Girsu.jpg?width=420" alt="" loading="lazy"></a><span class="badge wp">Vikipedi</span><h4>Tanzimat Dönemi Sanatçıları</h4><p class="sub">Tanzimat edebiyatı</p><p class="note">Şinasi, Namık Kemal, Ziya Paşa ve çağdaşları.</p><p class="note count">11 madde</p><p class="note"><a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Asmaca/Kitaplar/T%C3%BCrk_Edebiyat%C3%A7%C4%B1lar%C4%B1_-_Tanzimat_D%C3%B6nemi_%C3%96nemli_Sanat%C3%A7%C4%B1lar%C4%B1">Özgün sayfa ve yazarlar ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2FKullan%25C4%25B1c%25C4%25B1%3AAsmaca%2FKitaplar%2FT%25C3%25BCrk_Edebiyat%25C3%25A7%25C4%25B1lar%25C4%25B1_-_Tanzimat_D%25C3%25B6nemi_%25C3%2596nemli_Sanat%25C3%25A7%25C4%25B1lar%25C4%25B1">Aç</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 Fotoğraflar: Wikimedia Commons ve Wikipedia; yazar ve lisans bilgisi her dosyanın sayfasındadır. Madde metinleri: CC BY-SA 4.0.

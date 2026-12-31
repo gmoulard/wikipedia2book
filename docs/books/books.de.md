@@ -51,6 +51,15 @@ Wählen Sie ein Thema.
 
 Jedes Buch ist aus Wikipedia und Wikisource zusammengestellt: **Öffnen** lädt es in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), wo Sie das PDF erzeugen können; **YAML** zeigt den Inhalt.
 
+<!-- plus-de-livres -->
+## Mehr Bücher finden
+
+- [Hilfe: Bücher in der Wikipedia](https://de.wikipedia.org/wiki/Hilfe:Buchfunktion)
+- [Kategorie der Wikipedia-Bücher](https://de.wikipedia.org/wiki/Kategorie:Wikipedia:B%C3%BCcher)
+- [Bücherseite der Wikipedia](https://de.wikipedia.org/wiki/Wikipedia:B%C3%BCcher)
+- [Verzeichnis der Bücher des Projekts](https://de.wikipedia.org/wiki/Special:PrefixIndex/Wikipedia:B%C3%BCcher/)
+<!-- /plus-de-livres -->
+
 Eigenes Buch erstellen: [Vorlagen zum Kopieren](prompts.md).
 
 Fotos: Wikimedia Commons und Wikipedia; Urheber und Lizenz auf der Seite der jeweiligen Datei. Artikeltexte: CC BY-SA 4.0.

@@ -1,0 +1,524 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-course-au-pole-nord",
+   "name": "La course au pôle Nord",
+   "book_title": "La course au pôle Nord",
+   "book_subtitle": "Récits, records et controverses",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Qui est arrivé le premier au sommet du globe ? Cook et Peary l'ont chacun affirmé, et la dispute dure encore. Autour d'eux, des navires, des traîneaux, des ballons et des avions.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre suit la marche vers le pôle Nord, ses échecs, ses disparus et les récits que l'on se dispute toujours. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nSix chapitres se suivent. Le premier situe le pôle, la banquise et les terres voisines. Le deuxième raconte les tentatives anglaises, américaines et autrichiennes. Le troisième suit Nansen, le duc des Abruzzes et le ballon d'Andrée. Le quatrième expose la querelle entre Frederick Cook et Robert Peary, sans oublier Matthew Henson et les Inuits. Le cinquième passe par les airs. Le dernier présente les arrivées établies, sur la glace, sous elle ou en brise-glace.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre les crêtes de glace du pôle Nord, et la dernière page le dirigeable Norge en vol en 1926. La conclusion est « La Bouteille à la mer (extrait) », de Alfred de Vigny, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La question de savoir qui fut le premier reste débattue par les historiens, et ce livre ne la tranche pas.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "La Bouteille à la mer (extrait) — Alfred de Vigny\n\nCourage, ô faible enfant, de qui ma solitude\nReçoit ces chants plaintifs, sans nom, que vous jetez\nSous mes yeux ombragés du camail de l’étude.\nOubliez les enfants par la mort arrêtés ;\nOubliez Chatterton, Gilbert et Malfilâtre ;\nDe l’œuvre d’avenir saintement idolâtre,\nEnfin oubliez l’homme en vous-même. — Écoutez :\n\nQuand un grave Marin voit que le vent l’emporte\nEt que les mâts brisés pendent tous sur le pont,\nQue dans son grand duel la mer est la plus forte\nEt que par des calculs l’esprit en vain répond ;\nQue le courant l’écrase et le roule en sa course,\nQu’il est sans gouvernail et partant, sans ressource,\nIl se croise les bras dans un calme profond.\n\nIl voit les masses d’eau, les toise et les mesure,\nLes méprise en sachant qu’il en est écrasé,\nSoumet son âme au poids de la matière impure\nEt se sent mort ainsi que son vaisseau rasé.\n— À de certains moments, l’âme est sans résistance ;\nMais le penseur s’isole et n’attend d’assistance\nQue de la forte foi dont il est embrasé.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Destin%C3%A9es_(recueil)/La_Bouteille_%C3%A0_la_mer",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Pôle Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Nord",
+     "selected": true
+    },
+    {
+     "title": "Pôle Nord magnétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%B4le_Nord_magn%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Arctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arctique",
+     "selected": true
+    },
+    {
+     "title": "Océan Arctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oc%C3%A9an_Arctique",
+     "selected": true
+    },
+    {
+     "title": "Banquise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Banquise",
+     "selected": true
+    },
+    {
+     "title": "Groenland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Groenland",
+     "selected": true
+    },
+    {
+     "title": "Spitzberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spitzberg",
+     "selected": true
+    },
+    {
+     "title": "Terre François-Joseph",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Terre_Fran%C3%A7ois-Joseph",
+     "selected": true
+    },
+    {
+     "title": "Inuits",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Inuits",
+     "selected": true
+    },
+    {
+     "title": "William Edward Parry",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Edward_Parry",
+     "selected": true
+    },
+    {
+     "title": "John Franklin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/John_Franklin",
+     "selected": true
+    },
+    {
+     "title": "Elisha Kane",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elisha_Kane",
+     "selected": true
+    },
+    {
+     "title": "Charles Francis Hall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charles_Francis_Hall",
+     "selected": true
+    },
+    {
+     "title": "Expédition Polaris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Polaris",
+     "selected": true
+    },
+    {
+     "title": "George Nares",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Nares",
+     "selected": true
+    },
+    {
+     "title": "Expédition Jeannette",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Jeannette",
+     "selected": true
+    },
+    {
+     "title": "George Washington De Long",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/George_Washington_De_Long",
+     "selected": true
+    },
+    {
+     "title": "Expédition austro-hongroise au pôle Nord",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_austro-hongroise_au_p%C3%B4le_Nord",
+     "selected": true
+    },
+    {
+     "title": "Adolphus Greely",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adolphus_Greely",
+     "selected": true
+    },
+    {
+     "title": "Fridtjof Nansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fridtjof_Nansen",
+     "selected": true
+    },
+    {
+     "title": "Expédition Fram",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Fram",
+     "selected": true
+    },
+    {
+     "title": "Hjalmar Johansen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hjalmar_Johansen",
+     "selected": true
+    },
+    {
+     "title": "Louis-Amédée de Savoie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Louis-Am%C3%A9d%C3%A9e_de_Savoie",
+     "selected": true
+    },
+    {
+     "title": "Umberto Cagni",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umberto_Cagni",
+     "selected": true
+    },
+    {
+     "title": "Expédition polaire de S. A. Andrée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_polaire_de_S._A._Andr%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Nils Strindberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nils_Strindberg",
+     "selected": true
+    },
+    {
+     "title": "Expédition Ziegler",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Ziegler",
+     "selected": true
+    },
+    {
+     "title": "Robert Peary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Robert_Peary",
+     "selected": true
+    },
+    {
+     "title": "Frederick Cook",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Frederick_Cook",
+     "selected": true
+    },
+    {
+     "title": "Matthew Henson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Matthew_Henson",
+     "selected": true
+    },
+    {
+     "title": "Joséphine Diebitsch Peary",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jos%C3%A9phine_Diebitsch_Peary",
+     "selected": true
+    },
+    {
+     "title": "National Geographic Society",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/National_Geographic_Society",
+     "selected": true
+    },
+    {
+     "title": "Walter Wellman",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Walter_Wellman",
+     "selected": true
+    },
+    {
+     "title": "Richard Byrd",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_Byrd",
+     "selected": true
+    },
+    {
+     "title": "Roald Amundsen",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
+     "selected": true
+    },
+    {
+     "title": "Lincoln Ellsworth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lincoln_Ellsworth",
+     "selected": true
+    },
+    {
+     "title": "Umberto Nobile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Umberto_Nobile",
+     "selected": true
+    },
+    {
+     "title": "Norge (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norge_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Italia (dirigeable)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Italia_%28dirigeable%29",
+     "selected": true
+    },
+    {
+     "title": "Valeri Tchkalov",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Valeri_Tchkalov",
+     "selected": true
+    },
+    {
+     "title": "Ivan Papanine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ivan_Papanine",
+     "selected": true
+    },
+    {
+     "title": "Ralph Plaisted",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ralph_Plaisted",
+     "selected": true
+    },
+    {
+     "title": "Wally Herbert",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wally_Herbert",
+     "selected": true
+    },
+    {
+     "title": "Naomi Uemura",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Naomi_Uemura",
+     "selected": true
+    },
+    {
+     "title": "Arktika (brise-glace, 1975)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arktika_%28brise-glace%2C_1975%29",
+     "selected": true
+    },
+    {
+     "title": "USS Nautilus (SSN-571)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/USS_Nautilus_%28SSN-571%29",
+     "selected": true
+    },
+    {
+     "title": "USS Skate (SSN-578)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/USS_Skate_%28SSN-578%29",
+     "selected": true
+    },
+    {
+     "title": "Jean-Louis Étienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jean-Louis_%C3%89tienne",
+     "selected": true
+    },
+    {
+     "title": "Børge Ousland",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/B%C3%B8rge_Ousland",
+     "selected": true
+    },
+    {
+     "title": "Changement climatique dans l'Arctique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Changement_climatique_dans_l%27Arctique",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Le but",
+     "level": 1,
+     "article_keys": [
+      "fr:title:pôle nord",
+      "fr:title:pôle nord magnétique",
+      "fr:title:arctique",
+      "fr:title:océan arctique",
+      "fr:title:banquise",
+      "fr:title:groenland",
+      "fr:title:spitzberg",
+      "fr:title:terre françois-joseph",
+      "fr:title:inuits"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Les premières tentatives",
+     "level": 1,
+     "article_keys": [
+      "fr:title:william edward parry",
+      "fr:title:john franklin",
+      "fr:title:elisha kane",
+      "fr:title:charles francis hall",
+      "fr:title:expédition polaris",
+      "fr:title:george nares",
+      "fr:title:expédition jeannette",
+      "fr:title:george washington de long",
+      "fr:title:expédition austro-hongroise au pôle nord",
+      "fr:title:adolphus greely"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Nansen et ses contemporains",
+     "level": 1,
+     "article_keys": [
+      "fr:title:fridtjof nansen",
+      "fr:title:expédition fram",
+      "fr:title:hjalmar johansen",
+      "fr:title:louis-amédée de savoie",
+      "fr:title:umberto cagni",
+      "fr:title:expédition polaire de s. a. andrée",
+      "fr:title:nils strindberg",
+      "fr:title:expédition ziegler"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "La controverse Cook-Peary",
+     "level": 1,
+     "article_keys": [
+      "fr:title:robert peary",
+      "fr:title:frederick cook",
+      "fr:title:matthew henson",
+      "fr:title:joséphine diebitsch peary",
+      "fr:title:national geographic society"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Par les airs",
+     "level": 1,
+     "article_keys": [
+      "fr:title:walter wellman",
+      "fr:title:richard byrd",
+      "fr:title:roald amundsen",
+      "fr:title:lincoln ellsworth",
+      "fr:title:umberto nobile",
+      "fr:title:norge (dirigeable)",
+      "fr:title:italia (dirigeable)",
+      "fr:title:valeri tchkalov"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Les arrivées incontestées et la suite",
+     "level": 1,
+     "article_keys": [
+      "fr:title:ivan papanine",
+      "fr:title:ralph plaisted",
+      "fr:title:wally herbert",
+      "fr:title:naomi uemura",
+      "fr:title:arktika (brise-glace, 1975)",
+      "fr:title:uss nautilus (ssn-571)",
+      "fr:title:uss skate (ssn-578)",
+      "fr:title:jean-louis étienne",
+      "fr:title:børge ousland",
+      "fr:title:changement climatique dans l'arctique"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:pôle nord",
+    "fr:title:pôle nord magnétique",
+    "fr:title:arctique",
+    "fr:title:océan arctique",
+    "fr:title:banquise",
+    "fr:title:groenland",
+    "fr:title:spitzberg",
+    "fr:title:terre françois-joseph",
+    "fr:title:inuits",
+    "fr:title:william edward parry",
+    "fr:title:john franklin",
+    "fr:title:elisha kane",
+    "fr:title:charles francis hall",
+    "fr:title:expédition polaris",
+    "fr:title:george nares",
+    "fr:title:expédition jeannette",
+    "fr:title:george washington de long",
+    "fr:title:expédition austro-hongroise au pôle nord",
+    "fr:title:adolphus greely",
+    "fr:title:fridtjof nansen",
+    "fr:title:expédition fram",
+    "fr:title:hjalmar johansen",
+    "fr:title:louis-amédée de savoie",
+    "fr:title:umberto cagni",
+    "fr:title:expédition polaire de s. a. andrée",
+    "fr:title:nils strindberg",
+    "fr:title:expédition ziegler",
+    "fr:title:robert peary",
+    "fr:title:frederick cook",
+    "fr:title:matthew henson",
+    "fr:title:joséphine diebitsch peary",
+    "fr:title:national geographic society",
+    "fr:title:walter wellman",
+    "fr:title:richard byrd",
+    "fr:title:roald amundsen",
+    "fr:title:lincoln ellsworth",
+    "fr:title:umberto nobile",
+    "fr:title:norge (dirigeable)",
+    "fr:title:italia (dirigeable)",
+    "fr:title:valeri tchkalov",
+    "fr:title:ivan papanine",
+    "fr:title:ralph plaisted",
+    "fr:title:wally herbert",
+    "fr:title:naomi uemura",
+    "fr:title:arktika (brise-glace, 1975)",
+    "fr:title:uss nautilus (ssn-571)",
+    "fr:title:uss skate (ssn-578)",
+    "fr:title:jean-louis étienne",
+    "fr:title:børge ousland",
+    "fr:title:changement climatique dans l'arctique"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Presseisr%C3%BCcken_am_Nordpol%2C_April_1990.jpg",
+    "title": "Presseisrücken_am_Nordpol,_April_1990.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Norge_airship_in_flight_1926.jpg",
+    "title": "Norge_airship_in_flight_1926.jpg"
+   }
+  }
+ ]
+}
