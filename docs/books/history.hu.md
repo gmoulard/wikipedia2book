@@ -31,5 +31,10 @@ nav_exclude: true
 <div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FGeneal%25C3%25B3gia"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Primary_Human_Languages_Improved_Version.png?width=420" alt="" loading="lazy"></a><span class="badge wb">Wikikönyvek</span><h4>Genealógia</h4><p class="sub">Családfakutatás</p><p class="note">Biológiai, genetikai és történelmi genealógia.</p><p class="note count">8 oldal</p><p class="note"><a href="https://hu.wikibooks.org/wiki/Geneal%C3%B3gia">Eredeti oldal és szerzők ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fhu.wikibooks.org%2Fwiki%2FGeneal%25C3%25B3gia">Megnyitás</a></p></div>
 </div>
 
+## Generált könyvek
 <!-- /contributeurs -->
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Faz-oskor.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">Generált (MCP)</span><h4>Az őskor</h4><p class="sub">Az első szerszámoktól az írásig</p><p class="note">Közel hárommillió éven át, egyetlen leírt szó nélkül az emberek követ pattintottak, megszelídítették a tüzet, barlangokat festettek és megalitokat állítottak.</p><p class="note count">133 szócikk · 1 kötet</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fhu%2Faz-oskor.json">Megnyitás</a><a class="yaml" href="catalogue/hu/az-oskor.yaml">YAML</a></p></div>
+</div>
+
 Fotók: Wikimedia Commons és Wikipédia; a szerzők és a licencek az egyes fájlok oldalán szerepelnek. A szócikkek szövege: CC BY-SA 4.0.
