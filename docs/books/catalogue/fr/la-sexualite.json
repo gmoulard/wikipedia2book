@@ -1,0 +1,2041 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-la-sexualite",
+   "name": "La sexualité",
+   "book_title": "La sexualité",
+   "book_subtitle": "Le corps, la santé, l'histoire et la société",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Réservé aux adultes. Le corps, le désir, la contraception, les infections, les pionniers de la sexologie, les identités, le couple, le consentement et la loi, d'après les articles de Wikipédia.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nLivre réservé aux adultes. Il présente la sexualité humaine comme un sujet de connaissance : biologie, médecine, histoire, droit et société. Les articles ont été retenus un par un, sans collecte automatique de liens. Ont été écartés ceux qui touchent à la sexualité des mineurs et la vie privée de personnes vivantes.\n\nHuit chapitres se suivent : les notions générales, l'anatomie et les hormones, la santé et la contraception, quelques étapes historiques et légales, les médecins et militantes qui ont fondé la sexologie, les orientations et les identités, puis le couple, le consentement et la loi, violences comprises. Le dernier réunit quelques mythes et œuvres.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre « Le Baiser » de Gustav Klimt. La dernière page montre un manuel allemand de sexologie de 1921. La conclusion est un poème d'amour de Victor Hugo, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Ce livre ne donne aucun conseil médical : pour une question de santé, consultez un professionnel. Les lois citées varient selon les pays.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "« Puisque j'ai mis ma lèvre à ta coupe encor pleine » — Victor Hugo\n\nPuisque j’ai mis ma lèvre à ta coupe encor pleine ;\nPuisque j’ai dans tes mains posé mon front pâli ;\nPuisque j’ai respiré parfois la douce haleine\nDe ton âme, parfum dans l’ombre enseveli ;\n\nPuisqu’il me fut donné de t’entendre me dire\nLes mots où se répand le cœur mystérieux ;\nPuisque j’ai vu pleurer, puisque j’ai vu sourire\nTa bouche sur ma bouche et tes yeux sur mes yeux ;\n\nPuisque j’ai vu briller sur ma tête ravie\nUn rayon de ton astre, hélas ! voilé toujours ;\nPuisque j’ai vu tomber dans l’onde de ma vie\nUne feuille de rose arrachée à tes jours ;\n\nJe puis maintenant dire aux rapides années :\n- Passez ! Passez toujours ! je n’ai plus à vieillir ;\nAllez-vous-en avec vos fleurs toutes fanées ;\nJ’ai dans l’âme une fleur que nul ne peut cueillir !\n\nVotre aile en le heurtant ne fera rien répandre\nDu vase où je m’abreuve et que j’ai bien rempli.\nMon âme a plus de feu que vous n’avez de cendre !\nMon cœur a plus d’amour que vous n’avez d’oubli !\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Les_Chants_du_cr%C3%A9puscule/%C2%AB_Puisque_j%E2%80%99ai_mis_ma_l%C3%A8vre_%C3%A0_ta_coupe_encor_pleine_%C2%BB",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Sexualité humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sexualit%C3%A9_humaine",
+     "selected": true
+    },
+    {
+     "title": "Sexologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sexologie",
+     "selected": true
+    },
+    {
+     "title": "Rapport sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rapport_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Comportement sexuel humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Comportement_sexuel_humain",
+     "selected": true
+    },
+    {
+     "title": "Désir sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9sir_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Excitation sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Excitation_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Plaisir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Plaisir",
+     "selected": true
+    },
+    {
+     "title": "Orgasme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orgasme",
+     "selected": true
+    },
+    {
+     "title": "Préliminaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9liminaire",
+     "selected": true
+    },
+    {
+     "title": "Baiser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baiser",
+     "selected": true
+    },
+    {
+     "title": "Caresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Caresse",
+     "selected": true
+    },
+    {
+     "title": "Fantasme sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fantasme_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Zone érogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Zone_%C3%A9rog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Attirance sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Attirance_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "État amoureux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_amoureux",
+     "selected": true
+    },
+    {
+     "title": "Amour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amour",
+     "selected": true
+    },
+    {
+     "title": "Intimité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intimit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Tendresse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tendresse",
+     "selected": true
+    },
+    {
+     "title": "Réponse sexuelle humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/R%C3%A9ponse_sexuelle_humaine",
+     "selected": true
+    },
+    {
+     "title": "Asexualité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Asexualit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Abstinence sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Abstinence_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Libido (psychanalyse)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Libido_%28psychanalyse%29",
+     "selected": true
+    },
+    {
+     "title": "Appareil génital féminin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_g%C3%A9nital_f%C3%A9minin",
+     "selected": true
+    },
+    {
+     "title": "Appareil génital masculin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Appareil_g%C3%A9nital_masculin",
+     "selected": true
+    },
+    {
+     "title": "Vulve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vulve",
+     "selected": true
+    },
+    {
+     "title": "Vagin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vagin",
+     "selected": true
+    },
+    {
+     "title": "Clitoris",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clitoris",
+     "selected": true
+    },
+    {
+     "title": "Utérus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ut%C3%A9rus",
+     "selected": true
+    },
+    {
+     "title": "Ovaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ovaire",
+     "selected": true
+    },
+    {
+     "title": "Tube utérin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tube_ut%C3%A9rin",
+     "selected": true
+    },
+    {
+     "title": "Pénis humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%A9nis_humain",
+     "selected": true
+    },
+    {
+     "title": "Testicule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Testicule",
+     "selected": true
+    },
+    {
+     "title": "Prostate",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prostate",
+     "selected": true
+    },
+    {
+     "title": "Scrotum",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scrotum",
+     "selected": true
+    },
+    {
+     "title": "Sein",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sein",
+     "selected": true
+    },
+    {
+     "title": "Diaphragme pelvien",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaphragme_pelvien",
+     "selected": true
+    },
+    {
+     "title": "Hymen (anatomie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hymen_%28anatomie%29",
+     "selected": true
+    },
+    {
+     "title": "Point G",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_G",
+     "selected": true
+    },
+    {
+     "title": "Glande vestibulaire majeure",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Glande_vestibulaire_majeure",
+     "selected": true
+    },
+    {
+     "title": "Érection",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rection",
+     "selected": true
+    },
+    {
+     "title": "Éjaculation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89jaculation",
+     "selected": true
+    },
+    {
+     "title": "Éjaculation féminine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89jaculation_f%C3%A9minine",
+     "selected": true
+    },
+    {
+     "title": "Lubrifiant anatomique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lubrifiant_anatomique",
+     "selected": true
+    },
+    {
+     "title": "Sperme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sperme",
+     "selected": true
+    },
+    {
+     "title": "Spermatozoïde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Spermatozo%C3%AFde",
+     "selected": true
+    },
+    {
+     "title": "Ovulation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ovulation",
+     "selected": true
+    },
+    {
+     "title": "Ovule",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ovule",
+     "selected": true
+    },
+    {
+     "title": "Cycle menstruel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cycle_menstruel",
+     "selected": true
+    },
+    {
+     "title": "Menstruation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Menstruation",
+     "selected": true
+    },
+    {
+     "title": "Fécondation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9condation",
+     "selected": true
+    },
+    {
+     "title": "Ménopause",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9nopause",
+     "selected": true
+    },
+    {
+     "title": "Déficit androgénique lié à l'âge",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9ficit_androg%C3%A9nique_li%C3%A9_%C3%A0_l%27%C3%A2ge",
+     "selected": true
+    },
+    {
+     "title": "Stéroïde sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/St%C3%A9ro%C3%AFde_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Testostérone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Testost%C3%A9rone",
+     "selected": true
+    },
+    {
+     "title": "Œstrogène",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C5%92strog%C3%A8ne",
+     "selected": true
+    },
+    {
+     "title": "Progestérone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Progest%C3%A9rone",
+     "selected": true
+    },
+    {
+     "title": "Ocytocine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ocytocine",
+     "selected": true
+    },
+    {
+     "title": "Santé sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sant%C3%A9_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Médecine de la reproduction",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_de_la_reproduction",
+     "selected": true
+    },
+    {
+     "title": "Contraception",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contraception",
+     "selected": true
+    },
+    {
+     "title": "Préservatif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9servatif",
+     "selected": true
+    },
+    {
+     "title": "Préservatif féminin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9servatif_f%C3%A9minin",
+     "selected": true
+    },
+    {
+     "title": "Contraception orale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contraception_orale",
+     "selected": true
+    },
+    {
+     "title": "Dispositif intra-utérin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dispositif_intra-ut%C3%A9rin",
+     "selected": true
+    },
+    {
+     "title": "Implant contraceptif hormonal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Implant_contraceptif_hormonal",
+     "selected": true
+    },
+    {
+     "title": "Timbre contraceptif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Timbre_contraceptif",
+     "selected": true
+    },
+    {
+     "title": "Anneau vaginal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Anneau_vaginal",
+     "selected": true
+    },
+    {
+     "title": "Diaphragme (contraception)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Diaphragme_%28contraception%29",
+     "selected": true
+    },
+    {
+     "title": "Contraception masculine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contraception_masculine",
+     "selected": true
+    },
+    {
+     "title": "Contraception d'urgence",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Contraception_d%27urgence",
+     "selected": true
+    },
+    {
+     "title": "Vasectomie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vasectomie",
+     "selected": true
+    },
+    {
+     "title": "Ligature des trompes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligature_des_trompes",
+     "selected": true
+    },
+    {
+     "title": "Interruption volontaire de grossesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Interruption_volontaire_de_grossesse",
+     "selected": true
+    },
+    {
+     "title": "Infection sexuellement transmissible",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infection_sexuellement_transmissible",
+     "selected": true
+    },
+    {
+     "title": "Virus de l'immunodéficience humaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Virus_de_l%27immunod%C3%A9ficience_humaine",
+     "selected": true
+    },
+    {
+     "title": "Syndrome d'immunodéficience acquise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syndrome_d%27immunod%C3%A9ficience_acquise",
+     "selected": true
+    },
+    {
+     "title": "Prophylaxie pré-exposition",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Prophylaxie_pr%C3%A9-exposition",
+     "selected": true
+    },
+    {
+     "title": "Syphilis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syphilis",
+     "selected": true
+    },
+    {
+     "title": "Gonorrhée",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gonorrh%C3%A9e",
+     "selected": true
+    },
+    {
+     "title": "Chlamydiose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chlamydiose",
+     "selected": true
+    },
+    {
+     "title": "Herpès génital",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Herp%C3%A8s_g%C3%A9nital",
+     "selected": true
+    },
+    {
+     "title": "Papillomavirus humain",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Papillomavirus_humain",
+     "selected": true
+    },
+    {
+     "title": "Verrue génitale",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Verrue_g%C3%A9nitale",
+     "selected": true
+    },
+    {
+     "title": "Trichomonas vaginalis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trichomonas_vaginalis",
+     "selected": true
+    },
+    {
+     "title": "Hépatite B",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9patite_B",
+     "selected": true
+    },
+    {
+     "title": "Variole simienne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Variole_simienne",
+     "selected": true
+    },
+    {
+     "title": "Gynécologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gyn%C3%A9cologie",
+     "selected": true
+    },
+    {
+     "title": "Urologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Urologie",
+     "selected": true
+    },
+    {
+     "title": "Andrologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Andrologie",
+     "selected": true
+    },
+    {
+     "title": "Dysfonction sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dysfonction_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Dysfonction érectile",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dysfonction_%C3%A9rectile",
+     "selected": true
+    },
+    {
+     "title": "Éjaculation précoce",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89jaculation_pr%C3%A9coce",
+     "selected": true
+    },
+    {
+     "title": "Vaginisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vaginisme",
+     "selected": true
+    },
+    {
+     "title": "Dyspareunie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dyspareunie",
+     "selected": true
+    },
+    {
+     "title": "Vulvodynie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vulvodynie",
+     "selected": true
+    },
+    {
+     "title": "Trouble du désir sexuel hypoactif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Trouble_du_d%C3%A9sir_sexuel_hypoactif",
+     "selected": true
+    },
+    {
+     "title": "Addiction sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Addiction_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Sildénafil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sild%C3%A9nafil",
+     "selected": true
+    },
+    {
+     "title": "Endométriose",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Endom%C3%A9triose",
+     "selected": true
+    },
+    {
+     "title": "Infertilité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Infertilit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Sexualité des personnes handicapées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sexualit%C3%A9_des_personnes_handicap%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Assistant sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Assistant_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Sexualité des personnes âgées",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sexualit%C3%A9_des_personnes_%C3%A2g%C3%A9es",
+     "selected": true
+    },
+    {
+     "title": "Mouvement français pour le Planning familial",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_fran%C3%A7ais_pour_le_Planning_familial",
+     "selected": true
+    },
+    {
+     "title": "Sécurisexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/S%C3%A9curisexe",
+     "selected": true
+    },
+    {
+     "title": "Histoire de la sexualité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_sexualit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Amour courtois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Amour_courtois",
+     "selected": true
+    },
+    {
+     "title": "Néomalthusianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/N%C3%A9omalthusianisme",
+     "selected": true
+    },
+    {
+     "title": "Ligue mondiale pour la réforme sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ligue_mondiale_pour_la_r%C3%A9forme_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Loi Neuwirth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_Neuwirth",
+     "selected": true
+    },
+    {
+     "title": "Loi Veil",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Loi_Veil",
+     "selected": true
+    },
+    {
+     "title": "Manifeste des 343",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Manifeste_des_343",
+     "selected": true
+    },
+    {
+     "title": "Procès de Bobigny",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Bobigny",
+     "selected": true
+    },
+    {
+     "title": "Mouvement de libération des femmes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_de_lib%C3%A9ration_des_femmes",
+     "selected": true
+    },
+    {
+     "title": "Émeutes de Stonewall",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89meutes_de_Stonewall",
+     "selected": true
+    },
+    {
+     "title": "Paragraphe 175",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paragraphe_175",
+     "selected": true
+    },
+    {
+     "title": "Lawrence v. Texas",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lawrence_v._Texas",
+     "selected": true
+    },
+    {
+     "title": "Griswold v. Connecticut",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Griswold_v._Connecticut",
+     "selected": true
+    },
+    {
+     "title": "Our Bodies, Ourselves",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Our_Bodies%2C_Ourselves",
+     "selected": true
+    },
+    {
+     "title": "Richard von Krafft-Ebing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Richard_von_Krafft-Ebing",
+     "selected": true
+    },
+    {
+     "title": "Psychopathia sexualis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psychopathia_sexualis",
+     "selected": true
+    },
+    {
+     "title": "Havelock Ellis",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Havelock_Ellis",
+     "selected": true
+    },
+    {
+     "title": "Magnus Hirschfeld",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Magnus_Hirschfeld",
+     "selected": true
+    },
+    {
+     "title": "Institut de sexologie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Institut_de_sexologie",
+     "selected": true
+    },
+    {
+     "title": "Iwan Bloch",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Iwan_Bloch",
+     "selected": true
+    },
+    {
+     "title": "Auguste Forel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Auguste_Forel",
+     "selected": true
+    },
+    {
+     "title": "Theodoor Hendrik Van de Velde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Theodoor_Hendrik_Van_de_Velde",
+     "selected": true
+    },
+    {
+     "title": "Marie Stopes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie_Stopes",
+     "selected": true
+    },
+    {
+     "title": "Margaret Sanger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Margaret_Sanger",
+     "selected": true
+    },
+    {
+     "title": "Gregory Pincus",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gregory_Pincus",
+     "selected": true
+    },
+    {
+     "title": "Wilhelm Reich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wilhelm_Reich",
+     "selected": true
+    },
+    {
+     "title": "William Masters et Virginia Johnson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/William_Masters_et_Virginia_Johnson",
+     "selected": true
+    },
+    {
+     "title": "Helen Singer Kaplan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helen_Singer_Kaplan",
+     "selected": true
+    },
+    {
+     "title": "Shere Hite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Shere_Hite",
+     "selected": true
+    },
+    {
+     "title": "Rapport Hite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rapport_Hite",
+     "selected": true
+    },
+    {
+     "title": "Ernst Gräfenberg",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ernst_Gr%C3%A4fenberg",
+     "selected": true
+    },
+    {
+     "title": "Hélène Michel-Wolfromm",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Michel-Wolfromm",
+     "selected": true
+    },
+    {
+     "title": "Marie-Andrée Lagroua Weill-Hallé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marie-Andr%C3%A9e_Lagroua_Weill-Hall%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lucien Neuwirth",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lucien_Neuwirth",
+     "selected": true
+    },
+    {
+     "title": "Pierre Simon (médecin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pierre_Simon_%28m%C3%A9decin%29",
+     "selected": true
+    },
+    {
+     "title": "Gérard Zwang",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9rard_Zwang",
+     "selected": true
+    },
+    {
+     "title": "Norman Haire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Norman_Haire",
+     "selected": true
+    },
+    {
+     "title": "Clelia Mosher",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Clelia_Mosher",
+     "selected": true
+    },
+    {
+     "title": "Karl Heinrich Ulrichs",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Karl_Heinrich_Ulrichs",
+     "selected": true
+    },
+    {
+     "title": "Alexandra Kollontaï",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alexandra_Kollonta%C3%AF",
+     "selected": true
+    },
+    {
+     "title": "Helene Stöcker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Helene_St%C3%B6cker",
+     "selected": true
+    },
+    {
+     "title": "Paolo Mantegazza",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Paolo_Mantegazza",
+     "selected": true
+    },
+    {
+     "title": "Ruth Westheimer",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ruth_Westheimer",
+     "selected": true
+    },
+    {
+     "title": "Mary Calderone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mary_Calderone",
+     "selected": true
+    },
+    {
+     "title": "Evelyn Hooker",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Evelyn_Hooker",
+     "selected": true
+    },
+    {
+     "title": "Orientation sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Orientation_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Hétérosexualité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9t%C3%A9rosexualit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Homosexualité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homosexualit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Lesbianisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lesbianisme",
+     "selected": true
+    },
+    {
+     "title": "Gay (identité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gay_%28identit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Pansexualité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pansexualit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Demisexualité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Demisexualit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Aromantisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aromantisme",
+     "selected": true
+    },
+    {
+     "title": "Identité sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Identit%C3%A9_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Identité de genre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Identit%C3%A9_de_genre",
+     "selected": true
+    },
+    {
+     "title": "Transidentité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transidentit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Transition de genre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transition_de_genre",
+     "selected": true
+    },
+    {
+     "title": "Intersexuation",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Intersexuation",
+     "selected": true
+    },
+    {
+     "title": "Non-binarité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Non-binarit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Échelle de Kinsey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_Kinsey",
+     "selected": true
+    },
+    {
+     "title": "Lesbiennes, gays, bisexuels et transgenres",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lesbiennes%2C_gays%2C_bisexuels_et_transgenres",
+     "selected": true
+    },
+    {
+     "title": "Mouvement LGBT",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouvement_LGBT",
+     "selected": true
+    },
+    {
+     "title": "Marche des fiertés",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Marche_des_fiert%C3%A9s",
+     "selected": true
+    },
+    {
+     "title": "Coming out",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coming_out",
+     "selected": true
+    },
+    {
+     "title": "Homophobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Homophobie",
+     "selected": true
+    },
+    {
+     "title": "Transphobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Transphobie",
+     "selected": true
+    },
+    {
+     "title": "Biphobie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Biphobie",
+     "selected": true
+    },
+    {
+     "title": "Thérapie de conversion",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9rapie_de_conversion",
+     "selected": true
+    },
+    {
+     "title": "Hétéronormativité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A9t%C3%A9ronormativit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Genre (sciences sociales)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Genre_%28sciences_sociales%29",
+     "selected": true
+    },
+    {
+     "title": "Droits LGBT",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Droits_LGBT",
+     "selected": true
+    },
+    {
+     "title": "Mariage entre personnes de même sexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mariage_entre_personnes_de_m%C3%AAme_sexe",
+     "selected": true
+    },
+    {
+     "title": "Drapeau arc-en-ciel LGBT",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Drapeau_arc-en-ciel_LGBT",
+     "selected": true
+    },
+    {
+     "title": "Couple (droit et sociologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couple_%28droit_et_sociologie%29",
+     "selected": true
+    },
+    {
+     "title": "Statut juridique de l'avortement",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Statut_juridique_de_l%27avortement",
+     "selected": true
+    },
+    {
+     "title": "Mariage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mariage",
+     "selected": true
+    },
+    {
+     "title": "Monogamie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Monogamie",
+     "selected": true
+    },
+    {
+     "title": "Polygamie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polygamie",
+     "selected": true
+    },
+    {
+     "title": "Polyamour",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Polyamour",
+     "selected": true
+    },
+    {
+     "title": "Relation libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Relation_libre",
+     "selected": true
+    },
+    {
+     "title": "Union libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_libre",
+     "selected": true
+    },
+    {
+     "title": "Adultère",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adult%C3%A8re",
+     "selected": true
+    },
+    {
+     "title": "Jalousie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jalousie",
+     "selected": true
+    },
+    {
+     "title": "Célibat",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/C%C3%A9libat",
+     "selected": true
+    },
+    {
+     "title": "Chasteté",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chastet%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Consentement sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Consentement_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Éducation sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ducation_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Tabou",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tabou",
+     "selected": true
+    },
+    {
+     "title": "Pudeur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pudeur",
+     "selected": true
+    },
+    {
+     "title": "Nudité",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Nudit%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Humanæ vitæ",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Human%C3%A6_vit%C3%A6",
+     "selected": true
+    },
+    {
+     "title": "Théologie du corps",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Th%C3%A9ologie_du_corps",
+     "selected": true
+    },
+    {
+     "title": "Violence sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Violence_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Agression sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Agression_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Viol",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viol",
+     "selected": true
+    },
+    {
+     "title": "Viol conjugal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Viol_conjugal",
+     "selected": true
+    },
+    {
+     "title": "Harcèlement sexuel",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harc%C3%A8lement_sexuel",
+     "selected": true
+    },
+    {
+     "title": "Féminisme pro-sexe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9minisme_pro-sexe",
+     "selected": true
+    },
+    {
+     "title": "Rencontre en ligne",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Rencontre_en_ligne",
+     "selected": true
+    },
+    {
+     "title": "Charge sexuelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Charge_sexuelle",
+     "selected": true
+    },
+    {
+     "title": "Érotisme",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89rotisme",
+     "selected": true
+    },
+    {
+     "title": "Art érotique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Art_%C3%A9rotique",
+     "selected": true
+    },
+    {
+     "title": "Aphrodite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aphrodite",
+     "selected": true
+    },
+    {
+     "title": "Vénus (mythologie)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_%28mythologie%29",
+     "selected": true
+    },
+    {
+     "title": "Kamasutra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kamasutra",
+     "selected": true
+    },
+    {
+     "title": "Cantique des cantiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cantique_des_cantiques",
+     "selected": true
+    },
+    {
+     "title": "Le Baiser (Rodin)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Baiser_%28Rodin%29",
+     "selected": true
+    },
+    {
+     "title": "Le Baiser (Klimt)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Baiser_%28Klimt%29",
+     "selected": true
+    },
+    {
+     "title": "Le Baiser (Brâncuși)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Le_Baiser_%28Br%C3%A2ncu%C8%99i%29",
+     "selected": true
+    },
+    {
+     "title": "Symbole de genre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Symbole_de_genre",
+     "selected": true
+    },
+    {
+     "title": "Musée du préservatif",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_pr%C3%A9servatif",
+     "selected": true
+    },
+    {
+     "title": "Saint-Valentin",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saint-Valentin",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Comprendre la sexualité humaine",
+     "level": 1,
+     "article_keys": [
+      "fr:title:sexualité humaine",
+      "fr:title:sexologie",
+      "fr:title:rapport sexuel",
+      "fr:title:comportement sexuel humain",
+      "fr:title:désir sexuel",
+      "fr:title:excitation sexuelle",
+      "fr:title:plaisir",
+      "fr:title:orgasme",
+      "fr:title:préliminaire",
+      "fr:title:baiser",
+      "fr:title:caresse",
+      "fr:title:fantasme sexuel",
+      "fr:title:zone érogène",
+      "fr:title:attirance sexuelle",
+      "fr:title:état amoureux",
+      "fr:title:amour",
+      "fr:title:intimité",
+      "fr:title:tendresse",
+      "fr:title:réponse sexuelle humaine",
+      "fr:title:asexualité",
+      "fr:title:abstinence sexuelle",
+      "fr:title:libido (psychanalyse)"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le corps",
+     "level": 1,
+     "article_keys": [
+      "fr:title:appareil génital féminin",
+      "fr:title:appareil génital masculin",
+      "fr:title:vulve",
+      "fr:title:vagin",
+      "fr:title:clitoris",
+      "fr:title:utérus",
+      "fr:title:ovaire",
+      "fr:title:tube utérin",
+      "fr:title:pénis humain",
+      "fr:title:testicule",
+      "fr:title:prostate",
+      "fr:title:scrotum",
+      "fr:title:sein",
+      "fr:title:diaphragme pelvien",
+      "fr:title:hymen (anatomie)",
+      "fr:title:point g",
+      "fr:title:glande vestibulaire majeure",
+      "fr:title:érection",
+      "fr:title:éjaculation",
+      "fr:title:éjaculation féminine",
+      "fr:title:lubrifiant anatomique",
+      "fr:title:sperme",
+      "fr:title:spermatozoïde",
+      "fr:title:ovulation",
+      "fr:title:ovule",
+      "fr:title:cycle menstruel",
+      "fr:title:menstruation",
+      "fr:title:fécondation",
+      "fr:title:ménopause",
+      "fr:title:déficit androgénique lié à l'âge",
+      "fr:title:stéroïde sexuel",
+      "fr:title:testostérone",
+      "fr:title:œstrogène",
+      "fr:title:progestérone",
+      "fr:title:ocytocine"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "La santé et la contraception",
+     "level": 1,
+     "article_keys": [
+      "fr:title:santé sexuelle",
+      "fr:title:médecine de la reproduction",
+      "fr:title:contraception",
+      "fr:title:préservatif",
+      "fr:title:préservatif féminin",
+      "fr:title:contraception orale",
+      "fr:title:dispositif intra-utérin",
+      "fr:title:implant contraceptif hormonal",
+      "fr:title:timbre contraceptif",
+      "fr:title:anneau vaginal",
+      "fr:title:diaphragme (contraception)",
+      "fr:title:contraception masculine",
+      "fr:title:contraception d'urgence",
+      "fr:title:vasectomie",
+      "fr:title:ligature des trompes",
+      "fr:title:interruption volontaire de grossesse",
+      "fr:title:infection sexuellement transmissible",
+      "fr:title:virus de l'immunodéficience humaine",
+      "fr:title:syndrome d'immunodéficience acquise",
+      "fr:title:prophylaxie pré-exposition",
+      "fr:title:syphilis",
+      "fr:title:gonorrhée",
+      "fr:title:chlamydiose",
+      "fr:title:herpès génital",
+      "fr:title:papillomavirus humain",
+      "fr:title:verrue génitale",
+      "fr:title:trichomonas vaginalis",
+      "fr:title:hépatite b",
+      "fr:title:variole simienne",
+      "fr:title:gynécologie",
+      "fr:title:urologie",
+      "fr:title:andrologie",
+      "fr:title:dysfonction sexuelle",
+      "fr:title:dysfonction érectile",
+      "fr:title:éjaculation précoce",
+      "fr:title:vaginisme",
+      "fr:title:dyspareunie",
+      "fr:title:vulvodynie",
+      "fr:title:trouble du désir sexuel hypoactif",
+      "fr:title:addiction sexuelle",
+      "fr:title:sildénafil",
+      "fr:title:endométriose",
+      "fr:title:infertilité",
+      "fr:title:sexualité des personnes handicapées",
+      "fr:title:assistant sexuel",
+      "fr:title:sexualité des personnes âgées",
+      "fr:title:mouvement français pour le planning familial",
+      "fr:title:sécurisexe"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "L'histoire de la sexualité",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de la sexualité",
+      "fr:title:amour courtois",
+      "fr:title:néomalthusianisme",
+      "fr:title:ligue mondiale pour la réforme sexuelle",
+      "fr:title:loi neuwirth",
+      "fr:title:loi veil",
+      "fr:title:manifeste des 343",
+      "fr:title:procès de bobigny",
+      "fr:title:mouvement de libération des femmes",
+      "fr:title:émeutes de stonewall",
+      "fr:title:paragraphe 175",
+      "fr:title:lawrence v. texas",
+      "fr:title:griswold v. connecticut",
+      "fr:title:our bodies, ourselves"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Les pionniers de la sexologie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:richard von krafft-ebing",
+      "fr:title:psychopathia sexualis",
+      "fr:title:havelock ellis",
+      "fr:title:magnus hirschfeld",
+      "fr:title:institut de sexologie",
+      "fr:title:iwan bloch",
+      "fr:title:auguste forel",
+      "fr:title:theodoor hendrik van de velde",
+      "fr:title:marie stopes",
+      "fr:title:margaret sanger",
+      "fr:title:gregory pincus",
+      "fr:title:wilhelm reich",
+      "fr:title:william masters et virginia johnson",
+      "fr:title:helen singer kaplan",
+      "fr:title:shere hite",
+      "fr:title:rapport hite",
+      "fr:title:ernst gräfenberg",
+      "fr:title:hélène michel-wolfromm",
+      "fr:title:marie-andrée lagroua weill-hallé",
+      "fr:title:lucien neuwirth",
+      "fr:title:pierre simon (médecin)",
+      "fr:title:gérard zwang",
+      "fr:title:norman haire",
+      "fr:title:clelia mosher",
+      "fr:title:karl heinrich ulrichs",
+      "fr:title:alexandra kollontaï",
+      "fr:title:helene stöcker",
+      "fr:title:paolo mantegazza",
+      "fr:title:ruth westheimer",
+      "fr:title:mary calderone",
+      "fr:title:evelyn hooker"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Orientations et identités",
+     "level": 1,
+     "article_keys": [
+      "fr:title:orientation sexuelle",
+      "fr:title:hétérosexualité",
+      "fr:title:homosexualité",
+      "fr:title:lesbianisme",
+      "fr:title:gay (identité)",
+      "fr:title:pansexualité",
+      "fr:title:demisexualité",
+      "fr:title:aromantisme",
+      "fr:title:identité sexuelle",
+      "fr:title:identité de genre",
+      "fr:title:transidentité",
+      "fr:title:transition de genre",
+      "fr:title:intersexuation",
+      "fr:title:non-binarité",
+      "fr:title:échelle de kinsey",
+      "fr:title:lesbiennes, gays, bisexuels et transgenres",
+      "fr:title:mouvement lgbt",
+      "fr:title:marche des fiertés",
+      "fr:title:coming out",
+      "fr:title:homophobie",
+      "fr:title:transphobie",
+      "fr:title:biphobie",
+      "fr:title:thérapie de conversion",
+      "fr:title:hétéronormativité",
+      "fr:title:genre (sciences sociales)",
+      "fr:title:droits lgbt",
+      "fr:title:mariage entre personnes de même sexe",
+      "fr:title:drapeau arc-en-ciel lgbt"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Couple, société et droit",
+     "level": 1,
+     "article_keys": [
+      "fr:title:couple (droit et sociologie)",
+      "fr:title:statut juridique de l'avortement",
+      "fr:title:mariage",
+      "fr:title:monogamie",
+      "fr:title:polygamie",
+      "fr:title:polyamour",
+      "fr:title:relation libre",
+      "fr:title:union libre",
+      "fr:title:adultère",
+      "fr:title:jalousie",
+      "fr:title:célibat",
+      "fr:title:chasteté",
+      "fr:title:consentement sexuel",
+      "fr:title:éducation sexuelle",
+      "fr:title:tabou",
+      "fr:title:pudeur",
+      "fr:title:nudité",
+      "fr:title:humanæ vitæ",
+      "fr:title:théologie du corps",
+      "fr:title:violence sexuelle",
+      "fr:title:agression sexuelle",
+      "fr:title:viol",
+      "fr:title:viol conjugal",
+      "fr:title:harcèlement sexuel",
+      "fr:title:féminisme pro-sexe",
+      "fr:title:rencontre en ligne",
+      "fr:title:charge sexuelle"
+     ]
+    },
+    {
+     "id": "c8",
+     "title": "Mythes, arts et musées",
+     "level": 1,
+     "article_keys": [
+      "fr:title:érotisme",
+      "fr:title:art érotique",
+      "fr:title:aphrodite",
+      "fr:title:vénus (mythologie)",
+      "fr:title:kamasutra",
+      "fr:title:cantique des cantiques",
+      "fr:title:le baiser (rodin)",
+      "fr:title:le baiser (klimt)",
+      "fr:title:le baiser (brâncuși)",
+      "fr:title:symbole de genre",
+      "fr:title:musée du préservatif",
+      "fr:title:saint-valentin"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:sexualité humaine",
+    "fr:title:sexologie",
+    "fr:title:rapport sexuel",
+    "fr:title:comportement sexuel humain",
+    "fr:title:désir sexuel",
+    "fr:title:excitation sexuelle",
+    "fr:title:plaisir",
+    "fr:title:orgasme",
+    "fr:title:préliminaire",
+    "fr:title:baiser",
+    "fr:title:caresse",
+    "fr:title:fantasme sexuel",
+    "fr:title:zone érogène",
+    "fr:title:attirance sexuelle",
+    "fr:title:état amoureux",
+    "fr:title:amour",
+    "fr:title:intimité",
+    "fr:title:tendresse",
+    "fr:title:réponse sexuelle humaine",
+    "fr:title:asexualité",
+    "fr:title:abstinence sexuelle",
+    "fr:title:libido (psychanalyse)",
+    "fr:title:appareil génital féminin",
+    "fr:title:appareil génital masculin",
+    "fr:title:vulve",
+    "fr:title:vagin",
+    "fr:title:clitoris",
+    "fr:title:utérus",
+    "fr:title:ovaire",
+    "fr:title:tube utérin",
+    "fr:title:pénis humain",
+    "fr:title:testicule",
+    "fr:title:prostate",
+    "fr:title:scrotum",
+    "fr:title:sein",
+    "fr:title:diaphragme pelvien",
+    "fr:title:hymen (anatomie)",
+    "fr:title:point g",
+    "fr:title:glande vestibulaire majeure",
+    "fr:title:érection",
+    "fr:title:éjaculation",
+    "fr:title:éjaculation féminine",
+    "fr:title:lubrifiant anatomique",
+    "fr:title:sperme",
+    "fr:title:spermatozoïde",
+    "fr:title:ovulation",
+    "fr:title:ovule",
+    "fr:title:cycle menstruel",
+    "fr:title:menstruation",
+    "fr:title:fécondation",
+    "fr:title:ménopause",
+    "fr:title:déficit androgénique lié à l'âge",
+    "fr:title:stéroïde sexuel",
+    "fr:title:testostérone",
+    "fr:title:œstrogène",
+    "fr:title:progestérone",
+    "fr:title:ocytocine",
+    "fr:title:santé sexuelle",
+    "fr:title:médecine de la reproduction",
+    "fr:title:contraception",
+    "fr:title:préservatif",
+    "fr:title:préservatif féminin",
+    "fr:title:contraception orale",
+    "fr:title:dispositif intra-utérin",
+    "fr:title:implant contraceptif hormonal",
+    "fr:title:timbre contraceptif",
+    "fr:title:anneau vaginal",
+    "fr:title:diaphragme (contraception)",
+    "fr:title:contraception masculine",
+    "fr:title:contraception d'urgence",
+    "fr:title:vasectomie",
+    "fr:title:ligature des trompes",
+    "fr:title:interruption volontaire de grossesse",
+    "fr:title:infection sexuellement transmissible",
+    "fr:title:virus de l'immunodéficience humaine",
+    "fr:title:syndrome d'immunodéficience acquise",
+    "fr:title:prophylaxie pré-exposition",
+    "fr:title:syphilis",
+    "fr:title:gonorrhée",
+    "fr:title:chlamydiose",
+    "fr:title:herpès génital",
+    "fr:title:papillomavirus humain",
+    "fr:title:verrue génitale",
+    "fr:title:trichomonas vaginalis",
+    "fr:title:hépatite b",
+    "fr:title:variole simienne",
+    "fr:title:gynécologie",
+    "fr:title:urologie",
+    "fr:title:andrologie",
+    "fr:title:dysfonction sexuelle",
+    "fr:title:dysfonction érectile",
+    "fr:title:éjaculation précoce",
+    "fr:title:vaginisme",
+    "fr:title:dyspareunie",
+    "fr:title:vulvodynie",
+    "fr:title:trouble du désir sexuel hypoactif",
+    "fr:title:addiction sexuelle",
+    "fr:title:sildénafil",
+    "fr:title:endométriose",
+    "fr:title:infertilité",
+    "fr:title:sexualité des personnes handicapées",
+    "fr:title:assistant sexuel",
+    "fr:title:sexualité des personnes âgées",
+    "fr:title:mouvement français pour le planning familial",
+    "fr:title:sécurisexe",
+    "fr:title:histoire de la sexualité",
+    "fr:title:amour courtois",
+    "fr:title:néomalthusianisme",
+    "fr:title:ligue mondiale pour la réforme sexuelle",
+    "fr:title:loi neuwirth",
+    "fr:title:loi veil",
+    "fr:title:manifeste des 343",
+    "fr:title:procès de bobigny",
+    "fr:title:mouvement de libération des femmes",
+    "fr:title:émeutes de stonewall",
+    "fr:title:paragraphe 175",
+    "fr:title:lawrence v. texas",
+    "fr:title:griswold v. connecticut",
+    "fr:title:our bodies, ourselves",
+    "fr:title:richard von krafft-ebing",
+    "fr:title:psychopathia sexualis",
+    "fr:title:havelock ellis",
+    "fr:title:magnus hirschfeld",
+    "fr:title:institut de sexologie",
+    "fr:title:iwan bloch",
+    "fr:title:auguste forel",
+    "fr:title:theodoor hendrik van de velde",
+    "fr:title:marie stopes",
+    "fr:title:margaret sanger",
+    "fr:title:gregory pincus",
+    "fr:title:wilhelm reich",
+    "fr:title:william masters et virginia johnson",
+    "fr:title:helen singer kaplan",
+    "fr:title:shere hite",
+    "fr:title:rapport hite",
+    "fr:title:ernst gräfenberg",
+    "fr:title:hélène michel-wolfromm",
+    "fr:title:marie-andrée lagroua weill-hallé",
+    "fr:title:lucien neuwirth",
+    "fr:title:pierre simon (médecin)",
+    "fr:title:gérard zwang",
+    "fr:title:norman haire",
+    "fr:title:clelia mosher",
+    "fr:title:karl heinrich ulrichs",
+    "fr:title:alexandra kollontaï",
+    "fr:title:helene stöcker",
+    "fr:title:paolo mantegazza",
+    "fr:title:ruth westheimer",
+    "fr:title:mary calderone",
+    "fr:title:evelyn hooker",
+    "fr:title:orientation sexuelle",
+    "fr:title:hétérosexualité",
+    "fr:title:homosexualité",
+    "fr:title:lesbianisme",
+    "fr:title:gay (identité)",
+    "fr:title:pansexualité",
+    "fr:title:demisexualité",
+    "fr:title:aromantisme",
+    "fr:title:identité sexuelle",
+    "fr:title:identité de genre",
+    "fr:title:transidentité",
+    "fr:title:transition de genre",
+    "fr:title:intersexuation",
+    "fr:title:non-binarité",
+    "fr:title:échelle de kinsey",
+    "fr:title:lesbiennes, gays, bisexuels et transgenres",
+    "fr:title:mouvement lgbt",
+    "fr:title:marche des fiertés",
+    "fr:title:coming out",
+    "fr:title:homophobie",
+    "fr:title:transphobie",
+    "fr:title:biphobie",
+    "fr:title:thérapie de conversion",
+    "fr:title:hétéronormativité",
+    "fr:title:genre (sciences sociales)",
+    "fr:title:droits lgbt",
+    "fr:title:mariage entre personnes de même sexe",
+    "fr:title:drapeau arc-en-ciel lgbt",
+    "fr:title:couple (droit et sociologie)",
+    "fr:title:statut juridique de l'avortement",
+    "fr:title:mariage",
+    "fr:title:monogamie",
+    "fr:title:polygamie",
+    "fr:title:polyamour",
+    "fr:title:relation libre",
+    "fr:title:union libre",
+    "fr:title:adultère",
+    "fr:title:jalousie",
+    "fr:title:célibat",
+    "fr:title:chasteté",
+    "fr:title:consentement sexuel",
+    "fr:title:éducation sexuelle",
+    "fr:title:tabou",
+    "fr:title:pudeur",
+    "fr:title:nudité",
+    "fr:title:humanæ vitæ",
+    "fr:title:théologie du corps",
+    "fr:title:violence sexuelle",
+    "fr:title:agression sexuelle",
+    "fr:title:viol",
+    "fr:title:viol conjugal",
+    "fr:title:harcèlement sexuel",
+    "fr:title:féminisme pro-sexe",
+    "fr:title:rencontre en ligne",
+    "fr:title:charge sexuelle",
+    "fr:title:érotisme",
+    "fr:title:art érotique",
+    "fr:title:aphrodite",
+    "fr:title:vénus (mythologie)",
+    "fr:title:kamasutra",
+    "fr:title:cantique des cantiques",
+    "fr:title:le baiser (rodin)",
+    "fr:title:le baiser (klimt)",
+    "fr:title:le baiser (brâncuși)",
+    "fr:title:symbole de genre",
+    "fr:title:musée du préservatif",
+    "fr:title:saint-valentin"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+    "title": "The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Handbuch_der_Sexualwissenschaften.jpg",
+    "title": "Handbuch_der_Sexualwissenschaften.jpg"
+   }
+  }
+ ]
+}

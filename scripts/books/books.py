@@ -759,6 +759,8 @@ def set_portal_counts(portal, theme, count, total, language):
     portal, changed = re.subn(rf'(<a href="{re.escape(theme)}\.html">.*?</a><p>)\d+( )', rf"\g<1>{count}\g<2>", portal)
     if changed != 1:
         raise SystemExit(f"compteur du thème {theme} introuvable sur le portail")
+    if "<!-- anneau -->" in portal:
+        return portal
     portal, changed = re.subn(r"\*\*\d+( \w+)\*\*", rf"**{total}\g<1>**", portal, count=1)
     if changed != 1:
         raise SystemExit("total des livres introuvable sur le portail")
