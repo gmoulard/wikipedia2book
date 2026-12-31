@@ -53,6 +53,16 @@ I testi delle voci sono sotto licenza CC BY-SA 4.0 (citare la fonte e mantenere 
 
 Ogni libro generato è composto da Wikipedia e Wikisource: **Apri** lo carica in [Wikipedia2Book](https://wikipedia2book.toolforge.org/), dove puoi generare il PDF; **YAML** ne elenca il contenuto.
 
+<!-- plus-de-livres -->
+## Trovare altri libri
+
+- [Aiuto: i libri su Wikipedia](https://it.wikipedia.org/wiki/Aiuto:Libri)
+- [Categoria dei libri di Wikipedia](https://it.wikipedia.org/wiki/Categoria:Libri_di_Wikipedia)
+- [Indice dei libri del progetto](https://it.wikipedia.org/wiki/Special:PrefixIndex/Wikipedia:Libri/)
+- [Cerca i libri degli utenti](https://it.wikipedia.org/wiki/Special:Search?search=intitle%3A%22Libri%22&ns2=1&fulltext=1)
+- [Wikibooks](https://it.wikibooks.org/)
+<!-- /plus-de-livres -->
+
 Crea il tuo libro: [istruzioni da copiare](prompts.md).
 
 Foto: Wikimedia Commons e Wikipedia; autore e licenza nella pagina di ogni file. Testi delle voci: CC BY-SA 4.0.

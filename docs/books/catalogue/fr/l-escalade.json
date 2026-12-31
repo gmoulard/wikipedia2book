@@ -1,0 +1,517 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-escalade",
+   "name": "L'escalade",
+   "book_title": "L'escalade",
+   "book_subtitle": "Blocs, falaises et compétition",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Monter à mains nues, assuré par une corde ou seulement par un tapis : du grès de Fontainebleau au mur olympique, l'escalade est à la fois un jeu, un sport et un art du mouvement.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre fait le tour de l'escalade, du bloc de quelques mètres à la grande paroi, et de la falaise à la salle. Les articles ont été retenus un par un autour de ce sujet, sans collecte automatique de liens.\n\nCinq chapitres se suivent. Le premier distingue les disciplines, de l'escalade de bloc au solo intégral et à la glace. Le deuxième explique les cotations, les chaussons, la corde et l'assurage. Le troisième parcourt des sites célèbres, de Fontainebleau au Verdon et au Yosemite. Le quatrième présente des grimpeuses et des grimpeurs qui ont repoussé les limites. Le dernier suit la compétition, jusqu'à l'entrée de l'escalade aux Jeux olympiques.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre El Capitan, au Yosemite, et la dernière page une escalade dans les gorges du Verdon. La conclusion est « Le Sommeil du condor », de Leconte de Lisle, pris sur Wikisource.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. Les performances évoluent vite, et ce livre n'est pas un manuel de sécurité : on apprend à assurer avec une personne qualifiée.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Le Sommeil du condor — Leconte de Lisle\n\nPar delà l’escalier des roides Cordillères,\nPar delà les brouillards hantés des aigles noirs,\nPlus haut que les sommets creusés en entonnoirs\nOù bout le flux sanglant des laves familières,\nL’envergure pendante et rouge par endroits,\nLe vaste Oiseau, tout plein d’une morne indolence,\nRegarde l’Amérique et l’espace en silence,\nEt le sombre soleil qui meurt dans ses yeux froids.\nLa nuit roule de l’Est, où les pampas sauvages\nSous les monts étagés s’élargissent sans fin ;\nElle endort le Chili, les villes, les rivages,\nEt la mer Pacifique, et l’horizon divin ;\nDu continent muet elle s’est emparée :\nDes sables aux coteaux, des gorges aux versants,\nDe cime en cime, elle enfle, en tourbillons croissants,\nLe lourd débordement de sa haute marée.\nLui, comme un spectre, seul, au front du pic altier,\nBaigné d’une lueur qui saigne sur la neige,\nIl attend cette mer sinistre qui l’assiège :\nElle arrive, déferle, et le couvre en entier.\nDans l’abîme sans fond la Croix australe allume\nSur les côtes du ciel son phare constellé.\nIl râle de plaisir, il agite sa plume,\nIl érige son cou musculeux et pelé,\nIl s’enlève en fouettant l’âpre neige des Andes,\nDans un cri rauque il monte où n’atteint pas le vent,\nEt, loin du globe noir, loin de l’astre vivant,\nIl dort dans l’air glacé, les ailes toutes grandes.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Le_Sommeil_du_condor",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade",
+     "selected": true
+    },
+    {
+     "title": "Escalade de bloc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_de_bloc",
+     "selected": true
+    },
+    {
+     "title": "Escalade de vitesse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_de_vitesse",
+     "selected": true
+    },
+    {
+     "title": "Escalade libre",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_libre",
+     "selected": true
+    },
+    {
+     "title": "Escalade artificielle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_artificielle",
+     "selected": true
+    },
+    {
+     "title": "Escalade en solo intégral",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_en_solo_int%C3%A9gral",
+     "selected": true
+    },
+    {
+     "title": "Psicobloc",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Psicobloc",
+     "selected": true
+    },
+    {
+     "title": "Escalade glaciaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_glaciaire",
+     "selected": true
+    },
+    {
+     "title": "Dry-tooling",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dry-tooling",
+     "selected": true
+    },
+    {
+     "title": "Mur d'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mur_d%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Cotation en escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cotation_en_escalade",
+     "selected": true
+    },
+    {
+     "title": "Chausson d'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chausson_d%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Matériel d'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mat%C3%A9riel_d%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Baudrier (sécurité)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baudrier_%28s%C3%A9curit%C3%A9%29",
+     "selected": true
+    },
+    {
+     "title": "Mousqueton",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mousqueton",
+     "selected": true
+    },
+    {
+     "title": "Système d'assurage",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27assurage",
+     "selected": true
+    },
+    {
+     "title": "Dégaine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9gaine",
+     "selected": true
+    },
+    {
+     "title": "Crash pad",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crash_pad",
+     "selected": true
+    },
+    {
+     "title": "Via ferrata",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Via_ferrata",
+     "selected": true
+    },
+    {
+     "title": "Forêt de Fontainebleau",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_Fontainebleau",
+     "selected": true
+    },
+    {
+     "title": "Gorges du Verdon",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gorges_du_Verdon",
+     "selected": true
+    },
+    {
+     "title": "Buoux",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Buoux",
+     "selected": true
+    },
+    {
+     "title": "Montagne de Céüse",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Montagne_de_C%C3%A9%C3%BCse",
+     "selected": true
+    },
+    {
+     "title": "Calanques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Calanques",
+     "selected": true
+    },
+    {
+     "title": "Vallée de Yosemite",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_Yosemite",
+     "selected": true
+    },
+    {
+     "title": "El Capitan",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/El_Capitan",
+     "selected": true
+    },
+    {
+     "title": "Half Dome",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Half_Dome",
+     "selected": true
+    },
+    {
+     "title": "Kalymnos",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Kalymnos",
+     "selected": true
+    },
+    {
+     "title": "Saussois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saussois",
+     "selected": true
+    },
+    {
+     "title": "Patrick Edlinger",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patrick_Edlinger",
+     "selected": true
+    },
+    {
+     "title": "Patrick Berhault",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Patrick_Berhault",
+     "selected": true
+    },
+    {
+     "title": "Catherine Destivelle",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Catherine_Destivelle",
+     "selected": true
+    },
+    {
+     "title": "Isabelle Patissier",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Isabelle_Patissier",
+     "selected": true
+    },
+    {
+     "title": "Lynn Hill",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lynn_Hill",
+     "selected": true
+    },
+    {
+     "title": "Alain Robert (grimpeur)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alain_Robert_%28grimpeur%29",
+     "selected": true
+    },
+    {
+     "title": "Wolfgang Güllich",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Wolfgang_G%C3%BCllich",
+     "selected": true
+    },
+    {
+     "title": "Chris Sharma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chris_Sharma",
+     "selected": true
+    },
+    {
+     "title": "Adam Ondra",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Adam_Ondra",
+     "selected": true
+    },
+    {
+     "title": "Alex Honnold",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Alex_Honnold",
+     "selected": true
+    },
+    {
+     "title": "Tommy Caldwell",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Tommy_Caldwell",
+     "selected": true
+    },
+    {
+     "title": "Janja Garnbret",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Janja_Garnbret",
+     "selected": true
+    },
+    {
+     "title": "Liv Sansoz",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Liv_Sansoz",
+     "selected": true
+    },
+    {
+     "title": "François Legrand",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Legrand",
+     "selected": true
+    },
+    {
+     "title": "Coupe du monde d'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_d%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Championnats du monde d'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Championnats_du_monde_d%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Escalade aux Jeux olympiques",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Escalade_aux_Jeux_olympiques",
+     "selected": true
+    },
+    {
+     "title": "World Climbing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/World_Climbing",
+     "selected": true
+    },
+    {
+     "title": "Fédération française de la montagne et de l'escalade",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_la_montagne_et_de_l%27escalade",
+     "selected": true
+    },
+    {
+     "title": "Bassa Mawem",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bassa_Mawem",
+     "selected": true
+    },
+    {
+     "title": "Oriane Bertone",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Oriane_Bertone",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Les disciplines",
+     "level": 1,
+     "article_keys": [
+      "fr:title:escalade",
+      "fr:title:escalade de bloc",
+      "fr:title:escalade de vitesse",
+      "fr:title:escalade libre",
+      "fr:title:escalade artificielle",
+      "fr:title:escalade en solo intégral",
+      "fr:title:psicobloc",
+      "fr:title:escalade glaciaire",
+      "fr:title:dry-tooling",
+      "fr:title:mur d'escalade"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Le geste et le matériel",
+     "level": 1,
+     "article_keys": [
+      "fr:title:cotation en escalade",
+      "fr:title:chausson d'escalade",
+      "fr:title:matériel d'escalade",
+      "fr:title:baudrier (sécurité)",
+      "fr:title:mousqueton",
+      "fr:title:système d'assurage",
+      "fr:title:dégaine",
+      "fr:title:crash pad",
+      "fr:title:via ferrata"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Les grands sites",
+     "level": 1,
+     "article_keys": [
+      "fr:title:forêt de fontainebleau",
+      "fr:title:gorges du verdon",
+      "fr:title:buoux",
+      "fr:title:montagne de céüse",
+      "fr:title:calanques",
+      "fr:title:vallée de yosemite",
+      "fr:title:el capitan",
+      "fr:title:half dome",
+      "fr:title:kalymnos",
+      "fr:title:saussois"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Les grimpeurs et grimpeuses",
+     "level": 1,
+     "article_keys": [
+      "fr:title:patrick edlinger",
+      "fr:title:patrick berhault",
+      "fr:title:catherine destivelle",
+      "fr:title:isabelle patissier",
+      "fr:title:lynn hill",
+      "fr:title:alain robert (grimpeur)",
+      "fr:title:wolfgang güllich",
+      "fr:title:chris sharma",
+      "fr:title:adam ondra",
+      "fr:title:alex honnold",
+      "fr:title:tommy caldwell",
+      "fr:title:janja garnbret",
+      "fr:title:liv sansoz",
+      "fr:title:françois legrand"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "La compétition",
+     "level": 1,
+     "article_keys": [
+      "fr:title:coupe du monde d'escalade",
+      "fr:title:championnats du monde d'escalade",
+      "fr:title:escalade aux jeux olympiques",
+      "fr:title:world climbing",
+      "fr:title:fédération française de la montagne et de l'escalade",
+      "fr:title:bassa mawem",
+      "fr:title:oriane bertone"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:escalade",
+    "fr:title:escalade de bloc",
+    "fr:title:escalade de vitesse",
+    "fr:title:escalade libre",
+    "fr:title:escalade artificielle",
+    "fr:title:escalade en solo intégral",
+    "fr:title:psicobloc",
+    "fr:title:escalade glaciaire",
+    "fr:title:dry-tooling",
+    "fr:title:mur d'escalade",
+    "fr:title:cotation en escalade",
+    "fr:title:chausson d'escalade",
+    "fr:title:matériel d'escalade",
+    "fr:title:baudrier (sécurité)",
+    "fr:title:mousqueton",
+    "fr:title:système d'assurage",
+    "fr:title:dégaine",
+    "fr:title:crash pad",
+    "fr:title:via ferrata",
+    "fr:title:forêt de fontainebleau",
+    "fr:title:gorges du verdon",
+    "fr:title:buoux",
+    "fr:title:montagne de céüse",
+    "fr:title:calanques",
+    "fr:title:vallée de yosemite",
+    "fr:title:el capitan",
+    "fr:title:half dome",
+    "fr:title:kalymnos",
+    "fr:title:saussois",
+    "fr:title:patrick edlinger",
+    "fr:title:patrick berhault",
+    "fr:title:catherine destivelle",
+    "fr:title:isabelle patissier",
+    "fr:title:lynn hill",
+    "fr:title:alain robert (grimpeur)",
+    "fr:title:wolfgang güllich",
+    "fr:title:chris sharma",
+    "fr:title:adam ondra",
+    "fr:title:alex honnold",
+    "fr:title:tommy caldwell",
+    "fr:title:janja garnbret",
+    "fr:title:liv sansoz",
+    "fr:title:françois legrand",
+    "fr:title:coupe du monde d'escalade",
+    "fr:title:championnats du monde d'escalade",
+    "fr:title:escalade aux jeux olympiques",
+    "fr:title:world climbing",
+    "fr:title:fédération française de la montagne et de l'escalade",
+    "fr:title:bassa mawem",
+    "fr:title:oriane bertone"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Yosemite_El_Capitan.jpg",
+    "title": "Yosemite_El_Capitan.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Climbing_in_the_Verdon_Gorge.jpg",
+    "title": "Climbing_in_the_Verdon_Gorge.jpg"
+   }
+  }
+ ]
+}

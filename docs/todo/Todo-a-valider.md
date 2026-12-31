@@ -15,3 +15,4 @@ Actions de la [feuille de route](TODO.md) faites, dont toutes les vérifications
 - [?] **[TODO-30dec26-16:50-350](item/TODO-30dec26-16h50-350.md)**: Livres générés (MCP) en japonais : 10 livres (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-417.
 - [?] **[TODO-30dec26-16:50-170](item/TODO-30dec26-16h50-170.md)**: Livres générés (MCP) en portugais : 10 livres (pt) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-994.
 - [?] **[TODO-30dec26-16:50-624](item/TODO-30dec26-16h50-624.md)**: Livres générés (MCP) en russe : 10 livres (ru) (demande du 30/12/2026). Dépend de : TODO-30dec26-16:50-975, TODO-30dec26-09:54-479.
+- [?] **[TODO-30dec26-09:54-417](item/TODO-30dec26-09h54-417.md)**: Bibliothèque en japonais : les livres existants des contributeurs (ja) (demande du 30/12/2026). Dépend de : TODO-30dec26-09:54-961.

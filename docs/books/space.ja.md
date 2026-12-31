@@ -11,6 +11,12 @@ nav_exclude: true
 
 <p><a href="./">← すべてのテーマ</a></p>
 
-本は近日公開予定です。
+<!-- contributeurs -->
+## 投稿者による本
 
+<div class="grid contrib">
+<div class="card contrib"><a href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2FWikijunior%3A%25E5%25A4%25AA%25E9%2599%25BD%25E7%25B3%25BB"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Solar_System_planets%2C_dual_scale.jpg?width=420" alt="" loading="lazy"></a><span class="badge wb">ウィキブックス</span><h4>太陽系</h4><p class="sub">子ども向けの宇宙の本</p><p class="note">太陽、惑星、衛星、宇宙開発をやさしく紹介する。</p><p class="note count">38 ページ</p><p class="note"><a href="https://ja.wikibooks.org/wiki/Wikijunior:%E5%A4%AA%E9%99%BD%E7%B3%BB">元のページと作者 ↗</a></p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?source=https%3A%2F%2Fja.wikibooks.org%2Fwiki%2FWikijunior%3A%25E5%25A4%25AA%25E9%2599%25BD%25E7%25B3%25BB">開く</a></p></div>
+</div>
+
+<!-- /contributeurs -->
 写真：ウィキメディア・コモンズおよびウィキペディア。作者とライセンスは各ファイルのページを参照してください。記事の本文：CC BY-SA 4.0。

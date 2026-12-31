@@ -1,0 +1,1170 @@
+{
+ "format": "wikipedia2book-workspace",
+ "version": 1,
+ "projects": [
+  {
+   "id": "catalogue-fr-l-islande",
+   "name": "L'Islande",
+   "book_title": "L'Islande",
+   "book_subtitle": "Volcans, glaciers et sagas",
+   "book_author": "Généré par Wikipedia2Book - MCP",
+   "description": "Une île née du feu au bord du cercle polaire. Geysers, volcans et glaciers, l'Althing, les sagas, Reykjavik, les macareux, les chevaux islandais et Björk.",
+   "introduction": "Comment les articles de ce livre ont été choisis\nCe livre présente l'Islande : sa nature, son histoire et sa culture. Les articles ont été retenus un par un autour de ce pays, sans collecte automatique de liens : chacun porte sur un lieu, un volcan, un événement, un auteur, un animal ou une tradition de l'île.\n\nSept chapitres se suivent. Le premier décrit la terre, posée sur la dorsale médio-atlantique. Le deuxième réunit volcans, glaciers, geysers et chutes d'eau. Viennent ensuite les villes et les lieux, puis l'histoire, des premiers colons à la République. Les sagas, la langue et les mythes forment le cinquième chapitre, les arts et la cuisine le sixième. La faune et l'économie ferment le livre.\n\nCe que contient chaque article\nChaque article est le PDF officiel de Wikipédia, repris tel quel au moment où vous générez le livre : deux générations à des dates différentes peuvent donc différer. La table des matières renvoie à la première page de chaque article, et les pages sont numérotées.\n\nLes photos et le poème\nLa couverture montre la montagne Kirkjufell, et la dernière page la chute de Gullfoss. La conclusion est « Paysage polaire » de Leconte de Lisle, pris sur Wikisource : le poète n'y nomme pas l'Islande, mais il évoque les terres du Nord.\n\nLes limites à connaître\nLa sélection n'est pas complète et les articles n'ont pas été relus en entier. Wikipédia est écrite par des bénévoles : vérifiez dans les références les informations qui comptent pour vous. La nature et les récits anciens y tiennent plus de place que la vie politique et économique d'aujourd'hui.\n\nAdapter ce livre\nOuvrez-le dans Wikipedia2Book pour retirer, ajouter ou déplacer des articles, puis générez votre PDF et exportez le fichier JSON. Les textes sont sous licence CC BY-SA 4.0 ; chaque photo a sa propre licence, indiquée sur la page de son fichier.",
+   "conclusion": "Paysage polaire\n\nUn monde mort, immense écume de la mer,\nGouffre d’ombre stérile et de lueurs spectrales,\nJets de pics convulsifs étirés en spirales\nQui vont éperdument dans le brouillard amer.\n\nUn ciel rugueux roulant par blocs, un âpre enfer\nOù passent à plein vol les clameurs sépulcrales,\nLes rires, les sanglots, les cris aigus, les râles\nQu’un vent sinistre arrache à son clairon de fer.\n\nSur les hauts caps branlants, rongés des flots voraces,\nSe roidissent les Dieux brumeux des vieilles races,\nCongelés dans leur rêve et leur lividité ;\n\nEt les grands ours, blanchis par les neiges antiques,\nÇà et là, balançant leurs cous épileptiques,\nIvres et monstrueux, bavent de volupté.\n\nSource : Wikisource, https://fr.wikisource.org/wiki/Paysage_polaire",
+   "page_format": "A4",
+   "unassigned_first": true,
+   "main_articles": [
+    {
+     "title": "Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islande",
+     "selected": true
+    },
+    {
+     "title": "Géographie de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ographie_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Géologie de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9ologie_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Volcanisme en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Volcanisme_en_Islande",
+     "selected": true
+    },
+    {
+     "title": "Dorsale médio-atlantique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dorsale_m%C3%A9dio-atlantique",
+     "selected": true
+    },
+    {
+     "title": "Point chaud d'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Point_chaud_d%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Climat de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Climat_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Hautes Terres d'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hautes_Terres_d%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Vestfirðir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vestfir%C3%B0ir",
+     "selected": true
+    },
+    {
+     "title": "Snæfellsnes",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sn%C3%A6fellsnes",
+     "selected": true
+    },
+    {
+     "title": "Reykjanesskagi",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reykjanesskagi",
+     "selected": true
+    },
+    {
+     "title": "Îles Vestmann",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Eles_Vestmann",
+     "selected": true
+    },
+    {
+     "title": "Grímsey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%ADmsey",
+     "selected": true
+    },
+    {
+     "title": "Surtsey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Surtsey",
+     "selected": true
+    },
+    {
+     "title": "Heimaey",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Heimaey",
+     "selected": true
+    },
+    {
+     "title": "Aurore polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Aurore_polaire",
+     "selected": true
+    },
+    {
+     "title": "Jour polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Jour_polaire",
+     "selected": true
+    },
+    {
+     "title": "Hekla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hekla",
+     "selected": true
+    },
+    {
+     "title": "Katla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Katla",
+     "selected": true
+    },
+    {
+     "title": "Eyjafjallajökull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Eyjafjallaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Éruption de l'Eyjafjöll en 2010",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_de_l%27Eyjafj%C3%B6ll_en_2010",
+     "selected": true
+    },
+    {
+     "title": "Lakagígar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lakag%C3%ADgar",
+     "selected": true
+    },
+    {
+     "title": "Askja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Askja",
+     "selected": true
+    },
+    {
+     "title": "Krafla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Krafla",
+     "selected": true
+    },
+    {
+     "title": "Grímsvötn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gr%C3%ADmsv%C3%B6tn",
+     "selected": true
+    },
+    {
+     "title": "Snæfellsjökull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sn%C3%A6fellsj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Vatnajökull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vatnaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Langjökull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Langj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Mýrdalsjökull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BDrdalsj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Jökulsárlón",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B6kuls%C3%A1rl%C3%B3n",
+     "selected": true
+    },
+    {
+     "title": "Strokkur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Strokkur",
+     "selected": true
+    },
+    {
+     "title": "Gullfoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gullfoss",
+     "selected": true
+    },
+    {
+     "title": "Dettifoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Dettifoss",
+     "selected": true
+    },
+    {
+     "title": "Goðafoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Go%C3%B0afoss",
+     "selected": true
+    },
+    {
+     "title": "Skógafoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sk%C3%B3gafoss",
+     "selected": true
+    },
+    {
+     "title": "Seljalandsfoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Seljalandsfoss",
+     "selected": true
+    },
+    {
+     "title": "Mývatn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/M%C3%BDvatn",
+     "selected": true
+    },
+    {
+     "title": "Þingvallavatn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%9Eingvallavatn",
+     "selected": true
+    },
+    {
+     "title": "Lagon bleu (Islande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lagon_bleu_%28Islande%29",
+     "selected": true
+    },
+    {
+     "title": "Jökulhlaup",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B6kulhlaup",
+     "selected": true
+    },
+    {
+     "title": "Geyser",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Geyser",
+     "selected": true
+    },
+    {
+     "title": "Géothermie",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/G%C3%A9othermie",
+     "selected": true
+    },
+    {
+     "title": "Reykjavik",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Reykjavik",
+     "selected": true
+    },
+    {
+     "title": "Akureyri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Akureyri",
+     "selected": true
+    },
+    {
+     "title": "Kópavogur",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/K%C3%B3pavogur",
+     "selected": true
+    },
+    {
+     "title": "Hafnarfjörður",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hafnarfj%C3%B6r%C3%B0ur",
+     "selected": true
+    },
+    {
+     "title": "Selfoss",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Selfoss",
+     "selected": true
+    },
+    {
+     "title": "Egilsstaðir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Egilssta%C3%B0ir",
+     "selected": true
+    },
+    {
+     "title": "Ísafjörður",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%8Dsafj%C3%B6r%C3%B0ur",
+     "selected": true
+    },
+    {
+     "title": "Húsavík",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%BAsav%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Höfn",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B6fn",
+     "selected": true
+    },
+    {
+     "title": "Vík í Mýrdal",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/V%C3%ADk_%C3%AD_M%C3%BDrdal",
+     "selected": true
+    },
+    {
+     "title": "Þingvellir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%9Eingvellir",
+     "selected": true
+    },
+    {
+     "title": "Skálholt",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sk%C3%A1lholt",
+     "selected": true
+    },
+    {
+     "title": "Hólar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%B3lar",
+     "selected": true
+    },
+    {
+     "title": "Hallgrímskirkja",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+     "selected": true
+    },
+    {
+     "title": "Harpa (Reykjavik)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Harpa_%28Reykjavik%29",
+     "selected": true
+    },
+    {
+     "title": "Parc national du Vatnajökull",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Vatnaj%C3%B6kull",
+     "selected": true
+    },
+    {
+     "title": "Route 1 (Islande)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Route_1_%28Islande%29",
+     "selected": true
+    },
+    {
+     "title": "Aéroport international de Keflavík",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/A%C3%A9roport_international_de_Keflav%C3%ADk",
+     "selected": true
+    },
+    {
+     "title": "Histoire de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Histoire_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Colonisation de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Colonisation_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Ingólfr Arnarson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Ing%C3%B3lfr_Arnarson",
+     "selected": true
+    },
+    {
+     "title": "Vikings",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vikings",
+     "selected": true
+    },
+    {
+     "title": "Althing",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Althing",
+     "selected": true
+    },
+    {
+     "title": "État libre islandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89tat_libre_islandais",
+     "selected": true
+    },
+    {
+     "title": "Christianisation de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Christianisation_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Âge des Sturlungar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%82ge_des_Sturlungar",
+     "selected": true
+    },
+    {
+     "title": "Union de Kalmar",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Union_de_Kalmar",
+     "selected": true
+    },
+    {
+     "title": "Jón Arason",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B3n_Arason",
+     "selected": true
+    },
+    {
+     "title": "Jón Sigurðsson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B3n_Sigur%C3%B0sson",
+     "selected": true
+    },
+    {
+     "title": "Royaume d'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Royaume_d%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Invasion de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Invasion_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Guerre de la morue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Guerre_de_la_morue",
+     "selected": true
+    },
+    {
+     "title": "Crise financière de 2008 en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Crise_financi%C3%A8re_de_2008_en_Islande",
+     "selected": true
+    },
+    {
+     "title": "Vigdís Finnbogadóttir",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vigd%C3%ADs_Finnbogad%C3%B3ttir",
+     "selected": true
+    },
+    {
+     "title": "Président de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9sident_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Saga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saga",
+     "selected": true
+    },
+    {
+     "title": "Sagas des Islandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sagas_des_Islandais",
+     "selected": true
+    },
+    {
+     "title": "Saga de Njáll le Brûlé",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saga_de_Nj%C3%A1ll_le_Br%C3%BBl%C3%A9",
+     "selected": true
+    },
+    {
+     "title": "Saga d'Egill, fils de Grímr le Chauve",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saga_d%27Egill%2C_fils_de_Gr%C3%ADmr_le_Chauve",
+     "selected": true
+    },
+    {
+     "title": "Grettis saga",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Grettis_saga",
+     "selected": true
+    },
+    {
+     "title": "Saga de Laxdæla",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Saga_de_Laxd%C3%A6la",
+     "selected": true
+    },
+    {
+     "title": "Edda poétique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edda_po%C3%A9tique",
+     "selected": true
+    },
+    {
+     "title": "Edda de Snorri",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Edda_de_Snorri",
+     "selected": true
+    },
+    {
+     "title": "Snorri Sturluson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Snorri_Sturluson",
+     "selected": true
+    },
+    {
+     "title": "Mythologie nordique",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mythologie_nordique",
+     "selected": true
+    },
+    {
+     "title": "Scalde",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Scalde",
+     "selected": true
+    },
+    {
+     "title": "Islandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islandais",
+     "selected": true
+    },
+    {
+     "title": "Vieux norrois",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Vieux_norrois",
+     "selected": true
+    },
+    {
+     "title": "Elfe",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Elfe",
+     "selected": true
+    },
+    {
+     "title": "Troll",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Troll",
+     "selected": true
+    },
+    {
+     "title": "Halldór Laxness",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Halld%C3%B3r_Laxness",
+     "selected": true
+    },
+    {
+     "title": "Arnaldur Indriðason",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Arnaldur_Indri%C3%B0ason",
+     "selected": true
+    },
+    {
+     "title": "Jón Kalman Stefánsson",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/J%C3%B3n_Kalman_Stef%C3%A1nsson",
+     "selected": true
+    },
+    {
+     "title": "Björk",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rk",
+     "selected": true
+    },
+    {
+     "title": "Sigur Rós",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Sigur_R%C3%B3s",
+     "selected": true
+    },
+    {
+     "title": "Ólafur Arnalds",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%93lafur_Arnalds",
+     "selected": true
+    },
+    {
+     "title": "Of Monsters and Men",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Of_Monsters_and_Men",
+     "selected": true
+    },
+    {
+     "title": "Culture de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Culture_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Cinéma islandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma_islandais",
+     "selected": true
+    },
+    {
+     "title": "Musique islandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Musique_islandaise",
+     "selected": true
+    },
+    {
+     "title": "Cuisine islandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Cuisine_islandaise",
+     "selected": true
+    },
+    {
+     "title": "Skyr",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Skyr",
+     "selected": true
+    },
+    {
+     "title": "Hákarl",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/H%C3%A1karl",
+     "selected": true
+    },
+    {
+     "title": "Lopapeysa",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Lopapeysa",
+     "selected": true
+    },
+    {
+     "title": "Glíma",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Gl%C3%ADma",
+     "selected": true
+    },
+    {
+     "title": "Équipe d'Islande de football",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Islande_de_football",
+     "selected": true
+    },
+    {
+     "title": "Islandais (cheval)",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Islandais_%28cheval%29",
+     "selected": true
+    },
+    {
+     "title": "Macareux moine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Macareux_moine",
+     "selected": true
+    },
+    {
+     "title": "Renard polaire",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Renard_polaire",
+     "selected": true
+    },
+    {
+     "title": "Mouton islandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Mouton_islandais",
+     "selected": true
+    },
+    {
+     "title": "Chien de berger islandais",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Chien_de_berger_islandais",
+     "selected": true
+    },
+    {
+     "title": "Baleine",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Baleine",
+     "selected": true
+    },
+    {
+     "title": "Morue",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Morue",
+     "selected": true
+    },
+    {
+     "title": "Pêche en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/P%C3%AAche_en_Islande",
+     "selected": true
+    },
+    {
+     "title": "Économie de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Énergie en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_en_Islande",
+     "selected": true
+    },
+    {
+     "title": "Couronne islandaise",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Couronne_islandaise",
+     "selected": true
+    },
+    {
+     "title": "Démographie de l'Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/D%C3%A9mographie_de_l%27Islande",
+     "selected": true
+    },
+    {
+     "title": "Politique en Islande",
+     "language": "fr",
+     "site": "wikipedia",
+     "url": "https://fr.wikipedia.org/wiki/Politique_en_Islande",
+     "selected": true
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "Terre de glace et de feu",
+     "level": 1,
+     "article_keys": [
+      "fr:title:islande",
+      "fr:title:géographie de l'islande",
+      "fr:title:géologie de l'islande",
+      "fr:title:volcanisme en islande",
+      "fr:title:dorsale médio-atlantique",
+      "fr:title:point chaud d'islande",
+      "fr:title:climat de l'islande",
+      "fr:title:hautes terres d'islande",
+      "fr:title:vestfirðir",
+      "fr:title:snæfellsnes",
+      "fr:title:reykjanesskagi",
+      "fr:title:îles vestmann",
+      "fr:title:grímsey",
+      "fr:title:surtsey",
+      "fr:title:heimaey",
+      "fr:title:aurore polaire",
+      "fr:title:jour polaire"
+     ]
+    },
+    {
+     "id": "c2",
+     "title": "Volcans, glaciers et eaux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:hekla",
+      "fr:title:katla",
+      "fr:title:eyjafjallajökull",
+      "fr:title:éruption de l'eyjafjöll en 2010",
+      "fr:title:lakagígar",
+      "fr:title:askja",
+      "fr:title:krafla",
+      "fr:title:grímsvötn",
+      "fr:title:snæfellsjökull",
+      "fr:title:vatnajökull",
+      "fr:title:langjökull",
+      "fr:title:mýrdalsjökull",
+      "fr:title:jökulsárlón",
+      "fr:title:strokkur",
+      "fr:title:gullfoss",
+      "fr:title:dettifoss",
+      "fr:title:goðafoss",
+      "fr:title:skógafoss",
+      "fr:title:seljalandsfoss",
+      "fr:title:mývatn",
+      "fr:title:þingvallavatn",
+      "fr:title:lagon bleu (islande)",
+      "fr:title:jökulhlaup",
+      "fr:title:geyser",
+      "fr:title:géothermie"
+     ]
+    },
+    {
+     "id": "c3",
+     "title": "Villes et lieux",
+     "level": 1,
+     "article_keys": [
+      "fr:title:reykjavik",
+      "fr:title:akureyri",
+      "fr:title:kópavogur",
+      "fr:title:hafnarfjörður",
+      "fr:title:selfoss",
+      "fr:title:egilsstaðir",
+      "fr:title:ísafjörður",
+      "fr:title:húsavík",
+      "fr:title:höfn",
+      "fr:title:vík í mýrdal",
+      "fr:title:þingvellir",
+      "fr:title:skálholt",
+      "fr:title:hólar",
+      "fr:title:hallgrímskirkja",
+      "fr:title:harpa (reykjavik)",
+      "fr:title:parc national du vatnajökull",
+      "fr:title:route 1 (islande)",
+      "fr:title:aéroport international de keflavík"
+     ]
+    },
+    {
+     "id": "c4",
+     "title": "Des colons à la République",
+     "level": 1,
+     "article_keys": [
+      "fr:title:histoire de l'islande",
+      "fr:title:colonisation de l'islande",
+      "fr:title:ingólfr arnarson",
+      "fr:title:vikings",
+      "fr:title:althing",
+      "fr:title:état libre islandais",
+      "fr:title:christianisation de l'islande",
+      "fr:title:âge des sturlungar",
+      "fr:title:union de kalmar",
+      "fr:title:jón arason",
+      "fr:title:jón sigurðsson",
+      "fr:title:royaume d'islande",
+      "fr:title:invasion de l'islande",
+      "fr:title:guerre de la morue",
+      "fr:title:crise financière de 2008 en islande",
+      "fr:title:vigdís finnbogadóttir",
+      "fr:title:président de l'islande"
+     ]
+    },
+    {
+     "id": "c5",
+     "title": "Sagas, langue et mythes",
+     "level": 1,
+     "article_keys": [
+      "fr:title:saga",
+      "fr:title:sagas des islandais",
+      "fr:title:saga de njáll le brûlé",
+      "fr:title:saga d'egill, fils de grímr le chauve",
+      "fr:title:grettis saga",
+      "fr:title:saga de laxdæla",
+      "fr:title:edda poétique",
+      "fr:title:edda de snorri",
+      "fr:title:snorri sturluson",
+      "fr:title:mythologie nordique",
+      "fr:title:scalde",
+      "fr:title:islandais",
+      "fr:title:vieux norrois",
+      "fr:title:elfe",
+      "fr:title:troll",
+      "fr:title:halldór laxness",
+      "fr:title:arnaldur indriðason",
+      "fr:title:jón kalman stefánsson"
+     ]
+    },
+    {
+     "id": "c6",
+     "title": "Arts et culture",
+     "level": 1,
+     "article_keys": [
+      "fr:title:björk",
+      "fr:title:sigur rós",
+      "fr:title:ólafur arnalds",
+      "fr:title:of monsters and men",
+      "fr:title:culture de l'islande",
+      "fr:title:cinéma islandais",
+      "fr:title:musique islandaise",
+      "fr:title:cuisine islandaise",
+      "fr:title:skyr",
+      "fr:title:hákarl",
+      "fr:title:lopapeysa",
+      "fr:title:glíma",
+      "fr:title:équipe d'islande de football"
+     ]
+    },
+    {
+     "id": "c7",
+     "title": "Nature et économie",
+     "level": 1,
+     "article_keys": [
+      "fr:title:islandais (cheval)",
+      "fr:title:macareux moine",
+      "fr:title:renard polaire",
+      "fr:title:mouton islandais",
+      "fr:title:chien de berger islandais",
+      "fr:title:baleine",
+      "fr:title:morue",
+      "fr:title:pêche en islande",
+      "fr:title:économie de l'islande",
+      "fr:title:énergie en islande",
+      "fr:title:couronne islandaise",
+      "fr:title:démographie de l'islande",
+      "fr:title:politique en islande"
+     ]
+    }
+   ],
+   "article_order": [
+    "fr:title:islande",
+    "fr:title:géographie de l'islande",
+    "fr:title:géologie de l'islande",
+    "fr:title:volcanisme en islande",
+    "fr:title:dorsale médio-atlantique",
+    "fr:title:point chaud d'islande",
+    "fr:title:climat de l'islande",
+    "fr:title:hautes terres d'islande",
+    "fr:title:vestfirðir",
+    "fr:title:snæfellsnes",
+    "fr:title:reykjanesskagi",
+    "fr:title:îles vestmann",
+    "fr:title:grímsey",
+    "fr:title:surtsey",
+    "fr:title:heimaey",
+    "fr:title:aurore polaire",
+    "fr:title:jour polaire",
+    "fr:title:hekla",
+    "fr:title:katla",
+    "fr:title:eyjafjallajökull",
+    "fr:title:éruption de l'eyjafjöll en 2010",
+    "fr:title:lakagígar",
+    "fr:title:askja",
+    "fr:title:krafla",
+    "fr:title:grímsvötn",
+    "fr:title:snæfellsjökull",
+    "fr:title:vatnajökull",
+    "fr:title:langjökull",
+    "fr:title:mýrdalsjökull",
+    "fr:title:jökulsárlón",
+    "fr:title:strokkur",
+    "fr:title:gullfoss",
+    "fr:title:dettifoss",
+    "fr:title:goðafoss",
+    "fr:title:skógafoss",
+    "fr:title:seljalandsfoss",
+    "fr:title:mývatn",
+    "fr:title:þingvallavatn",
+    "fr:title:lagon bleu (islande)",
+    "fr:title:jökulhlaup",
+    "fr:title:geyser",
+    "fr:title:géothermie",
+    "fr:title:reykjavik",
+    "fr:title:akureyri",
+    "fr:title:kópavogur",
+    "fr:title:hafnarfjörður",
+    "fr:title:selfoss",
+    "fr:title:egilsstaðir",
+    "fr:title:ísafjörður",
+    "fr:title:húsavík",
+    "fr:title:höfn",
+    "fr:title:vík í mýrdal",
+    "fr:title:þingvellir",
+    "fr:title:skálholt",
+    "fr:title:hólar",
+    "fr:title:hallgrímskirkja",
+    "fr:title:harpa (reykjavik)",
+    "fr:title:parc national du vatnajökull",
+    "fr:title:route 1 (islande)",
+    "fr:title:aéroport international de keflavík",
+    "fr:title:histoire de l'islande",
+    "fr:title:colonisation de l'islande",
+    "fr:title:ingólfr arnarson",
+    "fr:title:vikings",
+    "fr:title:althing",
+    "fr:title:état libre islandais",
+    "fr:title:christianisation de l'islande",
+    "fr:title:âge des sturlungar",
+    "fr:title:union de kalmar",
+    "fr:title:jón arason",
+    "fr:title:jón sigurðsson",
+    "fr:title:royaume d'islande",
+    "fr:title:invasion de l'islande",
+    "fr:title:guerre de la morue",
+    "fr:title:crise financière de 2008 en islande",
+    "fr:title:vigdís finnbogadóttir",
+    "fr:title:président de l'islande",
+    "fr:title:saga",
+    "fr:title:sagas des islandais",
+    "fr:title:saga de njáll le brûlé",
+    "fr:title:saga d'egill, fils de grímr le chauve",
+    "fr:title:grettis saga",
+    "fr:title:saga de laxdæla",
+    "fr:title:edda poétique",
+    "fr:title:edda de snorri",
+    "fr:title:snorri sturluson",
+    "fr:title:mythologie nordique",
+    "fr:title:scalde",
+    "fr:title:islandais",
+    "fr:title:vieux norrois",
+    "fr:title:elfe",
+    "fr:title:troll",
+    "fr:title:halldór laxness",
+    "fr:title:arnaldur indriðason",
+    "fr:title:jón kalman stefánsson",
+    "fr:title:björk",
+    "fr:title:sigur rós",
+    "fr:title:ólafur arnalds",
+    "fr:title:of monsters and men",
+    "fr:title:culture de l'islande",
+    "fr:title:cinéma islandais",
+    "fr:title:musique islandaise",
+    "fr:title:cuisine islandaise",
+    "fr:title:skyr",
+    "fr:title:hákarl",
+    "fr:title:lopapeysa",
+    "fr:title:glíma",
+    "fr:title:équipe d'islande de football",
+    "fr:title:islandais (cheval)",
+    "fr:title:macareux moine",
+    "fr:title:renard polaire",
+    "fr:title:mouton islandais",
+    "fr:title:chien de berger islandais",
+    "fr:title:baleine",
+    "fr:title:morue",
+    "fr:title:pêche en islande",
+    "fr:title:économie de l'islande",
+    "fr:title:énergie en islande",
+    "fr:title:couronne islandaise",
+    "fr:title:démographie de l'islande",
+    "fr:title:politique en islande"
+   ],
+   "cover_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Kirkjufell%2C_Iceland%2C_20240714_1631_0713.jpg",
+    "title": "Kirkjufell,_Iceland,_20240714_1631_0713.jpg"
+   },
+   "back_image": {
+    "url": "https://fr.wikipedia.org/wiki/Fichier:Gullfoss.jpg",
+    "title": "Gullfoss.jpg"
+   }
+  }
+ ]
+}
