@@ -11,6 +11,8 @@ nav_exclude: true
 
 <p><a href="./">← 모든 주제</a></p>
 
-책이 곧 추가됩니다.
+<div class="grid">
+<div class="card"><a href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fhwasan.json"><img src="https://fr.wikipedia.org/wiki/Special:FilePath/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?width=420" alt="" loading="lazy"></a><span class="badge gen">자동 생성(MCP)</span><h4>화산</h4><p class="sub">자연과 지구: 용암, 칼데라, 베수비오산…</p><p class="note">화산은 땅을 무너뜨리기도 하고 기름지게도 합니다. 마그마와 용암, 판의 움직임, 역사에 남은 큰 분화를 한 권에 모았습니다.</p><p class="note count">152 개 문서 · 1 권</p><p class="actions"><a class="open" href="https://wikipedia2book.toolforge.org/app?json=https%3A%2F%2Fgmoulard.github.io%2Fwikipedia2book%2Fbooks%2Fcatalogue%2Fko%2Fhwasan.json">열기</a><a class="yaml" href="catalogue/ko/hwasan.yaml">YAML</a></p></div>
+</div>
 
 사진: 위키미디어 공용 및 위키백과. 저작자와 라이선스는 각 파일 문서를 참고하십시오. 문서 본문: CC BY-SA 4.0.
